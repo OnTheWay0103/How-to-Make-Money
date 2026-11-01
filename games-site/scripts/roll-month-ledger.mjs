@@ -176,7 +176,7 @@ const created = lark(
   { cwd: REPO },
 );
 
-const tableId = created.table_id ?? created.table?.table_id ?? created.id;
+const tableId = created.table_id ?? created.table?.table_id ?? created.table?.id ?? created.id;
 if (!tableId) throw new Error(`建表返回里没有 table_id：${JSON.stringify(created)}`);
 console.log(`已建表：${TARGET}（${tableId}）`);
 
@@ -215,7 +215,7 @@ const manualCreated = lark(
   ],
   { cwd: REPO },
 );
-const manualId = manualCreated.table_id ?? manualCreated.table?.table_id ?? manualCreated.id;
+const manualId = manualCreated.table_id ?? manualCreated.table?.table_id ?? manualCreated.table?.id ?? manualCreated.id;
 if (!manualId) throw new Error(`人工表建表返回里没有 table_id：${JSON.stringify(manualCreated)}`);
 
 // table-create 并发建字段会打乱列顺序 → 用视图的 visible_fields 钉回 MANUAL_FIELDS 顺序

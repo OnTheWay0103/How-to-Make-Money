@@ -13,7 +13,7 @@ related:
   - dentist-guide
 sources:
   - tier: "Official"
-    text: "Sheriff Clyde Dawson as the campaign's central supporting character and the pet companion adopted at the start (cat, dog, or goose) — Steam store page, official materials, and published guides"
+    text: "Sheriff Clyde Dawson as the campaign's central supporting character and the pet companion adopted at the start (cat, husky, puppy, or goose) — Steam store page and the official Steam announcement of 8 July 2026"
   - tier: "Community"
     text: "Night-by-night character appearances (real vs. fake Clyde, Tofu the service dog), the Dentist's identity theories, and Guillermo's missing-dog poster details are community-documented from gameplay"
   - tier: "Editorial"
@@ -37,7 +37,7 @@ For the full doppelganger roster — every fake and its tell — see the [All Do
 | **Louisa Mari** | A customer with a name trap: the *first* Louisa Mari on Shift 7 is a fake | Shift 7 | Verified through the database |
 | **Tofu** | A service dog who visits as a customer | Random shifts | **Do not shoot** — he's an innocent customer |
 | **Guillermo** | The missing dog from the Night 10 poster | Poster only — no in-game model exists | Cannot be found (see below) |
-| **Your pet** | The companion you adopt at the start — a cat, dog, or goose | The whole campaign | The $250 surgery subplot |
+| **Your pet** | The companion you adopt at the start — a cat, husky, puppy, or goose | The whole campaign | The $250 surgery subplot |
 
 For the full customer roster of doppelganger names (Tommy Delgado, Nathan Calloway, Agnes Wells, Yasmin Carvalho and more), the [All Doppelgangers list](/guides/all-doppelgangers-list) has the complete table with each tell.
 

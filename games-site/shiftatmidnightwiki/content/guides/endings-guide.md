@@ -110,7 +110,7 @@ The pet's story runs through the whole campaign:
 - **Night 12**: the call decision — the sheriff's offer vs. your own savings
 - **Vet check after Night 13**: the $250 personal-cash check decides whether the surgery happens
 
-Community guides describe the pet as central to the True Ending's emotional payoff — this is the character the money actually goes to.
+Community guides describe the pet as central to the True Ending's emotional payoff — this is the character the money actually goes to. For what the pet does once you unlock it on shift, see the [Pets Guide](/guides/pets-guide).
 
 ## Money Guidance for the Ending
 
