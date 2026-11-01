@@ -1,0 +1,24 @@
+{
+  "slug": "bravemech",
+  "game": "Bravemech: The Century War",
+  "runs": [
+    {
+      "at": "2026-11-01T20:35:27.221Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 104,
+      "dedup": 73,
+      "valid": 0,
+      "variants": 0,
+      "noise": 73,
+      "noiseRate": 1,
+      "anchorRate": 0,
+      "newKeywords": 0
+    }
+  ],
+  "keywords": {},
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-11-01T20:35:27.221Z"
+}

@@ -3014,3 +3014,9 @@ WARN 中 canonical 与 title/description 长度两项按 2026-10-29 决定 **继
 ## 新关键词机会 — 2026-11-01 分析轮（21 个候选全部采词 + 评分）
 
 本轮把 04:00 轮发现但未采词/未评分的 #163–#183 全部补齐（21/21 采词成功，失败 0），产出 `keyword-results/selection-2026-11-01.md`：**可建 2**（#164 SULFUR 19 分、#169 Queen's Domain 14 分贴线），其余 19 个放弃（12 个需求门禁 + 7 个需求/竞争硬否决）。下一批最值得写的 3 个词都落在 **#164 SULFUR**（今日新站名额已给 #158，按每日 1 站规则排队到 2026-11-02）：① `sulfur weapon tier list`——含 gun/oil/scroll/pistol/shotgun/armor/enchantment/food 等 16 个变体，一页 Tier List 可覆盖；② `sulfur boss guide` / `sulfur bosses`——含 castle/desert/dungeon/forest/final boss 子簇，做 Boss 页；③ `sulfur best weapon builds`——含 best gun/shotgun/sniper build 等 12 个变体，做 Builds 页。注意：SULFUR **无兑换码**（Codes 词 0）→ 不做 codes 页；`sulfurgame` 通用词污染严重，建站与写作须全程用 `SULFUR game` 限定。次选 #169 Queen's Domain 的三个 demo 期词 `queens domain demo guide` / `queens domain demo bestiary` / `queens domain demo all achievements`，但 P 落在 2.0–3.0 敏感带，排队在 SULFUR 之后。
+
+---
+
+## 新关键词机会 — 2026-11-02 分析轮（#184–#196，13 个候选全部采词 + 评分）
+
+本轮把 11-02 侦察新增的 13 个 `待分析` 全部补齐（13/13 采词，无跳过），产出 `keyword-results/selection-2026-11-02.md`：**可建 1**（#194 Lacey's Flash Games 15 分），硬否决 2 个（#184 Warhammer Survivors、#196 Aniimo 均为 `竞争 ≤1`，域名探测到 3–5 家厚站且多数不在 SERP 前 10），需求门禁 10 个。下一批最值得写的 3 个词都落在 **#194 Lacey's Flash Games**（今日新站名额已给 SULFUR，按每日 1 站规则排队到 2026-11-03）：① `Lacey's Flash Games walkthrough` / `all endings`——含 `good ending`、`Wardrobe 6 endings`、`cover-Lacey` 等变体，做全流程 + 结局页；② `Lacey's Flash Games codes`——Love Meter 配对码 + Base64 线索 + 网站 hidden ASCII 的 ARG 解法，是该站与 312 页四语厚站 `laceysflashgames.wiki` 差异化的两条线之一；③ `Lacey's Petshop 20 times on the dog`——单小游戏卡关词，P1 优先做 Petshop / Love Meter / Wardrobe 三页。**注意**：该站已有 312 页四语厚站（发售次日铺满），竞争 4 而非 5，写作必须走「ARG/codes + 中文」差异化；品牌词被前作与同人分流，全程用 `Lacey's Flash Games` 全名锚定。另：本轮 Trends 13/13 均为 429 不可判定（已按「未见 + 原因」记录，未编造曲线）；单词牌名假阳性新增 2 例（Obolus、REDSHIFT），建议 Profile 增「单词牌名候选默认人工去污」。

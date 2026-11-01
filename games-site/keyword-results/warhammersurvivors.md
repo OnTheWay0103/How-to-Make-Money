@@ -1,0 +1,217 @@
+# Warhammer Survivors — Google Suggest 关键词
+
+> 采集日期: 2026-11-02 | 原始建议: 176 | 去重: 138 | 有效词: 79 | 噪声率: 42.8% | 品牌锚定率: 57.3%
+> 采集方式: script `scripts/harvest-keywords.mjs`（21 次请求，失败 0；locale=en，锚定词 `Warhammer Survivors`，--resolve suggestqueries.google.com:443:142.251.175.101）
+> 别名: — | 品类: roguelite
+
+## 采集覆盖（证据链）
+
+| 锚定批次 | 查询 | HTTP | 返回条数 |
+|---|---|---:|---:|
+| 裸词 | `Warhammer Survivors` | 200 | 15 |
+| 品牌+game | `Warhammer Survivors game` | 200 | 10 |
+| 后缀:release date | `Warhammer Survivors release date` | 200 | 14 |
+| 后缀:tier list | `Warhammer Survivors tier list` | 200 | 7 |
+| 后缀:best build | `Warhammer Survivors best build` | 200 | 5 |
+| 后缀:unlock | `Warhammer Survivors unlock` | 200 | 8 |
+| 后缀:guide | `Warhammer Survivors guide` | 200 | 12 |
+| 后缀:boss | `Warhammer Survivors boss` | 200 | 3 |
+| 后缀:wiki | `Warhammer Survivors wiki` | 200 | 7 |
+| 后缀:beginner guide | `Warhammer Survivors beginner guide` | 200 | 0 |
+| 后缀:items | `Warhammer Survivors items` | 200 | 8 |
+| 后缀:characters | `Warhammer Survivors characters` | 200 | 12 |
+| 后缀:demo | `Warhammer Survivors demo` | 200 | 15 |
+| 后缀:price | `Warhammer Survivors price` | 200 | 9 |
+| 后缀:update | `Warhammer Survivors update` | 200 | 6 |
+| 后缀:reddit | `Warhammer Survivors reddit` | 200 | 10 |
+| 后缀:meta | `Warhammer Survivors meta` | 200 | 5 |
+| 后缀:secrets | `Warhammer Survivors secrets` | 200 | 6 |
+| 探针:steam | `Warhammer Survivors steam` | 200 | 11 |
+| 探针:ps5 | `Warhammer Survivors ps5` | 200 | 13 |
+| 探针:skills | `Warhammer Survivors skills` | 200 | 0 |
+
+## 有效关键词（79 条，其中近重复变体 3 条）
+
+> 「来源」= 这个词由哪一轮锚定采到；同一词可能来自多轮，全部列出。
+
+### Tier List（1）
+
+| 关键词 | 来源 | 页型 | 备注 |
+|---|---|---|---|
+| warhammer survivors weapon tier list | google_suggest:后缀:tier list | 3 Tier List |  |
+
+### Boss/Characters（7）
+
+| 关键词 | 来源 | 页型 | 备注 |
+|---|---|---|---|
+| warhammer survivors all playable characters | google_suggest:后缀:characters | 4 核心机制/Boss |  |
+| warhammer survivors characters | google_suggest:裸词 | 4 核心机制/Boss |  |
+| warhammer survivors characters list | google_suggest:后缀:characters | 4 核心机制/Boss |  |
+| warhammer survivors confirmed characters | google_suggest:后缀:characters | 4 核心机制/Boss |  |
+| warhammer survivors demo characters | google_suggest:后缀:characters<br>google_suggest:后缀:demo | 5 FAQ |  |
+| warhammer survivors how.many characters | google_suggest:后缀:characters | 4 核心机制/Boss |  |
+| warhammer survivors playable characters | google_suggest:后缀:characters | 4 核心机制/Boss |  |
+
+### Weapons/Gear（5）
+
+| 关键词 | 来源 | 页型 | 备注 |
+|---|---|---|---|
+| warhammer survivors armory guide | google_suggest:后缀:guide | 4 核心机制/Boss |  |
+| warhammer survivors item combos | google_suggest:后缀:items | 待定 |  |
+| warhammer survivors item evolution | google_suggest:后缀:items | 待定 |  |
+| warhammer survivors weapon evolution reddit | google_suggest:后缀:reddit | 待定 |  |
+| warhammer survivors weapons guide | google_suggest:后缀:guide | 4 核心机制/Boss |  |
+
+### How-to（2）
+
+| 关键词 | 来源 | 页型 | 备注 |
+|---|---|---|---|
+| warhammer survivors demo unlocks | google_suggest:后缀:unlock | 5 FAQ |  |
+| warhammer survivors unlocks | google_suggest:后缀:unlock | 4 核心机制/Boss |  |
+
+### Guide/Beginner（4）
+
+| 关键词 | 来源 | 页型 | 备注 |
+|---|---|---|---|
+| warhammer survivors demo guide | google_suggest:后缀:demo<br>google_suggest:后缀:guide | 5 FAQ |  |
+| warhammer survivors evolutions guide | google_suggest:后缀:guide | 4 核心机制/Boss |  |
+| warhammer survivors trophy guide | google_suggest:后缀:guide | 4 核心机制/Boss |  |
+| warhammer survivors upgrade guide | google_suggest:后缀:guide | 4 核心机制/Boss |  |
+
+### Info/发售平台（50）
+
+| 关键词 | 来源 | 页型 | 备注 |
+|---|---|---|---|
+| does warhammer survivors have a release date yet | google_suggest:后缀:release date | 5 FAQ |  |
+| steamdb warhammer survivors | google_suggest:探针:steam | 5 FAQ |  |
+| warhammer survivors coming to ps5 | google_suggest:探针:ps5 | 5 FAQ |  |
+| warhammer survivors console release date | google_suggest:后缀:release date | 5 FAQ |  |
+| warhammer survivors demo | google_suggest:裸词 | 5 FAQ |  |
+| warhammer survivors demo cheats | google_suggest:后缀:demo | 5 FAQ |  |
+| warhammer survivors demo evolutions | google_suggest:后缀:demo | 5 FAQ |  |
+| warhammer survivors demo gone | google_suggest:后缀:demo | 5 FAQ |  |
+| warhammer survivors demo progress | google_suggest:后缀:demo | 5 FAQ |  |
+| warhammer survivors demo progress carry over | google_suggest:后缀:demo | 5 FAQ |  |
+| warhammer survivors demo ps5 | google_suggest:后缀:demo | 5 FAQ |  |
+| warhammer survivors demo reddit | google_suggest:后缀:demo<br>google_suggest:后缀:reddit | 5 FAQ |  |
+| warhammer survivors demo release date | google_suggest:后缀:release date | 5 FAQ |  |
+| warhammer survivors demo review | google_suggest:后缀:demo | 5 FAQ |  |
+| warhammer survivors demo secrets | google_suggest:后缀:secrets | 5 FAQ |  |
+| warhammer survivors demo steam | google_suggest:后缀:demo<br>google_suggest:探针:steam | 5 FAQ |  |
+| warhammer survivors demo steam deck | google_suggest:探针:steam | 5 FAQ |  |
+| warhammer survivors demo steamdb | google_suggest:探针:steam | 5 FAQ |  |
+| warhammer survivors demo switch | google_suggest:后缀:demo | 5 FAQ |  |
+| warhammer survivors demo trainer | google_suggest:后缀:demo | 5 FAQ |  |
+| warhammer survivors demo update | google_suggest:后缀:demo<br>google_suggest:后缀:update | 5 FAQ |  |
+| warhammer survivors demo wiki | google_suggest:后缀:wiki | 5 FAQ |  |
+| warhammer survivors demo xbox | google_suggest:后缀:demo | 5 FAQ |  |
+| warhammer survivors evolutions list reddit | google_suggest:后缀:reddit | 待定 |  |
+| warhammer survivors evolutions reddit | google_suggest:后缀:reddit | 待定 |  |
+| warhammer survivors expected release date | google_suggest:后缀:release date | 5 FAQ |  |
+| warhammer survivors game pass | google_suggest:品牌+game | 5 FAQ |  |
+| warhammer survivors game release date | google_suggest:品牌+game | 5 FAQ |  |
+| warhammer survivors ios release date | google_suggest:后缀:release date | 5 FAQ |  |
+| warhammer survivors mobile release date | google_suggest:裸词 | 5 FAQ |  |
+| warhammer survivors ps5 | google_suggest:裸词 | 5 FAQ |  |
+| warhammer survivors ps5 demo | google_suggest:探针:ps5 | 5 FAQ | 近重复于「warhammer survivors demo ps5」 |
+| warhammer survivors ps5 release | google_suggest:探针:ps5 | 5 FAQ |  |
+| warhammer survivors ps5 release date | google_suggest:探针:ps5<br>google_suggest:裸词 | 5 FAQ |  |
+| warhammer survivors release | google_suggest:裸词 | 5 FAQ |  |
+| warhammer survivors release date | google_suggest:裸词 | 5 FAQ |  |
+| warhammer survivors release date android | google_suggest:后缀:release date | 5 FAQ |  |
+| warhammer survivors release date mobile | google_suggest:后缀:release date | 5 FAQ | 近重复于「warhammer survivors mobile release date」 |
+| warhammer survivors release date ps5 | google_suggest:后缀:release date | 5 FAQ | 近重复于「warhammer survivors ps5 release date」 |
+| warhammer survivors release date reddit | google_suggest:后缀:reddit<br>google_suggest:后缀:release date<br>google_suggest:裸词 | 5 FAQ |  |
+| warhammer survivors release date switch | google_suggest:后缀:release date | 5 FAQ |  |
+| warhammer survivors release date xbox | google_suggest:后缀:release date | 5 FAQ |  |
+| warhammer survivors steam deck | google_suggest:探针:steam | 5 FAQ |  |
+| warhammer survivors subreddit | google_suggest:后缀:reddit | 待定 |  |
+| warhammer survivors switch | google_suggest:裸词 | 5 FAQ |  |
+| warhammer survivors switch 2 release date | google_suggest:后缀:release date | 5 FAQ |  |
+| warhammer survivors wikipedia | google_suggest:后缀:wiki | 待定 |  |
+| warhammer survivors xbox | google_suggest:裸词 | 5 FAQ |  |
+| warhammer survivors xbox game pass | google_suggest:品牌+game | 5 FAQ |  |
+| warhammer survivors xbox price | google_suggest:后缀:price | 5 FAQ |  |
+
+### Other（10）
+
+| 关键词 | 来源 | 页型 | 备注 |
+|---|---|---|---|
+| warhammer survivors android | google_suggest:裸词 | 待定 |  |
+| warhammer survivors evolutions | google_suggest:裸词 | 待定 |  |
+| warhammer survivors gameplay | google_suggest:品牌+game | 待定 |  |
+| warhammer survivors ios | google_suggest:裸词 | 待定 |  |
+| warhammer survivors like game | google_suggest:品牌+game | 待定 |  |
+| warhammer survivors metacritic | google_suggest:后缀:meta | 待定 |  |
+| warhammer survivors mobile | google_suggest:裸词 | 待定 |  |
+| warhammer survivors mobile game | google_suggest:品牌+game | 待定 |  |
+| warhammer survivors news | google_suggest:裸词 | 待定 |  |
+| warhammer survivors video game | google_suggest:品牌+game | 待定 |  |
+
+## 噪声词（已剔除）
+
+| 关键词 | 原因 |
+|---|---|
+| arthas best build | 近音回退/无关 |
+| cleaning warhammer models | 同名/系列混淆 |
+| how much is warhammer on steam | 同名/系列混淆 |
+| how much is warhammer worth | 同名/系列混淆 |
+| ps5 best skins | 近音回退/无关 |
+| ps5 best survival games | 近音回退/无关 |
+| ps5 survival games | 近音回退/无关 |
+| skyrim best build for survival mode | 近音回退/无关 |
+| vampire survivors secrets deal with the consequences | 同名/系列混淆 |
+| vampire survivors steam workshop | 同名/系列混淆 |
+| vampire survivors warhammer ps5 | 同名/系列混淆 |
+| war survivors reddit | 同名/系列混淆 |
+| warhammer 40k best assault build | 同名/系列混淆 |
+| warhammer 40k best builds | 同名/系列混淆 |
+| warhammer 40k survivor | 同名/系列混淆 |
+| warhammer 40k survivors | 同名/系列混淆 |
+| warhammer 40k survivors game | 同名/系列混淆 |
+| warhammer 40k survivors ps5 | 同名/系列混淆 |
+| warhammer 40k survivors release date | 同名/系列混淆 |
+| warhammer 40k survivors wiki | 同名/系列混淆 |
+| warhammer 40k tier list 10th edition | 同名/系列混淆 |
+| warhammer 40k tier list 2023 10th edition | 同名/系列混淆 |
+| warhammer 40k tier list 9th edition 2023 | 同名/系列混淆 |
+| warhammer 40k updates today | 同名/系列混淆 |
+| warhammer 40k vampire survivors game | 同名/系列混淆 |
+| warhammer age of sigmar death | 同名/系列混淆 |
+| warhammer age of sigmar female characters | 同名/系列混淆 |
+| warhammer age of sigmar humans | 同名/系列混淆 |
+| warhammer aos metawatch | 同名/系列混淆 |
+| warhammer best builds | 同名/系列混淆 |
+| warhammer bosses | 同名/系列混淆 |
+| warhammer faction tier list | 同名/系列混淆 |
+| warhammer net worth | 同名/系列混淆 |
+| warhammer price | 同名/系列混淆 |
+| warhammer ps5 console | 同名/系列混淆 |
+| warhammer ps5 pre order | 同名/系列混淆 |
+| warhammer remove model from base | 同名/系列混淆 |
+| warhammer return policy | 同名/系列混淆 |
+| warhammer secrets | 同名/系列混淆 |
+| warhammer soulbound reddit | 同名/系列混淆 |
+| warhammer steam charts | 同名/系列混淆 |
+| warhammer subscription price | 同名/系列混淆 |
+| warhammer surplus | 同名/系列混淆 |
+| warhammer survival | 同名/系列混淆 |
+| warhammer survival guide | 同名/系列混淆 |
+| warhammer survival mode | 同名/系列混淆 |
+| warhammer survive | 同名/系列混淆 |
+| warhammer surviving primarchs | 同名/系列混淆 |
+| warhammer survivor | 同名/系列混淆 |
+| warhammer survivor game | 同名/系列混淆 |
+| warhammer tier list | 同名/系列混淆 |
+| warhammer unlock | 同名/系列混淆 |
+| warhammer unlock ulrika | 同名/系列混淆 |
+| warhammer update 4.0 | 同名/系列混淆 |
+| warhammer update aos | 同名/系列混淆 |
+| warhammer update schedule | 同名/系列混淆 |
+| warhammer updates today | 同名/系列混淆 |
+| warhammer vampire survivors game | 同名/系列混淆 |
+| warhammer vampire survivors release date | 同名/系列混淆 |
+
+## 历史采集
+
+见 `keyword-results/.data/warhammersurvivors.json`（机器可读，含跨次增量和每条词的来源）。
