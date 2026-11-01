@@ -1,0 +1,54 @@
+{
+  "date": "2026-11-02",
+  "rows": [
+    {
+      "site": "nivalisnightswiki",
+      "types": ["扩充"],
+      "guides": ["quest-marker-not-showing-guide"],
+      "qa": "PASS",
+      "url": "https://nivalisnightswiki.vercel.app/guides/quest-marker-not-showing-guide",
+      "verify": "200",
+      "commit": "e1832b0",
+      "words": 1497
+    },
+    {
+      "site": "shiftatmidnightwiki",
+      "types": ["扩充"],
+      "guides": ["gas-pump-guide"],
+      "qa": "PASS",
+      "url": "https://shiftatmidnightwiki.vercel.app/guides/gas-pump-guide",
+      "verify": "200",
+      "commit": "e1832b0",
+      "words": 1498
+    },
+    {
+      "site": "waterparksimulatorwiki",
+      "types": ["扩充"],
+      "guides": ["repair-breakdown-golden-hammer-guide"],
+      "qa": "PASS",
+      "url": "https://waterparksimulatorwiki.vercel.app/guides/repair-breakdown-golden-hammer-guide",
+      "verify": "200",
+      "commit": "e1832b0",
+      "words": 1469
+    },
+    {
+      "site": "sulfurwiki",
+      "types": ["新建站"],
+      "guides": [
+        "oils-guide",
+        "scrolls-guide",
+        "attachments-and-mods-guide",
+        "town-walkthrough",
+        "castle-walkthrough",
+        "st-lucia-boss-guide",
+        "beginner-guide",
+        "sulfur-faq"
+      ],
+      "qa": "PASS",
+      "url": "https://sulfurwiki.vercel.app/",
+      "verify": "200",
+      "commit": "bb643f5",
+      "words": 12296
+    }
+  ]
+}
