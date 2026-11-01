@@ -1,0 +1,162 @@
+{
+  "slug": "brickbybricktidyup",
+  "game": "Brick by Brick: Tidy Up the Small Town!",
+  "runs": [
+    {
+      "at": "2026-11-01T13:09:27.833Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 127,
+      "dedup": 84,
+      "valid": 13,
+      "variants": 0,
+      "noise": 71,
+      "noiseRate": 0.8452,
+      "anchorRate": 0.1548,
+      "newKeywords": 13
+    }
+  ],
+  "keywords": {
+    "brick by brick tidy up the small town": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-01",
+      "lastSeen": "2026-11-01",
+      "variantOf": null
+    },
+    "brick by brick tidy up the small town cheats": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-01",
+      "lastSeen": "2026-11-01",
+      "variantOf": null
+    },
+    "brick by brick tidy up the small town game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-01",
+      "lastSeen": "2026-11-01",
+      "variantOf": null
+    },
+    "brick by brick tidy up the small town igg": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-01",
+      "lastSeen": "2026-11-01",
+      "variantOf": null
+    },
+    "brick by brick tidy up the small town key": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-01",
+      "lastSeen": "2026-11-01",
+      "variantOf": null
+    },
+    "brick by brick tidy up the small town mods": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:mods",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-01",
+      "lastSeen": "2026-11-01",
+      "variantOf": null
+    },
+    "brick by brick tidy up the small town precio": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-01",
+      "lastSeen": "2026-11-01",
+      "variantOf": null
+    },
+    "brick by brick tidy up the small town price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-01",
+      "lastSeen": "2026-11-01",
+      "variantOf": null
+    },
+    "brick by brick tidy up the small town ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-01",
+      "lastSeen": "2026-11-01",
+      "variantOf": null
+    },
+    "brick by brick tidy up the small town steam key": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-01",
+      "lastSeen": "2026-11-01",
+      "variantOf": null
+    },
+    "brick by brick tidy up the small town trainer": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-01",
+      "lastSeen": "2026-11-01",
+      "variantOf": null
+    },
+    "brick by brick tidy up the small town xbox": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-01",
+      "lastSeen": "2026-11-01",
+      "variantOf": null
+    },
+    "brick by brick tidy.up.the small town switch": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-01",
+      "lastSeen": "2026-11-01",
+      "variantOf": null
+    }
+  },
+  "aliases": [
+    "Brick by Brick Tidy Up"
+  ],
+  "locale": "en",
+  "updatedAt": "2026-11-01T13:09:27.833Z"
+}

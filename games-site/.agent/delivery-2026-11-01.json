@@ -1,0 +1,46 @@
+{
+  "date": "2026-11-01",
+  "note": "04:00 轮产出（3 站扩充 + 新建 #158 Casualties: Unknown），因 402 中断未提交，21:00 轮 STEP 0 补提交并线上复验。21:00 轮自身：STEP -1 体检 4 站（casualtiesunknownwiki 人工缺口 3 项）；扩充名单 3 站 lastExpanded 均为 2026-11-01，按每站每天 1 篇不重复产出；补做完 04:00 轮未完成的关键词漏斗——#163–#183 共 21 个候选全部采词（21/21 成功），分析轮产出 selection-2026-11-01.md 并回填候选池。",
+  "rows": [
+    {
+      "site": "casualtiesunknownwiki",
+      "types": ["新建站", "部署"],
+      "guides": ["beginner-guide", "characters-and-unlock-guide", "console-commands-and-cheats", "layers-and-endings-guide", "medical-and-injury-guide", "moodles-and-health-panel-guide", "multiplayer-and-coop-guide"],
+      "qa": "PASS",
+      "url": "https://casualtiesunknownwiki.vercel.app/",
+      "verify": "200",
+      "words": 10155,
+      "note": "候选 #158（15/20，需求 3/竞争 2/内容 5/生命周期 5）；7 篇均 ≥1,362 词；lint 全通过；SEO ERROR 0；sitemap 15 / H1=1；GSC 文件已就位。人工缺口：GA4 measurement/property ID、两个 Adsterra zone 代码、dashboard 注册（唯一入口飞书「站点台账(人工)2026-11」），Agent 未代填、未编造 ID。"
+    },
+    {
+      "site": "nivalisnightswiki",
+      "types": ["扩充", "部署"],
+      "guides": ["security-level-guide"],
+      "qa": "PASS",
+      "url": "https://nivalisnightswiki.vercel.app/guides/security-level-guide",
+      "verify": "200",
+      "words": 1407,
+      "note": "反馈驱动：security level 升降 + 被抓代价 + 偷家具；来源含 Steam 官方 Update #4/#6/#7；seo-check --live exit 0；check-ad-slots exit 0"
+    },
+    {
+      "site": "shiftatmidnightwiki",
+      "types": ["扩充", "部署"],
+      "guides": ["pets-guide"],
+      "qa": "PASS",
+      "url": "https://shiftatmidnightwiki.vercel.app/guides/pets-guide",
+      "verify": "200",
+      "words": 1490,
+      "note": "反馈驱动：宠物系统；seo-check --live exit 0（WARN 全为存量）；check-ad-slots exit 0"
+    },
+    {
+      "site": "waterparksimulatorwiki",
+      "types": ["扩充", "部署"],
+      "guides": ["halloween-event-candy-guide"],
+      "qa": "PASS",
+      "url": "https://waterparksimulatorwiki.vercel.app/guides/halloween-event-candy-guide",
+      "verify": "200",
+      "words": 1479,
+      "note": "反馈驱动：万圣节糖果事件；11 个相关 Suggest 词；seo-check --live exit 0；check-ad-slots exit 0"
+    }
+  ]
+}

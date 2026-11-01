@@ -1,0 +1,162 @@
+# CRYMELIGHT — Google Suggest 关键词
+
+> 采集日期: 2026-11-01 | 原始建议: 113 | 去重: 108 | 有效词: 21 | 噪声率: 80.6% | 品牌锚定率: 19.4%
+> 采集方式: script `scripts/harvest-keywords.mjs`（21 次请求，失败 0；locale=en，锚定词 `CRYMELIGHT`，--resolve suggestqueries.google.com:443:74.125.130.102）
+> 别名: — | 品类: roguelite
+
+## 采集覆盖（证据链）
+
+| 锚定批次 | 查询 | HTTP | 返回条数 |
+|---|---|---:|---:|
+| 裸词 | `CRYMELIGHT` | 200 | 15 |
+| 品牌+game | `CRYMELIGHT game` | 200 | 6 |
+| 后缀:release date | `CRYMELIGHT release date` | 200 | 6 |
+| 后缀:tier list | `CRYMELIGHT tier list` | 200 | 4 |
+| 后缀:best build | `CRYMELIGHT best build` | 200 | 5 |
+| 后缀:unlock | `CRYMELIGHT unlock` | 200 | 3 |
+| 后缀:guide | `CRYMELIGHT guide` | 200 | 6 |
+| 后缀:boss | `CRYMELIGHT boss` | 200 | 5 |
+| 后缀:wiki | `CRYMELIGHT wiki` | 200 | 4 |
+| 后缀:beginner guide | `CRYMELIGHT beginner guide` | 200 | 3 |
+| 后缀:items | `CRYMELIGHT items` | 200 | 5 |
+| 后缀:characters | `CRYMELIGHT characters` | 200 | 5 |
+| 后缀:demo | `CRYMELIGHT demo` | 200 | 7 |
+| 后缀:price | `CRYMELIGHT price` | 200 | 4 |
+| 后缀:update | `CRYMELIGHT update` | 200 | 2 |
+| 后缀:reddit | `CRYMELIGHT reddit` | 200 | 4 |
+| 后缀:meta | `CRYMELIGHT meta` | 200 | 6 |
+| 后缀:secrets | `CRYMELIGHT secrets` | 200 | 4 |
+| 探针:steam | `CRYMELIGHT steam` | 200 | 5 |
+| 探针:ps5 | `CRYMELIGHT ps5` | 200 | 10 |
+| 探针:skills | `CRYMELIGHT skills` | 200 | 4 |
+
+## 有效关键词（21 条，其中近重复变体 0 条）
+
+> 「来源」= 这个词由哪一轮锚定采到；同一词可能来自多轮，全部列出。
+
+### Info/发售平台（14）
+
+| 关键词 | 来源 | 页型 | 备注 |
+|---|---|---|---|
+| crymelight demo | google_suggest:裸词 | 5 FAQ |  |
+| crymelight demo ps5 | google_suggest:后缀:demo<br>google_suggest:探针:ps5 | 5 FAQ |  |
+| crymelight demo reddit | google_suggest:后缀:demo<br>google_suggest:后缀:reddit | 5 FAQ |  |
+| crymelight game review | google_suggest:品牌+game | 5 FAQ |  |
+| crymelight ps5 | google_suggest:裸词 | 5 FAQ |  |
+| crymelight ps5 physical | google_suggest:探针:ps5 | 5 FAQ |  |
+| crymelight ps5 switch pc release | google_suggest:探针:ps5 | 5 FAQ |  |
+| crymelight reddit | google_suggest:裸词 | 待定 |  |
+| crymelight release date | google_suggest:裸词 | 5 FAQ |  |
+| crymelight review | google_suggest:裸词 | 5 FAQ |  |
+| crymelight steam | google_suggest:裸词 | 5 FAQ |  |
+| crymelight steam demo release | google_suggest:探针:steam<br>google_suggest:裸词 | 5 FAQ |  |
+| crymelight switch | google_suggest:裸词 | 5 FAQ |  |
+| crymelight switch 2 | google_suggest:裸词 | 5 FAQ |  |
+
+### Other（7）
+
+| 关键词 | 来源 | 页型 | 备注 |
+|---|---|---|---|
+| crymelight collector's edition | google_suggest:裸词 | 待定 |  |
+| crymelight game | google_suggest:裸词 | 待定 |  |
+| crymelight game physical copy | google_suggest:品牌+game<br>google_suggest:裸词 | 待定 |  |
+| crymelight gameplay | google_suggest:品牌+game<br>google_suggest:裸词 | 待定 |  |
+| crymelight metacritic | google_suggest:后缀:meta | 待定 |  |
+| crymelight physical | google_suggest:裸词 | 待定 |  |
+| crymelight tea party box | google_suggest:裸词 | 待定 |  |
+
+## 噪声词（已剔除）
+
+| 关键词 | 原因 |
+|---|---|
+| best beginner crystal | 近音回退/无关 |
+| best crystal build | 近音回退/无关 |
+| best light cleric build 5e | 近音回退/无关 |
+| best light cleric build shadowheart | 近音回退/无关 |
+| characters cry | 近音回退/无关 |
+| characters crybaby | 近音回退/无关 |
+| characters crystal | 近音回退/无关 |
+| clearlight steam room | 近音回退/无关 |
+| cri light reddit | 近音回退/无关 |
+| crime light game | 近音回退/无关 |
+| crimelight ps5 physical copy | 近音回退/无关 |
+| crimelight ps5 review | 近音回退/无关 |
+| crimelight trophy guide | 近音回退/无关 |
+| crimson boss calamity | 近音回退/无关 |
+| crimson boss terraria | 近音回退/无关 |
+| cry boss | 近音回退/无关 |
+| cry release date | 近音回退/无关 |
+| cry tier list | 近音回退/无关 |
+| cryfemal metallum | 近音回退/无关 |
+| crylights | 近音回退/无关 |
+| crymachina ps5 collector's edition | 近音回退/无关 |
+| crymachina ps5 gamestop | 近音回退/无关 |
+| crymachina ps5 limited edition | 近音回退/无关 |
+| crymachina ps5 price | 近音回退/无关 |
+| crymachina steam sale | 近音回退/无关 |
+| crystal beginner guide | 近音回退/无关 |
+| crystal boss osrs | 近音回退/无关 |
+| crystal boss remnant 2 | 近音回退/无关 |
+| crystal chamber guide | 近音回退/无关 |
+| crystal characters cartoon | 近音回退/无关 |
+| crystal clear ps5 controller | 近音回退/无关 |
+| crystal demon list | 近音回退/无关 |
+| crystal demos | 近音回退/无关 |
+| crystal guide by color | 近音回退/无关 |
+| crystal impling loot osrs | 近音回退/无关 |
+| crystal items osrs | 近音回退/无关 |
+| crystal items rs3 | 近音回退/无关 |
+| crystal items terraria | 近音回退/无关 |
+| crystal light gam | 近音回退/无关 |
+| crystal light game | 近音回退/无关 |
+| crystal light metal | 近音回退/无关 |
+| crystal light packets acme | 近音回退/无关 |
+| crystal light price chopper | 近音回退/无关 |
+| crystal light prices | 近音回退/无关 |
+| crystal light prism | 近音回退/无关 |
+| crystal light reddit | 近音回退/无关 |
+| crystal light release | 近音回退/无关 |
+| crystal light release date | 近音回退/无关 |
+| crystal light review reddit | 近音回退/无关 |
+| crystal light tier list | 近音回退/无关 |
+| crystal light wiki | 近音回退/无关 |
+| crystal light wikipedia | 近音回退/无关 |
+| crystal project beginner guide | 近音回退/无关 |
+| crystal project best builds | 近音回退/无关 |
+| crystal project best builds reddit | 近音回退/无关 |
+| crystal re release | 近音回退/无关 |
+| crystal secret 2 | 近音回退/无关 |
+| crystal skillchompas | 近音回退/无关 |
+| crystal skillman | 近音回退/无关 |
+| crystal tier list | 近音回退/无关 |
+| crystal tier list minecraft | 近音回退/无关 |
+| crystal unlock | 近音回退/无关 |
+| crystal unlock ftl | 近音回退/无关 |
+| crystal unlocking mechanism | 近音回退/无关 |
+| crystalline characters | 近音回退/无关 |
+| crystalline demon | 近音回退/无关 |
+| crystalline game guide | 近音回退/无关 |
+| crystalline guide | 近音回退/无关 |
+| crystalline items | 近音回退/无关 |
+| crystalline memories | 近音回退/无关 |
+| crystalline memories gw2 | 近音回退/无关 |
+| crystalline metaphysical | 近音回退/无关 |
+| crystalline release date | 近音回退/无关 |
+| crystalline secret | 近音回退/无关 |
+| crystalline skirmish | 近音回退/无关 |
+| crystalline skirmish destiny 2 | 近音回退/无关 |
+| crystalline sliver secret lair | 近音回退/无关 |
+| crystalline steam | 近音回退/无关 |
+| crystalline update | 近音回退/无关 |
+| crystalline wiki | 近音回退/无关 |
+| crystallite wikipedia | 近音回退/无关 |
+| crystalpm update | 近音回退/无关 |
+| crystals secrets | 近音回退/无关 |
+| crytil6am demo | 近音回退/无关 |
+| demonlight | 近音回退/无关 |
+| light steam client | 近音回退/无关 |
+| when was those were the days released | 近音回退/无关 |
+
+## 历史采集
+
+见 `keyword-results/.data/crymelight.json`（机器可读，含跨次增量和每条词的来源）。

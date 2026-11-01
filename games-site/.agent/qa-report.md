@@ -3007,3 +3007,10 @@ WARN 中 canonical 与 title/description 长度两项按 2026-10-29 决定 **继
 
 **下一轮**：#158 Casualties: Unknown（15 分，可建）按每日 1 站上限顺延至 2026-11-01。
 
+
+
+---
+
+## 新关键词机会 — 2026-11-01 分析轮（21 个候选全部采词 + 评分）
+
+本轮把 04:00 轮发现但未采词/未评分的 #163–#183 全部补齐（21/21 采词成功，失败 0），产出 `keyword-results/selection-2026-11-01.md`：**可建 2**（#164 SULFUR 19 分、#169 Queen's Domain 14 分贴线），其余 19 个放弃（12 个需求门禁 + 7 个需求/竞争硬否决）。下一批最值得写的 3 个词都落在 **#164 SULFUR**（今日新站名额已给 #158，按每日 1 站规则排队到 2026-11-02）：① `sulfur weapon tier list`——含 gun/oil/scroll/pistol/shotgun/armor/enchantment/food 等 16 个变体，一页 Tier List 可覆盖；② `sulfur boss guide` / `sulfur bosses`——含 castle/desert/dungeon/forest/final boss 子簇，做 Boss 页；③ `sulfur best weapon builds`——含 best gun/shotgun/sniper build 等 12 个变体，做 Builds 页。注意：SULFUR **无兑换码**（Codes 词 0）→ 不做 codes 页；`sulfurgame` 通用词污染严重，建站与写作须全程用 `SULFUR game` 限定。次选 #169 Queen's Domain 的三个 demo 期词 `queens domain demo guide` / `queens domain demo bestiary` / `queens domain demo all achievements`，但 P 落在 2.0–3.0 敏感带，排队在 SULFUR 之后。

@@ -1,10 +1,10 @@
 # 词库索引
 
-> 生成时间：2026-10-31 02:59 UTC
+> 生成时间：2026-11-01 13:41 UTC
 > 生成脚本：`node scripts/keyword-index.mjs` —— 不要手改本文件
 > 规则：`docs/STRATEGY-挖词与词库.md`
 
-共 **175** 份游戏词库（新格式 99，旧格式 76），已建站 **42** 站。
+共 **201** 份游戏词库（新格式 120，旧格式 81），已建站 **43** 站。
 
 > 新格式以 `slug == 站点目录名去掉 wiki` 精确匹配；旧格式只能按文件名猜，「未建站」可能有漏配。
 
@@ -15,7 +15,7 @@
 
 | 渠道 | 贡献词数 | 独占词数 |
 |---|---:|---:|
-| google_suggest | 5579 | 5579 |
+| google_suggest | 6600 | 6600 |
 
 ## 采集锚定产出
 
@@ -23,40 +23,61 @@
 
 | 锚定批次 | 贡献词数 | 独占词数 |
 |---|---:|---:|
-| 裸词 | 1031 | 856 |
-| 品牌+game | 662 | 499 |
-| 探针:steam | 476 | 354 |
-| 后缀:release date | 446 | 311 |
-| 后缀:demo | 399 | 308 |
-| 后缀:reddit | 345 | 242 |
-| 探针:ps5 | 327 | 225 |
-| 后缀:guide | 315 | 224 |
-| 后缀:wiki | 308 | 221 |
-| 后缀:price | 304 | 196 |
-| 后缀:update | 251 | 195 |
-| 后缀:multiplayer | 231 | 156 |
-| 探针:skills | 161 | 96 |
-| 后缀:boss | 156 | 125 |
-| 探针:characters | 154 | 124 |
-| 后缀:characters | 106 | 76 |
-| 后缀:codes | 99 | 65 |
+| 裸词 | 1262 | 1052 |
+| 品牌+game | 763 | 571 |
+| 探针:steam | 533 | 392 |
+| 后缀:release date | 511 | 349 |
+| 后缀:demo | 453 | 345 |
+| 后缀:reddit | 389 | 274 |
+| 探针:ps5 | 377 | 260 |
+| 后缀:wiki | 376 | 267 |
+| 后缀:price | 369 | 243 |
+| 后缀:guide | 359 | 254 |
+| 后缀:update | 286 | 224 |
+| 后缀:multiplayer | 258 | 173 |
+| 后缀:boss | 208 | 172 |
+| 探针:skills | 193 | 124 |
+| 探针:characters | 181 | 151 |
+| 后缀:codes | 127 | 83 |
+| 后缀:characters | 124 | 86 |
+| 后缀:tips | 101 | 64 |
+| 后缀:beginner guide | 100 | 45 |
+| 后缀:map | 98 | 52 |
+| 后缀:unlock | 95 | 78 |
+| 后缀:mods | 94 | 82 |
 | 后缀:how to | 92 | 85 |
-| 后缀:mods | 91 | 81 |
-| 后缀:tips | 90 | 63 |
-| 后缀:unlock | 83 | 66 |
-| 后缀:beginner guide | 76 | 28 |
-| 后缀:map | 71 | 34 |
-| 后缀:co op | 71 | 41 |
-| 后缀:tier list | 61 | 42 |
+| 后缀:co op | 86 | 56 |
+| 后缀:tier list | 81 | 60 |
 
 ## 按游戏
 
 | 游戏 | slug | 有效词 | 最后采集 | 来源 | 页型覆盖 | 站点 | 格式 |
 |---|---|---:|---|---|---|---|---|
+| Brick by Brick: Tidy Up the Small Town! | brickbybricktidyup | 13 | 2026-11-01 | google_suggest:18（裸词 13、品牌+game 1、后缀:mods 1） | 5 FAQ / 待定 | 未建站 | new |
+| CRACK | crack | 82 | 2026-11-01 | google_suggest:82（后缀:boss 15、后缀:wiki 15、探针:characters 12） | 1 Codes / 4 核心机制/Boss / 5 FAQ / 待定 | 未建站 | new |
+| CRYMELIGHT | crymelight | 21 | 2026-11-01 | google_suggest:26（裸词 15、探针:ps5 3、品牌+game 3） | 5 FAQ / 待定 | 未建站 | new |
+| Death at Fleming Manor | deathatflemingmanor | 11 | 2026-11-01 | google_suggest:17（裸词 11、后缀:tips 3、后缀:guide 2） | 4 核心机制/Boss / 5 FAQ / 待定 | 未建站 | new |
+| Dominus Gladiatus | dominusgladiatus | 19 | 2026-11-01 | google_suggest:19（裸词 15、品牌+game 2、后缀:tips 1） | 4 核心机制/Boss / 5 FAQ / 待定 | 未建站 | new |
+| Dungeons & Dynasties | dungeonsdynasties | 15 | 2026-11-01 | google_suggest:24（裸词 14、后缀:tips 3、后缀:multiplayer 2） | 2 Beginner / 4 核心机制/Boss / 5 FAQ / 待定 | 未建站 | new |
+| Elven Huntress: Sunveil | elvenhuntress | 5 | 2026-11-01 | google_suggest:49（后缀:characters 4、后缀:codes 4、后缀:classes 3） | 待定 | 未建站 | new |
+| Enshrouded | enshrouded | 312 | 2026-11-01 | google_suggest:312（裸词 15、探针:characters 15、后缀:resources 15） | 1 Codes / 2 Beginner / 3 Tier List / 4 核心机制/Boss / 5 FAQ / 待定 | 未建站 | new |
+| Food Devils | fooddevils | 24 | 2026-11-01 | google_suggest:53（裸词 15、后缀:price 4、后缀:reddit 4） | 4 核心机制/Boss / 5 FAQ / 待定 | 未建站 | new |
+| Groundwork Simulator | groundworksimulator | 18 | 2026-11-01 | google_suggest:19（裸词 15、品牌+game 2、后缀:mods 1） | 3 Tier List / 4 核心机制/Boss / 5 FAQ / 待定 | 未建站 | new |
+| Hull Rupture | hullrupture | 23 | 2026-11-01 | google_suggest:37（裸词 15、品牌+game 7、后缀:demo 2） | 4 核心机制/Boss / 5 FAQ / 待定 | 未建站 | new |
+| Message From Aliens | messagefromaliens | 13 | 2026-11-01 | google_suggest:27（裸词 11、后缀:beginner guide 2、后缀:best build 2） | 1 Codes / 5 FAQ / 待定 | 未建站 | new |
+| Queen's Domain | queensdomain | 40 | 2026-11-01 | google_suggest:54（裸词 15、品牌+game 8、后缀:release date 7） | 4 核心机制/Boss / 5 FAQ / 待定 | 未建站 | new |
+| Safari-TV | safaritv | 59 | 2026-11-01 | google_suggest:76（裸词 15、品牌+game 11、后缀:release date 8） | 3 Tier List / 4 核心机制/Boss / 5 FAQ / 待定 | 未建站 | new |
+| SpellChain | spellchain | 13 | 2026-11-01 | google_suggest:56（裸词 9、后缀:map 5、后缀:multiplayer 5） | 5 FAQ / 待定 | 未建站 | new |
+| SULFUR | sulfur | 268 | 2026-11-01 | google_suggest:271（探针:ps5 15、后缀:reddit 15、后缀:guide 15） | 2 Beginner / 3 Tier List / 4 核心机制/Boss / 5 FAQ / 待定 | 未建站 | new |
+| Traffic Architect | trafficarchitect | 7 | 2026-11-01 | google_suggest:14（裸词 6、品牌+game 2、后缀:best layout 1） | 5 FAQ / 待定 | 未建站 | new |
+| Underkeep | underkeep | 53 | 2026-11-01 | google_suggest:62（裸词 13、品牌+game 12、后缀:boss 6） | 3 Tier List / 4 核心机制/Boss / 5 FAQ / 待定 | 未建站 | new |
+| Warhammer 40,000: Boltgun 2 | warhammer40kboltgun2 | 24 | 2026-11-01 | google_suggest:31（裸词 14、探针:steam 4、后缀:release date 3） | 4 核心机制/Boss / 5 FAQ / 待定 | 未建站 | new |
+| ZONE L.O.S.T. | zonelost | 1 | 2026-11-01 | google_suggest:1（裸词 1） | 5 FAQ | 未建站 | new |
+| Casualties: Unknown | casualtiesunknown-sources | 0 | 2026-11-01 | — | — | 未建站 | legacy-meta |
 | ABYSS | abyss | 283 | 2026-10-31 | google_suggest:283（探针:skills 15、探针:characters 15、后缀:codes 15） | 1 Codes / 2 Beginner / 3 Tier List / 4 核心机制/Boss / 5 FAQ / 待定 | 未建站 | new |
 | Airport Contraband | airportcontraband | 38 | 2026-10-31 | google_suggest:67（裸词 14、品牌+game 13、后缀:demo 7） | 5 FAQ / 待定 | 未建站 | new |
 | Apocalyptica | apocalyptica | 51 | 2026-10-31 | google_suggest:51（裸词 12、后缀:release date 11、品牌+game 8） | 1 Codes / 3 Tier List / 5 FAQ / 待定 | 未建站 | new |
-| Casualties: Unknown | casualtiesunknown | 165 | 2026-10-31 | google_suggest:206（裸词 15、探针:characters 15、后缀:guide 15） | 1 Codes / 2 Beginner / 4 核心机制/Boss / 5 FAQ / 待定 | 未建站 | new |
+| Casualties: Unknown | casualtiesunknown | 165 | 2026-10-31 | google_suggest:206（裸词 15、探针:characters 15、后缀:guide 15） | 1 Codes / 2 Beginner / 4 核心机制/Boss / 5 FAQ / 待定 | casualtiesunknownwiki | new |
 | County of Fortune | countyoffortune | 26 | 2026-10-31 | google_suggest:27（裸词 14、品牌+game 4、后缀:how to 4） | 2 Beginner / 4 核心机制/Boss / 5 FAQ / 待定 | 未建站 | new |
 | Deadly Days: Roadtrip | deadlydaysroadtrip | 114 | 2026-10-31 | google_suggest:132（裸词 15、后缀:characters 15、后缀:unlock 15） | 1 Codes / 2 Beginner / 3 Tier List / 4 核心机制/Boss / 5 FAQ / 待定 | deadlydaysroadtripwiki | new |
 | Divine Frequency | divinefrequency | 42 | 2026-10-31 | google_suggest:67（裸词 15、品牌+game 12、后缀:multiplayer 5） | 4 核心机制/Boss / 5 FAQ / 待定 | 未建站 | new |
@@ -164,6 +185,7 @@
 | Abandoned Below | abandonedbelow | 0 | — | — | — | 未建站 | new |
 | ALTEREDBLOOD+ [AB+] | alteredblood | 0 | — | — | — | 未建站 | new |
 | Cinderwake | cinderwake | 0 | — | — | — | 未建站 | new |
+| Dungeonbound | dungeonbound | 0 | — | — | — | 未建站 | new |
 | Gendo The Gatherer | gendothegatherer | 0 | — | — | — | 未建站 | new |
 | Geoplanetical | geoplanetical | 0 | — | — | — | 未建站 | new |
 | Grinner's Diner | grinnersdiner | 0 | — | — | — | 未建站 | new |
@@ -198,6 +220,7 @@
 | Witchspire | Witchspire-feedback | 0 | — | — | — | 未建站 | legacy |
 | Blind Descent | blinddescent-matrix | 0 | — | — | — | 未建站 | legacy |
 | Blind Descent | blinddescent-sources | 0 | — | — | — | 未建站 | legacy |
+| Casualties: Unknown | casualtiesunknown-matrix | 0 | — | — | — | 未建站 | legacy |
 | Deadly Days: Roadtrip | deadlydaysroadtrip-matrix | 0 | — | — | — | 未建站 | legacy |
 | Demon Bluff | demonbluff-matrix | 0 | — | — | — | 未建站 | legacy |
 | Demon Bluff | demonbluff-sources | 0 | — | — | — | 未建站 | legacy |
@@ -220,6 +243,9 @@
 | 选词评分 | selection-2026-10-29 | 0 | — | — | — | 未建站 | legacy |
 | 选词评分 | selection-2026-10-30 | 0 | — | — | — | 未建站 | legacy |
 | 选词评分 | selection-2026-10-31 | 0 | — | — | — | 未建站 | legacy |
+| 选词评分 | selection-2026-11-01-partA | 0 | — | — | — | 未建站 | legacy |
+| 选词评分 | selection-2026-11-01-partB | 0 | — | — | — | 未建站 | legacy |
+| Selection | selection-2026-11-01 | 0 | — | — | — | 未建站 | legacy |
 | Silver Pines / Dressmaker | silverpines-dressmaker-postlaunch-fix | 0 | — | — | — | 未建站 | legacy |
 | SILVER PINES 建站记录 | silverpineswiki-build-9-16 | 0 | — | — | — | 未建站 | legacy |
 | The Relic: First Guardian | the-relic-first-guardian | 0 | — | — | — | 未建站 | legacy |
@@ -231,7 +257,7 @@
 
 ## 待处理
 
-**软问题**（旧格式，逐步随复采替换，不阻塞）：58 份
+**软问题**（旧格式，逐步随复采替换，不阻塞）：62 份
 
 - 无采集元信息头（无法自动统计）：Ardent-Wilds.md
 - 无采集元信息头（无法自动统计）：DinoBlade.md
@@ -253,4 +279,4 @@
 - 无采集元信息头（无法自动统计）：Sephiria-feedback.md
 - 无采集元信息头（无法自动统计）：Silver-Pines.md
 - 无采集元信息头（无法自动统计）：Skills-and-Raids.md
-- … 其余 38 份
+- … 其余 42 份

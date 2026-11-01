@@ -1,0 +1,37 @@
+{
+  "slug": "zonelost",
+  "game": "ZONE L.O.S.T.",
+  "runs": [
+    {
+      "at": "2026-11-01T13:23:12.628Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 17,
+      "dedup": 15,
+      "valid": 1,
+      "variants": 0,
+      "noise": 14,
+      "noiseRate": 0.9333,
+      "anchorRate": 0.0667,
+      "newKeywords": 1
+    }
+  ],
+  "keywords": {
+    "zone l.o.s.t. demo": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-01",
+      "lastSeen": "2026-11-01",
+      "variantOf": null
+    }
+  },
+  "aliases": [
+    "ZONE LOST"
+  ],
+  "locale": "en",
+  "updatedAt": "2026-11-01T13:23:12.628Z"
+}
