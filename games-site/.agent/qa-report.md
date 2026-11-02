@@ -3020,3 +3020,35 @@ WARN 中 canonical 与 title/description 长度两项按 2026-10-29 决定 **继
 ## 新关键词机会 — 2026-11-02 分析轮（#184–#196，13 个候选全部采词 + 评分）
 
 本轮把 11-02 侦察新增的 13 个 `待分析` 全部补齐（13/13 采词，无跳过），产出 `keyword-results/selection-2026-11-02.md`：**可建 1**（#194 Lacey's Flash Games 15 分），硬否决 2 个（#184 Warhammer Survivors、#196 Aniimo 均为 `竞争 ≤1`，域名探测到 3–5 家厚站且多数不在 SERP 前 10），需求门禁 10 个。下一批最值得写的 3 个词都落在 **#194 Lacey's Flash Games**（今日新站名额已给 SULFUR，按每日 1 站规则排队到 2026-11-03）：① `Lacey's Flash Games walkthrough` / `all endings`——含 `good ending`、`Wardrobe 6 endings`、`cover-Lacey` 等变体，做全流程 + 结局页；② `Lacey's Flash Games codes`——Love Meter 配对码 + Base64 线索 + 网站 hidden ASCII 的 ARG 解法，是该站与 312 页四语厚站 `laceysflashgames.wiki` 差异化的两条线之一；③ `Lacey's Petshop 20 times on the dog`——单小游戏卡关词，P1 优先做 Petshop / Love Meter / Wardrobe 三页。**注意**：该站已有 312 页四语厚站（发售次日铺满），竞争 4 而非 5，写作必须走「ARG/codes + 中文」差异化；品牌词被前作与同人分流，全程用 `Lacey's Flash Games` 全名锚定。另：本轮 Trends 13/13 均为 429 不可判定（已按「未见 + 原因」记录，未编造曲线）；单词牌名假阳性新增 2 例（Obolus、REDSHIFT），建议 Profile 增「单词牌名候选默认人工去污」。
+
+---
+
+## 复盘轮复验 — 2026-11-02 21:00（美东周一上午轮）
+
+> 本轮是 11-02 的第二个每日轮次（复盘轮）。当日必做项已在 04:00 轮完成（扩充 3 站 + 侦察 13 候选 + 13/13 采词 + 分析轮 + 新建 sulfurwiki），按「每站每天 1 篇 / 每天最多 1 新站」规则本轮不重复产出，只做落地复验与周一复盘。
+
+| 检查 | 结果 | 证据 |
+|---|---|---|
+| STEP -1 新站体检 | ⚠️ 2 站人工缺口 | `check-new-sites.mjs`：casualtiesunknownwiki（D+1）、sulfurwiki（D+0）缺 GA4 / 两广告位 / 看板注册；两站 GSC 有、SEO 0、线上 200、H1=1、sitemap 覆盖攻略页 |
+| STEP 0 已部署未提交 | ✅ exit 0 | `check-uncommitted-content.mjs`：所有站点工作区干净 |
+| STEP 0b 部署队列 | ✅ 清单为空 | `deploy-pending.sh`：额度已用 0/100 |
+| 扩充名单 | ✅ 3 站今日已扩 | `expansion-targets --json` eligible = nivalis 1314 / shiftatmidnight 1127 / waterpark 1069；`lastExpanded=2026-11-02`，本轮不重复 |
+| 今日 3 篇新页线上 | ✅ 3/3 PASS | 200 + marker 命中：quest-marker-not-showing-guide / gas-pump-guide / repair-breakdown-golden-hammer-guide |
+| 广告位（3 扩站） | ✅ exit 0 | `check-ad-slots.mjs` 3/3 通过（渲染层） |
+| 关键词新鲜度 | ✅ 无需重采 | 池内无 `待分析` / `需采集`；11-02 分析轮 13/13 已采词评分 |
+| 命中率复盘 | ✅ 已重跑 | `keyword-hit-rate.mjs --write`：53 站 / 1168 篇 / 下界命中率 24.6% |
+| QA deep | ✅ 未逾期 | 上次 2026-10-29（`run-audit-2026-10-29.md`），4 天前 |
+| 外链周额度 | ⏸️ 滚动 7 天仍满 | dev.to 10-27 / 10-28 / 10-31 三篇仍在窗口内（脚本 weeklyCount=3/3）；队列已刷新 29 站，10-27 那篇滑出窗口后（2026-11-03T13:37Z 之后，即 11-04 04:00 轮）再排 |
+
+**本轮复盘结论 — 最值得重写的 3 页**（已由 `keyword-hit-rate.mjs` 写入「补页 / 改页任务 → 改 title / 首段的三个候选」）：
+
+1. `sephiriawiki/content/guides/solo-guide.md` — 标题 37 字符，站 PV 884
+2. `aincradwiki/content/guides/hidden-mechanics.md` — 标题 39 字符，站 PV 398
+3. `aincradwiki/content/guides/speedrun-tips.md` — 标题 40 字符，站 PV 398
+
+**数据缺口**：casualtiesunknownwiki（7 篇）、sulfurwiki（8 篇）看板无数据 → GA4 未建 / 未把 Dashboard 服务账号设为读取者；补上后重跑命中率脚本即可纳入。
+
+**人工待办（唯一入口 = 飞书「站点台账(人工)2026-11」）**：
+
+- [ ] `casualtiesunknownwiki`：建 GA4 property + 把 Dashboard 服务账号加为读取者，填 `GA4-measurementID` / `GA4-propertyID`；填 `广告位1-SocialBar-code` / `广告位2-NativeBanner-code`
+- [ ] `sulfurwiki`：同上
