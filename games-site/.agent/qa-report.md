@@ -3076,3 +3076,34 @@ WARN 中 canonical 与 title/description 长度两项按 2026-10-29 决定 **继
 
 ### 基建检查
 - Build: 1/1 ✅ | Deploy: 1/1 ✅（第二次尝试，首次 `Not authorized`）| 线上 HTTP: 200 | Sitemap: 含该 slug ✅
+
+---
+
+## QA Report — 2026-11-03 21:30（EXPAND-1103-A / quick）
+
+### 执行摘要
+- 模式: quick | 范围: 2 站 2 篇新 guide（nivalisnightswiki / photo-mode-snapshot-quest-guide；shiftatmidnightwiki / night-10-bucket-stuck-guide）
+- 结果: ✅ PASS（🔴 0 / 🟡 0 / 🟢 0）
+
+### 内容审查
+
+| 检查项 | nivalisnightswiki | shiftatmidnightwiki |
+|---|---|---|
+| 虚构检测 | ✅ 专名与任务奖励全部出自社区任务页并标 `[Community]`；官方仅用于拍照模式存在与补丁修复 | ✅ 分身名 / $250 / 桶+坟墓任务出自两份独立社区 walkthrough；「一个桶+两个森林桶」注明为 Steam 回复转述 |
+| 模板残留 | ✅ `check-site-residue` exit 0 | ✅ `check-site-residue` exit 0 |
+| 内部一致性 | ✅ 与 quest-marker-not-showing-guide / city-districts-guide 不重叠 | ✅ 与 story-walkthrough（一行带过）/ gas-pump-guide（油泵）不重叠 |
+| 诚实标注 | ✅ `[Unconfirmed]` 1 处（拍照是否暂停世界） | ✅ `[Unconfirmed]` 3 处（补液掉血 / 汽油替代 / 重启修复） |
+| 来源双源+官方 | ✅ Official 4 / Community 2 / Editorial 1 | ✅ Official 1 / Community 3 / Editorial 1 |
+| 写作规格 | ✅ title 59 / description 146 / H1 1 / 首段 50 词 / 正文 1,497 词 / related 块状 6 条 | ✅ title 58 / description 146 / H1 1 / 首段 60 词 / 正文 1,409 词 / related 块状 6 条 |
+| 广告位 | ✅ 源码与 `--live` 均 exit 0；线上该页 `container-` 恰 1 个 | ✅ 源码与 `--live` 均 exit 0；线上该页 `container-` 恰 1 个 |
+| SEO | ✅ `--live --report` exit 0，ERROR 0 / WARN 68（全为存量） | ✅ `--live --report` exit 0，ERROR 0 / WARN 97（全为存量） |
+
+### 基建检查
+- Lint: 2/2 ✅（nivalis 27 篇 / shift 26 篇）
+- Build: 2/2 ✅ | Deploy: 2/2 ✅（各 1 次成功）
+- 线上 HTTP: 2/2 ✅ 200 + 正文 marker 命中（Elaine Malloy / camera icon；there are no two extra buckets / Rudnick Wex）
+- Canonical: 2/2 ✅ 自身 URL | Sitemap: 2/2 ✅ 含新 slug | `/guides` 列表: 2/2 ✅ 含新 slug
+- 扩充名单：`expansion-targets --verify` 两站均 exit 0（nivalis PV30=1163 / shift PV30=1160，状态=加码）
+
+### 遗留
+- 两站均未改 `lib/seo-config.ts` / `lib/adsterra-zones.ts`，未手写 `AdsterraSlot`，未 commit / push。
