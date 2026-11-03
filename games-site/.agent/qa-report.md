@@ -3133,3 +3133,21 @@ WARN 中 canonical 与 title/description 长度两项按 2026-10-29 决定 **继
 - [ ] `laceysflashgameswiki`：在飞书「站点台账(人工)2026-11」填两个广告位代码（Social Bar / Native Banner）
 - [ ] GSC 后台添加资源并提交 sitemap（验证文件已上线 200）
 - [ ] `public/icon.png` 仍为模板占位图，替换后重新部署
+
+---
+
+## 新关键词机会 — 2026-11-03 分析轮
+
+> 来源：`keyword-results/selection-2026-11-03.md`（#197–#211 共 15 个候选，15/15 采词成功、6 条 SERP、域名实测）。可建 3 站：Main Sequence 16 / Airframe Ultra 15 / Spirit Crossing 14。以下 3 个词是下一批最值得先做的「词 → 页型」组合。
+
+| 优先级 | 关键词（含接近变体） | 目标页型 | 依据 |
+|:--:|---|---|---|
+| 1 | `airframe ultra movement guide` / `airframe ultra demo multiplayer` | **Build / Loadout 页** + **Demo 多人页** | 28 条有效词、攻略型 18%；唯一专门站 `airframeultra.wiki`（35 页）lastmod 2026-09-09，已 >8 周未更新 → 竞争 P=0.5（4 分）；发售 11-05，首发周是抢词窗口 |
+| 2 | `main sequence how to research` / `main sequence game drone range` | **研究树/进度页** + **在线产线计算器** | 40 条本作词；`mainsequencewiki.com` 300 页已证明需求，但无中文/工具化差异；发售 11-12 EA，需用 `main sequence game` 限定避开天文学意图 |
+| 3 | `spirit crossing how to get beacon sparks` / `spirit crossing how to change waystation` | **资源/任务攻略页** + **系统操作页** | 62 条本作词、攻略型 37%；`spiritcrossing.wiki` 37 页 + `spiritcrossingguide.com` 7,296 页两家厚站，但中/日文专门站为零 → 差异化走 zh/ja 与任务/合成，不做泛 beginner guide |
+
+**次优先观察（未过需求门禁，D+7 复采）**：
+- `carry on together`（18 词，差 2 条过线；Popular Upcoming 第 14，本轮最高排名）→ 复采日 2026-11-13
+- `psycho-sleuth`（14 词；13 名患者是天然长尾）→ 复采日 2026-11-12
+
+**口径提醒**：本批 Trends 30/30 查询 429，生命周期均按发售日/更新日给分，未用趋势曲线；所有可建候选生命周期最高 4（无 wishlist 数字或 Trends）。

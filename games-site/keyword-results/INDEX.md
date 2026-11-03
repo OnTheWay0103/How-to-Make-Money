@@ -1,10 +1,10 @@
 # 词库索引
 
-> 生成时间：2026-11-03 13:03 UTC
+> 生成时间：2026-11-03 13:57 UTC
 > 生成脚本：`node scripts/keyword-index.mjs` —— 不要手改本文件
 > 规则：`docs/STRATEGY-挖词与词库.md`
 
-共 **217** 份游戏词库（新格式 133，旧格式 84），已建站 **44** 站。
+共 **236** 份游戏词库（新格式 148，旧格式 88），已建站 **45** 站。
 
 > 新格式以 `slug == 站点目录名去掉 wiki` 精确匹配；旧格式只能按文件名猜，「未建站」可能有漏配。
 
@@ -15,7 +15,7 @@
 
 | 渠道 | 贡献词数 | 独占词数 |
 |---|---:|---:|
-| google_suggest | 7251 | 7251 |
+| google_suggest | 7974 | 7974 |
 
 ## 采集锚定产出
 
@@ -23,39 +23,53 @@
 
 | 锚定批次 | 贡献词数 | 独占词数 |
 |---|---:|---:|
-| 裸词 | 1372 | 1138 |
-| 品牌+game | 815 | 618 |
-| 探针:steam | 565 | 419 |
-| 后缀:release date | 562 | 383 |
-| 后缀:demo | 500 | 378 |
-| 后缀:reddit | 429 | 308 |
-| 后缀:wiki | 412 | 298 |
-| 探针:ps5 | 407 | 282 |
-| 后缀:price | 405 | 272 |
-| 后缀:guide | 384 | 270 |
-| 后缀:update | 324 | 255 |
-| 后缀:multiplayer | 278 | 192 |
-| 后缀:boss | 234 | 193 |
-| 探针:skills | 222 | 148 |
-| 探针:characters | 181 | 151 |
-| 后缀:characters | 162 | 118 |
-| 后缀:codes | 153 | 107 |
+| 裸词 | 1553 | 1291 |
+| 品牌+game | 923 | 693 |
+| 探针:steam | 627 | 461 |
+| 后缀:release date | 611 | 408 |
+| 后缀:demo | 543 | 398 |
+| 后缀:reddit | 468 | 334 |
+| 后缀:wiki | 459 | 331 |
+| 后缀:price | 456 | 308 |
+| 探针:ps5 | 441 | 302 |
+| 后缀:guide | 432 | 299 |
+| 后缀:update | 344 | 268 |
+| 后缀:multiplayer | 310 | 212 |
+| 后缀:boss | 259 | 211 |
+| 探针:skills | 234 | 153 |
+| 探针:characters | 193 | 162 |
+| 后缀:characters | 166 | 121 |
+| 后缀:codes | 164 | 116 |
+| 后缀:tips | 123 | 70 |
+| 后缀:beginner guide | 119 | 57 |
+| 后缀:how to | 114 | 101 |
 | 后缀:map | 113 | 67 |
-| 后缀:tips | 108 | 65 |
-| 后缀:tier list | 108 | 81 |
-| 后缀:beginner guide | 105 | 50 |
-| 后缀:unlock | 97 | 80 |
-| 后缀:mods | 94 | 82 |
-| 后缀:co op | 93 | 62 |
-| 后缀:how to | 92 | 85 |
+| 后缀:mods | 111 | 97 |
+| 后缀:tier list | 109 | 81 |
+| 后缀:unlock | 102 | 83 |
+| 后缀:co op | 98 | 62 |
 
 ## 按游戏
 
 | 游戏 | slug | 有效词 | 最后采集 | 来源 | 页型覆盖 | 站点 | 格式 |
 |---|---|---:|---|---|---|---|---|
+| Airframe Ultra | airframeultra | 28 | 2026-11-03 | google_suggest:79（裸词 15、后缀:demo 6、后缀:guide 6） | 4 核心机制/Boss / 5 FAQ / 待定 | 未建站 | new |
+| Astra Bestiary | astrabestiary | 8 | 2026-11-03 | google_suggest:8（裸词 8） | 4 核心机制/Boss / 5 FAQ / 待定 | 未建站 | new |
+| Backdraft | backdraft | 118 | 2026-11-03 | google_suggest:134（裸词 15、后缀:price 15、后缀:guide 13） | 4 核心机制/Boss / 5 FAQ / 待定 | 未建站 | new |
+| Carry On Together | carryontogether | 18 | 2026-11-03 | google_suggest:26（裸词 15、品牌+game 2、探针:steam 2） | 5 FAQ / 待定 | 未建站 | new |
+| DERELIKT | derelikt | 15 | 2026-11-03 | google_suggest:18（裸词 10、品牌+game 6、后缀:release date 1） | 1 Codes / 5 FAQ / 待定 | 未建站 | new |
+| Echo Mates | echomates | 16 | 2026-11-03 | google_suggest:26（裸词 15、后缀:beginner guide 1、后缀:codes 1） | 5 FAQ / 待定 | 未建站 | new |
+| How to Fish | howtofish | 215 | 2026-11-03 | google_suggest:219（后缀:guide 15、探针:ps5 15、后缀:boss 15） | 1 Codes / 2 Beginner / 4 核心机制/Boss / 5 FAQ | 未建站 | new |
+| Main Sequence | mainsequence | 67 | 2026-11-03 | google_suggest:79（裸词 15、品牌+game 15、后缀:how to 11） | 2 Beginner / 4 核心机制/Boss / 5 FAQ / 待定 | 未建站 | new |
+| Metro Anomaly | metroanomaly | 32 | 2026-11-03 | google_suggest:47（裸词 15、品牌+game 11、探针:steam 6） | 5 FAQ / 待定 | 未建站 | new |
+| Mortuus | mortuus | 47 | 2026-11-03 | google_suggest:55（品牌+game 15、裸词 14、后缀:release date 5） | 4 核心机制/Boss / 5 FAQ / 待定 | 未建站 | new |
+| Psycho-Sleuth | psychosleuth | 14 | 2026-11-03 | google_suggest:24（裸词 13、后缀:demo 2、后缀:guide 2） | 4 核心机制/Boss / 5 FAQ / 待定 | 未建站 | new |
+| Scam With Your Friends | scamwithyourfriends | 64 | 2026-11-03 | google_suggest:69（裸词 15、品牌+game 15、探针:steam 9） | 1 Codes / 2 Beginner / 4 核心机制/Boss / 5 FAQ / 待定 | 未建站 | new |
+| Spirit Crossing | spiritcrossing | 76 | 2026-11-03 | google_suggest:130（裸词 15、品牌+game 13、后缀:how to 11） | 2 Beginner / 4 核心机制/Boss / 5 FAQ / 待定 | 未建站 | new |
+| Undead Development 2 | undeaddevelopment2 | 5 | 2026-11-03 | google_suggest:7（后缀:resources 3、后缀:release date 2、裸词 2） | 5 FAQ / 待定 | 未建站 | new |
 | Aniimo | aniimo | 275 | 2026-11-02 | google_suggest:276（裸词 15、后缀:boss 15、后缀:items 15） | 1 Codes / 2 Beginner / 3 Tier List / 4 核心机制/Boss / 5 FAQ / 待定 | 未建站 | new |
 | Deadly Match | deadlymatch | 13 | 2026-11-02 | google_suggest:23（裸词 10、后缀:release date 4、后缀:update 4） | 待定 | 未建站 | new |
-| Lacey's Flash Games | laceysflashgames | 55 | 2026-11-02 | google_suggest:92（裸词 15、品牌+game 10、后缀:demo 9） | 1 Codes / 2 Beginner / 4 核心机制/Boss / 5 FAQ / 待定 | 未建站 | new |
+| Lacey's Flash Games | laceysflashgames | 55 | 2026-11-02 | google_suggest:92（裸词 15、品牌+game 10、后缀:demo 9） | 1 Codes / 2 Beginner / 4 核心机制/Boss / 5 FAQ / 待定 | laceysflashgameswiki | new |
 | Meadgard | meadgard | 16 | 2026-11-02 | google_suggest:19（裸词 13、品牌+game 4、探针:ps5 1） | 5 FAQ / 待定 | 未建站 | new |
 | Obolus | obolus | 34 | 2026-11-02 | google_suggest:55（裸词 14、后缀:release date 5、后缀:meta 5） | 4 核心机制/Boss / 5 FAQ / 待定 | 未建站 | new |
 | REDSHIFT | redshift | 165 | 2026-11-02 | google_suggest:167（后缀:price 15、后缀:reddit 15、品牌+game 15） | 1 Codes / 2 Beginner / 4 核心机制/Boss / 5 FAQ / 待定 | 未建站 | new |
@@ -202,6 +216,7 @@
 | Gendo The Gatherer | gendothegatherer | 0 | — | — | — | 未建站 | new |
 | Geoplanetical | geoplanetical | 0 | — | — | — | 未建站 | new |
 | Grinner's Diner | grinnersdiner | 0 | — | — | — | 未建站 | new |
+| Hivetide | hivetide | 0 | — | — | — | 未建站 | new |
 | Orcthal | orcthal | 0 | — | — | — | 未建站 | new |
 | Project Nekrios | projectnekrios | 0 | — | — | — | 未建站 | new |
 | Reveria: Act 1 | reveria | 0 | — | — | — | 未建站 | new |
@@ -241,6 +256,8 @@
 | GONE Fishing | gonefishing-matrix | 0 | — | — | — | 未建站 | legacy |
 | GONE Fishing | gonefishing-sources | 0 | — | — | — | 未建站 | legacy |
 | 关键词采集报告 | harvest-2026-10-31 | 0 | — | — | — | 未建站 | legacy |
+| Lacey's Flash Games | laceysflashgames-matrix | 0 | — | — | — | 未建站 | legacy |
+| Lacey's Flash Games | laceysflashgames-sources | 0 | — | — | — | 未建站 | legacy |
 | — | lowbudgetrepairswiki-postlaunch-fix | 0 | — | — | — | 未建站 | legacy |
 | Neon Abyss 2 | neonabyss2-matrix | 0 | — | — | — | 未建站 | legacy |
 | Neon Abyss 2 | neonabyss2-sources | 0 | — | — | — | 未建站 | legacy |
@@ -261,6 +278,8 @@
 | 选词评分 | selection-2026-11-01-partB | 0 | — | — | — | 未建站 | legacy |
 | Selection | selection-2026-11-01 | 0 | — | — | — | 未建站 | legacy |
 | 选词分析报告 | selection-2026-11-02 | 0 | — | — | — | 未建站 | legacy |
+| SERP 原始记录 | selection-2026-11-03-serp-urls | 0 | — | — | — | 未建站 | legacy |
+| 选词分析报告 | selection-2026-11-03 | 0 | — | — | — | 未建站 | legacy |
 | Silver Pines / Dressmaker | silverpines-dressmaker-postlaunch-fix | 0 | — | — | — | 未建站 | legacy |
 | SILVER PINES 建站记录 | silverpineswiki-build-9-16 | 0 | — | — | — | 未建站 | legacy |
 | SULFUR | sulfur-matrix | 0 | — | — | — | 未建站 | legacy |
@@ -273,7 +292,7 @@
 
 ## 待处理
 
-**软问题**（旧格式，逐步随复采替换，不阻塞）：64 份
+**软问题**（旧格式，逐步随复采替换，不阻塞）：68 份
 
 - 无采集元信息头（无法自动统计）：Ardent-Wilds.md
 - 无采集元信息头（无法自动统计）：DinoBlade.md
@@ -295,4 +314,4 @@
 - 无采集元信息头（无法自动统计）：Sephiria-feedback.md
 - 无采集元信息头（无法自动统计）：Silver-Pines.md
 - 无采集元信息头（无法自动统计）：Skills-and-Raids.md
-- … 其余 44 份
+- … 其余 48 份

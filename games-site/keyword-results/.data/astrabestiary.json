@@ -1,0 +1,119 @@
+{
+  "slug": "astrabestiary",
+  "game": "Astra Bestiary",
+  "runs": [
+    {
+      "at": "2026-11-03T13:32:05.517Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 39,
+      "dedup": 30,
+      "valid": 8,
+      "variants": 0,
+      "noise": 22,
+      "noiseRate": 0.7333,
+      "anchorRate": 0.2667,
+      "newKeywords": 8
+    },
+    {
+      "at": "2026-11-03T13:32:15.399Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 39,
+      "dedup": 30,
+      "valid": 8,
+      "variants": 0,
+      "noise": 22,
+      "noiseRate": 0.7333,
+      "anchorRate": 0.2667,
+      "newKeywords": 0
+    }
+  ],
+  "keywords": {
+    "astra bestiary demo": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-03",
+      "lastSeen": "2026-11-03",
+      "variantOf": null
+    },
+    "astra bestiary download": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-03",
+      "lastSeen": "2026-11-03",
+      "variantOf": null
+    },
+    "astra bestiary guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-03",
+      "lastSeen": "2026-11-03",
+      "variantOf": null
+    },
+    "astra bestiary kickstarter": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-03",
+      "lastSeen": "2026-11-03",
+      "variantOf": null
+    },
+    "astra bestiary release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-03",
+      "lastSeen": "2026-11-03",
+      "variantOf": null
+    },
+    "astra bestiary steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-03",
+      "lastSeen": "2026-11-03",
+      "variantOf": null
+    },
+    "astra bestiary switch": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-03",
+      "lastSeen": "2026-11-03",
+      "variantOf": null
+    },
+    "astra bestiary wiki": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-03",
+      "lastSeen": "2026-11-03",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-11-03T13:32:15.399Z"
+}
