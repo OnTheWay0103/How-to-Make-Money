@@ -6,6 +6,8 @@
 .agent/adsterra-cumulative.json
 # 生命周期报告 2026-11-03 起含「累计营收」列，同样不入库（历史上被跟踪过，已 git rm --cached）
 .agent/lifecycle-report.md
+# ga4-create-property.mjs 的建站中间产物（本地交接用，不入库；曾在 49f9ea1 误提交）
+.agent/new-site-ga4.json
 
 # 品牌资源由 scripts/apply-brand-and-page-ad.mjs 从根目录 Weixin_2026-09-24.jpg 现场生成，不入库
 /.agent/brand-assets/
