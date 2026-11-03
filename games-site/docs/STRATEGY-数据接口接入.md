@@ -1,7 +1,7 @@
 # STRATEGY — 数据接口接入（GA4 / GSC / Adsterra）
 
-> 状态：**P1（Adsterra）、P2（GA4）均已实施**（2026-11-03）；P3（GSC）待人工前置。
-> 2026-11-01 写方案，2026-11-03 跑通 P1 与 P2。
+> 状态：**P1（Adsterra）、P2（GA4）均已实施**；**P3（GSC）定稿、待人工前置**（均 2026-11-03）。
+> 2026-11-01 写方案，2026-11-03 跑通 P1 与 P2、写完 P3 定稿。
 > 目标：把「人工登后台抄数」变成「脚本拉数」，并让三份数据互相印证 ——
 > **营收（Adsterra）× 曝光点击（GSC）× 站内行为（GA4）**。
 > 本文只定口径与实施顺序；每接一条都单独 commit，跑通一条再下一条。
@@ -247,15 +247,61 @@ GA4 ──(landingPage, sessions, engagementRate,      │
   3. 飞书「站点台账(人工)」的 GA4 两列由脚本回填（人工只剩 GSC 与两个广告位代码）
 - 收益：消掉每天 5 次「GA 后台点 property」+ 抄 ID 的人工
 
-### P3 · GSC（前置最重，最后做）
+### P3 · GSC（定稿 2026-11-03，分两批做）
 
-- 前置（人工）：用拥有全部 property 的 Google 账号做一次 OAuth 授权，拿 refresh token → 存 `~/.config/google/gsc-oauth.json`（600）
-- 交付：
-  1. `scripts/gsc-verify.mjs`：对新站调 Site Verification API 验证 + `sites.add` + `sitemaps.submit`
-  2. `scripts/gsc-pull.mjs`：拉 query / page 数据 → `.agent/gsc-*.json`
-  3. `scripts/gsc-gaps.mjs` 与 `scripts/gsc-weak-pages.mjs`：出两份分析报告
-  4. 改造 `scripts/keyword-hit-rate.mjs`：把「落地页代理口径」换成真实 query 数据（旧口径保留在 `--legacy`）
-- 验收：任取一站，报告里的 query 在 GSC 后台能查到同数；`keyword-hit-rate.mjs` 输出里不再出现「落地页代理」字样
+**为什么非做不可**：GA4 只看得到点进来的人，看不到「出现在结果页但没人点」。D+30 收录率、D+60 进词、CTR 异常页、缺口词——这四件事只有 GSC 有数据。当前 55 站里有一批上线 80–100 天、PV 只有几十的站（`dwarfdelvewiki` 101 天 / PV 10），只靠 GA4 分不清「没收录」「收录了没排上」「排上了但标题没人点」，而这三者的处置完全不同。
+
+#### 6.1 凭证方案：Desktop OAuth + refresh token
+
+| 方案 | 结论 |
+|---|---|
+| 服务账号 | **不行**。GSC **没有账号级权限**，服务账号必须逐个属性加为「用户」——55 站 = 55 次人工，且每月还有 +150 个新站。这一点和 GA4 不同，GA4 有账号级编辑者能一次搞定 |
+| 浏览器抓后台 | **不行**。不可脚本化、口径不稳定、做不了跨站聚合 |
+| **OAuth refresh token** | **采用**。用拥有全部属性的 Google 账号授权一次，之后所有调用带 token。前提是 55 个属性在同一账号下 —— 实施第一步 `gsc-auth.mjs --status` 会列出该账号能看到的全部站点，数量对不上（≠ 飞书人工表 `GSC=是` 的行数）就停下单独处理 |
+
+#### 6.2 前置（人工，约 15 分钟）
+
+1. GCP 项目 `midyear-psyche-501006-c0` → API 和服务 → 启用 **Google Search Console API**
+2. 同一项目 → OAuth 同意屏幕 → 用户类型选 **外部** → 填应用名与支持邮箱 → 保存
+3. **回到同意屏幕页，点「发布应用」把状态从「测试」改成「生产」**（见下方 7 天陷阱）
+4. 凭据 → 创建凭据 → OAuth 客户端 ID → 类型 **桌面应用** → 下载 JSON → 存 `~/.config/google/gsc-oauth-client.json`（`chmod 600`）
+5. `node scripts/gsc-auth.mjs` → 浏览器授权 → 自动写 `~/.config/google/gsc-oauth.json`（600）
+
+> ⚠️ **7 天陷阱（MUST 处理）**：OAuth 应用停留在「测试」状态时，refresh token **7 天后过期**，自动化会每周静默失效 —— 正是本项目最忌讳的「规则悄悄不执行」。所以第 3 步 MUST 做：点「发布应用」转成「生产」状态，未验证也可以（用户数 <100 时只是多一个「未验证应用」警告页），但 token 不再 7 天过期。
+> `gsc-auth.mjs --status` 刷新失败时 MUST 明确报 `invalid_grant` 并提示重新授权，MUST NOT 静默返回空数据（对应第七节「取不到数据输出不可判定」）。
+
+#### 6.3 批 1（能换钱的，先做）
+
+1. `scripts/lib/gsc.mjs` — OAuth token 读取 / 刷新 / 缓存、`searchanalytics.query` 封装、401 与 429 分类报错
+2. `scripts/gsc-auth.mjs` — 授权流程 + `--status` 列站点数，与飞书人工表 `GSC=是` 的行数对账
+3. `scripts/gsc-pull.mjs` — 拉 query×page×date（28 天窗口 + 前 28 天对照），写 `.agent/gsc-report.md` 与 `.agent/gsc-raw.json`
+4. `scripts/gsc-gaps.mjs` — 「有曝光、站内没有对应页」的词 → 选题清单
+5. `scripts/gsc-weak-pages.mjs` — 「有排名、CTR 偏低」的页 → 改标题清单
+
+#### 6.4 批 2（省人工 + 检查点，跑一周看批 1 的采纳率再决定）
+
+6. `scripts/gsc-verify.mjs` — `sites.add` + `sitemaps.submit` + `sitemaps.list` 复核，替掉新站人工提交
+7. 改写 `scripts/keyword-hit-rate.mjs`：真·词 → 页 → PV，旧落地页口径保留在 `--legacy`
+8. D+30 收录率进 `scripts/lifecycle-report.mjs`
+
+#### 6.5 已知限制（写清楚，别到实施时才发现）
+
+- **GSC 没有批量收录报告的公开 API**。Index Coverage 只能在后台看；API 侧只有 URL Inspection（**逐条**查一个 URL，有每日配额）和 `sitemaps.list`。所以 D+30 收录率只能二选一并标明口径：(a) 每站抽 20–50 个 URL 用 URL Inspection 查；(b) 用「28 天内有曝光 = 已收录」近似
+- 只覆盖 Google 搜索（不含 Bing / 百度），约 16 个月历史，长尾词被合并成「匿名查询」，数据延迟 2–3 天
+- `searchanalytics.query` 单次有行数上限，且维度不能无限叠加；`gsc-pull` 按维度分多次取，不许一次要 `query+page+country+device+date`
+
+#### 6.6 口径与红线
+
+- 曝光 / 点击 / CTR / 排名**原样取 GSC**，MUST NOT 估算或换算
+- 取不到（401 / 配额 / 站点无数据）→ 报「不可判定」，MUST NOT 当 0
+- `匿名查询` 不进缺口词的分子分母
+- 缺口词进清单前 MUST 过滤：品牌拼错、无关词、平均排名 > 50 的偶然曝光；每条 MUST 带排名 / 曝光 / CTR 三个数，让人能自己判断该不该写
+
+#### 6.7 验收
+
+- `gsc-auth.mjs --status` 列出的站点数 = 飞书人工表 `GSC=是` 的行数（当前 **55**）；不等就停下查是哪几个站不在同一账号下（2026-11-03 实测 55 行 GSC 列全为「是」）
+- 抽 `aincradwiki` 一站，`gsc-pull` 的曝光 / 点击与 GSC 后台「效果」报告同区间一致（对到个位数以内）
+- `gsc-gaps` 抽 5 条人工判断，≥3 条是「确实该写」
 
 ---
 
@@ -263,7 +309,7 @@ GA4 ──(landingPage, sessions, engagementRate,      │
 
 - 凭证只放两处：`~/.config/`（`chmod 600`）或不入库的 `.env`；
 - **MUST NOT** 提交任何 key/token，**MUST NOT** 在对话里贴完整值；核对时只报 `sha256 前 8 位 + 长度 + 前 6 后 4`；
-- 权限最小化：Adsterra 只读；GSC 用 `webmasters.readonly`（只有交 sitemap 的那一步用读写）；GA4 Admin 只在建站时调用；
+- 权限最小化：Adsterra 只读；GA4 Admin 只在建站时调用；**GSC 用单个 `webmasters` 令牌**（`webmasters.readonly` 会让 sitemap 提交要二次授权，多一套 token；单令牌下除 `sites.add` / `sitemaps.submit` 外脚本只用读操作）；
 - OAuth refresh token 可随时在 Google 账号安全页吊销 —— 吊销后脚本报 401，**MUST** 停下并写进 `docs/人工任务清单.md`，**MUST NOT** 静默跳过；
 - 任何脚本取不到数据时输出「不可判定」，**MUST NOT** 写 0。
 
@@ -279,8 +325,9 @@ GA4 ──(landingPage, sessions, engagementRate,      │
 | # | 事项 | 需要谁定 | 状态 |
 |---|---|---|---|
 | 1 | 止损条件 B 的阈值 | 用户 | ✅ 2026-11-03 定：广告位上线 ≥ 60 天 + 累计营收 = 0 |
-| 2 | GSC 走 OAuth refresh token 是否可以接受 | 用户 | 待定（P3 前置） |
-| 3 | URL Inspection API 的每日配额（用于 D+30 收录率盘点） | 接之前查官方文档 | 待定 |
+| 2 | GSC 走 OAuth refresh token 是否可以接受 | 用户 | ✅ 2026-11-03 定：走 Desktop OAuth + refresh token（服务账号要给 55 个属性逐个加人，不可持续） |
+| 3 | URL Inspection API 的每日配额（用于 D+30 收录率盘点） | 接之前查官方文档 | 待定 —— 批 2 才需要，届时用「28 天有曝光 = 已收录」兜底 |
+| 4 | 55 个 GSC 属性是否都在同一个 Google 账号下 | 用户 | 待验证 —— `gsc-auth.mjs --status` 列出的站点数对得上就是同一个账号 |
 
 > 2026-11-30 复盘时用真实数据复核两个数字：**60 天**够不够（届时最早一批广告位已挂 65 天，
 > 能看到条件 B 第一次触发的实际情况）、**累计营收 = 0** 是否要改成「累计营收 < 回本线」。
