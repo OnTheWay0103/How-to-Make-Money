@@ -2,28 +2,28 @@
   "description": "每日内容扩充跟踪（docs/每日内容扩充计划.md）—— 名单由 scripts/expansion-targets.mjs --apply 生成，MUST NOT 手改 sites 数组",
   "mechanism": "daily-per-site",
   "ruleUpdated": "2026-09-02",
-  "pvSnapshotDate": "2026-11-01",
+  "pvSnapshotDate": "2026-11-03",
   "sites": [
     {
       "site": "nivalisnightswiki",
-      "pv": 1301,
+      "pv": 1163,
       "lifeStatus": "加码",
-      "lastExpanded": "2026-11-02",
-      "lastProduced": "quest-marker-not-showing-guide (1,497w)"
+      "lastExpanded": "2026-11-03",
+      "lastProduced": "photo-mode-snapshot-quest-guide (1,497w)"
     },
     {
       "site": "shiftatmidnightwiki",
-      "pv": 1063,
+      "pv": 1160,
       "lifeStatus": "加码",
-      "lastExpanded": "2026-11-02",
-      "lastProduced": "gas-pump-guide (1,498w)"
+      "lastExpanded": "2026-11-03",
+      "lastProduced": "night-10-bucket-stuck-guide (1,409w)"
     },
     {
       "site": "waterparksimulatorwiki",
-      "pv": 1033,
+      "pv": 1058,
       "lifeStatus": "加码",
-      "lastExpanded": "2026-11-02",
-      "lastProduced": "repair-breakdown-golden-hammer-guide (1,469w)"
+      "lastExpanded": "2026-11-03",
+      "lastProduced": "sauna-hot-tub-temperature-guide (1,496w)"
     }
   ],
   "skips": [
@@ -173,12 +173,7 @@
       "caughtUpResult": "全站 43 个站点各 +1 篇；名单内 5 站 lastExpanded 已更新为 2026-10-23；无 SKIP。"
     }
   ],
-  "lastRun": {
-    "date": "2026-10-29",
-    "produced": 2,
-    "skipped": 0,
-    "note": "**本轮被中断，只交付 2/4 站**：04:00 launchd 轮启动 3 个子 Agent + 2 个 shell 探测，04:10 起陆续部署（sephiria artifact-evolution-guide、shiftatmidnight rakes-guide 均线上 200），04:12:44 被 Claude Code 的 10 分钟后台任务等待上限（CLAUDE_CODE_PRINT_BG_WAIT_CEILING_MS 默认值）截断并停止子 Agent，nivalis / waterpark 两站未产出。**该轮未跑 QA quick、未 commit、未写本文件**，退出码仍是 0 并被 wrapper 记为「✅ Agent 执行成功」——属假成功。两篇稿件由主 Agent 于 2026-10-29 09:0x 补跑 lint/残留检查（0 ERROR / 无残留、sources 逐条可回溯、数字断言抽查通过）后补提交。"
-  },
+  "lastRun": "2026-11-03",
   "catchUps": [
     {
       "date": "2026-10-23",
@@ -191,35 +186,35 @@
   "pvSource": "dashboard /api/traffic，窗口 最近 30 天（GA4 30daysAgo → today）",
   "watchlist": [
     {
-      "site": "sephiriawiki",
-      "pv": 921,
-      "lastExpanded": "2026-10-30",
-      "lastProduced": "mods-workshop-guide (1,287w)",
-      "note": "PV30=937 已跌破 1000，移出每日名单；复核过线自动回归"
-    },
-    {
       "site": "themoundwiki",
-      "pv": 835,
+      "pv": 868,
       "lastExpanded": "2026-10-24",
       "note": "2026-10-26 复核跌破 1000 移出每日名单；当日新页 SKIP（无 ≥3 独立玩家来源选题），改做 1.06 补丁校准"
     },
     {
       "site": "spiritvalewiki",
-      "pv": 834,
+      "pv": 865,
       "lastExpanded": "2026-10-27",
       "lastProduced": "party-exp-and-loot-sharing-guide (1,335w)",
       "note": "已产出后跌破 1000，下次复核过线自动回归"
     },
     {
+      "site": "sephiriawiki",
+      "pv": 852,
+      "lastExpanded": "2026-10-30",
+      "lastProduced": "mods-workshop-guide (1,287w)",
+      "note": "PV30=937 已跌破 1000，移出每日名单；复核过线自动回归"
+    },
+    {
       "site": "tearsofmetalwiki",
-      "pv": 581,
+      "pv": 587,
       "lastExpanded": "2026-10-27",
       "lastProduced": "armor-sets-gear-unlock-guide (1,396w)",
       "note": "已产出后跌破 1000，下次复核过线自动回归"
     },
     {
       "site": "grainrotwiki",
-      "pv": 209,
+      "pv": 204,
       "lastExpanded": "2026-10-26",
       "lastProduced": "save-files-and-coop-progress-guide (1,500w)",
       "note": "已产出后跌破 1000，下次复核过线自动回归"
@@ -284,6 +279,6 @@
       "note": "每日扩充当日 08:38–08:53 已完成：nivalis/sephiria/waterpark/shiftatmidnight 各 +1 篇；spiritvale/tearsofmetal/grainrot 各 +1 篇；themound 新页 SKIP + updates-patch-notes 补 1.06 校准。8 站全部 QA 完成、部署并线上 200（.agent/delivery-2026-10-26.json）。本轮按「每站每天 1 篇」不重复产出，改做第二轮发现 + P2 校准。PV 复核：dashboard /api/traffic（2026-09-26→2026-10-26）PV>1000 = nivalis 2413 / sephiria 1201 / waterpark 1201 / shiftatmidnight 1133；提示词里列的 themound(805)/spiritvale(802)/tearsofmetal(712)/grainrot(246) 已跌破 1000，但当日均已产出或记录 SKIP。"
     }
   ],
-  "pvCheckedAt": "2026-11-01T20:33:03.709Z",
-  "roundNote": "2026-10-29 04:00 轮中断（2/4 站交付，未 commit 由主 Agent 补齐）；同日 09:00 完成补记。"
+  "pvCheckedAt": "2026-11-03T13:21:58.567Z",
+  "roundNote": "2026-11-03 21:00 轮：3 站各 +1 篇（photo-mode / night-10-bucket / sauna-hot-tub），QA PASS，均已部署并提交"
 }

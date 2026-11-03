@@ -1,0 +1,52 @@
+{
+  "date": "2026-11-03",
+  "rows": [
+    {
+      "site": "nivalisnightswiki",
+      "types": ["扩充"],
+      "guides": ["photo-mode-snapshot-quest-guide"],
+      "qa": "PASS",
+      "url": "https://nivalisnightswiki.vercel.app/guides/photo-mode-snapshot-quest-guide",
+      "verify": "200",
+      "commit": "e08ee94",
+      "words": 1497
+    },
+    {
+      "site": "shiftatmidnightwiki",
+      "types": ["扩充"],
+      "guides": ["night-10-bucket-stuck-guide"],
+      "qa": "PASS",
+      "url": "https://shiftatmidnightwiki.vercel.app/guides/night-10-bucket-stuck-guide",
+      "verify": "200",
+      "commit": "e08ee94",
+      "words": 1409
+    },
+    {
+      "site": "waterparksimulatorwiki",
+      "types": ["扩充"],
+      "guides": ["sauna-hot-tub-temperature-guide"],
+      "qa": "PASS",
+      "url": "https://waterparksimulatorwiki.vercel.app/guides/sauna-hot-tub-temperature-guide",
+      "verify": "200",
+      "commit": "d26a9a6",
+      "words": 1496
+    },
+    {
+      "site": "laceysflashgameswiki",
+      "types": ["新建站"],
+      "guides": [
+        "codes-and-arg-secrets",
+        "beginner-guide",
+        "walkthrough-all-endings",
+        "characters-guide",
+        "all-minigames-list",
+        "faq"
+      ],
+      "qa": "PASS",
+      "url": "https://laceysflashgameswiki.vercel.app/",
+      "verify": "200",
+      "commit": "f25bbe8",
+      "words": 8923
+    }
+  ]
+}

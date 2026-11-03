@@ -3107,3 +3107,29 @@ WARN 中 canonical 与 title/description 长度两项按 2026-10-29 决定 **继
 
 ### 遗留
 - 两站均未改 `lib/seo-config.ts` / `lib/adsterra-zones.ts`，未手写 `AdsterraSlot`，未 commit / push。
+
+---
+
+## QA Report — 2026-11-03 21:40（BUILD-1103 / quick）
+
+### 执行摘要
+- 模式: quick | 范围: 新站 1 个（laceysflashgameswiki，6 篇 / 8,923 词）
+- 结果: ⚠️ **有条件 PASS**（🔴 0 / 🟡 1 / 内容与结构 PASS）
+
+### 内容与结构
+
+| 检查项 | 结果 | 证据 |
+|---|---|---|
+| 虚构检测 | ✅ | 每页断言带官方/社区/第三方来源标记；未核实数值不写或标 `[Unconfirmed]` |
+| 模板残留 | ✅ | `check-site-residue.mjs` exit 0 |
+| 写作规格 | ✅ | 6 篇均 ≥1,200 词（1,339–1,626）；H1=1；每页 ≥2 来源且 ≥1 官方 |
+| SEO | ✅ | 本地 ERROR 0；线上 `seo-check --live` exit 0（WARN 12，均为 canonical 与 title/description 长度，按 2026-10-29 决定不追） |
+| Sitemap | ✅ | 14 条 URL，覆盖 6 篇攻略 + 8 个静态页 |
+| 线上状态 | ✅ | 首页 / codes / walkthrough / sitemap 复验 HTTP 200，H1=1 |
+| Dashboard 注册 | ✅ | `check-dashboard-registry.mjs --site laceysflashgameswiki` exit 0（GA4 `G-TPS5ZGGW8Y` / property `562144586`） |
+| 广告位 | 🟡 | `check-ad-slots.mjs` exit 1：两个 Adsterra zone 无 ID → 唯一入口是飞书「站点台账(人工)」，属人工待办 |
+
+### 人工待办
+- [ ] `laceysflashgameswiki`：在飞书「站点台账(人工)2026-11」填两个广告位代码（Social Bar / Native Banner）
+- [ ] GSC 后台添加资源并提交 sitemap（验证文件已上线 200）
+- [ ] `public/icon.png` 仍为模板占位图，替换后重新部署
