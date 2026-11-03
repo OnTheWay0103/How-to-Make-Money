@@ -343,4 +343,9 @@ export const SITES: SiteConfig[] = [
     propertyId: '562113014',
     gaId: 'G-DVGG1N5P6H',
   },
+  {
+    name: "Lacey's Flash Games Wiki",
+    propertyId: '562144586',
+    gaId: 'G-TPS5ZGGW8Y',
+  },
 ];
