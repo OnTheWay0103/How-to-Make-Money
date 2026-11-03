@@ -326,4 +326,11 @@ export const SITES: SiteConfig[] = [
     propertyId: '561697826',
     gaId: 'G-B2ENQMW2F6',
   },
+  // ↓ 非 wiki 矩阵站：独立项目 ~/DEV/AI/midterm2026，只做流量监控，不参与站点台账
+  {
+    name: 'The Midterm Ledger',
+    propertyId: '561115573',
+    gaId: 'G-KG3ZYPCW1W',
+    createdAt: '2026-10-31',
+  },
 ];
