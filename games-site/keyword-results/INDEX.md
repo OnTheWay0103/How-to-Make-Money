@@ -1,10 +1,10 @@
 # 词库索引
 
-> 生成时间：2026-11-03 20:33 UTC
+> 生成时间：2026-11-03 20:44 UTC
 > 生成脚本：`node scripts/keyword-index.mjs` —— 不要手改本文件
 > 规则：`docs/STRATEGY-挖词与词库.md`
 
-共 **255** 份游戏词库（新格式 167，旧格式 88），已建站 **45** 站。
+共 **256** 份游戏词库（新格式 167，旧格式 89），已建站 **45** 站。
 
 > 新格式以 `slug == 站点目录名去掉 wiki` 精确匹配；旧格式只能按文件名猜，「未建站」可能有漏配。
 
@@ -299,6 +299,7 @@
 | 选词分析报告 | selection-2026-11-02 | 0 | — | — | — | 未建站 | legacy |
 | SERP 原始记录 | selection-2026-11-03-serp-urls | 0 | — | — | — | 未建站 | legacy |
 | 选词分析报告 | selection-2026-11-03 | 0 | — | — | — | 未建站 | legacy |
+| 选词分析报告 | selection-2026-11-04 | 0 | — | — | — | 未建站 | legacy |
 | Silver Pines / Dressmaker | silverpines-dressmaker-postlaunch-fix | 0 | — | — | — | 未建站 | legacy |
 | SILVER PINES 建站记录 | silverpineswiki-build-9-16 | 0 | — | — | — | 未建站 | legacy |
 | SULFUR | sulfur-matrix | 0 | — | — | — | 未建站 | legacy |
@@ -311,7 +312,7 @@
 
 ## 待处理
 
-**软问题**（旧格式，逐步随复采替换，不阻塞）：68 份
+**软问题**（旧格式，逐步随复采替换，不阻塞）：69 份
 
 - 无采集元信息头（无法自动统计）：Ardent-Wilds.md
 - 无采集元信息头（无法自动统计）：DinoBlade.md
@@ -333,4 +334,4 @@
 - 无采集元信息头（无法自动统计）：Sephiria-feedback.md
 - 无采集元信息头（无法自动统计）：Silver-Pines.md
 - 无采集元信息头（无法自动统计）：Skills-and-Raids.md
-- … 其余 48 份
+- … 其余 49 份
