@@ -169,7 +169,8 @@ const rows = targets.map(inspect);
 
 const gapsOf = (r) => {
   const g = [];
-  if (r.GA4 === '缺') g.push('没填 GA4 → 看板统计不到 PV');
+  // GA4 由 new-site.mjs 自动建（2026-11-03 起），缺了只可能是那一步报错
+  if (r.GA4 === '缺') g.push('缺 GA4 → 看板统计不到 PV，跑 ga4-create-property.mjs 补建');
   if (r.广告位 === '缺' || r.广告位 === '只有一位') g.push(`广告位${r.广告位} → 没有收入`);
   if (r.看板注册 === '未注册') g.push('未注册 dashboard → 看板看不到这个站');
   if (r.GSC文件 === '缺') g.push('缺 GSC 验证文件');
@@ -217,10 +218,18 @@ if (JSON_OUT) {
       console.log(`  ${r.site}（D+${r.D ?? '?'}）`);
       for (const g of r.缺口) console.log(`    - ${g}`);
     }
-    const manual = flagged.filter((r) => r.缺口.some((g) => /GA4|广告位|看板/.test(g)));
+    const auto = flagged.filter((r) => /GA4|看板/.test(r.缺口.join('')));
+    if (auto.length) {
+      console.log(
+        '\n  GA4 / 看板注册本该由 new-site.mjs 自动完成，缺了=建站那步报错了。补跑：\n' +
+        '    node scripts/ga4-create-property.mjs --name "<官方写法> Wiki" --dir <站点目录> --siteurl <裸域名>\n' +
+        '    已建过属性加 --dir 单独跑即复用；再 node scripts/check-dashboard-registry.mjs --site <站点目录> 复验。',
+      );
+    }
+    const manual = flagged.filter((r) => /广告位/.test(r.缺口.join('')));
     if (manual.length) {
       console.log(
-        '\n  人工入口：飞书「站点台账(人工)」填 GA4-measurementID / GA4-propertyID 与两列广告位代码，' +
+        '\n  人工入口（广告位）：飞书「站点台账(人工)」填两列广告位代码，' +
         '20:00 的 sync-ledger-manual 会回填进代码并部署（scripts/sync-ledger-manual.mjs --status-only 可先看缺什么）。',
       );
     }

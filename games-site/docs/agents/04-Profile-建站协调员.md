@@ -68,7 +68,10 @@ MUST NOT 认为"占位符检查通过 = 身份正确"：token 只能替换**存�
 MUST 用 `new-site.mjs` 的 `{{RIGHTS_HOLDERS}}`（同公司时折叠成一家）与 `{{DEV_PUB_PHRASE}}`（`developed and published by X` / `developed by X and published by Y`）写开发/发行并列，MUST NOT 手写 `{{DEVELOPER}} / {{PUBLISHER}}` 这类并列式（教训：自研自发的 GONE Fishing 因此在本站 about / footer / schema / terms 四处写成 "GONE Studios / GONE Studios"；`check-site-residue.mjs` 已按站点自己的公司名查这种重复）
 MUST NOT 从在运营站直接复制后不清理（会带入 Adsterra zone、旧游戏名与旧 GA/域名配置）
 MUST 保持三层分离：框架层（`app/`、`components/`、`lib/guides.ts` 等）不改；配置层（`lib/seo-config.ts`、`lib/adsterra-zones.ts`）只改值；内容层（`content/`）整层替换
-MUST 三步配置齐全：GA4（propertyId）+ GSC（验证文件）+ Dashboard 注册
+MUST 确认 GA4 由 `node scripts/new-site.mjs` 自动完成（建属性 + 写 `lib/seo-config.ts` 的 `googleAnalyticsId` + 写 `dashboard/lib/sites.ts` 注册 + 回填飞书人工表两列）：GA4 这步失败**不阻断建站**，所以建站协调员 MUST 检查建站输出里有 `propertyId` / `measurementId`，并跑 `node scripts/check-dashboard-registry.mjs --site <site>` 确认 exit 0
+MUST 在 GA4 那步报错时用补跑命令补上，并把命令与结果写进交付物：`node scripts/ga4-create-property.mjs --name "<官方写法> Wiki" --dir <站点目录> --siteurl <裸域名>`；MUST NOT 把「跳过 GA4」当交付
+MUST NOT 去 GA4 后台手工建属性，MUST NOT 给服务账号逐个属性加「查看者 / 读取者」—— 服务账号已是 GA4 账号级「编辑者」，新属性自动可读（2026-11-03 起，详见 `SOP-游戏攻略站上线.md` 第四节）
+MUST 三步配置齐全：GA4（propertyId）+ GSC（验证文件，人工/后续步骤）+ Dashboard 注册
 MUST 确认 `public/google*.html` GSC 验证文件在站内（模板 `templates/wiki-base/public/` 已内置，全站复用同一份；`deploy-wiki-site.sh` 第 0c 步缺文件会告警），部署后 curl 该路径必须 200 —— 缺了 GSC 只能走 DNS/TXT，`*.vercel.app` 子域做不了（教训：2026-10-26 建 rekawiki / gonefishingwiki 时模板 `public/` 只有 `icon.png`，两站上线后无法「直接通过验证」）
 MUST ads.txt 使用正确 publisher ID
 MUST 保证广告位挂在**每一个页面**，MUST NOT 只挂在攻略页：`global`（Social Bar）由 `app/layout.tsx` 全站渲染；`guide`（Native Banner）由 `components/PageAdBanner.tsx` 在 **layout 层**渲染，并按路径排除 `/guides/*`（`GuideLayout` 已内联同一 zone，不排除会一页两条）。MUST NOT 把 banner 写进单个页面或首页专属块 —— 教训 2026-10-29：50 站两个位配置齐全，但 `/guides` `/faq` `/tier-list` `/about` `/contact` `/privacy` `/terms` 线上完全没有可见广告，用户先发现；源码检查、residue 检查、配置检查全部查不到，因为缺陷只在**渲染层**

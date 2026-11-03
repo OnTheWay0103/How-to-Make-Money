@@ -167,7 +167,7 @@ L.push(`- 攻略总数：**${totalGuides}** 篇；进入各站 top 10 的攻略�
 L.push(`- 下界命中率：**${totalGuides ? ((totalHit / totalGuides) * 100).toFixed(1) : '—'}%**（${totalHit}/${totalGuides}）`);
 if (missingDirs.length) {
   L.push(`- ⚠️ **${missingDirs.length} 站（${missingGuides} 篇攻略）在看板里没有数据**，未计入上表，也**不可判定**：${missingDirs.map((m) => m.dir).join('、')}`);
-  L.push('  （多为 GA4 property 未建 / 未把 Dashboard 服务账号加为读取者 —— 补上后重跑本脚本即可纳入）');
+  L.push('  （多为 GA4 property 未建 —— 建站时那步报错了，跑 ga4-create-property.mjs 补建后重跑本脚本即可纳入）');
 }
 if (unmatched.length) {
   L.push(`- ⚠️ 有 ${unmatched.length} 个 GA4 property 在仓库里找不到对应站点目录（不可判定）：${unmatched.map((u) => `${u.name}(${u.gaId})`).join('、')}`);
@@ -256,7 +256,7 @@ L.push('### 数据缺口（先修这个，否则这几站永远「不可判定�
 L.push('');
 if (missingDirs.length) {
   L.push(`- ${missingDirs.map((m) => `\`${m.dir}\`（${m.guides} 篇）`).join('、')}：看板无数据，`);
-  L.push('  多半是 GA4 property 未建或没把 Dashboard 服务账号加成读取者。补上后重跑本脚本即可纳入。');
+  L.push('  多半是 GA4 property 未建（建站时那步报错了）。跑 ga4-create-property.mjs 补建后重跑本脚本即可纳入。');
 } else {
   L.push('- 无：所有有攻略的站都在看板里。');
 }

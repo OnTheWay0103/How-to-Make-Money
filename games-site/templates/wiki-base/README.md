@@ -31,8 +31,9 @@ node scripts/new-site.mjs \
 | `app/tier-list/page.tsx` 的 `PRIORITY_TIERS` | 同上；游戏没有层级系统时这页应该换页型 | 有可引用的数值或明确判断依据后填 |
 | `lib/adsterra-zones.ts` | 广告位由 `scripts/adsterra-sync.mjs` 从飞书「站点台账(人工)」两列注入 | 站上线、Adsterra 后台建好两位、把代码填进人工台账之后 |
 
-`lib/seo-config.ts` 里 `googleAnalyticsId` 与 `googleAdsenseId` 也是空的：GA4 建好 property 后填
-measurement ID，并把 dashboard 服务账号加为该 property 的读取者；AdSense 全项目暂缓，保持空。
+`lib/seo-config.ts` 里 `googleAnalyticsId` 与 `googleAdsenseId` 初始为空：`new-site.mjs` 建站时
+会自动建 GA4 property、写好 measurement ID 并注册到 dashboard（不用手工填、也不用给服务账号授权，
+账号级「编辑者」自动继承）；AdSense 全项目暂缓，保持空。
 
 ## 首页是数据驱动的
 

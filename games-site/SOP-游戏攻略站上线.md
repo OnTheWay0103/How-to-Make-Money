@@ -432,7 +432,7 @@ cd witchspirewiki && pnpm install
 | # | 文件 | 处理内容 |
 |---|------|----------|
 | 1 | `public/icon.png` | 换成新游戏图标（`lib/seo-config.ts` 的 `ogImage` 指向它） |
-| 2 | `lib/seo-config.ts` | 建好 GA4 property 后填 `googleAnalyticsId`；并把 dashboard 服务账号加为该 property 的读取者 |
+| 2 | `lib/seo-config.ts` | `googleAnalyticsId` 由 `new-site.mjs` 自动写入（见 4.1），**不要手改**；服务账号是账号级「编辑者」，新属性自动可读，**不用逐属性授权**（见 4.3） |
 | 3 | `public/google*.html` | GSC 验证文件 |
 | 4 | `app/faq/page.tsx` | `FAQ_ITEMS` —— 每条答案要有来源 |
 | 5 | `app/tier-list/page.tsx` | `PRIORITY_TIERS` 或换页型 —— 游戏没有层级系统时不要硬写 |
@@ -558,53 +558,77 @@ MUST NOT 靠删页面、下线路由、把内容挪进 JS、加 noindex 来「�
 
 ## 四、Google Analytics 配置
 
-### 4.1 创建 GA4 媒体资源
+> GA4 **属性创建已全自动化**（2026-11-03 起）。正常建站不需要打开 GA4 后台；本节的人工操作只用于排查。
 
-1. 打开 [analytics.google.com](https://analytics.google.com)
-2. 左下角 ⚙️ → 管理 → **创建媒体资源**
-3. 填写网站名称，选择「网站」平台，输入网址
-4. 创建后获得 **Measurement ID**（格式 `G-XXXXXXXXXX`）
+### 4.1 创建 GA4 媒体资源（已自动化）
 
-### 4.2 前端埋点
+`node scripts/new-site.mjs` 生成站点后会自动调用 `scripts/ga4-create-property.mjs`，完整链路：
 
-组件 `components/GoogleAnalytics.tsx` 已在模板中，只需设置环境变量：
+1. 带 `x-dashboard-token` 调 dashboard 的 `POST /api/ga4/property`；dashboard 用 Vercel 环境变量 `GA_CLIENT_EMAIL` / `GA_PRIVATE_KEY` 里的服务账号凭证代建 **GA4 属性 + WEB_DATA_STREAM**
+2. 拿回 `propertyId`（纯数字）与 `measurementId`（`G-XXXXXXXXXX`）
+3. 通过 `scripts/set-ga4-ids.mjs` 写 `<site>/lib/seo-config.ts` 的 `googleAnalyticsId`，并写 `dashboard/lib/sites.ts` 的注册条目
+4. 回填飞书「站点台账(人工)YYYY-MM」的 `GA4-measurementID` / `GA4-propertyID` 两列；该站还没行时自动补一行（只写 `站点`=裸域名 + 这两个 GA4 列）
+
+常规建站用默认参数即可，GA4 这步自动跑：
 
 ```bash
-# 本地开发
-# 在 .env.local 中添加：
-NEXT_PUBLIC_GA_MEASUREMENT_ID=G-XXXXXXXXXX
-
-# Vercel 生产环境（部署后通过 CLI 添加）
-vercel env add NEXT_PUBLIC_GA_MEASUREMENT_ID production
-# 输入你的 Measurement ID
+node scripts/new-site.mjs --slug <slug> --name "<官方写法>" \
+  --developer "..." --publisher "..." --release-date YYYY-MM-DD \
+  --domain <裸域名>
 ```
 
-验证：部署后打开站点，在 GA4 后台 → 报告 → 实时，应能看到自己的访问。
+| 场景 | 命令 |
+|------|------|
+| 跳过 GA4（临时测试站） | `node scripts/new-site.mjs ... --no-ga4` |
+| 建站时 GA4 那步失败，补跑 | `node scripts/ga4-create-property.mjs --name "<官方写法> Wiki" --dir <站点目录> --siteurl <裸域名>` |
+| 只重写配置 / 只回填（属性已建过则复用，不会重复建） | `node scripts/ga4-create-property.mjs --dir <站点目录>` |
+| 列全部属性 | `node scripts/ga4-create-property.mjs --list` |
+| 回滚误建属性 | `node scripts/ga4-create-property.mjs --delete <propertyId>` |
 
-### 4.3 Dashboard 服务账号授权（⚠️ 每次建站必做）
+- GA4 这步失败**不阻断建站**：`new-site.mjs` 只打警告并打印上面的补跑命令，站点照常生成
+- 验收命令：`node scripts/check-dashboard-registry.mjs --site <站点目录>`，**exit 0 才算 Dashboard 注册成功**
+- **MUST NOT 再去 GA4 后台手工建属性** —— 会与脚本建的重名，且飞书 `GA4-measurementID` / `GA4-propertyID` 两列对不上
 
-> **不做这一步 = Dashboard 永远看不到新站数据。** GA4 会正常采集，但 Dashboard 的 API 读不到。
+### 4.2 前端埋点（模板已内置，无需配置）
 
-#### 原理
+`components/GoogleAnalytics.tsx` 模板已内置，读的是 `lib/seo-config.ts` 里的 `SITE_CONFIG.googleAnalyticsId`。模板初始值为空字符串 `''`，由 4.1 的 `set-ga4-ids.mjs` 自动写入，**没有任何环境变量要配**。
 
-Dashboard 通过 Google 服务账号调用 GA4 Data API 拉取数据。服务账号**不会自动获得**新 GA4 Property 的权限——每次创建 GA4 Property 后，必须手动授权。
+> **不存在** `NEXT_PUBLIC_GA_MEASUREMENT_ID` 这一步 —— 那是 2026-11-03 前的旧做法（本地 `.env.local` + `vercel env add`），已删除。看到旧文档/旧脚本里出现该变量，按过时处理。
 
-#### 操作步骤（每个新站 1 分钟）
+验证：部署后打开站点 → GA4 后台 → 报告 → 实时，能看到自己的访问即通。
 
-1. 打开 [Google Analytics Admin](https://analytics.google.com/analytics/web/)
-2. 左下角 ⚙️ 管理 → 选择新站的 **GA4 媒体资源**
-3. 点击 **媒体资源访问管理**（Property Access Management）
-4. 点击右上角 **+** → **添加用户**
-5. 输入服务账号邮箱：
-   ```
-   dashboard-ga-reader@midyear-psyche-501006-c0.iam.gserviceaccount.com
-   ```
-6. 角色选择 **"查看者"（Viewer）** — 只读权限即可
-7. 点击 **添加**
+### 4.3 Dashboard 服务账号权限（账号级自动继承，无需逐站授权）
 
-#### 验证
+服务账号 `dashboard-ga-reader@midyear-psyche-501006-c0.iam.gserviceaccount.com` 已是 GA4 **账号级「编辑者」**（GA4 账号 `accounts/399603028`，全部属性都挂在这一个账号下），新属性自动继承读权限。
 
-添加后等 2-3 分钟，访问 `https://dashboard-pied-six-31.vercel.app/api/diagnostics`，确认新站的 Property ID 出现在 `accessibleAccounts` 列表中。
+- 2026-11-03 实测：脚本新建一个测试属性后，dashboard 用 Data API 读它返回 `rowCount 0`（没流量），而不是 `PERMISSION_DENIED`（没权限）
+- **MUST NOT 再逐个属性加「查看者 / 读取者」** —— 那是 2026-11-03 前的老要求，已作废
+- 只有两种情况需要处理：① 账号级权限被改动；② 属性挂在**别的** GA4 账号下。处理方式是 GA4 → 管理 → **账号级**访问管理改角色，**MUST NOT** 逐属性加人
+
+### 4.4 排查：看板为什么是 0
+
+dashboard 的 `/api/diagnostics` 与 `/api/ga4/*` 都要求请求头 `x-dashboard-token`。令牌值在 Vercel 项目 `dashboard` 的 Production 环境变量 `DASHBOARD_TOKEN`，本机副本在 `~/.config/games-site/dashboard-token`（权限 600，**MUST NOT 入库、MUST NOT 贴到聊天或文档里**）。未带令牌一律返回 404（故意不暴露路由存在，不代表接口挂了）。
+
+用 `?property=<数字ID>` 指定探测哪个属性，区分两种 0：
+
+```bash
+# 令牌从本机文件读取，不要把值写进命令行或脚本
+TOKEN=$(cat ~/.config/games-site/dashboard-token)
+
+# 本机 DNS 会把 *.vercel.app 污染到错误 IP，脚本统一用 dig @1.1.1.1 + curl --resolve 绕开
+IP=$(dig +short @1.1.1.1 dashboard-pied-six-31.vercel.app | head -1)
+curl -s --resolve "dashboard-pied-six-31.vercel.app:443:$IP" \
+  -H "x-dashboard-token: $TOKEN" \
+  "https://dashboard-pied-six-31.vercel.app/api/diagnostics?property=<propertyId>"
+```
+
+| 返回 | 含义 | 下一步 |
+|------|------|--------|
+| `rowCount 0` | **没流量**（或刚上线还没数据） | 查埋点是否生效（4.2 实时报告）、查站点推广 |
+| `PERMISSION_DENIED` | **没读权限** | 按 4.3 在**账号级**访问管理补角色 |
+| 404 | 没带令牌 / 令牌错 | 从 `~/.config/games-site/dashboard-token` 取正确值 |
+
+取属性列表用 `node scripts/ga4-create-property.mjs --list`（脚本内部已带令牌，并已绕开 DNS 污染）。**MUST NOT** 用浏览器或裸 `curl` 访问这些 API 判断故障 —— 本机 DNS 污染会超时或连到错误 IP，容易误判成「接口挂了」。
 
 ---
 
@@ -871,8 +895,8 @@ node scripts/check-new-sites.mjs --site <site>
 ### 7.6 GA 检查
 
 - [ ] GA4 实时报告能看到自己的访问
-- [ ] Measurement ID 正确（G- 开头）
-- [ ] ⚠️ **服务账号已授权**（见 4.3 节）— 否则 Dashboard 永远看不到数据
+- [ ] Measurement ID 正确（G- 开头，由 `new-site.mjs` 自动写入；`node scripts/check-dashboard-registry.mjs --site <site>` exit 0）
+- [ ] 服务账号权限**不用逐站检查**（见 4.3：账号级「编辑者」自动继承）；`/api/diagnostics?property=<id>` 报 `PERMISSION_DENIED` 才需要处理
 
 ### 7.7 性能检查
 

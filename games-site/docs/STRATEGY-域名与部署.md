@@ -110,20 +110,22 @@ MUST NOT 设置 `rootDirectory`（CLI 直传模式下会导致路径叠加，见
 
 ## 四、GA4（节点 19）
 
-### 4.1 当前流程（人工 + 每日回填）
+### 4.1 当前流程（**全自动**，2026-11-03 起）
 
-1. GA 后台建 Property + Web Stream，URL 填部署后的域名
-2. 记下 `G-XXXXXXXXXX`（Measurement ID）和纯数字 Property ID
-3. **把两个 ID 填进飞书「站点台账(人工)YYYY-MM」对应行的
-   `GA4-measurementID` / `GA4-propertyID` 两列**（2026-10-26 起的主路径）
-   —— 每天 20:00 的 `sync-ledger-manual.mjs` 会自动写进站点与 Dashboard
-4. **GA 管理 → 媒体资源访问权限 → 把 Dashboard 服务账号加为读取者**
-   （不加 = GA4 有数据但 Dashboard 永远读不到）
+`node scripts/new-site.mjs` 建站时一步做完，**MUST NOT 再人工去 GA 后台建 Property**：
 
-手动兜底（当天就要生效、或台账写不进去时）：
-把 ID 写进 `.agent/ga4-ids.json` 后执行
-`node scripts/set-ga4-ids.mjs .agent/ga4-ids.json`；脚本做的是同一件事
-（改站点 `lib/seo-config.ts` + 维护 `dashboard/lib/sites.ts`）。
+1. 调 dashboard 内部接口 `POST /api/ga4/property`（带 `x-dashboard-token`）建
+   **Property + Web Stream**，URL 用 `--siteurl`/`--domain` 传的裸域名
+2. 拿回 `G-XXXXXXXXXX`（Measurement ID）与纯数字 Property ID
+3. 直接写进站点 `lib/seo-config.ts` 与 `dashboard/lib/sites.ts`
+   （经 `scripts/set-ga4-ids.mjs`），并回填飞书「站点台账(人工)」两列
+   —— 该站还没有行时自动补一行
+4. **不用授权**：服务账号是 GA4 账号 `accounts/399603028` 的**账号级「编辑者」**，
+   新属性自动继承读权限。原「逐属性加读取者」的要求已于 2026-11-03 作废
+
+补跑 / 只回填：`node scripts/ga4-create-property.mjs --dir <站点目录>`
+（属性已建过就复用，不会重复建）；验收 `node scripts/check-dashboard-registry.mjs --site <站点目录>` exit 0。
+完整口径见 `SOP-游戏攻略站上线.md` 第四节与 `docs/STRATEGY-数据接口接入.md` P2。
 
 ### 4.2 已知限制与风险
 
