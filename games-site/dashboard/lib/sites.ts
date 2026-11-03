@@ -333,4 +333,14 @@ export const SITES: SiteConfig[] = [
     gaId: 'G-KG3ZYPCW1W',
     createdAt: '2026-10-31',
   },
+  {
+    name: 'Casualties: Unknown Wiki',
+    propertyId: '562100836',
+    gaId: 'G-MFW4TVHZQY',
+  },
+  {
+    name: 'SULFUR Wiki',
+    propertyId: '562113014',
+    gaId: 'G-DVGG1N5P6H',
+  },
 ];

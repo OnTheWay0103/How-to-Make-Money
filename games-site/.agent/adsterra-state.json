@@ -528,5 +528,25 @@
       "hash": "6f4636667359",
       "deployedAt": "2026-10-30T23:45:31.482Z"
     }
+  },
+  "casualtiesunknownwiki": {
+    "global": {
+      "hash": "ef843a94b827",
+      "deployedAt": "2026-11-03T11:05:18.134Z"
+    },
+    "guide": {
+      "hash": "963ece1d5781",
+      "deployedAt": "2026-11-03T11:05:18.134Z"
+    }
+  },
+  "sulfurwiki": {
+    "global": {
+      "hash": "9340b04fcbd7",
+      "deployedAt": "2026-11-03T11:06:04.611Z"
+    },
+    "guide": {
+      "hash": "084ce4f6d97e",
+      "deployedAt": "2026-11-03T11:06:04.611Z"
+    }
   }
 }
