@@ -3052,3 +3052,27 @@ WARN 中 canonical 与 title/description 长度两项按 2026-10-29 决定 **继
 
 - [ ] `casualtiesunknownwiki`：建 GA4 property + 把 Dashboard 服务账号加为读取者，填 `GA4-measurementID` / `GA4-propertyID`；填 `广告位1-SocialBar-code` / `广告位2-NativeBanner-code`
 - [ ] `sulfurwiki`：同上
+
+---
+
+## QA Report — 2026-11-03 21:12（EXPAND-1103-B / quick）
+
+### 执行摘要
+- 模式: quick | 范围: 1 站 1 篇新 guide（waterparksimulatorwiki / sauna-hot-tub-temperature-guide）
+- 结果: ✅ PASS（🔴 0 / 🟡 0 / 🟢 0）
+
+### 内容审查
+
+| 检查项 | 结果 | 证据 |
+|---|---|---|
+| 虚构检测 | ✅ | 全部机制断言均带 `[Official]` / `[Community]` / `[Third-party]` 标记；无自造温度阈值、时长、价格或 NPC 名；100°C、水枪必要性、Ladle 位置均写明为玩家/第三方口径 |
+| 模板残留 | ✅ | `check-site-residue.mjs waterparksimulatorwiki` exit 0 |
+| 内部一致性 | ✅ | 与 achievements-guide（Wellness 任务仅列成就）、museum-questline-guide（Yogi 仅写 endgame 结构）无冲突；两处均指向本页作细节补充 |
+| 诚实标注 | ✅ | 官方未公布的「首次热水池解锁层级」「研究节点名称」均标 `[Community]`；未写「游戏没有 X」式缺席断言 |
+| 来源双源 | ✅ | 19 条来源：Official 8 / Community 7 / Third-party 4；每节至少 1 条官方 |
+| 写作规格 | ✅ | title 60 / description 156 / H1 1 / 首段 51 词 / 正文 1,496 词 / related 块状 5 条 |
+| 广告位 | ✅ | 源码 `check-ad-slots.mjs` 通过；线上该页 `container-` 恰 1 个 |
+| SEO | ✅ | `seo-check.mjs --site waterparksimulatorwiki --live --report ...` exit 0，ERROR 0 / WARN 57（全为存量） |
+
+### 基建检查
+- Build: 1/1 ✅ | Deploy: 1/1 ✅（第二次尝试，首次 `Not authorized`）| 线上 HTTP: 200 | Sitemap: 含该 slug ✅
