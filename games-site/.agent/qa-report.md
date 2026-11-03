@@ -3110,7 +3110,7 @@ WARN 中 canonical 与 title/description 长度两项按 2026-10-29 决定 **继
 
 ---
 
-## QA Report — 2026-11-03 21:40（BUILD-1103 / quick）
+## QA Report — 2026-11-03 21:20（BUILD-1103 / quick）
 
 ### 执行摘要
 - 模式: quick | 范围: 新站 1 个（laceysflashgameswiki，6 篇 / 8,923 词）
