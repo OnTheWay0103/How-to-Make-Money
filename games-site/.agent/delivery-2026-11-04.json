@@ -1,0 +1,35 @@
+{
+  "date": "2026-11-04",
+  "rows": [
+    {
+      "site": "shiftatmidnightwiki",
+      "types": ["扩充"],
+      "guides": ["traps-guide"],
+      "qa": "PASS",
+      "url": "https://shiftatmidnightwiki.vercel.app/guides/traps-guide",
+      "verify": "200",
+      "commit": "699d1c6",
+      "words": 1426
+    },
+    {
+      "site": "nivalisnightswiki",
+      "types": ["扩充"],
+      "guides": ["save-guide"],
+      "qa": "PASS",
+      "url": "https://nivalisnightswiki.vercel.app/guides/save-guide",
+      "verify": "200",
+      "commit": "699d1c6",
+      "words": 1337
+    },
+    {
+      "site": "waterparksimulatorwiki",
+      "types": ["扩充"],
+      "guides": ["toilets-bathrooms-mess-guide"],
+      "qa": "PASS",
+      "url": "https://waterparksimulatorwiki.vercel.app/guides/toilets-bathrooms-mess-guide",
+      "verify": "200",
+      "commit": "699d1c6",
+      "words": 1491
+    }
+  ]
+}

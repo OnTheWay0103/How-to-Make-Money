@@ -3230,3 +3230,32 @@ WARN 中 canonical 与 title/description 长度两项按 2026-10-29 决定 **继
 
 ### 结论
 ✅ PASS（1/1）。无阻断项；Steam Community 本轮仍只能读搜索索引摘要，未引用逐字原话，已在来源中标注。
+
+
+## 新关键词机会 — 2026-11-04 分析轮
+
+> 来源：`keyword-results/selection-2026-11-04.md`。候选 #212–#230 共 19 个：**可建 2 个**（#213 PIT OF GOBLIN 16、#230 Silica 16），**需求门禁 17 个**，无竞争硬否决。两个可建候选均为 2026-11-03 1.0（D+1），窗口以天计。
+
+### Top 3「词 → 页型」
+
+| 排序 | 词 | 页型 | 站点 | 依据 |
+|:--:|---|---|---|---|
+| 1 | `silica factions` / `silica game units` / `silica best units` | 核心机制 / 阵营页 | Silica | V0.9 一次加 21 单位 + 13 建筑，三方阵营（Sol / Centauri / Aliens）各 5 步兵职业；Fandom 有实体表但**无 tier / 强度结论**，是可切的缺口 |
+| 2 | `is silica crossplay` / `silica how to play aliens` / `silica how many players` | FAQ / 新手页 | Silica | Suggest 里最干净的意图；1.0 加 1v1 匹配与 Workshop；**日文完全空白、中文 BWIKI 停更近 2 年**，可先 EN 再补日文 |
+| 3 | `pit of goblin guide` / `pit of goblin walkthrough` / `pit of goblin boss` | 新手 + 核心机制页 | PIT OF GOBLIN | 喂食计量表 / King Queen 是唯一「Boss 式」目标；SERP 六查 + 7 域名实测**零专门站**，先做 5–8 页小站抢词 |
+
+### 次优先观察项
+- `silica wiki` / `silica game wiki`：`silica.fandom.com` 已有 ≈114 篇，**不要正面打泛 wiki**，只做它缺的 tier list / 1.0 战役 / Workshop。
+- `pit of goblin mods` / `pit of goblin more players mod`：词存在但无可靠来源，暂不单独成页。
+- 两个候选都必须带品牌限定（`Silica game` / `Silica RTS`），否则意图跑向硅材料；上线 D+30 按事后闸看 PV30，<50 不扩词。
+
+### 复采日期（17 个门禁候选）
+- **2026-11-10**：已发售组 #212 / #214 / #215 / #216 / #217 / #218 / #219。
+- **2026-11-11**：#224 / #225 / #229（11-04 发售 +7）。
+- **2026-11-12**：#226 / #227 / #228（11-05 发售 +7）。
+- **2026-11-20**：#223 Drawquarium（11-13 发售 +7）。
+- **待定**：#220 / #221 / #222（发售日 `[待确认]` 或冲突，定档后 +7 天）。
+
+### 数据口径
+- Trends 4/4 查询 HTTP 400（缺有效会话 cookie）→ 两个候选均记「未见 + 未取」，**未编造曲线**；生命周期 5 的依据是 1.0 发售日 + SteamCharts CCU（Silica 275、PIT OF GOBLIN 179）+ 评测。
+- Silica 需求用**人工可归因 ≈52**（不是脚本 168）；真实锚定率 ≈25% <30%，已按品牌污染处理，标题必须带游戏限定。
