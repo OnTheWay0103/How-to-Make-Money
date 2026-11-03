@@ -12,13 +12,17 @@
  *   node scripts/sync-site-ledger.mjs --month 2026-10      # 指定月份
  *   node scripts/sync-site-ledger.mjs --table tblXXXX      # 指定表
  *
- * 以台账「站点」列（裸域名）反推出的站点目录名为主键匹配记录。只写 `PV(30d)` 和 `PV 环比(%)` 两个字段，
- * 不动人工维护的字段（上线日、攻略数、备注……）。重复运行是幂等的。
+ * 以台账「站点」列（裸域名）反推出的站点目录名为主键匹配记录。只写 `PV(30d)`、`PV 环比(%)`、
+ * `营收30天` 三个字段，不动人工维护的字段（上线日、攻略数、备注……）。重复运行是幂等的。
+ *
+ * Adsterra 取不到数时**只跳过营收列**（打印警告），PV 照常写 —— 一处坏不该拖垮整轮。
+ * 也正因为如此，取不到时 MUST NOT 写 0：那会把「不可判定」记成「确实没赚到钱」。
  */
 
 import { execFileSync } from 'node:child_process';
 import path from 'node:path';
 import { fetchTraffic, trafficByDir } from './lib/dashboard-traffic.mjs';
+import { fetchAdsterra, siteDirToHost } from './lib/adsterra.mjs';
 import { resolveLedgerTable, siteDirOf } from './lib/month-ledger.mjs';
 
 const REPO = path.resolve(import.meta.dirname, '..');
@@ -30,6 +34,7 @@ const MONTH = opt('--month', null);
 
 const FIELD_PV = 'PV(30d)';
 const FIELD_CHANGE = 'PV 环比(%)';
+const FIELD_REVENUE = '营收30天';
 
 function opt(flag, fallback) {
   const i = process.argv.indexOf(flag);
@@ -71,6 +76,7 @@ function listRecords(tableId) {
     const iSite = cols.indexOf('站点');
     const iPv = cols.indexOf(FIELD_PV);
     const iChange = cols.indexOf(FIELD_CHANGE);
+    const iRevenue = cols.indexOf(FIELD_REVENUE);
     if (iSite === -1) throw new Error('站点台账缺少「站点」字段');
 
     data.data.forEach((cells, i) => {
@@ -79,6 +85,7 @@ function listRecords(tableId) {
         site: String(cells[iSite] ?? '').trim(),
         pv: iPv === -1 ? null : cells[iPv],
         change: iChange === -1 ? null : cells[iChange],
+        revenue: iRevenue === -1 ? null : cells[iRevenue],
       });
     });
 
@@ -113,6 +120,20 @@ if (unmatched.length > 0) {
 const records = listRecords(TABLE_ID);
 console.log(`站点台账：${records.length} 条`);
 
+// 营收是可降级的：拿不到就跳过这一列，PV 照常同步。
+let revenueByHost = new Map();
+let revenueError = null;
+try {
+  const ad = await fetchAdsterra({ days: 30 });
+  revenueByHost = ad.byDomain;
+  console.log(
+    `营收源：Adsterra（${ad.window.start} → ${ad.window.finish}，${revenueByHost.size} 个域名有数据）`,
+  );
+} catch (err) {
+  revenueError = err.message;
+  console.warn(`⚠️ Adsterra 取数失败，本轮跳过「${FIELD_REVENUE}」列：${err.message.split('\n')[0]}`);
+}
+
 const updates = {};
 const notInLedger = [];
 const unchanged = [];
@@ -127,6 +148,12 @@ for (const [dir, t] of byDir) {
   const patch = {};
   if (num(rec.pv) !== t.pv) patch[FIELD_PV] = t.pv;
   if (t.change != null && num(rec.change) !== t.change) patch[FIELD_CHANGE] = t.change;
+
+  if (!revenueError) {
+    // 没在 Adsterra 登记 / 没曝光的站，营收就是 0，不是「不可判定」——取数本身成功了。
+    const revenue = Math.round((revenueByHost.get(siteDirToHost(dir))?.revenue ?? 0) * 100) / 100;
+    if (num(rec.revenue) !== revenue) patch[FIELD_REVENUE] = revenue;
+  }
 
   if (Object.keys(patch).length === 0) unchanged.push(dir);
   else updates[rec.recordId] = { ...patch, __site: dir };

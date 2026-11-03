@@ -13,12 +13,19 @@
  *   node scripts/lifecycle-report.mjs --month 2026-10
  *   node scripts/lifecycle-report.mjs --table tblXXXX
  *
- * 分级口径（2026-10-25 定）：
- *   A 加码     PV(30d) ≥ 300，或 PV ≥ 100 且环比 ≥ +50%
- *   B 维持     50 ≤ PV < 300（且未触发 A）
- *   C 观察中   其余低流量站（含上线不足 90 天、或环比在回升的）
- *   D 不再维护 PV < 50 且上线 ≥ 90 天且环比 < +30%
+ * 分级口径（2026-10-25 定，2026-11-03 加条件 B）：
+ *   加码      PV(30d) ≥ 300，或 PV ≥ 100 且环比 ≥ +50%
+ *   维持      50 ≤ PV < 300（且未触发加码）
+ *   观察中    其余低流量站（含上线不足 90 天、或环比在回升的）
+ *   不再维护  满足**任一**止损条件：
+ *              条件 A  PV < 50 且上线 ≥ 90 天 且环比 < +30%
+ *              条件 B  PV < 50 且**广告位上线** ≥ 60 天 且累计营收 = 0
  *   不可判定   台账和 dashboard 都没有上线日
+ *
+ * 条件 B 的计时从**广告位上线日**算（`.agent/adsterra-state.json` 的 `deployedAt`），
+ * 不是站上线日。原因见 docs/STRATEGY-数据接口接入.md 5.2：接广告之前那段日子，
+ * 站点根本没有「赚钱的机会」，拿它算零收入是数错时间。
+ * 广告位还没上线的站 adDays = null，条件 B 直接不判（无广告 ≠ 广告白挂）。
  *
  * 归档动作只是「停止投入 + 标记不再维护」，不删站、不改任何代码。
  */
@@ -27,6 +34,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { fetchTraffic, trafficByDir } from './lib/dashboard-traffic.mjs';
+import { fetchAdsterra, siteDirToHost, CUMULATIVE_SINCE } from './lib/adsterra.mjs';
 import { resolveLedgerTable, siteDirOf } from './lib/month-ledger.mjs';
 
 const REPO = path.resolve(import.meta.dirname, '..');
@@ -108,7 +116,31 @@ const dayOf = (iso) => {
 const DAY = 86_400_000;
 const today = new Date();
 
-function classify({ pv, change, launch }) {
+/**
+ * 广告位上线日：`.agent/adsterra-state.json` 里该站第一个位的 `deployedAt`。
+ * 没有记录的站返回 null（广告还没上线，条件 B 不判）。
+ */
+function loadAdStart(byDir) {
+  const file = path.join(REPO, '.agent', 'adsterra-state.json');
+  if (!fs.existsSync(file)) return { byDir, error: `缺少 ${path.relative(REPO, file)}` };
+  try {
+    const raw = JSON.parse(fs.readFileSync(file, 'utf8'));
+    for (const [dir, zones] of Object.entries(raw)) {
+      const dates = Object.values(zones ?? {})
+        .map((z) => z?.deployedAt)
+        .filter(Boolean)
+        .sort();
+      if (dates.length === 0) continue;
+      const d = new Date(dates[0]);
+      if (!Number.isNaN(d.getTime())) byDir.set(dir, d);
+    }
+    return { byDir, error: null };
+  } catch (err) {
+    return { byDir, error: `解析 ${path.relative(REPO, file)} 失败：${err.message}` };
+  }
+}
+
+function classify({ pv, change, launch, adDays, cumRevenue }) {
   if (!launch) return { grade: UNDECIDABLE, reason: '无上线日，无法判断所处阶段' };
   const days = Math.floor((today - launch) / DAY);
   const chg = change ?? 0;
@@ -116,9 +148,25 @@ function classify({ pv, change, launch }) {
   if (pv >= 300) return { grade: '加码', reason: `PV ${pv} ≥ 300` };
   if (pv >= 100 && chg >= 50) return { grade: '加码', reason: `PV ${pv} ≥ 100 且环比 +${chg}%` };
   if (pv >= 50) return { grade: '维持', reason: `PV ${pv} 在 50–299` };
-  if (days < 90) return { grade: '观察中', reason: `上线 ${days} 天 < 90 天` };
+  // 回升中的站先保住 —— 与条件 A 一直以来的处理一致（止损不该砍正在起来的站）。
   if (chg >= 30) return { grade: '观察中', reason: `PV ${pv} 低但环比 +${chg}% 在回升` };
-  return { grade: '不再维护', reason: `PV ${pv} < 50、上线 ${days} 天 ≥ 90、环比 ${chg}% < +30%` };
+
+  // 条件 B：广告真挂了 60 天还是一分钱没有。放在「上线 < 90 天」之前，
+  // 因为它的时钟是广告位上线日（可能比站上线日晚很多）。
+  if (adDays != null && adDays >= 60 && cumRevenue === 0) {
+    return {
+      grade: '不再维护',
+      condition: 'B',
+      reason: `广告上线 ${adDays} 天 ≥ 60、累计营收 $0（条件 B）`,
+    };
+  }
+
+  if (days < 90) return { grade: '观察中', reason: `上线 ${days} 天 < 90 天` };
+  return {
+    grade: '不再维护',
+    condition: 'A',
+    reason: `PV ${pv} < 50、上线 ${days} 天 ≥ 90、环比 ${chg}% < +30%（条件 A）`,
+  };
 }
 
 /* ─── main ────────────────────────────────────────────────────────── */
@@ -135,12 +183,55 @@ const traffic = fetchTraffic();
 const { byDir } = trafficByDir(traffic);
 const ledger = listLedger(TABLE_ID);
 
+// 营收与广告位上线日都是条件 B 的输入。任一项取不到 → B 本轮不判，
+// 按「不可判定」处理（MUST NOT 当成 0 收入去止损）。
+const adStarts = new Map();
+const warnings = [];
+const adStartState = loadAdStart(adStarts);
+if (adStartState.error) warnings.push(adStartState.error);
+
+let cumulativeByHost = new Map();
+let revenueJudgeable = false;
+try {
+  const ad = await fetchAdsterra();
+  const coveredDays = Math.floor((today - new Date(`${CUMULATIVE_SINCE}T00:00:00Z`)) / DAY);
+  if (coveredDays >= 60) {
+    cumulativeByHost = ad.cumulativeByDomain;
+    revenueJudgeable = true;
+  } else {
+    warnings.push(
+      `累计营收只覆盖 ${coveredDays} 天（${CUMULATIVE_SINCE} 起），不足 60 天`,
+    );
+  }
+} catch (err) {
+  warnings.push(`Adsterra 取数失败：${err.message.split('\n')[0]}`);
+}
+if (!revenueJudgeable || adStarts.size === 0) {
+  console.warn(
+    `⚠️ 条件 B 本轮不判：${warnings.join('；') || '缺广告位上线日'}`,
+  );
+}
+
 const rows = [];
 for (const [dir, t] of byDir) {
   const rec = ledger.find((r) => siteDirOf(r.site) === dir);
   const launchFrom = rec?.launchAt ? '台账' : t.createdAt ? 'git 首提交' : null;
   const launch = dayOf(rec?.launchAt ?? t.createdAt);
-  const { grade, reason } = classify({ pv: t.pv, change: t.change, launch });
+
+  const adStart = adStarts.get(dir) ?? null;
+  const adDays = adStart ? Math.floor((today - adStart) / DAY) : null;
+  // 取不到数时保持 null → 条件 B 不判（MUST NOT 把「不可判定」当 0 收入）。
+  const cumRevenue = revenueJudgeable
+    ? Math.round((cumulativeByHost.get(siteDirToHost(dir))?.revenue ?? 0) * 100) / 100
+    : null;
+
+  const { grade, reason, condition } = classify({
+    pv: t.pv,
+    change: t.change,
+    launch,
+    adDays,
+    cumRevenue,
+  });
   const days = launch ? Math.floor((today - launch) / DAY) : null;
 
   rows.push({
@@ -149,9 +240,13 @@ for (const [dir, t] of byDir) {
     launch,
     launchFrom,
     days,
+    adStart,
+    adDays,
+    cumRevenue,
     pv: t.pv,
     change: t.change,
     grade,
+    condition: condition ?? null,
     reason,
     recordId: rec?.recordId ?? null,
     prevGrade: rec?.grade ?? null,
@@ -191,11 +286,11 @@ md.push('');
 
 md.push('## 全部分级');
 md.push('');
-md.push('| 站点 | 上线日 | 天数 | PV(30d) | 环比 | 分级 | 依据 |');
-md.push('|---|---|---:|---:|---:|---|---|');
+md.push('| 站点 | 上线日 | 天数 | 广告天数 | PV(30d) | 环比 | 累计营收 | 分级 | 依据 |');
+md.push('|---|---|---:|---:|---:|---:|---:|---|---|');
 for (const r of rows) {
   md.push(
-    `| ${r.dir} | ${fmtDate(r.launch)}${r.launchFrom === 'git 首提交' ? '*' : ''} | ${r.days ?? '—'} | ${r.pv} | ${fmtChg(r.change)} | ${r.grade} | ${r.reason} |`,
+    `| ${r.dir} | ${fmtDate(r.launch)}${r.launchFrom === 'git 首提交' ? '*' : ''} | ${r.days ?? '—'} | ${r.adDays ?? '—'} | ${r.pv} | ${fmtChg(r.change)} | ${r.cumRevenue == null ? '—' : `$${r.cumRevenue.toFixed(2)}`} | ${r.grade} | ${r.reason} |`,
   );
 }
 md.push('');
@@ -213,7 +308,28 @@ if (d.length === 0) {
   md.push('动作：**停止投入（不再新增攻略、不再接广告、不再扩关键词）**，台账 `生命周期状态` 置为 `不再维护`。');
   md.push('站点保持在线、代码不动；若后续 30 天环比回到 +30% 以上，下轮会自动降回 `观察中`。');
   md.push('');
-  for (const r of d) md.push(`- **${r.dir}** — PV ${r.pv}，上线 ${r.days} 天，环比 ${fmtChg(r.change)}`);
+  for (const r of d) {
+    const cond = r.condition ? `（条件 ${r.condition}）` : '';
+    md.push(
+      `- **${r.dir}** — PV ${r.pv}，上线 ${r.days} 天，广告 ${r.adDays ?? '—'} 天，环比 ${fmtChg(r.change)}，累计营收 ${r.cumRevenue == null ? '—' : `$${r.cumRevenue.toFixed(2)}`} ${cond}`,
+    );
+  }
+}
+md.push('');
+
+// 条件 B 要到「广告挂了 60 天」才有站触发，中间这一段得看得见，否则规则像不存在。
+const nearing = rows.filter(
+  (r) => r.grade !== '不再维护' && r.pv < 50 && r.adDays != null && r.adDays >= 45 && r.cumRevenue === 0,
+);
+md.push('## 条件 B 预警（广告已挂 45–59 天且零营收）');
+md.push('');
+if (nearing.length === 0) {
+  md.push('本轮没有站进入条件 B 的 15 天预警窗口。');
+} else {
+  md.push('这些站再撑不到营收就会在广告满 60 天那轮转 `不再维护`。**先查广告链路，别急着止损**：');
+  md.push('`node scripts/check-ad-slots.mjs --live`、Adsterra 后台该域名是否已激活。');
+  md.push('');
+  for (const r of nearing) md.push(`- **${r.dir}** — 广告 ${r.adDays} 天，PV ${r.pv}，累计营收 $0`);
 }
 md.push('');
 

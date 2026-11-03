@@ -67,6 +67,19 @@ fi
 "$NODE_BIN" scripts/sync-ledger-manual.mjs "${ARGS[@]}" 2>&1 | tee -a "$LOG_FILE"
 EXIT_CODE=${pipestatus[1]}
 
-log "退出码: $EXIT_CODE"
+# --- 收益与流量写台账（2026-11-03 起，P1）---------------------------------
+# 先拉 Adsterra 收益出报告，再把 PV/环比/营收30天 写进「站点台账(自动化)当月」。
+# 两个都是幂等的；Adsterra 取不到数时脚本自己降级（只跳过营收列，不写 0）。
+# 放在人工回填之后，是为了同一条链上「回填完 → 顺手把当天数据落表」。
+log "========== 收益与流量写台账 =========="
+"$NODE_BIN" scripts/adsterra-stats.mjs --days 30 2>&1 | tee -a "$LOG_FILE"
+AD_CODE=${pipestatus[1]}
+log "adsterra-stats 退出码: $AD_CODE"
+
+"$NODE_BIN" scripts/sync-site-ledger.mjs --apply 2>&1 | tee -a "$LOG_FILE"
+LEDGER_CODE=${pipestatus[1]}
+log "sync-site-ledger 退出码: $LEDGER_CODE"
+
+log "退出码: $EXIT_CODE（人工回填）/ $AD_CODE（收益）/ $LEDGER_CODE（台账）"
 log "========== 结束 =========="
 exit $EXIT_CODE

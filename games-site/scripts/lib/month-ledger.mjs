@@ -4,7 +4,7 @@
  *
  * 2026-10-25 起按**月**分表；2026-10-26 起每月**两张表**，表名都以 `站点台账` 开头 + 年月：
  *
- * - `站点台账(自动化)2026-10` — 脚本写：PV/环比/分级/攻略数/广告位上线数（LEDGER_FIELDS）
+ * - `站点台账(自动化)2026-10` — 脚本写：PV/环比/营收/分级/攻略数/广告位上线数（LEDGER_FIELDS）
  * - `站点台账(人工)2026-10`  — 人写、脚本读：GA4 / GSC / 三个广告位代码（MANUAL_FIELDS）
  *
  * 人工表填了值 = 人工处理完了，`sync-ledger-manual.mjs` 每天 20:00 把值回填进站点并部署。
@@ -78,6 +78,9 @@ export const LEDGER_FIELDS = [
   { name: '玩家上限', type: 'number' },
   { name: 'PV(30d)', type: 'number' },
   { name: 'PV 环比(%)', type: 'number' },
+  // Adsterra 近 30 天营收（美元，来自 scripts/lib/adsterra.mjs）。
+  // 累计营收不进台账：它只用于生命周期条件 B，随脚本重算，写进表里会过期。
+  { name: '营收30天', type: 'number' },
   { name: '建站成本(元)', type: 'number' },
   { name: '实际人工小时', type: 'number' },
   { name: '预估回本PV', type: 'number' },
@@ -89,7 +92,7 @@ export const LEDGER_FIELDS = [
 ];
 
 /** 月度指标：建新表时不从旧表带过来，由脚本重新计算。 */
-export const MONTHLY_FIELDS = ['PV(30d)', 'PV 环比(%)'];
+export const MONTHLY_FIELDS = ['PV(30d)', 'PV 环比(%)', '营收30天'];
 
 /**
  * 人工表字段（人填 = 人工事项已完成，脚本读走回填站点）。
