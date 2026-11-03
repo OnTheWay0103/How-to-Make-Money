@@ -1,8 +1,19 @@
 import { NextResponse } from 'next/server';
+import { isAuthorized, notFound, misconfigured } from '@/lib/api-auth';
 
 export const dynamic = 'force-dynamic';
 
-export async function GET() {
+/**
+ * 线上诊断：GA 凭证是否就位、Data API / Admin API 是否通、服务账号能看到哪些账号。
+ *
+ * 2026-11-03 起需要 `x-dashboard-token` 头（见 lib/api-auth.ts）。
+ * 之前是公开的，任何人拿域名就能读到服务账号邮箱前缀、GA4 账号 ID、56 个属性 ID
+ * 和每站 PV —— dashboard 是公开域名，等于把这些直接摊在网上。
+ */
+export async function GET(req: Request) {
+  if (!process.env.DASHBOARD_TOKEN) return misconfigured();
+  if (!isAuthorized(req)) return notFound();
+
   const results: Record<string, unknown> = {};
 
   // 1. Check env vars
