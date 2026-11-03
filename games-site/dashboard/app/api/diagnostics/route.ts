@@ -42,10 +42,15 @@ export async function GET(req: Request) {
         credentials: { client_email: email, private_key: key },
       });
 
-      // Quick smoke test: run a minimal report
+      // 连通性自检。默认打老站，`?property=<id>` 可指定任意属性 ——
+      // 用来回答「这个站为什么看板是 0」：是没流量，还是服务账号根本没读权限。
+      const probeProperty = (
+        new URL(req.url).searchParams.get('property') ?? '543617553'
+      ).replace(/^properties\//, '');
+
       const resp = await client
         .runReport({
-          property: 'properties/543617553',
+          property: `properties/${probeProperty}`,
           dateRanges: [{ startDate: '7daysAgo', endDate: 'today' }],
           metrics: [{ name: 'screenPageViews' }],
           limit: 1,
@@ -54,7 +59,7 @@ export async function GET(req: Request) {
 
       if ('_error' in resp) {
         results.apiError = {
-          propertyTried: '543617553',
+          propertyTried: probeProperty,
           message: resp._error.message,
           code: (resp._error as { code?: number }).code,
         };
