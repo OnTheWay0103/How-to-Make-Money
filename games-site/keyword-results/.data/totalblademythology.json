@@ -1,0 +1,88 @@
+{
+  "slug": "totalblademythology",
+  "game": "Total Blade",
+  "runs": [
+    {
+      "at": "2026-11-03T20:23:30.225Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 47,
+      "dedup": 44,
+      "valid": 6,
+      "variants": 0,
+      "noise": 38,
+      "noiseRate": 0.8636,
+      "anchorRate": 0.1364,
+      "newKeywords": 6
+    }
+  ],
+  "keywords": {
+    "total blade bannerlord": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-04",
+      "lastSeen": "2026-11-04",
+      "variantOf": null
+    },
+    "total blade cutter": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-04",
+      "lastSeen": "2026-11-04",
+      "variantOf": null
+    },
+    "total blade movies": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-04",
+      "lastSeen": "2026-11-04",
+      "variantOf": null
+    },
+    "total blade mythology": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-04",
+      "lastSeen": "2026-11-04",
+      "variantOf": null
+    },
+    "total blade mythology demo": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-11-04",
+      "lastSeen": "2026-11-04",
+      "variantOf": null
+    },
+    "total blade mythology reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:reddit",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-04",
+      "lastSeen": "2026-11-04",
+      "variantOf": null
+    }
+  },
+  "aliases": [
+    "Total Blade Mythology"
+  ],
+  "locale": "en",
+  "updatedAt": "2026-11-03T20:23:30.225Z"
+}

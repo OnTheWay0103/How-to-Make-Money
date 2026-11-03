@@ -1,0 +1,26 @@
+{
+  "slug": "worksmotorsportfactory",
+  "game": "WORKS Motorsport Factory",
+  "runs": [
+    {
+      "at": "2026-11-03T20:24:19.359Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 52,
+      "dedup": 13,
+      "valid": 0,
+      "variants": 0,
+      "noise": 13,
+      "noiseRate": 1,
+      "anchorRate": 0,
+      "newKeywords": 0
+    }
+  ],
+  "keywords": {},
+  "aliases": [
+    "Motorsport Factory"
+  ],
+  "locale": "en",
+  "updatedAt": "2026-11-03T20:24:19.359Z"
+}

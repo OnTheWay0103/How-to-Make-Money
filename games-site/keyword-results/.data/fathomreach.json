@@ -1,0 +1,49 @@
+{
+  "slug": "fathomreach",
+  "game": "Fathom Reach",
+  "runs": [
+    {
+      "at": "2026-11-03T20:27:48.383Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 36,
+      "dedup": 29,
+      "valid": 2,
+      "variants": 0,
+      "noise": 27,
+      "noiseRate": 0.931,
+      "anchorRate": 0.069,
+      "newKeywords": 2
+    }
+  ],
+  "keywords": {
+    "fathom reach": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:boss",
+        "google_suggest:后缀:tier list",
+        "google_suggest:后缀:unlock",
+        "google_suggest:后缀:update",
+        "google_suggest:探针:skills"
+      ],
+      "firstSeen": "2026-11-04",
+      "lastSeen": "2026-11-04",
+      "variantOf": null
+    },
+    "fathom reach playtest": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-04",
+      "lastSeen": "2026-11-04",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-11-03T20:27:48.383Z"
+}

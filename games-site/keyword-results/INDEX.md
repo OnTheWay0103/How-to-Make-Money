@@ -1,10 +1,10 @@
 # 词库索引
 
-> 生成时间：2026-11-03 13:57 UTC
+> 生成时间：2026-11-03 20:33 UTC
 > 生成脚本：`node scripts/keyword-index.mjs` —— 不要手改本文件
 > 规则：`docs/STRATEGY-挖词与词库.md`
 
-共 **236** 份游戏词库（新格式 148，旧格式 88），已建站 **45** 站。
+共 **255** 份游戏词库（新格式 167，旧格式 88），已建站 **45** 站。
 
 > 新格式以 `slug == 站点目录名去掉 wiki` 精确匹配；旧格式只能按文件名猜，「未建站」可能有漏配。
 
@@ -15,7 +15,7 @@
 
 | 渠道 | 贡献词数 | 独占词数 |
 |---|---:|---:|
-| google_suggest | 7974 | 7974 |
+| google_suggest | 8423 | 8423 |
 
 ## 采集锚定产出
 
@@ -23,36 +23,49 @@
 
 | 锚定批次 | 贡献词数 | 独占词数 |
 |---|---:|---:|
-| 裸词 | 1553 | 1291 |
-| 品牌+game | 923 | 693 |
-| 探针:steam | 627 | 461 |
-| 后缀:release date | 611 | 408 |
-| 后缀:demo | 543 | 398 |
-| 后缀:reddit | 468 | 334 |
-| 后缀:wiki | 459 | 331 |
-| 后缀:price | 456 | 308 |
-| 探针:ps5 | 441 | 302 |
-| 后缀:guide | 432 | 299 |
-| 后缀:update | 344 | 268 |
-| 后缀:multiplayer | 310 | 212 |
-| 后缀:boss | 259 | 211 |
-| 探针:skills | 234 | 153 |
-| 探针:characters | 193 | 162 |
-| 后缀:characters | 166 | 121 |
-| 后缀:codes | 164 | 116 |
-| 后缀:tips | 123 | 70 |
-| 后缀:beginner guide | 119 | 57 |
-| 后缀:how to | 114 | 101 |
-| 后缀:map | 113 | 67 |
-| 后缀:mods | 111 | 97 |
-| 后缀:tier list | 109 | 81 |
-| 后缀:unlock | 102 | 83 |
+| 裸词 | 1670 | 1391 |
+| 品牌+game | 959 | 719 |
+| 探针:steam | 652 | 480 |
+| 后缀:release date | 628 | 419 |
+| 后缀:demo | 569 | 415 |
+| 后缀:reddit | 501 | 360 |
+| 后缀:price | 494 | 335 |
+| 后缀:wiki | 492 | 358 |
+| 后缀:guide | 459 | 314 |
+| 探针:ps5 | 456 | 310 |
+| 后缀:update | 376 | 288 |
+| 后缀:multiplayer | 330 | 218 |
+| 后缀:boss | 272 | 222 |
+| 探针:skills | 257 | 161 |
+| 探针:characters | 206 | 169 |
+| 后缀:codes | 186 | 130 |
+| 后缀:characters | 172 | 126 |
+| 后缀:beginner guide | 129 | 61 |
+| 后缀:tips | 127 | 71 |
+| 后缀:mods | 123 | 102 |
+| 后缀:how to | 121 | 102 |
+| 后缀:map | 119 | 73 |
+| 后缀:tier list | 117 | 85 |
+| 后缀:unlock | 106 | 83 |
 | 后缀:co op | 98 | 62 |
 
 ## 按游戏
 
 | 游戏 | slug | 有效词 | 最后采集 | 来源 | 页型覆盖 | 站点 | 格式 |
 |---|---|---:|---|---|---|---|---|
+| Dead Sector | deadsector | 11 | 2026-11-04 | google_suggest:64（裸词 6、后缀:demo 5、后缀:how to 5） | 5 FAQ / 待定 | 未建站 | new |
+| Drawquarium | drawquarium | 14 | 2026-11-04 | google_suggest:14（裸词 13、后缀:demo 1） | 5 FAQ / 待定 | 未建站 | new |
+| Dungeon Rampage Remastered | dungeonrampageremastered | 10 | 2026-11-04 | google_suggest:57（后缀:how to play with friends 5、后缀:crossplay 5、后缀:guide 5） | 5 FAQ / 待定 | 未建站 | new |
+| Fathom Reach | fathomreach | 2 | 2026-11-04 | google_suggest:6（后缀:boss 1、后缀:tier list 1、后缀:unlock 1） | 待定 | 未建站 | new |
+| Final Depth | finaldepth | 18 | 2026-11-04 | google_suggest:19（裸词 14、后缀:guide 4、后缀:price 1） | 4 核心机制/Boss / 待定 | 未建站 | new |
+| Moonshiner Simulator | moonshinersimulator | 13 | 2026-11-04 | google_suggest:24（裸词 8、探针:steam 3、后缀:how to 2） | 3 Tier List / 4 核心机制/Boss / 5 FAQ / 待定 | 未建站 | new |
+| Pathos | pathos | 149 | 2026-11-04 | google_suggest:162（后缀:wiki 15、后缀:price 15、品牌+game 15） | 1 Codes / 2 Beginner / 3 Tier List / 4 核心机制/Boss / 5 FAQ / 待定 | 未建站 | new |
+| PHUY | phuy | 6 | 2026-11-04 | google_suggest:6（后缀:codes 3、裸词 2、后缀:release date 1） | 5 FAQ / 待定 | 未建站 | new |
+| PIT OF GOBLIN | pitofgoblin | 31 | 2026-11-04 | google_suggest:37（裸词 15、探针:steam 5、品牌+game 4） | 2 Beginner / 4 核心机制/Boss / 5 FAQ / 待定 | 未建站 | new |
+| RIFTFALL | riftfall | 7 | 2026-11-04 | google_suggest:7（裸词 7） | 5 FAQ / 待定 | 未建站 | new |
+| Silica | silica | 168 | 2026-11-04 | google_suggest:179（后缀:update 14、裸词 14、品牌+game 14） | 1 Codes / 2 Beginner / 4 核心机制/Boss / 5 FAQ / 待定 | 未建站 | new |
+| Total Blade | totalblademythology | 6 | 2026-11-04 | google_suggest:7（裸词 5、后缀:demo 1、后缀:reddit 1） | 5 FAQ / 待定 | 未建站 | new |
+| Wielders of the Essence | wieldersoftheessence | 14 | 2026-11-04 | google_suggest:17（裸词 14、探针:steam 1、后缀:demo 1） | 5 FAQ / 待定 | 未建站 | new |
 | Airframe Ultra | airframeultra | 28 | 2026-11-03 | google_suggest:79（裸词 15、后缀:demo 6、后缀:guide 6） | 4 核心机制/Boss / 5 FAQ / 待定 | 未建站 | new |
 | Astra Bestiary | astrabestiary | 8 | 2026-11-03 | google_suggest:8（裸词 8） | 4 核心机制/Boss / 5 FAQ / 待定 | 未建站 | new |
 | Backdraft | backdraft | 118 | 2026-11-03 | google_suggest:134（裸词 15、后缀:price 15、后缀:guide 13） | 4 核心机制/Boss / 5 FAQ / 待定 | 未建站 | new |
@@ -210,7 +223,9 @@
 | Abandoned Below | abandonedbelow | 0 | — | — | — | 未建站 | new |
 | ALTEREDBLOOD+ [AB+] | alteredblood | 0 | — | — | — | 未建站 | new |
 | Bravemech: The Century War | bravemech | 0 | — | — | — | 未建站 | new |
+| Camping Resort Simulator | campingresortsimulator | 0 | — | — | — | 未建站 | new |
 | Cinderwake | cinderwake | 0 | — | — | — | 未建站 | new |
+| DelveWright | delvewright | 0 | — | — | — | 未建站 | new |
 | Dungeonbound | dungeonbound | 0 | — | — | — | 未建站 | new |
 | Dungeon Munchies 2 | dungeonmunchies2 | 0 | — | — | — | 未建站 | new |
 | Gendo The Gatherer | gendothegatherer | 0 | — | — | — | 未建站 | new |
@@ -218,9 +233,13 @@
 | Grinner's Diner | grinnersdiner | 0 | — | — | — | 未建站 | new |
 | Hivetide | hivetide | 0 | — | — | — | 未建站 | new |
 | Orcthal | orcthal | 0 | — | — | — | 未建站 | new |
+| Outposters | outposters | 0 | — | — | — | 未建站 | new |
+| Project Afterfall | projectafterfall | 0 | — | — | — | 未建站 | new |
 | Project Nekrios | projectnekrios | 0 | — | — | — | 未建站 | new |
 | Reveria: Act 1 | reveria | 0 | — | — | — | 未建站 | new |
 | Tiles of Grimmwoods | tilesofgrimmwoods | 0 | — | — | — | 未建站 | new |
+| WendyQuest | wendyquest | 0 | — | — | — | 未建站 | new |
+| WORKS Motorsport Factory | worksmotorsportfactory | 0 | — | — | — | 未建站 | new |
 | Ardent Wilds | Ardent-Wilds | 23 | — | — | — | ardentwildswiki | legacy |
 | DinoBlade | DinoBlade | 70 | — | — | — | dinobladewiki | legacy |
 | DragonSword: Awakening | DragonSword-Awakening | 0 | — | — | — | 未建站 | legacy |

@@ -1,0 +1,95 @@
+{
+  "slug": "riftfall",
+  "game": "RIFTFALL",
+  "runs": [
+    {
+      "at": "2026-11-03T20:24:35.583Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 89,
+      "dedup": 89,
+      "valid": 7,
+      "variants": 0,
+      "noise": 82,
+      "noiseRate": 0.9213,
+      "anchorRate": 0.0787,
+      "newKeywords": 7
+    }
+  ],
+  "keywords": {
+    "riftfall aethric": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-04",
+      "lastSeen": "2026-11-04",
+      "variantOf": null
+    },
+    "riftfall event": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-04",
+      "lastSeen": "2026-11-04",
+      "variantOf": null
+    },
+    "riftfall followers": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-04",
+      "lastSeen": "2026-11-04",
+      "variantOf": null
+    },
+    "riftfall game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-04",
+      "lastSeen": "2026-11-04",
+      "variantOf": null
+    },
+    "riftfall quest": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-04",
+      "lastSeen": "2026-11-04",
+      "variantOf": null
+    },
+    "riftfall steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-04",
+      "lastSeen": "2026-11-04",
+      "variantOf": null
+    },
+    "riftfall studio": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-04",
+      "lastSeen": "2026-11-04",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-11-03T20:24:35.583Z"
+}

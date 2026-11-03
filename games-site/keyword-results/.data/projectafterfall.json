@@ -1,0 +1,24 @@
+{
+  "slug": "projectafterfall",
+  "game": "Project Afterfall",
+  "runs": [
+    {
+      "at": "2026-11-03T20:26:13.949Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 71,
+      "dedup": 59,
+      "valid": 0,
+      "variants": 0,
+      "noise": 59,
+      "noiseRate": 1,
+      "anchorRate": 0,
+      "newKeywords": 0
+    }
+  ],
+  "keywords": {},
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-11-03T20:26:13.949Z"
+}

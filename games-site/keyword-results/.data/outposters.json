@@ -1,0 +1,38 @@
+{
+  "slug": "outposters",
+  "game": "Outposters",
+  "runs": [
+    {
+      "at": "2026-11-03T20:23:46.325Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 193,
+      "dedup": 187,
+      "valid": 0,
+      "variants": 0,
+      "noise": 187,
+      "noiseRate": 1,
+      "anchorRate": 0,
+      "newKeywords": 0
+    },
+    {
+      "at": "2026-11-03T20:32:18.768Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 193,
+      "dedup": 187,
+      "valid": 0,
+      "variants": 0,
+      "noise": 187,
+      "noiseRate": 1,
+      "anchorRate": 0,
+      "newKeywords": 0
+    }
+  ],
+  "keywords": {},
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-11-03T20:32:18.768Z"
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "wendyquest",
+  "game": "WendyQuest",
+  "runs": [
+    {
+      "at": "2026-11-03T20:22:42.923Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 79,
+      "dedup": 50,
+      "valid": 0,
+      "variants": 0,
+      "noise": 50,
+      "noiseRate": 1,
+      "anchorRate": 0,
+      "newKeywords": 0
+    }
+  ],
+  "keywords": {},
+  "aliases": [
+    "WendyQuest Legend of the Four Corner Stones"
+  ],
+  "locale": "en",
+  "updatedAt": "2026-11-03T20:22:42.923Z"
+}
