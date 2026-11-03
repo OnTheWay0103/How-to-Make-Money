@@ -127,9 +127,16 @@ async function main() {
   const domains = pickItems(domainsBody);
   const stats = pickItems(statsBody);
 
+  // stats.json 里的 domain 字段是数字 ID（6161330），域名在 domains.json 的 title 里。
+  // 不映射的话报告只能显示一串数字，没法对账，也没法回填台账的「裸域名」列。
+  const idToTitle = new Map(
+    domains.map((d) => [String(d.id ?? d.domain_id ?? ''), d.title ?? d.name ?? d.domain ?? '']),
+  );
+
   const byDomain = new Map();
   for (const row of stats) {
-    const domain = row.domain || row.site || row.site_domain || row.name || '(unknown)';
+    const rawDomain = row.domain ?? row.site ?? row.site_domain ?? row.name ?? '(unknown)';
+    const domain = idToTitle.get(String(rawDomain)) || String(rawDomain);
     const entry = byDomain.get(domain) || {
       domain,
       impressions: 0,
@@ -207,7 +214,7 @@ async function main() {
     md.push('_无_');
   } else {
     for (const d of domains) {
-      const name = d.domain || d.name || d.url || JSON.stringify(d);
+      const name = d.title || d.domain || d.name || d.url || JSON.stringify(d);
       const status = d.status || d.state || d.published;
       md.push(`- \`${name}\`${status !== undefined ? ` — ${status}` : ''}`);
     }
