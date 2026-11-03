@@ -3151,3 +3151,82 @@ WARN 中 canonical 与 title/description 长度两项按 2026-10-29 决定 **继
 - `psycho-sleuth`（14 词；13 名患者是天然长尾）→ 复采日 2026-11-12
 
 **口径提醒**：本批 Trends 30/30 查询 429，生命周期均按发售日/更新日给分，未用趋势曲线；所有可建候选生命周期最高 4（无 wishlist 数字或 Trends）。
+
+
+## QA Report — 2026-11-04 04:10 CST
+
+### 执行摘要
+- 模式: quick
+- 范围: 2 站 2 篇新增 guide（shiftatmidnightwiki/traps-guide.md、nivalisnightswiki/save-guide.md）+ 1 处一致性修正（shift entity-survival-guide.md 的 trap 类型表述）
+- 结果: ✅ 全部通过（0 阻断 / 0 新增警告）
+
+### 内容审查
+| 检查项 | shiftatmidnightwiki | nivalisnightswiki |
+|---|---|---|
+| 虚构检测（游戏特有名词可溯源） | ✅ 三类陷阱、敌人名均来自社区指南；官方仅确认 trap 系统与 bear trap，已在文中分级标注 | ✅ 存档时机、手动存档、7 个自动存档、Steam Cloud、路径均有官方/社区来源，未确认项已标 [Community]/[Unconfirmed] |
+| 模板残留 | ✅ 无其他游戏名 | ✅ 无其他游戏名 |
+| 内部一致性 | ✅ 已修正 entity-survival-guide 中「trap 类型未公开」与新增 traps 页的冲突，改为「官方未命名类型」 | ✅ 自动存档 7 个与官方 Update #4 一致；手动存档与自动存档分离，未与既有页冲突 |
+| 诚实标注 | ✅ 价格/伤害/眩晕时长明确标注未公开 | ✅ 精确 .sav 文件名、恢复成功率明确标注未确认 |
+| AI 套话/机翻 | ✅ 未发现 | ✅ 未发现 |
+| H1 数量 | ✅ 1 | ✅ 1 |
+| related 块状数组 | ✅ | ✅ |
+| AdsterraSlot 写入页面 | ✅ 未写入 | ✅ 未写入 |
+
+### 基建检查
+| 站点 | Build | Deploy | Sitemap | GA4 | GSC |
+|---|:--:|:--:|:--:|:--:|:--:|
+| shiftatmidnightwiki | ✅ exit 0 | ✅ 200 | ✅ 49 URL，含新页 | ✅ G-M8577QD2NQ | ✅ google12f8715471cef7b7.html |
+| nivalisnightswiki | ✅ exit 0 | ✅ 200 | ✅ 36 URL，含新页 | ✅ G-WH2SMVV8EB | ✅ google12f8715471cef7b7.html |
+
+### SEO 合规
+- `node scripts/seo-check.mjs --site shiftatmidnightwiki --live --report .agent/seo-fix-shiftatmidnightwiki.md` → **exit 0，ERROR 0 / WARN 97**
+- `node scripts/seo-check.mjs --site nivalisnightswiki --live --report .agent/seo-fix-nivalisnightswiki.md` → **exit 0，ERROR 0 / WARN 68**
+- WARN 均为存量口径偏离（title/description 长度、静态页 canonical、旧页词数/内链），按 2026-10-29 决定不处理；新增两页 title 53/57 字符、description 157/149 字符，均在口径内。
+- `node scripts/check-ad-slots.mjs <site>` 两站 exit 0。
+
+### 线上验证
+- shift: https://shiftatmidnightwiki.vercel.app/guides/traps-guide → HTTP 200，title 正确，H1=1，正文关键词命中
+- nivalis: https://nivalisnightswiki.vercel.app/guides/save-guide → HTTP 200，title 正确，H1=1，正文关键词命中
+- 两站 sitemap.xml / ads.txt 均 HTTP 200。
+
+### 结论
+✅ PASS（2/2）。无阻断项。
+
+
+## QA Report — 2026-11-04 04:12 CST
+
+### 执行摘要
+- 模式: quick
+- 范围: 1 站 1 篇新增 guide（waterparksimulatorwiki/content/guides/toilets-bathrooms-mess-guide.md）
+- 结果: ✅ 全部通过（0 阻断 / 0 新增警告）
+
+### 内容审查
+| 检查项 | waterparksimulatorwiki/toilets-bathrooms-mess-guide.md |
+|---|---|
+| 虚构检测（游戏特有名词可溯源） | ✅ 未出现自造设施名、NPC 名或数值；Breakdown、cleanliness 评分、hammer 维修、chlorine 行为均有官方或明确标注的社区/第三方来源 |
+| 模板残留 | ✅ `check-site-residue.mjs` exit 0；无其他游戏名、域名、发行商残留 |
+| 内部一致性 | ✅ 与 guest-limit（扩容同步加 toilets/bins/food）、stuck-guests（toilet block 队列/右键推人）、visitor-happiness（基本需求优先级）、chlorine（只清色不清固体）、repair（Breakdown 硬停机）方向一致，并互相内链 |
+| 诚实标注 | ✅ 5:1 厕所比例标 [Community] 并写明「player rule of thumb, not official」；tier 2/3 同属性标 [Community]；0.2.17 标 [Third-party] mirror；官方未发布 toilet-per-guest 公式与 stat table 已明写 |
+| AI 套话/机翻 | ✅ 未发现 |
+| H1 数量 | ✅ 1（源码与线上均为 1） |
+| title / description | ✅ 57 / 149 字符 |
+| 正文词数 | ✅ 1,491（口径 800–1500） |
+| related 块状数组 | ✅ 5 条，全部存在 |
+| AdsterraSlot 写入页面 | ✅ 未写入；广告位仍由 layout 层渲染 |
+
+### 基建检查
+| 站点 | Build | Deploy | Sitemap | GA4 | GSC |
+|---|:--:|:--:|:--:|:--:|:--:|
+| waterparksimulatorwiki | ✅ exit 0 | ✅ HTTP 200 | ✅ 35 URL，含新页 | ✅ 已注册 | ✅ google12f8715471cef7b7.html |
+
+### SEO 合规
+- `node scripts/seo-check.mjs --site waterparksimulatorwiki --live --report .agent/seo-fix-waterparksimulatorwiki.md` → **exit 0，ERROR 0 / WARN 57**
+- WARN 均为存量口径偏离（title/description 长度、静态页 canonical、旧页词数/内链），按 2026-10-29 决定不处理；新页未新增 WARN。
+- `node scripts/check-ad-slots.mjs waterparksimulatorwiki` 与 `--live` 均 exit 0。
+
+### 线上验证
+- https://waterparksimulatorwiki.vercel.app/guides/toilets-bathrooms-mess-guide → HTTP 200（73,893 B），H1=1，广告容器 2（global + guide），title 正确，canonical 指向自身，sitemap 含该 slug。
+- 正文 marker 命中：`Just pray it is not the toilets`、`I Saw Something Disgusting`、`five to fifteen deep`。
+
+### 结论
+✅ PASS（1/1）。无阻断项；Steam Community 本轮仍只能读搜索索引摘要，未引用逐字原话，已在来源中标注。

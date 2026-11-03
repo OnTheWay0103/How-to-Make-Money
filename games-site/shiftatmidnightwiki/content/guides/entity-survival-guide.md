@@ -80,7 +80,7 @@ Traps are bought **from the store computer** and placed around the store in adva
 - Community walkthroughs recommend **scattering traps in advance for later nights** (buy them from the shop computer as soon as you can afford them)
 - During the 60-second alert, use the window to lay traps in the garage and near the desk
 
-Specific trap types, damage values, and stun timings are **not publicly documented** — treat any precise stat table elsewhere as unverified.
+Official material does not name trap types or publish damage values or stun timings — treat any precise stat table as unverified. Community guides now describe three trap types; see the [Traps Guide](/guides/traps-guide) for the comparison.
 
 ---
 

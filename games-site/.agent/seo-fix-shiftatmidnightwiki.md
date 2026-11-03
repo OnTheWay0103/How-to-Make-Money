@@ -50,7 +50,7 @@ ERROR 0 / WARN 97
 | P-WORDS | shiftatmidnightwiki/content/guides/enemy-bestiary.md | 1087 词，低于项目口径 1200 |
 | P-TITLE-LEN | shiftatmidnightwiki/content/guides/entity-survival-guide.md | title 66 字符（口径 40–60） |
 | P-DESC-LEN | shiftatmidnightwiki/content/guides/entity-survival-guide.md | description 182 字符（口径 140–160） |
-| P-WORDS | shiftatmidnightwiki/content/guides/entity-survival-guide.md | 939 词，低于项目口径 1200 |
+| P-WORDS | shiftatmidnightwiki/content/guides/entity-survival-guide.md | 956 词，低于项目口径 1200 |
 | P-TITLE-LEN | shiftatmidnightwiki/content/guides/escape-routes.md | title 82 字符（口径 40–60） |
 | P-DESC-LEN | shiftatmidnightwiki/content/guides/escape-routes.md | description 180 字符（口径 140–160） |
 | P-WORDS | shiftatmidnightwiki/content/guides/escape-routes.md | 815 词，低于项目口径 1200 |
