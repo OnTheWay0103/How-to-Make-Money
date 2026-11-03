@@ -54,7 +54,7 @@ Agent 之间不直接对话，通过**文件契约**交接：
 
 > 完整规则见 `docs/STRATEGY-生命周期与止损.md`。这里只放会被反复用到的硬约束。
 
-- **每日第一件事**：开工先跑 `node scripts/check-new-sites.mjs`（默认最近 3 天新上线站）——查线上状态/GA4/广告位/看板注册/GSC/SEO ERROR；缺口当天分类处理（GA4·广告位·看板=人工填飞书人工表，Agent 只报清单不代填；GSC 文件从在运营站复制；SEO ERROR 按 seo-check 分工；线上异常主 Agent 修）。理由：新站头几天没配 GA4 就没有 PV 记录、没配广告位就没有收入，过了这几天数据永远补不回来，而 D+30 观察闸和 D+90 止损都要用这段 PV
+- **每日第一件事**：开工先跑 `node scripts/check-new-sites.mjs`（默认最近 3 天新上线站）——查线上状态/GA4/广告位/看板注册/GSC/SEO ERROR；缺口当天分类处理（GA4 / 看板注册本该由建站脚本自动完成，缺了=那一步报错了，主 Agent 按 `ga4-create-property.mjs` 补跑命令补；广告位=人工填飞书人工表，Agent 只报清单不代填；GSC 文件从在运营站复制；SEO ERROR 按 seo-check 分工；线上异常主 Agent 修）。理由：新站头几天没配 GA4 就没有 PV 记录、没配广告位就没有收入，过了这几天数据永远补不回来，而 D+30 观察闸和 D+90 止损都要用这段 PV
 - **模式**：概率生意，多站长尾铺量。单站跑通线 = **30 天 PV ≥ 300**（不是原帖的"日 UV 50"）
 - **内容口径**：**页型 + 词数**，不数篇数。首批 5–8 页、5 类页型（codes / 新手 / tier list / 核心机制或 boss / FAQ）、总词数 ≥ 8,000、单篇 ≥ 1,200；**D+30 ≥ 15–20 页**
 - **页面矩阵**：一个搜索意图 = 一个内页；每站先出 `keyword-results/{slug}-matrix.md`（词 → 页 → 意图 → 素材源 → 优先级），MECE 分组、禁止 `gameplay`/`general` 这类大空类；页型是候选池不是必建清单
@@ -89,7 +89,9 @@ Agent 之间不直接对话，通过**文件契约**交接：
 - **广告位**：每站 Adsterra `global`（Social Bar）+ `guide`（Native Banner）两个位；**唯一入口是飞书「站点台账(人工)」两列** → 20:00 回填脚本调 `adsterra-sync.mjs` 写 `<site>/lib/adsterra-zones.ts` 并部署，上线状态记 `.agent/adsterra-state.json`；「广告位管理」表已删（2026-10-26），MUST NOT 手改 zones 文件或站点广告代码
 - **广告位必须挂在每个页面**（2026-10-29 用户要求）：`global` 由 `app/layout.tsx` 全站渲染，`guide` 由 `components/PageAdBanner.tsx` 在 layout 层渲染并按路径排除 `/guides/*`（`GuideLayout` 已内联同一 zone，否则一页两条）；MUST NOT 把 banner 写进单个页面或首页专属块 —— 写进页面就一定会漏，而漏了配置侧查不出来（当时 50 站两个位齐全，`/guides` `/faq` `/tier-list` `/about` `/contact` `/privacy` `/terms` 却完全没有可见广告）。**新增页面/新站 MUST 自动继承**：广告位只在 layout 挂一次，MUST NOT 在新页面手工复制 `AdsterraSlot`。校验用 `node scripts/check-ad-slots.mjs [--live]`，exit 0 才算通过（`--live` 另抓线上 HTML 数 `container-`）
 - **SEO 检查**（2026-10-29 起）：建站/上线后 MUST 跑 `node scripts/seo-check.mjs --site <site> --live`，exit 0 才交 QA。ERROR 按 Profile 分工修——内容层（缺 title/description、两页 title 或 description 重复、图片无 alt）由建站协调员自己改 `content/guides/*.md` 后重跑；结构层（缺文件、robots、noindex、`<h1>`、sitemap 漏页、软 404、页面非 200）写 `.agent/seo-fix-<site>.md` 交主 Agent。MUST NOT 靠删页面或加 noindex 规避；WARN 中 **canonical 与 title/description 长度两项按 2026-10-29 决定暂不处理**
-- **GA4**：暂维持人工建 property；每站 MUST 把 Dashboard 服务账号加为该 property 的读取者，否则看板无数据
+- **GA4**（**2026-11-03 起脚本自动建，人工建 property 已废**）：`node scripts/new-site.mjs` 生成站点后自动调 `scripts/ga4-create-property.mjs` —— 建 GA4 属性 + WEB_DATA_STREAM、写 `<site>/lib/seo-config.ts` 的 `googleAnalyticsId` 与 `dashboard/lib/sites.ts` 的注册条目、回填飞书「站点台账(人工)」的 `GA4-measurementID` / `GA4-propertyID` 两列（该站还没有行时自动补一行，只填 `站点`+GA4 两列，之后 `sync-ledger-manual.mjs` 不会再建第二行）。`--no-ga4` 可跳过；这步失败**不阻断建站**，只告警并给补跑命令 `node scripts/ga4-create-property.mjs --name "<X> Wiki" --dir <site> --siteurl <域名>`（已建过时加 `--dir` 即复用，不会重复建属性）。建完 MUST `node scripts/check-dashboard-registry.mjs --site <site>` exit 0
+- **GA4 权限**：服务账号 `dashboard-ga-reader@midyear-psyche-501006-c0.iam.gserviceaccount.com` 是 GA4 账号 `accounts/399603028`（56 个属性全挂在这个账号下）的**账号级编辑者**，新属性自动继承读权限（2026-11-03 实测：脚本建的测试属性 dashboard 直接读得到）。**MUST NOT 再逐个属性加「查看者/读取者」**，也不要再人工去 GA4 后台建属性（会与脚本建的重名、飞书两列对不上）；只有属性挂到别的 GA4 账号下时才需要处理，且改的是**账号级**访问管理
+- **Dashboard 内部接口鉴权**：`/api/diagnostics` 与 `/api/ga4/*` 会暴露 GA4 账号 ID、全部属性 ID、每站 PV，还能建/删属性，而 dashboard 是公开域名 —— MUST 带请求头 `x-dashboard-token`，缺令牌一律回 **404**（不暴露路由存在），Vercel 上没配 `DASHBOARD_TOKEN` 时 fail closed。令牌值在 Vercel 项目 `dashboard` 的 Production 环境变量 + 本机 `~/.config/games-site/dashboard-token`（600），**MUST NOT 入库、MUST NOT 在对话里贴值**。新增内部接口 MUST 复用 `dashboard/lib/api-auth.ts`
 
 ## 站点矩阵
 
@@ -170,7 +172,7 @@ games-site/
 
 ## SOP 上线流程（新站）
 
-选游戏 → 定域名 → 关键词调研 → 准备内容 → 初始化项目（参考已有 wiki）→ GA4+GSC → Vercel 部署 → Dashboard 注册 → 提交 GSC
+选游戏 → 定域名 → 关键词调研 → 准备内容 → 初始化项目（`node scripts/new-site.mjs`，**含 GA4 属性与看板注册**）→ GSC → Vercel 部署 → 提交 GSC
 
 ## 当前优先级
 

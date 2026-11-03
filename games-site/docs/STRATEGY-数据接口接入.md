@@ -1,7 +1,7 @@
 # STRATEGY — 数据接口接入（GA4 / GSC / Adsterra）
 
-> 状态：**P1（Adsterra）已实施**；**P2（GA4）接口层已通、剩接线**（均 2026-11-03）；P3（GSC）待人工前置。
-> 2026-11-01 写方案，2026-11-03 跑通 P1 与 P2 接口层。
+> 状态：**P1（Adsterra）、P2（GA4）均已实施**（2026-11-03）；P3（GSC）待人工前置。
+> 2026-11-01 写方案，2026-11-03 跑通 P1 与 P2。
 > 目标：把「人工登后台抄数」变成「脚本拉数」，并让三份数据互相印证 ——
 > **营收（Adsterra）× 曝光点击（GSC）× 站内行为（GA4）**。
 > 本文只定口径与实施顺序；每接一条都单独 commit，跑通一条再下一条。
@@ -217,7 +217,7 @@ GA4 ──(landingPage, sessions, engagementRate,      │
   - 单日对账基准：**2026-11-03 → 121 曝光 / 12 点击 / $0.32**（与后台核对用）
   - 56 个登记域名，45 个区间内有数据；`营收30天` 列已落表，55 行中 34 行非零
 
-### P2 · GA4（接口层已完成 2026-11-03，剩余接线）
+### P2 · GA4（✅ 已完成 2026-11-03）
 
 **实测结论：原计划的三个前置只有第三个是真需要的。**
 
@@ -233,14 +233,18 @@ GA4 ──(landingPage, sessions, engagementRate,      │
   1. `dashboard/lib/ga-admin.ts` —— `createWebProperty`（属性 + WEB_DATA_STREAM，数据流失败回滚属性）/ `deleteProperty` / `listProperties`
   2. `dashboard/app/api/ga4/property/route.ts` —— GET 列表 / POST 建 / DELETE 删，`x-dashboard-token` 校验
   3. `dashboard/lib/api-auth.ts` —— 共享令牌校验（`timingSafeEqual`、失败回 **404** 不暴露路由、未配令牌 fail closed）
-  4. `scripts/ga4-create-property.mjs` —— `--list` / `--name` / `--delete`，走 `dig @1.1.1.1` + `--resolve` 绕开本机 DNS 污染，结果写 `.agent/new-site-ga4.json`
-  5. `/api/diagnostics` 收口：原先是公开的，任何人拿 dashboard 域名就能读到服务账号邮箱前缀、GA4 账号 ID、56 个属性 ID 和每站 PV；现加令牌校验，并支持 `?property=<id>` 指定探测属性（回答「这站看板为什么是 0：没流量还是没读权限」）
-- **已验证**：鉴权矩阵（无令牌 diagnostics 404 / 错令牌 404 / 对令牌 200 / 无令牌 ga4 404 / 对令牌 ga4 200）；建探针属性 `562075771`（`G-DC5EB2LDRJ`）成功 → 证明 Editor 生效；调用 dashboard 用探针属性跑 Data API 返回 `rowCount 0` 而非 PERMISSION_DENIED → **证明账号级 Editor 让新属性自动可读，不用再逐个加「读取者」**；删探针后属性数回到 56。
-- **剩余**（MUST 单独确认后再动，因为它们改的是已成文的规则）：
-  1. `ga4-create-property.mjs` 的输出格式是**单站对象**，而 `scripts/set-ga4-ids.mjs` 收的是**映射** `{ "<siteDir>": { gaId, propertyId } }`，接线时需要加 `--dir` 合并或中间适配；
-  2. `new-site.mjs` 目前把 GA4 交给飞书「站点台账(人工)」人工填，改成脚本自动建 = 改掉 CLAUDE.md 里「GA4 暂维持人工建 property」这条；
-  3. CLAUDE.md「每站 MUST 把 Dashboard 服务账号加为该 property 的读取者」已被实测推翻（账号级 Editor 自动继承），这条要么删要么改写。
-- 验收（接线完成后）：新建一个测试站，`lib/seo-config.ts` 与 `dashboard/lib/sites.ts` 都有值，`check-dashboard-registry.mjs --site <site>` exit 0
+  4. `scripts/ga4-create-property.mjs` —— `--list` / `--name` / `--dir` / `--delete`，走 `dig @1.1.1.1` + `--resolve` 绕开本机 DNS 污染
+  5. `scripts/lib/ga4-property.mjs` —— 建属性 → 写站点 + dashboard → 回填飞书的一体化实现（`createPropertyForSite`），CLI 与 `new-site.mjs` 共用
+  6. `/api/diagnostics` 收口：原先是公开的，任何人拿 dashboard 域名就能读到服务账号邮箱前缀、GA4 账号 ID、56 个属性 ID 和每站 PV；现加令牌校验，并支持 `?property=<id>` 指定探测属性（回答「这站看板为什么是 0：没流量还是没读权限」）
+  7. `scripts/new-site.mjs` 建站末尾自动调 GA4（`--no-ga4` 可跳过）；失败只告警不阻断，并打印补跑命令
+- **已验证**：
+  - 鉴权矩阵：无令牌 diagnostics 404 / 错令牌 404 / 对令牌 200 / 无令牌 ga4 404 / 对令牌 ga4 200
+  - 建探针属性 `562075771`（`G-DC5EB2LDRJ`）成功 → 证明 Editor 生效；dashboard 用该属性跑 Data API 返回 `rowCount 0` 而非 PERMISSION_DENIED → **账号级 Editor 让新属性自动可读，不用再逐个加「读取者」**；删探针后属性数回到 56
+  - 端到端：`new-site.mjs --slug smokega4test …` 一次跑通「建属性 → 写 `seo-config.ts` → 注册 `dashboard/lib/sites.ts` → 飞书补行并回填两列」，`check-dashboard-registry.mjs --site smokega4testwiki` exit 0；重复跑 `--dir` 走复用不重复建属性，飞书回「两列已是同一组值」；`--name` 重复建被拦下。测试站、测试属性、测试行全部删净（属性数 56、`.agent/ga4-ids.json` 11 条）
+- **规则变更**（原来两处硬规则已作废，CLAUDE.md 同步改）：
+  1. 「GA4 暂维持人工建 property」→ 改为脚本自动建，`new-site.mjs` 一步到位
+  2. 「每站 MUST 把服务账号加为该 property 的读取者」→ 账号级 Editor 自动继承，**MUST NOT** 再逐属性加人
+  3. 飞书「站点台账(人工)」的 GA4 两列由脚本回填（人工只剩 GSC 与两个广告位代码）
 - 收益：消掉每天 5 次「GA 后台点 property」+ 抄 ID 的人工
 
 ### P3 · GSC（前置最重，最后做）

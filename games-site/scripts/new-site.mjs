@@ -8,15 +8,20 @@
  *     --release-date 2026-10-01 \
  *     [--steam-id 1234567] [--domain witchspirewiki.vercel.app] \
  *     [--description "..."] [--genre-line "..."] [--no-codes] \
- *     [--dir witchspirewiki] [--force] [--dry-run]
+ *     [--dir witchspirewiki] [--force] [--dry-run] [--no-ga4]
  *
- * 只做「复制 + 替换占位符 + 改包名」。内容、GA4、GSC、部署、台账仍按
- * docs/STRATEGY-内容生产.md 与 SOP-游戏攻略站上线.md 走。
+ * 做「复制 + 替换占位符 + 改包名 + 建 GA4 属性」。
+ * （2026-11-03 起 GA4 不再是人工步骤：服务账号已是账号级编辑者，
+ *   scripts/ga4-create-property.mjs 能直接建属性、写 seo-config.ts /
+ *   dashboard/lib/sites.ts、回填飞书人工表。`--no-ga4` 可跳过。）
+ * 内容、GSC、部署、台账仍按 docs/STRATEGY-内容生产.md 与 SOP-游戏攻略站上线.md 走。
  */
 
 import fs from 'fs';
 import path from 'path';
+import { execFileSync } from 'child_process';
 import { fileURLToPath } from 'url';
+import { readGaIds } from './lib/ga4-property.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const REPO_ROOT = path.resolve(__dirname, '..');
@@ -30,7 +35,7 @@ function parseArgs(argv) {
     const key = argv[i];
     if (!key.startsWith('--')) throw new Error(`无法识别的参数: ${key}`);
     const name = key.slice(2);
-    if (name === 'force' || name === 'dry-run' || name === 'no-codes') {
+    if (name === 'force' || name === 'dry-run' || name === 'no-codes' || name === 'no-ga4') {
       args[name] = true;
       continue;
     }
@@ -184,20 +189,52 @@ fs.writeFileSync(
 
 console.log(`✓ 已生成 ${targetName}/  （域名 https://${domain}）`);
 
-const TODO = [
-  `public/icon.png 仍是模板图 —— 换成 ${args.name} 的图标`,
-  ...(hasCodes ? [] : ['本站按 --no-codes 建：已清掉 4 处 codes 文案，别再把 codes 页/关键词加回来（买断制无兑换码）']),
-  'GA4 / GSC / Adsterra：在飞书「站点台账(人工)」对应行填 ID 与代码（每天 20:00 自动回填+部署）',
-  'content/guides/: 按页面矩阵写 5–8 页（每页 ≥1,200 词、≥2 个来源且 ≥1 官方）',
-  'app/faq/page.tsx 与 app/tier-list/page.tsx 的数组仍是空的 —— 有来源后再填',
-  'Vercel 建项目（rootDirectory 留空）→ scripts/deploy-wiki-site.sh <site>',
-  'dashboard 注册：把 GA4-measurementID / GA4-propertyID 填进飞书「站点台账(人工)」（20:00 自动写入 lib/seo-config.ts + dashboard/lib/sites.ts 并部署），或 node scripts/set-ga4-ids.mjs <json>；检查 node scripts/check-dashboard-registry.mjs --site <site>',
-];
-console.log('\n下一步（人工，按 SOP）:');
-TODO.forEach((t, i) => console.log(`  ${i + 1}. ${t}`));
-
+// 占位符没替换干净就先别建 GA4 —— 这种站根本不该上线，建了只会留个孤儿属性。
 if (leftovers.length) {
   console.error(`\n✗ 还有未替换的占位符，上线前必须清掉：`);
   leftovers.forEach((l) => console.error(`  - ${l}`));
   process.exit(1);
 }
+
+/**
+ * GA4：建属性 → 写 `lib/seo-config.ts` + `dashboard/lib/sites.ts` → 回填飞书人工表。
+ *
+ * 失败不阻断建站（属性可以事后补），但必须显式报出来 —— 漏建 GA4 的站
+ * 前几天没有 PV 记录，而 D+30 观察闸和 D+90 止损都要用这段数据，补不回来。
+ */
+let ga4 = null;
+if (args['no-ga4']) {
+  console.log('\n⏭  按 --no-ga4 跳过 GA4（属性要人工补，别忘了）');
+} else {
+  const known = readGaIds()[targetName];
+  const ga4Args = [
+    path.join(__dirname, 'ga4-create-property.mjs'),
+    ...(known
+      ? ['--dir', targetName]
+      : ['--name', `${args.name} Wiki`, '--dir', targetName, '--siteurl', domain]),
+  ];
+  console.log(`\n▶ GA4：${known ? '复用已建属性' : '新建属性'}…`);
+  try {
+    execFileSync(process.execPath, ga4Args, { cwd: REPO_ROOT, stdio: 'inherit' });
+    ga4 = 'ok';
+  } catch (err) {
+    ga4 = 'failed';
+    console.warn(`\n⚠ GA4 未接通（${String(err.message).split('\n')[0]}）`);
+    console.warn('  站点已生成，但 seo-config.ts 里没有 measurementId —— 看板不会有点击数据。');
+    console.warn(`  修好后补跑：node scripts/ga4-create-property.mjs --name "${args.name} Wiki" --dir ${targetName} --siteurl ${domain}`);
+  }
+}
+
+const TODO = [
+  `public/icon.png 仍是模板图 —— 换成 ${args.name} 的图标`,
+  ...(hasCodes ? [] : ['本站按 --no-codes 建：已清掉 4 处 codes 文案，别再把 codes 页/关键词加回来（买断制无兑换码）']),
+  ...(ga4 === 'ok'
+    ? [`GA4 已自动建好（见上），检查 node scripts/check-dashboard-registry.mjs --site ${targetName}`]
+    : [`GA4 没建/没落地：node scripts/ga4-create-property.mjs --name "${args.name} Wiki" --dir ${targetName} --siteurl ${domain}`]),
+  'GSC / Adsterra：在飞书「站点台账(人工)」对应行填 GSC 文件与两个广告位代码（每天 20:00 自动回填+部署）',
+  'content/guides/: 按页面矩阵写 5–8 页（每页 ≥1,200 词、≥2 个来源且 ≥1 官方）',
+  'app/faq/page.tsx 与 app/tier-list/page.tsx 的数组仍是空的 —— 有来源后再填',
+  'Vercel 建项目（rootDirectory 留空）→ scripts/deploy-wiki-site.sh <site>',
+];
+console.log('\n下一步（人工，按 SOP）:');
+TODO.forEach((t, i) => console.log(`  ${i + 1}. ${t}`));
