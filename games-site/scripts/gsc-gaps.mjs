@@ -132,6 +132,7 @@ function writeReport(dir, record, window) {
   const sectionRows = [];
   let brandSkipped = 0;
   let coveredSkipped = 0;
+  let headingSkipped = 0;
 
   for (const q of record.queries ?? []) {
     if (q.impressions < 10) continue; // 低于 10 次是噪声，单条曝光不构成需求
@@ -152,13 +153,21 @@ function writeReport(dir, record, window) {
       continue;
     }
 
-    // 三级判定：已经有独立页 → 跳过；只到标题/正文 → 补节；三级都不中 → 新建页
+    // 三级判定：已经有独立页 → 跳过；已有专门小节（h2/h3 命中）→ 跳过；
+    // 只在正文提过 → 补节；三级都不中 → 新建页
+    // ⚠️ heading 级必须算「已覆盖」而不是「缺节」：补进去的小节正是 heading 级，
+    //    若两者都算缺口，报告永远显示同样的条数，看不出补节有没有生效（2026-11-04 实测：
+    //    补完 19 站后总数 193→198 不降反升，原因就是这条）。
     const { level, page } = coverageLevel(content, pages);
     if (level === 'meta') {
       coveredSkipped++;
       continue;
     }
-    if (level === 'heading' || level === 'body') {
+    if (level === 'heading') {
+      headingSkipped++;
+      continue;
+    }
+    if (level === 'body') {
       sectionRows.push({
         query: q.query,
         impressions: q.impressions,
@@ -166,7 +175,6 @@ function writeReport(dir, record, window) {
         ctr: q.ctr,
         position: q.position,
         page: page.slug,
-        level,
       });
       continue;
     }
@@ -193,7 +201,7 @@ function writeReport(dir, record, window) {
   lines.push(`- 数据窗口：${window.start} → ${window.end}（GSC 延迟 2-3 天，截止日已回退 2 天）`);
   lines.push('- 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。');
   lines.push(
-    `- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 ${brandSkipped} 条、已有独立页 ${coveredSkipped} 条、只缺小节 ${sectionRows.length} 条。`,
+    `- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 ${brandSkipped} 条、已有独立页 ${coveredSkipped} 条、已有专门小节 ${headingSkipped} 条、只在正文提过 ${sectionRows.length} 条。`,
   );
   lines.push('');
   lines.push('> GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。');
@@ -218,17 +226,17 @@ function writeReport(dir, record, window) {
   lines.push('## 只缺小节（已有页在排名，别新开页）');
   lines.push('');
   lines.push(
-    '这些词已经有页在排名，只是该页没有对应的节。新开页会和现有页抢同一个意图（自相残杀），正确动作是补节。`层级` = heading 表示页里连小标题都没有，body 表示正文顺带提过。',
+    '这些词已经有页在排名，正文也顺带提过，只是该页没有对应的小节。新开页会和现有页抢同一个意图（自相残杀），正确动作是在落点页补一节，标题直接写这个词。补完这词会变成「已有专门小节」而不再出现在报告里 —— 这是补节是否生效的判据。',
   );
   lines.push('');
-  lines.push('| query | 曝光 | 平均排名 | 落点页 | 层级 |');
-  lines.push('|---|---|---|---|---|');
+  lines.push('| query | 曝光 | 平均排名 | 落点页 |');
+  lines.push('|---|---|---|---|');
   if (!sectionRows.length) {
-    lines.push('| （无） | — | — | — | — |');
+    lines.push('| （无） | — | — | — |');
   } else {
     for (const r of sectionRows) {
       lines.push(
-        `| ${cell(r.query)} | ${r.impressions} | ${r.position.toFixed(1)} | ${cell(r.page)} | ${r.level} |`,
+        `| ${cell(r.query)} | ${r.impressions} | ${r.position.toFixed(1)} | ${cell(r.page)} |`,
       );
     }
   }
@@ -242,6 +250,7 @@ function writeReport(dir, record, window) {
     count: rows.length,
     actionable: rows.filter((r) => r.action === '该写').length,
     sections: sectionRows.length,
+    sectionsCovered: headingSkipped,
   };
 }
 

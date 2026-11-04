@@ -2,7 +2,7 @@
 
 - 数据窗口：2026-10-06 → 2026-11-02（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
-- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 6 条、已有独立页 56 条、只缺小节 24 条。
+- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 6 条、已有独立页 56 条、已有专门小节 16 条、只在正文提过 9 条。
 
 > GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。
 
@@ -36,7 +36,6 @@
 | shift at midnight meat man | 12 | 0 | 0.00% | 7.6 | 核心机制 | endings-guide | 观察 |
 | shift at midnight oswald snoot | 12 | 0 | 0.00% | 8.2 | 核心机制 | achievements-guide | 观察 |
 | shift at midnight tropes | 12 | 0 | 0.00% | 8.0 | 核心机制 | achievements-guide | 观察 |
-| shift at midnight thief | 11 | 1 | 9.09% | 8.1 | 核心机制 | achievements-guide | 观察 |
 | jin seo shift at midnight | 11 | 0 | 0.00% | 5.0 | 核心机制 | achievements-guide | 观察 |
 | private investigator shift at midnight | 11 | 0 | 0.00% | 7.8 | 核心机制 | achievements-guide | 观察 |
 | shift at midnight wikipedia | 11 | 0 | 0.00% | 8.2 | 核心机制 | achievements-guide | 观察 |
@@ -44,36 +43,21 @@
 | oswald snoot shift at midnight | 10 | 0 | 0.00% | 6.2 | 核心机制 | achievements-guide | 观察 |
 | shift at midnight historia | 10 | 0 | 0.00% | 4.2 | 核心机制 | achievements-guide | 观察 |
 
-共 33 条候选，其中「该写」0 条。
+共 32 条候选，其中「该写」0 条。
 
 ## 只缺小节（已有页在排名，别新开页）
 
-这些词已经有页在排名，只是该页没有对应的节。新开页会和现有页抢同一个意图（自相残杀），正确动作是补节。`层级` = heading 表示页里连小标题都没有，body 表示正文顺带提过。
+这些词已经有页在排名，正文也顺带提过，只是该页没有对应的小节。新开页会和现有页抢同一个意图（自相残杀），正确动作是在落点页补一节，标题直接写这个词。补完这词会变成「已有专门小节」而不再出现在报告里 —— 这是补节是否生效的判据。
 
-| query | 曝光 | 平均排名 | 落点页 | 层级 |
-|---|---|---|---|---|
-| net pongsak | 59 | 4.2 | all-doppelgangers-list | body |
-| elena park shift at midnight | 44 | 2.9 | all-doppelgangers-list | body |
-| shift at midnight you owe us life | 31 | 2.4 | chainsaw-guide | body |
-| shift at midnight rudnick | 28 | 8.0 | all-doppelgangers-list | body |
-| shift at midnight thieves | 27 | 3.6 | boss-tactics | heading |
-| shift at midnight serial killer | 22 | 4.8 | boss-tactics | body |
-| shift at midnight gameplay | 21 | 8.1 | beginner-guide | body |
-| is the bear a doppelganger in shift at midnight | 18 | 6.1 | all-doppelgangers-list | body |
-| how much money did shift at midnight make | 16 | 3.6 | shop-rating-cleaning-guide | body |
-| shift at midnight is the mayor the dentist | 16 | 8.3 | characters-guide | body |
-| shift at midnight blood moon | 15 | 5.7 | entity-survival-guide | heading |
-| midnight stories walkthrough | 14 | 6.9 | advanced-tactics | body |
-| shift at midnight background | 14 | 8.4 | dentist-guide | body |
-| you owe us life shift at midnight | 14 | 2.1 | chainsaw-guide | body |
-| six midnight shifts | 13 | 8.4 | speedrun-guide | body |
-| is the mayor the dentist in shift at midnight | 12 | 9.3 | characters-guide | body |
-| lisa cannon shift at midnight | 12 | 8.8 | all-doppelgangers-list | body |
-| shift at midnight 250 dollars | 12 | 4.6 | beginner-guide | body |
-| how to stop thieves in shift at midnight | 11 | 16.2 | advanced-tactics | body |
-| shift at midnight anita | 11 | 4.6 | all-doppelgangers-list | body |
-| shift at midnight character customization | 10 | 6.0 | coop-strategy-guide | body |
-| shift at midnight dentist in back room | 10 | 6.6 | boss-tactics | body |
-| shift at midnight don't let them out of the forest | 10 | 6.8 | gas-pump-guide | body |
-| shift at midnight title | 10 | 6.8 | achievements-guide | body |
+| query | 曝光 | 平均排名 | 落点页 |
+|---|---|---|---|
+| shift at midnight you owe us life | 31 | 2.4 | chainsaw-guide |
+| shift at midnight is the mayor the dentist | 16 | 8.3 | characters-guide |
+| midnight stories walkthrough | 14 | 6.9 | advanced-tactics |
+| you owe us life shift at midnight | 14 | 2.1 | chainsaw-guide |
+| six midnight shifts | 13 | 8.4 | speedrun-guide |
+| is the mayor the dentist in shift at midnight | 12 | 9.3 | characters-guide |
+| shift at midnight 250 dollars | 12 | 4.6 | beginner-guide |
+| shift at midnight thief | 11 | 8.1 | advanced-tactics |
+| shift at midnight dentist in back room | 10 | 6.6 | boss-tactics |
 

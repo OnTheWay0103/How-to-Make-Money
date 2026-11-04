@@ -2,7 +2,7 @@
 
 - 数据窗口：2026-10-06 → 2026-11-02（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
-- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 5 条、已有独立页 21 条、只缺小节 8 条。
+- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 5 条、已有独立页 21 条、已有专门小节 6 条、只在正文提过 2 条。
 
 > GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。
 
@@ -17,16 +17,10 @@
 
 ## 只缺小节（已有页在排名，别新开页）
 
-这些词已经有页在排名，只是该页没有对应的节。新开页会和现有页抢同一个意图（自相残杀），正确动作是补节。`层级` = heading 表示页里连小标题都没有，body 表示正文顺带提过。
+这些词已经有页在排名，正文也顺带提过，只是该页没有对应的小节。新开页会和现有页抢同一个意图（自相残杀），正确动作是在落点页补一节，标题直接写这个词。补完这词会变成「已有专门小节」而不再出现在报告里 —— 这是补节是否生效的判据。
 
-| query | 曝光 | 平均排名 | 落点页 | 层级 |
-|---|---|---|---|---|
-| iron nest open window | 19 | 6.8 | story-walkthrough-guide | body |
-| iron nest how to triangulate | 15 | 27.9 | requisition-upgrade-guide | body |
-| iron nest recon flight | 14 | 8.0 | ballistic-calculator-guide | body |
-| iron nest levels | 12 | 8.5 | cat-companion-guide | body |
-| iron nest enemy field command | 10 | 7.5 | beginner-guide | body |
-| iron nest how to open window | 10 | 6.4 | story-walkthrough-guide | body |
-| iron nest skirmish chill uncontested front | 10 | 5.2 | multiplayer-coop-guide | body |
-| recon flight iron nest | 10 | 7.1 | ballistic-calculator-guide | body |
+| query | 曝光 | 平均排名 | 落点页 |
+|---|---|---|---|
+| iron nest open window | 19 | 6.8 | story-walkthrough-guide |
+| iron nest how to open window | 10 | 6.4 | story-walkthrough-guide |
 
