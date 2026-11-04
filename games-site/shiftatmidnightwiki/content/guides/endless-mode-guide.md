@@ -16,7 +16,7 @@ sources:
   - tier: "Official"
     text: "Story Mode with 13 randomly generated shifts; 1-3 players online co-op with proximity chat — Steam store page"
   - tier: "Community"
-    text: "Endless Mode beta specifics (unlock conditions, difficulty curve, scoring) are community-reported and unconfirmed (TBD)"
+    text: "Endless Mode difficulty curve and scoring are community-reported and unconfirmed (TBD). The unlock condition is not community speculation: the developer's 21 July 2026 announcement says the beta is 'only unlockable after completing story mode'."
   - tier: "Editorial"
     text: "The practice-ground recommendation for Endless Mode is our judgment"
 ---
@@ -49,7 +49,9 @@ What that loop looks like, based on how the main game works (and community repor
 | Player count | Same as the main game: solo or up to 3 players in online co-op |
 | Randomization | Each shift is randomly generated in the base game, and this carries into the endless format |
 
-**What is not yet documented** (treat as unconfirmed): the exact unlock conditions for the beta, the difficulty curve, whether there are wave-based segments, and whether Endless Mode has its own score or leaderboard system. Community reports vary, so we are not printing specifics we can't verify.
+**What is not yet documented** (treat as unconfirmed): the difficulty curve, whether there are wave-based segments, and whether Endless Mode has its own score or leaderboard system. Community reports vary, so we are not printing specifics we can't verify.
+
+The unlock condition itself is documented. The developer's pre-launch announcement states: "ENDLESS MODE (BETA): Infinite nights, only unlockable after completing story mode." [Official] See the [After Night 13 guide](/guides/after-night-13-guide) for the post-story transition, chapter select and carry-over details.
 
 ## What the Q4 2026 Update Adds (Confirmed Roadmap)
 
@@ -99,7 +101,7 @@ No official confirmation. Treat any claims about cross-progression as unverified
 
 ### How do I access the beta?
 
-The exact access method has not been clearly documented in public sources. Check the game's Steam announcements and news feed for the current instructions.
+Complete Story Mode once. The developer's pre-launch announcement says Endless Mode is "only unlockable after completing story mode". [Official] The exact menu label is not documented; check the completed save and the game's Steam announcements.
 
 ### Is there a separate network patch for Endless Mode?
 

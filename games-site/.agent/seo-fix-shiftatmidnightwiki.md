@@ -1,7 +1,7 @@
-# SEO 修复清单 — 2026-11-03
+# SEO 修复清单 — 2026-11-04
 
 站点：shiftatmidnightwiki　模式：本地 + 线上
-ERROR 0 / WARN 97
+ERROR 0 / WARN 94
 
 ## ERROR（必须修）
 
@@ -14,27 +14,24 @@ ERROR 0 / WARN 97
 | S-CANONICAL-STATIC | shiftatmidnightwiki/lib/metadata.ts | canonical 只在攻略页生成，静态页（/, /faq, /guides …）没有 canonical（已知缺口，暂不处理） |
 | P-TITLE-LEN | shiftatmidnightwiki/content/guides/achievements-guide.md | title 70 字符（口径 40–60） |
 | P-DESC-LEN | shiftatmidnightwiki/content/guides/achievements-guide.md | description 162 字符（口径 140–160） |
-| P-WORDS | shiftatmidnightwiki/content/guides/achievements-guide.md | 768 词，低于项目口径 1200 |
+| P-WORDS | shiftatmidnightwiki/content/guides/achievements-guide.md | 829 词，低于项目口径 1200 |
 | P-INTERNAL | shiftatmidnightwiki/content/guides/achievements-guide.md | 站内攻略链接 2 条（建议 ≥3） |
 | P-TITLE-LEN | shiftatmidnightwiki/content/guides/advanced-tactics.md | title 69 字符（口径 40–60） |
 | P-DESC-LEN | shiftatmidnightwiki/content/guides/advanced-tactics.md | description 179 字符（口径 140–160） |
-| P-WORDS | shiftatmidnightwiki/content/guides/advanced-tactics.md | 881 词，低于项目口径 1200 |
+| P-WORDS | shiftatmidnightwiki/content/guides/advanced-tactics.md | 1106 词，低于项目口径 1200 |
 | P-TITLE-LEN | shiftatmidnightwiki/content/guides/all-doppelgangers-list.md | title 76 字符（口径 40–60） |
 | P-DESC-LEN | shiftatmidnightwiki/content/guides/all-doppelgangers-list.md | description 200 字符（口径 140–160） |
-| P-WORDS | shiftatmidnightwiki/content/guides/all-doppelgangers-list.md | 1039 词，低于项目口径 1200 |
 | P-TITLE-LEN | shiftatmidnightwiki/content/guides/beginner-guide.md | title 65 字符（口径 40–60） |
 | P-DESC-LEN | shiftatmidnightwiki/content/guides/beginner-guide.md | description 174 字符（口径 140–160） |
-| P-WORDS | shiftatmidnightwiki/content/guides/beginner-guide.md | 1079 词，低于项目口径 1200 |
-| P-INTERNAL | shiftatmidnightwiki/content/guides/beginner-guide.md | 站内攻略链接 2 条（建议 ≥3） |
 | P-TITLE-LEN | shiftatmidnightwiki/content/guides/boss-tactics.md | title 74 字符（口径 40–60） |
 | P-DESC-LEN | shiftatmidnightwiki/content/guides/boss-tactics.md | description 217 字符（口径 140–160） |
-| P-WORDS | shiftatmidnightwiki/content/guides/boss-tactics.md | 945 词，低于项目口径 1200 |
+| P-WORDS | shiftatmidnightwiki/content/guides/boss-tactics.md | 1084 词，低于项目口径 1200 |
 | P-TITLE-LEN | shiftatmidnightwiki/content/guides/chainsaw-guide.md | title 64 字符（口径 40–60） |
 | P-TITLE-LEN | shiftatmidnightwiki/content/guides/characters-guide.md | title 82 字符（口径 40–60） |
 | P-DESC-LEN | shiftatmidnightwiki/content/guides/characters-guide.md | description 211 字符（口径 140–160） |
 | P-TITLE-LEN | shiftatmidnightwiki/content/guides/coop-strategy-guide.md | title 65 字符（口径 40–60） |
 | P-DESC-LEN | shiftatmidnightwiki/content/guides/coop-strategy-guide.md | description 171 字符（口径 140–160） |
-| P-WORDS | shiftatmidnightwiki/content/guides/coop-strategy-guide.md | 1042 词，低于项目口径 1200 |
+| P-WORDS | shiftatmidnightwiki/content/guides/coop-strategy-guide.md | 1150 词，低于项目口径 1200 |
 | P-TITLE-LEN | shiftatmidnightwiki/content/guides/dentist-guide.md | title 63 字符（口径 40–60） |
 | P-DESC-LEN | shiftatmidnightwiki/content/guides/dentist-guide.md | description 171 字符（口径 140–160） |
 | P-TITLE-LEN | shiftatmidnightwiki/content/guides/doppelganger-guide.md | title 64 字符（口径 40–60） |
@@ -50,7 +47,7 @@ ERROR 0 / WARN 97
 | P-WORDS | shiftatmidnightwiki/content/guides/enemy-bestiary.md | 1087 词，低于项目口径 1200 |
 | P-TITLE-LEN | shiftatmidnightwiki/content/guides/entity-survival-guide.md | title 66 字符（口径 40–60） |
 | P-DESC-LEN | shiftatmidnightwiki/content/guides/entity-survival-guide.md | description 182 字符（口径 140–160） |
-| P-WORDS | shiftatmidnightwiki/content/guides/entity-survival-guide.md | 956 词，低于项目口径 1200 |
+| P-WORDS | shiftatmidnightwiki/content/guides/entity-survival-guide.md | 998 词，低于项目口径 1200 |
 | P-TITLE-LEN | shiftatmidnightwiki/content/guides/escape-routes.md | title 82 字符（口径 40–60） |
 | P-DESC-LEN | shiftatmidnightwiki/content/guides/escape-routes.md | description 180 字符（口径 140–160） |
 | P-WORDS | shiftatmidnightwiki/content/guides/escape-routes.md | 815 词，低于项目口径 1200 |
