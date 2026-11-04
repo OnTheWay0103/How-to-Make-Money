@@ -3,7 +3,7 @@ title: 'Echoes of Mystralia Controller Support — Gamepad Setup Guide'
 description: 'Echoes of Mystralia controller support explained — full gamepad support is confirmed for the spellcrafting ARPG, plus how it compares to keyboard and mouse, Steam Deck status, and how to test your setup in the free demo before Early Access.'
 category: 'Reference'
 version: 'Early Access'
-updated: '2026-08-11'
+updated: '2026-11-04'
 keywords: ['echoes of mystralia controller support', 'echoes of mystralia gamepad', 'echoes of mystralia controller steam deck', 'echoes of mystralia keyboard and mouse', 'echoes of mystralia controller not working', 'echoes of mystralia pc controller']
 related:
   - system-requirements
@@ -48,6 +48,14 @@ There is no announced competitive or leaderboard angle, so pick whichever input 
 - **Full controller support** means the game is built for gamepad-first play — a good sign for the Deck.
 - **The free demo runs on Steam now**, so you can test the Deck today: install the demo, run it via Proton or Desktop Game Mode, and see how the APU handles the particle-heavy spell effects before you spend anything.
 - The minimum specs (quad-core CPU, 8 GB RAM) sit within Steam Deck hardware territory, but on-screen effect density under full spell stacks is untested until you run the demo. See the [System Requirements Guide](/guides/system-requirements) for the full spec breakdown.
+
+## Is Echoes of Mystralia on Switch 2?
+
+**No — no Switch 2 version has been announced.** Echoes of Mystralia launched in Steam Early Access as a **PC-only, single-player** title, and additional platforms have not been announced (see the [FAQ](/guides/faq) for the current platform answer). The "Console versions" row in the compatibility table above is still an outright no, so there is no Switch 2 build to test, buy, or transfer a save to.
+
+What does exist — and what usually causes the confusion — is **controller support on PC**. Steam Input handles a **Switch Pro controller** the same way it handles Xbox and PlayStation pads, and the demo plays with any standard gamepad. A Switch Pro pad plugged into a PC is not a Switch 2 release; it is a controller connected to the Steam version.
+
+If a console version is ever announced, this page and the platform answer in the FAQ will be updated together. Until then, the only confirmed way to play is the Steam version on PC.
 
 ## How to Test Your Setup in the Demo
 

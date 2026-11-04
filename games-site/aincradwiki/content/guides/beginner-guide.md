@@ -4,7 +4,7 @@ description: 'New to Echoes of Aincrad? Learn combat basics, Cardinal Rank, Grow
 keywords: ['beginner guide', 'how to play', 'getting started', 'tips', 'first hours', 'beginner weapons', 'best weapon for beginners', 'starting weapon']
 category: Beginner
 version: '1.0'
-updated: '2026-08-10'
+updated: '2026-11-04'
 related:
   - weapons-guide
   - builds-guide
@@ -210,6 +210,38 @@ Dagger is the fastest weapon with the highest crit rate. It also has a ranged th
 1. **Floors 1-2**: Use Sword & Shield. Focus on learning enemy attack patterns.
 2. **Floors 3-4**: Experiment with other weapons between quests. You can switch freely outside combat.
 3. **Floor 5+**: Commit to your preferred weapon and invest EX-Mods accordingly.
+
+---
+
+## Max Level in Echoes of Aincrad — What Is Actually Confirmed
+
+**There is no officially announced level cap for the full game.** The one hard number the community has is the demo: your character reportedly cannot exceed **Cardinal Rank 25** in the demo build, and Growth Points earned past that point are saved and applied when you transfer to the full game. [Community]
+
+Three things are worth separating, because "max level" searches usually mix them:
+
+| Thing | Status |
+|---|---|
+| **Character level cap (full game)** | Not officially announced — no confirmed number |
+| **Demo cap** | Cardinal Rank 25, with excess Growth Points carried over to the full game [Community] |
+| **Floor progression** | No level cap — cleared floors stay accessible and you can grind lower floors as needed |
+
+The distinction that trips people up is **Cardinal Rank versus character level**. You level up by earning XP from monsters, and each level gives Growth Points to spend at an Inn; Cardinal Rank is the separate global difficulty tracker that rises from main quests, floor bosses, side quests and exploration. Enemies scale with **rank**, not with your level, which is why farming normal mobs is safe and advancing the main quest is not. If you are checking whether you are "high enough level" for a floor, compare your stat totals and weapon rarity against the [Leveling Guide](/guides/leveling-guide) stage targets — those are the numbers the game actually reacts to. [Editorial]
+
+## Best Dagger Build for Beginners
+
+**The honest answer is that the Dagger is not a beginner weapon — it is the fastest weapon with the highest crit rate, the shortest range, no block, and the lowest survivability of any setup.** It is a second-playthrough pick for players who already know enemy attack patterns. If you want it anyway, this is the build to aim for. [Community / Editorial]
+
+| Slot | Recommendation |
+|------|---------------|
+| **Stat focus** | Dexterity 50%, Agility 20%, Endurance 20%, Vitality 10% |
+| **Must-have EX-Mods** | Improved Critical Rate, Attack Speed Up, Reduced Stamina Cost |
+| **Best Sword Skills** | Rapid Bite (multi-stab), Fad Edge (throw), Shadow Stitch (damage over time) |
+| **Playstyle** | Fast hits and crit fishing; use the throwing attack for ranged poke when closing is too risky |
+| **Where it ranks** | B-tier solo and B-tier with a partner — high boss DPS, 4/10 survivability |
+
+Why the stat line looks the way it does: Dexterity is the damage and crit stat for light weapons, Endurance buys the dodges and parries the build survives on, and the small Vitality slice exists only because a Dagger player dies to one mistake. Agility adds attack speed and shortens dodge recovery, which is the closest thing this build has to defence. [Editorial]
+
+What to avoid: **do not pick Dagger as your very first weapon** — the low survivability means you learn the game by dying rather than by reading patterns, and the short range punishes the panic-rolling every new player does. Start with Sword & Shield, learn the parry timing on floors 1–2, then come back to Dagger once you can read the blue flash. [Editorial]
 
 ---
 

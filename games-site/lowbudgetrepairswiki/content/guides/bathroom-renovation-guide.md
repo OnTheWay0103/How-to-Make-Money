@@ -3,7 +3,7 @@ title: "Low-Budget Repairs Bathroom Renovation Guide — Toilets, Sinks & Shower
 description: "Renovate bathrooms on a budget in Low-Budget Repairs: the flooded bathroom work order, toilet and sink repairs, shower tiling, water damage cover-ups, and which bathroom surfaces actually get inspected."
 category: "Guides"
 version: "1.0"
-updated: "2026-10-24"
+updated: "2026-11-04"
 date: "2026-08-10"
 keywords:
   - "low-budget repairs bathroom renovation"
@@ -82,6 +82,25 @@ Clients check five things in the bathroom, in rough priority:
 3. **Wall appearance** — stains bleeding through, unpainted patches, and half-finished edges fail; thin coats pass.
 4. **Fixtures** — broken or visibly patched fixtures read as damage.
 5. **Cleanliness** — wet floors, debris, and open paint cans set a critical mood. Dry the floor before the client walks in.
+
+## Are There Cheats for Low-Budget Repairs? (What Actually Works)
+
+Searches for a "Low-Budget Repairs cheat" usually mean one of two things: a cheat code, or a shortcut that beats the inspection. The honest answer to the first is no — this wiki lists **no cheat codes, console commands, or trainers** for the game, and there is **no announced official mod support or Steam Workshop integration** (see the [FAQ](/guides/faq)). Nothing like a developer console is documented in this wiki, so treat any "cheat" claim you see elsewhere as unverified.
+
+The second answer is more useful, because the game is built around shortcuts. These bathroom tricks are the closest thing to a cheat, and they all come from the demo's flooded-bathroom job:
+
+| Shortcut | Why it passes |
+|---|---|
+| **Duct tape on the leaking pipe** | The plumbing check is behavioural — the client turns the tap, and no drip means pass, tape or not. |
+| **Mismatched bin tiles behind fixtures** | Coverage is inspected from standing height; colour matching is not. |
+| **No spacers, no level** | A slightly uneven row reads as "character" from the doorway. |
+| **Paint diluted 1:5** | One can covers the room; thin coats pass as long as nothing is bare. |
+| **Paint only what the contract names** | Behind the radiator, door, and toilet is invisible, so it is also unpaid work. |
+| **Caulk and posters over damage** | Covered damage passes; uncovered holes and stains fail. |
+
+What does **not** work: a visible drip, a thin coat straight over a water stain (it bleeds through), or skipping the water valve and flooding the flat. Those are the three failures the demo punishes hardest.
+
+For stunts outside the bathroom — the window throw, dumpster finds, and the breaker-panel blackout — see the [Hidden Features & Secrets Guide](/guides/hidden-secrets-guide).
 
 ## Bathroom Budget Plan
 

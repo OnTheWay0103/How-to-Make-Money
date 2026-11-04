@@ -3,7 +3,7 @@ title: "Beginner Guide: Your First Walk — Big Walk Wiki"
 description: "New to Big Walk? Learn the core loop — how co-op works, grabbing your first walkie-talkie, solving your first puzzles, earning gourds and avoiding the biggest beginner mistakes."
 category: "Beginner"
 version: "1.0"
-updated: "2026-08-04"
+updated: "2026-11-04"
 keywords:
   - "big walk beginner guide"
   - "getting started big walk"
@@ -51,6 +51,15 @@ If you go in expecting a game to play *at*, you will be confused. If you go in e
 - Puzzles are designed for groups of 2-4+, and bigger groups naturally split up and help each other across the island.
 
 For a first session, **2-4 players is the sweet spot**. A pair experiences every puzzle intimately; a group of four has the most reliable "one person spots, one person describes, two people act" setup. You can still start a 12-player walk if you have the friend count — it is a party game at that scale.
+
+### Can You Beat Big Walk With 2 People?
+
+**Yes — two players can play Big Walk from spawn to finale, and it is the most intimate way to play it.** The game supports **2-12 players** and has no solo mode, so a pair is the minimum group rather than a compromised one, and the endings are earned by the group together rather than by a larger squad (see the [Endings Guide](/guides/endings-guide)).
+
+- **Puzzles are designed for 2-4+**, and several are built around two people in two places — the waterfall alcove on the north coast, for example, needs one player to hold a lever while the other collects.
+- **Nothing scales you out of the ending.** There are no fail states and no group-size gate we can cite; the two-player run is the same island, just quieter.
+- **The trade is pace, not access.** With two, every puzzle is a direct conversation, but nobody is free to scout while the other solves — bring binoculars and keep the walkie-talkie moving between you.
+- **One practical warning:** with only two of you, a separated pair has no third person to relay what each of you sees. Agree on a meeting point before every climb.
 
 Need more detail on invites, crossplay, and voice chat setup? See the [Multiplayer & Co-op Guide](/guides/multiplayer-coop-guide).
 

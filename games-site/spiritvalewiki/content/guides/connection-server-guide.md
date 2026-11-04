@@ -3,7 +3,7 @@ title: "SpiritVale Connection & Server Guide — Lag, Disconnects, Rollbacks & B
 description: "Fix SpiritVale lag, jitter, disconnects and server issues. The launch-week stability problems, the no-wipe promise, which server to pick, character transfer rules, and what the devs are doing about it."
 category: "Guides"
 version: "EA"
-updated: "2026-08-28"
+updated: "2026-11-04"
 keywords: ["spiritvale lag fix", "spiritvale disconnect", "spiritvale server down", "spiritvale jitter", "spiritvale best server", "spiritvale rollback", "spiritvale stable connection"]
 related:
   - beginner-guide
@@ -67,6 +67,27 @@ The **Auction Hall (AH)** — the game's global player marketplace — was **dow
 
 ---
 
+## FPS Drops, Packet Loss and "FPS Boost": Fix the Right Problem
+
+Most "SpiritVale lag" reports are actually three different problems, and they have three different fixes. Diagnose before you change a setting, because a graphics tweak will never fix packet loss and a wired cable will never fix a frame rate.
+
+| What you actually see | What it is | Where the fix lives |
+|---|---|---|
+| The frame rate saws down in busy or effect-heavy fights, but your movement and hits still register on time | **FPS drop** — client-side rendering | Lower effects and shadow settings |
+| Characters teleport, hits do not register, mobs desync from where they appear on screen | **Packet loss / jitter** — data is not arriving cleanly | Wired connection, clear the local network, quieter channel |
+| Everything freezes for a second or two and then resumes | Server-side spike, or a desynced client session | Switch channel; relog if the UI has stopped responding |
+
+**For FPS drops**, the honest answer is that SpiritVale is not GPU-heavy — it is effects-heavy. Lowering effects and shadow settings is the documented lever, and it is the first thing to try before you blame the server. This is a client-side problem, so server status and boosters will not touch it.
+
+**For packet loss**, the levers are all network-side:
+
+- **Get off Wi-Fi.** Jitter over wireless sits on top of whatever the servers are doing, and Ethernet removes your half of it.
+- **Clear the pipe.** Streams, downloads, and other devices on the same network amplify packet loss — this is the most common self-inflicted cause.
+- **Move to a quieter channel during peak hours.** Crowded maps are both a spawn problem and a lag problem.
+- **Prefer a closer, more stable server.** Latency to a far region is not packet loss, but it feels the same and no graphics setting fixes it.
+
+**On "FPS boost" tools and VPNs:** treat them as unverified. Most launch-era complaints were server-side and have improved on their own, so test plain, stable-server play before paying anyone for a booster.
+
 ## Known Client-Side Workarounds (When It's NOT the Server)
 
 | Symptom | Likely cause | Fix |
@@ -91,6 +112,12 @@ Yes — dramatically better than launch week. Peak-hour disconnects still happen
 
 **Q: Where do I report server bugs?**
 Official Discord, with character/server/time details. The devs read it daily.
+
+**Q: How do I boost FPS in SpiritVale?**
+Lower effects and shadow settings — those are the documented client-side levers, because the game is effects-heavy rather than GPU-heavy. If the frame rate is fine but movement feels wrong, you are looking at packet loss, not FPS.
+
+**Q: Is packet loss my connection or the server?**
+Check both, cheapest first: go wired, close streams and downloads on the network, then move to a quieter channel. If those do not help, it is the server side — see the workarounds table above.
 
 **Q: Will server fixes make the game faster for me?**
 Depends. If your problem is jitter/disconnect, yes. If your problem is FPS or latency to a far region, use the client fixes above and pick a closer server.

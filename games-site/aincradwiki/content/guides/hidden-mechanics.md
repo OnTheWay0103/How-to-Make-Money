@@ -4,7 +4,7 @@ description: 'Undocumented game mechanics, secret stat breakpoints, hidden sword
 keywords: ['hidden mechanics', 'secret systems', 'easter eggs', 'stat breakpoints', 'undocumented features']
 category: Guides
 version: '1.0'
-updated: '2026-08-10'
+updated: '2026-11-04'
 related:
   - tips-and-tricks
   - ex-mod-guide
@@ -131,6 +131,18 @@ The projectile travels through enemies and deals full damage to everything in it
 If you have both a Rapier and a Dagger equipped in Dual-Wield mode, using Star Splash followed by Shadow Strike triggers **"Dual Vortex"** — a spinning attack that hits 8 times and applies both bleed and stagger. This combo is completely undocumented and appears to be a developer-hidden reference to Kirito's dual-blade style from the source material.
 
 ---
+
+## The Kirito Build — Dual Blades, Elucidator and the Black Coat
+
+**There is no Kirito character or Kirito class in Echoes of Aincrad — a "Kirito build" is a player-made setup assembled from the game's dual-blade references.** The pieces exist and they are documented here: the hidden dual-wield combo, the one-handed sword line, and the easter eggs that point at the character directly. [Editorial]
+
+**The core of the build is the hidden Dual Vortex combo.** With a **Rapier and a Dagger** equipped in Dual-Wield mode, using **Star Splash** followed by **Shadow Strike** triggers Dual Vortex — a spinning attack that hits **8 times** and applies both **bleed and stagger**. It is completely undocumented in-game and reads as a deliberate reference to Kirito's dual-blade style; it is also the strongest argument for pairing a dagger off-hand rather than a second sword. [Community]
+
+**The weapon line is the one-handed sword pair.** **Elucidator** and **The Dark Repulser** are both one-handed swords, and Elucidator is described as frequently paired with the Dark Repulser — the canonical black-and-blue dual set. Their unique skills cover both halves of the fantasy: **Starburst Stream** on the Dark Repulser (multi-hit combo that builds heavy stagger) and **Vorpal Strike** on Elucidator (single-target piercing with armor-break). Reported requirements are STR 25 / DEX 20 and STR 28 / DEX 22 respectively, with 5 EX-Mod slots each. [Community]
+
+**What gates the setup:** Dual-Wield requires **level 25+, DEX 20+, One-handed Sword rank 10+**, and the late-game quest **"The Black Swordsman."** It also costs you defence — off-hand attacks increase SP costs by 30% and **block is disabled entirely**, so the build lives on dodge and parry timing rather than mitigation. [Community]
+
+**The flavour pieces are real too.** Playing the entire game without equipping a partner makes a shadowy figure appear in the background of the Floor 10 boss arena — a nod to Kirito's solo playstyle — and the Floor 1 waterfall chest holds a black coat with the description "It's not a choice of which sword to use — it's a choice of which self to be." NPC Klein waits in the Town of Beginnings tavern. None of these change your stats; they are the closest thing the game has to building the character on purpose. [Community]
 
 ## Hidden Quest Triggers
 

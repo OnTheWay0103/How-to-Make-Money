@@ -4,7 +4,7 @@ description: 'Learn how to parry, dual wield, and switch weapons in Echoes of Ai
 keywords: ['combat guide', 'how to parry', 'how to dual wield', 'how to switch weapons', 'how to change appearance', 'combat controls']
 category: Guides
 version: '1.0'
-updated: '2026-08-10'
+updated: '2026-11-04'
 related:
   - beginner-guide
   - weapons-guide
@@ -93,6 +93,8 @@ After a successful parry:
 
 ## Dual Wielding Requirements
 
+**Short answer: yes, dual wielding exists in Echoes of Aincrad.** It is a late-game unlock rather than a starting option — you need **level 25+, DEX 20+, One-handed Sword rank 10+**, and the quest **"The Black Swordsman"**. Once unlocked, the main hand uses Sword Skills while the off-hand auto-attacks during combos, you gain unique Dual Wield Sword Skills, SP costs rise by **30%**, and **block is disabled** — the stance trades mitigation for dodge and parry.
+
 ### Unlock Conditions
 
 | Requirement | Detail |
@@ -139,6 +141,27 @@ Carry up to three weapon sets and switch mid-combat.
 | Enemy staggered | Rapier / Dagger |
 | Low HP | Sword & Shield |
 | Boss enrage phase | Ranged option |
+
+## EX-Mods Explained — How They Change Combat
+
+**EX-Mods are weapon modifiers crafted at the Smithy, and the ones that matter in combat are the ones that touch your SP economy, your crit rolls, or your counter windows.** A weapon holds up to **4 EX-Mods**, with a **5th slot at 100% weapon familiarity**; legendary weapons are reported to hold five natively. [Community]
+
+The four S-tier options map directly onto the systems on this page:
+
+| EX-Mod | Reported effect | Why it matters in a fight |
+|--------|-----------------|---------------------------|
+| **Reduced Stamina Cost** | −20% SP cost | SP is your action currency — every attack, dodge, parry and block spends it |
+| **Improved Critical Rate** | +12% crit chance | More crits from the same combo, on a stat whose cap moves with DEX breakpoints |
+| **Counter Damage Up** | +20% counter damage | Multiplies the counter bonus you get from a successful parry |
+| **Improved Normal Attack** | +16% basic attack | Light attacks are the filler between Sword Skills, so this is constant value |
+
+Three practical rules:
+
+- **Do not stack duplicates.** Same-type bonuses reportedly do not stack, so the second copy of a mod you already have wastes the slot.
+- **Pool before you transfer.** Combining two weapons of the same type moves their EX-Mods onto one weapon; transferring a single mod individually costs materials and Col, and the cost rises with the mod's rarity.
+- **Parry builds should treat Counter Damage Up as the priority**, because the parry → counter → Sword Skill loop is where their damage actually comes from; a build that never parries gets nothing from it. [Editorial]
+
+The full mod list, tier rankings and farming routes are in the [EX-Mod Guide](/guides/ex-mod-guide).
 
 ## Character Appearance Customization
 

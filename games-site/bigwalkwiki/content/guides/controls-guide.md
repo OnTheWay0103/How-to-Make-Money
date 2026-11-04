@@ -3,7 +3,7 @@ title: "Big Walk Controls Guide — PC Key Bindings & Controller Layout"
 description: "Big Walk controls explained — PC keyboard and mouse key bindings, PS5 DualSense, Xbox and Switch Pro controller layouts, rebinding, tool switching, voice chat keys and accessibility options."
 category: "Reference"
 version: "1.0"
-updated: "2026-08-05"
+updated: "2026-11-04"
 date: "2026-08-05"
 keywords: ["big walk controls", "big walk key bindings", "big walk controller", "big walk push to talk", "big walk settings"]
 related:
@@ -120,6 +120,14 @@ Big Walk is a walking game with a tiny action set — move, look, pick up, use, 
 ## Voice Chat Controls
 
 Voice chat is the game's core mechanic, and it is **proximity-based**: voices fade with distance, echo in tunnels, and muffle through walls. That is intentional — see the [Multiplayer & Co-op Guide](/guides/multiplayer-coop-guide) for the full strategy.
+
+### What Is the Push-to-Talk Button in Big Walk?
+
+The default push-to-talk button is **V on PC**. On a controller it is a **stick click** — **L3** on PS5 and on the Switch 2 Pro Controller, and **Left Stick click (LS)** on Xbox and Steam Controller. Push-to-talk is **on by default**, with open mic off.
+
+- **To change it:** Pause (Esc / Options) → **Settings → Controls**, select Push-to-Talk, then press the key or button you want. Conflicts highlight red, and the same menu rebinds controller buttons on PS5 and Switch 2.
+- **The binding most groups change:** get PTT **off the stick**. Clicking L3 while walking is awkward, so move it to a shoulder button or a free face button — or switch to open mic for a duo.
+- **Do it before the walk starts.** In a PTT group, one friend who never bound the key spends the session shouting into silence.
 
 | Setting | Default | Notes |
 |---------|---------|-------|

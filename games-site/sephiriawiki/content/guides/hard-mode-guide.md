@@ -3,7 +3,7 @@ title: "Hard Mode Guide — the 60-Level Endgame & All 6 Modifiers (1.0)"
 description: "Complete Sephiria 1.0 Hard Mode guide: how to unlock it, the level 60 climb, all 6 modifiers (Festival of Blood, Pseudo-Vanguard, Decline, Tension, Heavy Heart, Proliferation), and the best weapons and builds."
 category: "Hard Mode"
 version: "1.0"
-updated: "2026-08-21"
+updated: "2026-11-04"
 keywords: ["sephiria hard mode", "sephiria hard mode guide", "sephiria 1.0 hard mode", "sephiria level 60", "sephiria hard mode modifiers", "sephiria endgame"]
 related:
   - full-release-guide
@@ -121,9 +121,23 @@ Enemies scale world-wide. The climb snowballs — the late levels hit hardest.
 
 ---
 
-## Rewards & What Comes After
+## Hard Mode Rewards — What the Climb Actually Gives You
 
-- **The reward is the climb itself** — the 60-level arc, the higher defense-tree caps, and the bragging rights of a Hard Mode clear.
+**The headline is that Hard Mode pays in power and completion, not in story.** Beating it does not unlock new chapters — the ending is already yours from the base-game clear — so the rewards are the level 60 arc, the higher defense-tree caps, and the three Hard Mode achievements. [Official / Editorial]
+
+| Reward | What it is |
+|--------|------------|
+| **The level 60 arc** | The climb now runs to level 60 instead of the base-game cap — the run itself is the reward |
+| **Higher defense-tree caps** | Upgrade caps rise to match the longer arc, so defensive investment keeps paying past where it used to stop |
+| **Root's Retreat (tier 1)** | Achievement for clearing Hard Mode tier 1 |
+| **Root's Retreat 15** | Achievement for clearing tier 15 |
+| **Root's Retreat 30** | Achievement for clearing tier 30 — the top of the ladder |
+| **Post-clear loop** | Mystic Pot re-rolling, Gauntlet Mode score chasing, and weapon mastery grinding |
+
+A useful sanity check on how hard this actually is: in the official Steam global stats, **54.0%** of players clear Hard Mode tier 1, **39.1%** clear tier 15, and **26.2%** clear tier 30 — against **32.4%** who watch the base-game ending. Tier 1 being *more* common than finishing the story says players are dipping into the endgame early; the 15→30 drop of roughly thirteen points says the last stretch is hard without being a wall. [Official]
+
+## What Comes After the Climb
+
 - **The endgame continues:** artifact re-rolling at the Mystic Pot, Gauntlet Mode score chasing, and weapon mastery grinding (see the [Endgame Guide](/guides/endgame-guide)).
 - **Post-launch support is ongoing** — balance changes and new content are expected. Watch Steam News for patch notes.
 
@@ -142,6 +156,9 @@ Yes — Festival of Blood healing scales with party size, and the revive economy
 
 **Q: What's the best weapon for Hard Mode?**
 The Crossbow is one of the safest picks — range counters the lifesteal modifiers. Sword & Shield is the best all-rounder, and Greatsword wins the boss fights.
+
+**Q: What do you actually get for clearing Hard Mode?**
+No new story — the ending already unlocks on any difficulty. The rewards are the level 60 arc, the higher defense-tree caps, and three achievements (Root's Retreat, Root's Retreat 15, Root's Retreat 30). After that the loop is Mystic Pot re-rolling, Gauntlet Mode and weapon mastery.
 
 ---
 

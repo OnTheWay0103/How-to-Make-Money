@@ -3,7 +3,7 @@ title: "Witchspire Familiars Guide — Full Database & How to Catch Them"
 description: "Complete familiars guide for Witchspire. The real bonding mechanic (kill, spirit lingers, hold F — no capture orbs), incense table, starter picks, best first familiars, and the full database of 30+ familiars by region with crafting roles."
 category: "Guides"
 version: "0.1.4"
-updated: "2026-08-10"
+updated: "2026-11-04"
 keywords: ["witchspire familiars", "witchspire familiar list", "witchspire familiar locations", "witchspire how to catch familiars", "witchspire how to bond", "witchspire incense guide", "witchspire spirit not appearing", "witchspire pet guide", "best familiars witchspire", "witchspire familiar database"]
 related:
   - best-coven-guide
@@ -122,6 +122,19 @@ While you are still in the Vyrs starting zone, these are the highest-value targe
 - **Celestial / "Shifties"** are alternate color patterns of normal familiars — same tier, same bonding rules, just rarer to roll.
 
 ---
+
+## Moving Your Hearth (and What Happens to Your Familiars)
+
+Players search for "how to move my Hearth" mostly because the Hearth is where familiar management happens: three slots, the Tab menu, and every swap. The good news is that **your bonded familiars are inventory items, not Hearth furniture** — a familiar enters your inventory when you bond it and travels with you, so relocating your base does not cost you a roster.
+
+What is less settled is the relocation method itself:
+
+- Community reports differ. Some describe crafting a **new Hearth Crystal** at the Workbench; others describe a **Hearth Relocation Kit** that stores your structures. Both are said to let you deconstruct and rebuild somewhere else without losing everything.
+- One older guide claims you **cannot move a Hearth upgraded past Tier 2**. Other community sources contradict it, and nobody has settled the question — test it before you commit an expensive base to the move.
+- Placement matters more than the mechanic. The [Hearth Upgrade Guide](/guides/hearth-upgrade-guide) recommends building in **Vyrs Meadows** for the early tiers and relocating to **Timberline Basin** later, and warns against dropping the Hearth in an open field when a spot near resources, with natural barriers or high ground, is available.
+- In co-op, the host's Hearth flag decides where guests spawn — move it somewhere safe **before** you invite anyone (see the [Co-op Multiplayer Guide](/guides/coop-multiplayer-guide)).
+
+The full construction and relocation rules live in the [Hearth Upgrade Guide](/guides/hearth-upgrade-guide); this page only covers what changes for your familiars.
 
 ## Familiar Database by Region
 

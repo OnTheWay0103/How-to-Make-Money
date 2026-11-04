@@ -3,7 +3,7 @@ title: "Sephiria Combo System — How to Activate Combos, Bond Artifacts and the
 description: "Sephiria's combo system is officially 'one of Sephiria's core systems' — a second stat layer that only pays out when enough artifacts share a tag. How combo levels work, the named-combo list, how Bond Artifacts drop, and how the Fruit Skewer steers artifact drops before a run."
 category: "Mechanics"
 version: "1.0"
-updated: "2026-09-16"
+updated: "2026-11-04"
 keywords: ["sephiria combo system", "sephiria combos", "sephiria bond artifact", "sephiria fruit skewer", "sephiria combo not activating", "sephiria combo levels", "sephiria magitech combo", "sephiria ember combo", "sephiria glacier combo", "sephiria elemental combo", "sephiria combo effects journal"]
 related:
   - artifacts-guide
@@ -87,6 +87,27 @@ The **Fruit Skewer** is the combo system's control panel, and it is the part alm
 A minus fruit is not a throwaway: Chinese-language build write-ups recommend banning combos you do not want ("ban Planet, ban Companion") so the ones you do appear more often. [Community]
 
 **Why the numbers moved:** **0.10.6** cut the bonus from **+50% per fruit** to **+25%** and doubled the minus penalty; two patches later TEAM HORAY partially rolled it back, reporting **"roughly a 3–4% decrease in win rates in Hard Mode stages 20–30 and above"** — the system, they say, "is still a work in progress." [Official]
+
+## Planet builds: the #Planet combo and the planet damage layer
+
+**A Planet build means leaning on the `#Planet` tag so the Planet combo's stat bonuses actually fire.** The official text for the combo is one line — `#Planet` **"increases stats related to Planet performance"** — and no patch note through 1.0.33 publishes its per-tier numbers, so anything more specific than that is guesswork. [Official]
+
+What the system does tell you is how to build it:
+
+- **Count the tags, not the item quality.** A mid-tier artifact carrying `#Planet` moves you toward the next 2/4/6/8/10 threshold; a stronger artifact with an unrelated tag does not. The last two artifacts on the ladder are worth more than the first eight, so a Planet run is a commitment, not a garnish. [Official / Editorial]
+- **Planet is not in the developer's main/support split.** The 0.10.6 notes name the main combos (Solar Blade, Glacier, Ember, Magitech) and the support combos (Mystic, Curse, Negotiation, Elemental, Academy, Lake) without placing Planet in either group, so treat it as its own axis rather than a substitute for a damage combo. [Official]
+- **Planets deal damage you do not get credit for.** Community testing on MP Steal reports that everything except **planet and companion damage** counts as your damage — so artifact and grimoire hits can steal MP while a planet's burn cannot. The tester hedged it ("I believe") and nobody confirmed the planet-burn follow-up, so this is **[Unconfirmed]**. If your plan is to fund MP-hungry abilities, a planet is the wrong engine. [Community]
+- **Steer the pool before the run.** The Fruit Skewer is set pre-expedition: six slots, and frozen fruits cut a drop rate. If you are not building Planet, a frozen fruit on Planet is how the community keeps Planet items out of the pool; if you are, do the opposite and leave the slot alone. [Official / Community]
+- **Bond Artifacts still need two combos.** They appear when the related combos are active, so a pure Planet run drops fewer of them than a Planet build with a second tag running alongside. [Official]
+
+## Curse and debuff builds: what the #Curse support combo covers
+
+**`#Curse` is the support combo tied to debuffs, added in 0.10.6 — and it is a support combo, not a damage combo.** The official description is only "Support combo related to debuffs," with no published tier table, so the way to make a Curse build work is to pair it with a main combo that applies the debuff Curse is supporting. [Official]
+
+- **Support feeds main, not the other way round.** The developers split the tags into main combos (Solar Blade, Glacier, Ember, Magitech — the damage carriers) and support combos (Mystic, Curse, Negotiation, Elemental, Academy, Lake), and the 0.10.6 announcement says the point of adding support combos is to sit alongside the existing main ones. A Curse build with no main combo has nothing to amplify. [Official]
+- **The best-documented debuff carrier is Magitech.** `#Magitech` makes weapon or spellbook damage apply **Electrocute** — 180% lightning damage after 2 seconds, stacking to 2. [Official]
+- **The community's working version is a dagger run.** The site's dagger build takes **Curse** as its secondary branch and reports a **4-piece Curse set** with the Shaman Necklace pushing Electrocution procs past **10,000 damage** — the build's first real power spike. That figure is player-reported, not official. [Community]
+- **A debuff run uses the same levers as any other.** Six Fruit Skewer slots set before the expedition, plus a second combo active so Bond Artifacts ("unique artifacts that connect two combos") can drop. [Official]
 
 ## Why your combo might not be activating
 

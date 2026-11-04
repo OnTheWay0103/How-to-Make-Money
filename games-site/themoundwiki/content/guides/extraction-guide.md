@@ -3,7 +3,7 @@ title: "The Mound Extraction Guide — How to Get Out Alive"
 description: "Complete extraction guide for The Mound: Omen of Cthulhu. The hidden Forest Awakens timer, how to get your haul back to the boat, following the Ox Wagon's trail out, signals that it's time to leave, route planning, and the most common ways players fail to extract."
 category: "Guides"
 version: "1.0"
-updated: "2026-09-16"
+updated: "2026-11-04"
 keywords: ["themound extraction", "how to extract themound", "themound hidden timer", "themound extraction tips", "forest awakening", "themound ox wagon trail"]
 related:
   - contracts-guide
@@ -43,6 +43,20 @@ There is no flare to plant and no hold-out timer to survive at the end. An exped
 That single rule is what makes greed so expensive here. An overloaded squad that dies on a late push loses everything it was carrying — *"the safest loot is the loot you successfully bring back to the boat."* [Editorial, FinalBoss]
 
 ---
+
+## Can The Mound Be Played Solo?
+
+**Yes — the game supports single-player, but the extraction math changes.** Solo you do not get a squad; you get exactly **one bot companion**, and the developer's own patch note frames the relationship in gestures rather than commands: *"New gestures to command your bot companion to switch between silent weapons and a rifle - more effective but noisier."*
+
+What that means on the way out:
+
+- **You cannot count on a revive.** The most-upvoted player accounts say the bot sometimes simply does not revive you. Treat every solo run as a no-revive run.
+- **Sanity drains faster alone**, and damage drains sanity too — so a long, greedy walk back is more expensive solo than with a squad.
+- **The corruption spiral is fatal.** In co-op, a dead teammate who is not revived comes back as an undead hostile. Solo, nobody revives you, so the same mechanic ends the run.
+- **The Ox Wagon still works.** Loading valuables and following the paint streak home is the same process; what you lose is the person who could cover you while you do it.
+- **Your contract loadout is your whole arsenal.** There is no teammate to bring the silent ranged option you skipped.
+
+Plan solo runs to extract **earlier** than you would in a group. The [Solo Guide](/guides/solo-guide) covers the bot, stealth priority, and loadout in full.
 
 ## The Walk Out: Following the Ox Wagon
 

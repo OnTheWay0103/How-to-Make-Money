@@ -3,7 +3,7 @@ title: "Best Builds — Weapon & Artifact Synergies for Every Playstyle"
 description: "Optimal builds for all 6 Sephiria weapons. The build layers (weapon, artifacts+tablets, talents, miracles), the core build archetypes, and how to stack a damage type for solo and co-op."
 category: "Builds"
 version: "1.0"
-updated: "2026-08-11"
+updated: "2026-11-04"
 keywords: ["Sephiria builds", "best builds Sephiria", "Sephiria build guide", "Sephiria artifact builds", "Sephiria tablet builds", "Sephiria weapon builds", "Sephiria tank build", "Sephiria mage build"]
 related:
   - weapons-guide
@@ -73,6 +73,24 @@ Every build needs:
 | **Artifacts + Tablets** | Grid inventory — artifacts are empowered by tablets slotted around them | [Artifacts Guide](/guides/artifacts-guide) and [Tablets Guide](/guides/tablets-guide) |
 | **Talents** | Permanent trees (Combat / Resilience / Utility) unlocked over runs | [Talents Guide](/guides/talents-guide) |
 | **Miracle abilities** | Run-unlocked special abilities that change how a build executes | [Talents Guide](/guides/talents-guide) |
+
+---
+
+## The Skill Tree — Which Talents Each Build Wants
+
+Sephiria's **skill tree is the Talent system**, and it has **three permanent trees**: **Combat** (attack power, crit, element damage), **Resilience** (max HP, healing, defensive effects) and **Utility** (gold, exploration, potions). Talent points are earned through play — leveling during climbs, milestones and achievements — and they are **permanent and account-wide**, so the tree is the most reliable power in the game. The tree itself unlocks through progression, gated by the **Home Repair** Destiny Inscription. [Official / Editorial]
+
+Mapping the trees onto this guide's archetypes:
+
+| Your build | Tree to lean on | Why |
+|---|---|---|
+| **Glass Cannon Melee, Meteor Mage** (damage archetypes) | **Combat** | Damage points compound with the weapon and artifact build; this is the tree for faster clears and bossing |
+| **Tanky Shield, Safe Ranged** (survivability archetypes) | **Resilience** | Survival points reduce the runs you lose while learning, and they keep paying off as modifiers stack |
+| **Farming / exploration runs** | **Utility** | Gold, potion and exploration bonuses make farming routes more efficient |
+| **Hard Mode in any archetype** | **Resilience-heavy** | Tension (no potions in boss fights) makes defensive talents the difference between a clear and a wipe |
+| **Co-op support** | **Resilience with a balanced lean** | The revive economy means the team's survival depends on every player |
+
+Two things the skill tree does that are easy to miss. **First, it feeds the combo layer directly** — the **Wisdom** talent line's Level 20 effect raises the damage bonus per active combo type from **4% to 7%**, so a combo build gets extra value out of a tree it would otherwise ignore. **Second, talents are not inscriptions** — inscriptions are socketable bonuses bought with sapphires, while talents come from play; the working rule is **talents for baseline power, inscriptions for specialization**. Full tree breakdown: [Talents Guide](/guides/talents-guide). [Official / Editorial]
 
 ---
 

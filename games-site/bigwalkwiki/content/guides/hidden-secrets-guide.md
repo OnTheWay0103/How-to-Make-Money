@@ -3,7 +3,7 @@ title: "Hidden Secrets, Gourds & Quests Guide — Big Walk Wiki"
 description: "Big Walk secrets and quests — gourd types and locations across the island, the gourd-to-cutter machine questline reported at launch, hidden questlines and secret areas beyond the main path."
 category: "Secrets"
 version: "1.0"
-updated: "2026-08-05"
+updated: "2026-11-04"
 keywords:
   - "big walk hidden quests"
   - "big walk secrets"
@@ -64,6 +64,26 @@ Early mapping suggests gourds come in a few flavors, though the game does not la
 | The ending / finale requirement | Reported |
 
 ---
+
+## Where to Put Extra Gourds: Gourd Holders and Sockets
+
+Once your group is carrying more gourds than towers, the question changes from "where do I find gourds" to "where do I put the extras". The short answer: **carry them until something obvious accepts one** — gourds are not consumed by being carried, and the only way to lose one is to drop it.
+
+| Destination | What it does | Status |
+|---|---|---|
+| **Tower plinths** | Opens the region and unlocks fast travel (ski lifts, tunnels) | Confirmed — check the plinth beside every tower door |
+| **The gourd-shaped feed slot on the cutter machine** | Progresses the shaping questline | Reported, machine location still unmapped |
+| **Empty pedestals, sockets, baskets and similar "do nothing" structures** | Reported to be gourd holders that react when fed | Reported — multiple players |
+| **Hidden or sealed areas** | Reported to open on gourd delivery | Reported |
+| **Customisation unlocks and the ending requirement** | Reported uses beyond progression | Reported |
+
+**Gourd holder locations are not confirmed as a list.** No source we can cite maps them, which is why this page keeps saying "test every empty socket". What we can say is where holders tend to look: an empty pedestal, a socket, a basket, or a machine with a gourd-shaped slot, sitting in a structure that does nothing on the main path. If a landmark looks like it is missing a piece, that piece is usually a gourd.
+
+Practical habits for the extras:
+
+- **Carry, do not drop.** A dropped gourd is a walk back; a carried one is progress waiting for a destination.
+- **Do not throw gourds into the ocean.** Unlike cowbells, gourds are progress. If someone does anyway, it respawns at its original location — you are delayed, not soft-locked.
+- **Re-check towers after lighting them.** Some gourd rewards only become claimable afterwards.
 
 ## The Gourd-to-Cutter Questline (Reported)
 

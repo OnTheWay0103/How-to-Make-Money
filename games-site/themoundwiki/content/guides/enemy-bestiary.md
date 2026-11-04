@@ -3,7 +3,7 @@ title: "The Mound Enemy Bestiary — What Is Actually Hunting You"
 description: "Evidence-based enemy bestiary for The Mound: Omen of Cthulhu. The creatures the developer actually names — Y'm-bhi, Tue Tue, Mi-Go, Huemul, Crawling Canopy, Centipede and the undead — with their documented behaviour, plus a clearly-labelled third-party creature roster and a full list of the names that were removed from this page and why."
 category: "Guides"
 version: "1.0"
-updated: "2026-09-17"
+updated: "2026-11-04"
 keywords: ["themound bestiary", "themound enemy list", "themound creature guide", "themound ymbhi", "themound tue tue", "themound mi-go", "themound all enemies", "themound enemy behaviour"]
 related:
   - combat-survival-guide
@@ -45,6 +45,18 @@ Every name below was claimed as a fact by an earlier version of this page. Each 
 | Isle of Voices, Sunken Grotto, Catacombs | `Isle of Voices`, `Sunken Grotto` | 0 | 0 | Fabricated **place names** used as spawn regions. |
 | Creature Codex | `Codex` | 1 | 0 | The one official hit is *"Guidebook codex pages can now be discovered across the mainland"* — the real term is **guidebook codex pages**, not a "Creature Codex" that drops lore from apparitions. |
 | "Tulu-metal medallion" as a noise source that "wakes the jungle" | `Tulu`, `medallion` | 3 | 3 | **Partly real, wrongly described.** The Medallion is official and it does attract attention — but it is struck to reveal buried treasure, not rung as a noise weapon. Fixed below. |
+
+### Bandurria: why it is not in this bestiary
+
+If you came here looking for **Bandurria**, the honest answer is that there is no documented creature by that name in The Mound. It is one of the names an earlier version of this page printed as fact, complete with a tier placement and spawn region. It returns **0 hits in the 40 official announcements** and **0 hits in the 576-review Steam corpus**, which is the same result every fabricated name in the table above produced.
+
+What that means in practice:
+
+- **Do not plan a run around it.** No spawn location, counter, or drop table for Bandurria exists in any source this page can cite.
+- **If you were looking for a bird-like threat, the real creature is the Tue Tue** — a skull-headed bird with its own official profile post, documented below.
+- **If you were looking for a ground swarm, centipedes are real** — but the official text says "small centipedes", and the "giant" framing was invented.
+
+The name stays in the removal table so the correction is visible rather than quietly deleted.
 
 ### Method
 

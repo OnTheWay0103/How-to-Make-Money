@@ -3,7 +3,7 @@ title: "Artifacts Guide — The ~300 Per-Run Items & How to Use Them"
 description: "Everything about artifacts in Sephiria — the ~300 per-run passive items at 1.0. How the grid inventory works, artifact rarity, tablets that empower them, the Mystic Pot conversion rules, and how to farm artifact unlocks."
 category: "Artifacts"
 version: "1.0"
-updated: "2026-10-26"
+updated: "2026-11-04"
 keywords: ["Sephiria artifacts", "artifacts guide", "Sephiria artifact catalog", "best artifacts", "how to get artifacts", "Sephiria artifact farming", "Sephiria artifact grid", "Sephiria mystic pot"]
 related:
   - tablets-guide
@@ -87,6 +87,20 @@ A few artifacts are well-documented by the community (unlocked permanently throu
 | 3 | Filter by element — sell off-theme artifacts, buy rerolls |
 | 4 | Upgrade to Rare/Epic; the hardest boss in the climb demands a coherent setup |
 | 5-6 | Epic+ only; position your grid for the boss gauntlet (no recovery rooms in Chapter 6) |
+
+## Crit Builds: Crit Rate, Crit Damage, and Where the Cap Bites
+
+A crit build is two separate investments, and the artifacts you buy change which one you are making. **Crit rate decides how often a hit crits; crit damage decides how much the crit is worth.** The community-reported soft cap on crit rate is around **60%**, so a build that keeps stacking rate past that point is paying for rolls it cannot use. [Community]
+
+What the site's own material establishes:
+
+- **The cap is real enough to plan around.** Crit rate and dodge i-frames are both community-reported to soft-cap near 60%, with diminishing returns beyond it. Once you are close, spend the next artifact slot on a damage or utility effect instead of more rate. [Community]
+- **Crit damage is a separate number, and one costume gates on it.** The Otter character unlock requires reaching **175% Crit Damage** and then grants **+9 Crit Chance** with a movement-speed penalty — evidence that crit damage is tracked as its own stat rather than folded into rate. [Community]
+- **Low crit can be deliberate.** Patch 0.11.5 changed the **Ringless Staff** with the line "Reduced increased damage when Critical Chance stat is below 30% (25% → 20%)," so at least one item pays you for keeping crit rate low. A crit build and a low-crit build are both valid, but they cannot share a grid. [Official]
+- **Burn builds are not locked out of crit.** Burn ticks can crit, crit area damage can re-apply a burn stack, and crits reportedly proc True Damage — so a damage-over-time setup still wants crit rate, because it multiplies every tick rather than only the hit that applied the debuff. [Community]
+- **Tablets are the multiplier on top.** Crit artifacts sitting next to a tablet get more out of the same slot than ones placed alone, which is why a crit grid wants its rate and damage artifacts clustered around the tablet that supports them. [Editorial]
+
+
 
 ## FAQ
 

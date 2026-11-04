@@ -3,7 +3,7 @@ title: "Crossbow Build Guide — Sustained DPS & the Safest Hard Mode Weapon"
 description: "Complete Crossbow build guide for Sephiria 1.0. Why the Crossbow is a top-tier sustained DPS weapon, why it's the safest Hard Mode pick against lifesteal modifiers, and its safe-range answer to the Chapter 6 final boss."
 category: "Weapons"
 version: "1.0"
-updated: "2026-08-21"
+updated: "2026-11-04"
 keywords: ["sephiria crossbow build", "sephiria crossbow guide", "sephiria best hard mode weapon", "sephiria ranged build", "sephiria crossbow 1.0", "sephiria final boss weapon"]
 related:
   - weapons-guide
@@ -74,6 +74,33 @@ The ending fight is a bullet-hell with all-direction barrages — and the **Cros
 Full tactics: [Chapter 6 & Final Boss Guide](/guides/chapter-6-final-boss-guide).
 
 ---
+
+## Highest DPS Builds — Where the Crossbow Actually Sits
+
+**The Crossbow is not the highest-DPS build in Sephiria, and it is not trying to be.** If your only goal is the biggest number, the answer is the **Staff with the right tablets** — the element ceiling pick — or a **Glass Cannon Melee** Dagger/Katana setup built for maximum DPS with no margin for error. The Crossbow's edge is that it delivers its damage at a distance you can survive. [Editorial]
+
+| Build | Damage profile | Where the DPS comes from | The cost |
+|---|---|---|---|
+| **Staff** | Highest ceiling | Element stacking with tablet support — reported as the top output once the grid is right | Fragile; under Hard Mode's Tension (no potions in boss fights) a mistake ends the run |
+| **Dagger / Katana (Glass Cannon)** | Maximum burst | Crit and attack-speed artifacts plus crit/attack-speed tablets | Zero margin for error — the archetype is defined as maximum DPS with no safety net |
+| **Crossbow** | Sustained, steady | The 1.0 upgrade line plus range; damage is attrition, not burst | Lower ceiling than the Staff, and it will not out-burst a Dagger in a short window |
+
+The practical reading: a "highest DPS" question is really asking **which build converts your grid into damage fastest**. In a fight where you can stand still and cast, that is the Staff. In a fight where standing still kills you — the Hard Mode lifesteal modifiers, the Chapter 6 bullet-hell — the Crossbow's lower ceiling is worth more than the Staff's higher one, because the damage you actually get to deal is the damage that counts. [Editorial]
+
+## Sephiria Build Tier List — the 1.0 Ladder by Role
+
+**There is no single Sephiria tier list, because the weapons are ranked for different jobs: the Staff has the highest element ceiling, Sword & Shield is the most flexible, the Crossbow is the safest, and the Greatsword owns boss stagger.** The Crossbow sits near the top of the 1.0 meta — one step below the Staff and Sword & Shield — and it is the pick that keeps you alive. [Editorial]
+
+| Tier | Build | Why it lands there |
+|---|---|---|
+| **S** | **Staff** | Highest element ceiling with the right tablets; the build you take when the grid comes together |
+| **S** | **Sword & Shield** | Most flexible of the six; block replaces the potions Tension takes away, few bad matchups |
+| **A** | **Crossbow** | Near the top of the meta in 1.0, one step below the two above — sustained DPS and the safest Hard Mode pick |
+| **A** | **Greatsword** | Stagger chains interrupt boss patterns; the community's favourite answer to the final fight |
+| **B** | **Dagger** | Fastest weapon and a real crit ceiling, but the highest-risk melee pick with the shortest range |
+| **B** | **Katana** | Combo flow and counterplay; mid-tier risk, rewards rhythm over raw numbers |
+
+Two caveats that matter more than the ordering. **First, tier depends on the content:** the Crossbow is an A-tier clear-speed weapon and an S-tier Hard Mode survival weapon, and those are different questions. **Second, tablets and artifacts decide more than the weapon** — a Staff without element support is worse than a Crossbow with it, so read the list as a starting point for what your grid should support, not as a verdict on the weapon alone. [Editorial]
 
 ## Co-op
 

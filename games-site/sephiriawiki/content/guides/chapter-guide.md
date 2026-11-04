@@ -3,7 +3,7 @@ title: "Chapter Guide — Complete Walkthrough of All 6 Chapters"
 description: "Detailed Sephiria chapter walkthrough covering all 6 chapters — enemy types, the difficulty curve, Chapter 3's three-phase boss, the Chapter 6 finale, recommended builds, and how to plan a full run."
 category: "Chapters"
 version: "1.0"
-updated: "2026-08-21"
+updated: "2026-11-04"
 keywords: ["Sephiria chapters", "chapter guide", "chapter walkthrough", "tower climbing", "Sephiria chapter 3", "Sephiria mirrored library", "Sephiria chapter 6", "Sephiria difficulty spike"]
 related:
   - boss-guide
@@ -131,6 +131,18 @@ The 1.0 ending content. Chapter 6 contains:
 **Key warnings:** there are **no recovery rooms in the boss gauntlet** — stock healing and consumables before you commit, and bring your strongest artifact/tablet build. Full tactics in the [Chapter 6 & Final Boss Guide](/guides/chapter-6-final-boss-guide).
 
 ---
+
+## The Guardian Build — When to Run Maximum Survivability
+
+**The Guardian build is the Fortitude + Vanguard tablet setup: it is not a damage build, it is the build you take when you need to survive long enough to learn a fight.** It shows up in the Chapter 3 recommendations as "maximum survivability — the best way to learn boss patterns while staying alive," which is exactly the job it does on any wall chapter. [Editorial]
+
+When it is the right call:
+
+- **A first clear of a boss you have never seen.** The Guardian build converts a fight from "die in Phase 2" into "see Phase 3 and learn the pattern," which is the only way the telegraph-reading skills in this guide actually get acquired. [Editorial]
+- **A chapter where your damage is already enough.** Survivability is a waste if you cannot kill the boss before the fight drags; Chapter 4's long phases and Chapter 5's gate both reward outlasting rather than out-bursting. [Editorial]
+- **Hard Mode runs where the modifiers punish trading.** Festival of Blood heals enemies that hit you and Tension removes potions from boss fights, so a defensive grid is doing more work than a marginal damage roll. [Editorial]
+
+Two honest limits. **First, Guardian is a tablet pairing, not a permanent identity** — the tablets and artifacts in your grid decide how much it actually mitigates, so a Guardian run with a scattered grid is just a slow damage build. **Second, "Guardian" is also a combo tag** in the community's artifact-tag list, and that tag is a separate layer from this tablet pairing — do not assume the build's name means the combo is what is carrying you. [Community]
 
 ## Full Run Strategy
 

@@ -3,7 +3,7 @@ title: "Boss Guide — All 10+ Bosses, Difficulty Curve & Fight Strategy"
 description: "Complete boss guide for Sephiria's 10+ bosses across 6 chapters. The chapter-by-chapter difficulty curve, the known boss roster, general boss-fight rules (block, dodge, fury phases), Hard Mode modifiers, and co-op boss roles."
 category: "Bosses"
 version: "1.0"
-updated: "2026-08-21"
+updated: "2026-11-04"
 keywords: ["Sephiria bosses", "boss guide", "Sephiria boss strategies", "Sephiria boss list", "Sephiria askard", "Sephiria qliphoth", "Sephiria pillar summoner", "Sephiria how to beat bosses", "Sephiria hard mode bosses"]
 related:
   - chapter-guide
@@ -82,6 +82,22 @@ Sephiria builds layer four systems, and every boss fight rewards having all four
 | **Miracle abilities** | Run-unlocked special abilities that change how a build executes — cooldown support keeps your burst up for phase windows | [Builds Guide](/guides/builds-guide) |
 
 ---
+
+## Fun Builds That Still Clear Bosses
+
+**A "fun build" is usually an off-meta archetype — summoner, elemental stacker, glass cannon — and the ones that survive boss fights are the ones that still answer the two things every boss demands: a way to not get hit during a pattern, and enough damage inside the punish window.** Sephiria's archetype list includes several that are not the fast clear picks but hold up fine once you know the fight. [Editorial]
+
+| Fun archetype | Weapon | Why it works in a boss fight | What to watch |
+|---|---|---|---|
+| **Summoner** | Any + summon tablets | Summoned allies tank and deal damage while you control the fight — useful in bullet-hell phases where you cannot stand still | Summon strength and duration come from tablets and artifacts, so a bad grid leaves you with pets that do nothing |
+| **Elemental Stacker** | Staff or any + element tablets | Stacking status effects that multiply each other gives steady damage even when you spend whole phases dodging | Fragile — a Staff build caught in a pattern has no answer, so keep block ready |
+| **Glass Cannon Melee** | Dagger or Katana | Maximum DPS, and burst is exactly what a phase-shift window rewards | Zero margin for error — this is a second-playthrough build, not a first-clear one |
+| **Tanky Shield** | Sword & Shield + defensive artifacts | Block, counter, outlast — the survivability pick that lets you learn a pattern instead of dying to it | Lower ceiling: you win by attrition, not by skipping phases |
+| **Stagger Heavy** | Greatsword | Stagger chains interrupt boss patterns, which is why the community likes it for the final fight | Slow — every whiffed charge is a free hit for the boss |
+
+Two of the site's own Chapter 3 picks are worth calling out as "fun but functional": the **Undead Inferno** build (Ignition + Soul-Weaver), where summons tank the adds while you focus on pattern dodging, and the **Guardian** build (Fortitude + Vanguard tablets), which is the maximum-survivability setup and the best way to learn a boss while staying alive. [Editorial]
+
+The rules that make any of these work are the same ones in the general boss-fight table above: **expect a behaviour shift around half HP** and hold your burst for it, **block during wind-ups** rather than only dodging, and **position between volleys** — in a bullet-hell fight, where you stand between attacks decides whether you can dodge the next one. [Community / Editorial]
 
 ## Hard Mode Boss Modifiers
 

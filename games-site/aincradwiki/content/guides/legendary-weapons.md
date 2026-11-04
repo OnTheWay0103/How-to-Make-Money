@@ -4,7 +4,7 @@ description: 'Complete guide to legendary weapons in Echoes of Aincrad. Smithy c
 keywords: ['legendary weapons', 'legendary crafting', 'ex-mods', 'weapon guide', 'best weapons', 'smithy recipes', 'craftable weapons']
 category: Equipment
 version: '1.0'
-updated: '2026-08-10'
+updated: '2026-11-04'
 related:
   - builds-guide
   - dual-wield-build
@@ -209,6 +209,22 @@ Dual legendary daggers for **assassin and crit builds**.
 | Duskfall | Crit/Assassin | Hard | A |
 
 ---
+
+## One-Handed Sword Build — Dark Repulser and Elucidator
+
+**The one-handed sword build has two endgame targets, and they are designed to be used together: The Dark Repulser and Elucidator.** The Dark Repulser is the signature black sword of the one-handed line and is explicitly recommended for **sword-and-shield and dual-wield builds**; Elucidator is described as often paired with it. Between them they cover the two defensive stances a one-handed player actually uses. [Community]
+
+| | **The Dark Repulser** | **Elucidator** |
+|---|---|---|
+| Base damage (reported) | ~980 | ~1,020 |
+| Requirements (reported) | STR 25, DEX 20 | STR 28, DEX 22 |
+| Unique skill | **Starburst Stream** — multi-hit combo that builds heavy stagger | **Vorpal Strike** — single-target piercing with armor-break |
+| EX-Mod slots | 5 | 5 |
+| Best in | Sword-and-shield and dual-wield setups | Paired with the Dark Repulser as the second blade |
+
+How to play the line: **pair it with a shield if you are learning a boss, and pair the two swords if you are running dual-wield.** Starburst Stream is the stagger tool — it is what turns a one-handed build from a chip-damage setup into something that can interrupt a pattern — while Vorpal Strike is the armor answer for shielded and heavily armoured targets. Both are 5-slot weapons, so the EX-Mod plan is the same as any legendary: fill the slots with S-tier mods before you spend Col transferring anything. [Editorial]
+
+Crafting note: both recipes sit inside the universal legendary material set (Soul Crystal, Orichalcum Ore, Fae Dust, Legendary Essence), and Elucidator additionally needs a **Moonlight Crystal**, a Floor 4 rare drop. The full recipes are in the catalog above. [Community]
 
 ## EX-Mod Recommendations
 

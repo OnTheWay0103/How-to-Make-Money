@@ -4,7 +4,7 @@ description: 'Meta build guide and full tier list for Echoes of Aincrad. All 6 w
 keywords: ['builds guide', 'best build', 'build tier list', 'best class', 'weapon ranking', 'dexterity build', 'strength build', 'stat priority', 'meta build', 'echoes of aincrad builds', 'hybrid build', 'sword and shield build', 'build comparison']
 category: Builds
 version: '1.0'
-updated: '2026-08-10'
+updated: '2026-11-04'
 related:
   - weapons-guide
   - ex-mod-guide
@@ -91,6 +91,23 @@ A late-game unlock trading precision for raw burst and crowd control.
 | **Stats** | Strength 30%, Dexterity 30%, Endurance 20%, Vitality 20% |
 | **Must-have EX-Mods** | Reduced Stamina Cost, Attack Speed Up, Improved Critical Rate |
 | **Best Sword Skills** | Sonic Leap (gap closer), Cross Slash (burst), Starburst Stream (ultimate) |
+
+---
+
+### Dual-Wield Daggers — What Actually Unlocks
+
+**You cannot dual-wield two daggers, because the unlock is gated behind the one-handed sword skill line: level 25+, DEX 20+, One-handed Sword rank 10+, and the quest "The Black Swordsman."** What you *can* run is the build people usually mean — a **Rapier main hand with a Dagger off hand**, which is the listed high-crit, fastest-attack-speed combination. [Community]
+
+| Aspect | Detail |
+|--------|--------|
+| **How to get the dagger in** | Unlock Dual-Wield through the one-handed sword line, then equip Rapier + Dagger |
+| **Why that pairing** | Rapier + Dagger is listed as the high-crit, fastest-attack-speed Dual-Wield combination |
+| **Hidden payoff** | With Rapier + Dagger equipped, Star Splash → Shadow Strike triggers the undocumented **Dual Vortex** combo: 8 hits, applying both bleed and stagger |
+| **Stats** | Strength 30%, Dexterity 30%, Endurance 20%, Vitality 20% |
+| **EX-Mods** | Reduced Stamina Cost, Attack Speed Up, Improved Critical Rate, Improved Normal Attack |
+| **The cost** | SP costs +30% and **block is disabled** — you survive on dodge and parry timing only |
+
+The other listed combos are Longsword + Shortsword (balanced damage and speed) and Shortsword + Shortsword (max combo speed, worst SP efficiency); a dagger appears in the off-hand slot only alongside the Rapier. If a Dagger-first build is what you actually want, play it single-wield as the B-tier Dagger build above — the dual-wield unlock does not give you two of them. [Community]
 
 ---
 

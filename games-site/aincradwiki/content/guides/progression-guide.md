@@ -4,7 +4,7 @@ description: 'Master the Cardinal Rank system in Echoes of Aincrad. How ranks in
 keywords: ['cardinal rank', 'progression guide', 'growth points', 'stat guide', 'enemy scaling', 'echoes of aincrad progression', 'stat allocation', 'cardinal system', 'rank up', 'difficulty scaling', 'how to progress', 'stat priority']
 category: Progression
 version: '1.0'
-updated: '2026-08-10'
+updated: '2026-11-04'
 related:
   - beginner-guide
   - leveling-guide
@@ -60,6 +60,22 @@ It does NOT increase from:
 | Partner abilities | Partners gain new Support Skills |
 | Monster drops | Higher rarity materials, more Col |
 | Smithy recipes | New EX-Mod options unlock |
+
+## Level Cap and Cardinal Rank Cap
+
+**Echoes of Aincrad has no officially announced level cap for the full game.** What is confirmed is the demo: community reports put the demo cap at **Cardinal Rank 25**, with Growth Points earned beyond it saved and applied when you transfer to the full game. No other cap has been confirmed by the developers. [Community]
+
+The confusion worth clearing up is the difference between the two numbers:
+
+| Question | Answer |
+|---|---|
+| Is there a character level cap? | Not announced |
+| Is there a Cardinal Rank cap? | Not announced for the full game; the demo reportedly caps at Rank 25 |
+| Is there a cap on how far you can farm? | No — cleared floors stay accessible through teleport gates, so you can always drop down and grind |
+
+Because rank is what enemies scale against, a rank cap would be the meaningful ceiling — it is the number that decides how hard the world gets. Character level only determines how many Growth Points you have to spend. That is also why the demo cap matters: at Rank 25 the demo's content is finished rather than the character being "maxed", and the Growth Points you banked carry into the full game instead of being wasted. [Editorial]
+
+Practical reading: **do not plan a build around a cap you cannot verify.** Spend Growth Points as you earn them (unspent points are dead power), keep your weapon upgraded to the current rank, and treat the demo's Rank 25 as a content boundary rather than a progression target. [Editorial]
 
 ## The Rank-Up Trap
 
@@ -275,7 +291,7 @@ In the early game, try every weapon type to find what clicks. By Mid Game (Rank 
 
 ### Is there a rank cap in the full game?
 
-Not officially announced; the demo reportedly caps at 25 with saved Growth Points.
+Not officially announced. The demo reportedly caps at Rank 25 and banks excess Growth Points for the full game — the full breakdown, including why rank matters more than character level, is under **Level Cap and Cardinal Rank Cap** above.
 
 ## Related Guides
 

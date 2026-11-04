@@ -3,7 +3,7 @@ title: "Sephiria Chapter 6 & Final Boss Guide — The Ending Content (1.0)"
 description: "How to reach and beat the final chapter in Sephiria 1.0: Chapter 6, its 2 bosses and 1 mini-boss, the ending unlock, the final boss fight (telegraphing, all-direction blocking), and the best weapons and prep before the endgame fights."
 category: "Guides"
 version: "1.0"
-updated: "2026-08-11"
+updated: "2026-11-04"
 keywords: ["sephiria final boss", "sephiria chapter 6", "sephiria how to beat final boss", "sephiria ending", "sephiria final chapter guide", "sephiria last boss"]
 related:
   - full-release-guide
@@ -50,6 +50,19 @@ Chapter 6 is the **final chapter** of Sephiria — the story's endgame arc added
 | Artifacts/tablets | Bring your strongest element synergy (ice/storm still works; fire is viable) — see the [Artifacts Guide](/guides/artifacts-guide) |
 | Health economy | Stock healing before the climb — Chapter 6 has no recovery rooms once you're in the boss gauntlet |
 | Hard Mode note | If you're on Hard, expect the Tension modifier (no potions in boss fights) to make the final boss dramatically harder — see the [Hard Mode Guide](/guides/hard-mode-guide) |
+
+## The Strongest Build for the Final Fight
+
+**The strongest build for the final boss is the one that answers its two demand phases: a stagger answer (Greatsword) or a range answer (Crossbow), on top of a completed upgrade line and a coherent element grid.** Those are the two picks the community converges on, and they win for opposite reasons — one interrupts the fight, the other refuses to stand in it. [Community / Editorial]
+
+| Pick | How it beats the fight | The trade |
+|---|---|---|
+| **Greatsword** | Stagger chains interrupt the boss's patterns and turn the punish windows between barrages into real damage | You still have to survive the barrage to reach the window |
+| **Crossbow** | Safe range is the answer to all-direction bullet-hell, and it clears summoned pillars from a distance in Phase 2 | Lower ceiling than the Staff — you win by attrition, not by a burst phase |
+
+On top of the weapon, the build itself carries the fight: your **strongest element synergy** (ice/storm still works, fire is viable), a **completed upgrade line**, and healing stocked before the gauntlet — because once the boss gauntlet starts there are **no recovery rooms**. On Hard Mode, expect **Tension** to remove potions from the fight entirely, which makes the defensive half of your build the difference between a clear and a wipe. [Editorial]
+
+Whatever you bring, the mechanical answer does not change: **block the all-direction barrages** during wind-ups and take the stagger windows when they open. [Community]
 
 ## Ending & Post-Credits
 
