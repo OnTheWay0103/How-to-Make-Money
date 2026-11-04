@@ -136,7 +136,19 @@ echo "  新部署: $NEW_URL"
 
 # 3. 验证生产 alias 已指向新部署（而非只查首页 200——旧部署同样返回 200）
 sleep 5
-ALIAS_URL=$(vercel inspect "$PROJECT_NAME.vercel.app" 2>/dev/null | grep -o 'https://[a-z0-9-]*\.vercel\.app' | head -1 || true)
+# ⚠️ 2026-11-04：连发 11 站时 `vercel inspect` 偶尔取不到输出（返回空），原代码只把别名
+#    打成「未知」然后跳过校验 —— 等于这次部署到底有没有生效完全没验证。现在重试 3 次，
+#    仍然拿不到就显式告警，不静默通过。
+ALIAS_URL=""
+for attempt in 1 2 3; do
+  ALIAS_URL=$(vercel inspect "$PROJECT_NAME.vercel.app" 2>/dev/null | grep -o 'https://[a-z0-9-]*\.vercel\.app' | head -1 || true)
+  [[ -n "$ALIAS_URL" ]] && break
+  [[ $attempt -lt 3 ]] && sleep 5
+done
+if [[ -z "$ALIAS_URL" ]]; then
+  echo "  ⚠️ vercel inspect 3 次都取不到生产别名（$PROJECT_NAME.vercel.app）— 无法确认 alias 是否指向本次部署"
+  echo "     部署本身成功与否请看上面的 HTTP 码与下线内容，别把「未知」当成「已验证」"
+fi
 # ⚠️ curl 必须兜底：set -e 下超时（exit 28）会直接中止脚本，部署其实已成功。
 #    2026-10-24 教训：aincrad / ardentwilds 因 alias 传播期 15s 超时被误报 fail 且漏写日志。
 # ⚠️ 2026-11-04：本机 DNS 把 *.vercel.app 污染到无关 IP，裸 curl 必然超时并打出
