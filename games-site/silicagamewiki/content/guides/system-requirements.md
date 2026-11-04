@@ -109,7 +109,7 @@ The gap between minimum and recommended is bigger than it looks: 16 GB to 32 GB 
 
 48 GB is a fixed requirement at both tiers. A few things follow from that.
 
-Leave headroom. A 48 GB requirement means the installed game occupies roughly that much, and patches need temporary space to unpack. A drive with exactly 48 GB free will cause update failures.
+Leave headroom. As a rule of thumb a 48 GB requirement means the installed game occupies roughly that much, and patches need temporary space to unpack. A drive with exactly 48 GB free can cause update failures.
 
 Put it on an SSD if you have one. The requirements do not specify SSD versus hard drive, so this is general advice rather than an official requirement, but a game that streams a large battlefield while you are also loading a first-person view benefits from faster storage.
 

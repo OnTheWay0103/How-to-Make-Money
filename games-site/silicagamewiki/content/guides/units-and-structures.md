@@ -32,7 +32,7 @@ Silica asks you to run a base and a battlefield at once, so learn the roster by 
 
 The official V0.9 "Unit split" patch added 21 new units and 13 new structures in a single update. That is a large roster for a game that launched out of Early Access with a smaller one, and it is the reason older unit lists are unreliable. The same patch differentiated the Sol and Centauri rosters, which means the two human armies no longer field an identical set.
 
-This guide names only units that appear in official material: the Harvester, the Light Quad, the Siege Tank, the Repair Rig, the Repair Truck, the Dreadnought, and the Centauri Jet Bike. There are more units in the game than that. What follows is the role map, not a complete roster table, because the official material does not publish damage, armour, range, cost, or build-time numbers and this page will not invent them.
+This guide names only units that appear in official material: the Harvester, the Light Quad, the Siege Tank, the Repair Rig, the Repair Truck, the Dreadnought, and the Centauri Jet Bike. There are more units in the game than that. What follows is the role map, not a complete roster table. The official material publishes no full stat sheet — damage, armour, range and build times are largely absent, and the 1.0 notes give only isolated values such as a single unit cost change — so this page does not reproduce numbers it cannot source.
 
 ## The Harvester is the unit that matters most
 
@@ -74,9 +74,9 @@ The mistake new Infantry players make is treating those eight units as expendabl
 
 ## The air role
 
-The official material for Silica 1.0 does not name a specific aircraft, and no official patch note in the sources for this page describes an air unit with published behaviour. Because of that, this guide does not list one. If you see an air unit named in a community list, treat it as unverified until an official source confirms it.
+The 1.0 patch notes do mention air units in passing: one line adjusts aircraft speed, and another fixes air units flying out of the RTS view. Those lines confirm that aircraft exist in the game, but the sources for this page do not publish an aircraft name, a roster slot, or behaviour detail. Because of that, this guide does not name or describe an air unit. If you see a specific aircraft named in a community list, treat the details as unverified until an official source describes them.
 
-The sky still matters. The official site notes that some units are operated from a third-person perspective, and vehicles in Silica fight in three dimensions of terrain even without a dedicated air layer. The safe way to plan is to build around ground roles you can verify and leave a slot open for whatever the game actually gives you.
+The practical point is that the published material gives you no air role to plan around. The official site notes that some units are operated from a third-person perspective, and the 1.0 notes show aircraft exist, but neither source explains how to use them. The safe way to plan is to build around ground roles you can verify and leave a slot open for whatever the game actually gives you.
 
 ## Structures: the base in five parts
 
@@ -84,7 +84,7 @@ Structures in Silica fall into a few functional groups, and the official V0.9 pa
 
 The **HQ** is the anchor. For the human armies it is the HQ; the alien side uses the **Nest**. Everything you build has to trace a link back to it, and the build range is 600 metres.
 
-The **refinery** is where gathered Balterium is processed. A Harvester with nowhere to deliver is a vehicle doing nothing, so the refinery side of the base is part of the economy rather than an upgrade you get to later.
+The **refinery** is where Harvesters deliver their load. Official patch notes reference Harvesters docking at the Refinery — one fix deals with Harvesters getting stuck while docking — which makes the refinery side of the base part of the economy rather than an upgrade you get to later. A Harvester with nowhere to deliver is a vehicle doing nothing. The sources for this page do not spell out the full processing chain beyond that docking relationship.
 
 The **research structure** is what sets your team's tech tier. The official patch notes refer to it as the Research Facility or the Quantum Cortex. It is a single point of failure for the whole team.
 
@@ -96,7 +96,7 @@ The **research structure** is what sets your team's tech tier. The official patc
 
 The HQ build range is 600 metres. Inside that radius, your structures work. Outside it, they decay, they stop producing, and their turrets go offline. The link is not a cosmetic line on the map; it is the difference between a building and a ruin you paid for.
 
-This is the single most common structural mistake in Silica. A new Commander pushes toward a distant crystal field, places a refinery near it, watches the construction complete, and assumes the job is done. It is not done. The refinery is unlinked, so it produces nothing, and the Harvesters feeding it are wasting trips.
+This is one of the most common structural mistakes in Silica, and it is silent: a new Commander pushes toward a distant crystal field, places a refinery near it, watches the construction complete, and assumes the job is done. It is not done. The refinery is unlinked, so it produces nothing, and the Harvesters feeding it are wasting trips.
 
 The fix is expansion in steps. Build toward the field rather than at it, and confirm the link before you commit the next structure. If a structure does go dark, the answer is usually to extend the link rather than to abandon the building, and the ability to sell structures means a genuinely bad placement is recoverable.
 

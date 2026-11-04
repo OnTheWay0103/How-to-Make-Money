@@ -3259,3 +3259,78 @@ WARN 中 canonical 与 title/description 长度两项按 2026-10-29 决定 **继
 ### 数据口径
 - Trends 4/4 查询 HTTP 400（缺有效会话 cookie）→ 两个候选均记「未见 + 未取」，**未编造曲线**；生命周期 5 的依据是 1.0 发售日 + SteamCharts CCU（Silica 275、PIT OF GOBLIN 179）+ 评测。
 - Silica 需求用**人工可归因 ≈52**（不是脚本 168）；真实锚定率 ≈25% <30%，已按品牌污染处理，标题必须带游戏限定。
+
+## QA Report — 2026-11-04 silicagamewiki (new site, quick)
+
+**模式** quick | **范围** 1 站 / 8 篇 guide + `app/page.tsx` / `app/faq/page.tsx` / `app/tier-list/page.tsx`
+**结论** 有条件 PASS — 🔴 0 / 🟡 8 / 🟢 4。无虚构单位数值、无主机版、无 codes 页、无编造人数上限、无 Steam Deck 已认证；基建绿，待补 GSC + 广告位人工回填。
+
+### 1. 虚构检测（对照 `keyword-results/silica-sources.md` 白名单 + 复验 O1/O2/O4 原文）
+
+| # | 位置 | 断言 | 来源核对 | 判定 |
+|---|------|------|----------|------|
+| 1 | units-and-structures.md:77 | "no official patch note ... describes an air unit with published behaviour" | 同页引用的 1.0 公告正文含 "Fixed: Air units flying out of RTS view"、"Changed: Aircraft and heavy units are faster" | 🟡 与所引来源矛盾（负向断言过宽） |
+| 2 | units-and-structures.md:35 | "official material does not publish damage, armour, range, **cost**..." | 1.0 公告含 "Changed: Templar costs 500 (was 360)" | 🟡 同上，应改为「未发布完整数值表」 |
+| 3 | beginner-guide.md:45 / campaign-guide.md:35 | "the official site says all three game modes can be played as an FPS"，campaign 篇据此断言战役支持 FPS | 官网原文 "All 3 game modes offer the option to play Silica as an FPS"；官网 FAQ 的三模式 = Arena / Prospector / Strategy；1.0 公告写 "Arena removed from the game mode menu"、"Four Ways to Play（Strategy / Co-op Strategy / Campaign / 1v1）" | 🟡 归因错误 + 战役 FPS 可玩性无来源 |
+| 4 | multiplayer-crossplay-faq.md:59,63 / patch-notes-1-0.md:65 | "there is no server browser" / "no server list to join from" | 公告原文是 1v1 段落的 "Pick your faction, ban the maps you don't want, and you're in. No server browsing."；Devblog #07 致谢 "Prime Battalion servers"（社区服务器存在） | 🟡 把排位队列的描述扩成全局否定 |
+| 5 | multiplayer-crossplay-faq.md:77 | "one player starts a co-op Strategy match against AI, and the other joins through the Steam friends interface" | 无任何来源描述加入流程 | 🟡 编造操作步骤，应标 [Unconfirmed] |
+| 6 | patch-notes-1-0.md:91 | "its absence was one of the most common complaints from strategy players" | 无来源 | 🟡 社区说法当事实 |
+| 7 | patch-notes-1-0.md:67 | "Before 1.0, finding a competitive match meant working with whatever server infrastructure existed" | 无来源 | 🟡 编造战前历史 |
+| 8 | campaign-guide.md:61 | "In campaign missions the Jet Bike is usually a tool for tempo" | 公告只说 "when you need to cross the dunes fast, there's the new Centauri Jet Bike" | 🟡 玩法断言无来源 |
+| 9 | workshop-mods-guide.md:63 | "the 48 GB storage requirement ... does not include Workshop items" | 未发布 | 🟢 推断当事实，措辞软化即可 |
+| 10 | beginner-guide.md:51 / units-and-structures.md:87 | refinery 负责处理资源 | 白名单无 refinery，仅 0.9.27 补丁提到 "refineries" | 🟢 弱支撑，可接受 |
+
+已核过并通过的：单位名（Harvester / Light Quad / Siege Tank / Repair Rig / Repair Truck / Dreadnought / Centauri Jet Bike）、21 单位 + 13 建筑、600 m、8 个 AI 跟随、队伍级科技、Crystal Chasm / Whispering Plains、1.0 全部条目、配置表 6 行数值、$24.99、2026-11-03、4,525 条推荐、Steam categories。价位/日期/平台在各页一致。
+
+### 2. 内部链接
+
+8 篇内共 37 条 `/guides/<slug>` 链接，目标 slug 全部存在，**无死链**。`/faq`、`/tier-list`、`/guides`、`/contact` 均为已有路由。
+
+### 3. 一致性
+
+- 价格 $24.99、发售日 2026-11-03、EA "3 年多"、Windows-only、4,525 推荐、600 m、8 单位、48 GB：8 篇 + FAQ + tier 页全一致。
+- 阵营名 Sol / Centauri / Aliens、模式名 Strategy / Siege / Co-op Strategy / 1v1：拼写统一。
+- 🟡 "三个模式" 口径三页各不相同：beginner 说「三个 game mode 可 FPS」、campaign 说「Strategy/Siege/campaign 是三大核心模式」、multiplayer 说「三个非战役模式可 FPS」。官方 1.0 写的是 "Four Ways to Play"。建议统一为「官方四种玩法」。
+- 🟡 multiplayer:43-55 的模式清单漏掉官网仍列出的 Prospector（co-op FPS），也未提 Arena 在 1.0 被移除。
+
+### 4. 残留
+
+模板残留扫描（Witchspire / Mistfall / Aincrad / The Mound / SpiritVale / NACON / extraction horror 等）**零命中**；无其他游戏名、发行商、域名残留。
+
+### 5. Frontmatter
+
+8 篇全部：title 48–52 字符（40–60 ✅）、description 150–160（140–160 ✅）、H1 恰好 1 个（线上抓 `/guides/beginner-guide` 实测 `<h1>` = 1）、`related` 均为块状数组 ✅。campaign-guide.md:35 有笔误 "a authored"（🟢）。
+
+### 6. 站点级页面
+
+- `app/faq/page.tsx`：8 条问答全部落在白名单内（EA 结束日、$24.99、Windows-only、无 PS/Xbox/Switch、无 Steam Deck 评级、co-op 无人数上限、三阵营 + Baltarium、Workshop、配置），未见过度断言。
+- `app/page.tsx`：首页 6 条 FAQ 同样合规，含 "Does Silica have codes? No"（正确的反向回答）。
+- `app/tier-list/page.tsx`：明确写 "An editorial priority order, not a datamined power ranking"，每行标注 basis + 哪部分是编辑判断，C 档标 [Community]；**无虚构数值**。分级依据仅引用官方机制。
+- 全站标题带 "Silica game / Silica Wiki" 品牌限定 ✅（符合矩阵的品牌污染口径）。
+
+### 7. 基建
+
+| 项 | 结果 | 证据 |
+|---|:--:|---|
+| Build | ✅ | `pnpm build` exit 0，21/21 static pages，8 篇 guide 全部 SSG |
+| Deploy | ✅ | `deploy-log` 505c139 ok；线上 200；`sitemap.xml` 16 URL（8 静态 + 8 guide） |
+| SEO | ✅ | `node scripts/seo-check.mjs --site silicagamewiki --live` → **exit 0，ERROR 0 / WARN 11** |
+| GA4 | ✅ | `lib/seo-config.ts` = `G-1Q0PM6HH8B`；dashboard 注册 `562362822`；`check-dashboard-registry --site` exit 0 |
+| GSC | 🟡 | `gsc-auth.mjs --status`：56 行 `GSC=是` 全部对得上，**silica 尚未在其中**（属性未建/未提交） |
+| 广告位 | 🟡 | `check-ad-slots.mjs` 报 `global/SocialBar` 与 `guide/NativeBanner` 均无广告 ID；线上 HTML `container-` = 0 |
+
+### 8. 已知/接受缺口（不修）
+
+- `L-CANONICAL ×4` + `S-CANONICAL-STATIC ×1`：静态页无 canonical，按 2026-10-29 决定暂不处理。
+- `L-TITLE-LEN ×4`：`/`（"Silica Wiki" 11）、`/guides`（24）、`/faq`（17）、`/tier-list`；`L-DESC-LEN ×2`：`/faq` 111、`/tier-list` 128 —— 同属长度口径 WARN，暂不处理。
+- 广告位为空：**人工任务** —— 需在飞书「站点台账(人工)2026-11」填该站两个广告位代码，20:00 `sync-ledger-manual.mjs` 回填后才会注入；Agent 不代填。
+- GSC：**待主 Agent 建属性/提交**（新站上线当天常态），D+30 前需完成，否则收录数据无从判断。
+
+### 9. 建议动作（按优先级）
+
+1. 修 🟡#1/#2（units-and-structures.md:77、:35）—— 官方 1.0 补丁已提 aircraft 与 Templar 造价，这两句现在是错的，改「未发布完整数值表」即可。
+2. 修 🟡#3（两处 "all three game modes"）—— 统一为官方 "Four Ways to Play"，删掉「战役可 FPS」的无源断言或标 [Unconfirmed]。
+3. 修 🟡#4（server browser）—— 限定到 1v1 队列；🟡#5/#6/#7/#8 补 [Unconfirmed]/[Community] 或删除。
+4. 补 GSC 属性 + 飞书广告位两列。
+
+**最终判定：有条件 PASS（🔴 0 / 🟡 8 / 🟢 4）** —— 无阻断级虚构，8 篇 guide 可上线；🟡 均为「断言强度超过来源」，集中在 units-and-structures 与 patch-notes 两篇，建议 48 小时内修订后再 deep 复验。

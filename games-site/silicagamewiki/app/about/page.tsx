@@ -13,7 +13,7 @@ export default function AboutPage() {
 
       <h2>Who We Are</h2>
       <p>
-        Silica Wiki is an <strong>unofficial fan-made resource</strong> for <em>Silica</em>, developed by Martin 'Dram' Melichárek and published by Bohemia Interactive.
+        Silica Wiki is an <strong>unofficial fan-made resource</strong> for <em>Silica</em>, developed by Martin &apos;Dram&apos; Melichárek and published by Bohemia Interactive.
       </p>
       <p>
         We organize what is actually known about the game — systems, progression, bosses, items, and patch changes — and we separate
@@ -52,7 +52,7 @@ export default function AboutPage() {
 
       <h2>Disclaimer</h2>
       <p>
-        <strong>Silica Wiki is not affiliated with, endorsed by, or connected to Martin 'Dram' Melichárek / Bohemia Interactive, or any
+        <strong>Silica Wiki is not affiliated with, endorsed by, or connected to Martin &apos;Dram&apos; Melichárek / Bohemia Interactive, or any
         of their subsidiaries or affiliates.</strong> All game-related trademarks, images, and content belong to their respective
         owners. This site is an independent fan project.
       </p>

@@ -52,15 +52,15 @@ Silica ships with several distinct ways to play, and they do not all involve oth
 
 **The Centauri story campaign** is the single-player offering added at 1.0. It is a narrative campaign with voice briefings and a 3D planet war map, and the official announcements describe it as a campaign rather than a co-op mode. Do not assume you can bring a friend into it.
 
-All three of the non-campaign modes can be played as an FPS, and the [Silica beginner guide](/guides/beginner-guide) covers how the Commander and Infantry roles differ in practice.
+Strategy and Siege are both described as playable in first person, and the co-op mode runs on the same hybrid foundation. This list covers the modes named in the 1.0 material; early access lists differ — Arena, for example, is not part of the 1.0 set — so check any older guide against the current in-game menus before relying on it. The [Silica beginner guide](/guides/beginner-guide) covers how the Commander and Infantry roles differ in practice.
 
 ## How 1v1 matchmaking works
 
-The 1.0 update added a proper 1v1 queue, and the official announcement describes three parts of it: you choose your faction before queueing, you can ban maps, and there is no server browser. That last point matters. You are not picking a community server from a list; the matchmaker places you into a game.
+The 1.0 update added a proper 1v1 queue. The official announcement describes how that queue works: you choose your faction before queueing, and you can ban maps. For competitive 1v1 it describes matchmaking rather than a community server list. That point matters. In the 1v1 queue you are not picking a server from a browser; the matchmaker places you into a game.
 
-The practical consequences are simple. You cannot choose your opponent, you cannot choose the map beyond banning the ones you refuse to play, and you cannot scope the lobby to a region or a skill band by hand. You also cannot browse for a server running a specific ruleset. If you want a specific map or a private arrangement, matchmaking is not the tool — co-op against AI is the mode where you and a friend control the setup.
+The practical consequences are simple. You cannot choose your opponent, you cannot choose the map beyond banning the ones you refuse to play, and you cannot scope the lobby to a region or a skill band by hand. If you want a specific map or a private arrangement, the 1v1 queue is not the tool — co-op against AI is the mode where you and a friend control the setup.
 
-The absence of a server browser is also why "how do I join my friend's server" is the wrong question for competitive play. There is no server list to join from. The 1.0 notes do mention improved dedicated server reliability and connection stability, which is about the backend holding up, not about exposing servers to players.
+That is also why "how do I join my friend's server" is the wrong question for competitive 1v1: that queue is a matchmaker, not a server list. The 1.0 notes do mention improved dedicated server reliability and connection stability, which is about the backend holding up, not about exposing servers to players.
 
 ## Dedicated servers, stability, and team-killing
 
@@ -72,9 +72,7 @@ For players coming back after a long break, the connection improvements are prob
 
 ## How to play with friends
 
-There is no lobby code system advertised and no server browser, so the route to playing together is the co-op mode rather than a manual join.
-
-The general flow in the Steam build is: both players own Silica, both launch the same version of the game, one player starts a co-op Strategy match against AI, and the other joins through the Steam friends interface. Because the game is Windows-only and Steam-only, there is no platform mismatch to troubleshoot and no account-linking step.
+The official material confirms that co-op Strategy against AI exists and is the intended way to play with friends, but it does not describe the exact join flow — invite menu, lobby screen, or matchmaking. This guide therefore does not invent a menu path. If the in-game flow is unclear, check the current build's menus rather than an older guide. Because the game is Windows-only and Steam-only, there is no platform mismatch to troubleshoot and no account-linking step.
 
 A few practical points:
 

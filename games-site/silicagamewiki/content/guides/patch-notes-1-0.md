@@ -41,7 +41,7 @@ This page organizes the official 1.0 changes by what they affect. It is not a nu
 
 ## Campaign: the Centauri story arrives
 
-The headline addition is the Centauri story campaign. Before 1.0, Silica was a sandbox of modes with no narrative spine. The campaign gives the game a structured single-player path for the first time.
+The headline addition is the Centauri story campaign. Before 1.0, the game had no story campaign. The campaign gives Silica a structured single-player path for the first time.
 
 The official announcement describes these pieces:
 
@@ -62,9 +62,9 @@ Competitive play gets its structure at 1.0. The update adds 1v1 matchmaking with
 
 1. **You choose your faction** before queueing, rather than being assigned one.
 2. **You can ban maps**, so the queue respects at least some map preferences.
-3. **There is no server browser.** Matches come from the matchmaker, not from a list of community servers.
+3. **The 1v1 queue is a matchmaker, not a server browser.** Matches come from the queue rather than from a list of community servers.
 
-That last point is the one that changes how the game feels. Before 1.0, finding a competitive match meant working with whatever server infrastructure existed. Now there is a queue, and the trade-off is that you give up the ability to pick a specific server, region, or opponent.
+That last point shapes how competitive play works at 1.0. The queue is the official competitive entry point, and the trade-off is that you give up the ability to pick a specific server, region, or opponent.
 
 The 1.0 notes also cover the infrastructure behind the queue: **improved dedicated server reliability** and **connection stability**. For a game that spent years in early access, backend reliability is not glamorous, but it is the difference between a queue that works and a queue that drops players mid-match.
 
@@ -88,7 +88,7 @@ A large share of the 1.0 changes are about giving players better control over ar
 
 **Formations.** Units can be arranged into formations instead of clumping into a blob. For a game where a commander is managing a front while an infantry player fights inside it, formation control is the difference between an army and a crowd.
 
-**Double-click to select.** Double-clicking a unit selects all units of the same type on screen. This is a standard RTS convention that Silica did not have before, and its absence was one of the most common complaints from strategy players.
+**Double-click to select.** Double-clicking a unit selects all units of the same type on screen. It is a standard RTS convention, and it is listed among the 1.0 additions.
 
 **Fire at ground and reverse.** Units can be ordered to fire at a position rather than a target, and vehicles can reverse instead of turning around. Both are small on paper and enormous in practice: reversing a tank out of an ambush without exposing its rear is the kind of move that decides fights.
 

@@ -32,7 +32,7 @@ Silica's 1.0 update added the first full story campaign, and it is a Centauri ca
 
 The campaign arrived with the 1.0 release on 2026-11-03, the update that took Silica out of Early Access after more than three years. It is a Centauri story, which means the army you command and the units you meet first are Centauri rather than Sol. The campaign is fully voiced, with a cinematic intro and in-mission dialogue, so the story is delivered while you are playing rather than in text between fights.
 
-The mode is listed alongside Strategy and Siege as one of the game's three core modes, and it is the only one built around a authored sequence of missions rather than a match. The official site notes that all three game modes can be played as an FPS, which includes the campaign. If you would rather fight on the ground than run the map, the campaign supports that.
+The campaign is one of several modes in the 1.0 release rather than a replacement for the multiplayer ones, and it is the only one built around an authored sequence of missions rather than a match. Mode names and mode lists have changed across Early Access — the 1.0 announcement presents its own set, and Arena is no longer among them — so older lists should not be treated as current. The official site describes Silica as a game you can play as an FPS, and the campaign runs on the same hybrid foundation as the rest of the game: you can fight on the ground and you can run the base. If you would rather fight on the ground than run the map, the campaign gives you that option.
 
 That combination is unusual for the genre and it is worth setting expectations correctly. Silica's campaign is not a scripted corridor shooter with an RTS minigame attached, and it is not a pure RTS campaign with a shooter mode bolted on. It is the same hybrid the multiplayer is built on, with a story wrapped around it.
 
@@ -58,13 +58,13 @@ One caution: the official material does not describe a mission-select menu that 
 
 The 1.0 update added the Centauri Jet Bike, and the campaign is where most players will meet it first. It is a fast, light Centauri unit, and it exists in the same broad category as the light vehicles in multiplayer: reach, speed, and the ability to be somewhere before the enemy expects it.
 
-In campaign missions the Jet Bike is usually a tool for tempo. It lets you cover ground, react to something the mission has just introduced, and pressure a position without committing your heavy units. The mistake is to treat it as a damage unit and drive it into a defended position, where its speed stops mattering.
+A reasonable way to use the Jet Bike in campaign missions is as a tempo tool: it lets you cover ground, react to something the mission has just introduced, and pressure a position without committing your heavy units. That is advice about how to get value from a fast unit, not an official statement about its stats. The mistake is to treat it as a damage unit and drive it into a defended position, where its speed stops mattering.
 
 The [Silica units and structures guide](/guides/units-and-structures) covers the wider unit roles, including the light-vehicle category the Jet Bike belongs to. It does not list Jet Bike stats, because the official material does not publish any.
 
 ## Commander or Infantry in the campaign
 
-The campaign supports both gameplay roles, and the choice changes the pace more than it changes the story. Playing as Commander puts you above the battlefield, deploying Harvesters, building structures, and producing the units the mission needs. Playing as Infantry puts you on the ground, where you can fight, drive vehicles, and command a squad of up to eight AI units.
+The official material does not break the campaign down role by role, so this guide will not invent a list of "Commander missions" and "Infantry missions". What it does say is that the campaign runs on the same hybrid foundation as the rest of the game. The practical rule is to read each mission's opening: if it gives you a base, expect to run the economy, and if it gives you a squad, expect to fight with it.
 
 For a first run, the Commander view is the more forgiving way to learn a mission's layout. You see the whole field, you can watch where the attacks come from, and you can pause your attention on the economy without a rifle in your face. The Infantry view is more immediate and more demanding, and it is a better second run once you know what a mission is going to do.
 

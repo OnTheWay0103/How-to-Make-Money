@@ -34,7 +34,7 @@ Silica is an FPS/RTS hybrid from developer Martin "Dram" Melichárek and publish
 
 The hybrid label is not marketing shorthand. In a single match one player is looking down at a battlefield, placing structures and ordering units, while the rest of the team is on the ground with a rifle, inside a vehicle, or behind a turret. Both layers feed each other. The Commander cannot win by production alone, and the Infantry cannot hold ground without a base behind them.
 
-The game ships with more than one way to play. There is the classic Strategy mode, the Siege mode, and the Centauri story campaign added in 1.0. Co-op Strategy against AI with a selectable difficulty is also available and was explicitly labelled work in progress when it arrived, and there is competitive 1v1 matchmaking with faction choice and map bans. Steam lists Single-player, Multi-player, PvP, Online PvP, Co-op, Online Co-op, Steam Workshop, and Family Sharing. If you are still choosing a side, the [Silica factions guide](/guides/factions-guide) covers what is officially known about each army.
+The game ships with more than one way to play, and the 1.0 announcement frames the release around several distinct modes rather than a single one. On the multiplayer side there is Strategy, Siege, and competitive 1v1 matchmaking with faction choice and map bans. Co-op Strategy against AI with a selectable difficulty is also available and was explicitly labelled work in progress when it arrived, and 1.0 added the Centauri story campaign. Mode terminology has shifted across Early Access — Arena, for example, is no longer among the modes named in the 1.0 material — so older mode lists should be treated with caution. Steam lists Single-player, Multi-player, PvP, Online PvP, Co-op, Online Co-op, Steam Workshop, and Family Sharing. If you are still choosing a side, the [Silica factions guide](/guides/factions-guide) covers what is officially known about each army.
 
 ## The two roles, and why the choice matters
 
@@ -42,13 +42,13 @@ The official site describes Silica as having two gameplay roles. The Commander s
 
 That split is the whole design. A Commander who never looks at what the ground team is doing will build the wrong army. An Infantry player who ignores the base will run out of reinforcements. The role you pick first should be the one you are willing to be bad at for a few matches, because both have their own vocabulary and neither is a tutorial mode for the other.
 
-A useful detail for new players: the official site says all three game modes can be played as an FPS. That means the campaign and the strategy modes are not locked away from the Infantry role. You can learn the shooting first and move to the map later.
+A useful detail for new players: the official site describes Silica as a game you can play as an FPS, and every mode runs on the same hybrid foundation rather than separating a shooter mode from an RTS mode. In practice that means you do not have to master the map layer before you can shoot; you can start with the first-person role and pick up the Commander view later. Treat the campaign as its own mission-designed experience rather than a rehearsal for competitive Strategy — it teaches the controls and the unit feel, but its pacing is scripted in a way a live match never is.
 
 ## The economy loop in plain terms
 
 Almost everything in Silica starts with one unit: the Harvester. The Commander deploys Harvesters onto silica crystal fields, and those fields are where the resource comes from. The planet is Baltarus, and the material being fought over is Balterium, drawn from the silica crystal fields the economy is built around.
 
-The loop is short. A Harvester gathers, the resource goes into your base, and the base turns it into structures and units. The refinery side of the base is where the gathered material is processed, and it is one of the first things a new Commander should understand, because a Harvester with nowhere to deliver is just an expensive vehicle sitting in the open.
+The loop is short. A Harvester gathers, the resource goes into your base, and the base turns it into structures and units. The refinery side of the base is where Harvesters deliver, and it is one of the first things a new Commander should understand, because a Harvester with nowhere to deliver is just an expensive vehicle sitting in the open.
 
 Two official changes make this loop more forgiving than it used to be. The 2026-09-10 update added the Repair Rig and the Repair Truck, so damaged vehicles no longer have to be written off automatically. The same update lets you sell structures, which means a badly placed building is a mistake you can recover from instead of a permanent tax. Neither of those removes the need to plan, but both shorten the punishment for a bad first attempt.
 
@@ -66,7 +66,7 @@ The practical rule is simple: before you place anything, check that the link lin
 
 Tech in Silica is team-based. The tier comes from a single research structure, the Research Facility or the Quantum Cortex depending on which human army you are on. When that structure is destroyed, the whole team drops back to tier 0. When it is rebuilt, the tier comes back.
 
-This is the most important teamwork rule in the game, and it is the one beginners break most often. Losing the tech building is not a personal setback for the Commander. It is a team-wide reset that can take away units and options from every player at once, including the Infantry who never touched the build menu. That makes the research structure a priority target for the enemy and a priority defence for you. If you are playing Infantry and you see the tech building under attack, that fight is yours.
+This is one of the most important teamwork rules in the game, and it is one beginners break often. Losing the tech building is not a personal setback for the Commander. It is a team-wide reset that can take away units and options from every player at once, including the Infantry who never touched the build menu. That makes the research structure a priority target for the enemy and a priority defence for you. If you are playing Infantry and you see the tech building under attack, that fight is yours.
 
 ## What to prioritise in your first match
 

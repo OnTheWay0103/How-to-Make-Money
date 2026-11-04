@@ -2153,6 +2153,24 @@
       "qa": "QA quick PASS. 商店评分与清洁装饰（新过线重点站）. Report: .agent/qa-expand-shiftatmidnightwiki-2026-10-26.md",
       "issues": [],
       "lessons": ""
+    },
+    {
+      "game": "Silica",
+      "date": "2026-11-04",
+      "genre": "FPS/RTS hybrid",
+      "template": "templates/wiki-base via new-site.mjs",
+      "mode": "new",
+      "guidesAdded": 8,
+      "guides": 8,
+      "deployed": true,
+      "pipeline": "new-site.mjs (GA4 auto) → 8 guides × 3 parallel agents → lint 0 ERROR → seo-check local/live exit 0 → pnpm build → commit+push → deploy-wiki-site.sh → live content verify (8 guides in sitemap)",
+      "qa": "QA quick — see .agent/qa-report.md",
+      "issues": [
+        "Adsterra zones empty: human must fill the two ad columns in 飞书「站点台账(人工)」 (not invented, not hand-edited)",
+        "new-site.mjs inserts developer names with apostrophes into single-quoted TS strings in lib/schema.ts — build would fail; fixed with double quotes",
+        "template lacks pnpm-workspace.yaml allowBuilds for unrs-resolver; copied from a live site before pnpm install"
+      ],
+      "lessons": "Silica brand word is polluted (silica gel/sand/health); all titles carry Silica game/RTS qualifiers. Fandom unreachable from this host, so only official Steam/site sources were used."
     }
   ],
   "knownIssues": [

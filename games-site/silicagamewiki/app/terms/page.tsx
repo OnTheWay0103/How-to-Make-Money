@@ -20,13 +20,13 @@ export default function TermsPage() {
       <h2>2. Description of Service</h2>
       <p>
         Silica Wiki is an unofficial fan-made guide and wiki website for the video game &quot;Silica.&quot; We provide game
-        guides, tips, strategies, and related information. We are not affiliated with, endorsed by, or connected to Martin 'Dram' Melichárek or
+        guides, tips, strategies, and related information. We are not affiliated with, endorsed by, or connected to Martin &apos;Dram&apos; Melichárek or
         Bohemia Interactive.
       </p>
 
       <h2>3. Intellectual Property</h2>
       <p>
-        All game-related names, images, trademarks, and content are the property of their respective owners (Martin 'Dram' Melichárek / Bohemia Interactive). Our original guide content, articles, and website design are protected by copyright. You may not
+        All game-related names, images, trademarks, and content are the property of their respective owners (Martin &apos;Dram&apos; Melichárek / Bohemia Interactive). Our original guide content, articles, and website design are protected by copyright. You may not
         reproduce, distribute, or create derivative works from our content without permission.
       </p>
 

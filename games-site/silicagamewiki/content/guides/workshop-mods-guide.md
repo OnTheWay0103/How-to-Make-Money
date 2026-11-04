@@ -60,7 +60,7 @@ Everything happens through the Steam client. The flow is standard across Steam W
 
 A few practical notes. The Workshop tab only appears for games that support it, and Silica's support arrived with 1.0, so an old installation that has not updated may not show it. If the tab is missing, verify that you are on the current build before troubleshooting anything else.
 
-Download size varies by scenario, and the 48 GB storage requirement on the store page does not include Workshop items. Leave headroom on the drive.
+Download size varies by scenario. The 48 GB figure on the store page is the base storage requirement; whether that figure already accounts for Workshop downloads is not stated, so leave headroom on the drive.
 
 ## How to unsubscribe and clean up
 

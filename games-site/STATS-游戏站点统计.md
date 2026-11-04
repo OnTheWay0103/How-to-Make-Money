@@ -65,6 +65,7 @@
 | 54 | 🆕 casualtiesunknownwiki | ❓ | 7 | casualtiesunknownwiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 | 55 | 🆕 sulfurwiki | ❓ | 8 | sulfurwiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 | 56 | 🆕 laceysflashgameswiki | ❓ | 6 | laceysflashgameswiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
+| 57 | 🆕 silicagamewiki | ❓ | 8 | silicagamewiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 <!-- AUTO-END:overview-table -->
 
 ---
@@ -154,11 +155,11 @@
 <!-- AUTO-START:summary -->
 | 指标 | 数值 |
 |------|:--:|
-| **总站点数** | 56 |
-| **总攻略数** | 1195 |
-| **Vercel 部署** | 56/56 ✅ |
-| **GA4 已配置** | 56/56 |
-| **GSC 文件部署** | 56/56 ✅（账户级令牌，所有站共用同一文件） |
+| **总站点数** | 57 |
+| **总攻略数** | 1203 |
+| **Vercel 部署** | 57/57 ✅ |
+| **GA4 已配置** | 57/57 |
+| **GSC 文件部署** | 57/57 ✅（账户级令牌，所有站共用同一文件） |
 <!-- AUTO-END:summary -->
 
 | **Dashboard 注册** | 39/41（anomalypresidentwiki 本次已加入，PENDING；⚠️ doloctownwiki/sovereigntowerwiki 未注册 dashboard——预存在缺口，待主 Agent 补）；PENDING 待 GA4 Property 后补 propertyId：bombananawiki/crimsonmoonwiki/welcomeelderfieldwiki/fallentearwiki/anomalypresidentwiki |

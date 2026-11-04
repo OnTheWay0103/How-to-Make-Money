@@ -21,7 +21,7 @@ export default function Footer() {
         <div className="flex flex-col items-center gap-4">
           {/* Copyright */}
           <p className="text-sm text-gray-500 text-center">
-            &copy; 2026 Silica Wiki. Unofficial fan wiki. Silica is a trademark of Martin 'Dram' Melichárek / Bohemia Interactive.
+            &copy; 2026 Silica Wiki. Unofficial fan wiki. Silica is a trademark of Martin &apos;Dram&apos; Melichárek / Bohemia Interactive.
           </p>
 
           {/* Nav Links */}
