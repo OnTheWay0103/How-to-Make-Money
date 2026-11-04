@@ -87,7 +87,7 @@
 |---|---|
 | `airframe ultra light titanium` | **已确认为 JINS 眼镜产品线**（us.jins.com 等零售页），与游戏无关 —— 必须从词表剔除 |
 | `airframe ultra codes` | Suggest 返回 0 条，无需求。官方确有「beta 参与者兑换码系统」（O4），但那是定向发码、不是公开码池，写成 codes 页属骗点击 |
-| `airframe ultra tier list`（独立页） | Suggest 0 条；机型排行并入 `airframes-guide`，武器排行并入 `weapons-and-combat`，避免自噬 |
+| `airframe ultra tier list`（独立页） | Suggest 0 条；**不按 tier list 关键词做页**。模板自带的 `/tier-list` 路由保留（导航完整性），内容只写「先练什么」的编辑优先级、并标注 non-datamined，不追 `tier list` 意图；机型数据并入 `airframes-guide`，武器并入 `weapons-and-combat`，避免自噬 |
 | `airframe ultra game engine` | **无任何官方来源**提到引擎；模型记忆不可作依据 → 不写 |
 | `airframe ultra ost` / `airframe ultra music`（独立页） | 官方只在 O14 里提过「James 做了音乐」，无曲目表、无 OST 发行信息，撑不起 1,200 词 → 暂不做，等官方 OST 公告 |
 | `airframe ultra reddit` / `airframe ultra discord` | 导航型意图，不建页；Discord 链接并入 `demo-and-playtest` 与 `multiplayer-guide` |
