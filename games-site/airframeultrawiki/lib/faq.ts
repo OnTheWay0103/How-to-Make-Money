@@ -15,7 +15,7 @@ export const FAQ_ITEMS: FaqItem[] = [
   {
     question: 'When did Airframe Ultra come out?',
     answer:
-      'Airframe Ultra released on November 5, 2026. The date is listed on the Steam store page and was repeated in the official October devlog.',
+      'Airframe Ultra released on November 5, 2026, according to the Steam store page.',
   },
   {
     question: 'How much does Airframe Ultra cost?',
@@ -35,7 +35,7 @@ export const FAQ_ITEMS: FaqItem[] = [
   {
     question: 'Is there an Airframe Ultra demo?',
     answer:
-      'Yes. The demo is a separate free Steam app (appid 3434860) that went live in January 2025. It is distinct from the closed beta, which used invite codes.',
+      'Yes. The demo is a separate free Steam app (appid 3434860) that went live in January 2025. Official posts treated downloading the demo as the way into the open beta playtest — no sign-up or invite code was mentioned.',
   },
   {
     question: 'Does Airframe Ultra support crossplay?',

@@ -157,7 +157,9 @@ Set Max Lives to High, which is 20, if your group is new. [Official] Longer roun
 | 5 | Decide on cops | It is a straight toggle [Official] |
 | 6 | Vote the map between races | The board decides the next track [Official] |
 
-A gamepad is recommended by the developers, and full controller support is listed. [Official] For split-screen, that recommendation matters more, not less.
+Two practical points sit outside that official list. [Editorial] First, explain the Circuit rule before the first race: leading the points table across three races does not win the night if nobody in your group has won one. Second, settle the rules while the room is private — once strangers fill a public lobby, the host has far less room to change settings between races without emptying the room.
+
+A gamepad is recommended by the developers, and full controller support is listed. [Official] For split-screen, that recommendation matters more, not less: sharing one screen while steering with a keyboard is the least comfortable way to play this game.
 
 ## FAQ
 

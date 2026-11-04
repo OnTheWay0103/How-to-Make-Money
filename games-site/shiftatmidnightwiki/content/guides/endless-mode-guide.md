@@ -161,7 +161,7 @@ If you hit a bug, the most useful reports include platform (Steam vs Xbox), play
 | Cost of the Q4 update | Free |
 | New content confirmed | Customers, weapons, traps, monsters |
 | Playable solo? | Yes, like the base game |
-| Access method for beta | Not clearly documented — check Steam announcements |
+| Access method for beta | Complete Story Mode once (official pre-launch announcement) |
 | Score/leaderboard systems | Unconfirmed |
 
 Endless Mode is shaping up to be the long-term home for Shift At Midnight's core loop — a place where the 13-shift story's lessons get put to the test indefinitely. Keep an eye on the official announcements around Q4 2026 for the full details, and practice your screening routine in the meantime.

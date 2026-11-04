@@ -18,12 +18,12 @@ const PRIORITY_TIERS: { tier: string; items: string[]; note: string }[] = [
   {
     tier: 'A',
     items: ['One melee weapon', 'One ranged backup'],
-    note: 'The store page lists pipes, chains, baseball bats and plasma torches for melee, plus guns for ranged work. Editorial: commit to one of each rather than spreading your early purchases across every category.',
+    note: 'Official open-beta notes list melee weapons as Bat, Pipe, Machete and Crowbar, with Blaster, Shotgun, SMG and Rebar Gun as ranged options and Chain among the special weapons. Editorial: commit to one of each rather than spreading your early purchases across every category.',
   },
   {
     tier: 'B',
     items: ['On-foot brawling', 'Bike and rider health'],
-    note: 'The store page confirms the bike and the rider take damage separately, so being knocked off is a state you have to plan for. Editorial: practise the on-foot phase once racing feels stable.',
+    note: 'Hands-on previews report that the bike and the rider have separate health, so being knocked off is a state you have to plan for. Editorial: practise the on-foot phase once racing feels stable.',
   },
   {
     tier: 'C',
