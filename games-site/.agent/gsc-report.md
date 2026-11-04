@@ -2,7 +2,7 @@
 
 - 数据窗口：2026-10-06 → 2026-11-02（28 天）
 - 对照窗口：2026-09-08 → 2026-10-05（28 天）
-- 拉取时间：2026-11-04T05:36:07.364Z
+- 拉取时间：2026-11-04T10:58:07.309Z
 - 数据来自 GSC API，未估算；`—` = 该窗口没有数据或没有权限，不是 0。
 
 | 站点 | 状态 | 曝光 | 点击 | CTR | 平均排名 | 曝光环比 |
@@ -52,33 +52,23 @@
 | blinddescentwiki.vercel.app | ok | 47 | 5 | 10.64% | 15.8 | — |
 | cozygamerestorationwiki.vercel.app | ok | 47 | 1 | 2.13% | 9.9 | — |
 | dressmakerwiki.vercel.app | ok | 10 | 0 | 0.00% | 7.8 | — |
-| anomalypresidentwiki.vercel.app | forbidden | — | — | — | — | — |
-| bombananawiki.vercel.app | forbidden | — | — | — | — | — |
+| anomalypresidentwiki.vercel.app | no-data | — | — | — | — | — |
+| bombananawiki.vercel.app | no-data | — | — | — | — | — |
 | casualtiesunknownwiki.vercel.app | no-data | — | — | — | — | — |
-| crimsonmoonwiki.vercel.app | forbidden | — | — | — | — | — |
-| doloctownwiki.vercel.app | forbidden | — | — | — | — | — |
-| fallentearwiki.vercel.app | forbidden | — | — | — | — | — |
+| crimsonmoonwiki.vercel.app | no-data | — | — | — | — | — |
+| doloctownwiki.vercel.app | no-data | — | — | — | — | — |
+| fallentearwiki.vercel.app | no-data | — | — | — | — | — |
 | laceysflashgameswiki.vercel.app | no-data | — | — | — | — | — |
-| silverpineswiki.vercel.app | forbidden | — | — | — | — | — |
-| sovereigntowerwiki.vercel.app | forbidden | — | — | — | — | — |
+| silverpineswiki.vercel.app | no-data | — | — | — | — | — |
+| sovereigntowerwiki.vercel.app | no-data | — | — | — | — | — |
 | sulfurwiki.vercel.app | no-data | — | — | — | — | — |
-| welcomeelderfieldwiki.vercel.app | forbidden | — | — | — | — | — |
+| welcomeelderfieldwiki.vercel.app | no-data | — | — | — | — | — |
 
-合计：ok 45 / no-data 3 / forbidden 8 / error 0
+合计：ok 45 / no-data 11 / forbidden 0 / error 0
 
 ## 无权限的站
 
-GSC 返回 403：这个 Google 账号不是该属性的用户 —— 后台没建这个属性，或建在了别的账号下。
-2026-11-04 排查 8 个 8–9 月老站的结论是**前者**：用户确认是同一个账号，验证文件 56 站同名同文件，当年很可能只部署了文件、后台没建属性。
-
-- anomalypresidentwiki.vercel.app
-- bombananawiki.vercel.app
-- crimsonmoonwiki.vercel.app
-- doloctownwiki.vercel.app
-- fallentearwiki.vercel.app
-- silverpineswiki.vercel.app
-- sovereigntowerwiki.vercel.app
-- welcomeelderfieldwiki.vercel.app
+无。
 
 ## 出错的站
 
