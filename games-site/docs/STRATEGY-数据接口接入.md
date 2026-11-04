@@ -267,16 +267,24 @@ GA4 ──(landingPage, sessions, engagementRate,      │
 4. 凭据 → 创建凭据 → OAuth 客户端 ID → 类型 **桌面应用** → 下载 JSON → 存 `~/.config/google/gsc-oauth-client.json`（`chmod 600`）
 5. `node scripts/gsc-auth.mjs` → 浏览器授权 → 自动写 `~/.config/google/gsc-oauth.json`（600）
 
+> ⚠️ **第 4 步的坑（2026-11-04 实际踩到）**：控制台默认停在「Web 应用」，选错的话 JSON 顶层键是 `web` 而不是 `installed`，且不带 `redirect_uris`。本流程用本机回环 `http://127.0.0.1:8765/oauth2callback` 接回调，**只有「桌面应用」类型允许免登记重定向 URI**。`gsc-auth.mjs --check` 会直接点出类型并给出重建步骤。
+>
+> ⚠️ **品牌信息页的网址只填一个**（2026-11-04 用户问）：品牌信息里的「应用首页 / 隐私政策 / 服务条款」是给同意屏展示用的，**与能读几个 GSC 属性无关**——权限只取决于授权账号拥有哪些属性。且 `vercel.app` 在 Public Suffix List 的 **PRIVATE 段**（第 16327 行），`witchspirewiki.vercel.app` 本身就是顶级私有域，所以 55 个站各算独立域名，但**只需要填链接里实际用到的那个**（首页/隐私/条款全用同一个站，已获授权的网域就 1 条）。
+
 > ⚠️ **7 天陷阱（MUST 处理）**：OAuth 应用停留在「测试」状态时，refresh token **7 天后过期**，自动化会每周静默失效 —— 正是本项目最忌讳的「规则悄悄不执行」。所以第 3 步 MUST 做：点「发布应用」转成「生产」状态，未验证也可以（用户数 <100 时只是多一个「未验证应用」警告页），但 token 不再 7 天过期。
 > `gsc-auth.mjs --status` 刷新失败时 MUST 明确报 `invalid_grant` 并提示重新授权，MUST NOT 静默返回空数据（对应第七节「取不到数据输出不可判定」）。
 
 #### 6.3 批 1（能换钱的，先做）
 
-1. `scripts/lib/gsc.mjs` — OAuth token 读取 / 刷新 / 缓存、`searchanalytics.query` 封装、401 与 429 分类报错
-2. `scripts/gsc-auth.mjs` — 授权流程 + `--status` 列站点数，与飞书人工表 `GSC=是` 的行数对账
+1. `scripts/lib/gsc.mjs` — OAuth token 读取 / 刷新 / 缓存、`searchanalytics.query` 封装、401 与 429 分类报错 — ✅ 2026-11-04
+2. `scripts/gsc-auth.mjs` — 授权流程 + `--status` 与飞书人工表 `GSC=是` 的行数对账 — ✅ 2026-11-04（对账已升级为**逐站点名**，不只是比总数）
 3. `scripts/gsc-pull.mjs` — 拉 query×page×date（28 天窗口 + 前 28 天对照），写 `.agent/gsc-report.md` 与 `.agent/gsc-raw.json`
 4. `scripts/gsc-gaps.mjs` — 「有曝光、站内没有对应页」的词 → 选题清单
 5. `scripts/gsc-weak-pages.mjs` — 「有排名、CTR 偏低」的页 → 改标题清单
+
+> **批 1 的 weak-pages 只用 GSC 的 CTR 口径**（自参照：同位置桶内中位数 × 0.5）。§4.2 里「GSC × GA4 参与率联合判定」需要 GA4 落地页维度，留到批 2，届时覆盖 `{slug}-weak-pages.md`。报告头 MUST 写明当前用的是哪套口径，MUST NOT 假装做了联合判定。
+>
+> **登录态与批 1 的关系**：`gsc-pull` 默认全量跑 56 站，其中无权限的站标 `forbidden` 后继续，MUST NOT 中断整批 —— 缺的站等补建属性后自然进来，不阻塞分析。
 
 #### 6.4 批 2（省人工 + 检查点，跑一周看批 1 的采纳率再决定）
 
@@ -299,7 +307,13 @@ GA4 ──(landingPage, sessions, engagementRate,      │
 
 #### 6.7 验收
 
-- `gsc-auth.mjs --status` 列出的站点数 = 飞书人工表 `GSC=是` 的行数（当前 **55**）；不等就停下查是哪几个站不在同一账号下（2026-11-03 实测 55 行 GSC 列全为「是」）
+- `gsc-auth.mjs --status` 列出的站点数 = 飞书人工表 `GSC=是` 的行数；不等就停下查是哪几个站不在同一账号下
+  - **2026-11-04 实测：49 个属性 vs 台账 56 行 `GSC=是`，对得上 48 行，缺 8 个老站**
+    （`doloctown` / `sovereigntower` / `crimsonmoon` / `welcomeelderfield` / `fallentear` / `bombanana` / `anomalypresident` / `silverpines`，上线日 8/22–9/16）
+  - 另有 1 个不属于本项目的属性 `the-midterm-ledger.vercel.app`（忽略）
+  - **用户确认这 8 个站当年是同一个 Google 账号** → 最可能的原因是「只部署了验证文件、后台没建属性」：`STATS-游戏站点统计.md:131`（2026-09-16）当时就写明「实际 GSC **后台**验证状态仍无法从代码确认，建议登录 GSC 逐站检查」。验证文件 56 站同名同文件（`google12f8715471cef7b7.html`），文件在位 ≠ 属性存在
+  - 处置：在当前账号重加这 8 个 URL 前缀属性即可（文件已在线，秒验证）；**已决定先放过，不阻塞批 1**
+  - **规则闭环**：`GSC` 列的「是」从今以后 MUST 以 `gsc-auth.mjs --status` 的逐站对账为准，MUST NOT 再用「验证文件已部署」当依据
 - 抽 `aincradwiki` 一站，`gsc-pull` 的曝光 / 点击与 GSC 后台「效果」报告同区间一致（对到个位数以内）
 - `gsc-gaps` 抽 5 条人工判断，≥3 条是「确实该写」
 
@@ -327,7 +341,7 @@ GA4 ──(landingPage, sessions, engagementRate,      │
 | 1 | 止损条件 B 的阈值 | 用户 | ✅ 2026-11-03 定：广告位上线 ≥ 60 天 + 累计营收 = 0 |
 | 2 | GSC 走 OAuth refresh token 是否可以接受 | 用户 | ✅ 2026-11-03 定：走 Desktop OAuth + refresh token（服务账号要给 55 个属性逐个加人，不可持续） |
 | 3 | URL Inspection API 的每日配额（用于 D+30 收录率盘点） | 接之前查官方文档 | 待定 —— 批 2 才需要，届时用「28 天有曝光 = 已收录」兜底 |
-| 4 | 55 个 GSC 属性是否都在同一个 Google 账号下 | 用户 | 待验证 —— `gsc-auth.mjs --status` 列出的站点数对得上就是同一个账号 |
+| 4 | 55 个 GSC 属性是否都在同一个 Google 账号下 | 用户 | ⚠️ 2026-11-04 验证：**不是**。49 个属性 / 对上台账 48 行，8 个老站缺失（详见 6.7）。用户确认当年用同一账号，最可能是「只部署验证文件、没建属性」。已决定先放过，补建后 `--status` 应显示 56/56 |
 
 > 2026-11-30 复盘时用真实数据复核两个数字：**60 天**够不够（届时最早一批广告位已挂 65 天，
 > 能看到条件 B 第一次触发的实际情况）、**累计营收 = 0** 是否要改成「累计营收 < 回本线」。
