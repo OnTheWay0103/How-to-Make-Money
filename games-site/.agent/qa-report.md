@@ -3352,3 +3352,129 @@ QA「有条件 PASS」的 8 项 🟡 与 4 项 🟢 已全部处理，commit `6d
 | 额外 | about/terms/footer 的 `'Dram'` 改 `&apos;`，`eslint` exit 0 |
 
 复验：`pnpm build` exit 0；`eslint` exit 0；`seo-check --live` exit 0（ERROR 0 / WARN 11，均为既定 canonical 与长度口径）；线上正文已确认更新（aircraft / 1v1 queue 两句）。广告位仍为人工任务。
+
+## QA Report — 2026-11-05（QA quick：airframeultrawiki 新站 + shiftatmidnight 扩充）
+
+### 执行摘要
+- 模式：quick（仅审本轮变更）
+- 范围：`airframeultrawiki` 7 篇 guide + `app/page.tsx` + `app/faq/page.tsx` + `app/tier-list/page.tsx` + `lib/faq.ts`；`shiftatmidnightwiki` 新页 `after-night-13-guide.md` 与改动页 `endless-mode-guide.md`
+- 结果：`airframeultrawiki` **🔴 3 / 🟡 8 → FAIL**；`shiftatmidnightwiki` **🔴 0 / 🟡 5 → 有条件 PASS**
+- 基建（本轮未跑 build、未部署，按指令只审不改）：`node scripts/seo-check.mjs --site airframeultrawiki` **exit 0，ERROR 0 / WARN 2**（multiplayer 1197 词、静态页 canonical）；`node scripts/check-site-residue.mjs airframeultrawiki` **exit 0，无模板残留**；`node scripts/lint-guides.mjs airframeultrawiki` **exit 0，7/7 通过**；`node scripts/check-ad-slots.mjs airframeultrawiki` 报 `global/SocialBar` 与 `guide/NativeBanner` 均无广告 ID（新站人工待填，按既有口径记 🟡）。线上仍为 scaffold commit `2e032b6`，本轮 guide/FAQ/tier-list 均未部署，**线上不可复核**。
+
+---
+
+### A. airframeultrawiki（新站，7 篇 + 3 个 app 页 + FAQ）
+
+#### 🔴 阻断（3 项）
+
+| # | 文件:行 | 问题 | 证据 | 修复建议 |
+|---|---|---|---|---|
+| 1 | `lib/faq.ts:38` | FAQ 写 "It is distinct from the **closed beta, which used invite codes**"，凭空造出「封闭测试 + 邀请码」 | 官方口径是 **open beta**：O7「下载 demo 即参加 open beta，无需报名」；`content/guides/demo-and-playtest.md:91` 亦写 "there was no key, no queue and no application form"；全部 19 条官方来源无任何 closed beta / invite code。该 FAQ 同时出现在首页与 `/faq` | 改为「与 2026 年 open beta / 后续 playtest 波次不同：当时通过下载 demo 或商店页 playtest 按钮进入，无邀请码」，并引用 O7/O9 |
+| 2 | `app/tier-list/page.tsx:21` | "The **store page** lists **pipes, chains, baseball bats and plasma torches** for melee" — 武器清单与来源均错 | Steam 商店页（O1）分类表**没有武器清单**；官方武器表（O5）近战是 Bat / Pipe / Machete / Crowbar，Chain 属 special；**plasma torches 在任何来源中都不存在**（E1 只有 "plasma cannon"，且属 long-range） | 改为 O5 清单：近战 Bat / Pipe / Machete / Crowbar，特殊 Chain / Traffic Sign / Sledgehammer / Chainsaw / Laser Ranged；删除 plasma torches，来源改标 O5 而非 store page |
+| 3 | `app/tier-list/page.tsx:26` | "The **store page confirms** the bike and the rider take damage separately" — 把 Editorial 观察写成官方商店页确认 | 车/骑手两条血条只出现在 E1（GameGrin 试玩，sources 明确要求标 `[Editorial]`），O1 商店页无此内容；同站 3 篇 guide 均正确标 `[Editorial]` | 改为 "Hands-on reports describe separate bike and rider health bars [Editorial]"，并保留「被打下车要提前规划」的编辑判断 |
+
+> 另注（与 #2/#3 同源）：`app/tier-list/page.tsx` 这个页面本身与矩阵冲突——`keyword-results/airframeultra-matrix.md:90` 明确写 `airframe ultra tier list（独立页）` **不做**（Suggest 0 条，排行并入 `airframes-guide` / `weapons-and-combat`）。若保留该路由，MUST 补进矩阵并写独立搜索意图；否则应移除页面内容，避免「为完整性建页」。
+
+#### 🟡 警告（8 项）
+
+| # | 文件:行 | 问题 | 证据 | 修复建议 |
+|---|---|---|---|---|
+| 1 | `content/guides/multiplayer-guide.md`（正文 1,197 词） | 低于项目单篇 ≥1,200 词口径，也低于矩阵目标 1,300 | `seo-check` P-WORDS；矩阵第 59 行目标 1,300 | 补一段有来源的内容（如 O13 的四组匹配结构、O7 房主设置的实际影响），≈50–100 词 |
+| 2 | `content/guides/weapons-and-combat.md:74-76` | 武器三类表的 "What the family is for" 整列标 `[Official]`，但 "no ammunition"、"around corners"、"their own timing quirks" 是编辑推断 | O5 只给武器清单；O6 只给 Sledgehammer 手感 | 清单保留 `[Official]`，功能描述列改 `[Editorial]` |
+| 3 | `content/guides/weapons-and-combat.md:148` | "Holding a special weapon too long … get you killed while you learn them. `[Official]`" — 这是玩法建议，不是官方内容 | 来源表无对应句 | 改 `[Editorial]` 或删除标签 |
+| 4 | `content/guides/multiplayer-guide.md:108-112` | "Higher lives means longer, more forgiving sessions `[Official]`" 是推断；"the **only** numeric values in the whole multiplayer system that have been published" 是绝对断言，且同页 Circuit=3 局即数字 | O7 只给 Low 5 / Med 10 / High 20 档位 | 推断句改 `[Editorial]`；"only numeric values" 删去或限定为「房主规则里唯一公布的数字档位」 |
+| 5 | `content/guides/airframes-guide.md:61、153-154` | "ships with **four** bikes" / "How many airframes? **Four**" 把 Beta 4 的四台当成 1.0 全部机型 | O6 仅给 Beta 4 四台的使用率，O9 又提到 bike building；官方未声明 1.0 只有四台 | 改为 "the four officially tracked airframes" / "官方公布数据的四台"，不排除后续机型 |
+| 6 | `content/guides/airframes-guide.md:78`、`weapons-and-combat.md:78` | "The 1.0 build went through a balance pass" / "a balance pass happened between the last beta and launch" 标 `[Official]` | O3 摘要只写更新节奏与 polish/bugfix；O13 只说「先做完内容再做平衡」，来源表没有「1.0 已做平衡 pass」的原句 | 引用原文或在句尾改 `[Unconfirmed]`；不要用「平衡 pass」当确定事实 |
+| 7 | `content/guides/release-price-platforms.md:92`、`lib/faq.ts:18` | "October 30 devlog … 把发售日当作既成事实" / FAQ "date … was repeated in the official October devlog" | 来源表 O3 的「能支撑的事实」不含发售日；可核验的发售日公告是 O10（2026-09-06）与 O1 | 改引 O10「Airframe Ultra Releasing November 5th」；O3 不再承担日期证据 |
+| 8 | 4 篇 guide 的 sources 数组 | 把本站页面自身 URL 当来源（`multiplayer-guide.md:58-61`、`release-price-platforms.md:62-66`、`demo-and-playtest.md:53-57`、`system-requirements.md:46-50`） | 自引不构成独立来源；虽然有 ≥2 官方来源兜底，不影响门槛，但会虚增来源数 | 保留 `[Editorial]` 说明，但删除自引 URL 或改注「本站编辑说明，不计入来源数」 |
+
+#### 🟢 已核通过（附证据）
+
+- **机型使用率配对正确**：`airframes-guide.md:67-70、160` 与 O6 原文一致 —— Bluntnose 51.4% / Hopper 19.4% / Vector 18.1% / Cruiser 11.2%，四行无错配；"over 60%" 对应 O5 的 Bluntnose，未张冠李戴。
+- **价格与折扣有 O3 支持**：`$12.99`、`25% off 前 14 天`、`$9.74` 在 `release-price-platforms.md:98` 与 O3 原文逐字一致；Steam `price_overview: null` 的处理也写清楚了（`release-price-platforms.md:94`）。
+- **demo 与 beta 的区分正确**：`demo-and-playtest.md` 全篇把 demo 独立 appid `3434860`（2025-01-16）与 open beta / Beta 5 playtest 分开；"download the demo was the way in" 与 O7 一致。**唯 FAQ #1 的 closed beta 说法是例外**。
+- **未搬运 airframeultra.wiki 数值**：全站无该站数值/排行；机型页只写官方使用率与调整史，符合 sources 红线。
+- **未出现禁写项**：无 Steam Workshop / mod 支持 / 游戏引擎 / 最大联机人数 / 跨平台结论 / Epic·GOG / bot 对局 / 公开 codes；跨平台与人数均写 `[Unconfirmed]`（`multiplayer-guide.md:137-139`）。
+- **站内链接与 related**：7 篇的 `related` 均为块状数组；全部 `/guides/<slug>` 目标存在，无死链。`app/tier-list/page.tsx` 的 `/contact` 路由存在。
+- **模板残留**：`check-site-residue.mjs` exit 0，无他站游戏名/描述/发行商残留；无 Hugo shortcode。
+- **frontmatter 规格**：7 篇 title 48–58 字符、description 141–160 字符，均在口径内；H1 各 1 个；`seo-check` 仅 2 条 WARN（其中 canonical 属既定不处理项）。
+- **页型与首批量**：7 篇覆盖 beginner / weapons-combat / airframes / multiplayer / 系统配置 / 发售 FAQ / demo FAQ；总词数 **8,916**（≥8,000）。
+
+#### 页型 + 词数表（seo-check 同口径）
+
+| 页 | 页型 | 词数 | 矩阵目标 | 问题式 H2 | 表格 |
+|---|---|---:|---:|---:|---:|
+| `beginner-guide` | beginner | 1,234 | 1,400 | 0 | 2 |
+| `weapons-and-combat` | boss-or-mechanic | 1,240 | 1,500 | 0 | 3 |
+| `airframes-guide` | nav | 1,219 | 1,400 | 0 | 3 |
+| `multiplayer-guide` | faq | **1,197** | 1,300 | 0 | 4 |
+| `system-requirements` | faq | 1,288 | 1,200 | 1 | 1 |
+| `release-price-platforms` | faq | 1,323 | 1,300 | 1 | 2 |
+| `demo-and-playtest` | faq | 1,415 | 1,200 | 3 | 1 |
+
+> 除 `multiplayer-guide` 外均过 1,200 线；4 篇低于矩阵目标词数（矩阵目标是规划值，不单独阻断）。
+
+**判定：FAIL** —— 3 项 🔴（FAQ 的 closed beta + tier-list 的 plasma torches + 把 E1 血条写成商店页确认）必须修完并重新 QA 后才能提交/部署；🟡 建议同批处理。
+
+---
+
+### B. shiftatmidnightwiki（扩充：after-night-13-guide + endless-mode-guide 改动）
+
+#### 🟡 警告（5 项）
+
+| # | 文件:行 | 问题 | 证据 | 修复建议 |
+|---|---|---|---|---|
+| 1 | `content/guides/endless-mode-guide.md:164` | Summary 表仍写 "Access method for beta \| **Not clearly documented** — check Steam announcements"，与同页 `:104`（已改为官方「Complete Story Mode once」）和新页直接矛盾 | `.agent/expand-shiftatmidnightwiki-2026-11-05.md` §5 只记录改了 FAQ/正文/sources，漏了 Summary 表 | 把 `:164` 改为「Complete Story Mode once（官方公告）」，与 `:104` 一致 |
+| 2 | `content/guides/after-night-13-guide.md:95` | 「Q4 2026 免费大更新 + new customers, weapons, traps, monsters」标 `[Official]`，但本页 sources 里 Q4 只出现在 Community 条（`:49`） | 官方 URL 实际存在：`content/guides/patch-notes-history.md:18-21`（store news 1839041357027013, 2026-07-23）记录了 network branch / Endless beta / Q4 roadmap，但新页没有引用 | 把该官方 URL 加进 `after-night-13-guide.md` 的 sources 并保留 `[Official]`；或降为 `[Community]` |
+| 3 | `content/guides/after-night-13-guide.md:77、122、126、189` | 宠物进入 Endless 的条件（True Ending / Grave Decision 进、Empty Home 不进）标 `[Community]`，但 sources 两条 Community（`:45-54`）都没有宠物内容，也没有可点追溯链接（`:59` 只写「多站交叉核对」） | Profile 06 要求社区说法有追溯链接；本项目红线是「单源不得写成确定说法」。且与 `pets-guide.md:130-134`「Endless 里的宠物是商店买的清洁帮手，没有 $250 检查、没有 vet scene」口径不一致 | 补 2–3 条可点社区 URL；补不到就降为 `[Unconfirmed]`；并与 `pets-guide.md` 对齐（是「结局存活的宠物随存档进入」还是「Endless 另买一只」） |
+| 4 | `content/guides/after-night-13-guide.md:82` | 「Clyde finishes the Dentist」与新页一致于 `endings-guide.md:55-58`，但与 `dentist-guide.md:106`「a **stranger** kills the Dentist — and then himself」直接冲突 | `endings-guide.md:57-58` 自己注明这是「early-report variation」，但 dentist-guide 未回改 | 以 `endings-guide.md` 的现行口径统一 `dentist-guide.md:106`，或在两页都写明「早期版本写作 stranger，现行版本为 Clyde」 |
+| 5 | `content/guides/after-night-13-guide.md:94` | `networkissues` Steam branch 标 `[Official]`，但本页 sources 没有对应官方条目 | 官方出处实际在 `patch-notes-history.md:13-21`（2026-07-23 Steam news），属来源表缺口而非编造 | 把该 URL 补进本页 sources；或删掉该 bullet 的 `[Official]` 标签 |
+
+#### 🟢 已核通过
+
+- **官方公告引用与来源表逐字一致**：13 夜 / Endless「only unlockable after completing story mode」/ Rakes 在 Endless·Post-Story / 7-29 移除 patience / 9-1 重新启用 / 15·30 customers / cloud saves / cameras / bear traps / $250 等，均能在 `.agent/expand-shiftatmidnightwiki-2026-11-05.md` §2 找到对应原文。**本机 Steam 商店页 / steamcommunity 直连失败（超时、证书不匹配、reset，与扩展记录的采集限制一致），因此「原文是否仍在线」不可独立判定；引用本身未发现篡改。**
+- **没有把 Community 说法写成事实**：New Game Plus、章节选择、宠物、结局流程均带 `[Community]` 或 `[Unconfirmed]`；Post-Story 与 Endless 是否两个模式明确写「未确认」（`:101-103`）。
+- **与官方冲突的旧表述已改**：`endless-mode-guide.md:54、102-104` 已从「unlock 未文档化」改为官方解锁条件；仅 Summary 表漏改（见 🟡#1）。
+- **无编造数值**：全文数字只有 13 / 15 / 30 / 2 / 3 / $250 / Q4 2026，均出自官方公告或社区来源；未编造价钱、伤害、掉落率。
+- **规格**：title 59 / description 152；H1 1 个；正文 1,494 词（扩充口径 800–1,500）；related 6 条与正文 12 条站内链接目标全部存在，无死链。
+- **重复度**：与 `endless-mode-guide` 有解锁条件/路线图重叠，但新页回答「终局之后怎么过渡、继承什么」，意图不同；未发现整段复制。建议 `endless-mode-guide` 的 Endless 细节统一链到新页，避免两页长期分叉。
+
+**判定：有条件 PASS** —— 无阻断级编造，可进入修复批次；🟡#1 是确定性内部矛盾（必须修），🟡#2/#5 是来源表缺口，🟡#3/#4 是与既有页的口径冲突，建议部署前一起处理。
+
+---
+
+### 建议动作（按优先级）
+
+1. **airframe 🔴#1/#2/#3**：先改 `lib/faq.ts:38`、`app/tier-list/page.tsx:21、:26`；改完重跑 `lint-guides` / `seo-check` 并二次 QA。
+2. **决定 tier-list 路由去留**：矩阵明确不做独立 tier-list 页；若保留，补矩阵行与独立意图；若删，确认无导航/内链指向。
+3. **shiftatmidnight 🟡#1**：改 `endless-mode-guide.md:164`，这是本轮扩充留下的直接矛盾。
+4. **来源补齐**：airframe 的 O10 日期引用、shiftatmidnight 的 Q4/networkissues 官方 URL、宠物社区追溯链接。
+5. **广告位/GSC**：airframe 两个 zone 仍为空，按人工表流程填；本轮不代填、不部署。
+
+## 新关键词机会 — 2026-11-05 分析轮
+
+> 来源：`keyword-results/selection-2026-11-05.md`。候选 #231–#257 共 27 个：**可建 2 个**（#232 Lightyear Frontier 15–16、#231 VOID/BREAKER 15），**放弃 25 个**——未发售 13（#245–#257，需求不可判定）、已发售评测 0–2 条 9（#234–#240 / #243 / #244，需求不可判定）、需求门禁 1（#241 Snow Resort Simulator，有效词 18 < 20）、需求 ≤2 硬否决 2（#233 Worship 总分 16、#242 Horses of Hoofprint Bay 总分 14）。两个可建候选均为 2026-11-04 1.0（D+1），窗口以周计；今日建站额度已被 airframeultrawiki 用完，两者排明日。
+
+### Top 3「词 → 页型」
+
+| 排序 | 词 | 页型 | 站点 | 依据 |
+|:--:|---|---|---|---|
+| 1 | `lightyear frontier unlock automation` / `when do you unlock automation` / `lightyear frontier all milestone unlocks` | 核心机制 / 进度页 | Lightyear Frontier | Suggest 里最集中的一串「卡点」词：玩家不知道自动化何时解锁、里程碑解锁了什么；EA 两年积累的 wiki.gg 281 篇偏百科，**缺 milestone / automation 的线性答案** |
+| 2 | `void breaker schematics` / `void breaker best build` / `void breaker mods` | 图鉴 + 构筑页 | VOID/BREAKER | 15 张 schematics + mod 网格（invoker / repeater / resonator）是可以逐张做表的硬系统；现有 only howtovideogame / grindnstrat 两家薄站，SERP 六查 **中文、日文全空白**，P=2.0 最干净 |
+| 3 | `lightyear frontier best mech mods` / `lightyear frontier mods crafting` | Tier / 装备页 | Lightyear Frontier | mods 后缀是 Lightyear 第二大类词（15 条），现有内容只讲「有哪些 mod」，不讲搭配取舍；可与第 1 条共用素材源，先做单页验证再扩 |
+
+### 次优先观察项
+- `void breaker zone 1 boss` / `void breaker first boss`：Boss 词共 8 条且高度具体，适合做成 5 个 Boss 的单页系列，但必须等第 1 篇 schematics / build 页跑出数据再批量。
+- `lightyear frontier multiplayer mod`：词存在（15 条 mods 词内的一条），但无可靠来源，暂不单独成页。
+- Worship（#233）：总分 16 但需求只有 2（有效词结构与攻略型占比双弱），**不要因为总分高就救**；Horses of Hoofprint Bay（#242）同理（14，需求 2）。
+- 两个可建候选都必须带品牌限定（`Lightyear Frontier mech farm` / `VOID BREAKER game`），否则 VOID/BREAKER 会撞 OSRS、Minecraft、Warframe 的 `void breaker`。
+
+### 复采日期（22 个门禁/淘汰候选）
+- **2026-11-08**：今日美东发售的 #248 Where the Seeds Fall、#253 The Winery（D+3 复采）。
+- **2026-11-11 / 11-12**：本轮未发售组按各自发售日 +7 天复采；The Curator（#245）、The Smiling Flesh（#246）发售日 `[待确认]`，定档后 +7 天。
+- **2026-11-11**：已发售 0–2 条评测的 9 个（#234–#240 / #243 / #244）——发售一周后仍无评测则永久淘汰。
+
+### 数据口径
+- Trends 10/10 查询全部 **HTTP 429**（缺有效会话 cookie）→ 5 个完整流程候选均记「曲线未见 / 28 天方向未见 / 基准词 `palworld wiki` / 原因 429」，**未编造曲线**。
+- 成本项 token 与人工小时仍为 `[待确认]`，回本 PV 只给公式与 RPM $1–5（第三方基准，2026-08）量级示例，未往台账写数。
+
