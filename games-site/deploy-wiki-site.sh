@@ -139,8 +139,18 @@ sleep 5
 ALIAS_URL=$(vercel inspect "$PROJECT_NAME.vercel.app" 2>/dev/null | grep -o 'https://[a-z0-9-]*\.vercel\.app' | head -1 || true)
 # ⚠️ curl 必须兜底：set -e 下超时（exit 28）会直接中止脚本，部署其实已成功。
 #    2026-10-24 教训：aincrad / ardentwilds 因 alias 传播期 15s 超时被误报 fail 且漏写日志。
-HTTP=$(curl -s -o /dev/null -w "%{http_code}" -m 30 "https://$PROJECT_NAME.vercel.app/" || echo "000")
-echo "✅ 部署完成: https://$PROJECT_NAME.vercel.app/ (HTTP $HTTP, alias → ${ALIAS_URL:-未知})"
+# ⚠️ 2026-11-04：本机 DNS 把 *.vercel.app 污染到无关 IP，裸 curl 必然超时并打出
+#    "HTTP 000000" 这种既像失败又没信息量的结果（witchspirewiki 实测）。先向 1.1.1.1
+#    取真实 IP 再 --resolve，才能真的验到线上。
+HOST="$PROJECT_NAME.vercel.app"
+RESOLVE_IP=$(dig +short @1.1.1.1 "$HOST" 2>/dev/null | tail -1 || true)
+if [[ -n "$RESOLVE_IP" ]]; then
+  HTTP=$(curl -s -o /dev/null -w "%{http_code}" -m 30 --resolve "$HOST:443:$RESOLVE_IP" "https://$HOST/" || echo "000")
+else
+  HTTP=$(curl -s -o /dev/null -w "%{http_code}" -m 30 "https://$HOST/" || echo "000")
+  echo "  ⚠️ 取不到 $HOST 的真实 IP（dig @1.1.1.1 失败），本次线上校验走裸 curl，结果可能为假 000"
+fi
+echo "✅ 部署完成: https://$HOST/ (HTTP $HTTP, alias → ${ALIAS_URL:-未知})"
 if [[ -n "$ALIAS_URL" && "$ALIAS_URL" != "$NEW_URL" ]]; then
   echo "⚠️ 生产 alias 未指向本次新部署（新: $NEW_URL / alias: $ALIAS_URL）— 需人工确认"
   log_deploy fail
