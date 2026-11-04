@@ -93,6 +93,8 @@ MUST 部署后 curl 验证线上可访问（HTTP 200），且**新增/修改的�
 MUST NOT 设置 rootDirectory（CLI 部署模式，见部署教训）
 MUST 新站首次部署前先 `vercel link --yes --project <site> --scope team_Mwrd2QP7hPgKN6pawiY5tOCm` 生成 `.vercel/project.json`；`new-site.mjs` 只生成代码、不建 Vercel 项目，缺关联时 `deploy-wiki-site.sh` 直接退出（2026-11-03 laceysflashgameswiki 实测）
 MUST 用 `vercel inspect` 确认生产 alias 指向本次新部署，MUST NOT 只查首页 200（旧部署同样返回 200）
+MUST NOT 把脚本输出的 `alias → 未知` 当成「已验证」（2026-11-04 教训：连发 11 站时 `vercel inspect` 偶发返回空，原代码打「未知」就跳过比对，等于这次部署有没有落到生产域名完全没验；脚本已改为重试 3 次 + 取不到时显式告警，仍拿不到就**必须**按内容级验证补：抓目标页的新小节文本）
+MUST 部署后按**内容级**验证：`dig +short @1.1.1.1 <host>` 取真实 IP → `curl --resolve <host>:443:<ip> https://<host>/guides/<slug>` → grep 本次新增的小节标题；只数 H1/200 不算验过（2026-11-04 实践：19 站 76 个改动页逐页验，命中数 1–2 均算通过）
 MUST 并发部署（≥2 站同时）时以**内容级验证**判定成败（首页 200 + 新增资源 200 + 目标页新文本），MUST NOT 以 `deploy-wiki-site.sh` 退出码为准（教训：9/9 批量 41 站 4 并发，脚本第 3 步 `vercel inspect` 在并发下返回空 → `pipefail`+`set -e` 使脚本 exit 1，40 站全部误报 FAIL，经内容级复核实际均已成功部署）
 MUST NOT 在 shell 脚本里写 `VAR=$(... | grep ... | head -1)` 而不加 `|| true`（教训：9/11 复现并定位 9/9 误报的**真正机理**——`set -euo pipefail` 下 grep 无匹配退出 1，且 `head` 提前关闭管道使 grep 收 SIGPIPE(141)，两者都经 pipefail 传播为非零 → **errexit 在脚本自身的错误处理之前静默退出**，告警不打印、成功被误报为失败；9/11 实测 8 个成功部署全被误报 FAIL。已在 `deploy-wiki-site.sh` L77/L88 补 `|| true` 修复）
 MUST 对 `vercel deploy` 的瞬时 `Not authorized` 自动重试 1 次（教训：9/11 并发部署时 CLI 会话 token 刷新被抢占，首次部署报 Not authorized，立即重试即成功）
