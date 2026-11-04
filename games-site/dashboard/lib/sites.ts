@@ -353,4 +353,9 @@ export const SITES: SiteConfig[] = [
     propertyId: '562362822',
     gaId: 'G-1Q0PM6HH8B',
   },
+  {
+    name: 'Airframe Ultra Wiki',
+    propertyId: '562380002',
+    gaId: 'G-G5W2TT8K98',
+  },
 ];
