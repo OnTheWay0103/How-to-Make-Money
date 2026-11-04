@@ -3334,3 +3334,21 @@ WARN 中 canonical 与 title/description 长度两项按 2026-10-29 决定 **继
 4. 补 GSC 属性 + 飞书广告位两列。
 
 **最终判定：有条件 PASS（🔴 0 / 🟡 8 / 🟢 4）** —— 无阻断级虚构，8 篇 guide 可上线；🟡 均为「断言强度超过来源」，集中在 units-and-structures 与 patch-notes 两篇，建议 48 小时内修订后再 deep 复验。
+
+## 修复记录 — 2026-11-04 silicagamewiki（主 Agent）
+
+QA「有条件 PASS」的 8 项 🟡 与 4 项 🟢 已全部处理，commit `6d2a06b`，重新部署后线上复验：
+
+| 项 | 修复 |
+|----|------|
+| 🟡 units:77 空军断言 | 改为「1.0 补丁提到 aircraft（速度调整、飞出 RTS 视野修复），但未发布机名/行为」 |
+| 🟡 units:35 数值断言 | 删「不发布 cost」；改为「无完整数值表，1.0 仅有孤立数值（如单个单位造价变更）」 |
+| 🟡 beginner/campaign "three modes as FPS" | 改为官方 FPS 表述 + 模式随 EA 变动（Arena 已不在 1.0 名单），不再外推到战役 |
+| 🟡 server browser | 限定到 1v1 队列；删除「全游戏无服务器列表」 |
+| 🟡 好友加入流程 | 删除「通过 Steam 好友界面加入」的具体路径，改为官方未描述加入 UI |
+| 🟡 patch-notes 无源抱怨/历史 | 删除「最常见抱怨」「1.0 前靠现有服务器基础设施」 |
+| 🟡 campaign Jet Bike 断言 | 改为建议口径（「一种合理用法」），并注明非官方数值 |
+| 🟢 48 GB / refinery / 笔误 | 存储与处理链改为「官方未说明」；"a authored" → "an authored" |
+| 额外 | about/terms/footer 的 `'Dram'` 改 `&apos;`，`eslint` exit 0 |
+
+复验：`pnpm build` exit 0；`eslint` exit 0；`seo-check --live` exit 0（ERROR 0 / WARN 11，均为既定 canonical 与长度口径）；线上正文已确认更新（aircraft / 1v1 queue 两句）。广告位仍为人工任务。
