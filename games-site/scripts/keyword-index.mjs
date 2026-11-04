@@ -25,6 +25,14 @@ const siteDirs = fs
 
 const files = fs.readdirSync(DIR).filter((f) => f.endsWith('.md') && !f.startsWith('INDEX'));
 
+// 哪些 md 不算「词库报告」。两段循环（新格式 entries / 旧格式 legacy）都要用它，
+// 所以定义放在最前面 —— 只改一处会把「命名冲突检查」和「索引条目」判成两套口径。
+const NON_GAME = /^(CANDIDATE-POOL|INDEX|命中率分析|README|discovery-|candidate-|build-gate-|discovery-review)/;
+// GSC 分析报告不是词库：它们是每周重算的再生文件，收进 INDEX 只会让索引每周整体抖动，
+// 而且会把「无采集元信息头」的软问题数量顶到一百多。词库只认采集报告本身。
+const GSC_REPORT = /-(gsc-gaps|weak-pages)\.md$/;
+const isGameFile = (f) => !NON_GAME.test(f) && !GSC_REPORT.test(f);
+
 function siteFor(slug) {
   const s = String(slug).toLowerCase().replace(/[^a-z0-9]/g, '');
   const dirs = siteDirs.map((d) => [d, d.toLowerCase().replace(/[^a-z0-9]/g, '')]);
@@ -69,7 +77,7 @@ if (fs.existsSync(DATA)) {
 const legacy = [];
 for (const f of files) {
   const slug = f.replace(/\.md$/, '');
-  if (entries.has(slug) || slug.includes('-expand-') || /^(candidate-pool|index|命中率|readme|discovery|candidate|build-gate)/i.test(slug)) continue;
+  if (entries.has(slug) || slug.includes('-expand-') || !isGameFile(f)) continue;
   const head = fs.readFileSync(path.join(DIR, f), 'utf8').slice(0, 1200);
   const pick = (re) => head.match(re)?.[1]?.trim() ?? null;
   // 旧报告的头有好几种写法，全部兼容；解析不到就记 0 并在「待处理」里点名
@@ -114,9 +122,6 @@ for (const [, e] of entries) {
 }
 
 /* ─── 检查 ─────────────────────────────────────────────────────────── */
-
-const NON_GAME = /^(CANDIDATE-POOL|INDEX|命中率分析|README|discovery-|candidate-|build-gate-|discovery-review)/;
-const isGameFile = (f) => !NON_GAME.test(f);
 
 const problems = [];
 const soft = [];
