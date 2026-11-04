@@ -348,4 +348,9 @@ export const SITES: SiteConfig[] = [
     propertyId: '562144586',
     gaId: 'G-TPS5ZGGW8Y',
   },
+  {
+    name: 'Silica Wiki',
+    propertyId: '562362822',
+    gaId: 'G-1Q0PM6HH8B',
+  },
 ];
