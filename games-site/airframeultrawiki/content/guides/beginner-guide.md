@@ -86,6 +86,8 @@ The practical consequence for a new player: play the mode you enjoy, because it 
 
 The developers also built a Circuit/Gutter tutorial, presented as a playable arcade version of the mode. [Official] Play it. It is the only part of the game designed to explain the loop, and it costs you one match.
 
+Expect the game to move under you. The developers have described an update cadence of weekly bug fixes, monthly balance passes and content roughly every few months. [Official] Anything you learn about weapon or airframe strength in your first week is a snapshot, not a permanent rule.
+
 ## Stars are voluntary difficulty
 
 Stars are the game's bragging-rights currency. The more stars attached to a race, the harder the win and the more reputation it pays. [Official]

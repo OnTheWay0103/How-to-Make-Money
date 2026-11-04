@@ -2171,6 +2171,26 @@
         "template lacks pnpm-workspace.yaml allowBuilds for unrs-resolver; copied from a live site before pnpm install"
       ],
       "lessons": "Silica brand word is polluted (silica gel/sand/health); all titles carry Silica game/RTS qualifiers. Fandom unreachable from this host, so only official Steam/site sources were used."
+    },
+    {
+      "game": "Airframe Ultra",
+      "date": "2026-11-05",
+      "genre": "Battle-racer / vehicular combat",
+      "template": "templates/wiki-base via new-site.mjs",
+      "mode": "new",
+      "guidesAdded": 7,
+      "guides": 7,
+      "deployed": true,
+      "pipeline": "new-site.mjs (GA4 auto) → matrix+sources gate → 7 guides × 2 parallel agents → lint 0 ERROR → seo-check local/live exit 0 → pnpm build (20 pages) → vercel link + deploy-wiki-site.sh → live verify 11 routes 200, sitemap 15 URLs",
+      "qa": "QA quick — see .agent/qa-report.md",
+      "issues": [
+        "Adsterra zones empty: human must fill the two ad columns in 飞书「站点台账(人工)」",
+        "GSC property not created yet; verification file inherited from template",
+        "template did not ship pnpm-workspace.yaml (allowBuilds unrs-resolver) — every pnpm install failed until copied; now added to templates/wiki-base",
+        "first deploy-wiki-site.sh run returned Vercel \"Not authorized\" transiently; immediate retry succeeded",
+        "vercel link creates .env.local; covered by .gitignore"
+      ],
+      "lessons": "Release-day builds are viable when the publisher/devlog corpus is rich: 10 official devlogs supplied weapons, airframe usage rates, tracks, host settings and price, so all 7 P0 pages cleared the two-source gate without touching the competitor wiki. Keyword demand is thin (28 words, 18% guide-type) so the site is deliberately small; next pages wait for D+30 data."
     }
   ],
   "knownIssues": [

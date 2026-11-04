@@ -3,15 +3,14 @@ import { faqPageSchema, videoGameSchema } from '@/lib/schema';
 import JsonLd from '@/components/JsonLd';
 import GuideCard from '@/components/GuideCard';
 import { getAllGuides } from '@/lib/guides';
+import { FAQ_ITEMS } from '@/lib/faq';
 
 // Featured cards come straight from content/guides, so a new site needs no
 // edit here: add a .md file and it shows up. The six most recently updated
 // guides are shown.
 const FEATURED_LIMIT = 6;
 
-// TODO(per site): add 4–8 verified Q&As. Every answer needs a source; keep the
-// homepage list short and link to /faq for the full set. Empty = section hidden.
-const FAQ_ITEMS: { question: string; answer: string }[] = [];
+// Verified Q&As live in lib/faq.ts; the homepage shows the same list as /faq.
 
 const QUICK_LINKS = [
   {

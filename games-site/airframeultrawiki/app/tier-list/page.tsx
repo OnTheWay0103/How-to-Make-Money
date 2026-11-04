@@ -6,13 +6,31 @@ export const metadata: Metadata = {
     'Airframe Ultra tier list and priority order — an editorial ranking of what to unlock, build, or level first, based on the current build.',
 };
 
-// TODO(per site): replace with a ranking you can defend. Rules:
-//   - Say what the list measures (power? unlock priority? cost efficiency?).
-//   - Every claim that is a number must come from an official source or a test
-//     you can describe; otherwise write "not published" instead of guessing.
-//   - If the game has no classes/weapon tiers, rename the page — see the
-//     page-type decision in docs/STRATEGY-内容生产.md.
-const PRIORITY_TIERS: { tier: string; items: string[]; note: string }[] = [];
+// What this list measures: what to learn first, not which item is strongest.
+// Airframe Ultra publishes no weapon damage or airframe stat tables, so a power
+// ranking would be invented. Each rank below is editorial and says what it rests on.
+const PRIORITY_TIERS: { tier: string; items: string[]; note: string }[] = [
+  {
+    tier: 'S',
+    items: ['Airbrake control', 'Boost management'],
+    note: 'The official October devlog calls the airbrake an advanced technique that is deliberately not tutorialised, which makes it the clearest skill gap between new and experienced racers. Editorial: learn it before anything else.',
+  },
+  {
+    tier: 'A',
+    items: ['One melee weapon', 'One ranged backup'],
+    note: 'The store page lists pipes, chains, baseball bats and plasma torches for melee, plus guns for ranged work. Editorial: commit to one of each rather than spreading your early purchases across every category.',
+  },
+  {
+    tier: 'B',
+    items: ['On-foot brawling', 'Bike and rider health'],
+    note: 'The store page confirms the bike and the rider take damage separately, so being knocked off is a state you have to plan for. Editorial: practise the on-foot phase once racing feels stable.',
+  },
+  {
+    tier: 'C',
+    items: ['Cosmetics', 'Stars and bragging rights'],
+    note: 'The devlog describes stars as bragging rights rather than power, and says more stars make the game harder. Editorial: treat cosmetics and star chasing as optional until the racing fundamentals are in place.',
+  },
+];
 
 export default function TierListPage() {
   return (

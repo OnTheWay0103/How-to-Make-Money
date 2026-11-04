@@ -33,6 +33,11 @@ sources:
     url: "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=2522120&l=english"
     date: "2026-11-05 (accessed)"
     text: "Valve's compatibility endpoint returned resolved_category 0, an empty resolved_items array and an empty steam_deck_blog_url. That is an unrated result: no Verified, Playable or Unsupported badge has been issued for Airframe Ultra as of the check date."
+  - tier: "Official"
+    title: "What We Learned About Beta 4 (app 2522120)"
+    url: "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1823191198606587"
+    date: "2026-01-30"
+    text: "Read verbatim from the Steam News feed. Describes the options menu available in that build: windowed, borderless and fullscreen modes, a screen-shake toggle, a blood toggle, separate audio sliders and rebindable keys. These were beta-build settings; the 1.0 menu may differ."
   - tier: "Community"
     title: "Airframe Ultra confirms November 5 launch (TechTimes)"
     url: "https://www.techtimes.com/articles/326843/20260907/airframe-ultra-confirms-november-5-launch-wipeout-meets-road-rash-hoverbikes.htm"
@@ -78,7 +83,7 @@ The broadband line appears in both tiers and is not decoration. Airframe Ultra s
 
 ## What the recommended tier buys you
 
-The recommended list moves from 6 GB to 8 GB of RAM, from 1 GB to 4 GB of video memory, and from budget dual-cores to mid-range quad-cores. The two cards named there are entry-level 4 GB models rather than high-end ones, so the gap between the two tiers is modest by modern standards. [Editorial]
+The recommended list moves from 6 GB to 8 GB of RAM, from 1 GB to 4 GB of video memory, and from budget processors to mid-range quad-cores. The two cards named there are entry-level 4 GB models rather than high-end ones, so the gap between the two tiers is modest by modern standards. [Editorial]
 
 If your machine sits between the two lists, the sensible order is video memory and system memory before processor. The jump from a 1 GB card to a 4 GB card is the single largest difference between the tiers, and the processors at the top of the minimum list are not far behind the ones at the bottom of the recommended list.
 

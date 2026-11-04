@@ -53,7 +53,12 @@ sources:
     title: "Airframe Ultra confirms November 5 launch (TechTimes)"
     url: "https://www.techtimes.com/articles/326843/20260907/airframe-ultra-confirms-november-5-launch-wipeout-meets-road-rash-hoverbikes.htm"
     date: "2026-11-05 (accessed)"
-    text: "Independent outlet reporting the November 5 date and describing the release as PC only with no console versions. Its storefront list names Epic and GOG, which conflicts with the publisher's own page; the publisher list is used here and Epic/GOG are not repeated."
+    text: "Independent outlet reporting the November 5 date and describing the release as PC only with no console versions. Its storefront list conflicts with the publisher's own page, which names only three channels; the publisher list is used here and storefronts outside it are not repeated."
+  - tier: "Community"
+    title: "PC Gamer hands-on (RSS summary)"
+    url: "https://www.pcgamer.com/games/racing/the-creators-of-rain-world-were-tired-of-making-something-so-depressing-so-their-next-game-is-a-loud-and-dumb-and-fast-cyberpunk-racer-you-can-try-in-the-steam-next-fest/"
+    date: "2026-02-24"
+    text: "Only the feed summary was retrievable. It states 'No engagement hacking or battle passes - you pay once'. Used solely to cross-check the buy-once model against the developer's own November 2 message; its claim that there is no ranked play predates the Beta 5 build and is not repeated here."
   - tier: "Editorial"
     title: "Launch-window maths, buying advice and the console reading"
     url: "https://airframeultrawiki.vercel.app/guides/release-price-platforms"
@@ -86,7 +91,7 @@ Three separate official sources agree. The September 6, 2026 announcement is tit
 
 The October 30 devlog and the November 4 "Eight Days to Infamy" post both treat the date as settled, which is about as confirmed as a release date gets.
 
-One caveat for anyone checking Steam directly: at the time of our 2026-11-05 capture, Steam's appdetails endpoint still reported `coming_soon: true`, a release date of "5 Nov, 2026" and a `price_overview` of `null`. That is a caching artefact of the store backend on launch day, not a sign the game slipped. It is also the reason this page quotes the price from the developer's devlog rather than from a Steam price field.
+One caveat for anyone checking Steam directly: at the time of our 2026-11-05 capture, Steam's appdetails endpoint still reported `coming_soon: true`, a release date of "5 Nov, 2026" and a `price_overview` of `null`. The date matches the announcement; the status field had simply not been refreshed in the store backend at the moment of capture. It is also the reason this page quotes the price from the developer's devlog rather than from a Steam price field.
 
 ## Price: $12.99, and $9.74 for the first 14 days
 
@@ -122,7 +127,7 @@ What you can say with confidence is narrower and more useful: the only confirmed
 
 | Storefront | Confirmed by | Notes |
 |---|---|---|
-| Steam | Publisher page, Steam listing | The primary listing, including the demo and the store page |
+| Steam | Publisher page, Steam listing | The primary store page; the free demo is a separate app on the same store |
 | Green Man Gaming | Publisher page | Listed as a retail channel; pricing is set by the storefront |
 | Oncade | Publisher page | Listed as a retail channel; pricing is set by the storefront |
 

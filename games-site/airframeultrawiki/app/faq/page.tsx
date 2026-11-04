@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { faqPageSchema } from '@/lib/schema';
 import JsonLd from '@/components/JsonLd';
 import FAQ from '@/components/FAQ';
+import { FAQ_ITEMS } from '@/lib/faq';
 
 export const metadata: Metadata = {
   title: 'FAQ',
@@ -9,10 +10,7 @@ export const metadata: Metadata = {
     'Airframe Ultra FAQ — release date, price, platforms, multiplayer support, and the questions that come up before buying.',
 };
 
-// TODO(per site): 4–10 verified Q&As. Same rules as guide pages — no answer
-// without a source, and a claim that only the community supports is worded as
-// such. Empty = the placeholder below renders instead of fabricated answers.
-const FAQ_ITEMS: { question: string; answer: string }[] = [];
+// Verified Q&As live in lib/faq.ts so the homepage and this page stay in sync.
 
 export default function FAQPage() {
   return (
