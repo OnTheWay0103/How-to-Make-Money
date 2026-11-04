@@ -47,19 +47,44 @@ function fingerprint(file) {
 }
 
 function checkFiles() {
+  const hasClient = fs.existsSync(CLIENT_FILE);
+  const hasToken = fs.existsSync(TOKEN_FILE);
+
   console.log('凭证文件：');
-  console.log(`  ${fingerprint(CLIENT_FILE)}`);
-  console.log(`  ${fingerprint(TOKEN_FILE)}`);
+  console.log(`  ${hasClient ? fingerprint(CLIENT_FILE) : `○ 缺少客户端 ID：${CLIENT_FILE}`}`);
+  // 还没授权时没这个文件是正常状态，别打成「✗ 不存在」吓人
+  console.log(
+    `  ${hasToken ? fingerprint(TOKEN_FILE) : `○ 尚未生成：${TOKEN_FILE}（跑 node scripts/gsc-auth.mjs 授权后才有）`}`,
+  );
   console.log(`\n目录：${CONFIG_DIR}`);
-  if (fs.existsSync(CLIENT_FILE)) {
+
+  let typeOk = true;
+  if (hasClient) {
     const c = loadClient();
-    console.log(`客户端类型：${c._type}（应为 installed，即 GCP 里选的「桌面应用」）`);
+    typeOk = c._type !== 'web';
+    if (typeOk) {
+      console.log(`客户端类型：${c._type}（桌面应用 ✓）`);
+    } else {
+      // 2026-11-04 实际踩到：控制台默认停在「Web 应用」，下回来的人别再撞
+      console.log(
+        [
+          '客户端类型：web ✗ —— 这不是「桌面应用」',
+          '',
+          '本脚本用本机回环 http://127.0.0.1:8765/oauth2callback 接回调，',
+          '只有「桌面应用」类型允许免登记重定向 URI。回 GCP：',
+          '  1. 凭据 → 删掉这个「Web 应用」客户端',
+          '  2. 创建凭据 → OAuth 客户端 ID → 应用类型选「桌面应用」',
+          `  3. 下载 JSON 覆盖 ${CLIENT_FILE}，chmod 600`,
+          '  4. 重跑 node scripts/gsc-auth.mjs --check',
+        ].join('\n'),
+      );
+    }
   }
-  if (fs.existsSync(TOKEN_FILE)) {
+  if (hasToken) {
     const t = JSON.parse(fs.readFileSync(TOKEN_FILE, 'utf8'));
     console.log(`授权时间：${t.obtainedAt ?? '未知'}    scope：${t.scope ?? '未知'}`);
   }
-  return fs.existsSync(CLIENT_FILE) && fs.existsSync(TOKEN_FILE);
+  return hasClient && hasToken && typeOk;
 }
 
 /* ─── 授权流程 ───────────────────────────────────────────────────── */
