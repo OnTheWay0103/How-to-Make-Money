@@ -2,7 +2,7 @@
 
 - 数据窗口：2026-10-06 → 2026-11-02（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
-- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 3 条、已覆盖 66 条。
+- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 3 条、已覆盖 67 条。
 
 > GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。
 
@@ -31,7 +31,6 @@
 | fastest way to make money in moonlight peaks | 20 | 2 | 10.00% | 2.7 | 核心机制 | money-guide | 观察 |
 | moonlight peaks brickle | 20 | 0 | 0.00% | 9.1 | 核心机制 | advanced-guide | 观察 |
 | how to make money fast in moonlight peaks | 18 | 3 | 16.67% | 3.6 | guide | money-guide | 观察 |
-| moonlight peaks gift guide wiki | 18 | 3 | 16.67% | 3.8 | wiki | gift-guide | 观察 |
 | moonlight peaks item sell price | 18 | 3 | 16.67% | 4.3 | 核心机制 | money-guide | 观察 |
 | dating moonlight peaks | 18 | 0 | 0.00% | 7.4 | 核心机制 | advanced-guide | 观察 |
 | moonlight peaks fastest way to make money | 18 | 0 | 0.00% | 3.3 | 核心机制 | money-guide | 观察 |
@@ -80,5 +79,5 @@
 | moonlight peaks should i sell diamonds | 10 | 0 | 0.00% | 7.9 | 核心机制 | money-guide | 观察 |
 | moonlight peaks what happens if you stay up all night | 10 | 0 | 0.00% | 5.5 | 核心机制 | faq | 观察 |
 
-共 71 条候选，其中「该写」2 条。
+共 70 条候选，其中「该写」2 条。
 

@@ -89,7 +89,16 @@ GA4 ──(landingPage, sessions, engagementRate,      │
 - `position ≤ 50`（能进前 5 页说明 Google 认为这词跟站相关，值得接）；
 - 排除品牌词（站名、游戏名本身）。
 
-**匹配**：复用 `scripts/keyword-coverage.mjs` 的匹配逻辑（query 实词是否落在已建页的 slug / title / description / keywords 里），落在任何页 → 已覆盖，跳过。
+**匹配**：页面索引复用 `scripts/keyword-coverage.mjs` 的口径（slug / title / description / keywords），
+但**比对的词不是整句话**——GSC 的 query 是自然语言，直接整句比对会把「同一问题换个问法」误判成缺口：
+
+1. 先扣**品牌词**：站名 + 游戏官方写法（取自 `lib/schema.ts`，不是站名，否则游戏名前半截会漏）+ 目录名。扣完为空 = 纯导航词，跳过
+2. 再扣**疑问虚词**（can / you / will / there / going …）
+3. 剩下的内容词**全部**能落到某一页 → 已覆盖，跳过；词形差异按单复数容错（`gates` ↔ `gate`、`classes` ↔ `class`）
+
+> 2026-11-04 首轮实测：aincrad 的 57 条合格 query 里，按整句比对判为「20 条缺口」，
+> 修完上面三条后是 **11 条**——其中 9 条是同一问题的不同问法，站里早就有页。
+> 不修就意味着一份 45% 误报的清单，采纳率必然崩，而这正是第八节要回退口径的触发条件。
 
 **输出**：`keyword-results/{slug}-gsc-gaps.md`
 ```

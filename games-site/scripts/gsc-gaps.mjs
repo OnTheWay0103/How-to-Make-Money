@@ -19,14 +19,34 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { ledgerHostOfDir } from './lib/month-ledger.mjs';
-import {
-  gameNameOf,
-  indexSitePages,
-  matchQuery,
-  nearestPage,
-  siteNameOf,
-  tokensOf,
-} from './lib/site-pages.mjs';
+import { gameNameOf, indexSitePages, nearestPage, siteNameOf, tokensOf } from './lib/site-pages.mjs';
+
+/**
+ * 疑问虚词：只在「覆盖判定」时剔除，不进 site-pages 的公共 STOP 表。
+ *
+ * 为什么必须剔：`keyword-coverage` 比对的是矩阵里的短词（`aincrad codes`），
+ * 而 GSC 的 query 是自然语言（`can you dual wield in echoes of aincrad`）。
+ * 拿整句去比页面主题词，`can`/`you`/`will` 永远匹配不上，同一件事换个问法就会被
+ * 误报成缺口 —— 2026-11-04 实测 aincrad 20 条候选里 6 条属于这种情况（30% 误报）。
+ */
+const FILLER = new Set([
+  'can', 'you', 'your', 'i', 'will', 'would', 'does', 'do', 'did', 'have', 'has',
+  'there', 'is', 'it', 'its', 'be', 'going', 'get', 'got', 'my', 'me', 'we', 'they',
+  'this', 'that', 'with', 'from', 'after', 'before', 'into', 'not', 'no', 'any',
+  'if', 'so', 'but', 'or',
+]);
+
+/**
+ * 单一复数后缀的词形容错：`gates` ↔ `gate`、`classes` ↔ `class`。
+ * 不做真正的词干化（那会把 `bosses` 削成 `bosse`），只补这一种最常见的差异。
+ * 2026-11-04 实测：aincrad 修完虚词后剩 14 条候选，其中 3 条是单复数没对上造成的误报。
+ */
+const sameToken = (a, b) =>
+  a === b || `${a}s` === b || `${b}s` === a || `${a}es` === b || `${b}es` === a;
+
+/** 页是否覆盖这些内容词：haystack 直接包含，或与页 token 属于同一词形。 */
+const pageCovers = (page, tokens) =>
+  tokens.every((t) => page.haystack.includes(t) || [...page.tokens].some((pt) => sameToken(t, pt)));
 
 const REPO = path.resolve(import.meta.dirname, '..');
 const RAW_FILE = path.join(REPO, '.agent', 'gsc-raw.json');
@@ -124,8 +144,9 @@ function writeReport(dir, record, window) {
       continue;
     }
 
-    const { hit } = matchQuery(q.query, pages);
-    if (hit) {
+    // 覆盖判定用「去掉品牌词与疑问虚词后剩下的内容词」，不是整句话（见 FILLER 注释）
+    const content = residual.filter((t) => !FILLER.has(t));
+    if (content.length && pages.some((p) => pageCovers(p, content))) {
       coveredSkipped++;
       continue;
     }

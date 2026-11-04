@@ -2,7 +2,7 @@
 
 - 数据窗口：2026-10-06 → 2026-11-02（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
-- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 5 条、已覆盖 53 条。
+- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 5 条、已覆盖 54 条。
 
 > GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。
 
@@ -59,7 +59,6 @@
 | jin seo shift at midnight | 11 | 0 | 0.00% | 5.0 | 核心机制 | achievements-guide | 观察 |
 | private investigator shift at midnight | 11 | 0 | 0.00% | 7.8 | 核心机制 | achievements-guide | 观察 |
 | shift at midnight anita | 11 | 0 | 0.00% | 4.6 | 核心机制 | achievements-guide | 观察 |
-| shift at midnight guns | 11 | 0 | 0.00% | 9.4 | 核心机制 | achievements-guide | 观察 |
 | shift at midnight wikipedia | 11 | 0 | 0.00% | 8.2 | 核心机制 | achievements-guide | 观察 |
 | shift at midnight mateo | 10 | 1 | 10.00% | 6.6 | 核心机制 | achievements-guide | 观察 |
 | oswald snoot shift at midnight | 10 | 0 | 0.00% | 6.2 | 核心机制 | achievements-guide | 观察 |
@@ -70,5 +69,5 @@
 | shift at midnight historia | 10 | 0 | 0.00% | 4.2 | 核心机制 | achievements-guide | 观察 |
 | shift at midnight title | 10 | 0 | 0.00% | 6.8 | 核心机制 | achievements-guide | 观察 |
 
-共 61 条候选，其中「该写」2 条。
+共 60 条候选，其中「该写」2 条。
 
