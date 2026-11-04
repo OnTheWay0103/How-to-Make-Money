@@ -3,7 +3,7 @@ title: "Moonlight Peaks Quest Guide — Story Walkthrough & Quest Chains"
 description: "Moonlight Peaks story walkthrough: A Bridge Too Far, Tension in the Crest Garden, A Croak and A Crest, Mend it with Magic, the Blood Grapes quest, and how every quest chain unlocks the south map and Death."
 category: "Guides"
 version: "1.0"
-updated: "2026-08-01"
+updated: "2026-11-04"
 keywords: ["moonlight peaks quest guide", "moonlight peaks a bridge too far", "moonlight peaks death quest", "moonlight peaks story walkthrough"]
 related:
   - beginner-guide
@@ -117,6 +117,19 @@ The Crest Garden quest is the game's first multi-step mystery, and it reads like
 | 9 | Return crest → **Ambrosia Graveyard cutscene with Death** |
 
 **Pro tip:** the Copper Bar requirement is the game quietly teaching you the furnace. If you haven't touched mining yet, this is the nudge to go to the **Cave of Echoes**, mine **Copper Ore** from the ore rocks, and smelt your first bars. The chain deliberately funnels you through every major system once.
+
+## South Map Landmarks: Moonlight Tower and Ambrosia Mansion
+
+**"A Bridge Too Far"** is the single quest that opens the entire southern half of the map. Everything below is gated behind it, so if you're wondering when Moonlight Tower or Ambrosia Mansion unlock, the answer is always the same: finish the bridge quest.
+
+| Landmark | What's there | Why you go |
+|----------|--------------|------------|
+| **Misty Shores** | Coastline | Fishing and foraging, plus the **Cave of Echoes** mine entrance in the southwest corner |
+| **Moonlight Tower** | Southern landmark | Part of the south-map unlock; a landmark you pass on the road to the estate |
+| **Ambrosia Mansion / Estate** | The Ambrosia family estate | The estate itself, tied into the Ambrosia story line |
+| **Ambrosia Graveyard** | Story location | **Death's** introduction cutscene |
+
+**Order matters:** bridge quest first, graveyard second. The Ambrosia Graveyard cutscene is what makes **Death** findable, and Death's romance line is locked behind it.
 
 ## Quest Chain Reference: Where Everything Leads
 

@@ -3,7 +3,7 @@ title: "Moonlight Peaks Potions Guide — Cauldron, Recipes & Ingredients"
 description: "How to brew potions in Moonlight Peaks: unlock the cauldron via 'Mend it with Magic', every known recipe including the Love Potion and Alter Ego Elixir, ingredients like Luck Dust, and selling values."
 category: "Guides"
 version: "1.0"
-updated: "2026-08-01"
+updated: "2026-11-04"
 keywords: ["moonlight peaks potions", "moonlight peaks cauldron", "moonlight peaks love potion", "moonlight peaks luck dust"]
 related:
   - farming-guide
@@ -56,6 +56,14 @@ From that point you can brew at your cauldron at home — but you must **purchas
 - **Recipe (reported):** **1x Quartz Dust, 1x Nightshade Powder, 1x Honey**; the recipe itself sells for around **1,300 Coins** at the magic shop, and the elixir sells for about **1,000 Coins**.
 - **Source:** available from **Sabrina at the Web of Wonders** (she sells the elixir; whether Fiona hands you this exact recipe first is reported differently by different guides).
 - **Notes:** the effect is cosmetic and total. It has **no effect on relationships** — romance is unrestricted regardless of appearance, so use it freely. (Some guides list it as a gift Sabrina enjoys, but that's unconfirmed.)
+
+### Viktor and the Alter Ego Elixir
+
+**Viktor** is your bat-transformed relative from the **Dracula family**, living in a crypt — he is a separate NPC from the elixir, not its source or its target (see the **Characters Guide** for the full family tree). Confirmed chain for the elixir itself:
+
+- **Buy the elixir** from **Sabrina** at the **Web of Wonders** (~1,000 Coins).
+- **Buy or find the recipe** at the magic shop (~1,300 Coins); reports differ on whether Fiona hands it over directly.
+- **Brewing it yourself** needs **1x Quartz Dust, 1x Nightshade Powder, 1x Honey** (reported recipe — see the notes above).
 
 ### Love Potion
 

@@ -3,7 +3,7 @@ title: "Moonlight Peaks Money Guide — 10 Best Ways to Earn Coins"
 description: "The 10 best ways to make money in Moonlight Peaks: potions (the Love Potion sells for 2200 Coins), fishing, mining, crops, festivals, dungeon loot, and more — ranked by early-game practicality."
 category: "Guides"
 version: "1.0"
-updated: "2026-08-01"
+updated: "2026-11-04"
 keywords: ["moonlight peaks money", "moonlight peaks how to make money", "moonlight peaks coins", "moonlight peaks best money making"]
 related:
   - potions-guide
@@ -115,6 +115,19 @@ Coins are the engine of Moonlight Peaks — tool upgrades are famously expensive
 - **The trap is selling the wrong things:** Luck Dust (Noel and Sabrina's favorite, and a Love Potion ingredient) and Diamonds (nearly everyone's loved gift) should never hit the stall. **Goliath fish, by contrast, is a 500-Coin sell** — it's a money fish, not a gift fish.
 
 **Pro tip:** before selling anything, ask one question: "Does this feed a loved gift, a potion, or a quest?" If yes, it's worth more unsold — with the exception of rare fish like Goliath, whose value is in the coins.
+
+## Sell Prices: What Actually Pays
+
+Every figure below is a confirmed sale value — if an item isn't on this table, we haven't verified its price yet, so don't assume it beats these.
+
+| Item | Sells for | Notes |
+|------|-----------|-------|
+| **Love Potion** | **2,200 Coins** | The single best seller in the game; needs Luck Dust |
+| **Blood Grape Wine** | **360 Coins** | vs. **5 Coins** for the raw Blood Grapes — always process |
+| **Goliath** (fish) | **500 Coins** | A money fish, not a gift fish |
+| **Rabbicula** | 2,800 to buy / **2,100** to resell | Buy it as a Luck Dust source, not for the resale |
+
+Two rules fall out of the table: **processed beats raw every time**, and **the highest-price item you can make is a potion, not a crop**.
 
 ## Common Money Mistakes
 

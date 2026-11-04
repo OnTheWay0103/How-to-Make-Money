@@ -19,7 +19,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { ledgerHostOfDir } from './lib/month-ledger.mjs';
-import { gameNameOf, indexSitePages, nearestPage, siteNameOf, tokensOf } from './lib/site-pages.mjs';
+import { coverageLevel, gameNameOf, indexSitePages, nearestPage, siteNameOf, tokensOf } from './lib/site-pages.mjs';
 
 /**
  * 疑问虚词：只在「覆盖判定」时剔除，不进 site-pages 的公共 STOP 表。
@@ -37,16 +37,14 @@ const FILLER = new Set([
 ]);
 
 /**
- * 单一复数后缀的词形容错：`gates` ↔ `gate`、`classes` ↔ `class`。
- * 不做真正的词干化（那会把 `bosses` 削成 `bosse`），只补这一种最常见的差异。
- * 2026-11-04 实测：aincrad 修完虚词后剩 14 条候选，其中 3 条是单复数没对上造成的误报。
+ * 搜出来的「来源词」：人们把它当检索限定符用，不代表站里要有一页叫这个。
+ * `expedition samurai build reddit` 的 reddit 就是这种 —— 按缺口处理会写出
+ * 「… Reddit」这种页，纯凑关键词。
  */
-const sameToken = (a, b) =>
-  a === b || `${a}s` === b || `${b}s` === a || `${a}es` === b || `${b}es` === a;
+const SOURCE_WORD = new Set(['reddit', 'youtube', 'steam', 'discord', 'twitch', 'forum']);
 
-/** 页是否覆盖这些内容词：haystack 直接包含，或与页 token 属于同一词形。 */
-const pageCovers = (page, tokens) =>
-  tokens.every((t) => page.haystack.includes(t) || [...page.tokens].some((pt) => sameToken(t, pt)));
+/** 纯数字（`night 11` 的 11）：单独出现说明不了话题，交给同句其它实词判定。 */
+const isBareNumber = (t) => /^\d+$/.test(t);
 
 const REPO = path.resolve(import.meta.dirname, '..');
 const RAW_FILE = path.join(REPO, '.agent', 'gsc-raw.json');
@@ -131,6 +129,7 @@ function writeReport(dir, record, window) {
   ]);
 
   const rows = [];
+  const sectionRows = [];
   let brandSkipped = 0;
   let coveredSkipped = 0;
 
@@ -144,10 +143,31 @@ function writeReport(dir, record, window) {
       continue;
     }
 
-    // 覆盖判定用「去掉品牌词与疑问虚词后剩下的内容词」，不是整句话（见 FILLER 注释）
-    const content = residual.filter((t) => !FILLER.has(t));
-    if (content.length && pages.some((p) => pageCovers(p, content))) {
+    // 覆盖判定用「去掉品牌词、疑问虚词、来源词、纯数字后剩下的内容词」
+    const content = residual.filter(
+      (t) => !FILLER.has(t) && !SOURCE_WORD.has(t) && !isBareNumber(t),
+    );
+    if (!content.length) {
+      brandSkipped++;
+      continue;
+    }
+
+    // 三级判定：已经有独立页 → 跳过；只到标题/正文 → 补节；三级都不中 → 新建页
+    const { level, page } = coverageLevel(content, pages);
+    if (level === 'meta') {
       coveredSkipped++;
+      continue;
+    }
+    if (level === 'heading' || level === 'body') {
+      sectionRows.push({
+        query: q.query,
+        impressions: q.impressions,
+        clicks: q.clicks,
+        ctr: q.ctr,
+        position: q.position,
+        page: page.slug,
+        level,
+      });
       continue;
     }
 
@@ -159,12 +179,13 @@ function writeReport(dir, record, window) {
       ctr: q.ctr,
       position: q.position,
       type: suggestType(q.query),
-      nearest: near ? near.page.slug : '—',
+      near: near ? near.page.slug : '—',
       action: q.impressions >= 50 && q.position <= 20 ? '该写' : '观察',
     });
   }
 
   rows.sort((a, b) => b.impressions - a.impressions);
+  sectionRows.sort((a, b) => b.impressions - a.impressions);
 
   const lines = [];
   lines.push(`# ${siteName}（${host}）GSC 缺口词`);
@@ -172,10 +193,12 @@ function writeReport(dir, record, window) {
   lines.push(`- 数据窗口：${window.start} → ${window.end}（GSC 延迟 2-3 天，截止日已回退 2 天）`);
   lines.push('- 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。');
   lines.push(
-    `- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 ${brandSkipped} 条、已覆盖 ${coveredSkipped} 条。`,
+    `- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 ${brandSkipped} 条、已有独立页 ${coveredSkipped} 条、只缺小节 ${sectionRows.length} 条。`,
   );
   lines.push('');
   lines.push('> GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。');
+  lines.push('');
+  lines.push('## 该新建的页（站里三级都没覆盖）');
   lines.push('');
   lines.push('| query | 曝光 | 点击 | CTR | 平均排名 | 建议页型 | 现有最接近的页 | 判定 |');
   lines.push('|---|---|---|---|---|---|---|---|');
@@ -184,7 +207,7 @@ function writeReport(dir, record, window) {
   } else {
     for (const r of rows) {
       lines.push(
-        `| ${cell(r.query)} | ${r.impressions} | ${r.clicks} | ${pct(r.ctr)} | ${r.position.toFixed(1)} | ${r.type} | ${cell(r.nearest)} | ${r.action} |`,
+        `| ${cell(r.query)} | ${r.impressions} | ${r.clicks} | ${pct(r.ctr)} | ${r.position.toFixed(1)} | ${r.type} | ${cell(r.near)} | ${r.action} |`,
       );
     }
   }
@@ -192,10 +215,34 @@ function writeReport(dir, record, window) {
   lines.push(`共 ${rows.length} 条候选，其中「该写」${rows.filter((r) => r.action === '该写').length} 条。`);
   lines.push('');
 
+  lines.push('## 只缺小节（已有页在排名，别新开页）');
+  lines.push('');
+  lines.push(
+    '这些词已经有页在排名，只是该页没有对应的节。新开页会和现有页抢同一个意图（自相残杀），正确动作是补节。`层级` = heading 表示页里连小标题都没有，body 表示正文顺带提过。',
+  );
+  lines.push('');
+  lines.push('| query | 曝光 | 平均排名 | 落点页 | 层级 |');
+  lines.push('|---|---|---|---|---|');
+  if (!sectionRows.length) {
+    lines.push('| （无） | — | — | — | — |');
+  } else {
+    for (const r of sectionRows) {
+      lines.push(
+        `| ${cell(r.query)} | ${r.impressions} | ${r.position.toFixed(1)} | ${cell(r.page)} | ${r.level} |`,
+      );
+    }
+  }
+  lines.push('');
+
   fs.mkdirSync(OUT_DIR, { recursive: true });
   const out = path.join(OUT_DIR, `${slugOf(dir)}-gsc-gaps.md`);
   fs.writeFileSync(out, `${lines.join('\n')}\n`);
-  return { out, count: rows.length, actionable: rows.filter((r) => r.action === '该写').length };
+  return {
+    out,
+    count: rows.length,
+    actionable: rows.filter((r) => r.action === '该写').length,
+    sections: sectionRows.length,
+  };
 }
 
 /* ─── main ──────────────────────────────────────────────────────── */
@@ -254,9 +301,11 @@ for (const dir of dirs) {
     skipped.push(`${dir}（本地没有站点目录）`);
     continue;
   }
-  const { out, count, actionable } = writeReport(dir, record, raw.window);
+  const { out, count, actionable, sections } = writeReport(dir, record, raw.window);
   written++;
-  console.log(`✓ ${path.relative(REPO, out)}  ${count} 条（该写 ${actionable}）`);
+  console.log(
+    `✓ ${path.relative(REPO, out)}  新页 ${count} 条（该写 ${actionable}）/ 补节 ${sections} 条`,
+  );
 }
 
 console.log(`\n完成：写 ${written} 份，跳过 ${skipped.length} 站`);

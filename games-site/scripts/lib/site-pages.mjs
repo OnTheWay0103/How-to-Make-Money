@@ -42,7 +42,18 @@ export function tokensOf(s) {
  *   2. app/<dir>/page.tsx 里 FAQ_ITEMS 非空的问答路由页（/faq、/tier-list 这类）
  * 只把自带问答数组的路由页算作内容页，避免把 /about、/privacy 这类信任页当落地页。
  *
- * @returns {{slug: string, haystack: string, tokens: Set<string>}[]}
+ * 2026-11-04 补：除了元信息，还索引**正文**与**小标题**，分三级判定。
+ * 起因是 GSC 缺口词拿元信息当覆盖依据，`shift at midnight net pongsak` 明明
+ * 在 story-walkthrough 正文里写过，仍被判成缺口 —— 照这个结论去写新页就是重复页。
+ * 三级含义：
+ *   meta    → 有独立页（真不用写）
+ *   heading → 有页但没有这一节（补节，别新开页）
+ *   body    → 正文提过但没成节（补节，多半只需加一段 + 小标题）
+ * 三级都不中 → 才是真正该新建的页。
+ *
+ * @returns {{slug: string, haystack: string, tokens: Set<string>,
+ *            headingText: string, headingTokens: Set<string>,
+ *            bodyText: string, bodyTokens: Set<string>}[]}
  */
 export function indexSitePages(siteDir) {
   const pages = [];
@@ -55,11 +66,21 @@ export function indexSitePages(siteDir) {
         (raw.match(new RegExp(`^${k}:\\s*["']?(.+?)["']?\\s*$`, 'm')) || [])[1] || '';
       const kwLine = (raw.match(/^keywords:\s*\[(.+?)\]/m) || [])[1] || '';
       const slug = f.replace(/\.md$/, '');
+      const haystack = [slug, get('title'), get('description'), kwLine].join(' ').toLowerCase();
+      // 只取 h2/h3：h1 是页面主题（已进 haystack），h2/h3 才是「节」
+      const headingText = [haystack, ...(raw.match(/^#{2,3}\s+.+$/gm) || [])]
+        .join(' ')
+        .toLowerCase();
+      const bodyText = [headingText, raw].join(' ').toLowerCase();
       pages.push({
         slug,
-        haystack: [slug, get('title'), get('description'), kwLine].join(' ').toLowerCase(),
+        haystack,
         // tokens 不带 description：keyword-coverage 也是这么算的，口径不能在这里悄悄变
         tokens: new Set(tokensOf([slug, get('title'), kwLine].join(' '))),
+        headingText,
+        headingTokens: new Set(tokensOf(headingText)),
+        bodyText,
+        bodyTokens: new Set(tokensOf(bodyText)),
       });
     }
   }
@@ -81,6 +102,11 @@ export function indexSitePages(siteDir) {
       slug: entry.name,
       haystack: hay,
       tokens: new Set(tokensOf(hay)),
+      // 路由页没有 md 小标题，问答内容本身就是「节」
+      headingText: hay,
+      headingTokens: new Set(tokensOf(hay)),
+      bodyText: hay,
+      bodyTokens: new Set(tokensOf(hay)),
     });
   }
 
@@ -128,6 +154,48 @@ export function nearestPage(query, pages) {
     }
   }
   return best ? { page: best, matched: bestScore } : null;
+}
+
+/* ─── 覆盖层级 ──────────────────────────────────────────────────── */
+
+/**
+ * 单一复数后缀的词形容错：`gates` ↔ `gate`、`classes` ↔ `class`。
+ * 不做真正的词干化（那会把 `bosses` 削成 `bosse`），只补这一种最常见的差异。
+ */
+const sameToken = (a, b) =>
+  a === b || `${a}s` === b || `${b}s` === a || `${a}es` === b || `${b}es` === a;
+
+/** 这段文本是否覆盖这些词：子串命中，或与文本 token 属同一词形。 */
+export function coversTokens(text, tokenSet, tokens) {
+  if (!tokens.length) return false;
+  return tokens.every(
+    (t) => text.includes(t) || [...tokenSet].some((pt) => sameToken(t, pt)),
+  );
+}
+
+const LEVELS = [
+  ['meta', (p) => [p.haystack, p.tokens]],
+  ['heading', (p) => [p.headingText, p.headingTokens]],
+  ['body', (p) => [p.bodyText, p.bodyTokens]],
+];
+
+/**
+ * 这组内容词在站内被覆盖到的最浅层级；三级都不中说明站里没有这个话题。
+ *
+ * 判定顺序 meta → heading → body 是「越浅越算已覆盖」，因为浅层命中意味着
+ * 读者在页面上**第一眼**就能看到这个词，深层命中只说明顺带提过。
+ *
+ * @returns {{level: 'meta'|'heading'|'body'|null, page: object|null}}
+ */
+export function coverageLevel(tokens, pages) {
+  if (!tokens.length) return { level: null, page: null };
+  for (const [level, pick] of LEVELS) {
+    for (const p of pages) {
+      const [text, set] = pick(p);
+      if (coversTokens(text, set, tokens)) return { level, page: p };
+    }
+  }
+  return { level: null, page: null };
 }
 
 /* ─── 站点显示名 ────────────────────────────────────────────────── */

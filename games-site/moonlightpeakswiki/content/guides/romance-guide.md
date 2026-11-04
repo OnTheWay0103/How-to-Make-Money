@@ -3,7 +3,7 @@ title: "Moonlight Peaks Romance Guide — All Dateable Characters, Hearts & Marr
 description: "Everything about romance in Moonlight Peaks: the heart system, all 24 dateable characters by family, how to ask out, dates, proposals, marriage, and divorce via Llemi."
 category: "Guides"
 version: "1.0"
-updated: "2026-08-01"
+updated: "2026-11-04"
 keywords: ["moonlight peaks romance", "moonlight peaks marriage", "moonlight peaks dateable characters", "moonlight peaks proposal"]
 related:
   - gift-guide
@@ -86,6 +86,16 @@ There's no rejection mechanic at the threshold — once you're at 4 hearts, the 
 
 **Pro tip:** date-famous characters like Death take longer to reach because some are tied to story progression — Death's story introduction comes via the **Ambrosia Graveyard** cutscene, which requires **"A Bridge Too Far"** and the Crest Garden quest line (though his house by the docks is visible in town from early on).
 
+## Can You Date Multiple People at Once?
+
+Yes. Moonlight Peaks has **no jealousy system** — you can ask out every dateable character and run several relationships at the same time without penalty.
+
+- **Hearts don't decay** because you're seeing someone else; each relationship is tracked independently.
+- **No rejection at the 4-heart threshold** — once a character reaches 4 hearts, asking them out is your call.
+- **Relationships don't conflict** — dating one character never blocks or slows another.
+
+The single hard cap is marriage: **once you marry, every other romance candidate is locked at 4 hearts** until you divorce. So "date everyone, decide later" is fully supported by the game — it just can't survive a wedding.
+
 ## Dates
 
 Dates are scheduled on nights you're together and function as boosted relationship sessions — and they're **minigames**:
@@ -113,7 +123,7 @@ At **8 hearts**, your partner's **8-heart cutscene** plays, and then a new optio
 
 **Pro tip:** propose on a night when the calendar is clear — if a festival lands on your chosen wedding day you can't simply postpone without re-setting the date, and nobody wants a wedding competing with the town's festival celebrations.
 
-## Divorce via Llemi
+## Divorce, Breakups and the "Hurt" Status
 
 Divorce in Moonlight Peaks is deliberately painless:
 
@@ -130,6 +140,9 @@ There is **no child-rearing feature** in the game — marriage is about your spo
 **Can I date same-sex characters?**
 Yes — every romanceable character can be dated by any player character, full stop. **LGBTQIA+ friendly** is a core design principle of the game, not a toggle.
 
+**Can I date more than one person at the same time?**
+Yes — there's no limit and no jealousy mechanic. Ask out as many characters as you like; hearts don't decay because you're seeing someone else. Only marriage is exclusive: after the wedding every other candidate freezes at 4 hearts until you divorce.
+
 **What happens if I date everyone?**
 Nothing bad while dating — multiple simultaneous relationships carry no jealousy system. But marriage is exclusive: once you marry, **all other romance candidates are locked at 4 hearts** until you divorce via Llemi.
 
@@ -138,6 +151,9 @@ No. Romance is unrestricted regardless of your character's appearance or identit
 
 **Can I remarry after divorce?**
 Yes. Divorce via Llemi leaves you single and free to date and marry again.
+
+**Can you marry a human?**
+Yes. Marrying a human can turn them into a vampire. The wedding itself is unchanged — the spouse moves in and two final hearts unlock (10 total).
 
 **Which character should I marry first?**
 If you want the easiest path: **Noel Webb** (loves Mana items like Mana Coffee and Mana Chocolate, plus Golden Egg, Diamond and Common Mushroom), **Evan** (loves the coffee on his own menu), or **Ridge Logan** (loves Beer, Golden Egg, Hamburgers — all buyable or cookable). If you want the story event: pursue **Death** — his introduction follows the "A Bridge Too Far" and Crest Garden quest lines, and his wedding is the most talked-about in the community.
