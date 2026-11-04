@@ -239,7 +239,11 @@ function writeReport(results) {
   lines.push('');
   if (!forbidden.length) lines.push('无。');
   else {
-    lines.push('GSC 返回 403：这个 Google 账号不是该属性的用户。多半是当年建在另一个账号下。');
+    lines.push('GSC 返回 403：这个 Google 账号不是该属性的用户 —— 后台没建这个属性，或建在了别的账号下。');
+    lines.push(
+      '2026-11-04 排查 8 个 8–9 月老站的结论是**前者**：用户确认是同一个账号，' +
+        '验证文件 56 站同名同文件，当年很可能只部署了文件、后台没建属性。',
+    );
     lines.push('');
     for (const r of forbidden) lines.push(`- ${r.host}`);
   }
