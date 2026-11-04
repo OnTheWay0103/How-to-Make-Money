@@ -558,5 +558,25 @@
       "hash": "2841665ecf1f",
       "deployedAt": "2026-11-03T23:46:26.182Z"
     }
+  },
+  "silicagamewiki": {
+    "global": {
+      "hash": "e3600f5b086c",
+      "deployedAt": "2026-11-04T23:49:36.945Z"
+    },
+    "guide": {
+      "hash": "1ca5532322fa",
+      "deployedAt": "2026-11-04T23:49:36.945Z"
+    }
+  },
+  "airframeultrawiki": {
+    "global": {
+      "hash": "1c17709f58d5",
+      "deployedAt": "2026-11-04T23:50:22.557Z"
+    },
+    "guide": {
+      "hash": "28eb92eedf64",
+      "deployedAt": "2026-11-04T23:50:22.557Z"
+    }
   }
 }
