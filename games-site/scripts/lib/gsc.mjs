@@ -37,35 +37,41 @@ export class GscAuthError extends Error {
   }
 }
 
-function readJson(file, what) {
+function readJsonFile(file, what, hint) {
   if (!fs.existsSync(file)) {
-    throw new GscAuthError(`缺少 ${what}：${file}`, {
-      hint:
-        what === 'GSC 客户端 ID'
-          ? '去 GCP 建「桌面应用」类型的 OAuth 客户端 ID，下载 JSON 放到该路径并 chmod 600。步骤见 docs/STRATEGY-数据接口接入.md 6.2'
-          : '先跑 node scripts/gsc-auth.mjs 完成一次授权',
-    });
+    throw new GscAuthError(`缺少 ${what}：${file}`, { hint });
   }
-  let parsed;
   try {
-    parsed = JSON.parse(fs.readFileSync(file, 'utf8'));
+    return JSON.parse(fs.readFileSync(file, 'utf8'));
   } catch (err) {
     throw new GscAuthError(`${what} 不是合法 JSON：${file}（${err.message}）`);
   }
+}
+
+/**
+ * 客户端 ID 文件（GCP 下载的原样文件）。
+ * 校验放在这里，MUST NOT 塞进共用的读文件函数 —— token 文件里没有 client_id/client_secret，
+ * 共用会让 --status 把「授权其实成功了」误报成凭证损坏。
+ */
+export function loadClient() {
+  const parsed = readJsonFile(
+    CLIENT_FILE,
+    'GSC 客户端 ID',
+    '去 GCP 建「桌面应用」类型的 OAuth 客户端 ID，下载 JSON 放到该路径并 chmod 600。步骤见 docs/STRATEGY-数据接口接入.md 6.2',
+  );
   // GCP 下载的文件外面套一层 "installed"（桌面应用）/ "web"
   const raw = parsed.installed ?? parsed.web ?? parsed;
   if (!raw.client_id || !raw.client_secret) {
-    throw new GscAuthError(`${what} 里没有 client_id / client_secret：${file}`);
+    throw new GscAuthError(`GSC 客户端 ID 里没有 client_id / client_secret：${CLIENT_FILE}`, {
+      hint: '确认下载的是 OAuth 客户端 JSON，而不是服务账号密钥',
+    });
   }
   return { ...raw, _type: parsed.web ? 'web' : 'installed' };
 }
 
-export function loadClient() {
-  return readJson(CLIENT_FILE, 'GSC 客户端 ID');
-}
-
+/** refresh token 文件（gsc-auth.mjs 自己写的），只有 obtainedAt / scope / refresh_token。 */
 export function loadToken() {
-  const t = readJson(TOKEN_FILE, 'GSC refresh token');
+  const t = readJsonFile(TOKEN_FILE, 'GSC refresh token', '先跑 node scripts/gsc-auth.mjs 完成一次授权');
   if (!t.refresh_token) {
     throw new GscAuthError(`refresh token 文件里没有 refresh_token：${TOKEN_FILE}`, {
       hint: '重新跑 node scripts/gsc-auth.mjs（授权时要带 prompt=consent 才会发新 refresh token）',

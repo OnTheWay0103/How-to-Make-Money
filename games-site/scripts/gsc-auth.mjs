@@ -195,24 +195,41 @@ async function runAuth() {
 
 /* ─── 自检 ───────────────────────────────────────────────────────── */
 
-/** 飞书人工表里 `GSC` 列非空的行数 —— 用来和 GSC 账号里的站点数对账。 */
-function ledgerGscCount() {
+/** GSC 里的 `siteUrl` 归一成裸域名，便于跟台账的 `站点` 列对比。 */
+function hostOf(siteUrl) {
+  return String(siteUrl)
+    .replace(/^sc-domain:/i, '')
+    .replace(/^https?:\/\//i, '')
+    .replace(/\/+$/, '')
+    .toLowerCase();
+}
+
+/** 飞书人工表里 `GSC` 列非空的行 —— 用来和 GSC 账号里的属性逐站对账。 */
+function ledgerGscRows() {
   try {
     const name = manualTableName(monthName());
     const table = listTables(BASE_TOKEN, REPO).find((t) => t.name === name);
-    if (!table) return { count: null, reason: `找不到表「${name}」` };
+    if (!table) return { rows: null, reason: `找不到表「${name}」（新月份先跑 roll-month-ledger.mjs）` };
     const data = lark(
       ['base', '+record-list', '--base-token', BASE_TOKEN, '--table-id', table.id,
        '--format', 'json', '--limit', '200'],
       { cwd: REPO },
     );
     const fields = data.fields ?? [];
-    const i = fields.indexOf('GSC');
-    if (i === -1) return { count: null, reason: `「${name}」里没有 GSC 列` };
-    const n = (data.data ?? []).filter((cells) => String(cellScalar(cells[i]) ?? '').trim()).length;
-    return { count: n, table: name };
+    const iSite = fields.indexOf('站点');
+    const iGsc = fields.indexOf('GSC');
+    const iDay = fields.indexOf('上线日');
+    if (iSite === -1 || iGsc === -1) return { rows: null, reason: `「${name}」里没有 站点/GSC 列` };
+    const rows = (data.data ?? [])
+      .map((cells) => ({
+        site: hostOf(cellScalar(cells[iSite]) ?? ''),
+        gsc: String(cellScalar(cells[iGsc]) ?? '').trim(),
+        day: String(cellScalar(iDay === -1 ? '' : cells[iDay]) ?? '').slice(0, 10),
+      }))
+      .filter((r) => r.site);
+    return { rows, table: name };
   } catch (err) {
-    return { count: null, reason: err.message.split('\n')[0] };
+    return { rows: null, reason: err.message.split('\n')[0] };
   }
 }
 
@@ -228,20 +245,36 @@ async function runStatus() {
     console.log('⚠️ 一个都没有 —— 这个 Google 账号不是那些属性的所有者/用户');
     return;
   }
-  for (const s of sites.slice(0, 5)) console.log(`  ${s.siteUrl}  [${s.permissionLevel}]`);
-  if (sites.length > 5) console.log(`  … 其余 ${sites.length - 5} 个略`);
 
-  const ledger = ledgerGscCount();
+  const ledger = ledgerGscRows();
   console.log('');
-  if (ledger.count == null) {
+  if (!ledger.rows) {
     console.log(`对账跳过：${ledger.reason}`);
-  } else if (ledger.count === sites.length) {
-    console.log(`✓ 与飞书「${ledger.table}」GSC=是 的 ${ledger.count} 行一致 —— 全部在同一账号下`);
+    return;
+  }
+
+  const inGsc = new Map(sites.map((s) => [hostOf(s.siteUrl), s.permissionLevel]));
+  const claimed = ledger.rows.filter((r) => r.gsc); // 台账填了 GSC=是 的
+  const missing = claimed.filter((r) => !inGsc.has(r.site));
+  const matched = claimed.length - missing.length;
+  const foreign = [...inGsc.keys()].filter((h) => !ledger.rows.some((r) => r.site === h));
+
+  if (missing.length === 0 && foreign.length === 0) {
+    console.log(`✓ 与飞书「${ledger.table}」GSC=是 的 ${claimed.length} 行完全对上 —— 全部在同一账号下`);
   } else {
-    console.log(
-      `⚠️ 对不上：GSC 账号里 ${sites.length} 个，飞书「${ledger.table}」GSC=是 的 ${ledger.count} 行`,
-    );
-    console.log('  差的那几个站不在这个账号下（或漏建/漏填），先查清再往下做 —— 见 STRATEGY 6.7');
+    console.log(`飞书「${ledger.table}」GSC=是 ${claimed.length} 行，对得上 ${matched} 行`);
+    if (missing.length) {
+      // 老站最可能是建在第二个 Google 账号下 —— 直接点名，省得每次手跑 diff
+      console.log(`\n⚠️ ${missing.length} 个台账填了 GSC=是、但这个账号里没有：`);
+      for (const r of missing) console.log(`   ${r.site.padEnd(36)} 上线日 ${r.day || '—'}`);
+      console.log('\n   要么当年建在另一个 Google 账号下，要么其实是照抄填的。');
+      console.log(`   确认后二选一：① 用那个账号登录 GSC，把这 ${missing.length} 个属性加本账号为「完整」用户；`);
+      console.log('   ② 本账号重新添加 URL 前缀属性（验证文件已在站里，可直接验证）。');
+    }
+    if (foreign.length) {
+      console.log(`\nℹ️ 账号里另有 ${foreign.length} 个不属于本项目的属性（忽略即可）：`);
+      for (const h of foreign) console.log(`   ${h}`);
+    }
   }
 }
 
