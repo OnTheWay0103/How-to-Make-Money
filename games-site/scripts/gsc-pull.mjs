@@ -337,21 +337,43 @@ async function main() {
     }
   }
 
+  // --site 只重拉一个站，但 raw 是**整批**分析的输入：直接覆盖会让其余 55 站从
+  // gsc-gaps / gsc-weak-pages 里静默消失（2026-11-04 实际踩到，报告只剩 1 站）。
+  // 所以同窗口时合并，窗口变了才整份替换。
+  fs.mkdirSync(AGENT_DIR, { recursive: true });
+  const rawPath = path.join(AGENT_DIR, 'gsc-raw.json');
+  let sitesOut = sites;
+  let note = '';
+  if (SITE_ARG && fs.existsSync(rawPath)) {
+    try {
+      const prev = JSON.parse(fs.readFileSync(rawPath, 'utf8'));
+      if (prev.window?.start === startDate && prev.window?.end === endDate) {
+        sitesOut = { ...prev.sites, ...sites };
+        note = `（合并进已有快照，共 ${Object.keys(sitesOut).length} 站）`;
+      } else {
+        note = '（窗口与已有快照不同，整份替换）';
+      }
+    } catch {
+      note = '（已有快照读取失败，整份替换）';
+    }
+  }
+
   const raw = {
     generatedAt: new Date().toISOString(),
     window: { start: startDate, end: endDate },
     prevWindow: { start: prevStart, end: prevEnd },
-    sites,
+    sites: sitesOut,
   };
-  fs.mkdirSync(AGENT_DIR, { recursive: true });
-  const rawPath = path.join(AGENT_DIR, 'gsc-raw.json');
   fs.writeFileSync(rawPath, `${JSON.stringify(raw, null, 2)}\n`);
-  const reportPath = writeReport(results);
+  // 报告永远按合并后的全量出，否则单站重拉会让总览表退化成一行
+  const reportPath = writeReport(
+    Object.entries(sitesOut).map(([host, s]) => ({ host, ...s })),
+  );
 
   const counts = { ok: 0, 'no-data': 0, forbidden: 0, error: 0 };
   for (const r of results) counts[r.status]++;
   console.log(
-    `\n✓ 已写 ${path.relative(REPO, rawPath)}（${results.length} 站）与 ${path.relative(REPO, reportPath)}`,
+    `\n✓ 已写 ${path.relative(REPO, rawPath)}（本次 ${results.length} 站）与 ${path.relative(REPO, reportPath)}${note}`,
   );
   console.log(
     `  汇总：ok ${counts.ok} / no-data ${counts['no-data']} / forbidden ${counts.forbidden} / error ${counts.error}${

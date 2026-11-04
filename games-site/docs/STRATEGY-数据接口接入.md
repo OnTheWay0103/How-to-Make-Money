@@ -287,9 +287,11 @@ GA4 ──(landingPage, sessions, engagementRate,      │
 
 1. `scripts/lib/gsc.mjs` — OAuth token 读取 / 刷新 / 缓存、`searchanalytics.query` 封装、401 与 429 分类报错 — ✅ 2026-11-04
 2. `scripts/gsc-auth.mjs` — 授权流程 + `--status` 与飞书人工表 `GSC=是` 的行数对账 — ✅ 2026-11-04（对账已升级为**逐站点名**，不只是比总数）
-3. `scripts/gsc-pull.mjs` — 拉 query×page×date（28 天窗口 + 前 28 天对照），写 `.agent/gsc-report.md` 与 `.agent/gsc-raw.json`
-4. `scripts/gsc-gaps.mjs` — 「有曝光、站内没有对应页」的词 → 选题清单
-5. `scripts/gsc-weak-pages.mjs` — 「有排名、CTR 偏低」的页 → 改标题清单
+3. `scripts/gsc-pull.mjs` — 拉 query×page×date（28 天窗口 + 前 28 天对照），写 `.agent/gsc-report.md` 与 `.agent/gsc-raw.json` — ✅ 2026-11-04
+4. `scripts/gsc-gaps.mjs` — 「有曝光、站内没有对应页」的词 → 选题清单 — ✅ 2026-11-04
+5. `scripts/gsc-weak-pages.mjs` — 「有排名、CTR 偏低」的页 → 改标题清单 — ✅ 2026-11-04
+
+> **`--site` 单站拉数会合并进已有快照**（2026-11-04 踩到）：`gsc-raw.json` 是**整批**分析的输入，早期实现直接覆盖，子 Agent 测 `--refresh --site aincradwiki` 后 `gsc-report.md` 只剩 1 站、其余 55 站的缺口词报告全部落到「跳过」。现在同一窗口内按站合并，报告永远出全量；窗口变了才整份替换（会在输出里说明是哪种）。
 
 > **批 1 的 weak-pages 只用 GSC 的 CTR 口径**（自参照：同位置桶内中位数 × 0.5）。§4.2 里「GSC × GA4 参与率联合判定」需要 GA4 落地页维度，留到批 2，届时覆盖 `{slug}-weak-pages.md`。报告头 MUST 写明当前用的是哪套口径，MUST NOT 假装做了联合判定。
 >
