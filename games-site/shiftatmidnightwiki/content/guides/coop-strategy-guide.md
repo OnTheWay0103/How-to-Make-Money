@@ -3,7 +3,7 @@ title: "Shift At Midnight Co-Op Strategy Guide: Best Roles & Team Tactics"
 description: "Co-op strategy guide for Shift At Midnight. How 3-player teams work, role division, proximity chat tactics, the discuss-before-shooting protocol, and 2-player adaptations."
 category: "Guides"
 version: "1.0"
-updated: '2026-08-01'
+updated: "2026-11-04"
 keywords: ["shift at midnight co-op guide", "shift at midnight multiplayer", "team roles shift at midnight", "co-op tips shift at midnight", "shift at midnight how to play with friends", "shift at midnight 3 players"]
 related:
   - beginner-guide
@@ -25,6 +25,14 @@ Shift At Midnight shines brightest with friends. The game supports **1-3 players
 There are no official "classes" — the role split below is what the community has converged on. Assign roles to match your group's strengths.
 
 This guide covers role division, communication strategy, the discuss-before-shooting protocol, and how to adapt between 2-player and 3-player teams.
+
+---
+
+## Character Customization in Co-Op
+
+**Character customization is a confirmed feature** — the official materials list it alongside 1-3 player online co-op, proximity voice chat, and PC-Xbox cross-platform play. The exact options (cosmetics, outfits, or loadout changes) are not documented in public sources, so treat any list of specific customization parts as unverified.
+
+For team play, the practical question is not what your character looks like but whether every player can be identified at a glance. The role system below works because each player owns a station: register, stockroom, or float. Decide who is who before the shift starts, and use voice callouts rather than appearance to confirm who is where.
 
 ---
 

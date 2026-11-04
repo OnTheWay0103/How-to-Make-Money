@@ -3,7 +3,7 @@ title: 'Co-op Multiplayer Guide — Go-Go Town!'
 description: 'How co-op works in Go-Go Town! — 4-player online and local split-screen on Steam, Remote Play Together, Switch 2-player mode, and division of labor strategies.'
 category: 'Co-op'
 version: '1.0'
-updated: '2026-08-01'
+updated: "2026-11-04"
 keywords: ['Go-Go Town co-op', 'Go-Go Town multiplayer', 'Go-Go Town split screen', 'Go-Go Town play with friends', 'Go-Go Town online co-op']
 related:
   - beginner-guide
@@ -53,6 +53,19 @@ Because zones are independent bubbles, splitting responsibilities by zone is the
 - **One mayor runs tourism** — decor, cleanliness, and Tourist Tracker complaints
 
 This prevents the classic co-op failure mode where both players try to stock the same shop and confuse the workers.
+
+## Co-op Layout Ideas: Splitting the Town Between Mayors
+
+Zones are independent bubbles, so the physical layout matters more in co-op than solo: two mayors building in the same bubble collide, and a badly placed zone boundary cuts off someone else's supply chain. The rules that matter most:
+
+- **Agree on the road grid before anything else.** Main roads want two lanes, and the truck only drives on roads — any zone you want served needs road access.
+- **Give every zone its own storage and tools inside the boundary.** Workers do not move materials across zones and will not fetch tools dropped outside their own bubble. In co-op this is the most common "why is nothing moving" bug, because the missing storage looks fine from the other mayor's side of town.
+- **Plan left-to-right and use the vertical space.** Large buildings have a fixed single orientation and cannot be rotated, while the map has more vertical room than horizontal, so a block laid out the wrong way forces a rebuild.
+- **Scatter production, then connect it.** Zones do not need to sit side by side; place them near their resources and join them with roads or subway stations.
+- **Cluster commerce around the station.** Tourists arrive by train and stay close to it, so the commerce mayor should build dessert shops and souvenir stalls in the station square rather than at the map edge.
+- **Treat the first layout as a draft.** Buildings can be moved for free (build menu → move mode → F), so iterate instead of planning on paper forever.
+
+Our [best layout guide](/guides/best-layout-guide) covers the solo version of each rule in more detail.
 
 ## Co-op Tips
 

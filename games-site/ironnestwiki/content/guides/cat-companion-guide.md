@@ -3,7 +3,7 @@ title: "How to Find and Customize Your Cat in IRON NEST — Companion Guide"
 description: "Where the IRON NEST cat lives, how to enable upstairs roaming, which options customize its appearance, how to pick it up or shoo it, and how to reset a lost cat back to the hatch."
 category: "Reference"
 version: "1.0"
-updated: "2026-10-23"
+updated: "2026-11-04"
 keywords:
   - "iron nest cat"
   - "iron nest cat companion"
@@ -83,6 +83,17 @@ It is a small animal in a large machine, so "I cannot see it" is normal. Before 
 - Check the personal quarters first.
 - Check the stairs and the hatch area if Upstairs is on.
 - Listen for it — the cat is not a silent object, though audio cues are not documented as a tracking mechanic. **[Unconfirmed]**
+
+## Which Levels the Cat Can Reach
+
+The cat does not roam the whole turret by default — the real question behind "levels" is whether the cat is on your deck or a floor above.
+
+| Upstairs setting | Where the cat can go |
+|---|---|
+| **Off** | Stays in the lower area around the personal quarters |
+| **On** | Can explore the upper levels of the turret as well |
+
+That single checkbox in Options is the whole level system for the cat. With it off, a missing cat is almost certainly in the personal quarters. With it on, check the stairs and the hatch area as well as the lower deck — and if the search drags, use the customization-menu reset to put it back at the downstairs hatch.
 
 ## How to Reset a Lost Cat
 

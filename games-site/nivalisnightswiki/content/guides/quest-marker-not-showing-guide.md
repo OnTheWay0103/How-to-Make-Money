@@ -3,7 +3,7 @@ title: "Nivalis Nights Quest Marker Missing: Fix Hidden Quests"
 description: "Nivalis Nights quest marker missing? Quest Marker Filtering hides any quest you have not pinned. Pin it, check the setting, and try the official fixes."
 category: "Game Info"
 version: "1.0"
-updated: "2026-11-02"
+updated: "2026-11-04"
 date: "2026-11-02"
 keywords:
   - "nivalis nights quest marker not showing"
@@ -148,6 +148,19 @@ This is the opposite failure: the icon is there, but the step does not complete.
 [Official]
 
 The recovery instruction attached to The Network is unusually specific: *"If you've been stuck there, please go back to where you helped the GenDebtors. Ava will talk to you and you'll then be able to continue the quest."* [Official] If you are on that step, do that before anything else.
+
+## Retirement Party Quest — What to Check
+
+The **Retirement Party** is one of the game's quests, and it has at least one dialogue with **Ava**. The official patch note that names it is a fix in Update #5 (15 October 2026): *"Fixed voiceover line matching in one of Ava's dialogues in the Retirement Party quest."* [Official] That tells you two useful things — the quest is real content, and builds before Update #5 could play that Ava dialogue with mismatched voiceover.
+
+If you are searching because the **Retirement Party** quest marker is missing, apply the same order as any other quest before calling it a bug:
+
+1. Open the journal and **pin** Retirement Party.
+2. Check **Quest Marker Filtering** in gameplay settings; when it is on, only pinned quests draw markers.
+3. Read the journal objective — it still updates even when the world marker does not.
+4. Check elevation and transport. If the objective sits above or below you, or in a district you have not unlocked, the marker is not the problem.
+
+If the quest is pinned, the marker draws, and a **dialogue** is what feels wrong, update to at least Update #5 first. The patch fixed the Ava line matching, so an older build can look like a story bug when it is only a version issue. If it still misbehaves after updating, leave the area, return, interact once more, then reload an autosave from before the conversation rather than pushing forward. Report it with the quest name, the objective text and your game version.
 
 ## Quest steps that look broken but are not
 

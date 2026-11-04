@@ -3,7 +3,7 @@ title: "Waterpark Simulator Repair: Breakdowns & Golden Hammer"
 description: "Waterpark Simulator repair guide: what puts attractions out of order, how the hammer and pool plug work, why staff idle, and where to find the Golden Hammer."
 category: "Reference"
 version: "1.0.120"
-updated: "2026-11-02"
+updated: "2026-11-04"
 date: "2026-11-02"
 keywords:
   - "waterpark simulator repair"
@@ -181,6 +181,14 @@ Community guides add what CayPlay has not documented:
 - Console availability is **[Unconfirmed]**; one Xbox report says the duck pile could not be found. [Community]
 
 The Royal Hammer is a status symbol. The 1.0 launch post says it has *"No extra function beyond a regular hammer."* [Official]
+
+### Where to get the Royal Hammer, and whether it is worth it
+
+The Royal Hammer is a Caymart purchase rather than a world pickup: community guides put it at **$100,000** and describe it as a cosmetic with "the same repairs as the starter hammer". [Community] Unlike the Golden Hammer it does not reset each session — it is a permanent tool, which is the main reason players buy it.
+
+It does not repair faster. CayPlay's own launch wording is "No extra function beyond a regular hammer" [Official], and our [controls guide](/guides/controls-guide) files it with the decorative tools for the same reason. There is no hidden repair-speed upgrade inside it.
+
+So the choice is simple. If faster repairs are the goal, the free Golden Hammer does that job for nothing and respawns every session. If you want the gold look on the hammer you swing all day, $100,000 is the price of that look and nothing more.
 
 ## What causes breakdowns
 

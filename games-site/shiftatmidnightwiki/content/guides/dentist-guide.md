@@ -3,7 +3,7 @@ title: "Shift At Midnight Dentist Guide: How to Identify and Escape Him"
 description: "How to survive the Dentist in Shift At Midnight. Who he is, how to recognize him, why normal tactics fail, the 6-step escape plan, co-op rules, and his role in the finale."
 category: "Guides"
 version: "1.0"
-updated: '2026-08-01'
+updated: "2026-11-04"
 keywords: ["shift at midnight dentist", "how to escape the dentist shift at midnight", "shift at midnight jawless killer", "dentist encounter shift at midnight", "shift at midnight survival guide", "who is the dentist shift at midnight"]
 related:
   - doppelganger-guide
@@ -32,6 +32,16 @@ This is the most important thing to understand about him: **the Dentist is compl
 - Screening every other customer perfectly will not protect you from him.
 
 The game runs two independent threat systems: the doppelgangers you handle at the register, and the Dentist, who operates outside it. Mastering the first gives you zero protection against the second — which is exactly the point.
+
+## The Background Lore
+
+The game's background is deliberately thin, but three established details frame the Dentist:
+
+- **The setting is 1993.** Midnight Town's gas station is a period piece, not a modern store.
+- **He was declared dead roughly 40 years before the game's setting.** The lore says the Dentist died decades ago, yet he is back in Midnight Town. The game never states whether this is the original killer, a supernatural return, or something wearing his story.
+- **His identity is tied to the town's past.** In the Shift 13 finale he is shown carrying **Clyde's identification card**, and in-game hints connect the town's former mayor to a string of killings years earlier. The leading community theory is that the mayor's guilt became the most powerful doppelganger — one that targets his own bloodline. That reading explains both the fake Clyde on Shift 9 and the Dentist's fixation on Clyde in the finale.
+
+None of that is a developer statement. The ID card is documented; the mayor connection is community inference. The [Characters Guide](/guides/characters-guide) and [Endings Explained](/guides/endings-explained-guide) cover the theory in more detail, and the honest answer to "is the mayor the dentist?" remains **unconfirmed**.
 
 ## How to Recognize Him
 

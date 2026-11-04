@@ -3,7 +3,7 @@ title: "Beginner Guide: How to Play — Iron Nest Wiki"
 description: "New to IRON NEST: Heavy Turret Simulator? Learn the core loop — read orders, plot targets, calculate ballistics, load shells, aim and fire — plus every station inside the turret."
 category: "Beginner"
 version: "1.0"
-updated: "2026-08-11"
+updated: "2026-11-04"
 keywords:
   - "iron nest beginner guide"
   - "how to play iron nest"
@@ -142,6 +142,16 @@ At the trigger station: arm the gun (each gun arms separately), confirm all syst
 - It has **procedurally generated objectives** — no two deployments are identical, and 15 regions, 100+ medals and 2 challenge modes give you reasons to keep firing.
 
 ---
+
+## Enemy Field Command (FDC) — What It Is and Why It Matters
+
+Enemy field command in IRON NEST means the **Fire Direction Center (FDC)** — the enemy's counter-battery brain. It is not a rank or a voice on the radio; it is a target class you will be ordered to destroy.
+
+- **It coordinates enemy artillery.** While an FDC is alive, hostile batteries keep pressing you; destroying one **pauses counter-battery fire** and buys quiet time.
+- **It is hardened.** FDCs sit in the same Class 5 armor bracket as bunkers and underground caches — **AP is the confirmed shell that penetrates them**, and you should expect more than one hit.
+- **The pause is a resource.** Do not spend an FDC kill the moment it appears. Save it for a long reload, a relocation, or a final barrage.
+
+Spotter language tells you when one is on the board: "fire direction post" or "FDC coordinates" in a field report means load AP and plot it like a bunker. The full target breakdown is in the [enemy types guide](/guides/enemy-types-guide), and the timer mechanics are in the [counter-battery guide](/guides/counter-battery-survival-guide).
 
 ## Next Steps
 

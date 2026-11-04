@@ -3,7 +3,7 @@ title: "Shift At Midnight Gas Pump Guide: How to Refuel Every Driver"
 description: "Shift At Midnight gas pumps unlock on Shift 4. Here is the refuel routine, what to check before filling, why the pump will not work, and the forecourt risks."
 category: "Guides"
 version: "1.0"
-updated: "2026-11-02"
+updated: "2026-11-04"
 date: "2026-11-02"
 keywords:
   - "shift at midnight gas pump"
@@ -135,6 +135,12 @@ Shift 4 also starts the rat bonus task: collect the rats and throw them in the t
 In Endless Mode the forecourt becomes a threat lane. The 29 July patch put Rakes in Endless and post-story play: they "slowly emerge from the forest", and you must shoot them before they reach the playable area. [Official] The 1 September patch added security cameras to "keep an eye on anything that might emerge from the forest". [Official] Cameras are eyes, not a defence; the [Rakes Guide](/guides/rakes-guide) covers the response order.
 
 On a Rake night, the forecourt is a firing lane, not a service point. Assign someone to watch the tree line; it is a co-op job, not a solo multitask. [Editorial]
+
+### "Don't Let Them Out of the Forest" — the Rake rule
+
+If you have seen the phrase **"don't let them out of the forest"** attached to this game, it describes the Rake rule rather than a separate mode. The 29 July patch says Rakes "slowly emerge from the forest" in Endless Mode and post-story play, and that you must **shoot them before they reach the playable area**. The forecourt is where that rule becomes literal: the tree line is the boundary, and a Rake that crosses it has already left the forest.
+
+That is why this page treats the forecourt as a firing lane on Rake nights. Watch the tree line, shoot before the boundary, and do not walk into the forest to meet one. The [Rakes Guide](/guides/rakes-guide) covers the full response order.
 
 ## Fuel money and Endless Mode
 

@@ -3,7 +3,7 @@ title: "Shift at Midnight Advanced Tactics Guide — Pro Night Shift Strategies"
 description: "Advanced tactics guide for Shift at Midnight. Learn the speedrun routine, kill-before-payment, the 60-second alert skip, Arsenal timing, name-trap shifts, and True Ending routing."
 category: "Guides"
 version: "1.0"
-updated: '2026-08-01'
+updated: "2026-11-04"
 keywords: ["Shift at Midnight advanced tactics", "Shift at Midnight pro tips", "Shift at Midnight speedrun", "Shift at Midnight doppelganger list", "Shift at Midnight True Ending route"]
 related:
   - entity-survival-guide
@@ -82,6 +82,16 @@ The advanced habits:
 3. **The environment is evidence**: the noticeboard's news can disprove customer stories (a diner the paper says burned down); reflective surfaces show flaws you miss head-on
 4. **Norbert is the exception**: a failed scan alone is not a kill order — the gnome is harmless (see the [Norbert guide](/guides/norbert-the-gnome-guide))
 
+## How to Stop Thieves in Shift At Midnight
+
+Thieves are a **Shift 7** problem, and they are not doppelgangers. They do not walk through the ID and NET Database screening loop, so no amount of question budgeting identifies them in advance. The confirmed routine is short:
+
+1. **Do not chase.** The moment you leave the register, the rest of the store is unguarded.
+2. **Shoot them where they stand**, then return to the counter.
+3. **Keep the shift's cash goal in view** — a thief who gets away costs the same night you are also handling the Dentist and the first Louisa Mari.
+
+One player report says a robber appeared to ignore a bear trap. That is a single account and not a confirmed mechanic, so place traps for the entity phase rather than treating one as a guaranteed thief stop. The [Boss Tactics](/guides/boss-tactics) page covers the same encounter from the threat side.
+
 ## Set-Piece Preparedness
 
 The scripted events are all beatable with foreknowledge:
@@ -99,6 +109,10 @@ The scripted events are all beatable with foreknowledge:
 - **The bus check is non-negotiable from Shift 5** — empty driver's seat = safe; driver in the seat = the fastest death in the game
 - **Personal cash is the ending currency** — routing beats grinding
 - **The routine is the strategy** — the community's fastest runs are just the standard loop executed without mistakes
+
+## Where Is the Full Night-by-Night Walkthrough?
+
+If you are looking for a complete walkthrough — sometimes searched as a "Midnight Stories walkthrough" — the campaign is *Shift At Midnight*, and the night-by-night route is in our [Story Walkthrough](/guides/story-walkthrough). It covers all 13 shifts, each shift's scripted event and documented fakes, and the True Ending route. Use this page for the optimization layer; use the walkthrough when you need to know what happens on a specific night.
 
 ### Related Guides
 

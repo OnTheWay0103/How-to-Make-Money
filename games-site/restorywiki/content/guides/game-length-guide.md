@@ -4,7 +4,7 @@ description: 'How long ReStory: Chill Electronics Repairs takes — the 15+ hour
 keywords: ['restory how long to beat', 'restory game length', 'restory 100 percent', 'restory completion guide', 'restory how many hours', 'restory is it long', 'restory 100 achievements', 'restory completion time']
 category: Info
 version: '1.0.0'
-updated: '2026-08-09'
+updated: '2026-11-04'
 related:
   - walkthrough-guide
   - achievement-guide
@@ -81,6 +81,17 @@ The completionist grind is defined by the achievement list — see the [Achievem
 - Don't end the workday on the bike; accumulate income across a long stretch before the day flips. The income counter rolls up while the shop stays open.
 
 ---
+
+## What Happens After Midnight
+
+Midnight is not a reset — it is a shift change. These are the confirmed behaviours when the clock passes 12 AM:
+
+- **The day does not roll over on its own.** Day progress advances only when you go home and sleep. Work done between midnight and 8 AM counts toward the **current** day, and returning home before 8 AM is what makes that day register properly.
+- **Walk-in interruptions stop.** Between midnight and 8 AM the shop's workbench is free of walk-in customers, which makes it the best window for pure cleaning work.
+- **Cleaning-only jobs keep income flowing.** They need no parts, so you can grind them through the small hours without spending yen — and every cleaned part still counts toward the 1,000-part achievement.
+- **The Weird Cop warns you about it.** The storyline customer who investigates local gang activity tells you not to stay open past midnight — a story flag worth noticing even though the mechanical penalty is not documented.
+
+In practice, the night shift is a tool for two long achievements: it feeds the 365-day grind (because the hours count toward the current day) and the 1,000-part counter. Plan your sleep so each day's return home happens before 8 AM, then use the midnight-to-8 AM window for cleaning-only orders. See the [Shop Management Guide](/guides/shop-management-guide) and [Cleaning Guide](/guides/cleaning-guide) for the full routines.
 
 ## The Frugal Roadblock
 

@@ -3,7 +3,7 @@ title: "Nivalis Nights vs Cloudpunk — Series Comparison for Cloudpunk Fans"
 description: "Nivalis Nights vs Cloudpunk — how ION LANDS' new cyberpunk life sim compares to its predecessor. Same city, different game: genre, gameplay loop, HOVA, characters, story, and whether you should play Cloudpunk first."
 category: "Game Info"
 version: "Pre-release"
-updated: "2026-08-09"
+updated: "2026-11-04"
 date: "2026-08-09"
 keywords: ["nivalis nights vs cloudpunk", "nivalis nights cloudpunk comparison", "is nivalis nights cloudpunk 2", "nivalis nights cloudpunk connection", "cloudpunk sequel", "nivalis nights same universe"]
 related:
@@ -72,6 +72,18 @@ Cloudpunk's loop was simple and cinematic: take a package, fly across the city, 
 
 Cloudpunk fans should expect a much slower, denser rhythm. The question "what do I do next?" has dozens of answers at any moment — that's the point.
 
+#### Nivalis Nights Genres, Listed
+
+If you are looking for the game's genre labels, they stack like this:
+
+- **Life simulation** — the base layer; you live in the city rather than pass through it.
+- **Business and management sim** — seven business types with menus, pricing, staffing, inventory and upgrades.
+- **Slice-of-life** — relationships, an apartment, hobbies, and a daily routine.
+- **Relationship sim** — 135 voiced citizens with schedules and stories, including romance.
+- **Cyberpunk** — the shared setting of Nivalis, CorpSec and the black-market economy.
+
+It is **not** a delivery adventure like Cloudpunk, and it has **no combat** — the tension comes from the economy, rivals and the curfew rather than from fights. That combination is why "life sim" is the honest one-line genre answer, with business management as the system you spend most of your hours inside.
+
 ### Story Structure: One Night vs. Every Day
 Cloudpunk told a tight, branching story across a single night — Rania's deliveries revealed a conspiracy, and your choices at each stop shaped the ending.
 
@@ -121,6 +133,14 @@ This is the question series-curious players ask most. The honest answer:
 **The case for skipping:** if you bounce off delivery gameplay and just want the life sim, you can start fresh at Nivalis Nights with zero lost context. The games share a universe, not a save file or a required reading list. Nivalis Nights' own [Beginner Guide](/guides/beginner-guide) assumes no prior knowledge.
 
 **Also worth knowing:** the *City of Ghosts* DLC sits between the two games in release history and is the most Nivalis Nights-adjacent Cloudpunk content — it added street racing, HOVA customization, and a longer, branching campaign. It's the best sample of ION LANDS' ambitions for the city.
+
+## How Long to Beat Cloudpunk
+
+If you are here for Cloudpunk's own playtime rather than Nivalis Nights', the numbers are short and well established: **roughly 10-12 hours for the main story**, and about **20-25 hours once side content is included**, before adding the City of Ghosts DLC. Cloudpunk is a linear, single-night delivery story, so that range holds across most playstyles — it is a game you finish, not one you keep running.
+
+The DLC is the longer tail. City of Ghosts is a "sequel-sized" campaign, longer than the base game's story, with street racing, HOVA customization and a branching campaign of its own. Our [How Long to Beat Guide](/guides/how-long-to-beat-guide) covers Cloudpunk's place in the length comparison in more detail.
+
+For contrast, Nivalis Nights is estimated at **20-35 hours for the main business arc**, **35-60 hours with the life-sim side content**, and **80-150+ hours for completionists** — estimates from confirmed scope, not official figures. The gap is the genre gap: Cloudpunk is a 10-12 hour night, and Nivalis Nights is an open-ended life inside the same city. If you are deciding which to start first, the length difference is the clearest signal that they are different commitments.
 
 ## Feature Comparison Table
 

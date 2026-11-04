@@ -3,7 +3,7 @@ title: "How to Find Hidden Items & Easter Eggs in Waterpark Simulator"
 description: "Waterpark Simulator hidden content guide — the Golden Beach Ball, the Queso and Mark E. Plier cameos, rare NPCs, secret stickers, the hidden murder scene, and every community-documented easter egg with locations."
 category: "Reference"
 version: "1.0"
-updated: "2026-08-24"
+updated: "2026-11-04"
 keywords: ["waterpark simulator easter eggs", "waterpark simulator hidden items", "waterpark simulator golden beach ball", "waterpark simulator secrets", "waterpark simulator rare NPCs", "waterpark simulator hidden content"]
 related:
   - beginner-guide
@@ -40,6 +40,12 @@ Several NPCs and storefronts are community-identified references to real creator
 | **Caylus** | A rare cashier employee costing **$500/day** | A reference to **Caylus Cunningham**, co-founder of CayPlay Studios — one of several rare named employees at that wage |
 
 The rare $500/day employees are the most practical find: they're not just jokes, they're hireable staff with distinctive names. Keep an eye on hiring listings — the named ones are the cameos.
+
+### Which streamer cameos can you actually meet
+
+Only the $500/day named employees are interactive. Caylus and the other rare named hires appear in the hiring listings and can be put to work; Queso, Mark E. Plier and Egg are NPCs you can only look at. Queso shows up during the tutorial (and players report seeing him outside it too), Mark E. Plier makes occasional appearances — reportedly panicking on the diving board — and Egg is the bald NPC in the pink shirt printed with his own face.
+
+Everyone in this group is a community-identified reference rather than an announced official crossover. No official source lists a cameo menu, spawn toggle or event that summons them, so the reliable ways to meet one are to play through the tutorial and to keep checking the hiring list.
 
 ## The Sticker and the Signs
 

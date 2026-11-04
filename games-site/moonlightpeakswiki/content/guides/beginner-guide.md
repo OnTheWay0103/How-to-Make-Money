@@ -3,7 +3,7 @@ title: "Moonlight Peaks Beginner's Guide — First 5 Nights"
 description: "New to Moonlight Peaks? Learn the night-only core loop, unlock priorities, stamina and mana management, and the mistakes to avoid in your first five nights as a vampire in town."
 category: "Guides"
 version: "1.0"
-updated: "2026-08-01"
+updated: "2026-11-04"
 keywords: ["moonlight peaks beginner guide", "moonlight peaks first days", "moonlight peaks getting started", "moonlight peaks tips"]
 related:
   - farming-guide
@@ -102,6 +102,47 @@ Not every system unlocks on night one. Here's the order that gets you the most c
 - **Nokturna**, the in-game card game with **67 cards**, is a great way to pass late nights and earn money — opponents can be found around town.
 - **Divorce is handled by Llemi**, a love demon who runs a "clean slate" service from her house in the Pink Grove — your ex-spouse goes back to being a friend with no drama, so you never need to worry about being "stuck" in a marriage.
 - Your **haunted cottage** is fully customizable — but cosmetics come after tools in the upgrade order.
+
+## What Happens If You Stay Up Past Sunrise?
+
+The night has a hard stop, and it isn't optional:
+
+- **6 p.m. to 6 a.m.** is your window. A **5:30 a.m. alarm** warns you to head home.
+- At **sunrise you are automatically returned to your coffin**, wherever you are — the day then passes instantly.
+- **Sunlight damages you**, which is why the auto-return exists.
+
+So "staying up" doesn't buy extra time — it just moves you home. What you control is the last hour: walk back deliberately (or shift into bat form) so the 5:30 warning isn't the first time you've thought about the trip home.
+
+**Pro tip:** the practical cost of a bad sunrise is position, not lost work. You wake in your coffin, so anything unfinished on the far side of the map waits until the next night.
+
+## Making Money Fast in Your First Two Weeks
+
+"Fast money" early on is less about finding a new method and more about not wasting the methods you already have:
+
+| Move | Why it's fast | The number |
+|------|---------------|------------|
+| **Process, don't sell raw** | Wine, juices and cooked dishes beat their ingredients | **Blood Grape Wine 360 Coins** vs **5 Coins** for raw Blood Grapes |
+| **Start the cauldron early** | Potions are the best coins-per-item in the game | **Love Potion 2200 Coins** |
+| **Fish your leftover stamina** | Low risk, converts the dregs of the bar into coins | **Goliath 500 Coins** |
+| **Forage while you walk** | Free, stamina-light, night one onward | No cost |
+| **Play Nokturna when the bar is empty** | Zero stamina, zero mana | Scales with opponent |
+
+On the "best food to sell" question: cooked and brewed items win, not raw ingredients. The Cooking Guide's money table tops out with **Mana Milkshake** (up to 4,600 Coins at 2 Star) and **Bloody Mana Mary** (2,100 → 3,200), and Keg wines stay the most reliable early earners because grapes regrow after harvest.
+
+The order matters more than the method: **get the cauldron quest done, then let brewing run in the background while you farm and fish.** Players who feel poor are usually the ones doing one activity at a time.
+
+**Pro tip:** keep a **Rabbicula (2800 Coins)** on your shopping list. It's the Luck Dust source behind every Love Potion, and two potions pay it back.
+
+## Mystic Cauldron: Which Cauldron the Game Means
+
+Two different things in Moonlight Peaks are called a cauldron, and progression only cares about one of them:
+
+- **Your brewing cauldron** is the one that matters: your **mother's broken cauldron** arrives at your front door, **Viktor** points out it broke in transit, and **Fiona** repairs it once you bring her **2 Mana Essences**. After that, recipes come from **Sabrina** at the Web of Wonders.
+- **The Mystic Cauldron** is a separate **Museum donation item** — it's listed in the Museum's Witch collection, alongside the Cosmic Globe, a dug-up Witch's Hat, a built Mana Extractor, and cooked Googly Soup.
+
+If you're stuck on "Mystic Cauldron," check whether the objective wants a **donation** (Museum signboard) or a **brew** (your home cauldron) before spending a night hunting the wrong one.
+
+**Pro tip:** the Museum asks for a lot of crafted and cooked items. Before selling a batch, check your inventory for the museum icon.
 
 ## Frequently Asked Questions
 

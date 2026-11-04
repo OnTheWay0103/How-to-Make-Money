@@ -3,7 +3,7 @@ title: "Apartment Customization Guide — Decorating, Upgrades & Location Choice
 description: "Nivalis Nights apartment customization guide. Buy and decorate apartments across the city — furniture, lighting, location choices, upgrades, and how your home affects mood and social standing."
 category: "Life Sim"
 version: "Pre-release"
-updated: "2026-08-07"
+updated: "2026-11-04"
 date: "2026-08-07"
 keywords: ["nivalis nights apartment customization", "nivalis nights apartment decorating", "nivalis nights furniture", "nivalis nights buy apartment", "nivalis nights home upgrade"]
 related:
@@ -67,6 +67,18 @@ While exact furniture lists are pre-release, the confirmed decorating systems ar
 - **Lighting:** Light choices change your apartment's feel and your mood. Neon-accented cyberpunk lighting is very Nivalis — and very effective.
 - **Layout:** Arranging furniture isn't just about looks — usable space and flow affect how the apartment *feels* and functions.
 - **Personalization:** Small personal touches — decor items tied to your hobbies (fishing trophies, chess sets, mementos from NPC relationships) — make the space yours and signal your story to visitors.
+
+## Decorations That Do More Than Look Good
+
+Not every decoration is cosmetic, and knowing which is which is the difference between spending on mood and spending on wallpaper:
+
+- **Functional furniture** — beds, chairs, tables and shelving can carry benefits such as rest quality, mood and hosting, on top of looking right. Buy these first; they are the decorations that change how the apartment plays.
+- **Lighting** — the cheapest way to transform a space, and it moves mood too. Neon-accented cyberpunk lighting is very Nivalis, but the practical reason to invest early is the mood effect.
+- **Layout** — arranging furniture changes usable space and flow, which affects how the apartment feels and functions, not just how it photographs.
+- **Personal decorations** — hobby items such as fishing trophies, chess sets and mementos from NPC relationships make the space yours and signal your story to visitors.
+- **Decorations for friends** — furniture and decor placed in an NPC's home is a relationship investment; it strengthens bonds in a way conversation alone does not.
+
+The budgeting rule stays the same: functional decorations first, identity decorations once income is passive. A room full of aesthetic pieces with no bed worth resting in is the wrong order.
 
 ## Upgrading Your Home
 

@@ -3,7 +3,7 @@ title: "Waterpark Simulator Controls Guide (PC)"
 description: "Complete Waterpark Simulator PC controls — movement, interaction, building, the tablet, and the right-click push. The key bindings reference for the CayPlay waterpark sim on Steam."
 category: "Info"
 version: "1.0"
-updated: "2026-08-08"
+updated: "2026-11-04"
 keywords: ["waterpark simulator controls", "waterpark simulator keys", "waterpark simulator keyboard", "waterpark simulator keybindings", "waterpark simulator how to push visitors", "waterpark simulator build menu"]
 related:
   - beginner-guide
@@ -72,6 +72,18 @@ The complete key binding reference for Waterpark Simulator on PC (Steam). Last u
 | **Duck gun** | 1.0 | Bought from "the old man at Caymart" — no research needed |
 | **Duck water cannon** | 1.0 | Power-wash guests/players; enables duck water battles |
 | **Royal hammer** | 1.0 | Decorative |
+
+## The Plunger Gun: Grappling Movement
+
+The plunger gun is one of the advanced tools added in 1.0, and its job is movement rather than maintenance. The game lists it as **grappling-style movement** — you use it to cross the park, not to clean, repair or fight.
+
+What that means when you pick it up:
+
+- **It is a traversal tool.** Treat it as a shortcut across a large map, the way you would use a road, not as a cleaning tool like the water gun or mop.
+- **It does not fix breakdowns.** Our [repair guide](/guides/repair-breakdown-golden-hammer-guide) lists the plunger gun among the tools that will not clear a broken attraction, so do not carry it expecting to repair a pool.
+- **It shares the 1.0 tier with the paintgun, duck gun and duck water cannon.** All four arrived with 1.0; the plunger is the one aimed at getting around.
+
+Exact range, cooldown and which surfaces it can anchor to are **[Unconfirmed]** — the patch notes do not publish those numbers, and this page will not guess them.
 
 ## Pro Control Tips
 

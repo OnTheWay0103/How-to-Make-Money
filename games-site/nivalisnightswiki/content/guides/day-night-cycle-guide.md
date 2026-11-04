@@ -3,7 +3,7 @@ title: "Day & Night Cycle & Weather Guide — Time, Curfew & Climate in Nivalis 
 description: "Nivalis Nights day-night cycle and weather guide. How time and climate shape the city — rush hours, the 2 AM curfew, the sabotage window, all five weather types, energy price swings, NPC schedules, and the optimal daily routine."
 category: "Life Sim"
 version: "Pre-release"
-updated: "2026-08-11"
+updated: "2026-11-04"
 date: "2026-08-11"
 keywords: ["nivalis nights day night cycle", "nivalis nights curfew", "nivalis nights 2am curfew", "nivalis nights weather", "nivalis nights rain", "nivalis nights snow", "nivalis nights daily schedule", "nivalis nights energy prices"]
 related:
@@ -61,6 +61,17 @@ The city's 135 voiced citizens live on the same clock you do. The [NPC Relations
 
 - **Daytime NPCs and nighttime NPCs are different casts.** The market vendor you befriend at noon is not the club promoter you meet at midnight.
 - **Relationship-building requires time matching.** To catch an NPC at their best, you need to know when they're around — and that means structuring your day around their routines as much as your own.
+
+## Best Second Business — Which Venue Fits Your Hours
+
+The best second business is not the same for every player, because the deciding question is **when you can be present**. The [Best Business Guide](/guides/best-business-guide) lays out three expansion paths; read them through the clock:
+
+- **Day player (safe path):** Noodle Bar → venue level 3 + Manager → **Ramen Bar** → Greenhouse → Restaurant → Nightclub. The ramen bar is the natural second venue: same cuisine family, same staff skills, higher volume. It earns on customer count during rush hours, so its real constraint is throughput — seats, kitchen speed and staff coverage.
+- **Day player who wants volume (aggressive path):** **Food Stalls ×2** as the second step. Cheap, simple, and dependent on daytime foot traffic near markets and transit hubs — and the first thing to suffer when rain drives people indoors.
+- **Evening player:** a **Bar** captures the after-work and after-dinner crowd, and pairs naturally with a restaurant you own. Staff properly for late hours; one overwhelmed bartender loses more than the bar makes.
+- **Low-attention player (passive path):** a **Stim Store** is steady, low-overhead demand that runs with minimal input once a manager is in place. It is the "boring money" option by design.
+
+One rule overrides the schedule question: **master the first venue before opening the second**, and reach venue level 3 so the first one can have a Manager. A second business that splits your attention during both rushes earns less than the one you already had. The restaurant and nightclub are mid- and late-game steps, not second-business candidates.
 
 ## The 2 AM Curfew — Nivalis' Most Important Rule
 
@@ -146,6 +157,19 @@ Time and weather multiply in Nivalis Nights. Here's how the clock layer interact
 | Fog (any time) | Reduced visibility and traffic | Quiet days — exploration, reorganization |
 
 The takeaway: the daily plan you make in the morning should already have weather-adjusted the evening plan. Check the newspaper and the forecast before you commit the day's schedule.
+
+## Opening Hours — Setting Each Venue's Schedule
+
+**Venue hours are your choice** — set them to when each venue's customers are actually hungry or out:
+
+- **Noodle bars, ramen bars and restaurants:** open for the **lunch rush and the dinner rush**. Those are the two revenue windows for food businesses, and the dinner rush is the bigger of the two.
+- **Bars and nightclubs:** evening and after-hours. A nightclub that opens at noon is throwing away its natural advantage — its peak is the city's night.
+- **Food stalls:** daytime, near foot traffic. They are the venue most exposed to weather, so check the forecast before committing outdoor hours.
+- **Stim stores:** long, steady hours. Demand is not tied to a rush window the way food is.
+
+Two timing details are easy to miss. First, hunger restores on a cycle — a 16 October 2026 patch set it to every 6 game hours, which produces **a large morning rush** when nearly everyone is fully hungry. An opening time that misses the morning window leaves money on the table. Second, venues keep running while you sleep: if you go to bed before curfew, the evening plays out, customers are served and staff are paid for those hours. Set tomorrow's hours before you log off rather than leaving a venue closed overnight.
+
+Weather adjusts the plan rather than replacing it. Rain pushes customers indoors — extend indoor hours, cut stall hours. Snow cuts outdoor traffic and spikes energy prices. Clear days are for stalls and the boat. See the weather table above and the [Best Business Guide](/guides/best-business-guide) for the venue-by-venue detail.
 
 ## Building the Optimal Daily Routine
 

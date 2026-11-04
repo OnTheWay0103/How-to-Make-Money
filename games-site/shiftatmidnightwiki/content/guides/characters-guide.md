@@ -3,7 +3,7 @@ title: "Shift At Midnight Characters Guide: Sheriff Clyde, the Dentist & Everyon
 description: "Who is who in Shift At Midnight. Sheriff Clyde Dawson, the Dentist, Bonnie McCree, Norbert, the missing dog Guillermo, and the customer roster — plus how to call the sheriff, how to save Clyde, and who to shoot."
 category: "Guides"
 version: "1.0"
-updated: '2026-08-25'
+updated: "2026-11-04"
 keywords: ["shift at midnight characters wiki", "shift at midnight characters", "how to call sheriff in shift at midnight", "how to save clyde shift at midnight", "shift at midnight who is the dentist", "shift at midnight clyde", "shift at midnight guillermo", "how to save both clyde and pet"]
 related:
   - all-doppelgangers-list
@@ -77,7 +77,7 @@ His identity is the game's biggest open question:
 - **The ID card detail**: in the Shift 13 finale, the Dentist is shown carrying **Clyde's identification card** — widely reported across community guides
 - **The theory**: combined with in-game hints that the town's former mayor was secretly behind a string of killings years ago, the leading theory is that the mayor's guilt became the most powerful doppelganger — one that targets his own bloodline. That reading explains both the fake Clyde on Shift 9 and the Dentist's fixation on Clyde in the finale
 
-**"Is the mayor the dentist?"** — the most common way players ask this. The honest answer: **unconfirmed**. The ID card is documented; the mayor connection is community inference. Neither the game nor the developers have stated the Dentist's identity. More in the [Endings Explained guide](/guides/endings-explained-guide).
+**"Is the mayor the dentist?"** — the most common way players ask this, and the wording "is the mayor the dentist in Shift At Midnight" points at the same question. The honest answer: **unconfirmed**. The ID card is documented; the mayor connection is community inference. Neither the game nor the developers have stated the Dentist's identity, so treat the mayor theory as the leading reading of the evidence, not as a fact. More in the [Endings Explained guide](/guides/endings-explained-guide).
 
 ## Can You Find the Missing Dog Guillermo?
 

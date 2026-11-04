@@ -3,7 +3,7 @@ title: 'Grain Rot Elevator Modifiers & the Fuse — What the Symbols Mean and Ho
 description: 'Grain Rot elevator modifiers explained: the fuse symbol that can strand your whole squad, what the eye, skull and map symbols are reported to mean, why an "unfindable fuse" happens, and how to prepare for a modifier roll before you descend.'
 category: 'Mechanics'
 version: '1.0'
-updated: '2026-09-12'
+updated: '2026-11-04'
 keywords: ['grain rot elevator modifiers', 'grain rot fuse', 'grain rot symbols', 'grain rot elevator symbols', 'grain rot can''t leave', 'grain rot spare fuse', 'grain rot eye symbol', 'grain rot stuck in level', 'grain rot modifier symbols']
 related:
   - rot-debuff-guide
@@ -118,6 +118,9 @@ Not by choosing. Modifiers appear on the elevator before you commit to the desce
 
 **Q: Is the eye symbol night?**
 That is the community reading, and it fits the game's sound-driven enemy design. It is not officially documented. **[Unconfirmed]**
+
+**Q: What do the elevator symbols mean overall?**
+Each symbol is a modifier rolled before the descent. The fuse means a broken elevator fuse and a spare hidden in an ordinary box somewhere on the level; the eye is read as night; the skull is disputed between extra Rot and harder enemies; and the map/question-mark symbol is unresolved. Treat every symbol as a warning rather than an instruction and plan the run around the worst reading. **[Unconfirmed — community-reported]**
 
 **Q: Are elevator modifiers the same as the Rot?**
 No. Elevator modifiers are rolled per descent and change the level's conditions. The Rot is the depth-scaling hazard that is always present and gets worse the deeper you go. See the [Game Mechanics & Systems Guide](/guides/game-mechanics-systems-guide).

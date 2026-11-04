@@ -3,7 +3,7 @@ title: "Shift At Midnight Beginner Guide: How to Survive Your First Shift"
 description: "Complete beginner guide for Shift At Midnight. Learn how to survive your first shift with controls, the register, the NET database, stock quotas, and doppelganger encounters."
 category: "Guides"
 version: "1.0"
-updated: '2026-08-01'
+updated: "2026-11-04"
 keywords: ["shift at midnight beginner guide", "first shift tips", "how to play shift at midnight", "shift at midnight getting started", "shift at midnight tutorial"]
 related:
   - doppelganger-guide
@@ -25,6 +25,22 @@ sources:
 Shift At Midnight is a co-op horror detective game by solo Australian developer **Bun Muen**, published by **Kwalee**, released **July 22, 2026** on Steam and Xbox Game Pass. It holds a "Very Positive" (~90%) rating on Steam. You work the graveyard shift at a rural 1993 American convenience store and gas station in Midnight Town: stock shelves, serve customers, and — most critically — identify **doppelgangers** hiding among real people before they complete their purchase.
 
 This beginner guide covers everything you need to survive your first shift, from controls to your first doppelganger encounter.
+
+---
+
+## What Is the Gameplay Loop?
+
+Shift At Midnight is a management shift wrapped around a screening puzzle. Every night follows the same order:
+
+1. **Read the noticeboard** for the shift's objectives
+2. **Clean the previous night's mess** — mop blood, bag limbs, dump them outside
+3. **Leave the garage door open** for the delivery truck
+4. **Stock the shelves** toward the 15-item quota
+5. **Serve customers** — scan purchases, check IDs, ask up to five questions, and cross-reference the NET Database
+6. **Kill confirmed doppelgangers before they pay** — a completed sale triggers the 60-second lock-up alert
+7. **Survive the end-of-shift entity attack**, then catch the bus
+
+The horror comes from the fact that steps 5 and 6 are the same interaction: the customer in front of you is also the threat. You are not exploring a map or fighting a health bar — you are deciding, at the register, whether the person in front of you is real. If that loop sounds like your kind of tension, the rest of this guide is the detail behind it.
 
 ---
 
@@ -135,6 +151,12 @@ Verified money facts (community-reported):
 - Starting around Shift 10, you learn the pet needs **$250 surgery** — saving that in personal cash before the finale matters for the ending
 
 Specific dollar amounts for salary, commission, and side tasks vary across community reports and are **not confirmed** — treat any precise figure you see elsewhere as unverified.
+
+### What Is the $250 For?
+
+The $250 is the **pet's surgery bill**, not a store expense. The requirement is revealed after Shift 10, and the True Ending check reads your **personal cash** at the vet visit after the finale. Store money — the balance used for traps, planks, and Arsenal weapons — does not count toward it.
+
+Two habits protect the target from the first shift: keep the two accounts separate, and do not spend personal cash on store gear. If you call Sheriff Clyde at the end of Night 12, he covers the surgery but dies on the final night, which is a different ending. The full route is in the [Money Guide](/guides/money-guide) and [Endings Guide](/guides/endings-guide).
 
 ---
 

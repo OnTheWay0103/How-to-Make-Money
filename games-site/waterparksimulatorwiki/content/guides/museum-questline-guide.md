@@ -3,7 +3,7 @@ title: "Museum Questline Walkthrough — All NPCs, Currencies & Rewards"
 description: "Waterpark Simulator Museum questline walkthrough — how to unlock the Museum, the questlines of Poseidon't, Clara Loft and Goldie, their currencies, the research bench, theme slides, and the Yogi endgame quests (1.0)."
 category: "Reference"
 version: "1.0"
-updated: "2026-08-08"
+updated: "2026-11-04"
 keywords: ["waterpark simulator museum", "waterpark simulator museum questline", "waterpark simulator poseidon't", "waterpark simulator clara loft", "waterpark simulator goldie", "waterpark simulator yogi", "waterpark simulator theme slides", "waterpark simulator aztec pirate ocean"]
 related:
   - endgame-guide
@@ -58,6 +58,18 @@ Each NPC offers a **dedicated questline** with its own currency. You spend that 
 3. **Prepare before leaving.** Solo players: put workers at stalls and the ticket counter before heading across the street, and try to complete + turn in the quest before the day ends.
 4. **Stick to one theme.** They are all equal in content — commit to one so its research tree completes faster.
 5. **Don't ignore the main park.** Museum tasks are maintenance-flavored; a messy park makes them take twice as long.
+
+## Do you need a maintenance worker for Museum quests?
+
+No. The quests themselves do not require a maintenance hire — Museum quest types are "mostly park maintenance and visitor management tasks, similar to your main questline", and you complete those yourself. What you actually need is **coverage for the park while you are across the street**, which is a staffing question rather than a quest requirement.
+
+Three checks before you walk over:
+
+- **Put workers at the stalls and the ticket counter first.** This page's own solo-player tip: set the park up to run on its own before leaving it.
+- **Expect maintenance staff to react late, not never.** Repair and cleaning staff only act once a facility crosses their threshold, so a pool sitting at roughly 90% durability is ignored until it gets worse. [Community]
+- **Watch your staff slots.** You start with a limited number of slots (around four at launch), and each Hiring Level upgrade adds roughly one more; hiring past the allocation costs extra tax. [Community] A park already at its slot cap cannot absorb a dedicated hire just for Museum day.
+
+In co-op the problem mostly disappears: send one mayor to the Museum and keep the others in the park. The [co-op guide](/guides/co-op-multiplayer-guide) covers that split, and the [staff management guide](/guides/staff-management-guide) covers the hiring order.
 
 ## The Research Bench & Theme Trees
 

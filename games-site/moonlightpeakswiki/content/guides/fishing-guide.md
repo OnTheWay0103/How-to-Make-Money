@@ -3,7 +3,7 @@ title: "Moonlight Peaks Fishing Guide — Spots, Bait & Fish Uses"
 description: "Moonlight Peaks fishing guide: the best fishing spots from Moonlit Pines to Misty Shores, how the cast-bite-reel minigame works, the Goliath fish (500 Coins) and other rare catches, and which fish to keep."
 category: "Guides"
 version: "1.0"
-updated: "2026-08-01"
+updated: "2026-11-04"
 keywords: ["moonlight peaks fishing", "moonlight peaks fish locations", "moonlight peaks goliath fish", "moonlight peaks best fish"]
 related:
   - mining-guide
@@ -105,6 +105,19 @@ Based on early-game reports, the practical ranking:
 3. **Collection** — one Goliath goes in the Museum's aquarium; the rest are pure profit.
 
 **Pro tip:** every Goliath has a "default destination": donate one, sell the rest. That order converts one rare catch into collection progress and a fat coin stack — never hold rare fish waiting for a gift that was never confirmed.
+
+## Location Catches: Brickle and Mouthout
+
+Two mid-tier fish come up often because they're tied to specific water rather than to a season:
+
+| Fish | Value | Where | Notes |
+|------|-------|-------|-------|
+| **Brickle** | **80 Coins** | **Howling Marshes** | Mid-game water |
+| **Mouthout** | **100 Coins** | **Silverveil Lake** | Early-mid water, alongside Splotch (55) and Orbis (75) |
+
+**Brickle** is a mid-game stop, and the **Howling Marshes** are also where the Crest Garden quest line sends you (the search with Ludo and Saga) — so combine the quest with a fishing session rather than making a separate trip. **Mouthout** is the better early target of the two: **Silverveil Lake** is available much sooner than the marshes, and 100 Coins per catch is solid cooking-and-money value before the Premium Rod.
+
+Both are also **Museum Aquarium** candidates — donate the first of each species, sell the rest. Don't hold them as gifts: no fish is confirmed as a *loved* gift, Noel merely *likes* fish, and his loved list is Mana dishes and Mana drinks.
 
 ## Fishing Tips
 

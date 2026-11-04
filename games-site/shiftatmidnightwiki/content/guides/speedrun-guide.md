@@ -3,7 +3,7 @@ title: "Shift At Midnight Speedrun Guide: Fastest Route to the True Ending"
 description: "Complete Shift At Midnight speedrun guide. The optimal shift loop, per-shift doppelganger quick reference, money optimization, entity skip strategies, and the fastest route to the True Ending."
 category: "Guides"
 version: "1.0"
-updated: '2026-08-09'
+updated: "2026-11-04"
 keywords: ["shift at midnight speedrun", "shift at midnight speedrun guide", "shift at midnight fast walkthrough", "shift at midnight true ending speedrun", "shift at midnight any%"]
 related:
   - all-doppelgangers-list
@@ -25,6 +25,10 @@ sources:
 Shift At Midnight (Bun Muen / Kwalee, released July 22, 2026) is a co-op horror game about running a rural 1993 gas station while identifying doppelganger impostors across 13 shifts. It looks like a survival game, but speedrunners treat it as a **money-management puzzle with a fixed enemy roster** — and that framing is the whole trick.
 
 Every campaign runs on the same 13-shift skeleton with a **fixed doppelganger list per shift**, so a speedrun is route discipline: run the optimal shift loop, screen known fakes fast, skip optional entity fights, and bank **$250+ in personal cash by the end of Shift 12** — the True Ending requirement. Reach Shift 13 with the money in hand, survive the swarm, and do not call Clyde.
+
+## How Many Shifts Are in Shift At Midnight?
+
+The campaign is **13 shifts**, and every run uses that same length. The "six" that players sometimes remember is the **six-step nightly loop** — clean, open the garage, restock, read the noticeboard, screen customers, kill fakes before payment — not the campaign count. This matters for routing: you cannot shorten the run by skipping a shift, so the speedrun gains time inside each shift, not by cutting nights.
 
 ---
 

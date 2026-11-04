@@ -3,7 +3,7 @@ title: "Shift At Midnight Shop Rating Guide: Cleaning & Decor"
 description: "Learn how Shift At Midnight's shop rating works, what mopping and trash actually pay, how decor raises your rating, and the fastest cleaning routine each shift."
 category: "Guides"
 version: "1.0"
-updated: "2026-10-26"
+updated: "2026-11-04"
 keywords: ["shift at midnight shop rating", "shift at midnight store rating", "shift at midnight cleaning guide", "shift at midnight how to improve rating", "shift at midnight decor", "shift at midnight reviews tab", "shift at midnight mopping money"]
 related:
   - money-guide
@@ -153,6 +153,10 @@ Community reports say customers ignore unactivated traps and scattered boards, s
 - Leave the store clean enough that tomorrow starts at the same rating
 
 ## FAQ
+
+### How much money do you make in Shift At Midnight?
+
+This site tracks **in-game earnings**, not the game's commercial sales; no official revenue figure is published in the sources we use. In-game, there is **no officially published salary, commission, or per-item price**. Community reports put personal income at roughly a **$10 daily wage plus about 10% of store revenue** when you beat the quota, with cleanup payouts on top (blood around $0.10 per puddle, roaches and live rats around $3 each). All of those numbers are **[Unconfirmed]** — different community guides give different figures. What is confirmed is the routing rule: store money and personal cash are separate accounts, and the True Ending reads personal cash only. See the [Money Guide](/guides/money-guide) for the full split.
 
 ### Is five stars actually possible?
 

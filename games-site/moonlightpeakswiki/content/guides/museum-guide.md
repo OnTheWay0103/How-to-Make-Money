@@ -3,7 +3,7 @@ title: "Moonlight Peaks Museum Guide — How to Unlock All Five Rooms and Every 
 description: "How the Moonlight Peaks museum works: the Jada quest chain, the five collection rooms, donation rules, 210 exhibits, and every milestone reward from 5% to 100%."
 category: "Guides"
 version: "1.0"
-updated: "2026-10-23"
+updated: "2026-11-04"
 keywords:
   - "moonlight peaks museum"
   - "moonlight peaks museum guide"
@@ -136,6 +136,23 @@ Patch 1.2.3 (August 20, 2026) made two museum-relevant changes:
 - The Museum, Player House, and Henderson House received distinct **map visuals** until repaired, and a soft lock in the **critter room** was fixed.
 
 The quality change is good news for players who upgraded their rods or grew silver crops before donating. It does not remove the 2-star crop requirement for the Farming Room — that rule is separate and still reported by community guides.
+
+## Easy Money: What the Museum Actually Pays
+
+Short answer: the Museum doesn't pay coins — it pays **tools**, and that is why "easy money" and "the Museum" end up in the same search. The milestone rewards replace purchases you would otherwise make:
+
+| Completion | Reward | What the coins would have bought |
+|------------|--------|----------------------------------|
+| **10%** | Firefly Pollinator + Firefly Sanctuary blueprints | Automated pollination — one of the best early farm unlocks |
+| **15%** | Basic Fertilizer x32 | Free crop quality |
+| **20%** | Rapid Reel Potion x2 | Fishing QoL |
+| **40%** | Mana Essence x5 | Potion crafting input |
+| **50%** | Arcane Flame | Permanently raises maximum mana |
+| **70%** | Mana Potion x3 | Consumable |
+
+The real money move runs the other direction: **donate before you sell.** Every item with a museum icon is worth more as collection progress than as a coin stack, and the reward ladder hands out things — fertilizer, mana, a permanent mana upgrade — that are expensive or unbuyable elsewhere.
+
+**Pro tip:** duplicates are the exception. Donate the first of each item, then sell the rest — a second Goliath has no museum use once the species is donated.
 
 ## Common Mistakes
 

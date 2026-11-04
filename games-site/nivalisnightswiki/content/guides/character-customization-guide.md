@@ -3,7 +3,7 @@ title: "Character Customization Guide — Is There Character Creation in Nivalis
 description: "Is there character creation in Nivalis Nights? The confirmed answer — first-person, no avatar creator, per the developer. What you CAN customize instead: apartments, businesses, homes for friends, and more."
 category: "Game Info"
 version: "Pre-release"
-updated: "2026-08-09"
+updated: "2026-11-04"
 date: "2026-08-09"
 keywords: ["nivalis nights character creation", "nivalis nights character customization", "nivalis nights create character", "nivalis nights first person", "nivalis nights avatar", "nivalis nights wardrobe", "nivalis nights clothing"]
 related:
@@ -26,7 +26,7 @@ A straightforward question with an official answer: **there is no character crea
 
 But that's the start of the answer, not the end of it. "No character creator" in a game like this doesn't mean no customization at all — it means the game points its customization systems at the world around you instead of your body. This guide covers the confirmed answer, what you *can* customize, and what we're still waiting to learn.
 
-## The Confirmed Answer — No Character Creation
+## The Confirmed Answer — There Is No Character Creator
 
 When players asked ION LANDS about creating a character or playing in third person, the developer's response on Discord was direct:
 
@@ -36,6 +36,8 @@ That statement — confirmed by the studio — settles the two questions players
 
 1. **Is there character creation?** No. There's no creator, no face slider, no body type selection.
 2. **Is there a third-person mode?** No. The game is first-person, and the developer's framing suggests this is a design commitment, not a temporary choice.
+
+There is also no character creator to play with before the story starts — no creation screen to spend time in, no preset to pick. The game opens with you already in the city, inheriting the noodle bar. If you enjoy a long session in a creator, this is the one part of the usual life-sim routine you will not get here.
 
 ### Why the Game Is Designed This Way
 
@@ -64,8 +66,11 @@ Apartment customization is one of the game's headline features, and it's deep:
 
 The [Apartment Customization Guide](/guides/apartment-customization-guide) has the full breakdown, including how your home affects mood and social standing. In a game with no avatar, your home is the closest thing to a self-portrait.
 
-### 3. Your Ride
+### 3. Your Ride — HOVA Parts and Upgrades
+
 The personal HOVA — the franchise's iconic flying car — is a confirmed travel option with a customization tradition behind it. Cloudpunk offered speed boosts, durability upgrades, and cosmetics (including colored contrail exhaust). Expect the same ownership flavor in Nivalis Nights: your vehicle is an extension of your identity in a city that runs on the skylanes. See the [Transportation Guide](/guides/transportation-guide).
+
+Nivalis Nights has not detailed its own HOVA upgrade tree yet, so the confirmed picture of HOVA parts comes from the shared universe: speed, durability, cosmetic options, and a new model as a later-game goal. Whether the new game carries over fuel, repairs and parking alongside those upgrades is still [Unconfirmed] — treat any specific part list as a guess until the developer publishes one.
 
 ### 4. Your Boat
 Your private boat is both your fishing platform and your key to the city's waterways — and, per the [Fishing Guide](/guides/fishing-guide), it has an upgrade path (speed, range, fishing gear). A second vehicle, a second customization canvas.
@@ -109,8 +114,8 @@ The developer's line — "the game revolves around YOU" — is also a subtle pit
 ### Is there character creation in Nivalis Nights?
 No. The developer has confirmed there's no character creator — the game is first-person, and you see only "gender-neutral arms and hands" during interactions.
 
-### Is Nivalis Nights third-person?
-No. It's first-person, per the developer's confirmed statement. No third-person mode has been announced.
+### Is Nivalis Nights third person or first person?
+First person only. No third-person mode has been announced, and the developer describes the game as revolving around you rather than a visible avatar. The "Camera Comfort" entry in the Steam feature list is a view-comfort setting, not a confirmed perspective switch — no third-person camera has been documented.
 
 ### Can I change my character's appearance later?
 There's no character to change — no avatar system exists. Appearance customization is replaced by property, vehicle, and social customization.

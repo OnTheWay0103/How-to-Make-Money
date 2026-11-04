@@ -3,7 +3,7 @@ title: "Waterpark Simulator Chlorine Guide: Dirty Pool Water Fixed"
 description: "How chlorine works in Waterpark Simulator: where to buy it, when a pool counts as dirty, chlorine versus drain-and-refill, and the Yogi step that won't count."
 category: "Reference"
 version: "1.0"
-updated: "2026-10-28"
+updated: "2026-11-04"
 date: "2026-10-28"
 keywords:
   - "waterpark simulator chlorine"
@@ -126,6 +126,16 @@ Our [Museum questline walkthrough](/guides/museum-questline-guide) covers where 
 Yes, according to community reports: maintenance employees can be trained to apply chlorine themselves, which turns it from a manual chore into a supply cost. The caveat is scale — a small crew cannot keep up with a large swim area, so a park with four pools and two maintenance hires will still stall. The 2026-08-28 patch note about supplies persisting on the floor also matters here: a jug dropped near a pool stays there, which makes staging bottles around the park practical rather than wasteful.
 
 If your staff are the bottleneck rather than the supplies, the hiring order in our [staff management guide](/guides/staff-management-guide) is the better fix.
+
+## How many staff should you assign to pool duty?
+
+No official source publishes a staff-per-pool number, so any exact figure you read online is someone's guess. What the sources do give is a sequence you can size to your park:
+
+- **One cleaner on pool decks, not the whole park**, once you are past two stars. A single cleaner covering every zone is the usual reason a pool turns before anyone reaches it.
+- **One maintenance hire once more than one pool can go bad while you are elsewhere.** Staff act only after a facility crosses their trigger threshold — players report a pool at roughly 90% durability or 85% clean being ignored. [Community] A late reaction is normal behaviour, not a sign that the hire did nothing.
+- **Scale to swim area, not to pool count.** Community reports agree that a small crew cannot keep up with a large swim area, so a park with several big pools needs a second body before it needs a second stock of chlorine.
+
+A workable starting point is one dedicated pool cleaner plus the mid-game handyman, with a jug staged at the busiest pool as a reserve. The slot cap and hiring order are in the [staff management guide](/guides/staff-management-guide); the research nodes are in the [research tree guide](/guides/research-tree-guide).
 
 ## Why water quality deserves a routine
 

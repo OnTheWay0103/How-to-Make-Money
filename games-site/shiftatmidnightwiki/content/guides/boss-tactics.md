@@ -3,7 +3,7 @@ title: "Shift At Midnight Major Encounters: Set-Piece Threats & How to Handle Th
 description: "Every major set-piece encounter in Shift At Midnight and how to handle it — the end-of-shift entity attack, the 60-second lock-up alert, generator sabotage, blood rain, the Dentist, self-doppelgangers, and the finale."
 category: "Guides"
 version: "1.0"
-updated: '2026-08-01'
+updated: "2026-11-04"
 keywords: ["shift at midnight major encounters", "shift at midnight entity attack", "shift at midnight 60 second alert", "shift at midnight blood rain", "shift at midnight finale", "shift at midnight self doppelgangers"]
 related:
   - enemy-bestiary
@@ -78,11 +78,17 @@ The Dentist — the tall, jawless serial killer separate from the doppelganger s
 - If an after-hours encounter catches you unprepared, the escape routine applies: one glance, run, don't look back, stay quiet
 - He cannot be killed — there is no confirmed kill method (see the [Dentist Guide](/guides/dentist-guide))
 
+### Is the Serial Killer the Dentist?
+
+Yes. The "serial killer" players ask about in Shift At Midnight is the Dentist: a tall, severely emaciated killer who removes his victims' jaws. He is not a doppelganger and does not use the customer-screening system — he is not in the NET Database, cannot be scanned or questioned, and has no confirmed kill method. That is why this page treats him as a set-piece encounter rather than a register problem.
+
 ## 6. Thieves Skipping Payment (Shift 7)
 
 A human threat on Shift 7: thieves try to skip payment.
 
 **The routine**: **shooting beats chasing.** Don't chase them through the store — put them down and return to the register.
+
+Two details are worth adding. First, the thieves are a human threat, not doppelgangers, so the ID and NET Database checks do not identify them in advance. Second, one player report describes a robber who appeared to ignore a bear trap — that is a single player account, not a confirmed mechanic, so do not make a trap your only plan for the shift.
 
 ## 7. Self-Doppelgangers (Shift 12)
 

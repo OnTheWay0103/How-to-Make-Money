@@ -3,7 +3,7 @@ title: "Waterpark Simulator Guest Limit: How to Raise Capacity"
 description: "Stuck at 70 guests on console or 100 on PC? See how Waterpark Simulator's guest cap works, what raises capacity, and the settings toggle most players miss."
 category: "Reference"
 version: "1.0.120"
-updated: "2026-10-31"
+updated: "2026-11-04"
 date: "2026-10-31"
 keywords:
   - "waterpark simulator guest limit"
@@ -177,6 +177,16 @@ Near the limit:
 - PC does not report the cap. Treat "unlimited" as **[Unconfirmed]**. [Community]
 
 Layout matters more on console because every unique item competes for a slot. The [park design guide](/guides/park-design-layout-guide) covers what earns its footprint.
+
+## Staff overflow: what happens when you hire past your slots
+
+Guest capacity is not the only ceiling a growing park hits. There is a second one on employees, and it behaves differently:
+
+- **You start with a limited number of staff slots** (around four at launch). Each **Hiring Level** upgrade adds roughly one more. [Community]
+- **You can hire one extra staff member beyond your allocation**, but it costs extra in taxes — the over-allocation penalty. [Community]
+- **The penalty stacks.** In co-op, every manager hiring past the slots adds to the same tax, which is why the [co-op guide](/guides/co-op-multiplayer-guide) lists "hiring without checking slots" as a mistake.
+
+So the practical ceiling is your Hiring Level plus one, and that plus-one is a daily tax decision rather than a free slot. When the park genuinely needs more bodies, the cheaper long-term fix is usually the next Hiring Level in the Maintenance tree — the [research tree guide](/guides/research-tree-guide) shows where it sits — rather than paying overflow tax every day. Wage pressure and hiring order are covered in the [staff management guide](/guides/staff-management-guide).
 
 ## The order that works
 

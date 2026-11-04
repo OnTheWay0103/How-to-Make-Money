@@ -3,7 +3,7 @@ title: "Moonlight Peaks Gift Guide — Loved Gifts, Birthdays & Friendship"
 description: "The complete Moonlight Peaks gift guide: loved and liked gifts for every documented character, birthdays, universal good gifts, and where to buy or farm them."
 category: "Guides"
 version: "1.0"
-updated: "2026-08-01"
+updated: "2026-11-04"
 keywords: ["moonlight peaks gift guide", "moonlight peaks loved gifts", "moonlight peaks birthdays", "moonlight peaks friendship"]
 related:
   - romance-guide
@@ -108,6 +108,30 @@ Fiona Webb, the coven leader and florist at Moonlit Pines, is picky in specific 
 | **Gardening/foraging** | Purple/Black/Blue Azalea, tulips, Moonlight Flowers, black flowers for Ludo |
 
 **Pro tip:** a **Rabbicula from Luna's Farm (2800 Coins)** is one of the best early investments in the friendship economy — its spiral digging mounds yield **Luck Dust**, which doubles as both a Love Potion ingredient and a favored gift for Noel and Sabrina.
+
+## Gifting While Dating More Than One Character
+
+Yes — you can date more than one resident at a time in Moonlight Peaks, and gifting is how you keep several courtships moving at once.
+
+- **There is no jealousy system.** Hearts don't decay because you're seeing someone else, and dating one character never blocks or slows another.
+- **Each relationship is tracked independently**, so a gift to one character never costs points with another.
+- **Gift once per day per character** — that cap is what makes a wide social calendar a time problem rather than a points problem. Build a route through town and hand out one gift at each stop.
+- **Marriage is the only exclusivity.** After the wedding every other romance candidate is locked at **4 hearts** until you divorce via Llemi.
+
+**Pro tip:** this is exactly what a **Diamond** in your inventory is for. When you're courting six people at once you won't remember six loved-gift lists — a Diamond is liked by everyone except Brook, Death, and Pumpkin Head.
+
+## Red Roses, Plastic Rings and Other Specific Gifts
+
+Some items only matter because of one or two residents. These are the ones players ask about by name:
+
+| Item | Who it's for | Notes |
+|------|--------------|-------|
+| **Red Rose** | **Orlock** and **Samael** (loved gift) | Also on Orlock's broader loved list alongside wine, beer and cupcakes |
+| **Plastic Rings** | **Death** (loved) — **Fiona hates them** | Part of Death's trash-item loved list: Old Shoe, Old Canister, Rusty Bean Can, Rusty Soda Can, Rusty Fish Can, Trash Bottle, Plastic Rings |
+| **Black Azalea** | **Death** and **Ludo** (loved) | Listed as a loved gift for both the Reaper and the werewolf musician |
+| **White Tulip** | **Fiona** (loved) | The safe answer for the florist who hates seeds, ore and trash |
+
+**Pro tip:** check the **relationship page star icon** before committing an expensive item — these tables are community-compiled, and the in-game star is the final word.
 
 ## Gift-Giving Tips Summary
 

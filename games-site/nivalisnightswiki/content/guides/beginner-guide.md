@@ -3,7 +3,7 @@ title: "Nivalis Nights Beginner Guide — Getting Started & First Hour"
 description: "Nivalis Nights beginner guide. Learn the cyberpunk life sim's core loop — inherit the noodle bar, run your first service, hire staff, and survive your first week in the city of Nivalis. First hour walkthrough included."
 category: "Beginner"
 version: "Pre-release"
-updated: "2026-08-07"
+updated: "2026-11-04"
 date: "2026-08-07"
 keywords: ["nivalis nights beginner guide", "nivalis nights getting started", "nivalis nights first hour", "nivalis nights how to play", "nivalis nights tips", "nivalis nights noodle bar"]
 related:
@@ -38,6 +38,14 @@ Nivalis Nights is a slice-of-life business simulation. The loop looks like this:
 
 The game's slogan is basically "make it in the city" — and the city is full of people, weather, markets, and mysteries that constantly pull you away from your business ledger.
 
+## Is Nivalis Nights a Cyberpunk Restaurant Manager Game?
+
+Yes — with a wider scope than the label suggests. Nivalis Nights is a cyberpunk life and business sim, and restaurant management is one of the systems you spend real time inside. You start with an inherited **noodle bar** in Meridian Market, and the same management interface scales up to **ramen bars** and full **restaurants**, then to bars, stim stores and nightclubs — seven business types in total.
+
+The restaurant loop is the one people searching for a "cyberpunk restaurant game" or "cyberpunk ramen game" are usually after: set the menu and prices, source ingredients, hire and schedule staff, arrange the layout, and cover the lunch and dinner rushes. At venue level 3 you unlock a **Manager**, who restocks ingredients, boosts staff efficiency and morale, and collects greenhouse harvests automatically.
+
+Two caveats before you buy it for that alone. First, it is a **life sim** as much as a restaurant sim — apartments, fishing, relationships and a chess tournament compete for the same hours. Second, there is no combat; the pressure comes from the economy, rivals and the 2 AM curfew. If you want a pure restaurant tycoon, this is broader than that; if you want a cyberpunk city where running a noodle bar is your job, it is exactly that.
+
 ## The First Hour — Step by Step
 
 ### Step 1: Meet Thaddeus Carmunis
@@ -45,6 +53,12 @@ The game's slogan is basically "make it in the city" — and the city is full of
 Your story starts in the **Meridian Market** district, where **Thaddeus Carmunis** — a 92-year-old cook retiring after a lifetime in the kitchen — hands you his noodle bar. The introduction is a gentle tutorial: you'll be walked through the management interface for the first time.
 
 Don't skip anything. The noodle bar is a deliberately simple venue, and every system you touch here — menu, prices, staff, inventory, furniture — scales up to the biggest nightclubs in the city.
+
+#### What the Noodle Bar Introduction Teaches
+
+The introduction is the game's guided tour of the management interface, and it uses the noodle bar because that venue is simple enough to learn on. In practice it walks you through the same four tabs every venue has — **menu** (what you sell and what you charge), **inventory** (stock and shelf lives), **staff** (hiring, wages, scheduling) and **layout** (furniture and customer flow) — plus your first service behind the counter.
+
+That is why the tutorial is worth reading rather than clicking through: nothing later introduces a different interface. The nightclub at the end of your expansion path uses the same tabs with more money at stake. Learn the shape of the system here, while the margins are thin and a mistake costs almost nothing.
 
 ### Step 2: Run Your First Service
 
@@ -57,6 +71,8 @@ Your first job is to open the bar and serve customers. Here's what actually matt
 ### Step 3: Meet Banor and Hire Help
 
 Early on you'll meet **Banor**, a 64-year-old former restaurant owner who becomes your first employee — and effectively your tutor for the management systems. Hiring him (and paying attention to what he teaches you) is the single best early investment you can make. Trying to run service solo while also stocking, cooking, and pricing is how beginners drown.
+
+Banor is a mentor figure rather than just a pair of hands: he is patient, competent, and the lessons he gives on staffing and service pay for themselves many times over. Treat his dialogue as part of the tutorial, not as flavor text — he is showing you how the systems are meant to be used before real money is on the line.
 
 ### Step 4: Reinvest, Don't Hoard
 

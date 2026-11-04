@@ -3,7 +3,7 @@ title: "Co-op Multiplayer Guide — Play With Friends (1.0)"
 description: "Waterpark Simulator co-op multiplayer guide — how 4-player co-op works, hosting and joining, shared park ownership, voice chat and walkie-talkies, role splits, and the best ways to divide park duties in 1.0."
 category: "Reference"
 version: "1.0"
-updated: "2026-08-08"
+updated: "2026-11-04"
 keywords: ["waterpark simulator multiplayer", "waterpark simulator co-op", "waterpark simulator 4 player", "waterpark simulator friends", "waterpark simulator walkie talkie", "waterpark simulator multiplayer guide", "waterpark simulator voice chat"]
 related:
   - beginner-guide
@@ -74,6 +74,17 @@ The Museum questline requires leaving your park unattended — a real problem so
 - Send the **Manager** across the street to do Museum quests while everyone else covers the park
 - Do quests **before opening or at closing** if you're short-handed
 - The quests are mostly maintenance tasks — if the park runs itself, progress is fast
+
+## How to Hire More People in Co-op
+
+Co-op gives everyone one shared park, budget and staff pool, so staff slots are a park stat rather than a per-player allowance. "Hire more people" therefore means raising that cap together or paying the overflow tax together.
+
+- **Upgrade Hiring Level.** Slots come from the Maintenance tree: you start with a limited number of slots (around four) and each Hiring Level adds roughly one more. [Community]
+- **One extra hire is possible past the cap**, but it carries an extra tax — and the tax stacks when several managers hire past the slots, which is exactly the "hiring without checking slots" mistake listed further down. [Community]
+- **Hire from the tablet.** Open the Hire menu and compare the day's candidates; they are randomized daily with their own wage and efficiency stats, so a weak pool today is worth re-checking tomorrow. [Community]
+- **Assign every hire to a stand.** A hire that nobody assigned sells nothing, and in a shared park two mayors can each assume the other one did it.
+
+If the cap is the real problem rather than the wage bill, the [staff management guide](/guides/staff-management-guide) covers the hiring order; if the problem is money, the [money-making guide](/guides/money-making-guide) is the better read.
 
 ## Tips for Smooth Co-op
 

@@ -3,7 +3,7 @@ title: "Shift At Midnight Entity Survival Guide: How to Survive Every Hunt"
 description: "Complete entity survival guide for Shift At Midnight. Learn what triggers entity attacks, the lock-up alert, barricade strategies, trap placement, hiding spots, and audio discipline."
 category: "Guides"
 version: "1.0"
-updated: '2026-08-01'
+updated: "2026-11-04"
 keywords: ["shift at midnight entity guide", "survive entity attack", "hunt survival shift at midnight", "barricade guide shift at midnight", "hide from entity shift at midnight", "shift at midnight 60 second alert"]
 related:
   - doppelganger-guide
@@ -121,7 +121,7 @@ This applies to the Dentist too — see the [Dentist Guide](/guides/dentist-guid
 
 ## Blood Moon Nights
 
-Community guides confirm **Blood Moon** events: guaranteed entity activity and more doppelganger customers than usual. Prepare for a Blood Moon shift like a siege:
+Community guides confirm **Blood Moon** events: guaranteed entity activity and more doppelganger customers than usual. The event is a threat-density warning, not a separate boss — the entity behaves the same, but there are more fakes at the register and more spawns in the survival phase, so a Blood Moon night is a screening night first and a combat night second. Prepare for it like a siege:
 
 1. Stock planks and traps from the store computer **before** the shift starts
 2. Expect more fakes at the register — screening workload goes up

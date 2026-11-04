@@ -3,7 +3,7 @@ title: "Moonlight Peaks Cooking & Recipes Guide — Best Dishes for Stamina, Man
 description: "How cooking works in Moonlight Peaks — the Cooking Station, star-quality system, cookbooks from Coffee and Coffins, the Keg for wines, and the best recipes for stamina, mana and profit, with full ingredient lists."
 category: "Guides"
 version: "1.0"
-updated: "2026-08-08"
+updated: "2026-11-04"
 keywords: ["moonlight peaks cooking", "moonlight peaks recipes", "moonlight peaks best recipes", "moonlight peaks cookbook", "moonlight peaks mana recipes", "moonlight peaks keg", "moonlight peaks food guide"]
 related:
   - potions-guide
@@ -64,6 +64,16 @@ Bought from **Coffee and Coffins**:
 
 **Don't drink or sell Moon Juice (3x Moonfruit)** — it's a valuable ingredient for expensive craftables and an excellent gift for romanceable characters.
 
+## Cookbook Priority: What to Buy First
+
+Three cookbooks come from **Coffee and Coffins**: the **Starter Cookbook (750 Coins)**, **Cooking for Vampires (2,500 Coins)**, and the **Mana Cookbook (2,500 Coins)**. If coins are tight, buy in the order that pays for itself fastest:
+
+1. **Cooking for Vampires first** — it holds most of the high-stamina recipes (Watergruwel, Huggy Maki, Chilly Soup, Hamburger, Shakshuka), and stamina is the real currency of a night.
+2. **Mana Cookbook second** — every Mana dish needs **1x Mana Essence**, and the Mana drinks are also loved gifts for **Noel, Sabrina, Evan and Fiona**.
+3. **Starter Cookbook whenever** — its one standout is **Gazpacho Soup** (2x Blood Tomato, 1x Onion), the best early dish.
+
+One warning carries over from the money side: **don't drink or sell Moon Juice (3x Moonfruit)**. It's a crafting ingredient and an excellent romance gift, so a Moon Juice that goes down the hatch is a gift you'll have to re-source.
+
 ## Mana Recipes (Mana Cookbook)
 
 All Mana dishes need **1x Mana Essence** and restore fixed Mana regardless of star quality:
@@ -76,6 +86,35 @@ All Mana dishes need **1x Mana Essence** and restore fixed Mana regardless of st
 | **Mana Moon Cupcake** | 1x Moonfruit + ingredients | 20 Stamina / 2 Mana |
 | **Mana Stew** | 1x Frosteria, 1x Void Radish, 1x Mana Essence | — |
 
+## Most Expensive Dishes: What Tops the Price List
+
+If you're cooking purely to sell, the money table's top end is where to aim — every figure below is the same dish at **No Star → 2 Star** quality:
+
+| Dish | Sale price | Recipe | Station |
+|------|-----------|--------|---------|
+| **Mana Milkshake** | up to **4,600** | 2x Sweet Wicca, 1x Draculamb Milk, 1x Mana Essence | Cooking Station |
+| **Bloody Mana Mary** | **2,100 → 3,200** | 1x Blood Tomato, 1x Mana Essence, 1x Moonshine | Cooking Station |
+| **Hangover Milkshake** | **2,800** | 1x Piggoat Milk, 1x Moonshine, 1x Glow Ginger Powder | Cooking Station |
+| **Eggnog** | **1,400 → 2,100** | 1x Egg, 1x Draculamb Milk, 1x Moonshine | Cooking Station |
+| **Mana Wine** | **1,200 → 1,800** | 2x Blood Grapes, 2x White Grapes, 1x Mana Essence | **Keg** |
+| **Gluhwein** | **800 → 1,200** | 1x Blood Orange, 1x Red Wine | Cooking Station |
+
+Two things fall out of the table: **star quality is the biggest multiplier** on dishes (Mana Milkshake nearly doubles from No Star to 2 Star), and **every top seller needs a farm input** — Mana Essence, milk from livestock, or grapes. The Keg wines stay the most reliable early earners because grapes regrow after harvest.
+
+**Pro tip:** milk is the hidden bottleneck on the milkshake family, since all milkshakes need milk from farm livestock. If you're chasing Mana Milkshake money, budget animals and feed the same way you budget seeds.
+
+## Gluhwein: Recipe, Value and Who Loves It
+
+**Gluhwein** is the cheapest of the high-value cooked drinks, and it's worth making for three reasons:
+
+- **Recipe:** 1x Blood Orange, 1x Red Wine — made at the **Cooking Station**, not the Keg.
+- **Sale price:** **800 Coins** at No Star, up to **1,200 Coins** at 2 Star.
+- **Gift use:** **Death** loves it — Glühwein is on his loved list alongside Eggnog, Charred Pie, Black Azalea, and trash items.
+
+The recipe is a processing chain, not a foraging one: you need **Red Wine** first, so the drink only makes sense once your Keg is already turning grapes into wine. The same bottle of Red Wine that Samael loves is also a Gluhwein ingredient.
+
+**Pro tip:** combine the two facts. Death loves Gluhwein and trash, and hates Cloth, Charcoal, Fertilizer, Coin, Rice, Dried Coffee, Fibre, and Heart Stone — so a Gluhwein plus a Plastic Rings from your junk chest is a high-affinity gift night with zero shop spending.
+
 ## Recipe Families
 
 - **Juices** — typically 3x fruit: Blackberry, Blood Orange, Blueberry, Cranberry, Dark Strawberry, Blood Grape, White Grape, Lemon (3x Lemons), Melon, Moon (3x Moonfruit), Raspberry, Strawberry, Black Sun
@@ -83,6 +122,8 @@ All Mana dishes need **1x Mana Essence** and restore fixed Mana regardless of st
 - **Pizzas** — Margherita (Blood Tomato, Flour, Cheese), Puk's (adds Onion), Angry (adds Angry Mandrake)
 - **Soups & Stews** — Carrot (Carrot + Henbane Powder), Eggplant, Fishy (Glibby + Orbis), Googly, Mushroom (2x Common Mushroom + 2x Yellow Glowglammer), Potato, Mushroom Stew, Farmer's Stew (2x Blood Tomato + Eggplant)
 - **Other notables** — Pancakes (1x Egg), Pumpkin Pie (Pumpkin + Egg), Fried Egg (1x Egg), Onigiri (Whisper + Rice), Crimson Pudding (Strawberry + Raspberry + Cowcula Milk), Pink Wedding Cake (Hold-Me-Close)
+
+**Wine is the bridge between farming and cooking.** Blood Grapes and White Grapes feed the Keg (Mana Wine takes 2x of each plus 1x Mana Essence), Blood Oranges feed Gluhwein, and Blood Tomatoes feed Bloody Mana Mary — the same fields that supply your stamina dishes also supply the high-price drinks, which is why blood-related crops are worth planting broadly.
 
 **Coffee Powder** is made by milling 2x Dried Coffee Beans in a **Mill** (8,000 Coins from Ridge; Coffee Bean Tree seeds 4,500 from Luna) — the base for the whole coffee family.
 

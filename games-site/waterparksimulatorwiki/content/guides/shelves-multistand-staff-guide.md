@@ -3,7 +3,7 @@ title: "How Do Shelves, Multi-Stand Vendors & Staff Days Off Work in Waterpark S
 description: "Waterpark Simulator 1.0.91+ logistics guide. Unlock shelves in the Park research tab, buy supplies at Caymart, set up multi-stand vendors at 2 stars, and give staff a day off without losing their level."
 category: "Management"
 version: "1.0.99"
-updated: "2026-10-23"
+updated: "2026-11-04"
 date: "2026-10-23"
 keywords:
   - "waterpark simulator shelves"
@@ -74,6 +74,16 @@ The shelf loop is simple:
 4. **You or a staff member restock a stand or vending machine from the shelf.**
 
 The important detail is that shelves are a **buffer**, not a vendor. A full shelf does not sell anything. It shortens the distance between storage and the counter, which is exactly what a vendor needs when three stands run out at the same time.
+
+### Restocking a shelf and a stand, step by step
+
+The shelf is only half of the restock. The other half is the counter, and the two have different rules:
+
+1. **Fill the shelf from Caymart.** Buy the supplies and drop the boxes beside the shelf; they snap on automatically. A box left across the park stays on the floor.
+2. **Restock the stand from the shelf.** You can do this yourself, or a staff member assigned to the stand will. The 1.0.91 notes describe shelf stock as supplies that "can be used by the player or staff to restock stands and vending machines". [Official]
+3. **Confirm the stand still has a vendor.** A stocked shelf does not restock itself onto an unassigned counter. If a stand still reads "Unattended", the missing piece is the nameplate assignment, not more stock.
+
+The failure pattern is consistent: an empty counter with a full shelf means the vendor is missing or the shelf sits on the wrong side of the cluster; an empty counter with an empty shelf means the Caymart run did not happen. Check those two before assuming a bug.
 
 ### How to unlock shelves
 

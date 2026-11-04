@@ -3,7 +3,7 @@ title: "Nivalis Nights Fill Venue Inventory Stuck: Buy Ingredients"
 description: "Fill Venue Inventory won't complete in Nivalis Nights? Why bought ingredients sit in your bag, which storage takes them, and the fixes shipped since Update #1."
 category: "Business"
 version: "1.0"
-updated: "2026-10-30"
+updated: "2026-11-04"
 date: "2026-10-30"
 keywords:
   - "nivalis nights fill venue inventory"
@@ -159,6 +159,9 @@ Update #2 changed how decorative furniture counts toward venue storage, so reche
 
 **Is this the same as the manager overbuying problem?**
 No. Overbuying and spoilage are manager-economy issues covered in the [Manager & Restock Guide](/guides/manager-restock-guide). This page is only about getting stock from the shop into the venue.
+
+**Is Nivalis Nights a cyberpunk noodle shop game?**
+It is a cyberpunk life and business sim, and the noodle shop is where it starts: you inherit a run-down noodle bar and grow it into seven business types, including ramen bars and full restaurants. The official store description frames it as growing your business, managing restaurants and nightclubs, making friends and enemies, and decorating apartments in a city that stretches from the ocean to the clouds. This page covers that opening stretch — buying stock and carrying it into the venue's cupboards and refrigerators — before the management layer opens up.
 
 ## Related reading
 

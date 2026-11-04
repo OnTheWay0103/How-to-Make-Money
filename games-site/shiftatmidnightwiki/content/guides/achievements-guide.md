@@ -3,7 +3,7 @@ title: "Shift At Midnight Achievements Guide: All Achievements & How to Unlock"
 description: "Achievements guide for Shift At Midnight. What's confirmed about the achievement list, the community-reported unlock goals, and how to plan a 100% completion run."
 category: "Guides"
 version: "1.0"
-updated: '2026-08-01'
+updated: "2026-11-04"
 keywords: ["shift at midnight achievements", "all achievements shift at midnight", "how to unlock achievements", "shift at midnight trophy guide", "100% completion shift at midnight"]
 related:
   - endings-guide
@@ -97,6 +97,10 @@ Without a confirmed list, plan a completion run around the confirmed mechanics �
 - **Use the in-game ledger/save info** to track your personal cash toward the True Ending — confirmed as important, and it doubles as progress tracking
 - **Campaign progress carries the story** — the game's save structure (13 shifts) means you can replay individual shifts to farm specific goals without losing the run
 - **Co-op counts**: goals completed in co-op sessions are reported to count, though official confirmation is pending — coordinate with your team if a goal needs specific events
+
+## What Is the Game's Exact Title?
+
+The game is ***Shift At Midnight***, released **July 22, 2026** by developer **Bun Muen** and publisher **Kwalee**, with the Steam app ID **3722330**. Use that exact title when you search the Steam or Xbox achievement list — shortened or reordered versions of the name can return other games' lists, which is one reason achievement names circulate with mismatched conditions.
 
 ## Summary
 

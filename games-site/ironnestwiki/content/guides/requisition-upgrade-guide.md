@@ -3,7 +3,7 @@ title: "Requisition & Best Upgrade Path — Iron Nest Wiki"
 description: "How requisition credits work in IRON NEST: Heavy Turret Simulator — where credits come from, how to earn them efficiently, and the recommended upgrade order — precision, hydraulics, shells and recon."
 category: "Progression"
 version: "1.0"
-updated: "2026-08-11"
+updated: "2026-11-04"
 keywords:
   - "iron nest requisition"
   - "iron nest best upgrade path"
@@ -81,6 +81,18 @@ Score-runners found a repeatable high-value combo in challenge mode (community-r
 3. **Fire ONE armor-piercing shell** — AP penetrates the hardened depot; HE would splash the guns and leave the depot standing. One shot, two confirmed kills, a very high score.
 
 The general lesson: the best score-per-shell ratio in the game is **one AP round killing two adjacent hardened targets**. Whenever two high-armor targets sit close together, that is your money shot.
+
+### How to Triangulate Without Buying Recon
+
+"Triangulate" in this game means turning direction-only reports into one fixed map position — and you can do it without spending a credit on recon planes:
+
+1. **Take the infantry report's distance.** Front-line infantry reports give a distance, not a bearing.
+2. **Take observer #2's bearing.** A forward observer gives the direction.
+3. **Draw both on the tactical map.** The bearing line and the distance circle intersect at the target — that intersection is your firing solution.
+
+The same geometry works with any two spotter bearings: place the known tokens, draw each reported bearing with the yellow pencil, and mark where the lines meet (full method in the [target-spotting guide](/guides/target-spotting-guide)). Two rules keep it honest: spotter error grows with range, so confirm anything beyond mid-range with a star shell, and re-check every coordinate entry — a rushed digit turns a clean intersection into a miss.
+
+Why it belongs in a requisition guide: triangulation is the cheapest recon in the game. A pair of free spotter reports replaces a paid recon plane, and the saved credits go into powder charges and shells that actually kill something.
 
 ### Credit Budgets That Win Medals
 

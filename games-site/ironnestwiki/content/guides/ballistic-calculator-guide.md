@@ -3,7 +3,7 @@ title: "Ballistic Calculator Guide — Iron Nest Wiki"
 description: "Every input on the IRON NEST ballistic calculator explained: distance, bearing, shell type, powder charges, target classification, how to read the firing card — plus wind, weather and short/over corrections."
 category: "Ballistics"
 version: "1.0"
-updated: "2026-08-11"
+updated: "2026-11-04"
 keywords:
   - "iron nest ballistic calculator"
   - "iron nest firing solution"
@@ -139,6 +139,17 @@ Spotter reports carry error that **grows with distance** (community-measured):
 Past the mid-range band, prefer triangulation from **multiple** observers, or a star-shell reveal, over any single report — and expect to do the short/over correction dance on the first round.
 
 ---
+
+## Recon Flights and Your Firing Corridor
+
+A recon flight is not a scouting tour — it is a ballistics input. Recon planes fill in map blanks and reveal terrain, and that terrain is what tells you whether a shell will clear a ridge on its way to the target.
+
+- **Fly the corridor you intend to shoot.** Send the recon plane along the line between the Iron Nest and the target area (community practice for the gorge missions is roughly 90° east along the firing lane). Broad, unrelated photography looks productive and answers nothing.
+- **Use the terrain to adjust elevation.** Ridges between you and the target are the main reason a card-perfect solution still hits short — the imagery shows you what the shell has to arc over, so you know where to add elevation.
+- **Recon the corridor before long shots, not after.** At extreme range a flight costs less than a wasted heavy shell and its reload.
+- **Recon is intel, not a firing solution.** The plane does not give you range and bearing — spotters and star shells do that. It tells you what the ground between you and the target looks like.
+
+If the flight reveals a ridge you cannot arc over at your current charge count, that is a signal to reposition or pick a different firing lane rather than to trust the calculator's elevation. See the [reconnaissance guide](/guides/reconnaissance-guide) for the other intelligence assets.
 
 ## Extreme-Range Shooting (10–20 km)
 

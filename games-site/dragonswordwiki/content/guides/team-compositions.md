@@ -3,7 +3,7 @@ title: 'Best Team Compositions — Team Synergy & Ailment Building Guide'
 description: 'The best team compositions in DragonSword: Awakening, built on confirmed mechanics — status ailment stacking, Signal Skill chains, the starter trio, the Bleed Chain core, and the post-launch roster.'
 category: 'Builds'
 version: '1.0'
-updated: '2026-08-01'
+updated: '2026-11-04'
 keywords: ['dragon sword awakening best team', 'dragonsword awakening team composition', 'dragonsword awakening team synergy', 'dragonsword awakening best party', 'dragonsword awakening status ailment combos', 'dragonsword awakening best starting heroes', 'dragonsword awakening tag team combos']
 related:
   - tier-list
@@ -46,6 +46,21 @@ You want a **chain**, not a pile. If all three heroes apply the same ailment, th
 ### Rule 4: Stun is the meta glue
 
 **Stun** is the most common confirmed ailment — at least four launch heroes have it (Lute, Castella, Kalien, Theresia). Stun locks the target in place, which makes every other ailment easier to stack. Lock-down teams are easy to assemble from day one, and they remain strong through the endgame.
+
+## Boss Weaknesses — What the Confirmed Bosses Are Weak To
+
+Boss weakness in DragonSword: Awakening is not a damage-type chart — it is the **Super Armor bar** and the ailment loop. The confirmed weaknesses are mechanical, and they hold for every verified boss.
+
+| Weakness | Why it works | Who exploits it |
+|---|---|---|
+| **Super Armor breaking** | Elites and bosses carry a white Super Armor bar; breaking it opens finisher prompts and stagger windows | **Castella** (Break + Stun) is the confirmed breaker |
+| **Bleed damage over time** | Bleed keeps ticking while the boss is locked down, so damage does not stop during control | **Theresia** (Bleed + Stun) |
+| **Stun lock** | Stun holds the target in place and makes every other ailment easier to stack | Lute, Castella, Theresia, Kalien |
+| **Leg breaks (specific fights)** | Community reports say breaking the Grassland Lesser Dragon's legs topples it for a damage window — exact timing unconfirmed | Any breaker in the party |
+
+The practical answer to "what is this boss weak to" is therefore the **Bleed Chain**: Theresia + Lute + Castella. Castella breaks Super Armor, Theresia stacks Bleed during the stagger, and Lute maintains Stun and heals — every switch happens under an ailment, so Signal Skills keep firing.
+
+Two honest caveats: exact per-boss resistances are **not documented**, and the leg-break mechanic is community-reported rather than official. The one confirmed exception in structure is the final boss, **Ursula**, a three-phase fight whose later phases are described as escalating arena-wide mechanics — bring the control team and expect to re-learn the pattern each phase. See the [Boss Guide](/guides/boss-guide) for the verified roster.
 
 ## The Confirmed Hero Kit Reference
 

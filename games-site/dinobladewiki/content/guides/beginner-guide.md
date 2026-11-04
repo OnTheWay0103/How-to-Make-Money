@@ -3,7 +3,7 @@ title: "Dinoblade Beginner Guide — Survive Your First Hunt"
 description: "New to Dinoblade? Learn the confirmed core loop — parrying, posture breaks, stamina management, Soul Arts, and the basics of your first expedition."
 category: "Beginner"
 version: "1.0"
-updated: "2026-08-11"
+updated: "2026-11-04"
 keywords:
   - Dinoblade beginner guide
   - Soulslike tips
@@ -102,6 +102,17 @@ The game opens in the **dry canyons** — the world's first biome — where you 
 5. **Don't fear death.** Dying is part of the Soulslike loop: learn the pattern and try again.
 
 ---
+
+## Dinoblade Characters — Who You Play
+
+Dinoblade is not a party game and not a character collector — your options are few, and they are confirmed.
+
+- **The Spinosaurus is the protagonist.** You play a young Spinosaurus gripping a colossal Great Sword between its teeth, fighting weapon-wielding rival dinosaurs to prevent a looming extinction event. This is the character every guide, boss run, and ending assumes.
+- **The Raptor is the second playable character.** A free October 2026 update added a **playable Raptor in Story Mode** (announced for September 29, 2026). It is a character option inside the same Story Mode, not a separate campaign — there is no Raptor-only storyline, region, or weapon tree.
+
+What is **unconfirmed** about the Raptor: its exact moveset, damage profile, stamina economy, Soul Arts, whether it shares your Spinosaurus progression, and whether it has unique endings. Do not assume it is an easy mode or a fast character — those are community guesses. Learn its animations on the opening canyon dinosaurs before judging it.
+
+There are no other playable characters, and Dinoblade remains **single-player only** — no co-op, no PvP. Full Raptor access steps and caveats are in the [Raptor & Rematch Mode guide](/guides/raptor-and-rematch-mode-guide).
 
 ## What to Expect Next
 

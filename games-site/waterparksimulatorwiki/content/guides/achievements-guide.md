@@ -3,7 +3,7 @@ title: "Waterpark Simulator Achievements Guide: All 71 Unlocks"
 description: "Waterpark Simulator achievements guide: all 71 Steam unlocks with global rates, why nothing pops on Easy or Sandbox, and how to finish the rarest counters."
 category: "Reference"
 version: "1.0"
-updated: "2026-10-29"
+updated: "2026-11-04"
 date: "2026-10-29"
 keywords:
   - "waterpark simulator achievements"
@@ -176,6 +176,18 @@ The progression ladder is where most players stop. Five-star Hard is the rarest 
 
 Do these by hand early. Every clean, mop, repair, rescue and security removal is a personal counter, and staff work does not feed it. "Pool-ution Solution" (500 pool poops) is the rarest achievement in the game at **1.4%**, followed by "Zookeeper" (100 poops) at **10.7%**. "Hot Fix" needs the repair within five seconds of the breakdown, so stay near a tired attraction with the hammer ready. "Slip Happens" froze before 1.0.91; if your counter is stuck at 55/100, update first ([Official](https://store.steampowered.com/news/app/3293260/view/1843481262696049)).
 
+### Panicking guests: what the counter wants
+
+A panicking guest is the flailing visitor you see in a pool, usually after a cannonball into water that was too shallow or a pool that was never refilled. They block diving boards and can drown, which is why two counters sit next to each other on this list: **Push 100 panicking guests** (27.9%) and **Save 100 drowning guests** (28.0%).
+
+The routine that feeds both:
+
+- **Refill pools before opening.** Empty pools cause the cannonball injuries that start the panic, and pushing a guest off a board does not undo an injury.
+- **Throw life preservers into every pool at day start.** Panicking guests bump into them automatically, which turns a rescue into a save without you crossing the park.
+- **Push, do not wait.** Right Mouse is the push input; a panicking guest on a diving board clears the moment you push them off or into a ring. Station a lifeguard on the busy boards if you keep missing them.
+
+Staff work does not feed these counters, so do the pushing yourself. The [stuck guests fix guide](/guides/stuck-guests-fix-guide) and [visitor happiness guide](/guides/visitor-happiness-guide) cover the board-side detail.
+
 ## Money, service and staff achievements
 
 | Unlock | Global rate |
@@ -220,6 +232,17 @@ All of these are cumulative across one save, so restarting a park throws away pr
 | Get scammed by Yogi | 4.3% |
 
 These are quick cleanup tasks once the long counters are secure. "The Bigger They Are…" wants a **20 m** fall and sits at **31.2%**; community reports call it finicky, so save before you jump ([Community](https://steamcommunity.com/app/3293260/discussions/0/603040132080277712)). "Don't Look Down" is about building a **five-star diving board**, not reaching five-star park prestige. The Zipline unlock requires actually riding it, and the Custom Slide unlock requires finishing a slide, not just opening the editor. The three Wellness missions correspond to Yogi's three-, four- and five-star quests ([Community](https://www.whisperofthehouse.com/waterpark-simulator/achievements-guide)), while "Enlightenment Isn't Cheap" (getting scammed by Yogi) is the rarest at **4.3%**. See the [Museum questline walkthrough](/guides/museum-questline-guide) for the quest structure.
+
+### Giving Yogi money: the "Enlightenment Isn't Cheap" unlock
+
+"Get scammed by Yogi" is the rarest unlock on the one-off list at **4.3%**, and it is triggered by a payment rather than by a repeatable action. The Yogi appears in front of the Museum after all three NPC questlines are complete, and his chain is built around purchasing and building the game's most expensive equipment — paying him is part of that chain, not a separate donation.
+
+Two practical notes:
+
+- **Save before you pay.** Community guides recommend saving immediately before handing over money, because the precise condition that fires the scam is not documented. If the unlock does not appear, reload and take the next quest step rather than losing the spend.
+- **Progress the Yogi line, not a "give money" menu.** The payment arrives through his quests, so there is no separate donation interaction to hunt for.
+
+The three Wellness missions on the same table correspond to the Yogi's three-, four- and five-star quests, so one full Yogi run usually clears four unlocks at once. The [Museum questline walkthrough](/guides/museum-questline-guide) covers where he stands and how the chain starts.
 
 ## The fastest route to 100%
 

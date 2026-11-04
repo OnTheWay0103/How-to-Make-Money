@@ -3,7 +3,7 @@ title: 'Equipment & Relics Guide — How Gear Works'
 description: 'DragonSword: Awakening equipment guide — fixed hero weapons, gear from quests and exploration, Karma gear as the endgame tier, relics, and honest upgrade advice. No invented names or numbers.'
 category: 'Equipment'
 version: '1.0'
-updated: '2026-08-11'
+updated: '2026-11-04'
 keywords: ['best equipment', 'relics guide', 'karma gear', 'weapon guide', 'best weapons', 'how to get gear', 'gear farming']
 related:
   - endgame-guide
@@ -55,6 +55,21 @@ From official hero reveals:
 Post-launch heroes add: **Ryza** (spear), **Jerome** (massive greatsword), **Veronica** (bare hands + gun), **Logan** (massive shield).
 
 Named weapons like "Dragonfang Blade" or "Bloodletter Set" that appear in other guides are **not verified** and are not listed here.
+
+## Building Ryza — Spear, Shock and Gear Priorities
+
+Ryza is the post-launch spear hero, and building her follows the game's one hard equipment rule: **weapons are fixed to heroes**. You do not choose a weapon type for her — you find stronger spears.
+
+What is confirmed about her kit:
+
+- **Weapon: spear.** Her signature weapon is fixed, so all weapon upgrades happen inside the spear line, never by swapping to another hero's gear.
+- **Role: Shock specialist.** Her damage identity is the Electrocution (Shock) ailment, which interrupts enemy actions — the same control axis Ornette brings with a scythe.
+- **Signature movement: spear throw + teleport.** She throws the spear and teleports to it, which is a repositioning tool first and a damage tool second.
+- **Acquisition:** Ryza arrived as the 20th playable hero in Update 1.1.0 and is earned through **Adventure Quest 53** — she is free, not a paid unlock.
+
+Gear priority for Ryza follows the general rule rather than a special case: **weapon first** (her spear is the direct damage lever), then relic/set bonuses, then defense. Because her kit wants Shock uptime, a team that already applies Shock or Stun gets more out of her than a team built around a different ailment — see the [Team Compositions Guide](/guides/team-compositions) for where she fits.
+
+**Honest limit:** no verified source documents her exact scaling, Skill multipliers, or a best-in-slot spear. Anything naming specific Ryza weapons or stat targets is speculation; this page will list them when they are verified.
 
 ## Karma Gear
 

@@ -3,7 +3,7 @@ title: "Moonlight Peaks Shapeshifting Guide — Bat, Hellkitten & All Forms"
 description: "Shapeshifting in Moonlight Peaks explained: how to unlock forms like the bat and hellkitten, what each form is for (speed, access, exploration), and the mana and stamina costs to watch."
 category: "Guides"
 version: "1.0"
-updated: "2026-08-01"
+updated: "2026-11-04"
 keywords: ["moonlight peaks shapeshift", "moonlight peaks bat form", "moonlight peaks hellkitten", "moonlight peaks forms"]
 related:
   - beginner-guide
@@ -92,6 +92,18 @@ The night clock shapes how you use your forms:
 - **Late night:** bat back before sunrise — the auto-return to your coffin doesn't care how far from home you are, and a long flight at 4 AM is a long walk at 4 AM.
 
 **Pro tip:** the bat form is effectively a time machine. A quest that sends you to **Misty Shores**, the **Ambrosia Graveyard**, and back to town in one night is only comfortable in bat form — budget one Mana Coffee for the trip and it's the most efficient hour of your evening.
+
+## How Long Is a Night? (and Why It Changes Your Form Plan)
+
+Night length is the hidden variable in every shapeshifting decision:
+
+- The default night is about **15 real-time minutes**.
+- **10-minute and 25-minute nights unlock as you play** — the option is yours to set.
+- Your window is **6 p.m. to 6 a.m.**, with a **5:30 a.m. alarm** warning you home, and sunrise returns you to your coffin automatically.
+
+That matters for forms because mana is a per-night budget. On a **15-minute night**, a long bat flight is a larger share of the evening than it is on a **25-minute** one — so the shorter your night, the more you should walk the short hops and save shifts for the long trips. On a 25-minute night there's more real time around each shift, so the same mana budget stretches across more stops.
+
+**Pro tip:** decide your night length before you decide your form. If you're testing a long quest chain across **Misty Shores** and the **Ambrosia Graveyard**, take the 25-minute night; if it's a farm-only night, the 15-minute default keeps the loop tight.
 
 ## Mana and Stamina Management
 

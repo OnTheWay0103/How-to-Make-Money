@@ -3,7 +3,7 @@ title: "Exploration Guide — The Four Regions & Hidden Treasures"
 description: "How exploration works in Lunarium: the four real regions (Firleaves, Cyanstone, White Reef Isles, Paradise), benches, Nihilus-blocked paths, Astral Shards, embroidery blueprints, verified secrets, and where the hidden content hides."
 category: "Guides"
 version: "1.0"
-updated: "2026-08-01"
+updated: "2026-11-04"
 keywords:
   - lunarium exploration
   - lunarium regions
@@ -45,6 +45,17 @@ This guide covers the real structure of the game, where to look for hidden conte
 **Hub:** Starfall Village (in Firleaves) — the Sanctuary with crafting bench, Fungal Mortar, and Loom. You return here between regions.
 
 ---
+
+### Reading the Lunarium Map
+
+The Lunarium map is a fixed route, not an open world: four regions in order, with one hub you keep returning to.
+
+- **Route order:** Firleaves (1st) → Cyanstone (2nd) → White Reef Isles (3rd) → Paradise (4th). Progression is story-gated, so you cannot skip ahead to a later region's map.
+- **The hub:** Starfall Village sits inside Firleaves. Its Sanctuary holds the crafting bench, Fungal Mortar and Loom, and it is where you return between regions.
+- **Connections are gates, not roads.** Paths open through key items (Souls of the Created for the Palace gate, the Shipyard key, the Messenger's Key) and story events (such as resting at the Sanctuary after Cyanstone), so a blocked route on the map usually means a missing key or an unfinished story beat.
+- **No fast-travel web.** There are four regions and no documented fast-travel network — plan each region's exploration as one continuous run between benches.
+
+That is the whole map structure. The detailed route notes for each region are in the four walkthrough guides linked below.
 
 ## 2. Core Exploration Mechanics (Confirmed)
 

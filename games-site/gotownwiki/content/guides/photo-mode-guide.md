@@ -3,7 +3,7 @@ title: "Go-Go Town! Photo Mode Guide — How to Open It and Take Better Screensh
 description: "Go-Go Town! Photo Mode arrived in hotfix 1.0.26502. Learn how to open it from the Emote Wheel, use camera modes and filters, hide the UI, and photobomb friends in co-op."
 category: "Guides"
 version: "1.0"
-updated: "2026-10-23"
+updated: "2026-11-04"
 keywords:
   - "Go-Go Town photo mode"
   - "Go-Go Town how to use photo mode"
@@ -110,6 +110,8 @@ The patch notes explicitly frame this as a feature: other players can see how yo
 - **Use the drone as a marker.** If a friend is lining up a shot, the drone shows you where to stand to be in it.
 - **Take turns.** A full lobby all entering Photo Mode at once turns the town into a drone convention.
 
+**Who that drone belongs to.** Photo Mode runs inside whatever session you are already in: up to **4 players** on Steam (online, local split-screen, or Remote Play Together) and **2** on Switch and Switch 2. The host assigns each invited player a **Vice-Mayor, Townie or Tourist** role, and the town saves on the host's account, so a camera drone over the station may belong to a guest with Tourist permissions. The [co-op multiplayer guide](/guides/coop-multiplayer-guide) covers the session side in full.
+
 ## Composition Tips for Go-Go Town!
 
 Go-Go Town! is a dense, colorful builder, which makes it easy to take busy screenshots that lose the subject. A few rules help:
@@ -142,6 +144,15 @@ Photo Mode is not only for sharing. It is a planning tool:
 - **Document worker routes.** Photograph a production chain from input to output and check whether the path is actually short.
 - **Compare decoration passes.** Take the same angle before and after a decoration push; the difference is easier to judge than in motion.
 - **Check tourist sightlines.** Stand where tourists arrive and photograph what they see first. If the answer is "a blank wall," your first impression needs work.
+
+### A high shot as your town map and layout audit
+
+The practical way to build a map of your town is the minimap overlay plus a high camera shot: one for live orientation, one for the record. Use both:
+
+- **Add the minimap and clock first.** Community guides report a phone widget app that adds both overlays. [Community] The minimap is for orientation while you play; the photo is the record it cannot give you.
+- **Take the map shot from the highest free-camera angle** with the UI hidden, so zone boundaries and road connections stay readable.
+- **Reshoot after every expansion.** The town grew with the "Build and Bustle" update, and land parcels keep unlocking through the Real Estate Agent, Stanley S. Trollson — last week's map is already out of date.
+- **Use the shot to check orientation.** Large buildings have a fixed single orientation and cannot be rotated, and the map has more vertical space than horizontal, so an overhead photo shows which way a block actually faces before you commit a shop front to it.
 
 The [best layout guide](/guides/best-layout-guide) covers zone placement; Photo Mode is how you verify it in your own town.
 

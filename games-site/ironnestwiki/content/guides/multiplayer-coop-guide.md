@@ -3,7 +3,7 @@ title: "Multiplayer & Co-op — Is IRON NEST Online? — Iron Nest Wiki"
 description: "Does IRON NEST: Heavy Turret Simulator have multiplayer or co-op? The answer, why the game is single-player by design, and what the two leaderboard challenge modes, Steam features and community offer instead."
 category: "Reference"
 version: "1.0"
-updated: "2026-08-11"
+updated: "2026-11-04"
 keywords:
   - "iron nest multiplayer"
   - "iron nest co-op"
@@ -55,6 +55,16 @@ The solo-replayability layer is the **two skirmish challenges**, both single-pla
 |-----------|----------|----------|
 | **Skirmish – Challenge – Counter Battery Timer** | Counter-battery fire from the start | Speed, precision and survival runs |
 | **Skirmish – Chill – Uncontested Front** | No counter-battery pressure | Kill-volume and score records |
+
+### Skirmish – Chill – Uncontested Front in Detail
+
+The Chill run is the mode to pick when you want the scoreboard without the counter-battery clock. **No counter-battery pressure** means you can take your time on solutions — and its medals reward the opposite of the campaign's frugality:
+
+- **Heavy requisition spending is a medal condition**, not a mistake. This is the one mode where buying everything is the point.
+- **Multi-kill single shells** reward HCHE on a clustered formation or a packed battery.
+- **Long kill streaks and high kills-per-shot** stack with the same twin-gun, one-target-lane discipline the campaign teaches.
+
+So the loop is: buy deep, wait for a clean multi-kill solution, and let the score climb without ever watching a counter-battery timer. The full medal list for both skirmishes is in the [story walkthrough](/guides/story-walkthrough-guide).
 
 Leaderboards are score-based, so you *are* racing other operators worldwide — just asynchronously. If your itch is competition, this is where it gets scratched. Full medal requirements for both modes are in the [story walkthrough](/guides/story-walkthrough-guide).
 

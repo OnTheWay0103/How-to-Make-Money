@@ -3,7 +3,7 @@ title: "All Doppelgangers in Shift At Midnight: Complete List & How to Spot Each
 description: "Every doppelganger in Shift At Midnight and the tell that gives each one away. Tommy Delgado, Nathan Calloway, Agnes Wells, Harold Brant, Linda Carver and more — plus which shift each fake appears on."
 category: "Guides"
 version: "1.0"
-updated: '2026-08-04'
+updated: "2026-11-04"
 keywords: ["shift at midnight all doppelgangers", "shift at midnight doppelganger list", "every doppelganger shift at midnight", "how to spot doppelgangers shift at midnight", "tommy delgado shift at midnight", "agnes wells shift at midnight"]
 related:
   - doppelganger-guide
@@ -68,6 +68,34 @@ Community walkthroughs (including our own [Story Walkthrough](/guides/story-walk
 | 13 | A swarm of all types |
 
 ---
+
+## Named Doppelganger Profiles
+
+The names below are the ones players look up most often. Each entry repeats the roster fact and adds the shift context from our [Story Walkthrough](/guides/story-walkthrough), so you know what else is happening on that night.
+
+### Who Is Net Pongsak?
+
+Net Pongsak is listed as a fake on **Shift 10**, alongside Rudnick Wex and Vivien Marrow. Shift 10 is the second blood-rain night, and it also carries the forest grave task and the reveal of the pet's $250 surgery bill. No unique tell for Net Pongsak is documented — run the standard ID and database routine, and remember that a busy scripted night is exactly when a fake is easiest to wave through.
+
+### Who Is Elena Park?
+
+Elena Park is listed as a fake on **Shift 5**. That is the first blood-rain shift, the night the break-room painting event fires, and the point where the correct-bus rule begins. No unique tell for Elena Park is documented; treat her like any other customer and check the database before you draw.
+
+### Who Is Rudnick Wex?
+
+Rudnick Wex is listed as a fake on **Shift 10**, the same night as Net Pongsak and Vivien Marrow. The shift's scripted workload — blood rain, the forest grave task, and the $250 reveal — is the reason this roster is easy to miss. No unique tell is documented, so the standard screening routine is the answer.
+
+### Who Is Lisa Cannon?
+
+Lisa Cannon is listed as a fake on **Shift 8**. Shift 8 is the campaign's volume night: more customers, but no new entity trick. No unique tell for Lisa Cannon is documented in the community roster, which makes her a routine check rather than a special case.
+
+### Who Is Anita Varma?
+
+Anita Varma is listed as a fake on **Shift 5**, the first blood-rain night, alongside the Driver and Elena Park. No unique tell for Anita Varma is documented; the roster gives you the name and the shift, and the database gives you the contradiction.
+
+### Is the Bear a Doppelganger?
+
+**Yes — the bear on Shift 7 is fake.** It is not a customer at the register, but our [Enemy Bestiary](/guides/enemy-bestiary) classifies it as an infiltrator and says to treat it like a doppelganger. Shift 7 is already the busiest threat night in the campaign: the Dentist arrives, thieves try to skip payment, and the first Louisa Mari is a fake. Do not mistake the bear for scenery or for a normal animal.
 
 ## The Patterns Behind the List
 

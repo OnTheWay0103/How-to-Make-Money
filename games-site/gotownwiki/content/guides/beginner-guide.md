@@ -3,7 +3,7 @@ title: 'Beginner Guide — Go-Go Town!'
 description: 'New to Go-Go Town!? Learn the first-hour essentials — stock Baldo\'s shop, build the train station, attract tourists, invite Townies, and automate your first tasks.'
 category: 'Beginner'
 version: '1.0'
-updated: '2026-08-01'
+updated: "2026-11-04"
 keywords: ['Go-Go Town beginner guide', 'Go-Go Town first hour', 'Go-Go Town how to start', 'Go-Go Town tutorial', 'Go-Go Town getting started']
 related:
   - money-making-guide
@@ -43,6 +43,18 @@ Decorations make tourists happy, and happy tourists generate **EGO** — the cur
 ## Step 4: Open a Second Shop
 
 With your first coin income flowing, open a second shop — the **bookstore** is a popular early choice because paper reams come from the table saw in the forest, a chain you can often start feeding immediately. Each shop needs three things: assigned staff, a menu that matches your supply chain, and supplied raw materials.
+
+## Paper Reams: Where They Come From and What They Are For
+
+Paper reams are the bookstore's stock, and they come from one machine: the **table saw in the forest**. The chain is short, but it is easy to get one step wrong:
+
+- **Sawbench** turns wood into **planks** or **paper**.
+- **Table saw** turns wood into **paper reams** — the item the bookstore actually sells.
+- **Bookstore** sells them, provided it has assigned staff, a menu that includes them, and supplied materials.
+
+Two mistakes are common in the first hour. The first is making **paper** when the shop wants **paper reams**: they are different outputs from two different machines in the same zone. The second is opening the bookstore before the forest chain is staffed — an empty shop still costs a hire and a building slot.
+
+The forest zone also holds the woodworking machine (frames, fiberboard) and the loom (fluff into cloth), so most second shops that need a different material send you back to the same zone. Our [crafting and production guide](/guides/crafting-production-guide) lists the full machine-to-item map, and the [building unlock guide](/guides/building-unlock-guide) covers which shop wants which chain.
 
 ## Step 5: Invite Tourists to Become Townies
 

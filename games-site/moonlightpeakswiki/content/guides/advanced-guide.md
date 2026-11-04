@@ -3,7 +3,7 @@ title: "Moonlight Peaks Advanced Guide — Time Management & Late-Game Tips"
 description: "Advanced Moonlight Peaks guide: optimize your 6pm–6am night schedule, run the potion economy (Love Potion 2200 Coins), use bat/hellkitten/mermaid forms, plan marriage, and set real money milestones."
 category: "Guides"
 version: "1.0"
-updated: "2026-08-01"
+updated: "2026-11-04"
 keywords: ["moonlight peaks advanced guide", "moonlight peaks time management", "moonlight peaks potion economy", "moonlight peaks late game tips", "moonlight peaks shapeshift strategy", "moonlight peaks nokturna tips"]
 related:
   - potions-guide
@@ -79,6 +79,74 @@ Nokturna is a **points duel**, not a life-point game: matches are best-of-3 roun
 | Mid-late | **Rabbicula (2800 Coins)** and the **Barn (4000 Coins)** | Passive income and animals |
 | Late | **Premium Fishing Rod (16,000 Coins + 1 rod + 3 Gold Bars)** | Goliath-class catches (500 Coins) |
 | Endgame | **Goliath (500), Mana Potion (3200), Antique Clocks** from Soul Blob quests | Max income per night |
+
+## Heart Events: When They Trigger and What They Unlock
+
+Heart events are the cutscenes tied to relationship milestones, and they gate more than romance. The ones we've documented so far:
+
+- **8 hearts → the 8-heart cutscene.** The proposal option only appears **at the end of a date** after that cutscene plays. The full ladder is 2 hearts = hug, 4 hearts = ask out, 8 hearts = propose.
+- **Jada's first Heart Event** is the gate on the Museum: it leads her to the rundown building south of Town Hall, and after the cleanup and grand opening the full five-room Museum is open.
+- **Death's** romance line is gated by a story cutscene in the **Ambrosia Graveyard**, which sits behind "A Bridge Too Far" plus the Crest Garden quest line — story progress, not a heart threshold alone.
+
+**Pro tip:** check the calendar before you schedule a proposal. The wedding happens **at least 2 days after you set the date**, so a festival landing in that window is a problem you'd rather see coming.
+
+## Dating Without Jealousy
+
+Dating in Moonlight Peaks is deliberately low-stakes, and the mechanics are simple once you're past the threshold:
+
+- **4 hearts unlocks the "ask out" option.** After that you get **daily kisses** and can schedule **dates** — bouquet arranging, marshmallow roasting, talking at venues, gifting on a date, and festival dates.
+- **There is no jealousy system.** You can ask out every dateable character and run several relationships at once; hearts don't decay because you're seeing someone else, and dating one resident never blocks or slows another.
+- **Each relationship is tracked independently**, and there's no rejection mechanic at the 4-heart threshold.
+- **Marriage is the only exclusivity.** Once you marry, every other romance candidate is locked at **4 hearts** until you divorce via Llemi.
+
+The advanced play is "date everyone, decide later": the cost of a wide social calendar is time, not relationship points. Budget one gift run per night and a dozen relationships can keep climbing at once.
+
+**Pro tip:** a failed date minigame **loses points**, so don't schedule dates on nights when you're rushing to beat the sunrise. A clean date is worth more than two distracted ones.
+
+## Marrying a Vampire (and Turning a Human)
+
+Your spouse's species changes one thing about marriage, not the mechanics:
+
+- **Marrying a human can turn them into a vampire.** The wedding itself is unchanged.
+- **The heart ladder is the same regardless of species:** 2 = hug, 4 = ask out, 8 = proposal (after the 8-heart cutscene, at the end of a date). Married life adds two final hearts, for **10 total**.
+- **Your spouse moves in**, and every other romance candidate freezes at 4 hearts until you divorce via Llemi in the Pink Grove.
+- **There is no child-rearing feature** in the game — marriage is about the two of you, not heirs.
+
+**Pro tip:** if the vampire transformation is the point for you, court a **human** — Persephone, Jada, or Winston Henderson. **Winston's** loved gifts are documented in the Gift Guide (Blue Azalea, Shakshuka, Alchemist's Globe, Golden Egg, Diamond, Drippy Hat).
+
+## How to Make Money Fast (The Three Levers)
+
+Once the early game is behind you, speed comes from stacking multipliers rather than finding a new income source:
+
+1. **Brew every night, not occasionally.** The cauldron pays for forethought: set a brew the moment you wake, collect it before the shops close, prep the next ingredient set immediately. A night without a brew running is up to **2200 Coins** (one Love Potion) lost.
+2. **Make Luck Dust renewable.** A fed **Rabbicula (2800 Coins)** from Luna's Farm is the gate on Love Potion volume — two potions pay it back, and every mound it leaves is a 2200-Coin potion waiting to happen. Keep crops planted as its compensation.
+3. **Convert dead time.** **Nokturna** costs zero stamina and zero mana, fishing converts leftover stamina, and foraging is free money while you walk. A night with an empty bar is a Nokturna night, not an idle one.
+
+**Pro tip:** the Mana Potion sells for more (**~3200 Coins**) but needs harder ingredients (Mana Essence, Drikker, Henbane Powder, Violet, Frosteria). Chase it only when your ingredient supply is already stable — otherwise the Love Potion's 2200 Coins at higher volume wins the night.
+
+## Sunscreen Potion: What It Does and What It Costs
+
+The Sunscreen Potion is the cheapest recipe in the game, and it's the one players ask about most because it looks like it should matter more than it does:
+
+| Fact | Detail |
+|------|--------|
+| **Recipe** | **1x Fiber, 1x Egg** |
+| **Sells for** | **~45 Coins** |
+| **Effect** | Protects you from the sun |
+
+It's a utility brew, not an income item — at ~45 Coins it will never beat a Love Potion (2200 Coins) or a Mana Potion (~3200 Coins) on the stall, so don't build a production line around it. The reason it's cheap is the ingredient list: Fiber and Eggs are both trivial pickups.
+
+**Pro tip:** the night clock already returns you to your coffin at sunrise, and a **5:30 a.m. alarm** warns you home first. Treat the Sunscreen Potion as a cheap extra, not a replacement for the schedule.
+
+## Where to Get Diamonds (and Whether to Sell Them)
+
+Diamonds are the closest thing the game has to a universal gift — *liked* by everyone except **Brook, Death, and Pumpkin Head**, and *loved* by many (Evan, Orlock, Samael, Ridge, Ludo, Aras, Tae, Winston).
+
+- **Mine them.** Diamond and Gold Bars come out of the same rock-and-smelt loop that feeds your Copper Bars, so the Cave of Echoes is the documented source.
+- **Don't sell them.** Their relationship value dwarfs any stall price — the Money Guide lists Diamonds alongside Luck Dust as items that should never hit the market.
+- **Keep a stock.** A Diamond plus a relevant loved gift is the standard birthday package.
+
+**Pro tip:** when you don't know a character well enough to pick a loved gift, a Diamond covers almost everyone — which makes every diamond you mine a relationship point waiting for a birthday.
 
 ## Related Guides
 

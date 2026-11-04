@@ -152,6 +152,9 @@ No. Romance is unrestricted regardless of your character's appearance or identit
 **Can I remarry after divorce?**
 Yes. Divorce via Llemi leaves you single and free to date and marry again.
 
+**Can I stop dating someone without getting married?**
+Yes. **Llemi** handles breakups with dating partners as well as divorces — your partner resets to **4 hearts** with a temporary **"Hurt"** status, and from there you're free to court them again or leave it there. You don't have to marry anyone to end a relationship.
+
 **Can you marry a human?**
 Yes. Marrying a human can turn them into a vampire. The wedding itself is unchanged — the spouse moves in and two final hearts unlock (10 total).
 
