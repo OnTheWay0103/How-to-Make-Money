@@ -1,10 +1,10 @@
 # 词库索引
 
-> 生成时间：2026-11-04 05:28 UTC
+> 生成时间：2026-11-05 13:46 UTC
 > 生成脚本：`node scripts/keyword-index.mjs` —— 不要手改本文件
 > 规则：`docs/STRATEGY-挖词与词库.md`
 
-共 **256** 份游戏词库（新格式 167，旧格式 89），已建站 **45** 站。
+共 **299** 份游戏词库（新格式 202，旧格式 97），已建站 **46** 站。
 
 > 新格式以 `slug == 站点目录名去掉 wiki` 精确匹配；旧格式只能按文件名猜，「未建站」可能有漏配。
 
@@ -15,7 +15,7 @@
 
 | 渠道 | 贡献词数 | 独占词数 |
 |---|---:|---:|
-| google_suggest | 8423 | 8423 |
+| google_suggest | 9640 | 9640 |
 
 ## 采集锚定产出
 
@@ -23,36 +23,62 @@
 
 | 锚定批次 | 贡献词数 | 独占词数 |
 |---|---:|---:|
-| 裸词 | 1670 | 1391 |
-| 品牌+game | 959 | 719 |
-| 探针:steam | 652 | 480 |
-| 后缀:release date | 628 | 419 |
-| 后缀:demo | 569 | 415 |
-| 后缀:reddit | 501 | 360 |
-| 后缀:price | 494 | 335 |
-| 后缀:wiki | 492 | 358 |
-| 后缀:guide | 459 | 314 |
-| 探针:ps5 | 456 | 310 |
-| 后缀:update | 376 | 288 |
-| 后缀:multiplayer | 330 | 218 |
-| 后缀:boss | 272 | 222 |
-| 探针:skills | 257 | 161 |
-| 探针:characters | 206 | 169 |
-| 后缀:codes | 186 | 130 |
-| 后缀:characters | 172 | 126 |
-| 后缀:beginner guide | 129 | 61 |
-| 后缀:tips | 127 | 71 |
-| 后缀:mods | 123 | 102 |
-| 后缀:how to | 121 | 102 |
-| 后缀:map | 119 | 73 |
-| 后缀:tier list | 117 | 85 |
-| 后缀:unlock | 106 | 83 |
-| 后缀:co op | 98 | 62 |
+| 裸词 | 1857 | 1558 |
+| 品牌+game | 1066 | 805 |
+| 探针:steam | 728 | 546 |
+| 后缀:release date | 707 | 484 |
+| 后缀:demo | 638 | 471 |
+| 后缀:price | 581 | 401 |
+| 后缀:reddit | 580 | 427 |
+| 后缀:wiki | 574 | 427 |
+| 后缀:guide | 539 | 368 |
+| 探针:ps5 | 495 | 337 |
+| 后缀:update | 438 | 343 |
+| 后缀:multiplayer | 350 | 235 |
+| 探针:skills | 311 | 202 |
+| 后缀:boss | 307 | 244 |
+| 探针:characters | 219 | 177 |
+| 后缀:codes | 200 | 141 |
+| 后缀:characters | 195 | 146 |
+| 后缀:beginner guide | 155 | 77 |
+| 后缀:tips | 150 | 83 |
+| 后缀:mods | 144 | 121 |
+| 后缀:how to | 140 | 120 |
+| 后缀:unlock | 140 | 111 |
+| 后缀:tier list | 139 | 104 |
+| 后缀:map | 134 | 86 |
+| 后缀:items | 118 | 85 |
 
 ## 按游戏
 
 | 游戏 | slug | 有效词 | 最后采集 | 来源 | 页型覆盖 | 站点 | 格式 |
 |---|---|---:|---|---|---|---|---|
+| Ashen Legacy | ashenlegacy | 15 | 2026-11-05 | google_suggest:21（裸词 14、后缀:codes 3、品牌+game 2） | 1 Codes / 5 FAQ / 待定 | 未建站 | new |
+| ASTERIS | asteris | 2 | 2026-11-05 | google_suggest:2（后缀:price 2） | 5 FAQ / 待定 | 未建站 | new |
+| Bulwark | bulwark | 208 | 2026-11-05 | google_suggest:219（后缀:price 15、裸词 15、后缀:wiki 15） | 1 Codes / 2 Beginner / 3 Tier List / 4 核心机制/Boss / 5 FAQ / 待定 | 未建站 | new |
+| Chivalware | chivalware | 6 | 2026-11-05 | google_suggest:7（裸词 6、品牌+game 1） | 5 FAQ / 待定 | 未建站 | new |
+| Cinema Manager Simulator | cinemamanagersimulator | 8 | 2026-11-05 | google_suggest:13（裸词 7、后缀:release date 2、后缀:demo 1） | 5 FAQ / 待定 | 未建站 | new |
+| Civitas: World Simulator | civitasworldsimulator | 10 | 2026-11-05 | google_suggest:11（裸词 9、后缀:demo 1、品牌+game 1） | 5 FAQ / 待定 | 未建站 | new |
+| Continuum | continuum | 208 | 2026-11-05 | google_suggest:213（后缀:wiki 15、后缀:price 15、探针:steam 15） | 3 Tier List / 4 核心机制/Boss / 5 FAQ / 待定 | 未建站 | new |
+| Endless Loot | endlessloot | 4 | 2026-11-05 | google_suggest:6（裸词 3、后缀:price 1、品牌+game 1） | 待定 | 未建站 | new |
+| Fleets of Valor | fleetsofvalor | 3 | 2026-11-05 | google_suggest:3（裸词 3） | 5 FAQ / 待定 | 未建站 | new |
+| Grim Guild | grimguild | 1 | 2026-11-05 | google_suggest:1（探针:skills 1） | 待定 | 未建站 | new |
+| HIJURA SCARLET GEAR | hijurascarletgear | 1 | 2026-11-05 | google_suggest:1（裸词 1） | 待定 | 未建站 | new |
+| Horses of Hoofprint Bay | horsesofhoofprintbay | 27 | 2026-11-05 | google_suggest:29（裸词 15、品牌+game 4、后缀:how to 4） | 4 核心机制/Boss / 5 FAQ / 待定 | 未建站 | new |
+| Lightyear Frontier | lightyearfrontier | 206 | 2026-11-05 | google_suggest:223（裸词 15、后缀:update 15、后缀:mods 15） | 1 Codes / 2 Beginner / 3 Tier List / 4 核心机制/Boss / 5 FAQ / 待定 | 未建站 | new |
+| Maria IV: A Cozy Botanical Sim | mariaiv | 1 | 2026-11-05 | google_suggest:1（裸词 1） | 待定 | 未建站 | new |
+| Potion-making: Path of the Alchemist | potionmaking | 1 | 2026-11-05 | google_suggest:1（裸词 1） | 待定 | 未建站 | new |
+| Pre-Warp Age | prewarpage | 1 | 2026-11-05 | google_suggest:1（裸词 1） | 待定 | 未建站 | new |
+| Salt and Soil: A Frontier Family Sim | saltandsoil | 1 | 2026-11-05 | google_suggest:1（裸词 1） | 待定 | 未建站 | new |
+| SEEDS - Echoes Beneath the Sands | seeds | 1 | 2026-11-05 | google_suggest:1（裸词 1） | 待定 | 未建站 | new |
+| Snow Resort Simulator | snowresortsimulator | 18 | 2026-11-05 | google_suggest:35（裸词 15、探针:steam 3、后缀:beginner guide 1） | 5 FAQ / 待定 | 未建站 | new |
+| Soulstack | soulstack | 3 | 2026-11-05 | google_suggest:3（裸词 3） | 待定 | 未建站 | new |
+| Stamperor | stamperor | 1 | 2026-11-05 | google_suggest:1（裸词 1） | 5 FAQ | 未建站 | new |
+| VOID/BREAKER | voidbreaker | 89 | 2026-11-05 | google_suggest:140（裸词 15、品牌+game 15、探针:steam 8） | 3 Tier List / 4 核心机制/Boss / 5 FAQ / 待定 | 未建站 | new |
+| Witch Card | witchcard | 21 | 2026-11-05 | google_suggest:32（后缀:tips 8、品牌+game 7、后缀:price 5） | 2 Beginner / 5 FAQ / 待定 | 未建站 | new |
+| Worship | worship | 203 | 2026-11-05 | google_suggest:211（后缀:release date 15、后缀:guide 15、后缀:reddit 15） | 1 Codes / 2 Beginner / 3 Tier List / 4 核心机制/Boss / 5 FAQ / 待定 | 未建站 | new |
+| Wretched | wretched | 138 | 2026-11-05 | google_suggest:142（后缀:map 15、后缀:reddit 15、后缀:price 14） | 4 核心机制/Boss / 5 FAQ / 待定 | 未建站 | new |
+| ZERO VISIBILITY | zerovisibility | 40 | 2026-11-05 | google_suggest:81（裸词 15、后缀:guide 8、后缀:wiki 7） | 4 核心机制/Boss / 待定 | 未建站 | new |
 | Dead Sector | deadsector | 11 | 2026-11-04 | google_suggest:64（裸词 6、后缀:demo 5、后缀:how to 5） | 5 FAQ / 待定 | 未建站 | new |
 | Drawquarium | drawquarium | 14 | 2026-11-04 | google_suggest:14（裸词 13、后缀:demo 1） | 5 FAQ / 待定 | 未建站 | new |
 | Dungeon Rampage Remastered | dungeonrampageremastered | 10 | 2026-11-04 | google_suggest:57（后缀:how to play with friends 5、后缀:crossplay 5、后缀:guide 5） | 5 FAQ / 待定 | 未建站 | new |
@@ -66,7 +92,8 @@
 | Silica | silica | 168 | 2026-11-04 | google_suggest:179（后缀:update 14、裸词 14、品牌+game 14） | 1 Codes / 2 Beginner / 4 核心机制/Boss / 5 FAQ / 待定 | 未建站 | new |
 | Total Blade | totalblademythology | 6 | 2026-11-04 | google_suggest:7（裸词 5、后缀:demo 1、后缀:reddit 1） | 5 FAQ / 待定 | 未建站 | new |
 | Wielders of the Essence | wieldersoftheessence | 14 | 2026-11-04 | google_suggest:17（裸词 14、探针:steam 1、后缀:demo 1） | 5 FAQ / 待定 | 未建站 | new |
-| Airframe Ultra | airframeultra | 28 | 2026-11-03 | google_suggest:79（裸词 15、后缀:demo 6、后缀:guide 6） | 4 核心机制/Boss / 5 FAQ / 待定 | 未建站 | new |
+| Silica | silica-sources | 0 | 2026-11-04 | — | — | 未建站 | legacy-meta |
+| Airframe Ultra | airframeultra | 28 | 2026-11-03 | google_suggest:79（裸词 15、后缀:demo 6、后缀:guide 6） | 4 核心机制/Boss / 5 FAQ / 待定 | airframeultrawiki | new |
 | Astra Bestiary | astrabestiary | 8 | 2026-11-03 | google_suggest:8（裸词 8） | 4 核心机制/Boss / 5 FAQ / 待定 | 未建站 | new |
 | Backdraft | backdraft | 118 | 2026-11-03 | google_suggest:134（裸词 15、后缀:price 15、后缀:guide 13） | 4 核心机制/Boss / 5 FAQ / 待定 | 未建站 | new |
 | Carry On Together | carryontogether | 18 | 2026-11-03 | google_suggest:26（裸词 15、品牌+game 2、探针:steam 2） | 5 FAQ / 待定 | 未建站 | new |
@@ -222,9 +249,12 @@
 | Pass the Fear | Pass-the-Fear | 0 | 2026-08-01 | — | — | 未建站 | legacy-meta |
 | Abandoned Below | abandonedbelow | 0 | — | — | — | 未建站 | new |
 | ALTEREDBLOOD+ [AB+] | alteredblood | 0 | — | — | — | 未建站 | new |
+| Barbarians: The Free Tribes | barbarianstheetribes | 0 | — | — | — | 未建站 | new |
 | Bravemech: The Century War | bravemech | 0 | — | — | — | 未建站 | new |
+| Caesar: The Gallic Campaign | caesargalliccampaign | 0 | — | — | — | 未建站 | new |
 | Camping Resort Simulator | campingresortsimulator | 0 | — | — | — | 未建站 | new |
 | Cinderwake | cinderwake | 0 | — | — | — | 未建站 | new |
+| CrossVeil | crossveil | 0 | — | — | — | 未建站 | new |
 | DelveWright | delvewright | 0 | — | — | — | 未建站 | new |
 | Dungeonbound | dungeonbound | 0 | — | — | — | 未建站 | new |
 | Dungeon Munchies 2 | dungeonmunchies2 | 0 | — | — | — | 未建站 | new |
@@ -232,14 +262,20 @@
 | Geoplanetical | geoplanetical | 0 | — | — | — | 未建站 | new |
 | Grinner's Diner | grinnersdiner | 0 | — | — | — | 未建站 | new |
 | Hivetide | hivetide | 0 | — | — | — | 未建站 | new |
+| Holdopolis | holdopolis | 0 | — | — | — | 未建站 | new |
+| Land Of Mazzate | landofmazzate | 0 | — | — | — | 未建站 | new |
+| Novalex Project Zero | novalexprojectzero | 0 | — | — | — | 未建站 | new |
 | Orcthal | orcthal | 0 | — | — | — | 未建站 | new |
 | Outposters | outposters | 0 | — | — | — | 未建站 | new |
 | Project Afterfall | projectafterfall | 0 | — | — | — | 未建站 | new |
 | Project Nekrios | projectnekrios | 0 | — | — | — | 未建站 | new |
+| Raid Lead - Echoes of Gaia | raidlead | 0 | — | — | — | 未建站 | new |
+| Retail Nation: My Supermarket | retailnation | 0 | — | — | — | 未建站 | new |
 | Reveria: Act 1 | reveria | 0 | — | — | — | 未建站 | new |
 | Tiles of Grimmwoods | tilesofgrimmwoods | 0 | — | — | — | 未建站 | new |
 | WendyQuest | wendyquest | 0 | — | — | — | 未建站 | new |
 | WORKS Motorsport Factory | worksmotorsportfactory | 0 | — | — | — | 未建站 | new |
+| Worldkampf '72 | worldkampf72 | 0 | — | — | — | 未建站 | new |
 | Ardent Wilds | Ardent-Wilds | 23 | — | — | — | ardentwildswiki | legacy |
 | DinoBlade | DinoBlade | 70 | — | — | — | dinobladewiki | legacy |
 | DragonSword: Awakening | DragonSword-Awakening | 0 | — | — | — | 未建站 | legacy |
@@ -250,6 +286,7 @@
 | Echoes of Mystralia | Echoes-of-Mystralia | 0 | — | — | — | 未建站 | legacy |
 | Expeditions: Samurai | Expeditions-Samurai | 0 | — | — | — | expeditionssamuraiwiki | legacy |
 | Fallen Tear: The Ascension | Fallen-Tear | 0 | — | — | — | fallentearwiki | legacy |
+| — | GSC-补节基线-2026-11-04 | 0 | — | — | — | 未建站 | legacy |
 | Grain Rot | Grain-Rot | 0 | — | — | — | grainrotwiki | legacy |
 | Graphite | Graphite | 65 | — | — | — | graphitewiki | legacy |
 | Lunarium | Lunarium | 63 | — | — | — | lunariumwiki | legacy |
@@ -266,6 +303,8 @@
 | The Mound: Omen of Cthulhu | The-Mound-feedback | 0 | — | — | — | 未建站 | legacy |
 | Welcome to Elderfield | Welcome-to-Elderfield | 0 | — | — | — | 未建站 | legacy |
 | Witchspire | Witchspire-feedback | 0 | — | — | — | 未建站 | legacy |
+| Airframe Ultra | airframeultra-matrix | 0 | — | — | — | 未建站 | legacy |
+| Airframe Ultra | airframeultra-sources | 0 | — | — | — | 未建站 | legacy |
 | Blind Descent | blinddescent-matrix | 0 | — | — | — | 未建站 | legacy |
 | Blind Descent | blinddescent-sources | 0 | — | — | — | 未建站 | legacy |
 | Casualties: Unknown | casualtiesunknown-matrix | 0 | — | — | — | 未建站 | legacy |
@@ -275,6 +314,7 @@
 | GONE Fishing | gonefishing-matrix | 0 | — | — | — | 未建站 | legacy |
 | GONE Fishing | gonefishing-sources | 0 | — | — | — | 未建站 | legacy |
 | 关键词采集报告 | harvest-2026-10-31 | 0 | — | — | — | 未建站 | legacy |
+| 采词轮报告 | harvest-2026-11-05-evening | 0 | — | — | — | 未建站 | legacy |
 | Lacey's Flash Games | laceysflashgames-matrix | 0 | — | — | — | 未建站 | legacy |
 | Lacey's Flash Games | laceysflashgames-sources | 0 | — | — | — | 未建站 | legacy |
 | — | lowbudgetrepairswiki-postlaunch-fix | 0 | — | — | — | 未建站 | legacy |
@@ -300,6 +340,9 @@
 | SERP 原始记录 | selection-2026-11-03-serp-urls | 0 | — | — | — | 未建站 | legacy |
 | 选词分析报告 | selection-2026-11-03 | 0 | — | — | — | 未建站 | legacy |
 | 选词分析报告 | selection-2026-11-04 | 0 | — | — | — | 未建站 | legacy |
+| 选词分析报告 | selection-2026-11-05-evening | 0 | — | — | — | 未建站 | legacy |
+| 选词分析报告 | selection-2026-11-05 | 0 | — | — | — | 未建站 | legacy |
+| Silica | silica-matrix | 0 | — | — | — | 未建站 | legacy |
 | Silver Pines / Dressmaker | silverpines-dressmaker-postlaunch-fix | 0 | — | — | — | 未建站 | legacy |
 | SILVER PINES 建站记录 | silverpineswiki-build-9-16 | 0 | — | — | — | 未建站 | legacy |
 | SULFUR | sulfur-matrix | 0 | — | — | — | 未建站 | legacy |
@@ -312,7 +355,7 @@
 
 ## 待处理
 
-**软问题**（旧格式，逐步随复采替换，不阻塞）：69 份
+**软问题**（旧格式，逐步随复采替换，不阻塞）：76 份
 
 - 无采集元信息头（无法自动统计）：Ardent-Wilds.md
 - 无采集元信息头（无法自动统计）：DinoBlade.md
@@ -324,6 +367,7 @@
 - 无采集元信息头（无法自动统计）：Echoes-of-Mystralia.md
 - 无采集元信息头（无法自动统计）：Expeditions-Samurai.md
 - 无采集元信息头（无法自动统计）：Fallen-Tear.md
+- 无采集元信息头（无法自动统计）：GSC-补节基线-2026-11-04.md
 - 无采集元信息头（无法自动统计）：Grain-Rot.md
 - 无采集元信息头（无法自动统计）：Graphite.md
 - 无采集元信息头（无法自动统计）：Lunarium.md
@@ -333,5 +377,4 @@
 - 无采集元信息头（无法自动统计）：ReStory.md
 - 无采集元信息头（无法自动统计）：Sephiria-feedback.md
 - 无采集元信息头（无法自动统计）：Silver-Pines.md
-- 无采集元信息头（无法自动统计）：Skills-and-Raids.md
-- … 其余 49 份
+- … 其余 56 份
