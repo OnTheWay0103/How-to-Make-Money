@@ -1,0 +1,140 @@
+{
+  "slug": "civitasworldsimulator",
+  "game": "Civitas: World Simulator",
+  "runs": [
+    {
+      "at": "2026-11-05T13:34:14.894Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 64,
+      "dedup": 44,
+      "valid": 10,
+      "variants": 0,
+      "noise": 34,
+      "noiseRate": 0.7727,
+      "anchorRate": 0.2273,
+      "newKeywords": 10
+    },
+    {
+      "at": "2026-11-05T13:34:31.378Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 64,
+      "dedup": 44,
+      "valid": 10,
+      "variants": 0,
+      "noise": 34,
+      "noiseRate": 0.7727,
+      "anchorRate": 0.2273,
+      "newKeywords": 0
+    }
+  ],
+  "keywords": {
+    "civitas world simulator": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-05",
+      "lastSeen": "2026-11-05",
+      "variantOf": null
+    },
+    "civitas world simulator android": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-05",
+      "lastSeen": "2026-11-05",
+      "variantOf": null
+    },
+    "civitas world simulator apk": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-05",
+      "lastSeen": "2026-11-05",
+      "variantOf": null
+    },
+    "civitas world simulator demo": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:demo",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-05",
+      "lastSeen": "2026-11-05",
+      "variantOf": null
+    },
+    "civitas world simulator download": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-05",
+      "lastSeen": "2026-11-05",
+      "variantOf": null
+    },
+    "civitas world simulator free": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-05",
+      "lastSeen": "2026-11-05",
+      "variantOf": null
+    },
+    "civitas world simulator free download": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-05",
+      "lastSeen": "2026-11-05",
+      "variantOf": null
+    },
+    "civitas world simulator game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-05",
+      "lastSeen": "2026-11-05",
+      "variantOf": null
+    },
+    "civitas world simulator is the game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-05",
+      "lastSeen": "2026-11-05",
+      "variantOf": null
+    },
+    "civitas world simulator mobile": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-05",
+      "lastSeen": "2026-11-05",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-11-05T13:34:31.378Z"
+}

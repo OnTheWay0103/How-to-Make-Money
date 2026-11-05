@@ -1,0 +1,24 @@
+{
+  "slug": "crossveil",
+  "game": "CrossVeil",
+  "runs": [
+    {
+      "at": "2026-11-05T13:38:07.429Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 159,
+      "dedup": 155,
+      "valid": 0,
+      "variants": 0,
+      "noise": 155,
+      "noiseRate": 1,
+      "anchorRate": 0,
+      "newKeywords": 0
+    }
+  ],
+  "keywords": {},
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-11-05T13:38:07.429Z"
+}

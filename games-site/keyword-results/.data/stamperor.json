@@ -1,0 +1,63 @@
+{
+  "slug": "stamperor",
+  "game": "Stamperor",
+  "runs": [
+    {
+      "at": "2026-11-05T13:35:00.674Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 169,
+      "dedup": 148,
+      "valid": 1,
+      "variants": 0,
+      "noise": 147,
+      "noiseRate": 0.9932,
+      "anchorRate": 0.0068,
+      "newKeywords": 1
+    },
+    {
+      "at": "2026-11-05T13:35:04.316Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 169,
+      "dedup": 148,
+      "valid": 1,
+      "variants": 0,
+      "noise": 147,
+      "noiseRate": 0.9932,
+      "anchorRate": 0.0068,
+      "newKeywords": 0
+    },
+    {
+      "at": "2026-11-05T13:35:31.161Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 169,
+      "dedup": 148,
+      "valid": 1,
+      "variants": 0,
+      "noise": 147,
+      "noiseRate": 0.9932,
+      "anchorRate": 0.0068,
+      "newKeywords": 0
+    }
+  ],
+  "keywords": {
+    "stamperor steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-05",
+      "lastSeen": "2026-11-05",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-11-05T13:35:31.161Z"
+}

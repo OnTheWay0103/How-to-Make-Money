@@ -1,0 +1,111 @@
+{
+  "slug": "soulstack",
+  "game": "Soulstack",
+  "runs": [
+    {
+      "at": "2026-11-05T13:32:03.618Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 96,
+      "dedup": 76,
+      "valid": 3,
+      "variants": 0,
+      "noise": 73,
+      "noiseRate": 0.9605,
+      "anchorRate": 0.0395,
+      "newKeywords": 3
+    },
+    {
+      "at": "2026-11-05T13:32:12.892Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 96,
+      "dedup": 76,
+      "valid": 3,
+      "variants": 0,
+      "noise": 73,
+      "noiseRate": 0.9605,
+      "anchorRate": 0.0395,
+      "newKeywords": 0
+    },
+    {
+      "at": "2026-11-05T13:32:41.299Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 96,
+      "dedup": 76,
+      "valid": 3,
+      "variants": 0,
+      "noise": 73,
+      "noiseRate": 0.9605,
+      "anchorRate": 0.0395,
+      "newKeywords": 0
+    },
+    {
+      "at": "2026-11-05T13:33:13.783Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 96,
+      "dedup": 76,
+      "valid": 3,
+      "variants": 0,
+      "noise": 73,
+      "noiseRate": 0.9605,
+      "anchorRate": 0.0395,
+      "newKeywords": 0
+    },
+    {
+      "at": "2026-11-05T13:33:33.200Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 96,
+      "dedup": 76,
+      "valid": 3,
+      "variants": 0,
+      "noise": 73,
+      "noiseRate": 0.9605,
+      "anchorRate": 0.0395,
+      "newKeywords": 0
+    }
+  ],
+  "keywords": {
+    "soulstack by beth kempton": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-05",
+      "lastSeen": "2026-11-05",
+      "variantOf": null
+    },
+    "soulstack game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-05",
+      "lastSeen": "2026-11-05",
+      "variantOf": null
+    },
+    "soulstack twins": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-05",
+      "lastSeen": "2026-11-05",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-11-05T13:33:33.200Z"
+}

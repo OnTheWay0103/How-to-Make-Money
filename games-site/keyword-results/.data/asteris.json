@@ -1,0 +1,115 @@
+{
+  "slug": "asteris",
+  "game": "ASTERIS",
+  "runs": [
+    {
+      "at": "2026-11-05T13:28:04.765Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 94,
+      "dedup": 94,
+      "valid": 2,
+      "variants": 0,
+      "noise": 92,
+      "noiseRate": 0.9787,
+      "anchorRate": 0.0213,
+      "newKeywords": 2
+    },
+    {
+      "at": "2026-11-05T13:28:44.334Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 94,
+      "dedup": 94,
+      "valid": 2,
+      "variants": 0,
+      "noise": 92,
+      "noiseRate": 0.9787,
+      "anchorRate": 0.0213,
+      "newKeywords": 0
+    },
+    {
+      "at": "2026-11-05T13:29:09.868Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 94,
+      "dedup": 94,
+      "valid": 2,
+      "variants": 0,
+      "noise": 92,
+      "noiseRate": 0.9787,
+      "anchorRate": 0.0213,
+      "newKeywords": 0
+    },
+    {
+      "at": "2026-11-05T13:29:10.574Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 94,
+      "dedup": 94,
+      "valid": 2,
+      "variants": 0,
+      "noise": 92,
+      "noiseRate": 0.9787,
+      "anchorRate": 0.0213,
+      "newKeywords": 0
+    },
+    {
+      "at": "2026-11-05T13:29:47.451Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 94,
+      "dedup": 94,
+      "valid": 2,
+      "variants": 0,
+      "noise": 92,
+      "noiseRate": 0.9787,
+      "anchorRate": 0.0213,
+      "newKeywords": 0
+    },
+    {
+      "at": "2026-11-05T13:30:15.644Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 94,
+      "dedup": 94,
+      "valid": 2,
+      "variants": 0,
+      "noise": 92,
+      "noiseRate": 0.9787,
+      "anchorRate": 0.0213,
+      "newKeywords": 0
+    }
+  ],
+  "keywords": {
+    "asteris hotel prices": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-11-05",
+      "lastSeen": "2026-11-05",
+      "variantOf": null
+    },
+    "asteris pricing": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-11-05",
+      "lastSeen": "2026-11-05",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-11-05T13:30:15.644Z"
+}
