@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-06",
+  "rows": [
+    {
+      "site": "shiftatmidnightwiki",
+      "types": [
+        "扩充"
+      ],
+      "guides": [
+        "calendar-killer-guide"
+      ],
+      "qa": "PASS",
+      "url": "https://shiftatmidnightwiki.vercel.app/guides/calendar-killer-guide",
+      "verify": "200",
+      "commit": "2028f5d",
+      "words": 1498
+    }
+  ]
+}
