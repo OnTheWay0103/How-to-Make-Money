@@ -55,6 +55,7 @@ Agent 之间不直接对话，通过**文件契约**交接：
 > 完整规则见 `docs/STRATEGY-生命周期与止损.md`。这里只放会被反复用到的硬约束。
 
 - **每日第一件事**：开工先跑 `node scripts/check-new-sites.mjs`（默认最近 3 天新上线站）——查线上状态/GA4/广告位/看板注册/GSC/SEO ERROR；缺口当天分类处理（GA4 / 看板注册本该由建站脚本自动完成，缺了=那一步报错了，主 Agent 按 `ga4-create-property.mjs` 补跑命令补；广告位=人工填飞书人工表，Agent 只报清单不代填；GSC 文件从在运营站复制；SEO ERROR 按 seo-check 分工；线上异常主 Agent 修）。理由：新站头几天没配 GA4 就没有 PV 记录、没配广告位就没有收入，过了这几天数据永远补不回来，而 D+30 观察闸和 D+90 止损都要用这段 PV
+- **每日第一件事（第二查，2026-11-06 起）**：跑完 check-new-sites 后接着跑 `node scripts/check-unbuilt-candidates.mjs`（默认阈值 3 天）——扫 `keyword-results/CANDIDATE-POOL.md` 里结论含「可建」但既无 `<slug>wiki/` 目录、又无 `.agent/deploy-log.jsonl` 记录的候选；ERROR 项当天必须给结论（要么建站、要么把池内结论改为「放弃」并写明原因），MUST NOT 只留 WARN 不管，脚本 exit 0 才算通过。**未发售的候选不发 ERROR**：脚本读池内「上线日」列（实为游戏发售日），发售日 > 今天的一律降 WARN 并写距发售天数——游戏没出时没建站是排期不是漏建（#199 Spirit Crossing 2026-11-16、#201 Main Sequence 2026-11-12 就是这种），照报 ERROR 会每天刷假警报把真漏建淹掉；发售日一过同一条自动翻 ERROR，不用人工改池。理由：2026-11-06 RULE-002 事故——#169 Queen's Domain 在池内 2026-11-01 已判「✅ 可建（14 分）」，结论写着「建站排队在 #164 SULFUR 之后」，SULFUR 建完后一直没建（无目录/无部署记录/STATS 无记录），排队信息只活在结论散文里，没有任何脚本能发现；规则必须配脚本，MUST NOT 只写提醒
 - **模式**：概率生意，多站长尾铺量。单站跑通线 = **30 天 PV ≥ 300**（不是原帖的"日 UV 50"）
 - **内容口径**：**页型 + 词数**，不数篇数。首批 5–8 页、5 类页型（codes / 新手 / tier list / 核心机制或 boss / FAQ）、总词数 ≥ 8,000、单篇 ≥ 1,200；**D+30 ≥ 15–20 页**
 - **页面矩阵**：一个搜索意图 = 一个内页；每站先出 `keyword-results/{slug}-matrix.md`（词 → 页 → 意图 → 素材源 → 优先级），MECE 分组、禁止 `gameplay`/`general` 这类大空类；页型是候选池不是必建清单

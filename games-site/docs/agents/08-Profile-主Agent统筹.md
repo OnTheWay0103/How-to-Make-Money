@@ -30,6 +30,17 @@ MUST NOT 每天全站扫 —— 新站体检只需这一条命令
 
 理由：新站头几天的 PV 是 D+30 观察闸与 D+90 止损判断的唯一依据，缺了这段数据，后面所有分级都不可判定。
 
+## 每日候选池漏建检查（2026-11-06 起，RULE-002）
+
+依据：2026-11-06 发现 #169 Queen's Domain 在候选池 2026-11-01 已判「✅ 可建（14 分）」，结论写着「建站排队在 #164 SULFUR 之后」；SULFUR 建完后它一直没建 —— 没有站点目录、`.agent/deploy-log.jsonl` 0 条记录、`STATS-游戏站点统计.md` 无记录。**排队信息只活在结论散文里，没有任何脚本能发现**，靠临时脚本才翻出来。
+
+MUST 每日第一件事的验收包含 `node scripts/check-unbuilt-candidates.mjs`，**exit 0 才算通过**（有 ERROR 即 exit 1）
+MUST 对每个 ERROR 项**当天闭环**：建站，或把 `keyword-results/CANDIDATE-POOL.md` 结论改为「放弃」并写明原因
+MUST NOT 只留 WARN 不管 —— WARN 只是「还在排队」的提醒，不是免死金牌
+**例外（2026-11-06 加）**：未发售候选（池内「上线日」列 > 今天）降为 WARN 写着「未发售，距发售 N 天」，这类 WARN **不需要当天闭环**，按发售窗口排期即可；发售日一过脚本自动转 ERROR。区分办法只看 WARN 的说明文字带不带「未发售」
+责任人：主 Agent（属于统筹岗每日验收，MUST NOT 下派后不验收）
+规则闭环要求：以后再出现「池内标可建但漏建」，MUST 回到 `scripts/check-unbuilt-candidates.mjs` 查为什么没跑/为什么 ERROR 没闭环，MUST NOT 只说「下次注意」
+
 ## 调度规则
 
 MUST 单点修改（1-2 文件）由主 Agent 直接执行

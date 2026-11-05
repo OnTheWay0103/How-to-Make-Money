@@ -21,7 +21,7 @@ MUST NOT 采关键词（关键词研究员，验证轮）
 ## 搜索规则
 
 MUST 每次侦察至少执行 4 个不同来源的搜索
-MUST 搜索覆盖：Steam wishlist / SteamDB trending / 新发售 / 即将发售
+MUST 搜索覆盖：Steam wishlist / SteamDB trending / 新发售 / 即将发售 / **EA 在营**（见下节）
 SHOULD 补充：Reddit 热门游戏讨论、Game Pass 首发、知名 YouTuber 推广的游戏
 MUST NOT 只搜一次就下结论
 
@@ -31,6 +31,50 @@ MUST 跳过：AAA（已有成熟 wiki 生态）、纯竞技、超休闲、视觉
 MUST 跳过：发售超过 6 个月且无重大更新（1.0/大版本）
 SHOULD 优先：最近 6 个月内发售或即将发售、零 wiki 竞争、高 wishlist
 MUST 标记品类：RPG/动作/生存/合作/恐怖/提取/Roguelite/模拟经营
+
+## EA 在营窗口扫描带（2026-11-06 起）
+
+### 为什么加（不是拍脑袋）
+
+有效词门槛（可归因数 ≥20 且 预估可建页数 ≥10，见 `docs/STRATEGY-挖词与词库.md` 4.1/4.2）
+**只有已经能玩的游戏才可能满足**：Google Suggest 要等玩家真的在搜，未发售游戏只有
+release date / price / platform 这类发售窗口词。**「即将发售」候选几乎必然卡在
+「需求不可判定」被淘汰** —— 2026-11-05 晚轮 27 个候选里 22 个就死在硬门槛上。
+所以侦察必须补一条「已经在 EA、已经能玩、还在更新」的扫描带，而不是把宝押在未发售品上。
+
+### 判定条件（三条同时满足才算「在营 EA」）
+
+1. Steam 商店页有 **Early Access 标识**（页头 `Early Access` 徽章 / `early_access` 字段为真）；
+2. **已可购买、可玩**（非 `coming_soon`，有价格或明确 Free To Play）；
+3. **最近 6 个月内有更新/公告**（Steam 新闻/更新记录为准，如
+   `https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=<appid>&count=5`；
+   有 3 个月内更新更优）。查不到更新记录 → 按「疑似停更」降级，MUST NOT 当在营 EA 入池。
+
+### 与「即将发售」扫描带的关系
+
+- **即将发售仍要扫**（发售窗口词仍有流量），但 **不作为可建候选的主力来源**。
+- 未发售候选只有能拿出 **可核验的 demo / playtest**、且能支撑 ≥20 可归因数时，
+  才按可建候选期待；否则入池时就要预期它大概率过不了需求门禁。
+- EA 在营候选优先于未发售候选进入下一轮采词/评分。
+
+### 具体扫描入口（实际可用 URL）
+
+- Steam 商店 EA 标签页：`https://store.steampowered.com/tags/en/Early%20Access/`
+- Steam 搜索（EA 标签 + 新品排序）：`https://store.steampowered.com/search/?tags=493&filter=popularnewreleases`
+- Steam 官方新发售（含 EA 首发）：`https://store.steampowered.com/search/?filter=popularnewreleases`（已用）
+- SteamDB EA 列表：`https://steamdb.info/tag/493/`（⚠️ 本机实测常 403 Cloudflare → 按
+  「不可判定」记录，改用 Steam 官方页为主；MUST NOT 编造 SteamDB 数据）
+- 更新活跃度复核：`https://store.steampowered.com/news/app/<appid>` 或上面的 `ISteamNews` API
+
+### 入池标注（MUST）
+
+输出到 `keyword-results/CANDIDATE-POOL.md` 时，结论/证据列 **MUST 标注阶段**：
+
+- `stage: EA` —— 已能玩，可期待 Suggest 已收录、可能过有效词门槛；
+- `stage: 未发售` —— 仅发售窗口词，**下游分析员不应期待 ≥20 可归因数**，除非有可核验 demo。
+
+缺少 `stage` 标注 = 入池不合规，分析员可退回。这样下游一眼就能看出该不该期待有效词，
+避免再把「未发售」候选当「需求不足」重复淘汰一轮。
 
 ## 入池规则（状态与证据）
 
