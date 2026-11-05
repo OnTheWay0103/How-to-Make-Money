@@ -88,7 +88,7 @@ That is money AND happiness AND safety in one action. The boxing glove at the fr
 - **Staff efficiency over price** — a high-efficiency cashier beats a cheaper but slower one.
 - **Hire the one extra staffer only when needed** — the tax on over-allocation is a silent leak.
 - **Repair at closing** (or use night hours in 1.0) — never during peak revenue hours.
-- **Ambulance fees are avoidable** — full pools + life preservers = no injuries = no fees.
+- **Ambulance fees are avoidable** — full pools + life rings prevent drowning and panic rescues; impact injuries from slides and landings still need the medkit.
 
 ## Early-Game Milestones (First Week)
 
