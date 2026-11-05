@@ -5,14 +5,28 @@ description: 🧠 主管 Agent — 每天定时运行，读取状态、调度子
 
 # Coordinator — 主管 Agent
 
-> 多 Agent 架构的调度中心。每天 08:30 由 launchd 触发（2026-08-24 起每天 1 次；2026-09-02 由 07:07 调整为 05:00；2026-10-24 改为 08:30，避开 Vercel 免费部署额度 08:00 重置窗口）。
+> 多 Agent 架构的调度中心。由 launchd 触发，**每天 2 次：本机 04:00 与 21:00**
+> （= 美东上午轮 15:00–16:00 / 下午轮 08:00–09:00 的换算；`StartCalendarInterval` 只认本机时区，
+> 无法按 job 设 `TZ`，换算依据写在 plist 注释里）。
 >
 > ▶️ **定时任务已恢复（2026-10-23）** —— launchd job `com.games-site.auto-build-site` 处于 loaded/enabled，
-> 每日 08:30 自动运行。2026-09-17 → 2026-10-23 期间因 API 余额不足（402）停跑，已恢复。
+> 每日 04:00 / 21:00 自动运行。2026-09-17 → 2026-10-23 期间因 API 余额不足（402）停跑，已恢复。
 > 检查：`launchctl list | grep games-site`；日志：`~/Library/Logs/auto-build-site/`。
+> 2026-11-06 起脚本持有单实例锁，**手动起第二轮会在 Claude 启动前被挡掉**，见下方「轮次互斥」。
 > 2026-10-23 起每日任务新增「新词探索」为必做项（见 `auto-build-site.sh` 的 CLAUDE_PROMPT）。
 > 
 > **核心职责**: 读取状态 → 决策 → 调度子 Agent → 汇总 → 提交
+>
+> **轮次互斥（MUST，2026-11-06 加）**: `auto-build-site.sh` 持有单实例锁
+> （`~/Library/Logs/auto-build-site/.auto-build-site.lock`），第二个实例在 Claude 启动前就
+> `exit 0` 跳过。所以如果你发现还有另一个 coordinator 轮次在跑，说明它绕过了脚本 ——
+> **报出来并停下，MUST NOT 对另一个 `auto-build-site.sh` 或 coordinator `claude` 进程执行
+> `kill` / `pkill`**。
+> 事故依据：2026-11-06 04:00，定时轮与一个交互式会话里排队的同一段 prompt 相差 7 秒同时起跑，
+> 交互式那个判断「两轮重复、会撞池子和 QA 日志」，于是 `kill -TERM` 掉定时轮的
+> `auto-build-site.sh`(56416) 与 `claude`(56580)，随后自己也停在同一秒 —— 两轮全归零，
+> 该轮 exit 143、耗时 2 分 58 秒、零产出，当天没有新站也没有扩充。
+> **「杀掉重复轮次」看着合理，手上却没有赢家**；根治靠锁，不靠 Agent 自觉。
 >
 > **STEP -1（每天第一件事，最高优先级）**: 跑 `node scripts/check-new-sites.mjs`（默认最近 3 天新上线站），
 > 早于内容扩充、扩词与建站。缺口按类分派：
