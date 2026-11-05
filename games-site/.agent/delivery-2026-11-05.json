@@ -1,0 +1,53 @@
+{
+  "date": "2026-11-05",
+  "rows": [
+    {
+      "site": "airframeultrawiki",
+      "types": [
+        "新建站"
+      ],
+      "guides": [
+        "airframes-guide",
+        "beginner-guide",
+        "demo-and-playtest",
+        "multiplayer-guide",
+        "release-price-platforms",
+        "system-requirements",
+        "weapons-and-combat"
+      ],
+      "qa": "PASS",
+      "url": "https://airframeultrawiki.vercel.app",
+      "verify": "200",
+      "commit": "260013c",
+      "words": 9300
+    },
+    {
+      "site": "shiftatmidnightwiki",
+      "types": [
+        "扩充"
+      ],
+      "guides": [
+        "after-night-13-guide"
+      ],
+      "qa": "PASS",
+      "url": "https://shiftatmidnightwiki.vercel.app/guides/after-night-13-guide",
+      "verify": "200",
+      "commit": "c860c12",
+      "words": 1494
+    },
+    {
+      "site": "waterparksimulatorwiki",
+      "types": [
+        "扩充"
+      ],
+      "guides": [
+        "lifeguard-drowning-rescue-guide"
+      ],
+      "qa": "PASS",
+      "url": "https://waterparksimulatorwiki.vercel.app/guides/lifeguard-drowning-rescue-guide",
+      "verify": "200",
+      "commit": "4b0daa4",
+      "words": 1600
+    }
+  ]
+}
