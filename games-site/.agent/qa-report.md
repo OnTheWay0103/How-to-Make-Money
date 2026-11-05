@@ -3491,3 +3491,15 @@ QA「有条件 PASS」的 8 项 🟡 与 4 项 🟢 已全部处理，commit `6d
 ## 新增关键词机会（2026-11-05 晚轮）
 
 晚轮 30 个候选（#258–#287）采词后**全部低于 20 有效词门禁**，本轮无新建站、无扩词候选。脚本口径 674 条有效词人工复核后只剩 42 条，四个高分流全是撞名（Bulwark 208 / Continuum 208 / Wretched 138 / Zero Visibility 40），这些数字 MUST NOT 进评分。原因不是「没市场」而是**收录滞后**：22 个候选 11-04/05 才上线、8 个尚未解锁，Suggest 还没跟上，因此按 D+7 复采（2026-11-11 6 个 / 11-12 16 个）而不是一票否决到底。三个「品牌干净、只差量级」的候选值得优先复看：`Civitas: World Simulator`（10 条全带品牌）、`Cinema Manager Simulator`（8 条）、`Chivalware`（6 条）；复采时若过 20 线，它们的页型分别是城建系统 / 影院经营数值 / 造词无撞名的 Roguelite，都不需要品牌限定词。详见 `keyword-results/selection-2026-11-05-evening.md`。
+
+---
+
+# QA-QUICK 2026-11-06 — shiftatmidnightwiki（calendar-killer-guide）
+
+- **结论：PASS**（🟡 3 项记录，不阻断）。
+- 新增 1 篇：`shiftatmidnightwiki/content/guides/calendar-killer-guide.md`，1,498 词；title 54 / description 155 / H1 1 / 首段 49 词 / related 块状 6 / 内链 9 条（7 唯一）/ sources 5（Official 2 / Community 2 / Editorial 1）。
+- **选题**：Calendar Killer / 第 8 夜谜题——第 7 夜后广播称凶手将在 8 日杀 8 人，第 8 夜无杀手；社区记录显示第 8 夜正好 8 名顾客，衍生「玩家就是凶手」理论。站内 42 篇 `calendar killer` 0 命中，未重复。
+- **来源**：Steam 商店页 + Steam News API（36 条公告，Calendar Killer 0 命中）为官方层；Tpose Gaming / AllThingsHow 为两条独立社区转写。核心谜题无官方文档，正文逐条标 `[Community]` / `[Unconfirmed]`，未把理论写成事实；Reddit「杀光 8 人无事件」为二手转述，标 `[Unconfirmed]`。
+- **校验**：`lint-guides` exit 0（0 ERROR / 24 WARN，新页无 WARN）；`seo-check` 本地 exit 0（0/83）；`seo-check --live --report .agent/seo-fix-shiftatmidnightwiki.md` exit 0（0/94）；`check-ad-slots` 本地/线上均 exit 0；`check-site-residue` exit 0；`pnpm build` exit 0（56 页，含新路由）。
+- **部署**：首次 `Not authorized`，重试成功；`https://shiftatmidnightwiki-nnnz6aydm-zhaoq0103s-projects.vercel.app`。alias 取不到，改内容级验证：线上 HTTP 200（71,530 B）、H1=1、canonical 自身、广告容器 1、sitemap 51 条含该 slug、`/guides` 索引已列出。
+- 详见 `.agent/qa-shiftatmidnightwiki-2026-11-06.md` 与 `.agent/expand-shiftatmidnightwiki-2026-11-06.md`。
