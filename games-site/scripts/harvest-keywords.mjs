@@ -315,6 +315,9 @@ const summary = {
     raw: totalRaw,
     dedup: raw.size,
     valid: brandWords.length,
+    // 独立词数 = 条数 − 近重复变体。可归因数与可建页数依赖人工剔撞名/合并同义词，
+    // 脚本给不出来，报告里留 [待人工]（口径见 docs/STRATEGY-挖词与词库.md 4.1，2026-11-05）
+    independent: brandWords.length - variantCount,
     variants: variantCount,
     noise: noiseWords.length,
     noiseRate: raw.size === 0 ? 0 : Number((noiseWords.length / raw.size).toFixed(4)),
@@ -331,7 +334,10 @@ function renderMarkdown(data) {
   lines.push(`# ${data.game} — Google Suggest 关键词`);
   lines.push('');
   lines.push(
-    `> 采集日期: ${stamp} | 原始建议: ${s.raw} | 去重: ${s.dedup} | 有效词: ${s.valid} | 噪声率: ${pct(s.noiseRate)} | 品牌锚定率: ${pct(s.anchorRate)}`,
+    `> 采集日期: ${stamp} | 原始建议: ${s.raw} | 去重: ${s.dedup} | 有效词条数: ${s.valid} | 独立词数: ${s.independent}（近重复变体 ${s.variants}） | 噪声率: ${pct(s.noiseRate)} | 品牌锚定率: ${pct(s.anchorRate)}`,
+  );
+  lines.push(
+    `> **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 \`docs/STRATEGY-挖词与词库.md\` 4.2）`,
   );
   lines.push(
     `> 采集方式: script \`scripts/harvest-keywords.mjs\`（${s.requests} 次请求，失败 ${s.failures}；` +
@@ -343,9 +349,12 @@ function renderMarkdown(data) {
     lines.push(`> ⚠️ **${s.failures} 次请求失败** —— 失败不等于 0 词，本报告的有效词数不可当作完整需求。`);
     lines.push('');
   }
-  if (s.valid < 20) {
+  // 独立词数是「可归因数」的上界（可归因数 = 独立词数 − 人工剔撞名），
+  // 所以独立词数 < 20 时门槛 1 必然不过，可以直接判，不必等人工剔除（2026-11-05 双门槛）。
+  if (s.independent < 20) {
     lines.push(
-      `> ⚠️ 有效词 ${s.valid} < 20：按规则判「**搜索需求低**」，不进入建站评分。` +
+      `> ⚠️ 独立词数 ${s.independent} < 20（有效词条数 ${s.valid}）→ 可归因数只会更低，` +
+        `门槛 1 必然不过：按规则判「**搜索需求低**」，不进入建站评分。` +
         `先确认锚定词写法是否正确，再判断是否真的没需求。`,
     );
     lines.push('');

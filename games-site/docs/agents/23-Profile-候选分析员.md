@@ -27,10 +27,12 @@ MUST NOT 把「搜索建议里出现过」当「机制存在」
 
 ## 需求评分规则
 
-MUST 用 `keyword-results/{slug}.md` 的 5 个数字，MUST NOT 另采或估算
-MUST 有效词 < 20 → 淘汰，不进评分
-MUST 算「攻略型词占比」= 攻略型词 / 有效词：
-  攻略型 = Codes / Tier List / Best-Ranking / Build-Class / Weapons-Gear / How-to / Guide-Beginner / Co-op-Multiplayer
+MUST 用 `keyword-results/{slug}.md` 的四个数，MUST NOT 另采或估算
+MUST 双门槛同时满足才进评分：**可归因数 ≥ 20 且 预估可建页数 ≥ 10**；任一不过 → 淘汰并给复采条件
+MUST NOT 用「有效词条数」当判定线或当打分分母（含多轮重复与撞名，虚高约 20%）
+MUST 在报告里写清「可归因数」剔了哪些撞名词、「预估可建页数」合并了哪些同义词
+MUST 算「攻略型词占比」= 攻略型词 / **可归因数**：
+  攻略型 = Codes / Tier List / Best-Ranking / **Boss-Characters** / Build-Class / Weapons-Gear / How-to / Guide-Beginner / Co-op-Multiplayer
   非攻略型 = Info/发售平台 + Other
 MUST 攻略型占比 < 30% → 需求封顶 3 分（「发售日陷阱」）
 MUST 需求只有 Suggest 一个来源 → 封顶 3 分，先观察一周（双源规则）
@@ -118,7 +120,7 @@ MUST NOT 只回填分数不写报告
 
 ## 异常处理
 
-有效词 < 20 → 淘汰并给复采条件（如发售日后 7 天）
+可归因数 < 20 或 预估可建页数 < 10 → 淘汰并给复采条件（如发售日后 7 天）
 锚定率 < 30% → 先查锚定词写法/别名，MUST NOT 直接判需求低
 `P` 在 2.5–3 → 标「需主管决策」，不自行放弃
 同一游戏来源结论冲突 → 标「需主管决策」并列出冲突项
