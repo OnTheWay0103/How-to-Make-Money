@@ -305,3 +305,147 @@ node scripts/harvest-keywords.mjs --game "Shroom and Gloom" --slug shroomandgloo
 | 本轮 7 个 SERP 里，只有 #307 有可用竞争；其余 6 个专属域名多数 000，SERP 靠聚合站填充 | 「有评测数 ≥10」比「SERP 有结果」更能筛出值得分析的新游 | #288/#306 都是 6 条查询 0 专属站 |
 | `aweswikis.com` / `ninewiki.com` / `pcgameguides.wiki` / `gamemall.org` 反复出现，为多游戏攻略农场 | 竞争检查需明确「多游戏农场的单游戏子树」算薄站还是非专门；当前临时按薄 0.5 计 | 本报告 §2.5 / §2.4 |
 | 新游 0–4 条评测时 Suggest 必然滞后（11-05 晚轮 30/30 已实测） | 分析轮对「发售 <7 天」的候选应直接标 `需采集` 并排 D+7，不做当日 SERP/采词 | `selection-2026-11-05-evening.md` |
+
+---
+
+# Phase B 评分（2026-11-06 追加，4 个过双门槛候选）
+
+> 采词已完成 26/26（`e95cfe1` 后的 harvest commit `8ed0e97`）。本阶段只给过了双门槛的 4 个候选打分：`shroomandgloom`（可归因 91 / 可建页 18）、`funnelrunners`（91 / 18）、`lanternofthelaughlesssaint`（35 / 12）、`iknowaguy`（38 / 14）。
+> 研究员已排除的 6 个按 phase A 结论收尾，不重跑：`lastinspection`（品牌锚定 25% 不成立）、`runika`（12 有效 + 旧名合并 ≈5 页）、`tanuki`（有效词够但合并仅 ≈7 页）、`basketsandblooms` / `cruzado` / `ashfall`（>20 但全是同名/通用词）。
+
+## 8. 结论总表
+
+| # | 候选 | 需求 | 竞争 | 内容 | 生命周期 | 总分 | `P` | §2.6 结论 | 宽松读法（需求 3）总分 |
+|---:|---|:--:|:--:|:--:|:--:|:--:|:--:|---|---|
+| 308 | Shroom and Gloom | 2 | **0** | 4 | 4 | **10** | **3.0** | ❌ **硬放弃**（竞争 `P ≥ 3`，两种读法都否决） | 11 → 仍放弃 |
+| 309 | Funnel Runners | 2 | 4 | 4 | 3 | **13** | 1.0 | ❌ 放弃（需求 ≤2，需求门禁） | **14 → 可建** |
+| 310 | Lantern of the Laughless Saint | 2 | 2 | 4 | 4 | **12** | 2.5 | ❌ 放弃（需求 ≤2，需求门禁） | 13 → 低优先（需求 ≥4 不成立） |
+| 311 | I Know a Guy | 2 | 4 | 3 | 5 | **14** | 0.5 | ❌ 放弃（需求 ≤2，需求门禁；总分 14 不救） | **15 → 可建** |
+
+**可建 0 个**（严格读法）。4/4 都卡在同一条附加条件上：**「≥3 类页型各 ≥3 词」不成立**（见 §8.5 口径边界）。切换读法只需主 Agent 一句话，切换后 #309（14）/ #311（15）进建站队列。
+
+**Phase A 两处竞争分修正**（phase A §4 的临时值作废，以本节为准）：
+
+| # | phase A 记 | Phase B 实测后 | 改动原因 |
+|---:|---|---|---|
+| 308 | `P = 2.0`（上限 3.0，2 家未确认） | **`P = 3.0`** | `shroomandgloomguide.com` 与 `shroomandgloom.site` 均为真实单游戏攻略站 → 两家都计薄站 |
+| 310 | `P = 1.5`（上限 2.0，1 家未确认） | **`P = 2.5`** | `lanternofthelaughlesssaint.wiki` 实测是 20+ 页多类目站 → 计厚站 |
+
+---
+
+## 8.1 #308 Shroom and Gloom — ❌ 放弃（竞争硬否决，`P = 3.0`）
+
+**补测（phase A「未确认」的两家）**：
+- `shroomandgloomguide.com`：`robots.txt` 指向 `sitemap-index.xml` → `sitemap-0.xml` 是**空 urlset（201 字节，0 条 URL）**；首页内链只有 `/guides/`（4 篇：beginner-guide / card-growth / double-deck-system / resting-and-warmth）+ `/cards/` 索引 → 覆盖 **2 类** → **薄 0.5**。
+- `shroomandgloom.site`：同样空 sitemap；首页 6 个类目（Guides / Cards & Builds / Characters / Areas / Mechanics / Run Planner）+ 15 条内链；`/guides/deck-systems/` 页内日期只到 **2026-09-11**（≈8 周前，无 4 周内更新证据）→ §2.3 厚站要求的「4 周内有更新」不成立 → **薄 0.5**（若按厚站计 `P = 3.5`，结论不变）。
+
+**竞争 0**：`T = 1`（`shroomgloom.online`，30 页，lastmod 2026-11-03）+ `t = 4`（`shroomandgloom.wiki` 37 页 2026-09-16、`shroom-and-gloom.github.io` 9 页 2026-09-21、`shroomandgloomguide.com`、`shroomandgloom.site`）→ **`P = 1 + 0.5 × 4 = 3.0`**。
+判定依据（§2.3）：SERP 前 10 里 5 家专门攻略站在线，正是「前三页 3 个以上专门攻略站 → 跳过」的情形。
+
+**需求 2**：可归因 91（≥60 档），但攻略型 **11 / 91 = 12.1% < 30%** → 「发售日陷阱」封顶 3；页型覆盖 Boss/Characters 4、Guide/Beginner 3、How-to 2、Tier List 1、Co-op 1 → **只有 2 类各 ≥3**，不满足 3 分档的「≥3 类各 ≥3」→ 落 **2**（严格读法）。
+**内容 4**：可写页 18–25 —— 双牌组（cards / deck systems）、characters、boss（final / second / demo final）、areas、unlocks / meta progression、secrets，≥4 类且每类有可核验来源（Steam 商店页 + 5 家在线攻略站）。
+**生命周期 4（Trends 四项同段）**：EA 发售 2026-09-10 → 57 天 = **8.1 周**（8–16 周档 → 4）。① 曲线形状 **未见**；② 28 天方向 **未见**；③ 对比基准词 `minecraft codes`（codes 查询）/ `palworld wiki`（wiki 查询）；④ 取不到原因 **429 限流**（本轮 8/8 查询 HTTP 429）。
+
+**§2.6**：第一步硬否决命中两条 —— 竞争 0（`P ≥ 3`）→ **放弃**；需求 2 也不达标。总分 10，宽松读法 11，两种读法都 <12。
+**成本**：域名 0 / 托管 0（Vercel Hobby）/ token `[待确认]` / 人工 `[待确认]`（目标 ≤6h）；回本 PV = 成本 ÷ (RPM/1000)，RPM $1–5/千次（第三方，2026-08，组合口径）。本候选不建，不计入台账。
+
+---
+
+## 8.2 #309 Funnel Runners — ❌ 放弃（需求门禁）；宽松读法 14 分可建
+
+**竞争 4**：phase A 6 条查询结果复用并核对 slug 对应无误（`funnelrunners` ↔ Steam appid 3712080）。`T = 0`、`t = 2`：
+- `funnel-runners.wiki`：sitemap 74 URL，但按 `/en` `/ru` `/pt` `/de` 拆开后**英文仅 58 页**；lastmod **2026-07-20** = 15 周未更新 → **薄 0.5**（多语言页数不能当厚度）
+- `funnelrunners.co`：sitemap 18 URL、无 lastmod、<20 页 → **薄 0.5**
+
+→ **`P = 0 + 0.5 × 2 = 1.0`**（`funnelrunners.wiki.gg` 403 不可读，不计）。
+**需求 2**：可归因 91（≥60 档），攻略型 **13 / 91 = 14.3% < 30%** → 封顶 3；页型覆盖 Guide/Beginner 4、Co-op/Multiplayer 4、Boss/Characters 2、How-to 2、Best/Ranking 1 → **只有 2 类各 ≥3** → 落 **2**（严格读法）。
+**内容 4**：可写页 20+ —— 地图（9 条独立词：unlock maps / how many maps / second map / only one map …）、characters + character creation、天气与风向、目标与路线、成就、solo/co-op 分工；竞对 `funnel-runners.wiki` 英文 58 页可作「可写上限」参照。
+**生命周期 3（Trends 四项同段）**：EA 发售 2026-07-16 → 113 天 = **16.1 周**（16–26 周档 → 3）。① 曲线形状 **未见**；② 28 天方向 **未见**；③ 对比基准词 `minecraft codes`（codes 查询）/ `palworld wiki`（wiki 查询）；④ 取不到原因 **429 限流**（8/8 HTTP 429）。
+
+**§2.6**：竞争 4 不触否决；**需求 2 ≤ 2 → 硬否决 → 放弃**，总分 13 不救。
+**宽松读法**：需求 3 → **3 + 4 + 4 + 3 = 14 → 可建**。若主 Agent 采宽松读法，建议 slug `funnelrunners`、域名 `funnelrunnerswiki.vercel.app`（`funnelrunners.wiki` / `.wiki.gg` / `.co` 已被占，勿撞）。
+**成本**：域名 0 / 托管 0（Vercel Hobby）/ token `[待确认]` / 人工 `[待确认]`（目标 ≤6h）；回本 PV = 成本 ÷ (RPM/1000)，RPM $1–5/千次（第三方，2026-08，组合口径）。
+
+---
+
+## 8.3 #310 The Lantern of the Laughless Saint — ❌ 放弃（需求门禁）；宽松读法 13 低优先
+
+**竞争修正 → 2**：phase A 有 1 家（`lanternofthelaughlesssaint.wiki`）标「未确认，不计分」。Phase B 实测 **200 / 45,906 字节**，内链 34 条含 `/builds` `/guides` `/items` `/magic` `/quests` `/skills` `/weapons` `/world` `/game-info` → **≥3 类、单游戏专属 → 厚站**。
+- `T = 2`：`lanternsaint.wiki`（24 页，lastmod 2026-10-22）+ `lanternofthelaughlesssaint.wiki`（20+ 页）
+- `t = 1`：`thelanternofthelaughlesssaint.online`（21 页，lastmod 2026-08-22，>8 周）
+
+→ **`P = 2 + 0.5 × 1 = 2.5`** → 竞争 **2**（「2 家厚站，难」，未触 `P ≥ 3` 否决，但已无差异化空间可言）。
+**需求 2**：可归因 35（25–39 档），攻略型 **8 / 35 = 22.9% < 30%** → 封顶 3；页型覆盖 How-to 2、Co-op 2、Best 1、Boss 1、Build 1、Weapons 1 → **没有任何一类 ≥3** → 落 **2**（严格读法）。
+**内容 4**：可写页 20+ —— 职业/技能点、武器（best weapons / best early weapon）、魔法与法术铸造、任务与任务选择、物品与偷窃物、世界/地图、build 组合；竞对 `.wiki` 已建 20+ 页可作参照。
+**生命周期 4（Trends 四项同段）**：EA 发售 2026-08-17 → 81 天 = **11.6 周**（8–16 周档 → 4）。① 曲线形状 **未见**；② 28 天方向 **未见**；③ 对比基准词 `minecraft codes` / `palworld wiki`；④ 取不到原因 **429 限流**（8/8 HTTP 429）。
+
+**§2.6**：**需求 2 ≤ 2 → 硬否决 → 放弃**。总分 12。
+**宽松读法**：需求 3 → 13 → **低优先**，且 12–13 例外要求「需求 ≥4 且 竞争 ≥3」，本候选竞争只有 2 → **例外不成立**，仍是留池观察。
+**成本**：域名 0 / 托管 0（Vercel Hobby）/ token `[待确认]` / 人工 `[待确认]`（目标 ≤6h）；回本 PV = 成本 ÷ (RPM/1000)，RPM $1–5/千次（第三方，2026-08，组合口径）。
+
+---
+
+## 8.4 #311 I Know a Guy: Shady Life Simulator — ❌ 放弃（需求门禁）；宽松读法 15 分可建
+
+**竞争 4**：`T = 0`、`t = 1` —— 唯一计入的是 `aweswikis.com` 的多游戏 wiki 农场（该游戏子树 10 个类目页 + 3 篇更新文，共 13 页），按「非独立单游戏站」计**薄 0.5**；`pcgameguides.wiki` / `gamemall.org` 同为农场不计，`insertcoins.press` / `playgamor` / `gamaloplay` 单篇不计，其余为作弊器站不计。`iknowaguy.*` 六个域名全部 000。
+→ **`P = 0 + 0.5 × 1 = 0.5`**。
+**需求 2**：可归因 38（25–39 档），攻略型 **8 / 38 = 21.1% < 30%** → 封顶 3；页型覆盖 Guide/Beginner 4、How-to 3、Co-op/Multiplayer 1 → **只有 2 类各 ≥3** → 落 **2**（严格读法）。
+**内容 3**：可写页 12–19 —— 有可核验来源的 13 页（洗钱机/照片/生物照片/酒吧位置/监狱位置/伪造工作/声誉/成就/多人与合作等），落 12–19 档。
+**生命周期 5（Trends 四项同段）**：正式发售 2026-09-25 → 42 天 = **6.0 周**（≤8 周档 → 5）；603 条 / 89% Very Positive，近期仍在热修。① 曲线形状 **未见**；② 28 天方向 **未见**；③ 对比基准词 `minecraft codes` / `palworld wiki`；④ 取不到原因 **429 限流**（8/8 HTTP 429）。**附加提醒**：`I Know a Guy` 是通用英语短语，Trends 即便可用也会被非游戏搜索污染，复检时 MUST 用全称 `I Know a Guy Shady Life Simulator`。
+
+**§2.6**：**需求 2 ≤ 2 → 硬否决 → 放弃** —— 总分已到 **14（≥14 线）**，但 §2.6 第一步硬否决优先于总分，这正是「内容 3 + 生命周期 5 不能补偿需求」的结构。
+**宽松读法**：需求 3 → **15 → 可建**；建议 slug `iknowaguy`、域名 `iknowaguywiki.vercel.app`（`iknowaguy.*` 六域均空，可占）。
+**成本**：域名 0 / 托管 0（Vercel Hobby）/ token `[待确认]` / 人工 `[待确认]`（目标 ≤6h）；回本 PV = 成本 ÷ (RPM/1000)，RPM $1–5/千次（第三方，2026-08，组合口径）。示例（非台账值）：人工 6h 折 ¥300 ≈ $42 时，RPM $5 需 ≈8,400 PV、RPM $1 需 ≈42,000 PV。
+
+---
+
+## 8.5 需求闸门的口径边界（本轮的 1 分决定建不建）
+
+**4/4 都卡在同一条**：可归因数都够（91 / 91 / 35 / 38），但四维需求表 3 分档的附加条件「≥3 类页型各 ≥3 词」**全部不成立**。
+
+| # | 可归因 | 攻略型 | 占比 | 各页型词数（≥3 的类） | 3 分档附加条件 |
+|---:|---:|---:|---:|---|---|
+| 308 | 91 | 11 | 12.1% | Boss 4、Guide 3 | ❌ 仅 2 类 |
+| 309 | 91 | 13 | 14.3% | Guide 4、Co-op 4 | ❌ 仅 2 类 |
+| 310 | 35 | 8 | 22.9% | 无 | ❌ 0 类 |
+| 311 | 38 | 8 | 21.1% | Guide 4、How-to 3 | ❌ 仅 2 类 |
+
+**本报告取严格读法（正式结论），依据两条**：
+1. `docs/STRATEGY-选词与评分.md` §2.2 把「≥3 类页型各 ≥3 词」写成 3 分档的**并列条件**，不成立即按下一档取 2；
+2. **11-04 #213 PIT OF GOBLIN 已有主 Agent 裁决先例** —— 报告当时按宽松读法给 需求 3 / 总分 16「可建」，主 Agent 在池内改为「❌ 放弃（需求门禁：严格读法需求 2，页型仅 2 类各 ≥3 词）」。同一规则不能两轮两个结论。
+
+**宽松读法的余地（供主 Agent 一句话切换）**：若按页型列（而非分区标题）归类，#308 的 `secrets` 簇（6 词）与 #309 的 `maps` 簇（9 词，页型列已标「4 核心机制/Boss」）都能凑出第 3 类 → 两者需求回到 3。切换后 **#309 = 14 可建、#311 = 15 可建**（#311 没有这个余地，它的第 3 类不存在）；#310 仍只有 13 → 低优先；#308 仍被 `P = 3.0` 硬否决。
+
+**建议**：这两个候选（#309 / #311）不建议硬删，按「需求门禁 + D+7 复采」留池 —— 两者都是 7–16 周的 EA / 新游，攻略型词占比只有 14%/21% 是「发售窗口未过、玩家还在问价格和平台」的典型形态，复采一次（2026-11-13）看攻略型词是否长出来，比现在一次性判死更省。
+
+---
+
+## 8.6 Trends 记录（8 条查询，8/8 取不到）
+
+| # | 查询词 | 地区 | 窗口 | HTTP | 响应 | ① 形状 | ② 28 天方向 | ④ 原因 |
+|---:|---|---|---|---:|---|---|---|---|
+| 1 | `Shroom and Gloom codes` | US | 28 天 | **429** | 1,701 B | 未见 | 未见 | 429 限流 |
+| 2 | `Shroom and Gloom wiki` | US | 28 天 | **429** | 1,701 B | 未见 | 未见 | 429 限流 |
+| 3 | `Funnel Runners codes` | US | 28 天 | **429** | 1,701 B | 未见 | 未见 | 429 限流 |
+| 4 | `Funnel Runners wiki` | US | 28 天 | **429** | 1,701 B | 未见 | 未见 | 429 限流 |
+| 5 | `The Lantern of the Laughless Saint codes` | US | 28 天 | **429** | 1,701 B | 未见 | 未见 | 429 限流 |
+| 6 | `The Lantern of the Laughless Saint wiki` | US | 28 天 | **429** | 1,701 B | 未见 | 未见 | 429 限流 |
+| 7 | `I Know a Guy Shady Life Simulator codes` | US | 28 天 | **429** | 1,701 B | 未见 | 未见 | 429 限流 |
+| 8 | `I Know a Guy Shady Life Simulator wiki` | US | 28 天 | **429** | 1,701 B | 未见 | 未见 | 429 限流 |
+
+③ 对比基准词固定按 §2.5.1 表内取：codes 查询对 `minecraft codes`，wiki 查询对 `palworld wiki`。
+按 2026-10-30 决定，取不到**不封顶**，生命周期按发售日正常给分；四项已逐候选写进评分段，MUST NOT 编造曲线。
+
+---
+
+## 8.7 本轮未做 / 交接
+
+1. **未建站、未采词、未 commit** —— 采词由研究员完成（26/26），本轮只做评分与回填。
+2. **未跑剩余 23 个候选的 SERP** —— 它们没有词库报告，需求不可判定，按 phase A 结论（`需采集` 或 `放弃`）留在池内。
+3. **未给 #309 / #311 判死刑** —— 池内结论写「放弃（需求门禁）」并注明 D+7 复采，符合策略的「发售窗口未过」判断。
+4. **未改 phase A 正文** —— §2 / §4 的 `P = 2.0`（#308）、`P = 1.5`（#310）在 §8 开头以修正表覆盖，正文保留决策轨迹。
+
+**交接给主 Agent（需一句话裁决）**：
+- **口径裁决**：维持严格读法 → 本轮 4 个全部放弃、零建站；改宽松读法 → #309（14）/ #311（15）立即可建，建议 slug `funnelrunners` / `iknowaguy`，域名 `funnelrunnerswiki.vercel.app` / `iknowaguywiki.vercel.app`（两者 6 个探测域均未被占）。
+- **无论哪种读法，#308 都淘汰**（`P = 3.0`，SERP 前 10 有 5 家在线专属攻略站），不要因 92 个有效词回捞。
+- **Trends 取不到是本轮共同缺口**（8/8 429）→ 建议主 Agent 定「无 cookie 时是否统一按 429 记录并复检」，避免每轮重复说明。

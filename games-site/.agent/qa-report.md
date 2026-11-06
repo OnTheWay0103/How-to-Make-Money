@@ -3503,3 +3503,7 @@ QA「有条件 PASS」的 8 项 🟡 与 4 项 🟢 已全部处理，commit `6d
 - **校验**：`lint-guides` exit 0（0 ERROR / 24 WARN，新页无 WARN）；`seo-check` 本地 exit 0（0/83）；`seo-check --live --report .agent/seo-fix-shiftatmidnightwiki.md` exit 0（0/94）；`check-ad-slots` 本地/线上均 exit 0；`check-site-residue` exit 0；`pnpm build` exit 0（56 页，含新路由）。
 - **部署**：首次 `Not authorized`，重试成功；`https://shiftatmidnightwiki-nnnz6aydm-zhaoq0103s-projects.vercel.app`。alias 取不到，改内容级验证：线上 HTTP 200（71,530 B）、H1=1、canonical 自身、广告容器 1、sitemap 51 条含该 slug、`/guides` 索引已列出。
 - 详见 `.agent/qa-shiftatmidnightwiki-2026-11-06.md` 与 `.agent/expand-shiftatmidnightwiki-2026-11-06.md`。
+
+## 新增关键词机会（2026-11-06）
+
+本轮 30 个新候选（#288–#317）里，26 个 `需采集` 全部采完（26/26，0 失败），只有 4 个过双门槛，但严格读法下**需求全部只有 2 分**（攻略型词占比 12.1%–22.9%，且「≥3 类页型各 ≥3 词」不成立），按 §2.6 硬否决 → 本轮零建站。最值得在 **2026-11-13 D+7 复采**后优先看的三个词簇：① `funnel runners maps` / `how many maps` / `unlock maps`（9 词，页型列标「4 核心机制/Boss」，是 #309 凑第三类页型的关键）；② `i know a guy shady life simulator how to get washing machine` / `how to take photos` / `where is the bar`（长尾 how-to，38 词里最具体的操作型需求）；③ `the lantern of the laughless saint best class` / `character creation` / `skill points`（Build/角色系统，35 词里唯一能撑 Tier/角色两页的簇）。三者都指向 EA/新游的发售窗口问题而非没市场，复采后若攻略型占比过 30% 即可从 `观察` 转 `可建`。另：`shroomandgloom` 无论词量多大都已因 `P=3.0` 竞争硬否决（6 家专属站），不要回捞；`Sandustry` 同样 `P=8.5` 淘汰。详见 `keyword-results/selection-2026-11-06.md` §8。
