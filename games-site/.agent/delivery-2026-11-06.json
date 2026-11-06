@@ -14,6 +14,44 @@
       "verify": "200",
       "commit": "2028f5d",
       "words": 1498
+    },
+    {
+      "site": "voidbreakerwiki",
+      "types": [
+        "新建站"
+      ],
+      "guides": [
+        "beginner-guide",
+        "weapons-and-unlocks",
+        "bosses-guide",
+        "tier-list",
+        "faq",
+        "achievements-guide"
+      ],
+      "qa": "PASS",
+      "url": "https://voidbreakerwiki.vercel.app/",
+      "verify": "200",
+      "commit": "93295af",
+      "words": 9311
+    },
+    {
+      "site": "lightyearfrontierwiki",
+      "types": [
+        "新建站"
+      ],
+      "guides": [
+        "beginner-guide",
+        "multiplayer-crossplay",
+        "resources-crafting",
+        "mech-upgrades",
+        "farming-animals",
+        "faq"
+      ],
+      "qa": "PASS",
+      "url": "https://lightyearfrontierwiki.vercel.app/",
+      "verify": "200",
+      "commit": "93295af",
+      "words": 10961
     }
   ]
 }
