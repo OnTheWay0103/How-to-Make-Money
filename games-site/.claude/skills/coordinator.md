@@ -37,6 +37,13 @@ description: 🧠 主管 Agent — 每天定时运行，读取状态、调度子
 > 缺口当天登记、当天报出，MUST NOT 用估算或「等下轮再说」代替；取不到的数据写「不可判定」。
 > 每天只需这一条命令，不要每天全站扫。
 >
+> **STEP -1b / -1c（与 STEP -1 同批跑，MUST exit 0）**：
+> `node scripts/check-unbuilt-candidates.mjs`（池内标可建却没建站）与
+> `node scripts/check-stale-actions.mjs`（池内 `需采集`/`观察` 的复采日期到期没动）。
+> 后者的 `--due` 输出**就是**本轮采集名单（空 = 跳过采集，MUST NOT 全量重采）；
+> `REVIEW` 行交候选分析员复评。三条都属「结论写了没人回来做」的失效类，
+> 规则依据见 `docs/agents/08` 的 RULE-002 / RULE-003。
+>
 > **启动检查（MUST）**: 先 glob `.agent/pending-deploys-*.md`。存在则优先按清单逐站
 > `./deploy-wiki-site.sh <site>` 补部署（Vercel 免费额度耗尽时遗留），验证线上后删掉对应行；
 > 清单清空则删除文件。补部署同样计入每日 100 次部署额度，若再次超限则保留清单等次日。

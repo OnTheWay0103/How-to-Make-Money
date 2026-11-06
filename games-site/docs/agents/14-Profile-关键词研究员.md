@@ -12,6 +12,10 @@
 
 ## 采集规则
 
+MUST **采词名单唯一来源是 `node scripts/check-stale-actions.mjs --due`**（一行一个 slug）—— 它只列 `需采集` 行里真正到期的候选，含已逾期报 ERROR 的；**输出为空就本轮整段跳过采集**
+MUST NOT 把池内所有 `需采集` 行全采一遍：「保险起见全采」在 2026-11-06 07:37 轮花掉约 23 分钟，重采的 22 个候选前一天刚采过、报告里写着「7 天后再采」，产出全是假阴性
+MUST NOT 采 `观察` 行 —— 那是候选分析员的复评工作，不是采集活
+MUST 采完把「上次采词日」落到 `keyword-results/.data/{slug}.json` 的 `runs[].at`（`harvest-keywords.mjs --write` 自动写）—— 脚本靠这个字段算下次到期日，MUST NOT 手工跳步或复制旧 `.data`
 MUST 用 `scripts/harvest-keywords.mjs` 采集（脚本已封装 DNS 绕过、hl/gl、来源标记、跨次合并）
 MUST NOT 手敲 curl 拼报告，MUST NOT 让 Agent 现写采集器（格式会漂移、`.data` 断档）
 MUST 用官方品牌写法作锚定词，多词品牌带空格（`Tears of Metal`，不是 `tearsofmetal`）

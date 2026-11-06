@@ -110,6 +110,14 @@ MUST 分析轮在**美东 17:30** 跑（cron `TZ=America/New_York`），紧跟�
 MUST 触发条件：`待分析` ≥ 5；不足则跳过，不空转
 MUST NOT 写死北京时刻（夏令时平移 1 小时）
 
+## 复采日期规则（2026-11-06 起，RULE-003，MUST）
+
+MUST 每条判 `需采集` 或 `观察` 的结论，在池内结论格写机器可读的 **`复采 YYYY-MM-DD`**（如 `D+7 2026-11-13 复采再判` 或 `复采 2026-11-13`）
+MUST 让日期对应真实触发点：已发售 → 发售日 + 7 天；未发售 → 发售日 + 1～3 天（发售前采词几乎全是假阴性）；等口碑/等评测数 → 写到预计达标那天
+MUST NOT 只写「等口碑回升」「等定档」这类无日期条件 —— 没有日期，`scripts/check-stale-actions.mjs` 只能退回「上次采词 + 7 天」的派生值，等于你自己放弃了这条的排期权
+MUST 复评 `check-stale-actions.mjs` 报 `REVIEW` 的行：重看要不要再采，结论要么升级为 `需采集`（带新日期），要么改成 `放弃`（写原因），MUST NOT 原样留 `观察` 不动
+责任人：候选分析员（写日期）＋ 主 Agent（每日 `check-stale-actions.mjs` 验收）
+
 ## 报告规则
 
 MUST 输出 `keyword-results/selection-{YYYY-MM-DD}.md`，每候选一节：
