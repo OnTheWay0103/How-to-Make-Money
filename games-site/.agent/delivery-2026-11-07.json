@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-07",
+  "rows": [
+    {
+      "site": "shiftatmidnightwiki",
+      "types": [
+        "扩充"
+      ],
+      "guides": [
+        "mods-guide"
+      ],
+      "qa": "PASS",
+      "url": "https://shiftatmidnightwiki.vercel.app/guides/mods-guide",
+      "verify": "200",
+      "commit": "d535686",
+      "words": 1487
+    }
+  ]
+}

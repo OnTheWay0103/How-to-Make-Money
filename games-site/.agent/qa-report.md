@@ -3523,3 +3523,19 @@ QA「有条件 PASS」的 8 项 🟡 与 4 项 🟢 已全部处理，commit `6d
 ## 新增关键词机会（2026-11-06 21:00 轮）
 
 本日新增词机会已在上午轮记录（见上节，`funnel runners maps` / `i know a guy washing machine` / `lantern of the laughless saint best class` 三簇，均待 2026-11-13 D+7 复采）。本轮补充分析裁决：**#91 Tape to Tape（16 分）与 #93 Ratatan（15 分）已过硬否决并进建站队列**，顺位 #91 → #93；两者 MUST 在建站前重跑 6 条固定 SERP，`P ≥ 3` 直接放弃，#93 另加「好评率仍 <50% 则放弃」。今日新站名额已用（voidbreaker + lightyear），下一轮按顺位取 1 个。详见 `keyword-results/selection-2026-11-06.md` §9.4。
+
+---
+
+# QA-QUICK 2026-11-07 — shiftatmidnightwiki（mods-guide）
+
+- **结论：PASS**（0 🔴 / 0 🟡）。新增 1 篇：`shiftatmidnightwiki/content/guides/mods-guide.md`。
+- **选题（反馈驱动）**：玩家高频问「有没有模组、没有创意工坊怎么装、怎么把大厅扩到 3 人以上、会不会坏档 / 影响成就 / 和主机联机」。站内 43 篇对 `bepinex` / `thunderstore` / `workshop` / `moreplayers` 全部 0 命中；与 `multiplayer-faq-guide`（官方大厅与跨平台）意图不同，未自噬。
+- **来源**：6 条（官方 2：Steam News API 2026-07-23「6 PLAYER LOBBIES」、2026-10-26 官方简介；社区 3：Thunderstore 22 个包、AllThingsHow ShiftMorePlayers 教程、shiftatmidnightwiki.site mods 页；编辑整理 1）。已写入 `keyword-results/shiftatmidnightwiki-sources.md`。
+- **写作规格**：正文 1,487 词（主 Agent 独立计数：去 URL 后 1,566 tokens，口径差异已记录）；title 52 / description 157 / H1 1 / 首段 48 词 / `related` 6 条块状数组 / 站内链接 3 条。
+- **校验（主 Agent 独立复跑）**：`lint-guides shiftatmidnightwiki --changed` exit 0；`check-ad-slots shiftatmidnightwiki` exit 0；`check-site-residue shiftatmidnightwiki` exit 0；`seo-check --site shiftatmidnightwiki --live --report .agent/seo-fix-shiftatmidnightwiki.md` exit 0（ERROR 0 / WARN 94，全为存量）。
+- **部署与线上**：生产 https://shiftatmidnightwiki.vercel.app/guides/mods-guide 。主 Agent `dig @1.1.1.1` + `curl --resolve` 复验：HTTP 200（73,611 B）、H1=1、canonical 自指、广告容器存在；`/sitemap.xml` 52 条且含 `mods-guide`。
+- **如实记录的限制**：Reddit（登录墙/JS 壳）与 Steam 讨论区（超时/ECONNREFUSED）原文本轮未取到；「高频」由多个独立社区站点为同一问题单独成篇证明，未引用或编造玩家原话，未虚构模组版本号、下载量或补丁号。
+
+## 新增关键词机会（2026-11-07）
+
+本轮发现 25 个候选（#318–#342），25 个全部过硬门槛、但**全部没有词库报告**，因此没有任何四维评分，也没有可引用的实际搜索词——下面的「值得写」是候选级判断，词面要等 `复采` 完成才成立，MUST NOT 当成已采到的关键词。按优先级看三个最值得先采的：① **Saloon Simulator**（#318，882 条 89%，本轮 6 条 SERP + 6 组域名实测 `P=0`，复采 2026-11-13）——本批唯一评测量过百的 1.0 新作，酒馆改造/雇工/定价都可拆页；② **Cheater's Table**（#319，88 条 94%，`P=0`，复采 2026-11-12）——12 张具名特殊牌 + 7 种模式，但可写页数疑 <10，采词后先看能否撑到 ≥20 有效词、≥3 类页型；③ **TFC2: The Fertile Crescent 2**（#320，45 条 84%，`P=0`，复采 2026-11-13）——基地建造 + 青铜科技树 + 资源链，MicroProse 发行，内容面最宽。另：上一轮的三个观察簇（`funnel runners maps` / `i know a guy … washing machine` / `the lantern of the laughless saint best class`）仍待 2026-11-13 D+7 复采，不要重复采；Stygian: Outer Gods 已于本轮复采判死（攻略型 20.5%，需求 ≤2），池内 #86 已写 `放弃`，不要回捞。
