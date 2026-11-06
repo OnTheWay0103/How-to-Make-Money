@@ -53,6 +53,17 @@ MUST NOT 只留 WARN 不管 —— WARN 只是「还在排队」的提醒，不�
 责任人：主 Agent（属于统筹岗每日验收，MUST NOT 下派后不验收）
 规则闭环要求：以后再出现「池内标可建但漏建」，MUST 回到 `scripts/check-unbuilt-candidates.mjs` 查为什么没跑/为什么 ERROR 没闭环，MUST NOT 只说「下次注意」
 
+## 派单简报的事实前提（2026-11-06 起，RULE-004）
+
+依据：2026-11-06 派发 VOID/BREAKER 建站时，简报里写「只有 PC、没主机版公告」，依据仅是 Steam appdetails 的 `platforms: windows only`。实际 PS Store（`Platform: PS5`）、Xbox Store（Xbox Series X|S / Cloud / Game Pass）、开发商官网 Buy now（链 PlayStation / Xbox / Epic）、1.0 补丁（`PS5 adaptive trigger support`）四条官方源互证三平台同日发售 —— 简报结论完全反了。子 Agent 按「官方源优先」纠正并单列冲突，才没把最大的一簇搜索意图（`ps5` / `xbox` / `game pass`）写反。
+
+MUST 简报里的每条事实标注核验状态：`[官方源:URL]` 或 `[待核]`；没标的一律按 `[待核]` 处理
+MUST 单源字段不可当结论：**Steam appdetails 的 `platforms` / `categories` 只描述 Steam 那个版本**，判全平台 MUST 另查 PS Store / Xbox Store / 官网
+MUST 在简报里写一句「以下事实若与官方源冲突，以官方源为准并回报」，给子 Agent 反驳的授权
+MUST 子 Agent 回报冲突时先自己复核（≥1 份官方源），再决定改简报前提还是驳回；MUST NOT 以「简报是这么写的」为由要求照抄
+MUST 把冲突结论回写到 `keyword-results/{slug}-matrix.md` 的风险表，MUST NOT 只在对话里更正 —— 矩阵是下一个 Agent 唯一会读的材料
+责任人：主 Agent
+
 ## 调度规则
 
 MUST 单点修改（1-2 文件）由主 Agent 直接执行

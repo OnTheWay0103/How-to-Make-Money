@@ -67,6 +67,8 @@
 | 56 | 🆕 laceysflashgameswiki | ❓ | 6 | laceysflashgameswiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 | 57 | 🆕 silicagamewiki | ❓ | 8 | silicagamewiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 | 58 | 🆕 airframeultrawiki | ❓ | 7 | airframeultrawiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
+| 59 | 🆕 lightyearfrontierwiki | ❓ | 6 | lightyearfrontierwiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
+| 60 | 🆕 voidbreakerwiki | ❓ | 6 | voidbreakerwiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 <!-- AUTO-END:overview-table -->
 
 ---
@@ -156,11 +158,11 @@
 <!-- AUTO-START:summary -->
 | 指标 | 数值 |
 |------|:--:|
-| **总站点数** | 58 |
-| **总攻略数** | 1213 |
-| **Vercel 部署** | 58/58 ✅ |
-| **GA4 已配置** | 58/58 |
-| **GSC 文件部署** | 58/58 ✅（账户级令牌，所有站共用同一文件） |
+| **总站点数** | 60 |
+| **总攻略数** | 1225 |
+| **Vercel 部署** | 60/60 ✅ |
+| **GA4 已配置** | 60/60 |
+| **GSC 文件部署** | 60/60 ✅（账户级令牌，所有站共用同一文件） |
 <!-- AUTO-END:summary -->
 
 | **Dashboard 注册** | 39/41（anomalypresidentwiki 本次已加入，PENDING；⚠️ doloctownwiki/sovereigntowerwiki 未注册 dashboard——预存在缺口，待主 Agent 补）；PENDING 待 GA4 Property 后补 propertyId：bombananawiki/crimsonmoonwiki/welcomeelderfieldwiki/fallentearwiki/anomalypresidentwiki |

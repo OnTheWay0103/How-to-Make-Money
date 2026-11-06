@@ -38,6 +38,9 @@ MAY 站点攻略数超过 25 篇 — 前提是每篇有独立搜索意图、无�
 MUST 攻略以玩家问题为导向（"How to..." / "Why am I dying..."），不写 "Complete Guide to X" 大全
 MUST 所有数字标注来源或 [待确认]
 MUST NOT 编造：Boss 名、武器数据、评分、价格、系统要求、开发商名
+MUST 把**派单简报里的事实前提**当「待核线索」而不是来源：开工后仍要自己核，核完与官方源不一致时**以官方源为准**，并在交付报告里单列一节写「简报前提与官方源冲突」+ 冲突的两侧原文与 URL（教训：2026-11-06 BUILD-VB 简报写「VOID/BREAKER 只有 PC、无主机版」，实际 PS Store / Xbox Store / 官网 Buy now / 1.0 补丁四条官方源互证三平台同日发售；若照抄简报，整站 FAQ 会把最大的一簇搜索意图答错）
+MUST NOT 因为简报写死了某个结论就停止核验，也 MUST NOT 未经取证就反向改写简报结论——冲突只有「官方源 vs 官方源」才需要主 Agent 裁决，单源字段 vs 官方商店页由建站协调员直接判官方商店页
+MUST 注意 **Steam appdetails 的 `platforms` / `categories` 只描述 Steam 那个版本**，不是全平台结论：判「有没有主机版」MUST 查 PS Store / Xbox Store / 官网 Buy now，MUST NOT 用 Steam 页面单独下结论
 MUST NOT 使用 Hugo shortcodes 或其他站残留模板
 MUST NOT 复制其他站点内容（跨站污染，教训：dwarfdelve 硬编码 grainrot 域名）
 MUST 站级渲染文件（app/page.tsx、app/faq/page.tsx、lib/schema.ts、content/home-content.md）的开发商/发行商/价格/结局数等事实与 Steam 商店页一致（教训：shiftatmidnight 站级元数据编造 4 周未被发现——Fiddlesticks Games/$12.99/6 结局全为虚构，8/25 QA FAIL 退回）

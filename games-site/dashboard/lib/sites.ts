@@ -358,4 +358,14 @@ export const SITES: SiteConfig[] = [
     propertyId: '562380002',
     gaId: 'G-G5W2TT8K98',
   },
+  {
+    name: 'VOID/BREAKER Wiki',
+    propertyId: '562954152',
+    gaId: 'G-DZW7V9PB1M',
+  },
+  {
+    name: 'Lightyear Frontier Wiki',
+    propertyId: '562900491',
+    gaId: 'G-3V1S57YXTH',
+  },
 ];
