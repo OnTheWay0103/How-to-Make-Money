@@ -1,0 +1,68 @@
+{
+  "slug": "shelterra",
+  "game": "Shelterra",
+  "runs": [
+    {
+      "at": "2026-11-06T00:14:16.269Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 293,
+      "dedup": 293,
+      "valid": 4,
+      "independent": 4,
+      "variants": 0,
+      "noise": 289,
+      "noiseRate": 0.9863,
+      "anchorRate": 0.0137,
+      "newKeywords": 4
+    }
+  ],
+  "keywords": {
+    "shelterra awnings": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-06",
+      "lastSeen": "2026-11-06",
+      "variantOf": null
+    },
+    "shelterra group": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-06",
+      "lastSeen": "2026-11-06",
+      "variantOf": null
+    },
+    "shelterra inc": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-06",
+      "lastSeen": "2026-11-06",
+      "variantOf": null
+    },
+    "shelterra the skyworld": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-06",
+      "lastSeen": "2026-11-06",
+      "variantOf": null
+    }
+  },
+  "aliases": [
+    "Shelterra the Skyworld"
+  ],
+  "locale": "en",
+  "updatedAt": "2026-11-06T00:14:16.269Z"
+}

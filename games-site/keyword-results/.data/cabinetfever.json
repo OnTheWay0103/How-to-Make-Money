@@ -1,0 +1,63 @@
+{
+  "slug": "cabinetfever",
+  "game": "Cabinet Fever",
+  "runs": [
+    {
+      "at": "2026-11-06T00:13:29.337Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 193,
+      "dedup": 165,
+      "valid": 3,
+      "independent": 3,
+      "variants": 0,
+      "noise": 162,
+      "noiseRate": 0.9818,
+      "anchorRate": 0.0182,
+      "newKeywords": 3
+    }
+  ],
+  "keywords": {
+    "cabinet fever anchorage": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:best layout",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-06",
+      "lastSeen": "2026-11-06",
+      "variantOf": null
+    },
+    "cabinet fever inc": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:best layout",
+        "google_suggest:后缀:guide",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-06",
+      "lastSeen": "2026-11-06",
+      "variantOf": null
+    },
+    "cabinet fever meaning": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:best layout",
+        "google_suggest:后缀:demo",
+        "google_suggest:后缀:guide",
+        "google_suggest:后缀:mods",
+        "google_suggest:后缀:unlock"
+      ],
+      "firstSeen": "2026-11-06",
+      "lastSeen": "2026-11-06",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-11-06T00:13:29.337Z"
+}

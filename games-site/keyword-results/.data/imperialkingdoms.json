@@ -1,0 +1,56 @@
+{
+  "slug": "imperialkingdoms",
+  "game": "Imperial Kingdoms",
+  "runs": [
+    {
+      "at": "2026-11-06T00:11:50.092Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 22,
+      "dedup": 22,
+      "valid": 3,
+      "independent": 3,
+      "variants": 0,
+      "noise": 19,
+      "noiseRate": 0.8636,
+      "anchorRate": 0.1364,
+      "newKeywords": 3
+    }
+  ],
+  "keywords": {
+    "bannerlord 2 imperial kingdoms": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-06",
+      "lastSeen": "2026-11-06",
+      "variantOf": null
+    },
+    "imperial kingdoms bannerlord": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-06",
+      "lastSeen": "2026-11-06",
+      "variantOf": null
+    },
+    "non imperial kingdoms bannerlord": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-06",
+      "lastSeen": "2026-11-06",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-11-06T00:11:50.092Z"
+}

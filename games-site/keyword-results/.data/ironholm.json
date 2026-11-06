@@ -1,0 +1,48 @@
+{
+  "slug": "ironholm",
+  "game": "Ironholm",
+  "runs": [
+    {
+      "at": "2026-11-06T00:05:24.652Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 94,
+      "dedup": 91,
+      "valid": 2,
+      "independent": 2,
+      "variants": 0,
+      "noise": 89,
+      "noiseRate": 0.978,
+      "anchorRate": 0.022,
+      "newKeywords": 2
+    }
+  ],
+  "keywords": {
+    "ironholm reign of the isles": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-06",
+      "lastSeen": "2026-11-06",
+      "variantOf": null
+    },
+    "ironholm steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-06",
+      "lastSeen": "2026-11-06",
+      "variantOf": null
+    }
+  },
+  "aliases": [
+    "Ironholm Reign of the Isles"
+  ],
+  "locale": "en",
+  "updatedAt": "2026-11-06T00:05:24.652Z"
+}

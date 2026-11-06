@@ -1,0 +1,27 @@
+{
+  "slug": "voidhold",
+  "game": "VOIDHOLD",
+  "runs": [
+    {
+      "at": "2026-11-06T00:03:01.748Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 94,
+      "dedup": 93,
+      "valid": 0,
+      "independent": 0,
+      "variants": 0,
+      "noise": 93,
+      "noiseRate": 1,
+      "anchorRate": 0,
+      "newKeywords": 0
+    }
+  ],
+  "keywords": {},
+  "aliases": [
+    "VOIDHOLD Squad Survival Roguelite"
+  ],
+  "locale": "en",
+  "updatedAt": "2026-11-06T00:03:01.748Z"
+}

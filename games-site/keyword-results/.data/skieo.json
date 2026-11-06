@@ -1,0 +1,98 @@
+{
+  "slug": "skieo",
+  "game": "Ski-E-O",
+  "runs": [
+    {
+      "at": "2026-11-06T00:15:55.349Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 47,
+      "dedup": 47,
+      "valid": 7,
+      "independent": 7,
+      "variants": 0,
+      "noise": 40,
+      "noiseRate": 0.8511,
+      "anchorRate": 0.1489,
+      "newKeywords": 7
+    }
+  ],
+  "keywords": {
+    "ski-e-o demo": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-06",
+      "lastSeen": "2026-11-06",
+      "variantOf": null
+    },
+    "ski-e-o game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-06",
+      "lastSeen": "2026-11-06",
+      "variantOf": null
+    },
+    "ski-e-o reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-06",
+      "lastSeen": "2026-11-06",
+      "variantOf": null
+    },
+    "ski-e-o resort tycoon": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-06",
+      "lastSeen": "2026-11-06",
+      "variantOf": null
+    },
+    "ski-e-o review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-06",
+      "lastSeen": "2026-11-06",
+      "variantOf": null
+    },
+    "ski-e-o ski resort tycoon": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-06",
+      "lastSeen": "2026-11-06",
+      "variantOf": null
+    },
+    "ski-e-o steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-06",
+      "lastSeen": "2026-11-06",
+      "variantOf": null
+    }
+  },
+  "aliases": [
+    "Ski-E-O Ski Resort Tycoon"
+  ],
+  "locale": "en",
+  "updatedAt": "2026-11-06T00:15:55.349Z"
+}

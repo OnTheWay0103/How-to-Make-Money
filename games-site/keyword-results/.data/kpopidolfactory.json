@@ -1,0 +1,45 @@
+{
+  "slug": "kpopidolfactory",
+  "game": "KPOP Idol Factory",
+  "runs": [
+    {
+      "at": "2026-11-06T00:12:39.785Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 48,
+      "dedup": 23,
+      "valid": 1,
+      "independent": 1,
+      "variants": 0,
+      "noise": 22,
+      "noiseRate": 0.9565,
+      "anchorRate": 0.0435,
+      "newKeywords": 1
+    }
+  ],
+  "keywords": {
+    "kpop idol factory": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:beginner guide",
+        "google_suggest:后缀:best layout",
+        "google_suggest:后缀:guide",
+        "google_suggest:后缀:how to",
+        "google_suggest:后缀:money",
+        "google_suggest:后缀:release date",
+        "google_suggest:后缀:tips",
+        "google_suggest:后缀:unlock",
+        "google_suggest:后缀:update",
+        "google_suggest:探针:skills"
+      ],
+      "firstSeen": "2026-11-06",
+      "lastSeen": "2026-11-06",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-11-06T00:12:39.785Z"
+}

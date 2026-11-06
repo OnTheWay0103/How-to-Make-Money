@@ -1,0 +1,61 @@
+{
+  "slug": "captive3000",
+  "game": "Captive 3000",
+  "runs": [
+    {
+      "at": "2026-11-06T00:17:30.820Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 16,
+      "raw": 0,
+      "dedup": 0,
+      "valid": 0,
+      "independent": 0,
+      "variants": 0,
+      "noise": 0,
+      "noiseRate": 0,
+      "anchorRate": 0,
+      "newKeywords": 0
+    },
+    {
+      "at": "2026-11-06T00:18:29.185Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 25,
+      "dedup": 15,
+      "valid": 2,
+      "independent": 2,
+      "variants": 0,
+      "noise": 13,
+      "noiseRate": 0.8667,
+      "anchorRate": 0.1333,
+      "newKeywords": 2
+    }
+  ],
+  "keywords": {
+    "captive 3000 game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-06",
+      "lastSeen": "2026-11-06",
+      "variantOf": null
+    },
+    "captive 3000 review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-06",
+      "lastSeen": "2026-11-06",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-11-06T00:18:29.185Z"
+}

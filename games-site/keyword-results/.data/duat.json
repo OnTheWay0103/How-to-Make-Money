@@ -1,0 +1,61 @@
+{
+  "slug": "duat",
+  "game": "Duat: Beyond Light and Shadow",
+  "runs": [
+    {
+      "at": "2026-11-06T00:02:14.346Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 25,
+      "dedup": 19,
+      "valid": 3,
+      "independent": 3,
+      "variants": 0,
+      "noise": 16,
+      "noiseRate": 0.8421,
+      "anchorRate": 0.1579,
+      "newKeywords": 3
+    }
+  ],
+  "keywords": {
+    "duat beyond light and shadow": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:release date",
+        "google_suggest:探针:ps5",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-06",
+      "lastSeen": "2026-11-06",
+      "variantOf": null
+    },
+    "duat beyond light and shadow release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:release date",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-06",
+      "lastSeen": "2026-11-06",
+      "variantOf": null
+    },
+    "duat beyond light and shadow switch": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-06",
+      "lastSeen": "2026-11-06",
+      "variantOf": null
+    }
+  },
+  "aliases": [
+    "Duat Beyond Light and Shadow"
+  ],
+  "locale": "en",
+  "updatedAt": "2026-11-06T00:02:14.346Z"
+}
