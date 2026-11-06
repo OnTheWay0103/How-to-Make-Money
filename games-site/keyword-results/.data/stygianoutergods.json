@@ -15,6 +15,21 @@
       "noiseRate": 0.2222,
       "anchorRate": 0.7778,
       "newKeywords": 42
+    },
+    {
+      "at": "2026-11-06T20:03:04.110Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 167,
+      "dedup": 49,
+      "valid": 39,
+      "independent": 38,
+      "variants": 1,
+      "noise": 10,
+      "noiseRate": 0.2041,
+      "anchorRate": 0.7959,
+      "newKeywords": 0
     }
   ],
   "keywords": {
@@ -25,7 +40,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "steam stygian outer gods playstation 5 store": {
@@ -35,7 +50,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "stygian outer gods": {
@@ -53,7 +68,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "stygian outer gods 1.0 release date": {
@@ -63,7 +78,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "stygian outer gods cave puzzle": {
@@ -83,7 +98,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "stygian outer gods console release date": {
@@ -93,7 +108,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "stygian outer gods coop": {
@@ -103,7 +118,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "stygian outer gods demo": {
@@ -113,7 +128,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "stygian outer gods full game": {
@@ -123,7 +138,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "stygian outer gods full release date": {
@@ -134,7 +149,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "stygian outer gods game": {
@@ -159,7 +174,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "stygian outer gods game engine": {
@@ -169,7 +184,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "stygian outer gods game length": {
@@ -179,7 +194,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "stygian outer gods gameplay": {
@@ -198,7 +213,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "stygian outer gods guide": {
@@ -208,7 +223,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "stygian outer gods how long to beat": {
@@ -218,7 +233,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "stygian outer gods main character": {
@@ -228,7 +243,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "stygian outer gods map": {
@@ -238,7 +253,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "stygian outer gods metacritic": {
@@ -248,7 +263,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "stygian outer gods mods": {
@@ -278,7 +293,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "stygian outer gods ps5": {
@@ -302,7 +317,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "stygian outer gods ps5 release date": {
@@ -313,7 +328,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "stygian outer gods reddit": {
@@ -323,7 +338,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "stygian outer gods release date": {
@@ -345,7 +360,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "stygian outer gods release date ps5": {
@@ -355,7 +370,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": "stygian outer gods ps5 release date"
     },
     "stygian outer gods release date xbox": {
@@ -365,7 +380,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "stygian outer gods review": {
@@ -375,7 +390,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "stygian outer gods safe code": {
@@ -385,7 +400,7 @@
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "stygian outer gods skills": {
@@ -395,7 +410,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "stygian outer gods steam": {
@@ -424,7 +439,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "stygian outer gods steam deck": {
@@ -435,7 +450,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "stygian outer gods steam key": {
@@ -445,7 +460,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "stygian outer gods trailer": {
@@ -463,7 +478,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "stygian outer gods triangle key": {
@@ -473,7 +488,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "stygian outer gods update": {
@@ -483,7 +498,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "stygian outer gods walkthrough": {
@@ -493,7 +508,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "stygian outer gods wiki": {
@@ -504,7 +519,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "stygian outer gods wikipedia": {
@@ -514,7 +529,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "stygian outer gods xbox": {
@@ -533,11 +548,11 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-10-26T14:18:34.735Z"
+  "updatedAt": "2026-11-06T20:03:04.110Z"
 }
