@@ -52,6 +52,20 @@
       "verify": "200",
       "commit": "93295af",
       "words": 10961
+    },
+    {
+      "site": "waterparksimulatorwiki",
+      "types": [
+        "扩充"
+      ],
+      "guides": [
+        "ticket-machine-entrance-queue-guide"
+      ],
+      "qa": "PASS",
+      "url": "https://waterparksimulatorwiki.vercel.app/guides/ticket-machine-entrance-queue-guide",
+      "verify": "200",
+      "commit": "dd60a2c",
+      "words": 1494
     }
   ]
 }
