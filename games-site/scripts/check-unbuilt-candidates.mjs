@@ -14,7 +14,8 @@
  * 1. 候选行：CANDIDATE-POOL.md 里以 `|` 开头、第二格（# 列）是纯数字的行。
  *    列定义见池头：`# | 游戏 | 类型 | 需求 | 竞争 | 内容 | 生命周期 | 总分 | 上线日 |
  *    Wiki | 发现日 | 结论 | 证据` —— 结论取倒数第二格，证据取最后一格。
- * 2. 「标了可建」：结论格出现 `可建`，且不出现 `放弃`。
+ * 2. 「标了可建」：结论格出现 `可建`，且不出现 `放弃`（但若结论含主 Agent/主管裁决痕迹，
+ *    正文里的条件式「则放弃」不算最终放弃 —— 2026-11-06 补，防止刚裁决进队列的行被误跳过）。
  *    为什么要排除 `放弃`：部分放弃行会写「14 分可建，需主管决策」这类边界分析
  *    （#144 / #146 / #159），那不是最终结论，不能算漏建。
  * 3. 排除（不算漏建）：
@@ -35,6 +36,8 @@
  * 6. 批准日期：取「发现日」格 + 结论格里的 YYYY-MM-DD，取最早一个；
  *    **不含「上线日」格** —— 上线日是发售日，不是批准日（#169 若取上线日 2026-10-30
  *    会把已过天数算成 7 天，而批准日是 2026-11-01）。取不到日期 → WARN「无批准日期」。
+ *    2026-11-06 补：「主 Agent 裁决（YYYY-MM-DD）」/「主管裁定（YYYY-MM-DD）」优先作为批准日 ——
+ *    重新分级（观察 → 可建）的行不能用「发现日」当批准日，否则刚裁决即报 ERROR。
  * 7. 分级：已过天数 ≥ --max-days（默认 3）→ ERROR；< 阈值 → WARN（还在排队）。
  *    退出码：有 ERROR → 1；只有 WARN 或全清 → 0（与 check-new-sites / seo-check 一致）。
  * 8. **未发售的游戏不算漏建（2026-11-06 加）**：池内「上线日」列填的是游戏发售日。
@@ -136,7 +139,14 @@ for (let i = 0; i < lines.length; i++) {
   const releaseCell = cells.length >= 9 ? cells[8] : '';
 
   if (!/可建/.test(conclusion)) continue;
-  if (/放弃/.test(conclusion)) continue; // 放弃行里的「可建」是边界分析，不是结论
+  // 最终结论是「放弃」的行跳过。① 结论以「放弃 / ❌ 放弃 / ❌ **放弃」开头 → 最终判定是放弃
+  // （#79 的「主管裁定：维持放弃」由此兜住）；② 正文含「放弃」且无主 Agent/主管拍板痕迹 → 排除。
+  // 主 Agent 裁决进建站队列的行（✅ 可建…，正文里可能写「P≥3 则放弃」）不算放弃，
+  // 否则刚裁决的行会被误跳过，重演 RULE-002 漏建。
+  const leadingGiveUp = /^\s*(?:[^\w\s]{1,4}\s*)?\**\s*放弃/.test(conclusion);
+  if (leadingGiveUp) continue;
+  const ruledByMain = /主\s*Agent\s*裁决|主管裁定|主管复核/.test(conclusion);
+  if (/放弃/.test(conclusion) && !ruledByMain) continue;
   if (/已建站/.test(conclusion)) continue; // 已建站，正文可能写「原评：可建」
   if (/已预留/.test(conclusion)) continue; // 用户手工建站
   if (/不再维护/.test(conclusion)) continue; // 止损站
@@ -149,9 +159,14 @@ for (let i = 0; i < lines.length; i++) {
 
   const slug = slugFromRow(line, game);
 
-  // 批准日期：发现日格 + 结论格；不含上线日格（见文件头判定依据 6）
+  // 批准日期：若结论里有「主 Agent 裁决（YYYY-MM-DD）」/「主管裁定（YYYY-MM-DD）」，
+  // 以该裁决日为准（重新分级的行不能拿「发现日」当批准日，否则刚裁决就报 ERROR）；
+  // 否则取发现日格 + 结论格；不含上线日格（见文件头判定依据 6）。
   const discoveryCell = cells.length >= 3 ? cells[cells.length - 3] : '';
-  let candidates = [...datesIn(discoveryCell), ...datesIn(conclusion)];
+  const rulingDates = [...conclusion.matchAll(/(?:主\s*Agent\s*裁决|主管裁定|主管复核)[（(]\s*(20\d{2}-\d{2}-\d{2})/g)].map((m) => m[1]);
+  let candidates = rulingDates.length
+    ? rulingDates
+    : [...datesIn(discoveryCell), ...datesIn(conclusion)];
   if (!candidates.length) {
     const releaseCellIdx = cells.length - 5; // 13 列时 = 上线日（index 8）
     candidates = datesIn(cells.filter((_, idx) => idx !== releaseCellIdx).join(' '));

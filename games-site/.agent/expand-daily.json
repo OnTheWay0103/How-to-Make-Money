@@ -15,8 +15,8 @@
       "site": "waterparksimulatorwiki",
       "pv": 1023,
       "lifeStatus": "加码",
-      "lastExpanded": "2026-11-04",
-      "lastProduced": "toilets-bathrooms-mess-guide (1,491w)"
+      "lastExpanded": "2026-11-06",
+      "lastProduced": "ticket-machine-entrance-queue-guide (1,494w)"
     }
   ],
   "skips": [
@@ -166,7 +166,7 @@
       "caughtUpResult": "全站 43 个站点各 +1 篇；名单内 5 站 lastExpanded 已更新为 2026-10-23；无 SKIP。"
     }
   ],
-  "lastRun": "2026-11-03",
+  "lastRun": "2026-11-06",
   "catchUps": [
     {
       "date": "2026-10-23",
@@ -221,6 +221,17 @@
     }
   ],
   "runLog": [
+    {
+      "date": "2026-11-06",
+      "round": "21:00 CST 第二轮（04:00 轮已完成当日扩充与建站）",
+      "produced": 1,
+      "skipped": 0,
+      "note": "eligible[] 2 站（shiftatmidnight 1187 / waterparksimulatorwiki 1023），两站各 1 篇，均在本日完成：shiftatmidnight 由 04:00 轮产 calendar-killer-guide（1,498w），waterpark 由本轮产 ticket-machine-entrance-queue-guide（1,494w）。本轮 waterpark `--verify` exit 0；选题来自 Steam 两条真实讨论（客人全排现金队、第二台售票机卡死、85–87 人卡关），官方 0.2.32/0.2.35/0.2.74/0.2.86/0.4/1.0.30 六条补丁作事实锚点，7 官方 + 2 社区 + 2 三方来源。QA quick PASS 0🔴/0🟡，build / lint / seo-check --live / check-ad-slots(--live) / residue 全部 exit 0，线上 200 / H1=1 / canonical 自指 / 2 个广告容器 / sitemap 37 条含新页。今日新站名额已给 voidbreaker + lightyear（04:00 轮），本轮不建站。",
+      "eligible": [
+        "shiftatmidnightwiki",
+        "waterparksimulatorwiki"
+      ]
+    },
     {
       "date": "2026-11-01",
       "round": "21:00 CST 第二轮（04:00 轮已完成当日扩充）",
@@ -280,5 +291,5 @@
     }
   ],
   "pvCheckedAt": "2026-11-05T13:34:01.654Z",
-  "roundNote": "2026-11-03 21:00 轮：3 站各 +1 篇（photo-mode / night-10-bucket / sauna-hot-tub），QA PASS，均已部署并提交"
+  "roundNote": "2026-11-06 21:00 轮：eligible 2 站各 1 篇（shiftatmidnight calendar-killer 已由 04:00 轮完成；本轮 waterpark ticket-machine-entrance-queue），QA PASS，均已部署并提交"
 }

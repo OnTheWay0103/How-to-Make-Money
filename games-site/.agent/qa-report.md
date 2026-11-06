@@ -3507,3 +3507,19 @@ QA「有条件 PASS」的 8 项 🟡 与 4 项 🟢 已全部处理，commit `6d
 ## 新增关键词机会（2026-11-06）
 
 本轮 30 个新候选（#288–#317）里，26 个 `需采集` 全部采完（26/26，0 失败），只有 4 个过双门槛，但严格读法下**需求全部只有 2 分**（攻略型词占比 12.1%–22.9%，且「≥3 类页型各 ≥3 词」不成立），按 §2.6 硬否决 → 本轮零建站。最值得在 **2026-11-13 D+7 复采**后优先看的三个词簇：① `funnel runners maps` / `how many maps` / `unlock maps`（9 词，页型列标「4 核心机制/Boss」，是 #309 凑第三类页型的关键）；② `i know a guy shady life simulator how to get washing machine` / `how to take photos` / `where is the bar`（长尾 how-to，38 词里最具体的操作型需求）；③ `the lantern of the laughless saint best class` / `character creation` / `skill points`（Build/角色系统，35 词里唯一能撑 Tier/角色两页的簇）。三者都指向 EA/新游的发售窗口问题而非没市场，复采后若攻略型占比过 30% 即可从 `观察` 转 `可建`。另：`shroomandgloom` 无论词量多大都已因 `P=3.0` 竞争硬否决（6 家专属站），不要回捞；`Sandustry` 同样 `P=8.5` 淘汰。详见 `keyword-results/selection-2026-11-06.md` §8。
+
+---
+
+# QA-QUICK 2026-11-06（21:00 轮）— waterparksimulatorwiki（ticket-machine-entrance-queue-guide）
+
+- **结论：PASS**（0 🔴 / 0 🟡）。新增 1 篇：`waterparksimulatorwiki/content/guides/ticket-machine-entrance-queue-guide.md`。
+- **选题（反馈驱动）**：Steam 两条真实讨论——「All of my customer have cash instead of card」（客人全排现金队、第二台售票机每天约 5 人、队伍满了就走、园子卡在 85–87）与「Feedback Ticket Machines」（两台 ATM 会卡，建议只放一台）。站内 28 篇 grep：`ticket machine` / `entrance queue` / `online ticket` / `card machine` 等 0 命中，未自噬。
+- **来源**：7 条官方（0.2.32 排队加长+第二台 bug、0.2.35 机器改善、0.2.74 解除两售票员上限、0.2.86 线上购票绑定 100 人成就、0.4 Sandbox/Easy 关成就、1.0.30 售票亭权限、Steam 商店页）+ 2 条 Steam 讨论 + 2 条三方指南。支付方式拆分、AI 排队偏好、新手存档研究台 bug 三项均标 `[Unconfirmed]`，未写成事实。限制如实记录：`steamcommunity.com` 本机超时，两条讨论经搜索索引摘要核对，已在 sources 与正文注明。
+- **写作规格**：正文 1,494 词；title 55 / description 158 / H1 1 / 首段 52 词 / 内链 8 / `related` 块状 6 个有效 slug / sources 11 条（官方 7）。
+- **校验（主 Agent 独立复跑）**：`lint-guides --changed` exit 0；`check-ad-slots waterparksimulatorwiki` exit 0；`check-site-residue` exit 0；`seo-check --live --report .agent/seo-fix-waterparksimulatorwiki.md` exit 0（ERROR 0 / WARN 46，全为存量，新页不在任何 WARN 桶）。
+- **部署与线上**：`https://waterparksimulatorwiki-f1dy53y4d-zhaoq0103s-projects.vercel.app`。主 Agent 用 `dig @1.1.1.1` + `curl --resolve` 复验：页面 HTTP 200（72,479 B）、H1=1、canonical 自指、广告容器 2、正文标记命中；`/sitemap.xml` 200 且 37 条含该 slug；`/guides` 200 且已列出。
+- 详见 `.agent/qa-waterparksimulatorwiki-2026-11-06.md` 与 `.agent/expand-waterparksimulatorwiki-2026-11-06.md`。
+
+## 新增关键词机会（2026-11-06 21:00 轮）
+
+本日新增词机会已在上午轮记录（见上节，`funnel runners maps` / `i know a guy washing machine` / `lantern of the laughless saint best class` 三簇，均待 2026-11-13 D+7 复采）。本轮补充分析裁决：**#91 Tape to Tape（16 分）与 #93 Ratatan（15 分）已过硬否决并进建站队列**，顺位 #91 → #93；两者 MUST 在建站前重跑 6 条固定 SERP，`P ≥ 3` 直接放弃，#93 另加「好评率仍 <50% 则放弃」。今日新站名额已用（voidbreaker + lightyear），下一轮按顺位取 1 个。详见 `keyword-results/selection-2026-11-06.md` §9.4。
