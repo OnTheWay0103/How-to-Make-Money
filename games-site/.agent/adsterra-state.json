@@ -578,5 +578,25 @@
       "hash": "28eb92eedf64",
       "deployedAt": "2026-11-04T23:50:22.557Z"
     }
+  },
+  "voidbreakerwiki": {
+    "global": {
+      "hash": "c2d8cd7af244",
+      "deployedAt": "2026-11-07T01:54:00.799Z"
+    },
+    "guide": {
+      "hash": "cca54a15a16f",
+      "deployedAt": "2026-11-07T01:54:00.799Z"
+    }
+  },
+  "lightyearfrontierwiki": {
+    "global": {
+      "hash": "e0d0850a8240",
+      "deployedAt": "2026-11-07T01:54:52.391Z"
+    },
+    "guide": {
+      "hash": "7418f847a31c",
+      "deployedAt": "2026-11-07T01:54:52.391Z"
+    }
   }
 }
