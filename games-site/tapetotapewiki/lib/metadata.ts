@@ -95,7 +95,10 @@ export function generateGuideMetadata(
   const ogImage = frontmatter.ogImage ?? SITE_CONFIG.ogImage;
 
   return {
-    title: frontmatter.title,
+    // Absolute: the frontmatter title is already written to 40–60 characters
+    // and contains the game name, so the layout's "· Tape to Tape Wiki"
+    // template would push every guide past the 60-character limit.
+    title: { absolute: frontmatter.title },
     description: frontmatter.description,
     keywords: frontmatter.keywords,
     alternates: {
