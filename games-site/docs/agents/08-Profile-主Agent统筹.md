@@ -64,6 +64,16 @@ MUST 子 Agent 回报冲突时先自己复核（≥1 份官方源），再决定
 MUST 把冲突结论回写到 `keyword-results/{slug}-matrix.md` 的风险表，MUST NOT 只在对话里更正 —— 矩阵是下一个 Agent 唯一会读的材料
 责任人：主 Agent
 
+## 台账行的存在性（2026-11-07 起，RULE-005）
+
+依据：2026-11-07 用户填完两站的广告位与 GSC 后要求「连同上线日期也更新」，跑 `sync-ledger-manual.mjs --status-only` 却报「上线日待同步：0 行」—— 看起来像已经同步，实际是**没得同步**：`airframeultra / laceysflashgames / silica / voidbreaker / lightyearfrontier` 五个站根本没有 `站点台账(自动化)` 的行。自动化表的行只在月初 `roll-month-ledger.mjs` 从上月表复制，**月中新建的站没人建行**，于是 上线日 / 攻略数 / 广告位上线数 全部为空白，而所有检查都显示「正常」。
+
+MUST 把「自动化表有没有这个站的行」当成独立的检查项，MUST NOT 因为「上线日待同步：0 行」就认为已同步 —— 0 行可能意味着全部一致，也可能意味着没有可比对的来源
+MUST 补行只走 `node scripts/feishu-report.mjs --sites --apply`（它按该站 **git 首个 commit 日** 建行并写 上线日 / 攻略数 / 广告位上线数）；该日与台账现有值抽样核对一致，重跑幂等
+MUST NOT 手工往自动化表粘行 —— 字段口径（裸域名、`YYYY-MM-DD 00:00:00`）由脚本保证
+已脚本化（2026-11-07）：`sync-ledger-manual.mjs --apply` 发现人工表里的站缺自动化表行时，会先自动跑一次 `feishu-report.mjs --sites --apply` 再重读；dry-run 只告警不写。因此每日 20:00 的 launchd 轮次就是兜底
+责任人：主 Agent（发现）+ 脚本（自动补行）
+
 ## 调度规则
 
 MUST 单点修改（1-2 文件）由主 Agent 直接执行

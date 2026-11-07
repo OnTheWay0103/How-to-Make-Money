@@ -347,19 +347,56 @@ log(`人工表：${manual.name}（${manual.id}，${rows.length} 行）`);
  * 上线日：从自动化表抄进人工表。
  * 有了这个日期才能看出某行空着是「新站还没来得及填」还是「老站漏了」。
  */
-const launchDates = new Map();
-let autoName = '';
-try {
+function loadLaunchDates() {
+  const m = new Map();
   const auto = resolveLedgerTable({ month: MONTH, cwd: REPO });
-  autoName = auto.name;
   for (const r of readTable(auto.id)) {
     const site = dirOfRow(r['站点']);
     const d = (r['上线日'] || '').trim();
-    if (site && d) launchDates.set(site, d);
+    if (site && d) m.set(site, d);
   }
-  log(`自动化表：${auto.name}（上线日 ${launchDates.size} 条）`);
+  log(`自动化表：${auto.name}（上线日 ${m.size} 条）`);
+  return m;
+}
+
+let launchDates = new Map();
+let autoName = '';
+try {
+  autoName = resolveLedgerTable({ month: MONTH, cwd: REPO }).name;
+  launchDates = loadLaunchDates();
 } catch (err) {
   warn(`⚠️ 读不到自动化表，本次跳过「上线日」同步：${err.message.split('\n')[0]}`);
+}
+
+/*
+ * 月中新建的站没有自动化表的行 → 「上线日」没有来源可抄，而日志只会显示
+ * 「上线日待同步：0 行」，看不出是「已经同步了」还是「根本没得同步」。
+ * 2026-11-07 事故：airframeultra / laceysflashgames / silica / voidbreaker /
+ * lightyearfrontier 五个站人工表「上线日」全空，就是这个原因 —— 自动化表的行只在
+ * 月初 roll 时从上月表复制，月中新建的站没人建行。
+ * 补行交给 feishu-report --sites（它按该站 git 首个 commit 日建行），补完重读一次。
+ */
+const manualSites = [...new Set(rows.map((r) => dirOfRow(r['站点'])).filter(Boolean))];
+const missingAuto = manualSites.filter((s) => !launchDates.has(s));
+if (missingAuto.length && autoName) {
+  if (!APPLY) {
+    warn(`⚠️ 自动化表缺 ${missingAuto.length} 个站的行，上线日无从同步：${missingAuto.join(', ')}`);
+    warn('   --apply 时会先跑 feishu-report.mjs --sites --apply 自动补行');
+  } else {
+    log(`\n▶ 自动化表缺 ${missingAuto.length} 个站的行，先补行：${missingAuto.join(', ')}`);
+    const r = spawnSync(
+      'node',
+      [path.join(REPO, 'scripts', 'feishu-report.mjs'), '--sites', '--apply'],
+      { cwd: REPO, stdio: 'inherit' },
+    );
+    if (r.status === 0) {
+      launchDates = loadLaunchDates();
+      const still = missingAuto.filter((s) => !launchDates.has(s));
+      if (still.length) warn(`⚠️ 补行后仍缺 ${still.length} 个：${still.join(', ')}`);
+    } else {
+      warn(`⚠️ 补行失败（feishu-report exit ${r.status}），本轮「上线日」同步会跳过这些站`);
+    }
+  }
 }
 
 /* ─── 2. 逐行算出「哪些站需要改什么」 ─────────────────────────────── */
