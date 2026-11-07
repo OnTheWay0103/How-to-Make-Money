@@ -5,9 +5,9 @@ import JsonLd from '@/components/JsonLd';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'All Guides',
+  title: 'All Guides and Walkthroughs',
   description:
-    'Complete Tape to Tape guide collection — beginner guides, tier lists, boss strategies, mechanics explainers, and FAQ answers.',
+    'Every Tape to Tape 1.0 guide in one place: beginner tips, all 19 squads, the challenge-based unlock system, talents, relics, bosses and achievements.',
 };
 
 export default function GuidesPage() {

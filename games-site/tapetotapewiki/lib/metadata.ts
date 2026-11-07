@@ -15,7 +15,7 @@ export const defaultMetadata: Metadata = {
   metadataBase: new URL(SITE_CONFIG.url),
 
   title: {
-    default: SITE_CONFIG.name,
+    default: 'Tape to Tape Wiki — 1.0 Guides, Squads and Unlocks',
     template: `%s · ${SITE_CONFIG.name}`,
   },
 

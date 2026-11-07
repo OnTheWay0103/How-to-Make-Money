@@ -3,7 +3,7 @@ import type { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'Tier List — What to Prioritise First',
   description:
-    'Tape to Tape tier list and priority order — an editorial ranking of what to unlock, build, or level first, based on the current build.',
+    'Tape to Tape tier list and priority order — an editorial ranking of which squads, talents, relics and unlocks to chase first, with the reason for every rank.',
 };
 
 // TODO(per site): replace with a ranking you can defend. Rules:
