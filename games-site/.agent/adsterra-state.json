@@ -598,5 +598,15 @@
       "hash": "7418f847a31c",
       "deployedAt": "2026-11-07T01:54:52.391Z"
     }
+  },
+  "tapetotapewiki": {
+    "global": {
+      "hash": "25c869803569",
+      "deployedAt": "2026-11-07T10:24:36.241Z"
+    },
+    "guide": {
+      "hash": "96c7d794fe1d",
+      "deployedAt": "2026-11-07T10:24:36.241Z"
+    }
   }
 }
