@@ -368,4 +368,9 @@ export const SITES: SiteConfig[] = [
     propertyId: '562900491',
     gaId: 'G-3V1S57YXTH',
   },
+  {
+    name: 'Tape to Tape Wiki',
+    propertyId: '563132163',
+    gaId: 'G-DN7ERBL2FF',
+  },
 ];

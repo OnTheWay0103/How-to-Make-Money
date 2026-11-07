@@ -15,6 +15,21 @@
       "noiseRate": 0.4211,
       "anchorRate": 0.5789,
       "newKeywords": 88
+    },
+    {
+      "at": "2026-11-07T03:14:52.745Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 197,
+      "dedup": 152,
+      "valid": 89,
+      "independent": 86,
+      "variants": 3,
+      "noise": 63,
+      "noiseRate": 0.4145,
+      "anchorRate": 0.5855,
+      "newKeywords": 16
     }
   ],
   "keywords": {
@@ -25,7 +40,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "is tape to tape coming to ps5": {
@@ -35,7 +50,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "is tape to tape good reddit": {
@@ -45,17 +60,17 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "tape to tape 1.0 release date": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:后缀:release date"
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "tape to tape abilities": {
@@ -65,7 +80,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "tape to tape achievement guide": {
@@ -75,7 +90,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "tape to tape beginner tips": {
@@ -85,7 +100,7 @@
         "google_suggest:后缀:beginner guide"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "tape to tape best skills": {
@@ -95,7 +110,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "tape to tape best talents": {
@@ -105,7 +120,7 @@
         "google_suggest:后缀:tier list"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "tape to tape bosses": {
@@ -115,7 +130,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "tape to tape boxes": {
@@ -125,7 +140,7 @@
         "google_suggest:后缀:items"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "tape to tape characters": {
@@ -135,7 +150,7 @@
         "google_suggest:后缀:tier list"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "tape to tape cheats": {
@@ -145,7 +160,7 @@
         "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "tape to tape console release date": {
@@ -155,7 +170,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "tape to tape final boss": {
@@ -165,7 +180,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "tape to tape full release date": {
@@ -175,7 +190,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "tape to tape game": {
@@ -195,7 +210,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "tape to tape game engine": {
@@ -205,7 +220,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "tape to tape game key": {
@@ -225,7 +240,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "tape to tape game pass": {
@@ -246,7 +261,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "tape to tape game reddit": {
@@ -257,18 +272,17 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "tape to tape game review": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:品牌+game",
-        "google_suggest:裸词"
+        "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "tape to tape game switch": {
@@ -278,7 +292,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "tape to tape game tips": {
@@ -309,7 +323,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "tape to tape game xbox": {
@@ -319,7 +333,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "tape to tape gamehub": {
@@ -329,7 +343,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "tape to tape gamenative": {
@@ -349,7 +363,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "tape to tape gauze": {
@@ -359,7 +373,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "tape to tape guide": {
@@ -369,7 +383,7 @@
         "google_suggest:后缀:beginner guide"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "tape to tape hockey": {
@@ -379,7 +393,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "tape to tape hockey game": {
@@ -399,7 +413,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "tape to tape hockey steam": {
@@ -419,7 +433,7 @@
         "google_suggest:后缀:unlock"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "tape to tape metacritic": {
@@ -429,7 +443,7 @@
         "google_suggest:后缀:meta"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "tape to tape multiplayer": {
@@ -449,7 +463,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "tape to tape next update": {
@@ -459,7 +473,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "tape to tape playstation store": {
@@ -469,7 +483,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "tape to tape price history": {
@@ -479,7 +493,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "tape to tape ps4 release date": {
@@ -489,7 +503,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "tape to tape ps5": {
@@ -499,7 +513,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "tape to tape ps5 controller": {
@@ -519,8 +533,8 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
-      "variantOf": null
+      "lastSeen": "2026-11-07",
+      "variantOf": "tape to tape price ps5"
     },
     "tape to tape ps5 reddit": {
       "category": "Info/发售平台",
@@ -529,18 +543,17 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "tape to tape ps5 release date": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:后缀:release date",
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "tape to tape reddit": {
@@ -560,17 +573,18 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "tape to tape release date": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:后缀:update"
+        "google_suggest:后缀:update",
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "tape to tape review": {
@@ -580,7 +594,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "tape to tape sale": {
@@ -590,7 +604,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "tape to tape scoring": {
@@ -600,7 +614,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "tape to tape steam": {
@@ -610,7 +624,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "tape to tape steam charts": {
@@ -620,7 +634,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "tape to tape steam code": {
@@ -630,7 +644,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "tape to tape steam deck": {
@@ -640,7 +654,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "tape to tape steam deck settings": {
@@ -650,7 +664,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "tape to tape steam game": {
@@ -660,7 +674,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "tape to tape steam key": {
@@ -670,7 +684,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "tape to tape steam multiplayer": {
@@ -680,7 +694,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "tape to tape steam price history": {
@@ -690,7 +704,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "tape to tape steam remote play": {
@@ -700,7 +714,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "tape to tape steam sale": {
@@ -710,7 +724,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "tape to tape steam.price": {
@@ -720,7 +734,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "tape to tape steamdb": {
@@ -730,7 +744,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "tape to tape switch": {
@@ -740,7 +754,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "tape to tape switch 2": {
@@ -750,7 +764,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "tape to tape switch physical": {
@@ -790,17 +804,18 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "tape to tape tips": {
       "category": "Guide/Beginner",
       "pageType": "2 Beginner",
       "sources": [
-        "google_suggest:后缀:guide"
+        "google_suggest:后缀:guide",
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "tape to tape tips reddit": {
@@ -810,7 +825,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "tape to tape trainer": {
@@ -831,7 +846,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "tape to tape unlock teams": {
@@ -841,7 +856,7 @@
         "google_suggest:后缀:unlock"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "tape to tape unlocks": {
@@ -851,7 +866,7 @@
         "google_suggest:后缀:unlock"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "tape to tape updates": {
@@ -861,7 +876,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "tape to tape walkthrough": {
@@ -871,7 +886,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "tape to tape wikipedia": {
@@ -881,7 +896,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "tape to tape xbox": {
@@ -891,7 +906,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     },
     "tape to tape xbox release date": {
@@ -901,11 +916,171 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-07",
+      "variantOf": null
+    },
+    "tape to tape ai": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-07",
+      "lastSeen": "2026-11-07",
+      "variantOf": null
+    },
+    "tape to tape console": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-07",
+      "lastSeen": "2026-11-07",
+      "variantOf": null
+    },
+    "tape to tape game multiplayer": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-07",
+      "lastSeen": "2026-11-07",
+      "variantOf": null
+    },
+    "tape to tape game price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-07",
+      "lastSeen": "2026-11-07",
+      "variantOf": null
+    },
+    "tape to tape game release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-07",
+      "lastSeen": "2026-11-07",
+      "variantOf": null
+    },
+    "tape to tape gamepass": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-07",
+      "lastSeen": "2026-11-07",
+      "variantOf": null
+    },
+    "tape to tape golden helmet": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-07",
+      "lastSeen": "2026-11-07",
+      "variantOf": null
+    },
+    "tape to tape hockey team": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-07",
+      "lastSeen": "2026-11-07",
+      "variantOf": null
+    },
+    "tape to tape price ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-11-07",
+      "lastSeen": "2026-11-07",
+      "variantOf": null
+    },
+    "tape to tape ps4": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-11-07",
+      "lastSeen": "2026-11-07",
+      "variantOf": null
+    },
+    "tape to tape quests": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-07",
+      "lastSeen": "2026-11-07",
+      "variantOf": null
+    },
+    "tape to tape release date 1.0": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-11-07",
+      "lastSeen": "2026-11-07",
+      "variantOf": "tape to tape 1.0 release date"
+    },
+    "tape to tape release date ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-11-07",
+      "lastSeen": "2026-11-07",
+      "variantOf": "tape to tape ps5 release date"
+    },
+    "tape to tape release date switch": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-11-07",
+      "lastSeen": "2026-11-07",
+      "variantOf": null
+    },
+    "tape to tape stumble": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-07",
+      "lastSeen": "2026-11-07",
+      "variantOf": null
+    },
+    "tape to tape switch 2 release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-11-07",
+      "lastSeen": "2026-11-07",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-10-26T14:23:32.587Z"
+  "updatedAt": "2026-11-07T03:14:52.745Z"
 }
