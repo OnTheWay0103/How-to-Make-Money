@@ -262,6 +262,8 @@ DNS 污染绕过：`dig +short @1.1.1.1` 取真实 IP + `curl --resolve`。
 
 ## 9. 剩余人工项（Agent 不做）
 
+> **2026-11-07 补记：广告位与 GSC 已由用户填好并完成同步，见 §12。** 下表保留当时的判断依据。
+
 | 项 | 谁做 | 入口 | 不做会怎样 |
 |---|---|---|---|
 | 广告位 ×2 代码 | 人工 | 飞书「站点台账(人工)」两列 → 20:00 回填 | 站上无广告，没有收入 |
@@ -299,3 +301,55 @@ GSC 判定依据说明：`check-new-sites` 显示 GSC=有，但那只说明 `pub
 | — | 池内结论、STATS、日志更新；commit + push |
 
 > 具体分钟级时间以本文件与 `.agent/deploy-log.jsonl` 为准；未观测到的阶段不补时间戳。
+
+---
+
+## 12. 补记：广告位与 GSC 回填（2026-11-07 当日追加）
+
+用户填好飞书两列广告位代码与 GSC 属性后，执行回填并同步到线上。
+
+### 12.1 前置核对
+
+```
+node scripts/sync-ledger-manual.mjs --status-only
+  → 需要回填：tapetotapewiki（广告位 global、广告位 guide）
+  → ⚠️ 自动化表缺 tapetotapewiki 行，--apply 时会自动补（feishu-report --sites --apply）
+
+node scripts/gsc-auth.mjs --status
+  → 62 个属性，台账 GSC=是 61 行，对得上 61 行
+  → 即：tapetotapewiki 的 GSC 属性已存在并验证
+```
+
+### 12.2 第一次回填失败（单次鉴权抖动）
+
+```
+node scripts/sync-ledger-manual.mjs --site tapetotapewiki --apply
+  → zones 文件已写入（global / guide 各一条）
+  → vercel deploy 返回 "Not authorized"（exit 1）
+  → 台账自动化状态 = 失败
+```
+
+这是脚本头注释里记录的已知现象（2026-10-27 gonefishingwiki 同类）：单次鉴权抖动，不是凭据失效，也不是额度。**不要手改 state 文件绕过** —— 失败记录会让下一轮不靠 diff 强制重部署。
+
+### 12.3 重试成功
+
+```
+node scripts/sync-ledger-manual.mjs --site tapetotapewiki --apply
+  → 新部署 tapetotapewiki-j9b54ki09-...
+  → 自动化状态：已完成
+  → 已 commit + push（9542d0e）
+```
+
+### 12.4 线上复验
+
+| 检查 | 结果 |
+|---|---|
+| `check-ad-slots.mjs --live` | ✅ tapetotapewiki（61 站通过 61，失败 0） |
+| 首页 / 攻略页 `container-` 计数 | 3（global + guide + 布局位） |
+| `/faq` `/tier-list` `container-` 计数 | 2 |
+| 生产 alias | 指向 `tapetotapewiki-j9b54ki09-…` |
+| `check-new-sites.mjs` | tapetotapewiki：广告位**两位齐**、GSC **有**、SEO 0 → 全部新站无缺口 |
+
+### 12.5 结论
+
+新站 D+0 配置四项（GA4 / 广告位 ×2 / 看板 / GSC）全部到位，只差台账成本三列（需实测值）。
