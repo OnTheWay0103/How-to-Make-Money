@@ -2191,6 +2191,27 @@
         "vercel link creates .env.local; covered by .gitignore"
       ],
       "lessons": "Release-day builds are viable when the publisher/devlog corpus is rich: 10 official devlogs supplied weapons, airframe usage rates, tracks, host settings and price, so all 7 P0 pages cleared the two-source gate without touching the competitor wiki. Keyword demand is thin (28 words, 18% guide-type) so the site is deliberately small; next pages wait for D+30 data."
+    },
+    {
+      "game": "Tape to Tape",
+      "date": "2026-11-07",
+      "genre": "Roguelite arcade hockey (1.0, Excellent Rectangle)",
+      "template": "templates/wiki-base via new-site.mjs",
+      "mode": "new (临时加跑 BUILD-R1)",
+      "guidesAdded": 7,
+      "guides": 7,
+      "deployed": true,
+      "pipeline": "三查（--due 空名单 → 不采词）→ 选 #91（16 分）→ 建站前复采 89 有效词 + SERP 复核 P=0.5 → matrix+sources → new-site.mjs (GA4 563132163 自动建) → 7 篇 ≈9,374 词 → FAQ/Tier List 静态页 → lint/residue/SEO 本地 0 ERROR → deploy-wiki-site.sh → 11 路由 200、sitemap 15、H1=1 → seo-check --live 两轮修复后 ERROR 0",
+      "qa": "主 Agent 自查 + seo-check --live exit 0；未派独立 QA Agent（临时加跑单线执行）",
+      "issues": [
+        "首次部署绕过了 deploy-wiki-site.sh（直接 vercel --prod），没写 .agent/deploy-log.jsonl，check-new-sites 漏站；已用标准脚本重部署补记",
+        "模板层攻略页 title 叠加 \"· {site}\"，frontmatter 40–60 字被推到 76–80；本站改 absolute 修掉，templates/wiki-base 未动（影响 61 站，需单独一轮）",
+        "自写计词比 seo-check.mjs 宽约 3%，talents-tier-list 自测 1,207 / 脚本 1,171；以脚本为准补内容",
+        "旧评分报告写发行商 Null Games（SteamDB），官方 Steam 为 Excellent Rectangle；按官方覆盖并在 sources 记录冲突",
+        "Adsterra zones 为空，待人工填飞书两列；GSC 属性尚未创建",
+        "台账成本三列（建站成本/人工小时/预估回本PV）留空，理由是无可信实测值，不编造"
+      ],
+      "lessons": "买断制、无兑换码的游戏必须显式在矩阵里写「不建 codes 页」，否则品类惯性会补出空页。第三方站点大面积 403/空壳/盗版时，官方 Steam 文档（商店页 + 1.0 公告 + patch notes + 预告片）足以支撑 7 个页面的双源要求，社区源只用于补充机制细节并逐条标 [Community]。"
     }
   ],
   "knownIssues": [

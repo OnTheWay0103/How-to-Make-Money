@@ -1,6 +1,6 @@
 # 游戏攻略站 — 站点统计
 
-> 最后更新：2026-10-28 | 50 站 · 1132 篇攻略（10/28 新建 2 站：blinddescentwiki 8 页 11,305 词、probablystolenwiki 6 篇 8,824 词；扩词轮 +4：Nivalis Nights / Sephiria / Waterpark Simulator / Shift At Midnight 各 1 篇；当天新候选分诊 13 个、R4 采词 2 个、R5 采词 10 个）
+> 最后更新：2026-11-07 | 61 站 · 1234 篇攻略（11/07 临时加跑 BUILD-R1 新建 tapetotapewiki 7 篇 9,050 词；表格由 `scripts/update-stats.mjs` 重算）
 
 ---
 
@@ -69,6 +69,7 @@
 | 58 | 🆕 airframeultrawiki | ❓ | 7 | airframeultrawiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 | 59 | 🆕 lightyearfrontierwiki | ❓ | 6 | lightyearfrontierwiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 | 60 | 🆕 voidbreakerwiki | ❓ | 6 | voidbreakerwiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
+| 61 | 🆕 tapetotapewiki | ❓ | 7 | tapetotapewiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 <!-- AUTO-END:overview-table -->
 
 ---
@@ -158,11 +159,11 @@
 <!-- AUTO-START:summary -->
 | 指标 | 数值 |
 |------|:--:|
-| **总站点数** | 60 |
-| **总攻略数** | 1227 |
-| **Vercel 部署** | 60/60 ✅ |
-| **GA4 已配置** | 60/60 |
-| **GSC 文件部署** | 60/60 ✅（账户级令牌，所有站共用同一文件） |
+| **总站点数** | 61 |
+| **总攻略数** | 1234 |
+| **Vercel 部署** | 61/61 ✅ |
+| **GA4 已配置** | 61/61 |
+| **GSC 文件部署** | 61/61 ✅（账户级令牌，所有站共用同一文件） |
 <!-- AUTO-END:summary -->
 
 | **Dashboard 注册** | 39/41（anomalypresidentwiki 本次已加入，PENDING；⚠️ doloctownwiki/sovereigntowerwiki 未注册 dashboard——预存在缺口，待主 Agent 补）；PENDING 待 GA4 Property 后补 propertyId：bombananawiki/crimsonmoonwiki/welcomeelderfieldwiki/fallentearwiki/anomalypresidentwiki |
