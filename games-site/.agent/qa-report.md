@@ -3553,3 +3553,7 @@ QA「有条件 PASS」的 8 项 🟡 与 4 项 🟢 已全部处理，commit `6d
 - **🟡 内容层 WARN（建站 Agent）**：lightyearfrontierwiki `app/tier-list/page.tsx` 的 `PRIORITY_TIERS=[]`，线上渲染「The ranking is being built.」且被 sitemap 收录，属空页；非编造，不阻断。
 - **主 Agent 待决策（台账）**：beastreincarnationwiki 今日满足止损条件 A（PV30=44 < 50、上线 94 天 ≥ 90、环比 −73% < +30%、营收 $0）→ 建议复核后置 `不再维护`。条件 B 无站触发（最长广告天数仅 14 天）。
 - **未跑项**：全站 GSC 逐站对账（`gsc-auth.mjs --status`）不在本轮范围，标不可判定。
+
+## 新增关键词机会（2026-11-09）
+
+本轮侦察新增 **25 个候选（#343–#367）**，分析员 25/25 过硬门槛（都有可拆的机制/成长/经营/战斗/撤离/卡组系统，无纯叙事或纯 PvP），其中 **18 个当前可玩**（11 EA + 7 个 1.0）、7 个未解锁。但 **25 个全部没有合格词库报告**，按需求门禁一律转 `需采集`，四维分保持 `—`，本轮 **0 个进评分、0 个可建**；复采日期集中在 **2026-11-12 ～ 2026-11-17**（`check-stale-actions.mjs` exit 0）。候选级最值得先采的三个：① **#344 Draemony**（暗黑 ARPG，8 职业 / 6 人联机，EA 11-06；与旧 #57 同作，`keyword-results/Draemony.md` 是发售前 0 词报告，必须按 EA 后重采）；② **#343 Direlands: Extraction**（撤离刷宝 ARPG，EA 11-06，$14.99，0 条评测）；③ **#345 Cursed Profit + #346 ROMUL**（合作恐怖撤离，$8.99 档，适合小成本铺量）。限制要说清：16 个 0 条评测、9 个有评测但 Steam 不给好评率，**需求全部不可判定**（Suggest 收录滞后），7 个价格未公布，愿望单 Steam 不公开；#367 Veltarum 页显 11-08 已过但 `coming_soon=true`，复采时须复核是否延迟发售。撞名风险：#348 The City / #359 Warlords / #363 Vena / #344 Draemony 采词时先看锚定率。详见 `keyword-results/selection-2026-11-09.md`。
