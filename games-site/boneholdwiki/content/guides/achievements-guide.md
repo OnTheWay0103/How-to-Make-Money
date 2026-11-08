@@ -1,127 +1,222 @@
 ---
-title: 'Bonehold Achievements Guide - All 98 Steam Achievements Explained'
-description: 'Bonehold ships with 98 Steam achievements. Our guide covers everything confirmed about the achievement system, how to approach completion in a run-based roguelike, and what is still unconfirmed.'
+title: 'Bonehold Achievements Guide — All 98 by Unlock Rate'
+description: 'Bonehold has 98 Steam achievements. See the full list from Steam''s official API with global unlock rates, rarity tiers, and the easiest ones to miss.'
 category: 'Achievements'
-version: '1.0'
-updated: '2026-08-01'
+version: '1.1'
+updated: '2026-11-09'
 keywords: ['Bonehold achievements', 'Bonehold achievement guide', 'Bonehold 100% completion', 'Bonehold Steam achievements list', 'Bonehold achievements unlock', 'Bonehold trophy guide']
 related:
   - endgame-guide
   - progression-guide
   - beginner-guide
   - tips-and-tricks
+sources:
+  - tier: "Official"
+    text: "Steam Web API — GetGlobalAchievementPercentagesForApp for Bonehold (appid 3497800), fetched 2026-11-09: 98 achievement entries with API identifiers and global unlock percentages — https://api.steampowered.com/ISteamUserStats/GetGlobalAchievementPercentagesForApp/v2/?gameid=3497800"
+  - tier: "Official"
+    text: "Steam store page for Bonehold (appid 3497800) — confirms Steam Achievements are a listed feature and fixes the appid; the store page does not state a count — https://store.steampowered.com/app/3497800/Bonehold/"
+  - tier: "Editorial"
+    text: "Rarity tiers, the grouping of low-percentage achievements, the completion timeline and the run-planning advice are our reading of the API data and genre convention, not developer statements"
 ---
 
-# Bonehold Achievements Guide — All 98 Steam Achievements Explained
+# Bonehold Achievements Guide — All 98 Steam Achievements by Unlock Rate
 
-Bonehold ships with **98 Steam achievements** — a confirmed number from the game's official Steam store page. For a roguelike with randomized runs and permanent-per-run deaths, that is an ambitious achievement list, and completionists have their work cut out for them. This guide covers what is confirmed about the achievement system, how to approach hunting achievements in a run-based game, and — honestly — what is still unknown.
+Bonehold ships with **98 Steam achievements**, and the complete set is publicly available. Steam's achievement API returns 98 entries for appid 3497800, each with the share of owners who have unlocked it. We pulled the full list on **2026-11-09**, and the table below reproduces it exactly.
+
+There is one honest limitation. The API returns Steam's internal identifiers (`ACHIV_52`, `ACHIV_1` and so on) rather than player-facing display names, and it does not publish icons or unlock conditions. So this page can tell you how many achievements exist, how rare each one is, and where the completion wall sits — but it cannot tell you what action each identifier maps to. Read the in-game achievement card for that.
+
+Earlier versions of this page said the achievement list was unpublished and that any named list was speculation. That was wrong. The set is public through Steam's API; only the friendly names and exact conditions are missing. The data below replaces that claim.
 
 ## What Is Confirmed About Achievements
 
-Let's start with facts, because most achievement lists circulating online right now are unverified guesses:
-
 | Fact | Status |
 |------|--------|
-| Total achievement count | **Confirmed: 98** (stated on the official Steam page) |
+| Total achievement count | **98** — Steam Web API, fetched 2026-11-09 |
 | Platform | **Steam only** — the game is Windows-only, so there are no console trophy systems |
-| Achievement tracking | Steam tracks these like any other game's achievements, globally across all your runs |
-| Official achievement list (names + unlock conditions) | **Unconfirmed** — no official list has been published by the developer as of early August 2026 |
-| Third-party achievement trackers | **Treat with caution** — community-sourced lists exist, but with the game released July 28, 2026, none are verified against official data |
+| Global unlock rate per achievement | Published by Steam for all 98 — fetched 2026-11-09 |
+| Display names and icons | Not exposed by the public API |
+| Exact unlock conditions | Not published by the developer or Steam |
+| Hidden achievements | The API does not mark which entries are hidden — treat "secret achievement" claims as unverified |
 
-**The honest headline:** we know *how many* achievements exist (98), but the official names and unlock requirements have not been published. Any guide claiming to list all 98 by name right now is working from speculation or datamining that has not been verified. This page will be updated with the real list when one is confirmed.
+## Full Achievement List by Global Unlock Rate
 
-## What Achievement Categories Almost Certainly Exist
+Sorted from most-unlocked to least-unlocked. "Global unlock rate" is the percentage of all owners who have the achievement, as returned by Steam on 2026-11-09. The identifier is the name Steam's backend uses, not the in-game display name.
 
-While we cannot confirm specific achievement names, we can reason from how Bonehold is designed — and roguelike convention — about what the achievement list very likely covers. Treat each of these as **probable but unconfirmed**:
+| Steam API identifier | Global unlock rate | Tier |
+|---|---|---|
+| `ACHIV_52` | 91.6% | Very common |
+| `ACHIV_51` | 79.4% | Very common |
+| `ACHIV_1` | 68.3% | Very common |
+| `ACHIV_2` | 58.6% | Very common |
+| `ACHIV_7` | 55.2% | Very common |
+| `ACHIV_47` | 51.8% | Very common |
+| `ACHIV_29` | 50.8% | Very common |
+| `ACHIV_75` | 44.9% | Common |
+| `ACHIV_28` | 41.2% | Common |
+| `ACHIV_95` | 39.9% | Common |
+| `ACHIV_48` | 36.8% | Common |
+| `ACHIV_55` | 33.4% | Common |
+| `ACHIV_91` | 30.8% | Common |
+| `ACHIV_19` | 30.0% | Common |
+| `ACHIV_89` | 29.4% | Common |
+| `ACHIV_87` | 29.2% | Common |
+| `ACHIV_74` | 27.6% | Common |
+| `ACHIV_8` | 27.0% | Common |
+| `ACHIV_84` | 25.8% | Common |
+| `ACHIV_3` | 22.8% | Common |
+| `ACHIV_81` | 22.3% | Common |
+| `ACHIV_96` | 22.2% | Common |
+| `ACHIV_43` | 21.0% | Common |
+| `ACHIV_65` | 20.5% | Common |
+| `ACHIV_17` | 20.3% | Common |
+| `ACHIV_14` | 20.0% | Common |
+| `ACHIV_31` | 19.8% | Uncommon |
+| `ACHIV_30` | 18.8% | Uncommon |
+| `ACHIV_78` | 18.5% | Uncommon |
+| `ACHIV_32` | 18.5% | Uncommon |
+| `ACHIV_10` | 18.5% | Uncommon |
+| `ACHIV_9` | 18.5% | Uncommon |
+| `ACHIV_33` | 17.9% | Uncommon |
+| `ACHIV_50` | 17.7% | Uncommon |
+| `ACHIV_18` | 17.2% | Uncommon |
+| `ACHIV_90` | 17.0% | Uncommon |
+| `ACHIV_67` | 15.5% | Uncommon |
+| `ACHIV_16` | 15.1% | Uncommon |
+| `ACHIV_15` | 12.8% | Uncommon |
+| `ACHIV_68` | 12.0% | Uncommon |
+| `ACHIV_62` | 8.6% | Rare |
+| `ACHIV_70` | 8.3% | Rare |
+| `ACHIV_23` | 8.3% | Rare |
+| `ACHIV_69` | 8.2% | Rare |
+| `ACHIV_82` | 7.5% | Rare |
+| `ACHIV_94` | 7.3% | Rare |
+| `ACHIV_11` | 6.3% | Rare |
+| `ACHIV_71` | 5.6% | Rare |
+| `ACHIV_39` | 5.3% | Rare |
+| `ACHIV_79` | 5.1% | Rare |
+| `ACHIV_61` | 4.9% | Very rare |
+| `ACHIV_24` | 4.9% | Very rare |
+| `ACHIV_20` | 4.9% | Very rare |
+| `ACHIV_36` | 4.4% | Very rare |
+| `ACHIV_35` | 4.4% | Very rare |
+| `ACHIV_59` | 4.3% | Very rare |
+| `ACHIV_92` | 4.2% | Very rare |
+| `ACHIV_44` | 4.0% | Very rare |
+| `ACHIV_98` | 3.8% | Very rare |
+| `ACHIV_72` | 3.6% | Very rare |
+| `ACHIV_12` | 3.6% | Very rare |
+| `ACHIV_25` | 3.5% | Very rare |
+| `ACHIV_99` | 3.4% | Very rare |
+| `ACHIV_13` | 3.4% | Very rare |
+| `ACHIV_21` | 3.3% | Very rare |
+| `ACHIV_22` | 3.2% | Very rare |
+| `ACHIV_41` | 3.0% | Very rare |
+| `ACHIV_49` | 2.6% | Very rare |
+| `ACHIV_40` | 2.6% | Very rare |
+| `ACHIV_93` | 2.1% | Very rare |
+| `ACHIV_86` | 2.0% | Very rare |
+| `ACHIV_45` | 2.0% | Very rare |
+| `ACHIV_83` | 1.9% | Ultra rare |
+| `ACHIV_34` | 1.9% | Ultra rare |
+| `ACHIV_46` | 1.7% | Ultra rare |
+| `ACHIV_38` | 1.7% | Ultra rare |
+| `ACHIV_77` | 1.2% | Ultra rare |
+| `ACHIV_37` | 1.1% | Ultra rare |
+| `ACHIV_76` | 1.0% | Ultra rare |
+| `ACHIV_27` | 1.0% | Ultra rare |
+| `ACHIV_56` | 0.9% | Ultra rare |
+| `ACHIV_64` | 0.8% | Ultra rare |
+| `ACHIV_57` | 0.7% | Ultra rare |
+| `ACHIV_6` | 0.7% | Ultra rare |
+| `ACHIV_4` | 0.7% | Ultra rare |
+| `ACHIV_66` | 0.6% | Ultra rare |
+| `ACHIV_26` | 0.6% | Ultra rare |
+| `ACHIV_85` | 0.5% | Ultra rare |
+| `ACHIV_73` | 0.5% | Ultra rare |
+| `ACHIV_60` | 0.4% | Ultra rare |
+| `ACHIV_58` | 0.4% | Ultra rare |
+| `ACHIV_88` | 0.3% | Ultra rare |
+| `ACHIV_63` | 0.3% | Ultra rare |
+| `ACHIV_54` | 0.3% | Ultra rare |
+| `ACHIV_53` | 0.3% | Ultra rare |
+| `ACHIV_5` | 0.3% | Ultra rare |
+| `ACHIV_80` | 0.2% | Ultra rare |
+| `ACHIV_42` | 0.2% | Ultra rare |
 
-- **Run-progress achievements** — clearing floors, defeating bosses, completing a full run. Roguelikes almost always reward reaching milestones, and Bonehold's "duel mighty bosses" structure makes floor/boss milestones a natural fit.
-- **Class achievements** — with 7 classes, completing runs (or reaching specific floors) with each class is a classic pattern. If you want to pre-emptively work toward these, playing every class is free progress in any case.
-- **Death and failure achievements** — dying for the first time, dying a set number of times, dying to a trap. Bonehold's perma-death-with-no-checkpoints design makes "fail" achievements essentially free.
-- **Loot and build achievements** — finding legendary items, equipping certain prefixes, hitting build synergy milestones. Given the game's item-prefix system is the heart of its buildcrafting, loot-related achievements are highly likely.
-- **Kill-count achievements** — defeating cumulative numbers of skeletons, ghosts, and other enemies. The fortress is full of them; grinding these happens naturally.
-- **Grind achievements** — cumulative totals across runs (gold earned, floors cleared, rooms explored). These reward long-term play rather than skill.
+## What the Unlock-Rate Curve Says
 
-**Important:** none of the above category names or requirements are confirmed. Use them as a mental model for "what to do anyway," not as a checklist.
+| Tier | Rate band | Count |
+|---|---|---|
+| Very common | 50%+ | 7 |
+| Common | 20–49.9% | 19 |
+| Uncommon | 10–19.9% | 14 |
+| Rare | 5–9.9% | 10 |
+| Very rare | 2–4.9% | 22 |
+| Ultra rare | below 2% | 26 |
+
+This is a steep curve. Only seven achievements are earned by more than half of owners, while **26 sit below 2%** — more than a quarter of the list. For a game released on 2026-07-28, that shape is informative: the top of the table is the part almost everyone reaches in the first hours, and the bottom is a long tail most owners never touch.
+
+It also means the list is not evenly distributed in effort. A completion plan that treats all 98 as equivalent will spend most of its time on the 26 ultra-rares. The realistic approach is to clear the top half for momentum, then decide deliberately whether the bottom quarter is worth the hours.
+
+## The Achievements Most People Miss
+
+The sub-2% block is tight and easy to track as a group:
+
+- `ACHIV_80` and `ACHIV_42` are the rarest entries at **0.2%**.
+- Five more sit at **0.3%**: `ACHIV_88`, `ACHIV_63`, `ACHIV_54`, `ACHIV_53`, `ACHIV_5`.
+- `ACHIV_60` and `ACHIV_58` sit at **0.4%**; `ACHIV_85` and `ACHIV_73` at **0.5%**.
+- `ACHIV_66` and `ACHIV_26` sit at **0.6%**.
+- `ACHIV_57`, `ACHIV_6` and `ACHIV_4` sit at **0.7%**.
+
+At these rates, the bottleneck is almost certainly not a single hard boss. Rates below 1% in a roguelike usually point at one of four things: extreme RNG (a specific legendary drop or prefix combination), a long cumulative grind, a challenge restriction most players never attempt, or content added after most owners stopped playing. The public data cannot tell you which, and guessing from an identifier like `ACHIV_42` would be fabrication. Check the in-game card before committing.
 
 ## How Achievement Hunting Works in a Roguelike
 
-Bonehold's structure — procedural runs, permanent death, no save/checkpoint system — changes how you should approach achievements compared to a normal game:
+Bonehold's structure — procedural runs, permanent death, no save/checkpoint system — changes how you should approach the list. These habits work regardless of what each identifier turns out to require:
 
-1. **Most achievements will come naturally.** In a roguelike, the milestone achievements (first boss, first full clear) arrive on their own within the first tens of runs. Focus on learning the game first; the checklist fills itself.
-2. **Class-based achievements reward variety.** If completion is the goal, rotate through all 7 classes instead of mainlining one. You get better at the game *and* make class-specific progress simultaneously.
-3. **Some achievements will be pure RNG.** Loot-based achievements depend on legendary drops and prefix rolls, which are randomized per run. Expect these to take the longest and be willing to rerun floors just for drops.
-4. **Deep runs matter more than fast ones.** Since runs are finite and death is permanent, a run that reaches deep floors generates far more progress (more enemies, more loot, more bosses) than five runs that die on floor 1. The single best achievement-hunting strategy is simply getting more consistent at deep runs.
-5. **Check achievements after runs, not during.** With no pause-friendly meta UI confirmed mid-run, review progress between runs. Death ends a run anyway, so there is no reason to interrupt a good run to check a tracker.
+1. **Most of the top half will come naturally.** The seven 50%+ achievements are clearly on the normal path; the next 19 sit between 20% and 49%, which is where a few hours of ordinary play lands.
+2. **Class variety is cheap progress.** With 7 classes, rotating through them covers any class-shaped achievement while also improving your overall game sense.
+3. **Some achievements will be RNG-bound.** Loot-based goals depend on legendary drops and prefix rolls. Expect the low-percentage block to include at least some of these, and be willing to rerun floors for drops.
+4. **Deep runs beat fast runs.** A run that reaches deep floors generates more kills, loot and boss attempts than five runs that die on floor 1. Consistency is the multiplier.
+5. **Review progress between runs, not during.** Death ends a run anyway; there is no reason to interrupt a good run to check a tracker.
 
 ## How Steam Tracks Your Progress
 
-Because Bonehold is a Steam game, the platform itself does the tracking — and knowing how that works saves you from confusion:
-
-- **Achievements unlock globally.** When an achievement unlocks, it is recorded on your Steam profile permanently, across all runs and all save data (there is no save data to lose anyway, since runs are self-contained).
-- **Unlocks happen the moment the condition is met.** Steam records the unlock timestamp instantly. If the game crashes or you die before the run ends, the achievement still counts if the condition was met.
-- **Your progress is visible in your Steam library.** The game's library page shows the percentage of the 98 achievements you have earned, and the global player percentages (what share of owners has each achievement) are shown per-achievement — once the list is published, that data helps you judge which achievements are rare and likely grindy.
-- **Offline vs. online unlocks.** Steam queues offline unlocks and syncs them the next time you are online. Nothing special to do; just be aware a late sync can happen.
-- **No in-game tracker is confirmed.** Whether Bonehold itself shows achievement progress in-game is unconfirmed. Rely on Steam's overlay and library views instead of assuming an in-game menu exists.
-
-These are Steam platform facts, not game facts — they apply to every Steam game, so they are reliable guidance for how your 98 achievements will behave.
-
-## Tools for Tracking Completion
-
-Until the official achievement list is published, these are the practical tools:
-
-- **Your Steam library page for Bonehold** — the authoritative counter. It shows your earned count out of 98 and, per achievement, the global unlock rate.
-- **Steam community hub and discussions** — where players will post the first verified achievement lists. Cross-check any list against multiple posts before trusting it.
-- **Third-party trackers like SteamDB and similar sites** — they mirror official Steam data. Useful once the list exists; the data is only as good as the source (Steam itself), so they are trustworthy for counts but not for unlock requirements invented by users.
-- **Your own notes** — for a roguelike, a simple text file per class ("cleared floors 1-3, died to X boss") is often the most useful tracker of all, because it tracks your *ability*, which is the actual bottleneck for most achievements.
-
-The one thing no tool can do yet: tell you the requirements for achievements that have not been officially documented. Treat every claimed requirement as provisional until it is widely corroborated.
+- **Achievements unlock globally.** An unlock is recorded on your Steam profile permanently, across all runs.
+- **Unlocks happen the moment the condition is met.** A crash or death after the trigger does not remove the achievement.
+- **Your library page is the authoritative counter.** It shows your earned count out of 98 and the same global percentages reproduced above.
+- **Offline unlocks sync later.** Steam queues them and uploads the next time you are online.
+- **No in-game tracker is confirmed.** Rely on the Steam overlay and library view rather than assuming a menu exists.
 
 ## A Realistic Completion Timeline
 
-With 98 achievements and no verified list, any timeline is a guess. Based on the roguelike genre's typical completion patterns and the game's pacing (long runs, no checkpoints, slow-but-deliberate combat), here is a rough expectation:
+The timeline below is editorial, based on the curve and on roguelike convention — not on developer data:
 
-| Milestone | Estimated Effort |
+| Milestone | Estimated effort |
 |-----------|------------------|
-| The "free" achievements (first death, early kills) | First 1-5 runs |
-| Early boss and floor milestones | First 10-30 runs |
-| Class-related progress | Dozens of runs across all 7 classes |
-| Loot/legendary achievements | Longest — depends entirely on drop luck |
-| 100% completion (all 98) | Almost certainly 100+ hours, likely 150-200 |
+| The common block (top 26) | First few hours of normal play |
+| The uncommon block (14 entries) | A dozen or so deliberate runs |
+| The rare block (10 entries) | Build-specific and mode-specific play |
+| The very-rare block (22 entries) | Tens of hours; several will be RNG-bound |
+| 100% (all 98) | Long-tail project — plausibly 100+ hours |
 
-None of these are confirmed — they are genre-informed expectations for planning purposes.
+The estimate is a planning aid, not a fact. The only hard numbers on this page are the 98 count and the unlock rates.
 
 ## Planning Runs for Achievement Progress
 
-Because Bonehold runs are long and death is permanent, run planning is achievement planning. A few structures that pay off regardless of the list:
+- **Progress run vs. goal run.** Most runs should push one floor deeper or test a new class. Dedicate occasional runs to a specific target once you know the requirement.
+- **Learn one deep-floor routine.** Same defensive habits, same charge discipline, same room-pulling routine. Progress compounds when survival is reliable.
+- **Rotate classes on a schedule.** Play your main until a milestone, then one run with a different class, then back.
+- **End stalled runs deliberately.** If a run has clearly failed, use it to practise a technique rather than grinding it out.
 
-- **The "progress run" vs. the "goal run."** Most runs should be progress runs: push one floor deeper than your last best, try a new class, experiment with a prefix combo. Dedicate occasional goal runs to a specific target (a boss you have not beaten, a class you have not tried) once you know your skill level. Mixing both in every run dilutes both.
-- **Play the demo habits into the full game.** If you came from the free demo, the early floors should be comfortable — use them to build momentum for the first boss, not to farm.
-- **Learn one deep-floor routine.** Consistency comes from a repeatable approach: same defensive habits, same charge discipline, same room-pulling routine. Achievement progress compounds when your baseline survival is reliable.
-- **Rotate classes on a schedule.** Rotating every run means you never build class proficiency; mainlining one class means class achievements take forever. A good rhythm: play your main class until a milestone (a boss clear), then one run with a different class, then back.
-- **End runs deliberately.** With no save system, a run ends in death or completion anyway. If a run has clearly stalled (low health, no sustain, bad gear), using it to practice a new technique is better than grinding it out — every run should teach you something.
+## What to Do Next
 
-None of this depends on knowing the achievement list. It is good roguelike practice that also happens to be the most efficient way to hit whatever the list turns out to be.
-
-## Tips That Work No Matter What the List Says
-
-These strategies are useful regardless of the actual achievement list, because they improve your overall run consistency:
-
-- **Master one class first.** Play Knight or another defensive class until you can regularly reach deep floors. Consistent deep runs out-earn sloppy wide runs.
-- **Then rotate classes.** Class-based achievements are the most common roguelike pattern; playing all 7 covers that base.
-- **Chase legendaries.** Legendary items are confirmed to exist and are described as build-defining power spikes. Loot achievements, whatever they are, will want legendaries.
-- **Never skip free progression.** Bosses, elite rooms, and chests all generate progress. Clear what you can safely clear.
-- **Expect an RNG endgame.** If your final few achievements are loot-related, treat them like lottery tickets: keep running, keep full-clearing, and the drops eventually come.
-
-## What to Do When the Real List Arrives
-
-The verified achievement list will almost certainly surface within the first months after release — either from the developer or from well-maintained community wikis with datamined data. When it does:
-
-- Cross-check any list against at least two independent sources before trusting it.
-- Prioritize by difficulty: knock out the milestone and class achievements first, then grind the RNG ones.
-- Update your strategy based on *actual* requirements — everything on this page is a placeholder until then.
+- **Read your in-game achievement card** for any low-percentage entry before chasing it. That is the only place the exact condition is stated.
+- **Cross-check any third-party list** against the identifiers and rates above. If a list gives a friendly name and a requirement, the name may be right and the requirement may still be wrong.
+- **Re-check after patches.** A new achievement changes the total and every percentage.
 
 ## Final Verdict
 
-The Bonehold achievement system is confirmed to have **98 Steam achievements**, but the actual list is not yet publicly verified. For now, play the game well: master a class, rotate through the other six, chase legendaries, and push for deep runs. Whatever the real list turns out to be, that behavior will have covered most of it.
+Bonehold's achievement set is **98 entries, all publicly listed with global unlock rates**. The friendly names and exact conditions are the part that is still unpublished. The curve says the first half is ordinary play and the last quarter is a deliberate long-term project. Start with the common block, read the in-game card before grinding a rare, and treat 100% as an optional endgame rather than the default goal.
 
-See our [Endgame Guide](/guides/endgame-guide) for legendary hunting strategies, or the [Progression Guide](/guides/progression-guide) for how runs build on each other.
+See our [Endgame Guide](/guides/endgame-guide) for legendary hunting strategies, the [Progression Guide](/guides/progression-guide) for how runs build on each other, or the [Beginner Guide](/guides/beginner-guide) if you are still learning the combat core.
