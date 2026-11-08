@@ -194,6 +194,10 @@ node scripts/seo-check.mjs --site {site} --live --json
   2026-10-29 决定暂不处理**，不要当成缺陷往上报。
 - 结构层 ERROR（缺文件 / robots / noindex / `<h1>` 渲染 / sitemap 漏页 / 软 404 / 页面非 200）
   交 Coordinator；内容层（frontmatter、图片 alt）交建站 Agent。
+- **`S-PLACEHOLDER` 是阻断项（2026-11-09 起）**：`seo-check.mjs` 会抓 `app/tier-list/page.tsx`
+  的 `PRIORITY_TIERS = []` 与 “The ranking is being built.” 占位文案。命中即 FAIL，退回建站把
+  3–5 层排序 + Sources 补齐（或按内容规范换页型）；MUST NOT 允许「先上线再填」。
+  依据：lightyearfrontierwiki / sulfurwiki 的空 `/tier-list` 带进 sitemap 并在线 3 天。
 - MUST NOT 为了让检查变绿而删页面、下线路由、加 `noindex`、把正文挪进 JS。
 
 ### 3.4 配置检查
