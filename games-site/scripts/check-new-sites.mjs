@@ -20,6 +20,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
+import { fetchTraffic } from './lib/dashboard-traffic.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const argv = process.argv.slice(2);
@@ -74,6 +75,23 @@ const targets = ONLY
       const d = daysSince(firstDeploy.get(s));
       return d !== null && d <= DAYS;
     });
+
+/* ───────────── 线上看板：本地注册 ≠ 生产已部署 ─────────────
+ * 2026-11-09 事故：voidbreaker / lightyearfrontier / tapetotape 三站的
+ * GA4 ID 早已写进 dashboard/lib/sites.ts 并推到 main，但 Vercel 的 GitHub
+ * webhook 从 2026-11-06 08:28 起就没再触发过部署，线上 /api/traffic 只有 59 站。
+ * 本脚本原来只读本地 sites.ts，于是连续三天报「看板 有」的假绿。
+ * 现在多查一次线上流量接口：本地注册了但线上没有 → 缺口，必须重新部署 dashboard。
+ */
+let liveGa = null;
+if (!NO_LIVE) {
+  try {
+    const t = fetchTraffic();
+    liveGa = new Set((t.sites || []).map((s) => s.site.gaId));
+  } catch (e) {
+    console.error(`⚠️ 线上看板不可判定（/api/traffic 取不到）：${e.message}`);
+  }
+}
 
 /* ───────────── 网络：本机 DNS 对 vercel.app 有污染 ───────────── */
 
@@ -148,6 +166,7 @@ function inspect(site) {
     GA4: gaId || '缺',
     广告位: hasGlobal && hasGuide ? '两位齐' : hasGlobal || hasGuide ? '只有一位' : '缺',
     看板注册: inDashboard ? '已注册' : '未注册',
+    看板线上: liveGa ? (gaId && liveGa.has(gaId) ? '已上线' : '未生效') : '不可判定',
     GSC文件: gscFile ? '有' : '缺',
     SEO_ERROR: seoErrors,
   };
@@ -173,6 +192,7 @@ const gapsOf = (r) => {
   if (r.GA4 === '缺') g.push('缺 GA4 → 看板统计不到 PV，跑 ga4-create-property.mjs 补建');
   if (r.广告位 === '缺' || r.广告位 === '只有一位') g.push(`广告位${r.广告位} → 没有收入`);
   if (r.看板注册 === '未注册') g.push('未注册 dashboard → 看板看不到这个站');
+  if (r.看板线上 === '未生效') g.push('看板本地已注册但线上未生效（dashboard 未重新部署/构建失败）→ 重新部署 dashboard 并复验');
   if (r.GSC文件 === '缺') g.push('缺 GSC 验证文件');
   if (r.SEO_ERROR) g.push(`SEO ERROR ${r.SEO_ERROR} 条`);
   if (r.线上状态 !== null && r.线上状态 !== 200) g.push(`首页 HTTP ${r.线上状态}`);
@@ -198,10 +218,11 @@ if (JSON_OUT) {
   if (!rows.length) {
     console.log(`最近 ${win} 天没有新站上线。`);
   } else {
-    const head = ['站点', '上线日', 'D', '攻略', '线上', 'sitemap', 'H1', 'GA4', '广告位', '看板', 'GSC', 'SEO'];
+    const head = ['站点', '上线日', 'D', '攻略', '线上', 'sitemap', 'H1', 'GA4', '广告位', '看板', '看板线上', 'GSC', 'SEO'];
     const cell = (r) => [
       r.site, r.上线日, r.D ?? '-', r.攻略数, r.线上状态 ?? '-', r.sitemap条数 ?? '-', r.H1数 ?? '-',
       r.GA4 === '缺' ? '缺' : '有', r.广告位, r.看板注册 === '已注册' ? '有' : '缺',
+      r.看板线上 === '已上线' ? '有' : r.看板线上 === '未生效' ? '未生效' : '?',
       r.GSC文件, r.SEO_ERROR === null ? '?' : r.SEO_ERROR === 0 ? '0' : `${r.SEO_ERROR}✗`,
     ];
     const widths = head.map((h, i) => Math.max(wid(h), ...rows.map((r) => wid(String(cell(r)[i])))));
