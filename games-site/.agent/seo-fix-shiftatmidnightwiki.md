@@ -1,4 +1,4 @@
-# SEO 修复清单 — 2026-11-06
+# SEO 修复清单 — 2026-11-07
 
 站点：shiftatmidnightwiki　模式：本地 + 线上
 ERROR 0 / WARN 94
