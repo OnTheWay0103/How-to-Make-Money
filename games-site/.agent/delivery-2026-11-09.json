@@ -1,0 +1,59 @@
+{
+  "date": "2026-11-09",
+  "rows": [
+    {
+      "site": "shiftatmidnightwiki",
+      "types": ["修正"],
+      "guides": ["achievements-guide", "multiplayer-faq-guide"],
+      "qa": "PASS",
+      "url": "https://shiftatmidnightwiki.vercel.app/guides/achievements-guide",
+      "verify": "200",
+      "commit": "0a14808"
+    },
+    {
+      "site": "boneholdwiki",
+      "types": ["修正"],
+      "guides": ["achievements-guide", "progression-guide"],
+      "qa": "PASS",
+      "url": "https://boneholdwiki.vercel.app/guides/achievements-guide",
+      "verify": "200",
+      "commit": "2552efc"
+    },
+    {
+      "site": "dinobladewiki",
+      "types": ["修正"],
+      "guides": ["achievements-guide"],
+      "qa": "PASS",
+      "url": "https://dinobladewiki.vercel.app/guides/achievements-guide",
+      "verify": "200",
+      "commit": "2552efc"
+    },
+    {
+      "site": "minegeonwiki",
+      "types": ["修正"],
+      "guides": ["achievements-guide"],
+      "qa": "PASS",
+      "url": "https://minegeonwiki.vercel.app/guides/achievements-guide",
+      "verify": "200",
+      "commit": "2552efc"
+    },
+    {
+      "site": "lightyearfrontierwiki",
+      "types": ["修正"],
+      "guides": ["tier-list"],
+      "qa": "PASS",
+      "url": "https://lightyearfrontierwiki.vercel.app/tier-list",
+      "verify": "200",
+      "commit": "eb7b0e6"
+    },
+    {
+      "site": "sulfurwiki",
+      "types": ["修正"],
+      "guides": ["tier-list"],
+      "qa": "PASS",
+      "url": "https://sulfurwiki.vercel.app/tier-list",
+      "verify": "200",
+      "commit": "eb7b0e6"
+    }
+  ]
+}
