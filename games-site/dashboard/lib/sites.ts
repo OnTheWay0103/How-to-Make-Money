@@ -373,4 +373,9 @@ export const SITES: SiteConfig[] = [
     propertyId: '563132163',
     gaId: 'G-DN7ERBL2FF',
   },
+  {
+    name: 'Saloon Simulator Wiki',
+    propertyId: '563261688',
+    gaId: 'G-9Q3V58SVYV',
+  },
 ];
