@@ -1,6 +1,6 @@
 # 游戏攻略站 — 站点统计
 
-> 最后更新：2026-11-07 | 61 站 · 1234 篇攻略（11/07 临时加跑 BUILD-R1 新建 tapetotapewiki 7 篇 9,050 词；表格由 `scripts/update-stats.mjs` 重算）
+> 最后更新：2026-11-09 | 62 站 · 1243 篇攻略（11/09 手动补建轮新建 saloonsimulatorwiki 8 篇 10,612 词；表格由 `scripts/update-stats.mjs` 重算）
 
 ---
 
@@ -70,6 +70,7 @@
 | 59 | 🆕 lightyearfrontierwiki | ❓ | 6 | lightyearfrontierwiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 | 60 | 🆕 voidbreakerwiki | ❓ | 6 | voidbreakerwiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 | 61 | 🆕 tapetotapewiki | ❓ | 7 | tapetotapewiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
+| 62 | 🆕 saloonsimulatorwiki | ❓ | 8 | saloonsimulatorwiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 <!-- AUTO-END:overview-table -->
 
 ---
@@ -159,11 +160,11 @@
 <!-- AUTO-START:summary -->
 | 指标 | 数值 |
 |------|:--:|
-| **总站点数** | 61 |
-| **总攻略数** | 1235 |
-| **Vercel 部署** | 61/61 ✅ |
-| **GA4 已配置** | 61/61 |
-| **GSC 文件部署** | 61/61 ✅（账户级令牌，所有站共用同一文件） |
+| **总站点数** | 62 |
+| **总攻略数** | 1243 |
+| **Vercel 部署** | 62/62 ✅ |
+| **GA4 已配置** | 62/62 |
+| **GSC 文件部署** | 62/62 ✅（账户级令牌，所有站共用同一文件） |
 <!-- AUTO-END:summary -->
 
 | **Dashboard 注册** | 39/41（anomalypresidentwiki 本次已加入，PENDING；⚠️ doloctownwiki/sovereigntowerwiki 未注册 dashboard——预存在缺口，待主 Agent 补）；PENDING 待 GA4 Property 后补 propertyId：bombananawiki/crimsonmoonwiki/welcomeelderfieldwiki/fallentearwiki/anomalypresidentwiki |

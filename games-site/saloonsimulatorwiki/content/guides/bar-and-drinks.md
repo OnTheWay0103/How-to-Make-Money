@@ -1,6 +1,6 @@
 ---
 title: "Saloon Simulator Bar and Drinks Guide — Ice, Menus and Mood"
-description: "A Saloon Simulator drinks guide for 1.0: how the bar loop works, where ice fits, how the cook's three-dish menu is built, and how service affects customer mood."
+description: "A Saloon Simulator drinks guide for 1.0: how the bar loop works, where ice fits, how the three-dish cook menu is built, and how service affects customer mood."
 keywords:
   - "saloon simulator how to get ice"
   - "saloon simulator how to make ice"

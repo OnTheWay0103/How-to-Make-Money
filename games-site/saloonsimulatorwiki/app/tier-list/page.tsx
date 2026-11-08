@@ -3,7 +3,7 @@ import type { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'Saloon Simulator Upgrade Priority — What to Buy First',
   description:
-    'An editorial spending order for Saloon Simulator 1.0: stove and meal prices, first-floor furniture tier, the second guest room, staff wages and where decoration fits.',
+    'An editorial spending order for Saloon Simulator 1.0: stove and meal prices, first-floor furniture tier, the second guest room, staff wages and decoration.',
 };
 
 // What this list measures: spending priority for the first 10 in-game days,
