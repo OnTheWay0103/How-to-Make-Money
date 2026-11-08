@@ -192,10 +192,9 @@ function checkSite(site) {
       err(site, 'S-PLACEHOLDER', `${site}/app/tier-list/page.tsx`,
         'tier-list 仍是空占位（PRIORITY_TIERS = []），会被 sitemap 收录为空页 → 填内容或换页型');
     }
-    if (/being built/i.test(src)) {
-      err(site, 'S-PLACEHOLDER', `${site}/app/tier-list/page.tsx`,
-        'tier-list 仍在渲染 “The ranking is being built.” 占位文案');
-    }
+    // 不再单独检查 “The ranking is being built.” 文案：已填内容的站通常保留这段
+    // 死分支 JSX（`PRIORITY_TIERS.length === 0 && ...`），只在数组为空时才可达。
+    // 首版按字符串命中，11 个正常站被误报 ERROR（2026-11-09 当日修）。
   }
 
   // S-CANONICAL：canonical 只在攻略页生成（已知缺口，暂列 WARN）

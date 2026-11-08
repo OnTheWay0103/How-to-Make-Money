@@ -48,7 +48,7 @@ MUST WARN 不阻断，但报告要列出各类 WARN 数量（字数、title/desc
 MUST NOT 用「源码看着符合规范」代替线上检查：H1 数量、sitemap 条数、软 404 只有 `--live` 查得到
 MUST NOT 接受靠删页面、下线路由、加 noindex 换来的 exit 0
 MUST 把 `S-PLACEHOLDER` 当阻断项（2026-11-09 起）：`seo-check.mjs` 现在会抓 `app/tier-list/page.tsx`
-的 `PRIORITY_TIERS = []` 与 “The ranking is being built.” 占位文案。有 `S-PLACEHOLDER` 即 FAIL，
+的 `PRIORITY_TIERS = []`（空占位；已填内容的站保留死分支 JSX 不算）。有 `S-PLACEHOLDER` 即 FAIL，
 退回建站把排序与 Sources 补齐（或按内容规范换页型），MUST NOT 允许「先上线再填」
 依据：lightyearfrontierwiki / sulfurwiki 的 `/tier-list` 带着模板空占位进了 sitemap，上线 3 天无人发现
 
