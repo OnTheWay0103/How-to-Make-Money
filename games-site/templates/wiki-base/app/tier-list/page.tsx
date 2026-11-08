@@ -14,6 +14,18 @@ export const metadata: Metadata = {
 //     page-type decision in docs/STRATEGY-内容生产.md.
 const PRIORITY_TIERS: { tier: string; items: string[]; note: string }[] = [];
 
+// 2026-11-09：空占位不允许上线。tier-list 在 sitemap 里以 0.8 提交，
+// 留空等于主动让搜索引擎收录一张「The ranking is being built.」的空页
+// （lightyearfrontierwiki / sulfurwiki 就这样在线了 3 天）。
+// 填好 3–5 层排序 + Sources 后再删掉这段守卫；或按
+// docs/STRATEGY-内容生产.md 把本页换成别的页型。
+if (PRIORITY_TIERS.length === 0) {
+  throw new Error(
+    'tier-list placeholder: fill PRIORITY_TIERS (3–5 tiers + sources) or change this page type before building. See docs/STRATEGY-内容生产.md.',
+  );
+}
+
+
 export default function TierListPage() {
   return (
     <div className="max-w-3xl mx-auto px-4 py-12">
