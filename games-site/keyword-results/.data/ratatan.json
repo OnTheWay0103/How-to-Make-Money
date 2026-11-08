@@ -15,6 +15,21 @@
       "noiseRate": 0.3455,
       "anchorRate": 0.6545,
       "newKeywords": 144
+    },
+    {
+      "at": "2026-11-08T13:51:53.760Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 230,
+      "dedup": 214,
+      "valid": 147,
+      "independent": 141,
+      "variants": 6,
+      "noise": 67,
+      "noiseRate": 0.3131,
+      "anchorRate": 0.6869,
+      "newKeywords": 14
     }
   ],
   "keywords": {
@@ -25,7 +40,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "patapon ratatan ps5": {
@@ -45,7 +60,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan all characters": {
@@ -55,7 +70,7 @@
         "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan beginner guide": {
@@ -65,7 +80,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan best characters": {
@@ -75,7 +90,7 @@
         "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan beta": {
@@ -85,7 +100,7 @@
         "google_suggest:后缀:unlock"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan boss 3": {
@@ -95,7 +110,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan boss guide": {
@@ -106,7 +121,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan boss list": {
@@ -116,7 +131,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan bosses": {
@@ -126,7 +141,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan character tier list": {
@@ -136,7 +151,7 @@
         "google_suggest:后缀:tier list"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan characters": {
@@ -147,7 +162,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan coop reddit": {
@@ -157,7 +172,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan december update": {
@@ -167,7 +182,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan demo download": {
@@ -177,7 +192,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan demo multiplayer": {
@@ -197,7 +212,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan demo reddit": {
@@ -208,7 +223,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan demo release date": {
@@ -218,7 +233,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan demo removed": {
@@ -228,7 +243,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan demo review": {
@@ -248,7 +263,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan demo save transfer": {
@@ -258,7 +273,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan demo steam": {
@@ -268,7 +283,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan demo switch": {
@@ -278,7 +293,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan demo switch 2": {
@@ -288,7 +303,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan duo skills": {
@@ -298,7 +313,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan early access reddit": {
@@ -308,7 +323,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan early access update": {
@@ -318,7 +333,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan farming guide": {
@@ -328,7 +343,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan final boss": {
@@ -338,7 +353,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan full release date": {
@@ -348,7 +363,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan game": {
@@ -359,7 +374,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan game characters": {
@@ -379,7 +394,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan game guide": {
@@ -399,7 +414,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan game length": {
@@ -409,7 +424,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan game pass": {
@@ -419,18 +434,17 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan game price": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:后缀:price",
-        "google_suggest:品牌+game"
+        "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan game reddit": {
@@ -440,18 +454,17 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan game release date": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:后缀:release date",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan game review": {
@@ -461,7 +474,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan game switch": {
@@ -471,7 +484,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan game trailer": {
@@ -492,7 +505,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan gamehub": {
@@ -502,17 +515,18 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan gameplay": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:品牌+game"
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan gamestop": {
@@ -522,7 +536,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan guide reddit": {
@@ -533,7 +547,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan how many bosses": {
@@ -543,7 +557,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan jungle boss": {
@@ -553,7 +567,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan kickstarter": {
@@ -563,7 +577,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan meta build": {
@@ -573,18 +587,17 @@
         "google_suggest:后缀:meta"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan metacritic": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:后缀:meta",
-        "google_suggest:裸词"
+        "google_suggest:后缀:meta"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan multiplayer reddit": {
@@ -594,7 +607,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan new update": {
@@ -604,7 +617,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan news": {
@@ -614,7 +627,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan next update": {
@@ -624,7 +637,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan nintendo switch store": {
@@ -644,7 +657,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan original soundtrack demo": {
@@ -654,7 +667,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan patapon reddit": {
@@ -664,7 +677,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan pc": {
@@ -674,7 +687,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan platforms": {
@@ -684,7 +697,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan playable characters": {
@@ -694,7 +707,7 @@
         "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan playstation 5 store": {
@@ -714,7 +727,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan price steam": {
@@ -724,7 +737,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan ps5": {
@@ -736,7 +749,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan ps5 amazon": {
@@ -746,7 +759,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan ps5 demo": {
@@ -756,7 +769,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": "ratatan demo ps5"
     },
     "ratatan ps5 disc": {
@@ -766,7 +779,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan ps5 game": {
@@ -777,7 +790,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan ps5 physical": {
@@ -787,7 +800,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan ps5 physical copy": {
@@ -797,7 +810,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan ps5 preorder": {
@@ -807,7 +820,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan ps5 price": {
@@ -818,7 +831,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan ps5 ps store": {
@@ -828,7 +841,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan ps5 reddit": {
@@ -839,7 +852,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan ps5 release": {
@@ -849,7 +862,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan ps5 release date": {
@@ -859,7 +872,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan ps5 review": {
@@ -869,7 +882,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan ps5 store": {
@@ -879,18 +892,17 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan reddit": {
       "category": "Info/发售平台",
       "pageType": "待定",
       "sources": [
-        "google_suggest:后缀:tier list",
-        "google_suggest:裸词"
+        "google_suggest:后缀:tier list"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan reddit review": {
@@ -900,19 +912,20 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan release date": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:后缀:items",
         "google_suggest:后缀:unlock",
         "google_suggest:后缀:update",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan release date consoles": {
@@ -922,7 +935,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan release date pc": {
@@ -932,7 +945,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan release date price": {
@@ -942,7 +955,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan release date ps4": {
@@ -952,7 +965,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan release date ps5": {
@@ -962,7 +975,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": "ratatan ps5 release date"
     },
     "ratatan release date ps5 reddit": {
@@ -972,18 +985,17 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan release date reddit": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:后缀:reddit",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan release date steam": {
@@ -993,7 +1005,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan release date switch": {
@@ -1003,7 +1015,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan release date switch 1": {
@@ -1013,7 +1025,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan release date switch 2": {
@@ -1023,7 +1035,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan release date xbox": {
@@ -1033,7 +1045,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan release price": {
@@ -1043,7 +1055,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan review": {
@@ -1053,7 +1065,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan steam charts": {
@@ -1063,7 +1075,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan steam code": {
@@ -1073,7 +1085,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan steam db": {
@@ -1083,7 +1095,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan steam deck": {
@@ -1093,7 +1105,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan steam deck reddit": {
@@ -1104,7 +1116,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan steam demo": {
@@ -1124,7 +1136,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan steam game": {
@@ -1134,7 +1146,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan steam key": {
@@ -1144,7 +1156,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan steam mac": {
@@ -1154,7 +1166,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan steam player count": {
@@ -1164,7 +1176,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan steam price": {
@@ -1174,7 +1186,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": "ratatan price steam"
     },
     "ratatan steam price history": {
@@ -1184,7 +1196,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan steam release date": {
@@ -1194,7 +1206,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": "ratatan release date steam"
     },
     "ratatan steam reviews": {
@@ -1204,7 +1216,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan super fever skills": {
@@ -1214,7 +1226,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan switch": {
@@ -1224,7 +1236,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan switch 2": {
@@ -1234,7 +1246,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan switch 2 release date": {
@@ -1244,7 +1256,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": "ratatan release date switch 2"
     },
     "ratatan switch price": {
@@ -1254,7 +1266,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan switch reddit": {
@@ -1264,7 +1276,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan switch release date": {
@@ -1274,7 +1286,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": "ratatan release date switch"
     },
     "ratatan third boss": {
@@ -1294,7 +1306,7 @@
         "google_suggest:后缀:tier list"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan tips reddit": {
@@ -1304,7 +1316,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan totem boss": {
@@ -1314,7 +1326,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan trophy guide": {
@@ -1324,7 +1336,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan twitch": {
@@ -1334,7 +1346,7 @@
         "google_suggest:后缀:tier list"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan twitter": {
@@ -1344,7 +1356,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan unlock cobun": {
@@ -1364,7 +1376,7 @@
         "google_suggest:后缀:unlock"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan unlock weapons": {
@@ -1374,7 +1386,7 @@
         "google_suggest:后缀:unlock"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan unlocks": {
@@ -1384,7 +1396,7 @@
         "google_suggest:后缀:unlock"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan update roadmap": {
@@ -1394,7 +1406,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan vs patapon reddit": {
@@ -1404,7 +1416,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan weapon tier list": {
@@ -1414,7 +1426,7 @@
         "google_suggest:后缀:tier list"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan wiki": {
@@ -1424,7 +1436,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan wiki gg": {
@@ -1434,7 +1446,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan world 3 boss": {
@@ -1444,7 +1456,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan world 4 boss": {
@@ -1454,7 +1466,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan world 5 boss": {
@@ -1464,7 +1476,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     },
     "ratatan xbox": {
@@ -1474,11 +1486,151 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-08",
+      "variantOf": null
+    },
+    "ratatan 3rd boss": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:boss"
+      ],
+      "firstSeen": "2026-11-08",
+      "lastSeen": "2026-11-08",
+      "variantOf": null
+    },
+    "ratatan arts": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:items"
+      ],
+      "firstSeen": "2026-11-08",
+      "lastSeen": "2026-11-08",
+      "variantOf": null
+    },
+    "ratatan game developer": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-08",
+      "lastSeen": "2026-11-08",
+      "variantOf": null
+    },
+    "ratatan gameplay time": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-08",
+      "lastSeen": "2026-11-08",
+      "variantOf": null
+    },
+    "ratatan how to unlock episode 3": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:unlock"
+      ],
+      "firstSeen": "2026-11-08",
+      "lastSeen": "2026-11-08",
+      "variantOf": null
+    },
+    "ratatan physical": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-08",
+      "lastSeen": "2026-11-08",
+      "variantOf": null
+    },
+    "ratatan ps5 vs switch 2": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-11-08",
+      "lastSeen": "2026-11-08",
+      "variantOf": null
+    },
+    "ratatan release date physical": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-11-08",
+      "lastSeen": "2026-11-08",
+      "variantOf": null
+    },
+    "ratatan release date physical copy": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-11-08",
+      "lastSeen": "2026-11-08",
+      "variantOf": null
+    },
+    "ratatan steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-08",
+      "lastSeen": "2026-11-08",
+      "variantOf": null
+    },
+    "ratatan steam sale": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-08",
+      "lastSeen": "2026-11-08",
+      "variantOf": null
+    },
+    "ratatan switch 2 reddit": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2026-11-08",
+      "lastSeen": "2026-11-08",
+      "variantOf": null
+    },
+    "ratatan vs patapon": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-08",
+      "lastSeen": "2026-11-08",
+      "variantOf": null
+    },
+    "ratatan wikipedia": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:wiki"
+      ],
+      "firstSeen": "2026-11-08",
+      "lastSeen": "2026-11-08",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-10-26T14:25:33.582Z"
+  "updatedAt": "2026-11-08T13:51:53.760Z"
 }
