@@ -14,7 +14,7 @@
 依据：2026-10-30 用户定下「每天先检查新上站的情况，这是我们最重要的策略」。当天体检发现 demonbluffwiki（D+1）与 zombieassaultresurgencewiki（D+0）线上 200、SEO ERROR 0，但 GA4 没填、两个广告位代码都没有、看板没注册 —— 这几天没有 PV 记录、没有收入，之后再补也补不回来。
 
 MUST 每天开工第一件事执行 `node scripts/check-new-sites.mjs`（默认查最近 3 天上线的站），早于扩词、建站与审词
-MUST 逐站核对 11 个字段：上线日 / D+N / 攻略数 / 线上状态 / sitemap 条数 / H1 数 / GA4 / 广告位 / 看板注册 / GSC 文件 / SEO ERROR
+MUST 逐站核对 12 个字段：上线日 / D+N / 攻略数 / 线上状态 / sitemap 条数 / H1 数 / GA4 / 广告位 / 看板注册（本地） / 看板线上（生产 /api/traffic） / GSC 文件 / SEO ERROR
 MUST 有缺口时当天按缺口分派表处理，并在当天汇报里列成清单
 MUST NOT 编造 GA4 ID，MUST NOT 手改 `lib/seo-config.ts` 或 `lib/adsterra-zones.ts`（唯一入口是飞书「站点台账(人工)」）
 MUST NOT 用估算、编造或「等下轮再说」代替：缺口当天登记、当天报出；数据取不到就写「不可判定」
@@ -73,6 +73,19 @@ MUST 补行只走 `node scripts/feishu-report.mjs --sites --apply`（它按该�
 MUST NOT 手工往自动化表粘行 —— 字段口径（裸域名、`YYYY-MM-DD 00:00:00`）由脚本保证
 已脚本化（2026-11-07）：`sync-ledger-manual.mjs --apply` 发现人工表里的站缺自动化表行时，会先自动跑一次 `feishu-report.mjs --sites --apply` 再重读；dry-run 只告警不写。因此每日 20:00 的 launchd 轮次就是兜底
 责任人：主 Agent（发现）+ 脚本（自动补行）
+
+## 看板「本地注册」≠「线上生效」（2026-11-09 起，RULE-006）
+
+依据：2026-11-09 发现 voidbreaker / lightyearfrontier / tapetotape 三站的 GA4 ID 早在 11-06/11-07 就写进 `dashboard/lib/sites.ts` 并推到 main，`check-new-sites.mjs` 因此连续三天报「看板=有」；但 Vercel 的 GitHub webhook 从 2026-11-06 08:28（commit `a6e272e`）起就没再触发过 dashboard 部署，线上 `/api/traffic` 只有 59 站，三个新站一条 PV 也统计不到。**本地文件是对的，生产是旧的**，而原来的检查只读本地文件 —— 和 RULE-002/003 同一失效类：结论写了、文件改了，没人验证「线上真的生效了」。
+
+MUST 以 `check-new-sites.mjs` 的 `看板线上` 列为准（它现取生产 `/api/traffic`）；`看板注册=已注册` 只证明本地文件写了，**不证明线上有数据**
+MUST 看到 `看板线上=未生效` 当天处理：先确认线上最新 production 部署的 commit 是否等于 `origin/main`；不等 = webhook 断了，按下方兜底部署并复验 `/api/traffic` 站数
+MUST 兜底部署走「镜像目录」而不是直接 CLI：`rsync` 出 `/tmp/dashdeploy/games-site/dashboard`（排除 `node_modules/.next/.vercel/.env*`），在 `/tmp/dashdeploy` 用 `VERCEL_ORG_ID=team_Mwrd2QP7hPgKN6pawiY5tOCm VERCEL_PROJECT_ID=prj_eccuoUdTgK3idb3Ei6xzFD1rJtTV vercel deploy --prod --yes` —— 镜像里的 `games-site/dashboard` 正好对齐项目 Root Directory，避免在 `dashboard/` 里跑 CLI 的路径叠加
+MUST NOT 在 `dashboard/` 目录里跑 `vercel --prod`（CWD + Root Directory 叠加成 `dashboard/games-site/dashboard`，2026-11-09 实测报 path does not exist）
+MUST 把「Vercel ↔ GitHub 集成断开 / webhook 不再触发」写进 `docs/人工任务清单.md` 交用户重连；在重连前每次改 dashboard 源码后都要手工兜底部署一次
+MUST NOT 只因为 `check-dashboard-registry.mjs --site <site>` exit 0 就宣布看板正常 —— 那个脚本只对本地 `sites.ts`
+已脚本化（2026-11-09）：`check-new-sites.mjs` 增加线上 `看板线上` 列；取不到线上数据时报 `不可判定`，不报通过
+责任人：主 Agent（每日验收 + 兜底部署）+ 用户（重连 GitHub 集成）
 
 ## 调度规则
 

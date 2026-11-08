@@ -3539,3 +3539,17 @@ QA「有条件 PASS」的 8 项 🟡 与 4 项 🟢 已全部处理，commit `6d
 ## 新增关键词机会（2026-11-07）
 
 本轮发现 25 个候选（#318–#342），25 个全部过硬门槛、但**全部没有词库报告**，因此没有任何四维评分，也没有可引用的实际搜索词——下面的「值得写」是候选级判断，词面要等 `复采` 完成才成立，MUST NOT 当成已采到的关键词。按优先级看三个最值得先采的：① **Saloon Simulator**（#318，882 条 89%，本轮 6 条 SERP + 6 组域名实测 `P=0`，复采 2026-11-13）——本批唯一评测量过百的 1.0 新作，酒馆改造/雇工/定价都可拆页；② **Cheater's Table**（#319，88 条 94%，`P=0`，复采 2026-11-12）——12 张具名特殊牌 + 7 种模式，但可写页数疑 <10，采词后先看能否撑到 ≥20 有效词、≥3 类页型；③ **TFC2: The Fertile Crescent 2**（#320，45 条 84%，`P=0`，复采 2026-11-13）——基地建造 + 青铜科技树 + 资源链，MicroProse 发行，内容面最宽。另：上一轮的三个观察簇（`funnel runners maps` / `i know a guy … washing machine` / `the lantern of the laughless saint best class`）仍待 2026-11-13 D+7 复采，不要重复采；Stygian: Outer Gods 已于本轮复采判死（攻略型 20.5%，需求 ≤2），池内 #86 已写 `放弃`，不要回捞。
+
+---
+
+# QA-DEEP 2026-11-09（全站脚本化审计）
+
+- **触发**：距上次 full audit（2026-10-30）已 10 天 > 7 天阈值，逾期补跑。详见 `.agent/qa-deep-2026-11-09.md`。
+- **范围**：61 站脚本扫描 + 最新 3 站定向复核，未逐站 `pnpm build`。
+- **结论：PASS**（0 🔴 / 1 🟡 内容层 / 0 阻断）。
+- **脚本结果（全部 exit 0）**：`check-site-residue --all` 0（61 站干净）｜`seo-check --all --json` 0（**ERROR 0 / WARN 2,959**）｜`check-ad-slots` 0（61/61）｜`check-dashboard-registry` 0（站点 61 / dashboard 62，无 GA 缺失；The Midterm Ledger 为已知非矩阵项目）｜`check-new-sites` 0（3 新站无缺口，看板线上均「有」）。
+- **SEO WARN 分布**：P-DESC-LEN 989｜P-WORDS 744｜P-TITLE-LEN 659｜P-INTERNAL 304｜P-LEAD-LEN 198｜S-CANONICAL-STATIC 61｜P-LEAD 3｜P-HEADING-JUMP 1。canonical 与 title/desc 长度按 2026-10-29 决定暂不处理。
+- **最新 3 站残留复核**：lightyearfrontierwiki / tapetotapewiki / voidbreakerwiki 均无他站游戏名、无模板描述/虚假发行商、无占位符与跨站域名；SITE_CONFIG.name 与 GA4 均正确。
+- **🟡 内容层 WARN（建站 Agent）**：lightyearfrontierwiki `app/tier-list/page.tsx` 的 `PRIORITY_TIERS=[]`，线上渲染「The ranking is being built.」且被 sitemap 收录，属空页；非编造，不阻断。
+- **主 Agent 待决策（台账）**：beastreincarnationwiki 今日满足止损条件 A（PV30=44 < 50、上线 94 天 ≥ 90、环比 −73% < +30%、营收 $0）→ 建议复核后置 `不再维护`。条件 B 无站触发（最长广告天数仅 14 天）。
+- **未跑项**：全站 GSC 逐站对账（`gsc-auth.mjs --status`）不在本轮范围，标不可判定。
