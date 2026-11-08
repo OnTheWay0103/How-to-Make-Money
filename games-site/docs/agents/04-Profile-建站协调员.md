@@ -113,6 +113,22 @@ WARN 记录不阻塞（字数、title 40–60 / description 140–160 字符、�
 MUST NOT 靠删页面、下线路由、把内容挪进 JS、加 noindex 来「通过」检查
 MUST NOT 手改 `.agent/seo-fix-*.md` 当检查结果
 
+## 模板占位页规则（2026-11-09 起）
+
+依据：2026-11-09 QA-DEEP 发现 `lightyearfrontierwiki` / `sulfurwiki` 的 `/tier-list` 是模板原样占位 ——
+`PRIORITY_TIERS = []`，页面只渲染 “The ranking is being built.”，却已由 `app/sitemap.ts` 以
+priority 0.8 提交。两个站都上线 3 天，每天的 `seo-check` 都是 0 ERROR（检查器当时不看占位）。
+这和 RULE-002/003/006 同一失效类：模板留了坑，检查项没覆盖，坑就一直在线。
+
+MUST 上线前把每个模板占位页处理成「可发布状态」：`app/tier-list/page.tsx` 的 `PRIORITY_TIERS`
+必须有 3–5 层可辩护排序（或按 `docs/STRATEGY-内容生产.md` 换页型），MUST NOT 留着 `[]` 上线
+MUST 给排序写清「衡量什么」+ Sources 段（≥2 独立来源、≥1 官方、URL + 抓取日期）
+MUST 把空占位的 `app/page.tsx` / `app/faq/page.tsx` 的 `FAQ_ITEMS` 填 4–8 条（该区块为空时是隐藏的，
+不算薄页，但会丢 FAQ schema 与内链；新站 SHOULD 填）
+MUST 用 `node scripts/seo-check.mjs --site <site> --live` 验收，新增的 `S-PLACEHOLDER` 必须是 0 条
+MUST NOT 靠删掉 `/tier-list` 路由或加 noindex 规避 —— 要么填内容，要么按规范换页型
+责任人：建站协调员（填内容）+ QA（复验 `S-PLACEHOLDER`）
+
 ## 恢复规则
 
 当前状态：▶️ 已恢复（2026-08-22 起，BUILD-001 新 Agent 管线；每日一站节奏由主 Agent 调度）

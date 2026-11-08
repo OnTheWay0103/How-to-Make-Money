@@ -180,6 +180,24 @@ function checkSite(site) {
     err(site, 'S-H1-RENDER', `${site}/components/ReactMarkdown.tsx`, '正文渲染器会产出 <h1>，与模板 H1 重复');
   }
 
+  // S-PLACEHOLDER：模板占位页不得带着空数据进 sitemap（2026-11-09 起）
+  // 事故：tier-list 模板默认 `PRIORITY_TIERS = []`，页面只渲染
+  // “The ranking is being built.”，但 sitemap 以 priority 0.8 提交，等于主动
+  // 让搜索引擎收录一张空页。lightyearfrontierwiki / sulfurwiki 上线 3 天没人发现，
+  // 是 QA-DEEP 才抓到的。占位实现必须填内容或换页型，MUST NOT 原样上线。
+  const tierList = path.join(dir, 'app/tier-list/page.tsx');
+  if (fs.existsSync(tierList)) {
+    const src = stripComments(read(tierList));
+    if (/PRIORITY_TIERS[^=]*=\s*\[\s*\]/.test(src)) {
+      err(site, 'S-PLACEHOLDER', `${site}/app/tier-list/page.tsx`,
+        'tier-list 仍是空占位（PRIORITY_TIERS = []），会被 sitemap 收录为空页 → 填内容或换页型');
+    }
+    if (/being built/i.test(src)) {
+      err(site, 'S-PLACEHOLDER', `${site}/app/tier-list/page.tsx`,
+        'tier-list 仍在渲染 “The ranking is being built.” 占位文案');
+    }
+  }
+
   // S-CANONICAL：canonical 只在攻略页生成（已知缺口，暂列 WARN）
   const metadata = read(path.join(dir, 'lib/metadata.ts'));
   if (metadata && !/alternates/.test(metadata)) {

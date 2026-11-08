@@ -47,6 +47,10 @@ MUST 看协调员是否附 `.agent/seo-fix-<site>.md`：有结构层 ERROR（缺
 MUST WARN 不阻断，但报告要列出各类 WARN 数量（字数、title/description 长度、首段词数、内链、标题跳级、canonical）；其中 canonical 与 title/description 长度两项按 2026-10-29 决定暂不处理，只记数不改页
 MUST NOT 用「源码看着符合规范」代替线上检查：H1 数量、sitemap 条数、软 404 只有 `--live` 查得到
 MUST NOT 接受靠删页面、下线路由、加 noindex 换来的 exit 0
+MUST 把 `S-PLACEHOLDER` 当阻断项（2026-11-09 起）：`seo-check.mjs` 现在会抓 `app/tier-list/page.tsx`
+的 `PRIORITY_TIERS = []` 与 “The ranking is being built.” 占位文案。有 `S-PLACEHOLDER` 即 FAIL，
+退回建站把排序与 Sources 补齐（或按内容规范换页型），MUST NOT 允许「先上线再填」
+依据：lightyearfrontierwiki / sulfurwiki 的 `/tier-list` 带着模板空占位进了 sitemap，上线 3 天无人发现
 
 ## 内容量检查规则（2026-10-25 固化）
 
