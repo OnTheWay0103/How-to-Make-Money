@@ -608,5 +608,15 @@
       "hash": "96c7d794fe1d",
       "deployedAt": "2026-11-07T10:24:36.241Z"
     }
+  },
+  "saloonsimulatorwiki": {
+    "global": {
+      "hash": "d49f334f5a3a",
+      "deployedAt": "2026-11-09T00:52:47.268Z"
+    },
+    "guide": {
+      "hash": "003f465f8176",
+      "deployedAt": "2026-11-09T00:52:47.268Z"
+    }
   }
 }
