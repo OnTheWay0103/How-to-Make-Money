@@ -251,6 +251,27 @@ if (!weak.length) {
 }
 L.push('');
 
+// 2b) 跌得最狠的三页：内容页 PV >= 60 且环比为负，按「跌幅 × PV」排序 —— 正在丢排名，优先改
+const shrink = rows
+  .flatMap((r) => r.topGuidePages
+    .filter((p) => p.views >= 60 && typeof p.change === 'number' && p.change < 0)
+    .map((p) => ({ dir: r.dir, ...p, weight: p.views * Math.abs(p.change) })))
+  .sort((a, b) => b.weight - a.weight)
+  .slice(0, 3);
+L.push('### 掉流量的三页（复盘轮指定：优先改写，不是加页）');
+L.push('');
+L.push('> 选法：攻略页 PV >= 60 且 30 天环比为负，按 `PV × |跌幅|` 从大到小取 3。');
+L.push('> 环比跌通常意味着正在丢排名/时效内容过期 —— 先更新事实与首段，再谈新页。');
+L.push('');
+if (!shrink.length) {
+  L.push('- 本轮没有满足条件的页（没有高 PV 且下跌的攻略页）——不强行产任务。');
+} else {
+  shrink.forEach((s, i) => {
+    L.push(`${i + 1}. \`${s.dir}/content/guides/${s.path.replace('/guides/', '')}.md\`（\`${s.path}\`，PV ${s.views}，环比 ${s.change}%）—— 先核对最新补丁与事实，改写首段与过时段落。`);
+  });
+}
+L.push('');
+
 // 3) 数据缺口：看板里没有数据的站，先补 GA4 再谈命中率
 L.push('### 数据缺口（先修这个，否则这几站永远「不可判定」）');
 L.push('');

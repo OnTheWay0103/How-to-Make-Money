@@ -3569,3 +3569,7 @@ QA「有条件 PASS」的 8 项 🟡 与 4 项 🟢 已全部处理，commit `6d
 - **校验（主 Agent 独立复跑）**：6 站 `seo-check --site` 全 exit 0；`check-ad-slots` 全 exit 0；`check-site-residue` 全 exit 0；`seo-check --all` **ERROR 0**（WARN 2,942，全为存量）；`lint-guides --changed` 0 ERROR / 0 WARN。
 - **线上验证**：8 个改动页全部 HTTP 200；shiftatmidnight 两页与 bonehold/dinoblade/minegeon 成就页均命中新文本；两站 tier-list H1=1、`being built`=0。部署记录已写 `.agent/deploy-log.jsonl`。
 - **规则闭环**：`seo-check.mjs` 新增 `S-PLACEHOLDER`（空 `PRIORITY_TIERS` → ERROR），模板加构建守卫；首版按文案字符串匹配误报 11 个正常站，已收窄为只判空数组（同日修复）。
+
+## 新增关键词机会（2026-11-09 21:00 复盘轮补充）
+
+本轮采集名单为空（`check-stale-actions.mjs --due` 无到期行，池内 75 个 `需采集` 的复采日全在 2026-11-12 ～ 11-17），故不重采、不产新词库报告。侦察四源复核新增 2 个同赛道候选 `#368 Blackout Route`（2–4 人合作动作恐怖/撤离，EA 2026-11-23）、`#369 Grave Mistakes`（2–4 人合作恐怖喜剧经营，2026-11-26），均已 appdetails 一手核验未发售。**下一轮最值得写的三个关键词机会**：① **Grave Mistakes** 的 `grave mistakes guide / how to play / grandma body parts`（经营+合作恐怖，玩法可拆点最多，发售 11-26，建议发售前 3 天 D-3 开采）；② **Blackout Route** 的 `blackout route guide / signal locations / extraction tips`（撤离+营地防御，EA 11-23，与 dreadmoorwiki 同赛道可复用结构）；③ **shiftatmidnight** 的 `all enemies / monster types` 簇——`/guides/enemy-bestiary` 30 天 144 PV、环比 **-45%**，是全站最该先改写的高 PV 掉流量页（见 `keyword-results/命中率分析.md`「掉流量的三页」）。限制：两个新候选均未发售（愿望单/评测不可判定），采词须待上线后 Suggest 收录，MUST NOT 发售前据空词库判「需求不足」。

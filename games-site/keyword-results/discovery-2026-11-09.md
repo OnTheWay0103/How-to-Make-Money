@@ -129,3 +129,32 @@
 - 本轮**未给四维分数、未跑 6 条 SERP 竞争查询、未采关键词、未建站、未 commit**。
 - 所有候选均带 **Steam 商店页证据链接**；未核实字段一律 `[待确认]`，**未编造** wishlist / 评测 / CCU / 价格。
 - 数据仅供下游候选分析员（`22` / `23`）初筛与评分。
+
+---
+
+## 7. 美东上午轮补充（本机 CST 2026-11-09 21:00 / 美东 2026-11-09 08:00 EST）
+
+> 补跑侦察（同日第二次发现轮）。上午轮距下午轮仅 ~17 小时，且美东 11-09 当日上架尚未发生，
+> 本轮以 WebSearch 四源复核为主，**不重复抓 S1–S5 全量**。
+
+### 7.1 搜索日志（WebSearch 四源）
+
+| # | 查询 | 命中 | 结论 |
+|---|------|------|------|
+| W1 | Steam most wishlisted upcoming games November 2026 | GameGrin / VGtimes / PlayRecon / Steamalytics / GamesAtlas | 榜内 ArcheAge Chronicles / Deadlock / FM27 / Godzilla remaster / Shrek 2 remaster 等属 AAA·大厂·重制 → 硬筛排除；DREADMOOR（#43，已建站）、Loftia（#44）、Casualties: Unknown（#306，已建站）、Cozy Game Restoration（#46，已建站）、Find The Needle / Nocturnal 2 均已在池或无一手证据 → 零新增 |
+| W2 | SteamDB trending new releases this week November 2026 | GameGrin / GameStar / 4p / gamebiz | Probably Stolen（已建站）、VOID/BREAKER（已建站）、Queen's Domain（#169）、Underkeep（#172）、ZED ZONE、DREADMOOR → 全在池或已建站 → 零新增 |
+| W3 | new Steam games releasing November 2026 indie simulation co-op horror | gamespress / Kotaku ES / ComicBuzz | **Blackout Route**（新）、**Grave Mistakes**（新）、UnderMire（#62）、Fearwoods（#66）、Curiosity Kills（F2P/VR 内容薄）→ 前两个入池 |
+| W4 | Steam upcoming releases November 2026 wishlist top | vkplay / RRI / GameGrin | 与 W1 高度重叠；无新增 |
+
+### 7.2 本轮新增（2 个，#368–#369）
+
+| # | 游戏 | 类型 | 上线日 | 一手证据（appdetails 2026-11-09 HTTP 200） |
+|---|------|------|--------|--------------------------------------------|
+| 368 | **Blackout Route** | 2–4 人合作动作恐怖生存/撤离（EA） | 2026-11-23 EA | appid `4434380`；`coming_soon=true`；`type=game`；releasedate `Nov 23, 2026`；genres Action/Adventure/Massively Multiplayer/Early Access；无 price_overview → 价格 `[待确认]`；评测 0 条 |
+| 369 | **Grave Mistakes** | 2–4 人合作恐怖喜剧经营模拟 | 2026-11-26 | appid `4635290`；`coming_soon=true`；`type=game`；releasedate `Nov 26, 2026`；genres Action/Simulation；无 price_overview → 价格 `[待确认]`；评测 0 条；playtest 2026-11-09 已关闭 |
+
+### 7.3 边界
+
+- 本轮只做**发现 + 硬筛 + 入池**（`待分析`）；**未评分、未查 wiki 竞争、未采词、未建站**。
+- 未发售，价格/评测一律 `[待确认]`，**未估算**。
+- 池内其余候选均为 `需采集` 且复采日在 2026-11-12 ~ 11-17，本轮**不重采**（采集名单由 `check-stale-actions.mjs --due` 决定，本轮为空）。
