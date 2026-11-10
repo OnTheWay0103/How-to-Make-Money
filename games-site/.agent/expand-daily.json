@@ -159,6 +159,11 @@
       "site": "shiftatmidnightwiki",
       "date": "2026-11-10 (补跑，原 04:00 轮 402 中断)",
       "reason": "2026-11-10 04:00 CST 轮（=美东 2026-11-09 15:00 下午轮）在本轮基线检查后因 DeepSeek 402 Insufficient Balance 中断，扩充未执行；本次补跑自检四条件，逐条实测：① Steam 评测 API store.steampowered.com/appreviews/3722330?json=1 仍 **302**（换 resolve IP 与 filter/review_type 参数均 302）、old.reddit.com 仍 **403**、steamcommunity.com/app/3722330/discussions/ **000** → 逐条玩家原帖依旧取不到，唯一可达的 appdetails（HTTP 200）只给 total reviews 11,874，不含正文；② Steam 官方新闻 RSS（store.steampowered.com/feeds/news/app/3722330/，HTTP 200，10 条）最新玩法补丁仍为 2026-09-01「30 NEW CUSTOMERS + MORE」，其后 10-01 Steam Autumn Sale / 10-26 CRACK at Midnight Bundle / 10-26 STEAM SCREAM V SALE / 11-02 HORROR GAME AWARDS 四条全是促销与奖项，无新机制可作事实锚点；③ 顾客耐心口径仍为三站互斥（shiftatmidnight.wiki vs shiftatmidnight.blog/nichegameguides），官方仅 07-29 与 09-01 两句且未提 Story Mode，中心命题无法裁决；④ 未获授权把竞对正文当事实来源。四条均未触发 → 按「无真实反馈不写」SKIP，宁缺毋滥；MUST NOT 为凑产出而注水。"
+    },
+    {
+      "site": "shiftatmidnightwiki",
+      "date": "2026-11-10 (21:00 CST / 08:00 EST 轮)",
+      "reason": "同日 21:00 轮复检四条件：① 一手反馈通道本机全部不可达——store.steampowered.com/appreviews 与 feeds/news 用 8.8.8.8 解析出的真实 IP（23.14.134.117）加 --resolve 仍 curl 000 超时，api.steampowered.com（23.222.17.14）同样超时，WebFetch 对 appreviews 与 steamcommunity 均 ECONNREFUSED，old.reddit 不可达；② WebSearch「Shift at Midnight update patch November 2026」只返回 GameRant/Destructoid/Sportskeeda/vgtimes 等第三方攻略与 SteamDB 聚合页，且明确「无 2026-11 补丁」，最新玩法补丁仍是 2026-09-01；按规则竞对正文与搜索摘要不作事实源，官方原文取不到 → 无新机制锚点；③ 站内已有 45 篇覆盖 entity/dentist/traps/marionette/endings/doppelganger/money/patch 全部高频主题，无一手反馈无法裁决新缺口；④ 未获授权引用竞对正文。四条件均不满足 → SKIP，宁缺毋滥，零改动未部署。"
     }
   ],
   "runGaps": [
