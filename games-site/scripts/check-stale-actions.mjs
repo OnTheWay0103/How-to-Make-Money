@@ -1,4 +1,12 @@
 #!/usr/bin/env node
+/** @deprecated 2026-11-11 退役（只读保留一周，确认新流程稳定后删除）
+ *
+ * 退役原因：复采机制 2026-11-11 废除。选词已改为「滑动窗口 + 三道闸」，唯一入口是
+ * `node scripts/daily-scan.mjs --harvest --probe --write`（见 docs/STRATEGY-选词与评分.md）。
+ * 本脚本仍可运行，但结果不再纳入每日验收；定时轮 MUST NOT 再调用它。
+ * 删除日期：2026-11-18（若届时新流程连续一周无异常）。
+ */
+console.error('[deprecated] 本脚本 2026-11-11 起退役，请改用 node scripts/daily-scan.mjs');
 /**
  * check-stale-actions.mjs — 候选池「到期该动但没人动」的行动项检查
  *

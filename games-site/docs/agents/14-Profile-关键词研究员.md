@@ -10,6 +10,15 @@
 - 服务谁：建站协调员（建站前定选题）、主 Agent（扩词决策、渠道扩张决策）
 - 解决什么问题：知道玩家真实在搜什么、这些词从哪来、写完有没有带来流量
 
+## ⚠️ 2026-11-11 覆盖条款（优先于下方「采集规则」前四条）
+
+MUST 采词由 `node scripts/daily-scan.mjs --harvest` 触发，名单 = 当天窗口内预筛后的前 `--max-harvest` 个
+MUST NOT 再以 `check-stale-actions.mjs --due` 为唯一入口 —— 该脚本 2026-11-11 起退役（只读保留一周），
+  复采机制整体废除：窗口每天滚动，同一候选明天还在窗口里就会自然重采
+MUST NOT 采候选池里的存量行（池子已冷冻），除非主 Agent 明确派发扩词
+MUST 仍然只用 `scripts/harvest-keywords.mjs` 采词，格式与 `.data` 合并逻辑不变
+MUST 采完后由 `daily-scan.mjs` 自动解析报告头（独立词数 / 攻略型占比）作闸门 1，MUST NOT 人工另算一套口径
+
 ## 采集规则
 
 MUST **采词名单唯一来源是 `node scripts/check-stale-actions.mjs --due`**（一行一个 slug）—— 它只列 `需采集` 行里真正到期的候选，含已逾期报 ERROR 的；**输出为空就本轮整段跳过采集**
