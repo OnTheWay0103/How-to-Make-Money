@@ -1,7 +1,7 @@
-# SEO 修复清单 — 2026-11-07
+# SEO 修复清单 — 2026-11-10
 
-站点：shiftatmidnightwiki　模式：本地 + 线上
-ERROR 0 / WARN 94
+站点：shiftatmidnightwiki　模式：本地
+ERROR 0 / WARN 77
 
 ## ERROR（必须修）
 
@@ -12,10 +12,6 @@ ERROR 0 / WARN 94
 | 代码 | 位置 | 问题 |
 |---|---|---|
 | S-CANONICAL-STATIC | shiftatmidnightwiki/lib/metadata.ts | canonical 只在攻略页生成，静态页（/, /faq, /guides …）没有 canonical（已知缺口，暂不处理） |
-| P-TITLE-LEN | shiftatmidnightwiki/content/guides/achievements-guide.md | title 70 字符（口径 40–60） |
-| P-DESC-LEN | shiftatmidnightwiki/content/guides/achievements-guide.md | description 162 字符（口径 140–160） |
-| P-WORDS | shiftatmidnightwiki/content/guides/achievements-guide.md | 829 词，低于项目口径 1200 |
-| P-INTERNAL | shiftatmidnightwiki/content/guides/achievements-guide.md | 站内攻略链接 2 条（建议 ≥3） |
 | P-TITLE-LEN | shiftatmidnightwiki/content/guides/advanced-tactics.md | title 69 字符（口径 40–60） |
 | P-DESC-LEN | shiftatmidnightwiki/content/guides/advanced-tactics.md | description 179 字符（口径 140–160） |
 | P-WORDS | shiftatmidnightwiki/content/guides/advanced-tactics.md | 1106 词，低于项目口径 1200 |
@@ -66,8 +62,6 @@ ERROR 0 / WARN 94
 | P-WORDS | shiftatmidnightwiki/content/guides/money-guide.md | 788 词，低于项目口径 1200 |
 | P-INTERNAL | shiftatmidnightwiki/content/guides/money-guide.md | 站内攻略链接 1 条（建议 ≥3） |
 | P-TITLE-LEN | shiftatmidnightwiki/content/guides/multiplayer-faq-guide.md | title 80 字符（口径 40–60） |
-| P-DESC-LEN | shiftatmidnightwiki/content/guides/multiplayer-faq-guide.md | description 202 字符（口径 140–160） |
-| P-LEAD-LEN | shiftatmidnightwiki/content/guides/multiplayer-faq-guide.md | 首段 11 词（口径 40–60） |
 | P-TITLE-LEN | shiftatmidnightwiki/content/guides/norbert-the-gnome-guide.md | title 78 字符（口径 40–60） |
 | P-DESC-LEN | shiftatmidnightwiki/content/guides/norbert-the-gnome-guide.md | description 194 字符（口径 140–160） |
 | P-TITLE-LEN | shiftatmidnightwiki/content/guides/patch-notes-history.md | title 76 字符（口径 40–60） |
@@ -94,14 +88,3 @@ ERROR 0 / WARN 94
 | P-TITLE-LEN | shiftatmidnightwiki/content/guides/weapons-guide.md | title 67 字符（口径 40–60） |
 | P-DESC-LEN | shiftatmidnightwiki/content/guides/weapons-guide.md | description 172 字符（口径 140–160） |
 | P-WORDS | shiftatmidnightwiki/content/guides/weapons-guide.md | 744 词，低于项目口径 1200 |
-| L-TITLE-LEN | shiftatmidnightwiki.vercel.app/ | title 22 字符（口径 40–60） |
-| L-DESC-LEN | shiftatmidnightwiki.vercel.app/ | description 213 字符（口径 140–160） |
-| L-CANONICAL | shiftatmidnightwiki.vercel.app/ | 没有 rel=canonical（已知缺口，暂不处理） |
-| L-TITLE-LEN | shiftatmidnightwiki.vercel.app/guides | title 35 字符（口径 40–60） |
-| L-CANONICAL | shiftatmidnightwiki.vercel.app/guides | 没有 rel=canonical（已知缺口，暂不处理） |
-| L-TITLE-LEN | shiftatmidnightwiki.vercel.app/faq | title 84 字符（口径 40–60） |
-| L-DESC-LEN | shiftatmidnightwiki.vercel.app/faq | description 161 字符（口径 140–160） |
-| L-CANONICAL | shiftatmidnightwiki.vercel.app/faq | 没有 rel=canonical（已知缺口，暂不处理） |
-| L-CANONICAL | shiftatmidnightwiki.vercel.app/tier-list | 没有 rel=canonical（已知缺口，暂不处理） |
-| L-TITLE-LEN | shiftatmidnightwiki.vercel.app/guides/achievements-guide | title 99 字符（口径 40–60） |
-| L-DESC-LEN | shiftatmidnightwiki.vercel.app/guides/achievements-guide | description 167 字符（口径 140–160） |
