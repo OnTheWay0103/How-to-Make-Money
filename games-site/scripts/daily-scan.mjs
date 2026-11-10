@@ -15,8 +15,12 @@
  * ── 一道命令串起四步 ─────────────────────────────────────────────────────────
  *   ① 拉窗口    Steam 最近 N 天发售（默认 30）+ EA 在营前 200
  *   ② 预筛受众  只留有评测的（默认 ≥10 条）—— 单页 100 个游戏自带评测数，1 次请求/100 个
- *   ③ 采词+闸门 对预筛后的前 M 个跑 harvest-keywords.mjs，按「有效词 ≥20 且 攻略型 ≥30%」判
+ *   ③ 采词+闸门 对预筛后的前 M 个跑 harvest-keywords.mjs，按「独立词 ≥20 且 攻略型词数 ≥15」判
  *   ④ 竞争探测  `{slug}.wiki` / `{slug}.wiki.gg` / `{slug}wiki.com`，P ≥ 3 跳过
+ *        ⚠️ 探测只看得见「以游戏名做域名」的站，看不见 Fextralife / Game8 / Fandom 这类品牌
+ *        聚合站的游戏页（2026-11-10 Phantom Blade Zero：探测 P=0.5，实际 Fextralife + Game8
+ *        两家厚站 → P≈2.5）。所以探测结果只是**下界**，主 Agent MUST 再跑一条
+ *        WebSearch `{Game} wiki` 取 SERP 值，按 `P = max(P_探测, P_SERP)` 判。
  *   ⑤ 产能闸    按标准排序取前 5（--top），多出来的明天还在窗口里，不丢
  *
  * ── 口径与诚实边界 ───────────────────────────────────────────────────────────
@@ -61,7 +65,7 @@ const DO_EA = has('--ea');
 const WRITE = has('--write');
 const JSON_OUT = has('--json');
 const MIN_WORDS = Math.max(1, Number(val('--min-words', '20')) || 20);
-const MIN_GUIDE_SHARE = Number(val('--min-guide-share', '30')) || 30;
+const MIN_GUIDE_WORDS = Math.max(1, Number(val('--min-guide-words', '15')) || 15);
 const P_LIMIT = Number(val('--p-limit', '3')) || 3;
 
 const STORE = 'store.steampowered.com';
@@ -72,26 +76,28 @@ const TODAY_ISO = `${NOW.getFullYear()}-${pad2(NOW.getMonth() + 1)}-${pad2(NOW.g
 const cutISO = new Date(TODAY.getTime() - DAYS * 864e5).toISOString().slice(0, 10);
 
 const log = (s = '') => console.log(s);
+// 同步睡眠（脚本全同步流程，没有 async 上下文）
+const sleepSync = (ms) => Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, ms);
 
 /* ─── 网络（DNS 投毒：每次现取 IP 再 --resolve，写死必失效）─────────────── */
 
-function resolveIp(host) {
+function resolveIps(host) {
+  const out = new Set();
   for (const dns of ['1.1.1.1', '8.8.8.8']) {
     try {
-      const out = execFileSync('dig', [`@${dns}`, '+short', '+time=3', '+tries=1', host], {
+      const r = execFileSync('dig', [`@${dns}`, '+short', '+time=3', '+tries=1', host], {
         encoding: 'utf8',
         timeout: 8000,
       });
-      const ips = out
-        .split('\n')
-        .map((s) => s.trim())
-        .filter((s) => /^\d+\.\d+\.\d+\.\d+$/.test(s));
-      if (ips.length) return ips[ips.length - 1];
+      r.split('\n')
+        .map((x) => x.trim())
+        .filter((x) => /^\d+\.\d+\.\d+\.\d+$/.test(x))
+        .forEach((x) => out.add(x));
     } catch {
       /* 换下一个 DNS */
     }
   }
-  return null;
+  return [...out];
 }
 
 function curl(url, { ip = null, host = null, timeout = 45 } = {}) {
@@ -107,20 +113,33 @@ function curl(url, { ip = null, host = null, timeout = 45 } = {}) {
   }
 }
 
-const STEAM_IP = resolveIp(STORE);
+// 2026-11-11 实测：store.steampowered.com 解析出多个边缘 IP，其中一部分不可达
+// （单次只取最后一个 IP 时，整轮会静默超时，被误报成「今天没有候选」）。
+// 所以缓存可用 IP，失败就换下一个，全部失败才报不可判定。
+let STEAM_IPS = resolveIps(STORE);
+let STEAM_IP = STEAM_IPS[0] || null;
 
 function searchPage(start, extra) {
   const url =
     `https://${STORE}/search/results/?query&start=${start}&count=100${extra}` +
     `&infinite=1&json=1&cc=us&l=english`;
-  const r = curl(url, { ip: STEAM_IP, host: STORE, timeout: 60 });
-  if (r.status !== 200) return { ok: false, status: r.status, rows: [], total: 0 };
-  try {
-    const j = JSON.parse(r.body);
-    return { ok: true, status: 200, html: j.results_html || '', total: Number(j.total_count) || 0 };
-  } catch {
-    return { ok: false, status: r.status, rows: [], total: 0, parseError: true };
+  const tryIps = [STEAM_IP, ...STEAM_IPS.filter((x) => x !== STEAM_IP)].filter(Boolean);
+  let lastStatus = 0;
+  for (const ip of tryIps.slice(0, 4)) {
+    const r = curl(url, { ip, host: STORE, timeout: 45 });
+    lastStatus = r.status;
+    if (r.status === 200) {
+      STEAM_IP = ip;
+      try {
+        const j = JSON.parse(r.body);
+        return { ok: true, status: 200, html: j.results_html || '', total: Number(j.total_count) || 0 };
+      } catch {
+        return { ok: false, status: 200, rows: [], total: 0, parseError: true };
+      }
+    }
+    if (r.status !== 0) break; // 非超时错误（如 429）不必换 IP 重试
   }
+  return { ok: false, status: lastStatus, rows: [], total: 0 };
 }
 
 /* ─── 解析 Steam 搜索结果行 ─────────────────────────────────────────────── */
@@ -217,7 +236,13 @@ let totalGames = 0;
 
 for (let page = 0; page < MAX_PAGES; page++) {
   const start = page * 100;
-  const r = searchPage(start, '&sort_by=Released_DESC&category1=998');
+  let r = searchPage(start, '&sort_by=Released_DESC&category1=998');
+  // 429 退避：2026-11-11 实测连翻 30 页会被 Steam 限流，之后连第一页都 429，
+  // 表现为「接口不可用」——退避 8s 重试一次，仍不行才按不可判定处理。
+  if (!r.ok && r.status === 429 && page > 0) {
+    sleepSync(8000);
+    r = searchPage(start, '&sort_by=Released_DESC&category1=998');
+  }
   if (!r.ok) {
     if (page === 0) {
       log(`✗ Steam 搜索接口不可用（HTTP ${r.status}${r.parseError ? ' 解析失败' : ''}），MUST 报「不可判定」，MUST NOT 当 0 候选。`);
@@ -237,6 +262,7 @@ for (let page = 0; page < MAX_PAGES; page++) {
     break;
   }
   if (rows.length < 100) break;
+  sleepSync(350); // 翻页间隔，防 429
 }
 
 // EA 池默认不扫：2026-11-10 实测 `filter=popularnewreleases` 被服务端忽略，返回的是全时期
@@ -340,33 +366,44 @@ function harvest(row) {
 }
 
 const gate1 = [];
+const harvested = []; // 所有拿到报告的候选（含没过闸的），供「差一点」出证据
 if (DO_HARVEST) {
   log(`\n▶ 采词队列 ${harvestQueue.length} 个（上限 --max-harvest ${MAX_HARVEST}）`);
   for (const row of harvestQueue) {
     const existing = parseReport(row.slug);
     const fresh = existing && existing.collectedAt === TODAY_ISO;
     if (!fresh) {
-      if (existing) log(`  · ${row.name}：已有 ${existing.collectedAt} 报告，今天重采（窗口滚动 = 天然复采）`);
+      if (existing) log(`  · ${row.name}：已有 ${existing.collectedAt || '历史'} 报告，今天重采（窗口滚动 = 天然复采）`);
       const r = harvest(row);
       if (!r.ok) {
         log(`  ✗ ${row.name} 采词失败：${r.error}`);
         row.harvestError = r.error;
+        harvested.push(row);
         continue;
       }
     }
     const rep = parseReport(row.slug);
     if (!rep) {
       log(`  ✗ ${row.name} 采词后找不到报告`);
+      harvested.push(row);
       continue;
     }
     row.report = rep;
     row.words = rep.independent;
+    row.guideWords = rep.guide;
     row.guideShare = rep.total ? Math.round((rep.guide / rep.total) * 1000) / 10 : 0;
     const passWords = rep.independent >= MIN_WORDS;
-    const passGuide = row.guideShare >= MIN_GUIDE_SHARE;
-    row.gate1 = passWords && passGuide ? 'PASS' : !passWords ? `词不足 ${rep.independent}<${MIN_WORDS}` : `攻略型 ${row.guideShare}%<${MIN_GUIDE_SHARE}%`;
-    log(`  ${passWords && passGuide ? '✓' : '✗'} ${row.name}：独立词 ${rep.independent}｜攻略型 ${row.guideShare}%｜${row.gate1}`);
-    if (passWords && passGuide) gate1.push(row);
+    const passGuide = rep.guide >= MIN_GUIDE_WORDS;
+    row.gate1 = row.harvestError
+      ? `不可判定（采词失败：${row.harvestError}）`
+      : passWords && passGuide
+        ? 'PASS'
+        : !passWords
+          ? `词不足 ${rep.independent}<${MIN_WORDS}`
+          : `攻略型词 ${rep.guide}<${MIN_GUIDE_WORDS}`;
+    log(`  ${row.gate1 === 'PASS' ? '✓' : '✗'} ${row.name}：独立词 ${rep.independent}｜攻略型 ${rep.guide}（${row.guideShare}%）｜${row.gate1}`);
+    harvested.push(row);
+    if (row.gate1 === 'PASS') gate1.push(row);
   }
 } else {
   log('\n（未加 --harvest：只做 ①②，不采词）');
@@ -430,13 +467,14 @@ const rank = (a, b) => {
 
 const buildable = pool.filter((r) => (!r.gate1 || r.gate1 === 'PASS') && (!r.gate2 || r.gate2 === 'PASS')).sort(rank);
 const queue = buildable.slice(0, TOP);
+const nearMissPool = DO_HARVEST ? harvested : pool;
 
 /* ─── 输出 ─────────────────────────────────────────────────────────────── */
 
 const payload = {
   scannedAt: new Date().toISOString(),
   window: { days: DAYS, since: cutISO },
-  filters: { minReviews: MIN_REVIEWS, minWords: MIN_WORDS, minGuideShare: MIN_GUIDE_SHARE, pLimit: P_LIMIT },
+  filters: { minReviews: MIN_REVIEWS, minWords: MIN_WORDS, minGuideWords: MIN_GUIDE_WORDS, pLimit: P_LIMIT },
   counts: {
     fetched: seen.size,
     candidates: candidates.length,
@@ -454,12 +492,13 @@ const payload = {
     ageDays: r.ageDays,
     reviews: r.reviews,
     words: r.words ?? null,
+    guideWords: r.guideWords ?? null,
     guideShare: r.guideShare ?? null,
     P: r.P ?? null,
     probe: r.probe || null,
     source: r.source,
   })),
-  nearMiss: pool
+  nearMiss: nearMissPool
     .filter((r) => !queue.includes(r))
     .sort(rank)
     .slice(0, 10)
@@ -468,9 +507,16 @@ const payload = {
       slug: r.slug,
       reviews: r.reviews,
       words: r.words ?? null,
+      guideWords: r.guideWords ?? null,
       guideShare: r.guideShare ?? null,
       P: r.P ?? null,
-      why: r.gate1 && r.gate1 !== 'PASS' ? r.gate1 : r.gate2 && r.gate2 !== 'PASS' ? r.gate2 : DO_HARVEST ? '排序靠后' : '未采词（仅预览）',
+      why: r.gate1 && r.gate1 !== 'PASS'
+        ? r.gate1
+        : r.gate2 && r.gate2 !== 'PASS'
+          ? r.gate2
+          : DO_HARVEST
+            ? '排序靠后（三闸已过）'
+            : '未采词（仅预览）',
     })),
 };
 
@@ -481,10 +527,10 @@ if (JSON_OUT) {
   if (!queue.length) {
     log(DO_HARVEST ? '  今日 0 个合格（不是漏做，是三闸全过的没有）' : '  未跑采词（加 --harvest --probe 才出可建清单）');
   } else {
-    log('  # | 游戏 | 发售 | 评测 | 独立词 | 攻略型 | P');
+    log('  # | 游戏 | 发售 | 评测 | 独立词 | 攻略型词 | 攻略型占比 | P');
     queue.forEach((r, i) =>
       log(
-        `  ${i + 1} | ${r.name} | D+${r.ageDays} | ${r.reviews} | ${r.words ?? '—'} | ${r.guideShare ?? '—'}% | ${r.P ?? '—'}`,
+        `  ${i + 1} | ${r.name} | D+${r.ageDays} | ${r.reviews} | ${r.words ?? '—'} | ${r.guideWords ?? '—'} | ${r.guideShare ?? '—'}% | ${r.P ?? '—'}`,
       ),
     );
   }
@@ -502,7 +548,7 @@ if (WRITE) {
   const md = [
     `# 每日扫描 ${TODAY_ISO}`,
     '',
-    `> 窗口：最近 ${DAYS} 天（≥ ${cutISO}）+ EA 在营｜预筛：评测 ≥ ${MIN_REVIEWS}｜闸门：独立词 ≥ ${MIN_WORDS} 且 攻略型 ≥ ${MIN_GUIDE_SHARE}%｜P < ${P_LIMIT}｜产能闸 ${TOP}`,
+    `> 窗口：最近 ${DAYS} 天（≥ ${cutISO}）${DO_EA ? ' + EA 在营' : ''}｜预筛：评测 ≥ ${MIN_REVIEWS}｜闸门：独立词 ≥ ${MIN_WORDS} 且 攻略型词 ≥ ${MIN_GUIDE_WORDS}｜P < ${P_LIMIT}（探测值是下界，SERP 品牌站另算）｜产能闸 ${TOP}`,
     '',
     '## 计数',
     '',
@@ -515,12 +561,24 @@ if (WRITE) {
   ];
   if (!queue.length) md.push('今日 0 个合格。');
   else {
-    md.push('| # | 游戏 | appid | 发售 | D+ | 评测 | 独立词 | 攻略型 | P |', '|--:|---|---:|---|--:|--:|--:|--:|--:|');
-    queue.forEach((r, i) => md.push(`| ${i + 1} | ${r.name} | ${r.appid} | ${r.releaseDate} | ${r.ageDays} | ${r.reviews} | ${r.words ?? '—'} | ${r.guideShare ?? '—'}% | ${r.P ?? '—'} |`));
+    md.push('| # | 游戏 | appid | 发售 | D+ | 评测 | 独立词 | 攻略型词 | 攻略型占比 | P |', '|--:|---|---:|---|--:|--:|--:|--:|--:|--:|');
+    queue.forEach((r, i) => md.push(`| ${i + 1} | ${r.name} | ${r.appid} | ${r.releaseDate} | ${r.ageDays} | ${r.reviews} | ${r.words ?? '—'} | ${r.guideWords ?? '—'} | ${r.guideShare ?? '—'}% | ${r.P ?? '—'} |`));
   }
   md.push('', '## 差一点', '');
   if (!payload.nearMiss.length) md.push('无。');
-  else payload.nearMiss.forEach((r) => md.push(`- ${r.name}（评测 ${r.reviews}，词 ${r.words ?? '—'}，${r.why}）`));
+  else payload.nearMiss.forEach((r) => md.push(`- ${r.name}（评测 ${r.reviews}，独立词 ${r.words ?? '—'}，攻略型词 ${r.guideWords ?? '—'}，P=${r.P ?? '—'}，${r.why}）`));
+  if (queue.length) {
+    md.push(
+      '',
+      '## 待主 Agent 复核（脚本做不了的部分）',
+      '',
+      '**闸门 2 只做了域名探测，探测看不见 Fextralife / Game8 / IGN Wiki / Fandom 的专属 hub，是下界。**',
+      '对队列里每个候选 MUST 再跑 1 条 WebSearch `{游戏名} wiki`，把命中的专属 hub 记厚站，',
+      '按 `P = max(探测, SERP)` 复核；`P ≥ 3` 的从队列里划掉并写明证据。',
+      '',
+      '**闸门 3 MUST 人工扫一眼词表**：通用词品牌（Silica / BULWARK / Dream / Rise）会把非游戏词算进攻略型分类。',
+    );
+  }
   fs.writeFileSync(`${base}.md`, md.join('\n'));
   log(`\n已写入 .agent/daily-scan-${TODAY_ISO}.json / .md`);
 }

@@ -38,8 +38,10 @@ description: 🧠 主管 Agent — 每天定时运行，读取状态、调度子
 > 每天只需这一条命令，不要每天全站扫。
 >
 > **STEP -1b（每天第二件事，2026-11-11 起）**：跑 `node scripts/daily-scan.mjs --harvest --probe --write`
-> —— 滑动窗口（最近 30 天发售 + `category1=998`）→ 评测预筛受众 → 前 12 个采词 → 域名探测定竞争 →
+> —— 滑动窗口（最近 30 天发售 + `category1=998`）→ 评测预筛受众 → 前 12 个采词 → 域探测 + 1 条 SERP 定竞争 →
 > 按规则排序取前 **5** 进建站队列。复核 `.agent/daily-scan-{date}.md` 的四个计数与三道闸；
+> **主 Agent MUST 再对每个过闸候选跑 1 条 WebSearch `{Game} wiki`**（探测看不见 Fextralife / Game8 /
+> IGN / Fandom 的专属 hub，探测值只是下界），按 `P = max(探测, SERP)` 复核闸门 2。
 > 0 合格就报「今天没有」，MUST NOT 降闸门凑数；连续 3 天 0 合格 MUST 查窗口天数与评测门槛。
 > **复采机制与候选池状态机已废**：`check-stale-actions.mjs` / `check-unbuilt-candidates.mjs`
 > 2026-11-11 退役（只读保留一周），`CANDIDATE-POOL.md` 冷冻只读，MUST NOT 再写新行。

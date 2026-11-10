@@ -41,6 +41,11 @@ MUST NOT 每天全站扫 —— 新站体检只需这一条命令
 MUST 每日第一件事的验收包含 `node scripts/daily-scan.mjs --harvest --probe --write`（窗口滚动，无需清理）
 MUST 复核 `.agent/daily-scan-{date}.md` 的四项：三个闸是否全过、`P ≥ 3` 是否跳过、`不可读` 是否如实记、排序是否符合规则
 MUST 复核建站队列 ≤ 5（`--top`），MUST NOT 因为「看起来会火」超编
+MUST 对队列里每个候选补跑 **1 条 WebSearch `{游戏名} wiki`**，按 `P = max(P_探测, P_SERP)` 复核闸门 2 ——
+  脚本的域探测是**下界**，看不见 Fextralife / Game8 / IGN Wiki / Fandom 的专属 hub（2026-11-11 实测
+  Phantom Blade Zero：探测 0.5，真实 3.5）；`P ≥ 3` 的候选从队列划掉并写明证据
+MUST 人工扫一眼过闸候选的词表，确认攻略型词是不是游戏词（通用词品牌 Silica / BULWARK / Dream / Rise 会把
+  `osha silica guidelines` 这类非游戏词算进攻略型分类）
 MUST 当天窗口 0 合格时明确报「今天没有」，MUST NOT 为了让流水线有产出而降闸门
 MUST NOT 再要求复采日期、MUST NOT 再跑 `check-stale-actions.mjs` / `check-unbuilt-candidates.mjs`
   （两者 2026-11-11 起退役，只读保留一周；一周后确认新流程稳定再删文件）

@@ -31,20 +31,25 @@ MUST NOT 全量重采 —— 窗口每天滚动，今天是哪些就是哪些
 ## 闸门 1：需求（二值）
 
 MUST 用报告头的**独立词数** ≥ 20，MUST NOT 用「有效词条数」
-MUST 攻略型占比 ≥ 30%：
+MUST 攻略型词**绝对数** ≥ 15（2026-11-11 改，不再是占比 ≥ 30%）：
   攻略型 = Codes / Tier List / Best-Ranking / Boss-Characters / Build-Class / Weapons-Gear / How-to / Guide-Beginner / Co-op-Multiplayer
   非攻略型 = Info/发售平台 + Other
+  占比只写进日报作参考，MUST NOT 拿占比当闸门（会误杀「信息词多但攻略词够写 8 页」的游戏）
 MUST NOT 在独立词数 < 20 时找例外（它是可归因数的上界，只会更低）
 采词请求有失败 → MUST 写 `不可判定`，MUST NOT 当 0 词判死
 
-## 闸门 2：竞争（以探测为准）
+## 闸门 2：竞争（探测 + 一条 SERP，取最大值）
 
 MUST 探 `{slug}.wiki` / `{slug}.wiki.gg` / `{slug}wiki.com`，读 sitemap 的 `<loc>` 条数
   URL ≥ 20 → 厚站（`T+1`）；200 但 < 20 或无 sitemap → 薄站（`t+1`）
-MUST 算 `P = T + 0.5 × t`；`P ≥ 3` → 今天跳过
+MUST 再跑 1 条 WebSearch `{Game} wiki`：Fextralife / Game8 / IGN Wiki / Fandom 的**该游戏专属 hub**
+  各计厚站 `T+1`；RPS / GameRant / Beebom 那种单篇「all bosses」清单**不计**
+MUST 两段各自按 `P段 = T + 0.5 × t` 算，再取 `P = max(P_探测, P_SERP)`；`P ≥ 3` → 今天跳过
+MUST NOT 只看探测：探测值是**下界**，看不见品牌聚合站（2026-11-11 Phantom Blade Zero 探测 0.5、
+  真实 3.5，只看探测就会把 3.5 当 0.5 去建站）
+MUST NOT 只看 SERP：2026-11-10 实测两家专属站（17 页 / 176 页）6 条查询一条都没返回
 MUST NOT 把 403 / 000 / Cloudflare 拦截当「没有站」—— 记 `不可读` 并写进输出
-MUST NOT 用 6 条 SERP 代替探测：2026-11-10 实测两家专属站（17 页 / 176 页）6 条查询一条都没返回
-SERP 只做兜底：探测读不准时跑 1 条 `{Game} wiki` 看前 10
+MUST 在日报里写成 `P = max(探测 x, SERP y)`，两段值都留痕
 
 ## 闸门 3：内容可写（人工 10 秒）
 

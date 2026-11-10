@@ -17,7 +17,7 @@ MUST NOT 再以 `check-stale-actions.mjs --due` 为唯一入口 —— 该脚本
   复采机制整体废除：窗口每天滚动，同一候选明天还在窗口里就会自然重采
 MUST NOT 采候选池里的存量行（池子已冷冻），除非主 Agent 明确派发扩词
 MUST 仍然只用 `scripts/harvest-keywords.mjs` 采词，格式与 `.data` 合并逻辑不变
-MUST 采完后由 `daily-scan.mjs` 自动解析报告头（独立词数 / 攻略型占比）作闸门 1，MUST NOT 人工另算一套口径
+MUST 采完后由 `daily-scan.mjs` 自动解析报告头（独立词数 / 攻略型词数）作闸门 1，MUST NOT 人工另算一套口径
 
 ## 采集规则
 
