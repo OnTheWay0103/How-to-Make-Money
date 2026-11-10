@@ -35,3 +35,18 @@
 按 `P = max(探测, SERP)` 复核；`P ≥ 3` 的从队列里划掉并写明证据。
 
 **闸门 3 MUST 人工扫一眼词表**：通用词品牌（Silica / BULWARK / Dream / Rise）会把非游戏词算进攻略型分类。
+---
+
+## 主 Agent 复核结果（2026-11-11 当天补跑，闸门 2 取 max）
+
+> 脚本只做了域探测（下界）。以下每个候选补跑 1 条 WebSearch `{游戏名} wiki`，`P = max(探测, SERP)`。
+
+| 候选 | 探测 | SERP | P | 结论 |
+|---|---:|---:|---:|---|
+| Phantom Blade Zero | 0.5（`phantombladezero.wiki` 18 页薄） | 3.5（Fextralife + Game8 + IGN Wiki 三家该游戏专属 hub） | **3.5** | **跳过**（≥3）。当日曾按探测误建脚手架，已完整回滚：GA4 属性 `563525556` 删除、`dashboard/lib/sites.ts` 与 `.agent/ga4-ids.json` 还原、目录删除、飞书人工表行 `reczz28Y2CpA99iV` 删除并复核为 0 行 |
+| Silica | 0 | — | 0 | **跳过**（撞名）。30 个「攻略型词」里 25 个是 `osha silica guidelines` / `silica waste code` 这类二氧化硅粉尘规范，不是游戏词 |
+| Godzilla: DAMM Remastered | 0.5 | 2（`godzilladestroyallmonsters.wiki` 34 条 sitemap 厚站 + games.gg hub） | **2** | **建站**（<3）→ `godzillameleewiki` 已由 04:00 轮建成 |
+| Find The Needle（14 天/≥30 评测复扫） | 1 | — | 1.5 | **跳过**（撞名）。117 独立词里约一半是 Roblox 同名游戏（`find the needle in the haystack roblox` 一类） |
+| ZED ZONE（14 天/≥30 评测复扫） | 0.5（`zedzone.wiki` 0） | 1.5（wikily.gg 厚站 + Fandom 薄站） | **1.5** | 过闸但攻略型词仅 16、独立词 49、噪声 45.6%，闸门 3 素材薄 → 当日不建，窗口滚动后重扫 |
+
+**当日产能**：建 1 站（Godzilla），跳 3 个（1 个竞争、2 个撞名），余 1 个（ZED ZONE）留窗口。
