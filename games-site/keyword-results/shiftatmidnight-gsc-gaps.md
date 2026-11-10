@@ -2,7 +2,7 @@
 
 - 数据窗口：2026-10-06 → 2026-11-02（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
-- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 6 条、已有独立页 56 条、已有专门小节 16 条、只在正文提过 9 条。
+- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 6 条、已有独立页 56 条、已有专门小节 15 条、只在正文提过 11 条。
 
 > GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。
 
@@ -21,7 +21,7 @@
 | bubblzexe (shift at night - day 4 or shift at night - day 3 or spit roasting spider twink) | 18 | 0 | 0.00% | 8.2 | 核心机制 | faq | 观察 |
 | bubblzexe (shift at night - day 5 or shift at night - day 1 or shift at night - day 2) | 18 | 0 | 0.00% | 4.4 | 核心机制 | faq | 观察 |
 | shift at midnight ritual in the woods | 17 | 1 | 5.88% | 5.2 | 核心机制 | achievements-guide | 观察 |
-| shift at midnight dont let them out of the forest | 16 | 0 | 0.00% | 6.8 | 核心机制 | achievements-guide | 观察 |
+| shift at midnight dont let them out of the forest | 16 | 0 | 0.00% | 6.8 | 核心机制 | enemy-bestiary | 观察 |
 | shift at midnight gnome guy | 16 | 0 | 0.00% | 5.8 | 核心机制 | enemy-bestiary | 观察 |
 | shift at midnight tv tropes | 16 | 0 | 0.00% | 5.9 | 核心机制 | achievements-guide | 观察 |
 | dia nuur shift at midnight | 15 | 0 | 0.00% | 7.1 | 核心机制 | achievements-guide | 观察 |
@@ -33,7 +33,6 @@
 | shift at midnight sad face plant | 13 | 0 | 0.00% | 7.8 | 核心机制 | achievements-guide | 观察 |
 | shift at midnight camouflage guy | 12 | 1 | 8.33% | 5.7 | 核心机制 | achievements-guide | 观察 |
 | shift at midnight deer man | 12 | 0 | 0.00% | 7.9 | 核心机制 | endings-guide | 观察 |
-| shift at midnight meat man | 12 | 0 | 0.00% | 7.6 | 核心机制 | endings-guide | 观察 |
 | shift at midnight oswald snoot | 12 | 0 | 0.00% | 8.2 | 核心机制 | achievements-guide | 观察 |
 | shift at midnight tropes | 12 | 0 | 0.00% | 8.0 | 核心机制 | achievements-guide | 观察 |
 | jin seo shift at midnight | 11 | 0 | 0.00% | 5.0 | 核心机制 | achievements-guide | 观察 |
@@ -43,7 +42,7 @@
 | oswald snoot shift at midnight | 10 | 0 | 0.00% | 6.2 | 核心机制 | achievements-guide | 观察 |
 | shift at midnight historia | 10 | 0 | 0.00% | 4.2 | 核心机制 | achievements-guide | 观察 |
 
-共 32 条候选，其中「该写」0 条。
+共 31 条候选，其中「该写」0 条。
 
 ## 只缺小节（已有页在排名，别新开页）
 
@@ -51,13 +50,15 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| shift at midnight you owe us life | 31 | 2.4 | chainsaw-guide |
+| shift at midnight you owe us life | 31 | 2.4 | bug-fixes-stuck-items-softlocks |
 | shift at midnight is the mayor the dentist | 16 | 8.3 | characters-guide |
 | midnight stories walkthrough | 14 | 6.9 | advanced-tactics |
-| you owe us life shift at midnight | 14 | 2.1 | chainsaw-guide |
-| six midnight shifts | 13 | 8.4 | speedrun-guide |
+| you owe us life shift at midnight | 14 | 2.1 | bug-fixes-stuck-items-softlocks |
+| six midnight shifts | 13 | 8.4 | after-night-13-guide |
 | is the mayor the dentist in shift at midnight | 12 | 9.3 | characters-guide |
 | shift at midnight 250 dollars | 12 | 4.6 | beginner-guide |
+| shift at midnight meat man | 12 | 7.6 | bug-fixes-stuck-items-softlocks |
 | shift at midnight thief | 11 | 8.1 | advanced-tactics |
-| shift at midnight dentist in back room | 10 | 6.6 | boss-tactics |
+| shift at midnight dentist in back room | 10 | 6.6 | after-night-13-guide |
+| shift at midnight title | 10 | 6.8 | achievements-guide |
 

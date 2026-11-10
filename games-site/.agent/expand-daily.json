@@ -154,6 +154,11 @@
       "site": "shiftatmidnightwiki",
       "date": "2026-11-09 (21:00 CST / 08:00 EST 复盘轮)",
       "reason": "同日 04:00 轮已按四条件判 SKIP 并改完两页事实（见 .agent/expand-shiftatmidnightwiki-2026-11-09.md）。本轮回检四个复采触发条件：①Steam 评测 API 仍 302、Reddit 仍 403（逐条玩家原帖拿不到）；②官方 36 条公告最新玩法补丁仍为 2026-09-01，11-02 后仅 Awards/Sale/Bundle 三条非玩法公告（Steam News API 2026-11-09 HTTP 200 复核）；③耐心口径仍 3 站互斥、无 ≥2 独立一致来源；④未获授权用竞对正文作事实来源。四条均未触发，故不写新页。候选（具名顾客/耐心表/安全摄像头/cheat codes/第二把枪/Anomaly Lens/Xbox/时长）已逐条否决，详见当日 expand 日志 §3。下一次自动重试不早于 2026-11-10。"
+    },
+    {
+      "site": "shiftatmidnightwiki",
+      "date": "2026-11-10 (补跑，原 04:00 轮 402 中断)",
+      "reason": "2026-11-10 04:00 CST 轮（=美东 2026-11-09 15:00 下午轮）在本轮基线检查后因 DeepSeek 402 Insufficient Balance 中断，扩充未执行；本次补跑自检四条件，逐条实测：① Steam 评测 API store.steampowered.com/appreviews/3722330?json=1 仍 **302**（换 resolve IP 与 filter/review_type 参数均 302）、old.reddit.com 仍 **403**、steamcommunity.com/app/3722330/discussions/ **000** → 逐条玩家原帖依旧取不到，唯一可达的 appdetails（HTTP 200）只给 total reviews 11,874，不含正文；② Steam 官方新闻 RSS（store.steampowered.com/feeds/news/app/3722330/，HTTP 200，10 条）最新玩法补丁仍为 2026-09-01「30 NEW CUSTOMERS + MORE」，其后 10-01 Steam Autumn Sale / 10-26 CRACK at Midnight Bundle / 10-26 STEAM SCREAM V SALE / 11-02 HORROR GAME AWARDS 四条全是促销与奖项，无新机制可作事实锚点；③ 顾客耐心口径仍为三站互斥（shiftatmidnight.wiki vs shiftatmidnight.blog/nichegameguides），官方仅 07-29 与 09-01 两句且未提 Story Mode，中心命题无法裁决；④ 未获授权把竞对正文当事实来源。四条均未触发 → 按「无真实反馈不写」SKIP，宁缺毋滥；MUST NOT 为凑产出而注水。"
     }
   ],
   "runGaps": [
@@ -300,6 +305,6 @@
       "note": "每日扩充当日 08:38–08:53 已完成：nivalis/sephiria/waterpark/shiftatmidnight 各 +1 篇；spiritvale/tearsofmetal/grainrot 各 +1 篇；themound 新页 SKIP + updates-patch-notes 补 1.06 校准。8 站全部 QA 完成、部署并线上 200（.agent/delivery-2026-10-26.json）。本轮按「每站每天 1 篇」不重复产出，改做第二轮发现 + P2 校准。PV 复核：dashboard /api/traffic（2026-09-26→2026-10-26）PV>1000 = nivalis 2413 / sephiria 1201 / waterpark 1201 / shiftatmidnight 1133；提示词里列的 themound(805)/spiritvale(802)/tearsofmetal(712)/grainrot(246) 已跌破 1000，但当日均已产出或记录 SKIP。"
     }
   ],
-  "pvCheckedAt": "2026-11-05T13:34:01.654Z",
-  "roundNote": "2026-11-06 21:00 轮：eligible 2 站各 1 篇（shiftatmidnight calendar-killer 已由 04:00 轮完成；本轮 waterpark ticket-machine-entrance-queue），QA PASS，均已部署并提交"
+  "pvCheckedAt": "2026-11-10T04:46:24.256Z",
+  "roundNote": "2026-11-10 补跑（原 04:00 CST 轮因 402 中断，零产出）：eligible 仅 shiftatmidnightwiki（PV30=1266，--verify exit 0），四条件复检均未触发 → SKIP 并记录原因；采集名单为空（check-stale-actions 该采 0）；侦察轮另行补跑。"
 }

@@ -3573,3 +3573,15 @@ QA「有条件 PASS」的 8 项 🟡 与 4 项 🟢 已全部处理，commit `6d
 ## 新增关键词机会（2026-11-09 21:00 复盘轮补充）
 
 本轮采集名单为空（`check-stale-actions.mjs --due` 无到期行，池内 75 个 `需采集` 的复采日全在 2026-11-12 ～ 11-17），故不重采、不产新词库报告。侦察四源复核新增 2 个同赛道候选 `#368 Blackout Route`（2–4 人合作动作恐怖/撤离，EA 2026-11-23）、`#369 Grave Mistakes`（2–4 人合作恐怖喜剧经营，2026-11-26），均已 appdetails 一手核验未发售。**下一轮最值得写的三个关键词机会**：① **Grave Mistakes** 的 `grave mistakes guide / how to play / grandma body parts`（经营+合作恐怖，玩法可拆点最多，发售 11-26，建议发售前 3 天 D-3 开采）；② **Blackout Route** 的 `blackout route guide / signal locations / extraction tips`（撤离+营地防御，EA 11-23，与 dreadmoorwiki 同赛道可复用结构）；③ **shiftatmidnight** 的 `all enemies / monster types` 簇——`/guides/enemy-bestiary` 30 天 144 PV、环比 **-45%**，是全站最该先改写的高 PV 掉流量页（见 `keyword-results/命中率分析.md`「掉流量的三页」）。限制：两个新候选均未发售（愿望单/评测不可判定），采词须待上线后 Suggest 收录，MUST NOT 发售前据空词库判「需求不足」。
+
+## 新增关键词机会（2026-11-10 补跑轮）
+
+**背景**：2026-11-10 04:00 CST 轮（=美东 11-09 15:00 下午轮）因 DeepSeek `402 Insufficient Balance` 在基线检查后中断，侦察与分析两个子轮零产出；本轮为补跑，产物见 `keyword-results/discovery-2026-11-10.md` 与 `keyword-results/selection-2026-11-10.md`。
+
+**结果**：侦察五源实测新增 **#370–#396 共 27 个**（EA 15 / 已发售 9 / 未发售 3，评测数 27/27 商店页一手，appid 去重命中 43 个未重复入池）；分析轮把 29 个 `待分析`（#368 #369 + #370–#396）全部判完 —— **29/29 过硬门槛，但无一具备合格词库报告 → 全部 `需采集`、四维留 `—`，本轮可建 0 个**（0 是规则下的预期结果，不是失败）。复采日集中在 **2026-11-13 ～ 12-03**，`check-stale-actions.mjs` ERROR 0 / 该采 0。
+
+**phase A 竞争检查（5 个 ≥10 评测候选 × 6 条固定查询）的两个非直觉发现**，下游必须记住：
+1. **SERP 抓不到 ≠ 没有竞争**。#378 Project Tomorrow 与 #384 Football Academy Simulator 都有**专属站**，但 6 条查询一条都没返回它们，只能靠 §3.6 的域名实测抓到（`projecttomorrow.wiki` 薄站 17 URL → P=0.5；`footballacademysimulator.wiki` 厚站 176 URL / 8 语言 → P=1.0）。若省掉域名实测，这两个都会被误判成竞争 5 分。
+2. **词库报告的锚定率高不代表有词**。#377 BULWARK 的旧报告脚本算出 208 词 / 锚定率 98.1%，人工复核是 **0 条有效词**——`bulwark` 被 6 个不同作品的同名实体劫持。
+
+**下一轮最值得先做的三件事**（按证据强度排序）：① 采 **#384 Football Academy Simulator**（P=1.0，发售当天就有 176 URL 厚站，需求若成立是硬仗，必须先看词再决定要不要进）；② 采 **#378 Project Tomorrow**（P=0.5，29 评测 100%，EA 11-09，是全池最新且无负面口碑的一个）；③ 改写 **shiftatmidnight `/guides/enemy-bestiary`**（30 天 144 PV / 环比 **-45%**，是唯一有实测流量证据的落点，见 `命中率分析.md`「掉流量的三页」）。限制照旧：新候选需求全部不可判定（未采词），MUST NOT 据空词库判「需求不足」，也 MUST NOT 据 `待分析` 状态判「没需求」。
