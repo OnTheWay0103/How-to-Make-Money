@@ -1,0 +1,87 @@
+{
+  "slug": "probablystolencyberpunkshopkeepersim",
+  "game": "Probably Stolen - Cyberpunk Shopkeeper Sim",
+  "runs": [
+    {
+      "at": "2026-11-10T15:34:16.977Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 100,
+      "dedup": 36,
+      "valid": 6,
+      "independent": 6,
+      "variants": 0,
+      "noise": 30,
+      "noiseRate": 0.8333,
+      "anchorRate": 0.1667,
+      "newKeywords": 6
+    }
+  ],
+  "keywords": {
+    "probably stolen - cyberpunk shopkeeper sim price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-10",
+      "variantOf": null
+    },
+    "probably stolen - cyberpunk shopkeeper sim reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-10",
+      "variantOf": null
+    },
+    "probably stolen - cyberpunk shopkeeper sim release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-10",
+      "variantOf": null
+    },
+    "probably stolen - cyberpunk shopkeeper sim 中文": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-10",
+      "variantOf": null
+    },
+    "probably stolen cyberpunk shopkeeper sim download": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-10",
+      "variantOf": null
+    },
+    "probably stolen cyberpunk shopkeeper sim wiki": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:wiki",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-10",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-11-10T15:34:16.977Z"
+}

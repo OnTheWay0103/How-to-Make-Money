@@ -1,0 +1,102 @@
+{
+  "slug": "ripitcardcollector",
+  "game": "Rip It! Card Collector",
+  "runs": [
+    {
+      "at": "2026-11-10T16:24:37.896Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 96,
+      "dedup": 48,
+      "valid": 7,
+      "independent": 7,
+      "variants": 0,
+      "noise": 41,
+      "noiseRate": 0.8542,
+      "anchorRate": 0.1458,
+      "newKeywords": 7
+    }
+  ],
+  "keywords": {
+    "rip it card collector": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-11",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "rip it card collector demo": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:demo",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-11",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "rip it card collector game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-11",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "rip it card collector mods": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:mods",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-11",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "rip it card collector ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-11",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "rip it card collector release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:release date",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-11",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "rip it card collector steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-11",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-11-10T16:24:37.896Z"
+}

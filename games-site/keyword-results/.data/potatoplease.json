@@ -1,0 +1,287 @@
+{
+  "slug": "potatoplease",
+  "game": "Potato Please",
+  "runs": [
+    {
+      "at": "2026-11-10T15:37:22.694Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 64,
+      "dedup": 58,
+      "valid": 24,
+      "independent": 22,
+      "variants": 2,
+      "noise": 34,
+      "noiseRate": 0.5862,
+      "anchorRate": 0.4138,
+      "newKeywords": 24
+    },
+    {
+      "at": "2026-11-10T16:16:50.078Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 64,
+      "dedup": 58,
+      "valid": 24,
+      "independent": 22,
+      "variants": 2,
+      "noise": 34,
+      "noiseRate": 0.5862,
+      "anchorRate": 0.4138,
+      "newKeywords": 0
+    }
+  ],
+  "keywords": {
+    "potato please": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:demo",
+        "google_suggest:后缀:price",
+        "google_suggest:后缀:reddit",
+        "google_suggest:品牌+game",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "potato please achievements": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "potato please all achievements": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "potato please all endings": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "potato please can have": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:demo",
+        "google_suggest:后缀:release date",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "potato please dog": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "potato please dog food": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "potato please endings": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "potato please game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "potato please game mobile": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "potato please game price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "potato please game release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "potato please game steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "potato please hidden achievements": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "potato please hide the vial": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "potato please mods": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "potato please no escape": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "potato please reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "potato please speedrun": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "potato please steam game": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": "potato please game steam"
+    },
+    "potato please steamdb": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "potato please xbox": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "potato please your own executioner": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "the potato please": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": "potato please"
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-11-10T16:16:50.078Z"
+}

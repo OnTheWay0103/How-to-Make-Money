@@ -15,6 +15,21 @@
       "noiseRate": 0.2778,
       "anchorRate": 0.7222,
       "newKeywords": 13
+    },
+    {
+      "at": "2026-11-10T16:35:11.282Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 38,
+      "dedup": 19,
+      "valid": 15,
+      "independent": 15,
+      "variants": 0,
+      "noise": 4,
+      "noiseRate": 0.2105,
+      "anchorRate": 0.7895,
+      "newKeywords": 5
     }
   ],
   "keywords": {
@@ -25,7 +40,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-11",
       "variantOf": null
     },
     "crop circle message from aliens": {
@@ -55,7 +70,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-11",
       "variantOf": null
     },
     "message from aliens": {
@@ -71,7 +86,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-11",
       "variantOf": null
     },
     "message from aliens 2025": {
@@ -81,7 +96,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-11",
       "variantOf": null
     },
     "message from aliens decoded": {
@@ -91,7 +106,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-11",
       "variantOf": null
     },
     "message from aliens demo": {
@@ -101,7 +116,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-11",
       "variantOf": null
     },
     "message from aliens game": {
@@ -111,7 +126,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-11",
       "variantOf": null
     },
     "message from aliens movie": {
@@ -121,7 +136,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-11",
       "variantOf": null
     },
     "message from aliens reddit": {
@@ -139,7 +154,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-11",
       "variantOf": null
     },
     "message from aliens steam": {
@@ -149,7 +164,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-11",
       "variantOf": null
     },
     "nasa receives message from aliens": {
@@ -161,9 +176,61 @@
       "firstSeen": "2026-11-01",
       "lastSeen": "2026-11-01",
       "variantOf": null
+    },
+    "message from aliens game guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-11",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "message from aliens game help": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-11",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "message from aliens guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-11",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "message from aliens hints": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-11",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "message from aliens walkthrough": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-11",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-01T13:12:23.546Z"
+  "updatedAt": "2026-11-10T16:35:11.282Z"
 }

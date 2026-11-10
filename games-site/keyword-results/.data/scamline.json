@@ -1,0 +1,576 @@
+{
+  "slug": "scamline",
+  "game": "Scam Line",
+  "runs": [
+    {
+      "at": "2026-11-10T15:51:16.696Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 139,
+      "dedup": 104,
+      "valid": 53,
+      "independent": 50,
+      "variants": 3,
+      "noise": 51,
+      "noiseRate": 0.4904,
+      "anchorRate": 0.5096,
+      "newKeywords": 53
+    },
+    {
+      "at": "2026-11-10T16:22:48.342Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 139,
+      "dedup": 104,
+      "valid": 53,
+      "independent": 50,
+      "variants": 3,
+      "noise": 51,
+      "noiseRate": 0.4904,
+      "anchorRate": 0.5096,
+      "newKeywords": 0
+    }
+  ],
+  "keywords": {
+    "scam line code": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:后缀:codes"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "scam line discord": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "scam line esta para ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "scam line face ideas": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "scam line faces": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "scam line game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "scam line game explained": {
+      "category": "Guide/Beginner",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "scam line game guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "scam line game mac": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "scam line game mobile": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "scam line game modes": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "scam line game music": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "scam line game price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "scam line game ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "scam line game reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "scam line game release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:release date",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "scam line game rules": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "scam line game soundtrack": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "scam line game wiki": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:wiki",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "scam line game xbox": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "scam line gameplay": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "scam line guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:tips"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "scam line jogo steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "scam line mac": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "scam line music": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "scam line new update": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "scam line player count": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "scam line price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "scam line price history": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "scam line price steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "scam line ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "scam line ps5 game": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": "scam line game ps5"
+    },
+    "scam line reddit game": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": "scam line game reddit"
+    },
+    "scam line roblox": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "scam line roles": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "scam line steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "scam line steam account": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "scam line steam charts": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "scam line steam code": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "scam line steam deck": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "scam line steam fix": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "scam line steam free": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "scam line steam game": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "scam line steam key": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "scam line steam mac": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "scam line steam player count": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "scam line steam precio": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "scam line steam price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": "scam line price steam"
+    },
+    "scam line steam revenue": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "scam line steamdb": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "scam line updates": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "scam line wikipedia": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:wiki"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "scam line xbox": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-11-10T16:22:48.342Z"
+}

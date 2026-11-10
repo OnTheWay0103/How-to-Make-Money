@@ -1,0 +1,903 @@
+{
+  "slug": "godzilladestroyallmonstersmeleeremastered",
+  "game": "Godzilla: Destroy All Monsters Melee Remastered",
+  "runs": [
+    {
+      "at": "2026-11-10T15:48:57.674Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 195,
+      "dedup": 133,
+      "valid": 84,
+      "independent": 80,
+      "variants": 4,
+      "noise": 49,
+      "noiseRate": 0.3684,
+      "anchorRate": 0.6316,
+      "newKeywords": 84
+    },
+    {
+      "at": "2026-11-10T16:20:43.004Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 194,
+      "dedup": 132,
+      "valid": 83,
+      "independent": 79,
+      "variants": 4,
+      "noise": 49,
+      "noiseRate": 0.3712,
+      "anchorRate": 0.6288,
+      "newKeywords": 0
+    }
+  ],
+  "keywords": {
+    "godzilla destroy all monsters melee remastered": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:co op",
+        "google_suggest:后缀:guide",
+        "google_suggest:后缀:multiplayer",
+        "google_suggest:后缀:price",
+        "google_suggest:后缀:reddit",
+        "google_suggest:后缀:release date",
+        "google_suggest:后缀:tips",
+        "google_suggest:后缀:update",
+        "google_suggest:后缀:wiki",
+        "google_suggest:品牌+game",
+        "google_suggest:探针:skills",
+        "google_suggest:探针:steam",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "godzilla destroy all monsters melee remastered - announcement and release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "godzilla destroy all monsters melee remastered 2026": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "godzilla destroy all monsters melee remastered all characters": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "godzilla destroy all monsters melee remastered beyond the boundary": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "godzilla destroy all monsters melee remastered character list": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:characters",
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "godzilla destroy all monsters melee remastered characters": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:characters"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "godzilla destroy all monsters melee remastered cheat codes": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "godzilla destroy all monsters melee remastered confirmed characters": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:characters"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "godzilla destroy all monsters melee remastered demo": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "godzilla destroy all monsters melee remastered demo console": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "godzilla destroy all monsters melee remastered demo multiplayer": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:demo",
+        "google_suggest:后缀:multiplayer"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "godzilla destroy all monsters melee remastered demo online": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "godzilla destroy all monsters melee remastered demo player count": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "godzilla destroy all monsters melee remastered demo playstation": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "godzilla destroy all monsters melee remastered demo ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "godzilla destroy all monsters melee remastered demo reddit": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:demo",
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "godzilla destroy all monsters melee remastered demo release": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "godzilla destroy all monsters melee remastered demo release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:demo",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "godzilla destroy all monsters melee remastered demo steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "godzilla destroy all monsters melee remastered demo steam charts": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:demo",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "godzilla destroy all monsters melee remastered demo switch": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "godzilla destroy all monsters melee remastered demo switch 2": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "godzilla destroy all monsters melee remastered demo xbox": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "godzilla destroy all monsters melee remastered dlc": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "godzilla destroy all monsters melee remastered game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "godzilla destroy all monsters melee remastered gamecube": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "godzilla destroy all monsters melee remastered gamepass": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "godzilla destroy all monsters melee remastered gameplay": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "godzilla destroy all monsters melee remastered gamescom": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "godzilla destroy all monsters melee remastered gamestop": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "godzilla destroy all monsters melee remastered guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-10",
+      "variantOf": null
+    },
+    "godzilla destroy all monsters melee remastered kaiju list": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "godzilla destroy all monsters melee remastered mods": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "godzilla destroy all monsters melee remastered monster list": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "godzilla destroy all monsters melee remastered multiplayer": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:multiplayer"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "godzilla destroy all monsters melee remastered new characters": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:characters"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "godzilla destroy all monsters melee remastered online multiplayer": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:multiplayer"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "godzilla destroy all monsters melee remastered playable characters": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:characters"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "godzilla destroy all monsters melee remastered pre order gamestop": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "godzilla destroy all monsters melee remastered pre order release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "godzilla destroy all monsters melee remastered preorder": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "godzilla destroy all monsters melee remastered preorder bonus": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "godzilla destroy all monsters melee remastered price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "godzilla destroy all monsters melee remastered price steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "godzilla destroy all monsters melee remastered ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "godzilla destroy all monsters melee remastered ps5 amazon": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "godzilla destroy all monsters melee remastered ps5 demo": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": "godzilla destroy all monsters melee remastered demo ps5"
+    },
+    "godzilla destroy all monsters melee remastered ps5 disc": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "godzilla destroy all monsters melee remastered ps5 physical": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "godzilla destroy all monsters melee remastered ps5 physical copy": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "godzilla destroy all monsters melee remastered ps5 pre order": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "godzilla destroy all monsters melee remastered ps5 price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price",
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "godzilla destroy all monsters melee remastered ps5 release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "godzilla destroy all monsters melee remastered ps5 vs switch": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "godzilla destroy all monsters melee remastered reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "godzilla destroy all monsters melee remastered release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:release date",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "godzilla destroy all monsters melee remastered release date ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": "godzilla destroy all monsters melee remastered ps5 release date"
+    },
+    "godzilla destroy all monsters melee remastered review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "godzilla destroy all monsters melee remastered roster": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "godzilla destroy all monsters melee remastered sales": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "godzilla destroy all monsters melee remastered steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "godzilla destroy all monsters melee remastered steam achievements": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "godzilla destroy all monsters melee remastered steam charts": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "godzilla destroy all monsters melee remastered steam deck": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "godzilla destroy all monsters melee remastered steam demo": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": "godzilla destroy all monsters melee remastered demo steam"
+    },
+    "godzilla destroy all monsters melee remastered steam price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": "godzilla destroy all monsters melee remastered price steam"
+    },
+    "godzilla destroy all monsters melee remastered switch 2": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "godzilla destroy all monsters melee remastered switch 2 price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "godzilla destroy all monsters melee remastered switch 2 release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "godzilla destroy all monsters melee remastered switch 2 vs ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "godzilla destroy all monsters melee remastered tier list": {
+      "category": "Tier List",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:后缀:tier list",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "godzilla destroy all monsters melee remastered trophy guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:guide",
+        "google_suggest:后缀:tips"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "godzilla destroy all monsters melee remastered unlockables": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "godzilla destroy all monsters melee remastered wiki": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:wiki"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "godzilla destroy all monsters melee remastered wikizilla": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:wiki"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "godzilla destroy all monsters melee remastered xbox price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "godzilla destroy all monsters melee remastered xbox release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "will godzilla destroy all monsters melee remastered be on ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "will godzilla destroy all monsters melee remastered be on steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "will godzilla destroy all monsters melee remastered be on xbox game pass": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "will godzilla destroy all monsters melee remastered have cheat codes": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:后缀:codes"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "will godzilla destroy all monsters melee remastered have new characters": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:characters"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "will godzilla destroy all monsters melee remastered have online multiplayer": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:multiplayer"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-11-10T16:20:43.004Z"
+}

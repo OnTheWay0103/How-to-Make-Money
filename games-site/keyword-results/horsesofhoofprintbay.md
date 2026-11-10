@@ -1,7 +1,8 @@
 # Horses of Hoofprint Bay — Google Suggest 关键词
 
-> 采集日期: 2026-11-05 | 原始建议: 121 | 去重: 100 | 有效词: 27 | 噪声率: 73.0% | 品牌锚定率: 27.0%
-> 采集方式: script `scripts/harvest-keywords.mjs`（22 次请求，失败 0；locale=en，锚定词 `Horses of Hoofprint Bay`，--resolve suggestqueries.google.com:443:142.250.4.113）
+> 采集日期: 2026-11-11 | 原始建议: 120 | 去重: 99 | 有效词条数: 27 | 独立词数: 27（近重复变体 0） | 噪声率: 72.7% | 品牌锚定率: 27.3%
+> **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
+> 采集方式: script `scripts/harvest-keywords.mjs`（22 次请求，失败 0；locale=en，锚定词 `Horses of Hoofprint Bay`，--resolve suggestqueries.google.com:443:64.233.170.100）
 > 别名: — | 品类: sim
 
 ## 采集覆盖（证据链）
@@ -11,8 +12,8 @@
 | 裸词 | `Horses of Hoofprint Bay` | 200 | 15 |
 | 品牌+game | `Horses of Hoofprint Bay game` | 200 | 11 |
 | 后缀:release date | `Horses of Hoofprint Bay release date` | 200 | 7 |
-| 后缀:guide | `Horses of Hoofprint Bay guide` | 200 | 3 |
-| 后缀:tips | `Horses of Hoofprint Bay tips` | 200 | 3 |
+| 后缀:guide | `Horses of Hoofprint Bay guide` | 200 | 0 |
+| 后缀:tips | `Horses of Hoofprint Bay tips` | 200 | 4 |
 | 后缀:money | `Horses of Hoofprint Bay money` | 200 | 4 |
 | 后缀:wiki | `Horses of Hoofprint Bay wiki` | 200 | 7 |
 | 后缀:best layout | `Horses of Hoofprint Bay best layout` | 200 | 2 |
@@ -26,7 +27,7 @@
 | 后缀:reddit | `Horses of Hoofprint Bay reddit` | 200 | 5 |
 | 后缀:tier list | `Horses of Hoofprint Bay tier list` | 200 | 5 |
 | 后缀:how to | `Horses of Hoofprint Bay how to` | 200 | 8 |
-| 探针:steam | `Horses of Hoofprint Bay steam` | 200 | 3 |
+| 探针:steam | `Horses of Hoofprint Bay steam` | 200 | 4 |
 | 探针:ps5 | `Horses of Hoofprint Bay ps5` | 200 | 7 |
 | 探针:characters | `Horses of Hoofprint Bay characters` | 200 | 5 |
 | 探针:skills | `Horses of Hoofprint Bay skills` | 200 | 4 |
@@ -44,7 +45,13 @@
 | how to buy horses in horses of hoofprint bay | google_suggest:后缀:how to | 4 核心机制/Boss |  |
 | how to get horses of hoofprint bay | google_suggest:后缀:how to | 4 核心机制/Boss |  |
 
-### Info/发售平台（13）
+### Guide/Beginner（1）
+
+| 关键词 | 来源 | 页型 | 备注 |
+|---|---|---|---|
+| horses of hoofprint bay tips | google_suggest:裸词 | 2 Beginner |  |
+
+### Info/发售平台（12）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
@@ -53,14 +60,13 @@
 | horses of hoofprint bay full release date | google_suggest:后缀:release date | 5 FAQ |  |
 | horses of hoofprint bay game release date | google_suggest:品牌+game | 5 FAQ |  |
 | horses of hoofprint bay price | google_suggest:裸词 | 5 FAQ |  |
-| horses of hoofprint bay release | google_suggest:裸词 | 5 FAQ |  |
 | horses of hoofprint bay release date | google_suggest:裸词 | 5 FAQ |  |
 | horses of hoofprint bay release date reddit | google_suggest:后缀:reddit<br>google_suggest:后缀:release date | 5 FAQ |  |
-| horses of hoofprint bay release time | google_suggest:裸词 | 5 FAQ |  |
 | horses of hoofprint bay steam | google_suggest:裸词 | 5 FAQ |  |
 | horses of hoofprint bay steam deck | google_suggest:探针:steam | 5 FAQ |  |
 | horses of hoofprint bay switch | google_suggest:裸词 | 5 FAQ |  |
 | horses of hoofprint bay updates | google_suggest:后缀:update | 待定 |  |
+| horses of hoofprint bay wiki | google_suggest:裸词 | 待定 |  |
 
 ### Other（10）
 
@@ -68,14 +74,14 @@
 |---|---|---|---|
 | games like horses of hoofprint bay | google_suggest:品牌+game | 待定 |  |
 | horses of hoofprint bay discord | google_suggest:裸词 | 待定 |  |
+| horses of hoofprint bay ferry | google_suggest:裸词 | 待定 |  |
 | horses of hoofprint bay game | google_suggest:裸词 | 待定 |  |
 | horses of hoofprint bay gamescom | google_suggest:品牌+game | 待定 |  |
-| horses of hoofprint bay mac | google_suggest:裸词 | 待定 |  |
 | horses of hoofprint bay mobile | google_suggest:裸词 | 待定 |  |
 | horses of hoofprint bay mods | google_suggest:裸词 | 待定 |  |
 | horses of hoofprint bay money glitch | google_suggest:后缀:money | 待定 |  |
 | horses of hoofprint bay playtest | google_suggest:裸词 | 待定 |  |
-| horses of hoofprint bay trailer | google_suggest:裸词 | 待定 |  |
+| horses of hoofprint bay retirement | google_suggest:裸词 | 待定 |  |
 
 ## 噪声词（已剔除）
 
@@ -91,10 +97,8 @@
 | hoofprint horse | 同名/系列混淆 |
 | hoofprint in the sand | 同名/系列混淆 |
 | hoofprint mod | 同名/系列混淆 |
-| hoofprints catalog | 近音回退/无关 |
 | hoofprints equestrian program | 近音回退/无关 |
 | hoofprints facebook | 近音回退/无关 |
-| hoofprints farrier catalog | 近音回退/无关 |
 | hoofprints horse rescue | 近音回退/无关 |
 | hoofprints horsemanship | 近音回退/无关 |
 | hoofprints in the sand fanfic | 近音回退/无关 |
@@ -141,6 +145,7 @@
 | how much price of horse | 同名/系列混淆 |
 | how to build a horse wash bay | 同名/系列混淆 |
 | how to play horses game | 同名/系列混淆 |
+| how to steam horse hay | 近音回退/无关 |
 | how to unlock all of the horses in horse life | 同名/系列混淆 |
 | how to unlock the bisorse in horse life | 近音回退/无关 |
 | multiplayer horse | 近音回退/无关 |

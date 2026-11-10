@@ -1,7 +1,8 @@
 # Underkeep — Google Suggest 关键词
 
-> 采集日期: 2026-11-01 | 原始建议: 109 | 去重: 100 | 有效词: 53 | 噪声率: 47.0% | 品牌锚定率: 53.0%
-> 采集方式: script `scripts/harvest-keywords.mjs`（21 次请求，失败 0；locale=en，锚定词 `Underkeep`）
+> 采集日期: 2026-11-11 | 原始建议: 109 | 去重: 98 | 有效词条数: 53 | 独立词数: 53（近重复变体 0） | 噪声率: 45.9% | 品牌锚定率: 54.1%
+> **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
+> 采集方式: script `scripts/harvest-keywords.mjs`（21 次请求，失败 0；locale=en，锚定词 `Underkeep`，--resolve suggestqueries.google.com:443:74.125.68.100）
 > 别名: — | 品类: rpg
 
 ## 采集覆盖（证据链）
@@ -9,7 +10,7 @@
 | 锚定批次 | 查询 | HTTP | 返回条数 |
 |---|---|---:|---:|
 | 裸词 | `Underkeep` | 200 | 15 |
-| 品牌+game | `Underkeep game` | 200 | 12 |
+| 品牌+game | `Underkeep game` | 200 | 11 |
 | 后缀:release date | `Underkeep release date` | 200 | 6 |
 | 后缀:codes | `Underkeep codes` | 200 | 5 |
 | 后缀:tier list | `Underkeep tier list` | 200 | 5 |
@@ -18,7 +19,7 @@
 | 后缀:boss | `Underkeep boss` | 200 | 6 |
 | 后缀:wiki | `Underkeep wiki` | 200 | 5 |
 | 后缀:beginner guide | `Underkeep beginner guide` | 200 | 0 |
-| 后缀:map | `Underkeep map` | 200 | 4 |
+| 后缀:map | `Underkeep map` | 200 | 5 |
 | 后缀:items | `Underkeep items` | 200 | 4 |
 | 后缀:characters | `Underkeep characters` | 200 | 3 |
 | 后缀:multiplayer | `Underkeep multiplayer` | 200 | 5 |
@@ -52,24 +53,23 @@
 | underkeep delve boss | google_suggest:后缀:boss | 4 核心机制/Boss |  |
 | underkeep final boss | google_suggest:后缀:boss | 4 核心机制/Boss |  |
 
-### Weapons/Gear（2）
+### Build/Class（1）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
-| underkeep armor ffxiv | google_suggest:裸词 | 待定 |  |
-| underkeep gear ffxiv | google_suggest:裸词 | 待定 |  |
+| underkeep classes | google_suggest:裸词 | 待定 |  |
 
-### Guide/Beginner（1）
-
-| 关键词 | 来源 | 页型 | 备注 |
-|---|---|---|---|
-| underkeep guide | google_suggest:后缀:codes<br>google_suggest:后缀:map | 4 核心机制/Boss |  |
-
-### Info/发售平台（13）
+### Guide/Beginner（2）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
-| underkeep game download | google_suggest:品牌+game | 待定 |  |
+| underkeep guide | google_suggest:后缀:codes<br>google_suggest:后缀:map<br>google_suggest:裸词 | 4 核心机制/Boss |  |
+| underkeep walkthrough | google_suggest:裸词 | 4 核心机制/Boss |  |
+
+### Info/发售平台（10）
+
+| 关键词 | 来源 | 页型 | 备注 |
+|---|---|---|---|
 | underkeep game ps5 | google_suggest:品牌+game<br>google_suggest:探针:ps5 | 5 FAQ |  |
 | underkeep game reddit | google_suggest:后缀:reddit<br>google_suggest:品牌+game | 待定 |  |
 | underkeep game release date | google_suggest:品牌+game | 5 FAQ |  |
@@ -77,17 +77,14 @@
 | underkeep game steam | google_suggest:品牌+game<br>google_suggest:探针:steam | 5 FAQ |  |
 | underkeep game switch | google_suggest:品牌+game | 5 FAQ |  |
 | underkeep game wiki | google_suggest:后缀:wiki<br>google_suggest:品牌+game | 待定 |  |
-| underkeep release date | google_suggest:裸词 | 5 FAQ |  |
-| underkeep steam | google_suggest:裸词 | 5 FAQ |  |
 | underkeep steam deck | google_suggest:探针:steam | 5 FAQ |  |
-| underkeep switch | google_suggest:裸词 | 5 FAQ |  |
 | underkeep switch release date | google_suggest:后缀:release date | 5 FAQ |  |
+| underkeep wiki | google_suggest:裸词 | 待定 |  |
 
-### Other（29）
+### Other（32）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
-| underkeep au | google_suggest:裸词 | 待定 |  |
 | underkeep bugged | google_suggest:后缀:update | 待定 |  |
 | underkeep chara | google_suggest:后缀:characters | 待定 |  |
 | underkeep chara theme | google_suggest:后缀:characters | 待定 |  |
@@ -99,22 +96,26 @@
 | underkeep delve map | google_suggest:后缀:map | 4 核心机制/Boss |  |
 | underkeep discoveries map | google_suggest:后缀:map | 4 核心机制/Boss |  |
 | underkeep dq6 | google_suggest:后缀:release date | 待定 |  |
-| underkeep ffxiv | google_suggest:裸词 | 待定 |  |
+| underkeep dragon | google_suggest:裸词 | 待定 |  |
 | underkeep finale | google_suggest:后缀:release date | 待定 |  |
-| underkeep frisk | google_suggest:裸词 | 待定 |  |
 | underkeep game | google_suggest:裸词 | 待定 |  |
 | underkeep game engine | google_suggest:品牌+game | 待定 |  |
 | underkeep gameplay | google_suggest:品牌+game | 待定 |  |
-| underkeep gog | google_suggest:裸词 | 待定 |  |
+| underkeep gargoyle puzzle | google_suggest:裸词 | 待定 |  |
+| underkeep gravewood crypt puzzle | google_suggest:裸词 | 待定 |  |
+| underkeep heart of the source | google_suggest:裸词 | 待定 |  |
+| underkeep hollowgrave tunnels | google_suggest:裸词 | 待定 |  |
 | underkeep map wow | google_suggest:后缀:map | 4 核心机制/Boss |  |
+| underkeep maps | google_suggest:后缀:map<br>google_suggest:裸词 | 4 核心机制/Boss |  |
 | underkeep meaning | google_suggest:后缀:reddit<br>google_suggest:后缀:wiki | 待定 |  |
+| underkeep mushroom bond | google_suggest:裸词 | 待定 |  |
 | underkeep pc game | google_suggest:品牌+game | 待定 |  |
-| underkeep sans | google_suggest:裸词 | 待定 |  |
+| underkeep puzzle | google_suggest:裸词 | 待定 |  |
+| underkeep soulforge | google_suggest:裸词 | 待定 |  |
+| underkeep spirit lantern | google_suggest:裸词 | 待定 |  |
 | underkeep sturdy chest locations | google_suggest:后缀:items | 4 核心机制/Boss |  |
 | underkeep sturdy chests | google_suggest:后缀:items<br>google_suggest:探针:steam | 待定 |  |
 | underkeep treasure chests | google_suggest:后缀:codes | 待定 |  |
-| underkeep undertale au | google_suggest:裸词 | 待定 |  |
-| underkeep undyne | google_suggest:裸词 | 待定 |  |
 | underkeep video game | google_suggest:品牌+game | 待定 |  |
 
 ## 噪声词（已剔除）
@@ -141,8 +142,6 @@
 | underdark classes dnd | 近音回退/无关 |
 | underdog tier list | 近音回退/无关 |
 | underground classes | 近音回退/无关 |
-| underkeeper | 近音回退/无关 |
-| underkeeper book 5 | 近音回退/无关 |
 | underkept meaning | 近音回退/无关 |
 | underling reddit | 近音回退/无关 |
 | undermine 2 multiplayer | 近音回退/无关 |

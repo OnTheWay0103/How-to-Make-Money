@@ -15,6 +15,21 @@
       "noiseRate": 0.6556,
       "anchorRate": 0.3444,
       "newKeywords": 31
+    },
+    {
+      "at": "2026-11-10T16:23:41.518Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 104,
+      "dedup": 82,
+      "valid": 30,
+      "independent": 30,
+      "variants": 0,
+      "noise": 52,
+      "noiseRate": 0.6341,
+      "anchorRate": 0.3659,
+      "newKeywords": 3
     }
   ],
   "keywords": {
@@ -25,7 +40,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-11",
       "variantOf": null
     },
     "pit of goblin discord": {
@@ -35,7 +50,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-11",
       "variantOf": null
     },
     "pit of goblin enemy guide": {
@@ -45,7 +60,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-11",
       "variantOf": null
     },
     "pit of goblin game": {
@@ -55,7 +70,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-11",
       "variantOf": null
     },
     "pit of goblin game engine": {
@@ -65,7 +80,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-11",
       "variantOf": null
     },
     "pit of goblin game wiki": {
@@ -76,7 +91,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-11",
       "variantOf": null
     },
     "pit of goblin gameplay": {
@@ -87,17 +102,18 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-11",
       "variantOf": null
     },
     "pit of goblin guide": {
       "category": "Guide/Beginner",
       "pageType": "4 核心机制/Boss",
       "sources": [
+        "google_suggest:后缀:tips",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-11",
       "variantOf": null
     },
     "pit of goblin mods": {
@@ -107,7 +123,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-11",
       "variantOf": null
     },
     "pit of goblin mods more players": {
@@ -124,11 +140,10 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:后缀:mods",
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-11",
       "variantOf": null
     },
     "pit of goblin monster guide": {
@@ -138,7 +153,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-11",
       "variantOf": null
     },
     "pit of goblin more players mod": {
@@ -155,11 +170,10 @@
       "category": "Co-op/Multiplayer",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:后缀:mods",
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-11",
       "variantOf": null
     },
     "pit of goblin player count": {
@@ -169,7 +183,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-11",
       "variantOf": null
     },
     "pit of goblin player mod": {
@@ -189,7 +203,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-11",
       "variantOf": null
     },
     "pit of goblin release date": {
@@ -199,7 +213,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-11",
       "variantOf": null
     },
     "pit of goblin save game": {
@@ -209,7 +223,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-11",
       "variantOf": null
     },
     "pit of goblin steam": {
@@ -219,7 +233,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-11",
       "variantOf": null
     },
     "pit of goblin steam badge": {
@@ -229,7 +243,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-11",
       "variantOf": null
     },
     "pit of goblin steam charts": {
@@ -239,7 +253,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-11",
       "variantOf": null
     },
     "pit of goblin steam key": {
@@ -249,7 +263,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-11",
       "variantOf": null
     },
     "pit of goblin steamdb": {
@@ -259,7 +273,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-11",
       "variantOf": null
     },
     "pit of goblin tips": {
@@ -269,7 +283,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-11",
       "variantOf": null
     },
     "pit of goblin walkthrough": {
@@ -280,7 +294,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-11",
       "variantOf": null
     },
     "pit of goblin ward": {
@@ -300,7 +314,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-11",
       "variantOf": null
     },
     "pit of goblin wiki fandom": {
@@ -310,7 +324,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-11",
       "variantOf": null
     },
     "pit of goblin xbox": {
@@ -320,22 +334,51 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-11",
       "variantOf": null
     },
     "pit of goblin xbox release date": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:后缀:release date",
-        "google_suggest:裸词"
+        "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "pit of goblin goblin bane": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-11",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "pit of goblin relic of heart": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-11",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "pit of goblin review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-11",
+      "lastSeen": "2026-11-11",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-03T20:21:07.161Z"
+  "updatedAt": "2026-11-10T16:23:41.518Z"
 }

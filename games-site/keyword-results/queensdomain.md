@@ -1,7 +1,8 @@
 # Queen's Domain — Google Suggest 关键词
 
-> 采集日期: 2026-11-01 | 原始建议: 91 | 去重: 73 | 有效词: 40 | 噪声率: 45.2% | 品牌锚定率: 54.8%
-> 采集方式: script `scripts/harvest-keywords.mjs`（21 次请求，失败 0；locale=en，锚定词 `Queen's Domain`，--resolve suggestqueries.google.com:443:74.125.24.101）
+> 采集日期: 2026-11-11 | 原始建议: 92 | 去重: 75 | 有效词条数: 39 | 独立词数: 38（近重复变体 1） | 噪声率: 48.0% | 品牌锚定率: 52.0%
+> **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
+> 采集方式: script `scripts/harvest-keywords.mjs`（21 次请求，失败 0；locale=en，锚定词 `Queen's Domain`）
 > 别名: — | 品类: rpg
 
 ## 采集覆盖（证据链）
@@ -26,21 +27,33 @@
 | 后缀:price | `Queen's Domain price` | 200 | 4 |
 | 后缀:update | `Queen's Domain update` | 200 | 0 |
 | 后缀:reddit | `Queen's Domain reddit` | 200 | 4 |
-| 探针:steam | `Queen's Domain steam` | 200 | 8 |
+| 探针:steam | `Queen's Domain steam` | 200 | 9 |
 | 探针:ps5 | `Queen's Domain ps5` | 200 | 7 |
 | 探针:skills | `Queen's Domain skills` | 200 | 0 |
 
-## 有效关键词（40 条，其中近重复变体 1 条）
+## 有效关键词（39 条，其中近重复变体 1 条）
 
 > 「来源」= 这个词由哪一轮锚定采到；同一词可能来自多轮，全部列出。
+
+### Codes（1）
+
+| 关键词 | 来源 | 页型 | 备注 |
+|---|---|---|---|
+| queen's domain grimoire codes | google_suggest:裸词 | 1 Codes |  |
+
+### Best/Ranking（1）
+
+| 关键词 | 来源 | 页型 | 备注 |
+|---|---|---|---|
+| queen's domain best weapons | google_suggest:裸词 | 3 Tier List |  |
 
 ### Weapons/Gear（4）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
 | queen's domain crossword | google_suggest:后缀:price<br>google_suggest:后缀:release date<br>google_suggest:后缀:wiki | 待定 |  |
-| queen's domain crossword clue | google_suggest:后缀:classes<br>google_suggest:后缀:price<br>google_suggest:后缀:release date<br>google_suggest:后缀:wiki | 待定 |  |
-| queen's domain weapon evolution | google_suggest:裸词 | 待定 |  |
+| queen's domain crossword clue | google_suggest:后缀:classes<br>google_suggest:后缀:price<br>google_suggest:后缀:wiki | 待定 |  |
+| queen's domain weapon evolutions | google_suggest:裸词 | 待定 |  |
 | queen's domain weapons | google_suggest:裸词 | 待定 |  |
 
 ### Guide/Beginner（2）
@@ -50,7 +63,7 @@
 | queen's domain demo walkthrough | google_suggest:后缀:demo | 5 FAQ |  |
 | queen's domain walkthrough | google_suggest:裸词 | 4 核心机制/Boss |  |
 
-### Info/发售平台（18）
+### Info/发售平台（16）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
@@ -60,38 +73,35 @@
 | queen's domain demo shop | google_suggest:后缀:demo | 5 FAQ |  |
 | queen's domain demo who cooked this | google_suggest:后缀:demo | 5 FAQ |  |
 | queen's domain game ps5 | google_suggest:品牌+game<br>google_suggest:探针:ps5 | 5 FAQ |  |
-| queen's domain game review | google_suggest:品牌+game | 5 FAQ |  |
 | queen's domain ps5 | google_suggest:裸词 | 5 FAQ |  |
 | queen's domain ps5 release date | google_suggest:探针:ps5 | 5 FAQ |  |
-| queen's domain reddit | google_suggest:裸词 | 待定 |  |
 | queen's domain release date ps5 | google_suggest:后缀:release date | 5 FAQ | 近重复于「queen's domain ps5 release date」 |
 | queen's domain release date reddit | google_suggest:后缀:reddit<br>google_suggest:后缀:release date | 5 FAQ |  |
-| queen's domain review | google_suggest:裸词 | 5 FAQ |  |
 | queen's domain steam deck | google_suggest:探针:steam | 5 FAQ |  |
+| queen's domain steam key | google_suggest:探针:steam | 5 FAQ |  |
 | queen's domain steam release date | google_suggest:后缀:release date<br>google_suggest:探针:steam | 5 FAQ |  |
 | queen's domain steamdb | google_suggest:探针:steam | 5 FAQ |  |
-| queen's domain switch 2 review | google_suggest:裸词 | 5 FAQ |  |
+| queen's domain wiki | google_suggest:裸词 | 待定 |  |
 | queen's domain xbox game | google_suggest:品牌+game | 5 FAQ |  |
 
-### Other（16）
+### Other（15）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
 | queen's domain | google_suggest:后缀:classes<br>google_suggest:后缀:map<br>google_suggest:后缀:price<br>google_suggest:后缀:reddit<br>google_suggest:后缀:wiki<br>google_suggest:探针:steam | 待定 |  |
+| queen's domain ancient world | google_suggest:裸词 | 待定 |  |
+| queen's domain bestiary | google_suggest:裸词 | 待定 |  |
 | queen's domain beyond | google_suggest:后缀:beginner guide<br>google_suggest:后缀:release date | 待定 |  |
 | queen's domain beyond wonderland | google_suggest:后缀:release date | 待定 |  |
-| queen's domain game | google_suggest:裸词 | 待定 |  |
+| queen's domain book puzzle | google_suggest:裸词 | 待定 |  |
+| queen's domain data modules | google_suggest:裸词 | 待定 |  |
 | queen's domain game engine | google_suggest:品牌+game | 待定 |  |
-| queen's domain game length | google_suggest:品牌+game | 待定 |  |
 | queen's domain gameplay | google_suggest:品牌+game | 待定 |  |
-| queen's domain gargoyle puzzle | google_suggest:裸词 | 待定 |  |
+| queen's domain memento mirror | google_suggest:裸词 | 待定 |  |
 | queen's domain pandora blade | google_suggest:裸词 | 待定 |  |
 | queen's domain pc game | google_suggest:品牌+game | 待定 |  |
-| queen's domain ratty bug statue | google_suggest:裸词 | 待定 |  |
-| queen's domain storm gem | google_suggest:裸词 | 待定 |  |
+| queen's domain petrified garden | google_suggest:裸词 | 待定 |  |
 | queen's domain tower of knowledge | google_suggest:裸词 | 待定 |  |
-| queen's domain triangle pieces | google_suggest:裸词 | 待定 |  |
-| queen's domain trident | google_suggest:裸词 | 待定 |  |
 | queen's domain video game | google_suggest:品牌+game | 待定 |  |
 
 ## 噪声词（已剔除）
@@ -119,9 +129,11 @@
 | queens domain demo bestiary | 同名/系列混淆 |
 | queens domain demo guide | 同名/系列混淆 |
 | queens domain demo length | 同名/系列混淆 |
+| queens domain full game | 同名/系列混淆 |
 | queens domain game console | 同名/系列混淆 |
 | queens domain game reddit | 同名/系列混淆 |
 | queens domain game release date | 同名/系列混淆 |
+| queens domain game review | 同名/系列混淆 |
 | queens domain game steam | 同名/系列混淆 |
 | queens domain game switch | 同名/系列混淆 |
 | queens domain game twitter | 同名/系列混淆 |
@@ -131,6 +143,7 @@
 | queens domain steam game | 同名/系列混淆 |
 | queens map dark cloud | 近音回退/无关 |
 | queens of steam | 近音回退/无关 |
+| queens release date | 近音回退/无关 |
 
 ## 历史采集
 

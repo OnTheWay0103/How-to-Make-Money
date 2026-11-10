@@ -1,0 +1,46 @@
+{
+  "slug": "mycelarium",
+  "game": "Mycelarium",
+  "runs": [
+    {
+      "at": "2026-11-10T16:30:38.911Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 158,
+      "dedup": 150,
+      "valid": 2,
+      "independent": 2,
+      "variants": 0,
+      "noise": 148,
+      "noiseRate": 0.9867,
+      "anchorRate": 0.0133,
+      "newKeywords": 2
+    }
+  ],
+  "keywords": {
+    "mycelarium light mushroom": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-11",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "mycelarium light shroom": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-11",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-11-10T16:30:38.911Z"
+}

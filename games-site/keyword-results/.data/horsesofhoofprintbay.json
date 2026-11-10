@@ -15,6 +15,36 @@
       "noiseRate": 0.73,
       "anchorRate": 0.27,
       "newKeywords": 27
+    },
+    {
+      "at": "2026-11-10T15:50:18.766Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 1,
+      "raw": 120,
+      "dedup": 99,
+      "valid": 27,
+      "independent": 27,
+      "variants": 0,
+      "noise": 72,
+      "noiseRate": 0.7273,
+      "anchorRate": 0.2727,
+      "newKeywords": 4
+    },
+    {
+      "at": "2026-11-10T16:21:51.207Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 120,
+      "dedup": 99,
+      "valid": 27,
+      "independent": 27,
+      "variants": 0,
+      "noise": 72,
+      "noiseRate": 0.7273,
+      "anchorRate": 0.2727,
+      "newKeywords": 0
     }
   ],
   "keywords": {
@@ -25,7 +55,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-11",
       "variantOf": null
     },
     "horses of hoofprint bay demo": {
@@ -35,7 +65,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-11",
       "variantOf": null
     },
     "horses of hoofprint bay discord": {
@@ -45,7 +75,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-11",
       "variantOf": null
     },
     "horses of hoofprint bay full game release date": {
@@ -55,7 +85,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-11",
       "variantOf": null
     },
     "horses of hoofprint bay full release date": {
@@ -65,7 +95,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-11",
       "variantOf": null
     },
     "horses of hoofprint bay game": {
@@ -75,7 +105,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-11",
       "variantOf": null
     },
     "horses of hoofprint bay game release date": {
@@ -85,7 +115,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-11",
       "variantOf": null
     },
     "horses of hoofprint bay gamescom": {
@@ -95,7 +125,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-11",
       "variantOf": null
     },
     "horses of hoofprint bay how to praise horse": {
@@ -105,7 +135,7 @@
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-11",
       "variantOf": null
     },
     "horses of hoofprint bay mac": {
@@ -125,7 +155,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-11",
       "variantOf": null
     },
     "horses of hoofprint bay mods": {
@@ -135,7 +165,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-11",
       "variantOf": null
     },
     "horses of hoofprint bay money glitch": {
@@ -145,7 +175,7 @@
         "google_suggest:后缀:money"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-11",
       "variantOf": null
     },
     "horses of hoofprint bay playtest": {
@@ -155,7 +185,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-11",
       "variantOf": null
     },
     "horses of hoofprint bay price": {
@@ -165,7 +195,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-11",
       "variantOf": null
     },
     "horses of hoofprint bay release": {
@@ -185,7 +215,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-11",
       "variantOf": null
     },
     "horses of hoofprint bay release date reddit": {
@@ -196,7 +226,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-11",
       "variantOf": null
     },
     "horses of hoofprint bay release time": {
@@ -216,7 +246,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-11",
       "variantOf": null
     },
     "horses of hoofprint bay steam deck": {
@@ -226,7 +256,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-11",
       "variantOf": null
     },
     "horses of hoofprint bay switch": {
@@ -236,7 +266,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-11",
       "variantOf": null
     },
     "horses of hoofprint bay trailer": {
@@ -256,7 +286,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-11",
       "variantOf": null
     },
     "horses of hoofprint bay where to play": {
@@ -267,7 +297,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-11",
       "variantOf": null
     },
     "how to buy horses in horses of hoofprint bay": {
@@ -277,7 +307,7 @@
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-11",
       "variantOf": null
     },
     "how to get horses of hoofprint bay": {
@@ -287,11 +317,51 @@
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "horses of hoofprint bay ferry": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "horses of hoofprint bay retirement": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "horses of hoofprint bay tips": {
+      "category": "Guide/Beginner",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
+      "variantOf": null
+    },
+    "horses of hoofprint bay wiki": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-11-11",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-04T20:29:01.440Z"
+  "updatedAt": "2026-11-10T16:21:51.207Z"
 }

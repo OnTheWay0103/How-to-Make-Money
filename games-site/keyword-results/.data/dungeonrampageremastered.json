@@ -29,6 +29,21 @@
       "noiseRate": 0.1667,
       "anchorRate": 0.8333,
       "newKeywords": 10
+    },
+    {
+      "at": "2026-11-10T16:27:44.416Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 60,
+      "dedup": 11,
+      "valid": 0,
+      "independent": 0,
+      "variants": 0,
+      "noise": 11,
+      "noiseRate": 1,
+      "anchorRate": 0,
+      "newKeywords": 0
     }
   ],
   "keywords": {
@@ -184,5 +199,5 @@
     "Dungeon Rampage"
   ],
   "locale": "en",
-  "updatedAt": "2026-11-03T20:20:06.902Z"
+  "updatedAt": "2026-11-10T16:27:44.416Z"
 }

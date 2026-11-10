@@ -15,6 +15,21 @@
       "noiseRate": 0.6207,
       "anchorRate": 0.3793,
       "newKeywords": 11
+    },
+    {
+      "at": "2026-11-10T16:38:01.834Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 56,
+      "dedup": 29,
+      "valid": 11,
+      "independent": 11,
+      "variants": 0,
+      "noise": 18,
+      "noiseRate": 0.6207,
+      "anchorRate": 0.3793,
+      "newKeywords": 0
     }
   ],
   "keywords": {
@@ -25,7 +40,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-11",
       "variantOf": null
     },
     "death at fleming manor demo": {
@@ -35,7 +50,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-11",
       "variantOf": null
     },
     "death at fleming manor demo walkthrough": {
@@ -48,7 +63,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-11",
       "variantOf": null
     },
     "death at fleming manor game": {
@@ -59,7 +74,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-11",
       "variantOf": null
     },
     "death at fleming manor ps5": {
@@ -69,7 +84,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-11",
       "variantOf": null
     },
     "death at fleming manor reddit": {
@@ -79,7 +94,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-11",
       "variantOf": null
     },
     "death at fleming manor release date": {
@@ -89,7 +104,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-11",
       "variantOf": null
     },
     "death at fleming manor review": {
@@ -99,7 +114,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-11",
       "variantOf": null
     },
     "death at fleming manor steam": {
@@ -109,7 +124,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-11",
       "variantOf": null
     },
     "death at fleming manor switch": {
@@ -119,7 +134,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-11",
       "variantOf": null
     },
     "death at fleming manor walkthrough": {
@@ -131,11 +146,11 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-11",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-01T13:11:22.774Z"
+  "updatedAt": "2026-11-10T16:38:01.834Z"
 }

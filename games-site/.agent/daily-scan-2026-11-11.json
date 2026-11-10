@@ -1,0 +1,207 @@
+{
+  "scannedAt": "2026-11-10T20:03:45.518Z",
+  "window": {
+    "days": 30,
+    "since": "2026-10-11"
+  },
+  "filters": {
+    "minReviews": 10,
+    "minWords": 20,
+    "minGuideWords": 15,
+    "pLimit": 3
+  },
+  "counts": {
+    "fetched": 3000,
+    "candidates": 580,
+    "tooFewReviews": 2357,
+    "upcoming": 0,
+    "harvested": 12,
+    "gate1Pass": 3,
+    "buildable": 3
+  },
+  "buildQueue": [
+    {
+      "name": "Phantom Blade Zero",
+      "appid": 4115450,
+      "slug": "phantombladezero",
+      "releaseDate": "2026-10-28",
+      "ageDays": 13,
+      "reviews": 8890,
+      "words": 173,
+      "guideWords": 58,
+      "guideShare": 32.2,
+      "P": 0.5,
+      "probe": [
+        {
+          "domain": "phantombladezero.wiki",
+          "status": "200",
+          "urls": 18,
+          "verdict": "薄"
+        },
+        {
+          "domain": "phantombladezero.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "phantombladezerowiki.com",
+          "status": "307",
+          "verdict": "无站"
+        }
+      ],
+      "source": "released"
+    },
+    {
+      "name": "Silica",
+      "appid": 1494420,
+      "slug": "silica",
+      "releaseDate": "2026-11-03",
+      "ageDays": 7,
+      "reviews": 3700,
+      "words": 149,
+      "guideWords": 30,
+      "guideShare": 19.9,
+      "P": 0,
+      "probe": [
+        {
+          "domain": "silica.wiki",
+          "status": "000",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "silica.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "silicawiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "released"
+    },
+    {
+      "name": "Godzilla: Destroy All Monsters Melee Remastered",
+      "appid": 4251460,
+      "slug": "godzilladestroyallmonstersmeleeremastered",
+      "releaseDate": "2026-11-03",
+      "ageDays": 7,
+      "reviews": 1327,
+      "words": 79,
+      "guideWords": 16,
+      "guideShare": 19.3,
+      "P": 0,
+      "probe": [
+        {
+          "domain": "godzilladestroyallmonstersmeleeremastered.wiki",
+          "status": "301",
+          "verdict": "无站"
+        },
+        {
+          "domain": "godzilladestroyallmonstersmeleeremastered.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "godzilladestroyallmonstersmeleeremasteredwiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "released"
+    }
+  ],
+  "nearMiss": [
+    {
+      "name": "ArcheAge Chronicles",
+      "slug": "archeagechronicles",
+      "reviews": 1861,
+      "words": 103,
+      "guideWords": 14,
+      "guideShare": 13.2,
+      "P": null,
+      "why": "攻略型词 14<15"
+    },
+    {
+      "name": "Football Life Simulator",
+      "slug": "footballlifesimulator",
+      "reviews": 1769,
+      "words": 67,
+      "guideWords": 14,
+      "guideShare": 20.9,
+      "P": null,
+      "why": "攻略型词 14<15"
+    },
+    {
+      "name": "Terrible Lizards",
+      "slug": "terriblelizards",
+      "reviews": 1177,
+      "words": 59,
+      "guideWords": 8,
+      "guideShare": 13.6,
+      "P": null,
+      "why": "攻略型词 8<15"
+    },
+    {
+      "name": "Scam Line",
+      "slug": "scamline",
+      "reviews": 1180,
+      "words": 50,
+      "guideWords": 5,
+      "guideShare": 9.4,
+      "P": null,
+      "why": "攻略型词 5<15"
+    },
+    {
+      "name": "Queen's Domain",
+      "slug": "queensdomain",
+      "reviews": 3549,
+      "words": 38,
+      "guideWords": 8,
+      "guideShare": 20.5,
+      "P": null,
+      "why": "攻略型词 8<15"
+    },
+    {
+      "name": "Horses of Hoofprint Bay",
+      "slug": "horsesofhoofprintbay",
+      "reviews": 1330,
+      "words": 27,
+      "guideWords": 5,
+      "guideShare": 18.5,
+      "P": null,
+      "why": "攻略型词 5<15"
+    },
+    {
+      "name": "ROB RUN",
+      "slug": "robrun",
+      "reviews": 7573,
+      "words": 27,
+      "guideWords": 2,
+      "guideShare": 7.1,
+      "P": null,
+      "why": "攻略型词 2<15"
+    },
+    {
+      "name": "Potato Please",
+      "slug": "potatoplease",
+      "reviews": 1906,
+      "words": 22,
+      "guideWords": 0,
+      "guideShare": 0,
+      "P": null,
+      "why": "攻略型词 0<15"
+    },
+    {
+      "name": "Can 'Em All",
+      "slug": "canemall",
+      "reviews": 1867,
+      "words": 4,
+      "guideWords": 0,
+      "guideShare": 0,
+      "P": null,
+      "why": "词不足 4<20"
+    }
+  ]
+}

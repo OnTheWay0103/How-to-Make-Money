@@ -1,0 +1,43 @@
+▶ 窗口：最近 30 天发售（≥ 2026-10-11） ｜ 评测 ≥ 10
+⚠️ 第 31 页拉取失败（HTTP 429），以已取 3000 个为准。
+  抓到 3000 个（Released_DESC 3000 行 / 库内 128620；到达页数上限）
+  预筛后：580 个有受众 ｜ 评测不足 2357 ｜ 未发售 0
+
+▶ 采词队列 12 个（上限 --max-harvest 12）
+  · Phantom Blade Zero：已有 2026-11-10 报告，今天重采（窗口滚动 = 天然复采）
+  ✓ Phantom Blade Zero：独立词 173｜攻略型 58（32.2%）｜PASS
+  ✗ ROB RUN：独立词 27｜攻略型 2（7.1%）｜攻略型词 2<15
+  ✓ Silica：独立词 149｜攻略型 30（19.9%）｜PASS
+  ✗ Queen's Domain：独立词 38｜攻略型 8（20.5%）｜攻略型词 8<15
+  ✗ Potato Please：独立词 22｜攻略型 0（0%）｜攻略型词 0<15
+  ✗ Can 'Em All：独立词 4｜攻略型 0（0%）｜词不足 4<20
+  ✗ ArcheAge Chronicles：独立词 103｜攻略型 14（13.2%）｜攻略型词 14<15
+  ✗ Football Life Simulator：独立词 67｜攻略型 14（20.9%）｜攻略型词 14<15
+  ✗ Horses of Hoofprint Bay：独立词 27｜攻略型 5（18.5%）｜攻略型词 5<15
+  ✓ Godzilla: Destroy All Monsters Melee Remastered：独立词 79｜攻略型 16（19.3%）｜PASS
+  ✗ Scam Line：独立词 50｜攻略型 5（9.4%）｜攻略型词 5<15
+  · Terrible Lizards：已有 2026-11-10 报告，今天重采（窗口滚动 = 天然复采）
+  ✗ Terrible Lizards：独立词 59｜攻略型 8（13.6%）｜攻略型词 8<15
+
+▶ 竞争探测 3 个（{slug}.wiki / {slug}.wiki.gg / {slug}wiki.com）
+  ✓ Phantom Blade Zero：P=0.5｜phantombladezero.wiki:18
+curl: (6) Could not resolve host: silica.wiki
+curl: (6) Could not resolve host: silicawiki.com
+  ✓ Silica：P=0｜无站
+curl: (6) Could not resolve host: godzilladestroyallmonstersmeleeremasteredwiki.com
+  ✓ Godzilla: Destroy All Monsters Melee Remastered：P=0｜无站
+
+── 建站队列（产能闸：每天最多 5 个） ──
+  # | 游戏 | 发售 | 评测 | 独立词 | 攻略型词 | 攻略型占比 | P
+  1 | Phantom Blade Zero | D+13 | 8890 | 173 | 58 | 32.2% | 0.5
+  2 | Silica | D+7 | 3700 | 149 | 30 | 19.9% | 0
+  3 | Godzilla: Destroy All Monsters Melee Remastered | D+7 | 1327 | 79 | 16 | 19.3% | 0
+
+── 差一点（进不了今天队列，明天窗口还在会重扫）──
+  · ArcheAge Chronicles（评测 1861，词 103，攻略型词 14<15）
+  · Football Life Simulator（评测 1769，词 67，攻略型词 14<15）
+  · Terrible Lizards（评测 1177，词 59，攻略型词 8<15）
+  · Scam Line（评测 1180，词 50，攻略型词 5<15）
+  · Queen's Domain（评测 3549，词 38，攻略型词 8<15）
+
+已写入 .agent/daily-scan-2026-11-11.json / .md
