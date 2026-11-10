@@ -378,4 +378,9 @@ export const SITES: SiteConfig[] = [
     propertyId: '563261688',
     gaId: 'G-9Q3V58SVYV',
   },
+  {
+    name: 'Godzilla: Destroy All Monsters Melee Remastered Wiki',
+    propertyId: '563659298',
+    gaId: 'G-BJP0BBNB7E',
+  },
 ];
