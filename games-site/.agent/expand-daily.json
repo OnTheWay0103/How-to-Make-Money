@@ -169,6 +169,11 @@
       "site": "shiftatmidnightwiki",
       "date": "2026-11-11",
       "reason": "21:00 轮：该站今日 04:00 轮已按名单产出 1 篇（new-customers-guide，1,500 词，已部署），按「名单内每站每天各 1 篇」不再当日重复写稿。本轮 expanded-targets --verify 仍 exit 0（PV30=1291，状态=加码），次日 04:00 轮继续。"
+    },
+    {
+      "site": "shiftatmidnightwiki",
+      "date": "2026-11-12",
+      "reason": "SKIP（宁缺毋滥，零改动未部署）。expansion-targets --verify exit 0（PV30=1255，加码）；46 篇全量 grep 查重完成。今日重跑 gsc-gaps：新页候选 21 条、「该写」0 条（8 条顾客名已被 11-11 的 new-customers-guide 改判「只缺小节」）。最强候选「森林仪式/鹿角人/forest people」三项全过（GSC antler guy 34 + ritual in the woods 17 + dont let them out of the forest 16 + deer people 14 + deer man 12 ≈93 曝光；Google Suggest 今日新增 forest ritual / forest / forest people 三条同簇；站内 antler/deer/ritual/woods/cult 全 0 命中），但卡在「事实可核验」：唯一逐字描述鹿角人与林中仪式的 Deltias 直连与 reader proxy 均 HTTP 403，第二处佐证 tposegaming 是竞对攻略站（3.1 不作事实来源）且只有一句，shiftatmidnight.wiki / shiftatmidnight.blog 只写 Rakes 与摄像头、不含鹿角人，官方 38 条公告 + 商店页 + 官网 FAQ 对 cult/ritual/antler 零提及。其余否决：private investigator / dead body in bathroom（53 曝光）仅竞对单一来源；cobra cola / sad face plant 无可读来源能说明是什么；camouflage 实体仅 403 媒体；norbert blocking door 属既有页缺小节非新页；tv tropes 簇为导航意图；安全摄像头需求未证实且官方仅一句；character customisation 官方仅 feature 列表一个词组。系统盘点（商店页 Features × 站内 46 篇）除 character customisation 外全覆盖；官方最新玩法补丁仍 2026-09-01，其后四条为促销/合集/奖项。检查：lint exit 0（0 ERROR/1 WARN 新页缺 markdown H1）、residue exit 0、ad-slots exit 0、seo-check --live exit 0（ERROR 0/WARN 87）；零内容改动故未 build/deploy。详见 .agent/expand-shiftatmidnightwiki-2026-11-12.md。"
     }
   ],
   "runGaps": [

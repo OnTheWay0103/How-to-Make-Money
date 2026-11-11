@@ -193,3 +193,55 @@ QA 结果: PASS-WITH-WARN
 次修: Footer.tsx:24 + terms/page.tsx:29 Warhammer 商标错归 Auroch（应为 Games Workshop）
 待人工: Adsterra global/guide 两个 zone 仍为空（不计本轮阻断）
 ```
+
+---
+
+# QA 报告 — shiftatmidnightwiki（quick 模式，2026-11-12 扩充轮）
+
+> 审核日期：2026-11-12
+> 审核对象：`shiftatmidnightwiki/`（46 篇攻略）+ 线上 `https://shiftatmidnightwiki.vercel.app`
+> 审核范围：本轮**无新增/修改攻略**（扩充轮判 SKIP，见 `.agent/expand-shiftatmidnightwiki-2026-11-12.md`），quick 模式实际审查面为零；下表为「零改动轮的站点健康复核」。
+> 事实基准：`keyword-results/shiftatmidnight-gsc-gaps.md`（今日由 `gsc-gaps.mjs` 重跑）、Steam News API（appid 3722330，38 条公告）、Steam appdetails、`bunmuen.com` 官方 FAQ。
+
+## 1. 审查范围与结论
+
+| 项 | 结果 |
+|---|---|
+| 本轮新增攻略 | 0 篇（SKIP） |
+| 本轮修改攻略 | 0 篇 |
+| 编造检测（本轮） | 不适用（无新内容） |
+| 结论 | **PASS（零改动轮）**，无 🔴；1 条既有页 WARN 记入待办 |
+
+## 2. 站点健康复核（本轮实测）
+
+| 检查 | 命令 | 结果 |
+|---|---|---|
+| lint | `node scripts/lint-guides.mjs shiftatmidnightwiki --changed` | exit 0（0 ERROR / 1 WARN） |
+| 模板残留 | `node scripts/check-site-residue.mjs shiftatmidnightwiki` | exit 0 |
+| 广告位（源码） | `node scripts/check-ad-slots.mjs shiftatmidnightwiki` | exit 0（1 站通过） |
+| SEO（线上） | `node scripts/seo-check.mjs --site shiftatmidnightwiki --live` | exit 0（ERROR 0 / WARN 87） |
+| build / deploy | — | 未执行（零内容改动，无部署物） |
+
+## 3. 发现
+
+| 级别 | 项 | 说明 |
+|---|---|---|
+| 🟡 | `content/guides/new-customers-guide.md` 缺 markdown H1 | `lint-guides --changed` 报 `[h1] 正文没有 markdown H1`。线上 H1 由 layout 渲染（11-11 验收 H1=1），属风格不一致，非渲染缺陷。建议下一轮顺手补首行 `#`。 |
+| 🟡 | `norbert-the-gnome-guide` CTR 0.67% < 同桶中位数 1.07% | 3,285 曝光 / 22 点击；GSC 有 `norbert blocking door`（22 曝光 / 排名 7.8）与 `gnome guy`（16）指向它，正文无「堵门」小节。属补节任务，非新页。 |
+| 🟡 | `/guides/faq-content` 334 曝光 / 0 点击 | 按 `shiftatmidnight-weak-pages.md` 属改 title/description，非内容缺口。 |
+| 🟡 | `endings-guide` 与 `endings-explained-guide` 同题并存 | 既有自噬，未在本轮范围。 |
+
+## 4. 未做的事（避免误读为已核验）
+
+- 未重新抓取全部 46 篇的 source URL（quick 模式只审本轮变更）。
+- 未复核官方最新补丁之后的机制漂移（本轮确认最新玩法补丁仍是 2026-09-01，其后四条为促销/合集/奖项）。
+- canonical 与 title/description 长度 WARN 按 2026-10-29 决定不处理。
+
+## 5. 给主 Agent 的决策摘要
+
+```
+QA 结果: PASS（零改动轮）
+🔴 0 | 🟡 4（1 条新页 H1 风格、3 条既有页机会）
+本轮无内容产出：SKIP 依据见 .agent/expand-shiftatmidnightwiki-2026-11-12.md
+建议下一轮：授权「补节轮」（norbert 堵门 / faq TDH）或放宽森林题材的来源口径
+```
