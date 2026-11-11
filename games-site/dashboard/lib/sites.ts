@@ -383,4 +383,9 @@ export const SITES: SiteConfig[] = [
     propertyId: '563659298',
     gaId: 'G-BJP0BBNB7E',
   },
+  {
+    name: 'ZED ZONE Wiki',
+    propertyId: '563730190',
+    gaId: 'G-9TPQ670WF5',
+  },
 ];
