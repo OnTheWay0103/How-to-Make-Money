@@ -16,6 +16,21 @@
       "noiseRate": 0.3204,
       "anchorRate": 0.6796,
       "newKeywords": 70
+    },
+    {
+      "at": "2026-11-11T20:14:14.229Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 112,
+      "dedup": 103,
+      "valid": 70,
+      "independent": 70,
+      "variants": 0,
+      "noise": 33,
+      "noiseRate": 0.3204,
+      "anchorRate": 0.6796,
+      "newKeywords": 0
     }
   ],
   "keywords": {
@@ -26,7 +41,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "mars signs of life reddit": {
@@ -36,7 +51,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "ps5 no signs of life": {
@@ -46,7 +61,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "signs of life 2": {
@@ -56,7 +71,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "signs of life 2007": {
@@ -66,7 +81,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "signs of life 2024": {
@@ -77,7 +92,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "signs of life 2025 release date": {
@@ -87,7 +102,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "signs of life 2025 wiki": {
@@ -97,7 +112,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "signs of life after death reddit": {
@@ -107,7 +122,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "signs of life book": {
@@ -117,7 +132,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "signs of life cast": {
@@ -127,7 +142,7 @@
         "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "signs of life cast 1989": {
@@ -137,7 +152,7 @@
         "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "signs of life change": {
@@ -147,7 +162,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "signs of life chapter 1": {
@@ -157,7 +172,7 @@
         "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "signs of life chapter 3": {
@@ -167,7 +182,7 @@
         "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "signs of life chapter 7": {
@@ -177,7 +192,7 @@
         "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "signs of life cheats": {
@@ -187,7 +202,7 @@
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "signs of life check": {
@@ -197,7 +212,7 @@
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "signs of life creston mapes": {
@@ -207,7 +222,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "signs of life criteria": {
@@ -217,7 +232,7 @@
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "signs of life definition": {
@@ -228,7 +243,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "signs of life demo every move a picture": {
@@ -238,7 +253,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "signs of life design": {
@@ -248,7 +263,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "signs of life detectable": {
@@ -258,7 +273,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "signs of life devastation": {
@@ -268,7 +283,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "signs of life educational game": {
@@ -278,7 +293,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "signs of life examples": {
@@ -289,7 +304,7 @@
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "signs of life film 2025 wikipedia": {
@@ -299,7 +314,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "signs of life film wikipedia": {
@@ -309,7 +324,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "signs of life found": {
@@ -319,7 +334,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "signs of life game": {
@@ -329,7 +344,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "signs of life game walkthrough": {
@@ -339,7 +354,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "signs of life game wiki": {
@@ -350,7 +365,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "signs of life gameplay": {
@@ -362,7 +377,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "signs of life griffith observatory": {
@@ -372,7 +387,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "signs of life griffith observatory reddit": {
@@ -382,7 +397,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "signs of life herzog": {
@@ -392,7 +407,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "signs of life in a person": {
@@ -402,7 +417,7 @@
         "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "signs of life in space reddit": {
@@ -412,7 +427,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "signs of life in the usa": {
@@ -422,7 +437,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "signs of life in the usa 10th edition": {
@@ -432,7 +447,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "signs of life in the usa 11th edition": {
@@ -442,7 +457,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "signs of life in the usa 11th edition pdf": {
@@ -452,7 +467,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "signs of life in the usa 11th edition reddit": {
@@ -462,7 +477,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "signs of life mapes": {
@@ -472,7 +487,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "signs of life mars": {
@@ -482,7 +497,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "signs of life meaning": {
@@ -493,7 +508,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "signs of life movie": {
@@ -503,7 +518,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "signs of life movie 1989": {
@@ -513,7 +528,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "signs of life movie ending explained wikipedia": {
@@ -523,7 +538,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "signs of life on": {
@@ -533,7 +548,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "signs of life on mars": {
@@ -543,7 +558,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "signs of life on mars nasa": {
@@ -553,7 +568,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "signs of life on other planets": {
@@ -563,7 +578,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "signs of life pictures": {
@@ -573,7 +588,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "signs of life pink floyd": {
@@ -583,7 +598,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "signs of life pink floyd reddit": {
@@ -593,7 +608,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "signs of life series creston mapes": {
@@ -603,7 +618,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "signs of life steam": {
@@ -613,7 +628,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "signs of life symbols in the american city": {
@@ -623,7 +638,7 @@
         "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "signs of life threatening bleeding": {
@@ -633,7 +648,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "signs of life trailer": {
@@ -643,7 +658,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "signs of life update": {
@@ -653,7 +668,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "signs of life ups": {
@@ -663,7 +678,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "signs of life video game": {
@@ -673,7 +688,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "signs of life walkthrough": {
@@ -683,7 +698,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "signs of life wikipedia": {
@@ -693,7 +708,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "steam deck no signs of life": {
@@ -703,7 +718,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "what are the seven signs of life": {
@@ -714,7 +729,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "zodiac signs of life is strange characters": {
@@ -724,11 +739,11 @@
         "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-10T16:32:30.944Z"
+  "updatedAt": "2026-11-11T20:14:14.229Z"
 }

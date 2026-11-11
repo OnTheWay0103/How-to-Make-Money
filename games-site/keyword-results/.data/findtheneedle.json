@@ -16,6 +16,21 @@
       "noiseRate": 0.1419,
       "anchorRate": 0.8581,
       "newKeywords": 127
+    },
+    {
+      "at": "2026-11-11T20:15:02.858Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 180,
+      "dedup": 148,
+      "valid": 127,
+      "independent": 117,
+      "variants": 10,
+      "noise": 21,
+      "noiseRate": 0.1419,
+      "anchorRate": 0.8581,
+      "newKeywords": 1
     }
   ],
   "keywords": {
@@ -26,7 +41,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "does find the needle have multiplayer": {
@@ -36,7 +51,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle best base": {
@@ -46,7 +61,7 @@
         "google_suggest:后缀:best layout"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle build guide": {
@@ -56,7 +71,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle co op mod": {
@@ -66,7 +81,7 @@
         "google_suggest:后缀:mods"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle co op multiplayer": {
@@ -76,7 +91,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle codes": {
@@ -86,7 +101,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle date": {
@@ -96,7 +111,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle date de sortie": {
@@ -106,7 +121,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle demo": {
@@ -116,7 +131,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle demo cheat engine": {
@@ -126,7 +141,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle demo crashing": {
@@ -136,7 +151,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle demo game": {
@@ -146,7 +161,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle demo how many needles": {
@@ -156,7 +171,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle demo mods": {
@@ -167,7 +182,7 @@
         "google_suggest:后缀:mods"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle demo multiplayer": {
@@ -178,7 +193,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle demo multiplayer mod": {
@@ -188,7 +203,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle demo not loading": {
@@ -198,7 +213,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle demo not working": {
@@ -208,7 +223,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle demo reddit": {
@@ -219,7 +234,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle demo timer": {
@@ -229,7 +244,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle demo v10": {
@@ -239,7 +254,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle demo vs full game": {
@@ -249,7 +264,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle full release date": {
@@ -259,7 +274,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle f�r ps5": {
@@ -269,7 +284,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle game": {
@@ -279,7 +294,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle game console": {
@@ -289,7 +304,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle game demo": {
@@ -299,7 +314,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": "find the needle demo game"
     },
     "find the needle game guide": {
@@ -309,7 +324,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle game mac": {
@@ -319,7 +334,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle game mobile": {
@@ -329,7 +344,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle game mods": {
@@ -339,7 +354,7 @@
         "google_suggest:后缀:mods"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle game multiplayer": {
@@ -349,7 +364,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle game online": {
@@ -359,7 +374,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle game price": {
@@ -370,7 +385,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle game ps5": {
@@ -381,7 +396,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle game reddit": {
@@ -392,7 +407,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle game release date": {
@@ -403,7 +418,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle game roblox": {
@@ -413,7 +428,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle game steam": {
@@ -424,7 +439,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle game where to play": {
@@ -434,7 +449,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle game wiki": {
@@ -444,7 +459,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle game xbox": {
@@ -454,7 +469,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle gameplay": {
@@ -464,7 +479,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle guide": {
@@ -474,7 +489,7 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle hacks": {
@@ -484,7 +499,7 @@
         "google_suggest:后缀:mods"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle help": {
@@ -494,7 +509,7 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle how to change belt direction": {
@@ -504,7 +519,7 @@
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle how to change language": {
@@ -514,7 +529,7 @@
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle how to make eco bricks": {
@@ -524,7 +539,7 @@
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle how to open the hatch": {
@@ -534,7 +549,7 @@
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle how to play": {
@@ -544,7 +559,7 @@
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle how to sell everything": {
@@ -554,7 +569,7 @@
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle in": {
@@ -566,7 +581,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle in a haystack": {
@@ -580,7 +595,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle in the": {
@@ -593,7 +608,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": "find the needle in"
     },
     "find the needle in the haystack": {
@@ -603,7 +618,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": "find the needle in a haystack"
     },
     "find the needle in the haystack codes": {
@@ -613,7 +628,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle in the haystack game": {
@@ -623,7 +638,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle in the haystack game price": {
@@ -633,7 +648,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle in the haystack game ps5": {
@@ -643,7 +658,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle in the haystack game release date": {
@@ -653,7 +668,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle in the haystack multiplayer": {
@@ -663,7 +678,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle in the haystack ps5": {
@@ -673,7 +688,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle in the haystack release date": {
@@ -683,7 +698,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle in the haystack roblox": {
@@ -693,7 +708,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle in the haystack roblox codes": {
@@ -703,7 +718,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle in the haystack roblox wiki": {
@@ -713,7 +728,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle in the haystack wiki": {
@@ -723,7 +738,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle mod menu": {
@@ -733,7 +748,7 @@
         "google_suggest:后缀:mods"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle mod multiplayer": {
@@ -743,7 +758,7 @@
         "google_suggest:后缀:mods"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle money glitch": {
@@ -753,7 +768,7 @@
         "google_suggest:后缀:money"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle most money": {
@@ -763,7 +778,7 @@
         "google_suggest:后缀:money"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle multiplayer": {
@@ -773,7 +788,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle multiplayer game": {
@@ -783,7 +798,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": "find the needle game multiplayer"
     },
     "find the needle multiplayer github": {
@@ -793,7 +808,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle multiplayer mod": {
@@ -803,7 +818,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": "find the needle mod multiplayer"
     },
     "find the needle multiplayer steam": {
@@ -813,7 +828,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle nexus mods": {
@@ -823,7 +838,7 @@
         "google_suggest:后缀:mods"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle online mod": {
@@ -833,7 +848,7 @@
         "google_suggest:后缀:mods"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle patch notes": {
@@ -843,7 +858,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle price steam": {
@@ -853,7 +868,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle release date": {
@@ -863,7 +878,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle release date reddit": {
@@ -873,7 +888,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle release date steam": {
@@ -883,7 +898,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle release price": {
@@ -893,7 +908,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle reviews": {
@@ -909,7 +924,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle roblox": {
@@ -919,7 +934,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle roblox codes": {
@@ -929,7 +944,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle roblox wiki": {
@@ -939,7 +954,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle skill tree": {
@@ -949,7 +964,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle spiel ps5": {
@@ -959,7 +974,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle steam": {
@@ -969,7 +984,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle steam charts": {
@@ -979,7 +994,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle steam controller": {
@@ -989,7 +1004,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle steam cost": {
@@ -999,7 +1014,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle steam deck": {
@@ -1009,7 +1024,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle steam discord": {
@@ -1019,7 +1034,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle steam game": {
@@ -1029,7 +1044,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": "find the needle game steam"
     },
     "find the needle steam mac": {
@@ -1039,7 +1054,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle steam machine": {
@@ -1059,7 +1074,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": "find the needle multiplayer steam"
     },
     "find the needle steam price": {
@@ -1069,7 +1084,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": "find the needle price steam"
     },
     "find the needle steam reddit": {
@@ -1080,7 +1095,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle steam release date": {
@@ -1090,7 +1105,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": "find the needle release date steam"
     },
     "find the needle steam strategy": {
@@ -1100,7 +1115,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle steam wiki": {
@@ -1110,7 +1125,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle steamdb": {
@@ -1120,7 +1135,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle tips and tricks": {
@@ -1130,7 +1145,7 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle tips reddit": {
@@ -1141,7 +1156,7 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle update log": {
@@ -1151,7 +1166,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle walkthrough": {
@@ -1161,7 +1176,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle what makes the most money": {
@@ -1171,7 +1186,7 @@
         "google_suggest:后缀:money"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle where to download": {
@@ -1181,7 +1196,7 @@
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "find the needle wiki steam": {
@@ -1191,7 +1206,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": "find the needle steam wiki"
     },
     "find the needle xbox": {
@@ -1201,7 +1216,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "games like find the needle on ps5": {
@@ -1211,7 +1226,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "gibt es find the needle auf ps5": {
@@ -1221,7 +1236,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "how to find the needle ac valhalla": {
@@ -1233,7 +1248,7 @@
         "google_suggest:后缀:mods"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "how to find the needle in a haystack": {
@@ -1243,7 +1258,7 @@
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "how to find the needle in a haystack roblox": {
@@ -1253,7 +1268,7 @@
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "how to find the needle in dti": {
@@ -1263,7 +1278,7 @@
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "how to find the needle in roblox": {
@@ -1273,7 +1288,7 @@
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "how to mod find the needle": {
@@ -1283,7 +1298,7 @@
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "how to play find the needle multiplayer": {
@@ -1293,7 +1308,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "will find the needle be multiplayer": {
@@ -1303,7 +1318,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "will find the needle come to ps5": {
@@ -1313,11 +1328,21 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "find the needle steam key": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-10T16:36:08.248Z"
+  "updatedAt": "2026-11-11T20:15:02.858Z"
 }

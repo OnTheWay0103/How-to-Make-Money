@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-11-11T16:52:50.630Z",
+  "scannedAt": "2026-11-11T20:17:56.784Z",
   "window": {
     "A": {
       "min": 7,
@@ -27,26 +27,31 @@
     "pLimit": 3
   },
   "counts": {
-    "fetched": 7300,
+    "fetched": 5075,
     "pools": {
-      "A": 1000,
-      "B": 79,
-      "C": 676
+      "A": 1018,
+      "B": 78,
+      "C": 167
     },
     "typeRejected": {
-      "A": 4,
+      "A": 3,
       "B": 0,
-      "C": 1
+      "C": 2
     },
     "skipped": {
-      "built": 21,
-      "noDate": 479,
-      "tooFewReviews": 3774,
-      "outOfWindow": 1147
+      "built": 12,
+      "noDate": 395,
+      "tooFewReviews": 2057,
+      "outOfWindow": 1262
     },
     "harvested": 20,
     "gate1Pass": 8,
-    "buildable": 8
+    "buildable": 8,
+    "eaState": {
+      "inEa": 12,
+      "exited": 6,
+      "unknown": 0
+    }
   },
   "buildQueue": [
     {
@@ -54,10 +59,11 @@
       "appid": 892970,
       "slug": "valheim",
       "pool": "B",
+      "eaState": "exited",
       "releaseDate": "2026-09-09",
       "ageDays": 63,
       "daysToRelease": -63,
-      "reviews": 268033,
+      "reviews": 268037,
       "words": 309,
       "guideWords": 178,
       "guideShare": 56.7,
@@ -103,10 +109,11 @@
       "appid": 1374490,
       "slug": "runescapedragonwilds",
       "pool": "B",
+      "eaState": "exited",
       "releaseDate": "2026-09-15",
       "ageDays": 57,
       "daysToRelease": -57,
-      "reviews": 26954,
+      "reviews": 26957,
       "words": 274,
       "guideWords": 152,
       "guideShare": 53.7,
@@ -149,14 +156,64 @@
       }
     },
     {
+      "name": "Paralives",
+      "appid": 1118520,
+      "slug": "paralives",
+      "pool": "B",
+      "eaState": "in-ea",
+      "releaseDate": "2026-05-25",
+      "ageDays": 170,
+      "daysToRelease": -170,
+      "reviews": 14862,
+      "words": 261,
+      "guideWords": 102,
+      "guideShare": 38.5,
+      "P": 1.5,
+      "probe": [
+        {
+          "domain": "paralives.wiki",
+          "status": "200",
+          "urls": 50,
+          "verdict": "厚"
+        },
+        {
+          "domain": "paralives.wiki.gg",
+          "status": "200",
+          "urls": 0,
+          "verdict": "薄"
+        },
+        {
+          "domain": "paraliveswiki.com",
+          "status": "404",
+          "verdict": "无站"
+        }
+      ],
+      "source": "B",
+      "detail": {
+        "genres": [
+          "Simulation",
+          "Early Access"
+        ],
+        "movies": 3,
+        "shots": 6,
+        "developers": [
+          "Alex Massé and team"
+        ],
+        "publishers": [
+          "Paralives Studio"
+        ]
+      }
+    },
+    {
       "name": "Scrap Mechanic",
       "appid": 387990,
       "slug": "scrapmechanic",
       "pool": "B",
+      "eaState": "exited",
       "releaseDate": "2026-07-24",
       "ageDays": 110,
       "daysToRelease": -110,
-      "reviews": 48210,
+      "reviews": 48211,
       "words": 233,
       "guideWords": 98,
       "guideShare": 41.7,
@@ -198,96 +255,52 @@
       }
     },
     {
-      "name": "TCG Card Shop Simulator",
-      "appid": 3070070,
-      "slug": "tcgcardshopsimulator",
-      "pool": "B",
-      "releaseDate": "2026-09-14",
-      "ageDays": 58,
-      "daysToRelease": -58,
-      "reviews": 34419,
-      "words": 220,
-      "guideWords": 91,
-      "guideShare": 39.9,
-      "P": 1.5,
+      "name": "Find The Needle",
+      "appid": 5160800,
+      "slug": "findtheneedle",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-11-06",
+      "ageDays": 5,
+      "daysToRelease": -5,
+      "reviews": 496,
+      "words": 117,
+      "guideWords": 43,
+      "guideShare": 33.9,
+      "P": 1,
       "probe": [
         {
-          "domain": "tcgcardshopsimulator.wiki",
+          "domain": "findtheneedle.wiki",
           "status": "200",
-          "urls": 34,
+          "urls": 60,
           "verdict": "厚"
         },
         {
-          "domain": "tcgcardshopsimulator.wiki.gg",
-          "status": "200",
-          "urls": 0,
-          "verdict": "薄"
-        },
-        {
-          "domain": "tcgcardshopsimulatorwiki.com",
-          "status": "000",
-          "verdict": "不可读"
-        }
-      ],
-      "source": "B",
-      "detail": {
-        "genres": [
-          "Simulation"
-        ],
-        "movies": 4,
-        "shots": 20,
-        "developers": [
-          "OPNeon Games"
-        ],
-        "publishers": [
-          "OPNeon Games"
-        ]
-      }
-    },
-    {
-      "name": "Phantom Blade Zero",
-      "appid": 4115450,
-      "slug": "phantombladezero",
-      "pool": "C",
-      "releaseDate": "2026-10-28",
-      "ageDays": 14,
-      "daysToRelease": -14,
-      "reviews": 9170,
-      "words": 173,
-      "guideWords": 59,
-      "guideShare": 32.8,
-      "P": 0.5,
-      "probe": [
-        {
-          "domain": "phantombladezero.wiki",
-          "status": "200",
-          "urls": 18,
-          "verdict": "薄"
-        },
-        {
-          "domain": "phantombladezero.wiki.gg",
+          "domain": "findtheneedle.wiki.gg",
           "status": "401",
           "verdict": "不可读"
         },
         {
-          "domain": "phantombladezerowiki.com",
-          "status": "307",
-          "verdict": "无站"
+          "domain": "findtheneedlewiki.com",
+          "status": "000",
+          "verdict": "不可读"
         }
       ],
       "source": "C",
       "detail": {
         "genres": [
-          "Action",
-          "RPG"
+          "Casual",
+          "Indie",
+          "Simulation",
+          "Early Access"
         ],
-        "movies": 4,
-        "shots": 9,
+        "movies": 1,
+        "shots": 7,
         "developers": [
-          "S-GAME Studio"
+          "Needless Games"
         ],
         "publishers": [
-          "S-GAME Publishing"
+          "Needless Games"
         ]
       }
     }
@@ -296,6 +309,7 @@
     {
       "name": "Cecilia",
       "slug": "cecilia",
+      "eaState": null,
       "reviews": 0,
       "words": 148,
       "guideWords": 36,
@@ -306,6 +320,7 @@
     {
       "name": "GROUND BRANCH",
       "slug": "groundbranch",
+      "eaState": "exited",
       "reviews": 15330,
       "words": 141,
       "guideWords": 33,
@@ -316,6 +331,7 @@
     {
       "name": "Apple Crumble",
       "slug": "applecrumble",
+      "eaState": null,
       "reviews": 0,
       "words": 111,
       "guideWords": 26,
@@ -324,19 +340,10 @@
       "why": "排序靠后（三闸已过）"
     },
     {
-      "name": "ArcheAge Chronicles",
-      "slug": "archeagechronicles",
-      "reviews": 1921,
-      "words": 105,
-      "guideWords": 14,
-      "guideShare": 13,
-      "P": null,
-      "why": "攻略型词 14<15"
-    },
-    {
       "name": "Hot Dogs, Horseshoes & Hand Grenades",
       "slug": "hotdogshorseshoeshandgrenades",
-      "reviews": 19789,
+      "eaState": "exited",
+      "reviews": 19790,
       "words": 33,
       "guideWords": 7,
       "guideShare": 21.2,
@@ -344,28 +351,31 @@
       "why": "攻略型词 7<15"
     },
     {
-      "name": "Queen's Domain",
-      "slug": "queensdomain",
-      "reviews": 3776,
-      "words": 37,
-      "guideWords": 6,
-      "guideShare": 15.8,
+      "name": "Signs of Life",
+      "slug": "signsoflife",
+      "eaState": null,
+      "reviews": 735,
+      "words": 70,
+      "guideWords": 4,
+      "guideShare": 5.7,
       "P": null,
-      "why": "攻略型词 6<15"
+      "why": "攻略型词 4<15"
     },
     {
-      "name": "ROB RUN",
-      "slug": "robrun",
-      "reviews": 8945,
-      "words": 28,
+      "name": "BOXROOM",
+      "slug": "boxroom",
+      "eaState": null,
+      "reviews": 349,
+      "words": 36,
       "guideWords": 1,
-      "guideShare": 3.6,
+      "guideShare": 2.7,
       "P": null,
       "why": "攻略型词 1<15"
     },
     {
       "name": "Colonials",
       "slug": "colonials",
+      "eaState": null,
       "reviews": 0,
       "words": 19,
       "guideWords": 1,
@@ -374,18 +384,31 @@
       "why": "攻略型词 1<8"
     },
     {
-      "name": "Probably Stolen - Cyberpunk Shopkeeper Sim",
-      "slug": "probablystolencyberpunkshopkeepersim",
-      "reviews": 4694,
-      "words": 5,
+      "name": "Football Manager 27",
+      "slug": "footballmanager27",
+      "eaState": null,
+      "reviews": 1035,
+      "words": 49,
       "guideWords": 0,
       "guideShare": 0,
       "P": null,
-      "why": "词不足 5<20"
+      "why": "攻略型词 0<15"
+    },
+    {
+      "name": "Booster Pack Heroes",
+      "slug": "boosterpackheroes",
+      "eaState": null,
+      "reviews": 404,
+      "words": 20,
+      "guideWords": 0,
+      "guideShare": 0,
+      "P": null,
+      "why": "攻略型词 0<15"
     },
     {
       "name": "Chrome Circuit",
       "slug": "chromecircuit",
+      "eaState": null,
       "reviews": 0,
       "words": 5,
       "guideWords": 0,

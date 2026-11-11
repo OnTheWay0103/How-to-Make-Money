@@ -1,8 +1,8 @@
 # Signs of Life — Google Suggest 关键词
 
-> 采集日期: 2026-11-11 | 原始建议: 112 | 去重: 103 | 有效词条数: 70 | 独立词数: 70（近重复变体 0） | 噪声率: 32.0% | 品牌锚定率: 68.0%
+> 采集日期: 2026-11-12 | 原始建议: 112 | 去重: 103 | 有效词条数: 70 | 独立词数: 70（近重复变体 0） | 噪声率: 32.0% | 品牌锚定率: 68.0%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（21 次请求，失败 0；locale=en，锚定词 `Signs of Life`，--resolve suggestqueries.google.com:443:74.125.200.100）
+> 采集方式: script `scripts/harvest-keywords.mjs`（21 次请求，失败 0；locale=en，锚定词 `Signs of Life`，--resolve suggestqueries.google.com:443:142.251.175.101）
 > 别名: — | 品类: rpg
 
 ## 采集覆盖（证据链）

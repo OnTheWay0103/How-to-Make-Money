@@ -1,8 +1,8 @@
 # Find The Needle — Google Suggest 关键词
 
-> 采集日期: 2026-11-11 | 原始建议: 180 | 去重: 148 | 有效词条数: 127 | 独立词数: 117（近重复变体 10） | 噪声率: 14.2% | 品牌锚定率: 85.8%
+> 采集日期: 2026-11-12 | 原始建议: 180 | 去重: 148 | 有效词条数: 127 | 独立词数: 117（近重复变体 10） | 噪声率: 14.2% | 品牌锚定率: 85.8%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（22 次请求，失败 0；locale=en，锚定词 `Find The Needle`，--resolve suggestqueries.google.com:443:64.233.170.101）
+> 采集方式: script `scripts/harvest-keywords.mjs`（22 次请求，失败 0；locale=en，锚定词 `Find The Needle`，--resolve suggestqueries.google.com:443:74.125.24.113）
 > 别名: — | 品类: sim
 
 ## 采集覆盖（证据链）
@@ -157,8 +157,8 @@
 | find the needle steam deck | google_suggest:探针:steam | 5 FAQ |  |
 | find the needle steam discord | google_suggest:探针:steam | 5 FAQ |  |
 | find the needle steam game | google_suggest:探针:steam | 5 FAQ | 近重复于「find the needle game steam」 |
+| find the needle steam key | google_suggest:探针:steam | 5 FAQ |  |
 | find the needle steam mac | google_suggest:探针:steam | 5 FAQ |  |
-| find the needle steam machine | google_suggest:探针:steam | 5 FAQ |  |
 | find the needle steam price | google_suggest:探针:steam | 5 FAQ | 近重复于「find the needle price steam」 |
 | find the needle steam reddit | google_suggest:后缀:reddit<br>google_suggest:探针:steam | 5 FAQ |  |
 | find the needle steam release date | google_suggest:探针:steam | 5 FAQ | 近重复于「find the needle release date steam」 |
