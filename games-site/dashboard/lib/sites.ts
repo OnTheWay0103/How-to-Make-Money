@@ -393,4 +393,9 @@ export const SITES: SiteConfig[] = [
     propertyId: '563696127',
     gaId: 'G-550GGTSX5C',
   },
+  {
+    name: 'TCG Card Shop Simulator Wiki',
+    propertyId: '563797646',
+    gaId: 'G-BXDLZR61B2',
+  },
 ];
