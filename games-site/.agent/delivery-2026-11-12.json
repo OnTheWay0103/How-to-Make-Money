@@ -1,0 +1,27 @@
+{
+  "date": "2026-11-12",
+  "rows": [
+    {
+      "site": "tcgcardshopsimulatorwiki",
+      "types": [
+        "新建站"
+      ],
+      "guides": [
+        "tcg-beginner-guide",
+        "tcg-card-grading",
+        "tcg-deck-guide",
+        "tcg-levels-unlocks",
+        "tcg-money-guide",
+        "tcg-multiplayer-mods",
+        "tcg-release-date",
+        "tcg-store-layout"
+      ],
+      "qa": "PASS",
+      "url": "https://tcgcardshopsimulatorwiki.vercel.app/",
+      "verify": "200",
+      "commit": "9f1482e",
+      "words": 14569,
+      "notes": "ad slots pending: 飞书人工表两列未填，zone global/guide 均空"
+    }
+  ]
+}
