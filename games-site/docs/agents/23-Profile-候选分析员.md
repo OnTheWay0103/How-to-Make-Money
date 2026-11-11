@@ -42,6 +42,11 @@ MUST NOT 在独立词数 < 20 时找例外（它是可归因数的上界，只�
 
 MUST 探 `{slug}.wiki` / `{slug}.wiki.gg` / `{slug}wiki.com`，读 sitemap 的 `<loc>` 条数
   URL ≥ 20 → 厚站（`T+1`）；200 但 < 20 或无 sitemap → 薄站（`t+1`）
+MUST 依次试 `/sitemap.xml`、`/sitemap-index.xml`、`/sitemap_index.xml`、`/sitemap-0.xml`，
+  索引文件要展开子 sitemap 再数 —— 只试 `/sitemap.xml` 会把厚站记成薄站
+  （2026-11-11 `zedzone.wiki` 该路径 404，索引链下实有 50 条 URL）
+MUST 判「已建站」时按 `dashboard/lib/sites.ts` 的站名反查，MUST NOT 只拼 `${slug}wiki` 目录名
+  （2026-11-11 Silica 的目录是 `silicagamewiki`，按 slug 找不到就被排进了可建队列，实际 11-04 已建）
 MUST 再跑 1 条 WebSearch `{Game} wiki`：Fextralife / Game8 / IGN Wiki / Fandom 的**该游戏专属 hub**
   各计厚站 `T+1`；RPS / GameRant / Beebom 那种单篇「all bosses」清单**不计**
 MUST 两段各自按 `P段 = T + 0.5 × t` 算，再取 `P = max(P_探测, P_SERP)`；`P ≥ 3` → 今天跳过
