@@ -75,7 +75,7 @@
       "qa": "PASS-WITH-WARN",
       "url": "https://warhammersurvivorswiki.vercel.app/",
       "verify": "200",
-      "commit": "PENDING",
+      "commit": "91b7574",
       "words": 15955
     }
   ]
