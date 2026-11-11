@@ -1,0 +1,81 @@
+{
+  "slug": "chromecircuit",
+  "game": "Chrome Circuit",
+  "runs": [
+    {
+      "at": "2026-11-11T16:39:59.449Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 45,
+      "dedup": 30,
+      "valid": 5,
+      "independent": 5,
+      "variants": 0,
+      "noise": 25,
+      "noiseRate": 0.8333,
+      "anchorRate": 0.1667,
+      "newKeywords": 5
+    }
+  ],
+  "keywords": {
+    "chrome circuit": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:beginner guide",
+        "google_suggest:后缀:best build",
+        "google_suggest:后缀:co op",
+        "google_suggest:后缀:price",
+        "google_suggest:后缀:reddit",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "chrome circuit judge": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "chrome circuit wheels": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "zj chrome circuit": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "zj chrome circuit riddim": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-11-11T16:39:59.449Z"
+}

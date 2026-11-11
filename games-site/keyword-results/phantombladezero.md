@@ -1,8 +1,8 @@
 # Phantom Blade Zero — Google Suggest 关键词
 
-> 采集日期: 2026-11-11 | 原始建议: 211 | 去重: 202 | 有效词条数: 180 | 独立词数: 173（近重复变体 7） | 噪声率: 10.9% | 品牌锚定率: 89.1%
+> 采集日期: 2026-11-12 | 原始建议: 211 | 去重: 202 | 有效词条数: 180 | 独立词数: 173（近重复变体 7） | 噪声率: 10.9% | 品牌锚定率: 89.1%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（21 次请求，失败 0；locale=en，锚定词 `Phantom Blade Zero`，--resolve suggestqueries.google.com:443:74.125.200.139）
+> 采集方式: script `scripts/harvest-keywords.mjs`（21 次请求，失败 0；locale=en，锚定词 `Phantom Blade Zero`，--resolve suggestqueries.google.com:443:142.251.10.139）
 > 别名: — | 品类: default
 
 ## 采集覆盖（证据链）
@@ -51,10 +51,11 @@
 | phantom blade zero tier list weapons | google_suggest:后缀:tier list | 3 Tier List |  |
 | phantom blade zero weapon tier list | google_suggest:裸词 | 3 Tier List |  |
 
-### Best/Ranking（3）
+### Best/Ranking（4）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
+| phantom blade zero best accessories | google_suggest:裸词 | 3 Tier List |  |
 | phantom blade zero best buy | google_suggest:后缀:best build | 3 Tier List |  |
 | phantom blade zero best phantom edges | google_suggest:裸词 | 3 Tier List |  |
 | phantom blade zero best weapons | google_suggest:裸词 | 3 Tier List |  |
@@ -63,13 +64,12 @@
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
+| phantom blade zero 50 bosses | google_suggest:后缀:boss | 4 核心机制/Boss |  |
 | phantom blade zero adaptive bosses | google_suggest:后缀:boss | 4 核心机制/Boss |  |
 | phantom blade zero all bosses | google_suggest:后缀:boss | 4 核心机制/Boss |  |
 | phantom blade zero boss ai | google_suggest:后缀:boss | 4 核心机制/Boss |  |
 | phantom blade zero boss count | google_suggest:后缀:boss | 4 核心机制/Boss |  |
 | phantom blade zero boss fight | google_suggest:后缀:boss | 4 核心机制/Boss |  |
-| phantom blade zero boss guide | google_suggest:后缀:boss | 4 核心机制/Boss |  |
-| phantom blade zero boss list | google_suggest:后缀:boss | 4 核心机制/Boss |  |
 | phantom blade zero boss rush | google_suggest:后缀:boss | 4 核心机制/Boss |  |
 | phantom blade zero bosses | google_suggest:后缀:boss | 4 核心机制/Boss |  |
 | phantom blade zero bosses in order | google_suggest:后缀:boss | 4 核心机制/Boss |  |
@@ -82,6 +82,7 @@
 | phantom blade zero characters name | google_suggest:后缀:characters | 4 核心机制/Boss |  |
 | phantom blade zero female characters | google_suggest:后缀:characters | 4 核心机制/Boss |  |
 | phantom blade zero final boss | google_suggest:后缀:boss | 4 核心机制/Boss |  |
+| phantom blade zero gameplay boss | google_suggest:后缀:boss | 4 核心机制/Boss |  |
 | phantom blade zero main character | google_suggest:后缀:characters | 4 核心机制/Boss |  |
 | phantom blade zero main character actor | google_suggest:后缀:characters | 4 核心机制/Boss |  |
 | phantom blade zero main character face | google_suggest:后缀:characters | 4 核心机制/Boss |  |
@@ -133,7 +134,7 @@
 | will phantom blade zero be co op | google_suggest:后缀:co op | 待定 |  |
 | will phantom blade zero be multiplayer | google_suggest:后缀:multiplayer | 5 FAQ |  |
 
-### Info/发售平台（91）
+### Info/发售平台（92）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
@@ -190,6 +191,7 @@
 | phantom blade zero ps5 reddit | google_suggest:后缀:reddit | 5 FAQ |  |
 | phantom blade zero ps5 release date | google_suggest:探针:ps5 | 5 FAQ |  |
 | phantom blade zero reddit review | google_suggest:后缀:reddit | 5 FAQ |  |
+| phantom blade zero release date | google_suggest:裸词 | 5 FAQ |  |
 | phantom blade zero release date 2024 | google_suggest:后缀:update | 5 FAQ |  |
 | phantom blade zero release date and time | google_suggest:后缀:release date | 5 FAQ |  |
 | phantom blade zero release date delay | google_suggest:后缀:release date | 5 FAQ |  |
@@ -229,7 +231,7 @@
 | phantom blade zero xbox | google_suggest:裸词 | 5 FAQ |  |
 | phantom blade zero xbox reddit | google_suggest:后缀:reddit | 5 FAQ |  |
 
-### Other（31）
+### Other（29）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
@@ -243,6 +245,7 @@
 | phantom blade zero flying guillotine | google_suggest:后缀:guide | 待定 |  |
 | phantom blade zero game engine | google_suggest:品牌+game | 待定 |  |
 | phantom blade zero game length | google_suggest:品牌+game | 待定 |  |
+| phantom blade zero game of the year | google_suggest:品牌+game | 待定 |  |
 | phantom blade zero game studio | google_suggest:品牌+game | 待定 |  |
 | phantom blade zero gamefaqs | google_suggest:后缀:guide | 待定 |  |
 | phantom blade zero gamefly | google_suggest:品牌+game | 待定 |  |
@@ -252,10 +255,7 @@
 | phantom blade zero gameplay trailer | google_suggest:品牌+game | 待定 |  |
 | phantom blade zero gamescom | google_suggest:品牌+game | 待定 |  |
 | phantom blade zero gamesir | google_suggest:品牌+game | 待定 |  |
-| phantom blade zero gamesir controller | google_suggest:品牌+game | 待定 |  |
 | phantom blade zero gamestop | google_suggest:品牌+game | 待定 |  |
-| phantom blade zero metacritic | google_suggest:裸词 | 待定 |  |
-| phantom blade zero missables | google_suggest:裸词 | 待定 |  |
 | phantom blade zero news | google_suggest:后缀:update | 待定 |  |
 | phantom blade zero point | google_suggest:后缀:tips | 待定 |  |
 | phantom blade zero powers | google_suggest:探针:skills | 待定 |  |

@@ -1,8 +1,8 @@
 # ArcheAge Chronicles — Google Suggest 关键词
 
-> 采集日期: 2026-11-11 | 原始建议: 144 | 去重: 119 | 有效词条数: 106 | 独立词数: 103（近重复变体 3） | 噪声率: 10.9% | 品牌锚定率: 89.1%
+> 采集日期: 2026-11-12 | 原始建议: 144 | 去重: 121 | 有效词条数: 108 | 独立词数: 105（近重复变体 3） | 噪声率: 10.7% | 品牌锚定率: 89.3%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（21 次请求，失败 0；locale=en，锚定词 `ArcheAge Chronicles`）
+> 采集方式: script `scripts/harvest-keywords.mjs`（21 次请求，失败 0；locale=en，锚定词 `ArcheAge Chronicles`，--resolve suggestqueries.google.com:443:142.251.10.138）
 > 别名: — | 品类: default
 
 ## 采集覆盖（证据链）
@@ -31,7 +31,7 @@
 | 探针:ps5 | `ArcheAge Chronicles ps5` | 200 | 13 |
 | 探针:skills | `ArcheAge Chronicles skills` | 200 | 7 |
 
-## 有效关键词（106 条，其中近重复变体 3 条）
+## 有效关键词（108 条，其中近重复变体 3 条）
 
 > 「来源」= 这个词由哪一轮锚定采到；同一词可能来自多轮，全部列出。
 
@@ -64,7 +64,7 @@
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
-| archeage chronicles guide | google_suggest:后缀:tips<br>google_suggest:裸词 | 4 核心机制/Boss |  |
+| archeage chronicles guide | google_suggest:后缀:tips | 4 核心机制/Boss |  |
 
 ### Co-op/Multiplayer（3）
 
@@ -74,7 +74,7 @@
 | archeage chronicles crossplay | google_suggest:后缀:co op<br>google_suggest:后缀:multiplayer | 5 FAQ |  |
 | will archeage chronicles be multiplayer | google_suggest:后缀:multiplayer | 5 FAQ |  |
 
-### Info/发售平台（64）
+### Info/发售平台（65）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
@@ -122,7 +122,7 @@
 | archeage chronicles ps5 test | google_suggest:探针:ps5 | 5 FAQ |  |
 | archeage chronicles reddit | google_suggest:裸词 | 待定 |  |
 | archeage chronicles release | google_suggest:后缀:update | 5 FAQ |  |
-| archeage chronicles release date | google_suggest:后缀:price<br>google_suggest:后缀:reddit<br>google_suggest:后缀:update<br>google_suggest:裸词 | 5 FAQ |  |
+| archeage chronicles release date | google_suggest:后缀:price<br>google_suggest:后缀:reddit<br>google_suggest:后缀:update | 5 FAQ |  |
 | archeage chronicles release date 2026 | google_suggest:后缀:release date | 5 FAQ |  |
 | archeage chronicles release date beta | google_suggest:后缀:release date | 5 FAQ |  |
 | archeage chronicles release date europe | google_suggest:后缀:release date | 5 FAQ |  |
@@ -132,6 +132,7 @@
 | archeage chronicles release date xbox | google_suggest:后缀:release date | 5 FAQ |  |
 | archeage chronicles release date xbox series x | google_suggest:后缀:release date | 5 FAQ |  |
 | archeage chronicles review | google_suggest:后缀:reddit<br>google_suggest:后缀:tips<br>google_suggest:裸词 | 5 FAQ |  |
+| archeage chronicles roadmap | google_suggest:裸词 | 4 核心机制/Boss |  |
 | archeage chronicles steam charts | google_suggest:探针:steam<br>google_suggest:裸词 | 5 FAQ |  |
 | archeage chronicles steam deck | google_suggest:探针:steam | 5 FAQ |  |
 | archeage chronicles steam demo | google_suggest:探针:steam | 5 FAQ |  |
@@ -140,10 +141,10 @@
 | archeage chronicles steam next fest | google_suggest:探针:steam | 5 FAQ |  |
 | archeage chronicles steam test | google_suggest:探针:steam | 5 FAQ |  |
 | archeage chronicles steamdb | google_suggest:探针:steam | 5 FAQ |  |
-| archeage chronicles wiki | google_suggest:后缀:characters | 待定 |  |
+| archeage chronicles wiki | google_suggest:后缀:characters<br>google_suggest:裸词 | 待定 |  |
 | archeage chronicles wikipedia | google_suggest:后缀:wiki | 待定 |  |
 
-### Other（28）
+### Other（29）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
@@ -151,16 +152,19 @@
 | archeage chronicles 2 | google_suggest:后缀:guide<br>google_suggest:探针:skills | 待定 |  |
 | archeage chronicles 2024 | google_suggest:后缀:update | 待定 |  |
 | archeage chronicles console | google_suggest:后缀:co op | 待定 |  |
+| archeage chronicles cosmetics | google_suggest:裸词 | 待定 |  |
 | archeage chronicles crimson rift | google_suggest:裸词 | 待定 |  |
+| archeage chronicles crimson rift timer | google_suggest:裸词 | 待定 |  |
 | archeage chronicles game | google_suggest:后缀:guide | 待定 |  |
 | archeage chronicles game engine | google_suggest:品牌+game | 待定 |  |
-| archeage chronicles gameplay | google_suggest:品牌+game<br>google_suggest:裸词 | 待定 |  |
+| archeage chronicles gameplay | google_suggest:品牌+game | 待定 |  |
 | archeage chronicles gameplay 2026 | google_suggest:品牌+game | 待定 |  |
 | archeage chronicles gameplay deutsch | google_suggest:品牌+game | 待定 |  |
 | archeage chronicles gameplay leak | google_suggest:品牌+game | 待定 |  |
 | archeage chronicles gameplay pc | google_suggest:品牌+game | 待定 |  |
 | archeage chronicles gameplay trailer | google_suggest:品牌+game | 待定 |  |
 | archeage chronicles gamescom | google_suggest:品牌+game | 待定 |  |
+| archeage chronicles illidas | google_suggest:裸词 | 待定 |  |
 | archeage chronicles interactive map | google_suggest:裸词 | 4 核心机制/Boss |  |
 | archeage chronicles is archeage 2 | google_suggest:后缀:reddit | 待定 |  |
 | archeage chronicles launch date | google_suggest:后缀:release date | 待定 |  |
@@ -170,9 +174,7 @@
 | archeage chronicles pc | google_suggest:后缀:price<br>google_suggest:探针:steam | 待定 |  |
 | archeage chronicles pc specs | google_suggest:探针:steam | 待定 |  |
 | archeage chronicles player count | google_suggest:裸词 | 待定 |  |
-| archeage chronicles shattered blade farm | google_suggest:裸词 | 待定 |  |
 | archeage chronicles story | google_suggest:后缀:wiki | 待定 |  |
-| archeage chronicles superior ingot | google_suggest:裸词 | 待定 |  |
 | gamescom 2026 archeage chronicles | google_suggest:品牌+game | 待定 |  |
 | kakao games archeage chronicles | google_suggest:品牌+game | 待定 |  |
 

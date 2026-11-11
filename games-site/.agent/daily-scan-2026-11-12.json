@@ -1,0 +1,397 @@
+{
+  "scannedAt": "2026-11-11T16:52:50.630Z",
+  "window": {
+    "A": {
+      "min": 7,
+      "max": 21,
+      "since": "2026-11-18",
+      "until": "2026-12-02"
+    },
+    "B": {
+      "minAge": 30,
+      "maxAge": 180,
+      "since": "2026-05-15"
+    },
+    "C": {
+      "days": 14,
+      "since": "2026-10-28"
+    }
+  },
+  "filters": {
+    "minReviews": 10,
+    "eaMinReviews": 300,
+    "minWords": 20,
+    "minGuideWords": 15,
+    "preMinWords": 12,
+    "preMinGuideWords": 8,
+    "pLimit": 3
+  },
+  "counts": {
+    "fetched": 7300,
+    "pools": {
+      "A": 1000,
+      "B": 79,
+      "C": 676
+    },
+    "typeRejected": {
+      "A": 4,
+      "B": 0,
+      "C": 1
+    },
+    "skipped": {
+      "built": 21,
+      "noDate": 479,
+      "tooFewReviews": 3774,
+      "outOfWindow": 1147
+    },
+    "harvested": 20,
+    "gate1Pass": 8,
+    "buildable": 8
+  },
+  "buildQueue": [
+    {
+      "name": "Valheim",
+      "appid": 892970,
+      "slug": "valheim",
+      "pool": "B",
+      "releaseDate": "2026-09-09",
+      "ageDays": 63,
+      "daysToRelease": -63,
+      "reviews": 268033,
+      "words": 309,
+      "guideWords": 178,
+      "guideShare": 56.7,
+      "P": 0.5,
+      "probe": [
+        {
+          "domain": "valheim.wiki",
+          "status": "301",
+          "verdict": "无站"
+        },
+        {
+          "domain": "valheim.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "valheimwiki.com",
+          "status": "200",
+          "urls": 0,
+          "verdict": "薄"
+        }
+      ],
+      "source": "B",
+      "detail": {
+        "genres": [
+          "Action",
+          "Adventure",
+          "Indie",
+          "RPG"
+        ],
+        "movies": 3,
+        "shots": 20,
+        "developers": [
+          "Iron Gate AB"
+        ],
+        "publishers": [
+          "Coffee Stain Publishing"
+        ]
+      }
+    },
+    {
+      "name": "RuneScape: Dragonwilds",
+      "appid": 1374490,
+      "slug": "runescapedragonwilds",
+      "pool": "B",
+      "releaseDate": "2026-09-15",
+      "ageDays": 57,
+      "daysToRelease": -57,
+      "reviews": 26954,
+      "words": 274,
+      "guideWords": 152,
+      "guideShare": 53.7,
+      "P": 1,
+      "probe": [
+        {
+          "domain": "runescapedragonwilds.wiki",
+          "status": "200",
+          "urls": 2390,
+          "verdict": "厚"
+        },
+        {
+          "domain": "runescapedragonwilds.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "runescapedragonwildswiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "B",
+      "detail": {
+        "genres": [
+          "Action",
+          "Adventure",
+          "RPG"
+        ],
+        "movies": 11,
+        "shots": 17,
+        "developers": [
+          "Jagex Ltd"
+        ],
+        "publishers": [
+          "Jagex Ltd",
+          "H2 Interactive Co., Ltd.",
+          "Graph"
+        ]
+      }
+    },
+    {
+      "name": "Scrap Mechanic",
+      "appid": 387990,
+      "slug": "scrapmechanic",
+      "pool": "B",
+      "releaseDate": "2026-07-24",
+      "ageDays": 110,
+      "daysToRelease": -110,
+      "reviews": 48210,
+      "words": 233,
+      "guideWords": 98,
+      "guideShare": 41.7,
+      "P": 0.5,
+      "probe": [
+        {
+          "domain": "scrapmechanic.wiki",
+          "status": "301",
+          "verdict": "无站"
+        },
+        {
+          "domain": "scrapmechanic.wiki.gg",
+          "status": "200",
+          "urls": 0,
+          "verdict": "薄"
+        },
+        {
+          "domain": "scrapmechanicwiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "B",
+      "detail": {
+        "genres": [
+          "Action",
+          "Adventure",
+          "Indie",
+          "Simulation"
+        ],
+        "movies": 2,
+        "shots": 13,
+        "developers": [
+          "Axolot Games"
+        ],
+        "publishers": [
+          "Axolot Games"
+        ]
+      }
+    },
+    {
+      "name": "TCG Card Shop Simulator",
+      "appid": 3070070,
+      "slug": "tcgcardshopsimulator",
+      "pool": "B",
+      "releaseDate": "2026-09-14",
+      "ageDays": 58,
+      "daysToRelease": -58,
+      "reviews": 34419,
+      "words": 220,
+      "guideWords": 91,
+      "guideShare": 39.9,
+      "P": 1.5,
+      "probe": [
+        {
+          "domain": "tcgcardshopsimulator.wiki",
+          "status": "200",
+          "urls": 34,
+          "verdict": "厚"
+        },
+        {
+          "domain": "tcgcardshopsimulator.wiki.gg",
+          "status": "200",
+          "urls": 0,
+          "verdict": "薄"
+        },
+        {
+          "domain": "tcgcardshopsimulatorwiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "B",
+      "detail": {
+        "genres": [
+          "Simulation"
+        ],
+        "movies": 4,
+        "shots": 20,
+        "developers": [
+          "OPNeon Games"
+        ],
+        "publishers": [
+          "OPNeon Games"
+        ]
+      }
+    },
+    {
+      "name": "Phantom Blade Zero",
+      "appid": 4115450,
+      "slug": "phantombladezero",
+      "pool": "C",
+      "releaseDate": "2026-10-28",
+      "ageDays": 14,
+      "daysToRelease": -14,
+      "reviews": 9170,
+      "words": 173,
+      "guideWords": 59,
+      "guideShare": 32.8,
+      "P": 0.5,
+      "probe": [
+        {
+          "domain": "phantombladezero.wiki",
+          "status": "200",
+          "urls": 18,
+          "verdict": "薄"
+        },
+        {
+          "domain": "phantombladezero.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "phantombladezerowiki.com",
+          "status": "307",
+          "verdict": "无站"
+        }
+      ],
+      "source": "C",
+      "detail": {
+        "genres": [
+          "Action",
+          "RPG"
+        ],
+        "movies": 4,
+        "shots": 9,
+        "developers": [
+          "S-GAME Studio"
+        ],
+        "publishers": [
+          "S-GAME Publishing"
+        ]
+      }
+    }
+  ],
+  "nearMiss": [
+    {
+      "name": "Cecilia",
+      "slug": "cecilia",
+      "reviews": 0,
+      "words": 148,
+      "guideWords": 36,
+      "guideShare": 24.3,
+      "P": 0,
+      "why": "排序靠后（三闸已过）"
+    },
+    {
+      "name": "GROUND BRANCH",
+      "slug": "groundbranch",
+      "reviews": 15330,
+      "words": 141,
+      "guideWords": 33,
+      "guideShare": 23.1,
+      "P": 0,
+      "why": "排序靠后（三闸已过）"
+    },
+    {
+      "name": "Apple Crumble",
+      "slug": "applecrumble",
+      "reviews": 0,
+      "words": 111,
+      "guideWords": 26,
+      "guideShare": 23.2,
+      "P": 0,
+      "why": "排序靠后（三闸已过）"
+    },
+    {
+      "name": "ArcheAge Chronicles",
+      "slug": "archeagechronicles",
+      "reviews": 1921,
+      "words": 105,
+      "guideWords": 14,
+      "guideShare": 13,
+      "P": null,
+      "why": "攻略型词 14<15"
+    },
+    {
+      "name": "Hot Dogs, Horseshoes & Hand Grenades",
+      "slug": "hotdogshorseshoeshandgrenades",
+      "reviews": 19789,
+      "words": 33,
+      "guideWords": 7,
+      "guideShare": 21.2,
+      "P": null,
+      "why": "攻略型词 7<15"
+    },
+    {
+      "name": "Queen's Domain",
+      "slug": "queensdomain",
+      "reviews": 3776,
+      "words": 37,
+      "guideWords": 6,
+      "guideShare": 15.8,
+      "P": null,
+      "why": "攻略型词 6<15"
+    },
+    {
+      "name": "ROB RUN",
+      "slug": "robrun",
+      "reviews": 8945,
+      "words": 28,
+      "guideWords": 1,
+      "guideShare": 3.6,
+      "P": null,
+      "why": "攻略型词 1<15"
+    },
+    {
+      "name": "Colonials",
+      "slug": "colonials",
+      "reviews": 0,
+      "words": 19,
+      "guideWords": 1,
+      "guideShare": 5.3,
+      "P": null,
+      "why": "攻略型词 1<8"
+    },
+    {
+      "name": "Probably Stolen - Cyberpunk Shopkeeper Sim",
+      "slug": "probablystolencyberpunkshopkeepersim",
+      "reviews": 4694,
+      "words": 5,
+      "guideWords": 0,
+      "guideShare": 0,
+      "P": null,
+      "why": "词不足 5<20"
+    },
+    {
+      "name": "Chrome Circuit",
+      "slug": "chromecircuit",
+      "reviews": 0,
+      "words": 5,
+      "guideWords": 0,
+      "guideShare": 0,
+      "P": null,
+      "why": "词不足 5<12"
+    }
+  ]
+}
