@@ -223,7 +223,24 @@ const builtSlugs = new Set(
 );
 for (const s of DEPLOY_SITES) builtSlugs.add(String(s).replace(/wiki$/, ''));
 
-const isBuilt = (slug) => builtSlugs.has(slug) || fs.existsSync(path.join(ROOT, `${slug}wiki`));
+/* 站目录名不一定等于 slug（Silica 的目录是 silicagamewiki），只按 `${slug}wiki` 判会漏。
+   2026-11-11 实测：Silica 已建（silicagamewiki，11-04）却仍被排进可建队列。
+   所以再用看板注册表的站名做前缀匹配（sites.ts 的 name，归一化后）。 */
+const builtNames = (() => {
+  try {
+    const src = fs.readFileSync(path.join(ROOT, 'dashboard/lib/sites.ts'), 'utf8');
+    return [...src.matchAll(/name:\s*'([^']+)'/g)].map((m) => slugify(m[1]));
+  } catch {
+    return [];
+  }
+})();
+
+const isBuilt = (slug) => {
+  if (builtSlugs.has(slug)) return true;
+  if (fs.existsSync(path.join(ROOT, `${slug}wiki`))) return true;
+  const n = slugify(slug);
+  return n.length >= 4 && builtNames.some((b) => b.startsWith(n));
+};
 
 /* ─── ① 拉窗口 ──────────────────────────────────────────────────────────── */
 
@@ -413,18 +430,37 @@ if (DO_HARVEST) {
 
 const PROBE_DOMAINS = (slug) => [`${slug}.wiki`, `${slug}.wiki.gg`, `${slug}wiki.com`];
 
+const SITEMAP_PATHS = ['/sitemap.xml', '/sitemap-index.xml', '/sitemap_index.xml', '/sitemap-0.xml', '/sitemap-pages.xml'];
+const countLocs = (b) => (b.match(/<loc>/g) || []).length;
+
+/* 2026-11-11 实测：zedzone.wiki 用 Astro 默认的 /sitemap-index.xml → /sitemap-0.xml（50 条 URL），
+   只试 /sitemap.xml 得 404 就把一个厚站记成了「薄/无站」。所以按常见路径依次试，并展开 sitemap 索引。 */
+function probeSitemap(domain) {
+  for (const p of SITEMAP_PATHS) {
+    const r = curl(`https://${domain}${p}`, { timeout: 15 });
+    if (r.status !== 200) continue;
+    if (/<sitemapindex[\s>]/i.test(r.body)) {
+      const kids = [...r.body.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1].trim()).slice(0, 8);
+      let total = 0;
+      for (const k of kids) {
+        const c = curl(k, { timeout: 15 });
+        if (c.status === 200) total += countLocs(c.body);
+      }
+      if (total) return total;
+      continue;
+    }
+    const n = countLocs(r.body);
+    if (n) return n;
+  }
+  return 0;
+}
+
 function probeDomain(domain) {
   const r = curl(`https://${domain}/`, { timeout: 20 });
   if (r.status === 0) return { domain, status: '000', verdict: '不可读' };
   if (r.status === 403 || r.status === 401) return { domain, status: String(r.status), verdict: '不可读' };
   if (r.status !== 200) return { domain, status: String(r.status), verdict: '无站' };
-  const sm = curl(`https://${domain}/sitemap.xml`, { timeout: 20 });
-  let urls = 0;
-  if (sm.status === 200) urls = (sm.body.match(/<loc>/g) || []).length;
-  if (!urls) {
-    const idx = curl(`https://${domain}/sitemap_index.xml`, { timeout: 20 });
-    if (idx.status === 200) urls = (idx.body.match(/<loc>/g) || []).length;
-  }
+  const urls = probeSitemap(domain);
   return { domain, status: '200', urls, verdict: urls >= 20 ? '厚' : '薄' };
 }
 

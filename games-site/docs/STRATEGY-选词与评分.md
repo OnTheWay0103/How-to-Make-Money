@@ -108,7 +108,8 @@ node scripts/daily-scan.mjs --harvest --probe --write
 
 | 步 | 做法 | 判定 |
 |---|---|---|
-| 1 | 探 `{slug}.wiki` / `{slug}.wiki.gg` / `{slug}wiki.com`，读 `sitemap.xml` 的 `<loc>` 条数 | URL ≥ 20 → **厚站**（`T+1`）；200 但 < 20（或无 sitemap）→ **薄站**（`t+1`） |
+| 1 | 探 `{slug}.wiki` / `{slug}.wiki.gg` / `{slug}wiki.com`，读 sitemap 的 `<loc>` 条数 | URL ≥ 20 → **厚站**（`T+1`）；200 但 < 20（或无 sitemap）→ **薄站**（`t+1`） |
+| 1b | sitemap 路径**必须依次试** `/sitemap.xml`、`/sitemap-index.xml`、`/sitemap_index.xml`、`/sitemap-0.xml`，索引文件要展开子 sitemap 再数 | 只试 `/sitemap.xml` 会把 Astro/VitePress 站的厚站判成薄站：2026-11-11 `zedzone.wiki` 该路径 404，`/sitemap-index.xml → /sitemap-0.xml` 实有 **50 条** |
 | 2 | 非 200 / 403 / 000 | 记 `不可读`，**不计分**，写进输出 |
 | 3 | **必做**：跑 1 条 WebSearch `{Game} wiki` 看前 10 | 命中 **Fextralife / Game8 / IGN Wiki / Fandom** 且是**该游戏的专属 hub** → 各计厚站 `T+1`；单篇文章（RPS / GameRant / Beebom 的「all bosses」清单）不计 |
 
