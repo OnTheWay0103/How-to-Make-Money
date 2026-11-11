@@ -343,6 +343,18 @@ const rows = readTable(manual.id);
 
 log(`人工表：${manual.name}（${manual.id}，${rows.length} 行）`);
 
+/* 全空行：站点列没有值的记录。飞书界面里新增行/粘贴带尾行时会产生这种记录，
+   它不影响回填（脚本按站点列匹配），但会让「行号 / 行数」与真实站数对不上，
+   新行也会排在这些空行之后（2026-11-11：人工表第 64、65 行全空，新站被写到第 66 行）。 */
+const blankRows = rows.filter((r) => !String(r['站点'] || '').trim());
+if (blankRows.length) {
+  warn(
+    `⚠️ 人工表有 ${blankRows.length} 行站点列为空（record_id: ${blankRows
+      .map((r) => r.__record || '?')
+      .join(', ')}）——不影响回填，但会让行号与站数对不上，确认无用后可删除`,
+  );
+}
+
 /**
  * 上线日：从自动化表抄进人工表。
  * 有了这个日期才能看出某行空着是「新站还没来得及填」还是「老站漏了」。
