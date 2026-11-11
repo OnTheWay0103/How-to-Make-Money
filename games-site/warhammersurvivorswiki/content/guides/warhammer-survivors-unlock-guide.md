@@ -1,0 +1,167 @@
+---
+title: "Warhammer Survivors Unlock Guide: Every Character Route"
+description: "How every Warhammer Survivors character unlock works: starters, gold costs, challenge conditions, paint-pot recipes, battlefield rescues, and demo carry-over."
+category: "boss-or-mechanic"
+version: "1.0"
+updated: "2026-11-11"
+date: "2026-11-11"
+keywords:
+  - "warhammer survivors unlocks"
+  - "warhammer survivors how to unlock all characters"
+  - "warhammer survivors unlock characters"
+  - "warhammer survivors upgrade guide"
+  - "warhammer survivors paint pots"
+  - "warhammer survivors rescue characters"
+related:
+  - warhammer-survivors-characters
+  - warhammer-survivors-beginner-guide
+  - warhammer-survivors-followers-squad
+  - warhammer-survivors-weapon-evolutions
+sources:
+  - tier: "Official"
+    title: "Steam store page — Warhammer Survivors"
+    url: "https://store.steampowered.com/app/3669620/Warhammer_Survivors/"
+    date: "2026-11-11 (accessed)"
+    text: "Steam store page and appdetails (https://store.steampowered.com/app/3669620/Warhammer_Survivors/, accessed 2026-11-11): gold is the currency for permanent progression that carries into future runs, and paint pots unlock new character forms and secrets. It does not publish a per-character unlock table or paint-pot drop locations."
+  - tier: "Official"
+    title: "Auroch Digital — Warhammer Survivors release date revealed"
+    url: "https://aurochdigital.com/blog/2026/10/1/warhammer-survivors-release-date-revealed"
+    date: "2026-10-06 (published); 2026-11-11 (accessed)"
+    text: "Official Auroch Digital blog (https://aurochdigital.com/blog/2026/10/1/warhammer-survivors-release-date-revealed, accessed 2026-11-11): progress from the previous demo does not carry into the October 2026 demo, and demo progress does not carry into the full game."
+  - tier: "Community"
+    title: "SmartCDKeys — How to Unlock All Characters"
+    url: "https://smartcdkeys.com/en/blog/warhammer-survivors-how-to-unlock-all-characters"
+    date: "2026-11-11 (accessed)"
+    text: "Community unlock table (https://smartcdkeys.com/en/blog/warhammer-survivors-how-to-unlock-all-characters, accessed 2026-11-11): 32 characters across five routes — 4 starters, 2 gold unlocks at 200 and 400, 10 challenge unlocks, 6 paint-pot unlocks, and 10 battlefield rescues with map locations. The table is smaller than the official 40+ roster and its conditions are version-dependent."
+  - tier: "Community"
+    title: "GamingAlly — How to Get 5 Followers"
+    url: "https://gamingally.net/warhammer-survivors-how-to-get-5-followers/"
+    date: "2026-11-11 (accessed)"
+    text: "Community guide (https://gamingally.net/warhammer-survivors-how-to-get-5-followers/, accessed 2026-11-11): followers enter the upgrade pool after at least five characters are unlocked and each has survived five minutes; assembling a five-follower squad unlocks the Figure Case, which redeploys you on death, adds one revive per upgrade tier, and is a prerequisite for the Battle Cannon evolution."
+  - tier: "Editorial"
+    text: "Unlock order recommendations are ours, based on the sources above. No official unlock table exists, so every cost, condition and map location attributed to the community table should be re-checked after patches."
+---
+
+# Warhammer Survivors Unlock Guide: Every Character Route
+
+Warhammer Survivors unlocks characters through five routes: four starters, gold purchases, challenge conditions, paint-pot colour combinations, and battlefield rescues. The five-route breakdown below comes from a community table covering 32 characters, not from Auroch Digital. The developer has confirmed only that gold funds permanent progression and that paint pots unlock new character forms and secrets.
+
+## How many unlock routes are there?
+
+Five, according to the community table, and they are not interchangeable. Some are free but require specific play; some cost gold; some depend on finding a collectible. Knowing which route a character uses tells you whether to save currency or just play the map.
+
+| Route | Characters covered | What it asks of you |
+|---|---:|---|
+| Starters | 4 | Nothing |
+| Gold | 2 | Spend between-run currency |
+| Challenges | 10 | Meet a cumulative or single-run condition |
+| Paint pots | 6 | Collect colours and apply a combination |
+| Battlefield rescues | 10 | Find and rescue a character on a specific map |
+
+Those five add up to 32. The official roster is 40+, so at least eight characters use routes this table does not cover, or use the same routes with conditions the table omits. We are not going to guess which.
+
+## Route 1: the four starters
+
+The community table lists **Malum Caedo**, **Neave Blacktalon**, **Lorai, Child of the Abyss**, and **Juntar Bernskyn** as available from the start. No official source publishes the starting roster. Caedo and Blacktalon appear in official character announcements; Lorai and Bernskyn appear only in the community table, so treat their starter status as community-reported.
+
+If that list is right, your opening roster already covers both universes: Caedo is the 40K Boltgun character and Blacktalon is the Age of Sigmar pick. That is enough to start learning the game without spending anything. The [characters page](/guides/warhammer-survivors-characters) explains what each one's starting weapon means for the first five minutes.
+
+Do not rush to buy a fifth character before you have played the four starters. Your first gold is better spent after you know which weapon families you like.
+
+## Route 2: gold unlocks
+
+Two characters are gold purchases in the community table:
+
+| Character | Cost | Why it is worth considering |
+|---|---:|---|
+| Brother Luca Amasius | 200 | Cheapest non-starter unlock in the table |
+| Sister Superior Amalia Novena | 400 | Also appears as a Shield of Faith follower |
+
+Gold is officially the between-run progression currency. The store page says it funds permanent upgrades that carry into future runs, but it does not publish prices, so the 200 and 400 figures are community-reported.
+
+The strategic argument for buying characters early is that roster width feeds the follower system. A wider roster means more weapons you can bring, and more weapons you cannot use means more followers summoned. The [followers and squad guide](/guides/warhammer-survivors-followers-squad) explains the gate: followers reportedly enter the upgrade pool only after five characters are unlocked and each has survived five minutes. Two cheap gold unlocks plus four starters clears that gate immediately.
+
+## Route 3: challenge unlocks
+
+Ten characters are challenge-gated in the community table, but only two conditions were readable in our sources:
+
+- **Tor Garadon** — 10,000 cumulative kills.
+- **Max Mahon** — 1,000 Nurglings in a single run.
+
+The other eight conditions are `[Unconfirmed]`. We are deliberately not inventing plausible-sounding conditions for them; a wrong challenge description wastes more time than a missing one.
+
+The two known conditions illustrate the two shapes these challenges take. Tor Garadon's is cumulative, so it happens eventually through normal play. Max Mahon's is single-run, which means it is a build check: you need enough area damage and enough time in a Nurgling-heavy map to reach 1,000 kills before the run ends. If you chase it early, expect several failed attempts.
+
+A practical approach is to ignore challenge unlocks for your first dozen runs. They complete themselves as you learn the game, and forcing them early usually means playing worse builds.
+
+## Route 4: paint-pot unlocks
+
+Paint pots are the most interesting route and the least documented. Officially, the store page says **paint pots unlock new character forms and secrets** — that is the whole official description. The specific recipes come from the community table.
+
+Two examples:
+
+| Character | Community-reported paint combination |
+|---|---|
+| Black Templars Castellan | Abaddon Black |
+| Mephiston | Abaddon Black + Leadbelcher + Mephiston Red + Rakarth Flesh (and possibly more) |
+
+Six characters use this route according to the table, but only these two recipes were readable, and the Mephiston listing is truncated in the captured table. The names are real Citadel paint colours, which fits the game's Warhammer licence, and the pattern suggests single-colour unlocks for simpler forms and multi-colour unlocks for more elaborate ones.
+
+What we could **not** confirm is where paint pots come from. The official material we checked does not say whether they drop from bosses, come from chests, are bought with gold, or are awarded for stage clears. Any guide that states a specific paint-pot farming spot is going beyond what the sources support. Treat the acquisition method as `[Unconfirmed]` until Auroch Digital documents it.
+
+## Route 5: battlefield rescues
+
+Ten characters are rescued on specific maps. This is the route most likely to happen by accident — you find a downed character during a normal run and pick them up.
+
+| Character | Map (community-reported) |
+|---|---|
+| Bartosz Kozlowski | Imperial Bastion |
+| The Legend of Catachan | Imperial Bastion |
+| K9 Mastiff | Gallowdark |
+| Commissar Yarrick | Ork Stronghold |
+| Saint Celestine | Imperial Shipyard |
+| Callis | The Great Parch |
+| Toll | The Great Parch |
+| Gotrek Gurnisson | Skrappa Spill |
+| Rostus Oxenhammer | Bloodwind Spoil |
+| Ulgromthier | Under-Empire |
+
+Several of these overlap with maps that also host bosses and evolutions, which makes rescue runs efficient: you are already going there for other reasons. The [bosses guide](/guides/warhammer-survivors-bosses) maps the Extremis fights to stages, so you can plan a rescue and a boss attempt in the same run.
+
+Two caveats. First, these locations are single-source and may have changed since the table was written. Second, the table does not describe how the rescue triggers — whether you walk into them, clear an area, or interact with an object. If a rescue does not fire, assume the trigger is undocumented rather than that the location is wrong.
+
+## What about permanent upgrades?
+
+Gold also buys permanent upgrades, not just characters. The store page confirms gold is used for progression that persists into future runs, but it does not list the upgrade tree, its caps, or its costs. Community tables focus on character unlocks and do not give a full upgrade price list either.
+
+That leaves a real gap: we can say characters cost 200 and 400, but we cannot say whether a damage upgrade costs less, more, or the same. Our recommendation is to buy the two cheap characters first because their cost is known and their benefit — a wider follower pool — is concrete. Beyond that, `[Unconfirmed]`.
+
+## The unlock that changes runs: Figure Case
+
+The most important unlock is not a character. Community reporting says assembling a squad of five followers completes a challenge that unlocks the **Figure Case**.
+
+The Figure Case changes death. Instead of ending the run, you redeploy, and the two upgrade tiers each reportedly add another revive. It is also a prerequisite for evolving the Battle Cannon, which means it sits at the intersection of survival and build progression.
+
+Getting there requires five followers on the field at once. That depends on the follower pool gate described above — five unlocked characters, each with a five-minute survival — and on picking weapons that come with operators. Community reporting names Lasgun, Shield of Faith, Battle Cannon, Ardent Blade, Power Klaw, and Mechanical Bite as weapons that bring a follower. If you are targeting the Figure Case, build around those rather than around raw damage.
+
+## Do demo unlocks carry over?
+
+No. Auroch Digital's October 2026 blog post states plainly that progress from the previous demo does not carry into the new demo, and that demo progress does not carry into the full game.
+
+That has two consequences. First, anything you unlock in the demo is practice, not progress — do not grind demo challenges expecting them to count later. Second, if you are planning a purchase, use the demo to test characters and weapons, not to pre-build an account. The [demo page](/guides/warhammer-survivors-demo) covers what the current demo contains and how long it has been available.
+
+## What order should you unlock in?
+
+A sensible order, given everything above:
+
+1. **Play the four starters.** No cost, and they teach you which weapon families you like.
+2. **Buy the two gold characters** (200 and 400) once you have played a few runs. They clear the five-character follower gate.
+3. **Rescue characters on maps you already clear.** These are free and often happen during boss or evolution runs.
+4. **Let challenge unlocks complete in the background.** Do not force Tor Garadon's 10,000 kills early.
+5. **Leave paint pots for last.** The recipes are known, but the acquisition method is not, so you cannot efficiently farm them yet.
+
+This order is our recommendation, not a rule the game states. The underlying logic is that known costs and free rescues should come before undocumented systems.
+
+## Bottom line
+
+Warhammer Survivors has five unlock routes and 40+ characters, but only 32 are covered by the community table and only a handful of costs and conditions are readable. Gold unlocks are the most predictable, battlefield rescues are the cheapest, challenge unlocks happen on their own, and paint pots remain the least documented system — the recipes exist, but where the pots come from is `[Unconfirmed]`. Clear the five-character follower gate early, chase the Figure Case once your squad fills out, and do not expect demo progress to survive into the full game.

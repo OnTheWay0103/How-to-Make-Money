@@ -1,0 +1,82 @@
+{
+  "date": "2026-11-11",
+  "rows": [
+    {
+      "site": "shiftatmidnightwiki",
+      "types": [
+        "扩充"
+      ],
+      "guides": [
+        "new-customers-guide"
+      ],
+      "qa": "PASS",
+      "url": "https://shiftatmidnightwiki.vercel.app/guides/new-customers-guide",
+      "verify": "200",
+      "commit": "883876e",
+      "words": 2023
+    },
+    {
+      "site": "godzillameleewiki",
+      "types": [
+        "新建站"
+      ],
+      "guides": [
+        "all-characters-guide",
+        "beginner-guide",
+        "combat-mechanics-guide",
+        "controls-guide",
+        "faq-content",
+        "stages-guide",
+        "tier-list-guide",
+        "unlock-all-monsters-guide"
+      ],
+      "qa": "PASS",
+      "url": "https://godzillameleewiki.vercel.app/",
+      "verify": "200",
+      "commit": "1f11def",
+      "words": 12969
+    },
+    {
+      "site": "zedzonewiki",
+      "types": [
+        "新建站"
+      ],
+      "guides": [
+        "zed-zone-base-building",
+        "zed-zone-beginner-guide",
+        "zed-zone-best-build",
+        "zed-zone-console-commands",
+        "zed-zone-multiplayer",
+        "zed-zone-release-date",
+        "zed-zone-survival-guide",
+        "zed-zone-weapons"
+      ],
+      "qa": "PASS",
+      "url": "https://zedzonewiki.vercel.app/",
+      "verify": "200",
+      "commit": "eed2a4d",
+      "words": 16269
+    },
+    {
+      "site": "warhammersurvivorswiki",
+      "types": [
+        "新建站"
+      ],
+      "guides": [
+        "warhammer-survivors-beginner-guide",
+        "warhammer-survivors-bosses",
+        "warhammer-survivors-characters",
+        "warhammer-survivors-demo",
+        "warhammer-survivors-followers-squad",
+        "warhammer-survivors-release-date-platforms",
+        "warhammer-survivors-unlock-guide",
+        "warhammer-survivors-weapon-evolutions"
+      ],
+      "qa": "PASS-WITH-WARN",
+      "url": "https://warhammersurvivorswiki.vercel.app/",
+      "verify": "200",
+      "commit": "PENDING",
+      "words": 15955
+    }
+  ]
+}

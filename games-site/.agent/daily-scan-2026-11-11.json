@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-11-10T20:03:45.518Z",
+  "scannedAt": "2026-11-11T13:04:09.682Z",
   "window": {
     "days": 30,
     "since": "2026-10-11"
@@ -12,99 +12,38 @@
   },
   "counts": {
     "fetched": 3000,
-    "candidates": 580,
-    "tooFewReviews": 2357,
-    "upcoming": 0,
+    "candidates": 584,
+    "tooFewReviews": 2292,
+    "upcoming": 55,
     "harvested": 12,
-    "gate1Pass": 3,
-    "buildable": 3
+    "gate1Pass": 1,
+    "buildable": 1
   },
   "buildQueue": [
     {
-      "name": "Phantom Blade Zero",
-      "appid": 4115450,
-      "slug": "phantombladezero",
-      "releaseDate": "2026-10-28",
-      "ageDays": 13,
-      "reviews": 8890,
-      "words": 173,
-      "guideWords": 58,
-      "guideShare": 32.2,
-      "P": 0.5,
-      "probe": [
-        {
-          "domain": "phantombladezero.wiki",
-          "status": "200",
-          "urls": 18,
-          "verdict": "薄"
-        },
-        {
-          "domain": "phantombladezero.wiki.gg",
-          "status": "401",
-          "verdict": "不可读"
-        },
-        {
-          "domain": "phantombladezerowiki.com",
-          "status": "307",
-          "verdict": "无站"
-        }
-      ],
-      "source": "released"
-    },
-    {
-      "name": "Silica",
-      "appid": 1494420,
-      "slug": "silica",
-      "releaseDate": "2026-11-03",
-      "ageDays": 7,
-      "reviews": 3700,
-      "words": 149,
-      "guideWords": 30,
-      "guideShare": 19.9,
+      "name": "Warhammer Survivors",
+      "appid": 3669620,
+      "slug": "warhammersurvivors",
+      "releaseDate": "2026-11-10",
+      "ageDays": 0,
+      "reviews": 951,
+      "words": 80,
+      "guideWords": 24,
+      "guideShare": 29.3,
       "P": 0,
       "probe": [
         {
-          "domain": "silica.wiki",
+          "domain": "warhammersurvivors.wiki",
           "status": "000",
           "verdict": "不可读"
         },
         {
-          "domain": "silica.wiki.gg",
+          "domain": "warhammersurvivors.wiki.gg",
           "status": "401",
           "verdict": "不可读"
         },
         {
-          "domain": "silicawiki.com",
-          "status": "000",
-          "verdict": "不可读"
-        }
-      ],
-      "source": "released"
-    },
-    {
-      "name": "Godzilla: Destroy All Monsters Melee Remastered",
-      "appid": 4251460,
-      "slug": "godzilladestroyallmonstersmeleeremastered",
-      "releaseDate": "2026-11-03",
-      "ageDays": 7,
-      "reviews": 1327,
-      "words": 79,
-      "guideWords": 16,
-      "guideShare": 19.3,
-      "P": 0,
-      "probe": [
-        {
-          "domain": "godzilladestroyallmonstersmeleeremastered.wiki",
-          "status": "301",
-          "verdict": "无站"
-        },
-        {
-          "domain": "godzilladestroyallmonstersmeleeremastered.wiki.gg",
-          "status": "401",
-          "verdict": "不可读"
-        },
-        {
-          "domain": "godzilladestroyallmonstersmeleeremasteredwiki.com",
+          "domain": "warhammersurvivorswiki.com",
           "status": "000",
           "verdict": "不可读"
         }
@@ -116,7 +55,7 @@
     {
       "name": "ArcheAge Chronicles",
       "slug": "archeagechronicles",
-      "reviews": 1861,
+      "reviews": 1912,
       "words": 103,
       "guideWords": 14,
       "guideShare": 13.2,
@@ -126,7 +65,7 @@
     {
       "name": "Football Life Simulator",
       "slug": "footballlifesimulator",
-      "reviews": 1769,
+      "reviews": 1777,
       "words": 67,
       "guideWords": 14,
       "guideShare": 20.9,
@@ -136,7 +75,7 @@
     {
       "name": "Terrible Lizards",
       "slug": "terriblelizards",
-      "reviews": 1177,
+      "reviews": 1205,
       "words": 59,
       "guideWords": 8,
       "guideShare": 13.6,
@@ -146,7 +85,7 @@
     {
       "name": "Scam Line",
       "slug": "scamline",
-      "reviews": 1180,
+      "reviews": 1182,
       "words": 50,
       "guideWords": 5,
       "guideShare": 9.4,
@@ -156,7 +95,7 @@
     {
       "name": "Queen's Domain",
       "slug": "queensdomain",
-      "reviews": 3549,
+      "reviews": 3756,
       "words": 38,
       "guideWords": 8,
       "guideShare": 20.5,
@@ -164,9 +103,29 @@
       "why": "攻略型词 8<15"
     },
     {
+      "name": "Playrooms",
+      "slug": "playrooms",
+      "reviews": 1011,
+      "words": 37,
+      "guideWords": 8,
+      "guideShare": 21.1,
+      "P": null,
+      "why": "攻略型词 8<15"
+    },
+    {
+      "name": "PIT OF GOBLIN",
+      "slug": "pitofgoblin",
+      "reviews": 991,
+      "words": 30,
+      "guideWords": 7,
+      "guideShare": 23.3,
+      "P": null,
+      "why": "攻略型词 7<15"
+    },
+    {
       "name": "Horses of Hoofprint Bay",
       "slug": "horsesofhoofprintbay",
-      "reviews": 1330,
+      "reviews": 1388,
       "words": 27,
       "guideWords": 5,
       "guideShare": 18.5,
@@ -176,7 +135,7 @@
     {
       "name": "ROB RUN",
       "slug": "robrun",
-      "reviews": 7573,
+      "reviews": 8595,
       "words": 27,
       "guideWords": 2,
       "guideShare": 7.1,
@@ -184,24 +143,14 @@
       "why": "攻略型词 2<15"
     },
     {
-      "name": "Potato Please",
-      "slug": "potatoplease",
-      "reviews": 1906,
-      "words": 22,
+      "name": "Rip It! Card Collector",
+      "slug": "ripitcardcollector",
+      "reviews": 985,
+      "words": 7,
       "guideWords": 0,
       "guideShare": 0,
       "P": null,
-      "why": "攻略型词 0<15"
-    },
-    {
-      "name": "Can 'Em All",
-      "slug": "canemall",
-      "reviews": 1867,
-      "words": 4,
-      "guideWords": 0,
-      "guideShare": 0,
-      "P": null,
-      "why": "词不足 4<20"
+      "why": "词不足 7<20"
     }
   ]
 }

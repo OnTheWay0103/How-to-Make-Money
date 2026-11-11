@@ -388,4 +388,9 @@ export const SITES: SiteConfig[] = [
     propertyId: '563730190',
     gaId: 'G-9TPQ670WF5',
   },
+  {
+    name: 'Warhammer Survivors Wiki',
+    propertyId: '563696127',
+    gaId: 'G-550GGTSX5C',
+  },
 ];

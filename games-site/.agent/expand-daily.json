@@ -164,6 +164,11 @@
       "site": "shiftatmidnightwiki",
       "date": "2026-11-10 (21:00 CST / 08:00 EST 轮)",
       "reason": "同日 21:00 轮复检四条件：① 一手反馈通道本机全部不可达——store.steampowered.com/appreviews 与 feeds/news 用 8.8.8.8 解析出的真实 IP（23.14.134.117）加 --resolve 仍 curl 000 超时，api.steampowered.com（23.222.17.14）同样超时，WebFetch 对 appreviews 与 steamcommunity 均 ECONNREFUSED，old.reddit 不可达；② WebSearch「Shift at Midnight update patch November 2026」只返回 GameRant/Destructoid/Sportskeeda/vgtimes 等第三方攻略与 SteamDB 聚合页，且明确「无 2026-11 补丁」，最新玩法补丁仍是 2026-09-01；按规则竞对正文与搜索摘要不作事实源，官方原文取不到 → 无新机制锚点；③ 站内已有 45 篇覆盖 entity/dentist/traps/marionette/endings/doppelganger/money/patch 全部高频主题，无一手反馈无法裁决新缺口；④ 未获授权引用竞对正文。四条件均不满足 → SKIP，宁缺毋滥，零改动未部署。"
+    },
+    {
+      "site": "shiftatmidnightwiki",
+      "date": "2026-11-11",
+      "reason": "21:00 轮：该站今日 04:00 轮已按名单产出 1 篇（new-customers-guide，1,500 词，已部署），按「名单内每站每天各 1 篇」不再当日重复写稿。本轮 expanded-targets --verify 仍 exit 0（PV30=1291，状态=加码），次日 04:00 轮继续。"
     }
   ],
   "runGaps": [
