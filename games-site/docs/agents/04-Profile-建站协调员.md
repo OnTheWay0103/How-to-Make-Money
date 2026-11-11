@@ -11,9 +11,9 @@
 
 ## 接单规则（2026-10-25 起）
 
-MUST 只接主 Agent 派发的「可建」候选（`selection-{date}.md`：已过硬否决 `需求>2 且 竞争>1`，总分 ≥14）
-MUST 开工前核对三样：四维分数与依据、6 条竞争查询记录、成本估算；缺任一项退回，MUST NOT 自行补
-MUST 读 `keyword-results/selection-{date}.md` + `keyword-results/{slug}.md` + `keyword-results/{slug}-matrix.md`，MUST NOT 另采关键词
+MUST 只接主 Agent 派发的「可建」候选（`.agent/daily-scan-{date}.md` 队列里**三道闸全过**且主 Agent 已按 `P = max(探测, SERP) < 3` 复核的那一条；2026-11-11 起取代 `selection-{date}.md` + 四维评分）
+MUST 开工前核对三样：闸门 1（独立词 ≥20 且攻略型词 ≥15）、闸门 2（探测值与 SERP 值两段留痕）、闸门 3（能填满 8 页且素材 ≥2 源含 ≥1 官方）；缺任一项退回，MUST NOT 自行补
+MUST 读 `.agent/daily-scan-{date}.md` + `keyword-results/{slug}.md` + `keyword-results/{slug}-matrix.md`，MUST NOT 另采关键词
 MUST 开工前确认矩阵 P0 行 ≥5，且每行都有目标搜索词与搜索意图；矩阵缺失或 P0 不足退回关键词研究员
 MUST NOT 自行发现游戏或给候选打分（侦察员 `11/12`、候选分析员 `22/23`）
 MUST NOT 自行放宽阈值开工；总分 12–13 的例外放行需主 Agent 明确指令 + 用户确认
