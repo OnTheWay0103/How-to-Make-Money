@@ -1,7 +1,7 @@
 # Profile：候选分析员
 
 > 岗位卡：22-岗位卡-候选分析员.md
-> 规则文档：`docs/STRATEGY-选词与评分.md`（2026-11-11 重写：滑动窗口 + 三道闸）
+> 规则文档：`docs/STRATEGY-选词与评分.md`（2026-11-11 重写：三池并行 + 三道闸）
 > 规则写法：RFC2119（MUST / SHOULD / MAY / MUST NOT）
 > 每次执行后根据实际问题补充规则（闭环）
 
@@ -10,10 +10,11 @@
 - 我是谁：每天把「窗口里的游戏」过成「今天的建站队列」的人
 - 服务谁：主 Agent（建站决策）
 - 解决什么问题：用两个便宜信号（Suggest 词 / 域名探测）回答一个问题 —— **这个游戏今天值不值得建站**
+- 候选来自三个池：**A 前瞻（发售前 7~21 天）/ B EA（进入 EA 30~180 天）/ C 发售（D+0~14）**
 
 ## 分工边界
 
-MUST 只对 `daily-scan.mjs` 扫出来的窗口候选做判断
+MUST 只对 `daily-scan.mjs` 扫出来的三池候选做判断
 MUST NOT 自己手工翻 Steam 找候选（那是扫描脚本的事）、不建站、不改站点文件、不 commit
 MUST NOT 写 `selection-{date}.md` 报告、MUST NOT 回填候选池 —— 这两件事 2026-11-11 起已废
 
@@ -23,14 +24,17 @@ MUST NOT 写 `selection-{date}.md` 报告、MUST NOT 回填候选池 —— 这�
 node scripts/daily-scan.mjs --harvest --probe --write
 ```
 
-MUST 用这一条命令跑完整流程（窗口 → 预筛 → 采词 → 探测 → 产能闸）
+MUST 用这一条命令跑完整流程（三池 → 类型闸 → 采词 → 探测 → 产能闸）
 MUST 读 `.agent/daily-scan-{date}.md` 的输出，不信自己记忆里的榜单
+MUST 复核日报头部的三池计数（A/B/C 各多少候选、类型闸各拦掉多少），`0` 与「不可判定」要分开
 MUST NOT 手工采词（`harvest-keywords.mjs` 由脚本调用，参数由脚本人）
 MUST NOT 全量重采 —— 窗口每天滚动，今天是哪些就是哪些
 
-## 闸门 1：需求（二值）
+## 闸门 1：需求（分池，二值）
 
-MUST 用报告头的**独立词数** ≥ 20，MUST NOT 用「有效词条数」
+MUST 按池取门槛：**A 池 独立词 ≥ 12 且 攻略型词 ≥ 8**；**B/C 池 独立词 ≥ 20 且 攻略型词 ≥ 15**
+MUST NOT 用 A 池的低门槛去放宽 B/C 池（A 池低是因为发售前 Suggest 未饱和，不是质量差）
+MUST 用报告头的**独立词数**，MUST NOT 用「有效词条数」
 MUST 攻略型词**绝对数** ≥ 15（2026-11-11 改，不再是占比 ≥ 30%）：
   攻略型 = Codes / Tier List / Best-Ranking / Boss-Characters / Build-Class / Weapons-Gear / How-to / Guide-Beginner / Co-op-Multiplayer
   非攻略型 = Info/发售平台 + Other
@@ -69,7 +73,8 @@ MUST 确认素材 ≥2 个独立来源且 ≥1 个官方（Steam 商店页 / 官
 
 ## 产能闸与排序
 
-MUST 排序取前 5（`--top 5`），顺序：独立词数 ↓ → 攻略型占比 ↓ → 评测数 ↓ → `P` ↑ → 发售天数 ↑
+MUST 排序取前 5（`--top 5`），顺序：**攻略型词绝对数 ↓ → 独立词数 ↓ → 评测数 ↓ → `P` ↑ → 发售天数 ↑**
+MUST NOT 用「评测数第一」的旧排序 —— 那会挑出 ROB RUN（8,595 评测 / 攻略型词 2）这类游戏
 MUST NOT 因为「这个看起来会火」把排序靠后的塞进队列
 MUST 把没进队列的写进交接（`.agent/daily-scan-{date}.md` 的「差一点」段），明天窗口会重扫，不需要复采
 
@@ -80,9 +85,23 @@ MUST NOT 维护候选池状态（`待分析` / `需采集` / `观察`）
 MUST NOT 做四维评分（0–5 分）与总分门槛 —— 已废，证据见规则文档第九节
 MUST NOT 记录 Trends 四项，除非怀疑「尖峰陷阱」
 
+## A 池专项（2026-11-11 新增）
+
+MUST 确认发售日是官方已公布的具体日期；`Coming soon` / 只写年份的 MUST NOT 建站
+MUST 按「骨架 3–5 页」交接，MUST NOT 按 8 页派活（发售日前后复核词数再决定扩不扩）
+MUST 在交接里写明距离发售的天数（T-n）；跳票只改发售日页，MUST NOT 改 URL
+
+## B 池专项（2026-11-11 新增）
+
+MUST 只取「进入 EA 30–180 天」的游戏，MUST NOT 用评测数排序的全时期 EA 池（Rust / PUBG 这种）
+不做增速预测：直接按评测数 ≥ 300 建站，上站后看 PV
+EA 游戏可能没有 codes 类词（尚未开放兑换码），MUST 用 FAQ / 机制页补足 8 页
+
 ## 异常处理
 
 Steam 搜索接口失败 → 报「不可判定」，MUST NOT 输出空队列当成「今天没候选」
+某池拉取失败 → 只影响该池，MUST NOT 用其他两池的 0 冒充三池的 0
+appdetails 取不到 → 类型闸记 `不可判定`（不拦），MUST NOT 当成「不是游戏」
 采词失败 → 记该候选 `不可判定`，继续下一个
 `P` 在 2.5–3 之间 → 记为「需主管决策」，不自行判跳过
 同一游戏出现同名不同 appid → 以高评测数的为准，另一个忽略

@@ -12,10 +12,12 @@
  * 3. 滑动窗口在物理上等价于复采：窗口每天在，同一个游戏自然被重扫，30 天后滚出。
  *    不需要任何「这条判死了以后怎么办」的状态记录。
  *
- * ── 一道命令串起四步 ─────────────────────────────────────────────────────────
- *   ① 拉窗口    Steam 最近 N 天发售（默认 30）+ EA 在营前 200
- *   ② 预筛受众  只留有评测的（默认 ≥10 条）—— 单页 100 个游戏自带评测数，1 次请求/100 个
- *   ③ 采词+闸门 对预筛后的前 M 个跑 harvest-keywords.mjs，按「独立词 ≥20 且 攻略型词数 ≥15」判
+ * ── 一道命令串起四步（2026-11-11 起改为三池并行）────────────────────────────
+ *   ① 拉三池    A 前瞻 `filter=comingsoon` T+7~T+21｜B EA `tags=493` 进入 EA 30~365 天
+ *               ｜C 发售 `Released_DESC` 最近 14 天
+ *   ② 预筛+类型闸 分池窗口/评测门槛 → 取短名单 → store `appdetails` 判 genres（排 meme/派对/软件）
+ *               → A 池另判截图数；采词配额 A 8 / B 6 / C 6，某池缺货按 A→B→C 让给后面的池
+ *   ③ 采词+闸门 A 池独立词 ≥12 且攻略型 ≥8（发售前 Suggest 未饱和）；B/C 池 ≥20 / ≥15
  *   ④ 竞争探测  `{slug}.wiki` / `{slug}.wiki.gg` / `{slug}wiki.com`，P ≥ 3 跳过
  *        ⚠️ 探测只看得见「以游戏名做域名」的站，看不见 Fextralife / Game8 / Fandom 这类品牌
  *        聚合站的游戏页（2026-11-10 Phantom Blade Zero：探测 P=0.5，实际 Fextralife + Game8
@@ -32,10 +34,11 @@
  * - 取不到的数据一律写 `不可判定`，MUST NOT 用估算值补齐。
  *
  * ── 用法 ────────────────────────────────────────────────────────────────────
- *   node scripts/daily-scan.mjs                       # ①② 两步，打印候选表
+ *   node scripts/daily-scan.mjs                       # ①② 两步，打印三池候选
  *   node scripts/daily-scan.mjs --harvest --probe     # 跑满 ①~④，给出可建清单
- *   node scripts/daily-scan.mjs --days 14 --top 3
- *   node scripts/daily-scan.mjs --ea                  # 额外扫 EA 在营大池（按评测排序前 100）
+ *   node scripts/daily-scan.mjs --no-pre              # 关掉 A 前瞻池（--no-ea / --no-released 同理）
+ *   node scripts/daily-scan.mjs --days 14 --top 3     # C 池窗口 / 产能闸
+ *   node scripts/daily-scan.mjs --pre-min 7 --pre-max 21 --max-a 8 --max-b 6 --max-c 6
  *   node scripts/daily-scan.mjs --json                # 供定时任务消费
  *   node scripts/daily-scan.mjs --write               # 写 .agent/daily-scan-YYYY-MM-DD.{json,md}
  *
@@ -54,18 +57,31 @@ const val = (f, d) => {
   return i >= 0 && argv[i + 1] && !argv[i + 1].startsWith('--') ? argv[i + 1] : d;
 };
 
-const DAYS = Math.max(1, Number(val('--days', '30')) || 30);
-const MIN_REVIEWS = Math.max(0, Number(val('--min-reviews', '10')) || 10);
+/* 三池参数（2026-11-11 起）。默认三池全开，用 --no-pre / --no-ea / --no-released 单独关。 */
+const C_DAYS = Math.max(1, Number(val('--days', '14')) || 14); // C 发售池：最近 N 天发售
+const MIN_REVIEWS = Math.max(0, Number(val('--min-reviews', '10')) || 10); // C 池评测下限
+const EA_MIN_AGE = Math.max(0, Number(val('--ea-min-age', '30')) || 30); // B 池：进入 EA 已 N 天
+const EA_MAX_AGE = Math.max(EA_MIN_AGE + 1, Number(val('--ea-max-age', '180')) || 180);
+const EA_MIN_REVIEWS = Math.max(0, Number(val('--ea-min-reviews', '300')) || 300);
+const PRE_MIN = Math.max(0, Number(val('--pre-min', '7')) || 7); // A 池：距发售 7~21 天
+const PRE_MAX = Math.max(PRE_MIN + 1, Number(val('--pre-max', '21')) || 21);
+const POOL_A = !has('--no-pre');
+const POOL_B = !has('--no-ea');
+const POOL_C = !has('--no-released');
 const TOP = Math.max(1, Number(val('--top', '5')) || 5);
-const MAX_HARVEST = Math.max(0, Number(val('--max-harvest', '12')) || 12);
+const MAX_A = Math.max(0, Number(val('--max-a', '8')) || 8);
+const MAX_B = Math.max(0, Number(val('--max-b', '6')) || 6);
+const MAX_C = Math.max(0, Number(val('--max-c', '6')) || 6);
+const MAX_HARVEST = Math.max(0, Number(val('--max-harvest', String(MAX_A + MAX_B + MAX_C))) || MAX_A + MAX_B + MAX_C);
 const MAX_PAGES = Math.max(1, Number(val('--max-pages', '40')) || 40);
 const DO_HARVEST = has('--harvest');
 const DO_PROBE = has('--probe');
-const DO_EA = has('--ea');
 const WRITE = has('--write');
 const JSON_OUT = has('--json');
 const MIN_WORDS = Math.max(1, Number(val('--min-words', '20')) || 20);
 const MIN_GUIDE_WORDS = Math.max(1, Number(val('--min-guide-words', '15')) || 15);
+const PRE_MIN_WORDS = Math.max(1, Number(val('--min-words-pre', '12')) || 12);
+const PRE_MIN_GUIDE_WORDS = Math.max(1, Number(val('--min-guide-words-pre', '8')) || 8);
 const P_LIMIT = Number(val('--p-limit', '3')) || 3;
 
 const STORE = 'store.steampowered.com';
@@ -73,7 +89,7 @@ const pad2 = (n) => String(n).padStart(2, '0');
 const NOW = new Date();
 const TODAY = new Date(NOW.getFullYear(), NOW.getMonth(), NOW.getDate());
 const TODAY_ISO = `${NOW.getFullYear()}-${pad2(NOW.getMonth() + 1)}-${pad2(NOW.getDate())}`;
-const cutISO = new Date(TODAY.getTime() - DAYS * 864e5).toISOString().slice(0, 10);
+const cutISO = new Date(TODAY.getTime() - C_DAYS * 864e5).toISOString().slice(0, 10);
 
 const log = (s = '') => console.log(s);
 // 同步睡眠（脚本全同步流程，没有 async 上下文）
@@ -81,9 +97,23 @@ const sleepSync = (ms) => Atomics.wait(new Int32Array(new SharedArrayBuffer(4)),
 
 /* ─── 网络（DNS 投毒：每次现取 IP 再 --resolve，写死必失效）─────────────── */
 
+/** 系统解析器（getaddrinfo 缓存）——2026-11-12 实测它给的 IP 和 dig 给的**不是同一批**，
+ *  dig @1.1.1.1 那条经常是连不上的边缘，系统解析的这条能通，所以两条都收。 */
+function systemIps(host) {
+  try {
+    const raw = execFileSync('dscacheutil', ['-q', 'host', '-a', 'name', host], {
+      encoding: 'utf8',
+      timeout: 5000,
+    });
+    return [...new Set([...raw.matchAll(/ip_address:\s*([0-9.]+)/g)].map((m) => m[1]))];
+  } catch {
+    return [];
+  }
+}
+
 function resolveIps(host) {
-  const out = new Set();
-  for (const dns of ['1.1.1.1', '8.8.8.8']) {
+  const out = new Set(systemIps(host));
+  for (const dns of ['1.1.1.1', '8.8.8.8', '9.9.9.9', '223.6.6.6', '208.67.222.222']) {
     try {
       const r = execFileSync('dig', [`@${dns}`, '+short', '+time=3', '+tries=1', host], {
         encoding: 'utf8',
@@ -100,9 +130,21 @@ function resolveIps(host) {
   return [...out];
 }
 
-function curl(url, { ip = null, host = null, timeout = 45 } = {}) {
-  const args = ['-sS', '--http1.1', '--max-time', String(timeout), '-w', '\n%{http_code}'];
-  if (ip && host) args.push('--resolve', `${host}:443:${ip}`);
+function curl(url, { ip = null, ips = null, host = null, timeout = 45, connectTimeout = 6 } = {}) {
+  const args = [
+    '-sS',
+    '--http1.1',
+    '--compressed',
+    '--connect-timeout',
+    String(connectTimeout),
+    '--max-time',
+    String(timeout),
+    '-w',
+    '\n%{http_code}',
+  ];
+  // 多个 --resolve 指向同一 host 时 curl 会按顺序**逐个回退**（2026-11-12 实测：
+  // 一个连不上的 + 一个能通的 → 2.4s 拿到 200）。这比在 JS 里逐个试快得多。
+  if (host) for (const x of ips || (ip ? [ip] : [])) args.push('--resolve', `${host}:443:${x}`);
   args.push('-A', 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7)', '-H', 'Accept-Language: en-US,en;q=0.9', url);
   try {
     const raw = execFileSync('curl', args, { encoding: 'utf8', maxBuffer: 32 << 20, timeout: (timeout + 10) * 1000 });
@@ -113,33 +155,57 @@ function curl(url, { ip = null, host = null, timeout = 45 } = {}) {
   }
 }
 
-// 2026-11-11 实测：store.steampowered.com 解析出多个边缘 IP，其中一部分不可达
-// （单次只取最后一个 IP 时，整轮会静默超时，被误报成「今天没有候选」）。
-// 所以缓存可用 IP，失败就换下一个，全部失败才报不可判定。
-let STEAM_IPS = resolveIps(STORE);
-let STEAM_IP = STEAM_IPS[0] || null;
+/* 2026-11-12 实测（当天跑了 8 轮，网络状况一直在变）：
+   1) 商店边缘会**随机**连上/连不上：同一个 IP 连续超时后又能通；同一时刻另外的 IP 也在通，
+      成功率约 1/6–1/3，且「哪个 IP 通」每分钟都在换。所以不能探测挑一个、也不能只重试一个，
+      必须**一次把全部候选 IP 交给 curl 逐个回退**（见 curl 里的多 --resolve 注释）。
+   2) dig @x 和系统解析器（dscacheutil）给的 IP **不是同一批**，各家 DNS 给的也不一样，
+      所以候选池 = 系统解析 + 5 个公共 DNS 的并集，换个 DNS 就多一条路。
+   3) 单页 --compressed 约 16KB；成功的连接 1.5–2s，失败是 connect 阶段 4s 超时。
+   旧写法「每次失败都重新 dig + 22s 超时 × 4 次」一轮跑 8 分钟还翻不完 B 池，已废弃。 */
+const IP_TTL = 10 * 60_000;
+let STEAM_IPS = [];
+let STEAM_IPS_AT = 0;
+let STEAM_IP_GOOD = null;
+
+function candidateIps() {
+  if (!STEAM_IPS.length || Date.now() - STEAM_IPS_AT > IP_TTL) {
+    STEAM_IPS = resolveIps(STORE);
+    STEAM_IPS_AT = Date.now();
+  }
+  const rest = STEAM_IPS.filter((x) => x !== STEAM_IP_GOOD);
+  return STEAM_IP_GOOD ? [STEAM_IP_GOOD, ...rest] : rest;
+}
+
+/** 商店请求：一次把候选 IP 全给 curl（内部回退），整轮失败再重试 2 次。 */
+function curlWithIp(url, { timeout = 20, attempts = 2 } = {}) {
+  const ips = candidateIps();
+  if (!ips.length) return { status: 0, body: '' };
+  let last = { status: 0, body: '' };
+  for (let i = 0; i < attempts; i++) {
+    const r = curl(url, { ips, host: STORE, timeout, connectTimeout: 3 });
+    last = r;
+    if (r.status === 200) return r;
+    if (r.status !== 0) return r; // 429/403 重试没用
+    if (i === 0) STEAM_IPS_AT = 0; // 第二轮重新解析，换一批 IP 再试
+  }
+  return last;
+}
 
 function searchPage(start, extra) {
   const url =
     `https://${STORE}/search/results/?query&start=${start}&count=100${extra}` +
     `&infinite=1&json=1&cc=us&l=english`;
-  const tryIps = [STEAM_IP, ...STEAM_IPS.filter((x) => x !== STEAM_IP)].filter(Boolean);
-  let lastStatus = 0;
-  for (const ip of tryIps.slice(0, 4)) {
-    const r = curl(url, { ip, host: STORE, timeout: 45 });
-    lastStatus = r.status;
-    if (r.status === 200) {
-      STEAM_IP = ip;
-      try {
-        const j = JSON.parse(r.body);
-        return { ok: true, status: 200, html: j.results_html || '', total: Number(j.total_count) || 0 };
-      } catch {
-        return { ok: false, status: 200, rows: [], total: 0, parseError: true };
-      }
+  const r = curlWithIp(url, { timeout: 15 });
+  if (r.status === 200) {
+    try {
+      const j = JSON.parse(r.body);
+      return { ok: true, status: 200, html: j.results_html || '', total: Number(j.total_count) || 0 };
+    } catch {
+      return { ok: false, status: 200, rows: [], total: 0, parseError: true };
     }
-    if (r.status !== 0) break; // 非超时错误（如 429）不必换 IP 重试
   }
-  return { ok: false, status: lastStatus, rows: [], total: 0 };
+  return { ok: false, status: r.status, rows: [], total: 0 };
 }
 
 /* ─── 解析 Steam 搜索结果行 ─────────────────────────────────────────────── */
@@ -242,106 +308,330 @@ const isBuilt = (slug) => {
   return n.length >= 4 && builtNames.some((b) => b.startsWith(n));
 };
 
-/* ─── ① 拉窗口 ──────────────────────────────────────────────────────────── */
+/* ─── ① 拉三个池 ────────────────────────────────────────────────────────── */
 
-log(`▶ 窗口：最近 ${DAYS} 天发售（≥ ${cutISO}）${DO_EA ? ' + EA 池前 100' : ''} ｜ 评测 ≥ ${MIN_REVIEWS}`);
+const seen = new Map(); // appid -> row（pool 字段 = A/B/C，去重优先级 C > B > A）
+const fetchedRows = { C: 0, B: 0, A: 0 };
+const pageInfo = {
+  C: { pages: 0, stopped: '', oldest: null },
+  B: { pages: 0, stopped: '', oldest: null },
+  A: { pages: 0, stopped: '', oldest: null },
+};
 
-const seen = new Map();
-let fetched = 0;
-let earlyStop = false;
-let totalGames = 0;
-
-for (let page = 0; page < MAX_PAGES; page++) {
-  const start = page * 100;
-  let r = searchPage(start, '&sort_by=Released_DESC&category1=998');
-  // 429 退避：2026-11-11 实测连翻 30 页会被 Steam 限流，之后连第一页都 429，
-  // 表现为「接口不可用」——退避 8s 重试一次，仍不行才按不可判定处理。
-  if (!r.ok && r.status === 429 && page > 0) {
-    sleepSync(8000);
-    r = searchPage(start, '&sort_by=Released_DESC&category1=998');
+/** 单页拉取（含重试）：连接失败 → 换一批 IP 快重试；429 → 长退避。
+ *  2026-11-12 实测：连翻 30 页（约 50s）后 Steam 开始回 429，而且 429 会**跨池延续**，
+ *  B/A 池的首屏直接被打掉。所以 429 必须整轮退避，不能只退避「当前页」。 */
+function fetchPage(start, extra) {
+  let r = searchPage(start, extra);
+  for (let round = 0; !r.ok && round < 3; round++) {
+    if (r.status === 429) sleepSync(20000 + round * 20000);
+    else if (r.status === 0) sleepSync(1500);
+    else return r; // 403 之类换 IP 也没用
+    STEAM_IPS_AT = 0; // 强制重新解析，换一批边缘 IP
+    r = searchPage(start, extra);
   }
-  if (!r.ok) {
-    if (page === 0) {
-      log(`✗ Steam 搜索接口不可用（HTTP ${r.status}${r.parseError ? ' 解析失败' : ''}），MUST 报「不可判定」，MUST NOT 当 0 候选。`);
-      process.exit(1);
-    }
-    log(`⚠️ 第 ${page + 1} 页拉取失败（HTTP ${r.status}），以已取 ${seen.size} 个为准。`);
-    break;
-  }
-  totalGames = r.total;
-  const rows = parseRows(r.html, 'released');
-  fetched += rows.length;
-  for (const row of rows) if (!seen.has(row.appid)) seen.set(row.appid, row);
-  const oldest = rows.map((x) => x.releaseDate).filter(Boolean).sort()[0];
-  if (!rows.length) break;
-  if (oldest && oldest < cutISO) {
-    earlyStop = true;
-    break;
-  }
-  if (rows.length < 100) break;
-  sleepSync(350); // 翻页间隔，防 429
+  return r;
 }
 
-// EA 池默认不扫：2026-11-10 实测 `filter=popularnewreleases` 被服务端忽略，返回的是全时期
-// 最热（Rust / PUBG 这种 2013 年的游戏），对「最近机会」没有信息量。EA 游戏转 1.0 时本来
-// 就会出现在 Released_DESC 窗口里，且那时已积累评测数 → 天然被预筛捞到。
-// `--ea` 时改为按评测数取 EA 池前 100，作为「有受众但可能还没人做站」的机会补充。
-if (DO_EA) {
-  const r = searchPage(0, '&tags=493&sort_by=Reviews_DESC&category1=998');
-  if (!r.ok) log(`⚠️ EA 源拉取失败（HTTP ${r.status}），本段不完整。`);
-  else {
-    let added = 0;
-    for (const row of parseRows(r.html, 'ea'))
-      if (!seen.has(row.appid)) {
-        seen.set(row.appid, row);
-        added++;
+/**
+ * 通用翻页器。onRows 返回 true 表示「已越过窗口边界，可以停」。
+ */
+function pageThrough(pool, extra, onRows) {
+  for (let page = 0; page < MAX_PAGES; page++) {
+    const start = page * 100;
+    const r = fetchPage(start, extra);
+    if (!r.ok) {
+      if (page === 0) {
+        log(`  ✗ 池 ${pool} 首屏拉取失败（HTTP ${r.status}${r.parseError ? ' 解析失败' : ''}）——记「不可判定」，MUST NOT 当 0 候选。`);
+        pageInfo[pool].stopped = `首屏失败 HTTP ${r.status}`;
+        return;
       }
-    log(`  EA 池补充 ${added} 个（按评测排序前 100）`);
+      log(`  ⚠️ 池 ${pool} 第 ${page + 1} 页失败（HTTP ${r.status}），以已取为准`);
+      pageInfo[pool].stopped = `第 ${page + 1} 页失败`;
+      return;
+    }
+    const rows = parseRows(r.html, pool);
+    pageInfo[pool].pages++;
+    fetchedRows[pool] += rows.length;
+    if ((page + 1) % 10 === 0) log(`    …池 ${pool} 已翻 ${page + 1} 页 / ${fetchedRows[pool]} 行`);
+    const dated = rows.map((x) => x.releaseDate).filter(Boolean).sort();
+    if (dated.length) pageInfo[pool].oldest = pageInfo[pool].oldest ? [pageInfo[pool].oldest, dated[0]].sort()[0] : dated[0];
+    const stop = onRows(rows);
+    if (!rows.length || rows.length < 100) {
+      pageInfo[pool].stopped = '列表到底';
+      return;
+    }
+    if (stop) {
+      pageInfo[pool].stopped = '已翻到窗口边界';
+      return;
+    }
+    sleepSync(1200); // 2026-11-12：350ms 连翻 30 页就被 429，放慢到 1.2s/页
   }
+  pageInfo[pool].stopped = '到达页数上限';
 }
 
-log(`  抓到 ${seen.size} 个（Released_DESC ${fetched} 行 / 库内 ${totalGames}；${earlyStop ? '已翻到窗口边界' : '到达页数上限'}）`);
+const addRow = (row, pool) => {
+  const prev = seen.get(row.appid);
+  // 去重优先级：C > B > A（同一个游戏同时出现在 EA 池和发售池时，按发售池口径算）
+  const rank = { C: 0, B: 1, A: 2 };
+  if (!prev || rank[pool] < rank[prev.pool]) {
+    row.pool = pool;
+    seen.set(row.appid, row);
+  }
+};
 
-/* ─── ② 预筛 ───────────────────────────────────────────────────────────── */
+const cutB = new Date(TODAY.getTime() - EA_MAX_AGE * 864e5).toISOString().slice(0, 10);
+const preMinISO = new Date(TODAY.getTime() + PRE_MIN * 864e5).toISOString().slice(0, 10);
+const preMaxISO = new Date(TODAY.getTime() + PRE_MAX * 864e5).toISOString().slice(0, 10);
+const todayISO = TODAY.toISOString().slice(0, 10);
 
-const all = [...seen.values()];
-const upcoming = [];
-const tooFewReviews = [];
-const candidates = [];
+log(
+  `▶ 三池：A 前瞻 T+${PRE_MIN}~T+${PRE_MAX} ｜ B EA ${EA_MIN_AGE}~${EA_MAX_AGE} 天（评测 ≥ ${EA_MIN_REVIEWS}）` +
+    ` ｜ C 发售 最近 ${C_DAYS} 天（评测 ≥ ${MIN_REVIEWS}）`,
+);
 
-for (const row of all) {
+/* C 池：已发售（Released_DESC） */
+if (POOL_C) {
+  pageThrough('C', `&sort_by=Released_DESC&category1=998`, (rows) => {
+    for (const row of rows) addRow(row, 'C');
+    const oldest = rows.map((x) => x.releaseDate).filter(Boolean).sort()[0];
+    return Boolean(oldest && oldest < cutISO);
+  });
+  log(`  C 池（已发售）：${pageInfo.C.pages} 页 / ${fetchedRows.C} 行 / 最早 ${pageInfo.C.oldest || '—'}（${pageInfo.C.stopped}）`);
+}
+
+/* B 池：进入 EA 30~180 天的在营 EA 游戏。
+   2026-11-11 改：旧写法用 `sort_by=Reviews_DESC`（全时期最热，Rust/PUBG 级别，对最近机会零信息量）。
+   现在按「进入 EA 的日期」翻页，窗口 = EA_MIN_AGE..EA_MAX_AGE；不做增速预测，直接按评测数排序。 */
+if (POOL_B) {
+  pageThrough('B', `&tags=493&sort_by=Released_DESC&category1=998`, (rows) => {
+    for (const row of rows) addRow(row, 'B');
+    const oldest = rows.map((x) => x.releaseDate).filter(Boolean).sort()[0];
+    return Boolean(oldest && oldest < cutB);
+  });
+  log(`  B 池（EA 在营）：${pageInfo.B.pages} 页 / ${fetchedRows.B} 行 / 最早 ${pageInfo.B.oldest || '—'}（${pageInfo.B.stopped}）`);
+}
+
+/* A 池：未发售，T+PRE_MIN ~ T+PRE_MAX。
+   `filter=comingsoon` 默认按发售日升序（2026-11-11 实测：17,953 条，Nov 11–13 约 5 页），
+   所以必须从今天开始翻到窗口起点，越过 T+PRE_MAX 即停。 */
+if (POOL_A) {
+  pageThrough('A', `&filter=comingsoon&category1=998`, (rows) => {
+    const dated = rows.map((x) => x.releaseDate).filter(Boolean).sort();
+    for (const row of rows) addRow(row, 'A');
+    // 升序列表：最晚的那条都超过窗口上界 → 后面全是更远的，停
+    return Boolean(dated.length && dated[dated.length - 1] > preMaxISO);
+  });
+  log(`  A 池（未发售）：${pageInfo.A.pages} 页 / ${fetchedRows.A} 行 / 最晚 ${pageInfo.A.oldest || '—'}（${pageInfo.A.stopped}）`);
+}
+
+log(`  去重后 ${seen.size} 个（C ${[...seen.values()].filter((r) => r.pool === 'C').length} / B ${[...seen.values()].filter((r) => r.pool === 'B').length} / A ${[...seen.values()].filter((r) => r.pool === 'A').length}）`);
+
+/* ─── ② 预筛（分池资质）──────────────────────────────────────────────────── */
+
+const candidates = { A: [], B: [], C: [] };
+const skipCount = { built: 0, noDate: 0, tooFewReviews: 0, outOfWindow: 0 };
+
+for (const row of [...seen.values()]) {
   row.slug = slugify(row.name);
   if (!row.slug) continue;
   if (isBuilt(row.slug)) {
-    row.skip = '已建站';
+    skipCount.built++;
     continue;
   }
   if (!row.releaseDate) {
-    upcoming.push(row);
+    skipCount.noDate++;
     continue;
   }
-  const ageDays = Math.floor((TODAY - new Date(row.releaseDate + 'T00:00:00Z')) / 864e5);
-  row.ageDays = ageDays;
-  if (ageDays < 0) {
-    upcoming.push(row);
-    continue;
+  row.ageDays = Math.floor((TODAY - new Date(row.releaseDate + 'T00:00:00Z')) / 864e5);
+  row.daysToRelease = -row.ageDays;
+
+  if (row.pool === 'C') {
+    if (row.ageDays < 0 || row.ageDays > C_DAYS) {
+      skipCount.outOfWindow++;
+      continue;
+    }
+    if (row.reviews < MIN_REVIEWS) {
+      skipCount.tooFewReviews++;
+      continue;
+    }
+    candidates.C.push(row);
+  } else if (row.pool === 'B') {
+    // MUST NOT 用 `row.tags.includes(493)` 判 EA：搜索结果卡的 data-ds-tagids 只给该游戏
+    // 的前 7 个热门标签，493 很少出现（2026-11-11 实测 25 行里只有 2 行带），用它判会把
+    // 整个 B 池筛空。EA 资格由搜索串 `tags=493` 在服务端保证，这里不再重复判定。
+    if (row.ageDays < EA_MIN_AGE || row.ageDays > EA_MAX_AGE) {
+      skipCount.outOfWindow++;
+      continue;
+    }
+    if (row.reviews < EA_MIN_REVIEWS) {
+      skipCount.tooFewReviews++;
+      continue;
+    }
+    candidates.B.push(row);
+  } else if (row.pool === 'A') {
+    if (row.releaseDate < preMinISO || row.releaseDate > preMaxISO) {
+      skipCount.outOfWindow++;
+      continue;
+    }
+    candidates.A.push(row);
   }
-  if (row.source === 'released' && row.releaseDate < cutISO) continue;
-  if (row.reviews < MIN_REVIEWS) {
-    row.skip = `评测 ${row.reviews} < ${MIN_REVIEWS}`;
-    tooFewReviews.push(row);
-    continue;
-  }
-  candidates.push(row);
 }
 
-log(`  预筛后：${candidates.length} 个有受众 ｜ 评测不足 ${tooFewReviews.length} ｜ 未发售 ${upcoming.length}`);
+log(
+  `  预筛：A ${candidates.A.length} / B ${candidates.B.length} / C ${candidates.C.length}` +
+    ` ｜ 已建站 ${skipCount.built} ｜ 无日期 ${skipCount.noDate} ｜ 评测不足 ${skipCount.tooFewReviews} ｜ 窗口外 ${skipCount.outOfWindow}`,
+);
 
-/* 采词队列排序：受众强度 → 窗口内更靠前（D+4 以后出词率显著更高）→ 名称 */
-const harvestQueue = candidates
-  .slice()
-  .sort((a, b) => b.reviews - a.reviews || b.ageDays - a.ageDays || a.name.localeCompare(b.name))
-  .slice(0, MAX_HARVEST);
+/* ─── 类型闸：用 store appdetails 判「是不是攻略站能做的游戏」────────────────
+   2026-11-11 实测：评测数与攻略型词几乎不相关（ROB RUN 8,595 评测 / 攻略型词 2；
+   Queen's Domain 3,756 / 8）。所以采词前先用官方 genres 排掉 meme/派对/挂机/软件，
+   把采词预算留给「有系统可写」的游戏。appdetails 同时给出视频/截图数，A 池用它判素材。 */
+
+const GUIDE_GENRES = new Set(['Action', 'Adventure', 'RPG', 'Strategy', 'Simulation', 'Massively Multiplayer', 'Free to Play']);
+const NON_GAME_GENRES = new Set([
+  'Animation & Modeling', 'Video Production', 'Utilities', 'Design & Illustration',
+  'Audio Production', 'Education', 'Software Training', 'Web Publishing', 'Game Development', 'Photo Editing',
+]);
+const NAME_BLACKLIST = /\b(demo|playtest|soundtrack|artbook|wallpaper|benchmark|dlc|season pass|supporter pack)\b/i;
+
+const DETAIL_CACHE = new Map();
+function appDetails(appid) {
+  if (DETAIL_CACHE.has(appid)) return DETAIL_CACHE.get(appid);
+  const url = `https://${STORE}/api/appdetails?appids=${appid}&l=english&cc=us`;
+  let out = null;
+  const r = curlWithIp(url, { timeout: 12 });
+  if (r.status === 200) {
+    try {
+      const d = JSON.parse(r.body)[String(appid)]?.data;
+      if (d) {
+        out = {
+          name: d.name,
+          comingSoon: Boolean(d.release_date?.coming_soon),
+          date: d.release_date?.date || '',
+          genres: (d.genres || []).map((g) => g.description),
+          categories: (d.categories || []).map((c) => c.description),
+          movies: (d.movies || []).length,
+          shots: (d.screenshots || []).length,
+          developers: d.developers || [],
+          publishers: d.publishers || [],
+          shortDescription: d.short_description || '',
+        };
+      }
+    } catch {
+      out = null;
+    }
+  }
+  DETAIL_CACHE.set(appid, out);
+  return out;
+}
+
+/* EA 状态：B 池到底在筛「还在 EA 的游戏」还是「刚从 EA 转正的游戏」？
+   2026-11-12 实测：`tags=493` 是社区标签，EA 转正后仍会留着 —— Valheim / RuneScape: Dragonwilds /
+   Scrap Mechanic / TCG Card Shop Simulator 当天全在 B 池里，而它们都已经 1.0 转正。也就是说
+   旧逻辑筛的是「EA 出身 + 最近 30~180 天发售」，不是「当前在营 EA」，与「EA 阶段就建站」的
+   初衷相反。store 搜索结果的 release_date 对两种游戏都是「当前发售日」，分不出来；
+   appdetails 也没有 EA 标志。可用的官方信号是 IStoreBrowseService（store 前端自用的公开接口）：
+     在营 EA  → item.is_early_access = true / release.is_early_access = true
+     EA 转正  → release.release_from_early_access_date 有值、is_early_access 缺失
+   取不到就记 unknown，MUST NOT 当 exited（取不到 ≠ 已转正）。 */
+const EA_CACHE = new Map();
+function eaInfo(appid) {
+  if (EA_CACHE.has(appid)) return EA_CACHE.get(appid);
+  const payload = {
+    ids: [{ appid }],
+    context: { language: 'english', country_code: 'US' },
+    data_request: { include_release: true },
+  };
+  const url = `https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=${encodeURIComponent(JSON.stringify(payload))}`;
+  let out = null;
+  const r = curl(url, { timeout: 12 });
+  if (r.status === 200) {
+    try {
+      const item = JSON.parse(r.body)?.response?.store_items?.[0];
+      if (item) {
+        const inEA = Boolean(item.is_early_access || item.release?.is_early_access);
+        out = {
+          inEA,
+          releasedFromEA: Boolean(item.release?.release_from_early_access_date),
+          eaStart: item.release?.steam_release_date || null,
+        };
+      }
+    } catch {
+      out = null;
+    }
+  }
+  EA_CACHE.set(appid, out);
+  return out;
+}
+
+/** 返回 null = 通过；返回字符串 = 拒绝原因 */
+function typeGate(row) {  if (NAME_BLACKLIST.test(row.name)) return '名称含 demo/DLC/原声等非本体系列';
+  const d = appDetails(row.appid);
+  if (!d) return null; // 取不到 ≠ 没有：不拦，记 不可判定
+  row.detail = d;
+  if (d.categories.includes('Game demo')) return '商店页标注为 demo';
+  if (d.genres.some((g) => NON_GAME_GENRES.has(g))) return `软件/工具类（${d.genres.join('/')}）`;
+  if (!d.genres.some((g) => GUIDE_GENRES.has(g))) return `非攻略型类型（${d.genres.join('/') || '无 genres'}）`;
+  if (row.pool === 'A' && d.shots < 3) return `素材不足（截图 ${d.shots} 张）`;
+  return null;
+}
+
+const SHORTLIST = { A: Math.max(MAX_A * 3, 8), B: Math.max(MAX_B * 3, 8), C: Math.max(MAX_C * 3, 8) };
+const sortShort = {
+  // A 池没有评测数可用，先按「离发售越远越先」——留出建站和收录时间
+  A: (a, b) => b.daysToRelease - a.daysToRelease || a.name.localeCompare(b.name),
+  B: (a, b) => b.reviews - a.reviews || a.name.localeCompare(b.name),
+  C: (a, b) => b.reviews - a.reviews || a.ageDays - b.ageDays || a.name.localeCompare(b.name),
+};
+
+const shortlist = {};
+const typeRejected = { A: [], B: [], C: [] };
+for (const p of ['A', 'B', 'C']) {
+  const picked = [];
+  for (const row of candidates[p].slice().sort(sortShort[p])) {
+    if (picked.length >= SHORTLIST[p]) break;
+    const why = typeGate(row);
+    if (why) {
+      row.skip = why;
+      typeRejected[p].push(row);
+      continue;
+    }
+    if (p === 'B') {
+      // 标出「在营 EA」还是「EA 转正」：前者才是这个池存在的理由，后者按发售池看待
+      const ea = eaInfo(row.appid);
+      row.eaState = ea === null ? 'unknown' : ea.inEA ? 'in-ea' : 'exited';
+    }
+    picked.push(row);
+  }
+  shortlist[p] = picked;
+  if (typeRejected[p].length) {
+    log(`  池 ${p} 类型闸拦掉 ${typeRejected[p].length} 个（例：${typeRejected[p][0].name} — ${typeRejected[p][0].skip}）`);
+  }
+}
+
+/* 采词预算 A/B/C 固定配额，某池不够时按 A→B→C 顺序把余量让给后面的池 */
+const harvestQueue = [];
+let budgetLeft = MAX_HARVEST;
+for (const [p, cap] of [['A', MAX_A], ['B', MAX_B], ['C', MAX_C]]) {
+  const take = Math.min(cap, shortlist[p].length, budgetLeft);
+  harvestQueue.push(...shortlist[p].slice(0, take));
+  budgetLeft -= take;
+}
+/* 还有余量（某池没货）→ 用其他池的剩余候选补满 */
+if (budgetLeft > 0) {
+  for (const p of ['A', 'B', 'C']) {
+    if (!budgetLeft) break;
+    const rest = shortlist[p].filter((r) => !harvestQueue.includes(r));
+    const take = Math.min(budgetLeft, rest.length);
+    harvestQueue.push(...rest.slice(0, take));
+    budgetLeft -= take;
+  }
+}
+log(
+  `  采词队列 ${harvestQueue.length} 个（配额 A ${MAX_A} / B ${MAX_B} / C ${MAX_C}）` +
+    `：${['A', 'B', 'C'].map((p) => `${p} ${harvestQueue.filter((r) => r.pool === p).length}`).join(' ')}`,
+);
 
 /* ─── ③ 采词 + 闸门 1 ──────────────────────────────────────────────────── */
 
@@ -409,16 +699,21 @@ if (DO_HARVEST) {
     row.words = rep.independent;
     row.guideWords = rep.guide;
     row.guideShare = rep.total ? Math.round((rep.guide / rep.total) * 1000) / 10 : 0;
-    const passWords = rep.independent >= MIN_WORDS;
-    const passGuide = rep.guide >= MIN_GUIDE_WORDS;
+    // 分池门槛：A 池（发售前）Suggest 还没饱和，用较低门槛；B/C 用常规门槛
+    const needWords = row.pool === 'A' ? PRE_MIN_WORDS : MIN_WORDS;
+    const needGuide = row.pool === 'A' ? PRE_MIN_GUIDE_WORDS : MIN_GUIDE_WORDS;
+    const passWords = rep.independent >= needWords;
+    const passGuide = rep.guide >= needGuide;
     row.gate1 = row.harvestError
       ? `不可判定（采词失败：${row.harvestError}）`
       : passWords && passGuide
         ? 'PASS'
         : !passWords
-          ? `词不足 ${rep.independent}<${MIN_WORDS}`
-          : `攻略型词 ${rep.guide}<${MIN_GUIDE_WORDS}`;
-    log(`  ${row.gate1 === 'PASS' ? '✓' : '✗'} ${row.name}：独立词 ${rep.independent}｜攻略型 ${rep.guide}（${row.guideShare}%）｜${row.gate1}`);
+          ? `词不足 ${rep.independent}<${needWords}`
+          : `攻略型词 ${rep.guide}<${needGuide}`;
+    log(
+      `  ${row.gate1 === 'PASS' ? '✓' : '✗'} [${row.pool}] ${row.name}：独立词 ${rep.independent}｜攻略型 ${rep.guide}（${row.guideShare}%）｜${row.gate1}`,
+    );
     harvested.push(row);
     if (row.gate1 === 'PASS') gate1.push(row);
   }
@@ -473,27 +768,30 @@ function probe(row) {
   row.gate2 = row.P >= P_LIMIT ? `P=${row.P} ≥ ${P_LIMIT}` : 'PASS';
 }
 
-const pool = DO_HARVEST ? gate1 : candidates.slice().sort((a, b) => b.reviews - a.reviews || b.ageDays - a.ageDays);
+const pool = DO_HARVEST
+  ? gate1
+  : [...candidates.A, ...candidates.B, ...candidates.C].sort((a, b) => b.reviews - a.reviews || b.ageDays - a.ageDays);
 if (DO_PROBE) {
   log(`\n▶ 竞争探测 ${pool.length} 个（${PROBE_DOMAINS('{slug}').join(' / ')}）`);
   for (const row of pool) {
     probe(row);
     const hit = row.probe.filter((p) => p.verdict === '厚' || p.verdict === '薄').map((p) => `${p.domain}:${p.urls || 0}`).join(' ') || '无站';
-    log(`  ${row.gate2 === 'PASS' ? '✓' : '✗'} ${row.name}：P=${row.P}｜${hit}`);
+    log(`  ${row.gate2 === 'PASS' ? '✓' : '✗'} [${row.pool}] ${row.name}：P=${row.P}｜${hit}`);
   }
 } else if (DO_HARVEST) {
   log('\n（未加 --probe：跳过竞争探测，P 记 不可判定）');
 }
 
 /* ─── ⑤ 产能闸：排序取前 N ─────────────────────────────────────────────── */
-
+/* 排序键 2026-11-11 改：攻略型词绝对数第一。
+   旧键是独立词总数 → 评测数，实测选出的是「人多但没攻略需求」的游戏（ROB RUN 8,595 评测 / 攻略型词 2）。 */
 const rank = (a, b) => {
+  const ag = a.guideWords ?? -1;
+  const bg = b.guideWords ?? -1;
+  if (bg !== ag) return bg - ag;
   const aw = a.words ?? -1;
   const bw = b.words ?? -1;
   if (bw !== aw) return bw - aw;
-  const ag = a.guideShare ?? -1;
-  const bg = b.guideShare ?? -1;
-  if (bg !== ag) return bg - ag;
   if (b.reviews !== a.reviews) return b.reviews - a.reviews;
   const ap = a.P ?? 99;
   const bp = b.P ?? 99;
@@ -509,23 +807,44 @@ const nearMissPool = DO_HARVEST ? harvested : pool;
 
 const payload = {
   scannedAt: new Date().toISOString(),
-  window: { days: DAYS, since: cutISO },
-  filters: { minReviews: MIN_REVIEWS, minWords: MIN_WORDS, minGuideWords: MIN_GUIDE_WORDS, pLimit: P_LIMIT },
+  window: {
+    A: { min: PRE_MIN, max: PRE_MAX, since: preMinISO, until: preMaxISO },
+    B: { minAge: EA_MIN_AGE, maxAge: EA_MAX_AGE, since: cutB },
+    C: { days: C_DAYS, since: cutISO },
+  },
+  filters: {
+    minReviews: MIN_REVIEWS,
+    eaMinReviews: EA_MIN_REVIEWS,
+    minWords: MIN_WORDS,
+    minGuideWords: MIN_GUIDE_WORDS,
+    preMinWords: PRE_MIN_WORDS,
+    preMinGuideWords: PRE_MIN_GUIDE_WORDS,
+    pLimit: P_LIMIT,
+  },
   counts: {
     fetched: seen.size,
-    candidates: candidates.length,
-    tooFewReviews: tooFewReviews.length,
-    upcoming: upcoming.length,
+    pools: { A: candidates.A.length, B: candidates.B.length, C: candidates.C.length },
+    typeRejected: { A: typeRejected.A.length, B: typeRejected.B.length, C: typeRejected.C.length },
+    skipped: skipCount,
     harvested: DO_HARVEST ? harvestQueue.length : 0,
     gate1Pass: DO_HARVEST ? gate1.length : null,
     buildable: DO_PROBE ? buildable.length : null,
+    // B 池构成：在营 EA 才是这个池存在的理由；exited = EA 转正，按发售池看待
+    eaState: {
+      inEa: (shortlist.B || []).filter((r) => r.eaState === 'in-ea').length,
+      exited: (shortlist.B || []).filter((r) => r.eaState === 'exited').length,
+      unknown: (shortlist.B || []).filter((r) => r.eaState === 'unknown').length,
+    },
   },
   buildQueue: queue.map((r) => ({
     name: r.name,
     appid: r.appid,
     slug: r.slug,
+    pool: r.pool,
+    eaState: r.eaState ?? null,
     releaseDate: r.releaseDate,
     ageDays: r.ageDays,
+    daysToRelease: r.daysToRelease,
     reviews: r.reviews,
     words: r.words ?? null,
     guideWords: r.guideWords ?? null,
@@ -533,6 +852,15 @@ const payload = {
     P: r.P ?? null,
     probe: r.probe || null,
     source: r.source,
+    detail: r.detail
+      ? {
+          genres: r.detail.genres,
+          movies: r.detail.movies,
+          shots: r.detail.shots,
+          developers: r.detail.developers,
+          publishers: r.detail.publishers,
+        }
+      : null,
   })),
   nearMiss: nearMissPool
     .filter((r) => !queue.includes(r))
@@ -541,6 +869,7 @@ const payload = {
     .map((r) => ({
       name: r.name,
       slug: r.slug,
+      eaState: r.eaState ?? null,
       reviews: r.reviews,
       words: r.words ?? null,
       guideWords: r.guideWords ?? null,
@@ -563,10 +892,12 @@ if (JSON_OUT) {
   if (!queue.length) {
     log(DO_HARVEST ? '  今日 0 个合格（不是漏做，是三闸全过的没有）' : '  未跑采词（加 --harvest --probe 才出可建清单）');
   } else {
-    log('  # | 游戏 | 发售 | 评测 | 独立词 | 攻略型词 | 攻略型占比 | P');
+    log('  # | 池 | EA | 游戏 | 发售 | 评测 | 独立词 | 攻略型词 | 攻略型占比 | P');
     queue.forEach((r, i) =>
       log(
-        `  ${i + 1} | ${r.name} | D+${r.ageDays} | ${r.reviews} | ${r.words ?? '—'} | ${r.guideWords ?? '—'} | ${r.guideShare ?? '—'}% | ${r.P ?? '—'}`,
+        `  ${i + 1} | ${r.pool} | ${r.eaState || '—'} | ${r.name} | ${r.releaseDate}（${
+          r.pool === 'A' ? `T${r.daysToRelease >= 0 ? '+' : ''}${r.daysToRelease}` : `D+${r.ageDays}`
+        }） | ${r.reviews} | ${r.words ?? '—'} | ${r.guideWords ?? '—'} | ${r.guideShare ?? '—'}% | ${r.P ?? '—'}`,
       ),
     );
   }
@@ -584,21 +915,34 @@ if (WRITE) {
   const md = [
     `# 每日扫描 ${TODAY_ISO}`,
     '',
-    `> 窗口：最近 ${DAYS} 天（≥ ${cutISO}）${DO_EA ? ' + EA 在营' : ''}｜预筛：评测 ≥ ${MIN_REVIEWS}｜闸门：独立词 ≥ ${MIN_WORDS} 且 攻略型词 ≥ ${MIN_GUIDE_WORDS}｜P < ${P_LIMIT}（探测值是下界，SERP 品牌站另算）｜产能闸 ${TOP}`,
+    `> **三池**：A 前瞻 T+${PRE_MIN}~T+${PRE_MAX}（词 ≥ ${PRE_MIN_WORDS} / 攻略型 ≥ ${PRE_MIN_GUIDE_WORDS}）｜B EA ${EA_MIN_AGE}~${EA_MAX_AGE} 天（评测 ≥ ${EA_MIN_REVIEWS}，词 ≥ ${MIN_WORDS} / 攻略型 ≥ ${MIN_GUIDE_WORDS}）｜C 发售 最近 ${C_DAYS} 天（评测 ≥ ${MIN_REVIEWS}，同门槛）｜P < ${P_LIMIT}（探测值是下界，SERP 品牌站另算）｜产能闸 ${TOP}`,
     '',
     '## 计数',
     '',
-    `| 抓到 | 有受众 | 评测不足 | 未发售 | 已采词 | 过闸1 | 可建 |`,
-    `|---:|---:|---:|---:|---:|---:|---:|`,
-    `| ${payload.counts.fetched} | ${payload.counts.candidates} | ${payload.counts.tooFewReviews} | ${payload.counts.upcoming} | ${payload.counts.harvested} | ${payload.counts.gate1Pass ?? '—'} | ${payload.counts.buildable ?? '—'} |`,
+    '| 池 | 窗口 | 候选 | 类型闸拦 | 采词配额 |',
+    '|---|---|---:|---:|---:|',
+    `| A 前瞻 | T+${PRE_MIN}~T+${PRE_MAX} | ${payload.counts.pools.A} | ${payload.counts.typeRejected.A} | ${MAX_A} |`,
+    `| B EA | ${EA_MIN_AGE}~${EA_MAX_AGE} 天 | ${payload.counts.pools.B} | ${payload.counts.typeRejected.B} | ${MAX_B} |`,
+    `| C 发售 | 最近 ${C_DAYS} 天 | ${payload.counts.pools.C} | ${payload.counts.typeRejected.C} | ${MAX_C} |`,
+    `| **合计** | 抓取 ${payload.counts.fetched} | **${payload.counts.pools.A + payload.counts.pools.B + payload.counts.pools.C}** | ${payload.counts.typeRejected.A + payload.counts.typeRejected.B + payload.counts.typeRejected.C} | **${payload.counts.harvested}** |`,
+    '',
+    `**B 池构成**：在营 EA ${payload.counts.eaState.inEa} ／ EA 转正 ${payload.counts.eaState.exited} ／ 未判定 ${payload.counts.eaState.unknown}（转正的说明它已经 1.0，按发售池看待，不是「还在 EA」）`,
+    '',
+    `已采词 ${payload.counts.harvested} ｜ 过闸1 ${payload.counts.gate1Pass ?? '—'} ｜ 可建 ${payload.counts.buildable ?? '—'} ｜ 已建站跳过 ${payload.counts.skipped.built}`,
     '',
     '## 建站队列',
     '',
   ];
   if (!queue.length) md.push('今日 0 个合格。');
   else {
-    md.push('| # | 游戏 | appid | 发售 | D+ | 评测 | 独立词 | 攻略型词 | 攻略型占比 | P |', '|--:|---|---:|---|--:|--:|--:|--:|--:|--:|');
-    queue.forEach((r, i) => md.push(`| ${i + 1} | ${r.name} | ${r.appid} | ${r.releaseDate} | ${r.ageDays} | ${r.reviews} | ${r.words ?? '—'} | ${r.guideWords ?? '—'} | ${r.guideShare ?? '—'}% | ${r.P ?? '—'} |`));
+    md.push('| # | 池 | EA 状态 | 游戏 | appid | 发售 | 距发售 | 评测 | 独立词 | 攻略型词 | 攻略型占比 | P |', '|--:|---|---|---|---:|---|--:|--:|--:|--:|--:|--:|');
+    queue.forEach((r, i) =>
+      md.push(
+        `| ${i + 1} | ${r.pool} | ${r.eaState || '—'} | ${r.name} | ${r.appid} | ${r.releaseDate} | ${
+          r.pool === 'A' ? `T${r.daysToRelease >= 0 ? '+' : ''}${r.daysToRelease}` : `D+${r.ageDays}`
+        } | ${r.reviews} | ${r.words ?? '—'} | ${r.guideWords ?? '—'} | ${r.guideShare ?? '—'}% | ${r.P ?? '—'} |`,
+      ),
+    );
   }
   md.push('', '## 差一点', '');
   if (!payload.nearMiss.length) md.push('无。');
@@ -611,6 +955,9 @@ if (WRITE) {
       '**闸门 2 只做了域名探测，探测看不见 Fextralife / Game8 / IGN Wiki / Fandom 的专属 hub，是下界。**',
       '对队列里每个候选 MUST 再跑 1 条 WebSearch `{游戏名} wiki`，把命中的专属 hub 记厚站，',
       '按 `P = max(探测, SERP)` 复核；`P ≥ 3` 的从队列里划掉并写明证据。',
+      '',
+      '**A 池（前瞻）MUST 额外核实**：发售日须为官方已公布的具体日期（`Coming soon` / 年份不确定的不建）；',
+      '骨架先出 3–5 页，发售日前后再扩到 8 页；跳票只改发售日页，MUST NOT 改 URL。',
       '',
       '**闸门 3 MUST 人工扫一眼词表**：通用词品牌（Silica / BULWARK / Dream / Rise）会把非游戏词算进攻略型分类。',
     );

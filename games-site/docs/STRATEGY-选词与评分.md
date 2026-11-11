@@ -1,7 +1,8 @@
-# 选词与评分（2026-11-11 重写：滑动窗口 + 三道闸）
+# 选词与评分（2026-11-11 重写：三池并行 + 三道闸）
 
-> 2026-10-25 定稿、**2026-11-11 重写**。旧版四维评分（4 维 × 0–5，总分 20）整体废除，
-> 废除依据与原始证据保留在第九节，不删——留着是为了以后别再把它想回来。
+> 2026-10-25 定稿、**2026-11-11 第一次重写**（滑动窗口 + 三道闸）、**同日第二次重写**
+> （三池并行：前瞻池 / EA 池 / 发售池）。
+> 旧版四维评分（4 维 × 0–5，总分 20）整体废除，废除依据与原始证据保留在第九节，不删。
 > 本文是**判断标准**；唯一执行入口是 `node scripts/daily-scan.mjs`。
 > 上游不再需要「侦察员出池 → 分析员评分」两段交接，见 `docs/agents/19`。
 
@@ -58,27 +59,93 @@ node scripts/daily-scan.mjs --harvest --probe --write
 
 | 步 | 做什么 | 成本 |
 |---|---|---|
-| ① 拉窗口 | Steam `Released_DESC`（`category1=998` 只要游戏），翻到发售日早于「今天 − 30 天」为止 | 每页 100 个 / 1 次请求，约 20~40 次 |
-| ② 预筛受众 | 只留**有评测**的（默认 ≥10 条）。评测数就在搜索结果行里，1 次请求拿 100 个 | 0 额外请求 |
-| ③ 采词 + 闸门 1 | 对预筛后按「评测数 → 窗口内更靠前」取前 12 个（`--max-harvest`）跑 `harvest-keywords.mjs` | 每个 30~60 次 Suggest 请求 |
+| ① 拉三池 | A 前瞻 `filter=comingsoon`（T+7~T+21）｜B EA `tags=493&sort_by=Released_DESC`（进入 EA 30~180 天）｜C 发售 `Released_DESC`（最近 14 天） | 每页 100 个 / 1 次请求 |
+| ② 预筛 + 类型闸 | 分池窗口与评测门槛 → 每池取 3 倍短名单 → `store/api/appdetails` 判 genres、截图数 | 每个短名单 1 次请求（约 60 次） |
+| ③ 采词 + 闸门 1 | 配额 A 8 / B 6 / C 6 跑 `harvest-keywords.mjs`，按分池门槛判 | 每个 30~60 次 Suggest 请求 |
 | ④ 竞争探测 | 每个过闸 1 的探 `{slug}.wiki` / `{slug}.wiki.gg` / `{slug}wiki.com` | 每个候选 3~6 次请求 |
 | ⑤ 产能闸 | 排序取前 5（`--top`），写 `.agent/daily-scan-{date}.{json,md}` | 0 |
 
 **它不做的**：不写候选池、不写 selection 报告、不记复采日、不打分。唯一持久状态是
 `deploy-log.jsonl` + 站点目录（判断「已建站」用），本来就自动维护。
 
-**EA 游戏怎么办**：EA 转 1.0 时会出现在 `Released_DESC` 窗口里，且那时已积累评测数 →
-天然被预筛捞到（Saloon Simulator 就是这种：902 条评测、D+3 采到 59 个独立词）。
-`--ea` 可选，额外扫 EA 池按评测排序前 100，用于「有受众但可能还没人做站」的机会补充，默认不开。
+### 2.1 三个池为什么必须并行（2026-11-11 实测）
+
+只扫「最近 30 天发售」有两个结构性缺陷：
+
+| 缺陷 | 证据 |
+|---|---|
+| **永远滞后**：窗口最早 D+0，队列实测落在 D+0~12；建站 2–3 天 + Google 收录 1–3 周 → 真正能被搜到的时点是 D+15~D+30，首发高峰已经过去 | 11-10 队列：D+6、D+6、D+6、D+12；11-11 队列：Warhammer Survivors D+0 |
+| **评测数是滞后指标**：发售前恒为 0、EA 初期只有几十条 → 前瞻池和长 EA 池在预筛里**数学上不可见** | 11-10 的 8 个「差一点」里 6 个是 meme/派对/挂机，评测 1,000–8,600，攻略型词 0–8 |
+
+同时，竞争也是**发售周才长出来**的：11-10 实测 Phantom Blade Zero 在 D+12 时真实 `P=3.5`
+（Fextralife + Game8 已有专属 hub），而 T-7 时这两家都还没有。**提前不只是早，还是竞争最便宜的时候。**
+
+| 池 | 来源 | 窗口 | 需求信号 | 建站策略 |
+|---|---|---|---|---|
+| **A 前瞻** | `filter=comingsoon` | 距发售 7~21 天 | Suggest（门槛下调：独立词 ≥12 / 攻略型 ≥8，发售前 Suggest 未饱和） | 先建 3–5 页骨架，发售日前后扩到 8 页 |
+| **B EA** | `tags=493&sort_by=Released_DESC` | 进入 EA 30~180 天（**脚本再判在营 EA / EA 转正**） | 评测数 ≥300 + Suggest（常规门槛） | 在营 EA 按现有内容建 8 页；EA 转正的按发售池看待（codes 类可能没有，用 FAQ 补） |
+| **C 发售** | `Released_DESC` | D+0~14（原 30 天） | 评测数 ≥10 + Suggest（常规门槛） | 现行流程 |
+
+**B 池不做增速预测**（2026-11-11 决定）：周快照差分要额外维护一份采样文件，且 EA 增量≠攻略需求；
+直接建站，上站后看真实 PV 再判断，比预测便宜也更可信。
+
+**B 池语义修正（2026-11-12 实测）**：`tags=493` 是**社区标签，EA 转正后仍留着** —— 当天 B 池里
+Valheim（1.0 于 2026-09-09）、Scrap Mechanic（2026-07-24）、RuneScape: Dragonwilds（2026-09-15）、
+TCG Card Shop Simulator（2026-09-14）**全都已经 1.0**。所以旧口径「进入 EA 30~180 天」实际筛的是
+「EA 出身 + 最近 30~180 天发售」，与「EA 阶段就建站」的初衷相反。搜索结果卡的 `release_date` 对
+在营 EA 和 EA 转正都是「当前发售日」，`appdetails` 也没有 EA 标志 —— 能分辨的官方信号只有
+`IStoreBrowseService/GetItems/v1`（store 前端自用的公开接口，`data_request.include_release=true`）：
+
+- 在营 EA → `is_early_access: true`（或 `release.is_early_access`）
+- EA 转正 → `release.release_from_early_access_date` 有值、`is_early_access` 缺失
+
+脚本对 B 池 shortlist 逐个判，写进 `eaState`（`in-ea` / `exited` / `unknown`）并在日报里报构成。
+取不到记 `unknown`，**MUST NOT** 当 `exited`（取不到 ≠ 已转正）。两类都保留（`exited` 仍是
+D+30~180 的可用窗口），但要知道自己在建哪一类，别把「EA 转正的老游戏」当成「刚进 EA 的新游戏」。
+
+**接口可行性（2026-11-11 实测，别再猜）**：
+
+| 源 | 结果 |
+|---|---|
+| `filter=comingsoon`（`category1=998`） | ✅ 16,800 条，默认按发售日升序，可翻页 |
+| `tags=493&sort_by=Released_DESC` | ✅ 10,750 条，可按发售日取窗口；**但分不出在营 EA / EA 转正**（见上） |
+| `api.steampowered.com/IStoreBrowseService/GetItems/v1` | ✅ 2026-11-12 实测可用，`include_release` 给 `is_early_access` 与 `release_from_early_access_date`，是唯一能判 EA 状态的官方信号 |
+| `store/api/appdetails` | ✅ 返回 `coming_soon` / 发售日 / genres / 视频截图数 |
+| `api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers` | ✅ 裸 DNS 可达（`--resolve` 到某些 Akamai 边缘会超时，别强制指定 IP） |
+| `api.steampowered.com/ISteamNews/GetNewsForApp` | ✅ 官方公告流（`steamcommunity.com` 超时，走这个 API 代替） |
+| `store.steampowered.com`（搜索页 / `appdetails`） | ⚠️ 可达但**边缘会随机丢连接**（2026-11-12 实测：同一 IP 连续 4s 超时后又 1.8s 成功，成功率 1/6–1/3，哪个 IP 通每分钟都在换；连翻 30 页回 429 且 429 跨池延续）。脚本对策：系统解析 + 5 个公共 DNS 的 IP 并集一次多 `--resolve` 交给 curl 逐个回退、失败换一批 IP 重试、1.2s/页限速、429 退避 20–60s。**MUST NOT** 在别处写死单个 IP 或把单页失败当「今天没有」 |
+| Steam Charts（`mostwishlisted`） | ❌ 302 回 `/charts/`，拿不到愿望单榜 |
+| SteamDB | ❌ 403 Cloudflare |
+
+**拿不到愿望单排名** → 前瞻池的需求判断只能靠 Suggest 本身，而这恰好就是我们真正变现的信号。
+所以流程是「候选面放宽 → 让 Suggest 做需求判断」，不是「先用评测数猜」。
+
+### 2.2 类型闸：采词前先排掉「没法写攻略」的游戏
+
+`appdetails` 的 genres 必须命中 Action / Adventure / RPG / Strategy / Simulation / Massively
+Multiplayer / Free to Play 之一；命中软件/工具类（Video Production、Utilities、Animation &
+Modeling 等）或商店页标注为 demo 的直接排掉；名称含 demo / soundtrack / DLC / artbook 的排掉。
+A 池另要求商店页截图 ≥3 张（素材够不够写，发售前只有这一条能查）。
+
+**为什么加**：评测数与攻略型词几乎不相关。11-11 实测 ROB RUN 8,595 评测 / 攻略型词 **2**、
+Queen's Domain 3,756 / 8、Potato Please 1,877 / 0。旧排序（评测数第一）专门挑这种游戏，
+这就是「选出来的质量不高」的直接原因。
+
+**取不到 appdetails 时不拦**：`不可判定` 不等于「不是游戏」，记下来但不能当拒绝理由。
 
 ---
 
 ## 三、闸门 1：需求
 
-| 条件 | 通过线 | 数据来源 |
-|---|---|---|
-| **独立词数** | ≥ 20 | `keyword-results/{slug}.md` 报告头的「独立词数」 |
-| **攻略型词数** | ≥ 15（绝对值） | 同一报告的分类计数（攻略型各类之和） |
+| 池 | 独立词数 | 攻略型词数 | 数据来源 |
+|---|---|---|---|
+| **A 前瞻**（距发售 7~21 天） | ≥ 12 | ≥ 8 | `keyword-results/{slug}.md` 报告头的「独立词数」与分类计数 |
+| **B EA** / **C 发售** | ≥ 20 | ≥ 15（绝对值） | 同上 |
+
+**A 池门槛为什么更低**：发售前 Suggest 还没积累出完整长尾，用 B/C 的门槛会把所有前瞻候选判死。
+阈值不是拍脑袋——2026-11-11 之前 62 个「发售前采词」样本的中位独立词是 14，按 ≥20 只能过 35%，
+按 ≥12 会放过大部分；而 A 池的战略价值是「收录早于发售」，不是「词最多」。
+**A 池只建 3–5 页骨架**，发售日前后再按 B/C 门槛复核一次是否值得扩到 8 页。
 
 - **用「独立词数」不是「有效词条数」**：独立词数 = 有效词条 − 近重复变体，是「可归因数」的
   机器上界（可归因数 = 独立词数 − 人工剔撞名），比可归因数**更严**。独立词数 < 20 ⇒ 可归因数必然 < 20，
@@ -140,6 +207,20 @@ node scripts/daily-scan.mjs --harvest --probe --write
 不满足 → 今天跳过，**MUST NOT** 硬写（旧规则里「内容扩展 20 页」的量化门槛已删：真实能建的页
 在写完前本来就数不准，这条只管「有没有得写」）。
 
+**撞名扫描是闸门 3 的第一动作，不是可选步骤**（2026-11-12 补）：报告里的「独立词 / 攻略型词」
+只数条数，不认词义。当天两个反例 ——
+
+- **Cecilia**：148 独立词 / 36 攻略型词，看着是最好的候选，实际全是 `cecilia bossa`（歌手）、
+  `cecilia code geass`（动画角色）、`cecilia genshin characters`、`cecilia cheung beauty tips`，
+  真正指向本作的词接近 0。
+- **Apple Crumble**：111 / 26，词表是 `co op apple crumble 450g`、`apple crumble calories`、
+  `world's best apple crumble` —— 甜点食谱，噪声率 46.7%。
+
+判法（30 秒）：随机读 10 条攻略型词，**数一下有几条同时含「游戏名的第二个词及以上」**
+（TCG Card Shop Simulator → `tcg` / `card` / `shop`）。单个词做游戏名（Cecilia、Dream、Rise）
+天然过不了这条 → 一律人工确认，认不出就直接跳过；`apple crumble` 这类「先有食物后有游戏」的名字同理。
+脚本侧将来可以把这个比例算成报告字段，但**在这条上线前，人工扫描是唯一防线**。
+
 写作期的硬要求不变，见 `docs/STRATEGY-内容生产.md`。
 
 ---
@@ -153,11 +234,16 @@ node scripts/daily-scan.mjs --harvest --probe --write
 
 | 优先 | 依据 | 理由 |
 |:--:|---|---|
-| 1 | 独立词数 ↓ | 需求强度就是流量上限 |
-| 2 | 攻略型占比 ↓ | 同样 30 个词，攻略型多的站后劲长 |
+| 1 | **攻略型词绝对数 ↓**（2026-11-11 改） | 攻略型词直接决定能写几页、覆盖多少意图；独立词多但攻略词少 = 信息站，不是攻略站 |
+| 2 | 独立词数 ↓ | 需求强度就是流量上限 |
 | 3 | 评测数 ↓ | 受众规模，也代表 Suggest 后续还会涨 |
 | 4 | `P` ↑ | 竞争越薄越好切 |
 | 5 | 发售天数 ↑（更新） | 同样条件先做刚出的 |
+
+**第一键为什么从「独立词数」改成「攻略型词绝对数」**：11-11 实测按旧键排出来的候选是
+WARHAMMER SURVIVORS（80 独立词 / 24 攻略型）领先、后面跟着 ArcheAge Chronicles（103 / 14）、
+ROB RUN（27 / 2）——独立词把「信息词多但没有攻略需求」的游戏顶上来了。排行榜要看我们**能写多少页**，
+不看这个名字被搜了多少次。
 
 **多出来的候选不丢**：明天窗口还在，会重新参与排序；30 天后滚出是自然退出，不是判死。
 `daily-scan.mjs --write` 会把「差一点」的前 10 个一并落盘，方便人工改 `--top` 复查。

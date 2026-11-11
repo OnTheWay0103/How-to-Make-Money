@@ -38,7 +38,7 @@ description: 🧠 主管 Agent — 每天定时运行，读取状态、调度子
 > 每天只需这一条命令，不要每天全站扫。
 >
 > **STEP -1b（每天第二件事，2026-11-11 起）**：跑 `node scripts/daily-scan.mjs --harvest --probe --write`
-> —— 滑动窗口（最近 30 天发售 + `category1=998`）→ 评测预筛受众 → 前 12 个采词 → 域探测 + 1 条 SERP 定竞争 →
+> —— 三池（A 前瞻 T+7~21 / B EA 30~180 天 / C 发售 D+0~14）→ 类型闸 → 配额 A8/B6/C6 采词 → 域探测 + 1 条 SERP 定竞争 →
 > 按规则排序取前 **5** 进建站队列。复核 `.agent/daily-scan-{date}.md` 的四个计数与三道闸；
 > **主 Agent MUST 再对每个过闸候选跑 1 条 WebSearch `{Game} wiki`**（探测看不见 Fextralife / Game8 /
 > IGN / Fandom 的专属 hub，探测值只是下界），按 `P = max(探测, SERP)` 复核闸门 2。
