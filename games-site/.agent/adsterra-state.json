@@ -628,5 +628,15 @@
       "hash": "5510692f35cd",
       "deployedAt": "2026-11-10T23:40:29.502Z"
     }
+  },
+  "zedzonewiki": {
+    "global": {
+      "hash": "db909bc2da23",
+      "deployedAt": "2026-11-11T20:04:12.759Z"
+    },
+    "guide": {
+      "hash": "5a03d9d32062",
+      "deployedAt": "2026-11-11T20:04:12.759Z"
+    }
   }
 }
