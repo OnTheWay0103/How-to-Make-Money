@@ -2212,6 +2212,25 @@
         "台账成本三列（建站成本/人工小时/预估回本PV）留空，理由是无可信实测值，不编造"
       ],
       "lessons": "买断制、无兑换码的游戏必须显式在矩阵里写「不建 codes 页」，否则品类惯性会补出空页。第三方站点大面积 403/空壳/盗版时，官方 Steam 文档（商店页 + 1.0 公告 + patch notes + 预告片）足以支撑 7 个页面的双源要求，社区源只用于补充机制细节并逐条标 [Community]。"
+    },
+    {
+      "game": "Warhammer Survivors",
+      "date": "2026-11-11",
+      "genre": "Survivors-like roguelite (40K + Age of Sigmar, Auroch Digital)",
+      "template": "templates/wiki-base via new-site.mjs",
+      "mode": "new",
+      "guidesAdded": 8,
+      "guides": 8,
+      "deployed": true,
+      "pipeline": "daily-scan --harvest --probe --write（80 独立词 / 24 攻略型词，P=0）→ 主 Agent SERP 复核 P=0 → new-site.mjs（GA4 G-550GGTSX5C 自动建，dashboard 注册）→ matrix + sources（9 官方源）→ 8 篇 ≈15.9k 词 → FAQ 12 条 / tier-list 4 层 → lint + 本地 SEO 0 ERROR → vercel link + deploy-wiki-site.sh → 线上 11 路由 200、sitemap 16、H1=1 → seo-check --live exit 0",
+      "qa": "QA quick 独立 Agent：PASS-WITH-WARN（0 阻断 / 13 警告）；审后修 8 类事实问题（levels-carry 断言、商标归属、AdSense→Adsterra 披露、schema SearchAction 死链与平台、tier-list 社区表措辞、无来源分钟数），重建重部署后线上复核",
+      "issues": [
+        "Adsterra zones 为空：人工在飞书「站点台账(人工)2026-11」填 global / guide 两列",
+        "GSC 属性未建：验证文件继承自模板，需人工在飞书登记并提交 sitemap",
+        "deploy-wiki-site.sh 连续两轮取不到生产别名（vercel inspect 失败），改为按线上内容复核确认本次部署生效",
+        "模板 /tier-list 路由与矩阵「不做 tier-list」冲突：已把该页定位改为解锁优先级并回写矩阵，模板层未改"
+      ],
+      "lessons": "发售 D+0 建站可行：Steam 商店 + 7 条官方公告 + 发行商博客足以支撑 8 页双源。QA 的价值集中在「复合断言」——「分数不跨局；等级跨局」这类半对半错的句子最容易漏，必须逐半核验。模板自带页（privacy 的 AdSense 文案、schema 的 /search、tier-list 空页）在 AdSense 暂缓后已整体失真，下一轮应统一改模板而不是逐站修。"
     }
   ],
   "knownIssues": [
@@ -2354,5 +2373,6 @@
       ],
       "note": "Go-Go Town! (8/1) — 无战斗类攻略，内容侧重生产链、工人 AI、经济与游客满意度"
     }
-  }
+  },
+  "roundNote": "2026-11-11 21:00 轮：建站队列 1 个（Warhammer Survivors）已建；扩充名单仅 shiftatmidnightwiki 且当日 04:00 轮已产出 1 篇，记 SKIP；QA deep 最近 2026-11-09，未到期。"
 }
