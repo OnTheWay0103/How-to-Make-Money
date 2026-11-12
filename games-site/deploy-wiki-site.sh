@@ -48,10 +48,10 @@ log_deploy() {
   local deploy_status="$1"
   local commit
   commit=$(git -C "$SCRIPT_DIR" rev-parse --short HEAD 2>/dev/null || true)
-  mkdir -p "$SCRIPT_DIR/.agent"
+  mkdir -p "$SCRIPT_DIR/logs"
   printf '{"ts":"%s","site":"%s","commit":"%s","status":"%s","url":"https://%s.vercel.app"}\n' \
     "$(date '+%Y-%m-%dT%H:%M:%S%z')" "$SITE_DIR" "$commit" "$deploy_status" "$PROJECT_NAME" \
-    >> "$SCRIPT_DIR/.agent/deploy-log.jsonl" || true
+    >> "$SCRIPT_DIR/logs/deploy-log.jsonl" || true
 }
 
 # 0. 部署前 lint（只查本次改动）：related 内联数组等静默失效问题在这里挡住

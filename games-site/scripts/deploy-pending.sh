@@ -20,7 +20,7 @@ set -euo pipefail
 
 SCRIPT_DIR="$(cd "$(dirname "$0")/.." && pwd)"
 PENDING="$SCRIPT_DIR/.agent/pending-deploys.md"
-DEPLOY_LOG="$SCRIPT_DIR/.agent/deploy-log.jsonl"
+DEPLOY_LOG="$SCRIPT_DIR/logs/deploy-log.jsonl"
 LIMIT=""
 DRY_RUN=false
 # 每日 100 次部署额度里给当天其余工作留的分量（20:00 台账回填最多 10 站 + 21:00 定时轮）

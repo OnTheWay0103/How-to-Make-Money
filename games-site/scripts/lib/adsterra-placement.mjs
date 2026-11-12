@@ -176,7 +176,7 @@ function gitPath(repo, rel) {
 
 /** 部署日志里最后一次成功部署：site → { ts, commit }。 */
 function lastDeploys(repo) {
-  const logPath = path.join(repo, '.agent', 'deploy-log.jsonl');
+  const logPath = path.join(repo, 'logs', 'deploy-log.jsonl');
   const out = new Map();
   if (!fs.existsSync(logPath)) return out;
   for (const line of fs.readFileSync(logPath, 'utf8').split('\n')) {
@@ -197,7 +197,7 @@ function lastDeploys(repo) {
 }
 
 /**
- * 从 `.agent/deploy-log.jsonl` 反推「这些代码其实早就部署上线了」。
+ * 从 `logs/deploy-log.jsonl` 反推「这些代码其实早就部署上线了」。
  *
  * 部署日志记了当时的 commit，所以能精确回看**线上那一版**的广告文件：
  *   1. `git show <commit>:<site>/lib/adsterra-zones.ts` 存在，且和当前文件逐字节相同
