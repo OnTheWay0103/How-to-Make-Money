@@ -398,4 +398,9 @@ export const SITES: SiteConfig[] = [
     propertyId: '563797646',
     gaId: 'G-BXDLZR61B2',
   },
+  {
+    name: 'GROUND BRANCH Wiki',
+    propertyId: '563968638',
+    gaId: 'G-7X6PPBDF8X',
+  },
 ];
