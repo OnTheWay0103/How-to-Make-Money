@@ -1,0 +1,230 @@
+{
+  "slug": "beatthatmeat",
+  "game": "Beat That Meat",
+  "runs": [
+    {
+      "at": "2026-11-12T20:22:42.555Z",
+      "locale": "en",
+      "requests": 29,
+      "failures": 0,
+      "raw": 80,
+      "dedup": 56,
+      "valid": 18,
+      "independent": 18,
+      "variants": 0,
+      "noise": 38,
+      "noiseRate": 0.6786,
+      "anchorRate": 0.3214,
+      "newKeywords": 18
+    }
+  ],
+  "keywords": {
+    "beat that meat barbeque": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:restaurant"
+      ],
+      "firstSeen": "2026-11-13",
+      "lastSeen": "2026-11-13",
+      "variantOf": null
+    },
+    "beat that meat bbq": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-13",
+      "lastSeen": "2026-11-13",
+      "variantOf": null
+    },
+    "beat that meat bbq arizona": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:bbq"
+      ],
+      "firstSeen": "2026-11-13",
+      "lastSeen": "2026-11-13",
+      "variantOf": null
+    },
+    "beat that meat bbq glendale az": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:bbq"
+      ],
+      "firstSeen": "2026-11-13",
+      "lastSeen": "2026-11-13",
+      "variantOf": null
+    },
+    "beat that meat bbq location": {
+      "category": "Other",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:bbq",
+        "google_suggest:二阶:location",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-13",
+      "lastSeen": "2026-11-13",
+      "variantOf": null
+    },
+    "beat that meat bbq meme": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:bbq",
+        "google_suggest:二阶:meme"
+      ],
+      "firstSeen": "2026-11-13",
+      "lastSeen": "2026-11-13",
+      "variantOf": null
+    },
+    "beat that meat bbq menu": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:bbq",
+        "google_suggest:二阶:menu",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-13",
+      "lastSeen": "2026-11-13",
+      "variantOf": null
+    },
+    "beat that meat bbq near me": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:bbq"
+      ],
+      "firstSeen": "2026-11-13",
+      "lastSeen": "2026-11-13",
+      "variantOf": null
+    },
+    "beat that meat bbq restaurant": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:bbq",
+        "google_suggest:二阶:restaurant"
+      ],
+      "firstSeen": "2026-11-13",
+      "lastSeen": "2026-11-13",
+      "variantOf": null
+    },
+    "beat that meat bbq reviews": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:bbq"
+      ],
+      "firstSeen": "2026-11-13",
+      "lastSeen": "2026-11-13",
+      "variantOf": null
+    },
+    "beat that meat boy metallica": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:song"
+      ],
+      "firstSeen": "2026-11-13",
+      "lastSeen": "2026-11-13",
+      "variantOf": null
+    },
+    "beat that meat challenge": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:gif",
+        "google_suggest:二阶:meme",
+        "google_suggest:后缀:co op",
+        "google_suggest:后缀:codes",
+        "google_suggest:后缀:demo",
+        "google_suggest:后缀:reddit",
+        "google_suggest:后缀:update",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-13",
+      "lastSeen": "2026-11-13",
+      "variantOf": null
+    },
+    "beat that meat for me": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:location",
+        "google_suggest:二阶:menu",
+        "google_suggest:二阶:restaurant"
+      ],
+      "firstSeen": "2026-11-13",
+      "lastSeen": "2026-11-13",
+      "variantOf": null
+    },
+    "beat that meat game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-13",
+      "lastSeen": "2026-11-13",
+      "variantOf": null
+    },
+    "beat that meat gif": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-13",
+      "lastSeen": "2026-11-13",
+      "variantOf": null
+    },
+    "beat that meat meme": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:gif",
+        "google_suggest:后缀:co op",
+        "google_suggest:后缀:demo",
+        "google_suggest:后缀:reddit",
+        "google_suggest:后缀:update",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-13",
+      "lastSeen": "2026-11-13",
+      "variantOf": null
+    },
+    "beat that meat restaurant": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:location",
+        "google_suggest:二阶:menu",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-13",
+      "lastSeen": "2026-11-13",
+      "variantOf": null
+    },
+    "beat that meat song": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:meme",
+        "google_suggest:后缀:co op",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-13",
+      "lastSeen": "2026-11-13",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-11-12T20:22:42.555Z"
+}

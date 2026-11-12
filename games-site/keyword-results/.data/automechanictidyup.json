@@ -1,0 +1,25 @@
+{
+  "slug": "automechanictidyup",
+  "game": "Auto Mechanic Tidy Up",
+  "runs": [
+    {
+      "at": "2026-11-12T20:21:38.016Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 86,
+      "dedup": 48,
+      "valid": 0,
+      "independent": 0,
+      "variants": 0,
+      "noise": 48,
+      "noiseRate": 1,
+      "anchorRate": 0,
+      "newKeywords": 0
+    }
+  ],
+  "keywords": {},
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-11-12T20:21:38.016Z"
+}

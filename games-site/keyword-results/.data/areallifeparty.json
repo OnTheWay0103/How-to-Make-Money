@@ -1,0 +1,46 @@
+{
+  "slug": "areallifeparty",
+  "game": "A Real Life Party",
+  "runs": [
+    {
+      "at": "2026-11-12T20:17:14.120Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 34,
+      "dedup": 16,
+      "valid": 2,
+      "independent": 2,
+      "variants": 0,
+      "noise": 14,
+      "noiseRate": 0.875,
+      "anchorRate": 0.125,
+      "newKeywords": 2
+    }
+  ],
+  "keywords": {
+    "a real life party game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-13",
+      "lastSeen": "2026-11-13",
+      "variantOf": null
+    },
+    "a real life party steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-13",
+      "lastSeen": "2026-11-13",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-11-12T20:17:14.120Z"
+}

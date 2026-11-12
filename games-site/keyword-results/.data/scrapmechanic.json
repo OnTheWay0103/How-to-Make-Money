@@ -31,6 +31,21 @@
       "noiseRate": 0.0028,
       "anchorRate": 0.9972,
       "newKeywords": 141
+    },
+    {
+      "at": "2026-11-12T20:25:13.136Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 439,
+      "dedup": 357,
+      "valid": 356,
+      "independent": 351,
+      "variants": 5,
+      "noise": 1,
+      "noiseRate": 0.0028,
+      "anchorRate": 0.9972,
+      "newKeywords": 0
     }
   ],
   "keywords": {
@@ -41,7 +56,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "is scrap mechanic free": {
@@ -51,7 +66,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "is scrap mechanic multiplayer": {
@@ -61,7 +76,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "is scrap mechanic survival multiplayer": {
@@ -71,7 +86,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "is scrap mechanic worth it": {
@@ -81,7 +96,7 @@
         "google_suggest:后缀:best weapons"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic 1.0 boss": {
@@ -91,7 +106,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic 1.0 ps5": {
@@ -101,7 +116,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic 1.0 reddit": {
@@ -111,7 +126,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic 1.0 tips and tricks": {
@@ -131,7 +146,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic all bosses": {
@@ -141,7 +156,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic beginner": {
@@ -151,7 +166,7 @@
         "google_suggest:后缀:beginner guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic beginner car": {
@@ -162,7 +177,7 @@
         "google_suggest:后缀:beginner guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic beginner guide 2026": {
@@ -173,7 +188,7 @@
         "google_suggest:后缀:beginner guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic beginner tips": {
@@ -184,7 +199,7 @@
         "google_suggest:后缀:beginner guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic best base locations": {
@@ -194,7 +209,7 @@
         "google_suggest:二阶:best"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic best builds": {
@@ -204,7 +219,7 @@
         "google_suggest:后缀:best weapons"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic best creations": {
@@ -244,7 +259,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic best vehicle": {
@@ -254,7 +269,7 @@
         "google_suggest:二阶:best"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic boss fight": {
@@ -264,7 +279,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic bosses": {
@@ -274,7 +289,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic build": {
@@ -284,7 +299,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic build a craftbot": {
@@ -295,7 +310,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic build a creation in the garage": {
@@ -306,7 +321,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic build car": {
@@ -317,7 +332,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic build download": {
@@ -327,7 +342,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic build first car": {
@@ -338,7 +353,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic build ideas": {
@@ -349,7 +364,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic build quest rewards": {
@@ -359,7 +374,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic build quests": {
@@ -370,7 +385,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic build to last": {
@@ -381,7 +396,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic build tutorial": {
@@ -392,7 +407,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic building tips": {
@@ -402,7 +417,7 @@
         "google_suggest:二阶:build"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic builds": {
@@ -412,7 +427,7 @@
         "google_suggest:二阶:build"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic chapter 1 release date": {
@@ -422,7 +437,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic chapter 2": {
@@ -433,7 +448,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic chapter 2 price": {
@@ -443,7 +458,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic chapter 2 ps5": {
@@ -453,7 +468,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic chapter 2 reddit": {
@@ -464,7 +479,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic chapter 2 release date": {
@@ -475,7 +490,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic chapter 2 release date and time": {
@@ -485,7 +500,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic character customization": {
@@ -496,7 +511,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic character height": {
@@ -507,7 +522,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic character mod": {
@@ -518,7 +533,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic character. creation": {
@@ -529,7 +544,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic cheat codes": {
@@ -539,7 +554,7 @@
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic code steam": {
@@ -549,7 +564,7 @@
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic codes roblox": {
@@ -559,7 +574,7 @@
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic combat tips": {
@@ -579,19 +594,20 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic commands": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:character",
         "google_suggest:探针:characters",
         "google_suggest:探针:skills",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic cost": {
@@ -601,7 +617,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic couch co op": {
@@ -611,7 +627,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic crop tier list": {
@@ -631,7 +647,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic description": {
@@ -641,7 +657,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic dev": {
@@ -651,7 +667,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic dev blogs": {
@@ -661,7 +677,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic dev codes": {
@@ -671,7 +687,7 @@
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic dev team": {
@@ -681,7 +697,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic double wishbone suspension": {
@@ -691,7 +707,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic drill boss": {
@@ -701,7 +717,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic drilling thunder": {
@@ -712,7 +728,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic drilling thunder price": {
@@ -722,7 +738,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic drilling thunder ps5": {
@@ -732,7 +748,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic drilling thunder reddit": {
@@ -742,7 +758,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic drilling thunder release date": {
@@ -752,7 +768,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic early access release date": {
@@ -762,7 +778,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic esta para ps5": {
@@ -772,7 +788,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic fant mod skills": {
@@ -782,7 +798,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic farm defense": {
@@ -792,7 +808,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic farm defense reddit": {
@@ -802,7 +818,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic farming tips": {
@@ -822,7 +838,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic final boss fight": {
@@ -832,7 +848,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic first boss": {
@@ -842,7 +858,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic flying boss": {
@@ -852,7 +868,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic food tier list": {
@@ -874,7 +890,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic game": {
@@ -884,7 +900,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic game download": {
@@ -894,7 +910,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic game engine": {
@@ -904,7 +920,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic game key": {
@@ -914,7 +930,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic game map": {
@@ -924,7 +940,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic game merch": {
@@ -934,7 +950,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic game modes": {
@@ -944,7 +960,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic game pass": {
@@ -954,7 +970,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic game price": {
@@ -964,7 +980,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic game ps5": {
@@ -975,7 +991,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic game reddit": {
@@ -985,7 +1001,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic game review": {
@@ -995,7 +1011,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic game size": {
@@ -1005,7 +1021,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic game xbox": {
@@ -1015,7 +1031,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic gamepad": {
@@ -1025,7 +1041,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic gameplay": {
@@ -1035,7 +1051,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic gameplay 2026": {
@@ -1045,7 +1061,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic games like": {
@@ -1055,7 +1071,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic gas container": {
@@ -1065,7 +1081,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic guide 1.0": {
@@ -1075,7 +1091,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic guided missile": {
@@ -1085,7 +1101,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic handbook": {
@@ -1095,7 +1111,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic help": {
@@ -1112,12 +1128,13 @@
       "category": "How-to",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:character",
         "google_suggest:后缀:beginner guide",
         "google_suggest:探针:characters",
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic how to use paint tool": {
@@ -1128,19 +1145,20 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic ideas": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:character",
         "google_suggest:后缀:demo",
         "google_suggest:探针:characters",
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic latest update": {
@@ -1150,7 +1168,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic local co op": {
@@ -1160,7 +1178,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic lowest price": {
@@ -1170,7 +1188,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic map": {
@@ -1180,7 +1198,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic map reddit": {
@@ -1191,7 +1209,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic mine boss": {
@@ -1201,7 +1219,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic mining tips": {
@@ -1221,7 +1239,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic multiplayer delay": {
@@ -1231,7 +1249,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic multiplayer desync": {
@@ -1241,7 +1259,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic multiplayer download": {
@@ -1251,7 +1269,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic multiplayer free": {
@@ -1261,7 +1279,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic multiplayer how many players": {
@@ -1271,7 +1289,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic multiplayer lag": {
@@ -1281,7 +1299,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic multiplayer lag fix": {
@@ -1291,7 +1309,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic multiplayer limit": {
@@ -1301,7 +1319,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic multiplayer max players": {
@@ -1311,7 +1329,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic multiplayer mod": {
@@ -1321,7 +1339,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic multiplayer monday": {
@@ -1331,7 +1349,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic multiplayer not working": {
@@ -1341,7 +1359,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic multiplayer performance": {
@@ -1351,7 +1369,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic multiplayer server": {
@@ -1361,7 +1379,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic multiplayer survival": {
@@ -1371,7 +1389,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic na ps5": {
@@ -1381,7 +1399,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic new boss": {
@@ -1391,7 +1409,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic new update": {
@@ -1401,7 +1419,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic next update": {
@@ -1411,7 +1429,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic price change": {
@@ -1421,7 +1439,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic price chart": {
@@ -1431,7 +1449,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic price history": {
@@ -1441,7 +1459,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic price history steam": {
@@ -1451,7 +1469,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic price increase": {
@@ -1461,7 +1479,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic price steam": {
@@ -1471,7 +1489,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic ps5 prix": {
@@ -1481,7 +1499,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic ps5 release date": {
@@ -1494,7 +1512,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic rating": {
@@ -1516,7 +1534,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic release date 1.0": {
@@ -1528,7 +1546,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic release date and time": {
@@ -1540,7 +1558,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic review reddit": {
@@ -1550,7 +1568,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic schematic bot": {
@@ -1560,7 +1578,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic scrap": {
@@ -1570,7 +1588,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic scrap yard": {
@@ -1580,7 +1598,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic seeker bot": {
@@ -1590,7 +1608,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic shop prices": {
@@ -1600,18 +1618,19 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic size": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:character",
         "google_suggest:后缀:demo",
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic skid steer": {
@@ -1621,7 +1640,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic skip tutorial": {
@@ -1631,7 +1650,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic skyblock": {
@@ -1641,7 +1660,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic solo reddit": {
@@ -1651,7 +1670,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic spud gun price": {
@@ -1661,7 +1680,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic starter guide": {
@@ -1672,7 +1691,7 @@
         "google_suggest:后缀:beginner guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic steam account": {
@@ -1682,7 +1701,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic steam achievements": {
@@ -1692,7 +1711,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic steam charts": {
@@ -1702,7 +1721,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic steam community": {
@@ -1712,7 +1731,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic steam deck": {
@@ -1722,7 +1741,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic steam deck controls": {
@@ -1732,7 +1751,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic steam key": {
@@ -1742,7 +1761,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic steam page": {
@@ -1752,7 +1771,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic steam player count": {
@@ -1762,7 +1781,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic steam price": {
@@ -1772,7 +1791,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": "scrap mechanic price steam"
     },
     "scrap mechanic steam price history": {
@@ -1782,7 +1801,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": "scrap mechanic price history steam"
     },
     "scrap mechanic steam sale": {
@@ -1792,7 +1811,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic steam sale history": {
@@ -1802,7 +1821,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic steam workshop": {
@@ -1812,7 +1831,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic steamdb": {
@@ -1822,7 +1841,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic subreddit": {
@@ -1832,7 +1851,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic survival beginner guide": {
@@ -1842,7 +1861,7 @@
         "google_suggest:后缀:beginner guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic survival cheat codes": {
@@ -1852,7 +1871,7 @@
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic survival co op": {
@@ -1862,7 +1881,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic survival ps5": {
@@ -1872,7 +1891,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic survival reddit": {
@@ -1882,7 +1901,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic survival release date": {
@@ -1895,7 +1914,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic survival tips": {
@@ -1925,7 +1944,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic suspension tips": {
@@ -1945,7 +1964,7 @@
         "google_suggest:后缀:beginner guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic tips 1.0": {
@@ -1976,7 +1995,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic train boss": {
@@ -1986,7 +2005,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic trash boss": {
@@ -1996,7 +2015,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic trashbot tips": {
@@ -2013,6 +2032,7 @@
       "category": "Guide/Beginner",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:character",
         "google_suggest:后缀:beginner guide",
         "google_suggest:后缀:best weapons",
         "google_suggest:后缀:demo",
@@ -2020,7 +2040,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic turret seat": {
@@ -2030,7 +2050,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic update 2025": {
@@ -2040,7 +2060,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic update 2026": {
@@ -2050,7 +2070,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic update chapter 2": {
@@ -2060,7 +2080,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic update countdown": {
@@ -2070,7 +2090,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic update log": {
@@ -2080,7 +2100,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic update notes": {
@@ -2090,7 +2110,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic update reddit": {
@@ -2100,7 +2120,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic update release date": {
@@ -2113,7 +2133,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic update release time": {
@@ -2123,7 +2143,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic update time": {
@@ -2133,7 +2153,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic update timer": {
@@ -2143,7 +2163,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic update today": {
@@ -2153,7 +2173,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic update trailer": {
@@ -2163,7 +2183,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic vehicle tips": {
@@ -2183,7 +2203,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic walkthrough": {
@@ -2193,7 +2213,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic warehouse boss": {
@@ -2203,7 +2223,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic warehouse boss fight": {
@@ -2213,7 +2233,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic warehouse reddit": {
@@ -2223,7 +2243,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic warehouse tips": {
@@ -2243,7 +2263,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic wiki 1.0": {
@@ -2253,7 +2273,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic wiki blocks": {
@@ -2263,7 +2283,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic wiki bots": {
@@ -2273,7 +2293,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic wiki chapter 2": {
@@ -2283,7 +2303,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": "scrap mechanic chapter 2 wiki"
     },
     "scrap mechanic wiki clothes": {
@@ -2293,7 +2313,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic wiki commands": {
@@ -2303,7 +2323,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic wiki controller": {
@@ -2313,7 +2333,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic wiki farming": {
@@ -2323,7 +2343,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic wiki quests": {
@@ -2333,7 +2353,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic wiki raid": {
@@ -2343,7 +2363,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic wiki spud gun": {
@@ -2353,7 +2373,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic wiki trader": {
@@ -2363,7 +2383,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic wiki warehouse": {
@@ -2373,7 +2393,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic wiki.gg": {
@@ -2383,7 +2403,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic wikipedia": {
@@ -2393,7 +2413,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic xbox": {
@@ -2403,7 +2423,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic xbox release date": {
@@ -2415,7 +2435,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic на ps5": {
@@ -2425,7 +2445,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "strongest block in scrap mechanic": {
@@ -2445,7 +2465,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic 1.0 release date and time": {
@@ -2455,7 +2475,7 @@
         "google_suggest:二阶:date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic 1.0 release time": {
@@ -2465,7 +2485,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic 2 release date": {
@@ -2475,7 +2495,7 @@
         "google_suggest:二阶:date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic alternatives": {
@@ -2485,7 +2505,7 @@
         "google_suggest:后缀:best weapons"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic base": {
@@ -2495,7 +2515,7 @@
         "google_suggest:后缀:base building"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic base building": {
@@ -2505,7 +2525,7 @@
         "google_suggest:二阶:base"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic base building tips": {
@@ -2515,7 +2535,7 @@
         "google_suggest:后缀:base building"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic base defense": {
@@ -2525,7 +2545,7 @@
         "google_suggest:二阶:base"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic base defense 1.0": {
@@ -2535,7 +2555,7 @@
         "google_suggest:二阶:base"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic base design": {
@@ -2545,7 +2565,7 @@
         "google_suggest:二阶:base"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic base designs": {
@@ -2555,7 +2575,7 @@
         "google_suggest:后缀:base building"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic base ideas": {
@@ -2566,7 +2586,7 @@
         "google_suggest:后缀:base building"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic base locations": {
@@ -2577,7 +2597,7 @@
         "google_suggest:后缀:base building"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic base tour": {
@@ -2587,7 +2607,7 @@
         "google_suggest:二阶:base"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic basics": {
@@ -2597,7 +2617,7 @@
         "google_suggest:二阶:beginner"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic beginner farm": {
@@ -2607,7 +2627,7 @@
         "google_suggest:二阶:beginner"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic beginner farm defense": {
@@ -2617,7 +2637,7 @@
         "google_suggest:二阶:beginner"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic beginner guide": {
@@ -2627,7 +2647,7 @@
         "google_suggest:二阶:beginner"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic best base location": {
@@ -2637,7 +2657,7 @@
         "google_suggest:二阶:base"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic best car": {
@@ -2647,7 +2667,7 @@
         "google_suggest:二阶:best"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic best car design": {
@@ -2657,7 +2677,7 @@
         "google_suggest:二阶:best"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic best defense": {
@@ -2668,7 +2688,7 @@
         "google_suggest:后缀:best weapons"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic best farm defense": {
@@ -2678,7 +2698,7 @@
         "google_suggest:二阶:best"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic best farm location": {
@@ -2688,7 +2708,7 @@
         "google_suggest:二阶:best"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic best food": {
@@ -2699,7 +2719,7 @@
         "google_suggest:后缀:best weapons"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic best graphics settings": {
@@ -2709,7 +2729,7 @@
         "google_suggest:二阶:best"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic best gun": {
@@ -2719,7 +2739,7 @@
         "google_suggest:后缀:best weapons"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic best mining vehicle": {
@@ -2729,7 +2749,7 @@
         "google_suggest:二阶:best"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic best mods": {
@@ -2739,7 +2759,7 @@
         "google_suggest:二阶:best"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic best suspension": {
@@ -2749,7 +2769,7 @@
         "google_suggest:二阶:best"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic best suspension setup": {
@@ -2759,7 +2779,7 @@
         "google_suggest:二阶:best"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic best way to get component kits": {
@@ -2769,7 +2789,7 @@
         "google_suggest:二阶:best"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic best way to get metal": {
@@ -2779,7 +2799,7 @@
         "google_suggest:二阶:best"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic better weapons": {
@@ -2789,7 +2809,7 @@
         "google_suggest:后缀:best weapons"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic build guide": {
@@ -2799,7 +2819,7 @@
         "google_suggest:二阶:build"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic builder quest locations": {
@@ -2809,7 +2829,7 @@
         "google_suggest:二阶:build"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic builder quest rewards": {
@@ -2819,7 +2839,7 @@
         "google_suggest:二阶:build"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic builder quests": {
@@ -2829,7 +2849,7 @@
         "google_suggest:二阶:build"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic builds download": {
@@ -2839,7 +2859,7 @@
         "google_suggest:二阶:build"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic chapter 2 cheats": {
@@ -2849,7 +2869,7 @@
         "google_suggest:二阶:chapter"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic chapter 2 commands": {
@@ -2859,7 +2879,7 @@
         "google_suggest:二阶:chapter"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic chapter 2 dev mode": {
@@ -2869,7 +2889,7 @@
         "google_suggest:二阶:chapter"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic chapter 2 farm defense": {
@@ -2879,7 +2899,7 @@
         "google_suggest:二阶:chapter"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic chapter 2 map": {
@@ -2889,7 +2909,7 @@
         "google_suggest:二阶:chapter"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic chapter 2 mods": {
@@ -2899,7 +2919,7 @@
         "google_suggest:二阶:chapter"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic chapter 2 raid calculator": {
@@ -2909,7 +2929,7 @@
         "google_suggest:二阶:chapter"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic chapter 2 raids": {
@@ -2919,7 +2939,7 @@
         "google_suggest:二阶:chapter"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic chapter 2 warehouse": {
@@ -2929,7 +2949,7 @@
         "google_suggest:二阶:chapter"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic chapter 2 warehouse key": {
@@ -2939,7 +2959,7 @@
         "google_suggest:二阶:chapter"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic chapter 2 wiki": {
@@ -2949,7 +2969,7 @@
         "google_suggest:二阶:chapter"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic chapter 3": {
@@ -2959,7 +2979,7 @@
         "google_suggest:二阶:chapter"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic collector recipe": {
@@ -2969,7 +2989,7 @@
         "google_suggest:二阶:collector"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic console release": {
@@ -2979,7 +2999,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic creation date": {
@@ -2989,7 +3009,7 @@
         "google_suggest:二阶:date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic do resources respawn": {
@@ -3000,7 +3020,7 @@
         "google_suggest:后缀:resources"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic drilling thunder cheats": {
@@ -3010,7 +3030,7 @@
         "google_suggest:二阶:drilling"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic drilling thunder console command": {
@@ -3020,7 +3040,7 @@
         "google_suggest:二阶:drilling"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic drilling thunder dev mode": {
@@ -3030,7 +3050,7 @@
         "google_suggest:二阶:drilling"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic drilling thunder duplication glitch": {
@@ -3040,7 +3060,7 @@
         "google_suggest:二阶:drilling"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic drilling thunder farm defense": {
@@ -3050,7 +3070,7 @@
         "google_suggest:二阶:drilling"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic drilling thunder guide": {
@@ -3060,7 +3080,7 @@
         "google_suggest:二阶:drilling"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic drilling thunder logo": {
@@ -3070,7 +3090,7 @@
         "google_suggest:二阶:drilling"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic drilling thunder map": {
@@ -3080,7 +3100,7 @@
         "google_suggest:二阶:drilling"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic drilling thunder mining vehicle": {
@@ -3090,7 +3110,7 @@
         "google_suggest:二阶:drilling"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic drilling thunder mods": {
@@ -3100,7 +3120,7 @@
         "google_suggest:二阶:drilling"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic drilling thunder review": {
@@ -3110,7 +3130,7 @@
         "google_suggest:二阶:drilling"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic drilling thunder warehouse": {
@@ -3120,7 +3140,7 @@
         "google_suggest:二阶:drilling"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic drilling thunder wiki": {
@@ -3130,7 +3150,7 @@
         "google_suggest:二阶:drilling"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic drilling vehicle": {
@@ -3140,7 +3160,7 @@
         "google_suggest:二阶:drilling"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic easy car": {
@@ -3150,7 +3170,7 @@
         "google_suggest:二阶:beginner"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic easy farm": {
@@ -3160,7 +3180,7 @@
         "google_suggest:二阶:beginner"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic easy farm defense": {
@@ -3170,7 +3190,7 @@
         "google_suggest:二阶:beginner"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic easy flying machine": {
@@ -3180,7 +3200,7 @@
         "google_suggest:二阶:beginner"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic easy mode": {
@@ -3190,7 +3210,7 @@
         "google_suggest:二阶:beginner"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic easy suspension": {
@@ -3200,7 +3220,7 @@
         "google_suggest:二阶:beginner"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic farmer collector": {
@@ -3210,7 +3230,7 @@
         "google_suggest:二阶:collector"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic female character": {
@@ -3220,7 +3240,7 @@
         "google_suggest:二阶:character"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic first release": {
@@ -3230,7 +3250,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic game release date": {
@@ -3240,7 +3260,7 @@
         "google_suggest:二阶:date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic invisible character": {
@@ -3250,7 +3270,7 @@
         "google_suggest:二阶:character"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic item collector": {
@@ -3260,7 +3280,7 @@
         "google_suggest:二阶:collector"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic launch date": {
@@ -3270,7 +3290,7 @@
         "google_suggest:二阶:date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic main character": {
@@ -3280,7 +3300,7 @@
         "google_suggest:二阶:character"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic map 1.0": {
@@ -3290,7 +3310,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic map 2026": {
@@ -3300,7 +3320,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic map chapter 2": {
@@ -3310,7 +3330,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": "scrap mechanic chapter 2 map"
     },
     "scrap mechanic map generator": {
@@ -3320,7 +3340,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic map genie": {
@@ -3330,7 +3350,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic map in game": {
@@ -3340,7 +3360,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic map maker": {
@@ -3350,7 +3370,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic map mod": {
@@ -3360,7 +3380,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic map seed": {
@@ -3370,7 +3390,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic map size": {
@@ -3380,7 +3400,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic map survival": {
@@ -3390,7 +3410,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic map tool": {
@@ -3400,7 +3420,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic map viewer": {
@@ -3410,7 +3430,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic map viewer online": {
@@ -3420,7 +3440,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic or collector cost": {
@@ -3430,7 +3450,7 @@
         "google_suggest:二阶:collector"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic ore collector": {
@@ -3440,7 +3460,7 @@
         "google_suggest:二阶:collector"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic ore collector recipe": {
@@ -3450,7 +3470,7 @@
         "google_suggest:二阶:collector"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic ore collector size": {
@@ -3460,7 +3480,7 @@
         "google_suggest:二阶:collector"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic original release date": {
@@ -3470,7 +3490,7 @@
         "google_suggest:二阶:date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic release countdown": {
@@ -3480,7 +3500,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic release time": {
@@ -3490,7 +3510,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic renewable resources": {
@@ -3500,7 +3520,7 @@
         "google_suggest:后缀:resources"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic resource collector": {
@@ -3512,7 +3532,7 @@
         "google_suggest:后缀:resources"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic resource collector bug": {
@@ -3524,7 +3544,7 @@
         "google_suggest:后缀:resources"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic resource collector cost": {
@@ -3536,7 +3556,7 @@
         "google_suggest:后缀:resources"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic resource collector dimensions": {
@@ -3548,7 +3568,7 @@
         "google_suggest:后缀:resources"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic resource collector durability": {
@@ -3559,7 +3579,7 @@
         "google_suggest:后缀:resources"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic resource collector range": {
@@ -3571,7 +3591,7 @@
         "google_suggest:后缀:resources"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic resource collector recipe": {
@@ -3583,7 +3603,7 @@
         "google_suggest:后缀:resources"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic resource collector size": {
@@ -3594,7 +3614,7 @@
         "google_suggest:后缀:resources"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic resource collector vehicle": {
@@ -3606,7 +3626,7 @@
         "google_suggest:后缀:resources"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic resource collector weight": {
@@ -3617,7 +3637,7 @@
         "google_suggest:后缀:resources"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic resource container": {
@@ -3628,7 +3648,7 @@
         "google_suggest:后缀:resources"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic resource map": {
@@ -3639,7 +3659,7 @@
         "google_suggest:后缀:resources"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic resource respawn": {
@@ -3649,7 +3669,7 @@
         "google_suggest:二阶:resource"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic resources": {
@@ -3659,7 +3679,7 @@
         "google_suggest:二阶:resource"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic resources respawn": {
@@ -3669,7 +3689,7 @@
         "google_suggest:后缀:resources"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic starter car": {
@@ -3679,7 +3699,7 @@
         "google_suggest:二阶:beginner"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic survival 1.0": {
@@ -3689,7 +3709,7 @@
         "google_suggest:二阶:survival"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic survival base": {
@@ -3699,7 +3719,7 @@
         "google_suggest:二阶:survival"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic survival blueprints": {
@@ -3709,7 +3729,7 @@
         "google_suggest:二阶:survival"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic survival car": {
@@ -3719,7 +3739,7 @@
         "google_suggest:二阶:survival"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic survival cheats": {
@@ -3729,7 +3749,7 @@
         "google_suggest:二阶:survival"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic survival commands": {
@@ -3739,7 +3759,7 @@
         "google_suggest:二阶:survival"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic survival flyer": {
@@ -3749,7 +3769,7 @@
         "google_suggest:二阶:survival"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic survival guide": {
@@ -3759,7 +3779,7 @@
         "google_suggest:二阶:survival"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic survival map": {
@@ -3769,7 +3789,7 @@
         "google_suggest:二阶:survival"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": "scrap mechanic map survival"
     },
     "scrap mechanic survival mods": {
@@ -3779,7 +3799,7 @@
         "google_suggest:二阶:survival"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic survival suspension": {
@@ -3789,7 +3809,7 @@
         "google_suggest:二阶:survival"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic survival truck": {
@@ -3799,7 +3819,7 @@
         "google_suggest:二阶:survival"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic survival vehicles": {
@@ -3809,7 +3829,7 @@
         "google_suggest:二阶:survival"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic survival wiki": {
@@ -3819,7 +3839,7 @@
         "google_suggest:二阶:survival"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic symbol": {
@@ -3829,7 +3849,7 @@
         "google_suggest:二阶:character"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic update date": {
@@ -3839,7 +3859,7 @@
         "google_suggest:二阶:date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic version": {
@@ -3849,7 +3869,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic water collector": {
@@ -3859,7 +3879,7 @@
         "google_suggest:二阶:collector"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "scrap mechanic weapons": {
@@ -3869,11 +3889,11 @@
         "google_suggest:后缀:best weapons"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-12T11:40:26.116Z"
+  "updatedAt": "2026-11-12T20:25:13.136Z"
 }

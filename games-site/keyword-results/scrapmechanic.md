@@ -1,8 +1,8 @@
 # Scrap Mechanic — Google Suggest 关键词
 
-> 采集日期: 2026-11-12 | 原始建议: 432 | 去重: 355 | 有效词条数: 354 | 独立词数: 349（近重复变体 5） | 噪声率: 0.3% | 品牌锚定率: 99.7%
+> 采集日期: 2026-11-13 | 原始建议: 439 | 去重: 357 | 有效词条数: 356 | 独立词数: 351（近重复变体 5） | 噪声率: 0.3% | 品牌锚定率: 99.7%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `Scrap Mechanic`）
+> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `Scrap Mechanic`，--resolve suggestqueries.google.com:443:64.233.170.102）
 > 别名: — | 品类: survival
 
 ## 采集覆盖（证据链）
@@ -21,7 +21,7 @@
 | 后缀:wiki | `Scrap Mechanic wiki` | 200 | 15 |
 | 后缀:beginner guide | `Scrap Mechanic beginner guide` | 200 | 10 |
 | 后缀:multiplayer | `Scrap Mechanic multiplayer` | 200 | 15 |
-| 后缀:co op | `Scrap Mechanic co op` | 200 | 3 |
+| 后缀:co op | `Scrap Mechanic co op` | 200 | 5 |
 | 后缀:demo | `Scrap Mechanic demo` | 200 | 9 |
 | 后缀:price | `Scrap Mechanic price` | 200 | 15 |
 | 后缀:update | `Scrap Mechanic update` | 200 | 15 |
@@ -42,9 +42,9 @@
 | 二阶:collector | `Scrap Mechanic collector` | 200 | 15 |
 | 二阶:drilling | `Scrap Mechanic drilling` | 200 | 15 |
 | 二阶:beginner | `Scrap Mechanic beginner` | 200 | 15 |
-| 二阶:character | `Scrap Mechanic character` | 200 | 8 |
+| 二阶:character | `Scrap Mechanic character` | 200 | 13 |
 
-## 有效关键词（354 条，其中近重复变体 5 条）
+## 有效关键词（356 条，其中近重复变体 5 条）
 
 > 「来源」= 这个词由哪一轮锚定采到；同一词可能来自多轮，全部列出。
 
@@ -204,7 +204,7 @@
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
-| scrap mechanic how many players | google_suggest:后缀:beginner guide<br>google_suggest:探针:characters<br>google_suggest:探针:skills | 待定 |  |
+| scrap mechanic how many players | google_suggest:二阶:character<br>google_suggest:后缀:beginner guide<br>google_suggest:探针:characters<br>google_suggest:探针:skills | 待定 |  |
 | scrap mechanic how to use paint tool | google_suggest:后缀:beginner guide<br>google_suggest:探针:skills | 4 核心机制/Boss |  |
 
 ### Guide/Beginner（17）
@@ -226,13 +226,15 @@
 | scrap mechanic survival beginner guide | google_suggest:后缀:beginner guide | 2 Beginner |  |
 | scrap mechanic survival guide | google_suggest:二阶:survival | 4 核心机制/Boss |  |
 | scrap mechanic tips | google_suggest:后缀:beginner guide | 2 Beginner |  |
-| scrap mechanic tricks | google_suggest:后缀:beginner guide<br>google_suggest:后缀:best weapons<br>google_suggest:后缀:demo<br>google_suggest:探针:characters<br>google_suggest:探针:skills | 待定 |  |
+| scrap mechanic tricks | google_suggest:二阶:character<br>google_suggest:后缀:beginner guide<br>google_suggest:后缀:best weapons<br>google_suggest:后缀:demo<br>google_suggest:探针:characters<br>google_suggest:探针:skills | 待定 |  |
 | scrap mechanic walkthrough | google_suggest:后缀:guide | 4 核心机制/Boss |  |
 
-### Co-op/Multiplayer（20）
+### Co-op/Multiplayer（22）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
+| is scrap mechanic multiplayer | google_suggest:后缀:co op | 5 FAQ |  |
+| is scrap mechanic survival multiplayer | google_suggest:后缀:co op | 5 FAQ |  |
 | scrap mechanic couch co op | google_suggest:后缀:co op | 待定 |  |
 | scrap mechanic dedicated server reddit | google_suggest:后缀:reddit | 待定 |  |
 | scrap mechanic local co op | google_suggest:后缀:co op | 待定 |  |
@@ -322,7 +324,7 @@
 | scrap mechanic resource collector size | google_suggest:二阶:resource<br>google_suggest:后缀:resources | 5 FAQ |  |
 | scrap mechanic review reddit | google_suggest:后缀:reddit | 5 FAQ |  |
 | scrap mechanic shop prices | google_suggest:后缀:price | 5 FAQ |  |
-| scrap mechanic size | google_suggest:后缀:demo<br>google_suggest:探针:characters | 5 FAQ |  |
+| scrap mechanic size | google_suggest:二阶:character<br>google_suggest:后缀:demo<br>google_suggest:探针:characters | 5 FAQ |  |
 | scrap mechanic steam account | google_suggest:探针:steam | 5 FAQ |  |
 | scrap mechanic steam achievements | google_suggest:探针:steam | 5 FAQ |  |
 | scrap mechanic steam charts | google_suggest:探针:steam | 5 FAQ |  |
@@ -400,7 +402,7 @@
 | scrap mechanic chapter 2 warehouse key | google_suggest:二阶:chapter | 待定 |  |
 | scrap mechanic chapter 3 | google_suggest:二阶:chapter | 待定 |  |
 | scrap mechanic collector recipe | google_suggest:二阶:collector | 待定 |  |
-| scrap mechanic commands | google_suggest:探针:characters<br>google_suggest:探针:skills<br>google_suggest:裸词 | 待定 |  |
+| scrap mechanic commands | google_suggest:二阶:character<br>google_suggest:探针:characters<br>google_suggest:探针:skills<br>google_suggest:裸词 | 待定 |  |
 | scrap mechanic creation date | google_suggest:二阶:date | 待定 |  |
 | scrap mechanic description | google_suggest:后缀:demo | 待定 |  |
 | scrap mechanic dev | google_suggest:后缀:demo | 待定 |  |
@@ -434,7 +436,7 @@
 | scrap mechanic games like | google_suggest:品牌+game | 待定 |  |
 | scrap mechanic gas container | google_suggest:裸词 | 待定 |  |
 | scrap mechanic handbook | google_suggest:后缀:guide | 待定 |  |
-| scrap mechanic ideas | google_suggest:后缀:demo<br>google_suggest:探针:characters<br>google_suggest:探针:skills | 待定 |  |
+| scrap mechanic ideas | google_suggest:二阶:character<br>google_suggest:后缀:demo<br>google_suggest:探针:characters<br>google_suggest:探针:skills | 待定 |  |
 | scrap mechanic launch date | google_suggest:二阶:date | 待定 |  |
 | scrap mechanic ore collector | google_suggest:二阶:collector | 待定 |  |
 | scrap mechanic ore collector recipe | google_suggest:二阶:collector | 待定 |  |

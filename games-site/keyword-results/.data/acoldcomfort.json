@@ -1,0 +1,71 @@
+{
+  "slug": "acoldcomfort",
+  "game": "A Cold Comfort",
+  "runs": [
+    {
+      "at": "2026-11-12T20:16:23.882Z",
+      "locale": "en",
+      "requests": 26,
+      "failures": 0,
+      "raw": 116,
+      "dedup": 93,
+      "valid": 4,
+      "independent": 4,
+      "variants": 0,
+      "noise": 89,
+      "noiseRate": 0.957,
+      "anchorRate": 0.043,
+      "newKeywords": 4
+    }
+  ],
+  "keywords": {
+    "a cold comfort farm": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-13",
+      "lastSeen": "2026-11-13",
+      "variantOf": null
+    },
+    "a cold comfort idiom meaning": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:idiom",
+        "google_suggest:二阶:meaning",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-13",
+      "lastSeen": "2026-11-13",
+      "variantOf": null
+    },
+    "a cold comfort idiom sentence": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:idiom",
+        "google_suggest:二阶:sentence",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-13",
+      "lastSeen": "2026-11-13",
+      "variantOf": null
+    },
+    "a cold comfort meaning": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:idiom",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-13",
+      "lastSeen": "2026-11-13",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-11-12T20:16:23.882Z"
+}

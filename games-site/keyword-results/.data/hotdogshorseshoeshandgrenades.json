@@ -31,6 +31,21 @@
       "noiseRate": 0.6017,
       "anchorRate": 0.3983,
       "newKeywords": 14
+    },
+    {
+      "at": "2026-11-12T20:27:43.887Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 230,
+      "dedup": 118,
+      "valid": 47,
+      "independent": 47,
+      "variants": 0,
+      "noise": 71,
+      "noiseRate": 0.6017,
+      "anchorRate": 0.3983,
+      "newKeywords": 0
     }
   ],
   "keywords": {
@@ -41,7 +56,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "hot dogs horseshoes & hand grenades (h3vr)": {
@@ -51,7 +66,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "hot dogs horseshoes & hand grenades 2": {
@@ -61,7 +76,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "hot dogs horseshoes & hand grenades 2 multiplayer": {
@@ -71,7 +86,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "hot dogs horseshoes & hand grenades 2 price": {
@@ -82,7 +97,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "hot dogs horseshoes & hand grenades 2 reddit": {
@@ -92,7 +107,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "hot dogs horseshoes & hand grenades 2 release date": {
@@ -105,7 +120,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "hot dogs horseshoes & hand grenades achievement": {
@@ -116,7 +131,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "hot dogs horseshoes & hand grenades coop mod": {
@@ -128,7 +143,7 @@
         "google_suggest:后缀:mods"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "hot dogs horseshoes & hand grenades game": {
@@ -138,7 +153,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "hot dogs horseshoes & hand grenades gameplay": {
@@ -149,7 +164,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "hot dogs horseshoes & hand grenades gun list": {
@@ -161,7 +176,7 @@
         "google_suggest:后缀:weapons"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "hot dogs horseshoes & hand grenades guns": {
@@ -181,7 +196,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "hot dogs horseshoes & hand grenades instant gaming": {
@@ -192,7 +207,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "hot dogs horseshoes & hand grenades meta": {
@@ -203,7 +218,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "hot dogs horseshoes & hand grenades meta quest 3": {
@@ -215,7 +230,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "hot dogs horseshoes & hand grenades mods": {
@@ -227,7 +242,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "hot dogs horseshoes & hand grenades multiplayer": {
@@ -240,7 +255,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "hot dogs horseshoes & hand grenades no vr mod": {
@@ -251,7 +266,7 @@
         "google_suggest:后缀:mods"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "hot dogs horseshoes & hand grenades price": {
@@ -261,7 +276,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "hot dogs horseshoes & hand grenades price history": {
@@ -271,7 +286,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "hot dogs horseshoes & hand grenades quest 2": {
@@ -282,7 +297,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "hot dogs horseshoes & hand grenades quest 3": {
@@ -293,7 +308,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "hot dogs horseshoes & hand grenades reddit": {
@@ -303,7 +318,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "hot dogs horseshoes & hand grenades release date": {
@@ -315,7 +330,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "hot dogs horseshoes & hand grenades steam": {
@@ -325,7 +340,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "hot dogs horseshoes & hand grenades steam charts": {
@@ -335,7 +350,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "hot dogs horseshoes & hand grenades steam frame": {
@@ -346,7 +361,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "hot dogs horseshoes & hand grenades steam key": {
@@ -357,7 +372,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "hot dogs horseshoes & hand grenades steamdb": {
@@ -367,7 +382,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "hot dogs horseshoes & hand grenades weapons": {
@@ -383,7 +398,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "hot dogs horseshoes & hand grenades wiki": {
@@ -395,7 +410,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "hot dogs horseshoes & hand grenades 日本語化 mod": {
@@ -406,7 +421,7 @@
         "google_suggest:后缀:mods"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "hot dogs horseshoes & hand grenades 2 release": {
@@ -416,7 +431,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "hot dogs horseshoes & hand grenades all guns": {
@@ -427,7 +442,7 @@
         "google_suggest:二阶:guns"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "hot dogs horseshoes & hand grenades all weapons": {
@@ -438,7 +453,7 @@
         "google_suggest:后缀:weapons"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "hot dogs horseshoes & hand grenades cursed guns": {
@@ -451,7 +466,7 @@
         "google_suggest:后缀:weapons"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "hot dogs horseshoes & hand grenades latest version": {
@@ -461,7 +476,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "hot dogs horseshoes & hand grenades maps": {
@@ -471,7 +486,7 @@
         "google_suggest:后缀:maps"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "hot dogs horseshoes & hand grenades meta quest": {
@@ -482,7 +497,7 @@
         "google_suggest:二阶:quest"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "hot dogs horseshoes & hand grenades meta quest 2": {
@@ -493,7 +508,7 @@
         "google_suggest:二阶:quest"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "hot dogs horseshoes & hand grenades meta store": {
@@ -503,7 +518,7 @@
         "google_suggest:二阶:meta"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "hot dogs horseshoes & hand grenades oculus quest 2": {
@@ -513,7 +528,7 @@
         "google_suggest:二阶:quest"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "hot dogs horseshoes & hand grenades oculus quest 3": {
@@ -523,7 +538,7 @@
         "google_suggest:二阶:quest"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "hot dogs horseshoes & hand grenades quest": {
@@ -533,7 +548,7 @@
         "google_suggest:二阶:quest"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "hot dogs horseshoes & hand grenades version": {
@@ -543,7 +558,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "hot dogs horseshoes & hand grenades workshop": {
@@ -553,11 +568,11 @@
         "google_suggest:后缀:maps"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-12T11:43:33.316Z"
+  "updatedAt": "2026-11-12T20:27:43.887Z"
 }

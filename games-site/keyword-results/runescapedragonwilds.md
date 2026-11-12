@@ -1,8 +1,8 @@
 # RuneScape: Dragonwilds — Google Suggest 关键词
 
-> 采集日期: 2026-11-12 | 原始建议: 495 | 去重: 427 | 有效词条数: 405 | 独立词数: 388（近重复变体 17） | 噪声率: 5.1% | 品牌锚定率: 94.8%
+> 采集日期: 2026-11-13 | 原始建议: 497 | 去重: 429 | 有效词条数: 405 | 独立词数: 388（近重复变体 17） | 噪声率: 5.6% | 品牌锚定率: 94.4%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `RuneScape: Dragonwilds`）
+> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `RuneScape: Dragonwilds`，--resolve suggestqueries.google.com:443:74.125.200.100）
 > 别名: — | 品类: survival
 
 ## 采集覆盖（证据链）
@@ -19,7 +19,7 @@
 | 后缀:boss | `RuneScape: Dragonwilds boss` | 200 | 15 |
 | 后缀:map | `RuneScape: Dragonwilds map` | 200 | 15 |
 | 后缀:wiki | `RuneScape: Dragonwilds wiki` | 200 | 15 |
-| 后缀:beginner guide | `RuneScape: Dragonwilds beginner guide` | 200 | 13 |
+| 后缀:beginner guide | `RuneScape: Dragonwilds beginner guide` | 200 | 15 |
 | 后缀:multiplayer | `RuneScape: Dragonwilds multiplayer` | 200 | 15 |
 | 后缀:co op | `RuneScape: Dragonwilds co op` | 200 | 15 |
 | 后缀:demo | `RuneScape: Dragonwilds demo` | 200 | 15 |
@@ -430,21 +430,21 @@
 | runescape dragonwilds steam reviews | google_suggest:探针:steam | 5 FAQ |  |
 | runescape dragonwilds switch 2 | google_suggest:裸词 | 5 FAQ |  |
 | runescape dragonwilds update | google_suggest:后缀:update<br>google_suggest:裸词 | 待定 |  |
+| runescape dragonwilds update 1.002 001 | google_suggest:后缀:update | 待定 |  |
 | runescape dragonwilds update date | google_suggest:二阶:date | 待定 |  |
 | runescape dragonwilds update log | google_suggest:后缀:update | 待定 |  |
 | runescape dragonwilds update notes | google_suggest:后缀:update | 待定 |  |
 | runescape dragonwilds update patch notes | google_suggest:后缀:update | 待定 |  |
 | runescape dragonwilds update ps5 | google_suggest:后缀:update | 5 FAQ | 近重复于「runescape dragonwilds ps5 update」 |
-| runescape dragonwilds update reddit | google_suggest:后缀:update | 待定 |  |
 | runescape dragonwilds update release date | google_suggest:后缀:update | 5 FAQ |  |
 | runescape dragonwilds update roadmap | google_suggest:后缀:update | 4 核心机制/Boss |  |
 | runescape dragonwilds update schedule | google_suggest:后缀:update | 待定 |  |
 | runescape dragonwilds update september 18 | google_suggest:后缀:update | 待定 |  |
 | runescape dragonwilds update september 29 | google_suggest:后缀:update | 待定 |  |
 | runescape dragonwilds update switch 2 | google_suggest:后缀:update | 5 FAQ |  |
+| runescape dragonwilds update today | google_suggest:后缀:update | 待定 |  |
 | runescape dragonwilds update today xbox | google_suggest:后缀:update | 5 FAQ |  |
 | runescape dragonwilds update xbox | google_suggest:后缀:update | 5 FAQ |  |
-| runescape dragonwilds updates today | google_suggest:后缀:update | 待定 |  |
 | runescape dragonwilds wiki | google_suggest:后缀:wiki<br>google_suggest:裸词 | 待定 |  |
 | runescape dragonwilds wiki app | google_suggest:后缀:wiki | 待定 |  |
 | runescape dragonwilds wiki axe | google_suggest:后缀:wiki | 待定 |  |
@@ -539,6 +539,8 @@
 | rs dragonwilds resource map | 同名/系列混淆 |
 | rs dragonwilds skills | 同名/系列混淆 |
 | rs dragonwilds weapons tier list | 同名/系列混淆 |
+| runescape 3 beginner guide | 同名/系列混淆 |
+| runescape 3 tips for beginners | 同名/系列混淆 |
 | runescape beginners guide 2023 | 同名/系列混淆 |
 | runescape beginners guide reddit | 同名/系列混淆 |
 | runescape dragon claws | 同名/系列混淆 |
@@ -548,7 +550,7 @@
 | runescape dragon wilds starter guide | 同名/系列混淆 |
 | runescape membership code | 同名/系列混淆 |
 | runescape rune dragon guide | 同名/系列混淆 |
-| runewild beginner guide | 近音回退/无关 |
+| runescape tips for beginners | 同名/系列混淆 |
 
 ## 历史采集
 

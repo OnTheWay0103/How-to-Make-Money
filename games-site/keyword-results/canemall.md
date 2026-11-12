@@ -1,8 +1,8 @@
 # Can 'Em All — Google Suggest 关键词
 
-> 采集日期: 2026-11-12 | 原始建议: 78 | 去重: 73 | 有效词条数: 3 | 独立词数: 3（近重复变体 0） | 噪声率: 95.9% | 品牌锚定率: 4.1%
+> 采集日期: 2026-11-13 | 原始建议: 82 | 去重: 77 | 有效词条数: 3 | 独立词数: 3（近重复变体 0） | 噪声率: 96.1% | 品牌锚定率: 3.9%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（22 次请求，失败 0；locale=en，锚定词 `Can 'Em All`，--resolve suggestqueries.google.com:443:74.125.200.101）
+> 采集方式: script `scripts/harvest-keywords.mjs`（22 次请求，失败 0；locale=en，锚定词 `Can 'Em All`，--resolve suggestqueries.google.com:443:74.125.24.138）
 > 别名: — | 品类: shooter
 
 > ⚠️ 独立词数 3 < 20（有效词条数 3）→ 可归因数只会更低，门槛 1 必然不过：按规则判「**搜索需求低**」，不进入建站评分。先确认锚定词写法是否正确，再判断是否真的没需求。
@@ -14,7 +14,7 @@
 | 裸词 | `Can 'Em All` | 200 | 15 |
 | 品牌+game | `Can 'Em All game` | 200 | 5 |
 | 后缀:release date | `Can 'Em All release date` | 200 | 0 |
-| 后缀:mods | `Can 'Em All mods` | 200 | 0 |
+| 后缀:mods | `Can 'Em All mods` | 200 | 4 |
 | 后缀:weapons | `Can 'Em All weapons` | 200 | 0 |
 | 后缀:maps | `Can 'Em All maps` | 200 | 2 |
 | 后缀:game modes | `Can 'Em All game modes` | 200 | 0 |
@@ -117,6 +117,10 @@
 | do em all webbie | 同名/系列混淆 |
 | do emulators allow multiplayer | 近音回退/无关 |
 | does all characters | 同名/系列混淆 |
+| does all the mods 9 have emc | 同名/系列混淆 |
+| does all the mods have emc | 同名/系列混淆 |
+| how to enable all mods | 同名/系列混淆 |
+| how to enable all mods in mo2 | 同名/系列混淆 |
 | how to enable allm | 近音回退/无关 |
 | how to enable allm on monitor | 近音回退/无关 |
 | how to enable allm on ps5 | 近音回退/无关 |

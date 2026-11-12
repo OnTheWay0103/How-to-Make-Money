@@ -31,6 +31,21 @@
       "noiseRate": 0,
       "anchorRate": 1,
       "newKeywords": 205
+    },
+    {
+      "at": "2026-11-12T20:23:57.874Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 510,
+      "dedup": 475,
+      "valid": 475,
+      "independent": 456,
+      "variants": 19,
+      "noise": 0,
+      "noiseRate": 0,
+      "anchorRate": 1,
+      "newKeywords": 0
     }
   ],
   "keywords": {
@@ -41,7 +56,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "do valheim characters carry over": {
@@ -51,7 +66,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "funny valheim characters": {
@@ -61,7 +76,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim 1.0": {
@@ -71,7 +86,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim 1.0 release date": {
@@ -81,7 +96,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim armor": {
@@ -91,7 +106,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim beginner building guide": {
@@ -102,7 +117,7 @@
         "google_suggest:后缀:beginner guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim beginner guide 1.0": {
@@ -112,7 +127,7 @@
         "google_suggest:后缀:beginner guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim beginner guide 2025": {
@@ -122,7 +137,7 @@
         "google_suggest:后缀:beginner guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim beginner guide 2026": {
@@ -132,7 +147,7 @@
         "google_suggest:后缀:beginner guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim beginner guide reddit": {
@@ -142,7 +157,7 @@
         "google_suggest:后缀:beginner guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim beginner progression guide": {
@@ -152,7 +167,7 @@
         "google_suggest:后缀:beginner guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim beginner tips": {
@@ -163,7 +178,7 @@
         "google_suggest:后缀:beginner guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim beginner tips 1.0": {
@@ -174,7 +189,7 @@
         "google_suggest:后缀:beginner guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim beginner tips 2025": {
@@ -184,7 +199,7 @@
         "google_suggest:后缀:beginner guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim beginner tips and tricks": {
@@ -195,7 +210,7 @@
         "google_suggest:后缀:beginner guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim beginner tips no spoilers": {
@@ -205,7 +220,7 @@
         "google_suggest:后缀:beginner guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim beginner walkthrough": {
@@ -215,7 +230,7 @@
         "google_suggest:后缀:beginner guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim best build camera mod": {
@@ -375,7 +390,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim boss buffs": {
@@ -385,7 +400,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim boss cutscenes": {
@@ -395,7 +410,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim boss despawn": {
@@ -405,7 +420,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim boss drops": {
@@ -415,7 +430,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim boss list": {
@@ -425,7 +440,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim boss locations": {
@@ -435,7 +450,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim boss names": {
@@ -445,7 +460,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim boss powers": {
@@ -455,7 +470,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim boss progression": {
@@ -465,7 +480,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim boss summon items": {
@@ -475,7 +490,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim boss trophies": {
@@ -485,7 +500,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim boss weaknesses": {
@@ -495,7 +510,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim bosses": {
@@ -505,7 +520,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim bosses in order": {
@@ -515,7 +530,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim bow tier list": {
@@ -535,7 +550,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim characters folder": {
@@ -545,7 +560,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim characters gone": {
@@ -555,7 +570,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim characters names": {
@@ -565,7 +580,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim characters save": {
@@ -575,7 +590,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim cheat codes pc": {
@@ -585,7 +600,7 @@
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim co op cross platform": {
@@ -595,7 +610,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim co op game": {
@@ -605,7 +620,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim co op gameplay": {
@@ -615,7 +630,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim co op how many players": {
@@ -625,7 +640,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim co op limit": {
@@ -635,7 +650,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim co op local": {
@@ -645,7 +660,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim co op max players": {
@@ -655,7 +670,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim co op ps5": {
@@ -665,7 +680,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim co op reddit": {
@@ -675,7 +690,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim co op review": {
@@ -685,7 +700,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim co op scaling": {
@@ -695,7 +710,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim co op server": {
@@ -705,7 +720,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim co op split screen": {
@@ -715,7 +730,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim co op xbox": {
@@ -725,7 +740,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim co optimus": {
@@ -735,7 +750,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim codes cheats": {
@@ -745,7 +760,7 @@
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim codes console": {
@@ -755,7 +770,7 @@
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim codes for signs": {
@@ -765,7 +780,7 @@
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim codes items": {
@@ -775,7 +790,7 @@
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim codes pc": {
@@ -785,7 +800,7 @@
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim codes spawn": {
@@ -795,7 +810,7 @@
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim codes steam": {
@@ -805,7 +820,7 @@
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim color codes": {
@@ -815,7 +830,7 @@
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim comfort": {
@@ -825,7 +840,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim command codes": {
@@ -835,7 +850,7 @@
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim console commands": {
@@ -845,7 +860,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim crossplay": {
@@ -855,7 +870,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim custom characters": {
@@ -865,7 +880,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim demo ps5": {
@@ -875,7 +890,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim demo xbox": {
@@ -885,7 +900,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim demolish building": {
@@ -895,7 +910,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim demolisher good": {
@@ -906,7 +921,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim demolisher hammer": {
@@ -917,7 +932,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim demolisher queen": {
@@ -928,7 +943,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim demolisher reddit": {
@@ -939,7 +954,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim demolisher vs frostner": {
@@ -950,7 +965,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim demolisher vs himminafl": {
@@ -961,7 +976,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim demolisher vs iron sledge": {
@@ -972,7 +987,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim demolisher vs krom": {
@@ -983,7 +998,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim demolisher. ashlands": {
@@ -994,7 +1009,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim demon": {
@@ -1004,7 +1019,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim dev codes": {
@@ -1014,7 +1029,7 @@
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim female characters": {
@@ -1024,7 +1039,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim fishing": {
@@ -1034,7 +1049,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim game characters": {
@@ -1044,7 +1059,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim game cost": {
@@ -1054,7 +1069,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim game engine": {
@@ -1064,7 +1079,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim game key": {
@@ -1074,7 +1089,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim game length": {
@@ -1084,7 +1099,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim game of the year": {
@@ -1094,7 +1109,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim game pass": {
@@ -1104,7 +1119,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim game ps5": {
@@ -1114,7 +1129,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim game release date": {
@@ -1124,7 +1139,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim game review": {
@@ -1134,7 +1149,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim game settings": {
@@ -1144,7 +1159,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim game size": {
@@ -1154,7 +1169,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim game trailer": {
@@ -1164,7 +1179,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim gameplay": {
@@ -1174,7 +1189,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim gameplay 2026": {
@@ -1185,7 +1200,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim gameplay trailer": {
@@ -1196,7 +1211,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim guide 1.0": {
@@ -1206,7 +1221,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim guide 2026": {
@@ -1216,7 +1231,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim guide book": {
@@ -1226,7 +1241,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim guide for beginners": {
@@ -1236,7 +1251,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": "valheim beginners guide"
     },
     "valheim guide ign": {
@@ -1246,7 +1261,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim guide progression": {
@@ -1256,7 +1271,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim guide progression 1.0": {
@@ -1266,7 +1281,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim guide ps5": {
@@ -1276,7 +1291,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim guide reddit": {
@@ -1286,7 +1301,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim guide swamp": {
@@ -1296,7 +1311,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim guide to ashlands": {
@@ -1306,7 +1321,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim guide to building": {
@@ -1316,7 +1331,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": "valheim building guide"
     },
     "valheim guide to fishing": {
@@ -1326,7 +1341,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim guide to magic": {
@@ -1336,7 +1351,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim guide to mistlands": {
@@ -1346,7 +1361,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim hex codes": {
@@ -1356,7 +1371,7 @@
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim id codes": {
@@ -1366,7 +1381,7 @@
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim map": {
@@ -1376,7 +1391,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim map viewer": {
@@ -1386,7 +1401,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim mistlands beginner guide": {
@@ -1396,7 +1411,7 @@
         "google_suggest:后缀:beginner guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim mods": {
@@ -1406,7 +1421,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim multiplayer base": {
@@ -1416,7 +1431,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim multiplayer connection issues": {
@@ -1426,7 +1441,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim multiplayer console commands": {
@@ -1436,7 +1451,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim multiplayer crossplay": {
@@ -1446,7 +1461,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim multiplayer difficulty scaling": {
@@ -1456,7 +1471,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim multiplayer down": {
@@ -1466,7 +1481,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim multiplayer enemy scaling": {
@@ -1476,7 +1491,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim multiplayer lag": {
@@ -1486,7 +1501,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim multiplayer limit": {
@@ -1496,7 +1511,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim multiplayer map share": {
@@ -1506,7 +1521,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim multiplayer mods": {
@@ -1516,7 +1531,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": "valheim mods multiplayer"
     },
     "valheim multiplayer not working": {
@@ -1526,7 +1541,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim multiplayer ps5": {
@@ -1536,7 +1551,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim multiplayer scaling": {
@@ -1546,7 +1561,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim multiplayer server": {
@@ -1556,7 +1571,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim multiple characters": {
@@ -1566,7 +1581,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim price before 1.0": {
@@ -1576,7 +1591,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim price change": {
@@ -1586,7 +1601,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim price chart": {
@@ -1596,7 +1611,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim price history": {
@@ -1606,7 +1621,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim price history steam": {
@@ -1616,7 +1631,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim price increase": {
@@ -1626,7 +1641,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim price increase 1.0": {
@@ -1636,7 +1651,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim price over time": {
@@ -1646,7 +1661,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim price pc": {
@@ -1656,7 +1671,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim price playstation": {
@@ -1666,7 +1681,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim price ps5": {
@@ -1676,7 +1691,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim price steam": {
@@ -1686,7 +1701,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim price switch 2": {
@@ -1696,7 +1711,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim price tracker": {
@@ -1706,7 +1721,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim price xbox": {
@@ -1716,7 +1731,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim ps5": {
@@ -1726,7 +1741,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim ps5 auto pickup": {
@@ -1736,7 +1751,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim ps5 console commands": {
@@ -1746,7 +1761,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim ps5 controls": {
@@ -1756,7 +1771,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim ps5 cost": {
@@ -1766,7 +1781,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim ps5 crossplay": {
@@ -1776,7 +1791,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim ps5 crossplay pc": {
@@ -1786,7 +1801,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim ps5 gameplay": {
@@ -1796,7 +1811,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": "valheim gameplay ps5"
     },
     "valheim ps5 mods": {
@@ -1806,7 +1821,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": "valheim mods ps5"
     },
     "valheim ps5 physical copy": {
@@ -1816,7 +1831,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim ps5 price": {
@@ -1826,7 +1841,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": "valheim price ps5"
     },
     "valheim ps5 release": {
@@ -1836,7 +1851,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim ps5 release date": {
@@ -1846,7 +1861,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim ps5 release date 2026": {
@@ -1856,7 +1871,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim ps5 review": {
@@ -1866,7 +1881,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim ps5 server": {
@@ -1876,7 +1891,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim reddit 1.0": {
@@ -1886,7 +1901,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim reddit ashlands": {
@@ -1896,7 +1911,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim reddit best mods": {
@@ -1906,7 +1921,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim reddit builds": {
@@ -1916,7 +1931,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim reddit deep north": {
@@ -1926,7 +1941,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim reddit forge of potential": {
@@ -1936,7 +1951,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim reddit mods": {
@@ -1946,7 +1961,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": "valheim mods reddit"
     },
     "valheim reddit ps5": {
@@ -1956,7 +1971,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim reddit review": {
@@ -1966,7 +1981,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim reddit seeds": {
@@ -1976,7 +1991,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim reddit solo": {
@@ -1986,7 +2001,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim reddit switch 2": {
@@ -1996,7 +2011,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim reddit tips": {
@@ -2006,7 +2021,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim reddit update": {
@@ -2016,7 +2031,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim reddit worth it": {
@@ -2026,7 +2041,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim release date 1.0": {
@@ -2038,7 +2053,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": "valheim 1.0 release date"
     },
     "valheim release date 1.0 time": {
@@ -2049,7 +2064,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim release date 2026": {
@@ -2060,7 +2075,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim release date and time": {
@@ -2071,7 +2086,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim release date beta": {
@@ -2081,7 +2096,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim release date console": {
@@ -2091,7 +2106,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim release date countdown": {
@@ -2101,7 +2116,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim release date early access": {
@@ -2113,7 +2128,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim release date original": {
@@ -2125,7 +2140,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim release date pc": {
@@ -2135,7 +2150,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim release date ps5": {
@@ -2147,7 +2162,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": "valheim ps5 release date"
     },
     "valheim release date steam": {
@@ -2157,7 +2172,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim release date switch 2": {
@@ -2169,7 +2184,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim release date trailer": {
@@ -2179,7 +2194,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim release date xbox": {
@@ -2191,7 +2206,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim seed map": {
@@ -2201,7 +2216,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": "valheim map seed"
     },
     "valheim seed viewer": {
@@ -2211,7 +2226,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim server characters": {
@@ -2221,7 +2236,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim server characters mod": {
@@ -2231,7 +2246,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim shield tier list": {
@@ -2251,7 +2266,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim skills cheat": {
@@ -2261,7 +2276,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim skills command": {
@@ -2271,7 +2286,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim skills explained": {
@@ -2281,7 +2296,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim skills leveling": {
@@ -2291,7 +2306,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim skills list": {
@@ -2301,7 +2316,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim skills lowered": {
@@ -2311,7 +2326,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim skills max level": {
@@ -2321,7 +2336,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim skills menu": {
@@ -2331,7 +2346,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim skills mod": {
@@ -2341,7 +2356,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim skills over 100": {
@@ -2351,7 +2366,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim skills rework": {
@@ -2361,7 +2376,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim skills reworked mod": {
@@ -2371,7 +2386,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim skills take too long": {
@@ -2381,7 +2396,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim skills wiki": {
@@ -2391,7 +2406,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim solo beginners guide": {
@@ -2401,7 +2416,7 @@
         "google_suggest:后缀:beginner guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim staff tier list": {
@@ -2421,7 +2436,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim steam charts": {
@@ -2431,7 +2446,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim steam code": {
@@ -2441,7 +2456,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim steam deck": {
@@ -2451,7 +2466,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim steam deck performance": {
@@ -2461,7 +2476,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim steam deck settings": {
@@ -2471,7 +2486,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim steam demo": {
@@ -2481,7 +2496,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim steam id": {
@@ -2491,7 +2506,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim steam key": {
@@ -2501,7 +2516,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim steam mods": {
@@ -2511,7 +2526,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": "valheim mods steam"
     },
     "valheim steam player count": {
@@ -2521,7 +2536,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim steam price": {
@@ -2531,7 +2546,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": "valheim price steam"
     },
     "valheim steam reviews": {
@@ -2541,7 +2556,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim steam sale": {
@@ -2551,7 +2566,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim steam workshop": {
@@ -2561,7 +2576,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim steamdb": {
@@ -2571,7 +2586,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim text codes": {
@@ -2581,7 +2596,7 @@
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim tier list 1.0": {
@@ -2851,7 +2866,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim update 2026": {
@@ -2861,7 +2876,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim update date": {
@@ -2872,7 +2887,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim update deep north": {
@@ -2882,7 +2897,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim update history": {
@@ -2892,7 +2907,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim update log": {
@@ -2902,7 +2917,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim update notes": {
@@ -2912,7 +2927,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim update patch notes": {
@@ -2922,7 +2937,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim update ps5": {
@@ -2932,7 +2947,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim update release date": {
@@ -2942,7 +2957,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim update roadmap": {
@@ -2952,7 +2967,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim update today": {
@@ -2962,7 +2977,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim update today xbox": {
@@ -2972,7 +2987,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim update xbox": {
@@ -2982,7 +2997,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim updates after 1.0": {
@@ -2992,7 +3007,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim vrm characters": {
@@ -3002,7 +3017,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim weapons": {
@@ -3012,7 +3027,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim wiki": {
@@ -3022,7 +3037,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim wiki 1.0": {
@@ -3032,7 +3047,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim wiki armor": {
@@ -3042,7 +3057,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim wiki bear": {
@@ -3052,7 +3067,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim wiki comfort": {
@@ -3062,7 +3077,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim wiki deep north": {
@@ -3072,7 +3087,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim wiki fishing": {
@@ -3082,7 +3097,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim wiki food": {
@@ -3092,7 +3107,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim wiki gg": {
@@ -3102,7 +3117,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim wiki idol": {
@@ -3112,7 +3127,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim wiki moder": {
@@ -3122,7 +3137,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim wiki not fandom": {
@@ -3132,7 +3147,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim wiki reddit": {
@@ -3142,7 +3157,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim wiki the queen": {
@@ -3152,7 +3167,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim wiki weapons": {
@@ -3162,7 +3177,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": "valheim weapons wiki"
     },
     "valheim wikipedia": {
@@ -3172,7 +3187,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim xbox beginners guide": {
@@ -3182,7 +3197,7 @@
         "google_suggest:后缀:beginner guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim xbox codes": {
@@ -3192,7 +3207,7 @@
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "what skill is the demolisher valheim": {
@@ -3203,7 +3218,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim base blueprints": {
@@ -3213,7 +3228,7 @@
         "google_suggest:二阶:base"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim base building basics": {
@@ -3223,7 +3238,7 @@
         "google_suggest:后缀:base building"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim base building guide": {
@@ -3234,7 +3249,7 @@
         "google_suggest:后缀:base building"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim base building ideas": {
@@ -3244,7 +3259,7 @@
         "google_suggest:后缀:base building"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim base building locations": {
@@ -3254,7 +3269,7 @@
         "google_suggest:后缀:base building"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim base building materials": {
@@ -3264,7 +3279,7 @@
         "google_suggest:后缀:base building"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim base building mods": {
@@ -3274,7 +3289,7 @@
         "google_suggest:后缀:base building"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim base building planner": {
@@ -3284,7 +3299,7 @@
         "google_suggest:后缀:base building"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim base building reddit": {
@@ -3294,7 +3309,7 @@
         "google_suggest:后缀:base building"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim base building tips": {
@@ -3305,7 +3320,7 @@
         "google_suggest:后缀:base building"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim base building tips reddit": {
@@ -3315,7 +3330,7 @@
         "google_suggest:后缀:base building"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim base building tutorial": {
@@ -3325,7 +3340,7 @@
         "google_suggest:后缀:base building"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim base builds": {
@@ -3335,7 +3350,7 @@
         "google_suggest:二阶:base"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim base defense": {
@@ -3345,7 +3360,7 @@
         "google_suggest:二阶:base"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim base design": {
@@ -3355,7 +3370,7 @@
         "google_suggest:二阶:base"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim base design blueprint": {
@@ -3365,7 +3380,7 @@
         "google_suggest:二阶:base"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim base ideas": {
@@ -3375,7 +3390,7 @@
         "google_suggest:二阶:base"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim base item stamina use": {
@@ -3385,7 +3400,7 @@
         "google_suggest:二阶:base"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim base layout": {
@@ -3395,7 +3410,7 @@
         "google_suggest:二阶:base"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim base locations": {
@@ -3405,7 +3420,7 @@
         "google_suggest:二阶:base"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim base planner": {
@@ -3415,7 +3430,7 @@
         "google_suggest:二阶:base"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim base raids": {
@@ -3425,7 +3440,7 @@
         "google_suggest:二阶:base"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim basement": {
@@ -3435,7 +3450,7 @@
         "google_suggest:二阶:base"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim bases": {
@@ -3445,7 +3460,7 @@
         "google_suggest:二阶:base"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim beginner axes": {
@@ -3455,7 +3470,7 @@
         "google_suggest:二阶:beginner"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim beginner base": {
@@ -3465,7 +3480,7 @@
         "google_suggest:二阶:beginner"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim beginner base build": {
@@ -3475,7 +3490,7 @@
         "google_suggest:二阶:beginner"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim beginner builds": {
@@ -3485,7 +3500,7 @@
         "google_suggest:二阶:beginner"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim beginner house": {
@@ -3495,7 +3510,7 @@
         "google_suggest:二阶:beginner"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim beginner house ideas": {
@@ -3505,7 +3520,7 @@
         "google_suggest:二阶:beginner"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim beginner seeds": {
@@ -3515,7 +3530,7 @@
         "google_suggest:二阶:beginner"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim beginner tips reddit": {
@@ -3525,7 +3540,7 @@
         "google_suggest:二阶:beginner"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim beginners guide": {
@@ -3535,7 +3550,7 @@
         "google_suggest:二阶:beginner"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim beginners guide 1.0": {
@@ -3545,7 +3560,7 @@
         "google_suggest:二阶:beginner"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim beginners guide 2026": {
@@ -3555,7 +3570,7 @@
         "google_suggest:二阶:beginner"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim best 1.0 seeds": {
@@ -3565,7 +3580,7 @@
         "google_suggest:二阶:best"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim best armor": {
@@ -3575,7 +3590,7 @@
         "google_suggest:二阶:best"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim best bow": {
@@ -3585,7 +3600,7 @@
         "google_suggest:二阶:best"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim best bronze weapon": {
@@ -3595,7 +3610,7 @@
         "google_suggest:二阶:best"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim best food": {
@@ -3605,7 +3620,7 @@
         "google_suggest:二阶:best"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim best indie game": {
@@ -3615,7 +3630,7 @@
         "google_suggest:二阶:best"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim best iron weapon": {
@@ -3625,7 +3640,7 @@
         "google_suggest:二阶:best"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim best mistlands weapon": {
@@ -3635,7 +3650,7 @@
         "google_suggest:二阶:best"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim best mods": {
@@ -3645,7 +3660,7 @@
         "google_suggest:二阶:best"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim best pickaxe": {
@@ -3655,7 +3670,7 @@
         "google_suggest:二阶:best"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim best seeds": {
@@ -3665,7 +3680,7 @@
         "google_suggest:二阶:best"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim best trinkets": {
@@ -3675,7 +3690,7 @@
         "google_suggest:二阶:best"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim best weapon type": {
@@ -3685,7 +3700,7 @@
         "google_suggest:二阶:best"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim best weapons": {
@@ -3695,7 +3710,7 @@
         "google_suggest:二阶:best"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim best weapons 1.0": {
@@ -3705,7 +3720,7 @@
         "google_suggest:后缀:best weapons"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim best weapons and armor for each biome": {
@@ -3715,7 +3730,7 @@
         "google_suggest:后缀:best weapons"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim best weapons by biome": {
@@ -3725,7 +3740,7 @@
         "google_suggest:后缀:best weapons"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim best weapons early game": {
@@ -3735,7 +3750,7 @@
         "google_suggest:后缀:best weapons"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim best weapons for ashlands": {
@@ -3745,7 +3760,7 @@
         "google_suggest:后缀:best weapons"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim best weapons for deep north": {
@@ -3755,7 +3770,7 @@
         "google_suggest:后缀:best weapons"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim best weapons for each biome": {
@@ -3766,7 +3781,7 @@
         "google_suggest:后缀:best weapons"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim best weapons for mistlands": {
@@ -3776,7 +3791,7 @@
         "google_suggest:后缀:best weapons"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim best weapons for moder": {
@@ -3786,7 +3801,7 @@
         "google_suggest:后缀:best weapons"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim best weapons for mountain": {
@@ -3796,7 +3811,7 @@
         "google_suggest:后缀:best weapons"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim best weapons for plains": {
@@ -3806,7 +3821,7 @@
         "google_suggest:后缀:best weapons"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim best weapons for swamp": {
@@ -3816,7 +3831,7 @@
         "google_suggest:后缀:best weapons"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim best weapons for the queen": {
@@ -3826,7 +3841,7 @@
         "google_suggest:后缀:best weapons"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim best weapons for yagluth": {
@@ -3836,7 +3851,7 @@
         "google_suggest:后缀:best weapons"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim best weapons tier list": {
@@ -3846,7 +3861,7 @@
         "google_suggest:后缀:best weapons"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim building base in ashlands": {
@@ -3856,7 +3871,7 @@
         "google_suggest:后缀:base building"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim building base in black forest": {
@@ -3866,7 +3881,7 @@
         "google_suggest:后缀:base building"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim building base in plains": {
@@ -3876,7 +3891,7 @@
         "google_suggest:后缀:base building"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim building base in swamp": {
@@ -3886,7 +3901,7 @@
         "google_suggest:后缀:base building"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim building blueprints": {
@@ -3896,7 +3911,7 @@
         "google_suggest:二阶:building"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim building decay": {
@@ -3906,7 +3921,7 @@
         "google_suggest:二阶:building"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim building guide": {
@@ -3916,7 +3931,7 @@
         "google_suggest:二阶:building"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim building ideas": {
@@ -3926,7 +3941,7 @@
         "google_suggest:二阶:building"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim building materials": {
@@ -3936,7 +3951,7 @@
         "google_suggest:二阶:building"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim building materials list": {
@@ -3946,7 +3961,7 @@
         "google_suggest:二阶:building"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim building materials strength": {
@@ -3956,7 +3971,7 @@
         "google_suggest:二阶:building"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim building mods": {
@@ -3966,7 +3981,7 @@
         "google_suggest:二阶:building"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim building pieces": {
@@ -3976,7 +3991,7 @@
         "google_suggest:二阶:building"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim building planner": {
@@ -3986,7 +4001,7 @@
         "google_suggest:二阶:building"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim building stability": {
@@ -3996,7 +4011,7 @@
         "google_suggest:二阶:building"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim building support": {
@@ -4006,7 +4021,7 @@
         "google_suggest:二阶:building"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim building support guide": {
@@ -4016,7 +4031,7 @@
         "google_suggest:二阶:building"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim building tips": {
@@ -4026,7 +4041,7 @@
         "google_suggest:二阶:building"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim building with stone": {
@@ -4036,7 +4051,7 @@
         "google_suggest:二阶:building"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim date 1.0": {
@@ -4046,7 +4061,7 @@
         "google_suggest:二阶:date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim date de sortie": {
@@ -4056,7 +4071,7 @@
         "google_suggest:二阶:date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim date ps5": {
@@ -4066,7 +4081,7 @@
         "google_suggest:二阶:date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim date release": {
@@ -4076,7 +4091,7 @@
         "google_suggest:二阶:date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim demolisher any good": {
@@ -4086,7 +4101,7 @@
         "google_suggest:二阶:demolisher"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim demolisher build": {
@@ -4096,7 +4111,7 @@
         "google_suggest:二阶:demolisher"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim demolisher or himminafl": {
@@ -4106,7 +4121,7 @@
         "google_suggest:二阶:demolisher"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim demolisher upgrade": {
@@ -4116,7 +4131,7 @@
         "google_suggest:二阶:demolisher"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim gameplay 1.0": {
@@ -4126,7 +4141,7 @@
         "google_suggest:二阶:gameplay"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim gameplay hours": {
@@ -4136,7 +4151,7 @@
         "google_suggest:二阶:gameplay"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim gameplay loop": {
@@ -4146,7 +4161,7 @@
         "google_suggest:二阶:gameplay"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim gameplay multiplayer": {
@@ -4156,7 +4171,7 @@
         "google_suggest:二阶:gameplay"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim gameplay no commentary": {
@@ -4166,7 +4181,7 @@
         "google_suggest:二阶:gameplay"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim gameplay overview": {
@@ -4176,7 +4191,7 @@
         "google_suggest:二阶:gameplay"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim gameplay pc": {
@@ -4186,7 +4201,7 @@
         "google_suggest:二阶:gameplay"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim gameplay ps5": {
@@ -4196,7 +4211,7 @@
         "google_suggest:二阶:gameplay"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim gameplay review": {
@@ -4206,7 +4221,7 @@
         "google_suggest:二阶:gameplay"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim gameplay settings": {
@@ -4216,7 +4231,7 @@
         "google_suggest:二阶:gameplay"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim gameplay video": {
@@ -4226,7 +4241,7 @@
         "google_suggest:二阶:gameplay"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim gameplay xbox": {
@@ -4236,7 +4251,7 @@
         "google_suggest:二阶:gameplay"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim gameplay youtube": {
@@ -4246,7 +4261,7 @@
         "google_suggest:二阶:gameplay"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim map 1.0": {
@@ -4256,7 +4271,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim map gen": {
@@ -4266,7 +4281,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim map generator": {
@@ -4276,7 +4291,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim map generator from seed": {
@@ -4286,7 +4301,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim map icons": {
@@ -4296,7 +4311,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim map markers": {
@@ -4306,7 +4321,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim map revealer": {
@@ -4316,7 +4331,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim map seed": {
@@ -4326,7 +4341,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim map seed viewer": {
@@ -4336,7 +4351,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim map size": {
@@ -4346,7 +4361,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim map symbols": {
@@ -4356,7 +4371,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim map symbols meaning": {
@@ -4366,7 +4381,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim map table": {
@@ -4376,7 +4391,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim map world": {
@@ -4386,7 +4401,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim mods 1.0": {
@@ -4396,7 +4411,7 @@
         "google_suggest:二阶:mods"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim mods 2026": {
@@ -4406,7 +4421,7 @@
         "google_suggest:二阶:mods"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim mods achievements": {
@@ -4416,7 +4431,7 @@
         "google_suggest:二阶:mods"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim mods disable achievements": {
@@ -4426,7 +4441,7 @@
         "google_suggest:二阶:mods"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim mods multiplayer": {
@@ -4436,7 +4451,7 @@
         "google_suggest:二阶:mods"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim mods nexus": {
@@ -4446,7 +4461,7 @@
         "google_suggest:二阶:mods"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim mods not working": {
@@ -4456,7 +4471,7 @@
         "google_suggest:二阶:mods"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim mods on dedicated server": {
@@ -4466,7 +4481,7 @@
         "google_suggest:二阶:mods"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim mods ps5": {
@@ -4476,7 +4491,7 @@
         "google_suggest:二阶:mods"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim mods reddit": {
@@ -4486,7 +4501,7 @@
         "google_suggest:二阶:mods"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim mods steam": {
@@ -4496,7 +4511,7 @@
         "google_suggest:二阶:mods"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim mods steam deck": {
@@ -4506,7 +4521,7 @@
         "google_suggest:二阶:mods"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim mods that work with 1.0": {
@@ -4516,7 +4531,7 @@
         "google_suggest:二阶:mods"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim mods thunderstore": {
@@ -4526,7 +4541,7 @@
         "google_suggest:二阶:mods"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim mods xbox": {
@@ -4536,7 +4551,7 @@
         "google_suggest:二阶:mods"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim release 1.0": {
@@ -4546,7 +4561,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim release date": {
@@ -4556,7 +4571,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": "valheim date release"
     },
     "valheim release date deep north": {
@@ -4566,7 +4581,7 @@
         "google_suggest:二阶:date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim release date time": {
@@ -4576,7 +4591,7 @@
         "google_suggest:二阶:date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim release early access": {
@@ -4586,7 +4601,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim release notes": {
@@ -4596,7 +4611,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim release price": {
@@ -4606,7 +4621,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim release ps5": {
@@ -4616,7 +4631,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": "valheim ps5 release"
     },
     "valheim release time": {
@@ -4626,7 +4641,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim release trailer": {
@@ -4636,7 +4651,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim resource rate": {
@@ -4646,7 +4661,7 @@
         "google_suggest:后缀:resources"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim resources by biome": {
@@ -4656,7 +4671,7 @@
         "google_suggest:后缀:resources"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim resources cheat": {
@@ -4666,7 +4681,7 @@
         "google_suggest:后缀:resources"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim resources command": {
@@ -4676,7 +4691,7 @@
         "google_suggest:后缀:resources"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim resources in swamp": {
@@ -4686,7 +4701,7 @@
         "google_suggest:后缀:resources"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim resources list": {
@@ -4696,7 +4711,7 @@
         "google_suggest:后缀:resources"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim resources map": {
@@ -4706,7 +4721,7 @@
         "google_suggest:后缀:resources"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim resources mod": {
@@ -4716,7 +4731,7 @@
         "google_suggest:后缀:resources"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim resources modifier": {
@@ -4726,7 +4741,7 @@
         "google_suggest:后缀:resources"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim resources more": {
@@ -4736,7 +4751,7 @@
         "google_suggest:后缀:resources"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim resources most": {
@@ -4746,7 +4761,7 @@
         "google_suggest:后缀:resources"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim resources muchmore": {
@@ -4756,7 +4771,7 @@
         "google_suggest:后缀:resources"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim resources per biome": {
@@ -4766,7 +4781,7 @@
         "google_suggest:后缀:resources"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim resources respawn": {
@@ -4776,7 +4791,7 @@
         "google_suggest:后缀:resources"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim resources server": {
@@ -4786,7 +4801,7 @@
         "google_suggest:后缀:resources"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim seeds": {
@@ -4796,7 +4811,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim server commands": {
@@ -4806,7 +4821,7 @@
         "google_suggest:二阶:server"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim server cost": {
@@ -4816,7 +4831,7 @@
         "google_suggest:二阶:server"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim server docker": {
@@ -4826,7 +4841,7 @@
         "google_suggest:二阶:server"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim server hosting": {
@@ -4836,7 +4851,7 @@
         "google_suggest:二阶:server"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim server hosting reddit": {
@@ -4846,7 +4861,7 @@
         "google_suggest:二阶:server"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim server lagging": {
@@ -4856,7 +4871,7 @@
         "google_suggest:二阶:server"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim server modifiers": {
@@ -4866,7 +4881,7 @@
         "google_suggest:二阶:server"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim server mods": {
@@ -4876,7 +4891,7 @@
         "google_suggest:二阶:server"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim server rental": {
@@ -4886,7 +4901,7 @@
         "google_suggest:二阶:server"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim server requirements": {
@@ -4896,7 +4911,7 @@
         "google_suggest:二阶:server"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim server settings": {
@@ -4906,7 +4921,7 @@
         "google_suggest:二阶:server"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim server setup": {
@@ -4916,7 +4931,7 @@
         "google_suggest:二阶:server"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim server side mods": {
@@ -4926,7 +4941,7 @@
         "google_suggest:二阶:server"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim server status": {
@@ -4936,7 +4951,7 @@
         "google_suggest:二阶:server"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim servers down": {
@@ -4946,7 +4961,7 @@
         "google_suggest:二阶:server"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim weapons 1.0": {
@@ -4956,7 +4971,7 @@
         "google_suggest:二阶:weapons"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim weapons by biome": {
@@ -4966,7 +4981,7 @@
         "google_suggest:二阶:weapons"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim weapons by biome list": {
@@ -4976,7 +4991,7 @@
         "google_suggest:二阶:weapons"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim weapons deep north": {
@@ -4986,7 +5001,7 @@
         "google_suggest:二阶:weapons"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim weapons guide": {
@@ -4996,7 +5011,7 @@
         "google_suggest:二阶:weapons"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim weapons list": {
@@ -5006,7 +5021,7 @@
         "google_suggest:二阶:weapons"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim weapons mistlands": {
@@ -5016,7 +5031,7 @@
         "google_suggest:二阶:weapons"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim weapons mod": {
@@ -5026,7 +5041,7 @@
         "google_suggest:二阶:weapons"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim weapons per biome": {
@@ -5036,7 +5051,7 @@
         "google_suggest:二阶:weapons"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim weapons progression": {
@@ -5046,7 +5061,7 @@
         "google_suggest:二阶:weapons"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim weapons ranked": {
@@ -5056,7 +5071,7 @@
         "google_suggest:二阶:weapons"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim weapons tier list": {
@@ -5066,7 +5081,7 @@
         "google_suggest:二阶:weapons"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim weapons tier list 1.0": {
@@ -5076,7 +5091,7 @@
         "google_suggest:二阶:weapons"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim weapons tier list 2026": {
@@ -5086,7 +5101,7 @@
         "google_suggest:二阶:weapons"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim weapons wiki": {
@@ -5096,7 +5111,7 @@
         "google_suggest:二阶:weapons"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim wiki demolisher": {
@@ -5106,7 +5121,7 @@
         "google_suggest:二阶:demolisher"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim xbox achievements": {
@@ -5116,7 +5131,7 @@
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim xbox auto pickup": {
@@ -5126,7 +5141,7 @@
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim xbox code": {
@@ -5136,7 +5151,7 @@
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim xbox console commands": {
@@ -5146,7 +5161,7 @@
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim xbox console commands list": {
@@ -5156,7 +5171,7 @@
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim xbox crossplay": {
@@ -5166,7 +5181,7 @@
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim xbox game pass": {
@@ -5176,7 +5191,7 @@
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim xbox key": {
@@ -5186,7 +5201,7 @@
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim xbox mods": {
@@ -5196,7 +5211,7 @@
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": "valheim mods xbox"
     },
     "valheim xbox one": {
@@ -5206,7 +5221,7 @@
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim xbox price": {
@@ -5216,7 +5231,7 @@
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": "valheim price xbox"
     },
     "valheim xbox release date": {
@@ -5226,7 +5241,7 @@
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": "valheim release date xbox"
     },
     "valheim xbox series s": {
@@ -5236,7 +5251,7 @@
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim xbox series x": {
@@ -5246,7 +5261,7 @@
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "valheim xbox update": {
@@ -5256,11 +5271,11 @@
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": "valheim update xbox"
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-12T11:38:47.029Z"
+  "updatedAt": "2026-11-12T20:23:57.874Z"
 }

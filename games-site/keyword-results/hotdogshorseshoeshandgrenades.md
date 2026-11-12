@@ -1,8 +1,8 @@
 # Hot Dogs, Horseshoes & Hand Grenades — Google Suggest 关键词
 
-> 采集日期: 2026-11-12 | 原始建议: 228 | 去重: 118 | 有效词条数: 47 | 独立词数: 47（近重复变体 0） | 噪声率: 60.2% | 品牌锚定率: 39.8%
+> 采集日期: 2026-11-13 | 原始建议: 230 | 去重: 118 | 有效词条数: 47 | 独立词数: 47（近重复变体 0） | 噪声率: 60.2% | 品牌锚定率: 39.8%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `Hot Dogs, Horseshoes & Hand Grenades`，--resolve suggestqueries.google.com:443:74.125.200.139）
+> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `Hot Dogs, Horseshoes & Hand Grenades`，--resolve suggestqueries.google.com:443:74.125.200.138）
 > 别名: — | 品类: shooter
 
 ## 采集覆盖（证据链）
@@ -15,7 +15,7 @@
 | 后缀:mods | `Hot Dogs, Horseshoes & Hand Grenades mods` | 200 | 10 |
 | 后缀:weapons | `Hot Dogs, Horseshoes & Hand Grenades weapons` | 200 | 9 |
 | 后缀:maps | `Hot Dogs, Horseshoes & Hand Grenades maps` | 200 | 4 |
-| 后缀:game modes | `Hot Dogs, Horseshoes & Hand Grenades game modes` | 200 | 5 |
+| 后缀:game modes | `Hot Dogs, Horseshoes & Hand Grenades game modes` | 200 | 7 |
 | 后缀:settings | `Hot Dogs, Horseshoes & Hand Grenades settings` | 200 | 0 |
 | 后缀:controls | `Hot Dogs, Horseshoes & Hand Grenades controls` | 200 | 8 |
 | 后缀:multiplayer | `Hot Dogs, Horseshoes & Hand Grenades multiplayer` | 200 | 6 |

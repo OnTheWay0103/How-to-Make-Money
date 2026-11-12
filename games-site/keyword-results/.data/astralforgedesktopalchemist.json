@@ -1,0 +1,36 @@
+{
+  "slug": "astralforgedesktopalchemist",
+  "game": "Astral Forge: Desktop Alchemist",
+  "runs": [
+    {
+      "at": "2026-11-12T20:20:01.973Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 106,
+      "dedup": 49,
+      "valid": 1,
+      "independent": 1,
+      "variants": 0,
+      "noise": 48,
+      "noiseRate": 0.9796,
+      "anchorRate": 0.0204,
+      "newKeywords": 1
+    }
+  ],
+  "keywords": {
+    "astral forge desktop alchemist": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-13",
+      "lastSeen": "2026-11-13",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-11-12T20:20:01.973Z"
+}

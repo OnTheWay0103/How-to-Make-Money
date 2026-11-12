@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-13",
+  "rows": [
+    {
+      "site": "shiftatmidnightwiki",
+      "types": [
+        "扩充"
+      ],
+      "guides": [
+        "how-long-to-beat-guide"
+      ],
+      "qa": "PASS",
+      "url": "https://shiftatmidnightwiki.vercel.app/guides/how-long-to-beat-guide",
+      "verify": "200",
+      "commit": "122b464",
+      "words": 1341,
+      "notes": "反馈驱动扩充：Steam 讨论帖 How long to beat and is there replayability + 评价 ends at 13 days。13 夜=官方，约 3–4 小时=社区单评价并标注。SEO local+live exit0，广告位 PASS，QA quick PASS，线上 200 + sitemap 收录。"
+    }
+  ]
+}

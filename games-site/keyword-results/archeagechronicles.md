@@ -1,8 +1,8 @@
 # ArcheAge Chronicles — Google Suggest 关键词
 
-> 采集日期: 2026-11-12 | 原始建议: 144 | 去重: 121 | 有效词条数: 108 | 独立词数: 105（近重复变体 3） | 噪声率: 10.7% | 品牌锚定率: 89.3%
+> 采集日期: 2026-11-13 | 原始建议: 266 | 去重: 182 | 有效词条数: 164 | 独立词数: 160（近重复变体 4） | 噪声率: 9.9% | 品牌锚定率: 90.1%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（21 次请求，失败 0；locale=en，锚定词 `ArcheAge Chronicles`，--resolve suggestqueries.google.com:443:142.251.10.138）
+> 采集方式: script `scripts/harvest-keywords.mjs`（33 次请求，失败 0；locale=en，锚定词 `ArcheAge Chronicles`，--resolve suggestqueries.google.com:443:172.253.118.139）
 > 别名: — | 品类: default
 
 ## 采集覆盖（证据链）
@@ -30,8 +30,20 @@
 | 探针:steam | `ArcheAge Chronicles steam` | 200 | 13 |
 | 探针:ps5 | `ArcheAge Chronicles ps5` | 200 | 13 |
 | 探针:skills | `ArcheAge Chronicles skills` | 200 | 7 |
+| 二阶:release | `ArcheAge Chronicles release` | 200 | 15 |
+| 二阶:date | `ArcheAge Chronicles date` | 200 | 15 |
+| 二阶:gameplay | `ArcheAge Chronicles gameplay` | 200 | 13 |
+| 二阶:classes | `ArcheAge Chronicles classes` | 200 | 10 |
+| 二阶:console | `ArcheAge Chronicles console` | 200 | 7 |
+| 二阶:review | `ArcheAge Chronicles review` | 200 | 8 |
+| 二阶:2026 | `ArcheAge Chronicles 2026` | 200 | 12 |
+| 二阶:build | `ArcheAge Chronicles build` | 200 | 6 |
+| 二阶:gamescom | `ArcheAge Chronicles gamescom` | 200 | 6 |
+| 二阶:map | `ArcheAge Chronicles map` | 200 | 7 |
+| 二阶:player | `ArcheAge Chronicles player` | 200 | 8 |
+| 二阶:test | `ArcheAge Chronicles test` | 200 | 15 |
 
-## 有效关键词（108 条，其中近重复变体 3 条）
+## 有效关键词（164 条，其中近重复变体 4 条）
 
 > 「来源」= 这个词由哪一轮锚定采到；同一词可能来自多轮，全部列出。
 
@@ -39,26 +51,55 @@
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
-| archeage chronicles classes tier list | google_suggest:后缀:tier list | 3 Tier List |  |
+| archeage chronicles classes tier list | google_suggest:二阶:classes<br>google_suggest:后缀:tier list | 3 Tier List |  |
 
 ### Boss/Characters（2）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
-| archeage chronicles character creation | google_suggest:后缀:characters<br>google_suggest:探针:skills | 4 核心机制/Boss |  |
+| archeage chronicles character creation | google_suggest:二阶:build<br>google_suggest:后缀:characters<br>google_suggest:探针:skills | 4 核心机制/Boss |  |
 | archeage chronicles characters | google_suggest:后缀:wiki<br>google_suggest:探针:skills | 4 核心机制/Boss |  |
 
-### Build/Class（7）
+### Build/Class（16）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
-| archeage chronicles classes | google_suggest:后缀:characters<br>google_suggest:后缀:guide<br>google_suggest:后缀:tips<br>google_suggest:探针:skills<br>google_suggest:裸词 | 待定 |  |
-| archeage chronicles classes reddit | google_suggest:后缀:reddit | 待定 |  |
+| archeage chronicles all classes | google_suggest:二阶:classes | 待定 |  |
+| archeage chronicles berserker build | google_suggest:裸词 | 4 核心机制/Boss |  |
+| archeage chronicles builds | google_suggest:二阶:build | 4 核心机制/Boss |  |
+| archeage chronicles class system | google_suggest:二阶:classes | 待定 |  |
+| archeage chronicles classes | google_suggest:二阶:build<br>google_suggest:后缀:characters<br>google_suggest:后缀:guide<br>google_suggest:后缀:tips<br>google_suggest:探针:skills<br>google_suggest:裸词 | 待定 |  |
+| archeage chronicles classes and races | google_suggest:二阶:classes | 待定 |  |
+| archeage chronicles classes gender locked | google_suggest:二阶:classes | 待定 |  |
+| archeage chronicles classes guide | google_suggest:二阶:classes | 4 核心机制/Boss |  |
+| archeage chronicles classes reddit | google_suggest:二阶:classes<br>google_suggest:后缀:reddit | 待定 |  |
 | archeage chronicles demo classes | google_suggest:后缀:demo | 5 FAQ |  |
+| archeage chronicles how many classes | google_suggest:二阶:classes | 待定 |  |
 | archeage chronicles life skills | google_suggest:探针:skills | 待定 |  |
 | archeage chronicles mage build | google_suggest:裸词 | 4 核心机制/Boss |  |
 | archeage chronicles skill tree | google_suggest:探针:skills | 待定 |  |
 | archeage chronicles warrior build | google_suggest:裸词 | 4 核心机制/Boss |  |
+| will archeage chronicles have classes | google_suggest:二阶:classes | 待定 |  |
+
+### Maps（3）
+
+| 关键词 | 来源 | 页型 | 备注 |
+|---|---|---|---|
+| archeage chronicles interactive map | google_suggest:裸词 | 4 核心机制/Boss |  |
+| archeage chronicles map | google_suggest:裸词 | 4 核心机制/Boss |  |
+| archeage chronicles map size | google_suggest:二阶:map | 5 FAQ |  |
+
+### Modes/Missions（1）
+
+| 关键词 | 来源 | 页型 | 备注 |
+|---|---|---|---|
+| archeage chronicles pvp gameplay | google_suggest:二阶:gameplay | 待定 |  |
+
+### How-to（1）
+
+| 关键词 | 来源 | 页型 | 备注 |
+|---|---|---|---|
+| archeage chronicles how many players | google_suggest:二阶:player | 待定 |  |
 
 ### Guide/Beginner（1）
 
@@ -66,24 +107,29 @@
 |---|---|---|---|
 | archeage chronicles guide | google_suggest:后缀:tips | 4 核心机制/Boss |  |
 
-### Co-op/Multiplayer（3）
+### Co-op/Multiplayer（5）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
+| archeage chronicles co op | google_suggest:二阶:gamescom | 待定 |  |
 | archeage chronicles coop | google_suggest:后缀:multiplayer | 待定 |  |
 | archeage chronicles crossplay | google_suggest:后缀:co op<br>google_suggest:后缀:multiplayer | 5 FAQ |  |
+| archeage chronicles multiplayer | google_suggest:二阶:player | 5 FAQ |  |
 | will archeage chronicles be multiplayer | google_suggest:后缀:multiplayer | 5 FAQ |  |
 
-### Info/发售平台（65）
+### Info/发售平台（73）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
-| archeage chronicles 2 release date | google_suggest:后缀:release date | 5 FAQ |  |
-| archeage chronicles console release date | google_suggest:后缀:release date | 5 FAQ |  |
-| archeage chronicles cost | google_suggest:后缀:price | 待定 |  |
+| archeage chronicles 2 release date | google_suggest:二阶:release<br>google_suggest:后缀:release date | 5 FAQ |  |
+| archeage chronicles console demo | google_suggest:二阶:console | 5 FAQ |  |
+| archeage chronicles console release | google_suggest:二阶:console | 5 FAQ |  |
+| archeage chronicles console release date | google_suggest:二阶:console<br>google_suggest:二阶:release<br>google_suggest:后缀:release date | 5 FAQ |  |
+| archeage chronicles cost | google_suggest:二阶:console<br>google_suggest:后缀:price | 待定 |  |
 | archeage chronicles cross platform | google_suggest:后缀:multiplayer | 5 FAQ |  |
+| archeage chronicles date of release | google_suggest:二阶:date | 5 FAQ |  |
 | archeage chronicles demo content | google_suggest:后缀:demo | 5 FAQ |  |
-| archeage chronicles demo date | google_suggest:后缀:demo | 5 FAQ |  |
+| archeage chronicles demo date | google_suggest:二阶:date<br>google_suggest:后缀:demo | 5 FAQ |  |
 | archeage chronicles demo download | google_suggest:后缀:demo | 5 FAQ |  |
 | archeage chronicles demo max level | google_suggest:后缀:demo | 5 FAQ |  |
 | archeage chronicles demo not launching | google_suggest:后缀:demo | 5 FAQ |  |
@@ -98,19 +144,22 @@
 | archeage chronicles demo xbox | google_suggest:后缀:demo | 5 FAQ |  |
 | archeage chronicles expected release date | google_suggest:后缀:release date | 5 FAQ |  |
 | archeage chronicles game pass | google_suggest:品牌+game | 5 FAQ |  |
-| archeage chronicles game release date | google_suggest:后缀:update<br>google_suggest:品牌+game | 5 FAQ |  |
-| archeage chronicles gameplay release date | google_suggest:后缀:release date<br>google_suggest:品牌+game | 5 FAQ |  |
+| archeage chronicles game release date | google_suggest:二阶:gamescom<br>google_suggest:二阶:review<br>google_suggest:后缀:update<br>google_suggest:品牌+game | 5 FAQ |  |
+| archeage chronicles gameplay release date | google_suggest:二阶:gameplay<br>google_suggest:后缀:release date<br>google_suggest:品牌+game | 5 FAQ |  |
 | archeage chronicles global release date | google_suggest:后缀:release date | 5 FAQ |  |
 | archeage chronicles mmo reddit | google_suggest:后缀:reddit | 待定 |  |
 | archeage chronicles news reddit | google_suggest:后缀:reddit | 待定 |  |
 | archeage chronicles pc release date | google_suggest:后缀:price<br>google_suggest:探针:steam | 5 FAQ |  |
 | archeage chronicles pc requirements | google_suggest:探针:steam | 5 FAQ |  |
 | archeage chronicles pc steam | google_suggest:探针:steam | 5 FAQ |  |
+| archeage chronicles platforms | google_suggest:二阶:player | 5 FAQ |  |
 | archeage chronicles playtest reddit | google_suggest:后缀:reddit | 待定 |  |
+| archeage chronicles playtest review | google_suggest:二阶:review | 5 FAQ |  |
+| archeage chronicles ps4 | google_suggest:二阶:console | 待定 |  |
 | archeage chronicles ps5 beta | google_suggest:探针:ps5 | 5 FAQ |  |
 | archeage chronicles ps5 date de sortie | google_suggest:探针:ps5 | 5 FAQ |  |
 | archeage chronicles ps5 demo | google_suggest:探针:ps5 | 5 FAQ | 近重复于「archeage chronicles demo ps5」 |
-| archeage chronicles ps5 gameplay | google_suggest:品牌+game<br>google_suggest:探针:ps5 | 5 FAQ |  |
+| archeage chronicles ps5 gameplay | google_suggest:二阶:gameplay<br>google_suggest:品牌+game<br>google_suggest:探针:ps5 | 5 FAQ |  |
 | archeage chronicles ps5 lanzamiento | google_suggest:探针:ps5 | 5 FAQ |  |
 | archeage chronicles ps5 network test | google_suggest:探针:ps5 | 5 FAQ |  |
 | archeage chronicles ps5 price | google_suggest:后缀:price<br>google_suggest:探针:ps5 | 5 FAQ |  |
@@ -118,76 +167,115 @@
 | archeage chronicles ps5 release | google_suggest:探针:ps5 | 5 FAQ |  |
 | archeage chronicles ps5 release date | google_suggest:探针:ps5 | 5 FAQ |  |
 | archeage chronicles ps5 release date reddit | google_suggest:探针:ps5 | 5 FAQ |  |
-| archeage chronicles ps5 review | google_suggest:探针:ps5 | 5 FAQ |  |
+| archeage chronicles ps5 review | google_suggest:二阶:review<br>google_suggest:探针:ps5 | 5 FAQ |  |
 | archeage chronicles ps5 test | google_suggest:探针:ps5 | 5 FAQ |  |
-| archeage chronicles reddit | google_suggest:裸词 | 待定 |  |
-| archeage chronicles release | google_suggest:后缀:update | 5 FAQ |  |
-| archeage chronicles release date | google_suggest:后缀:price<br>google_suggest:后缀:reddit<br>google_suggest:后缀:update | 5 FAQ |  |
-| archeage chronicles release date 2026 | google_suggest:后缀:release date | 5 FAQ |  |
-| archeage chronicles release date beta | google_suggest:后缀:release date | 5 FAQ |  |
-| archeage chronicles release date europe | google_suggest:后缀:release date | 5 FAQ |  |
-| archeage chronicles release date pc | google_suggest:后缀:release date | 5 FAQ | 近重复于「archeage chronicles pc release date」 |
-| archeage chronicles release date ps5 | google_suggest:后缀:release date | 5 FAQ | 近重复于「archeage chronicles ps5 release date」 |
-| archeage chronicles release date reddit | google_suggest:后缀:reddit<br>google_suggest:后缀:release date | 5 FAQ |  |
-| archeage chronicles release date xbox | google_suggest:后缀:release date | 5 FAQ |  |
-| archeage chronicles release date xbox series x | google_suggest:后缀:release date | 5 FAQ |  |
+| archeage chronicles reddit | google_suggest:二阶:review | 待定 |  |
+| archeage chronicles release | google_suggest:二阶:2026<br>google_suggest:二阶:review<br>google_suggest:后缀:update | 5 FAQ |  |
+| archeage chronicles release date | google_suggest:二阶:2026<br>google_suggest:二阶:release<br>google_suggest:二阶:review<br>google_suggest:后缀:price<br>google_suggest:后缀:reddit<br>google_suggest:后缀:update<br>google_suggest:裸词 | 5 FAQ | 近重复于「archeage chronicles date of release」 |
+| archeage chronicles release date 2026 | google_suggest:二阶:2026<br>google_suggest:二阶:date<br>google_suggest:二阶:release<br>google_suggest:后缀:release date | 5 FAQ |  |
+| archeage chronicles release date beta | google_suggest:二阶:date<br>google_suggest:二阶:release<br>google_suggest:后缀:release date | 5 FAQ |  |
+| archeage chronicles release date europe | google_suggest:二阶:date<br>google_suggest:二阶:release<br>google_suggest:后缀:release date | 5 FAQ |  |
+| archeage chronicles release date pc | google_suggest:二阶:date<br>google_suggest:二阶:release<br>google_suggest:后缀:release date | 5 FAQ | 近重复于「archeage chronicles pc release date」 |
+| archeage chronicles release date ps5 | google_suggest:二阶:date<br>google_suggest:二阶:release<br>google_suggest:后缀:release date | 5 FAQ | 近重复于「archeage chronicles ps5 release date」 |
+| archeage chronicles release date reddit | google_suggest:二阶:date<br>google_suggest:二阶:release<br>google_suggest:后缀:reddit<br>google_suggest:后缀:release date | 5 FAQ |  |
+| archeage chronicles release date xbox | google_suggest:二阶:date<br>google_suggest:二阶:release<br>google_suggest:后缀:release date | 5 FAQ |  |
+| archeage chronicles release date xbox series x | google_suggest:二阶:date<br>google_suggest:二阶:release<br>google_suggest:后缀:release date | 5 FAQ |  |
+| archeage chronicles release window | google_suggest:二阶:release | 5 FAQ |  |
+| archeage chronicles release xbox | google_suggest:二阶:release | 5 FAQ |  |
 | archeage chronicles review | google_suggest:后缀:reddit<br>google_suggest:后缀:tips<br>google_suggest:裸词 | 5 FAQ |  |
-| archeage chronicles roadmap | google_suggest:裸词 | 4 核心机制/Boss |  |
+| archeage chronicles review reddit | google_suggest:二阶:review | 5 FAQ |  |
 | archeage chronicles steam charts | google_suggest:探针:steam<br>google_suggest:裸词 | 5 FAQ |  |
 | archeage chronicles steam deck | google_suggest:探针:steam | 5 FAQ |  |
 | archeage chronicles steam demo | google_suggest:探针:steam | 5 FAQ |  |
 | archeage chronicles steam demo dates | google_suggest:探针:steam | 5 FAQ |  |
 | archeage chronicles steam fest | google_suggest:探针:steam | 5 FAQ |  |
 | archeage chronicles steam next fest | google_suggest:探针:steam | 5 FAQ |  |
-| archeage chronicles steam test | google_suggest:探针:steam | 5 FAQ |  |
+| archeage chronicles steam test | google_suggest:二阶:test<br>google_suggest:探针:steam | 5 FAQ |  |
 | archeage chronicles steamdb | google_suggest:探针:steam | 5 FAQ |  |
 | archeage chronicles wiki | google_suggest:后缀:characters<br>google_suggest:裸词 | 待定 |  |
 | archeage chronicles wikipedia | google_suggest:后缀:wiki | 待定 |  |
 
-### Other（29）
+### Other（61）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
 | archeage chronicles | google_suggest:后缀:guide | 待定 |  |
-| archeage chronicles 2 | google_suggest:后缀:guide<br>google_suggest:探针:skills | 待定 |  |
-| archeage chronicles 2024 | google_suggest:后缀:update | 待定 |  |
-| archeage chronicles console | google_suggest:后缀:co op | 待定 |  |
-| archeage chronicles cosmetics | google_suggest:裸词 | 待定 |  |
-| archeage chronicles crimson rift | google_suggest:裸词 | 待定 |  |
+| archeage chronicles 2 | google_suggest:二阶:console<br>google_suggest:二阶:map<br>google_suggest:后缀:guide<br>google_suggest:探针:skills | 待定 |  |
+| archeage chronicles 2024 | google_suggest:二阶:2026<br>google_suggest:后缀:update | 待定 |  |
+| archeage chronicles 2025 | google_suggest:二阶:2026 | 待定 |  |
+| archeage chronicles alpha test | google_suggest:二阶:test | 待定 |  |
+| archeage chronicles beta | google_suggest:二阶:build | 待定 |  |
+| archeage chronicles beta 2026 | google_suggest:二阶:2026 | 待定 |  |
+| archeage chronicles beta gameplay | google_suggest:二阶:gameplay | 待定 |  |
+| archeage chronicles beta test | google_suggest:二阶:test | 待定 |  |
+| archeage chronicles beta test sign up | google_suggest:二阶:test | 待定 |  |
+| archeage chronicles console | google_suggest:二阶:gamescom<br>google_suggest:后缀:co op | 待定 |  |
+| archeage chronicles console beta | google_suggest:二阶:console | 待定 |  |
 | archeage chronicles crimson rift timer | google_suggest:裸词 | 待定 |  |
-| archeage chronicles game | google_suggest:后缀:guide | 待定 |  |
+| archeage chronicles date beta | google_suggest:二阶:date | 待定 |  |
+| archeage chronicles date de sortie | google_suggest:二阶:date | 待定 |  |
+| archeage chronicles game | google_suggest:二阶:gamescom<br>google_suggest:后缀:guide | 待定 |  |
 | archeage chronicles game engine | google_suggest:品牌+game | 待定 |  |
-| archeage chronicles gameplay | google_suggest:品牌+game | 待定 |  |
-| archeage chronicles gameplay 2026 | google_suggest:品牌+game | 待定 |  |
-| archeage chronicles gameplay deutsch | google_suggest:品牌+game | 待定 |  |
-| archeage chronicles gameplay leak | google_suggest:品牌+game | 待定 |  |
-| archeage chronicles gameplay pc | google_suggest:品牌+game | 待定 |  |
-| archeage chronicles gameplay trailer | google_suggest:品牌+game | 待定 |  |
+| archeage chronicles gameplay | google_suggest:二阶:gamescom<br>google_suggest:品牌+game | 待定 |  |
+| archeage chronicles gameplay 2026 | google_suggest:二阶:2026<br>google_suggest:二阶:gameplay<br>google_suggest:品牌+game | 待定 |  |
+| archeage chronicles gameplay deutsch | google_suggest:二阶:gameplay<br>google_suggest:品牌+game | 待定 |  |
+| archeage chronicles gameplay fr | google_suggest:二阶:gameplay | 待定 |  |
+| archeage chronicles gameplay leak | google_suggest:二阶:gameplay<br>google_suggest:品牌+game | 待定 |  |
+| archeage chronicles gameplay pc | google_suggest:二阶:gameplay<br>google_suggest:品牌+game | 待定 |  |
+| archeage chronicles gameplay trailer | google_suggest:二阶:gameplay<br>google_suggest:品牌+game | 待定 |  |
 | archeage chronicles gamescom | google_suggest:品牌+game | 待定 |  |
-| archeage chronicles illidas | google_suggest:裸词 | 待定 |  |
-| archeage chronicles interactive map | google_suggest:裸词 | 4 核心机制/Boss |  |
 | archeage chronicles is archeage 2 | google_suggest:后缀:reddit | 待定 |  |
-| archeage chronicles launch date | google_suggest:后缀:release date | 待定 |  |
-| archeage chronicles map | google_suggest:裸词 | 4 核心机制/Boss |  |
-| archeage chronicles new gameplay | google_suggest:品牌+game | 待定 |  |
+| archeage chronicles launch | google_suggest:二阶:release | 待定 |  |
+| archeage chronicles launch date | google_suggest:二阶:release<br>google_suggest:后缀:release date | 待定 |  |
+| archeage chronicles mage | google_suggest:二阶:map | 待定 |  |
+| archeage chronicles mage gameplay | google_suggest:二阶:gameplay | 待定 |  |
+| archeage chronicles maintenance | google_suggest:裸词 | 待定 |  |
+| archeage chronicles mmo | google_suggest:二阶:map | 待定 |  |
+| archeage chronicles mmorpg | google_suggest:二阶:map | 待定 |  |
+| archeage chronicles network test | google_suggest:二阶:test | 待定 |  |
+| archeage chronicles network test dates | google_suggest:二阶:date<br>google_suggest:二阶:test | 待定 |  |
+| archeage chronicles new gameplay | google_suggest:二阶:gameplay<br>google_suggest:品牌+game | 待定 |  |
+| archeage chronicles news 2026 | google_suggest:二阶:2026 | 待定 |  |
 | archeage chronicles open world | google_suggest:后缀:co op | 待定 |  |
-| archeage chronicles pc | google_suggest:后缀:price<br>google_suggest:探针:steam | 待定 |  |
+| archeage chronicles patch notes | google_suggest:裸词 | 待定 |  |
+| archeage chronicles pc | google_suggest:二阶:player<br>google_suggest:后缀:price<br>google_suggest:探针:steam | 待定 |  |
 | archeage chronicles pc specs | google_suggest:探针:steam | 待定 |  |
-| archeage chronicles player count | google_suggest:裸词 | 待定 |  |
+| archeage chronicles play test | google_suggest:二阶:test | 待定 |  |
+| archeage chronicles playable races | google_suggest:二阶:player | 待定 |  |
+| archeage chronicles player count | google_suggest:二阶:player<br>google_suggest:裸词 | 待定 |  |
+| archeage chronicles playstation | google_suggest:二阶:player | 待定 |  |
+| archeage chronicles playtest date | google_suggest:二阶:date | 待定 |  |
+| archeage chronicles public test | google_suggest:二阶:test | 待定 |  |
+| archeage chronicles q1 2 2026 | google_suggest:二阶:2026 | 待定 |  |
+| archeage chronicles q4 2026 | google_suggest:二阶:2026 | 待定 |  |
+| archeage chronicles single player | google_suggest:二阶:player | 待定 |  |
 | archeage chronicles story | google_suggest:后缀:wiki | 待定 |  |
-| gamescom 2026 archeage chronicles | google_suggest:品牌+game | 待定 |  |
+| archeage chronicles stress test | google_suggest:二阶:test | 待定 |  |
+| archeage chronicles test dates | google_suggest:二阶:date<br>google_suggest:二阶:test | 待定 |  |
+| archeage chronicles test october | google_suggest:二阶:test | 待定 |  |
+| archeage chronicles test server | google_suggest:二阶:test | 待定 |  |
+| archeage chronicles test sign up | google_suggest:二阶:test | 待定 |  |
+| archeage chronicles test time | google_suggest:二阶:test | 待定 |  |
+| archeage chronicles testy | google_suggest:二阶:test | 待定 |  |
+| archeage chronicles writings on black iron | google_suggest:裸词 | 待定 |  |
+| gamescom 2026 archeage chronicles | google_suggest:二阶:2026<br>google_suggest:二阶:gamescom<br>google_suggest:品牌+game | 待定 |  |
 | kakao games archeage chronicles | google_suggest:品牌+game | 待定 |  |
 
 ## 噪声词（已剔除）
 
 | 关键词 | 原因 |
 |---|---|
+| archeage 2 2026 | 同名/系列混淆 |
+| archeage 2 chronicles classes | 同名/系列混淆 |
+| archeage 2 chronicles gameplay | 同名/系列混淆 |
+| archeage builds 2023 | 同名/系列混淆 |
 | archeage characters | 同名/系列混淆 |
 | archeage chronicle | 同名/系列混淆 |
 | archeage class tier list | 同名/系列混淆 |
 | archeage class tier list 2023 | 同名/系列混淆 |
 | archeage class tier list 2024 | 同名/系列混淆 |
 | archeage price | 同名/系列混淆 |
+| archeage review | 同名/系列混淆 |
 | archeage skill combos | 同名/系列混淆 |
 | archeage tier list | 同名/系列混淆 |
 | archeage tier list 2023 | 同名/系列混淆 |

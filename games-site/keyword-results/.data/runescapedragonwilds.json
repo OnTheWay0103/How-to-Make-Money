@@ -31,6 +31,21 @@
       "noiseRate": 0.0515,
       "anchorRate": 0.9485,
       "newKeywords": 163
+    },
+    {
+      "at": "2026-11-12T20:26:27.940Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 497,
+      "dedup": 429,
+      "valid": 405,
+      "independent": 388,
+      "variants": 17,
+      "noise": 24,
+      "noiseRate": 0.0559,
+      "anchorRate": 0.9441,
+      "newKeywords": 1
     }
   ],
   "keywords": {
@@ -41,7 +56,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds 1.0 reddit": {
@@ -51,7 +66,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds all bosses": {
@@ -61,7 +76,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds armor tier list": {
@@ -81,7 +96,7 @@
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds beginner guide": {
@@ -92,7 +107,7 @@
         "google_suggest:后缀:beginner guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds beginner guide 2026": {
@@ -103,7 +118,7 @@
         "google_suggest:后缀:beginner guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds beginner tips": {
@@ -114,7 +129,7 @@
         "google_suggest:后缀:beginner guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds beginner tips and tricks": {
@@ -125,7 +140,7 @@
         "google_suggest:后缀:beginner guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds beginner tips reddit": {
@@ -135,7 +150,7 @@
         "google_suggest:后缀:beginner guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds best archer build": {
@@ -155,7 +170,7 @@
         "google_suggest:后缀:base building"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds best build": {
@@ -165,7 +180,7 @@
         "google_suggest:二阶:best"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds best build 2026": {
@@ -295,7 +310,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds boss drops": {
@@ -305,7 +320,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds boss fight": {
@@ -315,7 +330,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds boss guide": {
@@ -325,7 +340,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds boss list": {
@@ -335,7 +350,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds boss locations": {
@@ -345,7 +360,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds boss loot": {
@@ -355,7 +370,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds boss map": {
@@ -365,7 +380,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds boss respawn": {
@@ -375,7 +390,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds boss respawn time": {
@@ -385,7 +400,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds bosses": {
@@ -395,7 +410,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds bosses in order": {
@@ -405,7 +420,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds build.tier list": {
@@ -425,7 +440,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds character builds": {
@@ -436,7 +451,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds character classes": {
@@ -447,7 +462,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds character creation": {
@@ -458,7 +473,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds character creator": {
@@ -469,7 +484,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds character customization": {
@@ -480,7 +495,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds character deleted": {
@@ -490,7 +505,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds character editor": {
@@ -501,7 +516,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds character gone": {
@@ -512,7 +527,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds character progression": {
@@ -523,7 +538,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds character save": {
@@ -533,7 +548,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds character save file": {
@@ -544,7 +559,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds character stuck": {
@@ -554,7 +569,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds character transfer": {
@@ -565,7 +580,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds characters": {
@@ -576,7 +591,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds co op": {
@@ -586,7 +601,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds co op crossplay": {
@@ -596,7 +611,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds co op explained": {
@@ -606,7 +621,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds co op gameplay": {
@@ -616,7 +631,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds co op how many players": {
@@ -626,7 +641,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds co op limit": {
@@ -636,7 +651,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds co op local": {
@@ -646,7 +661,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds co op max players": {
@@ -656,7 +671,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds co op progression": {
@@ -666,7 +681,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds co op ps5": {
@@ -676,7 +691,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds co op reddit": {
@@ -686,7 +701,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds co op review": {
@@ -696,7 +711,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds co op split screen": {
@@ -706,7 +721,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds co optimus": {
@@ -716,7 +731,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds code steam": {
@@ -726,7 +741,7 @@
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds codes": {
@@ -736,7 +751,7 @@
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds combat tier list": {
@@ -756,7 +771,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds demo": {
@@ -766,7 +781,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds demolish": {
@@ -776,7 +791,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds demon gate": {
@@ -787,7 +802,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds demon gate location": {
@@ -798,7 +813,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds demon gate shard": {
@@ -809,7 +824,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds demon in swamp": {
@@ -820,7 +835,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds demon leather": {
@@ -831,7 +846,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds demon location": {
@@ -842,7 +857,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds demon spine": {
@@ -853,7 +868,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds demon weakness": {
@@ -864,7 +879,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds demonic essence": {
@@ -875,7 +890,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds demonic hide": {
@@ -886,7 +901,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds demonic metal rod": {
@@ -897,7 +912,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds demonic oil": {
@@ -908,7 +923,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds demons": {
@@ -919,7 +934,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds fellhollow reddit": {
@@ -929,7 +944,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds final boss": {
@@ -939,7 +954,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds first boss": {
@@ -949,7 +964,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds game": {
@@ -959,7 +974,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds game engine": {
@@ -969,7 +984,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds game key": {
@@ -979,7 +994,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds game length": {
@@ -989,7 +1004,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds game meat": {
@@ -999,7 +1014,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds game modes": {
@@ -1009,7 +1024,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds game pass release": {
@@ -1019,7 +1034,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds game review": {
@@ -1029,7 +1044,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds game size": {
@@ -1039,7 +1054,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds gamepass": {
@@ -1049,7 +1064,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds gameplay": {
@@ -1060,7 +1075,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds gameplay 2026": {
@@ -1071,7 +1086,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds gameplay loop": {
@@ -1082,7 +1097,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds gameplay trailer": {
@@ -1093,7 +1108,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds gamestop": {
@@ -1103,7 +1118,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds gear tier list": {
@@ -1123,7 +1138,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds guide": {
@@ -1133,7 +1148,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds guide 1.0": {
@@ -1143,7 +1158,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds guide 2026": {
@@ -1153,7 +1168,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds guide book": {
@@ -1163,7 +1178,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds guide for beginners": {
@@ -1173,7 +1188,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds guide ps5": {
@@ -1183,7 +1198,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds guide reddit": {
@@ -1194,7 +1209,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds guide xbox": {
@@ -1204,7 +1219,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds hard leather": {
@@ -1214,7 +1229,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds invite codes": {
@@ -1224,7 +1239,7 @@
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds item codes": {
@@ -1234,7 +1249,7 @@
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds manual save": {
@@ -1244,7 +1259,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds map": {
@@ -1255,7 +1270,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds material tier list": {
@@ -1275,7 +1290,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds mounts": {
@@ -1285,7 +1300,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds multiplayer": {
@@ -1295,7 +1310,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds multiplayer bug": {
@@ -1305,7 +1320,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds multiplayer crossplay": {
@@ -1315,7 +1330,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds multiplayer down": {
@@ -1325,7 +1340,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds multiplayer issues": {
@@ -1335,7 +1350,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds multiplayer lag": {
@@ -1345,7 +1360,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds multiplayer limit": {
@@ -1355,7 +1370,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds multiplayer mod": {
@@ -1365,7 +1380,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds multiplayer not working": {
@@ -1375,7 +1390,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds multiplayer not working xbox": {
@@ -1385,7 +1400,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds multiplayer progression": {
@@ -1395,7 +1410,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds multiplayer reddit": {
@@ -1405,7 +1420,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds multiplayer review": {
@@ -1415,7 +1430,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds multiplayer scaling": {
@@ -1425,7 +1440,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds multiplayer server": {
@@ -1435,7 +1450,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds ore tier list": {
@@ -1465,7 +1480,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds price": {
@@ -1476,7 +1491,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds price cad": {
@@ -1486,7 +1501,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds price canada": {
@@ -1496,7 +1511,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds price console": {
@@ -1506,7 +1521,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds price history": {
@@ -1516,7 +1531,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds price history steam": {
@@ -1526,7 +1541,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds price increase": {
@@ -1536,7 +1551,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds price on release": {
@@ -1546,7 +1561,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds price pc": {
@@ -1556,7 +1571,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds price playstation": {
@@ -1566,7 +1581,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds price ps5": {
@@ -1576,7 +1591,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds price steam": {
@@ -1586,7 +1601,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds price switch": {
@@ -1596,7 +1611,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds price switch 2": {
@@ -1606,7 +1621,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds price xbox": {
@@ -1616,7 +1631,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds progression guide": {
@@ -1626,7 +1641,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds ps5": {
@@ -1637,7 +1652,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds ps5 beginner guide": {
@@ -1647,7 +1662,7 @@
         "google_suggest:后缀:beginner guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds ps5 beginner tips": {
@@ -1657,7 +1672,7 @@
         "google_suggest:后缀:beginner guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds ps5 crossplay": {
@@ -1667,7 +1682,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds ps5 deluxe edition": {
@@ -1677,7 +1692,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds ps5 gameplay": {
@@ -1687,7 +1702,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": "runescape dragonwilds gameplay ps5"
     },
     "runescape dragonwilds ps5 pc crossplay": {
@@ -1697,7 +1712,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds ps5 physical copy": {
@@ -1707,7 +1722,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds ps5 price": {
@@ -1717,7 +1732,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": "runescape dragonwilds price ps5"
     },
     "runescape dragonwilds ps5 reddit": {
@@ -1727,7 +1742,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds ps5 release date": {
@@ -1737,7 +1752,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds ps5 review": {
@@ -1747,7 +1762,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds ps5 server": {
@@ -1757,7 +1772,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds ps5 tips": {
@@ -1767,7 +1782,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds ps5 tips and tricks": {
@@ -1777,7 +1792,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds ps5 trophies": {
@@ -1787,7 +1802,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds ps5 update": {
@@ -1797,7 +1812,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds quest guide": {
@@ -1807,7 +1822,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds reddit": {
@@ -1817,7 +1832,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds reddit 2026": {
@@ -1827,7 +1842,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds reddit ps5": {
@@ -1837,7 +1852,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": "runescape dragonwilds ps5 reddit"
     },
     "runescape dragonwilds reddit review": {
@@ -1847,7 +1862,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds reddit solo": {
@@ -1857,7 +1872,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds reddit worth it": {
@@ -1867,7 +1882,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds release date": {
@@ -1879,7 +1894,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": "runescape dragonwilds date release"
     },
     "runescape dragonwilds release date 1.0": {
@@ -1891,7 +1906,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds release date console": {
@@ -1903,7 +1918,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds release date early access": {
@@ -1914,7 +1929,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds release date game pass": {
@@ -1924,7 +1939,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds release date pc": {
@@ -1936,7 +1951,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds release date price": {
@@ -1946,7 +1961,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds release date ps5": {
@@ -1958,7 +1973,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": "runescape dragonwilds ps5 release date"
     },
     "runescape dragonwilds release date reddit": {
@@ -1968,7 +1983,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds release date switch": {
@@ -1978,7 +1993,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds release date switch 2": {
@@ -1990,7 +2005,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds release date time xbox": {
@@ -2001,7 +2016,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds release date time zone": {
@@ -2011,7 +2026,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds release date xbox": {
@@ -2023,7 +2038,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds release date xbox series x": {
@@ -2034,7 +2049,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds review": {
@@ -2044,7 +2059,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds roadmap": {
@@ -2054,7 +2069,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds roadmap reddit": {
@@ -2064,7 +2079,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds skill cap": {
@@ -2074,7 +2089,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds skill capes": {
@@ -2084,7 +2099,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds skills": {
@@ -2094,7 +2109,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds skills 1.0": {
@@ -2104,7 +2119,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds skills 99": {
@@ -2114,7 +2129,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds skills amulet": {
@@ -2124,7 +2139,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds skills guide": {
@@ -2134,7 +2149,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds skills id": {
@@ -2144,7 +2159,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds skills leveling": {
@@ -2154,7 +2169,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds skills list": {
@@ -2164,7 +2179,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds skills necklace": {
@@ -2174,7 +2189,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds skills roadmap": {
@@ -2184,7 +2199,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds skills tier list": {
@@ -2194,7 +2209,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds skills tree": {
@@ -2204,7 +2219,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds spawn codes": {
@@ -2214,7 +2229,7 @@
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds staff tier list": {
@@ -2234,7 +2249,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds steam achievements": {
@@ -2244,7 +2259,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds steam charts": {
@@ -2254,7 +2269,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds steam code": {
@@ -2264,7 +2279,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": "runescape dragonwilds code steam"
     },
     "runescape dragonwilds steam cost": {
@@ -2274,7 +2289,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds steam deck": {
@@ -2284,7 +2299,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds steam deck performance": {
@@ -2294,7 +2309,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds steam deck settings": {
@@ -2304,7 +2319,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds steam dedicated server": {
@@ -2314,7 +2329,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds steam key": {
@@ -2324,7 +2339,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds steam machine": {
@@ -2334,7 +2349,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds steam player count": {
@@ -2344,7 +2359,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds steam price": {
@@ -2354,7 +2369,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": "runescape dragonwilds price steam"
     },
     "runescape dragonwilds steam price history": {
@@ -2364,7 +2379,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": "runescape dragonwilds price history steam"
     },
     "runescape dragonwilds steam reviews": {
@@ -2374,7 +2389,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds switch 2": {
@@ -2384,7 +2399,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds tier list": {
@@ -2574,7 +2589,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds update": {
@@ -2585,7 +2600,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds update log": {
@@ -2595,7 +2610,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds update notes": {
@@ -2605,7 +2620,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds update patch notes": {
@@ -2615,7 +2630,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds update ps5": {
@@ -2625,7 +2640,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": "runescape dragonwilds ps5 update"
     },
     "runescape dragonwilds update reddit": {
@@ -2645,7 +2660,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds update roadmap": {
@@ -2655,7 +2670,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds update schedule": {
@@ -2665,7 +2680,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds update september 18": {
@@ -2675,7 +2690,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds update september 29": {
@@ -2685,7 +2700,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds update switch 2": {
@@ -2695,18 +2710,17 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds update today": {
       "category": "Info/发售平台",
       "pageType": "待定",
       "sources": [
-        "google_suggest:后缀:update",
-        "google_suggest:裸词"
+        "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds update today xbox": {
@@ -2716,7 +2730,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds update xbox": {
@@ -2726,7 +2740,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds walkthrough": {
@@ -2736,7 +2750,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds walkthrough 2026": {
@@ -2746,7 +2760,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds weapon tier list 2026": {
@@ -2767,7 +2781,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds wiki app": {
@@ -2777,7 +2791,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds wiki armor": {
@@ -2787,7 +2801,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds wiki axe": {
@@ -2797,7 +2811,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds wiki food": {
@@ -2807,7 +2821,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds wiki guide": {
@@ -2817,7 +2831,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds wiki hard leather": {
@@ -2827,7 +2841,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds wiki map": {
@@ -2837,7 +2851,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds wiki mounts": {
@@ -2847,7 +2861,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds wiki quests": {
@@ -2857,7 +2871,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds wiki side quest": {
@@ -2867,7 +2881,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds wiki skills": {
@@ -2877,7 +2891,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds wiki tools": {
@@ -2887,7 +2901,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds wiki weapons": {
@@ -2897,7 +2911,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": "runescape dragonwilds weapons wiki"
     },
     "runescape dragonwilds wikipedia": {
@@ -2907,7 +2921,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds xbox": {
@@ -2918,7 +2932,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "does runescape dragonwilds have base building": {
@@ -2928,7 +2942,7 @@
         "google_suggest:后缀:base building"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds all resources": {
@@ -2938,7 +2952,7 @@
         "google_suggest:后缀:resources"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds base blueprint": {
@@ -2948,7 +2962,7 @@
         "google_suggest:二阶:base"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds base build ideas": {
@@ -2958,7 +2972,7 @@
         "google_suggest:二阶:base"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds base build tutorial": {
@@ -2968,7 +2982,7 @@
         "google_suggest:后缀:base building"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds base building": {
@@ -2978,7 +2992,7 @@
         "google_suggest:后缀:base building"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds base building guide": {
@@ -2989,7 +3003,7 @@
         "google_suggest:后缀:base building"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds base building ideas": {
@@ -2999,7 +3013,7 @@
         "google_suggest:后缀:base building"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds base building locations": {
@@ -3010,7 +3024,7 @@
         "google_suggest:后缀:base building"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds base building tips": {
@@ -3021,7 +3035,7 @@
         "google_suggest:后缀:base building"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds base builds": {
@@ -3031,7 +3045,7 @@
         "google_suggest:二阶:base"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds base defense": {
@@ -3041,7 +3055,7 @@
         "google_suggest:二阶:base"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds base design": {
@@ -3051,7 +3065,7 @@
         "google_suggest:二阶:base"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds base ideas": {
@@ -3061,7 +3075,7 @@
         "google_suggest:二阶:base"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds base layout": {
@@ -3071,7 +3085,7 @@
         "google_suggest:二阶:base"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds base locations": {
@@ -3081,7 +3095,7 @@
         "google_suggest:二阶:base"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds base locations 2026": {
@@ -3091,7 +3105,7 @@
         "google_suggest:二阶:base"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds base raids": {
@@ -3101,7 +3115,7 @@
         "google_suggest:二阶:base"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds base tutorial": {
@@ -3111,7 +3125,7 @@
         "google_suggest:二阶:base"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds bases": {
@@ -3121,7 +3135,7 @@
         "google_suggest:二阶:base"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds beginner": {
@@ -3131,7 +3145,7 @@
         "google_suggest:二阶:beginner"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds beginner armor": {
@@ -3141,7 +3155,7 @@
         "google_suggest:二阶:beginner"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds beginner base": {
@@ -3151,7 +3165,7 @@
         "google_suggest:二阶:beginner"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds beginner base location": {
@@ -3161,7 +3175,7 @@
         "google_suggest:二阶:beginner"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds beginner house": {
@@ -3171,7 +3185,7 @@
         "google_suggest:二阶:beginner"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds beginner quests": {
@@ -3181,7 +3195,7 @@
         "google_suggest:二阶:beginner"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds beginner secrets": {
@@ -3191,7 +3205,7 @@
         "google_suggest:二阶:beginner"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds beginner walkthrough": {
@@ -3201,7 +3215,7 @@
         "google_suggest:二阶:beginner"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds beginner weapons": {
@@ -3211,7 +3225,7 @@
         "google_suggest:二阶:beginner"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds best armor": {
@@ -3221,7 +3235,7 @@
         "google_suggest:二阶:best"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds best base location 2026": {
@@ -3231,7 +3245,7 @@
         "google_suggest:二阶:best"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds best base locations": {
@@ -3241,7 +3255,7 @@
         "google_suggest:二阶:best"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds best bow": {
@@ -3251,7 +3265,7 @@
         "google_suggest:二阶:best"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds best class": {
@@ -3261,7 +3275,7 @@
         "google_suggest:二阶:best"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds best combat style": {
@@ -3271,7 +3285,7 @@
         "google_suggest:二阶:best"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds best early game weapons": {
@@ -3281,7 +3295,7 @@
         "google_suggest:二阶:best"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds best food": {
@@ -3291,7 +3305,7 @@
         "google_suggest:二阶:best"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds best melee weapon": {
@@ -3301,7 +3315,7 @@
         "google_suggest:二阶:best"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds best place to build base": {
@@ -3311,7 +3325,7 @@
         "google_suggest:二阶:best"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds best staff": {
@@ -3321,7 +3335,7 @@
         "google_suggest:二阶:best"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds best weapon type": {
@@ -3331,7 +3345,7 @@
         "google_suggest:二阶:best"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds best weapons": {
@@ -3342,7 +3356,7 @@
         "google_suggest:后缀:best weapons"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds best weapons 1.0": {
@@ -3352,7 +3366,7 @@
         "google_suggest:后缀:best weapons"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds best weapons 2026": {
@@ -3363,7 +3377,7 @@
         "google_suggest:后缀:best weapons"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds best weapons 2026 tier list": {
@@ -3373,7 +3387,7 @@
         "google_suggest:后缀:best weapons"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds best weapons and armor": {
@@ -3383,7 +3397,7 @@
         "google_suggest:后缀:best weapons"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds best weapons by level": {
@@ -3393,7 +3407,7 @@
         "google_suggest:后缀:best weapons"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds best weapons early": {
@@ -3403,7 +3417,7 @@
         "google_suggest:后缀:best weapons"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds best weapons early game": {
@@ -3413,7 +3427,7 @@
         "google_suggest:后缀:best weapons"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": "runescape dragonwilds best early game weapons"
     },
     "runescape dragonwilds best weapons for each level": {
@@ -3423,7 +3437,7 @@
         "google_suggest:后缀:best weapons"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds best weapons mid game": {
@@ -3433,7 +3447,7 @@
         "google_suggest:后缀:best weapons"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds best weapons tier list": {
@@ -3443,7 +3457,7 @@
         "google_suggest:后缀:best weapons"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds best weapons to ascend": {
@@ -3453,7 +3467,7 @@
         "google_suggest:后缀:best weapons"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds best weapons to upgrade": {
@@ -3463,7 +3477,7 @@
         "google_suggest:后缀:best weapons"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds building": {
@@ -3473,7 +3487,7 @@
         "google_suggest:二阶:building"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds building a house": {
@@ -3483,7 +3497,7 @@
         "google_suggest:二阶:building"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds building a round base": {
@@ -3493,7 +3507,7 @@
         "google_suggest:后缀:base building"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds building blocked": {
@@ -3503,7 +3517,7 @@
         "google_suggest:二阶:building"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds building blueprints": {
@@ -3513,7 +3527,7 @@
         "google_suggest:二阶:building"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds building guide": {
@@ -3523,7 +3537,7 @@
         "google_suggest:二阶:building"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds building height limit": {
@@ -3533,7 +3547,7 @@
         "google_suggest:二阶:building"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds building ideas": {
@@ -3543,7 +3557,7 @@
         "google_suggest:二阶:building"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds building limits": {
@@ -3553,7 +3567,7 @@
         "google_suggest:二阶:building"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds building materials": {
@@ -3563,7 +3577,7 @@
         "google_suggest:二阶:building"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds building roof": {
@@ -3573,7 +3587,7 @@
         "google_suggest:二阶:building"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds building stability": {
@@ -3583,7 +3597,7 @@
         "google_suggest:二阶:building"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds building tiers": {
@@ -3593,7 +3607,7 @@
         "google_suggest:二阶:building"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds building tips": {
@@ -3603,7 +3617,7 @@
         "google_suggest:二阶:building"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds building types": {
@@ -3613,7 +3627,7 @@
         "google_suggest:二阶:building"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds building xp": {
@@ -3623,7 +3637,7 @@
         "google_suggest:二阶:building"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds character names": {
@@ -3633,7 +3647,7 @@
         "google_suggest:二阶:character"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds character not showing up": {
@@ -3643,7 +3657,7 @@
         "google_suggest:二阶:character"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds character reset": {
@@ -3653,7 +3667,7 @@
         "google_suggest:二阶:character"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds character types": {
@@ -3663,7 +3677,7 @@
         "google_suggest:二阶:character"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds date": {
@@ -3673,7 +3687,7 @@
         "google_suggest:二阶:date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds date de sortie": {
@@ -3683,7 +3697,7 @@
         "google_suggest:二阶:date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds date release": {
@@ -3693,7 +3707,7 @@
         "google_suggest:二阶:date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds demonic oil farm": {
@@ -3703,7 +3717,7 @@
         "google_suggest:二阶:demon"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds do resources respawn": {
@@ -3713,7 +3727,7 @@
         "google_suggest:后缀:resources"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds fellhollow resources": {
@@ -3723,7 +3737,7 @@
         "google_suggest:后缀:resources"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds gameplay 1.0": {
@@ -3733,7 +3747,7 @@
         "google_suggest:二阶:gameplay"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds gameplay combat": {
@@ -3743,7 +3757,7 @@
         "google_suggest:二阶:gameplay"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds gameplay hours": {
@@ -3753,7 +3767,7 @@
         "google_suggest:二阶:gameplay"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds gameplay multiplayer": {
@@ -3763,7 +3777,7 @@
         "google_suggest:二阶:gameplay"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds gameplay no commentary": {
@@ -3773,7 +3787,7 @@
         "google_suggest:二阶:gameplay"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds gameplay pc": {
@@ -3783,7 +3797,7 @@
         "google_suggest:二阶:gameplay"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds gameplay ps5": {
@@ -3793,7 +3807,7 @@
         "google_suggest:二阶:gameplay"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds gameplay review": {
@@ -3803,7 +3817,7 @@
         "google_suggest:二阶:gameplay"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds gameplay time": {
@@ -3813,7 +3827,7 @@
         "google_suggest:二阶:gameplay"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds gameplay video": {
@@ -3823,7 +3837,7 @@
         "google_suggest:二阶:gameplay"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds gameplay xbox": {
@@ -3833,7 +3847,7 @@
         "google_suggest:二阶:gameplay"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds have base building": {
@@ -3843,7 +3857,7 @@
         "google_suggest:后缀:base building"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds interactive map": {
@@ -3853,7 +3867,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds launch date": {
@@ -3863,7 +3877,7 @@
         "google_suggest:二阶:date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds map 1.0": {
@@ -3873,7 +3887,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds map 2026": {
@@ -3883,7 +3897,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds map areas": {
@@ -3893,7 +3907,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds map full": {
@@ -3903,7 +3917,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds map genie": {
@@ -3913,7 +3927,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds map icons": {
@@ -3923,7 +3937,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds map interactive": {
@@ -3933,7 +3947,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": "runescape dragonwilds interactive map"
     },
     "runescape dragonwilds map legend": {
@@ -3943,7 +3957,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds map locations": {
@@ -3953,7 +3967,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds map names": {
@@ -3963,7 +3977,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds map regions": {
@@ -3973,7 +3987,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds map size": {
@@ -3983,7 +3997,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds maple tree locations": {
@@ -3993,7 +4007,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds mapping the sands 1": {
@@ -4003,7 +4017,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds release": {
@@ -4013,7 +4027,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds release date time": {
@@ -4023,7 +4037,7 @@
         "google_suggest:二阶:date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds release map": {
@@ -4033,7 +4047,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds release price": {
@@ -4043,7 +4057,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds release schedule": {
@@ -4053,7 +4067,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds release time est": {
@@ -4063,7 +4077,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds release trailer": {
@@ -4073,7 +4087,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds release xbox": {
@@ -4083,7 +4097,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds resource guide": {
@@ -4094,7 +4108,7 @@
         "google_suggest:后缀:resources"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds resource list": {
@@ -4104,7 +4118,7 @@
         "google_suggest:二阶:resource"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds resource locations": {
@@ -4115,7 +4129,7 @@
         "google_suggest:后缀:resources"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds resource map": {
@@ -4125,7 +4139,7 @@
         "google_suggest:二阶:resource"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds resource multiplier": {
@@ -4136,7 +4150,7 @@
         "google_suggest:后缀:resources"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds resource respawn": {
@@ -4146,7 +4160,7 @@
         "google_suggest:二阶:resource"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds resource respawn time": {
@@ -4157,7 +4171,7 @@
         "google_suggest:后缀:resources"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds resource server": {
@@ -4168,7 +4182,7 @@
         "google_suggest:后缀:resources"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds resource server reddit": {
@@ -4178,7 +4192,7 @@
         "google_suggest:二阶:resource"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds resource tier list": {
@@ -4188,7 +4202,7 @@
         "google_suggest:二阶:resource"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds resource world": {
@@ -4199,7 +4213,7 @@
         "google_suggest:后缀:resources"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds resources": {
@@ -4210,7 +4224,7 @@
         "google_suggest:后缀:resources"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds resources map": {
@@ -4220,7 +4234,7 @@
         "google_suggest:后缀:resources"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds resources respawn": {
@@ -4230,7 +4244,7 @@
         "google_suggest:后缀:resources"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds roadmap dates": {
@@ -4240,7 +4254,7 @@
         "google_suggest:二阶:date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds swamp resources": {
@@ -4250,7 +4264,7 @@
         "google_suggest:后缀:resources"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds tier weapons": {
@@ -4260,7 +4274,7 @@
         "google_suggest:二阶:weapons"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds types of weapons": {
@@ -4270,7 +4284,7 @@
         "google_suggest:二阶:weapons"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds update date": {
@@ -4280,7 +4294,7 @@
         "google_suggest:二阶:date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds updates today": {
@@ -4300,7 +4314,7 @@
         "google_suggest:二阶:weapons"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds weapons and armor": {
@@ -4310,7 +4324,7 @@
         "google_suggest:二阶:weapons"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds weapons bench": {
@@ -4320,7 +4334,7 @@
         "google_suggest:二阶:weapons"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds weapons disappeared": {
@@ -4330,7 +4344,7 @@
         "google_suggest:二阶:weapons"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds weapons guide": {
@@ -4340,7 +4354,7 @@
         "google_suggest:二阶:weapons"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds weapons list": {
@@ -4350,7 +4364,7 @@
         "google_suggest:二阶:weapons"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds weapons progression": {
@@ -4360,7 +4374,7 @@
         "google_suggest:二阶:weapons"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds weapons rack": {
@@ -4370,7 +4384,7 @@
         "google_suggest:二阶:weapons"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds weapons ranked": {
@@ -4380,7 +4394,7 @@
         "google_suggest:二阶:weapons"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds weapons tier list": {
@@ -4390,7 +4404,7 @@
         "google_suggest:二阶:weapons"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds weapons wiki": {
@@ -4400,7 +4414,7 @@
         "google_suggest:二阶:weapons"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds weapons worth ascending": {
@@ -4410,7 +4424,7 @@
         "google_suggest:二阶:weapons"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds whispering swamp resources": {
@@ -4420,7 +4434,7 @@
         "google_suggest:后缀:resources"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds xbox achievements": {
@@ -4430,7 +4444,7 @@
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds xbox crossplay": {
@@ -4440,7 +4454,7 @@
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds xbox dedicated server": {
@@ -4450,7 +4464,7 @@
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds xbox game pass": {
@@ -4460,7 +4474,7 @@
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds xbox gameplay": {
@@ -4470,7 +4484,7 @@
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": "runescape dragonwilds gameplay xbox"
     },
     "runescape dragonwilds xbox one": {
@@ -4480,7 +4494,7 @@
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds xbox play anywhere": {
@@ -4490,7 +4504,7 @@
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds xbox price": {
@@ -4500,7 +4514,7 @@
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": "runescape dragonwilds price xbox"
     },
     "runescape dragonwilds xbox release": {
@@ -4510,7 +4524,7 @@
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": "runescape dragonwilds release xbox"
     },
     "runescape dragonwilds xbox release date": {
@@ -4520,7 +4534,7 @@
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": "runescape dragonwilds release date xbox"
     },
     "runescape dragonwilds xbox review": {
@@ -4530,7 +4544,7 @@
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds xbox series x": {
@@ -4540,7 +4554,7 @@
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds xbox server": {
@@ -4550,7 +4564,7 @@
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "runescape dragonwilds xbox update": {
@@ -4560,11 +4574,21 @@
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": "runescape dragonwilds update xbox"
+    },
+    "runescape dragonwilds update 1.002 001": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-11-13",
+      "lastSeen": "2026-11-13",
+      "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-12T11:42:01.592Z"
+  "updatedAt": "2026-11-12T20:26:27.940Z"
 }
