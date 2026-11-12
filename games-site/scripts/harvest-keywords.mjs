@@ -21,8 +21,9 @@
  *   --slug      输出文件名，默认由游戏名推导（小写去空格）
  *   --alias     别名（中文名/日文名/缩写），可重复；命中别名也算品牌词
  *   --locale    en（默认，hl=en&gl=us）/ ja（hl=ja&gl=jp）/ zh（hl=zh-CN&gl=cn）
- *   --genre     rpg / survival / coop / sim / roguelite，决定后缀种子集
+ *   --genre     rpg / survival / coop / sim / roguelite / shooter，决定后缀种子集
  *   --seeds     自定义后缀种子，逗号分隔（覆盖 --genre）
+ *   --expand    二阶扩展种子数，默认 12，0 = 关闭（种子从已采词里自己长出来）
  *   --delay     ms，默认 1500
  *   --bare-only 只跑裸词，用于快速判需求
  *   --write     写入 keyword-results（不加则只打印摘要）
@@ -68,6 +69,8 @@ const DELAY = Number(opt('--delay', '1500'));
 const WRITE = has('--write');
 const JSON_OUT = opt('--json');
 const BARE_ONLY = has('--bare-only');
+// 二阶扩展种子数（0 = 关闭）。固定后缀种子只有十几条射线，覆盖率靠这一层补。
+const EXPAND = Number(opt('--expand', '12'));
 
 const LOCALES = {
   en: { hl: 'en', gl: 'us' },
@@ -87,6 +90,9 @@ const GENRE_SEEDS = {
   coop: ['release date', 'how to play with friends', 'crossplay', 'codes', 'guide', 'boss', 'wiki', 'beginner guide', 'solo', 'multiplayer', 'demo', 'price', 'update', 'reddit', 'mods', 'best class'],
   sim: ['release date', 'guide', 'tips', 'money', 'wiki', 'best layout', 'unlock', 'beginner guide', 'update', 'mods', 'multiplayer', 'demo', 'price', 'reddit', 'tier list', 'how to'],
   roguelite: ['release date', 'tier list', 'best build', 'unlock', 'guide', 'boss', 'wiki', 'beginner guide', 'items', 'characters', 'demo', 'price', 'update', 'reddit', 'meta', 'secrets'],
+  // 射击 / 战术类：玩法聚类是 mods / weapons / maps / settings，不是 codes / boss / tier list。
+  // 2026-11-12 GROUND BRANCH 实测：用 default 种子采 143 条，漏掉 maps / weapons / settings 三大聚类。
+  shooter: ['release date', 'mods', 'weapons', 'maps', 'game modes', 'settings', 'controls', 'multiplayer', 'co op', 'guide', 'tips', 'wiki', 'update', 'console', 'price', 'reddit'],
   default: ['release date', 'codes', 'tier list', 'guide', 'wiki', 'best build', 'boss', 'beginner guide', 'tips', 'multiplayer', 'co op', 'demo', 'price', 'characters', 'update', 'reddit'],
 };
 const SEEDS = opt('--seeds')
@@ -203,6 +209,13 @@ const CATEGORIES = [
   ['Co-op/Multiplayer', /co op|coop|multi player|multiplayer|with friends|crossplay|solo|dedicated server/],
   ['Build/Class', /\bbuild|class|classes|skill|skills|loadout|spec\b|talent/],
   ['Weapons/Gear', /weapon|gear|equipment|armor|armour|sword|gun\b|loot|craft|item/],
+  // 这四类以前全落进 Other，而 Other 在 daily-scan 里按「非攻略型」计，
+  // 等于把 mods / maps / settings 这些真正的攻略需求判成了不可写（2026-11-12 GROUND BRANCH 实测：
+  // 134 条 Other 里绝大多数是地图、AI 设置、控制、任务，攻略型词因此被少算一半）。
+  ['Mods', /\bmods?\b|modding|workshop|nexus/],
+  ['Maps', /\bmaps?\b|map list|map editor|level design|compound|depot\b/],
+  ['Settings/Controls', /settings|config|graphics|fps\b|performance|optimiz|controller|controls|keybind|sensitivity/],
+  ['Modes/Missions', /\bmodes?\b|operation|mission|campaign|objective|defuse|extraction|\bpve\b|\bpvp\b|\bbots?\b/],
   ['How-to', /how to|how do|how does|how many|why\b|can i\b|where (to|is)|is there|unlock/],
   ['Guide/Beginner', /guide|walkthrough|tutorial|tips|tricks|beginner|getting started|explained/],
   ['Info/发售平台', /release|price|cost|platform|ps5|ps4|xbox|switch|steam|demo|early access|game pass|gamepass|review|reddit|wiki|update|dlc|roadmap|download|size|requirements|free/],
@@ -219,6 +232,10 @@ function pageTypeOf(kw) {
   if (/tier list|\btier\b|\bbest\b|meta\b/.test(kw)) return '3 Tier List';
   if (/beginner|getting started|tips|how to play/.test(kw)) return '2 Beginner';
   if (/release|price|platform|multiplayer|crossplay|demo|early access|ps5|xbox|switch|steam|game pass|review|size|requirements/.test(kw)) return '5 FAQ';
+  if (/mods?\b|modding/.test(kw)) return '4 核心机制/Boss';
+  if (/\bmaps?\b|map list|map editor/.test(kw)) return '4 核心机制/Boss';
+  if (/settings|config|graphics|fps\b|controller|controls|keybind/.test(kw)) return '4 核心机制/Boss';
+  if (/\bmodes?\b|operation|mission|campaign|defuse|extraction/.test(kw)) return '4 核心机制/Boss';
   if (/how to|boss|guide|walkthrough|unlock|location|map|craft|build|character|characters|enemy|enemies/.test(kw)) return '4 核心机制/Boss';
   return '待定';
 }
@@ -258,6 +275,82 @@ for (const anchor of ANCHORS) {
   await sleep(DELAY);
 }
 process.stdout.write('\n');
+
+/* ─── 二阶扩展：让词表自己长出下一个种子 ─────────────────────────────
+ *
+ * 问题（2026-11-12 GROUND BRANCH 实测，用户手工验证发现）：
+ *   固定后缀种子只有 16 条射线，词表真正的聚类常常就摆在裸词结果里，
+ *   却从来没被当成查询发出去。用户手工搜 `ground branch mods` 看到 15 条长尾，
+ *   我们表里一条都没有 —— 因为 default 种子根本没有 `mods` 这一项。
+ *   补 11 个二阶种子后多出 94 条词（原表 143 条，+66%），maps / weapons / settings
+ *   三个整聚类都是这样漏掉的。
+ *
+ * 做法：从已采到的词里，取「品牌词之后紧跟的那个 token」按出现次数排序，
+ *   去掉停用词和已经查过的种子，取前 N 个再发一轮 `{GAME} {token}`。
+ *   种子由数据长出来，就不依赖预先猜品类（猜错品类 = 整块需求不可见）。
+ */
+const STOP = new Set([
+  'the', 'a', 'an', 'of', 'for', 'to', 'and', 'or', 'is', 'are', 'was', 'were',
+  'does', 'do', 'did', 'can', 'could', 'how', 'what', 'when', 'where', 'why', 'which',
+  'vs', 'in', 'on', 'at', 'by', 'from', 'with', 'without', 'not', 'no', 'my', 'your',
+  'it', 'its', 'this', 'that', 'there', 'here', 'be', 'has', 'have', 'so', 'if',
+]);
+
+function candidateSeeds({ limit }) {
+  const brands = [tokens(GAME), ...ALIASES.map((a) => tokens(a))].filter((b) => b.length > 0);
+  const count = new Map();
+  for (const kw of raw.keys()) {
+    const t = tokens(kw);
+    // 品牌词占的位置不算种子（"ground" / "branch" 自己不能当种子）
+    const brandEnd = new Set();
+    let end = -1;
+    for (const b of brands) {
+      for (let i = 0; i + b.length <= t.length; i += 1) {
+        if (b.every((x, j) => t[i + j] === x)) {
+          end = Math.max(end, i + b.length - 1);
+          for (let j = 0; j < b.length; j += 1) brandEnd.add(i + j);
+        }
+      }
+    }
+    if (end < 0) continue;
+    t.forEach((tok, i) => {
+      if (brandEnd.has(i) || tok.length < 3 || STOP.has(tok)) return;
+      // 紧跟品牌词的那个 token 是「这个聚类的主词」，权重 2；其余 1。
+      // 只看紧跟词会漏掉 `{game} weapons mods` 这类嵌套词里的新聚类（GROUND BRANCH 实测）。
+      count.set(tok, (count.get(tok) ?? 0) + (i === end + 1 ? 2 : 1));
+    });
+  }
+  return [...count.entries()]
+    .filter(([tok]) => !seenQuery.has(`${GAME} ${tok}`.toLowerCase().trim()))
+    .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
+    .slice(0, limit)
+    .map(([token, hits]) => ({ token, hits }));
+}
+
+if (!BARE_ONLY && EXPAND > 0) {
+  const seeds2 = candidateSeeds({ limit: EXPAND });
+  if (seeds2.length > 0) {
+    console.log(
+      `二阶扩展 ${seeds2.length} 个种子（按已采词里的出现次数排序）：` +
+        seeds2.map((s) => `${s.token}(${s.hits})`).join(' '),
+    );
+    for (const s of seeds2) {
+      const query = `${GAME} ${s.token}`;
+      seenQuery.add(query.toLowerCase().trim());
+      const r = suggest(query, ip);
+      requests.push({ label: `二阶:${s.token}`, query, status: r.status, count: r.items.length, error: r.error });
+      for (const kw of r.items) {
+        const key = kw.trim();
+        if (!key) continue;
+        if (!raw.has(key)) raw.set(key, { sources: new Set(), firstQuery: query });
+        raw.get(key).sources.add(`google_suggest:二阶:${s.token}`);
+      }
+      process.stdout.write(r.error ? 'x' : '.');
+      await sleep(DELAY);
+    }
+    process.stdout.write('\n');
+  }
+}
 
 const failures = requests.filter((r) => r.status !== 200);
 const totalRaw = requests.reduce((s, r) => s + r.count, 0);
@@ -371,7 +464,8 @@ function renderMarkdown(data) {
   lines.push('');
   lines.push('> 「来源」= 这个词由哪一轮锚定采到；同一词可能来自多轮，全部列出。');
   lines.push('');
-  const order = ['Codes', 'Tier List', 'Best/Ranking', 'Boss/Characters', 'Build/Class', 'Weapons/Gear', 'How-to', 'Guide/Beginner', 'Co-op/Multiplayer', 'Info/发售平台', 'Other'];
+  // ⚠️ 新增分类 MUST 同步加进这个 order，否则该分类的词会被静默丢弃（只占 valid 计数，报告里看不见）
+  const order = ['Codes', 'Tier List', 'Best/Ranking', 'Boss/Characters', 'Build/Class', 'Weapons/Gear', 'Mods', 'Maps', 'Modes/Missions', 'Settings/Controls', 'How-to', 'Guide/Beginner', 'Co-op/Multiplayer', 'Info/发售平台', 'Other'];
   for (const cat of order) {
     const list = byCategory[cat];
     if (!list || list.length === 0) continue;

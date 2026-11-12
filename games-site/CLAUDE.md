@@ -70,7 +70,7 @@ Agent 之间不直接对话，通过**文件契约**交接：
 - **模板**：当前只用一套 wiki 模板，**模板差异化暂不做**，等整条建站流程理通顺后再增加
 - **外链**：D+30 起，**每个合适站点每周 1 条**（合适 = PV30 ≥ 50 且上线 ≥ 30 天且状态 ≠ `不再维护`，当前 30 站）；实际可发 = **已开通平台数 × 3**（单平台单账号每周 ≤3 篇，当前只有 dev.to = 3 篇/周）；名单只认 `node scripts/backlink-queue.mjs --write` 生成的 `.agent/backlink-queue.md`（MUST NOT 凭记忆挑站），每篇 2–3 条链接只打 1 个站并指向 top 内页，发完 MUST `node scripts/link-check.mjs --write` 实测 rel；完整口径见 `docs/STRATEGY-外链建设.md`，SOP 见 `SOP-游戏攻略站上线.md` 7.9
 - **数据来源**：流量一律取 `dashboard /api/traffic`，营收取 Adsterra Publisher API（`scripts/lib/adsterra.mjs`，只读），MUST NOT 编造或估算；取不到时报"不可判定"，不许当 0。Adsterra 单次查询区间 **≤ 366 天**（超了 422），累计营收由脚本分片
-- **挖词**：MUST 用 `node scripts/harvest-keywords.mjs --game "官方写法" --slug ... --genre ... --write`；锚定词带空格、固定 `hl=en&gl=us`、先裸词（三条实测教训见 `docs/STRATEGY-挖词与词库.md` 3.1）
+- **挖词**：MUST 用 `node scripts/harvest-keywords.mjs --game "官方写法" --slug ... --genre ... --write`；锚定词带空格、固定 `hl=en&gl=us`、先裸词（三条实测教训见 `docs/STRATEGY-挖词与词库.md` 3.1）；**品类 MUST 选对**（射击/战术用 `shooter`，MUST NOT 拿不准就退 `default` —— default 没有 `mods`/`weapons`/`maps`/`settings`，四类需求整块不可见），**二阶扩展默认开**（`--expand 12`，种子从已采词自己长出来）；交付矩阵前 MUST 拿每页 1–2 个核心词去浏览器实搜抽检，长尾对不上 = 覆盖不全 MUST 重采（2026-11-12 GROUND BRANCH 实测：default 采 143 词漏掉三大聚类，换 shooter + 扩展后 303 词、攻略型 33→138）
 - **每条词 MUST 带来源**（`渠道:细节`，如 `google_suggest:后缀:codes`）；**有效词 ≥20** 才进建站评分，否则判「搜索需求低」
 - **采集节奏**（按**美东时间** America/New_York 排期）：发现轮每天 2 次（美东上午 08:00–09:00、下午 15:00–16:00，实际 launchd 固定本机 21:00 / 次日 04:00，换算依据见 `auto-build-site.plist` 注释）；扩词轮（周二/周五）与复盘轮（周一）当前含在发现轮全流程内、未单独排期；全部轮次 MUST 避开 DeepSeek 高峰期（工作日 09:00–12:00、14:00–18:00 北京时间），走半价。排期口径 MUST 先按美东窗口换算成固定本机时刻，并在 plist 注释里写清换算依据（launchd 无法按 job 设 `TZ`），MUST NOT 只看本机时刻随手排
 - **词库索引**：`keyword-results/INDEX.md` 由 `node scripts/keyword-index.mjs` 生成，MUST NOT 手改

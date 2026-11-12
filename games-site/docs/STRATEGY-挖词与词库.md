@@ -135,10 +135,23 @@ D 档站**不采集**（延续止损规则：不扩关键词）。
 | 裸词 | `{Game}` | 判断品牌补全是否成立（命中率最高的批次） |
 | 品牌+game | `{Game} game` | 消歧，但可能被归一，**命中率低不代表没需求** |
 | 后缀种子 | `{Game} {seed}` | 主力批次，按品类选 16 个种子（见脚本 `GENRE_SEEDS`） |
+| **二阶扩展** | `{Game} {token}`，token 由已采词自动长出来 | 补「固定种子猜不到的聚类」，默认开 12 个（`--expand N`，0 = 关） |
 | 探针 | 尾空格 / steam / ps5 / reddit / characters / skills | 找长尾与平台词 |
 
-种子按品类分：`rpg` / `survival` / `coop` / `sim` / `roguelite` / `default`。
+种子按品类分：`rpg` / `survival` / `coop` / `sim` / `roguelite` / **`shooter`** / `default`。
 增删种子 MUST 依据 `INDEX.md` 的「采集锚定产出」表（独占词数为 0 的种子考虑撤掉）。
+
+**为什么必须有二阶扩展（2026-11-12，用户实搜比对发现）**：
+固定种子只有十几条射线，而词表真正的聚类常常就摆在裸词结果里，却从来没被当成查询发出去。
+GROUND BRANCH 用 `default` 种子采到 143 条，用户手工搜 `ground branch mods` 看到的
+`nexus mods` / `map mods` / `workshop mods not working` / `weapon stats` / `attachments` 一条都不在表里 ——
+因为 `default` 品类根本没有 `mods` / `weapons` / `maps` / `settings` 这四项。
+补二阶扩展 + 新增 `shooter` 预设后：有效词 143 → 303、攻略型 33 → 138、噪声率 14.9% → 4.7%。
+
+**两层缺一不可**：二阶扩展只能发现「已经在某条词里出现过的聚类」（`mods` 因为裸词返回了
+`ground branch mods` 才能被长出来），`weapons` / `maps` 这类**整块内容品类**在第一层词里
+根本不出现，只能靠品类预设兜住。所以选品类 MUST 选对：射击/战术用 `shooter`，
+不要因为拿不准就退到 `default`（default 是 RPG 味最重的种子集）。
 
 ### 3.3 通道与 DNS
 
@@ -151,6 +164,9 @@ MUST NOT 把请求失败判为「被墙 / 需要代理」——本机是 **DNS �
 ```bash
 # 验证轮（建站决策当天）
 node scripts/harvest-keywords.mjs --game "Tears of Metal" --slug tearsofmetal --genre rpg --write
+
+# 射击/战术类：品类选 shooter，二阶扩展默认 12 个种子
+node scripts/harvest-keywords.mjs --game "GROUND BRANCH" --slug groundbranch --genre shooter --expand 14 --write
 
 # 只要需求判断，快速跑（只采裸词）
 node scripts/harvest-keywords.mjs --game "Draemony" --bare-only
@@ -204,11 +220,18 @@ MUST NOT 用子串匹配：`tung` 会命中 `tungsten` / `tung oil` / `tung tung
 （全是 DBD `iridescent shards`、Kirby `crystal shards`、Warframe `archon shards`、Silksong `mask shards`），
 213 这个数字 MUST NOT 被引用为需求证据。
 
-### 4.3 分类（固定 11 类，其中攻略型 9 类 + 噪声）
+### 4.3 分类（固定 15 类，其中攻略型 13 类 + 噪声）
 
-有效词 **11 类，其中攻略型 9 类**（Codes / Tier List / Best-Ranking / **Boss-Characters** / Build-Class /
-Weapons-Gear / How-to / Guide-Beginner / Co-op-Multiplayer），**非攻略型 2 类**（Info-发售平台 / Other）。
+有效词 **15 类，其中攻略型 13 类**（Codes / Tier List / Best-Ranking / Boss-Characters / Build-Class /
+Weapons-Gear / **Mods** / **Maps** / **Modes-Missions** / **Settings-Controls** / How-to / Guide-Beginner /
+Co-op-Multiplayer），**非攻略型 2 类**（Info-发售平台 / Other）。
 > 原文写「9 类」却列了 11 个类名，是计数笔误，2026-11-05 更正。
+
+> `Mods` / `Maps` / `Modes-Missions` / `Settings-Controls` 是 2026-11-12 新增：这四类之前全落进
+> `Other`，而 `Other` 在 `daily-scan` 里按**非攻略型**计 —— GROUND BRANCH 134 条 Other 里绝大多数
+> 是地图、AI 设置、控制、任务，攻略型词因此从 138 被少算成 33。
+> ⚠️ 新增分类 MUST 同步加进 `renderMarkdown` 的 `order` 白名单，否则该分类只进 `valid` 计数、
+> 报告正文里完全不出现（词被静默丢弃，2026-11-12 实测漏了 77 条）。
 
 > `Boss-Characters` 是 2026-10-26 新增：`boss` / `characters` 之前落进 `Other`，被当成非攻略词，
 > 把 Neon Abyss 2 的攻略型占比从 39.7% 压到 25%（`selection-2026-10-26.md` §4.3）。

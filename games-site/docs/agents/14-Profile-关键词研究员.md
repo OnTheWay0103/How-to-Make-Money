@@ -19,6 +19,17 @@ MUST NOT 采候选池里的存量行（池子已冷冻），除非主 Agent 明�
 MUST 仍然只用 `scripts/harvest-keywords.mjs` 采词，格式与 `.data` 合并逻辑不变
 MUST 采完后由 `daily-scan.mjs` 自动解析报告头（独立词数 / 攻略型词数）作闸门 1，MUST NOT 人工另算一套口径
 
+### ⚠️ 2026-11-12 覆盖条款：品类种子 + 二阶扩展（用户实搜比对发现）
+
+MUST 按游戏品类选 `--genre`：射击 / 战术用 `shooter`；**MUST NOT 因为拿不准就退到 `default`** ——
+  default 是 RPG 味最重的种子集，没有 `mods` / `weapons` / `maps` / `settings`，这四类需求会整块不可见
+MUST 保持二阶扩展开启（脚本默认 `--expand 12`）：种子由已采词自己长出来，覆盖固定种子猜不到的聚类
+MUST 交付前做一次「实搜抽检」：把页面矩阵里每页的 1–2 个核心词拿去浏览器实搜，看下拉长尾
+  是否都在报告里；对不上 = 采集覆盖不全，MUST 重采，MUST NOT 用现有词表硬写矩阵
+理由：GROUND BRANCH 用 default 种子采 143 词，用户实搜 `ground branch mods` 的 15 条长尾一条都不在表里；
+  补 shooter 种子 + 二阶扩展后 303 词、攻略型 33 → 138，maps / weapons / settings 三个聚类才出现
+MUST NOT 只看「用词条数够不够」判断采集成功 —— 数够但聚类缺，等于把整块需求判成不可写
+
 ## 采集规则
 
 MUST **采词名单唯一来源是 `node scripts/check-stale-actions.mjs --due`**（一行一个 slug）—— 它只列 `需采集` 行里真正到期的候选，含已逾期报 ERROR 的；**输出为空就本轮整段跳过采集**
