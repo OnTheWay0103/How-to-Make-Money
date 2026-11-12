@@ -33,6 +33,6 @@ MUST 建议必须有数据支撑，MUST NOT 凭感觉
 
 ## 报告规则
 
-MUST 保存到 .agent/monitor-report.md
+MUST 保存到 logs/monitor-report.md
 MUST 报告格式：排名表 + 环比变化 + 标记清单 + 建议
 MUST 报告时间戳（真实日期）

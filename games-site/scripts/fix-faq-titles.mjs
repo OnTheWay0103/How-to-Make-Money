@@ -17,7 +17,7 @@
  * 用法：
  *   node scripts/fix-faq-titles.mjs            # 预览 diff
  *   node scripts/fix-faq-titles.mjs --apply    # 写入
- *   node scripts/fix-faq-titles.mjs --apply --pending .agent/pending-deploys.md
+ *   node scripts/fix-faq-titles.mjs --apply --pending logs/pending-deploys.md
  *                                              # 同时把改过的站写进待部署清单
  */
 

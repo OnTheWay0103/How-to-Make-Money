@@ -15,15 +15,15 @@
 | B | 关键词调研 | 候选≥13 且无报告或报告>30 天 | 关键词研究员 13/14 | 关键词报告 | `keyword-results/{Game}.md` | 建站协调员检查主题覆盖 |
 | C | 新建站 | 候选≥15，每日≤1 | 建站协调员 03/04 | 25+ 篇 + 部署 | `<site>wiki/` | QA quick + 线上 HTTP |
 | D | 每日扩充 | 每日，5 个 PV>1000 站各 1 篇 | 反馈分析师(quick) → 建站 | 每站 1 篇 | `content/guides/*.md`、`{site}-expand-MM-DD.md` | QA quick + 线上复验 |
-| E | QA quick | 每次 build/expand 之后 | QA 05/06 | 分级报告 | `.agent/qa-{type}-{site}-{date}.md` | PASS/FAIL + P0/P1 |
-| F | QA deep | 每 7 天或全量 | QA 05/06 | 全站审计 | `.agent/qa-deep-{date}.md` | 同上 |
-| G | 合规审计 | AdSense / 事实核查触发 | 合规 01/02 | 修改 + 报告 | 工作区 + `.agent/` | 断言清理 |
+| E | QA quick | 每次 build/expand 之后 | QA 05/06 | 分级报告 | `logs/qa-{type}-{site}-{date}.md` | PASS/FAIL + P0/P1 |
+| F | QA deep | 每 7 天或全量 | QA 05/06 | 全站审计 | `logs/qa-deep-{date}.md` | 同上 |
+| G | 合规审计 | AdSense / 事实核查触发 | 合规 01/02 | 修改 + 报告 | 工作区 + `logs/` | 断言清理 |
 | H | 汇总入库 | 每日收尾 | 主 Agent 07/08 | 日报 | 只在 `~/Library/Logs/auto-build-site/*.log` + `qa-report.md` 尾部 | `update-stats.mjs` + pre-commit hook |
 | I | 部署 | build PASS 后 | 建站/主 Agent | Vercel 线上 | `deploy-wiki-site.sh` | HTTP 200 + 标记命中（手工） |
 | J | 广告 | 人填 code → 脚本 | 人 + `adsterra-sync.mjs` | 广告位注入 | `站点台账(人工)` 两列 → `<site>/lib/adsterra-zones.ts` | 构建 + 线上 |
-| K | 监控/反馈 | 每周 / 7 天 | 监控 15/16、反馈 17/18 | 报告 | `.agent/monitor-report.md`、`{game}-feedback.md` | 主 Agent 决策 |
+| K | 监控/反馈 | 每周 / 7 天 | 监控 15/16、反馈 17/18 | 报告 | `logs/monitor-report.md`、`{game}-feedback.md` | 主 Agent 决策 |
 
-**核心矛盾**：每天有 8–12 个交付，但散落在四个互不可见的地方——仓库文件、`.agent/` 里 60 份日期报告、
+**核心矛盾**：每天有 8–12 个交付，但散落在四个互不可见的地方——仓库文件、`logs/` 里 60 份日期报告、
 终端日志、飞书广告表。没有任何单一视图能回答「昨天交付了什么、哪些需要人看」。
 2026-10-24 的日报就只存在于一个 7KB 的 launchd 日志里。
 
@@ -34,13 +34,13 @@
 | 交付物 | 现在在哪 | 粒度 | 人会看？ | 处置 |
 |--------|----------|------|----------|------|
 | 每日日报 | `~/Library/Logs/auto-build-site/` | 1/天 | 否（要开终端） | **上云，T1** |
-| QA 报告 | `.agent/qa-*.md`（60 份） | 1/批 | 偶尔 | 仓库保留，只抽结论上云 |
+| QA 报告 | `logs/qa-*.md`（60 份） | 1/批 | 偶尔 | 仓库保留，只抽结论上云 |
 | QA 黄项 | 散落在报告正文 | 无跟踪 | 否 | **上云，T2**（当前最大缺口） |
-| 扩充记录 | `.agent/expand-daily.json` | 5 行 | 否 | 上云，T1 汇总行 |
+| 扩充记录 | `logs/expand-daily.json` | 5 行 | 否 | 上云，T1 汇总行 |
 | 候选池 | `keyword-results/CANDIDATE-POOL.md` | 56 行 | 是（决策） | 上云，T4，人填决策列 |
 | 关键词报告 | `keyword-results/{Game}.md` | 每游戏 1 | 是 | 上云只放链接 |
 | 站点统计 | `STATS-游戏站点统计.md` | 43 行 | 是 | 上云，T3 站点台账 |
-| 部署待办 | `.agent/pending-deploys-*.md` | 临时文件 | 是 | 上云，T5，文件退役 |
+| 部署待办 | `logs/pending-deploys-*.md` | 临时文件 | 是 | 上云，T5，文件退役 |
 | 广告位 | 飞书「站点台账(人工)」两列 | 已闭环 | 是 | **保持现状**（「广告位管理」表 2026-10-26 已删） |
 | PV / 排名 | dashboard（43/43 GA4 已覆盖）+ 9/02 快照 | 月级 | 是 | 凭证已就绪，待接月度复盘 |
 
@@ -198,9 +198,9 @@
 
 | 能力 | 入口 | 说明 |
 |------|------|------|
-| T1 每日交付 | `node scripts/feishu-report.mjs --journal --apply` | 读 `.agent/delivery-{date}.json`，按 (日期,站点) 合并；不碰人工列 |
-| T5 部署队列 | `--deploys --apply` / `--queue --site x --reason "..."` | 部署日志由 `deploy-wiki-site.sh` 自动追写 `.agent/deploy-log.jsonl` |
-| T2 QA 问题 | `--qa --apply` | 读 `.agent/qa-issues-{date}.json`，幂等键 = 站点+文章+问题原文 |
+| T1 每日交付 | `node scripts/feishu-report.mjs --journal --apply` | 读 `logs/delivery-{date}.json`，按 (日期,站点) 合并；不碰人工列 |
+| T5 部署队列 | `--deploys --apply` / `--queue --site x --reason "..."` | 部署日志由 `deploy-wiki-site.sh` 自动追写 `logs/deploy-log.jsonl` |
+| T2 QA 问题 | `--qa --apply` | 读 `logs/qa-issues-{date}.json`，幂等键 = 站点+文章+问题原文 |
 | T3 站点台账 | `--sites --apply` | 43 站从文件系统 + git 首提交 + `.vercel/project.json` 生成 |
 | 部署前 lint | `deploy-wiki-site.sh` 第 0 步 | ERROR 阻断部署：related 内联数组 / 缺字段 / updated 非法 / related 指向不存在 / 占位符 |
 

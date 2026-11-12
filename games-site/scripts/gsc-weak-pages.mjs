@@ -2,7 +2,7 @@
 /**
  * GSC 弱页 —— 「排得上、但 CTR 明显偏低」的落地页 → 改标题清单。
  *
- *   node scripts/gsc-weak-pages.mjs                 # 读 .agent/gsc-raw.json，全部站
+ *   node scripts/gsc-weak-pages.mjs                 # 读 logs/gsc-raw.json，全部站
  *   node scripts/gsc-weak-pages.mjs --site aincradwiki
  *   node scripts/gsc-weak-pages.mjs --refresh       # 先跑 gsc-pull 再分析
  *
@@ -25,7 +25,7 @@ import { ledgerHostOfDir } from './lib/month-ledger.mjs';
 import { siteNameOf } from './lib/site-pages.mjs';
 
 const REPO = path.resolve(import.meta.dirname, '..');
-const RAW_FILE = path.join(REPO, '.agent', 'gsc-raw.json');
+const RAW_FILE = path.join(REPO, 'logs', 'gsc-raw.json');
 const OUT_DIR = path.join(REPO, 'keyword-results');
 
 const args = process.argv.slice(2);

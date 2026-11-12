@@ -10,14 +10,14 @@
  *   node scripts/feishu-report.mjs --journal --apply        # 写入 T1 每日交付
  *   node scripts/feishu-report.mjs --deploys --apply        # 读取部署日志，收口 T5 / 补 T1
  *   node scripts/feishu-report.mjs --queue --site x --reason "额度用尽" --apply
- *   node scripts/feishu-report.mjs --qa --apply             # QA 问题写入 T2（读 .agent/qa-issues-<date>.json）
+ *   node scripts/feishu-report.mjs --qa --apply             # QA 问题写入 T2（读 logs/qa-issues-<date>.json）
  *   node scripts/feishu-report.mjs --sites --apply          # 刷新 T3 站点台账（43 站）
  *   node scripts/feishu-report.mjs --all --apply            # journal + deploys
  *
  * 常用参数：
  *   --date YYYY-MM-DD    目标日期（默认今天）
- *   --journal <path>     交付日志，默认 .agent/delivery-<date>.json
- *   --deploys <path>     部署日志，默认 .agent/deploy-log.jsonl
+ *   --journal <path>     交付日志，默认 logs/delivery-<date>.json
+ *   --deploys <path>     部署日志，默认 logs/deploy-log.jsonl
  *   --apply              真正写入；不带则只打印计划
  *
  * 交付日志格式（由 coordinator 收尾时写入）：
@@ -232,7 +232,7 @@ function toCell(row) {
   if (bad.length) {
     throw new Error(
       `类型「${bad.join('、')}」不是飞书「类型」字段的选项（可用：${[...TYPE_OPTIONS].join('/')}）。` +
-      `改 .agent/delivery-<date>.json 的 types，别改表结构。`,
+      `改 logs/delivery-<date>.json 的 types，别改表结构。`,
     );
   }
   const cell = {
@@ -380,7 +380,7 @@ function addQueue(date) {
 
 // ---------- T2 QA 问题跟踪 ----------
 function syncQa(date) {
-  const file = val('--qa', path.join(ROOT, '.agent', `qa-issues-${date}.json`));
+  const file = val('--qa', path.join(ROOT, 'logs', `qa-issues-${date}.json`));
   if (!fs.existsSync(file)) {
     console.log(`\n【T2 QA 问题】没有 ${file}，跳过`);
     return;
@@ -504,8 +504,8 @@ function syncSites() {
 
 // ---------- main ----------
 function main() {
-  const journalPath = val('--journal', path.join(ROOT, '.agent', `delivery-${DATE}.json`));
-  const deployPath = val('--deploys', path.join(ROOT, '.agent', 'deploy-log.jsonl'));
+  const journalPath = val('--journal', path.join(ROOT, 'logs', `delivery-${DATE}.json`));
+  const deployPath = val('--deploys', path.join(ROOT, 'logs', 'deploy-log.jsonl'));
   const mode = has('--queue') ? 'queue'
     : has('--sites') ? 'sites'
       : has('--qa') ? 'qa'

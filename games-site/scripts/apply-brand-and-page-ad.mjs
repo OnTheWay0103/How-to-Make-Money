@@ -159,7 +159,7 @@ function applyHeaderLogo(dir, label) {
 }
 
 function buildAssets() {
-  const out = path.join(ROOT, '.agent', 'brand-assets');
+  const out = path.join(ROOT, 'logs', 'brand-assets');
   fs.mkdirSync(out, { recursive: true });
   const icon = path.join(out, 'icon.png');
   const ico = path.join(out, 'favicon.ico');

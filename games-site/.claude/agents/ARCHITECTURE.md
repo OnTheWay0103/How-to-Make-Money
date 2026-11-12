@@ -55,8 +55,8 @@ Agent 之间通过共享文件系统通信，不需要进程间通信：
 | 文件 | 写入方 | 读取方 |
 |------|------|------|
 | `STATS-游戏站点统计.md` | 主管 / 建站 / 监控 | 全部 Agent |
-| `.agent/build-history.json` | 建站 / 主管 | 主管 / 监控 / QA |
-| `.agent/qa-report.md` | QA Agent | 主管 / 建站 |
+| `logs/build-history.json` | 建站 / 主管 | 主管 / 监控 / QA |
+| `logs/qa-report.md` | QA Agent | 主管 / 建站 |
 | `keyword-results/*.md` | 关键词 Agent | 建站 Agent |
 | `keyword-results/*-feedback.md` | 反馈 Agent | 主管 / 建站 Agent |
 | `keyword-results/CANDIDATE-POOL.md` | 侦察 Agent | 主管 |
@@ -315,7 +315,7 @@ QA Agent 在 Build Agent 完成后由 Coordinator 调度，以"第二双眼睛"�
    - 目标站 pnpm build 通过
    - curl 首页 / sitemap.xml / ads.txt → 全部 200
    - GA4 ID 非空/非 PLACEHOLDER
-5. 输出结构化 QA 报告 → .agent/qa-report.md
+5. 输出结构化 QA 报告 → logs/qa-report.md
 ```
 
 **流程 (deep 模式)**:
@@ -330,7 +330,7 @@ QA Agent 在 Build Agent 完成后由 Coordinator 调度，以"第二双眼睛"�
 4. 输出全量 QA 报告，按严重度排序
 ```
 
-**输出**: `.agent/qa-report.md`
+**输出**: `logs/qa-report.md`
 
 ```markdown
 ## QA Report — {datetime}

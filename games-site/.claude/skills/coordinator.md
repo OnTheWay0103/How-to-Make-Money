@@ -39,7 +39,7 @@ description: 🧠 主管 Agent — 每天定时运行，读取状态、调度子
 >
 > **STEP -1b（每天第二件事，2026-11-11 起）**：跑 `node scripts/daily-scan.mjs --harvest --probe --write`
 > —— 三池（A 前瞻 T+7~21 / B EA 30~180 天 / C 发售 D+0~14）→ 类型闸 → 配额 A8/B6/C6 采词 → 域探测 + 1 条 SERP 定竞争 →
-> 按规则排序取前 **5** 进建站队列。复核 `.agent/daily-scan-{date}.md` 的四个计数与三道闸；
+> 按规则排序取前 **5** 进建站队列。复核 `logs/daily-scan-{date}.md` 的四个计数与三道闸；
 > **主 Agent MUST 再对每个过闸候选跑 1 条 WebSearch `{Game} wiki`**（探测看不见 Fextralife / Game8 /
 > IGN / Fandom 的专属 hub，探测值只是下界），按 `P = max(探测, SERP)` 复核闸门 2。
 > 0 合格就报「今天没有」，MUST NOT 降闸门凑数；连续 3 天 0 合格 MUST 查窗口天数与评测门槛。
@@ -55,7 +55,7 @@ description: 🧠 主管 Agent — 每天定时运行，读取状态、调度子
 > 覆盖当天已成功的扫描记录，另存 `.network-fail.*`。
 > 规则依据见 `docs/agents/08`「每日选词验收」与 `docs/STRATEGY-选词与评分.md`。
 >
-> **启动检查（MUST）**: 先 glob `.agent/pending-deploys-*.md`。存在则优先按清单逐站
+> **启动检查（MUST）**: 先 glob `logs/pending-deploys-*.md`。存在则优先按清单逐站
 > `./deploy-wiki-site.sh <site>` 补部署（Vercel 免费额度耗尽时遗留），验证线上后删掉对应行；
 > 清单清空则删除文件。补部署同样计入每日 100 次部署额度，若再次超限则保留清单等次日。
 > 飞书「部署队列」表是同一信息的线上视图：入队用
@@ -82,7 +82,7 @@ description: 🧠 主管 Agent — 每天定时运行，读取状态、调度子
   │
   ├─【高优先级】每日内容扩充（docs/每日内容扩充计划.md）:
   │     STEP 0: 跑 `node scripts/check-uncommitted-content.mjs`，非 0 先把已部署未提交的先提交
-  │     STEP 0b: 跑 `zsh scripts/deploy-pending.sh` 消化 .agent/pending-deploys.md
+  │     STEP 0b: 跑 `zsh scripts/deploy-pending.sh` 消化 logs/pending-deploys.md
   │            （大改动如 46 站 title 修订受 100 次/日部署额度限制，必须跨日铺；
   │             脚本按「100 − 今日已用 − 预留 15」自算上限，失败立即中止；
   │             清单空或没余量时直接 exit 0，每轮都可以无脑跑；MUST NOT 手工挑站）
@@ -141,7 +141,7 @@ description: 🧠 主管 Agent — 每天定时运行，读取状态、调度子
 1. git pull (同步最新代码)
 2. 读取 STATS-游戏站点统计.md (了解各站状态)
 3. 调用 monitor-performance Agent → 获取 PV 分级 + 内容建议
-4. 读 `.agent/daily-scan-{date}.md` → 取建站队列（候选池 `CANDIDATE-POOL.md` 已冷冻只读，MUST NOT 再写）
+4. 读 `logs/daily-scan-{date}.md` → 取建站队列（候选池 `CANDIDATE-POOL.md` 已冷冻只读，MUST NOT 再写）
 ```
 
 ### Phase 2: 决策分支
@@ -150,7 +150,7 @@ description: 🧠 主管 Agent — 每天定时运行，读取状态、调度子
 
 `node scripts/daily-scan.mjs --harvest --probe --write` 已跑过仍为空 → 报「今天没有」，
 MUST NOT 降闸门或回到候选池里翻旧行（2026-11-11 起候选池冷冻只读）。
-连续 3 天为空 MUST 查窗口天数与评测门槛并记录到 `.agent/`。
+连续 3 天为空 MUST 查窗口天数与评测门槛并记录到 `logs/`。
 
 **分支 B — 队列里有可建候选（2026-11-11 起：三道闸全过 + `P = max(探测, SERP) < 3`）**
 
@@ -159,7 +159,7 @@ MUST NOT 降闸门或回到候选池里翻旧行（2026-11-11 起候选池冷冻
 > 候选池里结论为 `已预留` 的站 = **用户手工建站中**：流水线 MUST NOT 自动建该站、MUST NOT 占用当日建站名额，名额顺延给下一个候选。释放由用户明说，Agent 不自行改回 `可建`。
 
 ```
-决策: `.agent/daily-scan-{date}.md` 队列内、三闸依据齐全、主 Agent SERP 复核 P<3 → 自动建站
+决策: `logs/daily-scan-{date}.md` 队列内、三闸依据齐全、主 Agent SERP 复核 P<3 → 自动建站
 行动:
   1. Invoke harvest-keywords skill with gameName={name}
      → 获取关键词报告
@@ -167,7 +167,7 @@ MUST NOT 降闸门或回到候选池里翻旧行（2026-11-11 起候选池冷冻
      → Gate 检查 → 部署 → 注册
      → 返回建站结果
   2.5 SEO 合规检查（MUST，2026-10-29 起，规则见 seo-game-site skill）
-     node scripts/seo-check.mjs --site {站点目录} --live --report .agent/seo-fix-{站点目录}.md
+     node scripts/seo-check.mjs --site {站点目录} --live --report logs/seo-fix-{站点目录}.md
      → exit 0 才进第 3 步；exit 1 时按报告分工修完重跑
      → ERROR 属结构与组件层（缺文件/robots/noindex/H1 渲染/sitemap/软 404/页面非 200）由主 Agent 直接修，
        改动 3 个以上文件按批量规则派子 Agent；内容层（frontmatter、图片 alt）退回建站修
@@ -207,13 +207,13 @@ MUST NOT 降闸门或回到候选池里翻旧行（2026-11-11 起候选池冷冻
 ### Phase 3: 汇总
 
 ```
-1. 读取 .agent/qa-report.md（如果本轮有 QA 运行）→ 确认无 🔴 阻断
+1. 读取 logs/qa-report.md（如果本轮有 QA 运行）→ 确认无 🔴 阻断
 2. 运行 node scripts/update-stats.mjs → 自动统计实际攻略数/GA4/Vercel/GSC
    - 脚本读取文件系统，更新 AUTO 标记区域，不会覆盖手动内容
    - 如无变更则跳过
 
 2b. **交付日志 + 飞书同步（MUST）**
-   - 写 `.agent/delivery-{YYYY-MM-DD}.json`：**每站一行**，字段
+   - 写 `logs/delivery-{YYYY-MM-DD}.json`：**每站一行**，字段
      `site / types / guides / words / qa / url / verify`（格式见 `scripts/feishu-report.mjs` 头注释）
    - `node scripts/feishu-report.mjs --all --apply`
      → 写入「每日交付」表（T1），并把部署日志收口到「部署队列」表（T5）

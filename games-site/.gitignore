@@ -1,19 +1,19 @@
 .vercel
 .env*
 # Adsterra 收益报告（含收入数据，不入库）
-.agent/adsterra-report.md
-.agent/adsterra-raw.json
-.agent/adsterra-cumulative.json
+logs/adsterra-report.md
+logs/adsterra-raw.json
+logs/adsterra-cumulative.json
 # 生命周期报告 2026-11-03 起含「累计营收」列，同样不入库（历史上被跟踪过，已 git rm --cached）
-.agent/lifecycle-report.md
+logs/lifecycle-report.md
 # ga4-create-property.mjs 的建站中间产物（本地交接用，不入库；曾在 49f9ea1 误提交）
-.agent/new-site-ga4.json
+logs/new-site-ga4.json
 # gsc-pull.mjs 的原始拉数（56 站 × 4 维度约 4MB，每次全量重写，入库只会让仓库线性膨胀）。
-# 结论已落在 keyword-results/*-gsc-gaps.md / *-weak-pages.md 与 .agent/gsc-report.md，这些入库。
-.agent/gsc-raw.json
+# 结论已落在 keyword-results/*-gsc-gaps.md / *-weak-pages.md 与 logs/gsc-report.md，这些入库。
+logs/gsc-raw.json
 
 # 品牌资源由 scripts/apply-brand-and-page-ad.mjs 从根目录 Weixin_2026-09-24.jpg 现场生成，不入库
-/.agent/brand-assets/
+/logs/brand-assets/
 
 # Python bytecode (scripts/generate-site-icons.py 本地运行产物)
 __pycache__/

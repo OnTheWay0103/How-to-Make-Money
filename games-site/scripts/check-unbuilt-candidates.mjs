@@ -39,7 +39,7 @@ console.error('[deprecated] 本脚本 2026-11-11 起退役，请改用 node scri
  *    命中率分析，以及 -matrix/-sources/-feedback/-expand-日期 后缀），抓不到再用游戏名
  *    规范化（小写、去标点）。抓不到 slug 记 WARN。
  * 5. 「有站」：存在 `<repo>/<slug>wiki/` 或 `<repo>/<slug>/`，或存在以 slug 开头的
- *    `*wiki` 目录，或 `.agent/deploy-log.jsonl` 的 site 字段等于/以 slug 开头
+ *    `*wiki` 目录，或 `logs/deploy-log.jsonl` 的 site 字段等于/以 slug 开头
  *    （例：silica → silicagamewiki 也算有站）。
  * 6. 批准日期：取「发现日」格 + 结论格里的 YYYY-MM-DD，取最早一个；
  *    **不含「上线日」格** —— 上线日是发售日，不是批准日（#169 若取上线日 2026-10-30
@@ -75,7 +75,7 @@ const val = (f, d) => {
 };
 
 const POOL = path.join(ROOT, 'keyword-results/CANDIDATE-POOL.md');
-const DEPLOY_LOG = path.join(ROOT, '.agent/deploy-log.jsonl');
+const DEPLOY_LOG = path.join(ROOT, 'logs/deploy-log.jsonl');
 const JSON_OUT = has('--json');
 const MAX_DAYS = Math.max(0, Number(val('--max-days', '3')) || 0);
 

@@ -4,8 +4,8 @@
  * 同时维护 dashboard 的站点注册表。
  *
  * 用法：
- *   node scripts/set-ga4-ids.mjs .agent/ga4-ids.json            # 执行
- *   node scripts/set-ga4-ids.mjs .agent/ga4-ids.json --dry-run  # 只看改动
+ *   node scripts/set-ga4-ids.mjs logs/ga4-ids.json            # 执行
+ *   node scripts/set-ga4-ids.mjs logs/ga4-ids.json --dry-run  # 只看改动
  *
  * 输入文件格式：
  *   {

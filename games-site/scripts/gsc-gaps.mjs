@@ -2,13 +2,13 @@
 /**
  * GSC 缺口词 —— 「有人搜、我们有曝光、但站内没有对应页」的词。
  *
- *   node scripts/gsc-gaps.mjs                # 读 .agent/gsc-raw.json，全部站
+ *   node scripts/gsc-gaps.mjs                # 读 logs/gsc-raw.json，全部站
  *   node scripts/gsc-gaps.mjs --site aincradwiki
  *   node scripts/gsc-gaps.mjs --refresh      # 先跑 gsc-pull 再分析
  *
  * 输出：keyword-results/{slug}-gsc-gaps.md（slug = 目录名去掉结尾 wiki）
  *
- * 为什么只读 .agent/gsc-raw.json：GSC 有每分钟配额，分析脚本反复打 API 会把
+ * 为什么只读 logs/gsc-raw.json：GSC 有每分钟配额，分析脚本反复打 API 会把
  * 配额烧在「同一天内重算」上。拉数只由 gsc-pull.mjs 负责，这里纯本地计算。
  *
  * ⚠️ 报告里必须写死一句话：GSC query 只证明有人这么搜，不证明游戏里有这个东西。
@@ -47,7 +47,7 @@ const SOURCE_WORD = new Set(['reddit', 'youtube', 'steam', 'discord', 'twitch', 
 const isBareNumber = (t) => /^\d+$/.test(t);
 
 const REPO = path.resolve(import.meta.dirname, '..');
-const RAW_FILE = path.join(REPO, '.agent', 'gsc-raw.json');
+const RAW_FILE = path.join(REPO, 'logs', 'gsc-raw.json');
 const OUT_DIR = path.join(REPO, 'keyword-results');
 
 const args = process.argv.slice(2);

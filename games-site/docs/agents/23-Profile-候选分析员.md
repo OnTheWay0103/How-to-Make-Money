@@ -25,7 +25,7 @@ node scripts/daily-scan.mjs --harvest --probe --write
 ```
 
 MUST 用这一条命令跑完整流程（三池 → 类型闸 → 采词 → 探测 → 产能闸）
-MUST 读 `.agent/daily-scan-{date}.md` 的输出，不信自己记忆里的榜单
+MUST 读 `logs/daily-scan-{date}.md` 的输出，不信自己记忆里的榜单
 MUST 复核日报头部的三池计数（A/B/C 各多少候选、类型闸各拦掉多少），`0` 与「不可判定」要分开
 MUST NOT 手工采词（`harvest-keywords.mjs` 由脚本调用，参数由脚本人）
 MUST NOT 全量重采 —— 窗口每天滚动，今天是哪些就是哪些
@@ -76,7 +76,7 @@ MUST 确认素材 ≥2 个独立来源且 ≥1 个官方（Steam 商店页 / 官
 MUST 排序取前 5（`--top 5`），顺序：**攻略型词绝对数 ↓ → 独立词数 ↓ → 评测数 ↓ → `P` ↑ → 发售天数 ↑**
 MUST NOT 用「评测数第一」的旧排序 —— 那会挑出 ROB RUN（8,595 评测 / 攻略型词 2）这类游戏
 MUST NOT 因为「这个看起来会火」把排序靠后的塞进队列
-MUST 把没进队列的写进交接（`.agent/daily-scan-{date}.md` 的「差一点」段），明天窗口会重扫，不需要复采
+MUST 把没进队列的写进交接（`logs/daily-scan-{date}.md` 的「差一点」段），明天窗口会重扫，不需要复采
 
 ## 不做的事（2026-11-11 起）
 

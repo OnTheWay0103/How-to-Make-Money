@@ -59,7 +59,7 @@ MUST NOT 批量买域名后再慢慢建站（续费从购买日算）。
 - **单账号 Hobby**，45 个项目
 - 项目创建：`vercel link --project <name> --yes`（手动）
 - 部署：`./deploy-wiki-site.sh <site-dir>`（CLI 直传，`rootDirectory` 必须为空）
-- 部署日志：`.agent/deploy-log.jsonl`
+- 部署日志：`logs/deploy-log.jsonl`
 
 ### 3.2 官方限额（2026-09-14 版文档）
 
@@ -160,7 +160,7 @@ MUST NOT 设置 `rootDirectory`（CLI 直传模式下会导致路径叠加，见
 - 回填链：台账(人工) → `sync-ledger-manual.mjs`（每天 20:00）→ `adsterra-sync.mjs --apply --deploy`
   → `<site>/lib/adsterra-zones.ts` → 站点代码
 - 「广告位管理」多维表格（`tblPlFjSok72tnA1`）**2026-10-26 已删除**：它只是把台账的代码抄一遍
-  再维护第二套状态机。现在「改没改」看 zones 文件、「上线没」看 `.agent/adsterra-state.json`
+  再维护第二套状态机。现在「改没改」看 zones 文件、「上线没」看 `logs/adsterra-state.json`
 - 现状：46 站 / 92 个位已接
 
 ### 5.2 手工部分与产能
@@ -292,7 +292,7 @@ Display Banner）时，补一行 `MANUAL_AD_SLOTS` 即可启用。填了值会�
 |---|---|---|
 | `已完成` | 三样都填了，且都已落到站点并上线 | 无事，这行收工 |
 | `待补填` | 只填了一部分（还差 GA4 或某个广告位） | 把缺的补上，下轮自动回填 |
-| `待回填` | 三样都填了，但还没落地（值有误 / 等下一轮 / 部署没成功） | 看 `.agent/ledger-sync-log.jsonl` 的 `badValues`，或等下一轮 |
+| `待回填` | 三样都填了，但还没落地（值有误 / 等下一轮 / 部署没成功） | 看 `logs/ledger-sync-log.jsonl` 的 `badValues`，或等下一轮 |
 | `失败` | 上次回填或部署失败 | 不用手改；下轮会**强制重新部署**该站 |
 | 空 | 一个自动化项都没填（人工还没开始） | 照常填 GA4 / 广告位 |
 
@@ -307,12 +307,12 @@ Display Banner）时，补一行 `MANUAL_AD_SLOTS` 即可启用。填了值会�
 - 只处理**有变化**的站：值已和站点代码一致的行完全不动，也就不部署
 - 每轮先把自动化表的 `上线日` 同步进人工表（新站补行时也一并带上），再回填 GA / 广告位
 - 部署完**按站点真实文件**重算 `自动化状态`：注入看 `lib/adsterra-zones.ts`、上线看
-  `.agent/adsterra-state.json`（不能拿跑之前的内存状态算，那时还没上线）
+  `logs/adsterra-state.json`（不能拿跑之前的内存状态算，那时还没上线）
 - 代码已对、只差部署的站（新建站注入过但没上线 / 上一轮部署失败）本轮会**补部署**，同样占部署额度
 - 上一轮标 `失败` 的站，即使文件已和台账一致，本轮也**强制重新部署一次**（否则值永远落不了地）
 - `--no-deploy` 时不回写 `自动化状态`（没上线就标「已完成」是假的）
 - 单次部署上限 `--max-deploy`（默认 10 站），超出的顺延到次日，不会一次性刷爆额度
-- 落日志：`.agent/ledger-sync-log.jsonl`（每次一行：计划/部署/失败/顺延/GSC 未填）
+- 落日志：`logs/ledger-sync-log.jsonl`（每次一行：计划/部署/失败/顺延/GSC 未填）
 
 ### 8.4 MUST
 

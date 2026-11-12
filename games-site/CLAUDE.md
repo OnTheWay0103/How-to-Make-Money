@@ -2,6 +2,31 @@
 
 > 通用约定见父级 `../CLAUDE.md`（仓库信息、Claude Code 配置、手机工作流等）。
 
+## 目录放置规则（2026-11-12 起，MUST 遵守）
+
+**规则相关目录只放通用规则，运行产物与一次性文档一律放 `logs/` 或 `others/`。**
+目的是换任何 AI Agent（Claude Code / Codex / 其他）接手时，读 `.agent/`、`.claude/`、`docs/`、`scripts/`
+就知道「这是规则、这是流程」，不用在几百个报告里翻。
+
+| 目录 | 只允许放 | MUST NOT 放 |
+|------|----------|-------------|
+| `.agent/` | 通用规则、规则索引（当前只有 `README.md`） | 日报、QA 报告、扩充报告、交付记录、任何带日期的产物 |
+| `.claude/` | Agent 配置：skills / agents / settings | 业务产物 |
+| `docs/` | 长期有效的 STRATEGY / 岗位卡 / 交接契约 / 研究结论（可复用的判断依据） | 一次性方案、临时清单、某天某站的分析 |
+| `scripts/` | 可反复执行的脚本 | 脚本跑出来的数据与报告 |
+| **`logs/`** | **运行产物**：`daily-scan-*`、`qa-*`、`expand-*`、`delivery-*`、`build-*`、`gsc-report`、`lifecycle-report`、`adsterra-*`、`deploy-log.jsonl`、各类 state 与缓存 | 规则正文 |
+| **`others/`** | **一次性文档**：改进方案、专项清单、单站改造计划、调研草稿（用完不维护的） | 会被脚本读写的产物 |
+
+判定口径：
+- **脚本要读/写的路径** → `logs/`（机器消费，按日期滚动，可清理）
+- **人写、只给人看、不会被执行** → `others/`
+- **换 Agent 后还必须照做的东西** → 留在规则目录（`.agent/` / `docs/` / `.claude/`）
+
+执行要求：
+- 新脚本 MUST 把输出路径写成 `path.join(ROOT, 'logs', …)`；MUST NOT 再往 `.agent/` 写产物
+- 新写的一次性文档 MUST 落 `others/`，MUST NOT 直接塞进 `docs/`
+- 发现规则目录里混进产物 MUST 在下一次相关提交里挪走，MUST NOT 攒着
+
 ## Agent 体系（MUST 遵守）
 
 本项目有 10 个正式 Agent 岗位，岗位卡 + Profile 在 `docs/agents/`：
@@ -10,7 +35,7 @@
 |-------|--------|---------|------|
 | 主 Agent（统筹） | 07 | 08 | 任务拆解、接力派发、验收、commit/deploy、规则闭环 |
 | 游戏侦察员 | 11 | 12 | **只发现**：跑 `daily-scan.mjs --write` 出当天窗口原表 + 盯源健康，不评分不采词 |
-| 候选分析员 | 22 | 23 | 三道闸（需求 / 竞争 / 可写）→ 产能闸排序取 5 → `.agent/daily-scan-{date}.md` |
+| 候选分析员 | 22 | 23 | 三道闸（需求 / 竞争 / 可写）→ 产能闸排序取 5 → `logs/daily-scan-{date}.md` |
 | 关键词研究员 | 13 | 14 | Google Suggest 采集、去噪分类、命中率分析 |
 | 建站协调员 | 03 | 04 | 选游戏→建站→部署流水线（当前 ⏸️ 暂停） |
 | QA 审核员 | 05 | 06 | 残留扫描、编造检查、PASS/FAIL 报告 |
@@ -33,15 +58,15 @@ Agent 之间不直接对话，通过**文件契约**交接：
 
 | 交接 | 交接物 | 文件 | 检查方 |
 |------|--------|------|--------|
-| 侦察员 → 候选分析员 | 当天窗口原表 | `.agent/daily-scan-{date}.json` | 分析员复核四个计数与源状态 |
+| 侦察员 → 候选分析员 | 当天窗口原表 | `logs/daily-scan-{date}.json` | 分析员复核四个计数与源状态 |
 | 分析员 → 关键词研究员 | 需采集清单 | `CANDIDATE-POOL.md` 状态 `需采集` | 研究员按 slug 采词 |
-| 分析员 → 主 Agent | 建站队列（≤5）+ 差一点前 10 | `.agent/daily-scan-{date}.md` | 主 Agent 复核三闸与排序后派建站 |
+| 分析员 → 主 Agent | 建站队列（≤5）+ 差一点前 10 | `logs/daily-scan-{date}.md` | 主 Agent 复核三闸与排序后派建站 |
 | 关键词研究员 → 建站协调员 | 关键词报告 | `keyword-results/{game}.md` | 建站协调员检查主题覆盖 |
-| 建站协调员 → QA | 站点目录 + SEO 检查结果 | `games-site/{site}wiki/`（+ 结构层 ERROR 时的 `.agent/seo-fix-<site>.md`） | QA 按 Profile 全检，并复核 `seo-check.mjs --live` exit 0 |
-| QA → 主 Agent | QA 报告 | `.agent/qa-report.md` | 主 Agent 按 PASS/FAIL 决策 |
+| 建站协调员 → QA | 站点目录 + SEO 检查结果 | `games-site/{site}wiki/`（+ 结构层 ERROR 时的 `logs/seo-fix-<site>.md`） | QA 按 Profile 全检，并复核 `seo-check.mjs --live` exit 0 |
+| QA → 主 Agent | QA 报告 | `logs/qa-report.md` | 主 Agent 按 PASS/FAIL 决策 |
 | 合规审计员 → 主 Agent | 审计报告 | 工作区修改 + 报告 | 主 Agent 验收证据链 |
-| 监控员 → 主 Agent | 监控报告 | `.agent/monitor-report.md` | 主 Agent 决策扩充 |
-| 生命周期管理员 → 主 Agent | 分级报告 + 台账分级 | `.agent/lifecycle-report.md` + 站点台账(自动化) | 主 Agent 决策加码/止损 |
+| 监控员 → 主 Agent | 监控报告 | `logs/monitor-report.md` | 主 Agent 决策扩充 |
+| 生命周期管理员 → 主 Agent | 分级报告 + 台账分级 | `logs/lifecycle-report.md` + 站点台账(自动化) | 主 Agent 决策加码/止损 |
 | 反馈分析师 → 主 Agent | 反馈报告 | `keyword-results/{game}-feedback.md` | 主 Agent 决策补缺口 |
 
 核心接力（唯一 Agent↔Agent 前后交接）：**建站协调员 → QA 审核员**（PASS/FAIL 分流）。
@@ -55,7 +80,7 @@ Agent 之间不直接对话，通过**文件契约**交接：
 > 完整规则见 `docs/STRATEGY-生命周期与止损.md`。这里只放会被反复用到的硬约束。
 
 - **每日第一件事**：开工先跑 `node scripts/check-new-sites.mjs`（默认最近 3 天新上线站）——查线上状态/GA4/广告位/看板注册/GSC/SEO ERROR；缺口当天分类处理（GA4 / 看板注册本该由建站脚本自动完成，缺了=那一步报错了，主 Agent 按 `ga4-create-property.mjs` 补跑命令补；广告位=人工填飞书人工表，Agent 只报清单不代填；GSC 文件从在运营站复制；SEO ERROR 按 seo-check 分工；线上异常主 Agent 修）。理由：新站头几天没配 GA4 就没有 PV 记录、没配广告位就没有收入，过了这几天数据永远补不回来，而 D+30 观察闸和 D+90 止损都要用这段 PV
-- **每日第一件事（第二查，2026-11-11 起，同日升级为三池）**：跑 `node scripts/daily-scan.mjs --harvest --probe --write` —— 一次拉三个池：**A 前瞻**（`filter=comingsoon`，距发售 7~21 天，门槛独立词 ≥12 / 攻略型 ≥8，先建 3–5 页骨架）、**B EA**（`tags=493&sort_by=Released_DESC`，进入 EA 30~180 天，评测 ≥300；`tags=493` 是社区标签、EA 转正后仍留着，脚本再用 `IStoreBrowseService` 判 `in-ea` / `exited` 并在日报报构成 —— 2026-11-12 实测当天 B 池 4 个全是已 1.0 的，MUST 知道自己在建哪一类）、**C 发售**（`Released_DESC` 最近 14 天，评测 ≥10）；短名单过 `appdetails` 类型闸后排掉 meme/派对/软件；采词配额 A8/B6/C6；再探 `{slug}.wiki` / `.wiki.gg` / `{slug}wiki.com` 定竞争；排序第一键是**攻略型词绝对数**，取前 **5** 个进建站队列。MUST 复核 `.agent/daily-scan-{date}.md` 的三池计数与三个闸；0 合格就报「今天没有」，MUST NOT 为了让流水线有产出而降闸门；连续 3 天 0 合格 MUST 查窗口天数与门槛。**为什么三池**：只扫发售后的窗口永远 D+0~12 才看见，建站+收录到 D+15~30，首发高峰已过；而竞争也是发售周才长出来（Phantom Blade Zero D+12 真实 P=3.5，T-7 时还没有）；评测数是滞后指标，会让前瞻/EA 池在预筛里数学上不可见。B 池**不做增速预测**，直接建站后看 PV。**复采机制与候选池状态机已废**（`check-stale-actions.mjs` / `check-unbuilt-candidates.mjs` 2026-11-11 退役，`CANDIDATE-POOL.md` 冷冻只读）。理由：2026-11-10 实测 193 条 `放弃` 行只有 2 条带机器可读复采日，18 条把复采意图写在散文里（和 #169 同一失效类）；11 月因需求放弃的 72 个可复核候选里 **69 个（96%）采词时点落在发售前或 D+0~3**，而那窗口有效词中位数只有 7、过门比例 29%，D+4~7 是 62/90% —— 问题不是巡检不到位、也不是没游戏，是采得太早；窗口每天滚动本身就是复采，不需要记账
+- **每日第一件事（第二查，2026-11-11 起，同日升级为三池）**：跑 `node scripts/daily-scan.mjs --harvest --probe --write` —— 一次拉三个池：**A 前瞻**（`filter=comingsoon`，距发售 7~21 天，门槛独立词 ≥12 / 攻略型 ≥8，先建 3–5 页骨架）、**B EA**（`tags=493&sort_by=Released_DESC`，进入 EA 30~180 天，评测 ≥300；`tags=493` 是社区标签、EA 转正后仍留着，脚本再用 `IStoreBrowseService` 判 `in-ea` / `exited` 并在日报报构成 —— 2026-11-12 实测当天 B 池 4 个全是已 1.0 的，MUST 知道自己在建哪一类）、**C 发售**（`Released_DESC` 最近 14 天，评测 ≥10）；短名单过 `appdetails` 类型闸后排掉 meme/派对/软件；采词配额 A8/B6/C6；再探 `{slug}.wiki` / `.wiki.gg` / `{slug}wiki.com` 定竞争；排序第一键是**攻略型词绝对数**，取前 **5** 个进建站队列。MUST 复核 `logs/daily-scan-{date}.md` 的三池计数与三个闸；0 合格就报「今天没有」，MUST NOT 为了让流水线有产出而降闸门；连续 3 天 0 合格 MUST 查窗口天数与门槛。**为什么三池**：只扫发售后的窗口永远 D+0~12 才看见，建站+收录到 D+15~30，首发高峰已过；而竞争也是发售周才长出来（Phantom Blade Zero D+12 真实 P=3.5，T-7 时还没有）；评测数是滞后指标，会让前瞻/EA 池在预筛里数学上不可见。B 池**不做增速预测**，直接建站后看 PV。**复采机制与候选池状态机已废**（`check-stale-actions.mjs` / `check-unbuilt-candidates.mjs` 2026-11-11 退役，`CANDIDATE-POOL.md` 冷冻只读）。理由：2026-11-10 实测 193 条 `放弃` 行只有 2 条带机器可读复采日，18 条把复采意图写在散文里（和 #169 同一失效类）；11 月因需求放弃的 72 个可复核候选里 **69 个（96%）采词时点落在发售前或 D+0~3**，而那窗口有效词中位数只有 7、过门比例 29%，D+4~7 是 62/90% —— 问题不是巡检不到位、也不是没游戏，是采得太早；窗口每天滚动本身就是复采，不需要记账
 - **模式**：概率生意，多站长尾铺量。单站跑通线 = **30 天 PV ≥ 300**（不是原帖的"日 UV 50"）
 - **内容口径**：**页型 + 词数**，不数篇数。首批 5–8 页、5 类页型（codes / 新手 / tier list / 核心机制或 boss / FAQ）、总词数 ≥ 8,000、单篇 ≥ 1,200；**D+30 ≥ 15–20 页**
 - **页面矩阵**：一个搜索意图 = 一个内页；每站先出 `keyword-results/{slug}-matrix.md`（词 → 页 → 意图 → 素材源 → 优先级），MECE 分组、禁止 `gameplay`/`general` 这类大空类；页型是候选池不是必建清单
@@ -66,9 +91,9 @@ Agent 之间不直接对话，通过**文件契约**交接：
 - **台账**：每月**两张表**（2026-10-26 起）—— `站点台账(自动化)YYYY-MM`（脚本写：PV/环比/营收30天/分级/攻略数）+ `站点台账(人工)YYYY-MM`（人写：GA4 ID / GSC 状态 / 三个广告位代码，填了=人工做完了）。两张表的 `站点` 列都写**裸域名**（`witchspirewiki.vercel.app`，不带 `https://` 与结尾斜杠），已无 `域名` 列；脚本用 `siteDirOf()` 反推目录名。新月份 `node scripts/roll-month-ledger.mjs --month YYYY-MM --apply` 一次建两张；脚本按 `站点台账(自动化)|(人工)YYYY-MM` 解析表名，缺表报错
 - **人工回填**：人工表的值由 `sync-ledger-manual.mjs` 每天 **20:00**（launchd `com.games-site.sync-ledger-manual`）回填进站点并部署，**只部署有改动的站**、单次上限 10 站。GSC 列纯提醒、`广告位3-todo-code` 占位，程序都不写。另有两列由程序写：`上线日`（每轮从自动化表同步，用来看某行空着是新站还是漏填）、`自动化状态`（`已完成`=GA4+两个广告位全填且全上线 / `待补填`=只填了一部分 / `待回填`=填全了但没落地 / `失败`=下轮强制重部署 / 空=还没填）
 - **检查点**：D+30 看索引（GSC 收录 ≥ 50%）、D+60 看进词、D+90 看排名点击；**D+90 前不做流量止损判断**（唯一例外是条件 B，见下条，它数广告挂了多久不是站上线多久）
-- **止损**：D 档 = 满足任一条件 → **停止投入 + 台账标记 `不再维护`**。**条件 A**：30 天 PV < 50 且上线 ≥ 90 天且环比 < +30%；**条件 B**（2026-11-03 加）：30 天 PV < 50 且 **广告位上线 ≥ 60 天** 且累计营收 = 0——计时从 `.agent/adsterra-state.json` 的 `deployedAt` 算，MUST NOT 用站上线日（Adsterra 2026-10-05 前无数据、广告位 10-23→26 才接上，用站上线日会把只挂 8 天广告的站判成「两个月零收入」）。`不再维护` 的站 **MUST NOT 再扩词**。扩词名单**只认** `node scripts/expansion-targets.mjs --json` 的 `eligible[]`（现取 dashboard 流量 + 台账状态，条件 `PV30 > 1000 且 状态 ≠ 不再维护`），MUST NOT 用文档里的旧 PV 表或 `.agent/expand-daily.json` 的 `sites[]` 当名单（2026-10-27 教训：那轮扩了 PV30=808/695 的两站，漏了名单内两站）；写稿前 `--verify <site>` 必须 exit 0；MUST NOT 删站、下架、改代码
+- **止损**：D 档 = 满足任一条件 → **停止投入 + 台账标记 `不再维护`**。**条件 A**：30 天 PV < 50 且上线 ≥ 90 天且环比 < +30%；**条件 B**（2026-11-03 加）：30 天 PV < 50 且 **广告位上线 ≥ 60 天** 且累计营收 = 0——计时从 `logs/adsterra-state.json` 的 `deployedAt` 算，MUST NOT 用站上线日（Adsterra 2026-10-05 前无数据、广告位 10-23→26 才接上，用站上线日会把只挂 8 天广告的站判成「两个月零收入」）。`不再维护` 的站 **MUST NOT 再扩词**。扩词名单**只认** `node scripts/expansion-targets.mjs --json` 的 `eligible[]`（现取 dashboard 流量 + 台账状态，条件 `PV30 > 1000 且 状态 ≠ 不再维护`），MUST NOT 用文档里的旧 PV 表或 `logs/expand-daily.json` 的 `sites[]` 当名单（2026-10-27 教训：那轮扩了 PV30=808/695 的两站，漏了名单内两站）；写稿前 `--verify <site>` 必须 exit 0；MUST NOT 删站、下架、改代码
 - **模板**：当前只用一套 wiki 模板，**模板差异化暂不做**，等整条建站流程理通顺后再增加
-- **外链**：D+30 起，**每个合适站点每周 1 条**（合适 = PV30 ≥ 50 且上线 ≥ 30 天且状态 ≠ `不再维护`，当前 30 站）；实际可发 = **已开通平台数 × 3**（单平台单账号每周 ≤3 篇，当前只有 dev.to = 3 篇/周）；名单只认 `node scripts/backlink-queue.mjs --write` 生成的 `.agent/backlink-queue.md`（MUST NOT 凭记忆挑站），每篇 2–3 条链接只打 1 个站并指向 top 内页，发完 MUST `node scripts/link-check.mjs --write` 实测 rel；完整口径见 `docs/STRATEGY-外链建设.md`，SOP 见 `SOP-游戏攻略站上线.md` 7.9
+- **外链**：D+30 起，**每个合适站点每周 1 条**（合适 = PV30 ≥ 50 且上线 ≥ 30 天且状态 ≠ `不再维护`，当前 30 站）；实际可发 = **已开通平台数 × 3**（单平台单账号每周 ≤3 篇，当前只有 dev.to = 3 篇/周）；名单只认 `node scripts/backlink-queue.mjs --write` 生成的 `logs/backlink-queue.md`（MUST NOT 凭记忆挑站），每篇 2–3 条链接只打 1 个站并指向 top 内页，发完 MUST `node scripts/link-check.mjs --write` 实测 rel；完整口径见 `docs/STRATEGY-外链建设.md`，SOP 见 `SOP-游戏攻略站上线.md` 7.9
 - **数据来源**：流量一律取 `dashboard /api/traffic`，营收取 Adsterra Publisher API（`scripts/lib/adsterra.mjs`，只读），MUST NOT 编造或估算；取不到时报"不可判定"，不许当 0。Adsterra 单次查询区间 **≤ 366 天**（超了 422），累计营收由脚本分片
 - **挖词**：MUST 用 `node scripts/harvest-keywords.mjs --game "官方写法" --slug ... --genre ... --write`；锚定词带空格、固定 `hl=en&gl=us`、先裸词（三条实测教训见 `docs/STRATEGY-挖词与词库.md` 3.1）；**品类 MUST 选对**（射击/战术用 `shooter`，MUST NOT 拿不准就退 `default` —— default 没有 `mods`/`weapons`/`maps`/`settings`，四类需求整块不可见），**二阶扩展默认开**（`--expand 12`，种子从已采词自己长出来）；交付矩阵前 MUST 拿每页 1–2 个核心词去浏览器实搜抽检，长尾对不上 = 覆盖不全 MUST 重采（2026-11-12 GROUND BRANCH 实测：default 采 143 词漏掉三大聚类，换 shooter + 扩展后 303 词、攻略型 33→138）
 - **每条词 MUST 带来源**（`渠道:细节`，如 `google_suggest:后缀:codes`）；**有效词 ≥20** 才进建站评分，否则判「搜索需求低」
@@ -88,9 +113,9 @@ Agent 之间不直接对话，通过**文件契约**交接：
 - **变现**：**AdSense 暂缓（2026-10-25）**，只走 Adsterra；新站不注入 `ca-pub`，存量站代码不动（见 `docs/STRATEGY-域名与部署.md` 第六节）
 - **域名**：当前维持 `*.vercel.app` 子域（2026-11-25 复盘）；风险 = URL 绑定托管账号，换账号即换 URL；将来迁移 MUST 先 301
 - **托管**：当前 Vercel Hobby 单账号；Hobby 条款禁止商业用途、多账号分摊属规避限制，风险记在节点 18 备注；2026-11-25 复盘 Pro / Cloudflare
-- **广告位**：每站 Adsterra `global`（Social Bar）+ `guide`（Native Banner）两个位；**唯一入口是飞书「站点台账(人工)」两列** → 20:00 回填脚本调 `adsterra-sync.mjs` 写 `<site>/lib/adsterra-zones.ts` 并部署，上线状态记 `.agent/adsterra-state.json`；「广告位管理」表已删（2026-10-26），MUST NOT 手改 zones 文件或站点广告代码
+- **广告位**：每站 Adsterra `global`（Social Bar）+ `guide`（Native Banner）两个位；**唯一入口是飞书「站点台账(人工)」两列** → 20:00 回填脚本调 `adsterra-sync.mjs` 写 `<site>/lib/adsterra-zones.ts` 并部署，上线状态记 `logs/adsterra-state.json`；「广告位管理」表已删（2026-10-26），MUST NOT 手改 zones 文件或站点广告代码
 - **广告位必须挂在每个页面**（2026-10-29 用户要求）：`global` 由 `app/layout.tsx` 全站渲染，`guide` 由 `components/PageAdBanner.tsx` 在 layout 层渲染并按路径排除 `/guides/*`（`GuideLayout` 已内联同一 zone，否则一页两条）；MUST NOT 把 banner 写进单个页面或首页专属块 —— 写进页面就一定会漏，而漏了配置侧查不出来（当时 50 站两个位齐全，`/guides` `/faq` `/tier-list` `/about` `/contact` `/privacy` `/terms` 却完全没有可见广告）。**新增页面/新站 MUST 自动继承**：广告位只在 layout 挂一次，MUST NOT 在新页面手工复制 `AdsterraSlot`。校验用 `node scripts/check-ad-slots.mjs [--live]`，exit 0 才算通过（`--live` 另抓线上 HTML 数 `container-`）
-- **SEO 检查**（2026-10-29 起）：建站/上线后 MUST 跑 `node scripts/seo-check.mjs --site <site> --live`，exit 0 才交 QA。ERROR 按 Profile 分工修——内容层（缺 title/description、两页 title 或 description 重复、图片无 alt）由建站协调员自己改 `content/guides/*.md` 后重跑；结构层（缺文件、robots、noindex、`<h1>`、sitemap 漏页、软 404、页面非 200）写 `.agent/seo-fix-<site>.md` 交主 Agent。MUST NOT 靠删页面或加 noindex 规避；WARN 中 **canonical 与 title/description 长度两项按 2026-10-29 决定暂不处理**
+- **SEO 检查**（2026-10-29 起）：建站/上线后 MUST 跑 `node scripts/seo-check.mjs --site <site> --live`，exit 0 才交 QA。ERROR 按 Profile 分工修——内容层（缺 title/description、两页 title 或 description 重复、图片无 alt）由建站协调员自己改 `content/guides/*.md` 后重跑；结构层（缺文件、robots、noindex、`<h1>`、sitemap 漏页、软 404、页面非 200）写 `logs/seo-fix-<site>.md` 交主 Agent。MUST NOT 靠删页面或加 noindex 规避；WARN 中 **canonical 与 title/description 长度两项按 2026-10-29 决定暂不处理**
 - **GA4**（**2026-11-03 起脚本自动建，人工建 property 已废**）：`node scripts/new-site.mjs` 生成站点后自动调 `scripts/ga4-create-property.mjs` —— 建 GA4 属性 + WEB_DATA_STREAM、写 `<site>/lib/seo-config.ts` 的 `googleAnalyticsId` 与 `dashboard/lib/sites.ts` 的注册条目、回填飞书「站点台账(人工)」的 `GA4-measurementID` / `GA4-propertyID` 两列（该站还没有行时自动补一行，只填 `站点`+GA4 两列，之后 `sync-ledger-manual.mjs` 不会再建第二行）。`--no-ga4` 可跳过；这步失败**不阻断建站**，只告警并给补跑命令 `node scripts/ga4-create-property.mjs --name "<X> Wiki" --dir <site> --siteurl <域名>`（已建过时加 `--dir` 即复用，不会重复建属性）。建完 MUST `node scripts/check-dashboard-registry.mjs --site <site>` exit 0
 - **GA4 权限**：服务账号 `dashboard-ga-reader@midyear-psyche-501006-c0.iam.gserviceaccount.com` 是 GA4 账号 `accounts/399603028`（56 个属性全挂在这个账号下）的**账号级编辑者**，新属性自动继承读权限（2026-11-03 实测：脚本建的测试属性 dashboard 直接读得到）。**MUST NOT 再逐个属性加「查看者/读取者」**，也不要再人工去 GA4 后台建属性（会与脚本建的重名、飞书两列对不上）；只有属性挂到别的 GA4 账号下时才需要处理，且改的是**账号级**访问管理
 - **GSC 属性是否已建 MUST 用数据说话**（2026-11-04 起）：判定依据只有 `node scripts/gsc-auth.mjs --status` 的**逐站对账**（列出台账填了 `GSC=是`、账号里却没有的站），MUST NOT 用「验证文件已部署」当依据——`public/google*.html` 是从在运营站复制过去的，56 站同名同文件，文件在位 ≠ 属性存在（2026-11-04 查出 8 个 8–9 月老站就是这种情况）。OAuth 凭证在 `~/.config/google/gsc-oauth-client.json`（桌面应用，**不是 Web 应用**）+ `gsc-oauth.json`，均 600、不入库

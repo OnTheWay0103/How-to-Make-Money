@@ -7,7 +7,7 @@
  * 任何一次 `git checkout` / 回滚都会让线上与仓库分叉。
  *
  * 判定：站点目录下有未提交改动（`git status --porcelain`），且该站最近在
- * `.agent/deploy-log.jsonl` 里有成功部署记录 → 标「已部署未提交」（🔴）；
+ * `logs/deploy-log.jsonl` 里有成功部署记录 → 标「已部署未提交」（🔴）；
  * 没有部署记录 → 只是普通未提交改动（🟡）。
  *
  * 用法：
@@ -34,7 +34,7 @@ function git(args) {
 
 /** deploy-log 里每个站最后一次成功部署的时间。 */
 function lastDeployBySite() {
-  const p = path.join(ROOT, '.agent', 'deploy-log.jsonl');
+  const p = path.join(ROOT, 'logs', 'deploy-log.jsonl');
   const out = new Map();
   if (!fs.existsSync(p)) return out;
   for (const line of fs.readFileSync(p, 'utf8').split('\n')) {

@@ -11,9 +11,9 @@
 
 ## 接单规则（2026-10-25 起）
 
-MUST 只接主 Agent 派发的「可建」候选（`.agent/daily-scan-{date}.md` 队列里**三道闸全过**且主 Agent 已按 `P = max(探测, SERP) < 3` 复核的那一条；2026-11-11 起取代 `selection-{date}.md` + 四维评分）
+MUST 只接主 Agent 派发的「可建」候选（`logs/daily-scan-{date}.md` 队列里**三道闸全过**且主 Agent 已按 `P = max(探测, SERP) < 3` 复核的那一条；2026-11-11 起取代 `selection-{date}.md` + 四维评分）
 MUST 开工前核对三样：闸门 1（独立词 ≥20 且攻略型词 ≥15）、闸门 2（探测值与 SERP 值两段留痕）、闸门 3（能填满 8 页且素材 ≥2 源含 ≥1 官方）；缺任一项退回，MUST NOT 自行补
-MUST 读 `.agent/daily-scan-{date}.md` + `keyword-results/{slug}.md` + `keyword-results/{slug}-matrix.md`，MUST NOT 另采关键词
+MUST 读 `logs/daily-scan-{date}.md` + `keyword-results/{slug}.md` + `keyword-results/{slug}-matrix.md`，MUST NOT 另采关键词
 MUST 开工前确认矩阵 P0 行 ≥5，且每行都有目标搜索词与搜索意图；矩阵缺失或 P0 不足退回关键词研究员
 MUST NOT 自行发现游戏或给候选打分（侦察员 `11/12`、候选分析员 `22/23`）
 MUST NOT 自行放宽阈值开工；总分 12–13 的例外放行需主 Agent 明确指令 + 用户确认
@@ -108,10 +108,10 @@ MUST 对 `vercel deploy` 的瞬时 `Not authorized` 自动重试 1 次（教训�
 
 MUST 每次 build 或 expand 后跑 `node scripts/seo-check.mjs --site <site> --live`，exit 0 才交 QA
 MUST ERROR 属**内容层**（frontmatter 缺 title / description、两页 title 或 description 重复、正文图片 `![](...)` 无 alt）时自己改 `content/guides/*.md` 的 frontmatter / 正文，改完重跑直到 exit 0
-MUST ERROR 属**结构与组件层**（缺必需文件、robots Disallow `/`、noindex、`<h1>` 渲染、sitemap 漏页、软 404、页面非 200）时用 `node scripts/seo-check.mjs --site <site> --live --report .agent/seo-fix-<site>.md` 生成报告（自带修复方向列）交主 Agent；MUST NOT 自己动框架层
+MUST ERROR 属**结构与组件层**（缺必需文件、robots Disallow `/`、noindex、`<h1>` 渲染、sitemap 漏页、软 404、页面非 200）时用 `node scripts/seo-check.mjs --site <site> --live --report logs/seo-fix-<site>.md` 生成报告（自带修复方向列）交主 Agent；MUST NOT 自己动框架层
 WARN 记录不阻塞（字数、title 40–60 / description 140–160 字符、首段词数、内链 <3、标题跳级、canonical）；其中 **canonical 与 title/description 长度两项按 2026-10-29 决定暂不处理**，MUST NOT 写成待办，MUST NOT 为凑字符改存量页 TDH
 MUST NOT 靠删页面、下线路由、把内容挪进 JS、加 noindex 来「通过」检查
-MUST NOT 手改 `.agent/seo-fix-*.md` 当检查结果
+MUST NOT 手改 `logs/seo-fix-*.md` 当检查结果
 
 ## 模板占位页规则（2026-11-09 起）
 

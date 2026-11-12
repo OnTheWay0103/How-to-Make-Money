@@ -40,7 +40,7 @@ const today = new Date();
 /* ───────────── 上线日：部署日志里第一次成功部署 ───────────── */
 
 const firstDeploy = new Map();
-const logPath = path.join(ROOT, '.agent/deploy-log.jsonl');
+const logPath = path.join(ROOT, 'logs/deploy-log.jsonl');
 if (fs.existsSync(logPath)) {
   for (const line of read(logPath).trim().split('\n')) {
     if (!line) continue;

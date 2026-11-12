@@ -86,7 +86,7 @@ function duplicateIdentityHits(text, own) {
 }
 
 const TEXT_EXT = new Set(['.ts', '.tsx', '.js', '.mjs', '.md', '.json', '.css', '.html', '.txt']);
-const SKIP_DIRS = new Set(['node_modules', '.next', '.vercel', '.git', 'public', '.agent']);
+const SKIP_DIRS = new Set(['node_modules', '.next', '.vercel', '.git', 'public', 'logs']);
 
 function scanSite(site) {
   const dir = path.join(ROOT, site);

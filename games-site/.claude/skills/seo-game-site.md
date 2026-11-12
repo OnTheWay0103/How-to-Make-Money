@@ -217,7 +217,7 @@ curl -s --resolve aincradwiki.vercel.app:443:64.29.17.3 \
 ```bash
 node scripts/seo-check.mjs --site <site>                 # 本地结构 + frontmatter + 正文
 node scripts/seo-check.mjs --site <site> --live          # 另抓线上 HTML（自动 dig 取真实 IP）
-node scripts/seo-check.mjs --site <site> --live --report .agent/seo-fix-<site>.md
+node scripts/seo-check.mjs --site <site> --live --report logs/seo-fix-<site>.md
 node scripts/seo-check.mjs --all                         # 51 站基线
 node scripts/seo-check.mjs --site <site> --json          # 机器可读，供 Agent 消费
 node scripts/seo-check.mjs --site <site> --strict        # WARN 也算失败（新站闸用）
@@ -229,7 +229,7 @@ node scripts/seo-check.mjs --site <site> --strict        # WARN 也算失败（�
 
 | 级别 | 包含 | 谁修 |
 |---|---|---|
-| **ERROR** | 缺文件、robots 挡站、noindex、`<h1>` 不唯一或渲染器产出 `<h1>`、缺 title/description、title/description 站内重复、图片无 alt、软 404、sitemap 漏页、页面非 200 | 内容层（frontmatter、图片 alt）建站自己改；结构与组件层写 `.agent/seo-fix-<site>.md`（`--report` 生成）交主 Agent |
+| **ERROR** | 缺文件、robots 挡站、noindex、`<h1>` 不唯一或渲染器产出 `<h1>`、缺 title/description、title/description 站内重复、图片无 alt、软 404、sitemap 漏页、页面非 200 | 内容层（frontmatter、图片 alt）建站自己改；结构与组件层写 `logs/seo-fix-<site>.md`（`--report` 生成）交主 Agent |
 | **WARN** | 字数、title/desc 长度、首段词数、内链数、标题跳级、canonical（**用户 2026-10-29 明确：canonical 与长度两项暂不处理**） | 记录，不阻塞 |
 
 **判定链**：建站协调员跑 → exit 0 才交 QA → QA 用同一条命令复核，exit 0 才判 PASS。

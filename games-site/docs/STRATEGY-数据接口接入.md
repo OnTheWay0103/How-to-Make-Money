@@ -53,7 +53,7 @@
 | 端点 | `/publisher/domains.json`（站点列表）、`/publisher/stats.json`（可按 `group_by[]=domain` 分组） |
 | 参数 | `start_date` / `finish_date`（`YYYY-MM-DD`）、`domain`、`placement`、`country`、`group_by[]` |
 | 指标 | impressions / clicks / CTR / CPM / **revenue** |
-| 我们已有的 | `scripts/adsterra-stats.mjs`（2026-09 写好，按 domain 分组，输出 `.agent/adsterra-report.md` + `.agent/adsterra-raw.json`），**从未跑通过** —— `adsterra/.env` 不存在 |
+| 我们已有的 | `scripts/adsterra-stats.mjs`（2026-09 写好，按 domain 分组，输出 `logs/adsterra-report.md` + `logs/adsterra-raw.json`），**从未跑通过** —— `adsterra/.env` 不存在 |
 | 做不了的 | **建站、建广告位全部做不了**。每站两个位（global / guide）仍然要人建、代码要人贴 |
 
 ---
@@ -62,7 +62,7 @@
 
 ```
 Adsterra ──(domain, impressions, clicks, revenue)──┐
-                                                   ├─→ ① 收益与止损报告（.agent/adsterra-report.md）
+                                                   ├─→ ① 收益与止损报告（logs/adsterra-report.md）
 GSC ──(query, page, clicks, impressions, ctr,      │
         position) ────────────────────────────────┼─→ ② 缺口词报告（{slug}-gsc-gaps.md）
                                                    ├─→ ③ 词页不匹配报告（{slug}-weak-pages.md）
@@ -165,7 +165,7 @@ Moonlight Peaks 是吸血鬼生活模拟，游戏里**没有赌场**（Nokturna 
 |---|---|---|---|
 | 缺口词 | 每周一复盘轮 | `keyword-results/{slug}-gsc-gaps.md` | 关键词研究员 → 建站协调员 |
 | 词页不匹配 | 每周一复盘轮 | `keyword-results/{slug}-weak-pages.md` | 建站协调员（改页） |
-| 收益 | 每天 20:00 回填后 | `.agent/adsterra-report.md` + 台账「营收30天」列 | 生命周期管理员 / 主 Agent |
+| 收益 | 每天 20:00 回填后 | `logs/adsterra-report.md` + 台账「营收30天」列 | 生命周期管理员 / 主 Agent |
 
 ---
 
@@ -213,7 +213,7 @@ Moonlight Peaks 是吸血鬼生活模拟，游戏里**没有赌场**（Nokturna 
 
 按站上线日算，2026-11-03 当天就有 **9 个站**（站龄 62–122 天、累计营收 $0）会立刻被判 D，
 但它们**广告只挂了 8–10 天**——「两个月零收入」这个前提对它们根本不成立。
-所以计时用 `.agent/adsterra-state.json` 的 `deployedAt`（该站第一个广告位上线时间）。
+所以计时用 `logs/adsterra-state.json` 的 `deployedAt`（该站第一个广告位上线时间）。
 按这个口径，**2026-11-03 触发 0 个站，最早触发日 2026-12-23**（10-24 那批满 60 天）。
 
 **2. `累计曝光 ≥ 1000` 的门槛够不着，删掉。**
@@ -246,7 +246,7 @@ Moonlight Peaks 是吸血鬼生活模拟，游戏里**没有赌场**（Nokturna 
   - `scripts/lib/adsterra.mjs` — 取数公共库。两个实测坑写在文件头：`stats.json` 的 `domain` 是数字 ID
     要映射回 `domains.json` 的 `title`；`start_date`→`finish_date` 单次**不能超过 366 天**（超了 HTTP 422），
     所以累计营收分片查
-  - `scripts/adsterra-stats.mjs` — 改用该库，输出 `.agent/adsterra-report.md`、`adsterra-raw.json`、
+  - `scripts/adsterra-stats.mjs` — 改用该库，输出 `logs/adsterra-report.md`、`adsterra-raw.json`、
     `adsterra-cumulative.json`（累计口径，自 2026-09-01）
   - `scripts/lib/month-ledger.mjs` — 台账自动化表加 `营收30天` 列（已加到 2026-10 / 2026-11 两张表）
   - `scripts/sync-site-ledger.mjs` — 写 `营收30天`；Adsterra 取不到时**只跳过这一列**，PV 照常写
@@ -281,7 +281,7 @@ Moonlight Peaks 是吸血鬼生活模拟，游戏里**没有赌场**（Nokturna 
 - **已验证**：
   - 鉴权矩阵：无令牌 diagnostics 404 / 错令牌 404 / 对令牌 200 / 无令牌 ga4 404 / 对令牌 ga4 200
   - 建探针属性 `562075771`（`G-DC5EB2LDRJ`）成功 → 证明 Editor 生效；dashboard 用该属性跑 Data API 返回 `rowCount 0` 而非 PERMISSION_DENIED → **账号级 Editor 让新属性自动可读，不用再逐个加「读取者」**；删探针后属性数回到 56
-  - 端到端：`new-site.mjs --slug smokega4test …` 一次跑通「建属性 → 写 `seo-config.ts` → 注册 `dashboard/lib/sites.ts` → 飞书补行并回填两列」，`check-dashboard-registry.mjs --site smokega4testwiki` exit 0；重复跑 `--dir` 走复用不重复建属性，飞书回「两列已是同一组值」；`--name` 重复建被拦下。测试站、测试属性、测试行全部删净（属性数 56、`.agent/ga4-ids.json` 11 条）
+  - 端到端：`new-site.mjs --slug smokega4test …` 一次跑通「建属性 → 写 `seo-config.ts` → 注册 `dashboard/lib/sites.ts` → 飞书补行并回填两列」，`check-dashboard-registry.mjs --site smokega4testwiki` exit 0；重复跑 `--dir` 走复用不重复建属性，飞书回「两列已是同一组值」；`--name` 重复建被拦下。测试站、测试属性、测试行全部删净（属性数 56、`logs/ga4-ids.json` 11 条）
 - **规则变更**（原来两处硬规则已作废，CLAUDE.md 同步改）：
   1. 「GA4 暂维持人工建 property」→ 改为脚本自动建，`new-site.mjs` 一步到位
   2. 「每站 MUST 把服务账号加为该 property 的读取者」→ 账号级 Editor 自动继承，**MUST NOT** 再逐属性加人
@@ -319,7 +319,7 @@ Moonlight Peaks 是吸血鬼生活模拟，游戏里**没有赌场**（Nokturna 
 
 1. `scripts/lib/gsc.mjs` — OAuth token 读取 / 刷新 / 缓存、`searchanalytics.query` 封装、401 与 429 分类报错 — ✅ 2026-11-04
 2. `scripts/gsc-auth.mjs` — 授权流程 + `--status` 与飞书人工表 `GSC=是` 的行数对账 — ✅ 2026-11-04（对账已升级为**逐站点名**，不只是比总数）
-3. `scripts/gsc-pull.mjs` — 拉 query×page×date（28 天窗口 + 前 28 天对照），写 `.agent/gsc-report.md` 与 `.agent/gsc-raw.json` — ✅ 2026-11-04
+3. `scripts/gsc-pull.mjs` — 拉 query×page×date（28 天窗口 + 前 28 天对照），写 `logs/gsc-report.md` 与 `logs/gsc-raw.json` — ✅ 2026-11-04
 4. `scripts/gsc-gaps.mjs` — 「有曝光、站内没有对应页」的词 → 选题清单 — ✅ 2026-11-04
 5. `scripts/gsc-weak-pages.mjs` — 「有排名、CTR 偏低」的页 → 改标题清单 — ✅ 2026-11-04
 

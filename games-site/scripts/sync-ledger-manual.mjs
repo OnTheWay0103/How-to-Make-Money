@@ -14,7 +14,7 @@
  *   自动化状态                              脚本回写：已完成 / 待回填 / 待补填 / 失败（人工据此判断进度）
  *
  * 广告代码不再经过「广告位管理」表（2026-10-26 删除）：台账是唯一来源，
- * 判断「改没改」看站点 zones 文件，判断「上线没」看 .agent/adsterra-state.json。
+ * 判断「改没改」看站点 zones 文件，判断「上线没」看 logs/adsterra-state.json。
  *
  * 只处理**有变化**的站：值已和站点代码一致的行完全不动，也就不部署。
  * 上一轮标了「失败」的站即使文件已一致，本轮也会强制重新部署一次。
@@ -36,7 +36,7 @@
  *   原因：那一轮 `vercel deploy` 报了 `Error: Not authorized`（exit 1）。
  *         同一次运行里的下一个站立刻部署成功 —— 是单次鉴权抖动，不是凭据失效、也不是额度。
  *   自愈：失败记在台账上，下一轮（或手动 `--site <站> --apply`）会不靠 diff 强制重部署，
- *         部署成功才写 .agent/adsterra-state.json，状态才会翻成「已完成」。
+ *         部署成功才写 logs/adsterra-state.json，状态才会翻成「已完成」。
  *   注意事项：`--apply` 会**真的再部署一次**（哪怕代码已经对了），因为它要拿「部署成功」
  *             这一步来写 state；不要因为「文件已一致」就手改 state 文件绕过去。
  *
@@ -182,7 +182,7 @@ function hostOfDir(site) {
 
 /**
  * 这个站这一行填的广告代码，是否都已经注入站点、且已经部署上线。
- * 注入看 `<site>/lib/adsterra-zones.ts`，上线看 `.agent/adsterra-state.json`
+ * 注入看 `<site>/lib/adsterra-zones.ts`，上线看 `logs/adsterra-state.json`
  * （两个都由 adsterra-sync 维护，不再经过云表）。
  */
 function adsLiveOf(site, row) {
@@ -767,7 +767,7 @@ function commitAndLog(deployedSites, failedSites = []) {
     unknownSites,
     badValues,
   };
-  const logPath = '.agent/ledger-sync-log.jsonl';
+  const logPath = 'logs/ledger-sync-log.jsonl';
   fs.appendFileSync(path.join(REPO, logPath), JSON.stringify(entry) + '\n');
 
   // 只提交本次动过的路径：仓库里还有其他自动化在改文件，禁用 git add -A
@@ -776,8 +776,8 @@ function commitAndLog(deployedSites, failedSites = []) {
       ...sitesChanged,
       ...deploySelected,
       'dashboard/lib/sites.ts',
-      '.agent/deploy-log.jsonl',
-      '.agent/adsterra-state.json',
+      'logs/deploy-log.jsonl',
+      'logs/adsterra-state.json',
     ]),
   ];
   sh('git', ['add', '--', ...paths]);

@@ -20,7 +20,7 @@ arguments:
 
 ```
 有 target 参数 → 审查指定站点
-无 target 参数 → 读取 .agent/build-history.json 取最近一次 build 的站点
+无 target 参数 → 读取 logs/build-history.json 取最近一次 build 的站点
 mode=deep    → 全量审计（所有 guide）
 mode=quick   → 仅审查本轮变更（默认）
 ```
@@ -37,7 +37,7 @@ if mode == "deep":
 elif target == "all":
   范围 = 所有 *wiki/content/guides/*.md
 else:
-  从 .agent/build-history.json 读取最近一次 build
+  从 logs/build-history.json 读取最近一次 build
   范围 = 该站点的 content/guides/*.md（如无法确定则全站）
 ```
 
@@ -222,7 +222,7 @@ grep "name:" {site}/lib/seo-config.ts | head -1
 
 ### 4.0 结构化问题清单（MUST，供飞书跟踪）
 
-所有 🔴/🟡 项除了写进报告，还要写 `.agent/qa-issues-{YYYY-MM-DD}.json`：
+所有 🔴/🟡 项除了写进报告，还要写 `logs/qa-issues-{YYYY-MM-DD}.json`：
 
 ```json
 {
@@ -247,7 +247,7 @@ grep "name:" {site}/lib/seo-config.ts | head -1
 - 状态流转：`待修 → 已修待部署 → 已部署待复验 → 关闭`
 - 本机网络不可达导致的「来源无法验证」不算 P0/P1，标 `P2` + `[Unverified-Offline]` 写进 issue
 
-### 4.1 写入 `.agent/qa-report.md`
+### 4.1 写入 `logs/qa-report.md`
 
 ```markdown
 ## QA Report — {datetime}

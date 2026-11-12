@@ -13,9 +13,9 @@
  * 取数细节（数字 ID → 域名映射、366 天分片）见 scripts/lib/adsterra.mjs。
  *
  * Output:
- *   .agent/adsterra-report.md
- *   .agent/adsterra-raw.json          （报告区间）
- *   .agent/adsterra-cumulative.json   （自 2026-09-01 起的累计，供生命周期分级用）
+ *   logs/adsterra-report.md
+ *   logs/adsterra-raw.json          （报告区间）
+ *   logs/adsterra-cumulative.json   （自 2026-09-01 起的累计，供生命周期分级用）
  */
 import fs from 'fs';
 import path from 'path';
@@ -30,7 +30,7 @@ const opt = (name, fallback) => {
 };
 
 const DAYS = Math.max(1, parseInt(opt('--days', '30'), 10) || 30);
-const OUT_DIR = path.join(REPO, '.agent');
+const OUT_DIR = path.join(REPO, 'logs');
 
 const money = (n) => `$${n.toFixed(2)}`;
 const pct = (n) => `${n.toFixed(2)}%`;
@@ -152,7 +152,7 @@ async function main() {
   console.log(
     `累计（${CUMULATIVE_SINCE} 起）：曝光 ${cumTotals.impressions} / 收入 ${money(cumTotals.revenue)}`,
   );
-  console.log('已写入 .agent/adsterra-report.md、adsterra-raw.json、adsterra-cumulative.json');
+  console.log('已写入 logs/adsterra-report.md、adsterra-raw.json、adsterra-cumulative.json');
   if (flag('--json')) console.log(JSON.stringify({ totals, cumTotals, rows }, null, 2));
 }
 

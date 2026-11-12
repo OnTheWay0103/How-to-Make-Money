@@ -10,7 +10,7 @@
  *   node scripts/seo-check.mjs --all                       # 全部 wiki 站
  *   node scripts/seo-check.mjs --site aincradwiki --live   # 另抓线上 HTML
  *   node scripts/seo-check.mjs --all --json                # 机器可读，供 Agent 消费
- *   node scripts/seo-check.mjs --site x --report .agent/seo-fix.md   # 输出修复清单
+ *   node scripts/seo-check.mjs --site x --report logs/seo-fix.md   # 输出修复清单
  *   node scripts/seo-check.mjs --site x --strict           # WARN 也算失败（新站上线闸用）
  *
  * 严重度：

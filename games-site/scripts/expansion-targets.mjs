@@ -6,7 +6,7 @@
  *   1. 2026-10-27 之前，「PV>1000 每天一篇」写死在提示词与 docs 里，没跟
  *      「站点台账(自动化)」的**生命周期状态**联动 —— 台账标了 `不再维护` 的站
  *      也会被继续写新攻略，等于把已止损的站重新投入成本。
- *   2. 同一天的 04:00 轮还暴露了第二个坑：目标名单是 `.agent/expand-daily.json`
+ *   2. 同一天的 04:00 轮还暴露了第二个坑：目标名单是 `logs/expand-daily.json`
  *      里手维护的 `sites` 数组 + `docs/每日内容扩充计划.md` 的 2026-09-02 快照表。
  *      两处都过期，于是那轮扩了 PV 已跌破 1000 的 spiritvale / tearsofmetal，
  *      却漏了名单内的 sephiria / shiftatmidnight。
@@ -16,7 +16,7 @@
  *     历史快照列或手抄的 pv 字段
  *   - `生命周期状态` 一律现取「站点台账(自动化)」
  *   - **可扩清单 = PV(30d) > 1000 且 生命周期状态 ≠ 不再维护**
- *   - `.agent/expand-daily.json` 降级为**产物的记录**，不再当名单用
+ *   - `logs/expand-daily.json` 降级为**产物的记录**，不再当名单用
  *
  * 用法：
  *   node scripts/expansion-targets.mjs                 # 人读
@@ -44,7 +44,7 @@ const asJson = argv.includes('--json');
 const apply = argv.includes('--apply');
 const verifySite = opt('--verify');
 const THRESHOLD = Number(opt('--threshold') ?? 1000);
-const EXPAND_FILE = path.join(ROOT, '.agent', 'expand-daily.json');
+const EXPAND_FILE = path.join(ROOT, 'logs', 'expand-daily.json');
 
 /** 站点目录 → 线上 host（优先 .vercel/project.json 的 projectName，回退目录名）。 */
 function siteHost(dir) {
@@ -225,6 +225,7 @@ if (apply) {
   }
   list.watchlist = [...keepWatch.values()].sort((a, b) => b.pv - a.pv);
 
+  fs.mkdirSync(path.dirname(EXPAND_FILE), { recursive: true });
   fs.writeFileSync(EXPAND_FILE, `${JSON.stringify(list, null, 2)}\n`);
-  console.log(`\n▶ 已写回 .agent/expand-daily.json：sites=${list.sites.length} 站，watchlist=${list.watchlist.length} 站`);
+  console.log(`\n▶ 已写回 logs/expand-daily.json：sites=${list.sites.length} 站，watchlist=${list.watchlist.length} 站`);
 }

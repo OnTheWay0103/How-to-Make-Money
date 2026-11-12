@@ -26,7 +26,7 @@
  *
  * 状态不再回写云表（「广告位管理」表 2026-10-26 已删）：
  *   --apply   注入成功 → zones 文件就是事实，不用记
- *   --deploy  部署成功 → 记进 .agent/adsterra-state.json（代码 hash + 时间）
+ *   --deploy  部署成功 → 记进 logs/adsterra-state.json（代码 hash + 时间）
  *
  * --deploy 不跑本地 build（wiki 站日常不留 node_modules，构建在 Vercel 上做）；
  * 要本地先构建过一遍门禁，显式加 --build。
@@ -90,7 +90,7 @@ if (flag('--seed-state')) {
     console.log(`\n跳过 ${skipped.length} 站：`);
     skipped.forEach((s) => console.log(`  - ${s}`));
   }
-  console.log(APPLY ? '\n已写入 .agent/adsterra-state.json' : '\ndry-run：加 --apply 写入 state');
+  console.log(APPLY ? '\n已写入 logs/adsterra-state.json' : '\ndry-run：加 --apply 写入 state');
   process.exit(0);
 }
 
@@ -558,7 +558,7 @@ if (!APPLY) {
   process.exit(failures.length > 0 ? 1 : 0);
 }
 
-/** 部署成功 → 记进 .agent/adsterra-state.json（按代码 hash，代码一换就失效）。 */
+/** 部署成功 → 记进 logs/adsterra-state.json（按代码 hash，代码一换就失效）。 */
 function recordLive(siteDir) {
   if (!fs.existsSync(path.join(SITES_ROOT, siteDir, 'app', 'layout.tsx'))) return;
   markLive(REPO, siteDir, parseZones(readZonesSource(SITES_ROOT, siteDir)));

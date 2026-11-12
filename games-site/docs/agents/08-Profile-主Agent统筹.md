@@ -39,7 +39,7 @@ MUST NOT 每天全站扫 —— 新站体检只需这一条命令
 所以 2026-11-11 起改为滑动窗口 + 三道闸，池子冷冻只读，两个巡检脚本退役。
 
 MUST 每日第一件事的验收包含 `node scripts/daily-scan.mjs --harvest --probe --write`（窗口滚动，无需清理）
-MUST 复核 `.agent/daily-scan-{date}.md` 的四项：三个闸是否全过、`P ≥ 3` 是否跳过、`不可读` 是否如实记、排序是否符合规则
+MUST 复核 `logs/daily-scan-{date}.md` 的四项：三个闸是否全过、`P ≥ 3` 是否跳过、`不可读` 是否如实记、排序是否符合规则
 MUST 复核建站队列 ≤ 5（`--top`），MUST NOT 因为「看起来会火」超编
 MUST 对队列里每个候选补跑 **1 条 WebSearch `{游戏名} wiki`**，按 `P = max(P_探测, P_SERP)` 复核闸门 2 ——
   脚本的域探测是**下界**，看不见 Fextralife / Game8 / IGN Wiki / Fandom 的专属 hub（2026-11-11 实测
@@ -50,7 +50,7 @@ MUST 当天窗口 0 合格时明确报「今天没有」，MUST NOT 为了让流
 MUST NOT 再要求复采日期、MUST NOT 再跑 `check-stale-actions.mjs` / `check-unbuilt-candidates.mjs`
   （两者 2026-11-11 起退役，只读保留一周；一周后确认新流程稳定再删文件）
 MUST NOT 再往 `keyword-results/CANDIDATE-POOL.md` 写新行（冷冻只读，留作历史证据）
-若连续 3 天 0 合格候选 → MUST 检查窗口天数与评测门槛是否过严，并记录到 `.agent/`，MUST NOT 默默放着
+若连续 3 天 0 合格候选 → MUST 检查窗口天数与评测门槛是否过严，并记录到 `logs/`，MUST NOT 默默放着
 责任人：主 Agent（验收）＋ 侦察员（跑 ①②）＋ 候选分析员（跑 ③④⑤）
 规则闭环要求：以后再出现「明明有游戏却建不出站」，MUST 先看 daily-scan 的四个计数（抓到 / 有受众 / 评测不足 / 未发售），
 MUST NOT 只看最终队列为空就归因于「没好游戏」

@@ -4,7 +4,7 @@
  *
  *   规则文档：docs/STRATEGY-生命周期与止损.md
  *   数据来源：dashboard `/api/traffic`（30 天 GA4）+ 当月站点台账（表名 = `站点台账` + 年月）
- *   输出：    .agent/lifecycle-report.md
+ *   输出：    logs/lifecycle-report.md
  *   可选：    --apply 把分级写回台账的「生命周期状态」字段
  *
  * 用法：
@@ -22,7 +22,7 @@
  *              条件 B  PV < 50 且**广告位上线** ≥ 60 天 且累计营收 = 0
  *   不可判定   台账和 dashboard 都没有上线日
  *
- * 条件 B 的计时从**广告位上线日**算（`.agent/adsterra-state.json` 的 `deployedAt`），
+ * 条件 B 的计时从**广告位上线日**算（`logs/adsterra-state.json` 的 `deployedAt`），
  * 不是站上线日。原因见 docs/STRATEGY-数据接口接入.md 5.2：接广告之前那段日子，
  * 站点根本没有「赚钱的机会」，拿它算零收入是数错时间。
  * 广告位还没上线的站 adDays = null，条件 B 直接不判（无广告 ≠ 广告白挂）。
@@ -43,7 +43,7 @@ const APPLY = process.argv.includes('--apply');
 const BASE_TOKEN = opt('--base', 'Zl7cb6Bz9ajsPdsQRbRci1QZnkg');
 const TABLE_ARG = opt('--table', null);
 const MONTH = opt('--month', null);
-const OUT = path.join(REPO, '.agent', 'lifecycle-report.md');
+const OUT = path.join(REPO, 'logs', 'lifecycle-report.md');
 
 const GRADES = ['加码', '维持', '观察中', '不再维护'];
 const UNDECIDABLE = '不可判定';
@@ -117,11 +117,11 @@ const DAY = 86_400_000;
 const today = new Date();
 
 /**
- * 广告位上线日：`.agent/adsterra-state.json` 里该站第一个位的 `deployedAt`。
+ * 广告位上线日：`logs/adsterra-state.json` 里该站第一个位的 `deployedAt`。
  * 没有记录的站返回 null（广告还没上线，条件 B 不判）。
  */
 function loadAdStart(byDir) {
-  const file = path.join(REPO, '.agent', 'adsterra-state.json');
+  const file = path.join(REPO, 'logs', 'adsterra-state.json');
   if (!fs.existsSync(file)) return { byDir, error: `缺少 ${path.relative(REPO, file)}` };
   try {
     const raw = JSON.parse(fs.readFileSync(file, 'utf8'));

@@ -7,7 +7,7 @@
  * 而实测本身是机械劳动 —— 适合脚本，不适合人肉。候选筛选和文案不能自动化，
  * 这两步（死链检查、rel 判定）可以。
  *
- * 台账格式（.agent/link-building-log.jsonl，每行一条外链）：
+ * 台账格式（logs/link-building-log.jsonl，每行一条外链）：
  *   { "date":"2026-10-27", "site":"nivalisnightswiki",
  *     "targetUrl":"https://nivalisnightswiki.vercel.app/guides/beginner-guide",
  *     "sourceUrl":"https://telegra.ph/xxx", "sourceType":"A/telegraph",
@@ -36,7 +36,7 @@ import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const LEDGER = path.join(ROOT, '.agent', 'link-building-log.jsonl');
+const LEDGER = path.join(ROOT, 'logs', 'link-building-log.jsonl');
 const argv = process.argv.slice(2);
 const WRITE = argv.includes('--write');
 const DUE_ONLY = argv.includes('--due');

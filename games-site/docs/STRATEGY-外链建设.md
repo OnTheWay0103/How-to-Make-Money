@@ -64,7 +64,7 @@
 | GitHub 仓库（README 里挂站；对应 fanshifu 提到的「定期更新仓库让 Google 认出是活站」） | 每个游戏一个轻量仓库或一个矩阵仓库 | 低 | 可选，nofollow 但品牌信号强 |
 
 > 2026-10-27 实测：A 类里 **telegra.ph / rentry.co 本机不可达**；dev.to / velog.io / IndieDB /
-> gamedev.net 可达但需账号。可达性明细见 `.agent/link-building-p0.md` 第二节。
+> gamedev.net 可达但需账号。可达性明细见 `logs/link-building-p0.md` 第二节。
 
 ### B 类：社区与问答（价值高、风险高，只人工/半自动）
 
@@ -94,7 +94,7 @@
 
 | 阶段 | 做什么 | 频次 | 产出 |
 |---|---|---|---|
-| P0（本周） | 建外链台账；挑 5 个 A/B 档站各做 3 条**手工**提交，验证「提交 → dofollow 实测 → 30 天存活」这条链路 | 一次性 | `.agent/link-building-log.jsonl` + 一份「哪些平台真能过」的实测表 |
+| P0（本周） | 建外链台账；挑 5 个 A/B 档站各做 3 条**手工**提交，验证「提交 → dofollow 实测 → 30 天存活」这条链路 | 一次性 | `logs/link-building-log.jsonl` + 一份「哪些平台真能过」的实测表 |
 | P1（第 2–4 周） | 把 P0 验证过、可自动化的来源做成批量提交（Playwright MCP 或纯 HTTP），**每站每周 ≤2 条**，全矩阵每周 ≤20 条 | 每周 | 台账累计到每站 ≥3 条存活 |
 | P2（第 2 个月起） | 社区分发（与交付看板第 53 项「社区分发」合并做，不重复投入） | 每周 ≤5 次 | Reddit / Steam 侧的真实回答记录 |
 | P3（第 3 个月起） | 内容级外链：用我们自己的流量复盘数据投稿 | 每月 2–4 条 | 1–2 条 C 类外链 |
@@ -110,7 +110,7 @@
 - 每 30 天复查一次，`dead` 的比例写进月度复盘；
 - 锚文本分布：品牌词 ≥60%、长尾描述 30%、精确匹配 ≤10%（避免过度优化）。
 
-### P0 实测结果（2026-10-27，详见 `.agent/link-building-p0.md`）
+### P0 实测结果（2026-10-27，详见 `logs/link-building-p0.md`）
 
 已选 5 个起跑站（4 个 `eligible[]` + PV 最高的第 5 站）、排好锚文本、写好复查脚本
 `scripts/link-check.mjs`，并实测了 13 个候选平台。**但一条外链也没发出**，两个硬阻塞：
@@ -128,7 +128,7 @@
 <https://dev.to/zhaoq0103/running-48-nextjs-sites-from-one-laptop-what-the-tooling-actually-costs-3mkf>
 
 正文 2 条链接线上实测 **dofollow**（`rel="noopener noreferrer"`），已记入
-`.agent/link-building-log.jsonl`（`status=live`，`recheckAt=2026-11-26`）。
+`logs/link-building-log.jsonl`（`status=live`，`recheckAt=2026-11-26`）。
 **dev.to 是目前唯一可用的 A 类通路**；velog / gamejolt / IndieDB / gamedev.net 仍缺账号。
 API key 位置 `~/.config/devto/api-key`（600，MUST NOT 入库）。
 
@@ -145,7 +145,7 @@ API key 位置 `~/.config/devto/api-key`（600，MUST NOT 入库）。
 2026-10-27 实测：48 站有数据，其中 **PV ≥ 50 的 30 站**符合条件（PV ≥ 100 的 25 站、
 PV < 50 的 18 站不进队列）。这 30 站上线于 2026-06-30 – 2026-08-08，距今 ≥ 80 天，
 条件 2 全部满足。数据源 `dashboard /api/traffic`（30 天窗口），名单落在
-**`.agent/backlink-queue.md`**，由 `node scripts/backlink-queue.mjs --write` 生成（每周一刷新，`MUST NOT` 手改）。
+**`logs/backlink-queue.md`**，由 `node scripts/backlink-queue.mjs --write` 生成（每周一刷新，`MUST NOT` 手改）。
 
 **产能约束（这条不写死会把账号做废）**
 
@@ -169,14 +169,14 @@ PV < 50 的 18 站不进队列）。这 30 站上线于 2026-06-30 – 2026-08-0
 - 发完立刻 `node scripts/link-check.mjs --write`，rel 以实测为准，不认平台宣传；
 - 每站累计到 **3 条存活**才从队列里标 `达标`（与第三节「每站 ≥3 条可验证存活」一致）。
 
-**草稿池（2026-10-27 已备齐）**：30 篇草稿写在 `.agent/backlink-drafts/`，
+**草稿池（2026-10-27 已备齐）**：30 篇草稿写在 `logs/backlink-drafts/`，
 一篇对一个站，标题/角度/锚文本各不相同（不是同一篇改标题 —— 那是本文第四节点名的
-PBN footprint），合计约 1.44 万词；索引在 `.agent/backlink-drafts/INDEX.md`。
+PBN footprint），合计约 1.44 万词；索引在 `logs/backlink-drafts/INDEX.md`。
 发布用 `node scripts/devto-publish.mjs --site <site> --publish`，脚本会自己拦住第 4 篇/周。
 **写完不等于发完**：草稿不会自动变成外链，`MUST NOT` 把「已备稿」记成「已发布」。
 
-**队列怎么消费**：`.agent/backlink-queue.md` 按「上次发文」升序取，空白的排最前，
-同批次内 PV 高者优先。发完只需做两步 —— 在外链台账 `.agent/link-building-log.jsonl` 追加一行、
+**队列怎么消费**：`logs/backlink-queue.md` 按「上次发文」升序取，空白的排最前，
+同批次内 PV 高者优先。发完只需做两步 —— 在外链台账 `logs/link-building-log.jsonl` 追加一行、
 再跑一次 `node scripts/backlink-queue.mjs --write`；`上次发文` / `存活条数` / `状态` 都是脚本
 从台账算出来的，**队列文件本身 `MUST NOT` 手改**。**队列文件是名单的唯一来源**，
 `MUST NOT` 凭记忆挑站。

@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * devto-publish.mjs — 把 `.agent/backlink-drafts/*.md` 里的草稿发到 dev.to。
+ * devto-publish.mjs — 把 `logs/backlink-drafts/*.md` 里的草稿发到 dev.to。
  *
  * 背景：外链节奏是「每个合适站点每周 1 条」，但**单平台单账号每周 ≤3 篇**
  * （docs/STRATEGY-外链建设.md 第五节）。所以发稿是「一篇一篇挑着发」，
@@ -25,7 +25,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const DIR = path.join(ROOT, '.agent', 'backlink-drafts');
+const DIR = path.join(ROOT, 'logs', 'backlink-drafts');
 const KEY_FILE = path.join(os.homedir(), '.config', 'devto', 'api-key');
 const API = 'https://dev.to/api';
 const WEEKLY_CAP = 3;

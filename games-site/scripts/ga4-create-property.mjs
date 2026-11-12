@@ -30,7 +30,7 @@ import {
 } from './lib/ga4-property.mjs';
 
 const REPO = path.resolve(import.meta.dirname, '..');
-const OUT = path.join(REPO, '.agent', 'new-site-ga4.json');
+const OUT = path.join(REPO, 'logs', 'new-site-ga4.json');
 
 function opt(flag, fallback) {
   const i = process.argv.indexOf(flag);
@@ -59,7 +59,7 @@ async function main() {
   const siteUrl = opt('--siteurl', null) ?? undefined;
   const month = opt('--month', undefined);
 
-  // 只回填：属性已经建好（在 .agent/ga4-ids.json 里），这次只补飞书 + 落地。
+  // 只回填：属性已经建好（在 logs/ga4-ids.json 里），这次只补飞书 + 落地。
   if (dir && !name) {
     const known = readGaIds()[dir];
     if (!known) {

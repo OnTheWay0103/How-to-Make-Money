@@ -86,7 +86,7 @@
 ## 四、站点生命周期分级（A/B/C/D）
 
 数据来源固定：**dashboard `/api/traffic`（GA4，30 天窗口 + 前一 30 天环比）+ 站点台账「上线日」
-+ Adsterra Publisher API（累计营收）+ `.agent/adsterra-state.json`（广告位上线日）**。
++ Adsterra Publisher API（累计营收）+ `logs/adsterra-state.json`（广告位上线日）**。
 计算脚本：`scripts/lifecycle-report.mjs`。台账字段：`PV(30d)` / `PV 环比(%)` / `营收30天` / `生命周期状态`。
 
 | 分级 | 判定条件（自上而下，命中即停） | 动作 |
@@ -109,7 +109,7 @@
 
 用户要求：「超长时间没有任何收益的，就不再维护」。落地为与条件 A **并列**的独立触发线。
 
-- **计时从广告位上线日算，不是站上线日**。`.agent/adsterra-state.json` 记录每个站第一个广告位
+- **计时从广告位上线日算，不是站上线日**。`logs/adsterra-state.json` 记录每个站第一个广告位
   的 `deployedAt`；没有记录的站（广告还没上）条件 B 直接不判——「没挂广告」不等于「广告白挂」。
 - **为什么不能从上线日算**：2026-11-03 实测，Adsterra 在 **2026-10-05 之前没有任何数据**
   （07/08/09 三个整月各 0 行），而全部站点的广告代码是 **2026-10-23 → 10-26** 才批量接上的。
@@ -198,7 +198,7 @@ D 档的归档动作**只有两条**：
     ├─ node scripts/roll-month-ledger.mjs --apply     # 建本月表（复制上月全量行）
     ├─ node scripts/sync-site-ledger.mjs --apply      # PV / 环比 / 营收30天 回填台账
     ├─ node scripts/lifecycle-report.mjs --apply      # 分级报告 + 写生命周期状态
-    └─ 交付 .agent/lifecycle-report.md（A/B/C/D 清单 + D 档止损建议）
+    └─ 交付 logs/lifecycle-report.md（A/B/C/D 清单 + D 档止损建议）
   主 Agent 验收 → 对 D 档执行「停止投入 + 标记」，对 A 档排扩充
 ```
 

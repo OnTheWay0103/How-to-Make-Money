@@ -59,7 +59,7 @@ console.error('[deprecated] 本脚本 2026-11-11 起退役，请改用 node scri
  *   node scripts/check-stale-actions.mjs              # 人读报告
  *   node scripts/check-stale-actions.mjs --due        # 只打印本轮该采的 slug（一行一个）
  *   node scripts/check-stale-actions.mjs --json       # 供定时任务消费
- *   node scripts/check-stale-actions.mjs --write      # 另写 .agent/stale-actions.md
+ *   node scripts/check-stale-actions.mjs --write      # 另写 logs/stale-actions.md
  *   node scripts/check-stale-actions.mjs --date 2026-11-13   # 试算（不改系统时间）
  *   node scripts/check-stale-actions.mjs --days 5     # 改默认复采周期
  *
@@ -80,7 +80,7 @@ const val = (f, d) => {
 
 const POOL = path.join(ROOT, 'keyword-results/CANDIDATE-POOL.md');
 const DATA_DIR = path.join(ROOT, 'keyword-results/.data');
-const REPORT_OUT = path.join(ROOT, '.agent/stale-actions.md');
+const REPORT_OUT = path.join(ROOT, 'logs/stale-actions.md');
 const JSON_OUT = has('--json');
 const DUE_ONLY = has('--due');
 const WRITE = has('--write');

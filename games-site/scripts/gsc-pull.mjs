@@ -7,8 +7,8 @@
  *   node scripts/gsc-pull.mjs --days 28            # 窗口天数，默认 28
  *
  * 输出：
- *   .agent/gsc-raw.json    机读数据（缺口词/弱页脚本只读它，不重复打 API）
- *   .agent/gsc-report.md   总览表 + 无权限站 + 出错站
+ *   logs/gsc-raw.json    机读数据（缺口词/弱页脚本只读它，不重复打 API）
+ *   logs/gsc-report.md   总览表 + 无权限站 + 出错站
  *
  * 三个口径写死在这里，改之前先看 docs/STRATEGY-数据接口接入.md 6.5 / 6.6：
  *   1. 窗口截止日 = 今天 - 2 天。GSC 数据延迟 2-3 天，把今天算进去只会拉到一个
@@ -26,7 +26,7 @@ import { GscAuthError, searchAnalytics, siteUrlOf } from './lib/gsc.mjs';
 import { ledgerHostOfDir } from './lib/month-ledger.mjs';
 
 const REPO = path.resolve(import.meta.dirname, '..');
-const AGENT_DIR = path.join(REPO, '.agent');
+const AGENT_DIR = path.join(REPO, 'logs');
 
 const args = process.argv.slice(2);
 const opt = (name) => {

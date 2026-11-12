@@ -51,7 +51,7 @@ MUST 恢复前经主 Agent 确认
 
 ## 报告规则
 
-MUST 保存到 `.agent/lifecycle-report.md`
+MUST 保存到 `logs/lifecycle-report.md`
 MUST 包含：分级统计表、全量分级表（含判定依据）、D 档止损清单、A 档加码名单
 MUST 写明数据抓取时间与数据源主机
 MUST 在报告后给主 Agent 5 行摘要

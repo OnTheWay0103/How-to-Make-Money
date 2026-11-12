@@ -63,7 +63,7 @@ node scripts/daily-scan.mjs --harvest --probe --write
 | ② 预筛 + 类型闸 | 分池窗口与评测门槛 → 每池取 3 倍短名单 → `store/api/appdetails` 判 genres、截图数 | 每个短名单 1 次请求（约 60 次） |
 | ③ 采词 + 闸门 1 | 配额 A 8 / B 6 / C 6 跑 `harvest-keywords.mjs`，按分池门槛判 | 每个 30~60 次 Suggest 请求 |
 | ④ 竞争探测 | 每个过闸 1 的探 `{slug}.wiki` / `{slug}.wiki.gg` / `{slug}wiki.com` | 每个候选 3~6 次请求 |
-| ⑤ 产能闸 | 排序取前 5（`--top`），写 `.agent/daily-scan-{date}.{json,md}` | 0 |
+| ⑤ 产能闸 | 排序取前 5（`--top`），写 `logs/daily-scan-{date}.{json,md}` | 0 |
 
 **它不做的**：不写候选池、不写 selection 报告、不记复采日、不打分。唯一持久状态是
 `deploy-log.jsonl` + 站点目录（判断「已建站」用），本来就自动维护。
@@ -198,7 +198,7 @@ Queen's Domain 3,756 / 8、Potato Please 1,877 / 0。旧排序（评测数第一
 新站来不及排名，SERP 会系统性低报。所以两段都要，取最大值。
 
 **MUST NOT** 把「读不到」当「没有」：403 / Cloudflare 拦截要如实记 `不可读`。
-**MUST** 在 `.agent/daily-scan-{date}.md` 里写成 `P = max(探测 x, SERP y)` 的形式，两段值都留痕。
+**MUST** 在 `logs/daily-scan-{date}.md` 里写成 `P = max(探测 x, SERP y)` 的形式，两段值都留痕。
 
 ---
 
@@ -277,7 +277,7 @@ ROB RUN（27 / 2）——独立词把「信息词多但没有攻略需求」的�
 
 - **D+30**：`PV30 < 50` → 台账标 `观察`，**不扩词、不投入**。
 - **D+90**：仍 < 50 且环比 < +30% → D 档止损（`docs/STRATEGY-生命周期与止损.md`）。
-- 唯一例外是止损条件 B（广告位上线 ≥ 60 天且累计营收 = 0），计时从 `.agent/adsterra-state.json`
+- 唯一例外是止损条件 B（广告位上线 ≥ 60 天且累计营收 = 0），计时从 `logs/adsterra-state.json`
   的 `deployedAt` 算。
 
 事前判断只决定「建不建」，事后闸决定「继不继续投」。全站口径：48 站里只有 14 站（29%）达到

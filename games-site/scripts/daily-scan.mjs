@@ -41,7 +41,7 @@
  *   node scripts/daily-scan.mjs --pre-min 7 --pre-max 21 --max-a 8 --max-b 6 --max-c 6
  *   node scripts/daily-scan.mjs --json                # 供定时任务消费
  *   node scripts/daily-scan.mjs --force-harvest       # 忽略「今天已采过」，全部重采（品类/种子表改完用）
- *   node scripts/daily-scan.mjs --write               # 写 .agent/daily-scan-YYYY-MM-DD.{json,md}
+ *   node scripts/daily-scan.mjs --write               # 写 logs/daily-scan-YYYY-MM-DD.{json,md}
  *
  * 退出码：0 正常（含 0 候选）；1 主源拉取失败；2 用法错误。
  */
@@ -268,7 +268,7 @@ const slugify = (s) =>
 let DEPLOY_SITES = [];
 try {
   DEPLOY_SITES = fs
-    .readFileSync(path.join(ROOT, '.agent/deploy-log.jsonl'), 'utf8')
+    .readFileSync(path.join(ROOT, 'logs/deploy-log.jsonl'), 'utf8')
     .split('\n')
     .filter(Boolean)
     .map((l) => {
@@ -967,7 +967,8 @@ if (JSON_OUT) {
 }
 
 if (WRITE) {
-  const base = path.join(ROOT, '.agent', `daily-scan-${TODAY_ISO}`);
+  const base = path.join(ROOT, 'logs', `daily-scan-${TODAY_ISO}`);
+  fs.mkdirSync(path.dirname(base), { recursive: true }); // logs/ 被清理过也能写
   fs.writeFileSync(`${base}.json`, JSON.stringify(payload, null, 2));
   const md = [
     `# 每日扫描 ${TODAY_ISO}`,
@@ -1034,7 +1035,7 @@ if (WRITE) {
     );
   }
   fs.writeFileSync(`${base}.md`, md.join('\n'));
-  log(`\n已写入 .agent/daily-scan-${TODAY_ISO}.json / .md`);
+  log(`\n已写入 logs/daily-scan-${TODAY_ISO}.json / .md`);
 }
 
 process.exit(0);

@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * backlink-queue.mjs — 生成/刷新外链队列 `.agent/backlink-queue.md`。
+ * backlink-queue.mjs — 生成/刷新外链队列 `logs/backlink-queue.md`。
  *
  * 口径见 docs/STRATEGY-外链建设.md 第五节「周节奏：每个合适站点每周 1 条」。
  * 「合适站点」三个条件同时成立：
@@ -11,11 +11,11 @@
  * 唯一数据源：
  *   - 流量：dashboard /api/traffic（MUST NOT 用台账或记忆里的 PV 代替）
  *   - 生命周期 / 上线日：飞书当月台账（自动化表取分级，人工表取上线日）
- *   - 已发外链：.agent/link-building-log.jsonl（lastSeenOk/status 决定存活条数与上次发文）
+ *   - 已发外链：logs/link-building-log.jsonl（lastSeenOk/status 决定存活条数与上次发文）
  *
  * 用法：
  *   node scripts/backlink-queue.mjs              # 打印名单（不落盘）
- *   node scripts/backlink-queue.mjs --write      # 写 .agent/backlink-queue.md
+ *   node scripts/backlink-queue.mjs --write      # 写 logs/backlink-queue.md
  *   node scripts/backlink-queue.mjs --json       # 机器可读
  *   [--min-pv 50] [--min-days 30] [--month 2026-10]
  *
@@ -31,8 +31,8 @@ import {
 } from './lib/month-ledger.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const QUEUE_FILE = path.join(ROOT, '.agent', 'backlink-queue.md');
-const LINK_LOG = path.join(ROOT, '.agent', 'link-building-log.jsonl');
+const QUEUE_FILE = path.join(ROOT, 'logs', 'backlink-queue.md');
+const LINK_LOG = path.join(ROOT, 'logs', 'link-building-log.jsonl');
 
 const argv = process.argv.slice(2);
 const opt = (name) => {
@@ -244,5 +244,6 @@ md.push('5. 再跑一次本脚本 `--write` 刷新进度（`上次发文`/`存�
 md.push('6. 累计到 **3 条存活** 才算该站达标（`状态` 变 `达标`），30 天后 `--due` 复查掉链要减回去。');
 md.push('');
 
+fs.mkdirSync(path.dirname(QUEUE_FILE), { recursive: true });
 fs.writeFileSync(QUEUE_FILE, md.join('\n'));
 console.log(`✅ 已写 ${path.relative(ROOT, QUEUE_FILE)}：名额 ${rows.length} 站，排除 ${excluded.length} 站`);
