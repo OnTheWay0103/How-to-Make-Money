@@ -16,6 +16,21 @@
       "noiseRate": 0.7008,
       "anchorRate": 0.2992,
       "newKeywords": 38
+    },
+    {
+      "at": "2026-11-12T13:35:03.855Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 237,
+      "dedup": 216,
+      "valid": 54,
+      "independent": 53,
+      "variants": 1,
+      "noise": 162,
+      "noiseRate": 0.75,
+      "anchorRate": 0.25,
+      "newKeywords": 25
     }
   ],
   "keywords": {
@@ -23,10 +38,11 @@
       "category": "Guide/Beginner",
       "pageType": "4 核心机制/Boss",
       "sources": [
+        "google_suggest:二阶:dreamcore",
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "dreamcore playrooms tips": {
@@ -36,7 +52,7 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "dreamcore playrooms update": {
@@ -46,7 +62,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "groh playrooms price": {
@@ -56,7 +72,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "playrooms achievements": {
@@ -73,40 +89,44 @@
       "category": "Weapons/Gear",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:all",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "playrooms all sparrows": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:all",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "playrooms custom mode": {
-      "category": "Other",
-      "pageType": "待定",
+      "category": "Modes/Missions",
+      "pageType": "4 核心机制/Boss",
       "sources": [
+        "google_suggest:二阶:custom",
         "google_suggest:后缀:mods"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "playrooms for sale": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:prices",
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "playrooms game": {
@@ -116,7 +136,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "playrooms game ball pit": {
@@ -126,7 +146,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "playrooms game demo": {
@@ -137,7 +157,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "playrooms game green office": {
@@ -168,7 +188,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "playrooms game sparrows": {
@@ -189,7 +209,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "playrooms game stairs": {
@@ -199,7 +219,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "playrooms game steam": {
@@ -209,7 +229,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "playrooms game where to play": {
@@ -226,10 +246,11 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:品牌+game"
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "playrooms guardians": {
@@ -239,7 +260,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "playrooms guide": {
@@ -256,10 +277,11 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:hidden",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "playrooms how to save": {
@@ -273,23 +295,24 @@
       "variantOf": null
     },
     "playrooms mods": {
-      "category": "Other",
-      "pageType": "待定",
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
       "sources": [
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "playrooms school staircase": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:school",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "playrooms school staircase game": {
@@ -309,7 +332,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "playrooms sparrows": {
@@ -329,7 +352,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "playrooms steam game": {
@@ -339,7 +362,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": "playrooms game steam"
     },
     "playrooms update": {
@@ -349,7 +372,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "playrooms whale": {
@@ -359,27 +382,29 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "pop playrooms prices": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:prices",
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "rainbow playrooms prices": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:prices",
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "smart playrooms reddit": {
@@ -389,7 +414,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "the classrooms playrooms guide": {
@@ -399,11 +424,264 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "custom playrooms": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:custom"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "dreamcore playrooms achievements": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:dreamcore"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "dreamcore playrooms castle": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:dreamcore"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "dreamcore playrooms castle room": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:dreamcore"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "dreamcore playrooms flashlight": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:dreamcore"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "dreamcore playrooms generators": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:dreamcore"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "dreamcore playrooms key locations": {
+      "category": "Other",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:dreamcore"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "dreamcore playrooms keys": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:dreamcore"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "dreamcore playrooms pastel room generator": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:dreamcore"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "dreamcore playrooms walkthrough": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:dreamcore"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "greenwich playrooms": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:green"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "playrooms all birds": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:all"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "playrooms all monsters": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:all"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "playrooms ball stuck in wall": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "playrooms dreamcore game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:dreamcore"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "playrooms dreamcore map": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:dreamcore"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "playrooms for kids": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:locations"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "playrooms game office phone": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "playrooms game secrets": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "playrooms green office": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:green",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "playrooms green office map": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:green"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "playrooms item locations": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:item",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "playrooms near me": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:locations"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "playrooms office phone": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:office",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "pop playrooms locations": {
+      "category": "Other",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:locations"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-10T16:25:48.443Z"
+  "updatedAt": "2026-11-12T13:35:03.855Z"
 }

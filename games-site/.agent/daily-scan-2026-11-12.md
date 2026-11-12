@@ -98,22 +98,32 @@
   → Orb of Creation（P≈2）→ Hell Maiden（薄）**；Electoral Carnage 内容风险不建议
 - 4 个队列候选被 SERP 杀掉（全是大作，专属 wiki 都在），Tyr 被撞名杀掉 —— **不降闸门补位**
 
-## 本轮补跑记录（当日 21:xx 复核轮）
+## 本轮补跑记录（当日 21:xx 复核轮）—— **未完成**
 
 为满足「第二轮 MUST 跑 `daily-scan.mjs --harvest --probe --write`」的口径，本轮再次执行该命令，
-**三池首屏全部 HTTP 0**（`curl: (28) Failed to connect to store.steampowered.com port 443`，
-多 IP `--resolve` 逐一回退仍全灭），按规则记 **不可判定**。
+过程分两段，**最终没有写出队列**：
 
-- 该次输出已另存为 `.agent/daily-scan-2026-11-12.network-fail.{md,json}`，**不覆盖**本文件的正式结论
-- 本文件仍是当天唯一有效扫描记录（08:5x 那轮，B 池 76 候选 / C 池与 A 池见上表）
+1. **第一段：三池首屏全部 HTTP 0**（`curl: (28) Failed to connect to store.steampowered.com port 443`，
+   多 IP `--resolve` 逐一回退仍全灭）→ 按规则记 **不可判定**，输出另存为
+   `.agent/daily-scan-2026-11-12.network-fail.{md,json}`，**不覆盖**本文件的正式结论。
+2. **第二段：网络恢复后重跑**，`--harvest` 正常推进（逐个候选采词，每站约 2–4 分钟），
+   但**跑了约 32 分钟后被后台任务时限杀掉（task bt7xkrcwx, killed）**，没走到 `--write`
+   汇总阶段，**queue 未生成**。stdout 走 `tail -60` 管道，随进程一起丢了。
+
+结论口径：
+
+- 本文件仍是当天**唯一有效**扫描记录（08:5x 那轮，B 池 76 候选 / C 池与 A 池见上表）
+- 被杀的补跑**不构成「今天没有」**，也不构成新队列；当天可建仍为 GROUND BRANCH 1 个（已建站）
 - 脚本自身已有抗污染逻辑（`resolveIps()` 并集系统解析 + 5 个公共 DNS，`curl()` 多 `--resolve` 逐个回退，
-  `curlWithIp()` 2 次重试），本次失败是**出口连通性中断**，不是缺 `--resolve`
-- 影响：当天队列不变（仍为 GROUND BRANCH 1 个，已建站），无需重跑；次日发现轮恢复即视为补上
+  `curlWithIp()` 2 次重试），第一段失败是**出口连通性中断**，不是缺 `--resolve`
+- 第二段被杀的原因是**后台任务时限**，不是脚本崩溃；`--harvest` 阶段本来就是分钟级 × 候选数
+- 下次跑复核轮 MUST 给足时限（≥1 小时），并**不要**用 `| tail -60`（中间进度全丢）
 
 ### 采词副产物（未进队列，仅留档）
 
-该次 `--harvest` 阶段仍写出了 3 份关键词报告（`keyword-results/`）：
-`seafarertheshipsim.md`（独立词 118）、`japaneseramensimulator.md`（30）、
-`galvateinadventurersguild.md`（9，未过闸1 独立词 ≥20）。
+两段合计写出 9 份关键词报告（`keyword-results/`）：`seafarertheshipsim`（独立词 118）、
+`terriblelizards`、`playrooms`、`footballlifesimulator`、`horsesofhoofprintbay`、`frukt`、
+`backroomscodeyellow`、`japaneseramensimulator`（30）、`galvateinadventurersguild`（9，未过闸1 独立词 ≥20）、
+以及 `iknowaguyshadylifesimulator`、`cpm2`。
 **它们没有经过本轮的闸2（探测 + SERP）与闸3（可写性）判定**，所以
 **不作为今天或明天的建站队列**，只作为词库留档。要建须在窗口内重新走完整三道闸。
