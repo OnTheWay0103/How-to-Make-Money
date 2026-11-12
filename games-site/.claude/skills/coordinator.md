@@ -45,6 +45,14 @@ description: 🧠 主管 Agent — 每天定时运行，读取状态、调度子
 > 0 合格就报「今天没有」，MUST NOT 降闸门凑数；连续 3 天 0 合格 MUST 查窗口天数与评测门槛。
 > **复采机制与候选池状态机已废**：`check-stale-actions.mjs` / `check-unbuilt-candidates.mjs`
 > 2026-11-11 退役（只读保留一周），`CANDIDATE-POOL.md` 冷冻只读，MUST NOT 再写新行。
+>
+> **跑这条命令的两个硬要求（2026-11-12 教训）**：
+> ① `--harvest` 是「候选数 × 每站 2–4 分钟」的分钟级阶段，后台跑 MUST 给 ≥1 小时时限；
+> 当天实测跑了 32 分钟被后台时限杀掉，**没走到 `--write`，queue 直接丢**。
+> ② MUST NOT 用 `| tail -60` 之类的管道接它 —— 进程被杀时管道内的进度一并丢失，
+> 事后只剩一个空输出文件，无法判断跑到哪一步。要留日志就重定向到文件。
+> 三池首屏全 HTTP 0 时脚本记 `不可判定`（**不是「今天 0 个合格」**），此时 MUST NOT
+> 覆盖当天已成功的扫描记录，另存 `.network-fail.*`。
 > 规则依据见 `docs/agents/08`「每日选词验收」与 `docs/STRATEGY-选词与评分.md`。
 >
 > **启动检查（MUST）**: 先 glob `.agent/pending-deploys-*.md`。存在则优先按清单逐站
