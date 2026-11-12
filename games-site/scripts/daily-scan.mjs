@@ -842,8 +842,22 @@ const nearMissPool = DO_HARVEST ? harvested : pool;
 
 /* ─── 输出 ─────────────────────────────────────────────────────────────── */
 
+/* 2026-11-12 加：三池首屏全失败时，脚本原来仍会写「今日 0 个合格」，把
+   「出口网断了、什么都没看见」说成「看过了，没有」。两者对下游完全相反 ——
+   前者该记不可判定、隔一会儿重跑，后者才是真的今天没有。所以先算这个标志。 */
+const poolsUnavailable = ['A', 'B', 'C'].filter((p) =>
+  String(pageInfo[p].stopped || '').startsWith('首屏失败'),
+);
+const ALL_POOLS_UNAVAILABLE = poolsUnavailable.length === 3;
+
 const payload = {
   scannedAt: new Date().toISOString(),
+  unavailable: ALL_POOLS_UNAVAILABLE,
+  unavailableReason: ALL_POOLS_UNAVAILABLE
+    ? `三池首屏全部拉取失败（${poolsUnavailable
+        .map((p) => `${p}: ${pageInfo[p].stopped}`)
+        .join('；')}）——记不可判定，MUST NOT 当 0 候选`
+    : null,
   window: {
     A: { min: PRE_MIN, max: PRE_MAX, since: preMinISO, until: preMaxISO },
     B: { minAge: EA_MIN_AGE, maxAge: EA_MAX_AGE, since: cutB },
@@ -927,7 +941,13 @@ if (JSON_OUT) {
 } else {
   log(`\n── ${DO_HARVEST ? '建站队列（产能闸：每天最多 ' + TOP + ' 个）' : '仅预览：按评测数排序，未过闸门'} ──`);
   if (!queue.length) {
-    log(DO_HARVEST ? '  今日 0 个合格（不是漏做，是三闸全过的没有）' : '  未跑采词（加 --harvest --probe 才出可建清单）');
+    log(
+      ALL_POOLS_UNAVAILABLE
+        ? `  ⚠️ 今日不可判定：三池首屏全部拉取失败（${poolsUnavailable.join(' / ')}）——不是「今天没有」，是没看见。MUST 稍后重跑。`
+        : DO_HARVEST
+          ? '  今日 0 个合格（不是漏做，是三闸全过的没有）'
+          : '  未跑采词（加 --harvest --probe 才出可建清单）',
+    );
   } else {
     log('  # | 池 | EA | 游戏 | 发售 | 评测 | 独立词 | 攻略型词 | 攻略型占比 | P');
     queue.forEach((r, i) =>
@@ -956,6 +976,15 @@ if (WRITE) {
     '',
     '## 计数',
     '',
+  ];
+  if (ALL_POOLS_UNAVAILABLE) {
+    md.push(
+      `> ⚠️ **本次扫描不可判定**：${poolsUnavailable.join(' / ')} 三个池首屏全部拉取失败，下面的计数不是「0 候选」而是「没看见」。`,
+      '> 本文件 MUST NOT 被当成「今天没有可建的站」，也 MUST NOT 覆盖当天已成功的扫描记录 —— 稍后重跑。',
+      '',
+    );
+  }
+  md.push(
     '| 池 | 窗口 | 候选 | 类型闸拦 | 采词配额 |',
     '|---|---|---:|---:|---:|',
     `| A 前瞻 | T+${PRE_MIN}~T+${PRE_MAX} | ${payload.counts.pools.A} | ${payload.counts.typeRejected.A} | ${MAX_A} |`,
@@ -969,9 +998,14 @@ if (WRITE) {
     '',
     '## 建站队列',
     '',
-  ];
-  if (!queue.length) md.push('今日 0 个合格。');
-  else {
+  );
+  if (!queue.length) {
+    md.push(
+      ALL_POOLS_UNAVAILABLE
+        ? '**不可判定** —— 不是「今日 0 个合格」，是三个池一个都没拉到。稍后重跑。'
+        : '今日 0 个合格。',
+    );
+  } else {
     md.push('| # | 池 | EA 状态 | 游戏 | appid | 发售 | 距发售 | 评测 | 独立词 | 攻略型词 | 攻略型占比 | P |', '|--:|---|---|---|---:|---|--:|--:|--:|--:|--:|--:|');
     queue.forEach((r, i) =>
       md.push(
