@@ -58,7 +58,7 @@ GROUND BRANCH 1.0 added two new maps, two full remakes and one overhaul, plus le
 | Depot | Environment art pass | None listed | Lighting, atmosphere and vegetation only |
 | Docks | Environment art pass | None listed | Also hosts a Persian Gulf mission in V1.1.0 |
 
-Three of those rows are not playable content in the usual sense. The Tanker, Small Town, Rig and Farm entries are changes to maps that already existed, so if you played before 1.0 you are looking for what moved rather than for a new place. The Compound, Storage Facility and Depot rows are art passes in the strict sense: the notes list them only under lighting, atmosphere and vegetation updates, with no layout change described.
+Four of those rows are not playable content in the usual sense. The Tanker, Small Town, Rig and Farm entries are changes to maps that already existed, so if you played before 1.0 you are looking for what moved rather than for a new place. The Compound, Storage Facility and Depot rows are art passes in the strict sense: the notes list them only under lighting, atmosphere and vegetation updates, with no layout change described.
 
 ## Border
 
@@ -95,7 +95,7 @@ Those three features are three different kinds of space, and the map's character
 
 The 747 itself remains the map's centrepiece by lineage, and the hotfixes confirm it is still a working interior: Hotfix 1 fixed the 747's breaker, and the same patch removed Airbase's **Defuse (Plane Only)** variant. Whether that variant returns has not been announced.
 
-Airbase is also one of the five Extraction maps, which makes it the most vertical of that set — the only one with a tower. Airbase is confirmed to share a hotspot with **Power Station** in future content.
+Airbase is also one of the five Extraction maps, and the documented layout — control tower, hangars and hardened aircraft shelters — makes it the most vertical of that set. Airbase is confirmed to share a hotspot with **Power Station** in future content.
 
 ## Hospital
 

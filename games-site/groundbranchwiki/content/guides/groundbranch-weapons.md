@@ -147,7 +147,7 @@ Given that no stat numbers exist, the defensible answer is a role assignment tak
 
 - **Suppressed sentry clearing:** the MK3. The update explicitly frames it as the quietest weapon in the game, suited to controlled sentry removal. Nothing else in the arsenal carries that documented role.
 - **Volume of fire:** the RPK or RPK-74, with 40 and 45-round magazines respectively and the note that both feed all AK-pattern rifles in their caliber. The RPK magazines cross-fit, so sustained fire is available to any compatible rifle.
-- **Close range:** the M500, with the M500 Tactical trading one shell of capacity (7+1 versus 5+1) for a top rail.
+- **Close range:** the M500, with the M500 Tactical adding two shells (7+1 versus the standard 5+1) plus a top rail for optics, combat sights and tactical furniture.
 - **General purpose:** the AK-74 family, with the 30-round plum magazine listed among its documented magazines.
 
 Everything beyond those four lines is preference. Which rifle "feels" better is a real question, but it is answered by playing, not by a table, because the developers never published the numbers a table would need.

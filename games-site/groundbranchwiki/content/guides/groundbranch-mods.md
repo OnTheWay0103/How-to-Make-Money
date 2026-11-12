@@ -70,7 +70,7 @@ Quick Create lives under **Modding > Quick Create** in the game. The flow is del
 
 Two details decide whether the upload succeeds at all.
 
-- **Keep the default Staged Mod location.** The official page warns that a Windows username containing non-standard Unicode characters breaks the Steam uploader. If your user folder has characters outside the basic Latin set, moving the staged mod to a plain path is the documented workaround.
+- **Keep the default Staged Mod location.** The official page recommends that location and warns that a Windows username containing non-standard Unicode characters breaks the Steam uploader. The page does not itself document relocating the folder; staging somewhere on a plain ASCII path is the practical response to the warning, not a procedure it spells out.
 - **Let the game build the folder structure.** A new Staged Mod folder creates its subfolders automatically. Hand-building the tree means guessing at folder names the documentation already supplies.
 
 An unfinished mod is not invisible while you work on it. It appears in game as **Mod ID #0** and can be tested at any point, which makes iteration cheap: change a file, reload, check the result, keep going. Only when the mod behaves correctly do you use the final screen to create it and push it to the Steam Workshop.

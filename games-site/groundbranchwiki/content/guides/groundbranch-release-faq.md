@@ -49,7 +49,7 @@ sources:
 
 # GROUND BRANCH Release FAQ: 1.0, V1.1.0 and Platforms
 
-GROUND BRANCH left early access on 16 July 2026 and shipped 1.0 for Windows, developed by BlackFoot Studios with MicroProse Software and published by MicroProse. This FAQ answers the release, platform, pricing and roadmap questions players actually search for, and marks clearly where the official record says nothing at all.
+GROUND BRANCH shipped 1.0 on 16 July 2026 for Windows, developed by BlackFoot Studios with MicroProse Software and published by MicroProse. This FAQ answers the release, platform, pricing and roadmap questions players actually search for, and marks clearly where the official record says nothing at all.
 
 ## Summary table
 
@@ -90,7 +90,7 @@ The China store page shows **¥90**. The official material reviewed does not lis
 
 ## Is it still in early access?
 
-**No.** GROUND BRANCH shipped 1.0 on 16 July 2026, and the V1.0 build is the baseline every later patch builds on. Three hotfixes followed within six weeks — Hotfix 1 on 23 July, Hotfix 2 on 30 July, Hotfix 2.5 on 31 July — and Hotfix 3 on 25 August. That cadence is post-launch support, not early access.
+**No.** GROUND BRANCH shipped 1.0 on 16 July 2026, and the V1.0 build is the baseline every later patch builds on. Four hotfixes followed within six weeks — Hotfix 1 on 23 July, Hotfix 2 on 30 July, Hotfix 2.5 on 31 July and Hotfix 3 on 25 August. That cadence is post-launch support, not early access.
 
 ## What is V1.1.0, and when does it arrive?
 

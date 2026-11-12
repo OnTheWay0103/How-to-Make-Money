@@ -54,7 +54,7 @@ GROUND BRANCH ships without a public manual, and its settings are described only
 
 The full written record of GROUND BRANCH settings is short. It is the V1.0 build update (#064, 2026-07-16) plus Hotfix 1 (#065), Hotfix 2 (#066), Hotfix 2.5 (#067) and Hotfix 3 (#068). Every option on this page appears in that record with a name.
 
-That record names four menu locations: **Settings › Audio**, **Settings › Video › Advanced › Textures**, **Settings › HUD › Character Status** and **Settings › Controls**. It does not reproduce the contents of any of those screens. It also never lists default bindings beyond two keys, never gives a field-of-view number, and never publishes a numeric preset table for shadows or textures. So the honest starting point is this: your own build is the authority on what each screen contains, and this page tells you which names to look for and what the developer said about them.
+That record names three menu locations explicitly: **Settings › Audio**, **Settings › Video › Advanced › Textures** and **Settings › HUD › Character Status**. A fourth, **Settings › Controls**, is where the patch notes say the new gamepad configuration lives, though they do not describe that screen. It also never lists default bindings beyond two keys, never gives a field-of-view number, and never publishes a numeric preset table for shadows or textures. So the honest starting point is this: your own build is the authority on what each screen contains, and this page tells you which names to look for and what the developer said about them.
 
 If you are starting fresh, the [beginner guide](/guides/groundbranch-beginner-guide) covers the mission loop before you touch the options, and the [weapons page](/guides/groundbranch-weapons) covers loadout choices.
 

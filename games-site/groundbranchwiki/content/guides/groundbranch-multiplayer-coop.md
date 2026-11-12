@@ -74,7 +74,7 @@ That is the whole documented description of Operations co-op: it exists, it is o
 
 ## Where a session actually starts
 
-V1.0 built a new **Ready Room** inside The Farm, the Camp Peary training map. The notes describe it as the place from which you start quick missions, online matches and the Prologue. If you are looking for the physical location in-game rather than a menu, that is the documented answer: the Ready Room, in the large hangar added to The Farm.
+V1.0 built a new **Ready Room** inside The Farm, the Camp Peary training map — in the large hangar east of the Shoothouse, with a living-quarters area above it. The notes describe it as the place from which you start quick missions, online matches and the Prologue.
 
 Intel Report #034, published 2026-10-29, says V1.1.0 is **scheduled for November 12** and adds the first campaign-specific Ready Room, plus independent Ready Rooms for each hotspot. It also says the Northwest Pakistan hotspot, which arrived with V1.0, will hold briefings and kit-up in a temporary operations centre inside a local dwelling. That report describes a schedule, not a shipped build, and this page does not treat it as released.
 
