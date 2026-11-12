@@ -75,6 +75,7 @@
 | 64 | 🆕 zedzonewiki | ❓ | 8 | zedzonewiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 | 65 | 🆕 warhammersurvivorswiki | ❓ | 8 | warhammersurvivorswiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 | 66 | 🆕 tcgcardshopsimulatorwiki | ❓ | 8 | tcgcardshopsimulatorwiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
+| 67 | 🆕 groundbranchwiki | ❓ | 8 | groundbranchwiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 <!-- AUTO-END:overview-table -->
 
 ---
@@ -164,11 +165,11 @@
 <!-- AUTO-START:summary -->
 | 指标 | 数值 |
 |------|:--:|
-| **总站点数** | 66 |
-| **总攻略数** | 1276 |
-| **Vercel 部署** | 66/66 ✅ |
-| **GA4 已配置** | 66/66 |
-| **GSC 文件部署** | 66/66 ✅（账户级令牌，所有站共用同一文件） |
+| **总站点数** | 67 |
+| **总攻略数** | 1284 |
+| **Vercel 部署** | 67/67 ✅ |
+| **GA4 已配置** | 67/67 |
+| **GSC 文件部署** | 67/67 ✅（账户级令牌，所有站共用同一文件） |
 <!-- AUTO-END:summary -->
 
 | **Dashboard 注册** | 39/41（anomalypresidentwiki 本次已加入，PENDING；⚠️ doloctownwiki/sovereigntowerwiki 未注册 dashboard——预存在缺口，待主 Agent 补）；PENDING 待 GA4 Property 后补 propertyId：bombananawiki/crimsonmoonwiki/welcomeelderfieldwiki/fallentearwiki/anomalypresidentwiki |
