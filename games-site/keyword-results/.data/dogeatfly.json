@@ -1,0 +1,101 @@
+{
+  "slug": "dogeatfly",
+  "game": "Dog Eat Fly",
+  "runs": [
+    {
+      "at": "2026-11-12T14:32:44.051Z",
+      "locale": "en",
+      "requests": 24,
+      "failures": 0,
+      "raw": 89,
+      "dedup": 59,
+      "valid": 6,
+      "independent": 6,
+      "variants": 0,
+      "noise": 53,
+      "noiseRate": 0.8983,
+      "anchorRate": 0.1017,
+      "newKeywords": 6
+    }
+  ],
+  "keywords": {
+    "can dog eat fly eggs": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:egg",
+        "google_suggest:二阶:eggs"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "dog eat fly": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:best build",
+        "google_suggest:后缀:demo",
+        "google_suggest:后缀:items",
+        "google_suggest:后缀:meta",
+        "google_suggest:后缀:release date",
+        "google_suggest:后缀:secrets",
+        "google_suggest:后缀:unlock",
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "dog eat fly egg": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:demo",
+        "google_suggest:后缀:meta"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "dog eat fly eggs": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:egg",
+        "google_suggest:后缀:items",
+        "google_suggest:后缀:release date",
+        "google_suggest:后缀:secrets",
+        "google_suggest:后缀:unlock",
+        "google_suggest:后缀:update",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "dog eat fly trap": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "what happens if dog eat fly eggs": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:eggs"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-11-12T14:32:44.051Z"
+}

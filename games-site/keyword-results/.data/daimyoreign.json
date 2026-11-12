@@ -1,0 +1,36 @@
+{
+  "slug": "daimyoreign",
+  "game": "Daimyo Reign",
+  "runs": [
+    {
+      "at": "2026-11-12T14:28:59.632Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 53,
+      "dedup": 30,
+      "valid": 1,
+      "independent": 1,
+      "variants": 0,
+      "noise": 29,
+      "noiseRate": 0.9667,
+      "anchorRate": 0.0333,
+      "newKeywords": 1
+    }
+  ],
+  "keywords": {
+    "daimyo reign steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-11-12T14:28:59.632Z"
+}

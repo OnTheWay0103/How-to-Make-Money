@@ -16,6 +16,21 @@
       "noiseRate": 0.8667,
       "anchorRate": 0.1333,
       "newKeywords": 4
+    },
+    {
+      "at": "2026-11-12T14:25:08.073Z",
+      "locale": "en",
+      "requests": 25,
+      "failures": 0,
+      "raw": 60,
+      "dedup": 37,
+      "valid": 4,
+      "independent": 4,
+      "variants": 0,
+      "noise": 33,
+      "noiseRate": 0.8919,
+      "anchorRate": 0.1081,
+      "newKeywords": 0
     }
   ],
   "keywords": {
@@ -23,9 +38,11 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:后缀:co op",
+        "google_suggest:二阶:clubs",
+        "google_suggest:二阶:majesty",
+        "google_suggest:二阶:set",
+        "google_suggest:后缀:best layout",
         "google_suggest:后缀:release date",
-        "google_suggest:后缀:resources",
         "google_suggest:后缀:update",
         "google_suggest:后缀:wiki"
       ],
@@ -37,6 +54,7 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:majesty",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
@@ -47,6 +65,8 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:clubs",
+        "google_suggest:二阶:majesty",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
@@ -57,6 +77,8 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:majesty",
+        "google_suggest:二阶:set",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
@@ -66,5 +88,5 @@
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-11T16:39:02.598Z"
+  "updatedAt": "2026-11-12T14:25:08.073Z"
 }

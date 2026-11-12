@@ -16,6 +16,21 @@
       "noiseRate": 0.8333,
       "anchorRate": 0.1667,
       "newKeywords": 5
+    },
+    {
+      "at": "2026-11-12T14:26:19.500Z",
+      "locale": "en",
+      "requests": 24,
+      "failures": 0,
+      "raw": 73,
+      "dedup": 52,
+      "valid": 5,
+      "independent": 5,
+      "variants": 0,
+      "noise": 47,
+      "noiseRate": 0.9038,
+      "anchorRate": 0.0962,
+      "newKeywords": 0
     }
   ],
   "keywords": {
@@ -23,12 +38,15 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:judge",
         "google_suggest:后缀:beginner guide",
         "google_suggest:后缀:best build",
-        "google_suggest:后缀:co op",
+        "google_suggest:后缀:items",
         "google_suggest:后缀:price",
         "google_suggest:后缀:reddit",
-        "google_suggest:后缀:release date"
+        "google_suggest:后缀:release date",
+        "google_suggest:后缀:secrets",
+        "google_suggest:后缀:unlock"
       ],
       "firstSeen": "2026-11-12",
       "lastSeen": "2026-11-12",
@@ -68,6 +86,7 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:riddim",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
@@ -77,5 +96,5 @@
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-11T16:39:59.449Z"
+  "updatedAt": "2026-11-12T14:26:19.500Z"
 }
