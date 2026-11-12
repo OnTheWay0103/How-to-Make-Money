@@ -97,3 +97,15 @@
 - 产能还剩 4 个空位，若按「三闸全过即可上」的口径，可选：**Breathedge 2（P=0）→ Sandustry（P=2）
   → Orb of Creation（P≈2）→ Hell Maiden（薄）**；Electoral Carnage 内容风险不建议
 - 4 个队列候选被 SERP 杀掉（全是大作，专属 wiki 都在），Tyr 被撞名杀掉 —— **不降闸门补位**
+
+## 本轮补跑记录（当日 21:xx 复核轮）
+
+为满足「第二轮 MUST 跑 `daily-scan.mjs --harvest --probe --write`」的口径，本轮再次执行该命令，
+**三池首屏全部 HTTP 0**（`curl: (28) Failed to connect to store.steampowered.com port 443`，
+多 IP `--resolve` 逐一回退仍全灭），按规则记 **不可判定**。
+
+- 该次输出已另存为 `.agent/daily-scan-2026-11-12.network-fail.{md,json}`，**不覆盖**本文件的正式结论
+- 本文件仍是当天唯一有效扫描记录（08:5x 那轮，B 池 76 候选 / C 池与 A 池见上表）
+- 脚本自身已有抗污染逻辑（`resolveIps()` 并集系统解析 + 5 个公共 DNS，`curl()` 多 `--resolve` 逐个回退，
+  `curlWithIp()` 2 次重试），本次失败是**出口连通性中断**，不是缺 `--resolve`
+- 影响：当天队列不变（仍为 GROUND BRANCH 1 个，已建站），无需重跑；次日发现轮恢复即视为补上

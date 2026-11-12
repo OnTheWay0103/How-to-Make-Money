@@ -22,6 +22,28 @@
       "commit": "9f1482e",
       "words": 14569,
       "notes": "ad slots pending: 飞书人工表两列未填，zone global/guide 均空"
+    },
+    {
+      "site": "groundbranchwiki",
+      "types": [
+        "新建站"
+      ],
+      "guides": [
+        "groundbranch-beginner-guide",
+        "groundbranch-game-modes",
+        "groundbranch-maps",
+        "groundbranch-mods",
+        "groundbranch-multiplayer-coop",
+        "groundbranch-release-faq",
+        "groundbranch-settings-controls",
+        "groundbranch-weapons"
+      ],
+      "qa": "PASS (首轮 FAIL 1 blocker：M500 Tactical 弹容量方向写反，已修并重部署；另有 4 处 WARN 同批修复)",
+      "url": "https://groundbranchwiki.vercel.app/",
+      "verify": "200",
+      "commit": "2bf7fbe",
+      "words": 15815,
+      "notes": "ad slots pending: 飞书人工表两列未填，zone global/guide 均空；看板本地已注册、线上未生效（需 dashboard 重部署）；/tier-list 因游戏无分级体系改造为 Priority List；A 池首屏 HTTP 0 记不可判定，本次按 08:5x 那轮队列建站"
     }
   ]
 }
