@@ -46,6 +46,21 @@
       "noiseRate": 0.6744,
       "anchorRate": 0.3256,
       "newKeywords": 5
+    },
+    {
+      "at": "2026-11-12T11:45:09.176Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 162,
+      "dedup": 136,
+      "valid": 32,
+      "independent": 32,
+      "variants": 0,
+      "noise": 104,
+      "noiseRate": 0.7647,
+      "anchorRate": 0.2353,
+      "newKeywords": 9
     }
   ],
   "keywords": {
@@ -53,6 +68,11 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:2026",
+        "google_suggest:二阶:corleone",
+        "google_suggest:二阶:forge",
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:console",
         "google_suggest:后缀:price",
         "google_suggest:后缀:release date",
         "google_suggest:后缀:update"
@@ -65,6 +85,10 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:2026",
+        "google_suggest:二阶:forge",
+        "google_suggest:二阶:pigeon",
+        "google_suggest:二阶:release",
         "google_suggest:后缀:price",
         "google_suggest:后缀:release date"
       ],
@@ -76,6 +100,8 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:2026",
+        "google_suggest:二阶:release",
         "google_suggest:后缀:price",
         "google_suggest:后缀:release date"
       ],
@@ -180,7 +206,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "rob run game release date": {
@@ -247,6 +273,8 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:forge",
+        "google_suggest:二阶:pigeon",
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-10",
@@ -257,6 +285,7 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:pigeon",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-10",
@@ -270,7 +299,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "rob run steam charts": {
@@ -290,7 +319,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-12",
       "variantOf": null
     },
     "rob run steam game": {
@@ -337,6 +366,7 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:后缀:maps",
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-10",
@@ -392,9 +422,100 @@
       "firstSeen": "2026-11-12",
       "lastSeen": "2026-11-12",
       "variantOf": null
+    },
+    "rob run cargo sheet": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cargo"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "rob run cargo workbench": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cargo"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "rob run console release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:console"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "rob run game cargo": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "rob run game explained": {
+      "category": "Guide/Beginner",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "rob run game on console": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "rob run game tips": {
+      "category": "Guide/Beginner",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "rob run game where to play": {
+      "category": "How-to",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "rob run release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-11T16:48:08.867Z"
+  "updatedAt": "2026-11-12T11:45:09.176Z"
 }

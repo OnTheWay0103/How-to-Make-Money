@@ -40,6 +40,7 @@
  *   node scripts/daily-scan.mjs --days 14 --top 3     # C 池窗口 / 产能闸
  *   node scripts/daily-scan.mjs --pre-min 7 --pre-max 21 --max-a 8 --max-b 6 --max-c 6
  *   node scripts/daily-scan.mjs --json                # 供定时任务消费
+ *   node scripts/daily-scan.mjs --force-harvest       # 忽略「今天已采过」，全部重采（品类/种子表改完用）
  *   node scripts/daily-scan.mjs --write               # 写 .agent/daily-scan-YYYY-MM-DD.{json,md}
  *
  * 退出码：0 正常（含 0 候选）；1 主源拉取失败；2 用法错误。
@@ -75,6 +76,7 @@ const MAX_C = Math.max(0, Number(val('--max-c', '6')) || 6);
 const MAX_HARVEST = Math.max(0, Number(val('--max-harvest', String(MAX_A + MAX_B + MAX_C))) || MAX_A + MAX_B + MAX_C);
 const MAX_PAGES = Math.max(1, Number(val('--max-pages', '40')) || 40);
 const DO_HARVEST = has('--harvest');
+const FORCE_HARVEST = has('--force-harvest'); // 品类/种子表改过后强制重采当天已有报告
 const DO_PROBE = has('--probe');
 const WRITE = has('--write');
 const JSON_OUT = has('--json');
@@ -635,7 +637,10 @@ log(
 
 /* ─── ③ 采词 + 闸门 1 ──────────────────────────────────────────────────── */
 
-const GUIDE_CATS = /^(Codes|Tier List|Best\/Ranking|Boss\/Characters|Build\/Class|Weapons\/Gear|How-to|Guide\/Beginner|Co-op\/Multiplayer)/;
+// ⚠️ 新增分类 MUST 同步加进这个正则，否则该分类的词既不算攻略型也不算信息型 ——
+// 只占总数的空洞，闸门 1 会用偏小的攻略型词去判生死（2026-11-12：Mods/Maps/Modes/Settings
+// 四类漏在这里，GROUND BRANCH 攻略型词被算成 61 而不是 138）。当前攻略型 13 类，见 docs 4.3。
+const GUIDE_CATS = /^(Codes|Tier List|Best\/Ranking|Boss\/Characters|Build\/Class|Weapons\/Gear|Mods|Maps|Modes\/Missions|Settings\/Controls|How-to|Guide\/Beginner|Co-op\/Multiplayer)/;
 const INFO_CATS = /^(Info|Other)/;
 
 function parseReport(slug) {
@@ -646,6 +651,7 @@ function parseReport(slug) {
   const valid = Number((head.match(/有效词条数:\s*(\d+)/) || [])[1] || NaN);
   const independent = Number((head.match(/独立词数:\s*(\d+)/) || [])[1] || NaN);
   const collectedAt = (head.match(/采集日期:\s*(\d{4}-\d{2}-\d{2})/) || [])[1] || null;
+  const genre = (text.match(/品类:\s*([a-z]+)/) || [])[1] || null;
   const cats = {};
   for (const m of text.matchAll(/^### (.+?)（(\d+)）$/gm)) cats[m[1]] = Number(m[2]);
   let guide = 0;
@@ -655,20 +661,45 @@ function parseReport(slug) {
     else if (INFO_CATS.test(k)) info += v;
   }
   const total = Object.values(cats).reduce((a, b) => a + b, 0) || 0;
-  return { file, valid, independent, collectedAt, cats, guide, info, total };
+  return { file, valid, independent, collectedAt, genre, cats, guide, info, total };
+}
+
+/* ─── 品类判定（2026-11-12 重写）──────────────────────────────────────────────
+   Steam 标签 id 取自 `https://api.steampowered.com/IStoreService/GetTagList/v1/?language=english&hl=english`
+   （2026-11-12 现取，version_hash 711684454）。旧写法 `tags.includes(21) ? 'survival'` 是**错的**：
+   21 = Adventure，Survival 是 1662 —— 所有冒险游戏被采成 survival 种子；同时完全没有 shooter /
+   roguelite 通道，射击类一律落到 default（default 没有 mods / weapons / maps / settings，
+   2026-11-12 GROUND BRANCH 实测四类需求整块不可见）。MUST 用下面这张表判品类，
+   MUST NOT 再加 `includes(<猜的 id>)`；改表先现取一次 GetTagList 核对名字。 */
+const GENRE_TAGS = {
+  shooter: [1774, 1663, 3814, 353880, 1199779, 1023537, 620519], // Shooter / FPS / Third-Person Shooter / Looter / Extraction / Boomer / Hero Shooter
+  roguelite: [1716, 3959, 42804, 1091588, 1084988], // Roguelike / Roguelite / Action Roguelike / Roguelike Deckbuilder / Auto Battler
+  survival: [1662, 1100689], // Survival / Open World Survival Craft
+  sim: [599], // Simulation
+  rpg: [122], // RPG
+  coop: [3843, 3841], // Online Co-Op / Local Co-Op（1685 Co-op 太宽，会吃掉 RPG/动作，不放）
+};
+const GENRE_ORDER = ['shooter', 'roguelite', 'survival', 'sim', 'rpg', 'coop'];
+
+function genreOf(row) {
+  const has = (ids) => ids.some((id) => row.tags.includes(id));
+  // 射击 + RPG 双标签（Borderlands 类）按 RPG 采：这类需求在 classes / boss / tier list，不在 maps / settings
+  if (has(GENRE_TAGS.shooter) && !has(GENRE_TAGS.rpg)) return 'shooter';
+  for (const g of GENRE_ORDER.slice(1)) if (has(GENRE_TAGS[g])) return g;
+  return 'default';
 }
 
 function harvest(row) {
-  const genre = row.tags.includes(122) ? 'rpg' : row.tags.includes(21) ? 'survival' : row.tags.includes(599) ? 'sim' : 'default';
+  const genre = genreOf(row);
   try {
     execFileSync(
       process.execPath,
       [path.join(ROOT, 'scripts/harvest-keywords.mjs'), '--game', row.name, '--slug', row.slug, '--genre', genre, '--write'],
       { encoding: 'utf8', stdio: 'pipe', timeout: 300000 },
     );
-    return { ok: true };
+    return { ok: true, genre };
   } catch (e) {
-    return { ok: false, error: String(e.message || e).split('\n')[0] };
+    return { ok: false, genre, error: String(e.message || e).split('\n')[0] };
   }
 }
 
@@ -678,9 +709,14 @@ if (DO_HARVEST) {
   log(`\n▶ 采词队列 ${harvestQueue.length} 个（上限 --max-harvest ${MAX_HARVEST}）`);
   for (const row of harvestQueue) {
     const existing = parseReport(row.slug);
-    const fresh = existing && existing.collectedAt === TODAY_ISO;
+    const wantGenre = genreOf(row);
+    // 品类改判也算「不新鲜」：报告里记的品类 ≠ 今天这张表判出来的，说明种子集变了，必须重采
+    // （2026-11-12 加。不做这一步的话，修好品类映射后当天已有报告会被 `fresh` 跳过，修复不生效）
+    const genreDrift = Boolean(existing && existing.collectedAt === TODAY_ISO && existing.genre && existing.genre !== wantGenre);
+    const fresh = existing && existing.collectedAt === TODAY_ISO && !FORCE_HARVEST && !genreDrift;
     if (!fresh) {
-      if (existing) log(`  · ${row.name}：已有 ${existing.collectedAt || '历史'} 报告，今天重采（窗口滚动 = 天然复采）`);
+      if (genreDrift) log(`  · ${row.name}：品类由 ${existing.genre} 改判 ${wantGenre}，今天重采`);
+      else if (existing) log(`  · ${row.name}：已有 ${existing.collectedAt || '历史'} 报告，今天重采（窗口滚动 = 天然复采）`);
       const r = harvest(row);
       if (!r.ok) {
         log(`  ✗ ${row.name} 采词失败：${r.error}`);
@@ -688,6 +724,7 @@ if (DO_HARVEST) {
         harvested.push(row);
         continue;
       }
+      log(`    ${row.name}：genre=${r.genre}`);
     }
     const rep = parseReport(row.slug);
     if (!rep) {

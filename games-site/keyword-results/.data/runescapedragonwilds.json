@@ -16,6 +16,21 @@
       "noiseRate": 0.0752,
       "anchorRate": 0.9248,
       "newKeywords": 283
+    },
+    {
+      "at": "2026-11-12T11:42:01.592Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 495,
+      "dedup": 427,
+      "valid": 405,
+      "independent": 388,
+      "variants": 17,
+      "noise": 22,
+      "noiseRate": 0.0515,
+      "anchorRate": 0.9485,
+      "newKeywords": 163
     }
   ],
   "keywords": {
@@ -73,6 +88,7 @@
       "category": "Guide/Beginner",
       "pageType": "2 Beginner",
       "sources": [
+        "google_suggest:二阶:beginner",
         "google_suggest:后缀:beginner guide"
       ],
       "firstSeen": "2026-11-12",
@@ -83,6 +99,7 @@
       "category": "Guide/Beginner",
       "pageType": "2 Beginner",
       "sources": [
+        "google_suggest:二阶:beginner",
         "google_suggest:后缀:beginner guide"
       ],
       "firstSeen": "2026-11-12",
@@ -93,6 +110,7 @@
       "category": "Guide/Beginner",
       "pageType": "2 Beginner",
       "sources": [
+        "google_suggest:二阶:beginner",
         "google_suggest:后缀:beginner guide"
       ],
       "firstSeen": "2026-11-12",
@@ -103,6 +121,7 @@
       "category": "Guide/Beginner",
       "pageType": "2 Beginner",
       "sources": [
+        "google_suggest:二阶:beginner",
         "google_suggest:后缀:beginner guide"
       ],
       "firstSeen": "2026-11-12",
@@ -133,7 +152,7 @@
       "category": "Best/Ranking",
       "pageType": "3 Tier List",
       "sources": [
-        "google_suggest:后缀:best build"
+        "google_suggest:后缀:base building"
       ],
       "firstSeen": "2026-11-12",
       "lastSeen": "2026-11-12",
@@ -143,7 +162,7 @@
       "category": "Best/Ranking",
       "pageType": "3 Tier List",
       "sources": [
-        "google_suggest:后缀:best build"
+        "google_suggest:二阶:best"
       ],
       "firstSeen": "2026-11-12",
       "lastSeen": "2026-11-12",
@@ -413,7 +432,8 @@
       "category": "Boss/Characters",
       "pageType": "4 核心机制/Boss",
       "sources": [
-        "google_suggest:后缀:characters"
+        "google_suggest:二阶:character",
+        "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-12",
       "lastSeen": "2026-11-12",
@@ -423,7 +443,8 @@
       "category": "Boss/Characters",
       "pageType": "4 核心机制/Boss",
       "sources": [
-        "google_suggest:后缀:characters"
+        "google_suggest:二阶:character",
+        "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-12",
       "lastSeen": "2026-11-12",
@@ -433,7 +454,8 @@
       "category": "Boss/Characters",
       "pageType": "4 核心机制/Boss",
       "sources": [
-        "google_suggest:后缀:characters"
+        "google_suggest:二阶:character",
+        "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-12",
       "lastSeen": "2026-11-12",
@@ -443,7 +465,8 @@
       "category": "Boss/Characters",
       "pageType": "4 核心机制/Boss",
       "sources": [
-        "google_suggest:后缀:characters"
+        "google_suggest:二阶:character",
+        "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-12",
       "lastSeen": "2026-11-12",
@@ -453,7 +476,8 @@
       "category": "Boss/Characters",
       "pageType": "4 核心机制/Boss",
       "sources": [
-        "google_suggest:后缀:characters"
+        "google_suggest:二阶:character",
+        "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-12",
       "lastSeen": "2026-11-12",
@@ -463,7 +487,7 @@
       "category": "Boss/Characters",
       "pageType": "4 核心机制/Boss",
       "sources": [
-        "google_suggest:后缀:characters"
+        "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-12",
       "lastSeen": "2026-11-12",
@@ -473,7 +497,8 @@
       "category": "Boss/Characters",
       "pageType": "4 核心机制/Boss",
       "sources": [
-        "google_suggest:后缀:characters"
+        "google_suggest:二阶:character",
+        "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-12",
       "lastSeen": "2026-11-12",
@@ -483,7 +508,8 @@
       "category": "Boss/Characters",
       "pageType": "4 核心机制/Boss",
       "sources": [
-        "google_suggest:后缀:characters"
+        "google_suggest:二阶:character",
+        "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-12",
       "lastSeen": "2026-11-12",
@@ -493,7 +519,8 @@
       "category": "Boss/Characters",
       "pageType": "4 核心机制/Boss",
       "sources": [
-        "google_suggest:后缀:characters"
+        "google_suggest:二阶:character",
+        "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-12",
       "lastSeen": "2026-11-12",
@@ -503,7 +530,7 @@
       "category": "Boss/Characters",
       "pageType": "4 核心机制/Boss",
       "sources": [
-        "google_suggest:后缀:characters"
+        "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-12",
       "lastSeen": "2026-11-12",
@@ -513,7 +540,8 @@
       "category": "Boss/Characters",
       "pageType": "4 核心机制/Boss",
       "sources": [
-        "google_suggest:后缀:characters"
+        "google_suggest:二阶:character",
+        "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-12",
       "lastSeen": "2026-11-12",
@@ -523,7 +551,7 @@
       "category": "Boss/Characters",
       "pageType": "4 核心机制/Boss",
       "sources": [
-        "google_suggest:后缀:characters"
+        "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-12",
       "lastSeen": "2026-11-12",
@@ -533,7 +561,8 @@
       "category": "Boss/Characters",
       "pageType": "4 核心机制/Boss",
       "sources": [
-        "google_suggest:后缀:characters"
+        "google_suggest:二阶:character",
+        "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-12",
       "lastSeen": "2026-11-12",
@@ -543,7 +572,8 @@
       "category": "Boss/Characters",
       "pageType": "4 核心机制/Boss",
       "sources": [
-        "google_suggest:后缀:characters"
+        "google_suggest:二阶:character",
+        "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-12",
       "lastSeen": "2026-11-12",
@@ -753,6 +783,7 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:demon",
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
@@ -763,6 +794,7 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:demon",
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
@@ -773,6 +805,7 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:demon",
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
@@ -783,6 +816,7 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:demon",
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
@@ -793,6 +827,7 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:demon",
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
@@ -803,6 +838,7 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:demon",
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
@@ -813,6 +849,7 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:demon",
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
@@ -823,6 +860,7 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:demon",
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
@@ -833,6 +871,7 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:demon",
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
@@ -843,6 +882,7 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:demon",
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
@@ -853,6 +893,7 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:demon",
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
@@ -863,6 +904,7 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:demon",
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
@@ -873,6 +915,7 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:demon",
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
@@ -960,8 +1003,8 @@
       "variantOf": null
     },
     "runescape dragonwilds game modes": {
-      "category": "Other",
-      "pageType": "待定",
+      "category": "Modes/Missions",
+      "pageType": "4 核心机制/Boss",
       "sources": [
         "google_suggest:品牌+game"
       ],
@@ -1013,6 +1056,7 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:gameplay",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
@@ -1023,6 +1067,7 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:gameplay",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
@@ -1033,6 +1078,7 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:gameplay",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
@@ -1043,6 +1089,7 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:gameplay",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
@@ -1201,9 +1248,10 @@
       "variantOf": null
     },
     "runescape dragonwilds map": {
-      "category": "Other",
+      "category": "Maps",
       "pageType": "4 核心机制/Boss",
       "sources": [
+        "google_suggest:后缀:map",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
@@ -1221,8 +1269,8 @@
       "variantOf": null
     },
     "runescape dragonwilds mods reddit": {
-      "category": "Info/发售平台",
-      "pageType": "待定",
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
       "sources": [
         "google_suggest:后缀:reddit"
       ],
@@ -1411,7 +1459,7 @@
       "variantOf": null
     },
     "runescape dragonwilds performance reddit": {
-      "category": "Info/发售平台",
+      "category": "Settings/Controls",
       "pageType": "待定",
       "sources": [
         "google_suggest:后缀:reddit"
@@ -1424,7 +1472,8 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:后缀:price"
+        "google_suggest:后缀:price",
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
       "lastSeen": "2026-11-12",
@@ -1639,7 +1688,7 @@
       ],
       "firstSeen": "2026-11-12",
       "lastSeen": "2026-11-12",
-      "variantOf": null
+      "variantOf": "runescape dragonwilds gameplay ps5"
     },
     "runescape dragonwilds ps5 pc crossplay": {
       "category": "Co-op/Multiplayer",
@@ -1825,17 +1874,20 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:release",
         "google_suggest:后缀:release date",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
       "lastSeen": "2026-11-12",
-      "variantOf": null
+      "variantOf": "runescape dragonwilds date release"
     },
     "runescape dragonwilds release date 1.0": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
@@ -1846,6 +1898,8 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
@@ -1856,6 +1910,7 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:date",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
@@ -1876,6 +1931,8 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
@@ -1896,6 +1953,8 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
@@ -1926,6 +1985,8 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
@@ -1936,6 +1997,7 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:release",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
@@ -1956,6 +2018,8 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
@@ -1966,6 +2030,7 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:date",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
@@ -2223,7 +2288,7 @@
       "variantOf": null
     },
     "runescape dragonwilds steam deck performance": {
-      "category": "Info/发售平台",
+      "category": "Settings/Controls",
       "pageType": "5 FAQ",
       "sources": [
         "google_suggest:探针:steam"
@@ -2233,7 +2298,7 @@
       "variantOf": null
     },
     "runescape dragonwilds steam deck settings": {
-      "category": "Info/发售平台",
+      "category": "Settings/Controls",
       "pageType": "5 FAQ",
       "sources": [
         "google_suggest:探针:steam"
@@ -2766,7 +2831,7 @@
       "variantOf": null
     },
     "runescape dragonwilds wiki map": {
-      "category": "Info/发售平台",
+      "category": "Maps",
       "pageType": "4 核心机制/Boss",
       "sources": [
         "google_suggest:后缀:wiki"
@@ -2833,7 +2898,7 @@
       ],
       "firstSeen": "2026-11-12",
       "lastSeen": "2026-11-12",
-      "variantOf": null
+      "variantOf": "runescape dragonwilds weapons wiki"
     },
     "runescape dragonwilds wikipedia": {
       "category": "Info/发售平台",
@@ -2849,14 +2914,1657 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:xbox",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
       "lastSeen": "2026-11-12",
       "variantOf": null
+    },
+    "does runescape dragonwilds have base building": {
+      "category": "Build/Class",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:base building"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds all resources": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:resources"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds base blueprint": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:base"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds base build ideas": {
+      "category": "Build/Class",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:base"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds base build tutorial": {
+      "category": "Build/Class",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:base building"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds base building": {
+      "category": "Build/Class",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:base building"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds base building guide": {
+      "category": "Build/Class",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:base",
+        "google_suggest:后缀:base building"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds base building ideas": {
+      "category": "Build/Class",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:base building"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds base building locations": {
+      "category": "Build/Class",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:base",
+        "google_suggest:后缀:base building"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds base building tips": {
+      "category": "Build/Class",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:二阶:base",
+        "google_suggest:后缀:base building"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds base builds": {
+      "category": "Build/Class",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:base"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds base defense": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:base"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds base design": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:base"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds base ideas": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:base"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds base layout": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:base"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds base locations": {
+      "category": "Other",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:base"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds base locations 2026": {
+      "category": "Other",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:base"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds base raids": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:base"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds base tutorial": {
+      "category": "Guide/Beginner",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:base"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds bases": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:base"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds beginner": {
+      "category": "Guide/Beginner",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:二阶:beginner"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds beginner armor": {
+      "category": "Weapons/Gear",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:二阶:beginner"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds beginner base": {
+      "category": "Guide/Beginner",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:二阶:beginner"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds beginner base location": {
+      "category": "Guide/Beginner",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:二阶:beginner"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds beginner house": {
+      "category": "Guide/Beginner",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:二阶:beginner"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds beginner quests": {
+      "category": "Guide/Beginner",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:二阶:beginner"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds beginner secrets": {
+      "category": "Guide/Beginner",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:二阶:beginner"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds beginner walkthrough": {
+      "category": "Guide/Beginner",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:二阶:beginner"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds beginner weapons": {
+      "category": "Weapons/Gear",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:二阶:beginner"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds best armor": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds best base location 2026": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds best base locations": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds best bow": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds best class": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds best combat style": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds best early game weapons": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds best food": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds best melee weapon": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds best place to build base": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds best staff": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds best weapon type": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds best weapons": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best",
+        "google_suggest:后缀:best weapons"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds best weapons 1.0": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:后缀:best weapons"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds best weapons 2026": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best",
+        "google_suggest:后缀:best weapons"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds best weapons 2026 tier list": {
+      "category": "Tier List",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:后缀:best weapons"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds best weapons and armor": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:后缀:best weapons"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds best weapons by level": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:后缀:best weapons"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds best weapons early": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:后缀:best weapons"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds best weapons early game": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:后缀:best weapons"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": "runescape dragonwilds best early game weapons"
+    },
+    "runescape dragonwilds best weapons for each level": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:后缀:best weapons"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds best weapons mid game": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:后缀:best weapons"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds best weapons tier list": {
+      "category": "Tier List",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:后缀:best weapons"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds best weapons to ascend": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:后缀:best weapons"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds best weapons to upgrade": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:后缀:best weapons"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds building": {
+      "category": "Build/Class",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:building"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds building a house": {
+      "category": "Build/Class",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:building"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds building a round base": {
+      "category": "Build/Class",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:base building"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds building blocked": {
+      "category": "Build/Class",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:building"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds building blueprints": {
+      "category": "Build/Class",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:building"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds building guide": {
+      "category": "Build/Class",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:building"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds building height limit": {
+      "category": "Build/Class",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:building"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds building ideas": {
+      "category": "Build/Class",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:building"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds building limits": {
+      "category": "Build/Class",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:building"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds building materials": {
+      "category": "Build/Class",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:building"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds building roof": {
+      "category": "Build/Class",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:building"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds building stability": {
+      "category": "Build/Class",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:building"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds building tiers": {
+      "category": "Build/Class",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:building"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds building tips": {
+      "category": "Build/Class",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:二阶:building"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds building types": {
+      "category": "Build/Class",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:building"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds building xp": {
+      "category": "Build/Class",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:building"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds character names": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:character"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds character not showing up": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:character"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds character reset": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:character"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds character types": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:character"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds date": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:date"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds date de sortie": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:date"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds date release": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds demonic oil farm": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:demon"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds do resources respawn": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:resources"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds fellhollow resources": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:resources"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds gameplay 1.0": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:gameplay"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds gameplay combat": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:gameplay"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds gameplay hours": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:gameplay"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds gameplay multiplayer": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:gameplay"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds gameplay no commentary": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:gameplay"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds gameplay pc": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:gameplay"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds gameplay ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:gameplay"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds gameplay review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:gameplay"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds gameplay time": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:gameplay"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds gameplay video": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:gameplay"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds gameplay xbox": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:gameplay"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds have base building": {
+      "category": "Build/Class",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:base building"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds interactive map": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds launch date": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:date"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds map 1.0": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:map"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds map 2026": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:map"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds map areas": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:map"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds map full": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:map"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds map genie": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:map"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds map icons": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:map"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds map interactive": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:map"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": "runescape dragonwilds interactive map"
+    },
+    "runescape dragonwilds map legend": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:map"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds map locations": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:map"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds map names": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:map"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds map regions": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:map"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds map size": {
+      "category": "Maps",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:map"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds maple tree locations": {
+      "category": "Other",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:map"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds mapping the sands 1": {
+      "category": "Other",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:map"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds release": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds release date time": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds release map": {
+      "category": "Maps",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds release price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds release schedule": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds release time est": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds release trailer": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds release xbox": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds resource guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:resource",
+        "google_suggest:后缀:resources"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds resource list": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:resource"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds resource locations": {
+      "category": "Other",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:resource",
+        "google_suggest:后缀:resources"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds resource map": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:resource"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds resource multiplier": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:resource",
+        "google_suggest:后缀:resources"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds resource respawn": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:resource"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds resource respawn time": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:resource",
+        "google_suggest:后缀:resources"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds resource server": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:resource",
+        "google_suggest:后缀:resources"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds resource server reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:resource"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds resource tier list": {
+      "category": "Tier List",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:resource"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds resource world": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:resource",
+        "google_suggest:后缀:resources"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds resources": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:resource",
+        "google_suggest:后缀:resources"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds resources map": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:resources"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds resources respawn": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:resources"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds roadmap dates": {
+      "category": "Info/发售平台",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:date"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds swamp resources": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:resources"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds tier weapons": {
+      "category": "Tier List",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:weapons"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds types of weapons": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:weapons"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds update date": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:date"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds updates today": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds weapons": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:weapons"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds weapons and armor": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:weapons"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds weapons bench": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:weapons"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds weapons disappeared": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:weapons"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds weapons guide": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:weapons"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds weapons list": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:weapons"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds weapons progression": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:weapons"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds weapons rack": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:weapons"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds weapons ranked": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:weapons"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds weapons tier list": {
+      "category": "Tier List",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:weapons"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds weapons wiki": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:weapons"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds weapons worth ascending": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:weapons"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds whispering swamp resources": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:resources"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds xbox achievements": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:xbox"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds xbox crossplay": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:xbox"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds xbox dedicated server": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:xbox"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds xbox game pass": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:xbox"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds xbox gameplay": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:xbox"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": "runescape dragonwilds gameplay xbox"
+    },
+    "runescape dragonwilds xbox one": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:xbox"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds xbox play anywhere": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:xbox"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds xbox price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:xbox"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": "runescape dragonwilds price xbox"
+    },
+    "runescape dragonwilds xbox release": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:xbox"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": "runescape dragonwilds release xbox"
+    },
+    "runescape dragonwilds xbox release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:xbox"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": "runescape dragonwilds release date xbox"
+    },
+    "runescape dragonwilds xbox review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:xbox"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds xbox series x": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:xbox"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds xbox server": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:xbox"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "runescape dragonwilds xbox update": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:xbox"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": "runescape dragonwilds update xbox"
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-11T16:44:30.616Z"
+  "updatedAt": "2026-11-12T11:42:01.592Z"
 }

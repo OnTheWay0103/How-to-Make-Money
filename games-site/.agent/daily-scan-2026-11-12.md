@@ -6,37 +6,37 @@
 
 | 池 | 窗口 | 候选 | 类型闸拦 | 采词配额 |
 |---|---|---:|---:|---:|
-| A 前瞻 | T+7~T+21 | 59 | 1 | 8 |
-| B EA | 30~180 天 | 78 | 0 | 6 |
-| C 发售 | 最近 14 天 | 704 | 1 | 6 |
-| **合计** | 抓取 5815 | **841** | 2 | **20** |
+| A 前瞻 | T+7~T+21 | 0 | 0 | 8 |
+| B EA | 30~180 天 | 76 | 0 | 6 |
+| C 发售 | 最近 14 天 | 731 | 0 | 6 |
+| **合计** | 抓取 4992 | **807** | 0 | **20** |
 
-**B 池构成**：在营 EA 0 ／ EA 转正 0 ／ 未判定 18（转正的说明它已经 1.0，按发售池看待，不是「还在 EA」）
+**B 池构成**：在营 EA 12 ／ EA 转正 6 ／ 未判定 0（转正的说明它已经 1.0，按发售池看待，不是「还在 EA」）
 
-已采词 20 ｜ 过闸1 6 ｜ 可建 6 ｜ 已建站跳过 20
+已采词 20 ｜ 过闸1 12 ｜ 可建 12 ｜ 已建站跳过 20
 
 ## 建站队列
 
 | # | 池 | EA 状态 | 游戏 | appid | 发售 | 距发售 | 评测 | 独立词 | 攻略型词 | 攻略型占比 | P |
 |--:|---|---|---|---:|---|--:|--:|--:|--:|--:|--:|
-| 1 | B | unknown | Valheim | 892970 | 2026-09-09 | D+63 | 268045 | 309 | 178 | 56.7% | 0.5 |
-| 2 | B | unknown | RuneScape: Dragonwilds | 1374490 | 2026-09-15 | D+57 | 26960 | 274 | 152 | 53.7% | 1 |
-| 3 | B | unknown | Paralives | 1118520 | 2026-05-25 | D+170 | 14863 | 261 | 102 | 38.5% | 1.5 |
-| 4 | B | unknown | Scrap Mechanic | 387990 | 2026-07-24 | D+110 | 48212 | 233 | 98 | 41.7% | 0.5 |
-| 5 | C | — | Phantom Blade Zero | 4115450 | 2026-10-28 | D+14 | 9287 | 173 | 59 | 32.8% | 0.5 |
+| 1 | B | exited | Valheim | 892970 | 2026-09-09 | D+63 | 268074 | 456 | 227 | 47.8% | 0.5 |
+| 2 | B | exited | RuneScape: Dragonwilds | 1374490 | 2026-09-15 | D+57 | 26964 | 388 | 197 | 48.6% | 1 |
+| 3 | B | exited | Scrap Mechanic | 387990 | 2026-07-24 | D+110 | 48212 | 349 | 111 | 31.4% | 0.5 |
+| 4 | B | in-ea | Paralives | 1118520 | 2026-05-25 | D+170 | 14868 | 261 | 102 | 38.5% | 1.5 |
+| 5 | B | in-ea | Tyr | 2445260 | 2026-09-02 | D+70 | 3640 | 284 | 83 | 28.5% | 0 |
 
 ## 差一点
 
-- GROUND BRANCH（评测 15331，独立词 141，攻略型词 33，P=0，排序靠后（三闸已过））
-- ArcheAge Chronicles（评测 1938，独立词 105，攻略型词 14，P=—，攻略型词 14<15）
-- Hot Dogs, Horseshoes & Hand Grenades（评测 19791，独立词 33，攻略型词 7，P=—，攻略型词 7<15）
-- Queen's Domain（评测 3858，独立词 37，攻略型词 6，P=—，攻略型词 6<15）
-- ROB RUN（评测 9680，独立词 28，攻略型词 1，P=—，攻略型词 1<15）
-- Bullet Factory（评测 0，独立词 16，攻略型词 0，P=—，攻略型词 0<8）
-- Arctic Grave（评测 0，独立词 8，攻略型词 0，P=—，词不足 8<12）
-- Probably Stolen - Cyberpunk Shopkeeper Sim（评测 4754，独立词 5，攻略型词 0，P=—，词不足 5<20）
-- Can 'Em All（评测 1952，独立词 4，攻略型词 0，P=—，词不足 4<20）
-- 10 calls（评测 0，独立词 3，攻略型词 0，P=—，词不足 3<12）
+- GROUND BRANCH（评测 15332，独立词 297，攻略型词 61，P=0，排序靠后（三闸已过））
+- Phantom Blade Zero（评测 9425，独立词 173，攻略型词 59，P=0.5，排序靠后（三闸已过））
+- Sandustry（评测 3538，独立词 176，攻略型词 33，P=2，排序靠后（三闸已过））
+- Orb of Creation（评测 1951，独立词 140，攻略型词 29，P=0，排序靠后（三闸已过））
+- Breathedge 2（评测 1831，独立词 104，攻略型词 27，P=0，排序靠后（三闸已过））
+- Electoral Carnage（评测 3391，独立词 66，攻略型词 20，P=1.5，排序靠后（三闸已过））
+- Hell Maiden（评测 1992，独立词 95，攻略型词 16，P=1.5，排序靠后（三闸已过））
+- ArcheAge Chronicles（评测 1971，独立词 105，攻略型词 14，P=—，攻略型词 14<15）
+- Funnel Runners（评测 2528，独立词 145，攻略型词 13，P=—，攻略型词 13<15）
+- Hot Dogs, Horseshoes & Hand Grenades（评测 19792，独立词 47，攻略型词 11，P=—，攻略型词 11<15）
 
 ## 待主 Agent 复核（脚本做不了的部分）
 
@@ -50,40 +50,50 @@
 **闸门 3 MUST 人工扫一眼词表**：通用词品牌（Silica / BULWARK / Dream / Rise）会把非游戏词算进攻略型分类。
 ---
 
-## 主 Agent 复核记录（2026-11-12 07:5x 手工轮，为用户手工建站准备词）
+## 主 Agent 复核记录（2026-11-12 20:00 修品类后重跑）
 
-> 本轮由 `node scripts/daily-scan.mjs --harvest --probe --write` 手工重跑，**覆盖了本文件 04:00 轮的复核记录**（那份留档在 commit `70993a8`）。
+### 口径修正（两处，脚本已改，明天 04:00 轮自动生效）
 
-### 队列复核（SERP 于同日 04:00 轮已跑过，结论不变）
+1. **品类判定重写**（`genreOf()` / `GENRE_TAGS`）：旧写法 `tags.includes(21) ? 'survival'` 把
+   **21 = Adventure** 当 Survival 用（Survival 是 1662），且无 shooter / roguelite 通道，射击类一律落
+   `default`。新表 id 现取 `IStoreService/GetTagList/v1`（2026-11-12，hash 711684454）。
+   今天因此改判并重采：Valheim / Scrap Mechanic / Dragonwilds → survival，H3VR / ROB RUN / Can 'Em All → shooter。
+2. **闸 1 分类正则漏词**（`GUIDE_CATS`）：Mods / Maps / Modes-Missions / Settings-Controls
+   四类既不算攻略型也不算信息型，攻略型词被系统性少算。GROUND BRANCH 由 61 修正为 **138**。
+   下表闸 1 数值均为修正后口径。
 
-| # | 游戏 | P_探测 | P_SERP | P | 结论 |
-|--:|---|---:|---:|---:|---|
-| 1 | Valheim | 0.5 | ≥4 | ≥4 | 跳过 |
-| 2 | RuneScape: Dragonwilds | 1 | ≥3 | ≥3 | 跳过 |
-| 3 | Paralives | 1.5 | ≥4 | ≥4 | 跳过 |
-| 4 | Scrap Mechanic | 0.5 | 3 | 3 | 跳过 |
-| 5 | Phantom Blade Zero | 0.5 | 3.5 | 3.5 | 跳过 |
+### 队列复核（修正后按攻略型词重排）
 
-### 补做 `GROUND BRANCH`（差一点第 1 位，三闸已过）
+| # | 游戏 | 独立词 | 攻略型 | 探测 P | SERP P（本轮实测） | 判定 |
+|---|---|---:|---:|---:|---|---|
+| 1 | Valheim | 456 | 273 | 0.5 | **≥4**（Fextralife / Fandom 官方 / Game8 / valheim-wiki / 神ゲー） | ✗ 跳过 |
+| 2 | RuneScape: Dragonwilds | 388 | 220 | 1 | **≥3**（dragonwilds.runescape.wiki / Fextralife / runescape-dragonwilds.wiki） | ✗ 跳过 |
+| 3 | Scrap Mechanic | 349 | 146 | 0.5 | **≥3**（Fandom 官方 / scrapmech.wiki / scrapmechanic.org） | ✗ 跳过 |
+| 4 | GROUND BRANCH | 297 | 138 | 0 | 0（今晨已复核） | **✓ 可建** |
+| 5 | Paralives | 261 | 102 | 1.5 | **≥3**（IGN wiki / Dexerto wiki / wikily.gg） | ✗ 跳过 |
+| 6 | Tyr | 284 | 83 | 0 | ≈0.5（tyrhq / gamewiki / tposegaming，均非厚站） | ✗ **撞名**：`tyr` 锚到 TYR 泳装品牌（`tyr coupon codes` / `tyr cup codes roblox`），噪声 19.8%，词表大部分不是游戏词 |
 
-SERP `GROUND BRANCH wiki` 命中：
+### 差一点（三闸已过，按修正后口径重排）
 
-| 命中 | 判定 |
-|---|---|
-| `wiki.groundbranch.com` | 官方改装文档站（Lua API / Mission Editor），**官方源不计竞争**；`/sitemap.xml` 404 |
-| `unofficialgroundbranchwiki.com` | 停靠页（sitemap 只有 `/lander`），**不是站**，不计 |
-| `en.namu.wiki` | 综合站，不计（例行口径） |
-| `xgamingserver.com/blog/category/ground-branch/` | 多游戏博客专题分类，不计（同 gamerant / dexerto 口径） |
-| `4netplayers.com/.../ground-branch/` | 开服商说明页，不计 |
+| 游戏 | 独立词 | 攻略型 | P（探测/SERP） | 备注 |
+|---|---:|---:|---|---|
+| Sandustry | 176 | 47 | 2 / 官方 Hooded Horse wiki（厚）+ sandustry.wiki | 过闸，排 #6 |
+| Orb of Creation | 140 | 31 | 0 / Fandom + orbofcreation.wiki，≈2 | 过闸，排 #7 |
+| Breathedge 2 | 104 | 30 | 0 / 无专属 wiki（只有 TechRaptor / VGtimes 单篇） | 过闸，排 #8，P=0 |
+| Electoral Carnage | 66 | 30 | 1.5 / alt-battles fandom（非攻略站） | 过闸但内容风险：2D 总统格斗梗作，且撞名同名卡牌游戏 |
+| Hell Maiden | 95 | 17 | ≈0.5 / 无专属 wiki | 过闸但薄：仅 17 攻略型词 |
+| H3VR | 47 | 16 | 未探 | 修正口径后才过闸（16≥15），需补 probe + 撞名检查 |
+| Phantom Blade Zero | 173 | 59 | 0.5 / **3.5**（今晨实测 Fextralife + Game8） | ✗ 跳过 |
 
-→ **`P = max(0, 0) = 0`**，闸 2 过；闸 1 过（141 / 33）；闸 3 出矩阵 `keyword-results/groundbranch-matrix.md`（8 页，覆盖 4/5 类）。
+### A 池：不可判定
 
-**闸 3 撞名扫描**：噪声率 14.9%，`ground branch cia` / `what is the ground branch` 指 CIA 准军事部门，`grounded` / `branch management` 类已被脚本剔除；游戏词仍占绝对多数，**不判撞名**。
+`store.steampowered.com` 两次重试均 HTTP 0（SSL connection timeout，多 IP 逐一回退失败），
+按规则记 **不可判定**，MUST NOT 当 0 候选。B/C 池在 08:5x 那轮还能通，属瞬时网络故障，等恢复后补跑。
 
-**EA 状态**：本轮 `api.steampowered.com` 连续超时，B 池 18 个全 `unknown`（不是「不在 EA」，是**未判定**）。手工复核 GROUND BRANCH：`is_early_access: null` + `release_from_early_access_date` 有值 → **已转正 1.0（2026-07-16）**，D+119。
+### 今日结论
 
-### 决定
-
-- **今天可建 = GROUND BRANCH 1 个**（队列第 1 位，产能 5 只用了 1）。
-- 其余 4 个仍被 `P ≥ 3` 拦住，**不降闸门补位**。
-- 本轮不改规则；`EA 状态 unknown` 属采集侧网络问题，下一轮若再出现 MUST 查 `api.steampowered.com` 连通性。
+- **严格按队列口径：今天可建 = GROUND BRANCH 1 个**（产能 5 只用了 1），矩阵见
+  `keyword-results/groundbranch-matrix.md`（修正后 8 页 / 297 独立词 / 138 攻略型词）
+- 产能还剩 4 个空位，若按「三闸全过即可上」的口径，可选：**Breathedge 2（P=0）→ Sandustry（P=2）
+  → Orb of Creation（P≈2）→ Hell Maiden（薄）**；Electoral Carnage 内容风险不建议
+- 4 个队列候选被 SERP 杀掉（全是大作，专属 wiki 都在），Tyr 被撞名杀掉 —— **不降闸门补位**

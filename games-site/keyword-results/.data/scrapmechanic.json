@@ -16,6 +16,21 @@
       "noiseRate": 0.0126,
       "anchorRate": 0.9874,
       "newKeywords": 235
+    },
+    {
+      "at": "2026-11-12T11:40:26.116Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 432,
+      "dedup": 355,
+      "valid": 354,
+      "independent": 349,
+      "variants": 5,
+      "noise": 1,
+      "noiseRate": 0.0028,
+      "anchorRate": 0.9972,
+      "newKeywords": 141
     }
   ],
   "keywords": {
@@ -33,8 +48,7 @@
       "category": "Info/发售平台",
       "pageType": "待定",
       "sources": [
-        "google_suggest:后缀:demo",
-        "google_suggest:后缀:tier list"
+        "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
       "lastSeen": "2026-11-12",
@@ -64,7 +78,7 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:后缀:best build"
+        "google_suggest:后缀:best weapons"
       ],
       "firstSeen": "2026-11-12",
       "lastSeen": "2026-11-12",
@@ -144,6 +158,7 @@
       "category": "Guide/Beginner",
       "pageType": "2 Beginner",
       "sources": [
+        "google_suggest:二阶:beginner",
         "google_suggest:后缀:beginner guide"
       ],
       "firstSeen": "2026-11-12",
@@ -154,6 +169,7 @@
       "category": "Guide/Beginner",
       "pageType": "2 Beginner",
       "sources": [
+        "google_suggest:二阶:beginner",
         "google_suggest:后缀:beginner guide"
       ],
       "firstSeen": "2026-11-12",
@@ -164,8 +180,8 @@
       "category": "Guide/Beginner",
       "pageType": "2 Beginner",
       "sources": [
-        "google_suggest:后缀:beginner guide",
-        "google_suggest:后缀:tips"
+        "google_suggest:二阶:beginner",
+        "google_suggest:后缀:beginner guide"
       ],
       "firstSeen": "2026-11-12",
       "lastSeen": "2026-11-12",
@@ -175,7 +191,7 @@
       "category": "Best/Ranking",
       "pageType": "3 Tier List",
       "sources": [
-        "google_suggest:后缀:best build"
+        "google_suggest:二阶:best"
       ],
       "firstSeen": "2026-11-12",
       "lastSeen": "2026-11-12",
@@ -185,7 +201,7 @@
       "category": "Best/Ranking",
       "pageType": "3 Tier List",
       "sources": [
-        "google_suggest:后缀:best build"
+        "google_suggest:后缀:best weapons"
       ],
       "firstSeen": "2026-11-12",
       "lastSeen": "2026-11-12",
@@ -235,7 +251,7 @@
       "category": "Best/Ranking",
       "pageType": "3 Tier List",
       "sources": [
-        "google_suggest:后缀:best build"
+        "google_suggest:二阶:best"
       ],
       "firstSeen": "2026-11-12",
       "lastSeen": "2026-11-12",
@@ -275,6 +291,7 @@
       "category": "Build/Class",
       "pageType": "4 核心机制/Boss",
       "sources": [
+        "google_suggest:二阶:build",
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
@@ -285,6 +302,7 @@
       "category": "Build/Class",
       "pageType": "4 核心机制/Boss",
       "sources": [
+        "google_suggest:二阶:build",
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
@@ -295,6 +313,7 @@
       "category": "Build/Class",
       "pageType": "4 核心机制/Boss",
       "sources": [
+        "google_suggest:二阶:build",
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
@@ -315,6 +334,7 @@
       "category": "Build/Class",
       "pageType": "4 核心机制/Boss",
       "sources": [
+        "google_suggest:二阶:build",
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
@@ -325,6 +345,7 @@
       "category": "Build/Class",
       "pageType": "4 核心机制/Boss",
       "sources": [
+        "google_suggest:二阶:build",
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
@@ -345,6 +366,7 @@
       "category": "Build/Class",
       "pageType": "4 核心机制/Boss",
       "sources": [
+        "google_suggest:二阶:build",
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
@@ -355,6 +377,7 @@
       "category": "Build/Class",
       "pageType": "4 核心机制/Boss",
       "sources": [
+        "google_suggest:二阶:build",
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
@@ -365,6 +388,7 @@
       "category": "Build/Class",
       "pageType": "4 核心机制/Boss",
       "sources": [
+        "google_suggest:二阶:build",
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
@@ -375,7 +399,7 @@
       "category": "Build/Class",
       "pageType": "2 Beginner",
       "sources": [
-        "google_suggest:后缀:tips"
+        "google_suggest:二阶:build"
       ],
       "firstSeen": "2026-11-12",
       "lastSeen": "2026-11-12",
@@ -385,7 +409,7 @@
       "category": "Build/Class",
       "pageType": "4 核心机制/Boss",
       "sources": [
-        "google_suggest:后缀:best build"
+        "google_suggest:二阶:build"
       ],
       "firstSeen": "2026-11-12",
       "lastSeen": "2026-11-12",
@@ -405,6 +429,7 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:chapter",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
@@ -435,6 +460,7 @@
       "category": "Info/发售平台",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:chapter",
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
@@ -445,6 +471,7 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:chapter",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
@@ -465,7 +492,8 @@
       "category": "Boss/Characters",
       "pageType": "4 核心机制/Boss",
       "sources": [
-        "google_suggest:后缀:characters"
+        "google_suggest:二阶:character",
+        "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-12",
       "lastSeen": "2026-11-12",
@@ -475,7 +503,8 @@
       "category": "Boss/Characters",
       "pageType": "4 核心机制/Boss",
       "sources": [
-        "google_suggest:后缀:characters"
+        "google_suggest:二阶:character",
+        "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-12",
       "lastSeen": "2026-11-12",
@@ -485,7 +514,8 @@
       "category": "Boss/Characters",
       "pageType": "4 核心机制/Boss",
       "sources": [
-        "google_suggest:后缀:characters"
+        "google_suggest:二阶:character",
+        "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-12",
       "lastSeen": "2026-11-12",
@@ -495,7 +525,8 @@
       "category": "Boss/Characters",
       "pageType": "4 核心机制/Boss",
       "sources": [
-        "google_suggest:后缀:characters"
+        "google_suggest:二阶:character",
+        "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-12",
       "lastSeen": "2026-11-12",
@@ -555,7 +586,7 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:后缀:characters",
+        "google_suggest:探针:characters",
         "google_suggest:探针:skills",
         "google_suggest:裸词"
       ],
@@ -677,6 +708,7 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:drilling",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
@@ -745,7 +777,7 @@
     },
     "scrap mechanic fant mod skills": {
       "category": "Build/Class",
-      "pageType": "待定",
+      "pageType": "4 核心机制/Boss",
       "sources": [
         "google_suggest:探针:skills"
       ],
@@ -837,6 +869,8 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
@@ -884,7 +918,7 @@
       "variantOf": null
     },
     "scrap mechanic game map": {
-      "category": "Other",
+      "category": "Maps",
       "pageType": "4 核心机制/Boss",
       "sources": [
         "google_suggest:品牌+game"
@@ -904,8 +938,8 @@
       "variantOf": null
     },
     "scrap mechanic game modes": {
-      "category": "Other",
-      "pageType": "待定",
+      "category": "Modes/Missions",
+      "pageType": "4 核心机制/Boss",
       "sources": [
         "google_suggest:品牌+game"
       ],
@@ -1079,8 +1113,7 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:后缀:beginner guide",
-        "google_suggest:后缀:characters",
-        "google_suggest:后缀:tier list",
+        "google_suggest:探针:characters",
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-12",
@@ -1102,9 +1135,8 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:后缀:best build",
-        "google_suggest:后缀:characters",
         "google_suggest:后缀:demo",
+        "google_suggest:探针:characters",
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-12",
@@ -1142,7 +1174,7 @@
       "variantOf": null
     },
     "scrap mechanic map": {
-      "category": "Other",
+      "category": "Maps",
       "pageType": "4 核心机制/Boss",
       "sources": [
         "google_suggest:裸词"
@@ -1152,9 +1184,10 @@
       "variantOf": null
     },
     "scrap mechanic map reddit": {
-      "category": "Info/发售平台",
+      "category": "Maps",
       "pageType": "4 核心机制/Boss",
       "sources": [
+        "google_suggest:后缀:map",
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
@@ -1182,8 +1215,8 @@
       "variantOf": null
     },
     "scrap mechanic mods": {
-      "category": "Other",
-      "pageType": "待定",
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
       "sources": [
         "google_suggest:裸词"
       ],
@@ -1455,6 +1488,8 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
         "google_suggest:后缀:release date",
         "google_suggest:探针:ps5"
       ],
@@ -1476,6 +1511,8 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
@@ -1486,6 +1523,8 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
@@ -1496,6 +1535,8 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
@@ -1513,7 +1554,7 @@
       "variantOf": null
     },
     "scrap mechanic schematic bot": {
-      "category": "Other",
+      "category": "Modes/Missions",
       "pageType": "待定",
       "sources": [
         "google_suggest:裸词"
@@ -1543,7 +1584,7 @@
       "variantOf": null
     },
     "scrap mechanic seeker bot": {
-      "category": "Other",
+      "category": "Modes/Missions",
       "pageType": "待定",
       "sources": [
         "google_suggest:裸词"
@@ -1566,8 +1607,8 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:后缀:characters",
-        "google_suggest:后缀:demo"
+        "google_suggest:后缀:demo",
+        "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-12",
       "lastSeen": "2026-11-12",
@@ -1627,6 +1668,7 @@
       "category": "Guide/Beginner",
       "pageType": "4 核心机制/Boss",
       "sources": [
+        "google_suggest:二阶:beginner",
         "google_suggest:后缀:beginner guide"
       ],
       "firstSeen": "2026-11-12",
@@ -1684,7 +1726,7 @@
       "variantOf": null
     },
     "scrap mechanic steam deck controls": {
-      "category": "Info/发售平台",
+      "category": "Settings/Controls",
       "pageType": "5 FAQ",
       "sources": [
         "google_suggest:探针:steam"
@@ -1764,7 +1806,7 @@
       "variantOf": null
     },
     "scrap mechanic steam workshop": {
-      "category": "Info/发售平台",
+      "category": "Mods",
       "pageType": "5 FAQ",
       "sources": [
         "google_suggest:探针:steam"
@@ -1847,6 +1889,9 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
+        "google_suggest:二阶:survival",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
@@ -1897,8 +1942,7 @@
       "category": "Guide/Beginner",
       "pageType": "2 Beginner",
       "sources": [
-        "google_suggest:后缀:beginner guide",
-        "google_suggest:后缀:tier list"
+        "google_suggest:后缀:beginner guide"
       ],
       "firstSeen": "2026-11-12",
       "lastSeen": "2026-11-12",
@@ -1970,8 +2014,9 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:后缀:beginner guide",
-        "google_suggest:后缀:characters",
+        "google_suggest:后缀:best weapons",
         "google_suggest:后缀:demo",
+        "google_suggest:探针:characters",
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-12",
@@ -2062,6 +2107,8 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
         "google_suggest:后缀:release date",
         "google_suggest:后缀:update"
       ],
@@ -2220,7 +2267,7 @@
       "variantOf": null
     },
     "scrap mechanic wiki bots": {
-      "category": "Info/发售平台",
+      "category": "Modes/Missions",
       "pageType": "待定",
       "sources": [
         "google_suggest:后缀:wiki"
@@ -2237,7 +2284,7 @@
       ],
       "firstSeen": "2026-11-12",
       "lastSeen": "2026-11-12",
-      "variantOf": null
+      "variantOf": "scrap mechanic chapter 2 wiki"
     },
     "scrap mechanic wiki clothes": {
       "category": "Info/发售平台",
@@ -2260,8 +2307,8 @@
       "variantOf": null
     },
     "scrap mechanic wiki controller": {
-      "category": "Info/发售平台",
-      "pageType": "待定",
+      "category": "Settings/Controls",
+      "pageType": "4 核心机制/Boss",
       "sources": [
         "google_suggest:后缀:wiki"
       ],
@@ -2363,6 +2410,8 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
@@ -2388,9 +2437,1443 @@
       "firstSeen": "2026-11-12",
       "lastSeen": "2026-11-12",
       "variantOf": null
+    },
+    "scrap mechanic 1.0 release": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic 1.0 release date and time": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic 1.0 release time": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic 2 release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic alternatives": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:best weapons"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic base": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:base building"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic base building": {
+      "category": "Build/Class",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:base"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic base building tips": {
+      "category": "Build/Class",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:后缀:base building"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic base defense": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:base"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic base defense 1.0": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:base"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic base design": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:base"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic base designs": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:base building"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic base ideas": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:base",
+        "google_suggest:后缀:base building"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic base locations": {
+      "category": "Other",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:base",
+        "google_suggest:后缀:base building"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic base tour": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:base"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic basics": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:beginner"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic beginner farm": {
+      "category": "Guide/Beginner",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:二阶:beginner"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic beginner farm defense": {
+      "category": "Guide/Beginner",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:二阶:beginner"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic beginner guide": {
+      "category": "Guide/Beginner",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:二阶:beginner"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic best base location": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:base"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic best car": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic best car design": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic best defense": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best",
+        "google_suggest:后缀:best weapons"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic best farm defense": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic best farm location": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic best food": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best",
+        "google_suggest:后缀:best weapons"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic best graphics settings": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic best gun": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:后缀:best weapons"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic best mining vehicle": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic best mods": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic best suspension": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic best suspension setup": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic best way to get component kits": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic best way to get metal": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic better weapons": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:best weapons"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic build guide": {
+      "category": "Build/Class",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:build"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic builder quest locations": {
+      "category": "Build/Class",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:build"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic builder quest rewards": {
+      "category": "Build/Class",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:build"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic builder quests": {
+      "category": "Build/Class",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:build"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic builds download": {
+      "category": "Build/Class",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:build"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic chapter 2 cheats": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:chapter"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic chapter 2 commands": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:chapter"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic chapter 2 dev mode": {
+      "category": "Modes/Missions",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:chapter"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic chapter 2 farm defense": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:chapter"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic chapter 2 map": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:chapter"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic chapter 2 mods": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:chapter"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic chapter 2 raid calculator": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:chapter"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic chapter 2 raids": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:chapter"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic chapter 2 warehouse": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:chapter"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic chapter 2 warehouse key": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:chapter"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic chapter 2 wiki": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:chapter"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic chapter 3": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:chapter"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic collector recipe": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:collector"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic console release": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic creation date": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:date"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic do resources respawn": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:resource",
+        "google_suggest:后缀:resources"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic drilling thunder cheats": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:drilling"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic drilling thunder console command": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:drilling"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic drilling thunder dev mode": {
+      "category": "Modes/Missions",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:drilling"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic drilling thunder duplication glitch": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:drilling"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic drilling thunder farm defense": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:drilling"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic drilling thunder guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:drilling"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic drilling thunder logo": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:drilling"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic drilling thunder map": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:drilling"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic drilling thunder mining vehicle": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:drilling"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic drilling thunder mods": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:drilling"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic drilling thunder review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:drilling"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic drilling thunder warehouse": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:drilling"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic drilling thunder wiki": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:drilling"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic drilling vehicle": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:drilling"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic easy car": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:beginner"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic easy farm": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:beginner"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic easy farm defense": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:beginner"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic easy flying machine": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:beginner"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic easy mode": {
+      "category": "Modes/Missions",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:beginner"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic easy suspension": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:beginner"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic farmer collector": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:collector"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic female character": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:character"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic first release": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic game release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic invisible character": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:character"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic item collector": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:collector"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic launch date": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:date"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic main character": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:character"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic map 1.0": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:map"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic map 2026": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:map"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic map chapter 2": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:map"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": "scrap mechanic chapter 2 map"
+    },
+    "scrap mechanic map generator": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:map"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic map genie": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:map"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic map in game": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:map"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic map maker": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:map"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic map mod": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:map"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic map seed": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:map"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic map size": {
+      "category": "Maps",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:map"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic map survival": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:map"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic map tool": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:map"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic map viewer": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:map"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic map viewer online": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:map"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic or collector cost": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:collector"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic ore collector": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:collector"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic ore collector recipe": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:collector"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic ore collector size": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:collector"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic original release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic release countdown": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic release time": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic renewable resources": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:resources"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic resource collector": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:collector",
+        "google_suggest:二阶:resource",
+        "google_suggest:后缀:resources"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic resource collector bug": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:collector",
+        "google_suggest:二阶:resource",
+        "google_suggest:后缀:resources"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic resource collector cost": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:collector",
+        "google_suggest:二阶:resource",
+        "google_suggest:后缀:resources"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic resource collector dimensions": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:collector",
+        "google_suggest:二阶:resource",
+        "google_suggest:后缀:resources"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic resource collector durability": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:resource",
+        "google_suggest:后缀:resources"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic resource collector range": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:collector",
+        "google_suggest:二阶:resource",
+        "google_suggest:后缀:resources"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic resource collector recipe": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:collector",
+        "google_suggest:二阶:resource",
+        "google_suggest:后缀:resources"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic resource collector size": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:resource",
+        "google_suggest:后缀:resources"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic resource collector vehicle": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:collector",
+        "google_suggest:二阶:resource",
+        "google_suggest:后缀:resources"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic resource collector weight": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:resource",
+        "google_suggest:后缀:resources"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic resource container": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:resource",
+        "google_suggest:后缀:resources"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic resource map": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:resource",
+        "google_suggest:后缀:resources"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic resource respawn": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:resource"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic resources": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:resource"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic resources respawn": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:resources"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic starter car": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:beginner"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic survival 1.0": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:survival"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic survival base": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:survival"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic survival blueprints": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:survival"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic survival car": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:survival"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic survival cheats": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:survival"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic survival commands": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:survival"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic survival flyer": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:survival"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic survival guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:survival"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic survival map": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:survival"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": "scrap mechanic map survival"
+    },
+    "scrap mechanic survival mods": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:survival"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic survival suspension": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:survival"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic survival truck": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:survival"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic survival vehicles": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:survival"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic survival wiki": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:survival"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic symbol": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:character"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic update date": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:date"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic version": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic water collector": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:collector"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "scrap mechanic weapons": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:best weapons"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-11T16:42:40.868Z"
+  "updatedAt": "2026-11-12T11:40:26.116Z"
 }

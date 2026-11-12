@@ -153,6 +153,16 @@ GROUND BRANCH 用 `default` 种子采到 143 条，用户手工搜 `ground branc
 根本不出现，只能靠品类预设兜住。所以选品类 MUST 选对：射击/战术用 `shooter`，
 不要因为拿不准就退到 `default`（default 是 RPG 味最重的种子集）。
 
+**`daily-scan.mjs` 怎么自动选品类（2026-11-12 重写）**：读 Steam 搜索结果的标签 id，
+按 `GENRE_TAGS` 表判（shooter 1774/1663/3814/353880/1199779/1023537/620519｜roguelite
+1716/3959/42804/1091588/1084988｜survival 1662/1100689｜sim 599｜rpg 122｜coop 3843/3841），
+优先级 shooter → roguelite → survival → sim → rpg → coop → default。两条硬规则：
+- 射击 + RPG 双标签（Borderlands 类）判 `rpg`：需求在 classes / boss / tier list，不在 maps / settings
+- 报告里已记的 `品类` ≠ 今天判出来的，**当天也要重采**（`genreDrift`），否则改好的映射对当天已有报告不生效
+旧写法把标签 `21` 当 Survival 采，而 21 实际是 **Adventure**（Survival 是 1662）—— 所有冒险游戏
+都被采成 survival 种子，且射击类一律落 `default`。改这张表前 MUST 现取一次
+`IStoreService/GetTagList/v1` 核对名字，MUST NOT 凭记忆加 id。
+
 ### 3.3 通道与 DNS
 
 MUST NOT 把请求失败判为「被墙 / 需要代理」——本机是 **DNS 投毒**，逐域名、会变。

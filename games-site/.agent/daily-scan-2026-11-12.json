@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-11-11T20:17:56.784Z",
+  "scannedAt": "2026-11-12T12:00:10.965Z",
   "window": {
     "A": {
       "min": 7,
@@ -27,26 +27,26 @@
     "pLimit": 3
   },
   "counts": {
-    "fetched": 5075,
+    "fetched": 4992,
     "pools": {
-      "A": 1018,
-      "B": 78,
-      "C": 167
+      "A": 0,
+      "B": 76,
+      "C": 731
     },
     "typeRejected": {
-      "A": 3,
+      "A": 0,
       "B": 0,
-      "C": 2
+      "C": 0
     },
     "skipped": {
-      "built": 12,
-      "noDate": 395,
-      "tooFewReviews": 2057,
-      "outOfWindow": 1262
+      "built": 20,
+      "noDate": 0,
+      "tooFewReviews": 3821,
+      "outOfWindow": 247
     },
     "harvested": 20,
-    "gate1Pass": 8,
-    "buildable": 8,
+    "gate1Pass": 12,
+    "buildable": 12,
     "eaState": {
       "inEa": 12,
       "exited": 6,
@@ -63,10 +63,10 @@
       "releaseDate": "2026-09-09",
       "ageDays": 63,
       "daysToRelease": -63,
-      "reviews": 268037,
-      "words": 309,
-      "guideWords": 178,
-      "guideShare": 56.7,
+      "reviews": 268074,
+      "words": 456,
+      "guideWords": 227,
+      "guideShare": 47.8,
       "P": 0.5,
       "probe": [
         {
@@ -87,22 +87,7 @@
         }
       ],
       "source": "B",
-      "detail": {
-        "genres": [
-          "Action",
-          "Adventure",
-          "Indie",
-          "RPG"
-        ],
-        "movies": 3,
-        "shots": 20,
-        "developers": [
-          "Iron Gate AB"
-        ],
-        "publishers": [
-          "Coffee Stain Publishing"
-        ]
-      }
+      "detail": null
     },
     {
       "name": "RuneScape: Dragonwilds",
@@ -113,10 +98,10 @@
       "releaseDate": "2026-09-15",
       "ageDays": 57,
       "daysToRelease": -57,
-      "reviews": 26957,
-      "words": 274,
-      "guideWords": 152,
-      "guideShare": 53.7,
+      "reviews": 26964,
+      "words": 388,
+      "guideWords": 197,
+      "guideShare": 48.6,
       "P": 1,
       "probe": [
         {
@@ -137,23 +122,42 @@
         }
       ],
       "source": "B",
-      "detail": {
-        "genres": [
-          "Action",
-          "Adventure",
-          "RPG"
-        ],
-        "movies": 11,
-        "shots": 17,
-        "developers": [
-          "Jagex Ltd"
-        ],
-        "publishers": [
-          "Jagex Ltd",
-          "H2 Interactive Co., Ltd.",
-          "Graph"
-        ]
-      }
+      "detail": null
+    },
+    {
+      "name": "Scrap Mechanic",
+      "appid": 387990,
+      "slug": "scrapmechanic",
+      "pool": "B",
+      "eaState": "exited",
+      "releaseDate": "2026-07-24",
+      "ageDays": 110,
+      "daysToRelease": -110,
+      "reviews": 48212,
+      "words": 349,
+      "guideWords": 111,
+      "guideShare": 31.4,
+      "P": 0.5,
+      "probe": [
+        {
+          "domain": "scrapmechanic.wiki",
+          "status": "301",
+          "verdict": "无站"
+        },
+        {
+          "domain": "scrapmechanic.wiki.gg",
+          "status": "200",
+          "urls": 0,
+          "verdict": "薄"
+        },
+        {
+          "domain": "scrapmechanicwiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "B",
+      "detail": null
     },
     {
       "name": "Paralives",
@@ -164,7 +168,7 @@
       "releaseDate": "2026-05-25",
       "ageDays": 170,
       "daysToRelease": -170,
-      "reviews": 14862,
+      "reviews": 14868,
       "words": 261,
       "guideWords": 102,
       "guideShare": 38.5,
@@ -189,232 +193,153 @@
         }
       ],
       "source": "B",
-      "detail": {
-        "genres": [
-          "Simulation",
-          "Early Access"
-        ],
-        "movies": 3,
-        "shots": 6,
-        "developers": [
-          "Alex Massé and team"
-        ],
-        "publishers": [
-          "Paralives Studio"
-        ]
-      }
+      "detail": null
     },
     {
-      "name": "Scrap Mechanic",
-      "appid": 387990,
-      "slug": "scrapmechanic",
+      "name": "Tyr",
+      "appid": 2445260,
+      "slug": "tyr",
       "pool": "B",
-      "eaState": "exited",
-      "releaseDate": "2026-07-24",
-      "ageDays": 110,
-      "daysToRelease": -110,
-      "reviews": 48211,
-      "words": 233,
-      "guideWords": 98,
-      "guideShare": 41.7,
-      "P": 0.5,
+      "eaState": "in-ea",
+      "releaseDate": "2026-09-02",
+      "ageDays": 70,
+      "daysToRelease": -70,
+      "reviews": 3640,
+      "words": 284,
+      "guideWords": 83,
+      "guideShare": 28.5,
+      "P": 0,
       "probe": [
         {
-          "domain": "scrapmechanic.wiki",
-          "status": "301",
-          "verdict": "无站"
+          "domain": "tyr.wiki",
+          "status": "000",
+          "verdict": "不可读"
         },
         {
-          "domain": "scrapmechanic.wiki.gg",
-          "status": "200",
-          "urls": 0,
-          "verdict": "薄"
+          "domain": "tyr.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
         },
         {
-          "domain": "scrapmechanicwiki.com",
+          "domain": "tyrwiki.com",
           "status": "000",
           "verdict": "不可读"
         }
       ],
       "source": "B",
-      "detail": {
-        "genres": [
-          "Action",
-          "Adventure",
-          "Indie",
-          "Simulation"
-        ],
-        "movies": 2,
-        "shots": 13,
-        "developers": [
-          "Axolot Games"
-        ],
-        "publishers": [
-          "Axolot Games"
-        ]
-      }
-    },
-    {
-      "name": "Find The Needle",
-      "appid": 5160800,
-      "slug": "findtheneedle",
-      "pool": "C",
-      "eaState": null,
-      "releaseDate": "2026-11-06",
-      "ageDays": 5,
-      "daysToRelease": -5,
-      "reviews": 496,
-      "words": 117,
-      "guideWords": 43,
-      "guideShare": 33.9,
-      "P": 1,
-      "probe": [
-        {
-          "domain": "findtheneedle.wiki",
-          "status": "200",
-          "urls": 60,
-          "verdict": "厚"
-        },
-        {
-          "domain": "findtheneedle.wiki.gg",
-          "status": "401",
-          "verdict": "不可读"
-        },
-        {
-          "domain": "findtheneedlewiki.com",
-          "status": "000",
-          "verdict": "不可读"
-        }
-      ],
-      "source": "C",
-      "detail": {
-        "genres": [
-          "Casual",
-          "Indie",
-          "Simulation",
-          "Early Access"
-        ],
-        "movies": 1,
-        "shots": 7,
-        "developers": [
-          "Needless Games"
-        ],
-        "publishers": [
-          "Needless Games"
-        ]
-      }
+      "detail": null
     }
   ],
   "nearMiss": [
     {
-      "name": "Cecilia",
-      "slug": "cecilia",
-      "eaState": null,
-      "reviews": 0,
-      "words": 148,
-      "guideWords": 36,
-      "guideShare": 24.3,
-      "P": 0,
-      "why": "排序靠后（三闸已过）"
-    },
-    {
       "name": "GROUND BRANCH",
       "slug": "groundbranch",
       "eaState": "exited",
-      "reviews": 15330,
-      "words": 141,
-      "guideWords": 33,
-      "guideShare": 23.1,
+      "reviews": 15332,
+      "words": 297,
+      "guideWords": 61,
+      "guideShare": 20.1,
       "P": 0,
       "why": "排序靠后（三闸已过）"
     },
     {
-      "name": "Apple Crumble",
-      "slug": "applecrumble",
+      "name": "Phantom Blade Zero",
+      "slug": "phantombladezero",
       "eaState": null,
-      "reviews": 0,
-      "words": 111,
-      "guideWords": 26,
-      "guideShare": 23.2,
+      "reviews": 9425,
+      "words": 173,
+      "guideWords": 59,
+      "guideShare": 32.8,
+      "P": 0.5,
+      "why": "排序靠后（三闸已过）"
+    },
+    {
+      "name": "Sandustry",
+      "slug": "sandustry",
+      "eaState": "in-ea",
+      "reviews": 3538,
+      "words": 176,
+      "guideWords": 33,
+      "guideShare": 18.4,
+      "P": 2,
+      "why": "排序靠后（三闸已过）"
+    },
+    {
+      "name": "Orb of Creation",
+      "slug": "orbofcreation",
+      "eaState": "exited",
+      "reviews": 1951,
+      "words": 140,
+      "guideWords": 29,
+      "guideShare": 20.4,
       "P": 0,
       "why": "排序靠后（三闸已过）"
+    },
+    {
+      "name": "Breathedge 2",
+      "slug": "breathedge2",
+      "eaState": "in-ea",
+      "reviews": 1831,
+      "words": 104,
+      "guideWords": 27,
+      "guideShare": 25,
+      "P": 0,
+      "why": "排序靠后（三闸已过）"
+    },
+    {
+      "name": "Electoral Carnage",
+      "slug": "electoralcarnage",
+      "eaState": "in-ea",
+      "reviews": 3391,
+      "words": 66,
+      "guideWords": 20,
+      "guideShare": 29.9,
+      "P": 1.5,
+      "why": "排序靠后（三闸已过）"
+    },
+    {
+      "name": "Hell Maiden",
+      "slug": "hellmaiden",
+      "eaState": "in-ea",
+      "reviews": 1992,
+      "words": 95,
+      "guideWords": 16,
+      "guideShare": 16.7,
+      "P": 1.5,
+      "why": "排序靠后（三闸已过）"
+    },
+    {
+      "name": "ArcheAge Chronicles",
+      "slug": "archeagechronicles",
+      "eaState": null,
+      "reviews": 1971,
+      "words": 105,
+      "guideWords": 14,
+      "guideShare": 13,
+      "P": null,
+      "why": "攻略型词 14<15"
+    },
+    {
+      "name": "Funnel Runners",
+      "slug": "funnelrunners",
+      "eaState": "in-ea",
+      "reviews": 2528,
+      "words": 145,
+      "guideWords": 13,
+      "guideShare": 8.6,
+      "P": null,
+      "why": "攻略型词 13<15"
     },
     {
       "name": "Hot Dogs, Horseshoes & Hand Grenades",
       "slug": "hotdogshorseshoeshandgrenades",
       "eaState": "exited",
-      "reviews": 19790,
-      "words": 33,
-      "guideWords": 7,
-      "guideShare": 21.2,
+      "reviews": 19792,
+      "words": 47,
+      "guideWords": 11,
+      "guideShare": 23.4,
       "P": null,
-      "why": "攻略型词 7<15"
-    },
-    {
-      "name": "Signs of Life",
-      "slug": "signsoflife",
-      "eaState": null,
-      "reviews": 735,
-      "words": 70,
-      "guideWords": 4,
-      "guideShare": 5.7,
-      "P": null,
-      "why": "攻略型词 4<15"
-    },
-    {
-      "name": "BOXROOM",
-      "slug": "boxroom",
-      "eaState": null,
-      "reviews": 349,
-      "words": 36,
-      "guideWords": 1,
-      "guideShare": 2.7,
-      "P": null,
-      "why": "攻略型词 1<15"
-    },
-    {
-      "name": "Colonials",
-      "slug": "colonials",
-      "eaState": null,
-      "reviews": 0,
-      "words": 19,
-      "guideWords": 1,
-      "guideShare": 5.3,
-      "P": null,
-      "why": "攻略型词 1<8"
-    },
-    {
-      "name": "Football Manager 27",
-      "slug": "footballmanager27",
-      "eaState": null,
-      "reviews": 1035,
-      "words": 49,
-      "guideWords": 0,
-      "guideShare": 0,
-      "P": null,
-      "why": "攻略型词 0<15"
-    },
-    {
-      "name": "Booster Pack Heroes",
-      "slug": "boosterpackheroes",
-      "eaState": null,
-      "reviews": 404,
-      "words": 20,
-      "guideWords": 0,
-      "guideShare": 0,
-      "P": null,
-      "why": "攻略型词 0<15"
-    },
-    {
-      "name": "Chrome Circuit",
-      "slug": "chromecircuit",
-      "eaState": null,
-      "reviews": 0,
-      "words": 5,
-      "guideWords": 0,
-      "guideShare": 0,
-      "P": null,
-      "why": "词不足 5<12"
+      "why": "攻略型词 11<15"
     }
   ]
 }

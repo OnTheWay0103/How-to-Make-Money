@@ -23,6 +23,10 @@ MUST 采完后由 `daily-scan.mjs` 自动解析报告头（独立词数 / 攻略
 
 MUST 按游戏品类选 `--genre`：射击 / 战术用 `shooter`；**MUST NOT 因为拿不准就退到 `default`** ——
   default 是 RPG 味最重的种子集，没有 `mods` / `weapons` / `maps` / `settings`，这四类需求会整块不可见
+MUST 知道 `daily-scan.mjs` 已按 Steam 标签 id 自动判品类（`GENRE_TAGS` / `genreOf()`，2026-11-12 重写）；
+  报告头 `品类:` 与今天判出来的不一致会触发当天重采（`genreDrift`），手动采词时 MUST 与这张表保持一致
+MUST NOT 凭记忆往 `GENRE_TAGS` 里加 Steam 标签 id —— 旧表把 `21`（Adventure）当 Survival 用了一整年；
+  改表前 MUST 现取 `IStoreService/GetTagList/v1` 核对
 MUST 保持二阶扩展开启（脚本默认 `--expand 12`）：种子由已采词自己长出来，覆盖固定种子猜不到的聚类
 MUST 交付前做一次「实搜抽检」：把页面矩阵里每页的 1–2 个核心词拿去浏览器实搜，看下拉长尾
   是否都在报告里；对不上 = 采集覆盖不全，MUST 重采，MUST NOT 用现有词表硬写矩阵
