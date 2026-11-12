@@ -1,0 +1,42 @@
+SEO 合规检查 — 1 站（含线上）
+
+⚠️  WARN（口径偏离，不阻塞）
+  P-TITLE-LEN  ×28
+    - shiftatmidnightwiki/content/guides/advanced-tactics.md: title 69 字符（口径 40–60）
+    - shiftatmidnightwiki/content/guides/all-doppelgangers-list.md: title 76 字符（口径 40–60）
+    - shiftatmidnightwiki/content/guides/beginner-guide.md: title 65 字符（口径 40–60）
+    … 另有 25 条
+  P-DESC-LEN  ×28
+    - shiftatmidnightwiki/content/guides/advanced-tactics.md: description 179 字符（口径 140–160）
+    - shiftatmidnightwiki/content/guides/all-doppelgangers-list.md: description 200 字符（口径 140–160）
+    - shiftatmidnightwiki/content/guides/beginner-guide.md: description 174 字符（口径 140–160）
+    … 另有 25 条
+  P-WORDS  ×17
+    - shiftatmidnightwiki/content/guides/advanced-tactics.md: 1106 词，低于项目口径 1200
+    - shiftatmidnightwiki/content/guides/boss-tactics.md: 1084 词，低于项目口径 1200
+    - shiftatmidnightwiki/content/guides/coop-strategy-guide.md: 1150 词，低于项目口径 1200
+    … 另有 14 条
+  L-TITLE-LEN  ×4
+    - shiftatmidnightwiki.vercel.app/: title 22 字符（口径 40–60）
+    - shiftatmidnightwiki.vercel.app/guides: title 35 字符（口径 40–60）
+    - shiftatmidnightwiki.vercel.app/faq: title 84 字符（口径 40–60）
+    … 另有 1 条
+  L-CANONICAL  ×4
+    - shiftatmidnightwiki.vercel.app/: 没有 rel=canonical（已知缺口，暂不处理）
+    - shiftatmidnightwiki.vercel.app/guides: 没有 rel=canonical（已知缺口，暂不处理）
+    - shiftatmidnightwiki.vercel.app/faq: 没有 rel=canonical（已知缺口，暂不处理）
+    … 另有 1 条
+  P-LEAD-LEN  ×2
+    - shiftatmidnightwiki/content/guides/endings-explained-guide.md: 首段 19 词（口径 40–60）
+    - shiftatmidnightwiki/content/guides/marionette-guide.md: 首段 96 词（口径 40–60）
+  L-DESC-LEN  ×2
+    - shiftatmidnightwiki.vercel.app/: description 213 字符（口径 140–160）
+    - shiftatmidnightwiki.vercel.app/faq: description 161 字符（口径 140–160）
+  S-CANONICAL-STATIC  ×1
+    - shiftatmidnightwiki/lib/metadata.ts: canonical 只在攻略页生成，静态页（/, /faq, /guides …）没有 canonical（已知缺口，暂不处理）
+  P-INTERNAL  ×1
+    - shiftatmidnightwiki/content/guides/money-guide.md: 站内攻略链接 1 条（建议 ≥3）
+
+结果：✅ 通过  ERROR 0 / WARN 87
+
+修复清单已写入 logs/seo-fix-shiftatmidnightwiki.md
