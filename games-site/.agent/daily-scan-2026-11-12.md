@@ -109,3 +109,11 @@
 - 脚本自身已有抗污染逻辑（`resolveIps()` 并集系统解析 + 5 个公共 DNS，`curl()` 多 `--resolve` 逐个回退，
   `curlWithIp()` 2 次重试），本次失败是**出口连通性中断**，不是缺 `--resolve`
 - 影响：当天队列不变（仍为 GROUND BRANCH 1 个，已建站），无需重跑；次日发现轮恢复即视为补上
+
+### 采词副产物（未进队列，仅留档）
+
+该次 `--harvest` 阶段仍写出了 3 份关键词报告（`keyword-results/`）：
+`seafarertheshipsim.md`（独立词 118）、`japaneseramensimulator.md`（30）、
+`galvateinadventurersguild.md`（9，未过闸1 独立词 ≥20）。
+**它们没有经过本轮的闸2（探测 + SERP）与闸3（可写性）判定**，所以
+**不作为今天或明天的建站队列**，只作为词库留档。要建须在窗口内重新走完整三道闸。
