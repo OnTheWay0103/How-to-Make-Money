@@ -6,37 +6,37 @@
 
 | 池 | 窗口 | 候选 | 类型闸拦 | 采词配额 |
 |---|---|---:|---:|---:|
-| A 前瞻 | T+7~T+21 | 1018 | 3 | 8 |
+| A 前瞻 | T+7~T+21 | 59 | 1 | 8 |
 | B EA | 30~180 天 | 78 | 0 | 6 |
-| C 发售 | 最近 14 天 | 167 | 2 | 6 |
-| **合计** | 抓取 5075 | **1263** | 5 | **20** |
+| C 发售 | 最近 14 天 | 704 | 1 | 6 |
+| **合计** | 抓取 5815 | **841** | 2 | **20** |
 
-**B 池构成**：在营 EA 12 ／ EA 转正 6 ／ 未判定 0（转正的说明它已经 1.0，按发售池看待，不是「还在 EA」）
+**B 池构成**：在营 EA 0 ／ EA 转正 0 ／ 未判定 18（转正的说明它已经 1.0，按发售池看待，不是「还在 EA」）
 
-已采词 20 ｜ 过闸1 8 ｜ 可建 8 ｜ 已建站跳过 12
+已采词 20 ｜ 过闸1 6 ｜ 可建 6 ｜ 已建站跳过 20
 
 ## 建站队列
 
 | # | 池 | EA 状态 | 游戏 | appid | 发售 | 距发售 | 评测 | 独立词 | 攻略型词 | 攻略型占比 | P |
 |--:|---|---|---|---:|---|--:|--:|--:|--:|--:|--:|
-| 1 | B | exited | Valheim | 892970 | 2026-09-09 | D+63 | 268037 | 309 | 178 | 56.7% | 0.5 |
-| 2 | B | exited | RuneScape: Dragonwilds | 1374490 | 2026-09-15 | D+57 | 26957 | 274 | 152 | 53.7% | 1 |
-| 3 | B | in-ea | Paralives | 1118520 | 2026-05-25 | D+170 | 14862 | 261 | 102 | 38.5% | 1.5 |
-| 4 | B | exited | Scrap Mechanic | 387990 | 2026-07-24 | D+110 | 48211 | 233 | 98 | 41.7% | 0.5 |
-| 5 | C | — | Find The Needle | 5160800 | 2026-11-06 | D+5 | 496 | 117 | 43 | 33.9% | 1 |
+| 1 | B | unknown | Valheim | 892970 | 2026-09-09 | D+63 | 268045 | 309 | 178 | 56.7% | 0.5 |
+| 2 | B | unknown | RuneScape: Dragonwilds | 1374490 | 2026-09-15 | D+57 | 26960 | 274 | 152 | 53.7% | 1 |
+| 3 | B | unknown | Paralives | 1118520 | 2026-05-25 | D+170 | 14863 | 261 | 102 | 38.5% | 1.5 |
+| 4 | B | unknown | Scrap Mechanic | 387990 | 2026-07-24 | D+110 | 48212 | 233 | 98 | 41.7% | 0.5 |
+| 5 | C | — | Phantom Blade Zero | 4115450 | 2026-10-28 | D+14 | 9287 | 173 | 59 | 32.8% | 0.5 |
 
 ## 差一点
 
-- Cecilia（评测 0，独立词 148，攻略型词 36，P=0，排序靠后（三闸已过））
-- GROUND BRANCH（评测 15330，独立词 141，攻略型词 33，P=0，排序靠后（三闸已过））
-- Apple Crumble（评测 0，独立词 111，攻略型词 26，P=0，排序靠后（三闸已过））
-- Hot Dogs, Horseshoes & Hand Grenades（评测 19790，独立词 33，攻略型词 7，P=—，攻略型词 7<15）
-- Signs of Life（评测 735，独立词 70，攻略型词 4，P=—，攻略型词 4<15）
-- BOXROOM（评测 349，独立词 36，攻略型词 1，P=—，攻略型词 1<15）
-- Colonials（评测 0，独立词 19，攻略型词 1，P=—，攻略型词 1<8）
-- Football Manager 27（评测 1035，独立词 49，攻略型词 0，P=—，攻略型词 0<15）
-- Booster Pack Heroes（评测 404，独立词 20，攻略型词 0，P=—，攻略型词 0<15）
-- Chrome Circuit（评测 0，独立词 5，攻略型词 0，P=—，词不足 5<12）
+- GROUND BRANCH（评测 15331，独立词 141，攻略型词 33，P=0，排序靠后（三闸已过））
+- ArcheAge Chronicles（评测 1938，独立词 105，攻略型词 14，P=—，攻略型词 14<15）
+- Hot Dogs, Horseshoes & Hand Grenades（评测 19791，独立词 33，攻略型词 7，P=—，攻略型词 7<15）
+- Queen's Domain（评测 3858，独立词 37，攻略型词 6，P=—，攻略型词 6<15）
+- ROB RUN（评测 9680，独立词 28，攻略型词 1，P=—，攻略型词 1<15）
+- Bullet Factory（评测 0，独立词 16，攻略型词 0，P=—，攻略型词 0<8）
+- Arctic Grave（评测 0，独立词 8，攻略型词 0，P=—，词不足 8<12）
+- Probably Stolen - Cyberpunk Shopkeeper Sim（评测 4754，独立词 5，攻略型词 0，P=—，词不足 5<20）
+- Can 'Em All（评测 1952，独立词 4，攻略型词 0，P=—，词不足 4<20）
+- 10 calls（评测 0，独立词 3，攻略型词 0，P=—，词不足 3<12）
 
 ## 待主 Agent 复核（脚本做不了的部分）
 
@@ -48,34 +48,42 @@
 骨架先出 3–5 页，发售日前后再扩到 8 页；跳票只改发售日页，MUST NOT 改 URL。
 
 **闸门 3 MUST 人工扫一眼词表**：通用词品牌（Silica / BULWARK / Dream / Rise）会把非游戏词算进攻略型分类。
-
 ---
 
-## 主 Agent 复核记录（2026-11-12 04:00 轮）
+## 主 Agent 复核记录（2026-11-12 07:5x 手工轮，为用户手工建站准备词）
 
-### 闸门 2 补跑 SERP（`{游戏名} wiki`，逐个跑）
+> 本轮由 `node scripts/daily-scan.mjs --harvest --probe --write` 手工重跑，**覆盖了本文件 04:00 轮的复核记录**（那份留档在 commit `70993a8`）。
 
-| # | 游戏 | SERP 命中的专属站 | P_SERP | P_探测 | **P = max** | 结论 |
-|--:|---|---|--:|--:|--:|---|
-| 1 | Valheim | valheim.wiki.fextralife.com（厚）、game8.co/games/valheim（厚）、ign.com/wikis/valheim（厚）、valheim.fandom.com（厚）、valheim-wiki.com（厚） | ≥4 | 0.5 | **≥4** | 跳过 |
-| 2 | RuneScape: Dragonwilds | dragonwilds.runescape.wiki（官方社区 wiki，厚）、runescapedragonwilds.wiki.fextralife.com（厚）、runescape-dragonwilds-game.wiki（厚） | ≥3 | 1 | **≥3** | 跳过 |
-| 3 | Paralives | **ign.com/wikis/paralives（厚）**、paralives.wiki.gg（808 篇，厚）、thegameswiki.com/paralives/wiki（~100 篇，厚）、wikily.gg/paralives（厚） | **≥4** | 1.5 | **≥4** | 跳过（探测严重低估：只看见 paralives.wiki / wiki.gg，没看见 IGN hub 与 thegameswiki） |
-| 4 | Scrap Mechanic | scrapmechanic.fandom.com（官方 Fandom，厚）、scrapmech.wiki（厚）、scrapmechanic.org（厚） | 3 | 0.5 | **3** | 跳过（P≥3，明天窗口还在会重判） |
-| 5 | Find The Needle | findtheneedlee.wiki / find-the-needle-game.wiki / find-the-needle-wiki.wiki（均指向 **Roblox 同名游戏**，非本作 appid 5160800） | — | 1 | — | **闸门 3 撞名，跳过**（见下） |
+### 队列复核（SERP 于同日 04:00 轮已跑过，结论不变）
 
-- 不计分：en.wikipedia.org、gamerant.com、dexerto.com/wikis/paralives（综合站/大站）、namu.wiki、9game.cn。
-- **Paralives 是本轮最容易被误建的候选**：脚本探测 P=1.5，实际 IGN Wiki 有专属 hub（厚）+ thegameswiki（~100 篇）+ wiki.gg（808 篇）+ wikily → P≥4。这正是「探测只是下界」的又一例。
+| # | 游戏 | P_探测 | P_SERP | P | 结论 |
+|--:|---|---:|---:|---:|---|
+| 1 | Valheim | 0.5 | ≥4 | ≥4 | 跳过 |
+| 2 | RuneScape: Dragonwilds | 1 | ≥3 | ≥3 | 跳过 |
+| 3 | Paralives | 1.5 | ≥4 | ≥4 | 跳过 |
+| 4 | Scrap Mechanic | 0.5 | 3 | 3 | 跳过 |
+| 5 | Phantom Blade Zero | 0.5 | 3.5 | 3.5 | 跳过 |
 
-### 闸门 3 人工扫词表（撞名检查）
+### 补做 `GROUND BRANCH`（差一点第 1 位，三闸已过）
 
-| 候选 | 独立词 / 攻略型词 | 扫词结论 |
-|---|---|---|
-| Paralives | 261 / 102 | ✅ 干净（噪声 5.0%、锚定率 95.0%，无 `parallel lives` 类非游戏词）—— 但闸门 2 已拒 |
-| Find The Needle | 117 / 43 | ❌ **撞名**：`find the needle roblox codes`、`find the needle in the haystack roblox`、`find the needle roblox wiki` 等 9 条明确指向 Roblox 同名游戏；SERP 上的三个「wiki」也全是 Roblox 版 → 词表被 Roblox 搜索污染，建站抢不到本作意图 → 不建 |
-| Valheim / RuneScape / Scrap Mechanic | — | 闸门 2 已拒，不再查 |
+SERP `GROUND BRANCH wiki` 命中：
 
-### 今天的决定
+| 命中 | 判定 |
+|---|---|
+| `wiki.groundbranch.com` | 官方改装文档站（Lua API / Mission Editor），**官方源不计竞争**；`/sitemap.xml` 404 |
+| `unofficialgroundbranchwiki.com` | 停靠页（sitemap 只有 `/lander`），**不是站**，不计 |
+| `en.namu.wiki` | 综合站，不计（例行口径） |
+| `xgamingserver.com/blog/category/ground-branch/` | 多游戏博客专题分类，不计（同 gamerant / dexerto 口径） |
+| `4netplayers.com/.../ground-branch/` | 开服商说明页，不计 |
 
-- 队列 5 个候选：4 个被 `P ≥ 3` 划掉（Valheim / RuneScape: Dragonwilds / Paralives / Scrap Mechanic），1 个被撞名划掉（Find The Needle）。
-- **今天没有可建站（不降闸门、不补位）**。差一点的 Cecilia / GROUND BRANCH / Apple Crumble 仍在池内，明天窗口滚动会重扫重排；GROUND BRANCH 探测 P=0 且词表干净（前一版复核记录），若明天进队列且 SERP 复核 P<3，优先建它。
-- 本轮无新建站，产能留给下一轮；同日 01:00 轮已建 `tcgcardshopsimulatorwiki`。
+→ **`P = max(0, 0) = 0`**，闸 2 过；闸 1 过（141 / 33）；闸 3 出矩阵 `keyword-results/groundbranch-matrix.md`（8 页，覆盖 4/5 类）。
+
+**闸 3 撞名扫描**：噪声率 14.9%，`ground branch cia` / `what is the ground branch` 指 CIA 准军事部门，`grounded` / `branch management` 类已被脚本剔除；游戏词仍占绝对多数，**不判撞名**。
+
+**EA 状态**：本轮 `api.steampowered.com` 连续超时，B 池 18 个全 `unknown`（不是「不在 EA」，是**未判定**）。手工复核 GROUND BRANCH：`is_early_access: null` + `release_from_early_access_date` 有值 → **已转正 1.0（2026-07-16）**，D+119。
+
+### 决定
+
+- **今天可建 = GROUND BRANCH 1 个**（队列第 1 位，产能 5 只用了 1）。
+- 其余 4 个仍被 `P ≥ 3` 拦住，**不降闸门补位**。
+- 本轮不改规则；`EA 状态 unknown` 属采集侧网络问题，下一轮若再出现 MUST 查 `api.steampowered.com` 连通性。

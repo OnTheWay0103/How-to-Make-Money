@@ -1,0 +1,49 @@
+{
+  "slug": "blindphobia",
+  "game": "Blind Phobia",
+  "runs": [
+    {
+      "at": "2026-11-11T23:58:17.737Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 19,
+      "dedup": 13,
+      "valid": 2,
+      "independent": 2,
+      "variants": 0,
+      "noise": 11,
+      "noiseRate": 0.8462,
+      "anchorRate": 0.1538,
+      "newKeywords": 2
+    }
+  ],
+  "keywords": {
+    "blind phobia": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:beginner guide",
+        "google_suggest:后缀:co op",
+        "google_suggest:后缀:tips",
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    },
+    "going blind phobia": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:tips"
+      ],
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-11-12",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-11-11T23:58:17.737Z"
+}

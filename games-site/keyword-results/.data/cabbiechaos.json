@@ -1,0 +1,25 @@
+{
+  "slug": "cabbiechaos",
+  "game": "Cabbie Chaos",
+  "runs": [
+    {
+      "at": "2026-11-12T00:00:39.426Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 49,
+      "dedup": 41,
+      "valid": 0,
+      "independent": 0,
+      "variants": 0,
+      "noise": 41,
+      "noiseRate": 1,
+      "anchorRate": 0,
+      "newKeywords": 0
+    }
+  ],
+  "keywords": {},
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-11-12T00:00:39.426Z"
+}
