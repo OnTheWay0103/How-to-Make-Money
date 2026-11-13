@@ -88,6 +88,43 @@
       "commit": "635804f",
       "words": 14780,
       "notes": "三池 B（in-ea，EA 起 2026-05-25 = D+171，评测 14,875 / 171 天 = 86.9 条/天，B 池速度排序首位，appid 1118520，Alex Massé and team / Paralives Studio）。闸1 独立词 396 / 攻略型 161；闸2 探测 P=1.5（paralives.wiki 50 页厚站），SERP 补查 paralives.wiki.gg → P=1.5<3 可建。8 页 14,780 词，build 21 页，seo-check 本地+线上 ERROR 0。EA 状态写清：路线图未做功能一律标 not in Early Access yet。GA4 自动建（property 564277546 / G-QRHZ0M5R9Q）。待人工：飞书人工表 GSC + 两广告位代码。"
+    },
+    {
+      "site": "shiftatmidnightwiki",
+      "types": [
+        "扩充"
+      ],
+      "guides": [
+        "antler-men-forest-folk-guide"
+      ],
+      "qa": "PASS",
+      "url": "https://shiftatmidnightwiki.vercel.app/guides/antler-men-forest-folk-guide",
+      "verify": "200",
+      "commit": "ddd7e5e",
+      "words": 1546,
+      "notes": "反馈+GSC 驱动：antler guy 34 / deer people 14 / deer man 12 / ritual in the woods 17（77 曝光），47 篇现有页面零覆盖；Steam 社区帖 Forest Folk 独立佐证。2 官方 + 5 社区；cult 细节单源标 Unconfirmed。seo-check --live ERROR 0，check-ad-slots --live exit 0，QA quick PASS。"
+    },
+    {
+      "site": "deeprockgalacticroguecorewiki",
+      "types": [
+        "新建站"
+      ],
+      "guides": [
+        "beginner-guide",
+        "weapons-guide",
+        "progression-guide",
+        "co-op-multiplayer-guide",
+        "guardian-build-guide",
+        "slicer-build-guide",
+        "falconer-build-guide",
+        "gatekeeper-boss-guide"
+      ],
+      "qa": "PASS",
+      "url": "https://deeprockgalacticroguecorewiki.vercel.app/",
+      "verify": "200",
+      "commit": "79b94f4",
+      "words": 10616,
+      "notes": "三池队列第 4（B 池 in-ea，EA 2026-05-20，评测 7,784）。闸1 独立词 199/攻略型 67；闸2 SERP 复核 P=2（wiki.gg Rogue Core + Mobalytics hub）；闸3 八页可填。8 篇 10,616 词，矩阵 A–H，30 条来源（Official 4）。线上 200 / H1=1 / sitemap 16；seo-check 本地+线上 exit 0；QA PASS 8/8。GA4 自动建 G-GXH2B3J0RP，看板线上已见。待人工：飞书台账填 GSC + 两个广告位。"
     }
   ]
 }
