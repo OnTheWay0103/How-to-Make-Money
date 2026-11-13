@@ -658,5 +658,15 @@
       "hash": "f5e640a6b183",
       "deployedAt": "2026-11-11T23:45:18.499Z"
     }
+  },
+  "aviassemblywiki": {
+    "global": {
+      "hash": "17e382b9a77f",
+      "deployedAt": "2026-11-13T15:27:12.489Z"
+    },
+    "guide": {
+      "hash": "4ebc1f4a5024",
+      "deployedAt": "2026-11-13T15:27:12.489Z"
+    }
   }
 }
