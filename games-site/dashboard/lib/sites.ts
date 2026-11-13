@@ -408,4 +408,24 @@ export const SITES: SiteConfig[] = [
     propertyId: '564199631',
     gaId: 'G-NP8MQR482H',
   },
+  {
+    name: '9 Kings Wiki',
+    propertyId: '564289828',
+    gaId: 'G-NM7WP2RDKY',
+  },
+  {
+    name: 'Castlevania: Belmont’s Curse Wiki',
+    propertyId: '564191776',
+    gaId: 'G-3S49JSN1ZZ',
+  },
+  {
+    name: 'Enshrouded Wiki',
+    propertyId: '564276930',
+    gaId: 'G-YFCKE4Q4JP',
+  },
+  {
+    name: 'Paralives Wiki',
+    propertyId: '564277546',
+    gaId: 'G-QRHZ0M5R9Q',
+  },
 ];
