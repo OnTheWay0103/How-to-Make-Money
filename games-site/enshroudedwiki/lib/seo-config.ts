@@ -7,7 +7,7 @@ export const defaultViewport = {
 export const SITE_CONFIG = {
   name: 'Enshrouded Wiki',
   shortName: 'Enshrouded Wiki',
-  description: 'Unofficial Enshrouded wiki and guide hub — beginner guides, survival mechanics, base building, boss strategies and FAQs for Keen Games' survival RPG.',
+  description: 'Unofficial Enshrouded wiki and guide hub — beginner guides, survival mechanics, base building, boss strategies and FAQs for Keen Games’ survival RPG.',
   url: 'https://enshroudedwiki.vercel.app',
   ogImage: '/icon.png',
   locale: 'en_US',

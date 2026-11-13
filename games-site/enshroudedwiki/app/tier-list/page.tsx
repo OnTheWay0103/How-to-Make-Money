@@ -12,7 +12,32 @@ export const metadata: Metadata = {
 //     you can describe; otherwise write "not published" instead of guessing.
 //   - If the game has no classes/weapon tiers, rename the page — see the
 //     page-type decision in docs/STRATEGY-内容生产.md.
-const PRIORITY_TIERS: { tier: string; items: string[]; note: string }[] = [];
+const PRIORITY_TIERS: { tier: string; items: string[]; note: string }[] = [
+  {
+    tier: 'S',
+    items: ['Flame Altar upgrades', 'Blacksmith and Forge', 'Shroud Roots and Elixir Wells', 'Cooked food and Rested buff'],
+    note:
+      'Ranks unlock priority, not power. Flame level gates armor tiers, Shroud passage level and altar area (official 1.0 changelog); the Blacksmith is the intended second level-up. Roots pay 1 skill point and wells 3, community-reported.',
+  },
+  {
+    tier: 'A',
+    items: ['Carpenter and Table Saw', 'Hunter and Tanning Station', 'Alchemist and Alchemy Station', 'Weapon upgrades at the forge'],
+    note:
+      'These open the material tiers that S-tier progression consumes. Order within A depends on your build: mages need the Alchemist earlier, rangers need the Hunter. No official priority order is published.',
+  },
+  {
+    tier: 'B',
+    items: ['Sparkworks logic', 'Farming and fishing', 'Comfort and base lighting', 'Dedicated server setup'],
+    note:
+      'High value once the base is stable, low value before it. Sparkworks needs spare materials and a finished base; the 1.0 changelog reworked fishing with bait tiers and redesigned plant growth, but the new times are not published.',
+  },
+  {
+    tier: 'C',
+    items: ['Gold-coin vanity items', 'Decorative building', 'HDR and camera tuning'],
+    note:
+      'Cosmetic or comfort-only. 1.0 added gold coins to chests for survivor vanity stock, so coins cannot buy gear. The exact 1.0 skill-point total is not published; do not plan around the EA-era 184.',
+  },
+];
 
 // 2026-11-09：空占位不允许上线。tier-list 在 sitemap 里以 0.8 提交，
 // 留空等于主动让搜索引擎收录一张「The ranking is being built.」的空页
@@ -67,6 +92,30 @@ export default function TierListPage() {
           </div>
         ))}
       </section>
+
+      <div className="bg-[#0e1b20] border border-[#1d3038] rounded-lg p-5 mb-6">
+        <h3 className="text-white font-semibold mb-2">Sources</h3>
+        <ul className="text-gray-400 text-sm leading-relaxed space-y-1">
+          <li>
+            <a href="https://store.steampowered.com/news/app/1203620" className="text-amber-400 hover:underline">
+              Steam — Enshrouded 1.0 changelog and patches
+            </a>{' '}
+            (official; accessed 2026-11-14)
+          </li>
+          <li>
+            <a href="https://enshrouded.com/en-US/faq" className="text-amber-400 hover:underline">
+              Enshrouded official FAQ
+            </a>{' '}
+            (official; accessed 2026-11-14)
+          </li>
+          <li>
+            <a href="https://enshrouded.wiki.gg/wiki/Skill_Points" className="text-amber-400 hover:underline">
+              Enshrouded Wiki — Skill Points
+            </a>{' '}
+            (community; mixes EA-era totals, labelled where used)
+          </li>
+        </ul>
+      </div>
 
       <div className="bg-[#0e1b20] border border-[#1d3038] rounded-lg p-5">
         <h3 className="text-white font-semibold mb-2">Update Log</h3>
