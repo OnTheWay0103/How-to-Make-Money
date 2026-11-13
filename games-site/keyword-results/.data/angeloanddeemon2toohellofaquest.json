@@ -1,0 +1,39 @@
+{
+  "slug": "angeloanddeemon2toohellofaquest",
+  "game": "Angelo and Deemon 2: Too Hell of a Quest",
+  "runs": [
+    {
+      "at": "2026-11-13T20:15:57.893Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 71,
+      "dedup": 13,
+      "valid": 1,
+      "independent": 1,
+      "variants": 0,
+      "noise": 12,
+      "noiseRate": 0.9231,
+      "anchorRate": 0.0769,
+      "newKeywords": 1
+    }
+  ],
+  "keywords": {
+    "angelo and deemon 2 too hell of a quest": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:beginner guide",
+        "google_suggest:后缀:co op",
+        "google_suggest:后缀:demo",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-11-13T20:15:57.893Z"
+}

@@ -31,6 +31,21 @@
       "noiseRate": 0.8571,
       "anchorRate": 0.1429,
       "newKeywords": 0
+    },
+    {
+      "at": "2026-11-13T20:27:21.359Z",
+      "locale": "en",
+      "requests": 24,
+      "failures": 0,
+      "raw": 114,
+      "dedup": 35,
+      "valid": 5,
+      "independent": 5,
+      "variants": 0,
+      "noise": 30,
+      "noiseRate": 0.8571,
+      "anchorRate": 0.1429,
+      "newKeywords": 2
     }
   ],
   "keywords": {
@@ -41,7 +56,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "probably stolen - cyberpunk shopkeeper sim reddit": {
@@ -51,17 +66,19 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "probably stolen - cyberpunk shopkeeper sim release date": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "probably stolen - cyberpunk shopkeeper sim 中文": {
@@ -94,9 +111,29 @@
       "firstSeen": "2026-11-10",
       "lastSeen": "2026-11-12",
       "variantOf": null
+    },
+    "probably stolen - cyberpunk shopkeeper sim wiki": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "probably stolen cyberpunk shopkeeper sim 中文": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-11T16:49:07.917Z"
+  "updatedAt": "2026-11-13T20:27:21.359Z"
 }

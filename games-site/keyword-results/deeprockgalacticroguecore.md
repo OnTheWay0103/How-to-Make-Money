@@ -1,8 +1,8 @@
 # Deep Rock Galactic: Rogue Core — Google Suggest 关键词
 
-> 采集日期: 2026-11-13 | 原始建议: 418 | 去重: 237 | 有效词条数: 204 | 独立词数: 199（近重复变体 5） | 噪声率: 13.9% | 品牌锚定率: 86.1%
+> 采集日期: 2026-11-14 | 原始建议: 418 | 去重: 237 | 有效词条数: 204 | 独立词数: 199（近重复变体 5） | 噪声率: 13.9% | 品牌锚定率: 86.1%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `Deep Rock Galactic: Rogue Core`，--resolve suggestqueries.google.com:443:74.125.200.139）
+> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `Deep Rock Galactic: Rogue Core`，--resolve suggestqueries.google.com:443:74.125.200.101）
 > 别名: — | 品类: shooter
 
 ## 采集覆盖（证据链）
@@ -110,8 +110,8 @@
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
+| deep rock galactic rogue core mod io | google_suggest:二阶:mod<br>google_suggest:后缀:mods | 4 核心机制/Boss |  |
 | deep rock galactic rogue core mod menu | google_suggest:二阶:mod<br>google_suggest:后缀:mods | 4 核心机制/Boss |  |
-| deep rock galactic rogue core mod.io | google_suggest:二阶:mod<br>google_suggest:后缀:mods | 4 核心机制/Boss |  |
 | deep rock galactic rogue core mods | google_suggest:二阶:mod<br>google_suggest:后缀:mods<br>google_suggest:裸词 | 4 核心机制/Boss |  |
 | deep rock galactic rogue core more players mod | google_suggest:二阶:mod<br>google_suggest:后缀:mods | 4 核心机制/Boss |  |
 | deep rock galactic rogue core nexus mods | google_suggest:二阶:mod<br>google_suggest:后缀:mods | 4 核心机制/Boss |  |

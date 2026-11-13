@@ -31,6 +31,21 @@
       "noiseRate": 0.1983,
       "anchorRate": 0.8017,
       "newKeywords": 0
+    },
+    {
+      "at": "2026-11-13T20:21:30.197Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 404,
+      "dedup": 363,
+      "valid": 291,
+      "independent": 284,
+      "variants": 7,
+      "noise": 72,
+      "noiseRate": 0.1983,
+      "anchorRate": 0.8017,
+      "newKeywords": 0
     }
   ],
   "keywords": {
@@ -41,7 +56,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "arbalest guide tyr": {
@@ -51,7 +66,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "black sabbath tyr release date": {
@@ -61,7 +76,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "characteristics of tyr": {
@@ -71,7 +86,7 @@
         "google_suggest:二阶:character"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "does tyr fight in god of war ragnarok": {
@@ -81,7 +96,7 @@
         "google_suggest:二阶:fight"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "does tyr fight in ragnarok": {
@@ -91,7 +106,7 @@
         "google_suggest:二阶:fight"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "gow tyr boss fight": {
@@ -101,7 +116,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "how many tyr boss fights are there": {
@@ -111,7 +126,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "how many tyr boss fights in valhalla": {
@@ -121,7 +136,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "how to tie a tyr": {
@@ -131,7 +146,7 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "kestrel guide tyr": {
@@ -141,7 +156,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "price tyr goggles": {
@@ -151,7 +166,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "reddit tyr cxt 2": {
@@ -161,7 +176,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "reddit tyr cxt 3": {
@@ -171,7 +186,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "reddit tyr dropzero": {
@@ -181,7 +196,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "reddit tyr goggles": {
@@ -191,7 +206,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "reddit tyr l1 vs l2": {
@@ -201,7 +216,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "reddit tyr l2": {
@@ -211,7 +226,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "reddit tyr lifting shoes": {
@@ -221,7 +236,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "reddit tyr rewards": {
@@ -231,7 +246,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "reddit tyr running shoes": {
@@ -241,7 +256,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "reddit tyr tank game": {
@@ -251,7 +266,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "reddit tyr weightlifting shoes": {
@@ -261,7 +276,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "riders of tyr characters": {
@@ -272,7 +287,7 @@
         "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "smite 2 tyr release date": {
@@ -283,7 +298,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "steam tyr playtest": {
@@ -293,7 +308,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr 10 code": {
@@ -303,7 +318,7 @@
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr anime character": {
@@ -313,7 +328,7 @@
         "google_suggest:二阶:character"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr asx price": {
@@ -323,7 +338,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr athlete codes": {
@@ -333,7 +348,7 @@
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr avictor price": {
@@ -343,7 +358,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr best arbalest build": {
@@ -353,7 +368,7 @@
         "google_suggest:二阶:best"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr best ark loadout": {
@@ -363,7 +378,7 @@
         "google_suggest:二阶:best"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr best atlas build": {
@@ -373,7 +388,7 @@
         "google_suggest:二阶:best"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr best build mw3": {
@@ -384,7 +399,7 @@
         "google_suggest:后缀:best build"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr best builds": {
@@ -395,7 +410,7 @@
         "google_suggest:后缀:best build"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr best maul build": {
@@ -405,7 +420,7 @@
         "google_suggest:二阶:best"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr best rook build": {
@@ -415,7 +430,7 @@
         "google_suggest:二阶:best"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr best setup": {
@@ -425,7 +440,7 @@
         "google_suggest:后缀:beginner guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr best tempest build": {
@@ -435,7 +450,7 @@
         "google_suggest:二阶:best"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr best valor build": {
@@ -445,7 +460,7 @@
         "google_suggest:二阶:best"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr boss fight": {
@@ -456,7 +471,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr boss fight god of war": {
@@ -466,7 +481,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr boss fight gow ragnarok": {
@@ -476,7 +491,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr boss fight valhalla": {
@@ -487,7 +502,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr boss fight weapons": {
@@ -497,7 +512,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr brand wikipedia": {
@@ -507,7 +522,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr build mw3 multiplayer": {
@@ -517,7 +532,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr character analysis": {
@@ -528,7 +543,7 @@
         "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr character design": {
@@ -539,7 +554,7 @@
         "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr character traits": {
@@ -550,7 +565,7 @@
         "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr characteristics": {
@@ -560,7 +575,7 @@
         "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": "characteristics of tyr"
     },
     "tyr co": {
@@ -570,7 +585,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr cod": {
@@ -580,7 +595,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr cod3": {
@@ -591,7 +606,7 @@
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr code": {
@@ -601,7 +616,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr combo": {
@@ -611,7 +626,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr console release": {
@@ -621,7 +636,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr coupon codes": {
@@ -631,7 +646,7 @@
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr cup 2026": {
@@ -641,7 +656,7 @@
         "google_suggest:二阶:cup"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr cup codes": {
@@ -651,7 +666,7 @@
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr cup codes roblox": {
@@ -661,7 +676,7 @@
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr cup dates": {
@@ -671,7 +686,7 @@
         "google_suggest:二阶:date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr cup global": {
@@ -681,7 +696,7 @@
         "google_suggest:二阶:cup"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr cup price": {
@@ -691,7 +706,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr cup prize pool": {
@@ -701,7 +716,7 @@
         "google_suggest:二阶:cup"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr cup ragnarok": {
@@ -711,7 +726,7 @@
         "google_suggest:二阶:cup"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr cup ragnarok origin": {
@@ -721,7 +736,7 @@
         "google_suggest:二阶:cup"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr cup ragnarok origin classic": {
@@ -731,7 +746,7 @@
         "google_suggest:二阶:cup"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr cup ragnarok origin classic champion": {
@@ -741,7 +756,7 @@
         "google_suggest:二阶:cup"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr cup ragnarok origin classic prize": {
@@ -751,7 +766,7 @@
         "google_suggest:二阶:cup"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr cup redeem codes": {
@@ -761,7 +776,7 @@
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr cup rooc": {
@@ -771,7 +786,7 @@
         "google_suggest:二阶:cup"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr cup season 1": {
@@ -781,7 +796,7 @@
         "google_suggest:二阶:cup"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr cup season 2": {
@@ -791,7 +806,7 @@
         "google_suggest:二阶:cup"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr cup song": {
@@ -801,7 +816,7 @@
         "google_suggest:二阶:cup"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr cup song rooc": {
@@ -811,7 +826,7 @@
         "google_suggest:二阶:cup"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr cup ss2": {
@@ -821,7 +836,7 @@
         "google_suggest:二阶:cup"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr cxt 2": {
@@ -831,7 +846,7 @@
         "google_suggest:二阶:cxt"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr cxt 2 release date": {
@@ -841,7 +856,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr cxt 3": {
@@ -851,7 +866,7 @@
         "google_suggest:二阶:cxt"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr cxt 3 release date": {
@@ -862,7 +877,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr cxt 3 release date europe": {
@@ -872,7 +887,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr cxt 3 review": {
@@ -882,7 +897,7 @@
         "google_suggest:二阶:cxt"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr cxt flow": {
@@ -892,7 +907,7 @@
         "google_suggest:二阶:cxt"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr cxt flow review": {
@@ -902,7 +917,7 @@
         "google_suggest:二阶:cxt"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr cxt trainer": {
@@ -912,7 +927,7 @@
         "google_suggest:二阶:cxt"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr cxt-1": {
@@ -922,7 +937,7 @@
         "google_suggest:二阶:cxt"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr cxt-1 release date": {
@@ -932,7 +947,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr cxt-1 trainer": {
@@ -942,7 +957,7 @@
         "google_suggest:二阶:cxt"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr cxt-2 trainer": {
@@ -952,7 +967,7 @@
         "google_suggest:二阶:cxt"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr cxt-2 trainer women": {
@@ -962,7 +977,7 @@
         "google_suggest:二阶:cxt"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr cxt-2 wide": {
@@ -972,7 +987,7 @@
         "google_suggest:二阶:cxt"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr cxt-3 acid bath": {
@@ -982,7 +997,7 @@
         "google_suggest:二阶:cxt"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr cxt-3 release": {
@@ -992,7 +1007,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr cxt-3 trainer": {
@@ -1002,7 +1017,7 @@
         "google_suggest:二阶:cxt"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr cxt-3 trainer review": {
@@ -1012,7 +1027,7 @@
         "google_suggest:二阶:cxt"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr cxt-3 wide": {
@@ -1022,7 +1037,7 @@
         "google_suggest:二阶:cxt"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr deconstructed": {
@@ -1032,7 +1047,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr demolition": {
@@ -1042,7 +1057,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr demolition reviews": {
@@ -1052,7 +1067,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr detroit": {
@@ -1062,7 +1077,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr dexerto": {
@@ -1072,7 +1087,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr discount codes": {
@@ -1082,7 +1097,7 @@
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr early access date": {
@@ -1092,7 +1107,7 @@
         "google_suggest:二阶:date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr early access release date": {
@@ -1102,7 +1117,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr fight 3": {
@@ -1112,7 +1127,7 @@
         "google_suggest:二阶:fight"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr fight 4": {
@@ -1122,7 +1137,7 @@
         "google_suggest:二阶:fight"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr fight bg3": {
@@ -1132,7 +1147,7 @@
         "google_suggest:二阶:fight"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr fight god": {
@@ -1142,7 +1157,7 @@
         "google_suggest:二阶:fight"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr fight god of war": {
@@ -1152,7 +1167,7 @@
         "google_suggest:二阶:fight"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr fight god of war ragnarok": {
@@ -1162,7 +1177,7 @@
         "google_suggest:二阶:fight"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr fight god of war valhalla": {
@@ -1172,7 +1187,7 @@
         "google_suggest:二阶:fight"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr fight ragnarok": {
@@ -1182,7 +1197,7 @@
         "google_suggest:二阶:fight"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr fight valhalla": {
@@ -1192,7 +1207,7 @@
         "google_suggest:二阶:fight"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr fighting fenrir": {
@@ -1202,7 +1217,7 @@
         "google_suggest:二阶:fight"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr full release": {
@@ -1212,7 +1227,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr full release date": {
@@ -1224,7 +1239,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr game codes": {
@@ -1234,7 +1249,7 @@
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr game discord": {
@@ -1244,7 +1259,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr game engine": {
@@ -1254,7 +1269,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr game guide": {
@@ -1264,7 +1279,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr game platforms": {
@@ -1274,7 +1289,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr game price": {
@@ -1285,7 +1300,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr game ps5": {
@@ -1295,7 +1310,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr game reddit": {
@@ -1305,7 +1320,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr game release": {
@@ -1315,7 +1330,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr game release date": {
@@ -1325,7 +1340,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr game review": {
@@ -1335,7 +1350,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr game steam": {
@@ -1345,7 +1360,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr game steam charts": {
@@ -1356,7 +1371,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr game tanks": {
@@ -1366,7 +1381,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr game tier list": {
@@ -1378,7 +1393,7 @@
         "google_suggest:后缀:tier list"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr game titles": {
@@ -1388,7 +1403,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr game wiki": {
@@ -1398,7 +1413,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr game xbox": {
@@ -1408,7 +1423,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr gameplay": {
@@ -1418,7 +1433,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr gene codes for": {
@@ -1428,7 +1443,7 @@
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr god dnd": {
@@ -1438,7 +1453,7 @@
         "google_suggest:二阶:god"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr god dnd 5e": {
@@ -1448,7 +1463,7 @@
         "google_suggest:二阶:god"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr god mask": {
@@ -1458,7 +1473,7 @@
         "google_suggest:二阶:god"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr god norse": {
@@ -1468,7 +1483,7 @@
         "google_suggest:二阶:god"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr god of justice": {
@@ -1478,7 +1493,7 @@
         "google_suggest:二阶:god"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr god of justice dnd": {
@@ -1488,7 +1503,7 @@
         "google_suggest:二阶:god"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr god of war": {
@@ -1498,7 +1513,7 @@
         "google_suggest:二阶:god"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr god of war 2018": {
@@ -1508,7 +1523,7 @@
         "google_suggest:二阶:god"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr god of war 5": {
@@ -1518,7 +1533,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr god of war height": {
@@ -1528,7 +1543,7 @@
         "google_suggest:二阶:god"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr god of war norse mythology": {
@@ -1538,7 +1553,7 @@
         "google_suggest:二阶:god"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr god of war pronunciation": {
@@ -1548,7 +1563,7 @@
         "google_suggest:二阶:god"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr god of war ps4": {
@@ -1558,7 +1573,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr god of war ragnarok": {
@@ -1568,7 +1583,7 @@
         "google_suggest:二阶:god"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr god pronunciation": {
@@ -1578,7 +1593,7 @@
         "google_suggest:二阶:god"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr god symbol": {
@@ -1588,7 +1603,7 @@
         "google_suggest:二阶:god"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr god wiki": {
@@ -1598,7 +1613,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr gow wiki": {
@@ -1608,7 +1623,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr guide": {
@@ -1618,7 +1633,7 @@
         "google_suggest:后缀:beginner guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr guide smite": {
@@ -1628,7 +1643,7 @@
         "google_suggest:后缀:beginner guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr guide tank": {
@@ -1638,7 +1653,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr guide wow": {
@@ -1648,7 +1663,7 @@
         "google_suggest:后缀:beginner guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr helios guide": {
@@ -1658,7 +1673,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr heroes wiki": {
@@ -1668,7 +1683,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr ikarus guide": {
@@ -1678,7 +1693,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr ikarus tips": {
@@ -1688,7 +1703,7 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr interaction guide": {
@@ -1698,7 +1713,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr kestrel tips": {
@@ -1708,7 +1723,7 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr l 3 release date": {
@@ -1718,7 +1733,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr l1 release date": {
@@ -1730,7 +1745,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr l2 lifter release date": {
@@ -1740,7 +1755,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr l2 release date": {
@@ -1752,7 +1767,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr li": {
@@ -1762,7 +1777,7 @@
         "google_suggest:二阶:list"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr lift": {
@@ -1772,7 +1787,7 @@
         "google_suggest:二阶:list"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr lifters": {
@@ -1782,7 +1797,7 @@
         "google_suggest:二阶:list"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr lineup": {
@@ -1792,7 +1807,7 @@
         "google_suggest:二阶:list"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr list": {
@@ -1802,7 +1817,7 @@
         "google_suggest:后缀:tier list"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr list of tanks": {
@@ -1812,7 +1827,7 @@
         "google_suggest:二阶:list"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr loadout mw3 multiplayer": {
@@ -1822,7 +1837,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr lvl 1": {
@@ -1832,7 +1847,7 @@
         "google_suggest:后缀:beginner guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr movimiento de tierra": {
@@ -1842,7 +1857,7 @@
         "google_suggest:二阶:tier"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr multiplayer build": {
@@ -1852,7 +1867,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr multiplayer camo challenges": {
@@ -1862,7 +1877,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr multiplayer class": {
@@ -1872,7 +1887,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr multiplayer loadout": {
@@ -1882,7 +1897,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr ninjago wiki": {
@@ -1892,7 +1907,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr official release": {
@@ -1902,7 +1917,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr online steam": {
@@ -1912,7 +1927,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr order update": {
@@ -1922,7 +1937,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr playtest dates": {
@@ -1932,7 +1947,7 @@
         "google_suggest:二阶:date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr playtest end date": {
@@ -1942,7 +1957,7 @@
         "google_suggest:二阶:date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr playtest steam charts": {
@@ -1952,7 +1967,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr playtest tier list": {
@@ -1964,7 +1979,7 @@
         "google_suggest:后缀:tier list"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr price in pakistan": {
@@ -1974,7 +1989,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr price match": {
@@ -1984,7 +1999,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr pro dates": {
@@ -1994,7 +2009,7 @@
         "google_suggest:二阶:date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr pro series dates": {
@@ -2004,7 +2019,7 @@
         "google_suggest:二阶:date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr reddit god of war": {
@@ -2014,7 +2029,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr reddit shoes": {
@@ -2024,7 +2039,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr reddit tank": {
@@ -2034,7 +2049,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr release date": {
@@ -2045,7 +2060,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr release time": {
@@ -2055,7 +2070,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr share price": {
@@ -2065,7 +2080,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr share price asx": {
@@ -2075,7 +2090,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr share price forecast": {
@@ -2085,7 +2100,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr shoes barefoot": {
@@ -2095,7 +2110,7 @@
         "google_suggest:二阶:shoes"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr shoes crossfit": {
@@ -2105,7 +2120,7 @@
         "google_suggest:二阶:shoes"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr shoes discount code": {
@@ -2115,7 +2130,7 @@
         "google_suggest:二阶:shoes"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr shoes discount codes": {
@@ -2125,7 +2140,7 @@
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr shoes for hyrox": {
@@ -2135,7 +2150,7 @@
         "google_suggest:二阶:shoes"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr shoes in store": {
@@ -2145,7 +2160,7 @@
         "google_suggest:二阶:shoes"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr shoes lifting": {
@@ -2155,7 +2170,7 @@
         "google_suggest:二阶:shoes"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr shoes men": {
@@ -2165,7 +2180,7 @@
         "google_suggest:二阶:shoes"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr shoes military discount": {
@@ -2175,7 +2190,7 @@
         "google_suggest:二阶:shoes"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr shoes near me": {
@@ -2185,7 +2200,7 @@
         "google_suggest:二阶:shoes"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr shoes price": {
@@ -2195,7 +2210,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr shoes reddit": {
@@ -2205,7 +2220,7 @@
         "google_suggest:二阶:shoes"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": "tyr reddit shoes"
     },
     "tyr shoes review": {
@@ -2215,7 +2230,7 @@
         "google_suggest:二阶:shoes"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr shoes running": {
@@ -2225,7 +2240,7 @@
         "google_suggest:二阶:shoes"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr shoes sale": {
@@ -2235,7 +2250,7 @@
         "google_suggest:二阶:shoes"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr shoes weightlifting": {
@@ -2245,7 +2260,7 @@
         "google_suggest:二阶:shoes"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr shoes wiki": {
@@ -2255,7 +2270,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr shoes women": {
@@ -2265,7 +2280,7 @@
         "google_suggest:二阶:shoes"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr size guide": {
@@ -2275,7 +2290,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr size guide shoes": {
@@ -2285,7 +2300,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr size guide women": {
@@ -2295,7 +2310,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr steam charts": {
@@ -2305,7 +2320,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr steam count": {
@@ -2315,7 +2330,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr steam deck": {
@@ -2325,7 +2340,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr steam discussion": {
@@ -2335,7 +2350,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr steam game": {
@@ -2345,7 +2360,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": "tyr game steam"
     },
     "tyr steam page": {
@@ -2355,7 +2370,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr steam player count": {
@@ -2365,7 +2380,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr steam players": {
@@ -2375,7 +2390,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr steam reddit": {
@@ -2385,7 +2400,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr steam stats": {
@@ -2395,7 +2410,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr steamdb": {
@@ -2405,7 +2420,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr swimwear price": {
@@ -2415,7 +2430,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr swimwear wiki": {
@@ -2425,7 +2440,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr tactical price": {
@@ -2435,7 +2450,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr tank build": {
@@ -2445,7 +2460,7 @@
         "google_suggest:后缀:tier list"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr tank builds": {
@@ -2455,7 +2470,7 @@
         "google_suggest:二阶:tank"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr tank characters": {
@@ -2466,7 +2481,7 @@
         "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr tank game": {
@@ -2476,7 +2491,7 @@
         "google_suggest:二阶:tank"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr tank game ps5": {
@@ -2487,7 +2502,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr tank game reddit": {
@@ -2497,7 +2512,7 @@
         "google_suggest:二阶:tank"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": "reddit tyr tank game"
     },
     "tyr tank game release date": {
@@ -2508,7 +2523,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr tank game tier list": {
@@ -2519,7 +2534,7 @@
         "google_suggest:后缀:tier list"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr tank game voice actors": {
@@ -2529,7 +2544,7 @@
         "google_suggest:二阶:tank"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr tank game wiki": {
@@ -2539,7 +2554,7 @@
         "google_suggest:二阶:tank"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr tank list": {
@@ -2549,7 +2564,7 @@
         "google_suggest:二阶:tank"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr tank loadouts": {
@@ -2559,7 +2574,7 @@
         "google_suggest:二阶:tank"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr tank shooter": {
@@ -2569,7 +2584,7 @@
         "google_suggest:二阶:tank"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr tank stats": {
@@ -2579,7 +2594,7 @@
         "google_suggest:二阶:tank"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr tank tier": {
@@ -2589,7 +2604,7 @@
         "google_suggest:二阶:tier"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr tank tier list": {
@@ -2599,7 +2614,7 @@
         "google_suggest:二阶:tank"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr tank tips": {
@@ -2609,7 +2624,7 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr tank top": {
@@ -2619,7 +2634,7 @@
         "google_suggest:二阶:tank"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr tank wiki": {
@@ -2629,7 +2644,7 @@
         "google_suggest:二阶:tank"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr tankini": {
@@ -2639,7 +2654,7 @@
         "google_suggest:二阶:tank"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr tanks": {
@@ -2649,7 +2664,7 @@
         "google_suggest:二阶:tank"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr ti grip": {
@@ -2659,7 +2674,7 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr tier list": {
@@ -2670,7 +2685,7 @@
         "google_suggest:二阶:tier"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr tier list maker": {
@@ -2682,7 +2697,7 @@
         "google_suggest:后缀:tier list"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr tier list tank": {
@@ -2694,7 +2709,7 @@
         "google_suggest:后缀:tier list"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": "tyr tank tier list"
     },
     "tyr tips": {
@@ -2705,7 +2720,7 @@
         "google_suggest:后缀:tier list"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr tips and tricks": {
@@ -2715,7 +2730,7 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr tips mw3": {
@@ -2725,7 +2740,7 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr tires": {
@@ -2736,7 +2751,7 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr titan key": {
@@ -2746,7 +2761,7 @@
         "google_suggest:二阶:tier"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr tiw": {
@@ -2756,7 +2771,7 @@
         "google_suggest:二阶:tier"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr tour dates": {
@@ -2766,7 +2781,7 @@
         "google_suggest:二阶:date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr tour dates 2025": {
@@ -2776,7 +2791,7 @@
         "google_suggest:二阶:date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr tour dates 2026": {
@@ -2786,7 +2801,7 @@
         "google_suggest:二阶:date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr upgrade wow": {
@@ -2796,7 +2811,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr upgrades": {
@@ -2806,7 +2821,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr valkyrie elite 2 release date": {
@@ -2816,7 +2831,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr valor guide": {
@@ -2826,7 +2841,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr venzo price": {
@@ -2836,7 +2851,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr wallet price": {
@@ -2846,7 +2861,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr warzone patch": {
@@ -2856,7 +2871,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr wiki band": {
@@ -2866,7 +2881,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr wiki dnd": {
@@ -2876,7 +2891,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr wiki game": {
@@ -2886,7 +2901,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": "tyr game wiki"
     },
     "tyr wiki god of war": {
@@ -2896,7 +2911,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr wiki tank game": {
@@ -2906,7 +2921,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": "tyr tank game wiki"
     },
     "tyr wiki tanks": {
@@ -2916,7 +2931,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr wikipedia band": {
@@ -2926,7 +2941,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr wow wiki": {
@@ -2936,7 +2951,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr's puzzle": {
@@ -2946,7 +2961,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr's temple completion list": {
@@ -2956,7 +2971,7 @@
         "google_suggest:二阶:list"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr's temple guide": {
@@ -2966,7 +2981,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "tyr's vault guide": {
@@ -2976,11 +2991,11 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-13T15:59:08.451Z"
+  "updatedAt": "2026-11-13T20:21:30.197Z"
 }

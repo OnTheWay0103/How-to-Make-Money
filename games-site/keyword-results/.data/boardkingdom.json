@@ -1,0 +1,36 @@
+{
+  "slug": "boardkingdom",
+  "game": "Board Kingdom",
+  "runs": [
+    {
+      "at": "2026-11-13T20:20:17.902Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 45,
+      "dedup": 42,
+      "valid": 1,
+      "independent": 1,
+      "variants": 0,
+      "noise": 41,
+      "noiseRate": 0.9762,
+      "anchorRate": 0.0238,
+      "newKeywords": 1
+    }
+  ],
+  "keywords": {
+    "board kingdom": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-11-13T20:20:17.902Z"
+}

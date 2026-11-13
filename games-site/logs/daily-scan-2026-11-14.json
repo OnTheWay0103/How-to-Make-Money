@@ -1,0 +1,421 @@
+{
+  "scannedAt": "2026-11-13T20:30:07.998Z",
+  "unavailable": false,
+  "unavailableReason": null,
+  "window": {
+    "A": {
+      "min": 7,
+      "max": 21,
+      "since": "2026-11-20",
+      "until": "2026-12-04"
+    },
+    "B": {
+      "minAge": 30,
+      "maxAge": 180,
+      "since": "2026-05-17"
+    },
+    "C": {
+      "days": 30,
+      "since": "2026-10-14"
+    }
+  },
+  "filters": {
+    "minReviews": 10,
+    "eaMinReviews": 300,
+    "minWords": 20,
+    "minGuideWords": 15,
+    "preMinWords": 12,
+    "preMinGuideWords": 8,
+    "pLimit": 3
+  },
+  "counts": {
+    "fetched": 9306,
+    "pools": {
+      "A": 1138,
+      "B": 47,
+      "C": 1329
+    },
+    "typeRejected": {
+      "A": 3,
+      "B": 0,
+      "C": 0
+    },
+    "skipped": {
+      "built": 29,
+      "noDate": 376,
+      "tooFewReviews": 5582,
+      "outOfWindow": 626
+    },
+    "harvested": 20,
+    "gate1Pass": 7,
+    "buildable": 7,
+    "eaState": {
+      "inEa": 47,
+      "exited": 31,
+      "unknown": 0
+    }
+  },
+  "buildQueue": [
+    {
+      "name": "Call of Duty®: Modern Warfare® 4",
+      "appid": 4435490,
+      "slug": "callofdutymodernwarfare4",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-10-22",
+      "ageDays": 22,
+      "daysToRelease": -22,
+      "reviews": 6356,
+      "words": 321,
+      "guideWords": 143,
+      "guideShare": 39.9,
+      "P": 0,
+      "probe": [
+        {
+          "domain": "callofdutymodernwarfare4.wiki",
+          "status": "301",
+          "verdict": "无站"
+        },
+        {
+          "domain": "callofdutymodernwarfare4.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "callofdutymodernwarfare4wiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "detail": {
+        "genres": [
+          "Action"
+        ],
+        "movies": 9,
+        "shots": 10,
+        "developers": [
+          "Infinity Ward",
+          "Beenox",
+          "Digital Legends",
+          "Activision Shanghai",
+          "Raven Software",
+          "Treyarch",
+          "Sledgehammer Games",
+          "High Moon Studios"
+        ],
+        "publishers": [
+          "Activision"
+        ]
+      }
+    },
+    {
+      "name": "Tyr",
+      "appid": 2445260,
+      "slug": "tyr",
+      "pool": "B",
+      "eaState": "in-ea",
+      "releaseDate": "2026-09-02",
+      "ageDays": 72,
+      "daysToRelease": -72,
+      "reviews": 3666,
+      "words": 284,
+      "guideWords": 83,
+      "guideShare": 28.5,
+      "P": 0,
+      "probe": [
+        {
+          "domain": "tyr.wiki",
+          "status": "000",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "tyr.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "tyrwiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "B",
+      "detail": {
+        "genres": [
+          "Action",
+          "Indie",
+          "Strategy",
+          "Free To Play",
+          "Early Access"
+        ],
+        "movies": 7,
+        "shots": 13,
+        "developers": [
+          "Stoke Games"
+        ],
+        "publishers": [
+          "Stoke Games"
+        ]
+      }
+    },
+    {
+      "name": "Phantom Blade Zero",
+      "appid": 4115450,
+      "slug": "phantombladezero",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-10-28",
+      "ageDays": 16,
+      "daysToRelease": -16,
+      "reviews": 9796,
+      "words": 238,
+      "guideWords": 83,
+      "guideShare": 32.3,
+      "P": 0.5,
+      "probe": [
+        {
+          "domain": "phantombladezero.wiki",
+          "status": "200",
+          "urls": 18,
+          "verdict": "薄"
+        },
+        {
+          "domain": "phantombladezero.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "phantombladezerowiki.com",
+          "status": "307",
+          "verdict": "无站"
+        }
+      ],
+      "source": "C",
+      "detail": {
+        "genres": [
+          "Action",
+          "RPG"
+        ],
+        "movies": 4,
+        "shots": 9,
+        "developers": [
+          "S-GAME Studio"
+        ],
+        "publishers": [
+          "S-GAME Publishing"
+        ]
+      }
+    },
+    {
+      "name": "Deep Rock Galactic: Rogue Core",
+      "appid": 2605790,
+      "slug": "deeprockgalacticroguecore",
+      "pool": "B",
+      "eaState": "in-ea",
+      "releaseDate": "2026-05-20",
+      "ageDays": 177,
+      "daysToRelease": -177,
+      "reviews": 7784,
+      "words": 199,
+      "guideWords": 67,
+      "guideShare": 32.8,
+      "P": 0,
+      "probe": [
+        {
+          "domain": "deeprockgalacticroguecore.wiki",
+          "status": "000",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "deeprockgalacticroguecore.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "deeprockgalacticroguecorewiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "B",
+      "detail": {
+        "genres": [
+          "Action",
+          "Early Access"
+        ],
+        "movies": 5,
+        "shots": 25,
+        "developers": [
+          "Ghost Ship Games"
+        ],
+        "publishers": [
+          "Ghost Ship Publishing",
+          "Coffee Stain Publishing"
+        ]
+      }
+    },
+    {
+      "name": "Sandustry",
+      "appid": 2764460,
+      "slug": "sandustry",
+      "pool": "B",
+      "eaState": "in-ea",
+      "releaseDate": "2026-08-13",
+      "ageDays": 92,
+      "daysToRelease": -92,
+      "reviews": 3542,
+      "words": 176,
+      "guideWords": 47,
+      "guideShare": 26.3,
+      "P": 2,
+      "probe": [
+        {
+          "domain": "sandustry.wiki",
+          "status": "200",
+          "urls": 91,
+          "verdict": "厚"
+        },
+        {
+          "domain": "sandustry.wiki.gg",
+          "status": "410",
+          "verdict": "无站"
+        },
+        {
+          "domain": "sandustrywiki.com",
+          "status": "200",
+          "urls": 414,
+          "verdict": "厚"
+        }
+      ],
+      "source": "B",
+      "detail": {
+        "genres": [
+          "Simulation",
+          "Strategy",
+          "Early Access"
+        ],
+        "movies": 2,
+        "shots": 10,
+        "developers": [
+          "Lantto Games"
+        ],
+        "publishers": [
+          "Hooded Horse"
+        ]
+      }
+    }
+  ],
+  "nearMiss": [
+    {
+      "name": "Electoral Carnage",
+      "slug": "electoralcarnage",
+      "eaState": "in-ea",
+      "reviews": 3398,
+      "words": 66,
+      "guideWords": 30,
+      "guideShare": 44.8,
+      "P": 1.5,
+      "why": "排序靠后（三闸已过）"
+    },
+    {
+      "name": "CPM 2",
+      "slug": "cpm2",
+      "eaState": "in-ea",
+      "reviews": 1621,
+      "words": 148,
+      "guideWords": 27,
+      "guideShare": 18,
+      "P": 1,
+      "why": "排序靠后（三闸已过）"
+    },
+    {
+      "name": "Queen's Domain",
+      "slug": "queensdomain",
+      "eaState": null,
+      "reviews": 4297,
+      "words": 49,
+      "guideWords": 10,
+      "guideShare": 19.6,
+      "P": null,
+      "why": "攻略型词 10<15"
+    },
+    {
+      "name": "Gunman Contracts - Stand Alone",
+      "slug": "gunmancontractsstandalone",
+      "eaState": "in-ea",
+      "reviews": 1768,
+      "words": 33,
+      "guideWords": 7,
+      "guideShare": 21.2,
+      "P": null,
+      "why": "攻略型词 7<15"
+    },
+    {
+      "name": "Moon Sweepers",
+      "slug": "moonsweepers",
+      "eaState": null,
+      "reviews": 4626,
+      "words": 20,
+      "guideWords": 4,
+      "guideShare": 20,
+      "P": null,
+      "why": "攻略型词 4<15"
+    },
+    {
+      "name": "ROB RUN",
+      "slug": "robrun",
+      "eaState": null,
+      "reviews": 13387,
+      "words": 31,
+      "guideWords": 3,
+      "guideShare": 9.7,
+      "P": null,
+      "why": "攻略型词 3<15"
+    },
+    {
+      "name": "AetherCycle",
+      "slug": "aethercycle",
+      "eaState": null,
+      "reviews": 0,
+      "words": 16,
+      "guideWords": 2,
+      "guideShare": 12.5,
+      "P": null,
+      "why": "攻略型词 2<8"
+    },
+    {
+      "name": "Ashen Throne",
+      "slug": "ashenthrone",
+      "eaState": null,
+      "reviews": 0,
+      "words": 22,
+      "guideWords": 0,
+      "guideShare": 0,
+      "P": null,
+      "why": "攻略型词 0<8"
+    },
+    {
+      "name": "A Game About Digging A Hole™ Together",
+      "slug": "agameaboutdiggingaholetogether",
+      "eaState": null,
+      "reviews": 0,
+      "words": 7,
+      "guideWords": 0,
+      "guideShare": 0,
+      "P": null,
+      "why": "词不足 7<12"
+    },
+    {
+      "name": "Probably Stolen - Cyberpunk Shopkeeper Sim",
+      "slug": "probablystolencyberpunkshopkeepersim",
+      "eaState": null,
+      "reviews": 5109,
+      "words": 5,
+      "guideWords": 0,
+      "guideShare": 0,
+      "P": null,
+      "why": "词不足 5<20"
+    }
+  ]
+}

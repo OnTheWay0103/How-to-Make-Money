@@ -1,8 +1,8 @@
 # Probably Stolen - Cyberpunk Shopkeeper Sim — Google Suggest 关键词
 
-> 采集日期: 2026-11-12 | 原始建议: 99 | 去重: 35 | 有效词条数: 5 | 独立词数: 5（近重复变体 0） | 噪声率: 85.7% | 品牌锚定率: 14.3%
+> 采集日期: 2026-11-14 | 原始建议: 114 | 去重: 35 | 有效词条数: 5 | 独立词数: 5（近重复变体 0） | 噪声率: 85.7% | 品牌锚定率: 14.3%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（22 次请求，失败 0；locale=en，锚定词 `Probably Stolen - Cyberpunk Shopkeeper Sim`，--resolve suggestqueries.google.com:443:74.125.200.113）
+> 采集方式: script `scripts/harvest-keywords.mjs`（24 次请求，失败 0；locale=en，锚定词 `Probably Stolen - Cyberpunk Shopkeeper Sim`，--resolve suggestqueries.google.com:443:64.233.170.101）
 > 别名: — | 品类: sim
 
 > ⚠️ 独立词数 5 < 20（有效词条数 5）→ 可归因数只会更低，门槛 1 必然不过：按规则判「**搜索需求低**」，不进入建站评分。先确认锚定词写法是否正确，再判断是否真的没需求。
@@ -17,7 +17,7 @@
 | 后缀:guide | `Probably Stolen - Cyberpunk Shopkeeper Sim guide` | 200 | 5 |
 | 后缀:tips | `Probably Stolen - Cyberpunk Shopkeeper Sim tips` | 200 | 5 |
 | 后缀:money | `Probably Stolen - Cyberpunk Shopkeeper Sim money` | 200 | 0 |
-| 后缀:wiki | `Probably Stolen - Cyberpunk Shopkeeper Sim wiki` | 200 | 9 |
+| 后缀:wiki | `Probably Stolen - Cyberpunk Shopkeeper Sim wiki` | 200 | 8 |
 | 后缀:best layout | `Probably Stolen - Cyberpunk Shopkeeper Sim best layout` | 200 | 5 |
 | 后缀:unlock | `Probably Stolen - Cyberpunk Shopkeeper Sim unlock` | 200 | 5 |
 | 后缀:beginner guide | `Probably Stolen - Cyberpunk Shopkeeper Sim beginner guide` | 200 | 0 |
@@ -33,6 +33,8 @@
 | 探针:ps5 | `Probably Stolen - Cyberpunk Shopkeeper Sim ps5` | 200 | 0 |
 | 探针:characters | `Probably Stolen - Cyberpunk Shopkeeper Sim characters` | 200 | 5 |
 | 探针:skills | `Probably Stolen - Cyberpunk Shopkeeper Sim skills` | 200 | 5 |
+| 二阶:release | `Probably Stolen - Cyberpunk Shopkeeper Sim release` | 200 | 8 |
+| 二阶:date | `Probably Stolen - Cyberpunk Shopkeeper Sim date` | 200 | 8 |
 
 ## 有效关键词（5 条，其中近重复变体 0 条）
 
@@ -44,14 +46,14 @@
 |---|---|---|---|
 | probably stolen - cyberpunk shopkeeper sim price | google_suggest:裸词 | 5 FAQ |  |
 | probably stolen - cyberpunk shopkeeper sim reddit | google_suggest:裸词 | 待定 |  |
-| probably stolen - cyberpunk shopkeeper sim release date | google_suggest:裸词 | 5 FAQ |  |
-| probably stolen cyberpunk shopkeeper sim wiki | google_suggest:后缀:wiki<br>google_suggest:裸词 | 待定 |  |
+| probably stolen - cyberpunk shopkeeper sim release date | google_suggest:二阶:date<br>google_suggest:二阶:release<br>google_suggest:裸词 | 5 FAQ |  |
+| probably stolen - cyberpunk shopkeeper sim wiki | google_suggest:裸词 | 待定 |  |
 
 ### Other（1）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
-| probably stolen - cyberpunk shopkeeper sim 中文 | google_suggest:裸词 | 待定 |  |
+| probably stolen cyberpunk shopkeeper sim 中文 | google_suggest:裸词 | 待定 |  |
 
 ## 噪声词（已剔除）
 

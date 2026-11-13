@@ -15,6 +15,21 @@
       "noiseRate": 0.6471,
       "anchorRate": 0.3529,
       "newKeywords": 24
+    },
+    {
+      "at": "2026-11-13T20:28:31.989Z",
+      "locale": "en",
+      "requests": 32,
+      "failures": 0,
+      "raw": 129,
+      "dedup": 79,
+      "valid": 20,
+      "independent": 20,
+      "variants": 0,
+      "noise": 59,
+      "noiseRate": 0.7468,
+      "anchorRate": 0.2532,
+      "newKeywords": 10
     }
   ],
   "keywords": {
@@ -22,14 +37,20 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:achievement",
+        "google_suggest:二阶:automation",
+        "google_suggest:二阶:best",
+        "google_suggest:二阶:cost",
+        "google_suggest:二阶:ending",
+        "google_suggest:二阶:key",
+        "google_suggest:二阶:mods",
+        "google_suggest:二阶:packager",
+        "google_suggest:二阶:setup",
         "google_suggest:后缀:beginner guide",
-        "google_suggest:后缀:best class",
-        "google_suggest:后缀:crossplay",
+        "google_suggest:后缀:co op",
         "google_suggest:后缀:demo",
         "google_suggest:后缀:guide",
-        "google_suggest:后缀:mods",
         "google_suggest:后缀:price",
-        "google_suggest:后缀:reddit",
         "google_suggest:后缀:release date",
         "google_suggest:后缀:update",
         "google_suggest:后缀:wiki",
@@ -38,7 +59,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "moon sweepers cheats": {
@@ -48,7 +69,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "moon sweepers game": {
@@ -58,7 +79,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "moon sweepers game for iphone": {
@@ -126,11 +147,11 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:品牌+game",
-        "google_suggest:裸词"
+        "google_suggest:二阶:xbox",
+        "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "moon sweepers gameplay": {
@@ -154,13 +175,13 @@
       "variantOf": null
     },
     "moon sweepers mods": {
-      "category": "Other",
-      "pageType": "待定",
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
       "sources": [
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "moon sweepers packager": {
@@ -170,17 +191,18 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "moon sweepers price": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:cost",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "moon sweepers ps5": {
@@ -190,7 +212,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "moon sweepers steam": {
@@ -200,7 +222,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "moon sweepers steam deck": {
@@ -270,11 +292,116 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "moon sweepers achievement guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:achievement",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "moon sweepers automation guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:automation",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "moon sweepers best setup": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "moon sweepers cost": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "moon sweepers demo": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "moon sweepers ending": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "moon sweepers game price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "moon sweepers key": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "moon sweepers setup": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "moon sweepers steam price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-10-26T13:07:25.477Z"
+  "updatedAt": "2026-11-13T20:28:31.989Z"
 }
