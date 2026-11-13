@@ -1,0 +1,93 @@
+{
+  "date": "2026-11-14",
+  "rows": [
+    {
+      "site": "9kingswiki",
+      "types": [
+        "新建站"
+      ],
+      "guides": [
+        "9kings-beginner-guide",
+        "9kings-kings-guide",
+        "9kings-best-builds",
+        "9kings-card-synergies",
+        "9kings-decrees-perks",
+        "9kings-secret-bosses",
+        "9kings-multiplayer-guide",
+        "9kings-1-0-update-guide"
+      ],
+      "qa": "PASS",
+      "url": "https://9kingswiki.vercel.app/",
+      "verify": "200",
+      "commit": "0dd4a6f",
+      "words": 12359,
+      "notes": "三池 C（D+0，2026-11-12 发售，appid 2784470，Sad Socket / Hooded Horse）。闸1 独立词 250 / 攻略型 108；闸2 探测 P=0.5，SERP 补查官方 wiki.hoodedhorse.com/9_Kings + 9kings.fandom.com 两个厚站 → P=2<3 可建。8 页 12,359 词，build 21 页通过，seo-check 本地+线上 ERROR 0，sitemap 上线。全站结论零社区单一来源（隐藏 boss 名单、overwork 机制、国王强度榜均写「无官方依据」）。GA4 自动建（property 564289828 / G-NM7WP2RDKY），看板已注册。待人工：飞书「站点台账(人工)2026-11」填 GSC 与两个广告位代码（check-ad-slots 现报两 zone 无 ID）。"
+    },
+    {
+      "site": "castlevaniabelmontscursewiki",
+      "types": [
+        "新建站"
+      ],
+      "guides": [
+        "castlevaniabelmontscurse-beginner-guide",
+        "castlevaniabelmontscurse-boss-guide",
+        "castlevaniabelmontscurse-weapons-arcana",
+        "castlevaniabelmontscurse-map-walkthrough",
+        "castlevaniabelmontscurse-skills-abilities",
+        "castlevaniabelmontscurse-characters-story",
+        "castlevaniabelmontscurse-settings-performance",
+        "castlevaniabelmontscurse-faq"
+      ],
+      "qa": "PASS",
+      "url": "https://castlevaniabelmontscursewiki.vercel.app/",
+      "verify": "200",
+      "commit": "223f095",
+      "words": 14442,
+      "notes": "三池 C（D+29，appid 4231820，Evil Empire / Konami）。闸1 独立词 261 / 攻略型 84（词表已自动剔除 41 条系列混淆噪声，未写回）；闸2 探测 P=1（castlevaniabelmontscurse.wiki:55 页），SERP 补查 IGN Wiki 本作专属 hub → P=1<3 可建。8 页 14,442 词，build 21 页，seo-check 本地+线上 ERROR 0，sitemap 16 条上线。发售日口径差：Steam 2026-10-14 / Konami 公告 2026-10-15，站内以 10-14 为主并在 FAQ 说明。GA4 自动建（property 564191776 / G-3S49JSN1ZZ）。待人工：飞书人工表 GSC + 两广告位代码。"
+    },
+    {
+      "site": "enshroudedwiki",
+      "types": [
+        "新建站"
+      ],
+      "guides": [
+        "enshrouded-beginner-guide",
+        "enshrouded-shroud-survival",
+        "enshrouded-base-building-flame-altar",
+        "enshrouded-skill-tree-builds",
+        "enshrouded-bosses-hollow-halls",
+        "enshrouded-resources-crafting",
+        "enshrouded-multiplayer-guide",
+        "enshrouded-performance-settings"
+      ],
+      "qa": "PASS",
+      "url": "https://enshroudedwiki.vercel.app/",
+      "verify": "200",
+      "commit": "930d8f1",
+      "words": 11323,
+      "notes": "三池 C（D+28，appid 1203620，Keen Games GmbH）。闸1 独立词 427 / 攻略型 263（本日最高）；闸2 探测 P=1.5（enshroudedwiki.com 11,316 页厚站），SERP 补查 enshrouded.wiki.gg 厚站 → P=2<3 可建（竞品最厚，上线后重点看 D+30 索引闸）。8 页 11,323 词，build 21 页，seo-check 本地+线上 ERROR 0。EA 期数据（0.9 等级上限 45 / 总技能点 184 / 39 个 Shroud Root）与 1.0（50 级 / 装备 55 级，来自官方 changelog）分开标注。GA4 自动建（property 564276930 / G-YFCKE4Q4JP）。待人工：飞书人工表 GSC + 两广告位代码。"
+    },
+    {
+      "site": "paraliveswiki",
+      "types": [
+        "新建站"
+      ],
+      "guides": [
+        "paralives-beginner-guide",
+        "paralives-build-mode-guide",
+        "paralives-live-mode-guide",
+        "paralives-paramaker-guide",
+        "paralives-money-careers-guide",
+        "paralives-mods-workshop-guide",
+        "paralives-early-access-roadmap",
+        "paralives-performance-faq"
+      ],
+      "qa": "PASS",
+      "url": "https://paraliveswiki.vercel.app/",
+      "verify": "200",
+      "commit": "635804f",
+      "words": 14780,
+      "notes": "三池 B（in-ea，EA 起 2026-05-25 = D+171，评测 14,875 / 171 天 = 86.9 条/天，B 池速度排序首位，appid 1118520，Alex Massé and team / Paralives Studio）。闸1 独立词 396 / 攻略型 161；闸2 探测 P=1.5（paralives.wiki 50 页厚站），SERP 补查 paralives.wiki.gg → P=1.5<3 可建。8 页 14,780 词，build 21 页，seo-check 本地+线上 ERROR 0。EA 状态写清：路线图未做功能一律标 not in Early Access yet。GA4 自动建（property 564277546 / G-QRHZ0M5R9Q）。待人工：飞书人工表 GSC + 两广告位代码。"
+    }
+  ]
+}

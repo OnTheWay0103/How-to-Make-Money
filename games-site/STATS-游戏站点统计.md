@@ -77,6 +77,10 @@
 | 66 | 🆕 tcgcardshopsimulatorwiki | ❓ | 8 | tcgcardshopsimulatorwiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 | 67 | 🆕 groundbranchwiki | ❓ | 8 | groundbranchwiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 | 68 | 🆕 aviassemblywiki | ❓ | 8 | aviassemblywiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
+| 69 | 🆕 9kingswiki | ❓ | 8 | 9kingswiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
+| 70 | 🆕 castlevaniabelmontscursewiki | ❓ | 8 | castlevaniabelmontscursewiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
+| 71 | 🆕 enshroudedwiki | ❓ | 8 | enshroudedwiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
+| 72 | 🆕 paraliveswiki | ❓ | 8 | paraliveswiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 <!-- AUTO-END:overview-table -->
 
 ---
@@ -166,11 +170,11 @@
 <!-- AUTO-START:summary -->
 | 指标 | 数值 |
 |------|:--:|
-| **总站点数** | 68 |
-| **总攻略数** | 1293 |
-| **Vercel 部署** | 68/68 ✅ |
-| **GA4 已配置** | 68/68 |
-| **GSC 文件部署** | 68/68 ✅（账户级令牌，所有站共用同一文件） |
+| **总站点数** | 72 |
+| **总攻略数** | 1325 |
+| **Vercel 部署** | 72/72 ✅ |
+| **GA4 已配置** | 72/72 |
+| **GSC 文件部署** | 72/72 ✅（账户级令牌，所有站共用同一文件） |
 <!-- AUTO-END:summary -->
 
 | **Dashboard 注册** | 39/41（anomalypresidentwiki 本次已加入，PENDING；⚠️ doloctownwiki/sovereigntowerwiki 未注册 dashboard——预存在缺口，待主 Agent 补）；PENDING 待 GA4 Property 后补 propertyId：bombananawiki/crimsonmoonwiki/welcomeelderfieldwiki/fallentearwiki/anomalypresidentwiki |
