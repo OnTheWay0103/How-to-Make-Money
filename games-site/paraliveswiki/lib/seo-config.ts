@@ -7,7 +7,7 @@ export const defaultViewport = {
 export const SITE_CONFIG = {
   name: 'Paralives Wiki',
   shortName: 'Paralives Wiki',
-  description: 'Unofficial Paralives wiki and guide hub — beginner guides, build mode tips, Live Mode mechanics, mod guides and FAQs for Paralives Studio's life sim.',
+  description: 'Unofficial Paralives wiki and guide hub — beginner guides, build mode tips, Live Mode mechanics, mod guides and FAQs for Paralives Studio’s life sim.',
   url: 'https://paraliveswiki.vercel.app',
   ogImage: '/icon.png',
   locale: 'en_US',
