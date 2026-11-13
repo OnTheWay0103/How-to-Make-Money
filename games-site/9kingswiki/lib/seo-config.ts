@@ -7,7 +7,7 @@ export const defaultViewport = {
 export const SITE_CONFIG = {
   name: '9 Kings Wiki',
   shortName: '9 Kings Wiki',
-  description: 'Unofficial 9 Kings wiki and guide hub — beginner guides, king and card tier lists, build strategies and FAQs for Sad Socket's roguelike kingdom builder.',
+  description: 'Unofficial 9 Kings wiki and guide hub — beginner guides, king and card tier lists, build strategies and FAQs for Sad Socket’s roguelike kingdom builder.',
   url: 'https://9kingswiki.vercel.app',
   ogImage: '/icon.png',
   locale: 'en_US',
