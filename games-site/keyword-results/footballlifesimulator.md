@@ -1,8 +1,8 @@
 # Football Life Simulator — Google Suggest 关键词
 
-> 采集日期: 2026-11-12 | 原始建议: 307 | 去重: 192 | 有效词条数: 101 | 独立词数: 99（近重复变体 2） | 噪声率: 47.4% | 品牌锚定率: 52.6%
+> 采集日期: 2026-11-13 | 原始建议: 307 | 去重: 192 | 有效词条数: 101 | 独立词数: 99（近重复变体 2） | 噪声率: 47.4% | 品牌锚定率: 52.6%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `Football Life Simulator`，--resolve suggestqueries.google.com:443:172.217.194.102）
+> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `Football Life Simulator`，--resolve suggestqueries.google.com:443:74.125.200.138）
 > 别名: — | 品类: sim
 
 ## 采集覆盖（证据链）

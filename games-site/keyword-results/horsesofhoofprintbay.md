@@ -1,8 +1,8 @@
 # Horses of Hoofprint Bay — Google Suggest 关键词
 
-> 采集日期: 2026-11-12 | 原始建议: 192 | 去重: 136 | 有效词条数: 35 | 独立词数: 35（近重复变体 0） | 噪声率: 74.3% | 品牌锚定率: 25.7%
+> 采集日期: 2026-11-13 | 原始建议: 198 | 去重: 138 | 有效词条数: 36 | 独立词数: 36（近重复变体 0） | 噪声率: 73.9% | 品牌锚定率: 26.1%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `Horses of Hoofprint Bay`）
+> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `Horses of Hoofprint Bay`，--resolve suggestqueries.google.com:443:64.233.170.102）
 > 别名: — | 品类: sim
 
 ## 采集覆盖（证据链）
@@ -14,7 +14,7 @@
 | 后缀:release date | `Horses of Hoofprint Bay release date` | 200 | 7 |
 | 后缀:guide | `Horses of Hoofprint Bay guide` | 200 | 3 |
 | 后缀:tips | `Horses of Hoofprint Bay tips` | 200 | 3 |
-| 后缀:money | `Horses of Hoofprint Bay money` | 200 | 0 |
+| 后缀:money | `Horses of Hoofprint Bay money` | 200 | 4 |
 | 后缀:wiki | `Horses of Hoofprint Bay wiki` | 200 | 7 |
 | 后缀:best layout | `Horses of Hoofprint Bay best layout` | 200 | 2 |
 | 后缀:unlock | `Horses of Hoofprint Bay unlock` | 200 | 5 |
@@ -38,13 +38,13 @@
 | 二阶:gamescom | `Horses of Hoofprint Bay gamescom` | 200 | 5 |
 | 二阶:mac | `Horses of Hoofprint Bay mac` | 200 | 6 |
 | 二阶:mobile | `Horses of Hoofprint Bay mobile` | 200 | 7 |
-| 二阶:playtest | `Horses of Hoofprint Bay playtest` | 200 | 5 |
 | 二阶:rescue | `Horses of Hoofprint Bay rescue` | 200 | 6 |
+| 二阶:staff | `Horses of Hoofprint Bay staff` | 200 | 7 |
 | 二阶:switch | `Horses of Hoofprint Bay switch` | 200 | 6 |
 | 二阶:traits | `Horses of Hoofprint Bay traits` | 200 | 4 |
 | 二阶:updates | `Horses of Hoofprint Bay updates` | 200 | 6 |
 
-## 有效关键词（35 条，其中近重复变体 0 条）
+## 有效关键词（36 条，其中近重复变体 0 条）
 
 > 「来源」= 这个词由哪一轮锚定采到；同一词可能来自多轮，全部列出。
 
@@ -84,7 +84,7 @@
 | horses of hoofprint bay wiki | google_suggest:裸词 | 待定 |  |
 | when does horses of hoofprint bay release | google_suggest:二阶:release | 5 FAQ |  |
 
-### Other（14）
+### Other（15）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
@@ -99,7 +99,8 @@
 | horses of hoofprint bay mac | google_suggest:裸词 | 待定 |  |
 | horses of hoofprint bay macbook | google_suggest:二阶:mac | 待定 |  |
 | horses of hoofprint bay mobile | google_suggest:裸词 | 待定 |  |
-| horses of hoofprint bay playtest | google_suggest:裸词 | 待定 |  |
+| horses of hoofprint bay money glitch | google_suggest:后缀:money | 待定 |  |
+| horses of hoofprint bay staff | google_suggest:裸词 | 待定 |  |
 | horses of hoofprint bay traits | google_suggest:裸词 | 待定 |  |
 | will horses of hoofprint bay be on mobile | google_suggest:二阶:mobile | 待定 |  |
 
@@ -169,9 +170,7 @@
 | horses hoof image | 同名/系列混淆 |
 | horses hoof made of | 同名/系列混淆 |
 | horses hoof name | 同名/系列混淆 |
-| horses hoof pics | 同名/系列混淆 |
 | horses hoof print | 同名/系列混淆 |
-| horses hoofbeats | 同名/系列混淆 |
 | horses mod bannerlord | 同名/系列混淆 |
 | horses of history | 同名/系列混淆 |
 | horses of hoofprints by ps5 | 同名/系列混淆 |
@@ -182,16 +181,19 @@
 | horses price in kenya | 同名/系列混淆 |
 | horses switch | 同名/系列混淆 |
 | horses tier list | 同名/系列混淆 |
+| horses under $1000 near me | 同名/系列混淆 |
 | horses unlocked in chapter 3 rdr2 | 同名/系列混淆 |
 | horseshoe bay outlands | 同名/系列混淆 |
 | horseshoe bay uo outlands | 同名/系列混淆 |
 | horseshoe hoof print | 近音回退/无关 |
 | how do horses get bots | 同名/系列混淆 |
-| how many horses live in corolla | 同名/系列混淆 |
+| how many horses are in a herd | 同名/系列混淆 |
+| how many male horses are in a herd | 同名/系列混淆 |
 | how much is a bay horse | 同名/系列混淆 |
 | how much price of horse | 同名/系列混淆 |
 | how to build a horse wash bay | 同名/系列混淆 |
 | how to get bots off horses | 同名/系列混淆 |
+| how to herd horses | 同名/系列混淆 |
 | how to play horses game | 同名/系列混淆 |
 | how to steam horse hay | 近音回退/无关 |
 | how to unlock all of the horses in horse life | 同名/系列混淆 |

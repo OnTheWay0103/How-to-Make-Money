@@ -60,6 +60,21 @@
       "noiseRate": 0.3873,
       "anchorRate": 0.6127,
       "newKeywords": 30
+    },
+    {
+      "at": "2026-11-13T13:28:58.093Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 249,
+      "dedup": 139,
+      "valid": 81,
+      "independent": 80,
+      "variants": 1,
+      "noise": 58,
+      "noiseRate": 0.4173,
+      "anchorRate": 0.5827,
+      "newKeywords": 8
     }
   ],
   "keywords": {
@@ -70,7 +85,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "dinosaurs terrible lizards wiki": {
@@ -80,7 +95,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "terrible lizards": {
@@ -89,11 +104,10 @@
       "sources": [
         "google_suggest:二阶:date",
         "google_suggest:二阶:horror",
-        "google_suggest:后缀:release date",
-        "google_suggest:后缀:update"
+        "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "terrible lizards achievements": {
@@ -115,7 +129,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "terrible lizards all collectibles": {
@@ -125,7 +139,7 @@
         "google_suggest:二阶:all"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "terrible lizards book": {
@@ -134,15 +148,15 @@
       "sources": [
         "google_suggest:二阶:all",
         "google_suggest:二阶:date",
-        "google_suggest:二阶:ending",
         "google_suggest:后缀:boss",
         "google_suggest:后缀:characters",
+        "google_suggest:后缀:guide",
         "google_suggest:后缀:price",
         "google_suggest:后缀:release date",
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "terrible lizards bosses": {
@@ -152,7 +166,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "terrible lizards dbd code": {
@@ -182,7 +196,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "terrible lizards demo release date": {
@@ -195,7 +209,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "terrible lizards demo xbox": {
@@ -206,7 +220,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "terrible lizards full game release date": {
@@ -234,6 +248,8 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:all",
+        "google_suggest:二阶:book",
+        "google_suggest:二阶:collectibles",
         "google_suggest:二阶:date",
         "google_suggest:二阶:monsters",
         "google_suggest:二阶:xbox",
@@ -241,15 +257,15 @@
         "google_suggest:后缀:co op",
         "google_suggest:后缀:codes",
         "google_suggest:后缀:demo",
+        "google_suggest:后缀:guide",
         "google_suggest:后缀:price",
         "google_suggest:后缀:release date",
-        "google_suggest:后缀:update",
         "google_suggest:探针:ps5",
         "google_suggest:探针:steam",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "terrible lizards game characters": {
@@ -260,7 +276,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "terrible lizards game creator": {
@@ -281,7 +297,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "terrible lizards game dilophosaurus": {
@@ -291,7 +307,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "terrible lizards game monsters": {
@@ -302,7 +318,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "terrible lizards game pass": {
@@ -323,7 +339,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "terrible lizards game price": {
@@ -334,7 +350,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "terrible lizards game ps5": {
@@ -345,7 +361,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "terrible lizards game reddit": {
@@ -355,7 +371,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "terrible lizards game release date": {
@@ -365,21 +381,21 @@
         "google_suggest:二阶:date",
         "google_suggest:二阶:release",
         "google_suggest:后缀:release date",
-        "google_suggest:品牌+game"
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "terrible lizards game review": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:品牌+game",
-        "google_suggest:裸词"
+        "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-10-30",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "terrible lizards game steam": {
@@ -389,7 +405,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "terrible lizards game trailer": {
@@ -399,7 +415,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "terrible lizards game voice actors": {
@@ -409,7 +425,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "terrible lizards game wiki": {
@@ -421,7 +437,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "terrible lizards game wikipedia": {
@@ -431,7 +447,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "terrible lizards game xbox": {
@@ -442,7 +458,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "terrible lizards gameplay": {
@@ -452,7 +468,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "terrible lizards horror game release date": {
@@ -465,7 +481,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "terrible lizards horror game wiki": {
@@ -476,7 +492,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "terrible lizards in the bible": {
@@ -484,18 +500,16 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:all",
+        "google_suggest:二阶:book",
         "google_suggest:二阶:date",
-        "google_suggest:二阶:ending",
-        "google_suggest:二阶:lore",
         "google_suggest:二阶:monsters",
         "google_suggest:二阶:xbox",
         "google_suggest:后缀:characters",
         "google_suggest:后缀:price",
-        "google_suggest:后缀:reddit",
-        "google_suggest:后缀:update"
+        "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "terrible lizards jt music": {
@@ -525,7 +539,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "terrible lizards playtime": {
@@ -542,11 +556,10 @@
       "category": "Info/发售平台",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:podcast",
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "terrible lizards price": {
@@ -576,7 +589,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "terrible lizards ps5 price": {
@@ -587,7 +600,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "terrible lizards ps5 release date": {
@@ -600,7 +613,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "terrible lizards release date": {
@@ -612,7 +625,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "terrible lizards release date xbox": {
@@ -624,7 +637,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "terrible lizards review": {
@@ -646,7 +659,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "terrible lizards stegosaurus": {
@@ -654,12 +667,13 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:allosaurus",
+        "google_suggest:二阶:brontosaurus",
         "google_suggest:后缀:characters",
         "google_suggest:后缀:release date",
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "terrible lizards video game": {
@@ -674,7 +688,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "terrible lizards villains wiki": {
@@ -684,7 +698,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "will terrible lizards be multiplayer": {
@@ -694,7 +708,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "terrible lizards alien": {
@@ -715,7 +729,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "terrible lizards chapter 4": {
@@ -735,7 +749,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "terrible lizards demo walkthrough": {
@@ -745,7 +759,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "terrible lizards dennis": {
@@ -755,7 +769,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "terrible lizards dilophosaurus": {
@@ -772,11 +786,10 @@
       "category": "Guide/Beginner",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:ending",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "terrible lizards game cast": {
@@ -786,7 +799,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "terrible lizards game ending": {
@@ -824,13 +837,12 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:lore",
         "google_suggest:后缀:demo",
         "google_suggest:后缀:reddit",
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "terrible lizards plot": {
@@ -860,7 +872,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "terrible lizards steam deck": {
@@ -870,7 +882,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "terrible lizards stuffed animals": {
@@ -890,7 +902,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "terrible lizards wiki": {
@@ -920,7 +932,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "terrible lizards ending": {
@@ -941,7 +953,7 @@
         "google_suggest:二阶:allosaurus"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "terrible lizards 2": {
@@ -961,7 +973,7 @@
         "google_suggest:二阶:horror"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "terrible lizards all dinosaurs": {
@@ -971,7 +983,7 @@
         "google_suggest:二阶:all"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "terrible lizards all monsters": {
@@ -982,7 +994,7 @@
         "google_suggest:二阶:monsters"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "terrible lizards allosaurus monster": {
@@ -993,7 +1005,7 @@
         "google_suggest:二阶:allosaurus"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "terrible lizards creatures": {
@@ -1003,7 +1015,7 @@
         "google_suggest:二阶:monsters"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "terrible lizards full release": {
@@ -1013,7 +1025,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "terrible lizards game all dinosaurs": {
@@ -1023,7 +1035,7 @@
         "google_suggest:二阶:all"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "terrible lizards game allosaurus": {
@@ -1034,7 +1046,7 @@
         "google_suggest:二阶:allosaurus"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "terrible lizards horror game": {
@@ -1044,7 +1056,7 @@
         "google_suggest:二阶:horror"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "terrible lizards horror game dilophosaurus": {
@@ -1054,7 +1066,7 @@
         "google_suggest:二阶:horror"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "terrible lizards lore": {
@@ -1064,7 +1076,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "terrible lizards monsters": {
@@ -1074,7 +1086,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "terrible lizards physical release": {
@@ -1084,7 +1096,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "terrible lizards podcast hosts": {
@@ -1161,10 +1173,10 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:lore"
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "terrible lizards update": {
@@ -1194,7 +1206,7 @@
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "terrible lizards xbox release date": {
@@ -1204,7 +1216,7 @@
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": "terrible lizards release date xbox"
     },
     "terrible lizards xbox series x": {
@@ -1214,7 +1226,7 @@
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "terrible lizards xbox update": {
@@ -1234,11 +1246,91 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-13",
+      "variantOf": null
+    },
+    "dinosaurs terrible lizards brachiosaurus": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:brontosaurus"
+      ],
+      "firstSeen": "2026-11-13",
+      "lastSeen": "2026-11-13",
+      "variantOf": null
+    },
+    "dinosaurs terrible lizards brontosaurus": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:brontosaurus"
+      ],
+      "firstSeen": "2026-11-13",
+      "lastSeen": "2026-11-13",
+      "variantOf": null
+    },
+    "dinosaurs those terrible lizards book": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:book"
+      ],
+      "firstSeen": "2026-11-13",
+      "lastSeen": "2026-11-13",
+      "variantOf": null
+    },
+    "terrible lizards bronto": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:brontosaurus"
+      ],
+      "firstSeen": "2026-11-13",
+      "lastSeen": "2026-11-13",
+      "variantOf": null
+    },
+    "terrible lizards brontosaurus monster": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:brontosaurus"
+      ],
+      "firstSeen": "2026-11-13",
+      "lastSeen": "2026-11-13",
+      "variantOf": null
+    },
+    "terrible lizards endings": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-13",
+      "lastSeen": "2026-11-13",
+      "variantOf": null
+    },
+    "terrible lizards fanfiction": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-13",
+      "lastSeen": "2026-11-13",
+      "variantOf": null
+    },
+    "terrible lizards game brontosaurus": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:brontosaurus"
+      ],
+      "firstSeen": "2026-11-13",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-12T13:33:25.963Z"
+  "updatedAt": "2026-11-13T13:28:58.093Z"
 }

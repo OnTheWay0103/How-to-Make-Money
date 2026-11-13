@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-11-12T20:37:56.148Z",
+  "scannedAt": "2026-11-13T13:37:36.062Z",
   "unavailable": false,
   "unavailableReason": null,
   "window": {
@@ -29,11 +29,11 @@
     "pLimit": 3
   },
   "counts": {
-    "fetched": 6197,
+    "fetched": 3987,
     "pools": {
-      "A": 497,
-      "B": 79,
-      "C": 698
+      "A": 0,
+      "B": 3,
+      "C": 749
     },
     "typeRejected": {
       "A": 0,
@@ -41,162 +41,21 @@
       "C": 0
     },
     "skipped": {
-      "built": 19,
+      "built": 15,
       "noDate": 0,
-      "tooFewReviews": 3893,
-      "outOfWindow": 903
+      "tooFewReviews": 2873,
+      "outOfWindow": 271
     },
     "harvested": 20,
-    "gate1Pass": 9,
-    "buildable": 9,
+    "gate1Pass": 8,
+    "buildable": 8,
     "eaState": {
-      "inEa": 4,
+      "inEa": 0,
       "exited": 0,
-      "unknown": 14
+      "unknown": 3
     }
   },
   "buildQueue": [
-    {
-      "name": "Valheim",
-      "appid": 892970,
-      "slug": "valheim",
-      "pool": "B",
-      "eaState": "unknown",
-      "releaseDate": "2026-09-09",
-      "ageDays": 64,
-      "daysToRelease": -64,
-      "reviews": 268087,
-      "words": 456,
-      "guideWords": 273,
-      "guideShare": 57.5,
-      "P": 0.5,
-      "probe": [
-        {
-          "domain": "valheim.wiki",
-          "status": "301",
-          "verdict": "无站"
-        },
-        {
-          "domain": "valheim.wiki.gg",
-          "status": "401",
-          "verdict": "不可读"
-        },
-        {
-          "domain": "valheimwiki.com",
-          "status": "200",
-          "urls": 0,
-          "verdict": "薄"
-        }
-      ],
-      "source": "B",
-      "detail": null
-    },
-    {
-      "name": "RuneScape: Dragonwilds",
-      "appid": 1374490,
-      "slug": "runescapedragonwilds",
-      "pool": "B",
-      "eaState": "unknown",
-      "releaseDate": "2026-09-15",
-      "ageDays": 58,
-      "daysToRelease": -58,
-      "reviews": 26971,
-      "words": 388,
-      "guideWords": 220,
-      "guideShare": 54.3,
-      "P": 1,
-      "probe": [
-        {
-          "domain": "runescapedragonwilds.wiki",
-          "status": "200",
-          "urls": 2390,
-          "verdict": "厚"
-        },
-        {
-          "domain": "runescapedragonwilds.wiki.gg",
-          "status": "401",
-          "verdict": "不可读"
-        },
-        {
-          "domain": "runescapedragonwildswiki.com",
-          "status": "000",
-          "verdict": "不可读"
-        }
-      ],
-      "source": "B",
-      "detail": null
-    },
-    {
-      "name": "Paralives",
-      "appid": 1118520,
-      "slug": "paralives",
-      "pool": "B",
-      "eaState": "unknown",
-      "releaseDate": "2026-05-25",
-      "ageDays": 171,
-      "daysToRelease": -171,
-      "reviews": 14871,
-      "words": 396,
-      "guideWords": 161,
-      "guideShare": 39.9,
-      "P": 1.5,
-      "probe": [
-        {
-          "domain": "paralives.wiki",
-          "status": "200",
-          "urls": 50,
-          "verdict": "厚"
-        },
-        {
-          "domain": "paralives.wiki.gg",
-          "status": "200",
-          "urls": 0,
-          "verdict": "薄"
-        },
-        {
-          "domain": "paraliveswiki.com",
-          "status": "404",
-          "verdict": "无站"
-        }
-      ],
-      "source": "B",
-      "detail": null
-    },
-    {
-      "name": "Scrap Mechanic",
-      "appid": 387990,
-      "slug": "scrapmechanic",
-      "pool": "B",
-      "eaState": "unknown",
-      "releaseDate": "2026-07-24",
-      "ageDays": 111,
-      "daysToRelease": -111,
-      "reviews": 48212,
-      "words": 351,
-      "guideWords": 148,
-      "guideShare": 41.6,
-      "P": 0.5,
-      "probe": [
-        {
-          "domain": "scrapmechanic.wiki",
-          "status": "301",
-          "verdict": "无站"
-        },
-        {
-          "domain": "scrapmechanic.wiki.gg",
-          "status": "200",
-          "urls": 0,
-          "verdict": "薄"
-        },
-        {
-          "domain": "scrapmechanicwiki.com",
-          "status": "000",
-          "verdict": "不可读"
-        }
-      ],
-      "source": "B",
-      "detail": null
-    },
     {
       "name": "9 Kings",
       "appid": 2784470,
@@ -206,7 +65,7 @@
       "releaseDate": "2026-11-12",
       "ageDays": 0,
       "daysToRelease": 0,
-      "reviews": 10344,
+      "reviews": 10385,
       "words": 250,
       "guideWords": 108,
       "guideShare": 41.7,
@@ -231,50 +90,177 @@
       ],
       "source": "C",
       "detail": null
-    }
-  ],
-  "nearMiss": [
-    {
-      "name": "Deep Rock Galactic: Rogue Core",
-      "slug": "deeprockgalacticroguecore",
-      "eaState": "unknown",
-      "reviews": 7732,
-      "words": 199,
-      "guideWords": 67,
-      "guideShare": 32.8,
-      "P": 0,
-      "why": "排序靠后（三闸已过）"
     },
     {
       "name": "Aviassembly",
+      "appid": 2660460,
       "slug": "aviassembly",
+      "pool": "C",
       "eaState": null,
-      "reviews": 6780,
+      "releaseDate": "2026-11-12",
+      "ageDays": 0,
+      "daysToRelease": 0,
+      "reviews": 6796,
       "words": 140,
       "guideWords": 38,
       "guideShare": 27,
       "P": 0,
-      "why": "排序靠后（三闸已过）"
+      "probe": [
+        {
+          "domain": "aviassembly.wiki",
+          "status": "000",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "aviassembly.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "aviassemblywiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "detail": null
     },
     {
       "name": "ArcheAge Chronicles",
+      "appid": 3218230,
       "slug": "archeagechronicles",
+      "pool": "C",
       "eaState": null,
-      "reviews": 2005,
+      "releaseDate": "2026-11-03",
+      "ageDays": 9,
+      "daysToRelease": -9,
+      "reviews": 2050,
       "words": 160,
       "guideWords": 30,
       "guideShare": 18.3,
       "P": 1,
+      "probe": [
+        {
+          "domain": "archeagechronicles.wiki",
+          "status": "200",
+          "urls": 236,
+          "verdict": "厚"
+        },
+        {
+          "domain": "archeagechronicles.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "archeagechronicleswiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "detail": null
+    },
+    {
+      "name": "Noble Fates",
+      "appid": 1769420,
+      "slug": "noblefates",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-11-12",
+      "ageDays": 0,
+      "daysToRelease": 0,
+      "reviews": 1426,
+      "words": 74,
+      "guideWords": 29,
+      "guideShare": 39.2,
+      "P": 0,
+      "probe": [
+        {
+          "domain": "noblefates.wiki",
+          "status": "000",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "noblefates.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "noblefateswiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "detail": null
+    },
+    {
+      "name": "CPM 2",
+      "appid": 4252340,
+      "slug": "cpm2",
+      "pool": "B",
+      "eaState": "unknown",
+      "releaseDate": "2026-10-08",
+      "ageDays": 35,
+      "daysToRelease": -35,
+      "reviews": 1607,
+      "words": 148,
+      "guideWords": 27,
+      "guideShare": 18,
+      "P": 1,
+      "probe": [
+        {
+          "domain": "cpm2.wiki",
+          "status": "200",
+          "urls": 282,
+          "verdict": "厚"
+        },
+        {
+          "domain": "cpm2.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "cpm2wiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "B",
+      "detail": null
+    }
+  ],
+  "nearMiss": [
+    {
+      "name": "Football Life Simulator",
+      "slug": "footballlifesimulator",
+      "eaState": null,
+      "reviews": 1787,
+      "words": 99,
+      "guideWords": 20,
+      "guideShare": 19.8,
+      "P": 0,
       "why": "排序靠后（三闸已过）"
     },
     {
-      "name": "Hot Dogs, Horseshoes & Hand Grenades",
-      "slug": "hotdogshorseshoeshandgrenades",
-      "eaState": "unknown",
-      "reviews": 19792,
-      "words": 47,
-      "guideWords": 16,
-      "guideShare": 34,
+      "name": "Loftia",
+      "slug": "loftia",
+      "eaState": null,
+      "reviews": 1011,
+      "words": 182,
+      "guideWords": 15,
+      "guideShare": 7.7,
+      "P": 0,
+      "why": "排序靠后（三闸已过）"
+    },
+    {
+      "name": "Scam Line",
+      "slug": "scamline",
+      "eaState": null,
+      "reviews": 1185,
+      "words": 92,
+      "guideWords": 15,
+      "guideShare": 15.6,
       "P": 0,
       "why": "排序靠后（三闸已过）"
     },
@@ -282,7 +268,7 @@
       "name": "Queen's Domain",
       "slug": "queensdomain",
       "eaState": null,
-      "reviews": 4080,
+      "reviews": 4232,
       "words": 49,
       "guideWords": 10,
       "guideShare": 19.6,
@@ -290,10 +276,32 @@
       "why": "攻略型词 10<15"
     },
     {
+      "name": "Playrooms",
+      "slug": "playrooms",
+      "eaState": null,
+      "reviews": 1242,
+      "words": 45,
+      "guideWords": 8,
+      "guideShare": 17.4,
+      "P": null,
+      "why": "攻略型词 8<15"
+    },
+    {
+      "name": "Terrible Lizards",
+      "slug": "terriblelizards",
+      "eaState": null,
+      "reviews": 1263,
+      "words": 80,
+      "guideWords": 7,
+      "guideShare": 8.6,
+      "P": null,
+      "why": "攻略型词 7<15"
+    },
+    {
       "name": "ROB RUN",
       "slug": "robrun",
       "eaState": null,
-      "reviews": 11430,
+      "reviews": 12963,
       "words": 36,
       "guideWords": 6,
       "guideShare": 16.7,
@@ -301,48 +309,37 @@
       "why": "攻略型词 6<15"
     },
     {
-      "name": "Appulse",
-      "slug": "appulse",
+      "name": "Horses of Hoofprint Bay",
+      "slug": "horsesofhoofprintbay",
       "eaState": null,
-      "reviews": 0,
-      "words": 22,
-      "guideWords": 0,
-      "guideShare": 0,
+      "reviews": 1507,
+      "words": 36,
+      "guideWords": 6,
+      "guideShare": 16.7,
       "P": null,
-      "why": "攻略型词 0<8"
+      "why": "攻略型词 6<15"
     },
     {
-      "name": "Beat That Meat",
-      "slug": "beatthatmeat",
-      "eaState": null,
-      "reviews": 0,
-      "words": 18,
-      "guideWords": 0,
-      "guideShare": 0,
+      "name": "Japanese Ramen Simulator",
+      "slug": "japaneseramensimulator",
+      "eaState": "unknown",
+      "reviews": 734,
+      "words": 30,
+      "guideWords": 6,
+      "guideShare": 20,
       "P": null,
-      "why": "攻略型词 0<8"
+      "why": "攻略型词 6<15"
     },
     {
-      "name": "A Cold Comfort",
-      "slug": "acoldcomfort",
+      "name": "Psycho-Sleuth",
+      "slug": "psychosleuth",
       "eaState": null,
-      "reviews": 0,
-      "words": 4,
-      "guideWords": 0,
-      "guideShare": 0,
+      "reviews": 1028,
+      "words": 14,
+      "guideWords": 3,
+      "guideShare": 21.4,
       "P": null,
-      "why": "词不足 4<12"
-    },
-    {
-      "name": "Can 'Em All",
-      "slug": "canemall",
-      "eaState": null,
-      "reviews": 2013,
-      "words": 3,
-      "guideWords": 0,
-      "guideShare": 0,
-      "P": null,
-      "why": "词不足 3<20"
+      "why": "词不足 14<20"
     }
   ]
 }

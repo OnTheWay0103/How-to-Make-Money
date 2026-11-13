@@ -1,0 +1,60 @@
+{
+  "scannedAt": "2026-11-13T13:04:17.797Z",
+  "unavailable": false,
+  "unavailableReason": null,
+  "window": {
+    "A": {
+      "min": 7,
+      "max": 21,
+      "since": "2026-11-19",
+      "until": "2026-12-03"
+    },
+    "B": {
+      "minAge": 30,
+      "maxAge": 180,
+      "since": "2026-05-16"
+    },
+    "C": {
+      "days": 14,
+      "since": "2026-10-29"
+    }
+  },
+  "filters": {
+    "minReviews": 10,
+    "eaMinReviews": 300,
+    "minWords": 20,
+    "minGuideWords": 15,
+    "preMinWords": 12,
+    "preMinGuideWords": 8,
+    "pLimit": 3
+  },
+  "counts": {
+    "fetched": 300,
+    "pools": {
+      "A": 0,
+      "B": 0,
+      "C": 0
+    },
+    "typeRejected": {
+      "A": 0,
+      "B": 0,
+      "C": 0
+    },
+    "skipped": {
+      "built": 0,
+      "noDate": 0,
+      "tooFewReviews": 0,
+      "outOfWindow": 298
+    },
+    "harvested": 0,
+    "gate1Pass": 0,
+    "buildable": 0,
+    "eaState": {
+      "inEa": 0,
+      "exited": 0,
+      "unknown": 0
+    }
+  },
+  "buildQueue": [],
+  "nearMiss": []
+}

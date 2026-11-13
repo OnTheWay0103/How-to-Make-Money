@@ -16,6 +16,21 @@
       "noiseRate": 0.9672,
       "anchorRate": 0.0328,
       "newKeywords": 2
+    },
+    {
+      "at": "2026-11-13T13:33:12.563Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 104,
+      "dedup": 60,
+      "valid": 1,
+      "independent": 1,
+      "variants": 0,
+      "noise": 59,
+      "noiseRate": 0.9833,
+      "anchorRate": 0.0167,
+      "newKeywords": 0
     }
   ],
   "keywords": {
@@ -26,7 +41,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-13",
       "variantOf": null
     },
     "road rash 30th anniversary edition ps5": {
@@ -43,5 +58,5 @@
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-10T16:26:46.190Z"
+  "updatedAt": "2026-11-13T13:33:12.563Z"
 }

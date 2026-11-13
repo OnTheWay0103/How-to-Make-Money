@@ -1,8 +1,8 @@
 # CPM 2 — Google Suggest 关键词
 
-> 采集日期: 2026-11-12 | 原始建议: 249 | 去重: 198 | 有效词条数: 151 | 独立词数: 149（近重复变体 2） | 噪声率: 23.7% | 品牌锚定率: 76.3%
+> 采集日期: 2026-11-13 | 原始建议: 248 | 去重: 197 | 有效词条数: 150 | 独立词数: 148（近重复变体 2） | 噪声率: 23.9% | 品牌锚定率: 76.1%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `CPM 2`，--resolve suggestqueries.google.com:443:74.125.200.138）
+> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `CPM 2`，--resolve suggestqueries.google.com:443:142.251.175.100）
 > 别名: — | 品类: sim
 
 ## 采集覆盖（证据链）
@@ -14,7 +14,7 @@
 | 后缀:release date | `CPM 2 release date` | 200 | 11 |
 | 后缀:guide | `CPM 2 guide` | 200 | 12 |
 | 后缀:tips | `CPM 2 tips` | 200 | 5 |
-| 后缀:money | `CPM 2 money` | 200 | 5 |
+| 后缀:money | `CPM 2 money` | 200 | 4 |
 | 后缀:wiki | `CPM 2 wiki` | 200 | 6 |
 | 后缀:best layout | `CPM 2 best layout` | 200 | 0 |
 | 后缀:unlock | `CPM 2 unlock` | 200 | 0 |
@@ -44,7 +44,7 @@
 | 二阶:come | `CPM 2 come` | 200 | 7 |
 | 二阶:engine | `CPM 2 engine` | 200 | 14 |
 
-## 有效关键词（151 条，其中近重复变体 2 条）
+## 有效关键词（150 条，其中近重复变体 2 条）
 
 > 「来源」= 这个词由哪一轮锚定采到；同一词可能来自多轮，全部列出。
 
@@ -179,7 +179,7 @@
 | when did cpm 2 release | google_suggest:二阶:release | 5 FAQ |  |
 | when will cpm 2 be released | google_suggest:后缀:release date<br>google_suggest:后缀:wiki | 5 FAQ |  |
 
-### Other（70）
+### Other（69）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
@@ -222,7 +222,6 @@
 | cpm 2 manual to automatic | google_suggest:二阶:automatic<br>google_suggest:二阶:manual | 待定 |  |
 | cpm 2 money account | google_suggest:后缀:money | 待定 |  |
 | cpm 2 money box location | google_suggest:后缀:money | 4 核心机制/Boss |  |
-| cpm 2 money glitch | google_suggest:后缀:money | 待定 |  |
 | cpm 2 money locations | google_suggest:后缀:money | 4 核心机制/Boss |  |
 | cpm 2 most powerful engine | google_suggest:二阶:engine | 待定 |  |
 | cpm 2 new apk | google_suggest:二阶:new | 待定 |  |
