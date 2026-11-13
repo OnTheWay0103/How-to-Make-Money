@@ -3,27 +3,47 @@ import type { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'Tier List — What to Prioritise First',
   description:
-    'Castlevania: Belmont’s Curse tier list and priority order — an editorial ranking of what to unlock, build, or level first, based on the current build.',
+    'Castlevania: Belmont’s Curse tier list — an editorial loadout priority order for weapons, Relics and Arcana, with every unpublished stat marked not published.',
 };
 
-// TODO(per site): replace with a ranking you can defend. Rules:
-//   - Say what the list measures (power? unlock priority? cost efficiency?).
-//   - Every claim that is a number must come from an official source or a test
-//     you can describe; otherwise write "not published" instead of guessing.
-//   - If the game has no classes/weapon tiers, rename the page — see the
-//     page-type decision in docs/STRATEGY-内容生产.md.
-const PRIORITY_TIERS: { tier: string; items: string[]; note: string }[] = [];
-
-// 2026-11-09：空占位不允许上线。tier-list 在 sitemap 里以 0.8 提交，
-// 留空等于主动让搜索引擎收录一张「The ranking is being built.」的空页
-// （lightyearfrontierwiki / sulfurwiki 就这样在线了 3 天）。
-// 填好 3–5 层排序 + Sources 后再删掉这段守卫；或按
-// docs/STRATEGY-内容生产.md 把本页换成别的页型。
-if (PRIORITY_TIERS.length === 0) {
-  throw new Error(
-    'tier-list placeholder: fill PRIORITY_TIERS (3–5 tiers + sources) or change this page type before building. See docs/STRATEGY-内容生产.md.',
-  );
-}
+// What this list measures: loadout priority for a first playthrough — which
+// weapon / Relic / Arcana slot to invest in first. It is NOT a damage ranking.
+// Konami has not published weapon damage, attack speed, Relic values or Arcana
+// cooldowns, so no number appears below; where a number would normally go, the
+// note says "not published". Confirmed names only: Vampire Killer, Life Drain,
+// Family's Grace, the seven unnamed weapon categories, and Arcana special actions.
+const PRIORITY_TIERS: { tier: string; items: string[]; note: string }[] = [
+  {
+    tier: 'S',
+    items: ['Vampire Killer (whip)', 'Arcana traversal special action'],
+    note:
+      'The whip is the only confirmed default weapon and the only one Konami ties to movement (trapeze swing and pounce). Arcana special actions are the confirmed traversal keys. Damage values: not published. Priority is editorial, based on the official Game System description.',
+  },
+  {
+    tier: 'A',
+    items: ['Defensive Relic', 'Life Drain'],
+    note:
+      'Relics trigger on offense and defense, and a defensive trigger is what turns a losing boss attempt into a learning attempt. Life Drain is the only spell Konami has named in patch notes, and 1.1.4 adjusted its range. Exact values: not published.',
+  },
+  {
+    tier: 'B',
+    items: ['Reach weapon category', 'Offensive Relic'],
+    note:
+      'Konami confirms seven weapon categories but does not name them or publish their stats. Treat a reach weapon as a swap for rooms that punish whip range, and an offensive Relic as a tempo pick, not a default.',
+  },
+  {
+    tier: 'C',
+    items: ['Crowd-clear weapon', 'Utility Relic'],
+    note:
+      'Situational. Worth a slot only when the current area spawns adds faster than the whip clears them. No official drop table or damage figure exists to rank these higher.',
+  },
+  {
+    tier: 'D',
+    items: ['Cosmetic costumes (Trevor / Sypha / Alucard Style)'],
+    note:
+      'Zero combat effect. They change Rose’s appearance only; they do not add playable characters. Included here so the Midnight Edition contents are not mistaken for power.',
+  },
+];
 
 
 export default function TierListPage() {
@@ -31,7 +51,7 @@ export default function TierListPage() {
     <div className="max-w-3xl mx-auto px-4 py-12">
       <h1 className="text-3xl md:text-4xl font-bold text-white mb-2">Castlevania: Belmont’s Curse Tier List</h1>
       <p className="text-gray-400 mb-2">
-        An editorial priority order, not a datamined power ranking.
+        Weapon, Relic and Arcana priority for a first playthrough — not a damage ranking.
       </p>
       <div className="inline-flex items-center gap-1 text-xs font-medium px-2 py-0.5 rounded bg-cyan-900/30 text-cyan-400 border border-cyan-800/50 mb-8">
         Editorial judgment — every number is either sourced or marked unconfirmed.
@@ -40,15 +60,12 @@ export default function TierListPage() {
       <section className="mb-12">
         <h2 className="text-2xl font-bold text-white mb-3">How to Read This List</h2>
         <p className="text-gray-400 text-sm leading-relaxed mb-6">
-          This page ranks <strong className="text-gray-200">what to prioritise first</strong> and states the basis for
-          each rank: measured values where the game publishes them, and clearly-labelled editorial judgment where it does
-          not.
+          This page ranks <strong className="text-gray-200">loadout priority</strong>: which weapon, Relic and Arcana
+          slot is worth investing in first during a normal playthrough. It is not a damage ranking. Konami has not
+          published weapon damage, attack speed, Relic values or Arcana cooldowns, so every stat that would normally
+          decide a tier is marked <strong className="text-gray-200">not published</strong>; the order below is editorial
+          and follows the official Game System description.
         </p>
-
-        {PRIORITY_TIERS.length === 0 && (
-          <p className="text-sm text-gray-500">The ranking is being built.</p>
-        )}
-
         {PRIORITY_TIERS.map((row) => (
           <div key={row.tier + row.items.join('-')} className="flex gap-4 mb-4 items-start">
             <span className={`shrink-0 w-10 h-10 rounded-lg flex items-center justify-center text-lg font-bold ${
@@ -66,6 +83,60 @@ export default function TierListPage() {
             </div>
           </div>
         ))}
+      </section>
+
+      <section className="mb-12">
+        <h2 className="text-2xl font-bold text-white mb-3">Sources</h2>
+        <p className="text-gray-400 text-sm leading-relaxed mb-4">
+          Every confirmed item name and system claim above comes from one of these official pages. Accessed
+          2026-11-14. Tier order itself is editorial and is not attributed to Konami.
+        </p>
+        <ul className="space-y-3 text-sm">
+          <li>
+            <a
+              href="https://store.steampowered.com/app/4231820/Castlevania_Belmonts_Curse/"
+              className="text-amber-400 hover:underline"
+              rel="noopener noreferrer"
+              target="_blank"
+            >
+              Steam store page — Castlevania: Belmont’s Curse
+            </a>
+            <span className="text-gray-500"> — seven weapon categories, Relics trigger on offense and defense, bosses become Arcana.</span>
+          </li>
+          <li>
+            <a
+              href="https://www.konami.com/games/castlevania/belmonts_curse/us/en-us/"
+              className="text-amber-400 hover:underline"
+              rel="noopener noreferrer"
+              target="_blank"
+            >
+              KONAMI official site — Game System
+            </a>
+            <span className="text-gray-500"> — whip traversal (trapeze / pounce), Arcana spells and special actions.</span>
+          </li>
+          <li>
+            <a
+              href="https://www.konami.com/games/castlevania/belmonts_curse/eu/en/update"
+              className="text-amber-400 hover:underline"
+              rel="noopener noreferrer"
+              target="_blank"
+            >
+              KONAMI official update page — Ver. 1.1.4
+            </a>
+            <span className="text-gray-500"> — Life Drain range adjustment, the only spell named in patch notes.</span>
+          </li>
+          <li>
+            <a
+              href="https://www.konami.com/games/castlevania/belmonts_curse/eu/en/product"
+              className="text-amber-400 hover:underline"
+              rel="noopener noreferrer"
+              target="_blank"
+            >
+              KONAMI official product page — editions
+            </a>
+            <span className="text-gray-500"> — Family’s Grace (Relic) and the three cosmetic costumes.</span>
+          </li>
+        </ul>
       </section>
 
       <div className="bg-[#0e1b20] border border-[#1d3038] rounded-lg p-5">

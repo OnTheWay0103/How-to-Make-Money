@@ -7,7 +7,7 @@ export const defaultViewport = {
 export const SITE_CONFIG = {
   name: 'Castlevania: Belmont’s Curse Wiki',
   shortName: 'Castlevania: Belmont’s Curse Wiki',
-  description: 'Unofficial Castlevania: Belmont’s Curse wiki — boss order, weapon and Arcana guides, map routes, tier lists and FAQs for Konami's Evil Empire Metroidvania.',
+  description: 'Unofficial Castlevania: Belmont’s Curse wiki — boss order, weapon and Arcana guides, map routes, tier lists and FAQs for Konami’s Evil Empire Metroidvania.',
   url: 'https://castlevaniabelmontscursewiki.vercel.app',
   ogImage: '/icon.png',
   locale: 'en_US',
