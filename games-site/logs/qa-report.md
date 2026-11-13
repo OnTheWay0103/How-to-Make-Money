@@ -86,3 +86,52 @@ The production alias could not be confirmed by `deploy-wiki-site.sh` ("alias →
 | aviassemblywiki | ✅ 21 页 | ✅ 200 | ✅ | ✅ 自动建 G-NP8MQR482H | ⏳ 待人工提交 | ⏳ 待人工填飞书两列 |
 
 QA 结果: ✅ PASS (8/8) | 🟡 WARN (2, 非阻断) | 🔴 FAIL (0)
+
+---
+
+## QA Report — 2026-11-14（shiftatmidnightwiki 扩充单篇）
+
+### 执行摘要
+- 模式: quick
+- 范围: 1 站 1 篇（本轮扩充 `antler-men-forest-folk-guide`）
+- 结果: ✅ 全部通过（0 阻断 / 0 警告；1 条 🟢 观察项）
+
+### 发现清单
+
+| # | 严重度 | 站点 | 文件 | 问题类型 | 描述 | 建议操作 |
+|---|--------|------|------|---------|------|---------|
+| 1 | 🟢 | shiftatmidnightwiki | antler-men-forest-folk-guide.md | 来源强度 | 「doppelganger cult / harmless / 心形 token / 付 token」只有 Deltias 一条社区来源；正文已逐处标为 Unconfirmed，未写成既定事实 | 不修；后续若出现第二个独立来源再复核，可去掉 Unconfirmed 标记 |
+
+未发现 🔴 阻断或 🟡 警告。
+
+### 虚构检测（本轮重点）
+
+- 逐项核对正文名词与来源：Bun Muen（开发商）、Kwalee（发行商）、2026-07-22（发售日）、3 人 co-op、doppelganger 伪装顾客、「execute on site」、漏放者当晚返回为怪物、森林为真实地点、Rakes 从森林出现、Night 10 森林 bucket→液体→grave→回店处理 entity、token 为真实货币——均可在 O1/O2/C1/C3/C4/C5 中找到对应原文或转述。
+- 单一来源细节（cult / harmless / 心形 token / 付 token 机制）在正文与 frontmatter sources 中均标为 Unconfirmed；未虚构官方未公布的实体名、数值、日期或引文。
+- 明确未把「Forest Folk」写成官方名称：正文写明商店页与 36 条公告均未提及该词。
+- 核实后主动删除了初稿中「token 奖励最多 $10 / 额外 token」这一 tposegaming 未明确支持的表述，改为「赌博转盘每次 5 枚、奖励含帽子、重复帽子返还 5 枚」。
+- 未引用任何 Reddit 帖（本轮 Reddit 不可达，已在 sources 记录）。
+
+### 模板残留检查
+
+- `check-site-residue.mjs shiftatmidnightwiki` → exit 0，无模板残留。
+- deploy 步骤 0b 输出「✓ shiftatmidnightwiki 无模板残留」。
+- 其他游戏名 / The Mound 模板短语 / SpiritVale Studio / NACON / AdSense ca-pub：0 命中（由上述脚本覆盖）。
+
+### 一致性检查
+
+- 「antler men / Forest Folk / horned people / deer people」在正文中作为同义玩家称呼并已说明非官方名称，表述一致。
+- 与 `enemy-bestiary` 不冲突：该页未列 Forest Folk，正文也未声称其为已收录怪物。
+- token 表述与来源对齐（赌博转盘 5 枚/次、帽子、重复帽子返还），未与其它页产生数值冲突（站内暂无其它页写 token 经济）。
+- 内链 4 条均指向存在的 slug：doppelganger-guide / night-10-bucket-stuck-guide / story-walkthrough / money-guide。
+
+### 基建检查
+
+| 站点 | Build | Deploy | Sitemap | SEO(live) | 广告位(live) | 残留 | Dashboard | GA4 | GSC |
+|------|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+| shiftatmidnightwiki | ✅ | ✅ 200 | ✅ 含新 URL | ✅ exit 0（ERROR 0 / WARN 87） | ✅ exit 0 | ✅ exit 0 | ✅ 已注册 | 既有配置（本轮未动） | 既有配置（本轮未动） |
+
+- `node scripts/seo-check.mjs --site shiftatmidnightwiki --live --report logs/seo-fix-shiftatmidnightwiki.md` → exit 0，ERROR 0。WARN 87 全部为既有页面/静态页的 title·description 长度、字数、canonical 已知缺口（2026-10-29 决定暂不处理），新页未新增 ERROR。
+- 线上新页核验：HTTP 200，`<h1>` 唯一且与 title 一致，description 151 字符，canonical 指向自身，已进入 `/sitemap.xml`。
+
+QA 结果: ✅ PASS (1/1) | 🟡 WARN (0) | 🔴 FAIL (0)
