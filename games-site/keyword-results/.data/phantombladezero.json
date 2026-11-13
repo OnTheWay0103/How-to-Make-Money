@@ -46,6 +46,21 @@
       "noiseRate": 0.1089,
       "anchorRate": 0.8911,
       "newKeywords": 3
+    },
+    {
+      "at": "2026-11-13T16:05:33.160Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 369,
+      "dedup": 282,
+      "valid": 257,
+      "independent": 238,
+      "variants": 19,
+      "noise": 25,
+      "noiseRate": 0.0887,
+      "anchorRate": 0.9113,
+      "newKeywords": 84
     }
   ],
   "keywords": {
@@ -56,7 +71,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "does phantom blade zero have multiplayer": {
@@ -66,7 +81,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero abilities": {
@@ -76,27 +91,29 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero adaptive bosses": {
       "category": "Boss/Characters",
       "pageType": "4 核心机制/Boss",
       "sources": [
+        "google_suggest:二阶:bosses",
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero all bosses": {
       "category": "Boss/Characters",
       "pageType": "4 核心机制/Boss",
       "sources": [
+        "google_suggest:二阶:bosses",
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero backstreet courtyard key": {
@@ -106,47 +123,51 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero best buy": {
       "category": "Best/Ranking",
       "pageType": "3 Tier List",
       "sources": [
+        "google_suggest:二阶:best",
         "google_suggest:后缀:best build"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero best phantom edges": {
       "category": "Best/Ranking",
       "pageType": "3 Tier List",
       "sources": [
+        "google_suggest:二阶:best",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero best weapons": {
       "category": "Best/Ranking",
       "pageType": "3 Tier List",
       "sources": [
+        "google_suggest:二阶:best",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero boss ai": {
       "category": "Boss/Characters",
       "pageType": "4 核心机制/Boss",
       "sources": [
+        "google_suggest:二阶:bosses",
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero boss count": {
@@ -156,17 +177,18 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero boss fight": {
       "category": "Boss/Characters",
       "pageType": "4 核心机制/Boss",
       "sources": [
+        "google_suggest:二阶:bosses",
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero boss guide": {
@@ -193,10 +215,11 @@
       "category": "Boss/Characters",
       "pageType": "4 核心机制/Boss",
       "sources": [
+        "google_suggest:二阶:bosses",
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero bosses": {
@@ -206,77 +229,84 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero bosses in order": {
       "category": "Boss/Characters",
       "pageType": "4 核心机制/Boss",
       "sources": [
+        "google_suggest:二阶:bosses",
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero bosses ranked": {
       "category": "Boss/Characters",
       "pageType": "4 核心机制/Boss",
       "sources": [
+        "google_suggest:二阶:bosses",
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero character creation": {
       "category": "Boss/Characters",
       "pageType": "4 核心机制/Boss",
       "sources": [
+        "google_suggest:二阶:character",
         "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero character creation female": {
       "category": "Boss/Characters",
       "pageType": "4 核心机制/Boss",
       "sources": [
+        "google_suggest:二阶:character",
         "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero character creator": {
       "category": "Boss/Characters",
       "pageType": "4 核心机制/Boss",
       "sources": [
+        "google_suggest:二阶:character",
         "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero character customization": {
       "category": "Boss/Characters",
       "pageType": "4 核心机制/Boss",
       "sources": [
+        "google_suggest:二阶:character",
         "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero character design": {
       "category": "Boss/Characters",
       "pageType": "4 核心机制/Boss",
       "sources": [
+        "google_suggest:二阶:character",
         "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero characters name": {
@@ -286,7 +316,7 @@
         "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero code": {
@@ -296,17 +326,18 @@
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero com": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:code",
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero combat reddit": {
@@ -316,28 +347,29 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero combo": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:code",
         "google_suggest:后缀:co op",
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero controls": {
-      "category": "Other",
-      "pageType": "待定",
+      "category": "Settings/Controls",
+      "pageType": "4 核心机制/Boss",
       "sources": [
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero coop": {
@@ -347,17 +379,18 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero cost": {
       "category": "Info/发售平台",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:code",
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero crimson manor": {
@@ -367,7 +400,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero cui": {
@@ -387,7 +420,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero demo coming": {
@@ -397,7 +430,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero demo download": {
@@ -407,7 +440,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero demo download pc": {
@@ -417,7 +450,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero demo leak": {
@@ -427,7 +460,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero demo news": {
@@ -437,7 +470,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero demo pc": {
@@ -447,7 +480,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero demo play": {
@@ -457,7 +490,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero demo ps5": {
@@ -467,7 +500,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero demo ps5 release date": {
@@ -477,7 +510,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero demo reddit": {
@@ -488,7 +521,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero demo release": {
@@ -498,7 +531,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero demo release date": {
@@ -508,7 +541,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero demo steam": {
@@ -518,7 +551,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero difficulty reddit": {
@@ -528,27 +561,29 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero female characters": {
       "category": "Boss/Characters",
       "pageType": "4 核心机制/Boss",
       "sources": [
+        "google_suggest:二阶:character",
         "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero final boss": {
       "category": "Boss/Characters",
       "pageType": "4 核心机制/Boss",
       "sources": [
+        "google_suggest:二阶:bosses",
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero flying guillotine": {
@@ -558,7 +593,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero game engine": {
@@ -568,7 +603,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero game length": {
@@ -578,7 +613,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero game of the year": {
@@ -598,7 +633,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero game review": {
@@ -608,7 +643,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero game size": {
@@ -618,7 +653,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero game studio": {
@@ -628,7 +663,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero game wikipedia": {
@@ -638,7 +673,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero gamefaqs": {
@@ -648,7 +683,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero gamefly": {
@@ -658,7 +693,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero gameplay": {
@@ -668,57 +703,63 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero gameplay boss": {
       "category": "Boss/Characters",
       "pageType": "4 核心机制/Boss",
       "sources": [
+        "google_suggest:二阶:bosses",
+        "google_suggest:二阶:gameplay",
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero gameplay hours": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:gameplay",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero gameplay reddit": {
       "category": "Info/发售平台",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:gameplay",
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero gameplay time": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:gameplay",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero gameplay trailer": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:gameplay",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero gameplay walkthrough": {
@@ -728,7 +769,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero gamescom": {
@@ -738,7 +779,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero gamesir": {
@@ -748,7 +789,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero gamestop": {
@@ -758,37 +799,42 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero main character": {
       "category": "Boss/Characters",
       "pageType": "4 核心机制/Boss",
       "sources": [
+        "google_suggest:二阶:character",
+        "google_suggest:二阶:main",
         "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero main character actor": {
       "category": "Boss/Characters",
       "pageType": "4 核心机制/Boss",
       "sources": [
+        "google_suggest:二阶:character",
+        "google_suggest:二阶:main",
         "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero main character face": {
       "category": "Boss/Characters",
       "pageType": "4 核心机制/Boss",
       "sources": [
+        "google_suggest:二阶:character",
         "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero main character gender": {
@@ -798,37 +844,43 @@
         "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero main character male or female": {
       "category": "Boss/Characters",
       "pageType": "4 核心机制/Boss",
       "sources": [
+        "google_suggest:二阶:character",
+        "google_suggest:二阶:main",
         "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero main character name": {
       "category": "Boss/Characters",
       "pageType": "4 核心机制/Boss",
       "sources": [
+        "google_suggest:二阶:character",
+        "google_suggest:二阶:main",
         "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero main character voice actor": {
       "category": "Boss/Characters",
       "pageType": "4 核心机制/Boss",
       "sources": [
+        "google_suggest:二阶:character",
+        "google_suggest:二阶:main",
         "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero metacritic": {
@@ -858,7 +910,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero multiplayer ps5": {
@@ -868,7 +920,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero news": {
@@ -878,7 +930,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero parents guide": {
@@ -888,7 +940,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero pc reddit": {
@@ -898,7 +950,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero physical reddit": {
@@ -908,7 +960,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero platinum guide": {
@@ -918,17 +970,18 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero playable characters": {
       "category": "Boss/Characters",
       "pageType": "4 核心机制/Boss",
       "sources": [
+        "google_suggest:二阶:character",
         "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero point": {
@@ -948,7 +1001,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero pre order guide": {
@@ -958,7 +1011,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero preorder reddit": {
@@ -978,7 +1031,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero price cad": {
@@ -988,7 +1041,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero price epic games": {
@@ -998,7 +1051,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero price in india": {
@@ -1008,7 +1061,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero price malaysia": {
@@ -1018,7 +1071,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero price pc": {
@@ -1028,7 +1081,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero price philippines": {
@@ -1038,7 +1091,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero price ps5": {
@@ -1048,7 +1101,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero price reddit": {
@@ -1059,7 +1112,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero price steam": {
@@ -1069,7 +1122,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero price uk": {
@@ -1079,7 +1132,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero ps5 amazon": {
@@ -1089,17 +1142,18 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero ps5 code": {
       "category": "Codes",
       "pageType": "1 Codes",
       "sources": [
+        "google_suggest:二阶:code",
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero ps5 demo": {
@@ -1109,7 +1163,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": "phantom blade zero demo ps5"
     },
     "phantom blade zero ps5 disc": {
@@ -1119,7 +1173,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero ps5 exclusive": {
@@ -1129,7 +1183,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero ps5 gameplay": {
@@ -1139,8 +1193,8 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
-      "variantOf": null
+      "lastSeen": "2026-11-14",
+      "variantOf": "phantom blade zero gameplay ps5"
     },
     "phantom blade zero ps5 or pc": {
       "category": "Info/发售平台",
@@ -1149,17 +1203,17 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero ps5 performance": {
-      "category": "Info/发售平台",
+      "category": "Settings/Controls",
       "pageType": "5 FAQ",
       "sources": [
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero ps5 physical": {
@@ -1169,8 +1223,8 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
-      "variantOf": null
+      "lastSeen": "2026-11-14",
+      "variantOf": "phantom blade zero physical ps5"
     },
     "phantom blade zero ps5 physical copy": {
       "category": "Info/发售平台",
@@ -1179,8 +1233,8 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
-      "variantOf": null
+      "lastSeen": "2026-11-14",
+      "variantOf": "phantom blade zero physical copy ps5"
     },
     "phantom blade zero ps5 physical release": {
       "category": "Info/发售平台",
@@ -1189,8 +1243,8 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
-      "variantOf": null
+      "lastSeen": "2026-11-14",
+      "variantOf": "phantom blade zero physical release ps5"
     },
     "phantom blade zero ps5 pre order": {
       "category": "Info/发售平台",
@@ -1199,8 +1253,8 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
-      "variantOf": null
+      "lastSeen": "2026-11-14",
+      "variantOf": "phantom blade zero pre order ps5"
     },
     "phantom blade zero ps5 price": {
       "category": "Info/发售平台",
@@ -1209,7 +1263,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": "phantom blade zero price ps5"
     },
     "phantom blade zero ps5 pro": {
@@ -1219,7 +1273,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero ps5 pro enhanced": {
@@ -1229,7 +1283,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero ps5 reddit": {
@@ -1239,7 +1293,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero ps5 release date": {
@@ -1249,17 +1303,18 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero puppet boss": {
       "category": "Boss/Characters",
       "pageType": "4 核心机制/Boss",
       "sources": [
+        "google_suggest:二阶:bosses",
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero reddit review": {
@@ -1269,7 +1324,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero release date 2024": {
@@ -1279,27 +1334,30 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero release date and time": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:release",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero release date delay": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero release date demo": {
@@ -1309,17 +1367,18 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": "phantom blade zero demo release date"
     },
     "phantom blade zero release date disc": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:release",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero release date early access": {
@@ -1329,77 +1388,89 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero release date pc": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero release date physical": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:release",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
-      "variantOf": null
+      "lastSeen": "2026-11-14",
+      "variantOf": "phantom blade zero physical release date"
     },
     "phantom blade zero release date physical copy": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
-      "variantOf": null
+      "lastSeen": "2026-11-14",
+      "variantOf": "phantom blade zero physical copy release date"
     },
     "phantom blade zero release date pre order": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
-      "variantOf": null
+      "lastSeen": "2026-11-14",
+      "variantOf": "phantom blade zero pre order release date"
     },
     "phantom blade zero release date price": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero release date ps5": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": "phantom blade zero ps5 release date"
     },
     "phantom blade zero release date ps5 physical copy": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:release",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero release date ps5 pre order": {
@@ -1409,27 +1480,31 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
-      "variantOf": null
+      "lastSeen": "2026-11-14",
+      "variantOf": "phantom blade zero ps5 release date pre order"
     },
     "phantom blade zero release date steam": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero release date xbox": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero review": {
@@ -1439,7 +1514,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero setting": {
@@ -1447,11 +1522,10 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:后缀:guide",
-        "google_suggest:后缀:tips",
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero skill tree": {
@@ -1461,7 +1535,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero soulslike reddit": {
@@ -1471,7 +1545,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero steam charts": {
@@ -1481,17 +1555,18 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero steam code": {
       "category": "Codes",
       "pageType": "1 Codes",
       "sources": [
+        "google_suggest:二阶:code",
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero steam deck": {
@@ -1501,7 +1576,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero steam demo": {
@@ -1511,7 +1586,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": "phantom blade zero demo steam"
     },
     "phantom blade zero steam key": {
@@ -1521,7 +1596,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero steam machine": {
@@ -1531,7 +1606,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero steam or ps5": {
@@ -1541,7 +1616,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero steam page": {
@@ -1551,7 +1626,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero steam price": {
@@ -1561,7 +1636,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": "phantom blade zero price steam"
     },
     "phantom blade zero steam release": {
@@ -1571,7 +1646,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero steam release date": {
@@ -1581,7 +1656,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": "phantom blade zero release date steam"
     },
     "phantom blade zero steam sales": {
@@ -1591,7 +1666,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero steam size": {
@@ -1601,7 +1676,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero steam wishlist": {
@@ -1611,7 +1686,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero steamdb": {
@@ -1621,17 +1696,18 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero swords": {
       "category": "Weapons/Gear",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:weapons",
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero thoughts reddit": {
@@ -1641,7 +1717,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero tier list weapons": {
@@ -1678,10 +1754,11 @@
       "category": "Boss/Characters",
       "pageType": "4 核心机制/Boss",
       "sources": [
+        "google_suggest:二阶:bosses",
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero trailer reddit": {
@@ -1691,7 +1768,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero triple threat": {
@@ -1701,7 +1778,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero trophy guide": {
@@ -1712,7 +1789,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero true ending": {
@@ -1722,7 +1799,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero vai ter multiplayer": {
@@ -1732,7 +1809,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero walkthrough": {
@@ -1743,7 +1820,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero weapon tier list": {
@@ -1753,7 +1830,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero weapons": {
@@ -1763,17 +1840,18 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero weapons reddit": {
       "category": "Weapons/Gear",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:weapons",
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero wiki release date": {
@@ -1783,7 +1861,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero wikipedia": {
@@ -1793,7 +1871,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero xbox": {
@@ -1813,18 +1891,18 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom.blade zero": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:后缀:tips",
+        "google_suggest:二阶:weapons",
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom.blade zero single player or multiplayer": {
@@ -1834,7 +1912,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "will phantom blade zero be co op": {
@@ -1844,7 +1922,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "will phantom blade zero be multiplayer": {
@@ -1854,7 +1932,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero boss tier list": {
@@ -1864,51 +1942,904 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero gamesir controller": {
-      "category": "Other",
-      "pageType": "待定",
+      "category": "Settings/Controls",
+      "pageType": "4 核心机制/Boss",
       "sources": [
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero 50 bosses": {
       "category": "Boss/Characters",
       "pageType": "4 核心机制/Boss",
       "sources": [
+        "google_suggest:二阶:bosses",
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero best accessories": {
       "category": "Best/Ranking",
       "pageType": "3 Tier List",
       "sources": [
+        "google_suggest:二阶:best",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "phantom blade zero release date": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:release",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-14",
+      "variantOf": "phantom blade zero date release"
+    },
+    "is phantom blade zero available for pre order": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:order"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero 2": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:code"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero all weapons": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:weapons"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero announcement date": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:date"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero best accessories to upgrade": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero best build": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero best early weapons": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero best medicine": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero best price": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero best summon": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero best two handed weapon": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero best weapons to upgrade": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero bestellen": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero character name": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:character"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero characters": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:character"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero date de sortie": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:date"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero date release": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero denuvo reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero first boss": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:bosses"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero gameplay deep dive": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:gameplay"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero gameplay mechanics": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:gameplay"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero gameplay pc": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:gameplay"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero gameplay ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:gameplay"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero gameplay release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:gameplay"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero gameplay reveal": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:gameplay"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero gameplay style": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:gameplay"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero gameplay video": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:gameplay"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero gameplay youtube": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:gameplay"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero good": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero heart of the fist": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero how many weapons": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:weapons"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero launch date": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:date"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero main villain": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:main"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero map": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:main"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero max": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:main"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero number of bosses": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:bosses"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero part 1": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:code"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero physical collector's edition": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:physical"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero physical copy": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:physical"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero physical copy pre order": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:physical"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero physical copy ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:physical"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero physical copy release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:physical"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero physical deluxe edition": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:physical"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero physical disc": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:physical"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero physical edition": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:physical"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero physical play asia": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:physical"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero physical pre order": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:physical"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero physical ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:physical"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero physical release": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:physical",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero physical release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:physical"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero physical release ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:physical"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero physical version": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:physical"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero pre order": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:order",
+        "google_suggest:二阶:pre"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero pre order amazon": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:order"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero pre order best buy": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:pre"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero pre order bonus": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:order",
+        "google_suggest:二阶:pre"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero pre order collector's edition": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:order",
+        "google_suggest:二阶:pre"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero pre order date": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:order",
+        "google_suggest:二阶:pre"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero pre order disc": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:order",
+        "google_suggest:二阶:pre"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero pre order editions": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:pre"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero pre order gamestop": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:order",
+        "google_suggest:二阶:pre"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero pre order physical": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:order"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": "phantom blade zero physical pre order"
+    },
+    "phantom blade zero pre order physical copy": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:order",
+        "google_suggest:二阶:pre"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": "phantom blade zero physical copy pre order"
+    },
+    "phantom blade zero pre order price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:order",
+        "google_suggest:二阶:pre"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero pre order ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:order",
+        "google_suggest:二阶:pre"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero pre order release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:order"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero pre order trailer": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:order"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero preload": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:pre"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero preorder physical": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:pre"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero prequel": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:pre"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero preview": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:pre"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero ps5 best buy": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero ps5 release date pre order": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:order"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero release date reddit": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero release date reveal": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero release platforms": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero release time": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero steam achievements": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero weapons list": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:weapons"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero weapons ranked": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:weapons"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero weapons tier": {
+      "category": "Tier List",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:weapons"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero weapons tier list": {
+      "category": "Tier List",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:weapons"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "phantom blade zero weapons types": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:weapons"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "s game phantom blade zero bosses": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:bosses"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-11T16:47:10.052Z"
+  "updatedAt": "2026-11-13T16:05:33.160Z"
 }

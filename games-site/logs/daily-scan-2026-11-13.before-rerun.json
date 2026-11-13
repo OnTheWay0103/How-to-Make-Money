@@ -1,0 +1,345 @@
+{
+  "scannedAt": "2026-11-13T13:37:36.062Z",
+  "unavailable": false,
+  "unavailableReason": null,
+  "window": {
+    "A": {
+      "min": 7,
+      "max": 21,
+      "since": "2026-11-19",
+      "until": "2026-12-03"
+    },
+    "B": {
+      "minAge": 30,
+      "maxAge": 180,
+      "since": "2026-05-16"
+    },
+    "C": {
+      "days": 14,
+      "since": "2026-10-29"
+    }
+  },
+  "filters": {
+    "minReviews": 10,
+    "eaMinReviews": 300,
+    "minWords": 20,
+    "minGuideWords": 15,
+    "preMinWords": 12,
+    "preMinGuideWords": 8,
+    "pLimit": 3
+  },
+  "counts": {
+    "fetched": 3987,
+    "pools": {
+      "A": 0,
+      "B": 3,
+      "C": 749
+    },
+    "typeRejected": {
+      "A": 0,
+      "B": 0,
+      "C": 0
+    },
+    "skipped": {
+      "built": 15,
+      "noDate": 0,
+      "tooFewReviews": 2873,
+      "outOfWindow": 271
+    },
+    "harvested": 20,
+    "gate1Pass": 8,
+    "buildable": 8,
+    "eaState": {
+      "inEa": 0,
+      "exited": 0,
+      "unknown": 3
+    }
+  },
+  "buildQueue": [
+    {
+      "name": "9 Kings",
+      "appid": 2784470,
+      "slug": "9kings",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-11-12",
+      "ageDays": 0,
+      "daysToRelease": 0,
+      "reviews": 10385,
+      "words": 250,
+      "guideWords": 108,
+      "guideShare": 41.7,
+      "P": 0.5,
+      "probe": [
+        {
+          "domain": "9kings.wiki",
+          "status": "301",
+          "verdict": "无站"
+        },
+        {
+          "domain": "9kings.wiki.gg",
+          "status": "200",
+          "urls": 0,
+          "verdict": "薄"
+        },
+        {
+          "domain": "9kingswiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "detail": null
+    },
+    {
+      "name": "Aviassembly",
+      "appid": 2660460,
+      "slug": "aviassembly",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-11-12",
+      "ageDays": 0,
+      "daysToRelease": 0,
+      "reviews": 6796,
+      "words": 140,
+      "guideWords": 38,
+      "guideShare": 27,
+      "P": 0,
+      "probe": [
+        {
+          "domain": "aviassembly.wiki",
+          "status": "000",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "aviassembly.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "aviassemblywiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "detail": null
+    },
+    {
+      "name": "ArcheAge Chronicles",
+      "appid": 3218230,
+      "slug": "archeagechronicles",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-11-03",
+      "ageDays": 9,
+      "daysToRelease": -9,
+      "reviews": 2050,
+      "words": 160,
+      "guideWords": 30,
+      "guideShare": 18.3,
+      "P": 1,
+      "probe": [
+        {
+          "domain": "archeagechronicles.wiki",
+          "status": "200",
+          "urls": 236,
+          "verdict": "厚"
+        },
+        {
+          "domain": "archeagechronicles.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "archeagechronicleswiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "detail": null
+    },
+    {
+      "name": "Noble Fates",
+      "appid": 1769420,
+      "slug": "noblefates",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-11-12",
+      "ageDays": 0,
+      "daysToRelease": 0,
+      "reviews": 1426,
+      "words": 74,
+      "guideWords": 29,
+      "guideShare": 39.2,
+      "P": 0,
+      "probe": [
+        {
+          "domain": "noblefates.wiki",
+          "status": "000",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "noblefates.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "noblefateswiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "detail": null
+    },
+    {
+      "name": "CPM 2",
+      "appid": 4252340,
+      "slug": "cpm2",
+      "pool": "B",
+      "eaState": "unknown",
+      "releaseDate": "2026-10-08",
+      "ageDays": 35,
+      "daysToRelease": -35,
+      "reviews": 1607,
+      "words": 148,
+      "guideWords": 27,
+      "guideShare": 18,
+      "P": 1,
+      "probe": [
+        {
+          "domain": "cpm2.wiki",
+          "status": "200",
+          "urls": 282,
+          "verdict": "厚"
+        },
+        {
+          "domain": "cpm2.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "cpm2wiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "B",
+      "detail": null
+    }
+  ],
+  "nearMiss": [
+    {
+      "name": "Football Life Simulator",
+      "slug": "footballlifesimulator",
+      "eaState": null,
+      "reviews": 1787,
+      "words": 99,
+      "guideWords": 20,
+      "guideShare": 19.8,
+      "P": 0,
+      "why": "排序靠后（三闸已过）"
+    },
+    {
+      "name": "Loftia",
+      "slug": "loftia",
+      "eaState": null,
+      "reviews": 1011,
+      "words": 182,
+      "guideWords": 15,
+      "guideShare": 7.7,
+      "P": 0,
+      "why": "排序靠后（三闸已过）"
+    },
+    {
+      "name": "Scam Line",
+      "slug": "scamline",
+      "eaState": null,
+      "reviews": 1185,
+      "words": 92,
+      "guideWords": 15,
+      "guideShare": 15.6,
+      "P": 0,
+      "why": "排序靠后（三闸已过）"
+    },
+    {
+      "name": "Queen's Domain",
+      "slug": "queensdomain",
+      "eaState": null,
+      "reviews": 4232,
+      "words": 49,
+      "guideWords": 10,
+      "guideShare": 19.6,
+      "P": null,
+      "why": "攻略型词 10<15"
+    },
+    {
+      "name": "Playrooms",
+      "slug": "playrooms",
+      "eaState": null,
+      "reviews": 1242,
+      "words": 45,
+      "guideWords": 8,
+      "guideShare": 17.4,
+      "P": null,
+      "why": "攻略型词 8<15"
+    },
+    {
+      "name": "Terrible Lizards",
+      "slug": "terriblelizards",
+      "eaState": null,
+      "reviews": 1263,
+      "words": 80,
+      "guideWords": 7,
+      "guideShare": 8.6,
+      "P": null,
+      "why": "攻略型词 7<15"
+    },
+    {
+      "name": "ROB RUN",
+      "slug": "robrun",
+      "eaState": null,
+      "reviews": 12963,
+      "words": 36,
+      "guideWords": 6,
+      "guideShare": 16.7,
+      "P": null,
+      "why": "攻略型词 6<15"
+    },
+    {
+      "name": "Horses of Hoofprint Bay",
+      "slug": "horsesofhoofprintbay",
+      "eaState": null,
+      "reviews": 1507,
+      "words": 36,
+      "guideWords": 6,
+      "guideShare": 16.7,
+      "P": null,
+      "why": "攻略型词 6<15"
+    },
+    {
+      "name": "Japanese Ramen Simulator",
+      "slug": "japaneseramensimulator",
+      "eaState": "unknown",
+      "reviews": 734,
+      "words": 30,
+      "guideWords": 6,
+      "guideShare": 20,
+      "P": null,
+      "why": "攻略型词 6<15"
+    },
+    {
+      "name": "Psycho-Sleuth",
+      "slug": "psychosleuth",
+      "eaState": null,
+      "reviews": 1028,
+      "words": 14,
+      "guideWords": 3,
+      "guideShare": 21.4,
+      "P": null,
+      "why": "词不足 14<20"
+    }
+  ]
+}

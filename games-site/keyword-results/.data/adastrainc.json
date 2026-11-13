@@ -1,0 +1,265 @@
+{
+  "slug": "adastrainc",
+  "game": "Ad Astra, Inc.",
+  "runs": [
+    {
+      "at": "2026-11-13T15:51:39.862Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 139,
+      "dedup": 76,
+      "valid": 20,
+      "independent": 18,
+      "variants": 2,
+      "noise": 56,
+      "noiseRate": 0.7368,
+      "anchorRate": 0.2632,
+      "newKeywords": 20
+    }
+  ],
+  "keywords": {
+    "ad astra inc": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-13",
+      "lastSeen": "2026-11-13",
+      "variantOf": null
+    },
+    "ad astra inc address": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:address",
+        "google_suggest:二阶:phone",
+        "google_suggest:二阶:photos",
+        "google_suggest:二阶:silver",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-13",
+      "lastSeen": "2026-11-13",
+      "variantOf": null
+    },
+    "ad astra inc careers": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:careers",
+        "google_suggest:二阶:linkedin",
+        "google_suggest:探针:skills",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-13",
+      "lastSeen": "2026-11-13",
+      "variantOf": null
+    },
+    "ad astra inc glassdoor": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:glassdoor",
+        "google_suggest:二阶:linkedin",
+        "google_suggest:二阶:reviews",
+        "google_suggest:二阶:salary",
+        "google_suggest:后缀:reddit",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-13",
+      "lastSeen": "2026-11-13",
+      "variantOf": null
+    },
+    "ad astra inc interpreter": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:interpreter",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-13",
+      "lastSeen": "2026-11-13",
+      "variantOf": null
+    },
+    "ad astra inc jobs": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:careers"
+      ],
+      "firstSeen": "2026-11-13",
+      "lastSeen": "2026-11-13",
+      "variantOf": null
+    },
+    "ad astra inc linkedin": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:address",
+        "google_suggest:二阶:careers",
+        "google_suggest:二阶:linkedin",
+        "google_suggest:探针:skills"
+      ],
+      "firstSeen": "2026-11-13",
+      "lastSeen": "2026-11-13",
+      "variantOf": null
+    },
+    "ad astra inc maryland": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:silver"
+      ],
+      "firstSeen": "2026-11-13",
+      "lastSeen": "2026-11-13",
+      "variantOf": null
+    },
+    "ad astra inc phone number": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:address",
+        "google_suggest:二阶:phone",
+        "google_suggest:二阶:photos",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-13",
+      "lastSeen": "2026-11-13",
+      "variantOf": null
+    },
+    "ad astra inc photos": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:phone"
+      ],
+      "firstSeen": "2026-11-13",
+      "lastSeen": "2026-11-13",
+      "variantOf": null
+    },
+    "ad astra inc revenue": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:revenue",
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-11-13",
+      "lastSeen": "2026-11-13",
+      "variantOf": null
+    },
+    "ad astra inc reviews": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:careers",
+        "google_suggest:二阶:glassdoor",
+        "google_suggest:二阶:login",
+        "google_suggest:二阶:phone",
+        "google_suggest:二阶:revenue",
+        "google_suggest:二阶:silver",
+        "google_suggest:后缀:price",
+        "google_suggest:后缀:reddit",
+        "google_suggest:探针:skills"
+      ],
+      "firstSeen": "2026-11-13",
+      "lastSeen": "2026-11-13",
+      "variantOf": null
+    },
+    "ad astra inc reviews complaints": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:reviews",
+        "google_suggest:后缀:reddit",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-13",
+      "lastSeen": "2026-11-13",
+      "variantOf": null
+    },
+    "ad astra inc salary": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:glassdoor",
+        "google_suggest:二阶:salary",
+        "google_suggest:后缀:price",
+        "google_suggest:探针:skills",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-13",
+      "lastSeen": "2026-11-13",
+      "variantOf": null
+    },
+    "ad astra inc silver spring": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:silver"
+      ],
+      "firstSeen": "2026-11-13",
+      "lastSeen": "2026-11-13",
+      "variantOf": null
+    },
+    "ad astra inc silver spring md": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:silver",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-13",
+      "lastSeen": "2026-11-13",
+      "variantOf": null
+    },
+    "ad astra inc. login": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:login",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-13",
+      "lastSeen": "2026-11-13",
+      "variantOf": null
+    },
+    "ad astra inc. photos": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:photos",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-13",
+      "lastSeen": "2026-11-13",
+      "variantOf": "ad astra inc photos"
+    },
+    "ad astra inc. reviews": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:reviews",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-13",
+      "lastSeen": "2026-11-13",
+      "variantOf": "ad astra inc reviews"
+    },
+    "ad-astra inc reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:reddit",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-13",
+      "lastSeen": "2026-11-13",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-11-13T15:51:39.862Z"
+}

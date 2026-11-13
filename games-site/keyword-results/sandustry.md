@@ -1,8 +1,8 @@
 # Sandustry — Google Suggest 关键词
 
-> 采集日期: 2026-11-12 | 原始建议: 363 | 去重: 326 | 有效词条数: 179 | 独立词数: 176（近重复变体 3） | 噪声率: 45.1% | 品牌锚定率: 54.9%
+> 采集日期: 2026-11-14 | 原始建议: 363 | 去重: 326 | 有效词条数: 179 | 独立词数: 176（近重复变体 3） | 噪声率: 45.1% | 品牌锚定率: 54.9%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `Sandustry`，--resolve suggestqueries.google.com:443:64.233.170.100）
+> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `Sandustry`，--resolve suggestqueries.google.com:443:64.233.170.138）
 > 别名: — | 品类: survival
 
 ## 采集覆盖（证据链）
@@ -160,6 +160,7 @@
 | sandustry next update | google_suggest:后缀:update | 待定 |  |
 | sandustry official wiki | google_suggest:后缀:wiki | 待定 |  |
 | sandustry price history | google_suggest:后缀:price | 5 FAQ |  |
+| sandustry price steam | google_suggest:后缀:price | 5 FAQ |  |
 | sandustry ps5 release | google_suggest:探针:ps5 | 5 FAQ |  |
 | sandustry ps5 release date | google_suggest:二阶:date<br>google_suggest:后缀:release date<br>google_suggest:探针:ps5 | 5 FAQ |  |
 | sandustry puzzles reddit | google_suggest:二阶:puzzles<br>google_suggest:后缀:reddit | 待定 |  |
@@ -178,13 +179,12 @@
 | sandustry steam generator | google_suggest:探针:steam | 5 FAQ |  |
 | sandustry steam key | google_suggest:探针:steam | 5 FAQ |  |
 | sandustry steam power | google_suggest:探针:steam | 5 FAQ |  |
-| sandustry steam price | google_suggest:探针:steam | 5 FAQ |  |
+| sandustry steam price | google_suggest:探针:steam | 5 FAQ | 近重复于「sandustry price steam」 |
 | sandustry steam to rain | google_suggest:探针:steam | 5 FAQ |  |
 | sandustry steam to water | google_suggest:探针:steam | 5 FAQ |  |
 | sandustry steam turbine | google_suggest:探针:steam | 5 FAQ |  |
 | sandustry steam turbine not working | google_suggest:探针:steam | 5 FAQ |  |
 | sandustry steam wiki | google_suggest:后缀:wiki | 5 FAQ |  |
-| sandustry steam.price | google_suggest:后缀:price | 5 FAQ | 近重复于「sandustry steam price」 |
 | sandustry update 3 | google_suggest:后缀:update | 待定 |  |
 | sandustry update 5 | google_suggest:后缀:update | 待定 |  |
 | sandustry update log | google_suggest:后缀:update | 待定 |  |

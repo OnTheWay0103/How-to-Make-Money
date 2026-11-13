@@ -1,0 +1,25 @@
+{
+  "slug": "akashicslingshot",
+  "game": "Akashic Slingshot",
+  "runs": [
+    {
+      "at": "2026-11-13T15:56:28.285Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 36,
+      "dedup": 35,
+      "valid": 0,
+      "independent": 0,
+      "variants": 0,
+      "noise": 35,
+      "noiseRate": 1,
+      "anchorRate": 0,
+      "newKeywords": 0
+    }
+  ],
+  "keywords": {},
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-11-13T15:56:28.285Z"
+}

@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-11-13T13:37:36.062Z",
+  "scannedAt": "2026-11-13T16:10:05.483Z",
   "unavailable": false,
   "unavailableReason": null,
   "window": {
@@ -15,8 +15,8 @@
       "since": "2026-05-16"
     },
     "C": {
-      "days": 14,
-      "since": "2026-10-29"
+      "days": 30,
+      "since": "2026-10-13"
     }
   },
   "filters": {
@@ -29,33 +29,186 @@
     "pLimit": 3
   },
   "counts": {
-    "fetched": 3987,
+    "fetched": 9254,
     "pools": {
-      "A": 0,
-      "B": 3,
-      "C": 749
+      "A": 1164,
+      "B": 47,
+      "C": 1342
     },
     "typeRejected": {
-      "A": 0,
+      "A": 4,
       "B": 0,
       "C": 0
     },
     "skipped": {
-      "built": 15,
-      "noDate": 0,
-      "tooFewReviews": 2873,
-      "outOfWindow": 271
+      "built": 25,
+      "noDate": 345,
+      "tooFewReviews": 5456,
+      "outOfWindow": 692
     },
     "harvested": 20,
-    "gate1Pass": 8,
-    "buildable": 8,
+    "gate1Pass": 10,
+    "buildable": 10,
     "eaState": {
-      "inEa": 0,
-      "exited": 0,
-      "unknown": 3
+      "inEa": 47,
+      "exited": 30,
+      "unknown": 0
     }
   },
   "buildQueue": [
+    {
+      "name": "Enshrouded",
+      "appid": 1203620,
+      "slug": "enshrouded",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-10-15",
+      "ageDays": 28,
+      "daysToRelease": -28,
+      "reviews": 53195,
+      "words": 427,
+      "guideWords": 263,
+      "guideShare": 58.4,
+      "P": 1.5,
+      "probe": [
+        {
+          "domain": "enshrouded.wiki",
+          "status": "000",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "enshrouded.wiki.gg",
+          "status": "200",
+          "urls": 0,
+          "verdict": "薄"
+        },
+        {
+          "domain": "enshroudedwiki.com",
+          "status": "200",
+          "urls": 11316,
+          "verdict": "厚"
+        }
+      ],
+      "source": "C",
+      "detail": {
+        "genres": [
+          "Action",
+          "Adventure",
+          "Indie",
+          "RPG"
+        ],
+        "movies": 2,
+        "shots": 19,
+        "developers": [
+          "Keen Games GmbH"
+        ],
+        "publishers": [
+          "Keen Games GmbH"
+        ]
+      }
+    },
+    {
+      "name": "Paralives",
+      "appid": 1118520,
+      "slug": "paralives",
+      "pool": "B",
+      "eaState": "in-ea",
+      "releaseDate": "2026-05-25",
+      "ageDays": 171,
+      "daysToRelease": -171,
+      "reviews": 14875,
+      "words": 396,
+      "guideWords": 161,
+      "guideShare": 39.9,
+      "P": 1.5,
+      "probe": [
+        {
+          "domain": "paralives.wiki",
+          "status": "200",
+          "urls": 50,
+          "verdict": "厚"
+        },
+        {
+          "domain": "paralives.wiki.gg",
+          "status": "200",
+          "urls": 0,
+          "verdict": "薄"
+        },
+        {
+          "domain": "paraliveswiki.com",
+          "status": "404",
+          "verdict": "无站"
+        }
+      ],
+      "source": "B",
+      "detail": {
+        "genres": [
+          "Simulation",
+          "Early Access"
+        ],
+        "movies": 3,
+        "shots": 6,
+        "developers": [
+          "Alex Massé and team"
+        ],
+        "publishers": [
+          "Paralives Studio"
+        ]
+      }
+    },
+    {
+      "name": "Call of Duty®: Modern Warfare® 4",
+      "appid": 4435490,
+      "slug": "callofdutymodernwarfare4",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-10-22",
+      "ageDays": 21,
+      "daysToRelease": -21,
+      "reviews": 6351,
+      "words": 321,
+      "guideWords": 143,
+      "guideShare": 39.9,
+      "P": 0,
+      "probe": [
+        {
+          "domain": "callofdutymodernwarfare4.wiki",
+          "status": "301",
+          "verdict": "无站"
+        },
+        {
+          "domain": "callofdutymodernwarfare4.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "callofdutymodernwarfare4wiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "detail": {
+        "genres": [
+          "Action"
+        ],
+        "movies": 9,
+        "shots": 10,
+        "developers": [
+          "Infinity Ward",
+          "Beenox",
+          "Digital Legends",
+          "Activision Shanghai",
+          "Raven Software",
+          "Treyarch",
+          "Sledgehammer Games",
+          "High Moon Studios"
+        ],
+        "publishers": [
+          "Activision"
+        ]
+      }
+    },
     {
       "name": "9 Kings",
       "appid": 2784470,
@@ -65,7 +218,7 @@
       "releaseDate": "2026-11-12",
       "ageDays": 0,
       "daysToRelease": 0,
-      "reviews": 10385,
+      "reviews": 10393,
       "words": 250,
       "guideWords": 108,
       "guideShare": 41.7,
@@ -89,211 +242,136 @@
         }
       ],
       "source": "C",
-      "detail": null
+      "detail": {
+        "genres": [
+          "RPG",
+          "Strategy"
+        ],
+        "movies": 1,
+        "shots": 11,
+        "developers": [
+          "Sad Socket"
+        ],
+        "publishers": [
+          "Hooded Horse",
+          "Sidekick Publishing"
+        ]
+      }
     },
     {
-      "name": "Aviassembly",
-      "appid": 2660460,
-      "slug": "aviassembly",
+      "name": "Castlevania: Belmont's Curse",
+      "appid": 4231820,
+      "slug": "castlevaniabelmontscurse",
       "pool": "C",
       "eaState": null,
-      "releaseDate": "2026-11-12",
-      "ageDays": 0,
-      "daysToRelease": 0,
-      "reviews": 6796,
-      "words": 140,
-      "guideWords": 38,
-      "guideShare": 27,
-      "P": 0,
-      "probe": [
-        {
-          "domain": "aviassembly.wiki",
-          "status": "000",
-          "verdict": "不可读"
-        },
-        {
-          "domain": "aviassembly.wiki.gg",
-          "status": "401",
-          "verdict": "不可读"
-        },
-        {
-          "domain": "aviassemblywiki.com",
-          "status": "000",
-          "verdict": "不可读"
-        }
-      ],
-      "source": "C",
-      "detail": null
-    },
-    {
-      "name": "ArcheAge Chronicles",
-      "appid": 3218230,
-      "slug": "archeagechronicles",
-      "pool": "C",
-      "eaState": null,
-      "releaseDate": "2026-11-03",
-      "ageDays": 9,
-      "daysToRelease": -9,
-      "reviews": 2050,
-      "words": 160,
-      "guideWords": 30,
-      "guideShare": 18.3,
+      "releaseDate": "2026-10-14",
+      "ageDays": 29,
+      "daysToRelease": -29,
+      "reviews": 5449,
+      "words": 261,
+      "guideWords": 84,
+      "guideShare": 29.8,
       "P": 1,
       "probe": [
         {
-          "domain": "archeagechronicles.wiki",
+          "domain": "castlevaniabelmontscurse.wiki",
           "status": "200",
-          "urls": 236,
+          "urls": 55,
           "verdict": "厚"
         },
         {
-          "domain": "archeagechronicles.wiki.gg",
+          "domain": "castlevaniabelmontscurse.wiki.gg",
           "status": "401",
           "verdict": "不可读"
         },
         {
-          "domain": "archeagechronicleswiki.com",
+          "domain": "castlevaniabelmontscursewiki.com",
           "status": "000",
           "verdict": "不可读"
         }
       ],
       "source": "C",
-      "detail": null
-    },
-    {
-      "name": "Noble Fates",
-      "appid": 1769420,
-      "slug": "noblefates",
-      "pool": "C",
-      "eaState": null,
-      "releaseDate": "2026-11-12",
-      "ageDays": 0,
-      "daysToRelease": 0,
-      "reviews": 1426,
-      "words": 74,
-      "guideWords": 29,
-      "guideShare": 39.2,
-      "P": 0,
-      "probe": [
-        {
-          "domain": "noblefates.wiki",
-          "status": "000",
-          "verdict": "不可读"
-        },
-        {
-          "domain": "noblefates.wiki.gg",
-          "status": "401",
-          "verdict": "不可读"
-        },
-        {
-          "domain": "noblefateswiki.com",
-          "status": "000",
-          "verdict": "不可读"
-        }
-      ],
-      "source": "C",
-      "detail": null
-    },
-    {
-      "name": "CPM 2",
-      "appid": 4252340,
-      "slug": "cpm2",
-      "pool": "B",
-      "eaState": "unknown",
-      "releaseDate": "2026-10-08",
-      "ageDays": 35,
-      "daysToRelease": -35,
-      "reviews": 1607,
-      "words": 148,
-      "guideWords": 27,
-      "guideShare": 18,
-      "P": 1,
-      "probe": [
-        {
-          "domain": "cpm2.wiki",
-          "status": "200",
-          "urls": 282,
-          "verdict": "厚"
-        },
-        {
-          "domain": "cpm2.wiki.gg",
-          "status": "401",
-          "verdict": "不可读"
-        },
-        {
-          "domain": "cpm2wiki.com",
-          "status": "000",
-          "verdict": "不可读"
-        }
-      ],
-      "source": "B",
-      "detail": null
+      "detail": {
+        "genres": [
+          "Action",
+          "RPG"
+        ],
+        "movies": 4,
+        "shots": 10,
+        "developers": [
+          "KONAMI",
+          "Evil Empire"
+        ],
+        "publishers": [
+          "KONAMI"
+        ]
+      }
     }
   ],
   "nearMiss": [
     {
-      "name": "Football Life Simulator",
-      "slug": "footballlifesimulator",
-      "eaState": null,
-      "reviews": 1787,
-      "words": 99,
-      "guideWords": 20,
-      "guideShare": 19.8,
+      "name": "Tyr",
+      "slug": "tyr",
+      "eaState": "in-ea",
+      "reviews": 3665,
+      "words": 284,
+      "guideWords": 83,
+      "guideShare": 28.5,
       "P": 0,
       "why": "排序靠后（三闸已过）"
     },
     {
-      "name": "Loftia",
-      "slug": "loftia",
+      "name": "Phantom Blade Zero",
+      "slug": "phantombladezero",
       "eaState": null,
-      "reviews": 1011,
-      "words": 182,
-      "guideWords": 15,
-      "guideShare": 7.7,
+      "reviews": 9747,
+      "words": 238,
+      "guideWords": 83,
+      "guideShare": 32.3,
+      "P": 0.5,
+      "why": "排序靠后（三闸已过）"
+    },
+    {
+      "name": "Deep Rock Galactic: Rogue Core",
+      "slug": "deeprockgalacticroguecore",
+      "eaState": "in-ea",
+      "reviews": 7777,
+      "words": 199,
+      "guideWords": 67,
+      "guideShare": 32.8,
       "P": 0,
       "why": "排序靠后（三闸已过）"
     },
     {
-      "name": "Scam Line",
-      "slug": "scamline",
-      "eaState": null,
-      "reviews": 1185,
-      "words": 92,
-      "guideWords": 15,
-      "guideShare": 15.6,
-      "P": 0,
+      "name": "Sandustry",
+      "slug": "sandustry",
+      "eaState": "in-ea",
+      "reviews": 3541,
+      "words": 176,
+      "guideWords": 47,
+      "guideShare": 26.3,
+      "P": 2,
       "why": "排序靠后（三闸已过）"
     },
     {
-      "name": "Queen's Domain",
-      "slug": "queensdomain",
-      "eaState": null,
-      "reviews": 4232,
-      "words": 49,
-      "guideWords": 10,
-      "guideShare": 19.6,
-      "P": null,
-      "why": "攻略型词 10<15"
+      "name": "CPM 2",
+      "slug": "cpm2",
+      "eaState": "in-ea",
+      "reviews": 1616,
+      "words": 148,
+      "guideWords": 27,
+      "guideShare": 18,
+      "P": 1,
+      "why": "排序靠后（三闸已过）"
     },
     {
-      "name": "Playrooms",
-      "slug": "playrooms",
-      "eaState": null,
-      "reviews": 1242,
-      "words": 45,
-      "guideWords": 8,
-      "guideShare": 17.4,
-      "P": null,
-      "why": "攻略型词 8<15"
-    },
-    {
-      "name": "Terrible Lizards",
-      "slug": "terriblelizards",
-      "eaState": null,
-      "reviews": 1263,
-      "words": 80,
+      "name": "Gunman Contracts - Stand Alone",
+      "slug": "gunmancontractsstandalone",
+      "eaState": "in-ea",
+      "reviews": 1767,
+      "words": 33,
       "guideWords": 7,
-      "guideShare": 8.6,
+      "guideShare": 21.2,
       "P": null,
       "why": "攻略型词 7<15"
     },
@@ -301,7 +379,7 @@
       "name": "ROB RUN",
       "slug": "robrun",
       "eaState": null,
-      "reviews": 12963,
+      "reviews": 13168,
       "words": 36,
       "guideWords": 6,
       "guideShare": 16.7,
@@ -309,37 +387,37 @@
       "why": "攻略型词 6<15"
     },
     {
-      "name": "Horses of Hoofprint Bay",
-      "slug": "horsesofhoofprintbay",
+      "name": "28 Days Train Wreck Survivor",
+      "slug": "28daystrainwrecksurvivor",
       "eaState": null,
-      "reviews": 1507,
-      "words": 36,
-      "guideWords": 6,
-      "guideShare": 16.7,
+      "reviews": 0,
+      "words": 18,
+      "guideWords": 4,
+      "guideShare": 22.2,
       "P": null,
-      "why": "攻略型词 6<15"
+      "why": "攻略型词 4<8"
     },
     {
-      "name": "Japanese Ramen Simulator",
-      "slug": "japaneseramensimulator",
-      "eaState": "unknown",
-      "reviews": 734,
-      "words": 30,
-      "guideWords": 6,
-      "guideShare": 20,
+      "name": "Alice: Defense",
+      "slug": "alicedefense",
+      "eaState": null,
+      "reviews": 0,
+      "words": 8,
+      "guideWords": 1,
+      "guideShare": 12.5,
       "P": null,
-      "why": "攻略型词 6<15"
+      "why": "词不足 8<12"
     },
     {
-      "name": "Psycho-Sleuth",
-      "slug": "psychosleuth",
+      "name": "Aeterna Lucis",
+      "slug": "aeternalucis",
       "eaState": null,
-      "reviews": 1028,
-      "words": 14,
-      "guideWords": 3,
-      "guideShare": 21.4,
+      "reviews": 0,
+      "words": 33,
+      "guideWords": 0,
+      "guideShare": 0,
       "P": null,
-      "why": "词不足 14<20"
+      "why": "攻略型词 0<8"
     }
   ]
 }

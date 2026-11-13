@@ -15,6 +15,21 @@
       "noiseRate": 0.0032,
       "anchorRate": 0.9968,
       "newKeywords": 312
+    },
+    {
+      "at": "2026-11-13T16:03:59.940Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 1,
+      "raw": 471,
+      "dedup": 451,
+      "valid": 450,
+      "independent": 427,
+      "variants": 23,
+      "noise": 1,
+      "noiseRate": 0.0022,
+      "anchorRate": 0.9978,
+      "newKeywords": 193
     }
   ],
   "keywords": {
@@ -25,7 +40,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded 1.0 release date": {
@@ -35,7 +50,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded admin codes": {
@@ -45,7 +60,7 @@
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded all characters": {
@@ -55,7 +70,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded all resources": {
@@ -75,7 +90,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded base build planner": {
@@ -85,7 +100,7 @@
         "google_suggest:后缀:base building"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded base building gameplay": {
@@ -95,7 +110,7 @@
         "google_suggest:后缀:base building"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded base building guide": {
@@ -105,7 +120,7 @@
         "google_suggest:后缀:base building"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded base building ideas": {
@@ -115,7 +130,7 @@
         "google_suggest:后缀:base building"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded base building locations": {
@@ -125,7 +140,7 @@
         "google_suggest:后缀:base building"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded base building materials": {
@@ -135,7 +150,7 @@
         "google_suggest:后缀:base building"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded base building reddit": {
@@ -145,7 +160,7 @@
         "google_suggest:后缀:base building"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded base building review": {
@@ -155,17 +170,18 @@
         "google_suggest:后缀:base building"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded base building tips": {
       "category": "Build/Class",
       "pageType": "2 Beginner",
       "sources": [
+        "google_suggest:二阶:base",
         "google_suggest:后缀:base building"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded base building tutorial": {
@@ -175,7 +191,7 @@
         "google_suggest:后缀:base building"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded base building with water": {
@@ -185,17 +201,18 @@
         "google_suggest:后缀:base building"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded beginner guide 1.0": {
       "category": "Guide/Beginner",
       "pageType": "2 Beginner",
       "sources": [
+        "google_suggest:二阶:beginner",
         "google_suggest:后缀:beginner guide"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded beginner guide 2025": {
@@ -205,7 +222,7 @@
         "google_suggest:后缀:beginner guide"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded beginner guide 2026": {
@@ -215,7 +232,7 @@
         "google_suggest:后缀:beginner guide"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded beginner guide reddit": {
@@ -225,17 +242,18 @@
         "google_suggest:后缀:beginner guide"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded beginner tips": {
       "category": "Guide/Beginner",
       "pageType": "2 Beginner",
       "sources": [
+        "google_suggest:二阶:beginner",
         "google_suggest:后缀:beginner guide"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded beginner tips 1.0": {
@@ -245,7 +263,7 @@
         "google_suggest:后缀:beginner guide"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded beginner tips 2025": {
@@ -255,7 +273,7 @@
         "google_suggest:后缀:beginner guide"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded beginner tips and tricks": {
@@ -265,17 +283,18 @@
         "google_suggest:后缀:beginner guide"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded beginner walkthrough": {
       "category": "Guide/Beginner",
       "pageType": "2 Beginner",
       "sources": [
+        "google_suggest:二阶:beginner",
         "google_suggest:后缀:beginner guide"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded best base building": {
@@ -285,7 +304,7 @@
         "google_suggest:后缀:base building"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded best base building locations": {
@@ -295,7 +314,7 @@
         "google_suggest:后缀:base building"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded best characters": {
@@ -305,7 +324,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded best weapons 2025": {
@@ -315,7 +334,7 @@
         "google_suggest:后缀:best weapons"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded best weapons 2025 tier list": {
@@ -325,7 +344,7 @@
         "google_suggest:后缀:best weapons"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded best weapons 2026": {
@@ -335,7 +354,7 @@
         "google_suggest:后缀:best weapons"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded best weapons and armor": {
@@ -345,7 +364,7 @@
         "google_suggest:后缀:best weapons"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded best weapons and where to find them": {
@@ -355,7 +374,7 @@
         "google_suggest:后缀:best weapons"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded best weapons early": {
@@ -365,7 +384,7 @@
         "google_suggest:后缀:best weapons"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded best weapons early game": {
@@ -375,7 +394,7 @@
         "google_suggest:后缀:best weapons"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded best weapons farm": {
@@ -385,7 +404,7 @@
         "google_suggest:后缀:best weapons"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded best weapons for mage": {
@@ -395,7 +414,7 @@
         "google_suggest:后缀:best weapons"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded best weapons location": {
@@ -405,7 +424,7 @@
         "google_suggest:后缀:best weapons"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded best weapons mid game": {
@@ -415,7 +434,7 @@
         "google_suggest:后缀:best weapons"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded best weapons per level": {
@@ -435,7 +454,7 @@
         "google_suggest:后缀:best weapons"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded best weapons tier list": {
@@ -445,7 +464,7 @@
         "google_suggest:后缀:best weapons"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded blackmire resources": {
@@ -465,7 +484,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded boss fights": {
@@ -475,7 +494,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded boss list": {
@@ -485,7 +504,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded boss locations": {
@@ -495,7 +514,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded boss locations map": {
@@ -505,7 +524,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded boss map": {
@@ -515,7 +534,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded boss respawn": {
@@ -525,7 +544,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded boss respawn timer": {
@@ -535,7 +554,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded bosses": {
@@ -545,27 +564,29 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded bosses 2026": {
       "category": "Boss/Characters",
       "pageType": "4 核心机制/Boss",
       "sources": [
+        "google_suggest:二阶:bosses",
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded bosses in order": {
       "category": "Boss/Characters",
       "pageType": "4 核心机制/Boss",
       "sources": [
+        "google_suggest:二阶:bosses",
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded builds": {
@@ -575,7 +596,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded characters between servers": {
@@ -585,7 +606,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded characters gone": {
@@ -595,7 +616,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded characters look short": {
@@ -605,7 +626,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded characters look weird": {
@@ -615,7 +636,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded characters short": {
@@ -625,7 +646,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded characters ugly": {
@@ -635,7 +656,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded cheat codes": {
@@ -645,7 +666,7 @@
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded cheat codes pc": {
@@ -655,7 +676,7 @@
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded co op gameplay": {
@@ -665,7 +686,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded co op how many players": {
@@ -675,7 +696,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded co op lag": {
@@ -685,7 +706,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded co op limit": {
@@ -695,7 +716,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded co op local": {
@@ -705,7 +726,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded co op loot": {
@@ -715,7 +736,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded co op max players": {
@@ -725,7 +746,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded co op players": {
@@ -745,7 +766,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded co op quest progression": {
@@ -755,7 +776,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded co op reddit": {
@@ -765,7 +786,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded co op review": {
@@ -775,7 +796,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded co op server": {
@@ -785,7 +806,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded co op split screen": {
@@ -795,7 +816,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded co optimus": {
@@ -805,7 +826,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded command codes": {
@@ -815,7 +836,7 @@
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded crossplay": {
@@ -835,7 +856,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded demo download": {
@@ -845,7 +866,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded demo ps5": {
@@ -855,7 +876,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded demogorgon": {
@@ -865,7 +886,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded demolish": {
@@ -875,7 +896,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded demolish building": {
@@ -885,7 +906,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded demon head": {
@@ -895,7 +916,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded demon head osrs": {
@@ -905,7 +926,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded do characters carry over": {
@@ -915,7 +936,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded do characters transfer": {
@@ -925,7 +946,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded do resources respawn": {
@@ -945,7 +966,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded free code": {
@@ -955,7 +976,7 @@
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded game characters": {
@@ -965,7 +986,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded game creation failed": {
@@ -985,7 +1006,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded game key": {
@@ -995,7 +1016,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded game length": {
@@ -1005,7 +1026,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded game pass": {
@@ -1015,7 +1036,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded game platforms": {
@@ -1025,7 +1046,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded game ps5": {
@@ -1035,7 +1056,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded game release date": {
@@ -1045,7 +1066,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded game review": {
@@ -1055,7 +1076,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded game server": {
@@ -1075,7 +1096,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded game xbox": {
@@ -1092,30 +1113,33 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:品牌+game"
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded gameplay 2026": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:gameplay",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
-      "variantOf": null
+      "lastSeen": "2026-11-14",
+      "variantOf": "enshrouded 2026 gameplay"
     },
     "enshrouded gameplay trailer": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:gameplay",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded goo": {
@@ -1125,7 +1149,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded guide 1.0": {
@@ -1135,7 +1159,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded guide 2025": {
@@ -1145,8 +1169,8 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
-      "variantOf": null
+      "lastSeen": "2026-11-14",
+      "variantOf": "enshrouded 2025 guide"
     },
     "enshrouded guide 2026": {
       "category": "Guide/Beginner",
@@ -1155,8 +1179,8 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
-      "variantOf": null
+      "lastSeen": "2026-11-14",
+      "variantOf": "enshrouded 2026 guide"
     },
     "enshrouded guide archer": {
       "category": "Guide/Beginner",
@@ -1165,7 +1189,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded guide book": {
@@ -1175,7 +1199,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded guide build": {
@@ -1185,7 +1209,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded guide class": {
@@ -1195,7 +1219,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded guide for beginners": {
@@ -1205,8 +1229,8 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
-      "variantOf": null
+      "lastSeen": "2026-11-14",
+      "variantOf": "enshrouded beginners guide"
     },
     "enshrouded guide mage": {
       "category": "Guide/Beginner",
@@ -1215,17 +1239,17 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded guide map": {
-      "category": "Guide/Beginner",
+      "category": "Maps",
       "pageType": "4 核心机制/Boss",
       "sources": [
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded guide pdf": {
@@ -1235,7 +1259,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded guide ranger": {
@@ -1245,7 +1269,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded guide reddit": {
@@ -1255,7 +1279,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded guide steam": {
@@ -1265,7 +1289,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded guide to farming": {
@@ -1275,7 +1299,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded infinite resources": {
@@ -1289,13 +1313,13 @@
       "variantOf": null
     },
     "enshrouded interactive map": {
-      "category": "Other",
+      "category": "Maps",
       "pageType": "4 核心机制/Boss",
       "sources": [
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded item codes": {
@@ -1305,17 +1329,17 @@
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded map": {
-      "category": "Other",
+      "category": "Maps",
       "pageType": "4 核心机制/Boss",
       "sources": [
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded map 1.0": {
@@ -1329,63 +1353,63 @@
       "variantOf": null
     },
     "enshrouded map 2026": {
-      "category": "Other",
+      "category": "Maps",
       "pageType": "4 核心机制/Boss",
       "sources": [
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
-      "variantOf": null
+      "lastSeen": "2026-11-14",
+      "variantOf": "enshrouded 2026 map"
     },
     "enshrouded map biomes": {
-      "category": "Other",
+      "category": "Maps",
       "pageType": "4 核心机制/Boss",
       "sources": [
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded map by level 2026": {
-      "category": "Other",
+      "category": "Maps",
       "pageType": "4 核心机制/Boss",
       "sources": [
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded map genie": {
-      "category": "Other",
+      "category": "Maps",
       "pageType": "4 核心机制/Boss",
       "sources": [
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded map interactive": {
-      "category": "Other",
+      "category": "Maps",
       "pageType": "4 核心机制/Boss",
       "sources": [
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": "enshrouded interactive map"
     },
     "enshrouded map level zones": {
-      "category": "Other",
+      "category": "Maps",
       "pageType": "4 核心机制/Boss",
       "sources": [
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded map levels": {
@@ -1399,13 +1423,13 @@
       "variantOf": null
     },
     "enshrouded map locations": {
-      "category": "Other",
+      "category": "Maps",
       "pageType": "4 核心机制/Boss",
       "sources": [
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded map pieces": {
@@ -1419,53 +1443,53 @@
       "variantOf": null
     },
     "enshrouded map regions": {
-      "category": "Other",
+      "category": "Maps",
       "pageType": "4 核心机制/Boss",
       "sources": [
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded map size": {
-      "category": "Info/发售平台",
+      "category": "Maps",
       "pageType": "5 FAQ",
       "sources": [
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded map size comparison": {
-      "category": "Info/发售平台",
+      "category": "Maps",
       "pageType": "5 FAQ",
       "sources": [
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded map water": {
-      "category": "Other",
+      "category": "Maps",
       "pageType": "4 核心机制/Boss",
       "sources": [
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded map zones": {
-      "category": "Other",
+      "category": "Maps",
       "pageType": "4 核心机制/Boss",
       "sources": [
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded max characters": {
@@ -1475,17 +1499,17 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded mods": {
-      "category": "Other",
-      "pageType": "待定",
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
       "sources": [
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded more resources": {
@@ -1525,7 +1549,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded multiplayer gameplay": {
@@ -1535,7 +1559,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded multiplayer how many players": {
@@ -1545,7 +1569,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded multiplayer issues": {
@@ -1565,7 +1589,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded multiplayer lag fix": {
@@ -1595,7 +1619,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded multiplayer ps5": {
@@ -1605,7 +1629,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded multiplayer quest progression": {
@@ -1615,7 +1639,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded multiplayer quests": {
@@ -1625,7 +1649,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded multiplayer review": {
@@ -1645,7 +1669,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded multiplayer server": {
@@ -1655,7 +1679,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded multiple characters": {
@@ -1665,7 +1689,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded price 1.0": {
@@ -1675,7 +1699,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded price after release": {
@@ -1685,7 +1709,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded price change": {
@@ -1695,7 +1719,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded price chart": {
@@ -1705,7 +1729,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded price hike": {
@@ -1715,7 +1739,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded price history": {
@@ -1725,7 +1749,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded price history steam": {
@@ -1735,7 +1759,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded price increase": {
@@ -1745,7 +1769,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded price pc": {
@@ -1775,7 +1799,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded price steam": {
@@ -1785,7 +1809,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded price steamdb": {
@@ -1805,7 +1829,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded price xbox": {
@@ -1815,7 +1839,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded ps5": {
@@ -1825,7 +1849,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded ps5 beginners guide": {
@@ -1835,7 +1859,7 @@
         "google_suggest:后缀:beginner guide"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded ps5 couch coop": {
@@ -1855,7 +1879,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded ps5 crossplay pc": {
@@ -1865,7 +1889,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded ps5 early access": {
@@ -1875,7 +1899,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded ps5 gameplay": {
@@ -1885,8 +1909,8 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
-      "variantOf": null
+      "lastSeen": "2026-11-14",
+      "variantOf": "enshrouded gameplay ps5"
     },
     "enshrouded ps5 multiplayer": {
       "category": "Co-op/Multiplayer",
@@ -1905,7 +1929,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded ps5 preorder": {
@@ -1915,7 +1939,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded ps5 price": {
@@ -1925,7 +1949,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": "enshrouded price ps5"
     },
     "enshrouded ps5 release": {
@@ -1935,7 +1959,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded ps5 release date": {
@@ -1945,7 +1969,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded ps5 release date reddit": {
@@ -1955,7 +1979,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded ps5 review": {
@@ -1965,7 +1989,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded ps5 tips": {
@@ -1985,7 +2009,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded reddit 2025": {
@@ -1995,8 +2019,8 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
-      "variantOf": null
+      "lastSeen": "2026-11-14",
+      "variantOf": "enshrouded 2025 reddit"
     },
     "enshrouded reddit 2026": {
       "category": "Info/发售平台",
@@ -2005,8 +2029,8 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
-      "variantOf": null
+      "lastSeen": "2026-11-14",
+      "variantOf": "enshrouded 2026 reddit"
     },
     "enshrouded reddit builds": {
       "category": "Build/Class",
@@ -2015,7 +2039,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded reddit coop": {
@@ -2025,7 +2049,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded reddit is it good": {
@@ -2035,7 +2059,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded reddit review": {
@@ -2045,7 +2069,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded reddit review 2025": {
@@ -2055,7 +2079,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded reddit roadmap": {
@@ -2065,7 +2089,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded reddit tips": {
@@ -2075,7 +2099,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded reddit update": {
@@ -2085,7 +2109,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded reddit worth it": {
@@ -2095,7 +2119,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded redeem codes": {
@@ -2105,37 +2129,39 @@
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded release date 1.0": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:release",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": "enshrouded 1.0 release date"
     },
     "enshrouded release date 2026": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:后缀:release date"
+        "google_suggest:二阶:date"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
-      "variantOf": null
+      "lastSeen": "2026-11-14",
+      "variantOf": "enshrouded 2026 release date"
     },
     "enshrouded release date and time": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:release",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded release date australia": {
@@ -2145,17 +2171,19 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded release date console": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded release date early access": {
@@ -2165,17 +2193,17 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded release date full game": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:后缀:release date"
+        "google_suggest:二阶:date"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded release date pc": {
@@ -2195,17 +2223,19 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded release date ps5": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": "enshrouded ps5 release date"
     },
     "enshrouded release date reddit": {
@@ -2225,7 +2255,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded release date update 7": {
@@ -2242,20 +2272,23 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded release date xbox series x": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:date",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded resources by area": {
@@ -2355,7 +2388,7 @@
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded shroud mushroom": {
@@ -2375,7 +2408,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded skills 1.0": {
@@ -2385,7 +2418,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded skills best": {
@@ -2405,7 +2438,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded skills calculator": {
@@ -2415,7 +2448,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded skills explained": {
@@ -2425,7 +2458,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded skills list": {
@@ -2435,7 +2468,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded skills planner": {
@@ -2455,7 +2488,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded skills reddit": {
@@ -2465,7 +2498,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded skills reset": {
@@ -2475,7 +2508,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded skills tier list": {
@@ -2485,7 +2518,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded skills to get first": {
@@ -2495,7 +2528,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded skills tree": {
@@ -2505,7 +2538,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded skills wiki": {
@@ -2515,7 +2548,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded skillshot": {
@@ -2525,7 +2558,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded spawn codes": {
@@ -2535,7 +2568,7 @@
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded starter guide": {
@@ -2555,7 +2588,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded steam code": {
@@ -2565,7 +2598,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded steam codes": {
@@ -2575,7 +2608,7 @@
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded steam deck": {
@@ -2585,7 +2618,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded steam deck 2026": {
@@ -2599,23 +2632,23 @@
       "variantOf": null
     },
     "enshrouded steam deck performance": {
-      "category": "Info/发售平台",
+      "category": "Settings/Controls",
       "pageType": "5 FAQ",
       "sources": [
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded steam deck settings": {
-      "category": "Info/发售平台",
+      "category": "Settings/Controls",
       "pageType": "5 FAQ",
       "sources": [
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded steam demo": {
@@ -2625,7 +2658,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded steam key": {
@@ -2635,7 +2668,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded steam key cheap": {
@@ -2645,7 +2678,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded steam machine": {
@@ -2655,7 +2688,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded steam price": {
@@ -2665,7 +2698,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": "enshrouded price steam"
     },
     "enshrouded steam price history": {
@@ -2675,7 +2708,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": "enshrouded price history steam"
     },
     "enshrouded steam reviews": {
@@ -2685,7 +2718,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded steam sale": {
@@ -2695,17 +2728,17 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded steam workshop": {
-      "category": "Info/发售平台",
+      "category": "Mods",
       "pageType": "5 FAQ",
       "sources": [
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded steamdb": {
@@ -2715,7 +2748,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded unlimited resources": {
@@ -2735,7 +2768,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded update 2026": {
@@ -2745,8 +2778,8 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
-      "variantOf": null
+      "lastSeen": "2026-11-14",
+      "variantOf": "enshrouded 2026 update"
     },
     "enshrouded update 7 best weapons": {
       "category": "Best/Ranking",
@@ -2755,7 +2788,7 @@
         "google_suggest:后缀:best weapons"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded update 8": {
@@ -2765,7 +2798,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded update 8 builds": {
@@ -2775,7 +2808,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded update 8 release date": {
@@ -2795,7 +2828,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded update 9 release date": {
@@ -2805,7 +2838,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded update history": {
@@ -2815,7 +2848,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded update map": {
@@ -2845,7 +2878,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded update today": {
@@ -2855,7 +2888,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded updates": {
@@ -2885,7 +2918,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded wiki": {
@@ -2895,7 +2928,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded wiki armor": {
@@ -2905,7 +2938,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded wiki blocks": {
@@ -2925,7 +2958,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded wiki fandom": {
@@ -2955,7 +2988,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded wiki gems": {
@@ -2965,7 +2998,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded wiki gg": {
@@ -2975,7 +3008,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded wiki goo": {
@@ -2985,17 +3018,17 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded wiki map": {
-      "category": "Info/发售平台",
+      "category": "Maps",
       "pageType": "4 核心机制/Boss",
       "sources": [
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded wiki sets": {
@@ -3005,7 +3038,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded wiki skills": {
@@ -3025,7 +3058,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded wiki weapons": {
@@ -3035,8 +3068,8 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
-      "variantOf": null
+      "lastSeen": "2026-11-14",
+      "variantOf": "enshrouded weapons wiki"
     },
     "enshrouded wikipedia": {
       "category": "Info/发售平台",
@@ -3045,7 +3078,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded xbox": {
@@ -3055,7 +3088,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "enshrouded.free.demo": {
@@ -3065,7 +3098,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "funny enshrouded characters": {
@@ -3075,7 +3108,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "is enshrouded a. base building game": {
@@ -3095,7 +3128,7 @@
         "google_suggest:后缀:base building"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "reddit enshrouded 1.0": {
@@ -3105,7 +3138,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "reddit enshrouded or valheim": {
@@ -3119,13 +3152,13 @@
       "variantOf": null
     },
     "reddit enshrouded performance": {
-      "category": "Info/发售平台",
+      "category": "Settings/Controls",
       "pageType": "待定",
       "sources": [
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     },
     "reddit enshrouded vs valheim": {
@@ -3135,11 +3168,1943 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "amber enshrouded 2025": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:2025"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded 2025 best build": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:2025"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded 2025 builds": {
+      "category": "Build/Class",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:2025"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded 2025 gameplay": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:2025"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded 2025 guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:2025"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded 2025 mage build": {
+      "category": "Build/Class",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:2025"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded 2025 map": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:2025"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded 2025 performance": {
+      "category": "Settings/Controls",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:2025"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded 2025 reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:2025"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded 2025 review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:2025"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded 2025 roadmap": {
+      "category": "Info/发售平台",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:2025"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded 2025 tips": {
+      "category": "Guide/Beginner",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:二阶:2025"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded 2025 update": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:2025"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded 2025 update details": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:2025"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded 2025 worth it": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:2025"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded 2026 archer build": {
+      "category": "Build/Class",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:2026"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded 2026 best builds": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:2026"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded 2026 builds": {
+      "category": "Build/Class",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:2026"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded 2026 gameplay": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:2026"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded 2026 guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:2026"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded 2026 map": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:2026"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded 2026 news": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:2026"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded 2026 reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:2026"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded 2026 release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:2026"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded 2026 review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:2026"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded 2026 roadmap": {
+      "category": "Info/发售平台",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:2026"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded 2026 roadmap release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:2026"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded 2026 tips": {
+      "category": "Guide/Beginner",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:二阶:2026"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded 2026 update": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:2026"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded 2026 worth it": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:2026"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded all bosses": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:bosses"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded base build guide": {
+      "category": "Build/Class",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:base"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded base build ideas": {
+      "category": "Build/Class",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:base"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded base building spots": {
+      "category": "Build/Class",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:base building"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded base builds": {
+      "category": "Build/Class",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:base"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded base defense": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:base"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded base design": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:base"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded base ideas": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:base"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded base layout": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:base"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded base locations": {
+      "category": "Other",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:base"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded base locations 2026": {
+      "category": "Other",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:base"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded base locations with water": {
+      "category": "Other",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:base"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded base planner": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:base"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded base raids": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:base"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded base size": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:base"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded bases": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:base"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded beginner base": {
+      "category": "Guide/Beginner",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:二阶:beginner"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded beginner base build": {
+      "category": "Build/Class",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:二阶:beginner"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded beginner base locations": {
+      "category": "Guide/Beginner",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:二阶:beginner"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded beginner builds": {
+      "category": "Build/Class",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:二阶:beginner"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded beginner house": {
+      "category": "Guide/Beginner",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:二阶:beginner"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded beginner mage build": {
+      "category": "Build/Class",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:二阶:beginner"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded beginner skill tree": {
+      "category": "Build/Class",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:二阶:beginner"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded beginners guide": {
+      "category": "Guide/Beginner",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:二阶:beginner"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded beginners guide 2026": {
+      "category": "Guide/Beginner",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:二阶:beginner"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded best armor": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded best base locations": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded best base locations 2026": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded best bows": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded best builds": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded best builds 2026": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": "enshrouded 2026 best builds"
+    },
+    "enshrouded best class": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded best daggers": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded best foods": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded best gems": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded best glider": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded best one handed weapon": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded best staff": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded best wand": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded best weapons": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded best weapons 1.0": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:后缀:best weapons"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded bosses 2025": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:bosses"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded bosses how many": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:bosses"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded bosses list": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:bosses"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded bosses location": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:bosses"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded bosses map": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:bosses"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded bosses not respawning": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:bosses"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded bosses reddit": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:bosses"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded bosses respawn": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:bosses"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded bosses wiki": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:bosses"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded building block locations": {
+      "category": "Build/Class",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:building"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded building blocks": {
+      "category": "Build/Class",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:building"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded building blocks list": {
+      "category": "Build/Class",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:building"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded building blocks revelwood": {
+      "category": "Build/Class",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:building"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded building blocks revelwood location": {
+      "category": "Build/Class",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:building"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded building blueprints": {
+      "category": "Build/Class",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:building"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded building guide": {
+      "category": "Build/Class",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:building"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded building ideas": {
+      "category": "Build/Class",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:building"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded building materials": {
+      "category": "Build/Class",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:building"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded building planner": {
+      "category": "Build/Class",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:building"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded building shelter quest": {
+      "category": "Build/Class",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:building"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded building shelter quest bugged": {
+      "category": "Build/Class",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:building"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded building system": {
+      "category": "Build/Class",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:building"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded building tips": {
+      "category": "Build/Class",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:二阶:building"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded building tutorial": {
+      "category": "Build/Class",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:building"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded co op crossplay": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:co op"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded date palm": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:date"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded date release": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded dates": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:date"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded dates food": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:date"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded dates fruit": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:date"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded dates kindlewastes": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:date"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded dates location": {
+      "category": "Other",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:date"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded do bosses respawn": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:bosses"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded fell bosses": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:bosses"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded fell bosses locations": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:bosses"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded fell curse": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded game price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded game size": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded gameplay building": {
+      "category": "Build/Class",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:gameplay"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded gameplay combat": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:gameplay"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded gameplay coop": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:gameplay"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded gameplay loop": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:gameplay",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded gameplay no commentary": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:gameplay"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded gameplay overview": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:gameplay"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded gameplay pc": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:gameplay"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded gameplay ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:gameplay"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded gameplay review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:gameplay"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded gameplay settings": {
+      "category": "Settings/Controls",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:gameplay"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded gameplay time": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:gameplay"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded gameplay video": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:gameplay"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded gameplay youtube": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:gameplay"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded map by level": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:map"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded map size 1.0": {
+      "category": "Maps",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:map"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded map with roads": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:map"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded multiplayer explained": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:multiplayer"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded multiplayer how does it work": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:multiplayer"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded multiplayer limit": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:multiplayer"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded multiplayer mods": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:multiplayer"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded multiplayer shroud root": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:multiplayer"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded newbie guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:beginner guide"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded patch date": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:date"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded price after early access": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded price increase 1.0": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded price uk": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded ps5 dedicated server": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded ps5 physical": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded ps5 server": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded release 1.0": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded release changes": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": "enshrouded date release"
+    },
+    "enshrouded release date 1.0 time": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded release date countdown": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded release date uk": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded release day": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded release on xbox": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded release price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded release ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": "enshrouded ps5 release"
+    },
+    "enshrouded release time": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded release time est": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded release trailer": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded review 1.0": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded review 2026": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": "enshrouded 2026 review"
+    },
+    "enshrouded review embargo": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded review gamespot": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded review ign": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded review metacritic": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded review pc": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded review pc gamer": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded review ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": "enshrouded ps5 review"
+    },
+    "enshrouded review reddit": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": "enshrouded reddit review"
+    },
+    "enshrouded review score": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded review single player": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded review steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded review youtube": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded skills guide": {
+      "category": "Build/Class",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:探针:skills"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded skillshot damage": {
+      "category": "Build/Class",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:探针:skills"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded steam id": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded update 1.0 release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded update date": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:date"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded update roadmap": {
+      "category": "Info/发售平台",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded update timeline": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded updated map": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded updated skill tree": {
+      "category": "Build/Class",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded weapons 1.0": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:weapons"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded weapons and armor": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:weapons"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded weapons explained": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:weapons"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded weapons farm": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:weapons"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded weapons guide": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:weapons"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded weapons level": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:weapons"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded weapons list": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:weapons"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded weapons locations": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:weapons"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded weapons max level": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:weapons"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded weapons tier list": {
+      "category": "Tier List",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:weapons"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded weapons types": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:weapons"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded weapons upgrade": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:weapons"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded weapons wiki": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:weapons"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded weapons with health leech": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:weapons"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded weapons with life leech": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:weapons"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded wiki 1.0": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:wiki"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded wiki amber": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:wiki"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "enshrouded wiki skill tree": {
+      "category": "Build/Class",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:wiki"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
+      "variantOf": null
+    },
+    "reddit enshrouded combat": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-14",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-01T13:04:38.200Z"
+  "updatedAt": "2026-11-13T16:03:59.940Z"
 }

@@ -1,8 +1,8 @@
 # Tyr — Google Suggest 关键词
 
-> 采集日期: 2026-11-12 | 原始建议: 404 | 去重: 363 | 有效词条数: 291 | 独立词数: 284（近重复变体 7） | 噪声率: 19.8% | 品牌锚定率: 80.2%
+> 采集日期: 2026-11-13 | 原始建议: 404 | 去重: 363 | 有效词条数: 291 | 独立词数: 284（近重复变体 7） | 噪声率: 19.8% | 品牌锚定率: 80.2%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（33 次请求，失败 0；locale=en，锚定词 `Tyr`，--resolve suggestqueries.google.com:443:172.253.118.101）
+> 采集方式: script `scripts/harvest-keywords.mjs`（33 次请求，失败 0；locale=en，锚定词 `Tyr`，--resolve suggestqueries.google.com:443:74.125.200.139）
 > 别名: — | 品类: default
 
 ## 采集覆盖（证据链）
@@ -419,10 +419,10 @@
 | the best build in practical basketball | 近音回退/无关 |
 | the best build tft | 近音回退/无关 |
 | the best christmas pageant ever | 近音回退/无关 |
+| the best christmas pageant ever movie | 近音回退/无关 |
 | the best man | 近音回退/无关 |
 | the best of enemies | 近音回退/无关 |
 | the best of me | 近音回退/无关 |
-| the best years of our lives | 近音回退/无关 |
 | the boss | 近音回退/无关 |
 | the boss wow | 近音回退/无关 |
 | the demon | 近音回退/无关 |
@@ -443,9 +443,9 @@
 | ty tier list | 近音回退/无关 |
 | types of multiplayer | 近音回退/无关 |
 | tyra banks | 近音回退/无关 |
+| tyra banks son | 近音回退/无关 |
 | tyran stokes | 近音回退/无关 |
 | tyranitar | 近音回退/无关 |
-| tyrannosaurus | 近音回退/无关 |
 | tyrant ps5 | 近音回退/无关 |
 | tyrant tier list | 近音回退/无关 |
 | tyrdemon | 近音回退/无关 |
@@ -454,11 +454,11 @@
 | tyreek hill | 近音回退/无关 |
 | tyreek hill news | 近音回退/无关 |
 | tyreek hill team | 近音回退/无关 |
-| tyrel jackson williams | 近音回退/无关 |
 | tyrese gibson | 近音回退/无关 |
 | tyrese haliburton | 近音回退/无关 |
 | tyrese maxey | 近音回退/无关 |
 | tyrese maxey stats | 近音回退/无关 |
+| tyrese maxey wife | 近音回退/无关 |
 | tyria moore | 近音回退/无关 |
 | tyriq withers | 近音回退/无关 |
 | tyrod taylor | 近音回退/无关 |
