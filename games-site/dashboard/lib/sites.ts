@@ -428,4 +428,9 @@ export const SITES: SiteConfig[] = [
     propertyId: '564277546',
     gaId: 'G-QRHZ0M5R9Q',
   },
+  {
+    name: 'Deep Rock Galactic: Rogue Core Wiki',
+    propertyId: '564298562',
+    gaId: 'G-GXH2B3J0RP',
+  },
 ];

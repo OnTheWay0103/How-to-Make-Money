@@ -135,3 +135,58 @@ QA 结果: ✅ PASS (8/8) | 🟡 WARN (2, 非阻断) | 🔴 FAIL (0)
 - 线上新页核验：HTTP 200，`<h1>` 唯一且与 title 一致，description 151 字符，canonical 指向自身，已进入 `/sitemap.xml`。
 
 QA 结果: ✅ PASS (1/1) | 🟡 WARN (0) | 🔴 FAIL (0)
+
+---
+
+## QA Report — 2026-11-14（deeprockgalacticroguecorewiki 新建站）
+
+### 执行摘要
+- 模式: quick
+- 范围: 1 站（8 篇 guides + `/tier-list` + `/faq` + 首页 FAQ）
+- 结果: ✅ 全部通过（0 阻断 / 0 警告；3 条 🟢 观察项）
+
+### 发现清单
+
+| # | 严重度 | 站点 | 文件/页面 | 问题类型 | 描述 | 建议操作 |
+|---|--------|------|-----------|---------|------|---------|
+| 1 | 🟢 | deeprockgalacticroguecorewiki | tier-list + 3 篇职业 build | 排名口径 | 职业排名（S Falconer/Retcon、A Guardian/Spotter、B Slicer）是社区榜单加编辑判断，来源互相冲突（Destructoid 把 Guardian/Slicer 放 S，TheGamer 排名不同）；页面已标 community-reported / patch-dependent | 不修；下个补丁或新榜单出现时复核 |
+| 2 | 🟢 | deeprockgalacticroguecorewiki | gatekeeper-boss-guide.md | 来源强度 | 三个 Gatekeeper 血量 15,000/12,000/11,000 只有单一社区来源，正文与 frontmatter sources 均未写成事实 | 不修；等第二个独立来源 |
+| 3 | 🟢 | deeprockgalacticroguecorewiki | sources.md / 多篇 | 来源可达性 | Steam 商店与 API、Mobalytics 全文、Wikipedia 等在本机网络不可达；sources.md 标 partial，正文只使用搜索摘要能支持的内容 | 不修；保持 partial 记录 |
+
+未发现 🔴 阻断或 🟡 警告。
+
+### 虚构检测（本轮重点）
+
+- 官方事实可溯源：1–4 player co-op roguelite、EA 2026-05-20、任务 45–50 分钟、Phase Suit / Active Ability / Reclaimer weapon、Expenite → Processor Drone、RV-09 Ramrod 永久解锁、5 个 Reclaimer、standalone not DLC —— 均对应官方站/FAQ（O1/O2）。
+- Update 03（2026-11-04）内容（Balgorath、Ventura、Neurotixn、Elemental Upgrades、Reroll terminal、Flux Quartz）来自社区 wiki（C4），正文明确标为 community wiki。
+- 具体数值（Slice 560 伤害 / 3 米玻璃 / 20 秒 CD、Shield Belt 15 秒、eye 约 3 倍伤害、Expenite 120→230、每多一名玩家敌人血量约 +50%、五档稀有度）全部标 community-reported / community testing，未写成官方。
+- 刻意不写：三个 Gatekeeper 血量、Ascension 具体成本、Flux Quartz 掉率、武器精确 DPS 表 —— 单一来源或官方未公布。
+- 价格：只在 FAQ 写 KitGuru 报道的 £24.99，并注明地区价不同、以商店页为准；未编造 USD 价。
+- 未出现占位符/模板文案：`grep -rniE "lorem|placeholder|TODO|example.com"` 在 `app/ components/ content/ lib/` 0 命中（首页 FAQ 的模板 TODO 注释已删除）。
+- 未引用 Reddit；所有 sources 条目带 URL 与 2026-11-14 抓取日期。
+
+### 模板残留检查
+
+- `check-site-residue.mjs --site deeprockgalacticroguecorewiki` → exit 0。
+- deploy 步骤 0b 输出「✓ deeprockgalacticroguecorewiki 无模板残留」。
+- AdSense `ca-pub`：0 命中；GA4 为脚本新建 `G-GXH2B3J0RP`，非从在运营站复制。
+
+### 一致性检查
+
+- 发售日 2026-05-20、EA 状态、1–4 人、5 职业、任务 45–50 分钟在首页 / FAQ / beginner / co-op 四处一致。
+- 职业名 Guardian / Falconer / Slicer / Spotter / Retcon 全站一致；tier-list 排名与三篇 build 的表述一致（S Falconer/Retcon、A Guardian/Spotter、B Slicer）。
+- 价格只在 FAQ 出现一次完整口径；beginner-guide 明确写「本网络取不到商店页，故不引价」。
+- 内链：8 篇内所有 `/guides/<slug>` 均指向存在的 slug，0 死链；tier-list 与 faq 的站内链接可解析。
+- 每篇 title 41–51、description 151–159、H1=1、首段 57–59 词、正文 1,201–1,434 词（站内统计口径）。
+
+### 基建检查
+
+| 站点 | Build | Deploy | Sitemap | SEO(live) | 广告位(live) | 残留 | Dashboard | GA4 | GSC |
+|------|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+| deeprockgalacticroguecorewiki | ✅ 8 篇 | ✅ 200 | ✅ 16 URL | ✅ exit 0（ERROR 0 / WARN 10） | ⏳ exit 1（两 zone 无 ID，新站待人工填台账） | ✅ exit 0 | ✅ 已注册 | ✅ 自动建 G-GXH2B3J0RP | ⏳ 文件已部署，待人工提交 |
+
+- `seo-check --live` 的 10 条 WARN 均为模板既有口径：静态页 title 长度（布局追加后缀）、静态页 canonical 缺失（2026-10-29 决定暂不处理）、首页 description 178 字符（来自 SITE_CONFIG，未手改）。
+- 线上核验（curl --resolve；alias 已用新首段文本确认指向本次部署）：`/`、`/guides/beginner-guide`、`/guides/falconer-build-guide`、`/guides/weapons-guide`、`/guides/gatekeeper-boss-guide`、`/faq`、`/tier-list` 全部 200 且 H1=1；`/sitemap.xml` 200，含 16 条 URL（8 静态 + 8 攻略）。
+- 广告位：`check-ad-slots.mjs --site deeprockgalacticroguecorewiki --live` exit 1，输出 `zone global/SocialBar 无广告 ID` / `zone guide/NativeBanner 无广告 ID`；新站未填飞书人工表，属预期，未修改 `lib/adsterra-zones.ts`。
+
+QA 结果: ✅ PASS (8/8) | 🟡 WARN (0) | 🔴 FAIL (0)
