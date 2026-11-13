@@ -1,0 +1,160 @@
+▶ 三池：A 前瞻 T+7~T+21 ｜ B EA 30~180 天（评测 ≥ 300） ｜ C 发售 最近 14 天（评测 ≥ 10）
+    …池 C 已翻 10 页 / 1000 行
+    …池 C 已翻 20 页 / 2000 行
+    …池 C 已翻 30 页 / 3000 行
+  C 池（已发售）：37 页 / 3700 行 / 最早 2026-10-28（已翻到窗口边界）
+curl: (28) SSL connection timeout
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3146 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3145 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3144 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3147 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3148 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3148 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3148 ms: Timeout was reached
+  ⚠️ 池 B 第 8 页失败（HTTP 0），以已取为准
+  B 池（EA 在营）：7 页 / 700 行 / 最早 2026-10-06（第 8 页失败）
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3150 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3151 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3150 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3146 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3150 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3149 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3142 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3150 ms: Timeout was reached
+  ✗ 池 A 首屏拉取失败（HTTP 0）——记「不可判定」，MUST NOT 当 0 候选。
+  A 池（未发售）：0 页 / 0 行 / 最晚 —（首屏失败 HTTP 0）
+  去重后 3987 个（C 3699 / B 288 / A 0）
+  预筛：A 0 / B 3 / C 749 ｜ 已建站 15 ｜ 无日期 0 ｜ 评测不足 2873 ｜ 窗口外 271
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3150 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3138 ms: Timeout was reached
+curl: (28) SSL connection timeout
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3150 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3143 ms: Timeout was reached
+curl: (28) SSL connection timeout
+curl: (28) Operation timed out after 12150 milliseconds with 0 bytes received
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3133 ms: Timeout was reached
+curl: (28) Failed to connect to api.steampowered.com port 443 after 6144 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3145 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3145 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3150 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3144 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3148 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3139 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3149 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3133 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3149 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3149 ms: Timeout was reached
+curl: (28) Operation timed out after 12138 milliseconds with 0 bytes received
+curl: (28) Operation timed out after 12145 milliseconds with 0 bytes received
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3140 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3147 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3043 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3145 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3143 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3149 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3149 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3147 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3148 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3150 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3149 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3149 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3150 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3146 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3149 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3146 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3145 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3146 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3146 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3145 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3147 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3149 ms: Timeout was reached
+curl: (28) SSL connection timeout
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3145 ms: Timeout was reached
+  采词队列 20 个（配额 A 8 / B 6 / C 6）：A 0 B 3 C 17
+
+▶ 采词队列 20 个（上限 --max-harvest 20）
+  · CPM 2：已有 2026-11-12 报告，今天重采（窗口滚动 = 天然复采）
+    CPM 2：genre=sim
+  ✓ [B] CPM 2：独立词 148｜攻略型 27（18%）｜PASS
+  · Japanese Ramen Simulator：已有 2026-11-12 报告，今天重采（窗口滚动 = 天然复采）
+    Japanese Ramen Simulator：genre=shooter
+  ✗ [B] Japanese Ramen Simulator：独立词 30｜攻略型 6（20%）｜攻略型词 6<15
+    Iverian Wars: Craxion vs Defugel：genre=rpg
+  ✗ [B] Iverian Wars: Craxion vs Defugel：独立词 0｜攻略型 0（0%）｜词不足 0<20
+  ✗ [C] ROB RUN：独立词 36｜攻略型 6（16.7%）｜攻略型词 6<15
+  ✓ [C] 9 Kings：独立词 250｜攻略型 108（41.7%）｜PASS
+  ✓ [C] Aviassembly：独立词 140｜攻略型 38（27%）｜PASS
+  ✗ [C] Queen's Domain：独立词 49｜攻略型 10（19.6%）｜攻略型词 10<15
+  ✗ [C] Can 'Em All：独立词 3｜攻略型 0（0%）｜词不足 3<20
+  ✓ [C] ArcheAge Chronicles：独立词 160｜攻略型 30（18.3%）｜PASS
+  · Football Life Simulator：已有 2026-11-12 报告，今天重采（窗口滚动 = 天然复采）
+    Football Life Simulator：genre=sim
+  ✓ [C] Football Life Simulator：独立词 99｜攻略型 20（19.8%）｜PASS
+  · Horses of Hoofprint Bay：已有 2026-11-12 报告，今天重采（窗口滚动 = 天然复采）
+    Horses of Hoofprint Bay：genre=sim
+  ✗ [C] Horses of Hoofprint Bay：独立词 36｜攻略型 6（16.7%）｜攻略型词 6<15
+    Noble Fates：genre=default
+  ✓ [C] Noble Fates：独立词 74｜攻略型 29（39.2%）｜PASS
+  · Football Manager 27：已有 2026-11-12 报告，今天重采（窗口滚动 = 天然复采）
+    Football Manager 27：genre=sim
+  ✗ [C] Football Manager 27：独立词 82｜攻略型 1（1.1%）｜攻略型词 1<15
+  · Terrible Lizards：已有 2026-11-12 报告，今天重采（窗口滚动 = 天然复采）
+    Terrible Lizards：genre=default
+  ✗ [C] Terrible Lizards：独立词 80｜攻略型 7（8.6%）｜攻略型词 7<15
+  · Playrooms：已有 2026-11-12 报告，今天重采（窗口滚动 = 天然复采）
+    Playrooms：genre=sim
+  ✗ [C] Playrooms：独立词 45｜攻略型 8（17.4%）｜攻略型词 8<15
+  · Scam Line：已有 2026-11-11 报告，今天重采（窗口滚动 = 天然复采）
+    Scam Line：genre=coop
+  ✓ [C] Scam Line：独立词 92｜攻略型 15（15.6%）｜PASS
+  · Road Rash™: 30th Anniversary Edition：已有 2026-11-11 报告，今天重采（窗口滚动 = 天然复采）
+    Road Rash™: 30th Anniversary Edition：genre=default
+  ✗ [C] Road Rash™: 30th Anniversary Edition：独立词 1｜攻略型 0（0%）｜词不足 1<20
+  · Rip It! Card Collector：已有 2026-11-11 报告，今天重采（窗口滚动 = 天然复采）
+    Rip It! Card Collector：genre=sim
+  ✗ [C] Rip It! Card Collector：独立词 7｜攻略型 1（14.3%）｜词不足 7<20
+  · Psycho-Sleuth：已有 2026-11-11 报告，今天重采（窗口滚动 = 天然复采）
+    Psycho-Sleuth：genre=default
+  ✗ [C] Psycho-Sleuth：独立词 14｜攻略型 3（21.4%）｜词不足 14<20
+  · Loftia：已有 2026-11-11 报告，今天重采（窗口滚动 = 天然复采）
+    Loftia：genre=default
+  ✓ [C] Loftia：独立词 182｜攻略型 15（7.7%）｜PASS
+
+▶ 竞争探测 8 个（{slug}.wiki / {slug}.wiki.gg / {slug}wiki.com）
+curl: (6) Could not resolve host: cpm2wiki.com
+  ✓ [B] CPM 2：P=1｜cpm2.wiki:282
+curl: (6) Could not resolve host: 9kingswiki.com
+  ✓ [C] 9 Kings：P=0.5｜9kings.wiki.gg:0
+curl: (6) Could not resolve host: aviassembly.wiki
+curl: (6) Could not resolve host: aviassemblywiki.com
+  ✓ [C] Aviassembly：P=0｜无站
+curl: (28) SSL connection timeout
+  ✓ [C] ArcheAge Chronicles：P=1｜archeagechronicles.wiki:236
+curl: (6) Could not resolve host: footballlifesimulator.wiki
+curl: (6) Could not resolve host: footballlifesimulatorwiki.com
+  ✓ [C] Football Life Simulator：P=0｜无站
+curl: (28) SSL connection timeout
+curl: (6) Could not resolve host: noblefateswiki.com
+  ✓ [C] Noble Fates：P=0｜无站
+curl: (6) Could not resolve host: scamline.wiki
+curl: (6) Could not resolve host: scamlinewiki.com
+  ✓ [C] Scam Line：P=0｜无站
+curl: (6) Could not resolve host: loftia.wiki
+  ✓ [C] Loftia：P=0｜无站
+
+── 建站队列（产能闸：每天最多 5 个） ──
+  # | 池 | EA | 游戏 | 发售 | 评测 | 独立词 | 攻略型词 | 攻略型占比 | P
+  1 | C | — | 9 Kings | 2026-11-12（D+0） | 10385 | 250 | 108 | 41.7% | 0.5
+  2 | C | — | Aviassembly | 2026-11-12（D+0） | 6796 | 140 | 38 | 27% | 0
+  3 | C | — | ArcheAge Chronicles | 2026-11-03（D+9） | 2050 | 160 | 30 | 18.3% | 1
+  4 | C | — | Noble Fates | 2026-11-12（D+0） | 1426 | 74 | 29 | 39.2% | 0
+  5 | B | unknown | CPM 2 | 2026-10-08（D+35） | 1607 | 148 | 27 | 18% | 1
+
+── 差一点（进不了今天队列，明天窗口还在会重扫）──
+  · Football Life Simulator（评测 1787，词 99，排序靠后（三闸已过））
+  · Loftia（评测 1011，词 182，排序靠后（三闸已过））
+  · Scam Line（评测 1185，词 92，排序靠后（三闸已过））
+  · Queen's Domain（评测 4232，词 49，攻略型词 10<15）
+  · Playrooms（评测 1242，词 45，攻略型词 8<15）
+
+已写入 logs/daily-scan-2026-11-13.json / .md
