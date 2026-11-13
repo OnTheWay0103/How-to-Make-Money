@@ -403,4 +403,9 @@ export const SITES: SiteConfig[] = [
     propertyId: '563968638',
     gaId: 'G-7X6PPBDF8X',
   },
+  {
+    name: 'Aviassembly Wiki',
+    propertyId: '564199631',
+    gaId: 'G-NP8MQR482H',
+  },
 ];
