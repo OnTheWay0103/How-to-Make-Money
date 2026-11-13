@@ -8,6 +8,7 @@
 
 MUST 发现动作改为跑 `node scripts/daily-scan.mjs --write`（三池：A 前瞻 `filter=comingsoon` / B EA `tags=493` / C 发售 `Released_DESC`）
 MUST 在交接里带上 `B 池构成`（在营 EA / EA 转正 / 未判定）—— `tags=493` 在 EA 转正后仍会留着，2026-11-12 实测当天 B 池 4 个全是已 1.0 的；`eaState` 由脚本用 `IStoreBrowseService` 判定，取不到记 `unknown`
+MUST 报出脚本新增的 `B 池 EA 判定：在营 X ｜ 已转正 Y（已剔除）｜ 不可判定 Z` 这一行（2026-11-13 起 `exited` 在预筛就剔除、不进短名单；`unknown` 保留）—— 这行的数字和 `logs/daily-scan-{date}.md` 对不上就是脚本或源出问题
 MUST 把脚本产出的 `logs/daily-scan-{date}.json` 当唯一候选来源
 MUST NOT 再手写 `keyword-results/CANDIDATE-POOL.md` 新行（候选池 2026-11-10 起冷冻，只读留档）
 MUST NOT 再写 `keyword-results/discovery-{date}.md`（被脚本输出取代）

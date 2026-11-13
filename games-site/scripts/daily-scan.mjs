@@ -13,10 +13,10 @@
  *    不需要任何「这条判死了以后怎么办」的状态记录。
  *
  * ── 一道命令串起四步（2026-11-11 起改为三池并行）────────────────────────────
- *   ① 拉三池    A 前瞻 `filter=comingsoon` T+7~T+21｜B EA `tags=493` 进入 EA 30~365 天
- *               ｜C 发售 `Released_DESC` 最近 14 天
- *   ② 预筛+类型闸 分池窗口/评测门槛 → 取短名单 → store `appdetails` 判 genres（排 meme/派对/软件）
- *               → A 池另判截图数；采词配额 A 8 / B 6 / C 6，某池缺货按 A→B→C 让给后面的池
+ *   ① 拉三池    A 前瞻 `filter=comingsoon` T+7~T+21｜B EA `tags=493` 进入 EA 30~180 天且**当前
+ *               仍在 EA**（exited 已转正的不算）｜C 发售 `Released_DESC` 最近 30 天
+ *   ② 预筛+类型闸 分池窗口/评测门槛 → B 池批量判 EA 状态排掉已转正的 → 取短名单 → store
+ *               `appdetails` 判 genres（排 meme/派对/软件）→ A 池另判截图数；采词配额 A 8 / B 6 / C 6
  *   ③ 采词+闸门 A 池独立词 ≥12 且攻略型 ≥8（发售前 Suggest 未饱和）；B/C 池 ≥20 / ≥15
  *   ④ 竞争探测  `{slug}.wiki` / `{slug}.wiki.gg` / `{slug}wiki.com`，P ≥ 3 跳过
  *        ⚠️ 探测只看得见「以游戏名做域名」的站，看不见 Fextralife / Game8 / Fandom 这类品牌
@@ -37,7 +37,9 @@
  *   node scripts/daily-scan.mjs                       # ①② 两步，打印三池候选
  *   node scripts/daily-scan.mjs --harvest --probe     # 跑满 ①~④，给出可建清单
  *   node scripts/daily-scan.mjs --no-pre              # 关掉 A 前瞻池（--no-ea / --no-released 同理）
- *   node scripts/daily-scan.mjs --days 14 --top 3     # C 池窗口 / 产能闸
+ *   node scripts/daily-scan.mjs --days 45 --top 3     # C 池窗口（默认 30）/ 产能闸
+ *   node scripts/daily-scan.mjs --max-pages 120       # 每池翻页上限（默认 80；C 池 30 天约需 71 页）
+ *   node scripts/daily-scan.mjs --deadline-min 60     # 整轮时间预算（默认 40 分钟，store 断线时一直重试）
  *   node scripts/daily-scan.mjs --pre-min 7 --pre-max 21 --max-a 8 --max-b 6 --max-c 6
  *   node scripts/daily-scan.mjs --json                # 供定时任务消费
  *   node scripts/daily-scan.mjs --force-harvest       # 忽略「今天已采过」，全部重采（品类/种子表改完用）
@@ -59,7 +61,11 @@ const val = (f, d) => {
 };
 
 /* 三池参数（2026-11-11 起）。默认三池全开，用 --no-pre / --no-ea / --no-released 单独关。 */
-const C_DAYS = Math.max(1, Number(val('--days', '14')) || 14); // C 发售池：最近 N 天发售
+/* C 发售池：最近 N 天发售。2026-11-13 由 14 改 30 —— 模拟（others/B池模拟-2026-11-13.md）
+   实测 0~14 天里 280/351 个 EA 新游当时评测 <10 被判丢弃，而 D+15~30 有 58 个已过 10 条的
+   游戏两个池都看不见（C 池 14 天就关门、B 池要 30 天且 ≥300 评测）。窗口拉到 30 天 = 同一
+   游戏被重扫 30 次，慢热的在第 20 天过线也抓得到。 */
+const C_DAYS = Math.max(1, Number(val('--days', '30')) || 30);
 const MIN_REVIEWS = Math.max(0, Number(val('--min-reviews', '10')) || 10); // C 池评测下限
 const EA_MIN_AGE = Math.max(0, Number(val('--ea-min-age', '30')) || 30); // B 池：进入 EA 已 N 天
 const EA_MAX_AGE = Math.max(EA_MIN_AGE + 1, Number(val('--ea-max-age', '180')) || 180);
@@ -74,7 +80,14 @@ const MAX_A = Math.max(0, Number(val('--max-a', '8')) || 8);
 const MAX_B = Math.max(0, Number(val('--max-b', '6')) || 6);
 const MAX_C = Math.max(0, Number(val('--max-c', '6')) || 6);
 const MAX_HARVEST = Math.max(0, Number(val('--max-harvest', String(MAX_A + MAX_B + MAX_C))) || MAX_A + MAX_B + MAX_C);
-const MAX_PAGES = Math.max(1, Number(val('--max-pages', '40')) || 40);
+/* 2026-11-13 由 40 改 80：C 池窗口拉到 30 天后，40 页只翻到 D+17（实测 4000 行 = 2026-10-27~
+   11-13，约 235 条/天），10-14~10-26 那 13 天的游戏直接被页数上限截掉、窗口等于没加宽。
+   30 天 ≈ 7050 行 ≈ 71 页，留余量取 80。B 池 19 页就到窗口边界、A 池到 T+21 即停，不受影响。 */
+const MAX_PAGES = Math.max(1, Number(val('--max-pages', '80')) || 80);
+/* 整轮时间预算：store 会成片断线（见 fetchPage 注释），失败要一直重试到好窗口出现，
+   但总得有个上限 —— 到点就以「不可判定」收尾，MUST NOT 无限挂住定时任务。 */
+const DEADLINE_MIN = Math.max(1, Number(val('--deadline-min', '40')) || 40);
+const DEADLINE_AT = Date.now() + DEADLINE_MIN * 60_000;
 const DO_HARVEST = has('--harvest');
 const FORCE_HARVEST = has('--force-harvest'); // 品类/种子表改过后强制重采当天已有报告
 const DO_PROBE = has('--probe');
@@ -144,8 +157,10 @@ function curl(url, { ip = null, ips = null, host = null, timeout = 45, connectTi
     '-w',
     '\n%{http_code}',
   ];
-  // 多个 --resolve 指向同一 host 时 curl 会按顺序**逐个回退**（2026-11-12 实测：
-  // 一个连不上的 + 一个能通的 → 2.4s 拿到 200）。这比在 JS 里逐个试快得多。
+  // ⚠️ 2026-11-13 更正：curl 8.7 对同一 host 的多个 --resolve **不回落**，只认最后一条
+  // （实测：`-dead -good` → 200；`-good -dead` → 000 超时）。旧注释「逐个回退」是误读，
+  // 就是它让整天扫描全部 HTTP 0 —— 候选 IP 里只要有死 IP 排在末位就整页失败。
+  // 现在只在 curl() 里传**单个** IP，多 IP 轮询由 curlPickIp() 自己循环。
   if (host) for (const x of ips || (ip ? [ip] : [])) args.push('--resolve', `${host}:443:${x}`);
   args.push('-A', 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7)', '-H', 'Accept-Language: en-US,en;q=0.9', url);
   try {
@@ -157,39 +172,59 @@ function curl(url, { ip = null, ips = null, host = null, timeout = 45, connectTi
   }
 }
 
-/* 2026-11-12 实测（当天跑了 8 轮，网络状况一直在变）：
-   1) 商店边缘会**随机**连上/连不上：同一个 IP 连续超时后又能通；同一时刻另外的 IP 也在通，
-      成功率约 1/6–1/3，且「哪个 IP 通」每分钟都在换。所以不能探测挑一个、也不能只重试一个，
-      必须**一次把全部候选 IP 交给 curl 逐个回退**（见 curl 里的多 --resolve 注释）。
-   2) dig @x 和系统解析器（dscacheutil）给的 IP **不是同一批**，各家 DNS 给的也不一样，
+/* 2026-11-12 / 2026-11-13 实测：
+   1) 商店边缘会**随机**连上/连不上：同一个 IP 可能连不上，同一时刻另外的 IP 在通。
       所以候选池 = 系统解析 + 5 个公共 DNS 的并集，换个 DNS 就多一条路。
-   3) 单页 --compressed 约 16KB；成功的连接 1.5–2s，失败是 connect 阶段 4s 超时。
-   旧写法「每次失败都重新 dig + 22s 超时 × 4 次」一轮跑 8 分钟还翻不完 B 池，已废弃。 */
+   2) dig @x 和系统解析器（dscacheutil）给的 IP **不是同一批**，两条都收。
+   3) **多 --resolve 不回落**（2026-11-13 实测，见 curl 里注释），必须自己逐个 IP 试：
+      先试 system DNS（不带 --resolve，curl 自己做多地址尝试，最省事），再逐个 --resolve。
+   4) 单页 --compressed 约 16KB；成功的连接 1.5–2s，失败是 connect 阶段 3s 超时。
+      命中过的好 IP 记在 GOOD_IP，后续请求直接用它，实测同一个 IP 能用很久。 */
 const IP_TTL = 10 * 60_000;
-let STEAM_IPS = [];
-let STEAM_IPS_AT = 0;
-let STEAM_IP_GOOD = null;
+const IP_CACHE = new Map(); // host -> { ips, at }
+const GOOD_IP = new Map(); // host -> 最近一次 200 的 IP
 
-function candidateIps() {
-  if (!STEAM_IPS.length || Date.now() - STEAM_IPS_AT > IP_TTL) {
-    STEAM_IPS = resolveIps(STORE);
-    STEAM_IPS_AT = Date.now();
-  }
-  const rest = STEAM_IPS.filter((x) => x !== STEAM_IP_GOOD);
-  return STEAM_IP_GOOD ? [STEAM_IP_GOOD, ...rest] : rest;
+function cachedIps(host) {
+  const hit = IP_CACHE.get(host);
+  if (hit && Date.now() - hit.at <= IP_TTL && hit.ips.length) return hit.ips;
+  const ips = resolveIps(host);
+  IP_CACHE.set(host, { ips, at: Date.now() });
+  return ips;
 }
 
-/** 商店请求：一次把候选 IP 全给 curl（内部回退），整轮失败再重试 2 次。 */
+/** 逐个 IP 试同一个 URL：null = 不带 --resolve（交给 curl 用系统 DNS 多地址尝试）。
+ *  2026-11-13 实测顺序：系统 DNS 最靠谱（裸 curl 反复 200，且 curl 自己在多个地址间挑），
+ *  其次是上次命中过的 IP，最后才是 dig 出来那批（本次实测 5 个里 3 个连不上，每个要空等连接超时）。 */
+function curlPickIp(url, host, { timeout = 20, connectTimeout = 3 } = {}) {
+  const good = GOOD_IP.get(host);
+  const ips = cachedIps(host).slice(0, 4);
+  const order = [null, ...(good ? [good] : []), ...ips];
+  let last = { status: 0, body: '' };
+  const seen = new Set();
+  for (const ip of order) {
+    const key = ip ?? '(system)';
+    if (seen.has(key)) continue;
+    seen.add(key);
+    const r = curl(url, { ip, host: ip ? host : null, timeout, connectTimeout });
+    if (r.status === 200) {
+      if (ip) GOOD_IP.set(host, ip);
+      return r;
+    }
+    if (r.status !== 0) return r; // 403/429 是服务端表态，换 IP 没用
+    last = r;
+  }
+  return last;
+}
+
+/** 商店请求：curlPickIp 逐 IP 试，整轮失败再重解析一次。 */
 function curlWithIp(url, { timeout = 20, attempts = 2 } = {}) {
-  const ips = candidateIps();
-  if (!ips.length) return { status: 0, body: '' };
   let last = { status: 0, body: '' };
   for (let i = 0; i < attempts; i++) {
-    const r = curl(url, { ips, host: STORE, timeout, connectTimeout: 3 });
-    last = r;
-    if (r.status === 200) return r;
-    if (r.status !== 0) return r; // 429/403 重试没用
-    if (i === 0) STEAM_IPS_AT = 0; // 第二轮重新解析，换一批 IP 再试
+    last = curlPickIp(url, STORE, { timeout });
+    if (last.status === 200) return last;
+    if (last.status !== 0) return last; // 429/403 重试没用
+    IP_CACHE.delete(STORE); // 全部 IP 不通 → 下一轮重新解析
+    sleepSync(1200);
   }
   return last;
 }
@@ -320,17 +355,24 @@ const pageInfo = {
   A: { pages: 0, stopped: '', oldest: null },
 };
 
-/** 单页拉取（含重试）：连接失败 → 换一批 IP 快重试；429 → 长退避。
+/** 单页拉取（含重试）：连接失败 → 换一批 IP 重试；429 → 长退避。
  *  2026-11-12 实测：连翻 30 页（约 50s）后 Steam 开始回 429，而且 429 会**跨池延续**，
- *  B/A 池的首屏直接被打掉。所以 429 必须整轮退避，不能只退避「当前页」。 */
+ *  B/A 池的首屏直接被打掉。所以 429 必须整轮退避，不能只退避「当前页」。
+ *  2026-11-13 实测：store 的「连不上」是成片出现的（同一分钟系统 DNS 和 5 个公共 DNS 的 IP 全挂，
+ *  TCP 443 能连上但 TLS 握手超时），短退避救不回来；好窗口只有几分钟到十几分钟，且说不准什么时候来。
+ *  所以失败就按 3s→30s 递增一直重试，直到整轮时间预算（--deadline-min，默认 40 分钟）用完 ——
+ *  「先探测再跑」没用：探测通过的那一秒可能刚好是窗口尾巴（2026-11-13 23:10 实测踩过）。 */
 function fetchPage(start, extra) {
   let r = searchPage(start, extra);
-  for (let round = 0; !r.ok && round < 3; round++) {
-    if (r.status === 429) sleepSync(20000 + round * 20000);
-    else if (r.status === 0) sleepSync(1500);
+  let wait = 3000;
+  while (!r.ok && Date.now() < DEADLINE_AT) {
+    if (r.status === 429) sleepSync(Math.max(20000, wait * 3));
+    else if (r.status === 0) sleepSync(wait);
     else return r; // 403 之类换 IP 也没用
-    STEAM_IPS_AT = 0; // 强制重新解析，换一批边缘 IP
+    IP_CACHE.delete(STORE); // 强制重新解析，换一批边缘 IP
+    GOOD_IP.delete(STORE);
     r = searchPage(start, extra);
+    wait = Math.min(30000, Math.round(wait * 1.6));
   }
   return r;
 }
@@ -343,13 +385,17 @@ function pageThrough(pool, extra, onRows) {
     const start = page * 100;
     const r = fetchPage(start, extra);
     if (!r.ok) {
+      const timedOut = Date.now() >= DEADLINE_AT;
       if (page === 0) {
-        log(`  ✗ 池 ${pool} 首屏拉取失败（HTTP ${r.status}${r.parseError ? ' 解析失败' : ''}）——记「不可判定」，MUST NOT 当 0 候选。`);
-        pageInfo[pool].stopped = `首屏失败 HTTP ${r.status}`;
+        log(
+          `  ✗ 池 ${pool} 首屏拉取失败（HTTP ${r.status}${r.parseError ? ' 解析失败' : ''}）——记「不可判定」，MUST NOT 当 0 候选。` +
+            (timedOut ? `（已用尽 ${DEADLINE_MIN} 分钟时间预算）` : ''),
+        );
+        pageInfo[pool].stopped = timedOut ? `首屏失败 HTTP ${r.status}（时间预算用尽）` : `首屏失败 HTTP ${r.status}`;
         return;
       }
       log(`  ⚠️ 池 ${pool} 第 ${page + 1} 页失败（HTTP ${r.status}），以已取为准`);
-      pageInfo[pool].stopped = `第 ${page + 1} 页失败`;
+      pageInfo[pool].stopped = timedOut ? `第 ${page + 1} 页失败（时间预算用尽）` : `第 ${page + 1} 页失败`;
       return;
     }
     const rows = parseRows(r.html, pool);
@@ -388,7 +434,7 @@ const preMaxISO = new Date(TODAY.getTime() + PRE_MAX * 864e5).toISOString().slic
 const todayISO = TODAY.toISOString().slice(0, 10);
 
 log(
-  `▶ 三池：A 前瞻 T+${PRE_MIN}~T+${PRE_MAX} ｜ B EA ${EA_MIN_AGE}~${EA_MAX_AGE} 天（评测 ≥ ${EA_MIN_REVIEWS}）` +
+  `▶ 三池：A 前瞻 T+${PRE_MIN}~T+${PRE_MAX} ｜ B EA ${EA_MIN_AGE}~${EA_MAX_AGE} 天·仅限在营 EA（评测 ≥ ${EA_MIN_REVIEWS}）` +
     ` ｜ C 发售 最近 ${C_DAYS} 天（评测 ≥ ${MIN_REVIEWS}）`,
 );
 
@@ -404,7 +450,8 @@ if (POOL_C) {
 
 /* B 池：进入 EA 30~180 天的在营 EA 游戏。
    2026-11-11 改：旧写法用 `sort_by=Reviews_DESC`（全时期最热，Rust/PUBG 级别，对最近机会零信息量）。
-   现在按「进入 EA 的日期」翻页，窗口 = EA_MIN_AGE..EA_MAX_AGE；不做增速预测，直接按评测数排序。 */
+   现在按「进入 EA 的日期」翻页，窗口 = EA_MIN_AGE..EA_MAX_AGE；不做增速预测，
+   2026-11-13 起排序第一键是评测速度 reviews/ageDays（绝对值会让 170 天的老 EA 永远占位）。 */
 if (POOL_B) {
   pageThrough('B', `&tags=493&sort_by=Released_DESC&category1=998`, (rows) => {
     for (const row of rows) addRow(row, 'B');
@@ -536,35 +583,75 @@ function appDetails(appid) {
    appdetails 也没有 EA 标志。可用的官方信号是 IStoreBrowseService（store 前端自用的公开接口）：
      在营 EA  → item.is_early_access = true / release.is_early_access = true
      EA 转正  → release.release_from_early_access_date 有值、is_early_access 缺失
-   取不到就记 unknown，MUST NOT 当 exited（取不到 ≠ 已转正）。 */
-const EA_CACHE = new Map();
-function eaInfo(appid) {
-  if (EA_CACHE.has(appid)) return EA_CACHE.get(appid);
-  const payload = {
-    ids: [{ appid }],
-    context: { language: 'english', country_code: 'US' },
-    data_request: { include_release: true },
-  };
-  const url = `https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=${encodeURIComponent(JSON.stringify(payload))}`;
-  let out = null;
-  const r = curl(url, { timeout: 12 });
-  if (r.status === 200) {
-    try {
-      const item = JSON.parse(r.body)?.response?.store_items?.[0];
-      if (item) {
-        const inEA = Boolean(item.is_early_access || item.release?.is_early_access);
-        out = {
-          inEA,
-          releasedFromEA: Boolean(item.release?.release_from_early_access_date),
-          eaStart: item.release?.steam_release_date || null,
-        };
-      }
-    } catch {
-      out = null;
-    }
+   取不到就记 unknown，MUST NOT 当 exited（取不到 ≠ 已转正）。
+
+   2026-11-13 两处改动（others/B池模拟-2026-11-13.md）：
+   1) 改成**批量**（一次 50 个 appid）。旧写法逐个请求，B 池 87 个候选要 87 次往返，实跑时
+      经常一大半失败 → 11-13 当天 18 个里 14 个 unknown，等于没判。
+   2) 加**多 IP 轮询 + 整轮重试**。api.steampowered.com 与 store 一样会随机连不通，单发一次
+      必挂；curlPickIp 逐个 IP 试，整轮失败再重解析一遍（多 --resolve 不回落，见 curl 里注释）。 */
+const API = 'api.steampowered.com';
+
+function apiCurl(url, { timeout = 15, attempts = 3 } = {}) {
+  let last = { status: 0, body: '' };
+  for (let i = 0; i < attempts; i++) {
+    last = curlPickIp(url, API, { timeout });
+    if (last.status === 200) return last;
+    if (last.status !== 0) return last; // 4xx/5xx 重试没用
+    IP_CACHE.delete(API); // 全部 IP 不通 → 下一轮重新解析
+    sleepSync(1200);
   }
-  EA_CACHE.set(appid, out);
-  return out;
+  return last;
+}
+
+const EA_CACHE = new Map(); // appid -> {inEA, releasedFromEA, eaStart} | null
+/** 批量判 EA 状态，返回与入参等长的数组（取不到的元素是 null） */
+function eaStates(appids) {
+  const need = [...new Set(appids.map(String))].filter((a) => !EA_CACHE.has(a));
+  const fetchChunks = (list) => {
+    for (let i = 0; i < list.length; i += 50) {
+      const chunk = list.slice(i, i + 50);
+      const payload = {
+        ids: chunk.map((a) => ({ appid: Number(a) })),
+        context: { language: 'english', country_code: 'US' },
+        data_request: { include_release: true },
+      };
+      const url = `https://${API}/IStoreBrowseService/GetItems/v1/?input_json=${encodeURIComponent(JSON.stringify(payload))}`;
+      const r = apiCurl(url);
+      let items = null;
+      if (r.status === 200) {
+        try {
+          items = JSON.parse(r.body)?.response?.store_items || [];
+        } catch {
+          items = null;
+        }
+      }
+      if (items) {
+        for (const it of items) {
+          const inEA = Boolean(it.is_early_access || it.release?.is_early_access);
+          EA_CACHE.set(String(it.appid), {
+            inEA,
+            releasedFromEA: Boolean(it.release?.release_from_early_access_date),
+            eaStart: it.release?.steam_release_date || null,
+          });
+        }
+      }
+      for (const a of chunk) if (!EA_CACHE.has(a)) EA_CACHE.set(a, null); // 取不到 = unknown
+      log(`    EA 状态 ${Math.min(i + 50, list.length)}/${list.length}（本批 ${items ? items.length : '失败'} 个）`);
+    }
+  };
+  fetchChunks(need);
+  /* 第二遍：只补首轮没取到的那些。unknown 会把「已转正」漏回 B 池，不能就这么收工
+     （2026-11-13 旧版单发请求，18 个里 14 个 unknown，等于没判）。 */
+  const failed = need.filter((a) => EA_CACHE.get(a) === null);
+  if (failed.length) {
+    log(`    EA 状态补采 ${failed.length} 个（首轮未取到）`);
+    for (const a of failed) EA_CACHE.delete(a);
+    sleepSync(3000);
+    IP_CACHE.delete(API);
+    fetchChunks(failed);
+  }
+  return appids.map((a) => EA_CACHE.get(String(a)) ?? null);
 }
 
 /** 返回 null = 通过；返回字符串 = 拒绝原因 */
@@ -579,11 +666,40 @@ function typeGate(row) {  if (NAME_BLACKLIST.test(row.name)) return '名称含 d
   return null;
 }
 
+/* B 池资格闸（2026-11-13 新增）：只留「当前仍在 EA」。
+   模拟数据（others/B池模拟-2026-11-13.md）：现行 30~180 天 + ≥300 评测命中 87 个，其中 36 个
+   （41%）不是 in-ea，而且按评测数排的前 6 名全是 1.0 已转正（Valheim 268,112 / Scrap Mechanic
+   48,214 / TCG Card Shop 34,431 / RuneScape: Dragonwilds 26,988 …）——它们永远占满 B 池配额。
+   exited 一律不进 B 池；unknown 保留（取不到 ≠ 已转正，MUST NOT 当 exited 筛掉）。 */
+const eaStateStat = { inEa: 0, exited: 0, unknown: 0 };
+if (POOL_B && candidates.B.length) {
+  const states = eaStates(candidates.B.map((r) => r.appid));
+  const kept = [];
+  candidates.B.forEach((row, i) => {
+    const s = states[i];
+    row.eaState = s === null ? 'unknown' : s.inEA ? 'in-ea' : 'exited';
+    eaStateStat[row.eaState === 'in-ea' ? 'inEa' : row.eaState === 'exited' ? 'exited' : 'unknown']++;
+    if (row.eaState === 'exited') return;
+    kept.push(row);
+  });
+  log(`  B 池 EA 判定：在营 ${eaStateStat.inEa} ｜ 已转正 ${eaStateStat.exited}（已剔除）｜ 不可判定 ${eaStateStat.unknown}`);
+  candidates.B = kept;
+}
+
 const SHORTLIST = { A: Math.max(MAX_A * 3, 8), B: Math.max(MAX_B * 3, 8), C: Math.max(MAX_C * 3, 8) };
+/* 排序第一键 2026-11-13 由「评测绝对值」改「评测速度 reviews/ageDays」——**只改 B 池**。
+   理由（others/B池模拟-2026-11-13.md §七）：绝对值下，在 EA 里挂了 170 天的游戏永远压住刚进 EA 的
+   —— 改前 B 池前 3 是 Paralives(172d) / DRG: Rogue Core(177d) / Tyr(72d)，加在营 EA 闸也没用，
+   因为闸只筛掉已转正，筛不掉「老」。速度是「多少人在多短时间里愿意写评测」，才是需求强度的信号。
+   绝对值留作第二键（速度相同再比体量），MUST NOT 把绝对值放回 B 池第一键。
+   **C 池不换**：窗口上限本来就 30 天，不存在「老游戏占位」；而速度在 D+0~3 是小样本噪声 ——
+   2026-11-13 用同一份数据模拟，速度排进前面的是 Warota: I Live Next to The Demon（51 评测 / 1 天）、
+   Rejected Draft（92 / 2 天），绝对值排的是 Enshrouded / Silica / One Way Tickets 这种真量级。 */
+const velocity = (r) => (r.reviews ?? 0) / Math.max(1, r.ageDays ?? 1);
 const sortShort = {
   // A 池没有评测数可用，先按「离发售越远越先」——留出建站和收录时间
   A: (a, b) => b.daysToRelease - a.daysToRelease || a.name.localeCompare(b.name),
-  B: (a, b) => b.reviews - a.reviews || a.name.localeCompare(b.name),
+  B: (a, b) => velocity(b) - velocity(a) || b.reviews - a.reviews || a.name.localeCompare(b.name),
   C: (a, b) => b.reviews - a.reviews || a.ageDays - b.ageDays || a.name.localeCompare(b.name),
 };
 
@@ -598,11 +714,6 @@ for (const p of ['A', 'B', 'C']) {
       row.skip = why;
       typeRejected[p].push(row);
       continue;
-    }
-    if (p === 'B') {
-      // 标出「在营 EA」还是「EA 转正」：前者才是这个池存在的理由，后者按发售池看待
-      const ea = eaInfo(row.appid);
-      row.eaState = ea === null ? 'unknown' : ea.inEA ? 'in-ea' : 'exited';
     }
     picked.push(row);
   }
@@ -880,12 +991,8 @@ const payload = {
     harvested: DO_HARVEST ? harvestQueue.length : 0,
     gate1Pass: DO_HARVEST ? gate1.length : null,
     buildable: DO_PROBE ? buildable.length : null,
-    // B 池构成：在营 EA 才是这个池存在的理由；exited = EA 转正，按发售池看待
-    eaState: {
-      inEa: (shortlist.B || []).filter((r) => r.eaState === 'in-ea').length,
-      exited: (shortlist.B || []).filter((r) => r.eaState === 'exited').length,
-      unknown: (shortlist.B || []).filter((r) => r.eaState === 'unknown').length,
-    },
+    // B 池构成：在营 EA 才是这个池存在的理由；exited = EA 转正，已在前置闸剔除
+    eaState: { ...eaStateStat },
   },
   buildQueue: queue.map((r) => ({
     name: r.name,
@@ -973,7 +1080,7 @@ if (WRITE) {
   const md = [
     `# 每日扫描 ${TODAY_ISO}`,
     '',
-    `> **三池**：A 前瞻 T+${PRE_MIN}~T+${PRE_MAX}（词 ≥ ${PRE_MIN_WORDS} / 攻略型 ≥ ${PRE_MIN_GUIDE_WORDS}）｜B EA ${EA_MIN_AGE}~${EA_MAX_AGE} 天（评测 ≥ ${EA_MIN_REVIEWS}，词 ≥ ${MIN_WORDS} / 攻略型 ≥ ${MIN_GUIDE_WORDS}）｜C 发售 最近 ${C_DAYS} 天（评测 ≥ ${MIN_REVIEWS}，同门槛）｜P < ${P_LIMIT}（探测值是下界，SERP 品牌站另算）｜产能闸 ${TOP}`,
+    `> **三池**：A 前瞻 T+${PRE_MIN}~T+${PRE_MAX}（词 ≥ ${PRE_MIN_WORDS} / 攻略型 ≥ ${PRE_MIN_GUIDE_WORDS}）｜B EA ${EA_MIN_AGE}~${EA_MAX_AGE} 天·仅限在营 EA（评测 ≥ ${EA_MIN_REVIEWS}，词 ≥ ${MIN_WORDS} / 攻略型 ≥ ${MIN_GUIDE_WORDS}）｜C 发售 最近 ${C_DAYS} 天（评测 ≥ ${MIN_REVIEWS}，同门槛）｜P < ${P_LIMIT}（探测值是下界，SERP 品牌站另算）｜产能闸 ${TOP}`,
     '',
     '## 计数',
     '',
@@ -993,7 +1100,7 @@ if (WRITE) {
     `| C 发售 | 最近 ${C_DAYS} 天 | ${payload.counts.pools.C} | ${payload.counts.typeRejected.C} | ${MAX_C} |`,
     `| **合计** | 抓取 ${payload.counts.fetched} | **${payload.counts.pools.A + payload.counts.pools.B + payload.counts.pools.C}** | ${payload.counts.typeRejected.A + payload.counts.typeRejected.B + payload.counts.typeRejected.C} | **${payload.counts.harvested}** |`,
     '',
-    `**B 池构成**：在营 EA ${payload.counts.eaState.inEa} ／ EA 转正 ${payload.counts.eaState.exited} ／ 未判定 ${payload.counts.eaState.unknown}（转正的说明它已经 1.0，按发售池看待，不是「还在 EA」）`,
+    `**B 池构成**：在营 EA ${payload.counts.eaState.inEa} ／ EA 转正 ${payload.counts.eaState.exited}（已在前置闸剔除，不计入上表 B 池数）／ 未判定 ${payload.counts.eaState.unknown}（取不到 ≠ 已转正，保留）`,
     '',
     `已采词 ${payload.counts.harvested} ｜ 过闸1 ${payload.counts.gate1Pass ?? '—'} ｜ 可建 ${payload.counts.buildable ?? '—'} ｜ 已建站跳过 ${payload.counts.skipped.built}`,
     '',
