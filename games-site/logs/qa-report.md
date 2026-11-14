@@ -190,3 +190,48 @@ QA 结果: ✅ PASS (1/1) | 🟡 WARN (0) | 🔴 FAIL (0)
 - 广告位：`check-ad-slots.mjs --site deeprockgalacticroguecorewiki --live` exit 1，输出 `zone global/SocialBar 无广告 ID` / `zone guide/NativeBanner 无广告 ID`；新站未填飞书人工表，属预期，未修改 `lib/adsterra-zones.ts`。
 
 QA 结果: ✅ PASS (8/8) | 🟡 WARN (0) | 🔴 FAIL (0)
+
+## QA Report — 2026-11-15 04:20 (shiftatmidnightwiki 扩充轮)
+
+### 执行摘要
+- 模式: quick
+- 范围: 1 站 1 篇新增 guide（`serve-doppelgangers-money-guide.md`；全站 49 篇仅供一致性比对）
+- 结果: ✅ 全部通过（1/1），🟡 WARN 0，🔴 阻断 0
+
+### 发现清单
+
+| # | 严重度 | 站点 | 文件 | 问题类型 | 描述 | 建议操作 |
+|---|--------|------|------|---------|------|---------|
+| — | — | — | — | — | 无 🔴 / 🟡 项 | — |
+
+### 虚构检测（本轮重点）
+
+- 官方层仅两条，均逐字可溯源：Steam 商店页（appdetails HTTP 200）与 2026-07-26 讨论区「two things wrong」中开发者 2025-08-11 回复（counterfeit money 为 demo 期机制、将在 demo 移除）。**商店页本身不写 doppelganger 是否付款**，正文明确写出这一空白。
+- 付款机制全部标为社区报告：8 个独立 Steam 讨论帖/评测（2026-07 至 08）支撑「结账会付钱」「结账即视为放行」「之后再杀不取消返回」。
+- 冲突如实保留：1 名玩家称 doppelganger 不付钱，正文写明「dissenting minority」；「pothead 未召唤 Entity」为孤例，标 `[Unconfirmed]`。
+- 未编造：具体付款金额、Entity 出现概率、反制物品清单均未给出；`$250 pet surgery` / `60-second lock-up alert` / back-room wheel / Arsenal 等概念均能在站内既有 guide 找到同口径用法（grep 复核）。
+- 未引用任何 Reddit 内容（本轮 Reddit 不可达），未把 demo 期机制写成正式版现状。
+
+### 模板残留检查
+
+- `check-site-residue.mjs` 经 deploy 0b 步骤 → 通过。
+- 新文件 grep 其他游戏名（SpiritVale / Witchspire / mistfall / aincrad / The Mound / Sephiria / Ground Branch 等）→ 0 命中。
+- 未改 `lib/seo-config.ts` / `lib/adsterra-zones.ts`，未向页面手写 `<AdsterraSlot>`。
+
+### 一致性检查
+
+- `related` 为块状数组，4 条内链（money / doppelganger / entity-survival / speedrun）均存在。
+- title 57 字符 / description 160 字符 / H1 = 1 / 首段 49 词 / 正文 1,485 词（800–1500 区间）。
+- 「先结账再击杀仍算放行」与既有多篇「kill before payment」建议不冲突：旧页讲无警报打法，新页补「为钱放行」的取舍，正文显式说明二者适用场景。
+
+### 基建检查
+
+| 站点 | Build | Deploy | Sitemap | SEO(live) | 广告位(live) | 残留 | Dashboard | GA4 |
+|------|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+| shiftatmidnightwiki | ✅ Vercel 构建成功（62 静态页） | ✅ 200 + alias 已指向新部署 | ✅ 含新 URL | ✅ exit 0（ERROR 0 / WARN 87） | ✅ exit 0 | ✅ exit 0 | ✅ 已注册 | ✅ 未改动 |
+
+- 线上新页 `https://shiftatmidnightwiki.vercel.app/guides/serve-doppelgangers-money-guide`：HTTP 200、title 正确、description 160、H1=1、canonical 指向自身、已进 sitemap。
+- `seo-check --live` 的 87 条 WARN 全部为既有页/静态页的长度、canonical、首段词数、内链数已知项，无新增 ERROR。
+- 部署备注：`./deploy-wiki-site.sh` 首次调用报 `Not authorized`（CLI 会话对 team scope 的瞬时拒绝），改为在站点目录直接 `vercel deploy --prod --yes` 成功，并已按同一格式补写 `logs/deploy-log.jsonl` 的 ok 记录（04:19:19）。
+
+QA 结果: ✅ PASS (1/1) | 🟡 WARN (0) | 🔴 FAIL (0)

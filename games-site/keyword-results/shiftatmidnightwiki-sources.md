@@ -83,3 +83,48 @@
 1. Reddit 本轮不可达，玩家反馈全部来自 Steam 讨论区（可读）与社区 write-up；未引用 Reddit 原文。
 2. 核心实体「Forest Folk / antler men」在官方材料中**没有名字**，商店页与 36 条公告均未提及；官方只能支撑「森林真实存在」「doppelganger 规则」这两层框架。
 3. cult / 心形 token 只有 Deltias 一源，正文已逐处标为 Unconfirmed，未扩写为攻略步骤。
+
+---
+
+## 2026-11-15 轮次 — `serve-doppelgangers-money-guide`
+
+**页面**：`shiftatmidnightwiki/content/guides/serve-doppelgangers-money-guide.md`
+**触发**：Steam 讨论区/评测中反复出现的「doppelganger 到底付不付钱、要不要为了钱放走」问题；现有 `money-guide` 全文 **0 处**提 doppelganger，属真空缺口。
+**结论**：满足「≥2 独立来源且 ≥1 官方」——官方 2 条（商店页 + 开发者论坛回复）+ 社区 7 条。
+
+### 抓取环境备忘（复现用）
+
+- `store.steampowered.com/api/appdetails` 本轮经 `rtk proxy curl` **正常**（HTTP 200，25,988 B）；官方商店描述取自该端点。
+- `api.steampowered.com/ISteamNews/GetNewsForApp` 本轮**不可达**（HTTP 000 / 超时），未引用任何公告正文；官方层只用了商店页与开发者论坛回复。
+- `steamcommunity.com` 本轮**可达**：`discussions/0/*` 与 `reviews/` 经 WebFetch 均取到正文，帖子与评测原文可读。
+- `www.reddit.com` 本轮**不可达**（WebSearch `site:reddit.com` 无结果）；未引用任何 Reddit 帖。
+- Google Suggest 经 WebFetch 读取（`suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us`），用于确认 `shift at midnight doppelganger money` 一类查询存在，不作事实来源。
+- Steam 讨论区时间戳**不带年份**；按发售日 2026-07-22 判断，2026-07/08 的帖子属正式版窗口，2025 年的帖子属 demo 期，正文已分别标注。
+
+### 来源清单
+
+| # | 来源 | 层级 | URL | 日期 | 关键内容 |
+|---|---|---|---|---|---|
+| O1 | Steam 商店页 — Shift At Midnight（app 3722330） | Official | `https://store.steampowered.com/app/3722330/Shift_At_Midnight/` | 2026-11-15 抓取（appdetails HTTP 200） | 「some are not human and are in fact doppelgangers」；「miss one and they will return later that shift to try and kill you and your friends」；「Execute on site if you think they are not human」；「Make sure they are human before you let them leave」。**未提 doppelganger 是否付钱、付多少、是否值得放行** |
+| O2 | Steam 讨论区「two things wrong」开发者回复 | Official（开发者本人，demo 期） | `https://steamcommunity.com/app/3722330/discussions/0/600785168536468696/?l=english` | 原帖 2025-07-26；开发者回复 2025-08-11；2026-11-15 抓取 | 开发者原文：「Counterfeit money is money that doppelgangers give you.」加入该机制是为「discourage players from transacting with doppelgangers just for the money」；「Counterfeit money is removed in the upcoming steam demo anyway.」**属 demo 期历史，不代表正式版现状** |
+| C1 | Steam 讨论区「Do you get more money if you serve doppelgangers?」 | Community | `https://steamcommunity.com/app/3722330/discussions/0/581677784229761887/` | 2026-07-25；2026-11-15 抓取 | Axo：「yes you do, they still pay for groceries and you dont lose anything for serving them, just a harder night fight.」 |
+| C2 | Steam 讨论区「Doppelgangers give real money in the full release guys!」 | Community | `https://steamcommunity.com/app/3722330/discussions/0/582804934666314260/` | 2026-08-08~09；2026-11-15 抓取 | 原帖：「Be sure to take their cash before *ahem* Disposing of them.」回帖：买完再杀「counts as you still letting them go」 |
+| C3 | Steam 讨论区「So what's the play for the true ending here?」 | Community | `https://steamcommunity.com/app/3722330/discussions/0/418424007826808870/` | 2026-08-15~27；2026-11-15 抓取 | Basharria：「There is no point to killing doppelgangers. Ring them all up, it gets you more money.」另有回帖称靠 back-room wheel 也能凑够 $250（少数派） |
+| C4 | Steam 讨论区「winnable by playing perfectly?」 | Community | `https://steamcommunity.com/app/3722330/discussions/0/582806239606543518/` | 2026-08-22~24；2026-11-15 抓取 | 「ringing up every single doppelganger」；「tons of money」；先结账再击杀可拿 clean-up bonus / 用垃圾袋 |
+| C5 | Steam 讨论区「Devs, please do something about this」 | Community | `https://steamcommunity.com/app/3722330/discussions/0/581677493394887340/` | 2026-07-24~26；2026-11-15 抓取 | Toby：「You need to check out doppelgangers to make good money. You can still shoot them after getting their money.」并称会避免依赖转盘 RNG；另一回帖认为这违背设计意图、可能是疏漏 |
+| C6 | Steam 讨论区「I like the gameplay aspect of the true ending.」 | Community | `https://steamcommunity.com/app/3722330/discussions/0/581677784229809238/` | 2026-07-25~26；2026-11-15 抓取 | 冲突证据：DEVICE_EMPLOYEE 称「Doppelgangers don't give you any actual money for their transactions」，DuckieMcduck 回「100% wrong」；后者另称某次付费的「pothead」未召唤 Entity（**孤例**） |
+| C7 | Steam 评测（toprated / english） | Community | `https://steamcommunity.com/app/3722330/reviews/?browsefilter=toprated&p=1&language=english` | 2026-11-15 抓取 | Priz：「Doppelgangers are actually good for you because why would you not sell product to them?」Baguette Man：付款后仍会引来 Entity、结账后再杀不能取消召唤、服务 1 个或 5 个结果相同 |
+
+### 事实分级
+
+- `[Official]`：doppelganger 伪装顾客；非人可就地处决；漏放者当晚返回为怪物；商店页**未定义** doppelganger 是否付款。demo 期开发者回复确认当时存在「counterfeit money」且计划在 demo 中移除。
+- `[Community]`：正式版 doppelganger 结账会付钱；结账即视为放行，之后再杀不取消返回；付款会触发 Entity；服务数量不影响 Entity 是否出现（1 个 vs 5 个）。
+- `[Unconfirmed]`：单次付款金额、是否与人类顾客不同；付费 doppelganger 是否可能不触发返回（仅 1 例）；counterfeit money 在正式版是否仍存在（无正式版来源）；开发者是否认为「为钱放行」是设计意图。
+- **未编造**：未虚构金额、机制名、补丁号或引文；未把单一回帖写成通用规则；未引用任何 Reddit 内容。
+
+### 采集限制（如实记录）
+
+1. Reddit 不可达，玩家反馈全部取自 Steam 讨论区与 Steam 评测。
+2. 官方公告端（ISteamNews）本轮不可达，故「官方意图」只能引商店页措辞与开发者论坛回复，且回复明确限定在 demo 期。
+3. 讨论区时间戳无年份，年份判断依据发售日 2026-07-22；demo 期内容（2025）与正式版内容（2026-07/08）在正文中显式区分。
+

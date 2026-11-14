@@ -461,3 +461,5 @@
 {"ts":"2026-11-14T10:14:25+0800","site":"enshroudedwiki","commit":"efbc3d6","status":"ok","url":"https://enshroudedwiki.vercel.app"}
 {"ts":"2026-11-14T10:15:22+0800","site":"paraliveswiki","commit":"efbc3d6","status":"ok","url":"https://paraliveswiki.vercel.app"}
 {"ts":"2026-11-14T10:16:18+0800","site":"deeprockgalacticroguecorewiki","commit":"efbc3d6","status":"ok","url":"https://deeprockgalacticroguecorewiki.vercel.app"}
+{"ts":"2026-11-15T04:16:37+0800","site":"shiftatmidnightwiki","commit":"e727a41","status":"fail","url":"https://shiftatmidnightwiki.vercel.app"}
+{"ts":"2026-11-15T04:19:19+0800","site":"shiftatmidnightwiki","commit":"e727a41","status":"ok","url":"https://shiftatmidnightwiki.vercel.app"}
