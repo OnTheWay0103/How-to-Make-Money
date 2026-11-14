@@ -68,3 +68,15 @@ curl -X PATCH -H "Authorization: Bearer $TOKEN" -H 'content-type: application/js
 
 - 按规则报「不可判定」，**没有**用旧 PV 表或 `expand-daily.json` 的 sites[] 补位
 - 没有改任何 Vercel 保护配置（安全相关，等用户决定）
+
+## 结论（2026-11-14，用户选 B）
+
+- 选 **B 保留保护 + automation bypass**，MUST NOT 关 `ssoProtection`
+- 代码已改：`scripts/lib/dashboard-traffic.mjs` 新增 `bypassSecret()`，有密钥就带
+  `x-vercel-protection-bypass`；被保护拦截时抛明确错误（不再报「不是 JSON」）
+- **密钥还没生成**：Vercel REST API 建不出来（Hobby 项目对象无 `protectionBypass` 字段，
+  `POST /v1/projects/{id}/protection-bypass` 等路径 404/415，`PATCH` 带该字段 400），
+  只能人工在 项目 Settings → Deployment Protection → Protection Bypass for Automation 生成，
+  存 `~/.config/games-site/dashboard-bypass-secret`（chmod 600）
+- 现状：保护仍开着，但 `fetchTraffic()` 实测 200 / 74 站，事故当前不可复现；
+  生成密钥后脚本无需再改，规则见 `docs/STRATEGY-域名与部署.md` §3.7

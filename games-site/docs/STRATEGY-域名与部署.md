@@ -106,6 +106,33 @@ vercel link --project <project-name> --yes
 
 MUST NOT 设置 `rootDirectory`（CLI 直传模式下会导致路径叠加，见部署脚本头注释）。
 
+### 3.7 Dashboard 的 Deployment Protection（2026-11-13 事故）
+
+**现象**：看板项目 `dashboard` 开着 `ssoProtection: { deploymentType: "all_except_custom_domains" }`。
+脚本用 `curl --resolve` 直连 `*.vercel.app` 别名时被 302 到 `/sso-api`，返回 HTML，
+`fetchTraffic()` JSON 解析失败 → 2026-11-13 21:00 扩词轮把流量判成「不可判定」、整轮跳过。
+
+**影响面**：所有读 `/api/traffic` 的脚本 —— `expansion-targets.mjs`（扩词名单）、生命周期分级、
+台账 PV 回填、`check-new-sites.mjs`。
+
+**处理原则**：**保留保护**，走 automation bypass 请求头，MUST NOT 为了跑脚本把 `ssoProtection` 关掉。
+
+**密钥来源**：Vercel 项目 `dashboard` → Settings → Deployment Protection →
+Protection Bypass for Automation → 生成 secret。**API 建不出来**（2026-11-14 实测：Hobby 项目对象
+里没有 `protectionBypass` 字段；`POST /v1/projects/{id}/protection-bypass`、`/v9/...` 等路径 404/415，
+`PATCH` 带 `protectionBypass`/`protectionBypass:{}` 分别 400/404），只能人工在后台生成一次。
+
+**存放**：`~/.config/games-site/dashboard-bypass-secret`（chmod 600），或环境变量
+`VERCEL_AUTOMATION_BYPASS_SECRET` / `DASHBOARD_BYPASS_SECRET`。
+MUST NOT 入库、MUST NOT 在对话里贴值（与 `DASHBOARD_TOKEN` 同规则）。
+
+**代码**：`scripts/lib/dashboard-traffic.mjs` 的 `bypassSecret()` 自动读上面两处，有就带
+`x-vercel-protection-bypass` 头；被拦时抛「被 Deployment Protection 拦截」并给出补救步骤，
+不再报「返回的不是 JSON」这种看不出原因的错。生成密钥后脚本无需再改。
+
+**现状（2026-11-14）**：密钥尚未生成；`fetchTraffic()` 实测 200 / 74 站可用，
+保护仍开着但当前不拦该别名（事故不可复现）。若再出现 302，按上面生成密钥即可。
+
 ---
 
 ## 四、GA4（节点 19）
