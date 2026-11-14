@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-11-13T20:30:07.998Z",
+  "scannedAt": "2026-11-14T13:26:35.234Z",
   "unavailable": false,
   "unavailableReason": null,
   "window": {
@@ -29,28 +29,28 @@
     "pLimit": 3
   },
   "counts": {
-    "fetched": 9306,
+    "fetched": 9609,
     "pools": {
-      "A": 1138,
-      "B": 47,
-      "C": 1329
+      "A": 1154,
+      "B": 46,
+      "C": 1370
     },
     "typeRejected": {
-      "A": 3,
+      "A": 2,
       "B": 0,
       "C": 0
     },
     "skipped": {
-      "built": 29,
-      "noDate": 376,
-      "tooFewReviews": 5582,
-      "outOfWindow": 626
+      "built": 30,
+      "noDate": 374,
+      "tooFewReviews": 5624,
+      "outOfWindow": 826
     },
     "harvested": 20,
     "gate1Pass": 7,
     "buildable": 7,
     "eaState": {
-      "inEa": 47,
+      "inEa": 46,
       "exited": 31,
       "unknown": 0
     }
@@ -65,7 +65,7 @@
       "releaseDate": "2026-10-22",
       "ageDays": 22,
       "daysToRelease": -22,
-      "reviews": 6356,
+      "reviews": 6393,
       "words": 321,
       "guideWords": 143,
       "guideShare": 39.9,
@@ -118,7 +118,7 @@
       "releaseDate": "2026-09-02",
       "ageDays": 72,
       "daysToRelease": -72,
-      "reviews": 3666,
+      "reviews": 3686,
       "words": 284,
       "guideWords": 83,
       "guideShare": 28.5,
@@ -168,7 +168,7 @@
       "releaseDate": "2026-10-28",
       "ageDays": 16,
       "daysToRelease": -16,
-      "reviews": 9796,
+      "reviews": 10029,
       "words": 238,
       "guideWords": 83,
       "guideShare": 32.3,
@@ -208,54 +208,6 @@
       }
     },
     {
-      "name": "Deep Rock Galactic: Rogue Core",
-      "appid": 2605790,
-      "slug": "deeprockgalacticroguecore",
-      "pool": "B",
-      "eaState": "in-ea",
-      "releaseDate": "2026-05-20",
-      "ageDays": 177,
-      "daysToRelease": -177,
-      "reviews": 7784,
-      "words": 199,
-      "guideWords": 67,
-      "guideShare": 32.8,
-      "P": 0,
-      "probe": [
-        {
-          "domain": "deeprockgalacticroguecore.wiki",
-          "status": "000",
-          "verdict": "不可读"
-        },
-        {
-          "domain": "deeprockgalacticroguecore.wiki.gg",
-          "status": "401",
-          "verdict": "不可读"
-        },
-        {
-          "domain": "deeprockgalacticroguecorewiki.com",
-          "status": "000",
-          "verdict": "不可读"
-        }
-      ],
-      "source": "B",
-      "detail": {
-        "genres": [
-          "Action",
-          "Early Access"
-        ],
-        "movies": 5,
-        "shots": 25,
-        "developers": [
-          "Ghost Ship Games"
-        ],
-        "publishers": [
-          "Ghost Ship Publishing",
-          "Coffee Stain Publishing"
-        ]
-      }
-    },
-    {
       "name": "Sandustry",
       "appid": 2764460,
       "slug": "sandustry",
@@ -264,7 +216,7 @@
       "releaseDate": "2026-08-13",
       "ageDays": 92,
       "daysToRelease": -92,
-      "reviews": 3542,
+      "reviews": 3544,
       "words": 176,
       "guideWords": 47,
       "guideShare": 26.3,
@@ -304,6 +256,55 @@
           "Hooded Horse"
         ]
       }
+    },
+    {
+      "name": "Breathedge 2",
+      "appid": 2412960,
+      "slug": "breathedge2",
+      "pool": "B",
+      "eaState": "in-ea",
+      "releaseDate": "2026-08-31",
+      "ageDays": 74,
+      "daysToRelease": -74,
+      "reviews": 1835,
+      "words": 104,
+      "guideWords": 30,
+      "guideShare": 27.8,
+      "P": 0,
+      "probe": [
+        {
+          "domain": "breathedge2.wiki",
+          "status": "302",
+          "verdict": "无站"
+        },
+        {
+          "domain": "breathedge2.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "breathedge2wiki.com",
+          "status": "402",
+          "verdict": "无站"
+        }
+      ],
+      "source": "B",
+      "detail": {
+        "genres": [
+          "Action",
+          "RPG",
+          "Simulation",
+          "Early Access"
+        ],
+        "movies": 1,
+        "shots": 6,
+        "developers": [
+          "RedRuins Softworks"
+        ],
+        "publishers": [
+          "HypeTrain Digital"
+        ]
+      }
     }
   ],
   "nearMiss": [
@@ -311,7 +312,7 @@
       "name": "Electoral Carnage",
       "slug": "electoralcarnage",
       "eaState": "in-ea",
-      "reviews": 3398,
+      "reviews": 3409,
       "words": 66,
       "guideWords": 30,
       "guideShare": 44.8,
@@ -322,7 +323,7 @@
       "name": "CPM 2",
       "slug": "cpm2",
       "eaState": "in-ea",
-      "reviews": 1621,
+      "reviews": 1637,
       "words": 148,
       "guideWords": 27,
       "guideShare": 18,
@@ -333,7 +334,7 @@
       "name": "Queen's Domain",
       "slug": "queensdomain",
       "eaState": null,
-      "reviews": 4297,
+      "reviews": 4438,
       "words": 49,
       "guideWords": 10,
       "guideShare": 19.6,
@@ -341,10 +342,21 @@
       "why": "攻略型词 10<15"
     },
     {
+      "name": "Apple Picker",
+      "slug": "applepicker",
+      "eaState": null,
+      "reviews": 0,
+      "words": 79,
+      "guideWords": 7,
+      "guideShare": 8.8,
+      "P": null,
+      "why": "攻略型词 7<8"
+    },
+    {
       "name": "Gunman Contracts - Stand Alone",
       "slug": "gunmancontractsstandalone",
       "eaState": "in-ea",
-      "reviews": 1768,
+      "reviews": 1770,
       "words": 33,
       "guideWords": 7,
       "guideShare": 21.2,
@@ -355,7 +367,7 @@
       "name": "Moon Sweepers",
       "slug": "moonsweepers",
       "eaState": null,
-      "reviews": 4626,
+      "reviews": 4715,
       "words": 20,
       "guideWords": 4,
       "guideShare": 20,
@@ -366,7 +378,7 @@
       "name": "ROB RUN",
       "slug": "robrun",
       "eaState": null,
-      "reviews": 13387,
+      "reviews": 14942,
       "words": 31,
       "guideWords": 3,
       "guideShare": 9.7,
@@ -405,17 +417,6 @@
       "guideShare": 0,
       "P": null,
       "why": "词不足 7<12"
-    },
-    {
-      "name": "Probably Stolen - Cyberpunk Shopkeeper Sim",
-      "slug": "probablystolencyberpunkshopkeepersim",
-      "eaState": null,
-      "reviews": 5109,
-      "words": 5,
-      "guideWords": 0,
-      "guideShare": 0,
-      "P": null,
-      "why": "词不足 5<20"
     }
   ]
 }
