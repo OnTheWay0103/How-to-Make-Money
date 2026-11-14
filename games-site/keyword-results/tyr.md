@@ -1,8 +1,8 @@
 # Tyr — Google Suggest 关键词
 
-> 采集日期: 2026-11-14 | 原始建议: 404 | 去重: 363 | 有效词条数: 291 | 独立词数: 284（近重复变体 7） | 噪声率: 19.8% | 品牌锚定率: 80.2%
+> 采集日期: 2026-11-15 | 原始建议: 404 | 去重: 363 | 有效词条数: 291 | 独立词数: 284（近重复变体 7） | 噪声率: 19.8% | 品牌锚定率: 80.2%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（33 次请求，失败 0；locale=en，锚定词 `Tyr`，--resolve suggestqueries.google.com:443:142.251.10.100）
+> 采集方式: script `scripts/harvest-keywords.mjs`（33 次请求，失败 0；locale=en，锚定词 `Tyr`，--resolve suggestqueries.google.com:443:142.251.12.102）
 > 别名: — | 品类: default
 
 ## 采集覆盖（证据链）
@@ -443,7 +443,6 @@
 | ty tier list | 近音回退/无关 |
 | types of multiplayer | 近音回退/无关 |
 | tyra banks | 近音回退/无关 |
-| tyra banks son | 近音回退/无关 |
 | tyran stokes | 近音回退/无关 |
 | tyranitar | 近音回退/无关 |
 | tyrant ps5 | 近音回退/无关 |
@@ -456,12 +455,13 @@
 | tyreek hill team | 近音回退/无关 |
 | tyrese gibson | 近音回退/无关 |
 | tyrese haliburton | 近音回退/无关 |
+| tyrese haliburton injury | 近音回退/无关 |
 | tyrese maxey | 近音回退/无关 |
-| tyrese maxey stats | 近音回退/无关 |
-| tyrese maxey wife | 近音回退/无关 |
-| tyria moore | 近音回退/无关 |
+| tyrese proctor | 近音回退/无关 |
+| tyrese proctor stats | 近音回退/无关 |
 | tyriq withers | 近音回退/无关 |
-| tyrod taylor | 近音回退/无关 |
+| tyriq withers parents | 近音回退/无关 |
+| tyrone wheatley | 近音回退/无关 |
 | valkyrie profile character tier list | 近音回退/无关 |
 | will ps5 dualsense work on ps4 | 近音回退/无关 |
 

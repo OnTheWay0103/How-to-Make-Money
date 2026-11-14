@@ -1,8 +1,8 @@
 # Sandustry — Google Suggest 关键词
 
-> 采集日期: 2026-11-14 | 原始建议: 363 | 去重: 326 | 有效词条数: 179 | 独立词数: 176（近重复变体 3） | 噪声率: 45.1% | 品牌锚定率: 54.9%
+> 采集日期: 2026-11-15 | 原始建议: 363 | 去重: 326 | 有效词条数: 179 | 独立词数: 176（近重复变体 3） | 噪声率: 45.1% | 品牌锚定率: 54.9%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `Sandustry`，--resolve suggestqueries.google.com:443:64.233.170.138）
+> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `Sandustry`，--resolve suggestqueries.google.com:443:172.253.118.100）
 > 别名: — | 品类: survival
 
 ## 采集覆盖（证据链）

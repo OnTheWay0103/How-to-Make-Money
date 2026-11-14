@@ -31,6 +31,21 @@
       "noiseRate": 0.4573,
       "anchorRate": 0.5427,
       "newKeywords": 0
+    },
+    {
+      "at": "2026-11-14T20:25:42.378Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 310,
+      "dedup": 199,
+      "valid": 108,
+      "independent": 104,
+      "variants": 4,
+      "noise": 91,
+      "noiseRate": 0.4573,
+      "anchorRate": 0.5427,
+      "newKeywords": 0
     }
   ],
   "keywords": {
@@ -41,7 +56,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 all locker codes": {
@@ -53,7 +68,7 @@
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 anime figure": {
@@ -63,7 +78,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 attendant": {
@@ -73,7 +88,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 b2 code": {
@@ -83,7 +98,7 @@
         "google_suggest:二阶:code"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 cab code": {
@@ -93,7 +108,7 @@
         "google_suggest:二阶:code"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 cab door": {
@@ -103,7 +118,7 @@
         "google_suggest:二阶:door"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 cab door code": {
@@ -114,7 +129,7 @@
         "google_suggest:二阶:door"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 cabin code": {
@@ -124,7 +139,7 @@
         "google_suggest:二阶:code"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 cast": {
@@ -134,7 +149,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 chapter 1 walkthrough": {
@@ -144,7 +159,7 @@
         "google_suggest:二阶:walkthrough"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 chapter 2 release": {
@@ -154,7 +169,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 chapter 2 release date": {
@@ -166,7 +181,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 code door": {
@@ -177,7 +192,7 @@
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 code train": {
@@ -188,7 +203,7 @@
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 codes": {
@@ -198,7 +213,7 @@
         "google_suggest:二阶:code"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 console": {
@@ -208,7 +223,7 @@
         "google_suggest:二阶:twister"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 console release date": {
@@ -220,7 +235,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 coop": {
@@ -230,7 +245,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 date de sortie": {
@@ -240,7 +255,7 @@
         "google_suggest:二阶:date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 date de sortie ps5": {
@@ -251,7 +266,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 demo": {
@@ -261,7 +276,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 demo codes": {
@@ -273,7 +288,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 demo download": {
@@ -283,7 +298,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 demo ps5": {
@@ -294,7 +309,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 demo train door code": {
@@ -306,7 +321,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 demo walkthrough": {
@@ -317,7 +332,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 developer": {
@@ -328,7 +343,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 do resources respawn": {
@@ -338,7 +353,7 @@
         "google_suggest:后缀:resources"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 door code": {
@@ -349,7 +364,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": "breathedge 2 code door"
     },
     "breathedge 2 epic games": {
@@ -359,7 +374,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 full game": {
@@ -370,7 +385,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 full release": {
@@ -381,7 +396,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 full release date": {
@@ -394,7 +409,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 game engine": {
@@ -404,7 +419,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 game length": {
@@ -414,7 +429,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 game pass": {
@@ -424,7 +439,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 game release date": {
@@ -434,7 +449,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 gameplay": {
@@ -444,7 +459,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 guide": {
@@ -454,7 +469,7 @@
         "google_suggest:二阶:walkthrough"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 help babe": {
@@ -464,7 +479,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 how to get twister": {
@@ -474,7 +489,7 @@
         "google_suggest:二阶:twister"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 interactive map": {
@@ -484,7 +499,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 locker codes": {
@@ -497,7 +512,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 locker codes reddit": {
@@ -510,7 +525,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 lockers": {
@@ -520,7 +535,7 @@
         "google_suggest:二阶:locker"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 multiplayer": {
@@ -531,7 +546,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 multiplayer mod": {
@@ -541,7 +556,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 next update": {
@@ -551,7 +566,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 oxygen upgrade": {
@@ -561,7 +576,7 @@
         "google_suggest:二阶:upgrade"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 passwords": {
@@ -571,7 +586,7 @@
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 patch the window": {
@@ -581,7 +596,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 pc": {
@@ -591,7 +606,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 pc key": {
@@ -601,7 +616,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 platforms": {
@@ -613,7 +628,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 playable characters": {
@@ -623,7 +638,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 player": {
@@ -635,7 +650,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 price": {
@@ -645,7 +660,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 ps4": {
@@ -655,7 +670,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 ps5": {
@@ -666,7 +681,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 ps5 release": {
@@ -677,7 +692,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 ps5 release date": {
@@ -688,7 +703,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 release": {
@@ -705,7 +720,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 release date": {
@@ -719,7 +734,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 release date pc": {
@@ -731,7 +746,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 release date ps4": {
@@ -742,7 +757,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 release date ps5": {
@@ -754,7 +769,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": "breathedge 2 ps5 release date"
     },
     "breathedge 2 release date reddit": {
@@ -767,7 +782,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 release date xbox": {
@@ -780,7 +795,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 release date xbox series x": {
@@ -792,7 +807,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 release price": {
@@ -802,7 +817,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 release time": {
@@ -812,7 +827,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 repair tools": {
@@ -822,7 +837,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 resource map": {
@@ -833,7 +848,7 @@
         "google_suggest:后缀:resources"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 review": {
@@ -845,7 +860,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 review reddit": {
@@ -856,7 +871,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 road map": {
@@ -866,7 +881,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 snowman": {
@@ -876,7 +891,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 steam charts": {
@@ -886,7 +901,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 steam deck": {
@@ -896,7 +911,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 steam key": {
@@ -906,7 +921,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 steam price": {
@@ -917,7 +932,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 steamdb": {
@@ -927,7 +942,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 switch": {
@@ -938,7 +953,7 @@
         "google_suggest:二阶:twister"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 titanium": {
@@ -948,7 +963,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 trailer": {
@@ -959,7 +974,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 train door code": {
@@ -970,7 +985,7 @@
         "google_suggest:二阶:door"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 twister": {
@@ -980,7 +995,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 twister level 2": {
@@ -990,7 +1005,7 @@
         "google_suggest:二阶:twister"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 twister location": {
@@ -1000,7 +1015,7 @@
         "google_suggest:二阶:twister"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 twister upgrade": {
@@ -1010,7 +1025,7 @@
         "google_suggest:二阶:twister"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 twitter": {
@@ -1020,7 +1035,7 @@
         "google_suggest:二阶:twister"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 update": {
@@ -1030,7 +1045,7 @@
         "google_suggest:二阶:upgrade"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 upgrade": {
@@ -1040,7 +1055,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 upgrade tools": {
@@ -1051,7 +1066,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 upgrade twister": {
@@ -1062,7 +1077,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": "breathedge 2 twister upgrade"
     },
     "breathedge 2 upgrades": {
@@ -1072,7 +1087,7 @@
         "google_suggest:二阶:upgrade"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 walkthrough": {
@@ -1083,7 +1098,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 wiki": {
@@ -1093,7 +1108,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 wikipedia": {
@@ -1103,7 +1118,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 xbox": {
@@ -1113,7 +1128,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 xbox game pass": {
@@ -1124,7 +1139,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 xbox one": {
@@ -1134,7 +1149,7 @@
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 xbox release": {
@@ -1144,7 +1159,7 @@
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "breathedge 2 xbox release date": {
@@ -1154,7 +1169,7 @@
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": "breathedge 2 release date xbox"
     },
     "breathedge 2 xbox series x": {
@@ -1164,7 +1179,7 @@
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "does breathedge 2 have multiplayer": {
@@ -1174,7 +1189,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "will breathedge 2 be multiplayer": {
@@ -1184,11 +1199,11 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-14T13:25:38.991Z"
+  "updatedAt": "2026-11-14T20:25:42.378Z"
 }

@@ -1,0 +1,99 @@
+{
+  "slug": "finalremedy",
+  "game": "Final Remedy",
+  "runs": [
+    {
+      "at": "2026-11-14T20:13:00.664Z",
+      "locale": "en",
+      "requests": 28,
+      "failures": 0,
+      "raw": 65,
+      "dedup": 50,
+      "valid": 6,
+      "independent": 6,
+      "variants": 0,
+      "noise": 44,
+      "noiseRate": 0.88,
+      "anchorRate": 0.12,
+      "newKeywords": 6
+    }
+  ],
+  "keywords": {
+    "340b final remedy rule": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:340b",
+        "google_suggest:二阶:rule",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-15",
+      "lastSeen": "2026-11-15",
+      "variantOf": null
+    },
+    "cms final remedy rule": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cms"
+      ],
+      "firstSeen": "2026-11-15",
+      "lastSeen": "2026-11-15",
+      "variantOf": null
+    },
+    "cms final remedy rule 340b": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:340b",
+        "google_suggest:二阶:cms",
+        "google_suggest:二阶:rule",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-15",
+      "lastSeen": "2026-11-15",
+      "variantOf": null
+    },
+    "final remedy": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:depths",
+        "google_suggest:二阶:reality",
+        "google_suggest:二阶:rule",
+        "google_suggest:后缀:reddit",
+        "google_suggest:品牌+game",
+        "google_suggest:探针:characters"
+      ],
+      "firstSeen": "2026-11-15",
+      "lastSeen": "2026-11-15",
+      "variantOf": null
+    },
+    "final remedy depths of reality": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:depths",
+        "google_suggest:二阶:reality",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-15",
+      "lastSeen": "2026-11-15",
+      "variantOf": null
+    },
+    "final remedy meaning": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:rule",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-15",
+      "lastSeen": "2026-11-15",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-11-14T20:13:00.664Z"
+}

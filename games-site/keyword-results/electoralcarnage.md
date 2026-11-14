@@ -1,8 +1,8 @@
 # Electoral Carnage — Google Suggest 关键词
 
-> 采集日期: 2026-11-14 | 原始建议: 235 | 去重: 151 | 有效词条数: 67 | 独立词数: 66（近重复变体 1） | 噪声率: 55.6% | 品牌锚定率: 44.4%
+> 采集日期: 2026-11-15 | 原始建议: 234 | 去重: 150 | 有效词条数: 66 | 独立词数: 65（近重复变体 1） | 噪声率: 56.0% | 品牌锚定率: 44.0%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（33 次请求，失败 0；locale=en，锚定词 `Electoral Carnage`，--resolve suggestqueries.google.com:443:74.125.200.102）
+> 采集方式: script `scripts/harvest-keywords.mjs`（33 次请求，失败 0；locale=en，锚定词 `Electoral Carnage`，--resolve suggestqueries.google.com:443:64.233.170.101）
 > 别名: — | 品类: default
 
 ## 采集覆盖（证据链）
@@ -40,10 +40,10 @@
 | 二阶:controls | `Electoral Carnage controls` | 200 | 9 |
 | 二阶:online | `Electoral Carnage online` | 200 | 6 |
 | 二阶:roster | `Electoral Carnage roster` | 200 | 7 |
-| 二阶:trump | `Electoral Carnage trump` | 200 | 7 |
+| 二阶:trump | `Electoral Carnage trump` | 200 | 6 |
 | 二阶:all | `Electoral Carnage all` | 200 | 10 |
 
-## 有效关键词（67 条，其中近重复变体 1 条）
+## 有效关键词（66 条，其中近重复变体 1 条）
 
 > 「来源」= 这个词由哪一轮锚定采到；同一词可能来自多轮，全部列出。
 
@@ -126,7 +126,7 @@
 | steam game electoral carnage | google_suggest:品牌+game<br>google_suggest:探针:steam | 5 FAQ |  |
 | steamcharts electoral carnage | google_suggest:探针:steam | 5 FAQ |  |
 
-### Other（28）
+### Other（27）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
@@ -157,7 +157,6 @@
 | electoral carnage trump | google_suggest:裸词 | 待定 |  |
 | electoral carnage trump game | google_suggest:二阶:trump | 待定 | 近重复于「electoral carnage game trump」 |
 | electoral carnage trump super | google_suggest:二阶:trump | 待定 |  |
-| electoral carnage trump ultimatum | google_suggest:二阶:trump | 待定 |  |
 
 ## 噪声词（已剔除）
 

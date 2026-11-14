@@ -1,8 +1,8 @@
 # A Game About Digging A Hole™ Together — Google Suggest 关键词
 
-> 采集日期: 2026-11-14 | 原始建议: 216 | 去重: 154 | 有效词条数: 7 | 独立词数: 7（近重复变体 0） | 噪声率: 95.5% | 品牌锚定率: 4.5%
+> 采集日期: 2026-11-15 | 原始建议: 216 | 去重: 154 | 有效词条数: 7 | 独立词数: 7（近重复变体 0） | 噪声率: 95.5% | 品牌锚定率: 4.5%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（25 次请求，失败 0；locale=en，锚定词 `A Game About Digging A Hole™ Together`，--resolve suggestqueries.google.com:443:172.217.194.101）
+> 采集方式: script `scripts/harvest-keywords.mjs`（25 次请求，失败 0；locale=en，锚定词 `A Game About Digging A Hole™ Together`，--resolve suggestqueries.google.com:443:142.251.10.113）
 > 别名: — | 品类: survival
 
 > ⚠️ 独立词数 7 < 20（有效词条数 7）→ 可归因数只会更低，门槛 1 必然不过：按规则判「**搜索需求低**」，不进入建站评分。先确认锚定词写法是否正确，再判断是否真的没需求。

@@ -31,6 +31,21 @@
       "noiseRate": 0.5563,
       "anchorRate": 0.4437,
       "newKeywords": 0
+    },
+    {
+      "at": "2026-11-14T20:23:12.685Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 234,
+      "dedup": 150,
+      "valid": 66,
+      "independent": 65,
+      "variants": 1,
+      "noise": 84,
+      "noiseRate": 0.56,
+      "anchorRate": 0.44,
+      "newKeywords": 0
     }
   ],
   "keywords": {
@@ -41,7 +56,7 @@
         "google_suggest:二阶:online"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "electoral carnage": {
@@ -76,7 +91,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "electoral carnage all characters": {
@@ -89,7 +104,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "electoral carnage all moves": {
@@ -99,7 +114,7 @@
         "google_suggest:二阶:all"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "electoral carnage all supers": {
@@ -109,7 +124,7 @@
         "google_suggest:二阶:all"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "electoral carnage all taunts": {
@@ -119,7 +134,7 @@
         "google_suggest:二阶:all"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "electoral carnage best character": {
@@ -129,7 +144,7 @@
         "google_suggest:二阶:character"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "electoral carnage biden controls": {
@@ -140,7 +155,7 @@
         "google_suggest:二阶:controls"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "electoral carnage biden guide": {
@@ -151,7 +166,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "electoral carnage character list": {
@@ -163,7 +178,7 @@
         "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "electoral carnage character tier list": {
@@ -176,7 +191,7 @@
         "google_suggest:后缀:tier list"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "electoral carnage characters": {
@@ -187,7 +202,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "electoral carnage characters tier list": {
@@ -197,7 +212,7 @@
         "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "electoral carnage controller not working": {
@@ -207,7 +222,7 @@
         "google_suggest:二阶:controls"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "electoral carnage controller support": {
@@ -217,7 +232,7 @@
         "google_suggest:二阶:controls"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "electoral carnage controls": {
@@ -227,7 +242,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "electoral carnage controls 2 player": {
@@ -237,7 +252,7 @@
         "google_suggest:二阶:controls"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "electoral carnage controls keyboard": {
@@ -247,7 +262,7 @@
         "google_suggest:二阶:controls"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "electoral carnage controls pc": {
@@ -257,7 +272,7 @@
         "google_suggest:二阶:controls"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "electoral carnage discord": {
@@ -267,7 +282,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "electoral carnage discord server": {
@@ -278,7 +293,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "electoral carnage discord server link": {
@@ -288,7 +303,7 @@
         "google_suggest:二阶:discord"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "electoral carnage fighting game": {
@@ -298,7 +313,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "electoral carnage full roster": {
@@ -308,7 +323,7 @@
         "google_suggest:二阶:roster"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "electoral carnage game": {
@@ -318,7 +333,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "electoral carnage game biden": {
@@ -329,7 +344,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "electoral carnage game characters": {
@@ -341,7 +356,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "electoral carnage game controls": {
@@ -352,7 +367,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "electoral carnage game discord": {
@@ -363,7 +378,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "electoral carnage game free": {
@@ -373,7 +388,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "electoral carnage game mobile": {
@@ -383,7 +398,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "electoral carnage game online": {
@@ -394,7 +409,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "electoral carnage game reddit": {
@@ -405,7 +420,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "electoral carnage game roster": {
@@ -416,7 +431,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "electoral carnage game tier list": {
@@ -429,7 +444,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "electoral carnage game trump": {
@@ -439,7 +454,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "electoral carnage game wiki": {
@@ -450,7 +465,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "electoral carnage gameplay": {
@@ -460,7 +475,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "electoral carnage guide": {
@@ -470,7 +485,7 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "electoral carnage magical girl trump": {
@@ -480,7 +495,7 @@
         "google_suggest:二阶:trump"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "electoral carnage menu controls": {
@@ -490,7 +505,7 @@
         "google_suggest:二阶:controls"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "electoral carnage new characters": {
@@ -502,7 +517,7 @@
         "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "electoral carnage new update": {
@@ -513,7 +528,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "electoral carnage next character": {
@@ -523,7 +538,7 @@
         "google_suggest:二阶:character"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "electoral carnage nixon": {
@@ -533,7 +548,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "electoral carnage p2 controls": {
@@ -543,7 +558,7 @@
         "google_suggest:二阶:controls"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "electoral carnage patreon": {
@@ -553,7 +568,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "electoral carnage patreon code": {
@@ -564,7 +579,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "electoral carnage patreon codes": {
@@ -574,7 +589,7 @@
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "electoral carnage patreon content": {
@@ -584,7 +599,7 @@
         "google_suggest:二阶:patreon"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "electoral carnage playable characters": {
@@ -595,7 +610,7 @@
         "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "electoral carnage roster": {
@@ -605,7 +620,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "electoral carnage steam charts": {
@@ -615,7 +630,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "electoral carnage steam deck": {
@@ -625,7 +640,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "electoral carnage taft": {
@@ -635,7 +650,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "electoral carnage tier list": {
@@ -647,7 +662,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "electoral carnage tier list maker": {
@@ -659,7 +674,7 @@
         "google_suggest:后缀:tier list"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "electoral carnage tournament": {
@@ -669,7 +684,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "electoral carnage trump": {
@@ -679,7 +694,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "electoral carnage trump game": {
@@ -689,7 +704,7 @@
         "google_suggest:二阶:trump"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": "electoral carnage game trump"
     },
     "electoral carnage trump super": {
@@ -699,7 +714,7 @@
         "google_suggest:二阶:trump"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "electoral carnage trump ultimatum": {
@@ -720,7 +735,7 @@
         "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "electoral carnage wiki": {
@@ -731,7 +746,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "is electoral carnage online multiplayer": {
@@ -741,7 +756,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "steam game electoral carnage": {
@@ -752,7 +767,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "steamcharts electoral carnage": {
@@ -762,11 +777,11 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-13T20:25:13.127Z"
+  "updatedAt": "2026-11-14T20:23:12.685Z"
 }

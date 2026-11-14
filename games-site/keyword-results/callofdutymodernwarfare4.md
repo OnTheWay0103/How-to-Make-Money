@@ -1,8 +1,8 @@
 # Call of Duty®: Modern Warfare® 4 — Google Suggest 关键词
 
-> 采集日期: 2026-11-14 | 原始建议: 460 | 去重: 399 | 有效词条数: 358 | 独立词数: 321（近重复变体 37） | 噪声率: 10.3% | 品牌锚定率: 89.7%
+> 采集日期: 2026-11-15 | 原始建议: 460 | 去重: 399 | 有效词条数: 358 | 独立词数: 321（近重复变体 37） | 噪声率: 10.3% | 品牌锚定率: 89.7%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `Call of Duty®: Modern Warfare® 4`，--resolve suggestqueries.google.com:443:74.125.200.138）
+> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `Call of Duty®: Modern Warfare® 4`，--resolve suggestqueries.google.com:443:142.251.10.101）
 > 别名: — | 品类: shooter
 
 ## 采集覆盖（证据链）

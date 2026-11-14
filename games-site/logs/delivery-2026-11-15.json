@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-15",
+  "rows": [
+    {
+      "site": "shiftatmidnightwiki",
+      "types": [
+        "扩充"
+      ],
+      "guides": [
+        "serve-doppelgangers-money-guide"
+      ],
+      "qa": "PASS",
+      "url": "https://shiftatmidnightwiki.vercel.app/guides/serve-doppelgangers-money-guide",
+      "verify": "200",
+      "commit": "a02039f",
+      "words": 1491,
+      "notes": "反馈驱动扩充（PV30=1264，状态=加码，expansion-targets --verify exit 0）。选题=服务/击杀分身与 $250 True Ending 的钱冲突：8 条 Steam 社区帖子/评测提出同一具体问题，money-guide 完全未提分身，已有攻略只建议『付款前击杀』却未说明放弃多少钱。1 官方商店页 + 1 demo 期开发者回复 + 7 社区来源，冲突说法与 2025 假钞机制显式标 [Unconfirmed]/demo history。SEO live ERROR 0 / WARN 87 exit 0；ad-slots --live exit 0；QA quick PASS；线上 200、title 正确、H1=1、canonical 自指、sitemap 含该页。"
+    }
+  ]
+}

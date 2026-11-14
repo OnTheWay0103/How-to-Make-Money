@@ -91,6 +91,21 @@
       "noiseRate": 0.7737,
       "anchorRate": 0.2263,
       "newKeywords": 3
+    },
+    {
+      "at": "2026-11-14T20:26:57.487Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 176,
+      "dedup": 142,
+      "valid": 28,
+      "independent": 28,
+      "variants": 0,
+      "noise": 114,
+      "noiseRate": 0.8028,
+      "anchorRate": 0.1972,
+      "newKeywords": 2
     }
   ],
   "keywords": {
@@ -99,7 +114,6 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:2026",
-        "google_suggest:二阶:controller",
         "google_suggest:二阶:corleone",
         "google_suggest:二阶:forge",
         "google_suggest:二阶:release",
@@ -110,7 +124,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "rob run 2023": {
@@ -126,7 +140,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "rob run 2024": {
@@ -140,7 +154,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "rob run 2026": {
@@ -150,7 +164,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "rob run corleone": {
@@ -160,7 +174,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "rob run game": {
@@ -170,7 +184,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "rob run game console": {
@@ -180,7 +194,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "rob run game controller": {
@@ -200,7 +214,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "rob run game guide": {
@@ -230,7 +244,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "rob run game reddit": {
@@ -250,7 +264,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "rob run game review": {
@@ -260,7 +274,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "rob run game steam": {
@@ -290,7 +304,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "rob run gameplay": {
@@ -300,7 +314,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "rob run pigeon forge": {
@@ -312,7 +326,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "rob run pigeon forge tn": {
@@ -323,7 +337,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "rob run ps5 release date": {
@@ -333,7 +347,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "rob run steam charts": {
@@ -343,7 +357,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "rob run steam deck": {
@@ -353,7 +367,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "rob run steam game": {
@@ -373,7 +387,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "rob run tips and tricks": {
@@ -383,7 +397,7 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "rob run update today": {
@@ -400,10 +414,11 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:后缀:maps",
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "rob run game ai": {
@@ -423,7 +438,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "rob run game player count": {
@@ -483,7 +498,7 @@
         "google_suggest:后缀:console"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "rob run game cargo": {
@@ -544,7 +559,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "rob run controller reddit": {
@@ -614,7 +629,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     },
     "rob run steam players": {
@@ -634,11 +649,31 @@
         "google_suggest:二阶:charts"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-15",
+      "variantOf": null
+    },
+    "rob run game console release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-15",
+      "lastSeen": "2026-11-15",
+      "variantOf": null
+    },
+    "rob run steam player count": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-15",
+      "lastSeen": "2026-11-15",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-13T20:26:28.259Z"
+  "updatedAt": "2026-11-14T20:26:57.487Z"
 }
