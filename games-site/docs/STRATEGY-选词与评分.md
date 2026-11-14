@@ -235,6 +235,21 @@ Queen's Domain 3,756 / 8、Potato Please 1,877 / 0。旧排序（评测数第一
 **MUST NOT** 把「读不到」当「没有」：403 / Cloudflare 拦截要如实记 `不可读`。
 **MUST** 在 `logs/daily-scan-{date}.md` 里写成 `P = max(探测 x, SERP y)` 的形式，两段值都留痕。
 
+**探测的两个已知盲区（2026-11-14 实测，Breathedge 2）**：
+
+1. **解析失败被当成「没有站」**。探测对 `breathedge2.wiki` / `breathedge2.wiki.gg` / `breathedge2wiki.com`
+   全部返回 `curl: (6) Could not resolve host`，脚本记 `P=0｜无站`；而 `breathedge2wiki.com`
+   **确实存在且被 Google 索引**。DNS 失败只说明本机没解析到，不说明站不存在 —— 属「不可判定」，
+   MUST NOT 计入 `P` 的 0 值。`curl` exit 6 / HTTP 000 一律记 `不可判定`。
+2. **域名变体模板没覆盖**。现只探三个模板，`breathedge-2.wiki` / `breathedge2-wiki.com` /
+   `breathedge2.com` / `breathedge2.info` / `breathedge2gg.wiki` 都不在模板里，而这些站**全部存在**。
+   SERP 一条 `Breathedge 2 wiki` 就数出 **6 个专属站（P≥5）**，探测给的是 0。
+
+**结论不变但理由要加强**：SERP 那一段不是「补品牌聚合站」，而是**探测失效时的唯一兜底**。
+所以 `P = max(探测, SERP)` 里的 SERP 段 MUST 真跑（1 条 `{Game} wiki`），
+MUST NOT 因为「探测已经 0 了」就跳过 —— 2026-11-12 就是这么把 Breathedge 2 写成
+「无专属 wiki，P=0」的，如果当时照 P=0 建站，会在 6 个专属站中间开站。
+
 ---
 
 ## 五、闸门 3：内容可写（人工 10 秒）
