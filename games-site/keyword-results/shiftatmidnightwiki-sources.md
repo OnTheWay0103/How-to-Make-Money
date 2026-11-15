@@ -128,3 +128,40 @@
 2. 官方公告端（ISteamNews）本轮不可达，故「官方意图」只能引商店页措辞与开发者论坛回复，且回复明确限定在 demo 期。
 3. 讨论区时间戳无年份，年份判断依据发售日 2026-07-22；demo 期内容（2025）与正式版内容（2026-07/08）在正文中显式区分。
 
+
+---
+
+## 2026-11-16 扩充轮 — private-investigator-guide
+
+**页面**：`shiftatmidnightwiki/content/guides/private-investigator-guide.md`
+**触发**：GSC 缺口词 `shift at midnight private investigator`（曝光 42、平均排名 6.5、0 点击，缺口表第一位）+ Steam 讨论区/评测中 3 位玩家独立提问「private investigator 为什么攻击我」，现有 49 页 0 处提 `investigator`。
+**结论**：满足「≥2 独立来源且 ≥1 官方」——官方 2 条（商店页 + 36 条 Steam 公告全量检索）+ 社区 6 条。
+
+### 抓取环境备忘（复现用）
+
+- `store.steampowered.com/api/appdetails?appids=3722330` 本轮 **HTTP 200**（appdetails 正文取自该端点）。
+- `api.steampowered.com/ISteamNews/GetNewsForApp/v2` 本轮**取到 36 条**公告（标题日期 2025-07 ~ 2026-11-02），逐条正文检索 `investigator/Victor/Hale/guilt/bathroom/corpse/detective`，唯一命中是 Phasmophobia 捆绑包里的「paranormal investigators」，指另一款游戏 —— 即官方无此事件说明。
+- `steamcommunity.com` 讨论区搜索端点可达：`discussions/search/?q=investigator|Victor|guilt|corpse|police|attacked|killed|night+9` 均返回结果，帖子正文可读。
+- `steamcommunity.com` 评测页 `reviews/?browsefilter=toprated&p=1&language=english` 可达，从中取到 Baguette Man 关于 PI 的原文。
+- Reddit 本轮仍**不可达**（`site:reddit.com` 检索无结果），未引用任何 Reddit 内容。
+- 讨论区时间戳不带年份，年份按发售日 2026-07-22 判定。
+
+### 来源清单
+
+| # | 来源 | 层级 | URL | 日期 | 关键内容 |
+|---|---|---|---|---|---|
+| O1 | Steam 商店页 — Shift At Midnight（app 3722330） | Official | `https://store.steampowered.com/app/3722330/Shift_At_Midnight/` | 2026-11-16 抓取（appdetails HTTP 200） | 「some are not human and are in fact doppelgangers」「Execute on site if you think they are not human」「Make sure they are human before you let them leave」；Story Mode 13 shifts。**未提 private investigator / Victor Hale / Night 9 袭击 / guilt 机制** |
+| O2 | Steam 公告 API（36 条全量） | Official | `https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=3722330&count=100&maxlength=0&format=json` | 2026-11-16 抓取 | 36 条公告正文均无 investigator/Victor/Hale/guilt/bathroom/corpse 描述；唯一「investigator」是 Phasmophobia 捆绑包文案 |
+| C1 | Steam 讨论区「Photo ID?」 | Community | `https://steamcommunity.com/app/3722330/discussions/0/581677493394717746/` | 22-23 Jul 2026；2026-11-16 抓取 | Zer0：「Had Victor Hale, the investigator who I blasted cause his ID didn't have his photo ... but turns out he was human.」Kratosvg：「If you talk to him, he says that he did not let them get his picture.」Zer0：`?` 头像与结算界面司机同款 |
+| C2 | Steam 讨论区「Private Investigator Victor-」 | Community | `https://steamcommunity.com/app/3722330/discussions/0/582804934666313131/` | 8-30 Aug 2026；2026-11-16 抓取 | Mid：Night 9 被 Victor「flies in like a bat outta hell to shoot me down」；怀疑与「GUILT」有关；后续帖称 Victor 喊「why'd you do it, why'd you do it-」；另一次无 GUILT 的流程里「Victor completed his transaction normally」；Nabil 猜是浴室尸体触发；Mid 说他会封浴室出口、且 Victor「never uses the bathroom」 |
+| C3 | Steam 讨论区「Calendar killer」 | Community | `https://steamcommunity.com/app/3722330/discussions/0/581677493394853521/` | 24-26 Jul 2026；2026-11-16 抓取 | alpay aldi：「Are we the calendar killer? Is that why yhe private investigator attacked us.」Skyve：「He probably thought we are the dentist because he left a corpse in our bathroom.」generic001：尸体下颌被撕开，像 Dentist 手法 |
+| C4 | Steam 讨论区「Victor Hale and hands.」 | Community | `https://steamcommunity.com/app/3722330/discussions/0/581678128090490651/` | 30 Jul 2026；2026-11-16 抓取 | Senior Grunch 因手部模型怀疑 Victor 不是人（「hands like that」）；0 回复 |
+| C5 | Steam 讨论区「Bathroom Bloody Corpse」 | Community | `https://steamcommunity.com/app/3722330/discussions/0/581677784229743890/` | 24 Jul 2026；2026-11-16 抓取 | [AL] Kylite：Blood-soaked body in a bathroom stall on **night 12**，无法清除；Ink Hyaena：Dentist 的受害者、下颌被撕开；AppL：scripted event，Dentist 当晚在周围爬行 |
+| C6 | Steam 评测（toprated / english）— Baguette Man | Community | `https://steamcommunity.com/app/3722330/reviews/?browsefilter=toprated&p=1&language=english` | 2026-11-16 抓取 | 「Why does the PI go crazy and attack you? Who knows!」 |
+
+### 事实分级
+
+- `[Official]`：顾客可能是 doppelganger；非人可就地处决；放走非人会返回；Story Mode 13 个随机 shift。**官方未描述 private investigator 事件**（商店页 + 36 条公告均无）。
+- `[Community]`：Victor Hale 是「investigator」；ID 无照片且他自称不让拍照；被误杀后确认是 human；Night 9 有玩家遭遇其开枪并喊「why'd you do it」；同玩家另一次流程里他正常完成交易。
+- `[Unconfirmed]`：袭击触发条件（GUILT / 玩家是 Calendar Killer / 浴室尸体误认成 Dentist）；能否预防（封浴室出口只是单个玩家的预防动作）；击杀他的后果（无成就、无结局 flag 记录）；尸体事件的夜晚归属（C5 记 Night 12，C3 的理论建立在 Night 9）。
+- **未编造**：未虚构触发条件、金额、成就、补丁号或引文；未把单个玩家的理论写成机制；未引用任何 Reddit 或竞对攻略站正文作为事实来源。

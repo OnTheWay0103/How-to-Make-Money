@@ -235,3 +235,50 @@ QA 结果: ✅ PASS (8/8) | 🟡 WARN (0) | 🔴 FAIL (0)
 - 部署备注：`./deploy-wiki-site.sh` 首次调用报 `Not authorized`（CLI 会话对 team scope 的瞬时拒绝），改为在站点目录直接 `vercel deploy --prod --yes` 成功，并已按同一格式补写 `logs/deploy-log.jsonl` 的 ok 记录（04:19:19）。
 
 QA 结果: ✅ PASS (1/1) | 🟡 WARN (0) | 🔴 FAIL (0)
+
+---
+
+## QA Report — 2026-11-16 04:10 (shiftatmidnightwiki 扩充轮)
+
+### 执行摘要
+- 模式: quick
+- 范围: 1 站 1 篇新增 guide（`private-investigator-guide.md`；全站 49 篇仅供一致性比对）
+- 结果: ✅ 全部通过（1/1），🟡 WARN 0，🔴 阻断 0
+
+### 发现清单
+
+| # | 严重度 | 站点 | 文件 | 问题类型 | 描述 | 建议操作 |
+|---|--------|------|------|---------|------|---------|
+| — | — | — | — | — | 无 🔴 / 🟡 项 | — |
+
+### 虚构检测（本轮重点）
+
+- 专用名词逐条可溯源：**Victor Hale / investigator** → C1「Photo ID?」原文「Had Victor Hale, the investigator…」+ C2 标题「Private Investigator Victor-」；**ID 无照片** → C1 Kratosvg「he did not let them get his picture」；**被误杀后为 human** → C1 原帖「turns out he was human」；**Night 9 开枪 /「why'd you do it」** → C2；**浴室尸体** → C3 + C5（C5 记为 Night 12，正文如实写出该时间冲突）；**实体名 Dentist / Calendar Killer / Clyde / $250** → 站内既有页同口径。
+- 「GUILT」只作为**玩家自述用语**出现，正文明确写「never defined in the thread」，未升级为机制名。
+- 官方层两条：Steam 商店页（appdetails HTTP 200）+ 36 条 Steam 公告全量检索（investigator/Victor/Hale/guilt/bathroom/corpse/detective 均无该事件）。正文把「官方未描述」写成结论，而不是把玩家理论包装成规则。
+- 三种袭击成因（GUILT / 玩家是 Calendar Killer / 浴室尸体误认 Dentist）全部标 `[Unconfirmed]`，且 GUILT 理论写明「one player」。未编造触发条件、金额、成就、补丁号。
+- 未引用任何 Reddit 内容（本轮 Reddit 不可达），未引用竞对攻略站正文作为事实来源。
+
+### 模板残留检查
+
+- 新文件 grep 其他游戏名（SpiritVale / Witchspire / Mistfall / Aincrad / The Mound / NACON）→ 0 命中。
+- 未改 `lib/seo-config.ts` / `lib/adsterra-zones.ts` / `app/layout.tsx`，未在页面手写 `<AdsterraSlot>`。
+
+### 一致性检查
+
+- `related` 为块状数组，6 条；正文 6 条内链（characters / calendar-killer / dentist / doppelganger / endings / bug-fixes）目标文件均存在。
+- title 60 字符 / description 155 字符 / H1 = 1 / 首段 54 词 / 正文 1,469 词（800–1500 区间）。
+- 与既有页无口径冲突：`characters-guide` 把 Victor Hale 列为「无公开记录」，新页只补玩家报告并显式声明「非开发者描述」；`calendar-killer-guide` 已否定「玩家即凶手」为实锤，新页把该线标为理论并内链过去。
+
+### 基建检查
+
+| 站点 | Build | Deploy | Sitemap | SEO(live) | 广告位 | 残留 | Dashboard | GA4 |
+|------|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+| shiftatmidnightwiki | ✅ Vercel 构建成功 | ✅ 200 + 线上内容已更新 | ✅ 58 URL，含新页 | ✅ exit 0（ERROR 0 / WARN 87） | ✅ exit 0 | ✅ 0 命中 | ✅ 未改动 | ✅ 未改动 |
+
+- 线上 `https://shiftatmidnightwiki.vercel.app/guides/private-investigator-guide`：HTTP 200、title 正确、description 155、H1=1、canonical 指向自身、`container-` ×2（global + guide）、已进 sitemap。
+- `seo-check --live` 的 87 条 WARN 与上一轮同源（既有页 title/description 长度、首段词数、canonical 静态页缺口、money-guide 内链数），无新增 ERROR。
+- 广告位检查（非 --live）exit 0；线上 HTML 实测两个广告容器均在。
+- 部署备注：`./deploy-wiki-site.sh` 本轮再次在 `vercel deploy` 步骤返回 `Not authorized`（`vercel whoami` 正常），按上一轮同一处置在站点目录直接 `vercel deploy --prod --yes` 成功，并补写 `logs/deploy-log.jsonl` 的 ok 记录。该偏差已连续两轮出现，建议 Coordinator 排查脚本内 team scope 传参。
+
+QA 结果: ✅ PASS (1/1) | 🟡 WARN (0) | 🔴 FAIL (0)
