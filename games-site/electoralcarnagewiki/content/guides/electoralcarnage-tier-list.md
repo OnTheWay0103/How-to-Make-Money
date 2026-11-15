@@ -95,7 +95,7 @@ Neither placement is a claim that these characters are unbeatable. Both have los
 
 **Reagan** is too new to rank confidently. His camera is a full-screen stun that whiffs if the opponent is turned around and leaves Reagan in 120 frames of lag — a huge risk-reward tool. Bonzo adds a puppet that destroys projectiles but can be downed by melee. Both are strong ideas; neither has a balance history yet.
 
-**Harrison** is in the same position. Ghost Mode is described by the developer as a resource that makes him "immune to nearly all forms of attack", which sounds like an A-tier tool, but the character is three weeks old and has no patch history. If Ghost Mode survives the next balance pass, he moves up.
+**Harrison** is in the same position. Ghost Mode is described by the developer as a resource that makes him "immune to nearly all forms of attack", which sounds like an A-tier tool, but the character is about five weeks old and has no patch history. If Ghost Mode survives the next balance pass, he moves up.
 
 ## C tier: JFK
 

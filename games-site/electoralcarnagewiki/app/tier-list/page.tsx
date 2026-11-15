@@ -20,7 +20,7 @@ const PRIORITY_TIERS: { tier: string; items: string[]; note: string }[] = [
   {
     tier: 'B',
     items: ['Biden', 'Lincoln', 'Robo Roosevelt', 'Reagan', 'Harrison'],
-    note: 'Viable, but either less evidence or a drawback good players exploit. Biden needs several landed EX moves before his blast is huge. Lincoln was the slowest character at release. Robo Roosevelt is the most technical kit and has no published results. Reagan and Harrison are three weeks old at most, so neither has a balance history — Reagan\'s camera leaves him in 120 frames of lag when it whiffs.',
+    note: 'Viable, but either less evidence or a drawback good players exploit. Biden needs several landed EX moves before his blast is huge. Lincoln was the slowest character at release. Robo Roosevelt is the most technical kit and has no published results. Reagan is five days old and Harrison five weeks old at this update, so neither has a balance history — Reagan\'s camera leaves him in 120 frames of lag when it whiffs.',
   },
   {
     tier: 'C',
