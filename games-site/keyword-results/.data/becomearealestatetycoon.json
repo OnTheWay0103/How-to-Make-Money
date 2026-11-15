@@ -1,0 +1,57 @@
+{
+  "slug": "becomearealestatetycoon",
+  "game": "Become a Real Estate Tycoon",
+  "runs": [
+    {
+      "at": "2026-11-15T20:10:31.726Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 45,
+      "dedup": 18,
+      "valid": 2,
+      "independent": 2,
+      "variants": 0,
+      "noise": 16,
+      "noiseRate": 0.8889,
+      "anchorRate": 0.1111,
+      "newKeywords": 2
+    }
+  ],
+  "keywords": {
+    "become a real estate tycoon": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:best layout",
+        "google_suggest:后缀:demo",
+        "google_suggest:后缀:mods",
+        "google_suggest:后缀:money",
+        "google_suggest:后缀:multiplayer",
+        "google_suggest:后缀:price",
+        "google_suggest:后缀:release date",
+        "google_suggest:后缀:unlock",
+        "google_suggest:后缀:wiki",
+        "google_suggest:探针:characters",
+        "google_suggest:探针:ps5",
+        "google_suggest:探针:skills"
+      ],
+      "firstSeen": "2026-11-16",
+      "lastSeen": "2026-11-16",
+      "variantOf": null
+    },
+    "how to become a real estate tycoon": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2026-11-16",
+      "lastSeen": "2026-11-16",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-11-15T20:10:31.726Z"
+}

@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-16",
+  "rows": [
+    {
+      "site": "shiftatmidnightwiki",
+      "types": [
+        "扩充"
+      ],
+      "guides": [
+        "private-investigator-guide"
+      ],
+      "qa": "PASS",
+      "url": "https://shiftatmidnightwiki.vercel.app/guides/private-investigator-guide",
+      "verify": "200",
+      "commit": "4f77343",
+      "words": 1469,
+      "notes": "反馈驱动扩充（PV30=1310，状态=加码，expansion-targets --verify exit 0）。选题=private investigator / Victor Hale：GSC 缺口词曝光 42、排名 6.5、0 点击为缺口表第一位，另 3 位玩家在 Steam 讨论区/评测独立提问『PI 为什么攻击我』，现有 49 页 0 处提 investigator。官方 2 条（商店页 + 36 条公告全量检索，官方对 PI 事件零描述）+ 社区 6 条（5 讨论帖 + 1 评测）；触发条件（GUILT / Calendar Killer / 浴室尸体）与尸体事件夜晚归属显式标 [Unconfirmed]，未择一当事实。SEO live ERROR 0 / WARN 87 exit 0；ad-slots --live exit 0；QA quick PASS；线上 200、title 正确、H1=1、canonical 自指、sitemap 50 条 guide URL 含该页。"
+    }
+  ]
+}

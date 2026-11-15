@@ -1,0 +1,44 @@
+{
+  "slug": "onemillioncubes",
+  "game": "ONE MILLION CUBES",
+  "runs": [
+    {
+      "at": "2026-11-15T20:14:05.128Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 42,
+      "dedup": 22,
+      "valid": 1,
+      "independent": 1,
+      "variants": 0,
+      "noise": 21,
+      "noiseRate": 0.9545,
+      "anchorRate": 0.0455,
+      "newKeywords": 1
+    }
+  ],
+  "keywords": {
+    "one million cubes": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:co op",
+        "google_suggest:后缀:game modes",
+        "google_suggest:后缀:maps",
+        "google_suggest:后缀:price",
+        "google_suggest:后缀:settings",
+        "google_suggest:后缀:update",
+        "google_suggest:探针:ps5",
+        "google_suggest:探针:skills",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-16",
+      "lastSeen": "2026-11-16",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-11-15T20:14:05.128Z"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "reviveonsentown",
+  "game": "Revive! Onsen Town!",
+  "runs": [
+    {
+      "at": "2026-11-15T20:14:51.377Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 69,
+      "dedup": 45,
+      "valid": 2,
+      "independent": 2,
+      "variants": 0,
+      "noise": 43,
+      "noiseRate": 0.9556,
+      "anchorRate": 0.0444,
+      "newKeywords": 2
+    }
+  ],
+  "keywords": {
+    "revive onsen town": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-16",
+      "lastSeen": "2026-11-16",
+      "variantOf": null
+    },
+    "revive onsen town game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-16",
+      "lastSeen": "2026-11-16",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-11-15T20:14:51.377Z"
+}

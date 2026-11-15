@@ -31,6 +31,21 @@
       "noiseRate": 0.1028,
       "anchorRate": 0.8972,
       "newKeywords": 0
+    },
+    {
+      "at": "2026-11-15T20:27:34.822Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 460,
+      "dedup": 399,
+      "valid": 358,
+      "independent": 321,
+      "variants": 37,
+      "noise": 41,
+      "noiseRate": 0.1028,
+      "anchorRate": 0.8972,
+      "newKeywords": 0
     }
   ],
   "keywords": {
@@ -41,7 +56,7 @@
         "google_suggest:后缀:maps"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 2026": {
@@ -51,7 +66,7 @@
         "google_suggest:二阶:2026"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 2026 beta": {
@@ -61,7 +76,7 @@
         "google_suggest:二阶:2026"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 2026 campaign": {
@@ -71,7 +86,7 @@
         "google_suggest:二阶:2026"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 2026 cast members": {
@@ -81,7 +96,7 @@
         "google_suggest:二阶:cast"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 2026 characters list": {
@@ -91,7 +106,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 2026 co op": {
@@ -101,7 +116,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 2026 co op campaign": {
@@ -111,7 +126,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 2026 console": {
@@ -121,7 +136,7 @@
         "google_suggest:后缀:console"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 2026 early access": {
@@ -131,7 +146,7 @@
         "google_suggest:二阶:2026"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 2026 gameplay": {
@@ -141,7 +156,7 @@
         "google_suggest:二阶:2026"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 2026 gun list": {
@@ -151,7 +166,7 @@
         "google_suggest:二阶:gun"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 2026 guns": {
@@ -161,7 +176,7 @@
         "google_suggest:二阶:gun"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 2026 maps list": {
@@ -171,7 +186,7 @@
         "google_suggest:后缀:maps"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 2026 metacritic": {
@@ -181,7 +196,7 @@
         "google_suggest:二阶:2026"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 2026 mods": {
@@ -191,7 +206,7 @@
         "google_suggest:后缀:mods"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 2026 open beta": {
@@ -201,7 +216,7 @@
         "google_suggest:二阶:2026"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 2026 parents guide": {
@@ -211,7 +226,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 2026 pre order": {
@@ -221,7 +236,7 @@
         "google_suggest:二阶:2026"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 2026 price": {
@@ -231,7 +246,7 @@
         "google_suggest:二阶:2026"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 2026 reddit": {
@@ -241,7 +256,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 2026 release date": {
@@ -251,7 +266,7 @@
         "google_suggest:二阶:2026"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 2026 review": {
@@ -261,7 +276,7 @@
         "google_suggest:二阶:2026"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 2026 switch 2": {
@@ -271,7 +286,7 @@
         "google_suggest:二阶:2026"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 2026 trailer": {
@@ -281,7 +296,7 @@
         "google_suggest:二阶:2026"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 2026 trophy guide": {
@@ -291,7 +306,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 2026 villains wiki": {
@@ -301,7 +316,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 2026 walkthrough": {
@@ -311,7 +326,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 2026 weapons": {
@@ -321,7 +336,7 @@
         "google_suggest:后缀:weapons"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 2026 weapons list": {
@@ -331,7 +346,7 @@
         "google_suggest:后缀:weapons"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 2026 wikipedia": {
@@ -341,7 +356,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 achievement guide": {
@@ -351,7 +366,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 actors 2026": {
@@ -361,7 +376,7 @@
         "google_suggest:二阶:cast"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 all characters": {
@@ -371,7 +386,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 all ghillied up": {
@@ -381,7 +396,7 @@
         "google_suggest:二阶:all"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 all guns": {
@@ -391,7 +406,7 @@
         "google_suggest:二阶:gun"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 all intel": {
@@ -401,7 +416,7 @@
         "google_suggest:二阶:all"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 all maps": {
@@ -411,7 +426,7 @@
         "google_suggest:后缀:maps"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 all missions": {
@@ -421,7 +436,7 @@
         "google_suggest:二阶:all"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 all weapons": {
@@ -432,7 +447,7 @@
         "google_suggest:后缀:weapons"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 allkeyshop": {
@@ -442,7 +457,7 @@
         "google_suggest:二阶:all"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 behind the voice actors": {
@@ -452,7 +467,7 @@
         "google_suggest:二阶:cast"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 best guns": {
@@ -462,7 +477,7 @@
         "google_suggest:二阶:gun"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 best settings": {
@@ -472,7 +487,7 @@
         "google_suggest:后缀:settings"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 best weapons": {
@@ -482,7 +497,7 @@
         "google_suggest:后缀:weapons"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 beta best settings": {
@@ -492,7 +507,7 @@
         "google_suggest:后缀:settings"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 beta characters": {
@@ -502,7 +517,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 beta checking for updates stuck": {
@@ -512,7 +527,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 beta code": {
@@ -522,7 +537,7 @@
         "google_suggest:二阶:beta"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 beta console": {
@@ -532,7 +547,7 @@
         "google_suggest:后缀:console"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 beta controller settings": {
@@ -542,7 +557,7 @@
         "google_suggest:后缀:settings"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 beta dates": {
@@ -553,7 +568,7 @@
         "google_suggest:二阶:date"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 beta download": {
@@ -563,7 +578,7 @@
         "google_suggest:二阶:beta"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 beta hacks": {
@@ -573,7 +588,7 @@
         "google_suggest:后缀:mods"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 beta maps": {
@@ -583,7 +598,7 @@
         "google_suggest:后缀:maps"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 beta patch notes": {
@@ -593,7 +608,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 beta reddit": {
@@ -603,7 +618,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 beta redeem": {
@@ -613,7 +628,7 @@
         "google_suggest:二阶:beta"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 beta redeem code": {
@@ -623,7 +638,7 @@
         "google_suggest:二阶:beta"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 beta release date": {
@@ -633,7 +648,7 @@
         "google_suggest:二阶:beta"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 beta settings": {
@@ -643,7 +658,7 @@
         "google_suggest:后缀:settings"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 beta settings pc": {
@@ -653,7 +668,7 @@
         "google_suggest:后缀:settings"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 beta settings ps5": {
@@ -663,7 +678,7 @@
         "google_suggest:后缀:settings"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 beta stats": {
@@ -673,7 +688,7 @@
         "google_suggest:二阶:beta"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 beta steam": {
@@ -683,7 +698,7 @@
         "google_suggest:二阶:beta"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 beta switch 2": {
@@ -693,7 +708,7 @@
         "google_suggest:二阶:beta"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 beta update": {
@@ -703,7 +718,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 beta update bios": {
@@ -713,7 +728,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 beta walkthrough": {
@@ -723,7 +738,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 beta weapons": {
@@ -733,7 +748,7 @@
         "google_suggest:后缀:weapons"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 brightness settings": {
@@ -743,7 +758,7 @@
         "google_suggest:后缀:settings"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 campaign cast": {
@@ -753,7 +768,7 @@
         "google_suggest:二阶:cast"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 campaign characters": {
@@ -763,7 +778,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 campaign co op": {
@@ -773,7 +788,7 @@
         "google_suggest:二阶:campaign"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 campaign early access": {
@@ -783,7 +798,7 @@
         "google_suggest:二阶:campaign"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 campaign early access time": {
@@ -793,7 +808,7 @@
         "google_suggest:二阶:campaign"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 campaign length": {
@@ -803,7 +818,7 @@
         "google_suggest:二阶:campaign"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 campaign mission list": {
@@ -813,7 +828,7 @@
         "google_suggest:二阶:campaign"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 campaign missions": {
@@ -823,7 +838,7 @@
         "google_suggest:二阶:campaign"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 campaign reddit": {
@@ -834,7 +849,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 campaign release date": {
@@ -844,7 +859,7 @@
         "google_suggest:二阶:campaign"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 campaign review": {
@@ -854,7 +869,7 @@
         "google_suggest:二阶:campaign"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 campaign review reddit": {
@@ -864,7 +879,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 campaign story": {
@@ -874,7 +889,7 @@
         "google_suggest:二阶:campaign"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 campaign trailer": {
@@ -884,7 +899,7 @@
         "google_suggest:二阶:campaign"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 campaign voice actors": {
@@ -894,7 +909,7 @@
         "google_suggest:二阶:cast"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 campaign walkthrough": {
@@ -905,7 +920,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 campaign wiki": {
@@ -915,7 +930,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 cast": {
@@ -926,7 +941,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 cast 2026": {
@@ -937,7 +952,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 cast members": {
@@ -948,7 +963,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 characters": {
@@ -958,7 +973,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 characters 2026": {
@@ -968,7 +983,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 characters names": {
@@ -978,7 +993,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 co op": {
@@ -988,7 +1003,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 co op campaign": {
@@ -998,7 +1013,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": "call of duty modern warfare 4 campaign co op"
     },
     "call of duty modern warfare 4 cod wiki": {
@@ -1008,7 +1023,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 confirmed maps": {
@@ -1018,7 +1033,7 @@
         "google_suggest:后缀:maps"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 console": {
@@ -1028,7 +1043,7 @@
         "google_suggest:后缀:console"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 console commands": {
@@ -1038,7 +1053,7 @@
         "google_suggest:后缀:console"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 controller settings": {
@@ -1048,7 +1063,7 @@
         "google_suggest:后缀:settings"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 controls": {
@@ -1058,7 +1073,7 @@
         "google_suggest:后缀:controls"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 couch co op": {
@@ -1068,7 +1083,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 date release": {
@@ -1078,7 +1093,7 @@
         "google_suggest:二阶:date"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 dates": {
@@ -1088,7 +1103,7 @@
         "google_suggest:二阶:date"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 deluxe edition": {
@@ -1098,7 +1113,7 @@
         "google_suggest:二阶:edition"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 dlss settings": {
@@ -1108,7 +1123,7 @@
         "google_suggest:后缀:settings"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 dmz reddit": {
@@ -1118,7 +1133,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 edition collector": {
@@ -1128,7 +1143,7 @@
         "google_suggest:二阶:edition"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 editions": {
@@ -1138,7 +1153,7 @@
         "google_suggest:二阶:edition"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 ending reddit": {
@@ -1148,7 +1163,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 female characters": {
@@ -1158,7 +1173,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 firearms": {
@@ -1169,7 +1184,7 @@
         "google_suggest:后缀:weapons"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 game": {
@@ -1179,7 +1194,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 game engine": {
@@ -1189,7 +1204,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 game length": {
@@ -1199,7 +1214,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 game modes": {
@@ -1210,7 +1225,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 game pass": {
@@ -1220,7 +1235,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 game pass ultimate": {
@@ -1230,7 +1245,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 game play": {
@@ -1241,7 +1256,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 game release date": {
@@ -1251,7 +1266,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 game size": {
@@ -1261,7 +1276,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 gameplay 2026": {
@@ -1271,7 +1286,7 @@
         "google_suggest:二阶:gameplay"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": "call of duty modern warfare 4 2026 gameplay"
     },
     "call of duty modern warfare 4 gameplay beta": {
@@ -1281,7 +1296,7 @@
         "google_suggest:二阶:gameplay"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 gameplay campaign": {
@@ -1291,7 +1306,7 @@
         "google_suggest:二阶:gameplay"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 gameplay footage": {
@@ -1301,7 +1316,7 @@
         "google_suggest:二阶:gameplay"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 gameplay hours": {
@@ -1311,7 +1326,7 @@
         "google_suggest:二阶:gameplay"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 gameplay multiplayer": {
@@ -1321,7 +1336,7 @@
         "google_suggest:二阶:gameplay"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 gameplay pc": {
@@ -1331,7 +1346,7 @@
         "google_suggest:二阶:gameplay"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 gameplay ps5": {
@@ -1341,7 +1356,7 @@
         "google_suggest:二阶:gameplay"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 gameplay reddit": {
@@ -1352,7 +1367,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 gameplay reveal": {
@@ -1362,7 +1377,7 @@
         "google_suggest:二阶:gameplay"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 gameplay time": {
@@ -1373,7 +1388,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 gameplay trailer": {
@@ -1384,7 +1399,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 gamestop": {
@@ -1394,7 +1409,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 graphics mod": {
@@ -1404,7 +1419,7 @@
         "google_suggest:后缀:mods"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 graphics settings": {
@@ -1414,7 +1429,7 @@
         "google_suggest:后缀:settings"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 guide": {
@@ -1424,7 +1439,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 gun fight": {
@@ -1434,7 +1449,7 @@
         "google_suggest:后缀:weapons"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 gun game": {
@@ -1445,7 +1460,7 @@
         "google_suggest:后缀:weapons"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 gun list": {
@@ -1455,7 +1470,7 @@
         "google_suggest:二阶:gun"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 gun skins": {
@@ -1466,7 +1481,7 @@
         "google_suggest:后缀:weapons"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 gunfight": {
@@ -1476,7 +1491,7 @@
         "google_suggest:二阶:gun"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 gunny": {
@@ -1486,7 +1501,7 @@
         "google_suggest:二阶:gun"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 guns": {
@@ -1497,7 +1512,7 @@
         "google_suggest:后缀:weapons"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 gunsmith": {
@@ -1507,7 +1522,7 @@
         "google_suggest:二阶:gun"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 hacks": {
@@ -1517,7 +1532,7 @@
         "google_suggest:后缀:mods"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 heroes wiki": {
@@ -1527,7 +1542,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 keyboard controls": {
@@ -1537,7 +1552,7 @@
         "google_suggest:后缀:controls"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 korea reddit": {
@@ -1547,7 +1562,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 korean actors": {
@@ -1557,7 +1572,7 @@
         "google_suggest:二阶:cast"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 korean cast": {
@@ -1567,7 +1582,7 @@
         "google_suggest:二阶:cast"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 main characters": {
@@ -1577,7 +1592,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 map list": {
@@ -1587,7 +1602,7 @@
         "google_suggest:后缀:maps"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 maps 2026": {
@@ -1597,7 +1612,7 @@
         "google_suggest:后缀:maps"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 meta weapons": {
@@ -1607,7 +1622,7 @@
         "google_suggest:后缀:weapons"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 mod menu": {
@@ -1617,7 +1632,7 @@
         "google_suggest:后缀:mods"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 mods": {
@@ -1627,7 +1642,7 @@
         "google_suggest:后缀:mods"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 mods download": {
@@ -1637,7 +1652,7 @@
         "google_suggest:后缀:mods"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 multiplayer": {
@@ -1647,7 +1662,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 multiplayer 2026": {
@@ -1657,7 +1672,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 multiplayer beta": {
@@ -1667,7 +1682,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 multiplayer beta gameplay clipping": {
@@ -1677,7 +1692,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 multiplayer early access": {
@@ -1687,7 +1702,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 multiplayer gameplay": {
@@ -1697,7 +1712,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": "call of duty modern warfare 4 gameplay multiplayer"
     },
     "call of duty modern warfare 4 multiplayer key code": {
@@ -1707,7 +1722,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 multiplayer local": {
@@ -1717,7 +1732,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 multiplayer maps": {
@@ -1728,7 +1743,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 multiplayer not working": {
@@ -1738,7 +1753,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 multiplayer reddit": {
@@ -1748,7 +1763,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 multiplayer release date": {
@@ -1758,7 +1773,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 multiplayer reveal": {
@@ -1768,7 +1783,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 multiplayer review": {
@@ -1778,7 +1793,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 multiplayer trailer": {
@@ -1788,7 +1803,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 new characters": {
@@ -1798,7 +1813,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 nexus mods": {
@@ -1808,7 +1823,7 @@
         "google_suggest:后缀:mods"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 old maps": {
@@ -1818,7 +1833,7 @@
         "google_suggest:后缀:maps"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 online maps": {
@@ -1828,7 +1843,7 @@
         "google_suggest:后缀:maps"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 optimized settings": {
@@ -1838,7 +1853,7 @@
         "google_suggest:后缀:settings"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 parents guide": {
@@ -1848,7 +1863,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 patch": {
@@ -1858,7 +1873,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 playable characters": {
@@ -1868,7 +1883,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 price": {
@@ -1878,7 +1893,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 price 2026": {
@@ -1888,7 +1903,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": "call of duty modern warfare 4 2026 price"
     },
     "call of duty modern warfare 4 price and ghost": {
@@ -1898,7 +1913,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 price death": {
@@ -1908,7 +1923,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 price in india": {
@@ -1918,7 +1933,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 price in pakistan": {
@@ -1928,7 +1943,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 price pc": {
@@ -1938,7 +1953,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 price philippines": {
@@ -1948,7 +1963,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 price ps5": {
@@ -1958,7 +1973,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 price south africa": {
@@ -1968,7 +1983,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 price steam": {
@@ -1978,7 +1993,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 price uk": {
@@ -1988,7 +2003,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 price vs ghost": {
@@ -1998,7 +2013,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 price wiki": {
@@ -2008,7 +2023,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 price xbox": {
@@ -2018,7 +2033,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 ps3 trophy guide": {
@@ -2028,7 +2043,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 ps5 2026": {
@@ -2038,7 +2053,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 ps5 amazon": {
@@ -2048,7 +2063,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 ps5 beta": {
@@ -2058,7 +2073,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 ps5 digital": {
@@ -2068,7 +2083,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 ps5 disc": {
@@ -2078,7 +2093,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 ps5 game": {
@@ -2088,7 +2103,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 ps5 gameplay": {
@@ -2098,7 +2113,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": "call of duty modern warfare 4 gameplay ps5"
     },
     "call of duty modern warfare 4 ps5 pre order": {
@@ -2108,7 +2123,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 ps5 price": {
@@ -2118,7 +2133,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": "call of duty modern warfare 4 price ps5"
     },
     "call of duty modern warfare 4 ps5 pro": {
@@ -2128,7 +2143,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 ps5 release date": {
@@ -2138,7 +2153,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 ps5 review": {
@@ -2148,7 +2163,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 ps5 settings": {
@@ -2158,7 +2173,7 @@
         "google_suggest:后缀:settings"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 ps5 steelbook": {
@@ -2168,7 +2183,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 ps5 vault edition": {
@@ -2178,7 +2193,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 ps5 wiki": {
@@ -2188,7 +2203,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 quais consoles": {
@@ -2198,7 +2213,7 @@
         "google_suggest:后缀:console"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 quelle console": {
@@ -2208,7 +2223,7 @@
         "google_suggest:后缀:console"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 reddit review": {
@@ -2218,7 +2233,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 release date 2025": {
@@ -2230,7 +2245,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 release date 2026": {
@@ -2242,7 +2257,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": "call of duty modern warfare 4 2026 release date"
     },
     "call of duty modern warfare 4 release date beta": {
@@ -2254,7 +2269,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": "call of duty modern warfare 4 beta release date"
     },
     "call of duty modern warfare 4 release date campaign": {
@@ -2266,7 +2281,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": "call of duty modern warfare 4 campaign release date"
     },
     "call of duty modern warfare 4 release date cast": {
@@ -2276,7 +2291,7 @@
         "google_suggest:二阶:cast"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 release date early access": {
@@ -2288,7 +2303,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 release date game pass": {
@@ -2299,7 +2314,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 release date new": {
@@ -2309,7 +2324,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 release date pc": {
@@ -2321,7 +2336,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 release date pre order": {
@@ -2332,7 +2347,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 release date price": {
@@ -2344,7 +2359,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 release date ps4": {
@@ -2356,7 +2371,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 release date ps5": {
@@ -2368,7 +2383,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": "call of duty modern warfare 4 ps5 release date"
     },
     "call of duty modern warfare 4 release date switch 2": {
@@ -2379,7 +2394,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 release date uk": {
@@ -2391,7 +2406,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 release date xbox": {
@@ -2401,7 +2416,7 @@
         "google_suggest:二阶:date"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 release time": {
@@ -2411,7 +2426,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 remastered maps": {
@@ -2421,7 +2436,7 @@
         "google_suggest:后缀:maps"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 remastered mods": {
@@ -2431,7 +2446,7 @@
         "google_suggest:后缀:mods"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 remastered trophy guide": {
@@ -2441,7 +2456,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 returning characters": {
@@ -2451,7 +2466,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 settings": {
@@ -2461,7 +2476,7 @@
         "google_suggest:后缀:settings"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 setup size": {
@@ -2471,7 +2486,7 @@
         "google_suggest:后缀:settings"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 skill based matchmaking": {
@@ -2481,7 +2496,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 special edition": {
@@ -2491,7 +2506,7 @@
         "google_suggest:二阶:edition"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 steam 2026": {
@@ -2501,7 +2516,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 steam account": {
@@ -2511,7 +2526,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 steam beta": {
@@ -2521,7 +2536,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": "call of duty modern warfare 4 beta steam"
     },
     "call of duty modern warfare 4 steam charts": {
@@ -2531,7 +2546,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 steam code": {
@@ -2541,7 +2556,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 steam deck": {
@@ -2551,7 +2566,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 steam key": {
@@ -2561,7 +2576,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 steam machine": {
@@ -2571,7 +2586,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 steam player count": {
@@ -2581,7 +2596,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 steam price": {
@@ -2591,7 +2606,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": "call of duty modern warfare 4 price steam"
     },
     "call of duty modern warfare 4 steelbook edition": {
@@ -2601,7 +2616,7 @@
         "google_suggest:二阶:edition"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 story mode": {
@@ -2611,7 +2626,7 @@
         "google_suggest:后缀:game modes"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 story reddit": {
@@ -2621,7 +2636,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 stranded walkthrough": {
@@ -2631,7 +2646,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 sur quelle console": {
@@ -2641,7 +2656,7 @@
         "google_suggest:后缀:console"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 switch": {
@@ -2651,7 +2666,7 @@
         "google_suggest:二阶:switch"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 switch 2": {
@@ -2661,7 +2676,7 @@
         "google_suggest:二阶:switch"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 switch 2 beta": {
@@ -2671,7 +2686,7 @@
         "google_suggest:二阶:switch"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": "call of duty modern warfare 4 beta switch 2"
     },
     "call of duty modern warfare 4 switch 2 crossplay": {
@@ -2681,7 +2696,7 @@
         "google_suggest:二阶:switch"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 switch 2 fps": {
@@ -2691,7 +2706,7 @@
         "google_suggest:二阶:switch"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 switch 2 gameplay": {
@@ -2701,7 +2716,7 @@
         "google_suggest:二阶:switch"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 switch 2 motion controls": {
@@ -2711,7 +2726,7 @@
         "google_suggest:后缀:controls"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 switch 2 open beta": {
@@ -2721,7 +2736,7 @@
         "google_suggest:二阶:switch"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 switch 2 performance": {
@@ -2731,7 +2746,7 @@
         "google_suggest:二阶:switch"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 switch 2 physical": {
@@ -2741,7 +2756,7 @@
         "google_suggest:二阶:switch"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 switch 2 physical copy": {
@@ -2751,7 +2766,7 @@
         "google_suggest:二阶:switch"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 switch 2 pre order": {
@@ -2761,7 +2776,7 @@
         "google_suggest:二阶:switch"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 switch 2 reddit": {
@@ -2771,7 +2786,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 switch 2 release date": {
@@ -2781,7 +2796,7 @@
         "google_suggest:二阶:switch"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": "call of duty modern warfare 4 release date switch 2"
     },
     "call of duty modern warfare 4 switch 2 review": {
@@ -2791,7 +2806,7 @@
         "google_suggest:二阶:switch"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 trailer reddit": {
@@ -2801,7 +2816,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 trophy guide": {
@@ -2811,7 +2826,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 ultimate edition": {
@@ -2821,7 +2836,7 @@
         "google_suggest:二阶:edition"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 update": {
@@ -2831,7 +2846,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 update bios": {
@@ -2841,7 +2856,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 vault": {
@@ -2851,7 +2866,7 @@
         "google_suggest:二阶:vault"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 vault edition": {
@@ -2861,7 +2876,7 @@
         "google_suggest:二阶:edition"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 vault edition key": {
@@ -2871,7 +2886,7 @@
         "google_suggest:二阶:vault"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 vault edition pc": {
@@ -2882,7 +2897,7 @@
         "google_suggest:二阶:vault"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 vault edition pre order": {
@@ -2892,7 +2907,7 @@
         "google_suggest:二阶:vault"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 vault edition price": {
@@ -2902,7 +2917,7 @@
         "google_suggest:二阶:vault"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 vault edition ps5": {
@@ -2913,7 +2928,7 @@
         "google_suggest:二阶:vault"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": "call of duty modern warfare 4 ps5 vault edition"
     },
     "call of duty modern warfare 4 vault edition skins": {
@@ -2923,7 +2938,7 @@
         "google_suggest:二阶:vault"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 vault edition steam": {
@@ -2933,7 +2948,7 @@
         "google_suggest:二阶:vault"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 vault edition upgrade": {
@@ -2945,7 +2960,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 vault edition vs standard": {
@@ -2956,7 +2971,7 @@
         "google_suggest:二阶:vault"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 vault edition xbox": {
@@ -2967,7 +2982,7 @@
         "google_suggest:二阶:vault"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 vault edition xbox series x": {
@@ -2978,7 +2993,7 @@
         "google_suggest:二阶:vault"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 villains wiki": {
@@ -2988,7 +3003,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 voice actors": {
@@ -2998,7 +3013,7 @@
         "google_suggest:二阶:cast"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 voice actors 2026": {
@@ -3008,7 +3023,7 @@
         "google_suggest:二阶:cast"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 voice cast": {
@@ -3018,7 +3033,7 @@
         "google_suggest:二阶:cast"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 vr mod": {
@@ -3028,7 +3043,7 @@
         "google_suggest:后缀:mods"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 walkthrough": {
@@ -3039,7 +3054,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 warzone maps": {
@@ -3049,7 +3064,7 @@
         "google_suggest:后缀:maps"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 weapon skins": {
@@ -3060,7 +3075,7 @@
         "google_suggest:后缀:weapons"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 weapon tier list": {
@@ -3071,7 +3086,7 @@
         "google_suggest:后缀:weapons"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 weapons": {
@@ -3082,7 +3097,7 @@
         "google_suggest:后缀:weapons"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 weapons list": {
@@ -3092,7 +3107,7 @@
         "google_suggest:后缀:weapons"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 wiki": {
@@ -3102,7 +3117,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 wiki 2026": {
@@ -3112,7 +3127,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 wiki fandom": {
@@ -3122,7 +3137,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 wikipedia": {
@@ -3132,7 +3147,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 zombie mod": {
@@ -3142,7 +3157,7 @@
         "google_suggest:后缀:mods"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty modern warfare 4 zombies maps": {
@@ -3152,7 +3167,7 @@
         "google_suggest:后缀:maps"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty� modern warfare� 4": {
@@ -3162,7 +3177,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty� modern warfare� 4 - beta": {
@@ -3172,7 +3187,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty� modern warfare� 4 - standard edition": {
@@ -3182,7 +3197,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty� modern warfare� 4 - vault edition": {
@@ -3192,7 +3207,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": "call of duty modern warfare 4 vault edition"
     },
     "call of duty� modern warfare� 4 - vault edition release date": {
@@ -3204,7 +3219,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty� modern warfare� 4 - vault edition upgrade": {
@@ -3214,7 +3229,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": "call of duty modern warfare 4 vault edition upgrade"
     },
     "call of duty� modern warfare� 4 2026": {
@@ -3225,7 +3240,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": "call of duty modern warfare 4 2026"
     },
     "call of duty� modern warfare� 4 2026 system requirements": {
@@ -3235,7 +3250,7 @@
         "google_suggest:二阶:2026"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty� modern warfare� 4 beta": {
@@ -3245,7 +3260,7 @@
         "google_suggest:二阶:beta"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": "call of duty� modern warfare� 4 - beta"
     },
     "call of duty� modern warfare� 4 beta code": {
@@ -3255,7 +3270,7 @@
         "google_suggest:二阶:beta"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": "call of duty modern warfare 4 beta code"
     },
     "call of duty� modern warfare� 4 beta download": {
@@ -3265,7 +3280,7 @@
         "google_suggest:二阶:beta"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": "call of duty modern warfare 4 beta download"
     },
     "call of duty� modern warfare� 4 beta pc": {
@@ -3275,7 +3290,7 @@
         "google_suggest:二阶:beta"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty� modern warfare� 4 beta ps5": {
@@ -3285,7 +3300,7 @@
         "google_suggest:二阶:beta"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": "call of duty modern warfare 4 ps5 beta"
     },
     "call of duty� modern warfare� 4 beta steam": {
@@ -3295,7 +3310,7 @@
         "google_suggest:二阶:beta"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": "call of duty modern warfare 4 beta steam"
     },
     "call of duty� modern warfare� 4 campaign": {
@@ -3306,7 +3321,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty� modern warfare� 4 campaign length": {
@@ -3316,7 +3331,7 @@
         "google_suggest:二阶:campaign"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": "call of duty modern warfare 4 campaign length"
     },
     "call of duty� modern warfare� 4 campaign review": {
@@ -3326,7 +3341,7 @@
         "google_suggest:二阶:campaign"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": "call of duty modern warfare 4 campaign review"
     },
     "call of duty� modern warfare� 4 editions": {
@@ -3336,7 +3351,7 @@
         "google_suggest:二阶:edition"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": "call of duty modern warfare 4 editions"
     },
     "call of duty� modern warfare� 4 game modes": {
@@ -3347,7 +3362,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": "call of duty modern warfare 4 game modes"
     },
     "call of duty� modern warfare� 4 gamepass": {
@@ -3357,7 +3372,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty� modern warfare� 4 gameplay": {
@@ -3368,7 +3383,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty� modern warfare� 4 maps": {
@@ -3378,7 +3393,7 @@
         "google_suggest:后缀:maps"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty� modern warfare� 4 multiplayer": {
@@ -3388,7 +3403,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": "call of duty modern warfare 4 multiplayer"
     },
     "call of duty� modern warfare� 4 open beta": {
@@ -3398,7 +3413,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty� modern warfare� 4 price": {
@@ -3408,7 +3423,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": "call of duty modern warfare 4 price"
     },
     "call of duty� modern warfare� 4 ps5": {
@@ -3418,7 +3433,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty� modern warfare� 4 reddit": {
@@ -3429,7 +3444,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty� modern warfare� 4 redeem code": {
@@ -3439,7 +3454,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty� modern warfare� 4 release": {
@@ -3449,7 +3464,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty� modern warfare� 4 release date": {
@@ -3461,7 +3476,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": "call of duty modern warfare 4 date release"
     },
     "call of duty� modern warfare� 4 review": {
@@ -3471,7 +3486,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty� modern warfare� 4 steam": {
@@ -3481,7 +3496,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty� modern warfare� 4 steam charts": {
@@ -3491,7 +3506,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": "call of duty modern warfare 4 steam charts"
     },
     "call of duty� modern warfare� 4 steam deck": {
@@ -3501,7 +3516,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": "call of duty modern warfare 4 steam deck"
     },
     "call of duty� modern warfare� 4 steam key": {
@@ -3511,7 +3526,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": "call of duty modern warfare 4 steam key"
     },
     "call of duty� modern warfare� 4 steamdb": {
@@ -3521,7 +3536,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "call of duty� modern warfare� 4 switch": {
@@ -3531,7 +3546,7 @@
         "google_suggest:二阶:switch"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": "call of duty modern warfare 4 switch"
     },
     "call of duty� modern warfare� 4 switch 2": {
@@ -3542,7 +3557,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": "call of duty modern warfare 4 switch 2"
     },
     "call of duty� modern warfare� 4 vault": {
@@ -3552,7 +3567,7 @@
         "google_suggest:二阶:vault"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": "call of duty modern warfare 4 vault"
     },
     "call of duty� modern warfare� 4 vault edition": {
@@ -3562,7 +3577,7 @@
         "google_suggest:二阶:vault"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": "call of duty modern warfare 4 vault edition"
     },
     "call of duty� modern warfare� 4 zombies": {
@@ -3572,7 +3587,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "does call of duty modern warfare 4 have co op campaign": {
@@ -3582,7 +3597,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "is the new call of duty modern warfare 4 campaign co op": {
@@ -3592,7 +3607,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "new call of duty modern warfare 4 maps": {
@@ -3602,7 +3617,7 @@
         "google_suggest:后缀:maps"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "new call of duty modern warfare 4 reddit": {
@@ -3612,7 +3627,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "patch fr call of duty modern warfare 4": {
@@ -3622,7 +3637,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "what consoles will call of duty modern warfare 4 be on": {
@@ -3632,7 +3647,7 @@
         "google_suggest:后缀:console"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "why is call of duty modern warfare 4 still targeting older console hardware": {
@@ -3642,7 +3657,7 @@
         "google_suggest:后缀:console"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "will call of duty modern warfare 4 have co op campaign": {
@@ -3652,7 +3667,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "will call of duty modern warfare 4 have skill based matchmaking": {
@@ -3662,7 +3677,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "will call.of duty modern warfare 4 have co op": {
@@ -3672,11 +3687,11 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-14T20:29:27.205Z"
+  "updatedAt": "2026-11-15T20:27:34.822Z"
 }

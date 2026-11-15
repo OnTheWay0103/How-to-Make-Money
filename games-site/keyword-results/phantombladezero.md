@@ -1,8 +1,8 @@
 # Phantom Blade Zero — Google Suggest 关键词
 
-> 采集日期: 2026-11-15 | 原始建议: 363 | 去重: 286 | 有效词条数: 259 | 独立词数: 243（近重复变体 16） | 噪声率: 9.4% | 品牌锚定率: 90.6%
+> 采集日期: 2026-11-16 | 原始建议: 361 | 去重: 282 | 有效词条数: 257 | 独立词数: 241（近重复变体 16） | 噪声率: 8.9% | 品牌锚定率: 91.1%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（33 次请求，失败 0；locale=en，锚定词 `Phantom Blade Zero`，--resolve suggestqueries.google.com:443:172.217.194.100）
+> 采集方式: script `scripts/harvest-keywords.mjs`（33 次请求，失败 0；locale=en，锚定词 `Phantom Blade Zero`，--resolve suggestqueries.google.com:443:142.251.12.100）
 > 别名: — | 品类: default
 
 ## 采集覆盖（证据链）
@@ -34,16 +34,16 @@
 | 二阶:date | `Phantom Blade Zero date` | 200 | 15 |
 | 二阶:character | `Phantom Blade Zero character` | 200 | 15 |
 | 二阶:gameplay | `Phantom Blade Zero gameplay` | 200 | 14 |
-| 二阶:main | `Phantom Blade Zero main` | 200 | 11 |
+| 二阶:main | `Phantom Blade Zero main` | 200 | 10 |
 | 二阶:best | `Phantom Blade Zero best` | 200 | 15 |
 | 二阶:bosses | `Phantom Blade Zero bosses` | 200 | 14 |
 | 二阶:physical | `Phantom Blade Zero physical` | 200 | 15 |
 | 二阶:pre | `Phantom Blade Zero pre` | 200 | 15 |
-| 二阶:weapons | `Phantom Blade Zero weapons` | 200 | 12 |
+| 二阶:weapons | `Phantom Blade Zero weapons` | 200 | 11 |
 | 二阶:code | `Phantom Blade Zero code` | 200 | 8 |
-| 二阶:cui | `Phantom Blade Zero cui` | 200 | 10 |
+| 二阶:female | `Phantom Blade Zero female` | 200 | 10 |
 
-## 有效关键词（259 条，其中近重复变体 16 条）
+## 有效关键词（257 条，其中近重复变体 16 条）
 
 > 「来源」= 这个词由哪一轮锚定采到；同一词可能来自多轮，全部列出。
 
@@ -55,36 +55,34 @@
 | phantom blade zero ps5 code | google_suggest:二阶:code<br>google_suggest:后缀:codes | 1 Codes |  |
 | phantom blade zero steam code | google_suggest:二阶:code<br>google_suggest:后缀:codes | 1 Codes |  |
 
-### Tier List（3）
+### Tier List（2）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
 | phantom blade zero weapon tier list | google_suggest:裸词 | 3 Tier List |  |
-| phantom blade zero weapons tier | google_suggest:二阶:weapons | 3 Tier List |  |
 | phantom blade zero weapons tier list | google_suggest:二阶:weapons | 3 Tier List |  |
 
-### Best/Ranking（16）
+### Best/Ranking（15）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
 | phantom blade zero best accessories | google_suggest:二阶:best<br>google_suggest:裸词 | 3 Tier List |  |
+| phantom blade zero best accessories reddit | google_suggest:二阶:best | 3 Tier List |  |
 | phantom blade zero best accessories to upgrade | google_suggest:二阶:best | 3 Tier List |  |
 | phantom blade zero best build | google_suggest:二阶:best | 3 Tier List |  |
 | phantom blade zero best buy | google_suggest:二阶:best<br>google_suggest:后缀:best build | 3 Tier List |  |
 | phantom blade zero best dual blades | google_suggest:二阶:best | 3 Tier List |  |
-| phantom blade zero best early weapons | google_suggest:二阶:best | 3 Tier List |  |
+| phantom blade zero best healing | google_suggest:二阶:best | 3 Tier List |  |
 | phantom blade zero best medicine | google_suggest:二阶:best | 3 Tier List |  |
+| phantom blade zero best one handed weapon | google_suggest:二阶:best | 3 Tier List |  |
 | phantom blade zero best phantom edges | google_suggest:二阶:best<br>google_suggest:裸词 | 3 Tier List |  |
 | phantom blade zero best price | google_suggest:二阶:best | 3 Tier List |  |
-| phantom blade zero best summon | google_suggest:二阶:best | 3 Tier List |  |
-| phantom blade zero best sword | google_suggest:二阶:best | 3 Tier List |  |
-| phantom blade zero best two handed weapon | google_suggest:二阶:best | 3 Tier List |  |
+| phantom blade zero best summons | google_suggest:二阶:best | 3 Tier List |  |
 | phantom blade zero best weapons | google_suggest:二阶:best<br>google_suggest:裸词 | 3 Tier List |  |
 | phantom blade zero best weapons r=h www.reddit.com | google_suggest:二阶:best | 3 Tier List |  |
-| phantom blade zero best weapons reddit | google_suggest:二阶:best | 3 Tier List |  |
 | phantom blade zero pre order best buy | google_suggest:二阶:pre | 3 Tier List |  |
 
-### Boss/Characters（36）
+### Boss/Characters（34）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
@@ -94,23 +92,21 @@
 | phantom blade zero boss ai | google_suggest:二阶:bosses<br>google_suggest:后缀:boss | 4 核心机制/Boss |  |
 | phantom blade zero boss count | google_suggest:后缀:boss | 4 核心机制/Boss |  |
 | phantom blade zero boss fight | google_suggest:二阶:bosses<br>google_suggest:后缀:boss | 4 核心机制/Boss |  |
-| phantom blade zero boss guide | google_suggest:后缀:boss | 4 核心机制/Boss |  |
 | phantom blade zero boss list | google_suggest:后缀:boss | 4 核心机制/Boss |  |
 | phantom blade zero boss rush | google_suggest:二阶:bosses<br>google_suggest:后缀:boss | 4 核心机制/Boss |  |
 | phantom blade zero bosses | google_suggest:后缀:boss | 4 核心机制/Boss |  |
 | phantom blade zero bosses ranked | google_suggest:二阶:bosses<br>google_suggest:后缀:boss | 4 核心机制/Boss |  |
 | phantom blade zero character creation | google_suggest:二阶:character<br>google_suggest:后缀:characters | 4 核心机制/Boss |  |
-| phantom blade zero character creation female | google_suggest:二阶:character<br>google_suggest:后缀:characters | 4 核心机制/Boss |  |
+| phantom blade zero character creation female | google_suggest:二阶:character<br>google_suggest:二阶:female<br>google_suggest:后缀:characters | 4 核心机制/Boss |  |
 | phantom blade zero character creator | google_suggest:二阶:character<br>google_suggest:后缀:characters | 4 核心机制/Boss |  |
 | phantom blade zero character customization | google_suggest:二阶:character<br>google_suggest:后缀:characters | 4 核心机制/Boss |  |
 | phantom blade zero character design | google_suggest:二阶:character<br>google_suggest:后缀:characters | 4 核心机制/Boss |  |
 | phantom blade zero character name | google_suggest:二阶:character | 4 核心机制/Boss |  |
 | phantom blade zero characters | google_suggest:二阶:character | 4 核心机制/Boss |  |
 | phantom blade zero characters name | google_suggest:后缀:characters | 4 核心机制/Boss |  |
-| phantom blade zero custom character | google_suggest:二阶:cui | 4 核心机制/Boss |  |
-| phantom blade zero female characters | google_suggest:二阶:character<br>google_suggest:后缀:characters | 4 核心机制/Boss |  |
+| phantom blade zero female characters | google_suggest:二阶:character<br>google_suggest:二阶:female<br>google_suggest:后缀:characters | 4 核心机制/Boss |  |
 | phantom blade zero final boss | google_suggest:二阶:bosses<br>google_suggest:后缀:boss | 4 核心机制/Boss |  |
-| phantom blade zero first boss | google_suggest:二阶:bosses | 4 核心机制/Boss |  |
+| phantom blade zero first boss | google_suggest:二阶:bosses<br>google_suggest:后缀:boss | 4 核心机制/Boss |  |
 | phantom blade zero gameplay boss | google_suggest:二阶:bosses<br>google_suggest:二阶:gameplay<br>google_suggest:后缀:boss | 4 核心机制/Boss |  |
 | phantom blade zero main character | google_suggest:二阶:character<br>google_suggest:二阶:main<br>google_suggest:后缀:characters | 4 核心机制/Boss |  |
 | phantom blade zero main character actor | google_suggest:二阶:character<br>google_suggest:二阶:main<br>google_suggest:后缀:characters | 4 核心机制/Boss |  |
@@ -165,7 +161,7 @@
 | phantom blade zero parents guide | google_suggest:后缀:guide | 4 核心机制/Boss |  |
 | phantom blade zero platinum guide | google_suggest:后缀:guide | 4 核心机制/Boss |  |
 | phantom blade zero pre order guide | google_suggest:后缀:guide | 4 核心机制/Boss |  |
-| phantom blade zero trophy guide | google_suggest:后缀:guide | 4 核心机制/Boss |  |
+| phantom blade zero trophy guide | google_suggest:后缀:guide<br>google_suggest:裸词 | 4 核心机制/Boss |  |
 | phantom blade zero walkthrough | google_suggest:后缀:guide<br>google_suggest:裸词 | 4 核心机制/Boss |  |
 
 ### Co-op/Multiplayer（9）
@@ -293,7 +289,7 @@
 | phantom blade zero wikipedia | google_suggest:后缀:wiki | 待定 |  |
 | phantom blade zero xbox reddit | google_suggest:后缀:reddit | 5 FAQ |  |
 
-### Other（68）
+### Other（70）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
@@ -301,17 +297,14 @@
 | phantom blade zero abilities | google_suggest:探针:skills | 待定 |  |
 | phantom blade zero announcement date | google_suggest:二阶:date | 待定 |  |
 | phantom blade zero backstreet courtyard key | google_suggest:裸词 | 待定 |  |
-| phantom blade zero china | google_suggest:二阶:cui | 待定 |  |
+| phantom blade zero bestellen | google_suggest:二阶:best | 待定 |  |
+| phantom blade zero can you play as female | google_suggest:二阶:female | 待定 |  |
 | phantom blade zero com | google_suggest:二阶:code<br>google_suggest:后缀:codes | 待定 |  |
-| phantom blade zero combo | google_suggest:二阶:code<br>google_suggest:二阶:cui<br>google_suggest:后缀:co op<br>google_suggest:后缀:codes | 待定 |  |
+| phantom blade zero combo | google_suggest:二阶:code<br>google_suggest:后缀:co op<br>google_suggest:后缀:codes | 待定 |  |
 | phantom blade zero crimson manor | google_suggest:裸词 | 待定 |  |
-| phantom blade zero cuando sale | google_suggest:二阶:cui | 待定 |  |
-| phantom blade zero cui | google_suggest:裸词 | 待定 |  |
-| phantom blade zero cui grandfather | google_suggest:二阶:cui | 待定 |  |
-| phantom blade zero cui parents | google_suggest:二阶:cui | 待定 |  |
-| phantom blade zero cui quest | google_suggest:二阶:cui<br>google_suggest:裸词 | 待定 |  |
-| phantom blade zero customization | google_suggest:二阶:cui | 待定 |  |
+| phantom blade zero cui quest | google_suggest:裸词 | 待定 |  |
 | phantom blade zero date de sortie | google_suggest:二阶:date | 待定 |  |
+| phantom blade zero female protagonist | google_suggest:二阶:female | 待定 |  |
 | phantom blade zero flying guillotine | google_suggest:后缀:guide | 待定 |  |
 | phantom blade zero game engine | google_suggest:品牌+game | 待定 |  |
 | phantom blade zero game length | google_suggest:品牌+game | 待定 |  |
@@ -333,11 +326,11 @@
 | phantom blade zero gamescom | google_suggest:品牌+game | 待定 |  |
 | phantom blade zero gamesir | google_suggest:品牌+game | 待定 |  |
 | phantom blade zero gamestop | google_suggest:品牌+game | 待定 |  |
+| phantom blade zero girl | google_suggest:二阶:female | 待定 |  |
 | phantom blade zero launch date | google_suggest:二阶:date | 待定 |  |
 | phantom blade zero main villain | google_suggest:二阶:main | 待定 |  |
-| phantom blade zero maintenance oil | google_suggest:二阶:main | 待定 |  |
+| phantom blade zero male or female | google_suggest:二阶:female | 待定 |  |
 | phantom blade zero max | google_suggest:二阶:main | 待定 |  |
-| phantom blade zero missables | google_suggest:裸词 | 待定 |  |
 | phantom blade zero news | google_suggest:后缀:update | 待定 |  |
 | phantom blade zero part 1 | google_suggest:二阶:code | 待定 |  |
 | phantom blade zero physical collector's edition | google_suggest:二阶:physical | 待定 |  |
@@ -349,6 +342,7 @@
 | phantom blade zero physical play asia | google_suggest:二阶:physical | 待定 |  |
 | phantom blade zero physical pre order | google_suggest:二阶:physical | 待定 |  |
 | phantom blade zero physical version | google_suggest:二阶:physical | 待定 |  |
+| phantom blade zero play as female | google_suggest:二阶:female | 待定 |  |
 | phantom blade zero powers | google_suggest:探针:skills | 待定 |  |
 | phantom blade zero pre order | google_suggest:二阶:pre | 待定 |  |
 | phantom blade zero pre order bonus | google_suggest:二阶:pre | 待定 |  |
@@ -361,9 +355,13 @@
 | phantom blade zero preorder physical | google_suggest:二阶:pre | 待定 |  |
 | phantom blade zero prequel | google_suggest:二阶:pre | 待定 |  |
 | phantom blade zero preservation jar | google_suggest:二阶:pre | 待定 |  |
+| phantom blade zero protagonist male or female | google_suggest:二阶:female | 待定 |  |
 | phantom blade zero setting | google_suggest:后缀:guide<br>google_suggest:探针:skills | 待定 |  |
+| phantom blade zero tiger cannon | google_suggest:裸词 | 待定 |  |
 | phantom blade zero triple threat | google_suggest:裸词 | 待定 |  |
 | phantom blade zero true ending | google_suggest:裸词 | 待定 |  |
+| phantom blade zero woman | google_suggest:二阶:female | 待定 |  |
+| phantom blade zero women | google_suggest:二阶:female | 待定 |  |
 | phantom.blade zero | google_suggest:二阶:weapons<br>google_suggest:探针:skills | 待定 |  |
 
 ## 噪声词（已剔除）
@@ -373,7 +371,6 @@
 | blade of the phantom master characters | 同名/系列混淆 |
 | how to get phantom membrane without phantoms | 同名/系列混淆 |
 | how to increase phantom blade capacity | 同名/系列混淆 |
-| how to unlock sub zero water dispenser | 同名/系列混淆 |
 | phantom assassin best build | 同名/系列混淆 |
 | phantom blade 0 co op | 同名/系列混淆 |
 | phantom blade 0 coop | 同名/系列混淆 |
@@ -395,7 +392,6 @@
 | phantom forces weapon tier list | 同名/系列混淆 |
 | phantom tier list | 同名/系列混淆 |
 | phantom zero wiki | 同名/系列混淆 |
-| sub zero ice dispenser not working | 同名/系列混淆 |
 | was the hidden blade a real weapon | 同名/系列混淆 |
 
 ## 历史采集

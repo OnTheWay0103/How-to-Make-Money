@@ -1,0 +1,156 @@
+▶ 三池：A 前瞻 T+7~T+21 ｜ B EA 30~180 天·仅限在营 EA（评测 ≥ 300） ｜ C 发售 最近 30 天（评测 ≥ 10）
+curl: (28) SSL connection timeout
+curl: (28) Operation timed out after 15141 milliseconds with 0 bytes received
+curl: (28) Operation timed out after 15150 milliseconds with 0 bytes received
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3143 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3149 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3140 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3151 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3144 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3146 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3148 ms: Timeout was reached
+curl: (28) Operation timed out after 15147 milliseconds with 0 bytes received
+curl: (28) Operation timed out after 15142 milliseconds with 0 bytes received
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3151 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3083 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3148 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3131 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3151 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3143 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3141 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3150 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3151 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3149 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3150 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3150 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3145 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3151 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3141 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3034 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3138 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3141 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3136 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3137 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3082 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3151 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3104 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3144 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3147 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3130 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3144 ms: Timeout was reached
+    …池 C 已翻 10 页 / 1000 行
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3145 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3145 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3138 ms: Timeout was reached
+    …池 C 已翻 20 页 / 2000 行
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3144 ms: Timeout was reached
+    …池 C 已翻 30 页 / 3000 行
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3147 ms: Timeout was reached
+    …池 C 已翻 40 页 / 4000 行
+    …池 C 已翻 50 页 / 5000 行
+  C 池（已发售）：59 页 / 5900 行 / 最早 2026-10-15（已翻到窗口边界）
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3149 ms: Timeout was reached
+    …池 B 已翻 10 页 / 1000 行
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3143 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3149 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3096 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3146 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3143 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3145 ms: Timeout was reached
+    …池 B 已翻 20 页 / 2000 行
+  B 池（EA 在营）：20 页 / 2000 行 / 最早 2026-05-01（已翻到窗口边界）
+    …池 A 已翻 10 页 / 1000 行
+    …池 A 已翻 20 页 / 2000 行
+  A 池（未发售）：22 页 / 2200 行 / 最晚 2026-11-15（已翻到窗口边界）
+  去重后 9289 个（C 5900 / B 1358 / A 2031）
+  预筛：A 1081 / B 79 / C 1326 ｜ 已建站 30 ｜ 无日期 329 ｜ 评测不足 5552 ｜ 窗口外 743
+    EA 状态 50/79（本批 50 个）
+    EA 状态 79/79（本批 29 个）
+  B 池 EA 判定：在营 46 ｜ 已转正 33（已剔除）｜ 不可判定 0
+  池 A 类型闸拦掉 2 个（例：Oomi’s Nook — 非攻略型类型（Casual/Indie））
+  采词队列 20 个（配额 A 8 / B 6 / C 6）：A 8 B 6 C 6
+
+▶ 采词队列 20 个（上限 --max-harvest 20）
+    Become a Real Estate Tycoon：genre=sim
+  ✗ [A] Become a Real Estate Tycoon：独立词 2｜攻略型 1（50%）｜词不足 2<12
+    Crimson Banner: War of Liberation：genre=default
+  ✗ [A] Crimson Banner: War of Liberation：独立词 1｜攻略型 0（0%）｜词不足 1<12
+    Hopwood：genre=default
+  ✗ [A] Hopwood：独立词 181｜攻略型 5（2.8%）｜攻略型词 5<8
+    Idle Puzzler：genre=default
+  ✗ [A] Idle Puzzler：独立词 0｜攻略型 0（0%）｜词不足 0<12
+    ONE MILLION CUBES：genre=shooter
+  ✗ [A] ONE MILLION CUBES：独立词 1｜攻略型 0（0%）｜词不足 1<12
+    Revive! Onsen Town!：genre=default
+  ✗ [A] Revive! Onsen Town!：独立词 2｜攻略型 0（0%）｜词不足 2<12
+    RIGGED2EXPLODE：genre=shooter
+  ✗ [A] RIGGED2EXPLODE：独立词 0｜攻略型 0（0%）｜词不足 0<12
+    The Comyths：genre=default
+  ✗ [A] The Comyths：独立词 0｜攻略型 0（0%）｜词不足 0<12
+  · Tyr：已有 2026-11-15 报告，今天重采（窗口滚动 = 天然复采）
+    Tyr：genre=default
+  ✓ [B] Tyr：独立词 284｜攻略型 83（28.5%）｜PASS
+  · CPM 2：已有 2026-11-15 报告，今天重采（窗口滚动 = 天然复采）
+    CPM 2：genre=sim
+  ✓ [B] CPM 2：独立词 148｜攻略型 27（18%）｜PASS
+  · Sandustry：已有 2026-11-15 报告，今天重采（窗口滚动 = 天然复采）
+    Sandustry：genre=survival
+  ✓ [B] Sandustry：独立词 176｜攻略型 46（25.7%）｜PASS
+  · Electoral Carnage：已有 2026-11-15 报告，今天重采（窗口滚动 = 天然复采）
+    Electoral Carnage：genre=default
+  ✓ [B] Electoral Carnage：独立词 65｜攻略型 30（45.5%）｜PASS
+  · Gunman Contracts - Stand Alone：已有 2026-11-15 报告，今天重采（窗口滚动 = 天然复采）
+    Gunman Contracts - Stand Alone：genre=shooter
+  ✗ [B] Gunman Contracts - Stand Alone：独立词 33｜攻略型 7（21.2%）｜攻略型词 7<15
+  · Breathedge 2：已有 2026-11-15 报告，今天重采（窗口滚动 = 天然复采）
+    Breathedge 2：genre=survival
+  ✓ [B] Breathedge 2：独立词 104｜攻略型 30（27.8%）｜PASS
+  · ROB RUN：已有 2026-11-15 报告，今天重采（窗口滚动 = 天然复采）
+    ROB RUN：genre=shooter
+  ✗ [C] ROB RUN：独立词 29｜攻略型 2（6.9%）｜攻略型词 2<15
+  · Phantom Blade Zero：已有 2026-11-15 报告，今天重采（窗口滚动 = 天然复采）
+    Phantom Blade Zero：genre=default
+  ✓ [C] Phantom Blade Zero：独立词 241｜攻略型 81（31.5%）｜PASS
+  · Call of Duty®: Modern Warfare® 4：已有 2026-11-15 报告，今天重采（窗口滚动 = 天然复采）
+    Call of Duty®: Modern Warfare® 4：genre=shooter
+  ✓ [C] Call of Duty®: Modern Warfare® 4：独立词 321｜攻略型 143（39.9%）｜PASS
+  · Probably Stolen - Cyberpunk Shopkeeper Sim：已有 2026-11-15 报告，今天重采（窗口滚动 = 天然复采）
+    Probably Stolen - Cyberpunk Shopkeeper Sim：genre=sim
+  ✗ [C] Probably Stolen - Cyberpunk Shopkeeper Sim：独立词 6｜攻略型 0（0%）｜词不足 6<20
+  · Moon Sweepers：已有 2026-11-15 报告，今天重采（窗口滚动 = 天然复采）
+    Moon Sweepers：genre=default
+  ✗ [C] Moon Sweepers：独立词 21｜攻略型 3（14.3%）｜攻略型词 3<15
+  · Queen's Domain：已有 2026-11-15 报告，今天重采（窗口滚动 = 天然复采）
+    Queen's Domain：genre=rpg
+  ✗ [C] Queen's Domain：独立词 48｜攻略型 10（20%）｜攻略型词 10<15
+
+▶ 竞争探测 7 个（{slug}.wiki / {slug}.wiki.gg / {slug}wiki.com）
+curl: (6) Could not resolve host: tyr.wiki
+curl: (6) Could not resolve host: tyrwiki.com
+  ✓ [B] Tyr：P=0｜无站
+curl: (6) Could not resolve host: cpm2wiki.com
+  ✓ [B] CPM 2：P=1｜cpm2.wiki:282
+  ✓ [B] Sandustry：P=2｜sandustry.wiki:91 sandustrywiki.com:414
+curl: (6) Could not resolve host: electoralcarnagewiki.com
+  ✓ [B] Electoral Carnage：P=1.5｜electoralcarnage.wiki:38 electoralcarnage.wiki.gg:0
+  ✓ [B] Breathedge 2：P=0｜无站
+  ✓ [C] Phantom Blade Zero：P=0.5｜phantombladezero.wiki:18
+curl: (6) Could not resolve host: callofdutymodernwarfare4wiki.com
+  ✓ [C] Call of Duty®: Modern Warfare® 4：P=0｜无站
+
+── 建站队列（产能闸：每天最多 5 个） ──
+  # | 池 | EA | 游戏 | 发售 | 评测 | 独立词 | 攻略型词 | 攻略型占比 | P
+  1 | C | — | Call of Duty®: Modern Warfare® 4 | 2026-10-22（D+24） | 6463 | 321 | 143 | 39.9% | 0
+  2 | B | in-ea | Tyr | 2026-09-02（D+74） | 3705 | 284 | 83 | 28.5% | 0
+  3 | C | — | Phantom Blade Zero | 2026-10-28（D+18） | 10450 | 241 | 81 | 31.5% | 0.5
+  4 | B | in-ea | Sandustry | 2026-08-13（D+94） | 3550 | 176 | 46 | 25.7% | 2
+  5 | B | in-ea | Breathedge 2 | 2026-08-31（D+76） | 1840 | 104 | 30 | 27.8% | 0
+
+── 差一点（进不了今天队列，明天窗口还在会重扫）──
+  · Electoral Carnage（评测 3426，词 65，排序靠后（三闸已过））
+  · CPM 2（评测 1672，词 148，排序靠后（三闸已过））
+  · Queen's Domain（评测 4738，词 48，攻略型词 10<15）
+  · Gunman Contracts - Stand Alone（评测 1777，词 33，攻略型词 7<15）
+  · Hopwood（评测 0，词 181，攻略型词 5<8）
+
+已写入 logs/daily-scan-2026-11-16.json / .md
