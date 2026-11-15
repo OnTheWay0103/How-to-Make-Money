@@ -100,7 +100,7 @@ MUST NOT 把脚本输出的 `alias → 未知` 当成「已验证」（2026-11-0
 MUST 部署后按**内容级**验证：`dig +short @1.1.1.1 <host>` 取真实 IP → `curl --resolve <host>:443:<ip> https://<host>/guides/<slug>` → grep 本次新增的小节标题；只数 H1/200 不算验过（2026-11-04 实践：19 站 76 个改动页逐页验，命中数 1–2 均算通过）
 MUST 并发部署（≥2 站同时）时以**内容级验证**判定成败（首页 200 + 新增资源 200 + 目标页新文本），MUST NOT 以 `deploy-wiki-site.sh` 退出码为准（教训：9/9 批量 41 站 4 并发，脚本第 3 步 `vercel inspect` 在并发下返回空 → `pipefail`+`set -e` 使脚本 exit 1，40 站全部误报 FAIL，经内容级复核实际均已成功部署）
 MUST NOT 在 shell 脚本里写 `VAR=$(... | grep ... | head -1)` 而不加 `|| true`（教训：9/11 复现并定位 9/9 误报的**真正机理**——`set -euo pipefail` 下 grep 无匹配退出 1，且 `head` 提前关闭管道使 grep 收 SIGPIPE(141)，两者都经 pipefail 传播为非零 → **errexit 在脚本自身的错误处理之前静默退出**，告警不打印、成功被误报为失败；9/11 实测 8 个成功部署全被误报 FAIL。已在 `deploy-wiki-site.sh` L77/L88 补 `|| true` 修复）
-MUST 对 `vercel deploy` 的瞬时 `Not authorized` 自动重试 1 次（教训：9/11 并发部署时 CLI 会话 token 刷新被抢占，首次部署报 Not authorized，立即重试即成功）
+MUST 对 `vercel deploy` 的瞬时 `Not authorized` 自动重试 1 次（教训：9/11 并发部署时 CLI 会话 token 刷新被抢占，首次部署报 Not authorized，立即重试即成功；**2026-11-16 已落进脚本**：`deploy-wiki-site.sh` 检测到 `Not authorized` 会先跑 `vercel whoami` 刷新会话再重试一次，其它失败原因不重试。2026-11-15 / 11-16 两轮因脚本未实现该规则，子 Agent 手工在站点目录重跑并补写 deploy-log —— 以后遇到仍报 Not authorized 的两连失败，按脚本 bug 报主 Agent，MUST NOT 继续手工绕过）
 
 ## SEO 合规检查规则（2026-10-29 起）
 

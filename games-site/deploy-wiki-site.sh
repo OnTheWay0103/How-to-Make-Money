@@ -110,6 +110,22 @@ if vercel deploy --prod --yes > "$DEPLOY_LOG" 2>&1; then
 else
   DEPLOY_EXIT=$?
 fi
+# ⚠️ 2026-11-16 规则闭环：`vercel deploy` 会间歇性返回 `Not authorized`（CLI 会话 token
+#   刷新的已知故障，`vercel whoami` 同期正常）。docs/agents/04 早就要求「自动重试 1 次」，
+#   但脚本没实现，导致 2026-11-15 / 11-16 两轮都是子 Agent 手工改在站点目录重跑。
+#   这里补上：仅当输出含 `Not authorized` 时先跑一次 `vercel whoami` 触发会话刷新再重试，
+#   其它失败原因不重试（避免拿不到 auth 以外的错误反复消耗部署额度）。
+if [ $DEPLOY_EXIT -ne 0 ] && grep -qi "not authorized" "$DEPLOY_LOG"; then
+  echo "  ⚠️ 首次部署 Not authorized（CLI token 刷新间歇故障），whoami 刷新会话后重试一次..."
+  vercel whoami > /dev/null 2>&1 || true
+  sleep 3
+  if vercel deploy --prod --yes > "$DEPLOY_LOG" 2>&1; then
+    DEPLOY_EXIT=0
+    echo "  ✅ 重试成功"
+  else
+    DEPLOY_EXIT=$?
+  fi
+fi
 cd "$SCRIPT_DIR"
 
 if [ $DEPLOY_EXIT -ne 0 ]; then
