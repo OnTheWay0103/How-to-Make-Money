@@ -51,6 +51,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
+import { loadVerdicts, TTL_DAYS as SERP_TTL_DAYS } from './serp-verdict.mjs';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const argv = process.argv.slice(2);
@@ -930,6 +931,34 @@ if (DO_PROBE) {
   log('\n（未加 --probe：跳过竞争探测，P 记 不可判定）');
 }
 
+/* ─── ④b 回写闸门 2 的 SERP 结论（2026-11-16 加）─────────────────────────────
+   历史：2026-11-14 21:00 ~ 11-16 04:00 连续 4 轮队列逐字相同、0 产出 ——
+   前 5 名全是厚竞争大作，每轮被 SERP 划掉且不补位，结论又没落盘。
+   现在把 `logs/serp-verdicts.json` 里的结论合并进来：
+   `P_eff = max(P_探测, P_SERP)`，`P_eff ≥ 3` 的候选不进队列，名额顺延。 */
+const serpVerdicts = loadVerdicts();
+let serpApplied = 0;
+let serpBlocked = 0;
+for (const row of pool) {
+  const v = serpVerdicts.get(row.slug);
+  if (!v || !v.fresh) continue;
+  serpApplied++;
+  row.P_serp = v.p;
+  row.serpNote = v.note;
+  row.serpCheckedAt = v.checkedAt;
+  const pe = Number(Math.max(row.P ?? 0, v.p).toFixed(2));
+  row.P_eff = pe;
+  if (pe >= P_LIMIT) {
+    row.gate2 = `P_eff=${pe} ≥ ${P_LIMIT}（探测 ${row.P ?? '—'} / SERP ${v.p}）`;
+    serpBlocked++;
+  }
+}
+if (serpApplied) {
+  log(
+    `\n▶ SERP 结论回写：生效 ${serpApplied} 条，其中 ${serpBlocked} 条 P_eff ≥ ${P_LIMIT} 已排除（TTL ${SERP_TTL_DAYS} 天）`,
+  );
+}
+
 /* ─── ⑤ 产能闸：排序取前 N ─────────────────────────────────────────────── */
 /* 排序键 2026-11-11 改：攻略型词绝对数第一。
    旧键是独立词总数 → 评测数，实测选出的是「人多但没攻略需求」的游戏（ROB RUN 8,595 评测 / 攻略型词 2）。 */
@@ -991,6 +1020,8 @@ const payload = {
     harvested: DO_HARVEST ? harvestQueue.length : 0,
     gate1Pass: DO_HARVEST ? gate1.length : null,
     buildable: DO_PROBE ? buildable.length : null,
+    // 闸门 2 的 SERP 回写（logs/serp-verdicts.json）：applied = 生效条数，blocked = 因此被排除的
+    serp: { applied: serpApplied, blocked: serpBlocked, ttlDays: SERP_TTL_DAYS },
     // B 池构成：在营 EA 才是这个池存在的理由；exited = EA 转正，已在前置闸剔除
     eaState: { ...eaStateStat },
   },
@@ -1008,6 +1039,8 @@ const payload = {
     guideWords: r.guideWords ?? null,
     guideShare: r.guideShare ?? null,
     P: r.P ?? null,
+    P_eff: r.P_eff ?? r.P ?? null,
+    serp: r.P_serp != null ? { p: r.P_serp, checkedAt: r.serpCheckedAt, note: r.serpNote } : null,
     probe: r.probe || null,
     source: r.source,
     detail: r.detail
@@ -1033,6 +1066,8 @@ const payload = {
       guideWords: r.guideWords ?? null,
       guideShare: r.guideShare ?? null,
       P: r.P ?? null,
+      P_eff: r.P_eff ?? r.P ?? null,
+      serp: r.P_serp != null ? { p: r.P_serp, checkedAt: r.serpCheckedAt, note: r.serpNote } : null,
       why: r.gate1 && r.gate1 !== 'PASS'
         ? r.gate1
         : r.gate2 && r.gate2 !== 'PASS'
@@ -1061,7 +1096,7 @@ if (JSON_OUT) {
       log(
         `  ${i + 1} | ${r.pool} | ${r.eaState || '—'} | ${r.name} | ${r.releaseDate}（${
           r.pool === 'A' ? `T${r.daysToRelease >= 0 ? '+' : ''}${r.daysToRelease}` : `D+${r.ageDays}`
-        }） | ${r.reviews} | ${r.words ?? '—'} | ${r.guideWords ?? '—'} | ${r.guideShare ?? '—'}% | ${r.P ?? '—'}`,
+        }） | ${r.reviews} | ${r.words ?? '—'} | ${r.guideWords ?? '—'} | ${r.guideShare ?? '—'}% | ${r.P_eff ?? r.P ?? '—'}`,
       ),
     );
   }
@@ -1104,6 +1139,8 @@ if (WRITE) {
     '',
     `已采词 ${payload.counts.harvested} ｜ 过闸1 ${payload.counts.gate1Pass ?? '—'} ｜ 可建 ${payload.counts.buildable ?? '—'} ｜ 已建站跳过 ${payload.counts.skipped.built}`,
     '',
+    `**闸门2 SERP 回写**：生效 ${payload.counts.serp.applied} 条，其中 ${payload.counts.serp.blocked} 条 \`P_eff ≥ ${P_LIMIT}\` 已排除（有效期 ${payload.counts.serp.ttlDays} 天，过期自动重判）`,
+    '',
     '## 建站队列',
     '',
   );
@@ -1114,12 +1151,12 @@ if (WRITE) {
         : '今日 0 个合格。',
     );
   } else {
-    md.push('| # | 池 | EA 状态 | 游戏 | appid | 发售 | 距发售 | 评测 | 独立词 | 攻略型词 | 攻略型占比 | P |', '|--:|---|---|---|---:|---|--:|--:|--:|--:|--:|--:|');
+    md.push('| # | 池 | EA 状态 | 游戏 | appid | 发售 | 距发售 | 评测 | 独立词 | 攻略型词 | 攻略型占比 | P_eff |', '|--:|---|---|---|---:|---|--:|--:|--:|--:|--:|--:|');
     queue.forEach((r, i) =>
       md.push(
         `| ${i + 1} | ${r.pool} | ${r.eaState || '—'} | ${r.name} | ${r.appid} | ${r.releaseDate} | ${
           r.pool === 'A' ? `T${r.daysToRelease >= 0 ? '+' : ''}${r.daysToRelease}` : `D+${r.ageDays}`
-        } | ${r.reviews} | ${r.words ?? '—'} | ${r.guideWords ?? '—'} | ${r.guideShare ?? '—'}% | ${r.P ?? '—'} |`,
+        } | ${r.reviews} | ${r.words ?? '—'} | ${r.guideWords ?? '—'} | ${r.guideShare ?? '—'}% | ${r.P_eff ?? r.P ?? '—'} |`,
       ),
     );
   }
@@ -1134,6 +1171,14 @@ if (WRITE) {
       '**闸门 2 只做了域名探测，探测看不见 Fextralife / Game8 / IGN Wiki / Fandom 的专属 hub，是下界。**',
       '对队列里每个候选 MUST 再跑 1 条 WebSearch `{游戏名} wiki`，把命中的专属 hub 记厚站，',
       '按 `P = max(探测, SERP)` 复核；`P ≥ 3` 的从队列里划掉并写明证据。',
+      '',
+      '**结论 MUST 回写**（2026-11-16 起）：每复核一个候选就落盘，否则下一轮脚本还会把同样的候选排进前 5：',
+      '`node scripts/serp-verdict.mjs --set <slug> --p <P值> --note "<命中的专属 hub>"`。',
+      `结论有效期 ${SERP_TTL_DAYS} 天，过期自动重判；\`P_eff ≥ ${P_LIMIT}\` 的候选后续轮次不再进队列。`,
+      '',
+      '**名额顺延（2026-11-16 起）**：队列里被闸门 2 划掉的候选**不占产能闸名额**。',
+      '按同一排序从下方「差一点」里顺延，只取 `why` 标明「三闸已过」的候选（其余是闸门 1 就不过的），',
+      '逐个跑 SERP 复核，直到凑满 5 个可建或候选耗尽。MUST NOT 因此放宽任何闸门。',
       '',
       '**A 池（前瞻）MUST 额外核实**：发售日须为官方已公布的具体日期（`Coming soon` / 年份不确定的不建）；',
       '骨架先出 3–5 页，发售日前后再扩到 8 页；跳票只改发售日页，MUST NOT 改 URL。',

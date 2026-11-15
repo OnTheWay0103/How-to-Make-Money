@@ -84,3 +84,28 @@ CPM 2 P=1）永远进不了队列。
 CoD MW4 发售 2026-10-22，**2026-11-21** 满 30 天滚出 C 池窗口；Phantom Blade Zero 2026-10-28，
 **2026-11-27** 滚出。即使什么都不改，队列也会在一周内换血 —— 但如果换进来的仍是同在 C 池的大作，
 同样的问题会重演。建议优先选方案 B（当天可生效）或 A（根治）。
+
+---
+
+## 拍板与落地（2026-11-16）
+
+用户选 **A + B**（先补位、再根治）。
+
+**已落地（机制层）**
+- 新增 `scripts/serp-verdict.mjs`：SERP 结论落盘 `logs/serp-verdicts.json`，TTL 30 天
+  （`--set` / `--list` / `--prune`）
+- `scripts/daily-scan.mjs` 读该文件算 `P_eff = max(探测, SERP)`，`P_eff ≥ 3` 的候选不进队列、
+  名额顺延；报告新增「闸门2 SERP 回写」计数与队列表 `P_eff` 列
+- 已把 11-16 轮那 5 个结论回写（CoD MW4 / Tyr / Phantom Blade Zero / Sandustry / Breathedge 2 均 `P_SERP=3`），
+  下一轮队列不会再被它们占满
+- 规则同步：`docs/STRATEGY-选词与评分.md` §4.1 与 §6.1、`docs/agents/22` `23`、`CLAUDE.md` 战略基线、
+  `auto-build-site.sh` 的 coordinator prompt（含 SLOT ROTATION 段）
+
+**已落地（当天补位）**
+- 对 `nearMiss` 里两个「三闸已过」的候选做了 SERP 复核并回写：
+  Electoral Carnage `P_SERP=0.5`（`P_eff=1.5`）、CPM 2 `P_SERP=0.5`（`P_eff=1`），**均 < 3，可建**
+- 已用 `new-site.mjs` 生成 `electoralcarnagewiki` 与 `cpm2wiki` 骨架（GA4 自动建、看板已注册、飞书台账已补行），
+  内容与部署由建站协调员按 SOP 完成
+
+**验证**：用临时 verdict（`dicehoarder` P=3）实测，该候选从队列第 1 位被移到「差一点」
+并标注 `P_eff=3 ≥ 3（探测 — / SERP 3）`，测试条目已删除。

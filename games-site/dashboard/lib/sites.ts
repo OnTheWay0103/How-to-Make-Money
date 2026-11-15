@@ -433,4 +433,14 @@ export const SITES: SiteConfig[] = [
     propertyId: '564298562',
     gaId: 'G-GXH2B3J0RP',
   },
+  {
+    name: 'Electoral Carnage Wiki',
+    propertyId: '564454469',
+    gaId: 'G-S2XPFPG1W5',
+  },
+  {
+    name: 'CPM 2 Wiki',
+    propertyId: '564444109',
+    gaId: 'G-TTLLQTGDRJ',
+  },
 ];
