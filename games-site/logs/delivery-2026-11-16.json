@@ -15,6 +15,50 @@
       "commit": "4f77343",
       "words": 1469,
       "notes": "反馈驱动扩充（PV30=1310，状态=加码，expansion-targets --verify exit 0）。选题=private investigator / Victor Hale：GSC 缺口词曝光 42、排名 6.5、0 点击为缺口表第一位，另 3 位玩家在 Steam 讨论区/评测独立提问『PI 为什么攻击我』，现有 49 页 0 处提 investigator。官方 2 条（商店页 + 36 条公告全量检索，官方对 PI 事件零描述）+ 社区 6 条（5 讨论帖 + 1 评测）；触发条件（GUILT / Calendar Killer / 浴室尸体）与尸体事件夜晚归属显式标 [Unconfirmed]，未择一当事实。SEO live ERROR 0 / WARN 87 exit 0；ad-slots --live exit 0；QA quick PASS；线上 200、title 正确、H1=1、canonical 自指、sitemap 50 条 guide URL 含该页。"
+    },
+    {
+      "site": "cpm2wiki",
+      "types": [
+        "新建"
+      ],
+      "guides": [
+        "cpm2-beginner-guide",
+        "cpm2-coins-money-guide",
+        "cpm2-engine-swap-tuning-guide",
+        "cpm2-cars-buy-sell-guide",
+        "cpm2-maps-locations-guide",
+        "cpm2-mods-version-guide",
+        "cpm2-controls-settings-guide",
+        "cpm2-faq"
+      ],
+      "qa": "PASS",
+      "url": "https://cpm2wiki.vercel.app/",
+      "verify": "200",
+      "commit": "347eadd",
+      "words": 12968,
+      "notes": "来源=2026-11-16 早班窗口「差一点」顺延（B 池 in-ea，appid 见 keyword-results/cpm2.md）：独立词 148 / 攻略型词 27 / 评测 1672 / 探测 P=1；闸门2 复核 `serp-verdict.mjs --set cpm2 --p 0.5`（11-16 SERP 仅 gamewiki.games 薄 hub，nisu.io / gamersky 单篇不计，日文维基非攻略站，无官方 wiki）→ P_eff=1 < 3 通过。适用 2026-11-16 新增的名额顺延规则（第 6 名三闸已过却被 4 轮队列永久卡住）。闸门3：词表人工扫过，无通用词撞名（`CPM` 只在竞速游戏语境）；品类 sim，采词 34 次请求失败 0。8 篇全部 ≥1,200 词，无 codes 页（该作无兑换码体系）。GA4 G-TTLLQTGDRJ（property 564444109）脚本自建并已入 dashboard 注册表（check-dashboard-registry exit 0）。build 21 页；seo-check 本地 exit 0（WARN 1）、--live exit 0（WARN 9，canonical + title/description 长度按 2026-10-29 决定不处理）；线上 200、title『CPM 2 Wiki』、sitemap 16 个 <loc>。待人工：飞书「站点台账(人工)」global/guide 两个 zone ID（check-ad-slots 现失败，属预期）、GSC 属性提交。"
+    },
+    {
+      "site": "electoralcarnagewiki",
+      "types": [
+        "新建"
+      ],
+      "guides": [
+        "electoralcarnage-beginner-guide",
+        "electoralcarnage-characters",
+        "electoralcarnage-tier-list",
+        "electoralcarnage-controls",
+        "electoralcarnage-supers",
+        "electoralcarnage-multiplayer",
+        "electoralcarnage-updates",
+        "electoralcarnage-faq"
+      ],
+      "qa": "PASS",
+      "url": "https://electoralcarnagewiki.vercel.app/",
+      "verify": "200",
+      "commit": "63ace0f",
+      "words": 10792,
+      "notes": "来源=2026-11-16 早班窗口「差一点」顺延（B 池 in-ea，appid 3706810，开发商 Bomb Sequitur Games，EA 2026-07-13）：独立词 65 / 攻略型词 30（45.5%）/ 评测 3426 / 探测 P=1.5；闸门2 复核 `serp-verdict.mjs --set electoralcarnage --p 0.5`（11-16 SERP 仅 gamewiki.games 薄 hub，alt-battles.fandom 是该作 lore 页不算专属攻略站，无 Game8/IGN/Fextralife）→ P_eff=1.5 < 3 通过。闸门3：词表人工扫过，`electoral` 类通用词未形成撞名聚类。8 篇全部 ≥1,200 词，无 codes 页（免费游戏无兑换码）。素材每页 3–6 条、含 ≥1 官方（Steam 商店/公告 2025-07-11→2026-11-11、Deck 兼容报告）；超名、被动、Taft 伤害阈值、ranked/观战/回放是否存在、DLC 角色是否更强等 7 类显式标 Unconfirmed，价格只引 Steam DLC 挂牌（¥6.00），系统需求引 appdata 原文。GA4 G-S2XPFPG1W5（property 564454469）脚本自建并已入 dashboard 注册表（exit 0）。build 21 页；seo-check 本地 exit 0（WARN 1）、--live exit 0（ERROR 0 / WARN 12）；线上 200、title『Electoral Carnage Wiki』、sitemap 16 个 <loc>；补充提交 64082e1 修正 Harrison 上线时长表述（三周 → 五周，重构建重部署后线上复验）。待人工：飞书「站点台账(人工)」global/guide 两个 zone ID（check-ad-slots 现失败，属预期）、GSC 属性提交（验证文件 public/google12f8715471cef7b7.html 已部署）。"
     }
   ]
 }

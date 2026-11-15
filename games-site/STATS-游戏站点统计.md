@@ -82,6 +82,8 @@
 | 71 | 🆕 enshroudedwiki | ❓ | 8 | enshroudedwiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 | 72 | 🆕 paraliveswiki | ❓ | 8 | paraliveswiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 | 73 | 🆕 deeprockgalacticroguecorewiki | ❓ | 8 | deeprockgalacticroguecorewiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
+| 74 | 🆕 cpm2wiki | ❓ | 8 | cpm2wiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
+| 75 | 🆕 electoralcarnagewiki | ❓ | 8 | electoralcarnagewiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 <!-- AUTO-END:overview-table -->
 
 ---
@@ -171,11 +173,11 @@
 <!-- AUTO-START:summary -->
 | 指标 | 数值 |
 |------|:--:|
-| **总站点数** | 73 |
-| **总攻略数** | 1336 |
-| **Vercel 部署** | 73/73 ✅ |
-| **GA4 已配置** | 73/73 |
-| **GSC 文件部署** | 73/73 ✅（账户级令牌，所有站共用同一文件） |
+| **总站点数** | 75 |
+| **总攻略数** | 1352 |
+| **Vercel 部署** | 75/75 ✅ |
+| **GA4 已配置** | 75/75 |
+| **GSC 文件部署** | 75/75 ✅（账户级令牌，所有站共用同一文件） |
 <!-- AUTO-END:summary -->
 
 | **Dashboard 注册** | 39/41（anomalypresidentwiki 本次已加入，PENDING；⚠️ doloctownwiki/sovereigntowerwiki 未注册 dashboard——预存在缺口，待主 Agent 补）；PENDING 待 GA4 Property 后补 propertyId：bombananawiki/crimsonmoonwiki/welcomeelderfieldwiki/fallentearwiki/anomalypresidentwiki |
