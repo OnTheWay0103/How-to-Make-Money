@@ -39,6 +39,9 @@
  * slot:
  *   global -> app/layout.tsx, before </body>
  *   guide  -> components/GuideLayout.tsx, before {/* Verification *\/}
+ *
+ * 2026-11-16：不再注入 `ADSTERRA:HOME` 块（旧版会在 layout 里再渲染一次 guide 位），
+ * 首次同步到某个站时会把残留的 HOME 块删掉。原因见主循环第 3 步的注释。
  */
 import fs from 'fs';
 import path from 'path';
@@ -472,23 +475,20 @@ for (const siteDir of codesBySite.keys()) {
   // 2) generated slot component
   files.push({ file: slotFile, next: template });
 
-  // 3) layout.tsx — global slot + 首页复用 guide 位
+  // 3) layout.tsx — global slot；首页的 guide 位由 PageAdBanner 统一渲染
   let layout = fs.readFileSync(layoutFile, 'utf8');
   let nextLayout = applySlotBlock(layout, 'global', zones.global.length > 0);
   if (nextLayout === null) {
     failures.push(`${siteDir}: layout.tsx 找不到 </body>`);
     continue;
   }
-  const nextWithHome = applySlotBlock(
-    nextLayout,
-    'home',
-    zones.guide.length > 0,
-  );
-  if (nextWithHome === null) {
-    failures.push(`${siteDir}: layout.tsx 找不到 <Footer />`);
-    continue;
-  }
-  nextLayout = nextWithHome;
+  // 2026-11-16：删掉旧的 ADSTERRA:HOME 块（hasZones=false → 只移除、不插入）。
+  // 它和 PageAdBanner 渲染的是同一个 guide 位，而 PageAdBanner 只对 /guides/* 返回 null，
+  // 首页两条都命中 → HTML 里出现两个 id 相同的 `container-<hash>`：
+  // 广告 loader 按 id 取第一个，第二个只剩 "Advertisement" 空框（无效 HTML + 空广告位）。
+  // 实测 33 个带 HOME 块的站首页都是 2 个容器、其余页面 1 个（cpm2 / aviassembly /
+  // silicagame / zedzone …）；33 个站全部同时有 PageAdBanner，所以删 HOME 不会漏挂首页。
+  nextLayout = applySlotBlock(nextLayout, 'home', false);
   const layoutNeedsAds = zones.global.length > 0 || zones.guide.length > 0;
   nextLayout = syncImports(nextLayout, layoutNeedsAds, layoutNeedsAds);
   files.push({ file: layoutFile, next: nextLayout });

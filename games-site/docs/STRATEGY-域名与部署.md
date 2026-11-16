@@ -180,7 +180,7 @@ MUST NOT 入库、MUST NOT 在对话里贴值（与 `DASHBOARD_TOKEN` 同规则�
 | 位 | 类型 | 注入位置 | 说明 |
 |---|---|---|---|
 | `global` | Social Bar | `app/layout.tsx`，`</body>` 前 | 全站曝光 |
-| `guide` | Native Banner | `components/GuideLayout.tsx`，Verification 注释前 | 攻略页正文位 |
+| `guide` | Native Banner | 非攻略页：`components/PageAdBanner.tsx`（挂在 layout，`/guides/*` 返回 null）；攻略页：`components/GuideLayout.tsx` 内联同一 zone | 每个页面恰好一条，见 §5.5 |
 
 - 数据源：飞书多维表格「站点台账(人工)YYYY-MM」的 `广告位1-SocialBar-code` /
   `广告位2-NativeBanner-code` 两列，**唯一事实来源**（2026-10-26 起）
@@ -188,7 +188,7 @@ MUST NOT 入库、MUST NOT 在对话里贴值（与 `DASHBOARD_TOKEN` 同规则�
   → `<site>/lib/adsterra-zones.ts` → 站点代码
 - 「广告位管理」多维表格（`tblPlFjSok72tnA1`）**2026-10-26 已删除**：它只是把台账的代码抄一遍
   再维护第二套状态机。现在「改没改」看 zones 文件、「上线没」看 `logs/adsterra-state.json`
-- 现状：46 站 / 92 个位已接
+- 现状：**75 站 / 150 个位已接**（2026-11-16 `check-ad-slots.mjs` 75/75 通过）
 
 ### 5.2 手工部分与产能
 
@@ -212,6 +212,23 @@ MUST NOT 在无流量站上堆多个广告位（影响体验与审核，收益�
 `广告位3-todo-code` 列已建但**脚本不处理**，只读不写：将来加第三个位（Popunder /
 Display Banner）时，补一行 `MANUAL_AD_SLOTS` 即可启用。填了值会在每日报告里被列出来，
 提醒「这个位还没接」。
+
+### 5.5 首页重复广告位（2026-11-16 修）
+
+旧版 `adsterra-sync.mjs` 会往 `app/layout.tsx` 注入一个 `ADSTERRA:HOME` 块，
+本意是「首页复用 guide 位」，靠 `AdsterraSlot variant="home"` 只在 `pathname === '/'` 时渲染。
+但 `PageAdBanner` 的排除规则只有 `/guides/*`，首页两条同时命中 →
+HTML 里出现**两个 id 相同的 `container-<hash>`**：广告 loader 按 id 取第一个，
+第二个只剩 "Advertisement" 空框（无效 HTML + 空广告位）。
+
+- 实测：33 个带 HOME 块的站首页都是 2 个容器、其余页面 1 个（cpm2 / aviassembly / silicagame / zedzone 抽查一致）
+- 33 个站**全部同时有 `PageAdBanner`**，所以删 HOME 块不会漏挂首页
+- 处理：脚本改为 `applySlotBlock(layout,'home',false)`（只删不插），
+  `adsterra-sync.mjs --site <站> --apply --deploy` 一次把残留块清掉；cpm2 / electoralcarnage 两站 2026-11-16 已清
+- 剩余 31 站仍带该块（列表见 `logs/adsterra-home-dup-2026-11-16.md`），
+  下次任一站点被 20:00 回填触达时自动清；要一次性清需逐站部署（31 次），批量前先确认部署额度
+- 校验口径：抓线上 HTML 数 `id="container-<guide zone hash>"`，**每页必须恰好 1**
+  （`check-ad-slots.mjs --live` 只判断「有没有」，查不出「多一条」）
 
 ---
 
