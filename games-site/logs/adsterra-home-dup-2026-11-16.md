@@ -1,5 +1,11 @@
 # 首页重复广告位（ADSTERRA:HOME）残留站清单 — 2026-11-16
 
+> **状态：已全部清理（33 站）。** 2026-11-16 10:0x 批量部署 30 站 + 试点 zedzonewiki，
+> 30/30 成功、0 失败（日志 `logs/adsterra-home-cleanup-2026-11-16.log`）；
+> 逐站抓线上首页复核：31 站 `container=1` 且 `global` 脚本在位，异常 0/31；
+> 攻略页抽查 3 站（silicagame / aviassembly / paralives）仍为 1 条。
+> 仓库内已无 `ADSTERRA:HOME` 块。以下清单保留作历史记录。
+
 规则说明见 `docs/STRATEGY-域名与部署.md` §5.5。
 
 ## 现象

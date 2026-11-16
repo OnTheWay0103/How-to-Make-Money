@@ -1,0 +1,1166 @@
+=== 09:29:47 9kingswiki ===
+数据源：站点台账(人工) 站点台账(人工)2026-11（2 行）
+
++ 9kingswiki: global 1, guide 1 → app/layout.tsx
+
+
+▶ 9kingswiki: deploy
+  0) lint 本次改动...
+
+🔍 lint 9kingswiki — 0 篇（本次改动）
+
+结果：全部通过 ✅
+  0b) 模板残留检查...
+✓ 9kingswiki 无模板残留
+  0d) SEO 合规检查（本地）...
+SEO 合规检查 — 1 站（本地）
+
+⚠️  WARN（口径偏离，不阻塞）
+  S-CANONICAL-STATIC  ×1
+    - 9kingswiki/lib/metadata.ts: canonical 只在攻略页生成，静态页（/, /faq, /guides …）没有 canonical（已知缺口，暂不处理）
+
+结果：✅ 通过  ERROR 0 / WARN 1
+🚀 部署 9kingswiki (project=9kingswiki)
+  1) 确保 rootDirectory 为空...
+  2) vercel deploy --prod ...
+  新部署: https://9kingswiki-qyudez3tk-zhaoq0103s-projects.vercel.app
+  ⚠️ vercel inspect 3 次都取不到生产别名（9kingswiki.vercel.app）— 无法确认 alias 是否指向本次部署
+     部署本身成功与否请看上面的 HTTP 码与下线内容，别把「未知」当成「已验证」
+✅ 部署完成: https://9kingswiki.vercel.app/ (HTTP 200, alias → 未知)
+✓ 9kingswiki 已在 dashboard 注册
+
+完成：1 个站点已更新 并部署。
+RESULT ok 9kingswiki
+=== 09:30:46 aincradwiki ===
+数据源：站点台账(人工) 站点台账(人工)2026-11（2 行）
+
++ aincradwiki: global 1, guide 1 → app/layout.tsx
+
+
+▶ aincradwiki: deploy
+  0) lint 本次改动...
+
+🔍 lint aincradwiki — 0 篇（本次改动）
+
+结果：全部通过 ✅
+  0b) 模板残留检查...
+✓ aincradwiki 无模板残留
+  0d) SEO 合规检查（本地）...
+SEO 合规检查 — 1 站（本地）
+
+⚠️  WARN（口径偏离，不阻塞）
+  P-DESC-LEN  ×33
+    - aincradwiki/content/guides/beginner-guide.md: description 197 字符（口径 140–160）
+    - aincradwiki/content/guides/best-floor-order.md: description 201 字符（口径 140–160）
+    - aincradwiki/content/guides/boss-rush-mode.md: description 194 字符（口径 140–160）
+    … 另有 30 条
+  P-WORDS  ×27
+    - aincradwiki/content/guides/boss-rush-mode.md: 839 词，低于项目口径 1200
+    - aincradwiki/content/guides/bosses-guide.md: 880 词，低于项目口径 1200
+    - aincradwiki/content/guides/combat-system-guide.md: 1071 词，低于项目口径 1200
+    … 另有 24 条
+  P-TITLE-LEN  ×20
+    - aincradwiki/content/guides/best-floor-order.md: title 73 字符（口径 40–60）
+    - aincradwiki/content/guides/builds-guide.md: title 72 字符（口径 40–60）
+    - aincradwiki/content/guides/combat-system-guide.md: title 65 字符（口径 40–60）
+    … 另有 17 条
+  P-INTERNAL  ×10
+    - aincradwiki/content/guides/demo-guide.md: 站内攻略链接 0 条（建议 ≥3）
+    - aincradwiki/content/guides/dual-wield-build.md: 站内攻略链接 0 条（建议 ≥3）
+    - aincradwiki/content/guides/gear-farming-guide.md: 站内攻略链接 1 条（建议 ≥3）
+    … 另有 7 条
+  P-LEAD-LEN  ×7
+    - aincradwiki/content/guides/bosses-guide.md: 首段 24 词（口径 40–60）
+    - aincradwiki/content/guides/combat-system-guide.md: 首段 26 词（口径 40–60）
+    - aincradwiki/content/guides/ex-mod-guide.md: 首段 24 词（口径 40–60）
+    … 另有 4 条
+  S-CANONICAL-STATIC  ×1
+    - aincradwiki/lib/metadata.ts: canonical 只在攻略页生成，静态页（/, /faq, /guides …）没有 canonical（已知缺口，暂不处理）
+
+结果：✅ 通过  ERROR 0 / WARN 98
+🚀 部署 aincradwiki (project=aincradwiki)
+  1) 确保 rootDirectory 为空...
+  2) vercel deploy --prod ...
+  新部署: https://aincradwiki-lyo3muje2-zhaoq0103s-projects.vercel.app
+  ⚠️ vercel inspect 3 次都取不到生产别名（aincradwiki.vercel.app）— 无法确认 alias 是否指向本次部署
+     部署本身成功与否请看上面的 HTTP 码与下线内容，别把「未知」当成「已验证」
+✅ 部署完成: https://aincradwiki.vercel.app/ (HTTP 200, alias → 未知)
+✓ aincradwiki 已在 dashboard 注册
+
+完成：1 个站点已更新 并部署。
+RESULT ok aincradwiki
+=== 09:31:47 airframeultrawiki ===
+数据源：站点台账(人工) 站点台账(人工)2026-11（2 行）
+
++ airframeultrawiki: global 1, guide 1 → app/layout.tsx
+
+
+▶ airframeultrawiki: deploy
+  0) lint 本次改动...
+
+🔍 lint airframeultrawiki — 0 篇（本次改动）
+
+结果：全部通过 ✅
+  0b) 模板残留检查...
+✓ airframeultrawiki 无模板残留
+  0d) SEO 合规检查（本地）...
+SEO 合规检查 — 1 站（本地）
+
+⚠️  WARN（口径偏离，不阻塞）
+  S-CANONICAL-STATIC  ×1
+    - airframeultrawiki/lib/metadata.ts: canonical 只在攻略页生成，静态页（/, /faq, /guides …）没有 canonical（已知缺口，暂不处理）
+
+结果：✅ 通过  ERROR 0 / WARN 1
+🚀 部署 airframeultrawiki (project=airframeultrawiki)
+  1) 确保 rootDirectory 为空...
+  2) vercel deploy --prod ...
+  新部署: https://airframeultrawiki-1fpbz3dkp-zhaoq0103s-projects.vercel.app
+  ⚠️ vercel inspect 3 次都取不到生产别名（airframeultrawiki.vercel.app）— 无法确认 alias 是否指向本次部署
+     部署本身成功与否请看上面的 HTTP 码与下线内容，别把「未知」当成「已验证」
+✅ 部署完成: https://airframeultrawiki.vercel.app/ (HTTP 200, alias → 未知)
+✓ airframeultrawiki 已在 dashboard 注册
+
+完成：1 个站点已更新 并部署。
+RESULT ok airframeultrawiki
+=== 09:32:41 anomalypresidentwiki ===
+数据源：站点台账(人工) 站点台账(人工)2026-11（2 行）
+
++ anomalypresidentwiki: global 1, guide 1 → app/layout.tsx
+
+
+▶ anomalypresidentwiki: deploy
+  0) lint 本次改动...
+
+🔍 lint anomalypresidentwiki — 0 篇（本次改动）
+
+结果：全部通过 ✅
+  0b) 模板残留检查...
+✓ anomalypresidentwiki 无模板残留
+  0d) SEO 合规检查（本地）...
+SEO 合规检查 — 1 站（本地）
+
+⚠️  WARN（口径偏离，不阻塞）
+  P-DESC-LEN  ×17
+    - anomalypresidentwiki/content/guides/anomaly-powers-guide.md: description 202 字符（口径 140–160）
+    - anomalypresidentwiki/content/guides/beginner-guide.md: description 216 字符（口径 140–160）
+    - anomalypresidentwiki/content/guides/bosses-guide.md: description 246 字符（口径 140–160）
+    … 另有 14 条
+  P-TITLE-LEN  ×16
+    - anomalypresidentwiki/content/guides/anomaly-powers-guide.md: title 71 字符（口径 40–60）
+    - anomalypresidentwiki/content/guides/beginner-guide.md: title 76 字符（口径 40–60）
+    - anomalypresidentwiki/content/guides/bosses-guide.md: title 87 字符（口径 40–60）
+    … 另有 13 条
+  P-WORDS  ×15
+    - anomalypresidentwiki/content/guides/anomaly-powers-guide.md: 1048 词，低于项目口径 1200
+    - anomalypresidentwiki/content/guides/beginner-guide.md: 980 词，低于项目口径 1200
+    - anomalypresidentwiki/content/guides/bosses-guide.md: 995 词，低于项目口径 1200
+    … 另有 12 条
+  S-CANONICAL-STATIC  ×1
+    - anomalypresidentwiki/lib/metadata.ts: canonical 只在攻略页生成，静态页（/, /faq, /guides …）没有 canonical（已知缺口，暂不处理）
+  P-LEAD-LEN  ×1
+    - anomalypresidentwiki/content/guides/beginner-guide.md: 首段 10 词（口径 40–60）
+
+结果：✅ 通过  ERROR 0 / WARN 50
+🚀 部署 anomalypresidentwiki (project=anomalypresidentwiki)
+  1) 确保 rootDirectory 为空...
+  2) vercel deploy --prod ...
+  新部署: https://anomalypresidentwiki-k81dhgt78-zhaoq0103s-projects.vercel.app
+  ⚠️ vercel inspect 3 次都取不到生产别名（anomalypresidentwiki.vercel.app）— 无法确认 alias 是否指向本次部署
+     部署本身成功与否请看上面的 HTTP 码与下线内容，别把「未知」当成「已验证」
+✅ 部署完成: https://anomalypresidentwiki.vercel.app/ (HTTP 200, alias → 未知)
+✓ anomalypresidentwiki 已在 dashboard 注册
+
+完成：1 个站点已更新 并部署。
+RESULT ok anomalypresidentwiki
+=== 09:33:45 ardentwildswiki ===
+数据源：站点台账(人工) 站点台账(人工)2026-11（2 行）
+
++ ardentwildswiki: global 1, guide 1 → app/layout.tsx
+
+
+▶ ardentwildswiki: deploy
+  0) lint 本次改动...
+
+🔍 lint ardentwildswiki — 0 篇（本次改动）
+
+结果：全部通过 ✅
+  0b) 模板残留检查...
+✓ ardentwildswiki 无模板残留
+  0d) SEO 合规检查（本地）...
+SEO 合规检查 — 1 站（本地）
+
+⚠️  WARN（口径偏离，不阻塞）
+  P-DESC-LEN  ×25
+    - ardentwildswiki/content/guides/advanced-guide.md: description 199 字符（口径 140–160）
+    - ardentwildswiki/content/guides/armor-guide.md: description 212 字符（口径 140–160）
+    - ardentwildswiki/content/guides/artifacts-loot-guide.md: description 216 字符（口径 140–160）
+    … 另有 22 条
+  P-INTERNAL  ×19
+    - ardentwildswiki/content/guides/base-building-guide.md: 站内攻略链接 0 条（建议 ≥3）
+    - ardentwildswiki/content/guides/biomes-guide.md: 站内攻略链接 0 条（建议 ≥3）
+    - ardentwildswiki/content/guides/boss-guide.md: 站内攻略链接 0 条（建议 ≥3）
+    … 另有 16 条
+  P-WORDS  ×18
+    - ardentwildswiki/content/guides/advanced-guide.md: 874 词，低于项目口径 1200
+    - ardentwildswiki/content/guides/base-building-guide.md: 1102 词，低于项目口径 1200
+    - ardentwildswiki/content/guides/biomes-guide.md: 1006 词，低于项目口径 1200
+    … 另有 15 条
+  P-TITLE-LEN  ×17
+    - ardentwildswiki/content/guides/advanced-guide.md: title 63 字符（口径 40–60）
+    - ardentwildswiki/content/guides/armor-guide.md: title 61 字符（口径 40–60）
+    - ardentwildswiki/content/guides/artifacts-loot-guide.md: title 61 字符（口径 40–60）
+    … 另有 14 条
+  S-CANONICAL-STATIC  ×1
+    - ardentwildswiki/lib/metadata.ts: canonical 只在攻略页生成，静态页（/, /faq, /guides …）没有 canonical（已知缺口，暂不处理）
+  P-HEADING-JUMP  ×1
+    - ardentwildswiki/content/guides/character-builds.md: 标题从 H2 跳到 H4
+
+结果：✅ 通过  ERROR 0 / WARN 81
+🚀 部署 ardentwildswiki (project=ardentwildswiki)
+  1) 确保 rootDirectory 为空...
+  2) vercel deploy --prod ...
+  新部署: https://ardentwildswiki-itge01ios-zhaoq0103s-projects.vercel.app
+  ⚠️ vercel inspect 3 次都取不到生产别名（ardentwildswiki.vercel.app）— 无法确认 alias 是否指向本次部署
+     部署本身成功与否请看上面的 HTTP 码与下线内容，别把「未知」当成「已验证」
+✅ 部署完成: https://ardentwildswiki.vercel.app/ (HTTP 200, alias → 未知)
+✓ ardentwildswiki 已在 dashboard 注册
+
+完成：1 个站点已更新 并部署。
+RESULT ok ardentwildswiki
+=== 09:34:43 aviassemblywiki ===
+数据源：站点台账(人工) 站点台账(人工)2026-11（2 行）
+
++ aviassemblywiki: global 1, guide 1 → app/layout.tsx
+
+
+▶ aviassemblywiki: deploy
+  0) lint 本次改动...
+
+🔍 lint aviassemblywiki — 0 篇（本次改动）
+
+结果：全部通过 ✅
+  0b) 模板残留检查...
+✓ aviassemblywiki 无模板残留
+  0d) SEO 合规检查（本地）...
+SEO 合规检查 — 1 站（本地）
+
+⚠️  WARN（口径偏离，不阻塞）
+  S-CANONICAL-STATIC  ×1
+    - aviassemblywiki/lib/metadata.ts: canonical 只在攻略页生成，静态页（/, /faq, /guides …）没有 canonical（已知缺口，暂不处理）
+  P-INTERNAL  ×1
+    - aviassemblywiki/content/guides/aviassembly-helicopter-vtol.md: 站内攻略链接 2 条（建议 ≥3）
+
+结果：✅ 通过  ERROR 0 / WARN 2
+🚀 部署 aviassemblywiki (project=aviassemblywiki)
+  1) 确保 rootDirectory 为空...
+  2) vercel deploy --prod ...
+  新部署: https://aviassemblywiki-6jiyiu1re-zhaoq0103s-projects.vercel.app
+  ⚠️ vercel inspect 3 次都取不到生产别名（aviassemblywiki.vercel.app）— 无法确认 alias 是否指向本次部署
+     部署本身成功与否请看上面的 HTTP 码与下线内容，别把「未知」当成「已验证」
+✅ 部署完成: https://aviassemblywiki.vercel.app/ (HTTP 200, alias → 未知)
+✓ aviassemblywiki 已在 dashboard 注册
+
+完成：1 个站点已更新 并部署。
+RESULT ok aviassemblywiki
+=== 09:35:35 beastreincarnationwiki ===
+数据源：站点台账(人工) 站点台账(人工)2026-11（2 行）
+
++ beastreincarnationwiki: global 1, guide 1 → app/layout.tsx
+
+
+▶ beastreincarnationwiki: deploy
+  0) lint 本次改动...
+
+🔍 lint beastreincarnationwiki — 0 篇（本次改动）
+
+结果：全部通过 ✅
+  0b) 模板残留检查...
+✓ beastreincarnationwiki 无模板残留
+  0d) SEO 合规检查（本地）...
+SEO 合规检查 — 1 站（本地）
+
+⚠️  WARN（口径偏离，不阻塞）
+  P-WORDS  ×24
+    - beastreincarnationwiki/content/guides/beginner-guide.md: 792 词，低于项目口径 1200
+    - beastreincarnationwiki/content/guides/bloom-arts-guide.md: 949 词，低于项目口径 1200
+    - beastreincarnationwiki/content/guides/chapter-1-walkthrough.md: 854 词，低于项目口径 1200
+    … 另有 21 条
+  P-DESC-LEN  ×22
+    - beastreincarnationwiki/content/guides/beginner-guide.md: description 176 字符（口径 140–160）
+    - beastreincarnationwiki/content/guides/bloom-arts-guide.md: description 185 字符（口径 140–160）
+    - beastreincarnationwiki/content/guides/chapter-1-walkthrough.md: description 195 字符（口径 140–160）
+    … 另有 19 条
+  P-INTERNAL  ×14
+    - beastreincarnationwiki/content/guides/chapter-progression-guide.md: 站内攻略链接 0 条（建议 ≥3）
+    - beastreincarnationwiki/content/guides/combat-system-guide.md: 站内攻略链接 2 条（建议 ≥3）
+    - beastreincarnationwiki/content/guides/corvus-boss-guide.md: 站内攻略链接 0 条（建议 ≥3）
+    … 另有 11 条
+  P-LEAD-LEN  ×13
+    - beastreincarnationwiki/content/guides/bloom-arts-guide.md: 首段 7 词（口径 40–60）
+    - beastreincarnationwiki/content/guides/chapter-2-walkthrough.md: 首段 23 词（口径 40–60）
+    - beastreincarnationwiki/content/guides/chapter-progression-guide.md: 首段 7 词（口径 40–60）
+    … 另有 10 条
+  P-TITLE-LEN  ×5
+    - beastreincarnationwiki/content/guides/chapter-2-walkthrough.md: title 69 字符（口径 40–60）
+    - beastreincarnationwiki/content/guides/difficulty-modes-guide.md: title 86 字符（口径 40–60）
+    - beastreincarnationwiki/content/guides/elemental-builds-guide.md: title 71 字符（口径 40–60）
+    … 另有 2 条
+  S-CANONICAL-STATIC  ×1
+    - beastreincarnationwiki/lib/metadata.ts: canonical 只在攻略页生成，静态页（/, /faq, /guides …）没有 canonical（已知缺口，暂不处理）
+  P-LEAD  ×1
+    - beastreincarnationwiki/content/guides/faq.md: 找不到正文首段
+
+结果：✅ 通过  ERROR 0 / WARN 80
+🚀 部署 beastreincarnationwiki (project=beastreincarnationwiki)
+  1) 确保 rootDirectory 为空...
+  2) vercel deploy --prod ...
+  新部署: https://beastreincarnationwiki-qd04v9up5-zhaoq0103s-projects.vercel.app
+  ⚠️ vercel inspect 3 次都取不到生产别名（beastreincarnationwiki.vercel.app）— 无法确认 alias 是否指向本次部署
+     部署本身成功与否请看上面的 HTTP 码与下线内容，别把「未知」当成「已验证」
+✅ 部署完成: https://beastreincarnationwiki.vercel.app/ (HTTP 200, alias → 未知)
+✓ beastreincarnationwiki 已在 dashboard 注册
+
+完成：1 个站点已更新 并部署。
+RESULT ok beastreincarnationwiki
+=== 09:36:29 bigwalkwiki ===
+数据源：站点台账(人工) 站点台账(人工)2026-11（2 行）
+
++ bigwalkwiki: global 1, guide 1 → app/layout.tsx
+
+
+▶ bigwalkwiki: deploy
+  0) lint 本次改动...
+
+🔍 lint bigwalkwiki — 0 篇（本次改动）
+
+结果：全部通过 ✅
+  0b) 模板残留检查...
+✓ bigwalkwiki 无模板残留
+  0d) SEO 合规检查（本地）...
+SEO 合规检查 — 1 站（本地）
+
+⚠️  WARN（口径偏离，不阻塞）
+  P-DESC-LEN  ×14
+    - bigwalkwiki/content/guides/beginner-guide.md: description 177 字符（口径 140–160）
+    - bigwalkwiki/content/guides/controls-guide.md: description 190 字符（口径 140–160）
+    - bigwalkwiki/content/guides/endings-guide.md: description 170 字符（口径 140–160）
+    … 另有 11 条
+  P-WORDS  ×12
+    - bigwalkwiki/content/guides/controls-guide.md: 1148 词，低于项目口径 1200
+    - bigwalkwiki/content/guides/endings-guide.md: 1059 词，低于项目口径 1200
+    - bigwalkwiki/content/guides/faq.md: 608 词，低于项目口径 800
+    … 另有 9 条
+  P-TITLE-LEN  ×8
+    - bigwalkwiki/content/guides/controls-guide.md: title 61 字符（口径 40–60）
+    - bigwalkwiki/content/guides/inventory-carrying-guide.md: title 73 字符（口径 40–60）
+    - bigwalkwiki/content/guides/island-exploration-guide.md: title 68 字符（口径 40–60）
+    … 另有 5 条
+  P-INTERNAL  ×8
+    - bigwalkwiki/content/guides/hidden-secrets-guide.md: 站内攻略链接 2 条（建议 ≥3）
+    - bigwalkwiki/content/guides/inventory-carrying-guide.md: 站内攻略链接 1 条（建议 ≥3）
+    - bigwalkwiki/content/guides/island-exploration-guide.md: 站内攻略链接 2 条（建议 ≥3）
+    … 另有 5 条
+  P-LEAD-LEN  ×2
+    - bigwalkwiki/content/guides/faq.md: 首段 18 词（口径 40–60）
+    - bigwalkwiki/content/guides/system-requirements.md: 首段 15 词（口径 40–60）
+  S-CANONICAL-STATIC  ×1
+    - bigwalkwiki/lib/metadata.ts: canonical 只在攻略页生成，静态页（/, /faq, /guides …）没有 canonical（已知缺口，暂不处理）
+
+结果：✅ 通过  ERROR 0 / WARN 45
+🚀 部署 bigwalkwiki (project=bigwalkwiki)
+  1) 确保 rootDirectory 为空...
+  2) vercel deploy --prod ...
+  新部署: https://bigwalkwiki-76n9xdpsn-zhaoq0103s-projects.vercel.app
+  ⚠️ vercel inspect 3 次都取不到生产别名（bigwalkwiki.vercel.app）— 无法确认 alias 是否指向本次部署
+     部署本身成功与否请看上面的 HTTP 码与下线内容，别把「未知」当成「已验证」
+✅ 部署完成: https://bigwalkwiki.vercel.app/ (HTTP 200, alias → 未知)
+✓ bigwalkwiki 已在 dashboard 注册
+
+完成：1 个站点已更新 并部署。
+RESULT ok bigwalkwiki
+=== 09:37:23 blinddescentwiki ===
+数据源：站点台账(人工) 站点台账(人工)2026-11（2 行）
+
++ blinddescentwiki: global 1, guide 1 → app/layout.tsx
+
+
+▶ blinddescentwiki: deploy
+  0) lint 本次改动...
+
+🔍 lint blinddescentwiki — 0 篇（本次改动）
+
+结果：全部通过 ✅
+  0b) 模板残留检查...
+✓ blinddescentwiki 无模板残留
+  0d) SEO 合规检查（本地）...
+SEO 合规检查 — 1 站（本地）
+
+⚠️  WARN（口径偏离，不阻塞）
+  P-INTERNAL  ×2
+    - blinddescentwiki/content/guides/blind-descent-base-building-guide.md: 站内攻略链接 1 条（建议 ≥3）
+    - blinddescentwiki/content/guides/blind-descent-platforms-system-requirements.md: 站内攻略链接 2 条（建议 ≥3）
+  S-CANONICAL-STATIC  ×1
+    - blinddescentwiki/lib/metadata.ts: canonical 只在攻略页生成，静态页（/, /faq, /guides …）没有 canonical（已知缺口，暂不处理）
+
+结果：✅ 通过  ERROR 0 / WARN 3
+🚀 部署 blinddescentwiki (project=blinddescentwiki)
+  1) 确保 rootDirectory 为空...
+  2) vercel deploy --prod ...
+  新部署: https://blinddescentwiki-mf32olhdf-zhaoq0103s-projects.vercel.app
+  ⚠️ vercel inspect 3 次都取不到生产别名（blinddescentwiki.vercel.app）— 无法确认 alias 是否指向本次部署
+     部署本身成功与否请看上面的 HTTP 码与下线内容，别把「未知」当成「已验证」
+✅ 部署完成: https://blinddescentwiki.vercel.app/ (HTTP 200, alias → 未知)
+✓ blinddescentwiki 已在 dashboard 注册
+
+完成：1 个站点已更新 并部署。
+RESULT ok blinddescentwiki
+=== 09:38:19 bombananawiki ===
+数据源：站点台账(人工) 站点台账(人工)2026-11（2 行）
+
++ bombananawiki: global 1, guide 1 → app/layout.tsx
+
+
+▶ bombananawiki: deploy
+  0) lint 本次改动...
+
+🔍 lint bombananawiki — 0 篇（本次改动）
+
+结果：全部通过 ✅
+  0b) 模板残留检查...
+✓ bombananawiki 无模板残留
+  0d) SEO 合规检查（本地）...
+SEO 合规检查 — 1 站（本地）
+
+⚠️  WARN（口径偏离，不阻塞）
+  P-DESC-LEN  ×11
+    - bombananawiki/content/guides/beginner-guide.md: description 221 字符（口径 140–160）
+    - bombananawiki/content/guides/co-op-guide.md: description 191 字符（口径 140–160）
+    - bombananawiki/content/guides/crossplay-playstation-guide.md: description 227 字符（口径 140–160）
+    … 另有 8 条
+  P-WORDS  ×10
+    - bombananawiki/content/guides/beginner-guide.md: 1028 词，低于项目口径 1200
+    - bombananawiki/content/guides/co-op-guide.md: 1058 词，低于项目口径 1200
+    - bombananawiki/content/guides/demo-guide.md: 949 词，低于项目口径 1200
+    … 另有 7 条
+  P-INTERNAL  ×9
+    - bombananawiki/content/guides/co-op-guide.md: 站内攻略链接 2 条（建议 ≥3）
+    - bombananawiki/content/guides/crossplay-playstation-guide.md: 站内攻略链接 1 条（建议 ≥3）
+    - bombananawiki/content/guides/faq-content.md: 站内攻略链接 2 条（建议 ≥3）
+    … 另有 6 条
+  P-TITLE-LEN  ×7
+    - bombananawiki/content/guides/crossplay-playstation-guide.md: title 65 字符（口径 40–60）
+    - bombananawiki/content/guides/demo-guide.md: title 69 字符（口径 40–60）
+    - bombananawiki/content/guides/free-mode-guide.md: title 66 字符（口径 40–60）
+    … 另有 4 条
+  P-LEAD-LEN  ×3
+    - bombananawiki/content/guides/beginner-guide.md: 首段 27 词（口径 40–60）
+    - bombananawiki/content/guides/faq-content.md: 首段 27 词（口径 40–60）
+    - bombananawiki/content/guides/price-platforms-faq.md: 首段 28 词（口径 40–60）
+  S-CANONICAL-STATIC  ×1
+    - bombananawiki/lib/metadata.ts: canonical 只在攻略页生成，静态页（/, /faq, /guides …）没有 canonical（已知缺口，暂不处理）
+
+结果：✅ 通过  ERROR 0 / WARN 41
+🚀 部署 bombananawiki (project=bombananawiki)
+  1) 确保 rootDirectory 为空...
+  2) vercel deploy --prod ...
+  新部署: https://bombananawiki-3gtwm8jf9-zhaoq0103s-projects.vercel.app
+  ⚠️ vercel inspect 3 次都取不到生产别名（bombananawiki.vercel.app）— 无法确认 alias 是否指向本次部署
+     部署本身成功与否请看上面的 HTTP 码与下线内容，别把「未知」当成「已验证」
+✅ 部署完成: https://bombananawiki.vercel.app/ (HTTP 200, alias → 未知)
+✓ bombananawiki 已在 dashboard 注册
+
+完成：1 个站点已更新 并部署。
+RESULT ok bombananawiki
+=== 09:39:12 boneholdwiki ===
+数据源：站点台账(人工) 站点台账(人工)2026-11（2 行）
+
++ boneholdwiki: global 1, guide 1 → app/layout.tsx
+
+
+▶ boneholdwiki: deploy
+  0) lint 本次改动...
+
+🔍 lint boneholdwiki — 0 篇（本次改动）
+
+结果：全部通过 ✅
+  0b) 模板残留检查...
+✓ boneholdwiki 无模板残留
+  0d) SEO 合规检查（本地）...
+SEO 合规检查 — 1 站（本地）
+
+⚠️  WARN（口径偏离，不阻塞）
+  P-DESC-LEN  ×21
+    - boneholdwiki/content/guides/beginner-guide.md: description 184 字符（口径 140–160）
+    - boneholdwiki/content/guides/best-builds.md: description 191 字符（口径 140–160）
+    - boneholdwiki/content/guides/boss-guide.md: description 181 字符（口径 140–160）
+    … 另有 18 条
+  P-WORDS  ×16
+    - boneholdwiki/content/guides/best-builds.md: 1027 词，低于项目口径 1200
+    - boneholdwiki/content/guides/boss-guide.md: 979 词，低于项目口径 1200
+    - boneholdwiki/content/guides/buying-guide.md: 758 词，低于项目口径 1200
+    … 另有 13 条
+  P-TITLE-LEN  ×14
+    - boneholdwiki/content/guides/boss-rewards-guide.md: title 67 字符（口径 40–60）
+    - boneholdwiki/content/guides/buying-guide.md: title 61 字符（口径 40–60）
+    - boneholdwiki/content/guides/controls-guide.md: title 75 字符（口径 40–60）
+    … 另有 11 条
+  P-INTERNAL  ×9
+    - boneholdwiki/content/guides/best-builds.md: 站内攻略链接 2 条（建议 ≥3）
+    - boneholdwiki/content/guides/boss-guide.md: 站内攻略链接 2 条（建议 ≥3）
+    - boneholdwiki/content/guides/boss-rewards-guide.md: 站内攻略链接 0 条（建议 ≥3）
+    … 另有 6 条
+  S-CANONICAL-STATIC  ×1
+    - boneholdwiki/lib/metadata.ts: canonical 只在攻略页生成，静态页（/, /faq, /guides …）没有 canonical（已知缺口，暂不处理）
+
+结果：✅ 通过  ERROR 0 / WARN 61
+🚀 部署 boneholdwiki (project=boneholdwiki)
+  1) 确保 rootDirectory 为空...
+  2) vercel deploy --prod ...
+  新部署: https://boneholdwiki-m55ay24gi-zhaoq0103s-projects.vercel.app
+  ⚠️ vercel inspect 3 次都取不到生产别名（boneholdwiki.vercel.app）— 无法确认 alias 是否指向本次部署
+     部署本身成功与否请看上面的 HTTP 码与下线内容，别把「未知」当成「已验证」
+✅ 部署完成: https://boneholdwiki.vercel.app/ (HTTP 200, alias → 未知)
+✓ boneholdwiki 已在 dashboard 注册
+
+完成：1 个站点已更新 并部署。
+RESULT ok boneholdwiki
+=== 09:40:05 castlevaniabelmontscursewiki ===
+数据源：站点台账(人工) 站点台账(人工)2026-11（2 行）
+
++ castlevaniabelmontscursewiki: global 1, guide 1 → app/layout.tsx
+
+
+▶ castlevaniabelmontscursewiki: deploy
+  0) lint 本次改动...
+
+🔍 lint castlevaniabelmontscursewiki — 0 篇（本次改动）
+
+结果：全部通过 ✅
+  0b) 模板残留检查...
+✓ castlevaniabelmontscursewiki 无模板残留
+  0d) SEO 合规检查（本地）...
+SEO 合规检查 — 1 站（本地）
+
+⚠️  WARN（口径偏离，不阻塞）
+  S-CANONICAL-STATIC  ×1
+    - castlevaniabelmontscursewiki/lib/metadata.ts: canonical 只在攻略页生成，静态页（/, /faq, /guides …）没有 canonical（已知缺口，暂不处理）
+
+结果：✅ 通过  ERROR 0 / WARN 1
+🚀 部署 castlevaniabelmontscursewiki (project=castlevaniabelmontscursewiki)
+  1) 确保 rootDirectory 为空...
+  2) vercel deploy --prod ...
+  新部署: https://castlevaniabelmontscursewiki-2tdyi8pwi-zhaoq0103s-projects.vercel.app
+  ⚠️ vercel inspect 3 次都取不到生产别名（castlevaniabelmontscursewiki.vercel.app）— 无法确认 alias 是否指向本次部署
+     部署本身成功与否请看上面的 HTTP 码与下线内容，别把「未知」当成「已验证」
+✅ 部署完成: https://castlevaniabelmontscursewiki.vercel.app/ (HTTP 200, alias → 未知)
+✓ castlevaniabelmontscursewiki 已在 dashboard 注册
+
+完成：1 个站点已更新 并部署。
+RESULT ok castlevaniabelmontscursewiki
+=== 09:41:04 casualtiesunknownwiki ===
+数据源：站点台账(人工) 站点台账(人工)2026-11（2 行）
+
++ casualtiesunknownwiki: global 1, guide 1 → app/layout.tsx
+
+
+▶ casualtiesunknownwiki: deploy
+  0) lint 本次改动...
+
+🔍 lint casualtiesunknownwiki — 0 篇（本次改动）
+
+结果：全部通过 ✅
+  0b) 模板残留检查...
+✓ casualtiesunknownwiki 无模板残留
+  0d) SEO 合规检查（本地）...
+SEO 合规检查 — 1 站（本地）
+
+⚠️  WARN（口径偏离，不阻塞）
+  S-CANONICAL-STATIC  ×1
+    - casualtiesunknownwiki/lib/metadata.ts: canonical 只在攻略页生成，静态页（/, /faq, /guides …）没有 canonical（已知缺口，暂不处理）
+
+结果：✅ 通过  ERROR 0 / WARN 1
+🚀 部署 casualtiesunknownwiki (project=casualtiesunknownwiki)
+  1) 确保 rootDirectory 为空...
+  2) vercel deploy --prod ...
+  新部署: https://casualtiesunknownwiki-2mvj1rpmp-zhaoq0103s-projects.vercel.app
+  ⚠️ vercel inspect 3 次都取不到生产别名（casualtiesunknownwiki.vercel.app）— 无法确认 alias 是否指向本次部署
+     部署本身成功与否请看上面的 HTTP 码与下线内容，别把「未知」当成「已验证」
+✅ 部署完成: https://casualtiesunknownwiki.vercel.app/ (HTTP 200, alias → 未知)
+✓ casualtiesunknownwiki 已在 dashboard 注册
+
+完成：1 个站点已更新 并部署。
+RESULT ok casualtiesunknownwiki
+=== 09:42:03 deadlydaysroadtripwiki ===
+数据源：站点台账(人工) 站点台账(人工)2026-11（2 行）
+
++ deadlydaysroadtripwiki: global 1, guide 1 → app/layout.tsx
+
+
+▶ deadlydaysroadtripwiki: deploy
+  0) lint 本次改动...
+
+🔍 lint deadlydaysroadtripwiki — 0 篇（本次改动）
+
+结果：全部通过 ✅
+  0b) 模板残留检查...
+✓ deadlydaysroadtripwiki 无模板残留
+  0d) SEO 合规检查（本地）...
+SEO 合规检查 — 1 站（本地）
+
+⚠️  WARN（口径偏离，不阻塞）
+  P-INTERNAL  ×2
+    - deadlydaysroadtripwiki/content/guides/backpack-and-loot-guide.md: 站内攻略链接 2 条（建议 ≥3）
+    - deadlydaysroadtripwiki/content/guides/meta-progression-guide.md: 站内攻略链接 2 条（建议 ≥3）
+  S-CANONICAL-STATIC  ×1
+    - deadlydaysroadtripwiki/lib/metadata.ts: canonical 只在攻略页生成，静态页（/, /faq, /guides …）没有 canonical（已知缺口，暂不处理）
+
+结果：✅ 通过  ERROR 0 / WARN 3
+🚀 部署 deadlydaysroadtripwiki (project=deadlydaysroadtripwiki)
+  1) 确保 rootDirectory 为空...
+  2) vercel deploy --prod ...
+  新部署: https://deadlydaysroadtripwiki-o35aped2t-zhaoq0103s-projects.vercel.app
+  ⚠️ vercel inspect 3 次都取不到生产别名（deadlydaysroadtripwiki.vercel.app）— 无法确认 alias 是否指向本次部署
+     部署本身成功与否请看上面的 HTTP 码与下线内容，别把「未知」当成「已验证」
+✅ 部署完成: https://deadlydaysroadtripwiki.vercel.app/ (HTTP 200, alias → 未知)
+✓ deadlydaysroadtripwiki 已在 dashboard 注册
+
+完成：1 个站点已更新 并部署。
+RESULT ok deadlydaysroadtripwiki
+=== 09:43:00 deeprockgalacticroguecorewiki ===
+数据源：站点台账(人工) 站点台账(人工)2026-11（2 行）
+
++ deeprockgalacticroguecorewiki: global 1, guide 1 → app/layout.tsx
+
+
+▶ deeprockgalacticroguecorewiki: deploy
+  0) lint 本次改动...
+
+🔍 lint deeprockgalacticroguecorewiki — 0 篇（本次改动）
+
+结果：全部通过 ✅
+  0b) 模板残留检查...
+✓ deeprockgalacticroguecorewiki 无模板残留
+  0d) SEO 合规检查（本地）...
+SEO 合规检查 — 1 站（本地）
+
+⚠️  WARN（口径偏离，不阻塞）
+  S-CANONICAL-STATIC  ×1
+    - deeprockgalacticroguecorewiki/lib/metadata.ts: canonical 只在攻略页生成，静态页（/, /faq, /guides …）没有 canonical（已知缺口，暂不处理）
+
+结果：✅ 通过  ERROR 0 / WARN 1
+🚀 部署 deeprockgalacticroguecorewiki (project=deeprockgalacticroguecorewiki)
+  1) 确保 rootDirectory 为空...
+  2) vercel deploy --prod ...
+  新部署: https://deeprockgalacticroguecorewiki-l7fjn2uhc-zhaoq0103s-projects.vercel.app
+  ⚠️ vercel inspect 3 次都取不到生产别名（deeprockgalacticroguecorewiki.vercel.app）— 无法确认 alias 是否指向本次部署
+     部署本身成功与否请看上面的 HTTP 码与下线内容，别把「未知」当成「已验证」
+✅ 部署完成: https://deeprockgalacticroguecorewiki.vercel.app/ (HTTP 200, alias → 未知)
+✓ deeprockgalacticroguecorewiki 已在 dashboard 注册
+
+完成：1 个站点已更新 并部署。
+RESULT ok deeprockgalacticroguecorewiki
+=== 09:43:56 demonbluffwiki ===
+数据源：站点台账(人工) 站点台账(人工)2026-11（2 行）
+
++ demonbluffwiki: global 1, guide 1 → app/layout.tsx
+
+
+▶ demonbluffwiki: deploy
+  0) lint 本次改动...
+
+🔍 lint demonbluffwiki — 0 篇（本次改动）
+
+结果：全部通过 ✅
+  0b) 模板残留检查...
+✓ demonbluffwiki 无模板残留
+  0d) SEO 合规检查（本地）...
+SEO 合规检查 — 1 站（本地）
+
+⚠️  WARN（口径偏离，不阻塞）
+  P-INTERNAL  ×6
+    - demonbluffwiki/content/guides/ability-order.md: 站内攻略链接 0 条（建议 ≥3）
+    - demonbluffwiki/content/guides/beginner-guide.md: 站内攻略链接 0 条（建议 ≥3）
+    - demonbluffwiki/content/guides/characters-list.md: 站内攻略链接 0 条（建议 ≥3）
+    … 另有 3 条
+  S-CANONICAL-STATIC  ×1
+    - demonbluffwiki/lib/metadata.ts: canonical 只在攻略页生成，静态页（/, /faq, /guides …）没有 canonical（已知缺口，暂不处理）
+  P-WORDS  ×1
+    - demonbluffwiki/content/guides/demo-and-ascension.md: 1147 词，低于项目口径 1200
+
+结果：✅ 通过  ERROR 0 / WARN 8
+🚀 部署 demonbluffwiki (project=demonbluffwiki)
+  1) 确保 rootDirectory 为空...
+  2) vercel deploy --prod ...
+  新部署: https://demonbluffwiki-jwlwn2vtn-zhaoq0103s-projects.vercel.app
+  ⚠️ vercel inspect 3 次都取不到生产别名（demonbluffwiki.vercel.app）— 无法确认 alias 是否指向本次部署
+     部署本身成功与否请看上面的 HTTP 码与下线内容，别把「未知」当成「已验证」
+✅ 部署完成: https://demonbluffwiki.vercel.app/ (HTTP 200, alias → 未知)
+✓ demonbluffwiki 已在 dashboard 注册
+
+完成：1 个站点已更新 并部署。
+RESULT ok demonbluffwiki
+=== 09:44:55 enshroudedwiki ===
+数据源：站点台账(人工) 站点台账(人工)2026-11（2 行）
+
++ enshroudedwiki: global 1, guide 1 → app/layout.tsx
+
+
+▶ enshroudedwiki: deploy
+  0) lint 本次改动...
+
+🔍 lint enshroudedwiki — 0 篇（本次改动）
+
+结果：全部通过 ✅
+  0b) 模板残留检查...
+✓ enshroudedwiki 无模板残留
+  0d) SEO 合规检查（本地）...
+SEO 合规检查 — 1 站（本地）
+
+⚠️  WARN（口径偏离，不阻塞）
+  S-CANONICAL-STATIC  ×1
+    - enshroudedwiki/lib/metadata.ts: canonical 只在攻略页生成，静态页（/, /faq, /guides …）没有 canonical（已知缺口，暂不处理）
+
+结果：✅ 通过  ERROR 0 / WARN 1
+🚀 部署 enshroudedwiki (project=enshroudedwiki)
+  1) 确保 rootDirectory 为空...
+  2) vercel deploy --prod ...
+  新部署: https://enshroudedwiki-bf3ywdv5a-zhaoq0103s-projects.vercel.app
+  ⚠️ vercel inspect 3 次都取不到生产别名（enshroudedwiki.vercel.app）— 无法确认 alias 是否指向本次部署
+     部署本身成功与否请看上面的 HTTP 码与下线内容，别把「未知」当成「已验证」
+✅ 部署完成: https://enshroudedwiki.vercel.app/ (HTTP 200, alias → 未知)
+✓ enshroudedwiki 已在 dashboard 注册
+
+完成：1 个站点已更新 并部署。
+RESULT ok enshroudedwiki
+=== 09:46:00 godzillameleewiki ===
+数据源：站点台账(人工) 站点台账(人工)2026-11（2 行）
+
++ godzillameleewiki: global 1, guide 1 → app/layout.tsx
+
+
+▶ godzillameleewiki: deploy
+  0) lint 本次改动...
+
+🔍 lint godzillameleewiki — 0 篇（本次改动）
+
+结果：全部通过 ✅
+  0b) 模板残留检查...
+✓ godzillameleewiki 无模板残留
+  0d) SEO 合规检查（本地）...
+SEO 合规检查 — 1 站（本地）
+
+⚠️  WARN（口径偏离，不阻塞）
+  S-CANONICAL-STATIC  ×1
+    - godzillameleewiki/lib/metadata.ts: canonical 只在攻略页生成，静态页（/, /faq, /guides …）没有 canonical（已知缺口，暂不处理）
+
+结果：✅ 通过  ERROR 0 / WARN 1
+🚀 部署 godzillameleewiki (project=godzillameleewiki)
+  1) 确保 rootDirectory 为空...
+  2) vercel deploy --prod ...
+  新部署: https://godzillameleewiki-arj67n3bj-zhaoq0103s-projects.vercel.app
+  ⚠️ vercel inspect 3 次都取不到生产别名（godzillameleewiki.vercel.app）— 无法确认 alias 是否指向本次部署
+     部署本身成功与否请看上面的 HTTP 码与下线内容，别把「未知」当成「已验证」
+✅ 部署完成: https://godzillameleewiki.vercel.app/ (HTTP 200, alias → 未知)
+✓ godzillameleewiki 已在 dashboard 注册
+
+完成：1 个站点已更新 并部署。
+RESULT ok godzillameleewiki
+=== 09:46:57 groundbranchwiki ===
+数据源：站点台账(人工) 站点台账(人工)2026-11（2 行）
+
++ groundbranchwiki: global 1, guide 1 → app/layout.tsx
+
+
+▶ groundbranchwiki: deploy
+  0) lint 本次改动...
+
+🔍 lint groundbranchwiki — 0 篇（本次改动）
+
+结果：全部通过 ✅
+  0b) 模板残留检查...
+✓ groundbranchwiki 无模板残留
+  0d) SEO 合规检查（本地）...
+SEO 合规检查 — 1 站（本地）
+
+⚠️  WARN（口径偏离，不阻塞）
+  S-CANONICAL-STATIC  ×1
+    - groundbranchwiki/lib/metadata.ts: canonical 只在攻略页生成，静态页（/, /faq, /guides …）没有 canonical（已知缺口，暂不处理）
+
+结果：✅ 通过  ERROR 0 / WARN 1
+🚀 部署 groundbranchwiki (project=groundbranchwiki)
+  1) 确保 rootDirectory 为空...
+  2) vercel deploy --prod ...
+  新部署: https://groundbranchwiki-llvvqaiyk-zhaoq0103s-projects.vercel.app
+  ⚠️ vercel inspect 3 次都取不到生产别名（groundbranchwiki.vercel.app）— 无法确认 alias 是否指向本次部署
+     部署本身成功与否请看上面的 HTTP 码与下线内容，别把「未知」当成「已验证」
+✅ 部署完成: https://groundbranchwiki.vercel.app/ (HTTP 200, alias → 未知)
+✓ groundbranchwiki 已在 dashboard 注册
+
+完成：1 个站点已更新 并部署。
+RESULT ok groundbranchwiki
+=== 09:47:59 laceysflashgameswiki ===
+数据源：站点台账(人工) 站点台账(人工)2026-11（2 行）
+
++ laceysflashgameswiki: global 1, guide 1 → app/layout.tsx
+
+
+▶ laceysflashgameswiki: deploy
+  0) lint 本次改动...
+
+🔍 lint laceysflashgameswiki — 0 篇（本次改动）
+
+结果：全部通过 ✅
+  0b) 模板残留检查...
+✓ laceysflashgameswiki 无模板残留
+  0d) SEO 合规检查（本地）...
+SEO 合规检查 — 1 站（本地）
+
+⚠️  WARN（口径偏离，不阻塞）
+  S-CANONICAL-STATIC  ×1
+    - laceysflashgameswiki/lib/metadata.ts: canonical 只在攻略页生成，静态页（/, /faq, /guides …）没有 canonical（已知缺口，暂不处理）
+
+结果：✅ 通过  ERROR 0 / WARN 1
+🚀 部署 laceysflashgameswiki (project=laceysflashgameswiki)
+  1) 确保 rootDirectory 为空...
+  2) vercel deploy --prod ...
+  新部署: https://laceysflashgameswiki-dxr661kg5-zhaoq0103s-projects.vercel.app
+  ⚠️ vercel inspect 3 次都取不到生产别名（laceysflashgameswiki.vercel.app）— 无法确认 alias 是否指向本次部署
+     部署本身成功与否请看上面的 HTTP 码与下线内容，别把「未知」当成「已验证」
+✅ 部署完成: https://laceysflashgameswiki.vercel.app/ (HTTP 200, alias → 未知)
+✓ laceysflashgameswiki 已在 dashboard 注册
+
+完成：1 个站点已更新 并部署。
+RESULT ok laceysflashgameswiki
+=== 09:48:54 lightyearfrontierwiki ===
+数据源：站点台账(人工) 站点台账(人工)2026-11（2 行）
+
++ lightyearfrontierwiki: global 1, guide 1 → app/layout.tsx
+
+
+▶ lightyearfrontierwiki: deploy
+  0) lint 本次改动...
+
+🔍 lint lightyearfrontierwiki — 0 篇（本次改动）
+
+结果：全部通过 ✅
+  0b) 模板残留检查...
+✓ lightyearfrontierwiki 无模板残留
+  0d) SEO 合规检查（本地）...
+SEO 合规检查 — 1 站（本地）
+
+⚠️  WARN（口径偏离，不阻塞）
+  S-CANONICAL-STATIC  ×1
+    - lightyearfrontierwiki/lib/metadata.ts: canonical 只在攻略页生成，静态页（/, /faq, /guides …）没有 canonical（已知缺口，暂不处理）
+
+结果：✅ 通过  ERROR 0 / WARN 1
+🚀 部署 lightyearfrontierwiki (project=lightyearfrontierwiki)
+  1) 确保 rootDirectory 为空...
+  2) vercel deploy --prod ...
+  新部署: https://lightyearfrontierwiki-qucf880lr-zhaoq0103s-projects.vercel.app
+  ⚠️ vercel inspect 3 次都取不到生产别名（lightyearfrontierwiki.vercel.app）— 无法确认 alias 是否指向本次部署
+     部署本身成功与否请看上面的 HTTP 码与下线内容，别把「未知」当成「已验证」
+✅ 部署完成: https://lightyearfrontierwiki.vercel.app/ (HTTP 200, alias → 未知)
+✓ lightyearfrontierwiki 已在 dashboard 注册
+
+完成：1 个站点已更新 并部署。
+RESULT ok lightyearfrontierwiki
+=== 09:49:55 paraliveswiki ===
+数据源：站点台账(人工) 站点台账(人工)2026-11（2 行）
+
++ paraliveswiki: global 1, guide 1 → app/layout.tsx
+
+
+▶ paraliveswiki: deploy
+  0) lint 本次改动...
+
+🔍 lint paraliveswiki — 0 篇（本次改动）
+
+结果：全部通过 ✅
+  0b) 模板残留检查...
+✓ paraliveswiki 无模板残留
+  0d) SEO 合规检查（本地）...
+SEO 合规检查 — 1 站（本地）
+
+⚠️  WARN（口径偏离，不阻塞）
+  S-CANONICAL-STATIC  ×1
+    - paraliveswiki/lib/metadata.ts: canonical 只在攻略页生成，静态页（/, /faq, /guides …）没有 canonical（已知缺口，暂不处理）
+
+结果：✅ 通过  ERROR 0 / WARN 1
+🚀 部署 paraliveswiki (project=paraliveswiki)
+  1) 确保 rootDirectory 为空...
+  2) vercel deploy --prod ...
+  新部署: https://paraliveswiki-o0d6184ja-zhaoq0103s-projects.vercel.app
+  ⚠️ vercel inspect 3 次都取不到生产别名（paraliveswiki.vercel.app）— 无法确认 alias 是否指向本次部署
+     部署本身成功与否请看上面的 HTTP 码与下线内容，别把「未知」当成「已验证」
+✅ 部署完成: https://paraliveswiki.vercel.app/ (HTTP 200, alias → 未知)
+✓ paraliveswiki 已在 dashboard 注册
+
+完成：1 个站点已更新 并部署。
+RESULT ok paraliveswiki
+=== 09:50:51 saloonsimulatorwiki ===
+数据源：站点台账(人工) 站点台账(人工)2026-11（2 行）
+
++ saloonsimulatorwiki: global 1, guide 1 → app/layout.tsx
+
+
+▶ saloonsimulatorwiki: deploy
+  0) lint 本次改动...
+
+🔍 lint saloonsimulatorwiki — 0 篇（本次改动）
+
+结果：全部通过 ✅
+  0b) 模板残留检查...
+✓ saloonsimulatorwiki 无模板残留
+  0d) SEO 合规检查（本地）...
+SEO 合规检查 — 1 站（本地）
+
+⚠️  WARN（口径偏离，不阻塞）
+  S-CANONICAL-STATIC  ×1
+    - saloonsimulatorwiki/lib/metadata.ts: canonical 只在攻略页生成，静态页（/, /faq, /guides …）没有 canonical（已知缺口，暂不处理）
+
+结果：✅ 通过  ERROR 0 / WARN 1
+🚀 部署 saloonsimulatorwiki (project=saloonsimulatorwiki)
+  1) 确保 rootDirectory 为空...
+  2) vercel deploy --prod ...
+  新部署: https://saloonsimulatorwiki-m70di1klw-zhaoq0103s-projects.vercel.app
+  ⚠️ vercel inspect 3 次都取不到生产别名（saloonsimulatorwiki.vercel.app）— 无法确认 alias 是否指向本次部署
+     部署本身成功与否请看上面的 HTTP 码与下线内容，别把「未知」当成「已验证」
+✅ 部署完成: https://saloonsimulatorwiki.vercel.app/ (HTTP 200, alias → 未知)
+✓ saloonsimulatorwiki 已在 dashboard 注册
+
+完成：1 个站点已更新 并部署。
+RESULT ok saloonsimulatorwiki
+=== 09:51:43 silicagamewiki ===
+数据源：站点台账(人工) 站点台账(人工)2026-11（2 行）
+
++ silicagamewiki: global 1, guide 1 → app/layout.tsx
+
+
+▶ silicagamewiki: deploy
+  0) lint 本次改动...
+
+🔍 lint silicagamewiki — 0 篇（本次改动）
+
+结果：全部通过 ✅
+  0b) 模板残留检查...
+✓ silicagamewiki 无模板残留
+  0d) SEO 合规检查（本地）...
+SEO 合规检查 — 1 站（本地）
+
+⚠️  WARN（口径偏离，不阻塞）
+  S-CANONICAL-STATIC  ×1
+    - silicagamewiki/lib/metadata.ts: canonical 只在攻略页生成，静态页（/, /faq, /guides …）没有 canonical（已知缺口，暂不处理）
+
+结果：✅ 通过  ERROR 0 / WARN 1
+🚀 部署 silicagamewiki (project=silicagamewiki)
+  1) 确保 rootDirectory 为空...
+  2) vercel deploy --prod ...
+  新部署: https://silicagamewiki-3wp7nz9nq-zhaoq0103s-projects.vercel.app
+  ⚠️ vercel inspect 3 次都取不到生产别名（silicagamewiki.vercel.app）— 无法确认 alias 是否指向本次部署
+     部署本身成功与否请看上面的 HTTP 码与下线内容，别把「未知」当成「已验证」
+✅ 部署完成: https://silicagamewiki.vercel.app/ (HTTP 200, alias → 未知)
+✓ silicagamewiki 已在 dashboard 注册
+
+完成：1 个站点已更新 并部署。
+RESULT ok silicagamewiki
+=== 09:52:36 sulfurwiki ===
+数据源：站点台账(人工) 站点台账(人工)2026-11（2 行）
+
++ sulfurwiki: global 1, guide 1 → app/layout.tsx
+
+
+▶ sulfurwiki: deploy
+  0) lint 本次改动...
+
+🔍 lint sulfurwiki — 0 篇（本次改动）
+
+结果：全部通过 ✅
+  0b) 模板残留检查...
+✓ sulfurwiki 无模板残留
+  0d) SEO 合规检查（本地）...
+SEO 合规检查 — 1 站（本地）
+
+⚠️  WARN（口径偏离，不阻塞）
+  S-CANONICAL-STATIC  ×1
+    - sulfurwiki/lib/metadata.ts: canonical 只在攻略页生成，静态页（/, /faq, /guides …）没有 canonical（已知缺口，暂不处理）
+
+结果：✅ 通过  ERROR 0 / WARN 1
+🚀 部署 sulfurwiki (project=sulfurwiki)
+  1) 确保 rootDirectory 为空...
+  2) vercel deploy --prod ...
+  新部署: https://sulfurwiki-psldq9vls-zhaoq0103s-projects.vercel.app
+  ⚠️ vercel inspect 3 次都取不到生产别名（sulfurwiki.vercel.app）— 无法确认 alias 是否指向本次部署
+     部署本身成功与否请看上面的 HTTP 码与下线内容，别把「未知」当成「已验证」
+✅ 部署完成: https://sulfurwiki.vercel.app/ (HTTP 200, alias → 未知)
+✓ sulfurwiki 已在 dashboard 注册
+
+完成：1 个站点已更新 并部署。
+RESULT ok sulfurwiki
+=== 09:53:29 tapetotapewiki ===
+数据源：站点台账(人工) 站点台账(人工)2026-11（2 行）
+
++ tapetotapewiki: global 1, guide 1 → app/layout.tsx
+
+
+▶ tapetotapewiki: deploy
+  0) lint 本次改动...
+
+🔍 lint tapetotapewiki — 0 篇（本次改动）
+
+结果：全部通过 ✅
+  0b) 模板残留检查...
+✓ tapetotapewiki 无模板残留
+  0d) SEO 合规检查（本地）...
+SEO 合规检查 — 1 站（本地）
+
+⚠️  WARN（口径偏离，不阻塞）
+  S-CANONICAL-STATIC  ×1
+    - tapetotapewiki/lib/metadata.ts: canonical 只在攻略页生成，静态页（/, /faq, /guides …）没有 canonical（已知缺口，暂不处理）
+
+结果：✅ 通过  ERROR 0 / WARN 1
+🚀 部署 tapetotapewiki (project=tapetotapewiki)
+  1) 确保 rootDirectory 为空...
+  2) vercel deploy --prod ...
+  新部署: https://tapetotapewiki-a7hwhvtsy-zhaoq0103s-projects.vercel.app
+  ⚠️ vercel inspect 3 次都取不到生产别名（tapetotapewiki.vercel.app）— 无法确认 alias 是否指向本次部署
+     部署本身成功与否请看上面的 HTTP 码与下线内容，别把「未知」当成「已验证」
+✅ 部署完成: https://tapetotapewiki.vercel.app/ (HTTP 200, alias → 未知)
+✓ tapetotapewiki 已在 dashboard 注册
+
+完成：1 个站点已更新 并部署。
+RESULT ok tapetotapewiki
+=== 09:54:23 tcgcardshopsimulatorwiki ===
+数据源：站点台账(人工) 站点台账(人工)2026-11（2 行）
+
++ tcgcardshopsimulatorwiki: global 1, guide 1 → app/layout.tsx
+
+
+▶ tcgcardshopsimulatorwiki: deploy
+  0) lint 本次改动...
+
+🔍 lint tcgcardshopsimulatorwiki — 0 篇（本次改动）
+
+结果：全部通过 ✅
+  0b) 模板残留检查...
+✓ tcgcardshopsimulatorwiki 无模板残留
+  0d) SEO 合规检查（本地）...
+SEO 合规检查 — 1 站（本地）
+
+⚠️  WARN（口径偏离，不阻塞）
+  S-CANONICAL-STATIC  ×1
+    - tcgcardshopsimulatorwiki/lib/metadata.ts: canonical 只在攻略页生成，静态页（/, /faq, /guides …）没有 canonical（已知缺口，暂不处理）
+
+结果：✅ 通过  ERROR 0 / WARN 1
+🚀 部署 tcgcardshopsimulatorwiki (project=tcgcardshopsimulatorwiki)
+  1) 确保 rootDirectory 为空...
+  2) vercel deploy --prod ...
+  新部署: https://tcgcardshopsimulatorwiki-cqxppv1p0-zhaoq0103s-projects.vercel.app
+  ⚠️ vercel inspect 3 次都取不到生产别名（tcgcardshopsimulatorwiki.vercel.app）— 无法确认 alias 是否指向本次部署
+     部署本身成功与否请看上面的 HTTP 码与下线内容，别把「未知」当成「已验证」
+✅ 部署完成: https://tcgcardshopsimulatorwiki.vercel.app/ (HTTP 200, alias → 未知)
+✓ tcgcardshopsimulatorwiki 已在 dashboard 注册
+
+完成：1 个站点已更新 并部署。
+RESULT ok tcgcardshopsimulatorwiki
+=== 09:55:19 voidbreakerwiki ===
+数据源：站点台账(人工) 站点台账(人工)2026-11（2 行）
+
++ voidbreakerwiki: global 1, guide 1 → app/layout.tsx
+
+
+▶ voidbreakerwiki: deploy
+  0) lint 本次改动...
+
+🔍 lint voidbreakerwiki — 0 篇（本次改动）
+
+结果：全部通过 ✅
+  0b) 模板残留检查...
+✓ voidbreakerwiki 无模板残留
+  0d) SEO 合规检查（本地）...
+SEO 合规检查 — 1 站（本地）
+
+⚠️  WARN（口径偏离，不阻塞）
+  S-CANONICAL-STATIC  ×1
+    - voidbreakerwiki/lib/metadata.ts: canonical 只在攻略页生成，静态页（/, /faq, /guides …）没有 canonical（已知缺口，暂不处理）
+
+结果：✅ 通过  ERROR 0 / WARN 1
+🚀 部署 voidbreakerwiki (project=voidbreakerwiki)
+  1) 确保 rootDirectory 为空...
+  2) vercel deploy --prod ...
+  新部署: https://voidbreakerwiki-j9esf5wni-zhaoq0103s-projects.vercel.app
+  ⚠️ vercel inspect 3 次都取不到生产别名（voidbreakerwiki.vercel.app）— 无法确认 alias 是否指向本次部署
+     部署本身成功与否请看上面的 HTTP 码与下线内容，别把「未知」当成「已验证」
+✅ 部署完成: https://voidbreakerwiki.vercel.app/ (HTTP 200, alias → 未知)
+✓ voidbreakerwiki 已在 dashboard 注册
+
+完成：1 个站点已更新 并部署。
+RESULT ok voidbreakerwiki
+=== 09:56:14 warhammersurvivorswiki ===
+数据源：站点台账(人工) 站点台账(人工)2026-11（2 行）
+
++ warhammersurvivorswiki: global 1, guide 1 → app/layout.tsx
+
+
+▶ warhammersurvivorswiki: deploy
+  0) lint 本次改动...
+
+🔍 lint warhammersurvivorswiki — 0 篇（本次改动）
+
+结果：全部通过 ✅
+  0b) 模板残留检查...
+✓ warhammersurvivorswiki 无模板残留
+  0d) SEO 合规检查（本地）...
+SEO 合规检查 — 1 站（本地）
+
+⚠️  WARN（口径偏离，不阻塞）
+  S-CANONICAL-STATIC  ×1
+    - warhammersurvivorswiki/lib/metadata.ts: canonical 只在攻略页生成，静态页（/, /faq, /guides …）没有 canonical（已知缺口，暂不处理）
+
+结果：✅ 通过  ERROR 0 / WARN 1
+🚀 部署 warhammersurvivorswiki (project=warhammersurvivorswiki)
+  1) 确保 rootDirectory 为空...
+  2) vercel deploy --prod ...
+  新部署: https://warhammersurvivorswiki-gw02i9cuu-zhaoq0103s-projects.vercel.app
+  ⚠️ vercel inspect 3 次都取不到生产别名（warhammersurvivorswiki.vercel.app）— 无法确认 alias 是否指向本次部署
+     部署本身成功与否请看上面的 HTTP 码与下线内容，别把「未知」当成「已验证」
+✅ 部署完成: https://warhammersurvivorswiki.vercel.app/ (HTTP 200, alias → 未知)
+✓ warhammersurvivorswiki 已在 dashboard 注册
+
+完成：1 个站点已更新 并部署。
+RESULT ok warhammersurvivorswiki
+=== 09:57:05 zombieassaultresurgencewiki ===
+数据源：站点台账(人工) 站点台账(人工)2026-11（2 行）
+
++ zombieassaultresurgencewiki: global 1, guide 1 → app/layout.tsx
+
+
+▶ zombieassaultresurgencewiki: deploy
+  0) lint 本次改动...
+
+🔍 lint zombieassaultresurgencewiki — 0 篇（本次改动）
+
+结果：全部通过 ✅
+  0b) 模板残留检查...
+✓ zombieassaultresurgencewiki 无模板残留
+  0d) SEO 合规检查（本地）...
+SEO 合规检查 — 1 站（本地）
+
+⚠️  WARN（口径偏离，不阻塞）
+  S-CANONICAL-STATIC  ×1
+    - zombieassaultresurgencewiki/lib/metadata.ts: canonical 只在攻略页生成，静态页（/, /faq, /guides …）没有 canonical（已知缺口，暂不处理）
+
+结果：✅ 通过  ERROR 0 / WARN 1
+🚀 部署 zombieassaultresurgencewiki (project=zombieassaultresurgencewiki)
+  1) 确保 rootDirectory 为空...
+  2) vercel deploy --prod ...
+  新部署: https://zombieassaultresurgencewiki-rcsq34mzg-zhaoq0103s-projects.vercel.app
+  ⚠️ vercel inspect 3 次都取不到生产别名（zombieassaultresurgencewiki.vercel.app）— 无法确认 alias 是否指向本次部署
+     部署本身成功与否请看上面的 HTTP 码与下线内容，别把「未知」当成「已验证」
+✅ 部署完成: https://zombieassaultresurgencewiki.vercel.app/ (HTTP 200, alias → 未知)
+✓ zombieassaultresurgencewiki 已在 dashboard 注册
+
+完成：1 个站点已更新 并部署。
+RESULT ok zombieassaultresurgencewiki
+===== 汇总: ok=30 fail=0 =====
+ok: 9kingswiki aincradwiki airframeultrawiki anomalypresidentwiki ardentwildswiki aviassemblywiki beastreincarnationwiki bigwalkwiki blinddescentwiki bombananawiki boneholdwiki castlevaniabelmontscursewiki casualtiesunknownwiki deadlydaysroadtripwiki deeprockgalacticroguecorewiki demonbluffwiki enshroudedwiki godzillameleewiki groundbranchwiki laceysflashgameswiki lightyearfrontierwiki paraliveswiki saloonsimulatorwiki silicagamewiki sulfurwiki tapetotapewiki tcgcardshopsimulatorwiki voidbreakerwiki warhammersurvivorswiki zombieassaultresurgencewiki
+fail: 
