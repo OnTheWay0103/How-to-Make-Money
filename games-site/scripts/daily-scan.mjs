@@ -44,6 +44,8 @@
  *   node scripts/daily-scan.mjs --json                # 供定时任务消费
  *   node scripts/daily-scan.mjs --force-harvest       # 忽略「今天已采过」，全部重采（品类/种子表改完用）
  *   node scripts/daily-scan.mjs --write               # 写 logs/daily-scan-YYYY-MM-DD.{json,md}
+ *   node scripts/daily-scan.mjs --dump-rows [路径]    # 每行一个 JSONL：它停在哪一步（默认
+ *                                                     # logs/daily-scan-YYYY-MM-DD.rows.jsonl）
  *
  * 退出码：0 正常（含 0 候选）；1 主源拉取失败；2 用法错误。
  */
@@ -99,6 +101,12 @@ const MIN_GUIDE_WORDS = Math.max(1, Number(val('--min-guide-words', '15')) || 15
 const PRE_MIN_WORDS = Math.max(1, Number(val('--min-words-pre', '12')) || 12);
 const PRE_MIN_GUIDE_WORDS = Math.max(1, Number(val('--min-guide-words-pre', '8')) || 8);
 const P_LIMIT = Number(val('--p-limit', '3')) || 3;
+/* 原始表（2026-11-17 加）。此前只落 count 聚合 + 队列 5 + 差一点 10，
+   「抓了 9,295 行为什么一个都建不了」在事后无法复核 —— 中间 99% 的行蒸发了。
+   --dump-rows 把每一行连同「在哪一步被丢掉」写成 JSONL，供人工复核漏斗。 */
+const DUMP_ROWS = has('--dump-rows');
+/* 路径在这里只存用户给的值，TODAY_ISO 在下面才初始化（直接拼会踩 TDZ） */
+const DUMP_ROWS_ARG = val('--dump-rows', null);
 
 const STORE = 'store.steampowered.com';
 const pad2 = (n) => String(n).padStart(2, '0');
@@ -481,16 +489,24 @@ log(`  去重后 ${seen.size} 个（C ${[...seen.values()].filter((r) => r.pool 
 
 const candidates = { A: [], B: [], C: [] };
 const skipCount = { built: 0, noDate: 0, tooFewReviews: 0, outOfWindow: 0 };
+/** 漏斗原始表：每行都留着，decision 记「它停在哪一步」（--dump-rows 时落盘）。 */
+const funnelRows = [];
 
 for (const row of [...seen.values()]) {
+  funnelRows.push(row);
   row.slug = slugify(row.name);
-  if (!row.slug) continue;
+  if (!row.slug) {
+    row.decision = 'noSlug';
+    continue;
+  }
   if (isBuilt(row.slug)) {
     skipCount.built++;
+    row.decision = 'built';
     continue;
   }
   if (!row.releaseDate) {
     skipCount.noDate++;
+    row.decision = 'noDate';
     continue;
   }
   row.ageDays = Math.floor((TODAY - new Date(row.releaseDate + 'T00:00:00Z')) / 864e5);
@@ -499,12 +515,15 @@ for (const row of [...seen.values()]) {
   if (row.pool === 'C') {
     if (row.ageDays < 0 || row.ageDays > C_DAYS) {
       skipCount.outOfWindow++;
+      row.decision = 'outOfWindow';
       continue;
     }
     if (row.reviews < MIN_REVIEWS) {
       skipCount.tooFewReviews++;
+      row.decision = 'tooFewReviews';
       continue;
     }
+    row.decision = 'pool';
     candidates.C.push(row);
   } else if (row.pool === 'B') {
     // MUST NOT 用 `row.tags.includes(493)` 判 EA：搜索结果卡的 data-ds-tagids 只给该游戏
@@ -512,18 +531,23 @@ for (const row of [...seen.values()]) {
     // 整个 B 池筛空。EA 资格由搜索串 `tags=493` 在服务端保证，这里不再重复判定。
     if (row.ageDays < EA_MIN_AGE || row.ageDays > EA_MAX_AGE) {
       skipCount.outOfWindow++;
+      row.decision = 'outOfWindow';
       continue;
     }
     if (row.reviews < EA_MIN_REVIEWS) {
       skipCount.tooFewReviews++;
+      row.decision = 'tooFewReviews';
       continue;
     }
+    row.decision = 'pool';
     candidates.B.push(row);
   } else if (row.pool === 'A') {
     if (row.releaseDate < preMinISO || row.releaseDate > preMaxISO) {
       skipCount.outOfWindow++;
+      row.decision = 'outOfWindow';
       continue;
     }
+    row.decision = 'pool';
     candidates.A.push(row);
   }
 }
@@ -999,6 +1023,51 @@ const rank = (a, b) => {
 const buildable = pool.filter((r) => (!r.gate1 || r.gate1 === 'PASS') && (!r.gate2 || r.gate2 === 'PASS')).sort(rank);
 const queue = buildable.slice(0, TOP);
 const nearMissPool = DO_HARVEST ? harvested : pool;
+
+/* ─── 原始表落盘（--dump-rows，2026-11-17 加）────────────────────────────────
+   stage 从后往前判：queue（进建站队列）> harvested（占过采词名额）> shortlist（进短名单）
+   > 预筛阶段的 decision（built / noDate / outOfWindow / tooFewReviews）。
+   这样「一行为什么没建成」在文件里一眼能看到，不用再从 count 反推。 */
+if (DUMP_ROWS) {
+  const harvestSet = new Set(harvestQueue);
+  const shortlistSet = new Set([...shortlist.A, ...shortlist.B, ...shortlist.C]);
+  const queueSet = new Set(queue);
+  const lines = funnelRows.map((r) => {
+    const stage = queueSet.has(r)
+      ? 'queue'
+      : harvestSet.has(r)
+        ? 'harvested'
+        : shortlistSet.has(r)
+          ? 'shortlist'
+          : (r.decision ?? 'unknown');
+    return JSON.stringify({
+      stage,
+      pool: r.pool,
+      appid: r.appid,
+      name: r.name,
+      slug: r.slug,
+      releaseDate: r.releaseDate ?? null,
+      ageDays: r.ageDays ?? null,
+      daysToRelease: r.daysToRelease ?? null,
+      reviews: r.reviews ?? null,
+      eaState: r.eaState ?? null,
+      skip: r.skip ?? null,
+      words: r.words ?? null,
+      guideWords: r.guideWords ?? null,
+      gate1: r.gate1 ?? null,
+      gate2: r.gate2 ?? null,
+      P: r.P ?? null,
+      P_eff: r.P_eff ?? r.P ?? null,
+      probe: r.probe ?? null,
+    });
+  });
+  const dumpPath = DUMP_ROWS_ARG
+    ? path.resolve(DUMP_ROWS_ARG)
+    : path.join(ROOT, 'logs', `daily-scan-${TODAY_ISO}.rows.jsonl`);
+  fs.mkdirSync(path.dirname(dumpPath), { recursive: true });
+  fs.writeFileSync(dumpPath, lines.length ? `${lines.join('\n')}\n` : '');
+  log(`  原始表：${path.relative(ROOT, dumpPath)}（${funnelRows.length} 行）`);
+}
 
 /* ─── 输出 ─────────────────────────────────────────────────────────────── */
 
