@@ -297,6 +297,22 @@ node scripts/serp-verdict.mjs --set <slug> --p <P_SERP> --note "<命中的专属
 
 写作期的硬要求不变，见 `docs/STRATEGY-内容生产.md`。
 
+**撞名结论 MUST 落盘（2026-11-17 补）**：人工判完只用嘴说「跳过」= 没判 —— 第二天脚本按同一排序
+再排一遍，md 又被下一轮覆盖。反例（2026-11-17 实测）：**Auto Immune** 292 词里 143 条是医疗词，
+指向本作只有 3 条；**Catacomb** 154 词 **0 条**指向本作（全是 Catacomb Kids / 战锤 command barge /
+巴黎地下墓穴）。两条都过了闸 1、闸 2，只有闸 3 拦得住。
+
+落盘命令（TTL 30 天，过期重判；期间既不占 A 池采词名额，也不进建站队列）：
+
+```
+node scripts/serp-verdict.mjs --reject3 <slug> --name "<游戏名>" --reason "<词条数 / 命中示例>"
+node scripts/serp-verdict.mjs --unreject3 <slug>      # 游戏真火起来时放回重判
+node scripts/serp-verdict.mjs --list                  # 同时列出 SERP 与闸 3 两份结论
+```
+
+**MUST NOT 把 P 改成 ≥3 来排除撞名候选** —— 那是篡改竞争测量，会让「竞争=3」这个信号失真。
+撞名是闸 3 的事，用闸 3 的名单记。
+
 ---
 
 ## 六、产能闸：每天最多 5 个

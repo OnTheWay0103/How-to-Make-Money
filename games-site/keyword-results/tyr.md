@@ -1,8 +1,8 @@
 # Tyr — Google Suggest 关键词
 
-> 采集日期: 2026-11-16 | 原始建议: 404 | 去重: 363 | 有效词条数: 291 | 独立词数: 284（近重复变体 7） | 噪声率: 19.8% | 品牌锚定率: 80.2%
+> 采集日期: 2026-11-17 | 原始建议: 404 | 去重: 363 | 有效词条数: 291 | 独立词数: 284（近重复变体 7） | 噪声率: 19.8% | 品牌锚定率: 80.2%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（33 次请求，失败 0；locale=en，锚定词 `Tyr`，--resolve suggestqueries.google.com:443:172.253.118.138）
+> 采集方式: script `scripts/harvest-keywords.mjs`（33 次请求，失败 0；locale=en，锚定词 `Tyr`，--resolve suggestqueries.google.com:443:142.251.12.139）
 > 别名: — | 品类: default
 
 ## 采集覆盖（证据链）
@@ -458,10 +458,10 @@
 | tyrese maxey | 近音回退/无关 |
 | tyrese maxey stats | 近音回退/无关 |
 | tyrese proctor | 近音回退/无关 |
-| tyrese proctor stats | 近音回退/无关 |
 | tyriq withers | 近音回退/无关 |
 | tyriq withers parents | 近音回退/无关 |
 | tyrod taylor | 近音回退/无关 |
+| tyrone power | 近音回退/无关 |
 | valkyrie profile character tier list | 近音回退/无关 |
 | will ps5 dualsense work on ps4 | 近音回退/无关 |
 

@@ -60,6 +60,21 @@
       "noiseRate": 0.7342,
       "anchorRate": 0.2658,
       "newKeywords": 3
+    },
+    {
+      "at": "2026-11-16T20:38:35.912Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 137,
+      "dedup": 79,
+      "valid": 20,
+      "independent": 20,
+      "variants": 0,
+      "noise": 59,
+      "noiseRate": 0.7468,
+      "anchorRate": 0.2532,
+      "newKeywords": 4
     }
   ],
   "keywords": {
@@ -70,11 +85,12 @@
         "google_suggest:二阶:best",
         "google_suggest:二阶:cost",
         "google_suggest:二阶:flag",
-        "google_suggest:二阶:map",
+        "google_suggest:二阶:flags",
+        "google_suggest:二阶:joonas",
+        "google_suggest:二阶:mobile",
         "google_suggest:二阶:mods",
-        "google_suggest:二阶:optimal",
         "google_suggest:二阶:packager",
-        "google_suggest:二阶:setup",
+        "google_suggest:二阶:switch",
         "google_suggest:后缀:beginner guide",
         "google_suggest:后缀:co op",
         "google_suggest:后缀:demo",
@@ -89,7 +105,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "moon sweepers cheats": {
@@ -109,7 +125,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "moon sweepers game for iphone": {
@@ -181,7 +197,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "moon sweepers gameplay": {
@@ -211,7 +227,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "moon sweepers packager": {
@@ -221,7 +237,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "moon sweepers price": {
@@ -232,7 +248,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "moon sweepers ps5": {
@@ -242,7 +258,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "moon sweepers steam": {
@@ -252,7 +268,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "moon sweepers steam deck": {
@@ -282,7 +298,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "moon sweepers tips": {
@@ -322,7 +338,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "moon sweepers achievement guide": {
@@ -355,7 +371,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "moon sweepers cost": {
@@ -365,7 +381,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "moon sweepers demo": {
@@ -396,7 +412,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "moon sweepers key": {
@@ -427,7 +443,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "moon sweepers mac": {
@@ -458,7 +474,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-15",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "moon sweepers speedrun record": {
@@ -499,11 +515,53 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "moon sweepers flag locations": {
+      "category": "Other",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:flag",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "moon sweepers flags": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:flag",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "moon sweepers joonas": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "moon sweepers mobile": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-15T20:29:41.390Z"
+  "updatedAt": "2026-11-16T20:38:35.912Z"
 }

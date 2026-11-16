@@ -1,0 +1,16 @@
+{
+  "date": "2026-11-17",
+  "rows": [
+    {
+      "site": "shiftatmidnightwiki",
+      "types": ["扩充"],
+      "guides": ["accessibility-options-guide"],
+      "qa": "PASS",
+      "url": "https://shiftatmidnightwiki.vercel.app/guides/accessibility-options-guide",
+      "verify": "200",
+      "commit": "6f544b2",
+      "words": 1469,
+      "notes": "反馈驱动扩充（PV30=1349，状态=加码，expansion-targets --verify exit 0）。现有 50 篇 grep accessib 零命中；选题来自 Steam 讨论区跨 3 个月连续缺口（T 键不可重绑 2026-10-11、蹲伏/冲刺无 toggle 与跳过追逐段 2026-11-04、鼠标开火键不可改 2026-08-07、4:3 UI 裁切 2026-10-06）。来源 9 条（Official 2 / Community 6 / Editorial 1），Steam 商店页 2026-11-17 本机不可达已在来源中如实标注。SEO live ERROR 0 / WARN 87 exit 0；ad-slots --live exit 0（攻略页广告容器 1 个）；QA quick PASS；线上 200、H1=1、sitemap 含该 slug。"
+    }
+  ]
+}

@@ -61,6 +61,21 @@
       "noiseRate": 0.4509,
       "anchorRate": 0.5491,
       "newKeywords": 1
+    },
+    {
+      "at": "2026-11-16T20:27:49.160Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 363,
+      "dedup": 326,
+      "valid": 179,
+      "independent": 176,
+      "variants": 3,
+      "noise": 147,
+      "noiseRate": 0.4509,
+      "anchorRate": 0.5491,
+      "newKeywords": 0
     }
   ],
   "keywords": {
@@ -71,7 +86,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry 1.0 release date": {
@@ -83,7 +98,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry achievement guide": {
@@ -94,7 +109,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry achievements": {
@@ -104,7 +119,7 @@
         "google_suggest:二阶:achievement"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry advanced guide": {
@@ -114,7 +129,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry advanced tips": {
@@ -124,7 +139,7 @@
         "google_suggest:二阶:tips"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry all puzzles": {
@@ -134,7 +149,7 @@
         "google_suggest:二阶:puzzles"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry artifact guide": {
@@ -144,7 +159,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry artifact puzzles": {
@@ -154,7 +169,7 @@
         "google_suggest:二阶:puzzles"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry auf ps5": {
@@ -164,7 +179,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry augment puzzles": {
@@ -174,7 +189,7 @@
         "google_suggest:二阶:puzzles"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry aura": {
@@ -184,7 +199,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry aura collector": {
@@ -194,7 +209,7 @@
         "google_suggest:二阶:aura"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry aura crystal": {
@@ -204,7 +219,7 @@
         "google_suggest:二阶:aura"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry aura extractor": {
@@ -214,7 +229,7 @@
         "google_suggest:二阶:aura"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry aura farm": {
@@ -224,7 +239,7 @@
         "google_suggest:二阶:aura"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry aura feld": {
@@ -234,7 +249,7 @@
         "google_suggest:二阶:aura"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry aura field": {
@@ -244,7 +259,7 @@
         "google_suggest:二阶:aura"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry aura guide": {
@@ -255,7 +270,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry auralite": {
@@ -265,7 +280,7 @@
         "google_suggest:二阶:aura"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry auralite crystal": {
@@ -275,7 +290,7 @@
         "google_suggest:二阶:aura"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry beginners guide": {
@@ -285,7 +300,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry best blueprints": {
@@ -295,7 +310,7 @@
         "google_suggest:二阶:blueprints"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry best map seed": {
@@ -305,7 +320,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry bigger map": {
@@ -315,7 +330,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry blueprints": {
@@ -325,7 +340,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry build guide": {
@@ -335,7 +350,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry building tips": {
@@ -345,7 +360,7 @@
         "google_suggest:二阶:tips"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry builds": {
@@ -355,7 +370,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry co op mod": {
@@ -365,7 +380,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry console release": {
@@ -375,7 +390,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry console release date": {
@@ -387,7 +402,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry copper": {
@@ -397,7 +412,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry create lava": {
@@ -407,7 +422,7 @@
         "google_suggest:二阶:lava"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry demo artifacts": {
@@ -417,7 +432,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry demo download": {
@@ -427,7 +442,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry demo guide": {
@@ -437,7 +452,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry demo map": {
@@ -448,7 +463,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry demo mods": {
@@ -458,7 +473,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry demo vs full game": {
@@ -469,7 +484,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry does lava run out": {
@@ -479,7 +494,7 @@
         "google_suggest:二阶:lava"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry dune": {
@@ -489,7 +504,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry energy guide": {
@@ -499,7 +514,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry flower guide": {
@@ -509,7 +524,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry full circle": {
@@ -519,7 +534,7 @@
         "google_suggest:二阶:full"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry full factory": {
@@ -529,7 +544,7 @@
         "google_suggest:二阶:full"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry full game": {
@@ -539,7 +554,7 @@
         "google_suggest:二阶:full"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry full map": {
@@ -550,7 +565,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry full release": {
@@ -561,7 +576,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry full release date": {
@@ -574,7 +589,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry full tech tree": {
@@ -584,7 +599,7 @@
         "google_suggest:二阶:full"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry full version": {
@@ -594,7 +609,7 @@
         "google_suggest:二阶:full"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry f�r ps5": {
@@ -604,7 +619,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry game": {
@@ -614,7 +629,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry game blueprints": {
@@ -625,7 +640,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry game engine": {
@@ -635,7 +650,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry game guide": {
@@ -646,7 +661,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry game length": {
@@ -656,7 +671,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry game map": {
@@ -666,7 +681,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry game multiplayer": {
@@ -676,7 +691,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry game pass": {
@@ -686,7 +701,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry game preview": {
@@ -696,7 +711,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry game price": {
@@ -706,7 +721,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry game ps5": {
@@ -716,7 +731,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry game reddit": {
@@ -726,7 +741,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": "reddit sandustry game"
     },
     "sandustry game release date": {
@@ -738,7 +753,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry game review": {
@@ -748,7 +763,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry game steam": {
@@ -758,7 +773,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry game tips": {
@@ -769,7 +784,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry game wiki": {
@@ -780,7 +795,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry gameplay": {
@@ -790,7 +805,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry guide": {
@@ -800,7 +815,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry guide reddit": {
@@ -811,7 +826,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry hints and tips": {
@@ -821,7 +836,7 @@
         "google_suggest:二阶:tips"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry how does aura work": {
@@ -831,7 +846,7 @@
         "google_suggest:二阶:aura"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry infinite water": {
@@ -841,7 +856,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry kinetic press": {
@@ -851,7 +866,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry latest update": {
@@ -861,7 +876,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry lava": {
@@ -871,7 +886,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry lava automation": {
@@ -881,7 +896,7 @@
         "google_suggest:二阶:lava"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry lava filter": {
@@ -891,7 +906,7 @@
         "google_suggest:二阶:lava"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry lava guide": {
@@ -902,7 +917,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry lava location": {
@@ -912,7 +927,7 @@
         "google_suggest:二阶:lava"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry lava pipe": {
@@ -922,7 +937,7 @@
         "google_suggest:二阶:lava"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry lava pump": {
@@ -932,7 +947,7 @@
         "google_suggest:二阶:lava"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry lava puzzle": {
@@ -942,7 +957,7 @@
         "google_suggest:二阶:lava"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry map seeds": {
@@ -952,7 +967,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry map size": {
@@ -962,7 +977,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry map viewer": {
@@ -972,7 +987,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry mobile release date": {
@@ -984,7 +999,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry new content": {
@@ -994,7 +1009,7 @@
         "google_suggest:二阶:new"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry new game plus": {
@@ -1004,7 +1019,7 @@
         "google_suggest:二阶:new"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry new maps": {
@@ -1015,7 +1030,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry new update": {
@@ -1026,7 +1041,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry news": {
@@ -1036,7 +1051,7 @@
         "google_suggest:二阶:new"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry next update": {
@@ -1046,7 +1061,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry official wiki": {
@@ -1056,7 +1071,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry price history": {
@@ -1066,7 +1081,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry ps5 release": {
@@ -1076,7 +1091,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry ps5 release date": {
@@ -1088,7 +1103,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry puzzle guide": {
@@ -1098,7 +1113,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry puzzles": {
@@ -1108,7 +1123,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry puzzles guide": {
@@ -1118,7 +1133,7 @@
         "google_suggest:二阶:puzzles"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry puzzles reddit": {
@@ -1129,7 +1144,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry puzzles solutions": {
@@ -1139,7 +1154,7 @@
         "google_suggest:二阶:puzzles"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry random map": {
@@ -1149,7 +1164,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry reddit review": {
@@ -1159,7 +1174,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry release date": {
@@ -1170,7 +1185,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry release date and time": {
@@ -1182,7 +1197,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry release notes": {
@@ -1192,7 +1207,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry release price": {
@@ -1203,7 +1218,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry release time": {
@@ -1213,7 +1228,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry relic puzzles": {
@@ -1223,7 +1238,7 @@
         "google_suggest:二阶:puzzles"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry road map": {
@@ -1233,7 +1248,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry seed automation": {
@@ -1243,7 +1258,7 @@
         "google_suggest:二阶:seed"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry seed build": {
@@ -1253,7 +1268,7 @@
         "google_suggest:二阶:seed"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry seed farm": {
@@ -1263,7 +1278,7 @@
         "google_suggest:二阶:seed"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry seed guide": {
@@ -1273,7 +1288,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry seed map": {
@@ -1283,7 +1298,7 @@
         "google_suggest:二阶:seed"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry seed mixer": {
@@ -1293,7 +1308,7 @@
         "google_suggest:二阶:seed"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry seed processing": {
@@ -1303,7 +1318,7 @@
         "google_suggest:二阶:seed"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry seed setup": {
@@ -1313,7 +1328,7 @@
         "google_suggest:二阶:seed"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry seed washer": {
@@ -1323,7 +1338,7 @@
         "google_suggest:二阶:seed"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry seed watering": {
@@ -1333,7 +1348,7 @@
         "google_suggest:二阶:seed"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry seed wet": {
@@ -1343,7 +1358,7 @@
         "google_suggest:二阶:seed"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry seedling": {
@@ -1353,7 +1368,7 @@
         "google_suggest:二阶:seed"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry seeds": {
@@ -1363,7 +1378,7 @@
         "google_suggest:二阶:seed"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry steam": {
@@ -1373,7 +1388,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry steam charts": {
@@ -1383,7 +1398,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry steam deck": {
@@ -1393,7 +1408,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry steam deck reddit": {
@@ -1404,7 +1419,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry steam dryer not working": {
@@ -1414,7 +1429,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry steam engine": {
@@ -1424,7 +1439,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry steam generator": {
@@ -1434,7 +1449,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry steam key": {
@@ -1444,7 +1459,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry steam power": {
@@ -1454,7 +1469,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry steam price": {
@@ -1464,7 +1479,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": "sandustry price steam"
     },
     "sandustry steam to rain": {
@@ -1474,7 +1489,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry steam to water": {
@@ -1484,7 +1499,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry steam turbine": {
@@ -1494,7 +1509,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry steam turbine not working": {
@@ -1504,7 +1519,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry steam wiki": {
@@ -1514,7 +1529,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry steam workshop": {
@@ -1524,7 +1539,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry steam.price": {
@@ -1544,7 +1559,7 @@
         "google_suggest:二阶:tips"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry tips": {
@@ -1554,7 +1569,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry tips and tricks": {
@@ -1564,7 +1579,7 @@
         "google_suggest:二阶:tips"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry tips reddit": {
@@ -1575,7 +1590,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry update 3": {
@@ -1585,7 +1600,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry update 5": {
@@ -1595,7 +1610,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry update log": {
@@ -1605,7 +1620,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry update notes": {
@@ -1615,7 +1630,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry update today": {
@@ -1625,7 +1640,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry updates": {
@@ -1635,7 +1650,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry water automation": {
@@ -1645,7 +1660,7 @@
         "google_suggest:二阶:water"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry water catcher": {
@@ -1655,7 +1670,7 @@
         "google_suggest:二阶:water"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry water collection": {
@@ -1665,7 +1680,7 @@
         "google_suggest:二阶:water"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry water collector": {
@@ -1675,7 +1690,7 @@
         "google_suggest:二阶:water"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry water farm": {
@@ -1685,7 +1700,7 @@
         "google_suggest:二阶:water"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry water gen": {
@@ -1695,7 +1710,7 @@
         "google_suggest:二阶:water"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry water generation": {
@@ -1705,7 +1720,7 @@
         "google_suggest:二阶:water"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry water guide": {
@@ -1715,7 +1730,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry water machine": {
@@ -1725,7 +1740,7 @@
         "google_suggest:二阶:water"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry water maker": {
@@ -1735,7 +1750,7 @@
         "google_suggest:二阶:water"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry water pipes": {
@@ -1745,7 +1760,7 @@
         "google_suggest:二阶:water"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry water production": {
@@ -1755,7 +1770,7 @@
         "google_suggest:二阶:water"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry water puzzle": {
@@ -1765,7 +1780,7 @@
         "google_suggest:二阶:water"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry water source": {
@@ -1775,7 +1790,7 @@
         "google_suggest:二阶:water"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry water tank": {
@@ -1785,7 +1800,7 @@
         "google_suggest:二阶:water"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry water tips": {
@@ -1795,7 +1810,7 @@
         "google_suggest:二阶:tips"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry water to steam": {
@@ -1805,7 +1820,7 @@
         "google_suggest:二阶:water"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": "sandustry steam to water"
     },
     "sandustry wiki": {
@@ -1815,7 +1830,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry wiki deutsch": {
@@ -1825,7 +1840,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry wiki lava": {
@@ -1835,7 +1850,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry wikipedia": {
@@ -1845,7 +1860,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry world map": {
@@ -1855,7 +1870,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry xbox release": {
@@ -1865,7 +1880,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry xbox release date": {
@@ -1877,7 +1892,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "when will sandustry release": {
@@ -1887,7 +1902,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry price steam": {
@@ -1897,7 +1912,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "sandustry acid": {
@@ -1913,5 +1928,5 @@
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-15T20:20:07.612Z"
+  "updatedAt": "2026-11-16T20:27:49.160Z"
 }

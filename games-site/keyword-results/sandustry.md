@@ -1,8 +1,8 @@
 # Sandustry — Google Suggest 关键词
 
-> 采集日期: 2026-11-16 | 原始建议: 363 | 去重: 326 | 有效词条数: 179 | 独立词数: 176（近重复变体 3） | 噪声率: 45.1% | 品牌锚定率: 54.9%
+> 采集日期: 2026-11-17 | 原始建议: 363 | 去重: 326 | 有效词条数: 179 | 独立词数: 176（近重复变体 3） | 噪声率: 45.1% | 品牌锚定率: 54.9%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `Sandustry`，--resolve suggestqueries.google.com:443:172.253.134.138）
+> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `Sandustry`，--resolve suggestqueries.google.com:443:74.125.24.138）
 > 别名: — | 品类: survival
 
 ## 采集覆盖（证据链）
@@ -55,12 +55,13 @@
 | sandustry best blueprints | google_suggest:二阶:blueprints | 3 Tier List |  |
 | sandustry best map seed | google_suggest:后缀:map | 3 Tier List |  |
 
-### Build/Class（3）
+### Build/Class（4）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
 | sandustry build guide | google_suggest:后缀:guide | 4 核心机制/Boss |  |
 | sandustry building tips | google_suggest:二阶:tips | 2 Beginner |  |
+| sandustry builds | google_suggest:裸词 | 4 核心机制/Boss |  |
 | sandustry seed build | google_suggest:二阶:seed | 4 核心机制/Boss |  |
 
 ### Mods（2）
@@ -199,12 +200,11 @@
 | sandustry xbox release date | google_suggest:二阶:date<br>google_suggest:二阶:release<br>google_suggest:后缀:release date | 5 FAQ |  |
 | when will sandustry release | google_suggest:二阶:release | 5 FAQ |  |
 
-### Other（68）
+### Other（67）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
 | sandustry achievements | google_suggest:二阶:achievement | 待定 |  |
-| sandustry acid | google_suggest:裸词 | 待定 |  |
 | sandustry all puzzles | google_suggest:二阶:puzzles | 待定 |  |
 | sandustry artifact puzzles | google_suggest:二阶:puzzles | 待定 |  |
 | sandustry augment puzzles | google_suggest:二阶:puzzles | 待定 |  |

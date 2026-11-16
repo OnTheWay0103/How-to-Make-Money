@@ -1,0 +1,96 @@
+▶ 三池：A 前瞻 T+7~T+21 ｜ B EA 30~180 天·仅限在营 EA（评测 ≥ 300） ｜ C 发售 最近 30 天（评测 ≥ 10）
+    …池 C 已翻 10 页 / 1000 行
+    …池 C 已翻 20 页 / 2000 行
+    …池 C 已翻 30 页 / 3000 行
+    …池 C 已翻 40 页 / 4000 行
+    …池 C 已翻 50 页 / 5000 行
+    …池 C 已翻 60 页 / 6000 行
+  C 池（已发售）：60 页 / 6000 行 / 最早 2026-10-16（已翻到窗口边界）
+    …池 B 已翻 10 页 / 1000 行
+curl: (28) Operation timed out after 15149 milliseconds with 0 bytes received
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3161 ms: Timeout was reached
+curl: (28) Operation timed out after 15147 milliseconds with 0 bytes received
+curl: (28) Operation timed out after 15147 milliseconds with 0 bytes received
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3141 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3135 ms: Timeout was reached
+curl: (28) Operation timed out after 15145 milliseconds with 0 bytes received
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3148 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3140 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3151 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3150 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3147 ms: Timeout was reached
+    …池 B 已翻 20 页 / 2000 行
+  B 池（EA 在营）：20 页 / 2000 行 / 最早 2026-05-06（已翻到窗口边界）
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3146 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3151 ms: Timeout was reached
+curl: (28) Operation timed out after 15146 milliseconds with 0 bytes received
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3148 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3139 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3141 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3146 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3147 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3149 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3176 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3150 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3143 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3149 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3152 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3145 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3149 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3142 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3144 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3141 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3144 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3150 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3145 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3150 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3144 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3141 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3147 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3138 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3148 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3149 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3145 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3138 ms: Timeout was reached
+    …池 A 已翻 10 页 / 1000 行
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3146 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3146 ms: Timeout was reached
+    …池 A 已翻 20 页 / 2000 行
+  A 池（未发售）：21 页 / 2100 行 / 最晚 2026-11-16（已翻到窗口边界）
+  去重后 9384 个（C 5999 / B 1348 / A 2037）
+  预筛：A 1179 / B 76 / C 1330 ｜ 已建站 32 ｜ 无日期 408 ｜ 评测不足 5669 ｜ 窗口外 537
+curl: (28) Operation timed out after 15132 milliseconds with 0 bytes received
+curl: (28) Failed to connect to api.steampowered.com port 443 after 3151 ms: Timeout was reached
+curl: (28) Operation timed out after 15145 milliseconds with 0 bytes received
+    EA 状态 50/76（本批 50 个）
+    EA 状态 76/76（本批 26 个）
+  B 池 EA 判定：在营 43 ｜ 已转正 33（已剔除）｜ 不可判定 0
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3149 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3150 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3136 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3144 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3146 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3149 ms: Timeout was reached
+  池 A 类型闸拦掉 8 个（例：Artificial Intrusion — 非攻略型类型（Casual/Indie））
+  闸门3（撞名/可写性）排除 2 个：Auto Immune / Catacomb（TTL 30 天；放回用 --unreject3 <slug>）
+  采词队列 20 个（配额 A 8 / B 6 / C 6）：A 8 B 6 C 6
+
+（未加 --harvest：只做 ①②，不采词）
+
+▶ SERP 结论回写：生效 8 条，其中 6 条 P_eff ≥ 3 已排除（TTL 30 天）
+
+── 仅预览：按评测数排序，未过闸门 ──
+  # | 池 | EA | 游戏 | 发售 | 评测 | 独立词 | 攻略型词 | 攻略型占比 | P
+  1 | C | — | ROB RUN | 2026-11-04（D+12） | 21953 | — | — | —% | —
+  2 | C | — | Probably Stolen - Cyberpunk Shopkeeper Sim | 2026-10-28（D+19） | 5570 | — | — | —% | —
+  3 | C | — | Moon Sweepers | 2026-10-23（D+24） | 5047 | — | — | —% | —
+  4 | C | — | Queen's Domain | 2026-10-30（D+17） | 4991 | — | — | —% | —
+  5 | C | — | Mycopunk | 2026-10-20（D+27） | 3632 | — | — | —% | —
+
+── 差一点（进不了今天队列，明天窗口还在会重扫）──
+  · Phantom Blade Zero（评测 10707，词 —，P_eff=3 ≥ 3（探测 — / SERP 3））
+  · Call of Duty®: Modern Warfare® 4（评测 6513，词 —，P_eff=3 ≥ 3（探测 — / SERP 3））
+  · Tyr（评测 3716，词 —，P_eff=3 ≥ 3（探测 — / SERP 3））
+  · FINAL FANTASY RESONANCE（评测 3625，词 —，未采词（仅预览））
+  · Sandustry（评测 3554，词 —，P_eff=3 ≥ 3（探测 — / SERP 3））
+EXIT=0

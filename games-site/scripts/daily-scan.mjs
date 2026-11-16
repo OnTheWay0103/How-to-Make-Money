@@ -51,7 +51,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
-import { loadVerdicts, TTL_DAYS as SERP_TTL_DAYS } from './serp-verdict.mjs';
+import { loadVerdicts, loadGate3Rejects, TTL_DAYS as SERP_TTL_DAYS } from './serp-verdict.mjs';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const argv = process.argv.slice(2);
@@ -706,10 +706,21 @@ const sortShort = {
 
 const shortlist = {};
 const typeRejected = { A: [], B: [], C: [] };
+/* 闸门 3（可写性 / 撞名）排除名单，见 serp-verdict.mjs 的 GATE3_FILE 注释。
+   放在类型闸之前：撞名候选连采词预算都不该占，否则它每天重排进 A 池前 8，
+   真正的候选永远轮不到（与 11-14~16 队列空转同一失效模式）。 */
+const gate3Rejects = loadGate3Rejects();
+const gate3Rejected = { A: [], B: [], C: [] };
 for (const p of ['A', 'B', 'C']) {
   const picked = [];
   for (const row of candidates[p].slice().sort(sortShort[p])) {
     if (picked.length >= SHORTLIST[p]) break;
+    const g3 = gate3Rejects.get(row.slug);
+    if (g3 && g3.fresh) {
+      row.skip = `闸门3：${g3.reason}`;
+      gate3Rejected[p].push(row);
+      continue;
+    }
     const why = typeGate(row);
     if (why) {
       row.skip = why;
@@ -721,6 +732,15 @@ for (const p of ['A', 'B', 'C']) {
   shortlist[p] = picked;
   if (typeRejected[p].length) {
     log(`  池 ${p} 类型闸拦掉 ${typeRejected[p].length} 个（例：${typeRejected[p][0].name} — ${typeRejected[p][0].skip}）`);
+  }
+}
+{
+  const g3 = [...gate3Rejected.A, ...gate3Rejected.B, ...gate3Rejected.C];
+  if (g3.length) {
+    log(
+      `  闸门3（撞名/可写性）排除 ${g3.length} 个：${g3.map((r) => r.name).join(' / ')}` +
+        `（TTL ${SERP_TTL_DAYS} 天；放回用 --unreject3 <slug>）`,
+    );
   }
 }
 
@@ -1016,6 +1036,14 @@ const payload = {
     fetched: seen.size,
     pools: { A: candidates.A.length, B: candidates.B.length, C: candidates.C.length },
     typeRejected: { A: typeRejected.A.length, B: typeRejected.B.length, C: typeRejected.C.length },
+    // 闸门3（撞名/可写性）：只在 logs/gate3-rejects.json 落盘的候选才算；未落盘 = 0
+    gate3Rejected: {
+      A: gate3Rejected.A.length,
+      B: gate3Rejected.B.length,
+      C: gate3Rejected.C.length,
+      ttlDays: SERP_TTL_DAYS,
+      slugs: [...gate3Rejected.A, ...gate3Rejected.B, ...gate3Rejected.C].map((r) => r.slug),
+    },
     skipped: skipCount,
     harvested: DO_HARVEST ? harvestQueue.length : 0,
     gate1Pass: DO_HARVEST ? gate1.length : null,
@@ -1138,6 +1166,8 @@ if (WRITE) {
     `**B 池构成**：在营 EA ${payload.counts.eaState.inEa} ／ EA 转正 ${payload.counts.eaState.exited}（已在前置闸剔除，不计入上表 B 池数）／ 未判定 ${payload.counts.eaState.unknown}（取不到 ≠ 已转正，保留）`,
     '',
     `已采词 ${payload.counts.harvested} ｜ 过闸1 ${payload.counts.gate1Pass ?? '—'} ｜ 可建 ${payload.counts.buildable ?? '—'} ｜ 已建站跳过 ${payload.counts.skipped.built}`,
+    '',
+    `**闸门3（撞名/可写性）排除**：${payload.counts.gate3Rejected.A + payload.counts.gate3Rejected.B + payload.counts.gate3Rejected.C} 个（有效期 ${payload.counts.gate3Rejected.ttlDays} 天，名单见 \`logs/gate3-rejects.json\`；MUST NOT 靠调 P 来排除撞名候选）`,
     '',
     `**闸门2 SERP 回写**：生效 ${payload.counts.serp.applied} 条，其中 ${payload.counts.serp.blocked} 条 \`P_eff ≥ ${P_LIMIT}\` 已排除（有效期 ${payload.counts.serp.ttlDays} 天，过期自动重判）`,
     '',

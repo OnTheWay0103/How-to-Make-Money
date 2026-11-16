@@ -31,6 +31,14 @@ import path from 'node:path';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 export const VERDICT_FILE = path.join(ROOT, 'logs', 'serp-verdicts.json');
+/* 闸门 3（可写性 / 撞名）的落盘 —— 2026-11-17 加。
+   为什么需要：闸门 2 的 `P` 只量竞争，量不到「这堆词根本不属于这款游戏」。
+   2026-11-17 实测 Auto Immune（292 词里 143 条是医疗词，指向本作仅 3 条）和
+   Catacomb（154 词 0 条指向 appid 4794160）都过了闸 1/闸 2，
+   但闸 3 不通过。结论只写在当天 md 里 → 第二天脚本按同一排序再排一遍，
+   md 又被下一轮覆盖，和 11-14~16 连续 4 轮同队列的失效模式完全一样。
+   P 不能改成 ≥3 来凑排除（那是篡改竞争测量），所以单独记一份。 */
+export const GATE3_FILE = path.join(ROOT, 'logs', 'gate3-rejects.json');
 export const TTL_DAYS = 30;
 
 function readStore() {
@@ -68,6 +76,44 @@ export function loadVerdicts(ttlDays = TTL_DAYS) {
     out.set(slug, { ...v, ageDays: Number(age.toFixed(1)), fresh: age <= ttlDays });
   }
   return out;
+}
+
+/**
+ * 闸门 3（可写性 / 撞名）排除名单。
+ * 返回 `Map<slug, { reason, name, rejectedAt, ageDays, fresh }>`。
+ * 与 SERP 结论一样带 TTL：撞名通常不会自己消失，但游戏真的火起来会变 —— 30 天后重判。
+ */
+export function loadGate3Rejects(ttlDays = TTL_DAYS) {
+  let raw = null;
+  try {
+    raw = JSON.parse(fs.readFileSync(GATE3_FILE, 'utf8'));
+  } catch {
+    // 不存在或损坏都当空库 —— 与 SERP 结论同口径，MUST NOT 因此挂掉整轮扫描
+  }
+  const out = new Map();
+  const rejects = raw && typeof raw.rejects === 'object' && raw.rejects ? raw.rejects : {};
+  for (const [slug, v] of Object.entries(rejects)) {
+    const age = daysSince(v.rejectedAt);
+    out.set(slug, { ...v, ageDays: Number(age.toFixed(1)), fresh: age <= ttlDays });
+  }
+  return out;
+}
+
+function readGate3Store() {
+  try {
+    const raw = JSON.parse(fs.readFileSync(GATE3_FILE, 'utf8'));
+    if (raw && typeof raw.rejects === 'object' && raw.rejects) return raw;
+  } catch {
+    // 同上
+  }
+  return { ttlDays: TTL_DAYS, updatedAt: null, rejects: {} };
+}
+
+function writeGate3Store(store) {
+  fs.mkdirSync(path.dirname(GATE3_FILE), { recursive: true });
+  store.ttlDays = TTL_DAYS;
+  store.updatedAt = new Date().toISOString();
+  fs.writeFileSync(GATE3_FILE, JSON.stringify(store, null, 2) + '\n');
 }
 
 /* ─── CLI ─────────────────────────────────────────────────────────────────── */
@@ -117,6 +163,43 @@ if (!isMain) {
     process.exit(0);
   }
 
+  if (has('--reject3')) {
+    const slug = val('--reject3');
+    const reason = val('--reason');
+    const name = val('--name');
+    if (!slug || !/^[a-z0-9]+$/.test(slug)) {
+      console.error('❌ --reject3 需要小写字母数字 slug，例如 --reject3 autoimmune');
+      process.exit(2);
+    }
+    if (!reason || !reason.trim()) {
+      console.error('❌ --reason 必填：写清闸门 3 卡在哪（撞名证据要给具体词条与计数）');
+      process.exit(2);
+    }
+    const store = readGate3Store();
+    store.rejects[slug] = {
+      name: name || store.rejects[slug]?.name || slug,
+      reason: reason.trim(),
+      rejectedAt: new Date().toISOString(),
+    };
+    writeGate3Store(store);
+    console.log(`✅ ${slug} → 闸门3 排除（TTL ${TTL_DAYS} 天，期间不进采词队列也不进建站队列）`);
+    console.log(`   文件：${path.relative(ROOT, GATE3_FILE)}`);
+    process.exit(0);
+  }
+
+  if (has('--unreject3')) {
+    const slug = val('--unreject3');
+    const store = readGate3Store();
+    if (!slug || !store.rejects[slug]) {
+      console.error('❌ 该 slug 不在闸门3 名单里');
+      process.exit(2);
+    }
+    delete store.rejects[slug];
+    writeGate3Store(store);
+    console.log(`✅ ${slug} 已移出闸门3 名单，下一轮重新判定`);
+    process.exit(0);
+  }
+
   if (has('--prune')) {
     const store = readStore();
     let removed = 0;
@@ -154,9 +237,21 @@ if (!isMain) {
       console.log(`${flag} ${slug}  P_SERP=${v.p}  (${v.ageDays} 天前)  ${v.name}`);
       console.log(`    ${v.note}`);
     }
+    const g3 = [...loadGate3Rejects().entries()].sort(
+      (a, b) => Date.parse(b[1].rejectedAt) - Date.parse(a[1].rejectedAt),
+    );
+    if (g3.length) {
+      console.log(`\n闸门3 排除名单（TTL ${TTL_DAYS} 天，期间不采词也不进建站队列）：\n`);
+      for (const [slug, v] of g3) {
+        console.log(`${v.fresh ? '✓' : '⌛过期'} ${slug}  (${v.ageDays} 天前)  ${v.name}`);
+        console.log(`    ${v.reason}`);
+      }
+    }
     process.exit(0);
   }
 
-  console.error('用法：--set <slug> --p <n> --note "<证据>" ｜ --list [--json] ｜ --prune');
+  console.error(
+    '用法：--set <slug> --p <n> --note "<证据>" ｜ --list [--json] ｜ --prune ｜ --reject3 <slug> --reason "<证据>" ｜ --unreject3 <slug>',
+  );
   process.exit(2);
 }

@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-11-16T13:30:25.757Z",
+  "updatedAt": "2026-11-16T20:41:07.845Z",
   "verdicts": {
     "callofdutymodernwarfare4": {
       "name": "Call of Duty: Modern Warfare 4",
@@ -49,6 +49,18 @@
       "p": 3,
       "note": "11-16 21:00 SERP: openfront.wiki（英文社区主 wiki，跟踪 v0.34.21 + patch notes）｜wikiwiki.jp/openfront（日文非官方 wiki，新手/地图/建筑/模式页齐全）｜openfront.fyi（长文攻略站，FFA rating / lobby 指南）｜openfront.website（strategy/how-to-win）；探测 1，取 max=3",
       "checkedAt": "2026-11-16T13:30:25.756Z"
+    },
+    "autoimmune": {
+      "name": "Auto Immune",
+      "p": 0,
+      "note": "SERP 无本作专属 hub（P_serp=0，只有医疗维基 + Steam 商店页）。闸门3不通过：292 词中 143 条为医疗/健康词，指向本作的仅 3 条（auto immune game download / auto immune steam game / auto immune wiki）；攻略型 39 条里含 aasld autoimmune guidelines 这类医学指南，属撞名虚高",
+      "checkedAt": "2026-11-16T20:41:07.816Z"
+    },
+    "catacomb": {
+      "name": "Catacomb",
+      "p": 0,
+      "note": "SERP 无本作专属 hub（命中的是 Catacomb Kids Fandom、Giant Bomb 的 Carmack 系列、Batocera CatacombGL，均非 appid 4794160）。闸门3不通过：154 词 0 条指向本作，全部是 Catacomb Kids/Catacomb Abyss/战锤 command barge/巴黎地下墓穴/Clank 等；2026/demo/early access 命中 0",
+      "checkedAt": "2026-11-16T20:41:07.845Z"
     }
   }
 }

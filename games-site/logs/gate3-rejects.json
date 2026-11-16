@@ -1,0 +1,16 @@
+{
+  "ttlDays": 30,
+  "updatedAt": "2026-11-16T20:41:51.299Z",
+  "rejects": {
+    "autoimmune": {
+      "name": "Auto Immune",
+      "reason": "撞名：292 词里 143 条医疗/健康词，指向本作仅 3 条（auto immune game download / auto immune steam game / auto immune wiki）；攻略型 39 条含 aasld autoimmune guidelines 等医学指南，属分类虚高",
+      "rejectedAt": "2026-11-16T20:41:51.269Z"
+    },
+    "catacomb": {
+      "name": "Catacomb",
+      "reason": "撞名：154 词 0 条指向 appid 4794160，全部是 Catacomb Kids / Catacomb Abyss / 战锤 command barge / 巴黎地下墓穴 / Clank；2026/demo/early access 命中 0",
+      "rejectedAt": "2026-11-16T20:41:51.298Z"
+    }
+  }
+}
