@@ -282,3 +282,74 @@ QA 结果: ✅ PASS (1/1) | 🟡 WARN (0) | 🔴 FAIL (0)
 - 部署备注：`./deploy-wiki-site.sh` 本轮再次在 `vercel deploy` 步骤返回 `Not authorized`（`vercel whoami` 正常），按上一轮同一处置在站点目录直接 `vercel deploy --prod --yes` 成功，并补写 `logs/deploy-log.jsonl` 的 ok 记录。该偏差已连续两轮出现，建议 Coordinator 排查脚本内 team scope 传参。
 
 QA 结果: ✅ PASS (1/1) | 🟡 WARN (0) | 🔴 FAIL (0)
+
+
+---
+
+## QA Report — 2026-11-17（EXPAND-2026-11-17-shiftatmidnightwiki）
+
+### 执行摘要
+
+- 模式: quick（仅审查本轮新增）
+- 范围: 1 站 1 篇新增 guide —— `shiftatmidnightwiki/content/guides/accessibility-options-guide.md`
+- 结果: ✅ PASS（🔴 0 / 🟡 0 / 已知非阻断 WARN 见备注）
+- 审查依据: `docs/agents/05` + `06`、`.claude/skills/quality-assurance.md`、`docs/STRATEGY-内容生产.md`
+
+### Residue Scan
+
+| 站点 | 攻略数 | 模板残留 | 跨站污染 | 状态 |
+|------|--------|----------|----------|------|
+| shiftatmidnightwiki | 51（+1 新增） | 无 `{{<` / `{{%` / TODO / FIXME / lorem | 无他站游戏名 / 域名 / 中文标记 | ✅ Clean |
+
+- 部署脚本第 0b 步 `check-site-residue.mjs` 通过（部署输出：`✓ shiftatmidnightwiki 无模板残留`）。
+- 新页无图片，`![...]` 计数 0，无缺失 alt 风险。
+
+### Content Quality Sampling
+
+- 抽样比例: 本轮仅 1 篇新增，100% 审查。
+- 编造检查: 未发现虚构 Boss / 武器 / 角色 / 版本号 / 评分 / 价格。
+- 事实核验:
+  - “个体音量滑块”逐字来自官方 2026-08-20 公告 `Added individual volume sliders for each player`（Steam News API，36 条公告全量扫描）。
+  - “T 键不可重绑”“无蹲伏/冲刺切换”“无法跳过追逐段”“鼠标开火键不可改”“4:3 UI 裁切”“单人遇敌频率请求”均来自有日期、有 URL 的 Steam 讨论区原帖，正文以 `[Community]` 标注。
+  - Steam 控制器 / Steam Deck 结论沿用本站 `controller-support-steam-deck-guide` 于 2026-10-31 抓取的商店页 payload；2026-11-17 商店页在本机不可达，已在来源条目中如实注明。
+- 诚实标注: 所有“不存在某设置”的结论均限定为“没有官方描述 + 有日期的玩家报告”，未写成开发组确认事实。
+
+### 写作规格
+
+| 项 | 实测 | 口径 | 结论 |
+|---|---|---|---|
+| frontmatter title | 52 字符 | 40–60 | ✅ |
+| description | 152 字符 | 140–160 | ✅ |
+| 正文 H1 | 1 | 有且仅 1 | ✅ |
+| 首段 | 55 词 | 40–60 | ✅ |
+| 正文词数 | 1,469 | 800–1,500（本任务） | ✅ |
+| `related` | 块状数组 5 项 | 块状数组 | ✅ |
+| 来源 | 9 条（Official 2 / Community 6 / Editorial 1） | ≥2 独立来源且 ≥1 官方 | ✅ |
+| 站内链接 | 7 个目标均存在 | — | ✅ |
+| 标题/描述重复 | 与既有 50 篇无重复 | — | ✅ |
+
+### 基建检查
+
+| 站点 | Build/Deploy | 线上页面 | Sitemap | SEO live | Ads live |
+|------|:--:|:--:|:--:|:--:|:--:|
+| shiftatmidnightwiki | ✅ | HTTP 200，H1=1 | ✅ 含新 slug | ✅ exit 0 | ✅ exit 0 |
+
+- `node scripts/seo-check.mjs --site shiftatmidnightwiki --live --report logs/seo-fix-shiftatmidnightwiki.md` → exit 0，ERROR 0 / WARN 87。
+- `node scripts/check-ad-slots.mjs shiftatmidnightwiki --live` → exit 0，1 站通过 / 0 失败。
+- 线上内容级验证: `curl --resolve` 抓 `/guides/accessibility-options-guide`，grep 命中 `Quick answer`、`Crouch and sprint cannot be set to toggle`、`Cannot rebind`、来源日期文本。
+
+### 发现清单
+
+| # | 严重度 | 站点 | 文件 | 问题类型 | 描述 | 建议操作 |
+|---|--------|------|------|---------|------|---------|
+| — | — | — | — | — | 无 🔴 / 🟡 问题 | — |
+
+### 备注（非阻断）
+
+1. `L-TITLE-LEN`：线上 `<title>` 为 77 字符，原因是模板统一追加 ` · Shift At Midnight Wiki`（25 字符），frontmatter 本身 52 字符合规。该项目为全站既有行为，按 2026-10-29 决定 title/description 长度 WARN 暂不处理，不计为缺陷。
+2. Steam 商店页 2026-11-17 本机不可达（连接超时）；控制器/Deck 声明引用 2026-10-31 已抓取 payload，来源条目已写明两次日期，未把“今天访问”写成既成事实。
+3. Reddit 直连被 403 拦截（`www.reddit.com` / `old.reddit.com` 均不可用），本轮反馈样本取自 Steam 讨论区 + Steam 评测 + Steam 官方公告；未编造任何 Reddit 内容。
+
+### QA 结论
+
+✅ PASS — 可交付。无阻断项，无需退回。

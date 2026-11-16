@@ -1,4 +1,4 @@
-# SEO 修复清单 — 2026-11-15
+# SEO 修复清单 — 2026-11-16
 
 站点：shiftatmidnightwiki　模式：本地 + 线上
 ERROR 0 / WARN 87
@@ -97,4 +97,4 @@ ERROR 0 / WARN 87
 | L-DESC-LEN | shiftatmidnightwiki.vercel.app/faq | description 161 字符（口径 140–160） |
 | L-CANONICAL | shiftatmidnightwiki.vercel.app/faq | 没有 rel=canonical（已知缺口，暂不处理） |
 | L-CANONICAL | shiftatmidnightwiki.vercel.app/tier-list | 没有 rel=canonical（已知缺口，暂不处理） |
-| L-TITLE-LEN | shiftatmidnightwiki.vercel.app/guides/achievements-guide | title 80 字符（口径 40–60） |
+| L-TITLE-LEN | shiftatmidnightwiki.vercel.app/guides/accessibility-options-guide | title 77 字符（口径 40–60） |
