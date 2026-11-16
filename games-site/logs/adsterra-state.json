@@ -728,5 +728,25 @@
       "hash": "db219850c15c",
       "deployedAt": "2026-11-14T02:16:18.555Z"
     }
+  },
+  "electoralcarnagewiki": {
+    "global": {
+      "hash": "c6235799e43c",
+      "deployedAt": "2026-11-16T01:02:46.359Z"
+    },
+    "guide": {
+      "hash": "5808dd0688ed",
+      "deployedAt": "2026-11-16T01:02:46.359Z"
+    }
+  },
+  "cpm2wiki": {
+    "global": {
+      "hash": "8195d336e839",
+      "deployedAt": "2026-11-16T01:03:32.073Z"
+    },
+    "guide": {
+      "hash": "968932b9eda8",
+      "deployedAt": "2026-11-16T01:03:32.073Z"
+    }
   }
 }
