@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-11-15T20:31:19.139Z",
+  "scannedAt": "2026-11-16T13:30:09.440Z",
   "unavailable": false,
   "unavailableReason": null,
   "window": {
@@ -29,11 +29,11 @@
     "pLimit": 3
   },
   "counts": {
-    "fetched": 9289,
+    "fetched": 9419,
     "pools": {
-      "A": 1081,
-      "B": 46,
-      "C": 1326
+      "A": 1094,
+      "B": 43,
+      "C": 1350
     },
     "typeRejected": {
       "A": 2,
@@ -41,101 +41,56 @@
       "C": 0
     },
     "skipped": {
-      "built": 30,
-      "noDate": 329,
-      "tooFewReviews": 5552,
-      "outOfWindow": 743
+      "built": 32,
+      "noDate": 384,
+      "tooFewReviews": 5571,
+      "outOfWindow": 758
     },
     "harvested": 20,
-    "gate1Pass": 7,
-    "buildable": 7,
+    "gate1Pass": 6,
+    "buildable": 1,
+    "serp": {
+      "applied": 5,
+      "blocked": 5,
+      "ttlDays": 30
+    },
     "eaState": {
-      "inEa": 46,
+      "inEa": 43,
       "exited": 33,
       "unknown": 0
     }
   },
   "buildQueue": [
     {
-      "name": "Call of Duty®: Modern Warfare® 4",
-      "appid": 4435490,
-      "slug": "callofdutymodernwarfare4",
-      "pool": "C",
-      "eaState": null,
-      "releaseDate": "2026-10-22",
-      "ageDays": 24,
-      "daysToRelease": -24,
-      "reviews": 6463,
-      "words": 321,
-      "guideWords": 143,
-      "guideShare": 39.9,
-      "P": 0,
-      "probe": [
-        {
-          "domain": "callofdutymodernwarfare4.wiki",
-          "status": "301",
-          "verdict": "无站"
-        },
-        {
-          "domain": "callofdutymodernwarfare4.wiki.gg",
-          "status": "401",
-          "verdict": "不可读"
-        },
-        {
-          "domain": "callofdutymodernwarfare4wiki.com",
-          "status": "000",
-          "verdict": "不可读"
-        }
-      ],
-      "source": "C",
-      "detail": {
-        "genres": [
-          "Action"
-        ],
-        "movies": 9,
-        "shots": 10,
-        "developers": [
-          "Infinity Ward",
-          "Beenox",
-          "Digital Legends",
-          "Activision Shanghai",
-          "Raven Software",
-          "Treyarch",
-          "Sledgehammer Games",
-          "High Moon Studios"
-        ],
-        "publishers": [
-          "Activision"
-        ]
-      }
-    },
-    {
-      "name": "Tyr",
-      "appid": 2445260,
-      "slug": "tyr",
+      "name": "OpenFront",
+      "appid": 3560670,
+      "slug": "openfront",
       "pool": "B",
       "eaState": "in-ea",
-      "releaseDate": "2026-09-02",
-      "ageDays": 74,
-      "daysToRelease": -74,
-      "reviews": 3705,
-      "words": 284,
-      "guideWords": 83,
-      "guideShare": 28.5,
-      "P": 0,
+      "releaseDate": "2026-09-17",
+      "ageDays": 59,
+      "daysToRelease": -59,
+      "reviews": 1312,
+      "words": 186,
+      "guideWords": 57,
+      "guideShare": 29.7,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
       "probe": [
         {
-          "domain": "tyr.wiki",
-          "status": "000",
-          "verdict": "不可读"
+          "domain": "openfront.wiki",
+          "status": "200",
+          "urls": 270,
+          "verdict": "厚"
         },
         {
-          "domain": "tyr.wiki.gg",
+          "domain": "openfront.wiki.gg",
           "status": "401",
           "verdict": "不可读"
         },
         {
-          "domain": "tyrwiki.com",
+          "domain": "openfrontwiki.com",
           "status": "000",
           "verdict": "不可读"
         }
@@ -143,213 +98,146 @@
       "source": "B",
       "detail": {
         "genres": [
-          "Action",
           "Indie",
+          "Massively Multiplayer",
           "Strategy",
-          "Free To Play",
-          "Early Access"
-        ],
-        "movies": 7,
-        "shots": 13,
-        "developers": [
-          "Stoke Games"
-        ],
-        "publishers": [
-          "Stoke Games"
-        ]
-      }
-    },
-    {
-      "name": "Phantom Blade Zero",
-      "appid": 4115450,
-      "slug": "phantombladezero",
-      "pool": "C",
-      "eaState": null,
-      "releaseDate": "2026-10-28",
-      "ageDays": 18,
-      "daysToRelease": -18,
-      "reviews": 10450,
-      "words": 241,
-      "guideWords": 81,
-      "guideShare": 31.5,
-      "P": 0.5,
-      "probe": [
-        {
-          "domain": "phantombladezero.wiki",
-          "status": "200",
-          "urls": 18,
-          "verdict": "薄"
-        },
-        {
-          "domain": "phantombladezero.wiki.gg",
-          "status": "401",
-          "verdict": "不可读"
-        },
-        {
-          "domain": "phantombladezerowiki.com",
-          "status": "307",
-          "verdict": "无站"
-        }
-      ],
-      "source": "C",
-      "detail": {
-        "genres": [
-          "Action",
-          "RPG"
-        ],
-        "movies": 4,
-        "shots": 9,
-        "developers": [
-          "S-GAME Studio"
-        ],
-        "publishers": [
-          "S-GAME Publishing"
-        ]
-      }
-    },
-    {
-      "name": "Sandustry",
-      "appid": 2764460,
-      "slug": "sandustry",
-      "pool": "B",
-      "eaState": "in-ea",
-      "releaseDate": "2026-08-13",
-      "ageDays": 94,
-      "daysToRelease": -94,
-      "reviews": 3550,
-      "words": 176,
-      "guideWords": 46,
-      "guideShare": 25.7,
-      "P": 2,
-      "probe": [
-        {
-          "domain": "sandustry.wiki",
-          "status": "200",
-          "urls": 91,
-          "verdict": "厚"
-        },
-        {
-          "domain": "sandustry.wiki.gg",
-          "status": "410",
-          "verdict": "无站"
-        },
-        {
-          "domain": "sandustrywiki.com",
-          "status": "200",
-          "urls": 414,
-          "verdict": "厚"
-        }
-      ],
-      "source": "B",
-      "detail": {
-        "genres": [
-          "Simulation",
-          "Strategy",
-          "Early Access"
-        ],
-        "movies": 2,
-        "shots": 10,
-        "developers": [
-          "Lantto Games"
-        ],
-        "publishers": [
-          "Hooded Horse"
-        ]
-      }
-    },
-    {
-      "name": "Breathedge 2",
-      "appid": 2412960,
-      "slug": "breathedge2",
-      "pool": "B",
-      "eaState": "in-ea",
-      "releaseDate": "2026-08-31",
-      "ageDays": 76,
-      "daysToRelease": -76,
-      "reviews": 1840,
-      "words": 104,
-      "guideWords": 30,
-      "guideShare": 27.8,
-      "P": 0,
-      "probe": [
-        {
-          "domain": "breathedge2.wiki",
-          "status": "302",
-          "verdict": "无站"
-        },
-        {
-          "domain": "breathedge2.wiki.gg",
-          "status": "401",
-          "verdict": "不可读"
-        },
-        {
-          "domain": "breathedge2wiki.com",
-          "status": "402",
-          "verdict": "无站"
-        }
-      ],
-      "source": "B",
-      "detail": {
-        "genres": [
-          "Action",
-          "RPG",
-          "Simulation",
           "Early Access"
         ],
         "movies": 1,
-        "shots": 6,
+        "shots": 8,
         "developers": [
-          "RedRuins Softworks"
+          "OpenFront Inc",
+          "Evan Pellegrini"
         ],
         "publishers": [
-          "HypeTrain Digital"
+          "OpenFront Inc"
         ]
       }
     }
   ],
   "nearMiss": [
     {
-      "name": "Electoral Carnage",
-      "slug": "electoralcarnage",
-      "eaState": "in-ea",
-      "reviews": 3426,
-      "words": 65,
-      "guideWords": 30,
-      "guideShare": 45.5,
-      "P": 1.5,
-      "why": "排序靠后（三闸已过）"
+      "name": "Call of Duty®: Modern Warfare® 4",
+      "slug": "callofdutymodernwarfare4",
+      "eaState": null,
+      "reviews": 6500,
+      "words": 321,
+      "guideWords": 143,
+      "guideShare": 39.9,
+      "P": 0,
+      "P_eff": 3,
+      "serp": {
+        "p": 3,
+        "checkedAt": "2026-11-15T23:37:21.105Z",
+        "note": "11-16 SERP: Game8 MW4 wiki + GameRant complete guide hub + Kamigame CoD:MW4 攻略Wiki（3 个厚站，探测 0）"
+      },
+      "why": "P_eff=3 ≥ 3（探测 0 / SERP 3）"
     },
     {
-      "name": "CPM 2",
-      "slug": "cpm2",
+      "name": "Tyr",
+      "slug": "tyr",
       "eaState": "in-ea",
-      "reviews": 1672,
-      "words": 148,
-      "guideWords": 27,
-      "guideShare": 18,
-      "P": 1,
-      "why": "排序靠后（三闸已过）"
+      "reviews": 3713,
+      "words": 284,
+      "guideWords": 83,
+      "guideShare": 28.5,
+      "P": 0,
+      "P_eff": 3,
+      "serp": {
+        "p": 3,
+        "checkedAt": "2026-11-15T23:37:21.134Z",
+        "note": "11-16 SERP: tyrhq.com 专属厚站 + gamewiki.games + tposegaming 全坦克；另撞名 Mu Online Tyr 套装 / tyr shoes"
+      },
+      "why": "P_eff=3 ≥ 3（探测 0 / SERP 3）"
+    },
+    {
+      "name": "Phantom Blade Zero",
+      "slug": "phantombladezero",
+      "eaState": null,
+      "reviews": 10636,
+      "words": 241,
+      "guideWords": 81,
+      "guideShare": 31.5,
+      "P": 0.5,
+      "P_eff": 3,
+      "serp": {
+        "p": 3,
+        "checkedAt": "2026-11-15T23:37:21.163Z",
+        "note": "11-16 SERP: Game8 PBZ wiki + Fextralife phantomblade0 + GameSpot Guides Hub + GameRant；探测仅 0.5"
+      },
+      "why": "P_eff=3 ≥ 3（探测 0.5 / SERP 3）"
+    },
+    {
+      "name": "Sandustry",
+      "slug": "sandustry",
+      "eaState": "in-ea",
+      "reviews": 3554,
+      "words": 176,
+      "guideWords": 46,
+      "guideShare": 25.7,
+      "P": 2,
+      "P_eff": 3,
+      "serp": {
+        "p": 3,
+        "checkedAt": "2026-11-15T23:37:21.196Z",
+        "note": "11-16 SERP: 官方 wiki.hoodedhorse.com/Sandustry + sandustry.org + sandustry.wiki（官方 wiki 计厚站）"
+      },
+      "why": "P_eff=3 ≥ 3（探测 2 / SERP 3）"
+    },
+    {
+      "name": "Breathedge 2",
+      "slug": "breathedge2",
+      "eaState": "in-ea",
+      "reviews": 1841,
+      "words": 104,
+      "guideWords": 30,
+      "guideShare": 27.8,
+      "P": 0,
+      "P_eff": 3,
+      "serp": {
+        "p": 3,
+        "checkedAt": "2026-11-15T23:37:21.224Z",
+        "note": "11-16 SERP: VG Times Guides hub + TechRaptor 多篇 + breathedge2-wiki.com(36 篇) / breathedge-2.wiki / breathedge2.com"
+      },
+      "why": "P_eff=3 ≥ 3（探测 0 / SERP 3）"
+    },
+    {
+      "name": "Shroom and Gloom",
+      "slug": "shroomandgloom",
+      "eaState": "in-ea",
+      "reviews": 1568,
+      "words": 115,
+      "guideWords": 13,
+      "guideShare": 10.8,
+      "P": null,
+      "P_eff": null,
+      "serp": null,
+      "why": "攻略型词 13<15"
     },
     {
       "name": "Queen's Domain",
       "slug": "queensdomain",
       "eaState": null,
-      "reviews": 4738,
+      "reviews": 4912,
       "words": 48,
       "guideWords": 10,
       "guideShare": 20,
       "P": null,
+      "P_eff": null,
+      "serp": null,
       "why": "攻略型词 10<15"
     },
     {
       "name": "Gunman Contracts - Stand Alone",
       "slug": "gunmancontractsstandalone",
       "eaState": "in-ea",
-      "reviews": 1777,
+      "reviews": 1781,
       "words": 33,
       "guideWords": 7,
       "guideShare": 21.2,
       "P": null,
+      "P_eff": null,
+      "serp": null,
       "why": "攻略型词 7<15"
     },
     {
@@ -361,62 +249,22 @@
       "guideWords": 5,
       "guideShare": 2.8,
       "P": null,
+      "P_eff": null,
+      "serp": null,
       "why": "攻略型词 5<8"
     },
     {
       "name": "Moon Sweepers",
       "slug": "moonsweepers",
       "eaState": null,
-      "reviews": 4914,
+      "reviews": 5005,
       "words": 21,
       "guideWords": 3,
       "guideShare": 14.3,
       "P": null,
+      "P_eff": null,
+      "serp": null,
       "why": "攻略型词 3<15"
-    },
-    {
-      "name": "ROB RUN",
-      "slug": "robrun",
-      "eaState": null,
-      "reviews": 19527,
-      "words": 29,
-      "guideWords": 2,
-      "guideShare": 6.9,
-      "P": null,
-      "why": "攻略型词 2<15"
-    },
-    {
-      "name": "Become a Real Estate Tycoon",
-      "slug": "becomearealestatetycoon",
-      "eaState": null,
-      "reviews": 0,
-      "words": 2,
-      "guideWords": 1,
-      "guideShare": 50,
-      "P": null,
-      "why": "词不足 2<12"
-    },
-    {
-      "name": "Probably Stolen - Cyberpunk Shopkeeper Sim",
-      "slug": "probablystolencyberpunkshopkeepersim",
-      "eaState": null,
-      "reviews": 5438,
-      "words": 6,
-      "guideWords": 0,
-      "guideShare": 0,
-      "P": null,
-      "why": "词不足 6<20"
-    },
-    {
-      "name": "Revive! Onsen Town!",
-      "slug": "reviveonsentown",
-      "eaState": null,
-      "reviews": 0,
-      "words": 2,
-      "guideWords": 0,
-      "guideShare": 0,
-      "P": null,
-      "why": "词不足 2<12"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-11-15T23:42:13.169Z",
+  "updatedAt": "2026-11-16T13:30:25.757Z",
   "verdicts": {
     "callofdutymodernwarfare4": {
       "name": "Call of Duty: Modern Warfare 4",
@@ -43,6 +43,12 @@
       "p": 0.5,
       "note": "11-16 SERP: 仅 gamewiki.games 薄 hub；nisu.io/gamersky 单篇不计；日文维基非攻略站；无官方 wiki",
       "checkedAt": "2026-11-15T23:37:49.651Z"
+    },
+    "openfront": {
+      "name": "openfront",
+      "p": 3,
+      "note": "11-16 21:00 SERP: openfront.wiki（英文社区主 wiki，跟踪 v0.34.21 + patch notes）｜wikiwiki.jp/openfront（日文非官方 wiki，新手/地图/建筑/模式页齐全）｜openfront.fyi（长文攻略站，FFA rating / lobby 指南）｜openfront.website（strategy/how-to-win）；探测 1，取 max=3",
+      "checkedAt": "2026-11-16T13:30:25.756Z"
     }
   }
 }

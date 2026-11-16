@@ -16,6 +16,21 @@
       "noiseRate": 0.0213,
       "anchorRate": 0.9787,
       "newKeywords": 92
+    },
+    {
+      "at": "2026-11-16T13:28:01.226Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 275,
+      "dedup": 125,
+      "valid": 120,
+      "independent": 115,
+      "variants": 5,
+      "noise": 5,
+      "noiseRate": 0.04,
+      "anchorRate": 0.96,
+      "newKeywords": 28
     }
   ],
   "keywords": {
@@ -23,30 +38,33 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:deck",
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "is shroom and gloom playable on steam deck": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:deck",
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom achievement guide": {
       "category": "Guide/Beginner",
       "pageType": "4 核心机制/Boss",
       "sources": [
+        "google_suggest:二阶:achievement",
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom all characters": {
@@ -56,19 +74,20 @@
         "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom android": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:review",
         "google_suggest:后缀:demo",
         "google_suggest:后缀:guide",
         "google_suggest:后缀:unlock"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom board game": {
@@ -78,7 +97,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom card game": {
@@ -88,39 +107,46 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom cards": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:deck",
         "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom console": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:deck",
+        "google_suggest:二阶:switch",
+        "google_suggest:二阶:xbox",
         "google_suggest:后缀:best build",
         "google_suggest:后缀:boss",
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom console release date": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:console",
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom cost": {
@@ -130,7 +156,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom date": {
@@ -140,28 +166,30 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom date de sortie": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:date",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom demo final boss": {
       "category": "Boss/Characters",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:final",
         "google_suggest:后缀:boss",
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom demo length": {
@@ -171,7 +199,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom demo progress": {
@@ -181,7 +209,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom demo reddit": {
@@ -192,17 +220,18 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom demo review": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:review",
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom demo update": {
@@ -213,7 +242,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom developer": {
@@ -223,7 +252,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom discord": {
@@ -233,13 +262,19 @@
         "google_suggest:后缀:tier list"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom ending": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:achievement",
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:final",
+        "google_suggest:二阶:full",
+        "google_suggest:二阶:itch",
+        "google_suggest:二阶:secret",
         "google_suggest:后缀:characters",
         "google_suggest:后缀:reddit",
         "google_suggest:后缀:release date",
@@ -249,43 +284,54 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom final boss": {
       "category": "Boss/Characters",
       "pageType": "4 核心机制/Boss",
       "sources": [
+        "google_suggest:二阶:achievement",
+        "google_suggest:二阶:final",
+        "google_suggest:二阶:full",
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom full game": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:full",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom full release date": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:full",
+        "google_suggest:二阶:release",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom game": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:achievement",
+        "google_suggest:二阶:final",
+        "google_suggest:二阶:full",
+        "google_suggest:二阶:switch",
         "google_suggest:后缀:characters",
         "google_suggest:后缀:guide",
         "google_suggest:后缀:price",
@@ -294,7 +340,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom game engine": {
@@ -304,7 +350,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom game length": {
@@ -314,7 +360,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom game pass": {
@@ -324,7 +370,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom game price": {
@@ -334,7 +380,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom game release date": {
@@ -344,7 +390,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom game review": {
@@ -354,7 +400,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom game switch": {
@@ -364,18 +410,19 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom gameplay": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:xbox",
         "google_suggest:后缀:characters",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom igg games": {
@@ -385,7 +432,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom instant gaming": {
@@ -395,17 +442,19 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom ios": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:itch",
         "google_suggest:后缀:items"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom itch": {
@@ -415,17 +464,18 @@
         "google_suggest:后缀:items"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom itch io": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:itch",
         "google_suggest:后缀:items"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom meta progression": {
@@ -435,7 +485,7 @@
         "google_suggest:后缀:meta"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom metacritic": {
@@ -445,7 +495,7 @@
         "google_suggest:后缀:meta"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom mobile": {
@@ -459,7 +509,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom multiplayer": {
@@ -469,7 +519,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom next update": {
@@ -479,7 +529,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom patch notes": {
@@ -489,7 +539,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom platform": {
@@ -499,31 +549,36 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom platforms": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:full",
+        "google_suggest:二阶:review",
         "google_suggest:后缀:best build",
         "google_suggest:后缀:guide",
         "google_suggest:后缀:meta",
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom playstation": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:console",
+        "google_suggest:二阶:switch",
+        "google_suggest:二阶:xbox",
         "google_suggest:后缀:price",
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom price history": {
@@ -533,19 +588,22 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom ps5": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:console",
+        "google_suggest:二阶:secret",
+        "google_suggest:二阶:xbox",
         "google_suggest:后缀:price",
         "google_suggest:后缀:secrets",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom ps5 release date": {
@@ -555,23 +613,27 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom ps5 review": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:review",
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom reddit": {
       "category": "Info/发售平台",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:deck",
+        "google_suggest:二阶:itch",
+        "google_suggest:二阶:review",
         "google_suggest:后缀:best build",
         "google_suggest:后缀:boss",
         "google_suggest:后缀:demo",
@@ -586,7 +648,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom reddit review": {
@@ -596,71 +658,83 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom release date": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
+        "google_suggest:二阶:review",
         "google_suggest:后缀:reddit",
         "google_suggest:后缀:update",
         "google_suggest:后缀:wiki",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom release date ps5": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": "shroom and gloom ps5 release date"
     },
     "shroom and gloom release date reddit": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
         "google_suggest:后缀:reddit",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom release date switch": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom release date xbox": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom release price": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:release",
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom review": {
@@ -670,7 +744,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom robert": {
@@ -680,7 +754,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom second boss": {
@@ -690,57 +764,62 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom secret achievements": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:secret",
         "google_suggest:后缀:secrets"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom secret door": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:secret",
         "google_suggest:后缀:secrets"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom secret path": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:secret",
         "google_suggest:后缀:secrets"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom secret tunnel": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:secret",
         "google_suggest:后缀:secrets"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom secrets": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:secret",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom similar games": {
@@ -750,7 +829,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom steam": {
@@ -762,7 +841,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom steam achievements": {
@@ -772,7 +851,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom steam charts": {
@@ -782,28 +861,30 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom steam deck": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:deck",
         "google_suggest:探针:steam",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom steam deck compatibility": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:deck",
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom steam deck support": {
@@ -813,7 +894,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom steam key": {
@@ -823,7 +904,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom steam price": {
@@ -834,18 +915,20 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom steam release date": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
         "google_suggest:后缀:release date",
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom steam stats": {
@@ -855,7 +938,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom steamdb": {
@@ -865,13 +948,16 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom switch": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:achievement",
+        "google_suggest:二阶:console",
+        "google_suggest:二阶:secret",
         "google_suggest:后缀:secrets",
         "google_suggest:后缀:unlock",
         "google_suggest:后缀:update",
@@ -879,7 +965,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom tips": {
@@ -889,7 +975,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom trailer": {
@@ -900,7 +986,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom unlocks": {
@@ -910,13 +996,19 @@
         "google_suggest:后缀:unlock"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom update": {
       "category": "Info/发售平台",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:achievement",
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:final",
+        "google_suggest:二阶:review",
+        "google_suggest:二阶:secret",
+        "google_suggest:二阶:switch",
         "google_suggest:后缀:items",
         "google_suggest:后缀:meta",
         "google_suggest:后缀:reddit",
@@ -925,7 +1017,7 @@
         "google_suggest:后缀:unlock"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom video game": {
@@ -935,7 +1027,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom walkthrough": {
@@ -945,7 +1037,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom where to play": {
@@ -960,13 +1052,14 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom wiki": {
       "category": "Info/发售平台",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:date",
         "google_suggest:后缀:boss",
         "google_suggest:后缀:characters",
         "google_suggest:后缀:tier list",
@@ -974,17 +1067,18 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom xbox": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:console",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     },
     "shroom and gloom.secret room": {
@@ -994,8 +1088,8 @@
         "google_suggest:后缀:secrets"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
-      "variantOf": null
+      "lastSeen": "2026-11-16",
+      "variantOf": "shroom and gloom secret room"
     },
     "will shroom and gloom be on ps5": {
       "category": "Info/发售平台",
@@ -1004,11 +1098,294 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-16",
+      "variantOf": null
+    },
+    "can you play shroom and gloom on xbox": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:xbox"
+      ],
+      "firstSeen": "2026-11-16",
+      "lastSeen": "2026-11-16",
+      "variantOf": null
+    },
+    "is shroom and gloom coming to console": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:console"
+      ],
+      "firstSeen": "2026-11-16",
+      "lastSeen": "2026-11-16",
+      "variantOf": null
+    },
+    "is shroom and gloom coming to xbox": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:xbox"
+      ],
+      "firstSeen": "2026-11-16",
+      "lastSeen": "2026-11-16",
+      "variantOf": null
+    },
+    "is shroom and gloom on xbox one": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:xbox"
+      ],
+      "firstSeen": "2026-11-16",
+      "lastSeen": "2026-11-16",
+      "variantOf": null
+    },
+    "shroom and gloom achievements": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:achievement"
+      ],
+      "firstSeen": "2026-11-16",
+      "lastSeen": "2026-11-16",
+      "variantOf": null
+    },
+    "shroom and gloom all achievements": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:achievement"
+      ],
+      "firstSeen": "2026-11-16",
+      "lastSeen": "2026-11-16",
+      "variantOf": null
+    },
+    "shroom and gloom best deck": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:deck"
+      ],
+      "firstSeen": "2026-11-16",
+      "lastSeen": "2026-11-16",
+      "variantOf": null
+    },
+    "shroom and gloom console release": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:console",
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-11-16",
+      "lastSeen": "2026-11-16",
+      "variantOf": null
+    },
+    "shroom and gloom decks": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:deck"
+      ],
+      "firstSeen": "2026-11-16",
+      "lastSeen": "2026-11-16",
+      "variantOf": null
+    },
+    "shroom and gloom demo": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:deck"
+      ],
+      "firstSeen": "2026-11-16",
+      "lastSeen": "2026-11-16",
+      "variantOf": null
+    },
+    "shroom and gloom early access review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review"
+      ],
+      "firstSeen": "2026-11-16",
+      "lastSeen": "2026-11-16",
+      "variantOf": null
+    },
+    "shroom and gloom full release": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:full",
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-11-16",
+      "lastSeen": "2026-11-16",
+      "variantOf": null
+    },
+    "shroom and gloom hidden achievements": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:achievement"
+      ],
+      "firstSeen": "2026-11-16",
+      "lastSeen": "2026-11-16",
+      "variantOf": null
+    },
+    "shroom and gloom nintendo switch": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-11-16",
+      "lastSeen": "2026-11-16",
+      "variantOf": null
+    },
+    "shroom and gloom release time": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-11-16",
+      "lastSeen": "2026-11-16",
+      "variantOf": null
+    },
+    "shroom and gloom review reddit": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review"
+      ],
+      "firstSeen": "2026-11-16",
+      "lastSeen": "2026-11-16",
+      "variantOf": "shroom and gloom reddit review"
+    },
+    "shroom and gloom roguelike deckbuilder": {
+      "category": "Other",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:deck"
+      ],
+      "firstSeen": "2026-11-16",
+      "lastSeen": "2026-11-16",
+      "variantOf": null
+    },
+    "shroom and gloom secret room": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:secret"
+      ],
+      "firstSeen": "2026-11-16",
+      "lastSeen": "2026-11-16",
+      "variantOf": null
+    },
+    "shroom and gloom switch 2": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-11-16",
+      "lastSeen": "2026-11-16",
+      "variantOf": null
+    },
+    "shroom and gloom switch release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-11-16",
+      "lastSeen": "2026-11-16",
+      "variantOf": "shroom and gloom release date switch"
+    },
+    "shroom and gloom switch review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review",
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-11-16",
+      "lastSeen": "2026-11-16",
+      "variantOf": null
+    },
+    "shroom and gloom version": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-11-16",
+      "lastSeen": "2026-11-16",
+      "variantOf": null
+    },
+    "shroom and gloom whatever man achievement": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:achievement"
+      ],
+      "firstSeen": "2026-11-16",
+      "lastSeen": "2026-11-16",
+      "variantOf": null
+    },
+    "shroom and gloom where to play xbox": {
+      "category": "How-to",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:xbox"
+      ],
+      "firstSeen": "2026-11-16",
+      "lastSeen": "2026-11-16",
+      "variantOf": null
+    },
+    "shroom and gloom xbox release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:xbox"
+      ],
+      "firstSeen": "2026-11-16",
+      "lastSeen": "2026-11-16",
+      "variantOf": "shroom and gloom release date xbox"
+    },
+    "will shroom and gloom be on switch": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-11-16",
+      "lastSeen": "2026-11-16",
+      "variantOf": null
+    },
+    "will shroom and gloom be on xbox": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:xbox"
+      ],
+      "firstSeen": "2026-11-16",
+      "lastSeen": "2026-11-16",
+      "variantOf": null
+    },
+    "will shroom and gloom come to console": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:console"
+      ],
+      "firstSeen": "2026-11-16",
+      "lastSeen": "2026-11-16",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-05T23:58:13.571Z"
+  "updatedAt": "2026-11-16T13:28:01.226Z"
 }

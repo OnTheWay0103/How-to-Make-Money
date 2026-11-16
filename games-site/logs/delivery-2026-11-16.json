@@ -19,7 +19,7 @@
     {
       "site": "cpm2wiki",
       "types": [
-        "新建"
+        "新建站"
       ],
       "guides": [
         "cpm2-beginner-guide",
@@ -41,7 +41,7 @@
     {
       "site": "electoralcarnagewiki",
       "types": [
-        "新建"
+        "新建站"
       ],
       "guides": [
         "electoralcarnage-beginner-guide",
