@@ -150,21 +150,36 @@ function gitCommitFor(site) {
 // ---------- 读现有记录 ----------
 // +record-list --format json 返回列式结构：fields(列名) + data(行数组) + record_id_list
 function listRecords(tableId) {
-  const data = lark([
-    'base', '+record-list',
-    ...baseArgs(),
-    '--table-id', tableId,
-    '--format', 'json',
-    '--limit', '200',
-  ]);
-  const names = data.fields || [];
-  const ids = data.record_id_list || [];
-  if (data.has_more) console.warn(`⚠️ ${tableId} 记录超过 200 条，只读取了前 200 条`);
-  return (data.data || []).map((row, i) => {
-    const fields = {};
-    names.forEach((n, j) => { fields[n] = row[j]; });
-    return { record_id: ids[i] || String(i), fields };
-  });
+  /* 2026-11-17 修复：原来固定 --limit 200 且不翻页。表一旦超过 200 条，
+     当天已有的行就可能不在前 200 里 → upsertDelivery 找不到旧记录 →
+     每轮都当成「新增」再插一遍，交付表被同一批数据反复追加。
+     证据：2026-11-17 21:00 同步时 T1 已报 has_more，同站 3 次部署写成 3 行。
+     改为按 --offset 翻页到 has_more=false；上限 50 页（1 万条）防跑飞。 */
+  const PAGE = 200;
+  const MAX_PAGES = 50;
+  const all = [];
+  let names = null;
+  for (let page = 0; page < MAX_PAGES; page++) {
+    const data = lark([
+      'base', '+record-list',
+      ...baseArgs(),
+      '--table-id', tableId,
+      '--format', 'json',
+      '--limit', String(PAGE),
+      '--offset', String(page * PAGE),
+    ]);
+    if (!names) names = data.fields || [];
+    const ids = data.record_id_list || [];
+    const rows = data.data || [];
+    for (let i = 0; i < rows.length; i++) {
+      const fields = {};
+      (data.fields || names).forEach((n, j) => { fields[n] = rows[i][j]; });
+      all.push({ record_id: ids[i] || String(page * PAGE + i), fields });
+    }
+    if (!data.has_more || !rows.length) break;
+    if (page === MAX_PAGES - 1) console.warn(`⚠️ ${tableId} 翻到 ${MAX_PAGES} 页仍未结束，只读取了前 ${all.length} 条`);
+  }
+  return all;
 }
 
 // 读回的 url 字段是 markdown 链接，写回前还原成裸 URL
@@ -253,10 +268,26 @@ function toCell(row) {
 function upsertDelivery(rows, date) {
   const existing = listRecords(TABLES.delivery).filter((r) => recordDate(r) === date);
   const bySite = new Map(existing.map((r) => [String(r.fields?.['站点'] || ''), r]));
+  /* 同一站同一天可能有多条输入（例：一次部署重试 3 次 → 3 行 [部署] 0 篇）。
+     T1 的粒度是「站点/类型/日」，同一站必须先合并成一行再 upsert，
+     否则一次调用里就会写出多条内容相同的记录（2026-11-17 实测 T1 多出 3 行）。 */
+  const mergedRows = [];
+  const mergedBySite = new Map();
+  for (const row of rows) {
+    const prev = mergedBySite.get(row.site);
+    if (!prev) { mergedBySite.set(row.site, { ...row }); mergedRows.push(mergedBySite.get(row.site)); continue; }
+    prev.types = union(asArray(prev.types), row.types);
+    prev.guides = union(asArray(prev.guides), row.guides);
+    prev.words = Math.max(Number(prev.words) || 0, Number(row.words) || 0);
+    if (row.qa && row.qa !== '未验') prev.qa = row.qa;
+    if (row.verify && row.verify !== '未验') prev.verify = row.verify;
+    prev.url = prev.url || row.url;
+    prev.commit = prev.commit || row.commit || '';
+  }
   const creates = [];
   const updates = {};
 
-  for (const row of rows) {
+  for (const row of mergedRows) {
     const old = bySite.get(row.site);
     if (!old) {
       // 部署日志来的行只有 site/types/...，日期必须在这里补；
