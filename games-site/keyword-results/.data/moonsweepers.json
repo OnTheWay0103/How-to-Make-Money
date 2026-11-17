@@ -75,6 +75,21 @@
       "noiseRate": 0.7468,
       "anchorRate": 0.2532,
       "newKeywords": 4
+    },
+    {
+      "at": "2026-11-17T13:21:14.469Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 123,
+      "dedup": 73,
+      "valid": 20,
+      "independent": 20,
+      "variants": 0,
+      "noise": 53,
+      "noiseRate": 0.726,
+      "anchorRate": 0.274,
+      "newKeywords": 2
     }
   ],
   "keywords": {
@@ -84,19 +99,17 @@
       "sources": [
         "google_suggest:二阶:best",
         "google_suggest:二阶:cost",
-        "google_suggest:二阶:flag",
-        "google_suggest:二阶:flags",
+        "google_suggest:二阶:dedicated",
         "google_suggest:二阶:joonas",
         "google_suggest:二阶:mobile",
-        "google_suggest:二阶:mods",
+        "google_suggest:二阶:optimal",
         "google_suggest:二阶:packager",
-        "google_suggest:二阶:switch",
         "google_suggest:后缀:beginner guide",
-        "google_suggest:后缀:co op",
+        "google_suggest:后缀:best layout",
         "google_suggest:后缀:demo",
         "google_suggest:后缀:guide",
+        "google_suggest:后缀:mods",
         "google_suggest:后缀:price",
-        "google_suggest:后缀:reddit",
         "google_suggest:后缀:release date",
         "google_suggest:后缀:update",
         "google_suggest:后缀:wiki",
@@ -328,7 +341,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "moon sweepers xbox": {
@@ -464,7 +477,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-15",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "moon sweepers speedrun": {
@@ -559,9 +572,30 @@
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-17",
       "variantOf": null
+    },
+    "moon sweepers dedicated server": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:dedicated",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "moon sweepers update": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-16T20:38:35.912Z"
+  "updatedAt": "2026-11-17T13:21:14.469Z"
 }

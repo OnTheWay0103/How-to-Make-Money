@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-11-16T20:40:18.764Z",
+  "scannedAt": "2026-11-17T13:22:20.933Z",
   "unavailable": false,
   "unavailableReason": null,
   "window": {
@@ -29,26 +29,36 @@
     "pLimit": 3
   },
   "counts": {
-    "fetched": 9295,
+    "fetched": 9404,
     "pools": {
-      "A": 1178,
+      "A": 1191,
       "B": 43,
-      "C": 1317
+      "C": 1360
     },
     "typeRejected": {
-      "A": 7,
+      "A": 8,
       "B": 0,
       "C": 0
     },
+    "gate3Rejected": {
+      "A": 2,
+      "B": 0,
+      "C": 0,
+      "ttlDays": 30,
+      "slugs": [
+        "autoimmune",
+        "catacomb"
+      ]
+    },
     "skipped": {
       "built": 32,
-      "noDate": 346,
-      "tooFewReviews": 5649,
-      "outOfWindow": 547
+      "noDate": 340,
+      "tooFewReviews": 5700,
+      "outOfWindow": 552
     },
     "harvested": 20,
-    "gate1Pass": 8,
-    "buildable": 2,
+    "gate1Pass": 6,
+    "buildable": 0,
     "serp": {
       "applied": 6,
       "blocked": 6,
@@ -60,115 +70,13 @@
       "unknown": 0
     }
   },
-  "buildQueue": [
-    {
-      "name": "Auto Immune",
-      "appid": 2139330,
-      "slug": "autoimmune",
-      "pool": "A",
-      "eaState": null,
-      "releaseDate": "2026-12-07",
-      "ageDays": -21,
-      "daysToRelease": 21,
-      "reviews": 0,
-      "words": 290,
-      "guideWords": 39,
-      "guideShare": 13.4,
-      "P": 0,
-      "P_eff": 0,
-      "serp": null,
-      "probe": [
-        {
-          "domain": "autoimmune.wiki",
-          "status": "000",
-          "verdict": "不可读"
-        },
-        {
-          "domain": "autoimmune.wiki.gg",
-          "status": "401",
-          "verdict": "不可读"
-        },
-        {
-          "domain": "autoimmunewiki.com",
-          "status": "000",
-          "verdict": "不可读"
-        }
-      ],
-      "source": "A",
-      "detail": {
-        "genres": [
-          "Casual",
-          "Strategy",
-          "Early Access"
-        ],
-        "movies": 1,
-        "shots": 7,
-        "developers": [
-          "Distant Signal Games"
-        ],
-        "publishers": [
-          "Distant Signal Games"
-        ]
-      }
-    },
-    {
-      "name": "Catacomb",
-      "appid": 4794160,
-      "slug": "catacomb",
-      "pool": "A",
-      "eaState": null,
-      "releaseDate": "2026-12-07",
-      "ageDays": -21,
-      "daysToRelease": 21,
-      "reviews": 0,
-      "words": 153,
-      "guideWords": 29,
-      "guideShare": 18.8,
-      "P": 0,
-      "P_eff": 0,
-      "serp": null,
-      "probe": [
-        {
-          "domain": "catacomb.wiki",
-          "status": "000",
-          "verdict": "不可读"
-        },
-        {
-          "domain": "catacomb.wiki.gg",
-          "status": "401",
-          "verdict": "不可读"
-        },
-        {
-          "domain": "catacombwiki.com",
-          "status": "000",
-          "verdict": "不可读"
-        }
-      ],
-      "source": "A",
-      "detail": {
-        "genres": [
-          "Action",
-          "Adventure",
-          "Indie",
-          "Early Access"
-        ],
-        "movies": 1,
-        "shots": 7,
-        "developers": [
-          "Arthur Audette"
-        ],
-        "publishers": [
-          "Arthur Audette"
-        ]
-      }
-    }
-  ],
+  "buildQueue": [],
   "nearMiss": [
     {
       "name": "Call of Duty®: Modern Warfare® 4",
       "slug": "callofdutymodernwarfare4",
       "eaState": null,
-      "reviews": 6513,
+      "reviews": 6537,
       "words": 321,
       "guideWords": 143,
       "guideShare": 39.9,
@@ -185,7 +93,7 @@
       "name": "Tyr",
       "slug": "tyr",
       "eaState": "in-ea",
-      "reviews": 3716,
+      "reviews": 3721,
       "words": 284,
       "guideWords": 83,
       "guideShare": 28.5,
@@ -202,7 +110,7 @@
       "name": "Phantom Blade Zero",
       "slug": "phantombladezero",
       "eaState": null,
-      "reviews": 10702,
+      "reviews": 10830,
       "words": 241,
       "guideWords": 79,
       "guideShare": 30.7,
@@ -219,7 +127,7 @@
       "name": "OpenFront",
       "slug": "openfront",
       "eaState": "in-ea",
-      "reviews": 1313,
+      "reviews": 1325,
       "words": 186,
       "guideWords": 57,
       "guideShare": 29.7,
@@ -236,7 +144,7 @@
       "name": "Sandustry",
       "slug": "sandustry",
       "eaState": "in-ea",
-      "reviews": 3554,
+      "reviews": 3556,
       "words": 176,
       "guideWords": 47,
       "guideShare": 26.3,
@@ -253,7 +161,7 @@
       "name": "Breathedge 2",
       "slug": "breathedge2",
       "eaState": "in-ea",
-      "reviews": 1844,
+      "reviews": 1848,
       "words": 104,
       "guideWords": 30,
       "guideShare": 27.8,
@@ -270,7 +178,7 @@
       "name": "Shroom and Gloom",
       "slug": "shroomandgloom",
       "eaState": "in-ea",
-      "reviews": 1572,
+      "reviews": 1577,
       "words": 115,
       "guideWords": 13,
       "guideShare": 10.8,
@@ -283,7 +191,7 @@
       "name": "Queen's Domain",
       "slug": "queensdomain",
       "eaState": null,
-      "reviews": 4981,
+      "reviews": 5132,
       "words": 49,
       "guideWords": 12,
       "guideShare": 23.5,
@@ -296,7 +204,7 @@
       "name": "Gunman Contracts - Stand Alone",
       "slug": "gunmancontractsstandalone",
       "eaState": "in-ea",
-      "reviews": 1783,
+      "reviews": 1785,
       "words": 33,
       "guideWords": 7,
       "guideShare": 21.2,
@@ -309,7 +217,7 @@
       "name": "ROB RUN",
       "slug": "robrun",
       "eaState": null,
-      "reviews": 21840,
+      "reviews": 23753,
       "words": 28,
       "guideWords": 3,
       "guideShare": 10.7,
