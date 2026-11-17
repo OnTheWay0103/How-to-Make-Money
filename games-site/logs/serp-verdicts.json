@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-11-17T15:59:24.583Z",
+  "updatedAt": "2026-11-17T20:40:45.384Z",
   "verdicts": {
     "callofdutymodernwarfare4": {
       "name": "Call of Duty: Modern Warfare 4",
@@ -28,12 +28,9 @@
     },
     "breathedge2": {
       "name": "Breathedge 2",
-      "note": "2026-11-17 复核：无官方 wiki；breathedge-2.wiki(08-30)/breathedge2wiki.com(09-01)/breathedge2-wiki.com(09-03，12篇无sitemap)/breathedge2.info —— 全部发行 ±3 天注册",
-      "checkedAt": "2026-11-17T15:59:24.486Z",
-      "cohort": true,
-      "old": 0,
-      "new": 4,
-      "p": 1
+      "note": "11-18 SERP: VGTimes Breathedge 2 专属 guides hub + CriticalHits 多篇 + TechRaptor/Destructoid/GameRant 多篇；无专属 wiki",
+      "checkedAt": "2026-11-17T20:40:45.329Z",
+      "p": 2
     },
     "electoralcarnage": {
       "name": "Electoral Carnage",
@@ -91,34 +88,27 @@
     },
     "dirtybusiness": {
       "name": "dirtybusiness",
-      "note": "无官方/wiki.gg；仅 gamewiki.games 薄页 + whisperofthehouse 4~6 页子站（薄），其余为单篇",
-      "checkedAt": "2026-11-17T15:29:20.588Z",
-      "p": 1
+      "note": "11-18 SERP: whisperofthehouse Dirty Business 专属 hub（LSD/工人/订单多篇）+ gamewiki.games 薄 hub；emmis/volx 单篇不计；无官方 wiki",
+      "checkedAt": "2026-11-17T20:40:45.302Z",
+      "p": 2
     },
     "1666amsterdam": {
       "name": "1666: Amsterdam",
-      "note": "2026-11-17 SERP：1666-amsterdam.wiki(2026-08-24)/1666amsterdam.top(2026-08-27) 发行 ±2 天注册｜gamewiki.games 薄 hub｜Sportskeeda/AltChar/Tom's HW 单篇不计；无官方 wiki",
-      "checkedAt": "2026-11-17T15:59:24.582Z",
-      "cohort": true,
-      "old": 0,
-      "new": 2,
+      "note": "11-18 SERP: AltChar 多篇 1666 指南（无专属 hub）+ Destructoid/Sportskeeda 单篇；Wikipedia 非攻略站；无专属 wiki",
+      "checkedAt": "2026-11-17T20:40:45.384Z",
       "p": 1
     },
     "killerbean": {
       "name": "Killer Bean",
-      "note": "2026-11-17 SERP：killer-bean.fandom.com（老站厚 hub，lore 为主）｜gamewiki.games（薄 hub）｜katkat/intoindiegames/eathealthy365 单篇不计；无官方 wiki",
-      "checkedAt": "2026-11-17T15:59:24.519Z",
-      "old": 1,
-      "new": 1,
+      "note": "11-18 SERP: killer-bean-unleashed.fandom.com 专属 wiki（lore 为主）+ gamewiki.games 薄 hub；katkat/intoindiegames/gamebrief 单篇或通用站不计；无官方 wiki",
+      "checkedAt": "2026-11-17T20:40:45.273Z",
       "p": 2
     },
     "footballlifesimulator": {
       "name": "Football Life Simulator",
-      "note": "2026-11-17 SERP：无专属 wiki 或品牌 hub；techtudo/download.com.vn/cheats.co/megagames/lastwordongaming 均为单篇；无官方 wiki",
-      "checkedAt": "2026-11-17T15:59:24.550Z",
-      "old": 0,
-      "new": 0,
-      "p": 0
+      "note": "11-18 SERP: Life Simulator Wiki footballer 页（非本作专属）+ Last Word 成就单篇；TechTudo/MegaGames 单篇；无专属 wiki",
+      "checkedAt": "2026-11-17T20:40:45.357Z",
+      "p": 1
     }
   }
 }

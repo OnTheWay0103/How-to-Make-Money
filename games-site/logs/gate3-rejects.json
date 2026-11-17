@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-11-16T20:41:51.299Z",
+  "updatedAt": "2026-11-17T20:41:09.006Z",
   "rejects": {
     "autoimmune": {
       "name": "Auto Immune",
@@ -11,6 +11,11 @@
       "name": "Catacomb",
       "reason": "撞名：154 词 0 条指向 appid 4794160，全部是 Catacomb Kids / Catacomb Abyss / 战锤 command barge / 巴黎地下墓穴 / Clank；2026/demo/early access 命中 0",
       "rejectedAt": "2026-11-16T20:41:51.298Z"
+    },
+    "dirtybusiness": {
+      "name": "dirtybusiness",
+      "reason": "撞名：30 条攻略型词里大量 Channel 4 纪录片查询（characters/episode guide/documentary/release date BBC/Netflix/reviews Rotten Tomatoes），Boss/Characters 分类也是电视剧角色；指向本作 appid 4324480 的攻略词不足，属分类虚高",
+      "rejectedAt": "2026-11-17T20:41:09.005Z"
     }
   }
 }

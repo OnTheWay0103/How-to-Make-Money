@@ -1,8 +1,8 @@
 # Killer Bean — Google Suggest 关键词
 
-> 采集日期: 2026-11-17 | 原始建议: 392 | 去重: 263 | 有效词条数: 261 | 独立词数: 249（近重复变体 12） | 噪声率: 0.8% | 品牌锚定率: 99.2%
+> 采集日期: 2026-11-18 | 原始建议: 392 | 去重: 263 | 有效词条数: 261 | 独立词数: 249（近重复变体 12） | 噪声率: 0.8% | 品牌锚定率: 99.2%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `Killer Bean`，--resolve suggestqueries.google.com:443:172.217.194.138）
+> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `Killer Bean`，--resolve suggestqueries.google.com:443:74.125.200.100）
 > 别名: — | 品类: shooter
 
 ## 采集覆盖（证据链）

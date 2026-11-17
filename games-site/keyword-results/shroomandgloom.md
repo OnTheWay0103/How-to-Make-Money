@@ -1,6 +1,6 @@
 # Shroom and Gloom — Google Suggest 关键词
 
-> 采集日期: 2026-11-17 | 原始建议: 273 | 去重: 123 | 有效词条数: 120 | 独立词数: 115（近重复变体 5） | 噪声率: 2.4% | 品牌锚定率: 97.6%
+> 采集日期: 2026-11-18 | 原始建议: 275 | 去重: 125 | 有效词条数: 120 | 独立词数: 115（近重复变体 5） | 噪声率: 4.0% | 品牌锚定率: 96.0%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
 > 采集方式: script `scripts/harvest-keywords.mjs`（33 次请求，失败 0；locale=en，锚定词 `Shroom and Gloom`，--resolve suggestqueries.google.com:443:74.125.24.102）
 > 别名: — | 品类: roguelite
@@ -11,7 +11,7 @@
 |---|---|---:|---:|
 | 裸词 | `Shroom and Gloom` | 200 | 15 |
 | 品牌+game | `Shroom and Gloom game` | 200 | 15 |
-| 后缀:release date | `Shroom and Gloom release date` | 200 | 13 |
+| 后缀:release date | `Shroom and Gloom release date` | 200 | 15 |
 | 后缀:tier list | `Shroom and Gloom tier list` | 200 | 5 |
 | 后缀:best build | `Shroom and Gloom best build` | 200 | 6 |
 | 后缀:unlock | `Shroom and Gloom unlock` | 200 | 6 |
@@ -213,6 +213,8 @@
 |---|---|
 | are itchy and scratchy friends | 同名/系列混淆 |
 | gloo best build | 近音回退/无关 |
+| is gloom single | 同名/系列混淆 |
+| is it doom and gloom or gloom and doom | 同名/系列混淆 |
 | xbox drifting games | 近音回退/无关 |
 
 ## 历史采集

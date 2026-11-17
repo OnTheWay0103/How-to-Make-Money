@@ -31,6 +31,21 @@
       "noiseRate": 0.766,
       "anchorRate": 0.234,
       "newKeywords": 5
+    },
+    {
+      "at": "2026-11-17T20:31:37.421Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 165,
+      "dedup": 91,
+      "valid": 22,
+      "independent": 22,
+      "variants": 0,
+      "noise": 69,
+      "noiseRate": 0.7582,
+      "anchorRate": 0.2418,
+      "newKeywords": 1
     }
   ],
   "keywords": {
@@ -41,7 +56,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "booster pack heroes apk": {
@@ -51,7 +66,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "booster pack heroes demo": {
@@ -61,7 +76,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "booster pack heroes discord": {
@@ -78,20 +93,22 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:games",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "booster pack heroes game": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:games",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "booster pack heroes igg": {
@@ -108,11 +125,13 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:games",
+        "google_suggest:二阶:igg",
         "google_suggest:品牌+game",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "booster pack heroes ios": {
@@ -122,7 +141,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "booster pack heroes itch.io": {
@@ -133,7 +152,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "booster pack heroes mobile": {
@@ -143,7 +162,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "booster pack heroes ps5": {
@@ -153,7 +172,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "booster pack heroes reddit": {
@@ -163,7 +182,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "booster pack heroes release date": {
@@ -174,7 +193,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "booster pack heroes review": {
@@ -195,17 +214,18 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "booster pack heroes similar games": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:games",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "booster pack heroes steam": {
@@ -215,7 +235,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "booster pack heroes steam deck": {
@@ -225,7 +245,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "booster pack heroes steamdb": {
@@ -235,7 +255,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "booster pack heroes android apk": {
@@ -246,7 +266,7 @@
         "google_suggest:二阶:apk"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "booster pack heroes apk download": {
@@ -256,7 +276,7 @@
         "google_suggest:二阶:apk"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "booster pack heroes platforms": {
@@ -266,7 +286,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "booster pack heroes relics": {
@@ -276,7 +296,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "booster pack heroes wiki": {
@@ -288,9 +308,19 @@
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-17",
       "variantOf": null
+    },
+    "booster pack heroes xbox": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-18",
+      "lastSeen": "2026-11-18",
+      "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-17T15:57:06.710Z"
+  "updatedAt": "2026-11-17T20:31:37.421Z"
 }

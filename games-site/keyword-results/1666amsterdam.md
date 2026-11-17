@@ -1,8 +1,8 @@
 # 1666: Amsterdam — Google Suggest 关键词
 
-> 采集日期: 2026-11-17 | 原始建议: 350 | 去重: 205 | 有效词条数: 190 | 独立词数: 175（近重复变体 15） | 噪声率: 7.3% | 品牌锚定率: 92.7%
+> 采集日期: 2026-11-18 | 原始建议: 350 | 去重: 205 | 有效词条数: 190 | 独立词数: 175（近重复变体 15） | 噪声率: 7.3% | 品牌锚定率: 92.7%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（33 次请求，失败 0；locale=en，锚定词 `1666: Amsterdam`，--resolve suggestqueries.google.com:443:172.253.118.139）
+> 采集方式: script `scripts/harvest-keywords.mjs`（33 次请求，失败 0；locale=en，锚定词 `1666: Amsterdam`，--resolve suggestqueries.google.com:443:142.251.12.138）
 > 别名: — | 品类: default
 
 ## 采集覆盖（证据链）

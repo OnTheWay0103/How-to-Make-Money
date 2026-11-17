@@ -1,0 +1,47 @@
+{
+  "slug": "agiftforeveryone",
+  "game": "A Gift for Everyone",
+  "runs": [
+    {
+      "at": "2026-11-17T20:17:50.763Z",
+      "locale": "en",
+      "requests": 23,
+      "failures": 0,
+      "raw": 36,
+      "dedup": 34,
+      "valid": 2,
+      "independent": 2,
+      "variants": 0,
+      "noise": 32,
+      "noiseRate": 0.9412,
+      "anchorRate": 0.0588,
+      "newKeywords": 2
+    }
+  ],
+  "keywords": {
+    "is speaking in tongues a gift for everyone": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:tongues"
+      ],
+      "firstSeen": "2026-11-18",
+      "lastSeen": "2026-11-18",
+      "variantOf": null
+    },
+    "is tongues a gift for everyone": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:tongues",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-18",
+      "lastSeen": "2026-11-18",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-11-17T20:17:50.763Z"
+}

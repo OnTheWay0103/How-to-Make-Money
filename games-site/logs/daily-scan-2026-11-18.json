@@ -1,0 +1,497 @@
+{
+  "scannedAt": "2026-11-17T20:40:18.608Z",
+  "unavailable": false,
+  "unavailableReason": null,
+  "window": {
+    "A": {
+      "min": 7,
+      "max": 21,
+      "since": "2026-11-24",
+      "until": "2026-12-08"
+    },
+    "B": {
+      "minAge": 30,
+      "maxAge": 180,
+      "since": "2026-05-21"
+    },
+    "C": {
+      "days": 30,
+      "since": "2026-10-18"
+    }
+  },
+  "filters": {
+    "minReviews": 10,
+    "eaMinReviews": 300,
+    "minWords": 20,
+    "minGuideWords": 15,
+    "preMinWords": 12,
+    "preMinGuideWords": 8,
+    "pLimit": 3
+  },
+  "counts": {
+    "fetched": 9511,
+    "pools": {
+      "A": 1232,
+      "B": 43,
+      "C": 1382
+    },
+    "typeRejected": {
+      "A": 5,
+      "B": 0,
+      "C": 4
+    },
+    "gate3Rejected": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "ttlDays": 30,
+      "slugs": []
+    },
+    "skipped": {
+      "built": 32,
+      "noDate": 330,
+      "tooFewReviews": 5812,
+      "outOfWindow": 496
+    },
+    "harvested": 20,
+    "gate1Pass": 5,
+    "buildable": 5,
+    "serp": {
+      "applied": 5,
+      "blocked": 0,
+      "ttlDays": 30
+    },
+    "serpPreRejected": {
+      "A": 0,
+      "B": 5,
+      "C": 4,
+      "ttlDays": 30,
+      "slugs": [
+        "tyr",
+        "sandustry",
+        "openfront",
+        "funnelrunners",
+        "thelanternofthelaughlesssaint",
+        "phantombladezero",
+        "callofdutymodernwarfare4",
+        "finalfantasyresonance",
+        "bitcraftonline"
+      ]
+    },
+    "eaState": {
+      "inEa": 43,
+      "exited": 33,
+      "unknown": 0
+    }
+  },
+  "buildQueue": [
+    {
+      "name": "Killer Bean",
+      "appid": 1597080,
+      "slug": "killerbean",
+      "pool": "B",
+      "eaState": "in-ea",
+      "releaseDate": "2026-06-08",
+      "ageDays": 162,
+      "daysToRelease": -162,
+      "reviews": 1672,
+      "words": 249,
+      "guideWords": 57,
+      "guideShare": 21.8,
+      "P": 1,
+      "P_eff": 2,
+      "serp": {
+        "p": 2,
+        "checkedAt": "2026-11-17T15:59:24.519Z",
+        "note": "2026-11-17 SERP：killer-bean.fandom.com（老站厚 hub，lore 为主）｜gamewiki.games（薄 hub）｜katkat/intoindiegames/eathealthy365 单篇不计；无官方 wiki"
+      },
+      "probe": [
+        {
+          "domain": "killerbean.wiki",
+          "status": "200",
+          "urls": 9,
+          "verdict": "薄",
+          "ageDays": null
+        },
+        {
+          "domain": "killerbean.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "killerbeanwiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "B",
+      "detail": {
+        "genres": [
+          "Action",
+          "Adventure",
+          "Indie",
+          "Early Access"
+        ],
+        "movies": 1,
+        "shots": 11,
+        "developers": [
+          "Killer Bean Studios LLC"
+        ],
+        "publishers": [
+          "Killer Bean Studios LLC"
+        ]
+      }
+    },
+    {
+      "name": "Dirty Business",
+      "appid": 4324480,
+      "slug": "dirtybusiness",
+      "pool": "B",
+      "eaState": "in-ea",
+      "releaseDate": "2026-07-22",
+      "ageDays": 118,
+      "daysToRelease": -118,
+      "reviews": 1093,
+      "words": 192,
+      "guideWords": 30,
+      "guideShare": 14.9,
+      "P": 1,
+      "P_eff": 1,
+      "serp": {
+        "p": 1,
+        "checkedAt": "2026-11-17T15:29:20.588Z",
+        "note": "无官方/wiki.gg；仅 gamewiki.games 薄页 + whisperofthehouse 4~6 页子站（薄），其余为单篇"
+      },
+      "probe": [
+        {
+          "domain": "dirtybusiness.wiki",
+          "status": "200",
+          "urls": 53,
+          "verdict": "厚",
+          "ageDays": null
+        },
+        {
+          "domain": "dirtybusiness.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "dirtybusinesswiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "B",
+      "detail": {
+        "genres": [
+          "Simulation",
+          "Early Access"
+        ],
+        "movies": 1,
+        "shots": 15,
+        "developers": [
+          "Plan Dirty Games"
+        ],
+        "publishers": [
+          "Plan Dirty Games"
+        ]
+      }
+    },
+    {
+      "name": "Breathedge 2",
+      "appid": 2412960,
+      "slug": "breathedge2",
+      "pool": "B",
+      "eaState": "in-ea",
+      "releaseDate": "2026-08-31",
+      "ageDays": 78,
+      "daysToRelease": -78,
+      "reviews": 1850,
+      "words": 104,
+      "guideWords": 30,
+      "guideShare": 27.8,
+      "P": 1,
+      "P_eff": 1,
+      "serp": {
+        "p": 1,
+        "checkedAt": "2026-11-17T15:59:24.486Z",
+        "note": "2026-11-17 复核：无官方 wiki；breathedge-2.wiki(08-30)/breathedge2wiki.com(09-01)/breathedge2-wiki.com(09-03，12篇无sitemap)/breathedge2.info —— 全部发行 ±3 天注册"
+      },
+      "probe": [
+        {
+          "domain": "breathedge2.wiki",
+          "status": "302",
+          "verdict": "无站"
+        },
+        {
+          "domain": "breathedge2.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "breathedge2wiki.com",
+          "status": "200",
+          "urls": 32,
+          "verdict": "厚",
+          "ageDays": null
+        }
+      ],
+      "source": "B",
+      "detail": {
+        "genres": [
+          "Action",
+          "RPG",
+          "Simulation",
+          "Early Access"
+        ],
+        "movies": 1,
+        "shots": 6,
+        "developers": [
+          "RedRuins Softworks"
+        ],
+        "publishers": [
+          "HypeTrain Digital"
+        ]
+      }
+    },
+    {
+      "name": "Football Life Simulator",
+      "appid": 3158270,
+      "slug": "footballlifesimulator",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-11-04",
+      "ageDays": 13,
+      "daysToRelease": -13,
+      "reviews": 1810,
+      "words": 99,
+      "guideWords": 20,
+      "guideShare": 19.8,
+      "P": 0,
+      "P_eff": 0,
+      "serp": {
+        "p": 0,
+        "checkedAt": "2026-11-17T15:59:24.550Z",
+        "note": "2026-11-17 SERP：无专属 wiki 或品牌 hub；techtudo/download.com.vn/cheats.co/megagames/lastwordongaming 均为单篇；无官方 wiki"
+      },
+      "probe": [
+        {
+          "domain": "footballlifesimulator.wiki",
+          "status": "000",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "footballlifesimulator.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "footballlifesimulatorwiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "detail": {
+        "genres": [
+          "Indie",
+          "Simulation",
+          "Sports"
+        ],
+        "movies": 2,
+        "shots": 37,
+        "developers": [
+          "Ludu Arts"
+        ],
+        "publishers": [
+          "Ludu Arts"
+        ]
+      }
+    },
+    {
+      "name": "1666: Amsterdam",
+      "appid": 3949550,
+      "slug": "1666amsterdam",
+      "pool": "B",
+      "eaState": "in-ea",
+      "releaseDate": "2026-08-25",
+      "ageDays": 84,
+      "daysToRelease": -84,
+      "reviews": 873,
+      "words": 175,
+      "guideWords": 19,
+      "guideShare": 10,
+      "P": 0,
+      "P_eff": 1,
+      "serp": {
+        "p": 1,
+        "checkedAt": "2026-11-17T15:59:24.582Z",
+        "note": "2026-11-17 SERP：1666-amsterdam.wiki(2026-08-24)/1666amsterdam.top(2026-08-27) 发行 ±2 天注册｜gamewiki.games 薄 hub｜Sportskeeda/AltChar/Tom's HW 单篇不计；无官方 wiki"
+      },
+      "probe": [
+        {
+          "domain": "1666amsterdam.wiki",
+          "status": "302",
+          "verdict": "无站"
+        },
+        {
+          "domain": "1666amsterdam.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "1666amsterdamwiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "B",
+      "detail": {
+        "genres": [
+          "Adventure",
+          "Early Access"
+        ],
+        "movies": 4,
+        "shots": 25,
+        "developers": [
+          "Panache Digital Games"
+        ],
+        "publishers": [
+          "Panache Digital Games"
+        ]
+      }
+    }
+  ],
+  "nearMiss": [
+    {
+      "name": "Shroom and Gloom",
+      "slug": "shroomandgloom",
+      "eaState": "in-ea",
+      "reviews": 1579,
+      "words": 115,
+      "guideWords": 13,
+      "guideShare": 10.8,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 13<15"
+    },
+    {
+      "name": "Queen's Domain",
+      "slug": "queensdomain",
+      "eaState": null,
+      "reviews": 5193,
+      "words": 46,
+      "guideWords": 9,
+      "guideShare": 18.8,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 9<15"
+    },
+    {
+      "name": "Rollout Inline",
+      "slug": "rolloutinline",
+      "eaState": "in-ea",
+      "reviews": 496,
+      "words": 29,
+      "guideWords": 9,
+      "guideShare": 31,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 9<15"
+    },
+    {
+      "name": "Sudden Attack Zero Point",
+      "slug": "suddenattackzeropoint",
+      "eaState": "in-ea",
+      "reviews": 1816,
+      "words": 41,
+      "guideWords": 8,
+      "guideShare": 19.5,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 8<15"
+    },
+    {
+      "name": "City Car Driving 2.0",
+      "slug": "citycardriving20",
+      "eaState": "in-ea",
+      "reviews": 1327,
+      "words": 56,
+      "guideWords": 7,
+      "guideShare": 12.5,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 7<15"
+    },
+    {
+      "name": "Gunman Contracts - Stand Alone",
+      "slug": "gunmancontractsstandalone",
+      "eaState": "in-ea",
+      "reviews": 1785,
+      "words": 33,
+      "guideWords": 7,
+      "guideShare": 21.2,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 7<15"
+    },
+    {
+      "name": "Japanese Ramen Simulator",
+      "slug": "japaneseramensimulator",
+      "eaState": "in-ea",
+      "reviews": 755,
+      "words": 30,
+      "guideWords": 6,
+      "guideShare": 20,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 6<15"
+    },
+    {
+      "name": "The Guild 1 Remake: Europa 1410",
+      "slug": "theguild1remakeeuropa1410",
+      "eaState": "in-ea",
+      "reviews": 848,
+      "words": 21,
+      "guideWords": 4,
+      "guideShare": 19,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 4<15"
+    },
+    {
+      "name": "Galvatein : Adventurers' Guild",
+      "slug": "galvateinadventurersguild",
+      "eaState": "in-ea",
+      "reviews": 827,
+      "words": 9,
+      "guideWords": 3,
+      "guideShare": 30,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 9<20"
+    },
+    {
+      "name": "ROB RUN",
+      "slug": "robrun",
+      "eaState": null,
+      "reviews": 24405,
+      "words": 30,
+      "guideWords": 2,
+      "guideShare": 6.7,
+      "P": 2,
+      "P_eff": 2,
+      "serp": null,
+      "why": "攻略型词 2<15"
+    }
+  ]
+}

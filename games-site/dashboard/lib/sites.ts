@@ -443,4 +443,9 @@ export const SITES: SiteConfig[] = [
     propertyId: '564444109',
     gaId: 'G-TTLLQTGDRJ',
   },
+  {
+    name: 'Killer Bean Wiki',
+    propertyId: '564927555',
+    gaId: 'G-244HLEHSGZ',
+  },
 ];

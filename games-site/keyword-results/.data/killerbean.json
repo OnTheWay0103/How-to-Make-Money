@@ -16,6 +16,21 @@
       "noiseRate": 0.0076,
       "anchorRate": 0.9924,
       "newKeywords": 261
+    },
+    {
+      "at": "2026-11-17T20:40:18.573Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 392,
+      "dedup": 263,
+      "valid": 261,
+      "independent": 249,
+      "variants": 12,
+      "noise": 2,
+      "noiseRate": 0.0076,
+      "anchorRate": 0.9924,
+      "newKeywords": 0
     }
   ],
   "keywords": {
@@ -26,7 +41,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "how to play killer bean": {
@@ -40,7 +55,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "install killer bean": {
@@ -58,7 +73,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "is killer bean a good guy": {
@@ -68,7 +83,7 @@
         "google_suggest:二阶:good"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "is killer bean a good movie": {
@@ -78,7 +93,7 @@
         "google_suggest:二阶:good"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "is killer bean actually good": {
@@ -103,7 +118,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "is killer bean actually good reddit": {
@@ -114,7 +129,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "is killer bean forever good": {
@@ -124,7 +139,7 @@
         "google_suggest:二阶:good"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "is killer bean game good": {
@@ -134,7 +149,7 @@
         "google_suggest:二阶:good"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "is killer bean good": {
@@ -155,7 +170,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "is killer bean good or bad": {
@@ -165,7 +180,7 @@
         "google_suggest:二阶:good"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "is killer bean good reddit": {
@@ -175,7 +190,7 @@
         "google_suggest:二阶:good"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "is killer bean online multiplayer": {
@@ -185,7 +200,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean 2": {
@@ -195,7 +210,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean 2 release date": {
@@ -207,7 +222,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean 2 the party": {
@@ -217,7 +232,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean 2024 release date": {
@@ -227,7 +242,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean 2026 review": {
@@ -237,7 +252,7 @@
         "google_suggest:二阶:review"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean 3 release date": {
@@ -249,7 +264,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean abilities": {
@@ -259,7 +274,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean action figures": {
@@ -269,7 +284,7 @@
         "google_suggest:二阶:toy"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean age": {
@@ -283,7 +298,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean all characters": {
@@ -293,7 +308,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean all deaths": {
@@ -303,7 +318,7 @@
         "google_suggest:二阶:actually"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean announcement": {
@@ -313,7 +328,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean beantown": {
@@ -323,7 +338,7 @@
         "google_suggest:后缀:maps"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean best friend": {
@@ -333,7 +348,7 @@
         "google_suggest:二阶:good"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean best moments": {
@@ -343,7 +358,7 @@
         "google_suggest:二阶:good"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean car toy": {
@@ -353,7 +368,7 @@
         "google_suggest:二阶:toy"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean characters": {
@@ -363,7 +378,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean characters as humans": {
@@ -373,7 +388,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean characters names": {
@@ -383,7 +398,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean company": {
@@ -393,7 +408,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean comparison": {
@@ -403,7 +418,7 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean console game": {
@@ -414,7 +429,7 @@
         "google_suggest:后缀:controls"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean console release": {
@@ -425,7 +440,7 @@
         "google_suggest:后缀:controls"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean console release date": {
@@ -437,7 +452,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean consoles": {
@@ -448,7 +463,7 @@
         "google_suggest:后缀:controls"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean controller support": {
@@ -458,7 +473,7 @@
         "google_suggest:后缀:controls"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean coop": {
@@ -468,7 +483,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean cost": {
@@ -478,7 +493,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean dance": {
@@ -488,7 +503,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean doblaje wiki": {
@@ -498,7 +513,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean doll": {
@@ -508,7 +523,7 @@
         "google_suggest:二阶:toy"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean early access review": {
@@ -518,7 +533,7 @@
         "google_suggest:二阶:review"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean episode 2 release date": {
@@ -528,7 +543,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean family": {
@@ -538,7 +553,7 @@
         "google_suggest:二阶:parents"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean father": {
@@ -548,7 +563,7 @@
         "google_suggest:二阶:parents"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean female characters": {
@@ -558,7 +573,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean food": {
@@ -569,7 +584,7 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean forever": {
@@ -579,7 +594,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean forever 2": {
@@ -589,7 +604,7 @@
         "google_suggest:二阶:forever"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean forever 2 release date": {
@@ -599,7 +614,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean forever cast": {
@@ -609,7 +624,7 @@
         "google_suggest:二阶:forever"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean forever characters": {
@@ -619,7 +634,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean forever dvd": {
@@ -629,7 +644,7 @@
         "google_suggest:二阶:forever"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean forever game": {
@@ -639,7 +654,7 @@
         "google_suggest:二阶:forever"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean forever gif": {
@@ -649,7 +664,7 @@
         "google_suggest:二阶:forever"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean forever imdb parents guide": {
@@ -660,7 +675,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean forever meme": {
@@ -670,7 +685,7 @@
         "google_suggest:二阶:forever"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean forever movie": {
@@ -680,7 +695,7 @@
         "google_suggest:二阶:forever"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean forever parents guide": {
@@ -692,7 +707,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean forever rating": {
@@ -702,7 +717,7 @@
         "google_suggest:二阶:forever"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean forever reddit": {
@@ -712,7 +727,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean forever release date": {
@@ -724,7 +739,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean forever reviews": {
@@ -734,7 +749,7 @@
         "google_suggest:二阶:review"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean forever rotten tomatoes": {
@@ -744,7 +759,7 @@
         "google_suggest:二阶:forever"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean forever streaming": {
@@ -754,7 +769,7 @@
         "google_suggest:二阶:forever"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean forever trailer": {
@@ -764,7 +779,7 @@
         "google_suggest:二阶:forever"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean forever tv tropes": {
@@ -774,7 +789,7 @@
         "google_suggest:二阶:forever"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean forever villains wiki": {
@@ -784,7 +799,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean forever where to watch": {
@@ -794,7 +809,7 @@
         "google_suggest:二阶:forever"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean forever wiki": {
@@ -805,7 +820,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean game": {
@@ -815,7 +830,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean game 2024 release date": {
@@ -825,7 +840,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean game characters": {
@@ -835,7 +850,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean game co op": {
@@ -846,7 +861,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean game console": {
@@ -856,7 +871,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": "killer bean console game"
     },
     "killer bean game date": {
@@ -866,7 +881,7 @@
         "google_suggest:二阶:date"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean game edit": {
@@ -876,7 +891,7 @@
         "google_suggest:后缀:game modes"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean game explained": {
@@ -886,7 +901,7 @@
         "google_suggest:后缀:game modes"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean game map": {
@@ -898,7 +913,7 @@
         "google_suggest:后缀:maps"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean game metacritic": {
@@ -908,7 +923,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean game mobile": {
@@ -918,7 +933,7 @@
         "google_suggest:后缀:game modes"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean game multiplayer": {
@@ -929,7 +944,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean game online": {
@@ -939,7 +954,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean game ps5": {
@@ -949,7 +964,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean game rating": {
@@ -959,7 +974,7 @@
         "google_suggest:二阶:good"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean game reddit": {
@@ -969,7 +984,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean game release": {
@@ -979,7 +994,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean game release date": {
@@ -990,7 +1005,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean game release date ps5": {
@@ -1001,7 +1016,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean game review": {
@@ -1011,7 +1026,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean game review reddit": {
@@ -1022,7 +1037,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean game steam": {
@@ -1032,7 +1047,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean game switch": {
@@ -1042,7 +1057,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean game test": {
@@ -1052,7 +1067,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean game trailer": {
@@ -1062,7 +1077,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean game update": {
@@ -1072,7 +1087,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean game updates": {
@@ -1082,7 +1097,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean game voice actors": {
@@ -1092,7 +1107,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean game walkthrough": {
@@ -1102,7 +1117,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean game wiki": {
@@ -1112,7 +1127,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean game wikipedia": {
@@ -1122,7 +1137,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean game xbox": {
@@ -1132,7 +1147,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean gameplay": {
@@ -1142,7 +1157,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean gif": {
@@ -1152,7 +1167,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean good morning": {
@@ -1162,7 +1177,7 @@
         "google_suggest:二阶:good"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean gun": {
@@ -1172,7 +1187,7 @@
         "google_suggest:后缀:weapons"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean gun 3d model": {
@@ -1183,7 +1198,7 @@
         "google_suggest:后缀:weapons"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean gun cheat": {
@@ -1194,7 +1209,7 @@
         "google_suggest:后缀:weapons"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean gun design": {
@@ -1205,7 +1220,7 @@
         "google_suggest:后缀:weapons"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean gun drawing": {
@@ -1216,7 +1231,7 @@
         "google_suggest:后缀:weapons"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean gun images": {
@@ -1227,7 +1242,7 @@
         "google_suggest:后缀:weapons"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean gun in real life": {
@@ -1238,7 +1253,7 @@
         "google_suggest:后缀:weapons"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean gun model": {
@@ -1249,7 +1264,7 @@
         "google_suggest:后缀:weapons"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean gun name": {
@@ -1260,7 +1275,7 @@
         "google_suggest:后缀:weapons"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean gun scene": {
@@ -1270,7 +1285,7 @@
         "google_suggest:二阶:gun"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean gun sound": {
@@ -1281,7 +1296,7 @@
         "google_suggest:后缀:weapons"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean gun toy": {
@@ -1292,7 +1307,7 @@
         "google_suggest:后缀:weapons"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean gun toy amazon": {
@@ -1304,7 +1319,7 @@
         "google_suggest:后缀:weapons"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean gun toy price": {
@@ -1317,7 +1332,7 @@
         "google_suggest:后缀:weapons"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean gun wallpaper": {
@@ -1328,7 +1343,7 @@
         "google_suggest:后缀:weapons"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean guns": {
@@ -1340,7 +1355,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean heroes wiki": {
@@ -1350,7 +1365,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean ign review": {
@@ -1360,7 +1375,7 @@
         "google_suggest:二阶:review"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean imdb parents guide": {
@@ -1370,7 +1385,7 @@
         "google_suggest:二阶:parents"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean install": {
@@ -1380,7 +1395,7 @@
         "google_suggest:二阶:setup"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": "install killer bean"
     },
     "killer bean jogo ps5": {
@@ -1390,7 +1405,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean juego ps5": {
@@ -1400,7 +1415,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean map": {
@@ -1410,7 +1425,7 @@
         "google_suggest:后缀:maps"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean masena": {
@@ -1420,7 +1435,7 @@
         "google_suggest:后缀:maps"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean melee": {
@@ -1430,7 +1445,7 @@
         "google_suggest:后缀:maps"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean meme": {
@@ -1440,7 +1455,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean mix": {
@@ -1450,7 +1465,7 @@
         "google_suggest:后缀:settings"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean mod version": {
@@ -1460,7 +1475,7 @@
         "google_suggest:后缀:mods"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean movie": {
@@ -1470,7 +1485,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean movie 1": {
@@ -1480,7 +1495,7 @@
         "google_suggest:二阶:movie"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean movie 2": {
@@ -1490,7 +1505,7 @@
         "google_suggest:二阶:movie"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean movie 2 release date": {
@@ -1500,7 +1515,7 @@
         "google_suggest:二阶:movie"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean movie 2025": {
@@ -1510,7 +1525,7 @@
         "google_suggest:二阶:movie"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean movie 2026": {
@@ -1520,7 +1535,7 @@
         "google_suggest:二阶:movie"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean movie cast": {
@@ -1530,7 +1545,7 @@
         "google_suggest:二阶:movie"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean movie characters": {
@@ -1540,7 +1555,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean movie in twi": {
@@ -1550,7 +1565,7 @@
         "google_suggest:二阶:movie"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean movie list": {
@@ -1560,7 +1575,7 @@
         "google_suggest:二阶:movie"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean movie malayalam": {
@@ -1570,7 +1585,7 @@
         "google_suggest:二阶:movie"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean movie ott": {
@@ -1580,7 +1595,7 @@
         "google_suggest:二阶:movie"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean movie parents guide": {
@@ -1590,7 +1605,7 @@
         "google_suggest:二阶:parents"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean movie reddit": {
@@ -1600,7 +1615,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean movie release date": {
@@ -1610,7 +1625,7 @@
         "google_suggest:二阶:movie"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean movie review": {
@@ -1620,7 +1635,7 @@
         "google_suggest:二阶:review"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean movie trailer": {
@@ -1630,7 +1645,7 @@
         "google_suggest:二阶:movie"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean movie where to watch": {
@@ -1640,7 +1655,7 @@
         "google_suggest:二阶:movie"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean movie wiki": {
@@ -1650,7 +1665,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean movie youtube": {
@@ -1660,7 +1675,7 @@
         "google_suggest:二阶:movie"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean movies in order": {
@@ -1670,7 +1685,7 @@
         "google_suggest:二阶:movie"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean multiplayer game": {
@@ -1680,7 +1695,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": "killer bean game multiplayer"
     },
     "killer bean new game release date": {
@@ -1690,7 +1705,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean news": {
@@ -1700,7 +1715,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean parents guide": {
@@ -1711,7 +1726,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean patch": {
@@ -1721,7 +1736,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean pc game release date": {
@@ -1731,7 +1746,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean pc release date": {
@@ -1742,7 +1757,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean pc review": {
@@ -1752,7 +1767,7 @@
         "google_suggest:二阶:review"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean playstation 5 store": {
@@ -1762,7 +1777,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean plush": {
@@ -1772,7 +1787,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean plush toy": {
@@ -1782,7 +1797,7 @@
         "google_suggest:二阶:toy"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean pre order": {
@@ -1792,7 +1807,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean price game": {
@@ -1802,7 +1817,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean price steam": {
@@ -1812,7 +1827,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean profit": {
@@ -1822,7 +1837,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean ps5 game": {
@@ -1832,7 +1847,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": "killer bean game ps5"
     },
     "killer bean ps5 price": {
@@ -1843,7 +1858,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean ps5 release date": {
@@ -1853,7 +1868,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean ps5 review": {
@@ -1863,7 +1878,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean ps5 trailer": {
@@ -1873,7 +1888,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean rating": {
@@ -1888,7 +1903,7 @@
         "google_suggest:后缀:settings"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean recipes": {
@@ -1898,7 +1913,7 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean reddit game": {
@@ -1908,7 +1923,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": "killer bean game reddit"
     },
     "killer bean release date": {
@@ -1919,7 +1934,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean release date 2025": {
@@ -1930,7 +1945,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean release date 2026": {
@@ -1942,7 +1957,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean release date game": {
@@ -1954,7 +1969,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": "killer bean game release date"
     },
     "killer bean release date movie": {
@@ -1966,7 +1981,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": "killer bean movie release date"
     },
     "killer bean release date ps5": {
@@ -1978,7 +1993,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": "killer bean ps5 release date"
     },
     "killer bean release date xbox": {
@@ -1989,7 +2004,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean review": {
@@ -2005,7 +2020,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean review game": {
@@ -2015,7 +2030,7 @@
         "google_suggest:二阶:review"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": "killer bean game review"
     },
     "killer bean review reddit": {
@@ -2026,7 +2041,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean scaling": {
@@ -2036,7 +2051,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean security secrets": {
@@ -2046,7 +2061,7 @@
         "google_suggest:二阶:setup"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean sena": {
@@ -2057,7 +2072,7 @@
         "google_suggest:后缀:settings"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean setup": {
@@ -2067,7 +2082,7 @@
         "google_suggest:后缀:settings"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean setup for pc": {
@@ -2078,7 +2093,7 @@
         "google_suggest:后缀:settings"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean side profile": {
@@ -2088,7 +2103,7 @@
         "google_suggest:后缀:settings"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean skin": {
@@ -2098,7 +2113,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean software": {
@@ -2108,7 +2123,7 @@
         "google_suggest:二阶:setup"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean speed attack": {
@@ -2118,7 +2133,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean stats": {
@@ -2129,7 +2144,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean steam": {
@@ -2139,7 +2154,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean steam achievements": {
@@ -2149,7 +2164,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean steam charts": {
@@ -2159,7 +2174,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean steam code": {
@@ -2169,7 +2184,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean steam community": {
@@ -2179,7 +2194,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean steam count": {
@@ -2189,7 +2204,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean steam deck": {
@@ -2199,7 +2214,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean steam download": {
@@ -2209,7 +2224,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean steam game": {
@@ -2219,7 +2234,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": "killer bean game steam"
     },
     "killer bean steam key": {
@@ -2229,7 +2244,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean steam page": {
@@ -2239,7 +2254,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean steam price": {
@@ -2249,7 +2264,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": "killer bean price steam"
     },
     "killer bean steam reddit": {
@@ -2260,7 +2275,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean steam release date": {
@@ -2272,7 +2287,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean steam reviews": {
@@ -2283,7 +2298,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean steamdb": {
@@ -2293,7 +2308,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean switch": {
@@ -2303,7 +2318,7 @@
         "google_suggest:二阶:setup"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean tier": {
@@ -2313,7 +2328,7 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean top 10": {
@@ -2323,7 +2338,7 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean toy gun": {
@@ -2333,7 +2348,7 @@
         "google_suggest:二阶:toy"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": "killer bean gun toy"
     },
     "killer bean toy krak": {
@@ -2343,7 +2358,7 @@
         "google_suggest:二阶:toy"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean toy price": {
@@ -2354,7 +2369,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean unleashed": {
@@ -2364,7 +2379,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean unleashed 2": {
@@ -2374,7 +2389,7 @@
         "google_suggest:二阶:unleashed"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean unleashed all weapons": {
@@ -2384,7 +2399,7 @@
         "google_suggest:二阶:unleashed"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean unleashed apk old version": {
@@ -2394,7 +2409,7 @@
         "google_suggest:二阶:unleashed"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean unleashed characters": {
@@ -2404,7 +2419,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean unleashed cheat unlimited ammo and": {
@@ -2414,7 +2429,7 @@
         "google_suggest:二阶:unleashed"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean unleashed download": {
@@ -2424,7 +2439,7 @@
         "google_suggest:二阶:unleashed"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean unleashed for pc": {
@@ -2434,7 +2449,7 @@
         "google_suggest:二阶:unleashed"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean unleashed game": {
@@ -2444,7 +2459,7 @@
         "google_suggest:二阶:unleashed"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean unleashed game download": {
@@ -2454,7 +2469,7 @@
         "google_suggest:二阶:unleashed"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean unleashed gameplay": {
@@ -2464,7 +2479,7 @@
         "google_suggest:二阶:unleashed"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean unleashed gameplay multiplayer": {
@@ -2474,7 +2489,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean unleashed movie": {
@@ -2484,7 +2499,7 @@
         "google_suggest:二阶:unleashed"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean unleashed old version": {
@@ -2494,7 +2509,7 @@
         "google_suggest:二阶:unleashed"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean unleashed ost": {
@@ -2504,7 +2519,7 @@
         "google_suggest:二阶:unleashed"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean unleashed ppsspp": {
@@ -2514,7 +2529,7 @@
         "google_suggest:二阶:unleashed"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean unleashed ps5": {
@@ -2524,7 +2539,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean unleashed reddit": {
@@ -2534,7 +2549,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean unleashed release date": {
@@ -2546,7 +2561,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean unleashed reviews": {
@@ -2556,7 +2571,7 @@
         "google_suggest:二阶:review"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean unleashed update": {
@@ -2566,7 +2581,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean unleashed wiki": {
@@ -2576,7 +2591,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean upgrade": {
@@ -2586,7 +2601,7 @@
         "google_suggest:二阶:setup"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean video game": {
@@ -2596,7 +2611,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean villains wiki": {
@@ -2606,7 +2621,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean vs agent 47": {
@@ -2616,7 +2631,7 @@
         "google_suggest:二阶:actually"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean vs battle wiki": {
@@ -2626,7 +2641,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean vs wiki": {
@@ -2636,7 +2651,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean walkthrough": {
@@ -2646,7 +2661,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean weapons pack": {
@@ -2656,7 +2671,7 @@
         "google_suggest:后缀:weapons"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean wiki characters": {
@@ -2667,7 +2682,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean wiki fandom": {
@@ -2677,7 +2692,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean wikipedia": {
@@ -2687,7 +2702,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "killer bean xbox price": {
@@ -2697,7 +2712,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "male killer bean characters": {
@@ -2707,7 +2722,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "please i want killer bean toys": {
@@ -2717,7 +2732,7 @@
         "google_suggest:二阶:toy"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "what is the meaning of killer bean": {
@@ -2729,7 +2744,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "what kind of bean is killer bean": {
@@ -2740,7 +2755,7 @@
         "google_suggest:二阶:toy"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "will killer bean be multiplayer": {
@@ -2750,11 +2765,11 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-17T15:58:40.735Z"
+  "updatedAt": "2026-11-17T20:40:18.573Z"
 }

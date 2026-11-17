@@ -91,6 +91,21 @@
       "noiseRate": 0.8378,
       "anchorRate": 0.1622,
       "newKeywords": 0
+    },
+    {
+      "at": "2026-11-17T20:28:24.304Z",
+      "locale": "en",
+      "requests": 25,
+      "failures": 0,
+      "raw": 123,
+      "dedup": 37,
+      "valid": 6,
+      "independent": 6,
+      "variants": 0,
+      "noise": 31,
+      "noiseRate": 0.8378,
+      "anchorRate": 0.1622,
+      "newKeywords": 0
     }
   ],
   "keywords": {
@@ -101,7 +116,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "probably stolen - cyberpunk shopkeeper sim reddit": {
@@ -111,7 +126,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "probably stolen - cyberpunk shopkeeper sim release date": {
@@ -123,7 +138,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "probably stolen - cyberpunk shopkeeper sim 中文": {
@@ -144,7 +159,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "probably stolen cyberpunk shopkeeper sim wiki": {
@@ -165,7 +180,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     },
     "probably stolen cyberpunk shopkeeper sim 中文": {
@@ -175,11 +190,11 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-18",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-16T20:37:23.241Z"
+  "updatedAt": "2026-11-17T20:28:24.304Z"
 }
