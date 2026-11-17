@@ -61,6 +61,21 @@
       "noiseRate": 0.474,
       "anchorRate": 0.526,
       "newKeywords": 0
+    },
+    {
+      "at": "2026-11-17T15:55:37.332Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 307,
+      "dedup": 192,
+      "valid": 101,
+      "independent": 99,
+      "variants": 2,
+      "noise": 91,
+      "noiseRate": 0.474,
+      "anchorRate": 0.526,
+      "newKeywords": 3
     }
   ],
   "keywords": {
@@ -73,7 +88,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "can you play football life simulator on ps5": {
@@ -83,7 +98,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "download game football life simulator android": {
@@ -93,7 +108,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator 2026": {
@@ -103,7 +118,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator achievement guide": {
@@ -115,7 +130,7 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator age rating": {
@@ -125,7 +140,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator android": {
@@ -135,7 +150,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator buy": {
@@ -145,7 +160,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator character creation": {
@@ -155,7 +170,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator date": {
@@ -165,7 +180,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator demo steam": {
@@ -176,7 +191,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator download android": {
@@ -187,7 +202,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": "football life simulator android download"
     },
     "football life simulator download steam": {
@@ -197,7 +212,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator epic games": {
@@ -209,7 +224,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator full game": {
@@ -220,7 +235,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator full release date": {
@@ -232,7 +247,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator game android": {
@@ -242,7 +257,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator game download": {
@@ -254,7 +269,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator game killer": {
@@ -264,7 +279,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator game pc": {
@@ -274,7 +289,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator gamehub": {
@@ -284,7 +299,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator gameplay": {
@@ -295,7 +310,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator go talk to finn": {
@@ -306,7 +321,7 @@
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator guide": {
@@ -316,7 +331,7 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator how to date": {
@@ -326,7 +341,7 @@
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator how to flirt": {
@@ -336,7 +351,7 @@
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator how to get a girlfriend": {
@@ -346,7 +361,7 @@
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator how to increase charisma": {
@@ -356,7 +371,7 @@
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator how to save": {
@@ -366,7 +381,7 @@
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator last update": {
@@ -376,7 +391,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator latest update": {
@@ -386,7 +401,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator mobile": {
@@ -396,7 +411,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator mobile download": {
@@ -407,7 +422,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator mod money": {
@@ -419,7 +434,7 @@
         "google_suggest:后缀:money"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator mod pc": {
@@ -430,7 +445,7 @@
         "google_suggest:后缀:mods"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator mod thai": {
@@ -441,7 +456,7 @@
         "google_suggest:后缀:mods"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator mods": {
@@ -452,7 +467,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator na steam": {
@@ -462,7 +477,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator new update": {
@@ -472,7 +487,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator next update": {
@@ -482,7 +497,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator old version": {
@@ -492,7 +507,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator online": {
@@ -502,7 +517,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator parents guide": {
@@ -513,7 +528,7 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator patch": {
@@ -523,7 +538,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator pc": {
@@ -533,7 +548,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator pc gameplay": {
@@ -544,7 +559,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator price history": {
@@ -554,7 +569,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator ps5": {
@@ -564,7 +579,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator ps5 quando esce": {
@@ -574,7 +589,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator ps5 release date": {
@@ -586,7 +601,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator save game": {
@@ -597,7 +612,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator similar games": {
@@ -609,7 +624,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator steam": {
@@ -629,7 +644,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator steam deck": {
@@ -639,7 +654,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator steam key": {
@@ -649,7 +664,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator steam price": {
@@ -660,7 +675,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator steamdb": {
@@ -670,7 +685,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator talk to finn": {
@@ -681,7 +696,7 @@
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator tem para ps5": {
@@ -691,7 +706,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator tips and tricks": {
@@ -701,7 +716,7 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator unlimited money": {
@@ -712,7 +727,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator walkthrough": {
@@ -724,7 +739,7 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator where to play": {
@@ -734,7 +749,7 @@
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator wikipedia": {
@@ -744,7 +759,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "how to transfer in football life simulator": {
@@ -754,7 +769,7 @@
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "is football life simulator an offline game": {
@@ -764,7 +779,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "android 1 football life simulator": {
@@ -774,7 +789,7 @@
         "google_suggest:二阶:android"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "baixar football life simulator mobile": {
@@ -784,7 +799,7 @@
         "google_suggest:二阶:mobile"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "baixar football life simulator para android": {
@@ -794,7 +809,7 @@
         "google_suggest:二阶:android"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator 2026 download": {
@@ -805,7 +820,7 @@
         "google_suggest:二阶:download"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator 2026 mobile": {
@@ -816,7 +831,7 @@
         "google_suggest:二阶:mobile"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator 2026 pc": {
@@ -826,7 +841,7 @@
         "google_suggest:二阶:2026"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator android download": {
@@ -836,7 +851,7 @@
         "google_suggest:二阶:android"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator android free download": {
@@ -846,7 +861,7 @@
         "google_suggest:二阶:android"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator android link": {
@@ -856,7 +871,7 @@
         "google_suggest:二阶:android"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator android mod": {
@@ -866,7 +881,7 @@
         "google_suggest:二阶:android"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator android oyun": {
@@ -876,7 +891,7 @@
         "google_suggest:二阶:android"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator app": {
@@ -886,7 +901,7 @@
         "google_suggest:二阶:android"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator app store": {
@@ -896,7 +911,7 @@
         "google_suggest:二阶:android"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator download play store": {
@@ -906,7 +921,7 @@
         "google_suggest:二阶:download"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator games": {
@@ -916,7 +931,7 @@
         "google_suggest:二阶:gameplay"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator indir android": {
@@ -926,7 +941,7 @@
         "google_suggest:二阶:android"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator mobile 2025": {
@@ -936,7 +951,7 @@
         "google_suggest:二阶:mobile"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator mobile android": {
@@ -947,7 +962,7 @@
         "google_suggest:二阶:mobile"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator mobile indir": {
@@ -957,7 +972,7 @@
         "google_suggest:二阶:mobile"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator mobile ne zaman �ıkacak": {
@@ -977,7 +992,7 @@
         "google_suggest:二阶:mobile"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator mod offline": {
@@ -987,7 +1002,7 @@
         "google_suggest:二阶:mod"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator offline android": {
@@ -997,7 +1012,7 @@
         "google_suggest:二阶:android"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator old version download": {
@@ -1007,7 +1022,7 @@
         "google_suggest:二阶:download"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator para android": {
@@ -1017,7 +1032,7 @@
         "google_suggest:二阶:android"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator pour android": {
@@ -1027,7 +1042,7 @@
         "google_suggest:二阶:android"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator release date": {
@@ -1037,7 +1052,7 @@
         "google_suggest:二阶:date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator save editor": {
@@ -1047,7 +1062,7 @@
         "google_suggest:二阶:save"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator save file": {
@@ -1057,7 +1072,7 @@
         "google_suggest:二阶:save"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "football life simulator save location": {
@@ -1067,7 +1082,7 @@
         "google_suggest:二阶:save"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "game football life simulator android": {
@@ -1077,7 +1092,7 @@
         "google_suggest:二阶:android"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": "football life simulator game android"
     },
     "t�l�charger football life simulator mobile": {
@@ -1097,7 +1112,7 @@
         "google_suggest:二阶:download"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "скачать football life simulator mobile": {
@@ -1107,11 +1122,41 @@
         "google_suggest:二阶:mobile"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "football life simulator game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "football life simulator mobile ne zaman çıkacak": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:mobile"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "télécharger football life simulator mobile": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:mobile"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-13T13:22:35.597Z"
+  "updatedAt": "2026-11-17T15:55:37.332Z"
 }

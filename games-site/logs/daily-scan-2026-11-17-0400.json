@@ -1,0 +1,230 @@
+{
+  "scannedAt": "2026-11-17T13:22:20.933Z",
+  "unavailable": false,
+  "unavailableReason": null,
+  "window": {
+    "A": {
+      "min": 7,
+      "max": 21,
+      "since": "2026-11-23",
+      "until": "2026-12-07"
+    },
+    "B": {
+      "minAge": 30,
+      "maxAge": 180,
+      "since": "2026-05-20"
+    },
+    "C": {
+      "days": 30,
+      "since": "2026-10-17"
+    }
+  },
+  "filters": {
+    "minReviews": 10,
+    "eaMinReviews": 300,
+    "minWords": 20,
+    "minGuideWords": 15,
+    "preMinWords": 12,
+    "preMinGuideWords": 8,
+    "pLimit": 3
+  },
+  "counts": {
+    "fetched": 9404,
+    "pools": {
+      "A": 1191,
+      "B": 43,
+      "C": 1360
+    },
+    "typeRejected": {
+      "A": 8,
+      "B": 0,
+      "C": 0
+    },
+    "gate3Rejected": {
+      "A": 2,
+      "B": 0,
+      "C": 0,
+      "ttlDays": 30,
+      "slugs": [
+        "autoimmune",
+        "catacomb"
+      ]
+    },
+    "skipped": {
+      "built": 32,
+      "noDate": 340,
+      "tooFewReviews": 5700,
+      "outOfWindow": 552
+    },
+    "harvested": 20,
+    "gate1Pass": 6,
+    "buildable": 0,
+    "serp": {
+      "applied": 6,
+      "blocked": 6,
+      "ttlDays": 30
+    },
+    "eaState": {
+      "inEa": 43,
+      "exited": 33,
+      "unknown": 0
+    }
+  },
+  "buildQueue": [],
+  "nearMiss": [
+    {
+      "name": "Call of Duty®: Modern Warfare® 4",
+      "slug": "callofdutymodernwarfare4",
+      "eaState": null,
+      "reviews": 6537,
+      "words": 321,
+      "guideWords": 143,
+      "guideShare": 39.9,
+      "P": 0,
+      "P_eff": 3,
+      "serp": {
+        "p": 3,
+        "checkedAt": "2026-11-15T23:37:21.105Z",
+        "note": "11-16 SERP: Game8 MW4 wiki + GameRant complete guide hub + Kamigame CoD:MW4 攻略Wiki（3 个厚站，探测 0）"
+      },
+      "why": "P_eff=3 ≥ 3（探测 0 / SERP 3）"
+    },
+    {
+      "name": "Tyr",
+      "slug": "tyr",
+      "eaState": "in-ea",
+      "reviews": 3721,
+      "words": 284,
+      "guideWords": 83,
+      "guideShare": 28.5,
+      "P": 0,
+      "P_eff": 3,
+      "serp": {
+        "p": 3,
+        "checkedAt": "2026-11-15T23:37:21.134Z",
+        "note": "11-16 SERP: tyrhq.com 专属厚站 + gamewiki.games + tposegaming 全坦克；另撞名 Mu Online Tyr 套装 / tyr shoes"
+      },
+      "why": "P_eff=3 ≥ 3（探测 0 / SERP 3）"
+    },
+    {
+      "name": "Phantom Blade Zero",
+      "slug": "phantombladezero",
+      "eaState": null,
+      "reviews": 10830,
+      "words": 241,
+      "guideWords": 79,
+      "guideShare": 30.7,
+      "P": 0.5,
+      "P_eff": 3,
+      "serp": {
+        "p": 3,
+        "checkedAt": "2026-11-15T23:37:21.163Z",
+        "note": "11-16 SERP: Game8 PBZ wiki + Fextralife phantomblade0 + GameSpot Guides Hub + GameRant；探测仅 0.5"
+      },
+      "why": "P_eff=3 ≥ 3（探测 0.5 / SERP 3）"
+    },
+    {
+      "name": "OpenFront",
+      "slug": "openfront",
+      "eaState": "in-ea",
+      "reviews": 1325,
+      "words": 186,
+      "guideWords": 57,
+      "guideShare": 29.7,
+      "P": 1,
+      "P_eff": 3,
+      "serp": {
+        "p": 3,
+        "checkedAt": "2026-11-16T13:30:25.756Z",
+        "note": "11-16 21:00 SERP: openfront.wiki（英文社区主 wiki，跟踪 v0.34.21 + patch notes）｜wikiwiki.jp/openfront（日文非官方 wiki，新手/地图/建筑/模式页齐全）｜openfront.fyi（长文攻略站，FFA rating / lobby 指南）｜openfront.website（strategy/how-to-win）；探测 1，取 max=3"
+      },
+      "why": "P_eff=3 ≥ 3（探测 1 / SERP 3）"
+    },
+    {
+      "name": "Sandustry",
+      "slug": "sandustry",
+      "eaState": "in-ea",
+      "reviews": 3556,
+      "words": 176,
+      "guideWords": 47,
+      "guideShare": 26.3,
+      "P": 2,
+      "P_eff": 3,
+      "serp": {
+        "p": 3,
+        "checkedAt": "2026-11-15T23:37:21.196Z",
+        "note": "11-16 SERP: 官方 wiki.hoodedhorse.com/Sandustry + sandustry.org + sandustry.wiki（官方 wiki 计厚站）"
+      },
+      "why": "P_eff=3 ≥ 3（探测 2 / SERP 3）"
+    },
+    {
+      "name": "Breathedge 2",
+      "slug": "breathedge2",
+      "eaState": "in-ea",
+      "reviews": 1848,
+      "words": 104,
+      "guideWords": 30,
+      "guideShare": 27.8,
+      "P": 1,
+      "P_eff": 3,
+      "serp": {
+        "p": 3,
+        "checkedAt": "2026-11-15T23:37:21.224Z",
+        "note": "11-16 SERP: VG Times Guides hub + TechRaptor 多篇 + breathedge2-wiki.com(36 篇) / breathedge-2.wiki / breathedge2.com"
+      },
+      "why": "P_eff=3 ≥ 3（探测 1 / SERP 3）"
+    },
+    {
+      "name": "Shroom and Gloom",
+      "slug": "shroomandgloom",
+      "eaState": "in-ea",
+      "reviews": 1577,
+      "words": 115,
+      "guideWords": 13,
+      "guideShare": 10.8,
+      "P": null,
+      "P_eff": null,
+      "serp": null,
+      "why": "攻略型词 13<15"
+    },
+    {
+      "name": "Queen's Domain",
+      "slug": "queensdomain",
+      "eaState": null,
+      "reviews": 5132,
+      "words": 49,
+      "guideWords": 12,
+      "guideShare": 23.5,
+      "P": null,
+      "P_eff": null,
+      "serp": null,
+      "why": "攻略型词 12<15"
+    },
+    {
+      "name": "Gunman Contracts - Stand Alone",
+      "slug": "gunmancontractsstandalone",
+      "eaState": "in-ea",
+      "reviews": 1785,
+      "words": 33,
+      "guideWords": 7,
+      "guideShare": 21.2,
+      "P": null,
+      "P_eff": null,
+      "serp": null,
+      "why": "攻略型词 7<15"
+    },
+    {
+      "name": "ROB RUN",
+      "slug": "robrun",
+      "eaState": null,
+      "reviews": 23753,
+      "words": 28,
+      "guideWords": 3,
+      "guideShare": 10.7,
+      "P": null,
+      "P_eff": null,
+      "serp": null,
+      "why": "攻略型词 3<15"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-11-17T15:27:38.989Z",
+  "scannedAt": "2026-11-17T15:58:40.752Z",
   "unavailable": false,
   "unavailableReason": null,
   "window": {
@@ -29,14 +29,14 @@
     "pLimit": 3
   },
   "counts": {
-    "fetched": 9346,
+    "fetched": 9532,
     "pools": {
-      "A": 1197,
+      "A": 1207,
       "B": 43,
-      "C": 1363
+      "C": 1368
     },
     "typeRejected": {
-      "A": 7,
+      "A": 6,
       "B": 0,
       "C": 5
     },
@@ -52,30 +52,32 @@
     },
     "skipped": {
       "built": 32,
-      "noDate": 270,
-      "tooFewReviews": 5709,
-      "outOfWindow": 550
+      "noDate": 350,
+      "tooFewReviews": 5703,
+      "outOfWindow": 643
     },
     "harvested": 20,
-    "gate1Pass": 6,
-    "buildable": 6,
+    "gate1Pass": 5,
+    "buildable": 4,
     "serp": {
-      "applied": 0,
-      "blocked": 0,
+      "applied": 3,
+      "blocked": 1,
       "ttlDays": 30
     },
     "serpPreRejected": {
       "A": 0,
       "B": 4,
-      "C": 2,
+      "C": 4,
       "ttlDays": 30,
       "slugs": [
         "tyr",
-        "sandustry",
-        "breathedge2",
         "openfront",
+        "funnelrunners",
+        "thelanternofthelaughlesssaint",
         "phantombladezero",
-        "callofdutymodernwarfare4"
+        "callofdutymodernwarfare4",
+        "finalfantasyresonance",
+        "bitcraftonline"
       ]
     },
     "eaState": {
@@ -86,185 +88,36 @@
   },
   "buildQueue": [
     {
-      "name": "FINAL FANTASY RESONANCE",
-      "appid": 3259780,
-      "slug": "finalfantasyresonance",
-      "pool": "C",
-      "eaState": null,
-      "releaseDate": "2026-10-22",
-      "ageDays": 25,
-      "daysToRelease": -25,
-      "reviews": 3657,
-      "words": 275,
-      "guideWords": 88,
-      "guideShare": 30.1,
-      "P": 1,
-      "P_eff": 1,
-      "serp": null,
-      "probe": [
-        {
-          "domain": "finalfantasyresonance.wiki",
-          "status": "200",
-          "urls": 206,
-          "verdict": "厚"
-        },
-        {
-          "domain": "finalfantasyresonance.wiki.gg",
-          "status": "401",
-          "verdict": "不可读"
-        },
-        {
-          "domain": "finalfantasyresonancewiki.com",
-          "status": "000",
-          "verdict": "不可读"
-        }
-      ],
-      "source": "C",
-      "detail": {
-        "genres": [
-          "RPG"
-        ],
-        "movies": 3,
-        "shots": 11,
-        "developers": [
-          "Square Enix",
-          "LANCARSE Ltd."
-        ],
-        "publishers": [
-          "Square Enix"
-        ]
-      }
-    },
-    {
-      "name": "BitCraft Online",
-      "appid": 3454650,
-      "slug": "bitcraftonline",
-      "pool": "C",
-      "eaState": null,
-      "releaseDate": "2026-11-13",
-      "ageDays": 3,
-      "daysToRelease": -3,
-      "reviews": 2761,
-      "words": 81,
-      "guideWords": 82,
-      "guideShare": 100,
-      "P": 0,
-      "P_eff": 0,
-      "serp": null,
-      "probe": [
-        {
-          "domain": "bitcraftonline.wiki",
-          "status": "000",
-          "verdict": "不可读"
-        },
-        {
-          "domain": "bitcraftonline.wiki.gg",
-          "status": "401",
-          "verdict": "不可读"
-        },
-        {
-          "domain": "bitcraftonlinewiki.com",
-          "status": "000",
-          "verdict": "不可读"
-        }
-      ],
-      "source": "C",
-      "detail": {
-        "genres": [
-          "Indie",
-          "Massively Multiplayer",
-          "RPG"
-        ],
-        "movies": 2,
-        "shots": 13,
-        "developers": [
-          "Clockwork Laboratories, Inc."
-        ],
-        "publishers": [
-          "Clockwork Laboratories, Inc."
-        ]
-      }
-    },
-    {
-      "name": "Dirty Business",
-      "appid": 4324480,
-      "slug": "dirtybusiness",
+      "name": "Killer Bean",
+      "appid": 1597080,
+      "slug": "killerbean",
       "pool": "B",
       "eaState": "in-ea",
-      "releaseDate": "2026-07-22",
-      "ageDays": 117,
-      "daysToRelease": -117,
-      "reviews": 1093,
-      "words": 192,
-      "guideWords": 30,
-      "guideShare": 14.9,
+      "releaseDate": "2026-06-08",
+      "ageDays": 161,
+      "daysToRelease": -161,
+      "reviews": 1672,
+      "words": 249,
+      "guideWords": 57,
+      "guideShare": 21.8,
       "P": 1,
       "P_eff": 1,
       "serp": null,
       "probe": [
         {
-          "domain": "dirtybusiness.wiki",
+          "domain": "killerbean.wiki",
           "status": "200",
-          "urls": 53,
-          "verdict": "厚"
+          "urls": 9,
+          "verdict": "薄",
+          "ageDays": null
         },
         {
-          "domain": "dirtybusiness.wiki.gg",
+          "domain": "killerbean.wiki.gg",
           "status": "401",
           "verdict": "不可读"
         },
         {
-          "domain": "dirtybusinesswiki.com",
-          "status": "000",
-          "verdict": "不可读"
-        }
-      ],
-      "source": "B",
-      "detail": {
-        "genres": [
-          "Simulation",
-          "Early Access"
-        ],
-        "movies": 1,
-        "shots": 15,
-        "developers": [
-          "Plan Dirty Games"
-        ],
-        "publishers": [
-          "Plan Dirty Games"
-        ]
-      }
-    },
-    {
-      "name": "Funnel Runners",
-      "appid": 3712080,
-      "slug": "funnelrunners",
-      "pool": "B",
-      "eaState": "in-ea",
-      "releaseDate": "2026-07-16",
-      "ageDays": 123,
-      "daysToRelease": -123,
-      "reviews": 2540,
-      "words": 145,
-      "guideWords": 29,
-      "guideShare": 19.1,
-      "P": 1,
-      "P_eff": 1,
-      "serp": null,
-      "probe": [
-        {
-          "domain": "funnelrunners.wiki",
-          "status": "200",
-          "urls": 74,
-          "verdict": "厚"
-        },
-        {
-          "domain": "funnelrunners.wiki.gg",
-          "status": "401",
-          "verdict": "不可读"
-        },
-        {
-          "domain": "funnelrunnerswiki.com",
+          "domain": "killerbeanwiki.com",
           "status": "000",
           "verdict": "不可读"
         }
@@ -273,17 +126,124 @@
       "detail": {
         "genres": [
           "Action",
+          "Adventure",
           "Indie",
+          "Early Access"
+        ],
+        "movies": 1,
+        "shots": 11,
+        "developers": [
+          "Killer Bean Studios LLC"
+        ],
+        "publishers": [
+          "Killer Bean Studios LLC"
+        ]
+      }
+    },
+    {
+      "name": "Breathedge 2",
+      "appid": 2412960,
+      "slug": "breathedge2",
+      "pool": "B",
+      "eaState": "in-ea",
+      "releaseDate": "2026-08-31",
+      "ageDays": 77,
+      "daysToRelease": -77,
+      "reviews": 1848,
+      "words": 104,
+      "guideWords": 30,
+      "guideShare": 27.8,
+      "P": 1,
+      "P_eff": 1,
+      "serp": {
+        "p": 1,
+        "checkedAt": "2026-11-17T15:23:22.416Z",
+        "note": "2026-11-17 复核：无官方 wiki；breathedge-2.wiki(08-30)/breathedge2wiki.com(09-01)/breathedge2-wiki.com(09-03，12篇无sitemap)/breathedge2.info —— 全部发行 ±3 天注册，域名 1-3 个月"
+      },
+      "probe": [
+        {
+          "domain": "breathedge2.wiki",
+          "status": "302",
+          "verdict": "无站"
+        },
+        {
+          "domain": "breathedge2.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "breathedge2wiki.com",
+          "status": "200",
+          "urls": 32,
+          "verdict": "厚",
+          "ageDays": null
+        }
+      ],
+      "source": "B",
+      "detail": {
+        "genres": [
+          "Action",
+          "RPG",
           "Simulation",
           "Early Access"
         ],
-        "movies": 4,
-        "shots": 13,
+        "movies": 1,
+        "shots": 6,
         "developers": [
-          "Supernova Studios LLC"
+          "RedRuins Softworks"
         ],
         "publishers": [
-          "Supernova Studios LLC"
+          "HypeTrain Digital"
+        ]
+      }
+    },
+    {
+      "name": "Football Life Simulator",
+      "appid": 3158270,
+      "slug": "footballlifesimulator",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-11-04",
+      "ageDays": 12,
+      "daysToRelease": -12,
+      "reviews": 1809,
+      "words": 99,
+      "guideWords": 20,
+      "guideShare": 19.8,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "footballlifesimulator.wiki",
+          "status": "000",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "footballlifesimulator.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "footballlifesimulatorwiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "detail": {
+        "genres": [
+          "Indie",
+          "Simulation",
+          "Sports"
+        ],
+        "movies": 2,
+        "shots": 37,
+        "developers": [
+          "Ludu Arts"
+        ],
+        "publishers": [
+          "Ludu Arts"
         ]
       }
     },
@@ -301,8 +261,12 @@
       "guideWords": 19,
       "guideShare": 10,
       "P": 0,
-      "P_eff": 0,
-      "serp": null,
+      "P_eff": 0.5,
+      "serp": {
+        "p": 0.5,
+        "checkedAt": "2026-11-17T15:29:20.629Z",
+        "note": "无专属 wiki/hub，仅 Destructoid/AltChar/Sportskeeda/PCGames 单篇（规则不计）"
+      },
       "probe": [
         {
           "domain": "1666amsterdam.wiki",
@@ -339,17 +303,17 @@
   ],
   "nearMiss": [
     {
-      "name": "The Lantern of the Laughless Saint",
-      "slug": "thelanternofthelaughlesssaint",
+      "name": "Sandustry",
+      "slug": "sandustry",
       "eaState": "in-ea",
-      "reviews": 1803,
-      "words": 39,
-      "guideWords": 18,
-      "guideShare": 46.2,
-      "P": 1,
-      "P_eff": 1,
+      "reviews": 3556,
+      "words": 176,
+      "guideWords": 47,
+      "guideShare": 26.3,
+      "P": 2,
+      "P_eff": 99,
       "serp": null,
-      "why": "排序靠后（三闸已过）"
+      "why": "官方 wiki，硬否决"
     },
     {
       "name": "Shroom and Gloom",
@@ -385,8 +349,8 @@
       "words": 41,
       "guideWords": 8,
       "guideShare": 19.5,
-      "P": 0,
-      "P_eff": 0,
+      "P": 1,
+      "P_eff": 1,
       "serp": null,
       "why": "攻略型词 8<15"
     },
@@ -411,8 +375,8 @@
       "words": 33,
       "guideWords": 7,
       "guideShare": 21.2,
-      "P": 0.5,
-      "P_eff": 0.5,
+      "P": 1,
+      "P_eff": 1,
       "serp": null,
       "why": "攻略型词 7<15"
     },
@@ -420,7 +384,7 @@
       "name": "Japanese Ramen Simulator",
       "slug": "japaneseramensimulator",
       "eaState": "in-ea",
-      "reviews": 754,
+      "reviews": 755,
       "words": 30,
       "guideWords": 6,
       "guideShare": 20,
@@ -459,7 +423,7 @@
       "name": "Moon Sweepers",
       "slug": "moonsweepers",
       "eaState": null,
-      "reviews": 5162,
+      "reviews": 5168,
       "words": 20,
       "guideWords": 3,
       "guideShare": 15,

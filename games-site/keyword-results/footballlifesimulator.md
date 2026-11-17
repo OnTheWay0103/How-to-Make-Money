@@ -1,8 +1,8 @@
 # Football Life Simulator — Google Suggest 关键词
 
-> 采集日期: 2026-11-13 | 原始建议: 307 | 去重: 192 | 有效词条数: 101 | 独立词数: 99（近重复变体 2） | 噪声率: 47.4% | 品牌锚定率: 52.6%
+> 采集日期: 2026-11-17 | 原始建议: 307 | 去重: 192 | 有效词条数: 101 | 独立词数: 99（近重复变体 2） | 噪声率: 47.4% | 品牌锚定率: 52.6%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `Football Life Simulator`，--resolve suggestqueries.google.com:443:74.125.200.138）
+> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `Football Life Simulator`）
 > 别名: — | 品类: sim
 
 ## 采集覆盖（证据链）
@@ -93,7 +93,7 @@
 | football life simulator tips and tricks | google_suggest:后缀:tips | 2 Beginner |  |
 | football life simulator walkthrough | google_suggest:二阶:gameplay<br>google_suggest:后缀:guide<br>google_suggest:后缀:tips | 4 核心机制/Boss |  |
 
-### Info/发售平台（32）
+### Info/发售平台（31）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
@@ -120,7 +120,6 @@
 | football life simulator ps5 quando esce | google_suggest:探针:ps5 | 5 FAQ |  |
 | football life simulator ps5 release date | google_suggest:二阶:date<br>google_suggest:后缀:release date<br>google_suggest:探针:ps5 | 5 FAQ |  |
 | football life simulator release date | google_suggest:二阶:date | 5 FAQ |  |
-| football life simulator steam | google_suggest:裸词 | 5 FAQ |  |
 | football life simulator steam account | google_suggest:探针:steam | 5 FAQ |  |
 | football life simulator steam deck | google_suggest:探针:steam | 5 FAQ |  |
 | football life simulator steam key | google_suggest:探针:steam | 5 FAQ |  |
@@ -130,7 +129,7 @@
 | football life simulator wikipedia | google_suggest:后缀:wiki | 待定 |  |
 | ultimate football life simulator download | google_suggest:二阶:download | 待定 |  |
 
-### Other（49）
+### Other（50）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
@@ -150,6 +149,7 @@
 | football life simulator date | google_suggest:后缀:release date | 待定 |  |
 | football life simulator epic games | google_suggest:二阶:gameplay<br>google_suggest:二阶:games<br>google_suggest:品牌+game | 待定 |  |
 | football life simulator full game | google_suggest:二阶:full<br>google_suggest:品牌+game | 待定 |  |
+| football life simulator game | google_suggest:裸词 | 待定 |  |
 | football life simulator game android | google_suggest:品牌+game | 待定 |  |
 | football life simulator game killer | google_suggest:品牌+game | 待定 |  |
 | football life simulator game pc | google_suggest:品牌+game | 待定 |  |
@@ -162,7 +162,7 @@
 | football life simulator mobile 2025 | google_suggest:二阶:mobile | 待定 |  |
 | football life simulator mobile android | google_suggest:二阶:android<br>google_suggest:二阶:mobile | 待定 |  |
 | football life simulator mobile indir | google_suggest:二阶:mobile | 待定 |  |
-| football life simulator mobile ne zaman �ıkacak | google_suggest:二阶:mobile | 待定 |  |
+| football life simulator mobile ne zaman çıkacak | google_suggest:二阶:mobile | 待定 |  |
 | football life simulator mobile تحميل | google_suggest:二阶:mobile | 待定 |  |
 | football life simulator offline android | google_suggest:二阶:android | 待定 |  |
 | football life simulator old version | google_suggest:裸词 | 待定 |  |
@@ -181,7 +181,7 @@
 | football life simulator unlimited money | google_suggest:后缀:money<br>google_suggest:裸词 | 待定 |  |
 | game football life simulator android | google_suggest:二阶:android | 待定 | 近重复于「football life simulator game android」 |
 | is football life simulator an offline game | google_suggest:品牌+game | 待定 |  |
-| t�l�charger football life simulator mobile | google_suggest:二阶:mobile | 待定 |  |
+| télécharger football life simulator mobile | google_suggest:二阶:mobile | 待定 |  |
 | скачать football life simulator mobile | google_suggest:二阶:mobile | 待定 |  |
 
 ## 噪声词（已剔除）
