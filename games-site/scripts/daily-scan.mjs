@@ -704,7 +704,12 @@ if (POOL_B && candidates.B.length) {
     const s = states[i];
     row.eaState = s === null ? 'unknown' : s.inEA ? 'in-ea' : 'exited';
     eaStateStat[row.eaState === 'in-ea' ? 'inEa' : row.eaState === 'exited' ? 'exited' : 'unknown']++;
-    if (row.eaState === 'exited') return;
+    if (row.eaState === 'exited') {
+      /* 这一闸在预筛之后，--dump-rows 的 decision 还是 'pool' —— 不覆盖的话
+         已转正的站会被算进「入池」，B 池数量虚高（2026-11-17 实测 58 vs 真值 43）。 */
+      row.decision = 'exitedEA';
+      return;
+    }
     kept.push(row);
   });
   log(`  B 池 EA 判定：在营 ${eaStateStat.inEa} ｜ 已转正 ${eaStateStat.exited}（已剔除）｜ 不可判定 ${eaStateStat.unknown}`);
