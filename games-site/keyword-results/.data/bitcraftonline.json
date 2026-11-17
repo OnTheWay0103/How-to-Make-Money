@@ -1,0 +1,971 @@
+{
+  "slug": "bitcraftonline",
+  "game": "BitCraft Online",
+  "runs": [
+    {
+      "at": "2026-11-17T15:17:11.325Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 291,
+      "dedup": 149,
+      "valid": 82,
+      "independent": 81,
+      "variants": 1,
+      "noise": 67,
+      "noiseRate": 0.4497,
+      "anchorRate": 0.5503,
+      "newKeywords": 82
+    }
+  ],
+  "keywords": {
+    "bitcraft online": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:2026",
+        "google_suggest:二阶:character",
+        "google_suggest:二阶:full",
+        "google_suggest:二阶:gameplay",
+        "google_suggest:二阶:patch",
+        "google_suggest:二阶:upgrade",
+        "google_suggest:后缀:boss",
+        "google_suggest:后缀:co op",
+        "google_suggest:后缀:demo",
+        "google_suggest:后缀:price",
+        "google_suggest:后缀:resources",
+        "google_suggest:后缀:update",
+        "google_suggest:品牌+game",
+        "google_suggest:探针:characters",
+        "google_suggest:探针:skills"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online 1.0 release": {
+      "category": "Weapons/Gear",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online 1.0 release date": {
+      "category": "Weapons/Gear",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online 2026 roadmap": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:2026"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online age of automata": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:character"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online basic mushroom": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:beginner"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online beginner guide": {
+      "category": "Weapons/Gear",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:二阶:beginner",
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online best professions": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online best weapon": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best",
+        "google_suggest:后缀:best weapons"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online character": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:探针:characters"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online character creation": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:character",
+        "google_suggest:探针:characters"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online construction guide": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online cost": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online crafting guide": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online discord": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:character",
+        "google_suggest:二阶:date",
+        "google_suggest:后缀:boss",
+        "google_suggest:后缀:co op",
+        "google_suggest:后缀:codes",
+        "google_suggest:后缀:demo",
+        "google_suggest:后缀:multiplayer",
+        "google_suggest:探针:characters",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online download": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:2026",
+        "google_suggest:二阶:beginner",
+        "google_suggest:二阶:best",
+        "google_suggest:二阶:character",
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:full",
+        "google_suggest:二阶:gameplay",
+        "google_suggest:二阶:patch",
+        "google_suggest:二阶:resource",
+        "google_suggest:二阶:upgrade",
+        "google_suggest:后缀:base building",
+        "google_suggest:后缀:beginner guide",
+        "google_suggest:后缀:best weapons",
+        "google_suggest:后缀:boss",
+        "google_suggest:后缀:co op",
+        "google_suggest:后缀:demo",
+        "google_suggest:后缀:map",
+        "google_suggest:后缀:multiplayer",
+        "google_suggest:后缀:price",
+        "google_suggest:后缀:resources",
+        "google_suggest:后缀:update",
+        "google_suggest:品牌+game",
+        "google_suggest:探针:characters",
+        "google_suggest:探针:skills"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online end game": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online final release date": {
+      "category": "Weapons/Gear",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online fishing guide": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online full map": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:full",
+        "google_suggest:后缀:map"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online full release": {
+      "category": "Weapons/Gear",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:full",
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online full release date": {
+      "category": "Weapons/Gear",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:full",
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online game": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:2026",
+        "google_suggest:二阶:beginner",
+        "google_suggest:二阶:best",
+        "google_suggest:二阶:character",
+        "google_suggest:二阶:full",
+        "google_suggest:二阶:gameplay",
+        "google_suggest:二阶:patch",
+        "google_suggest:二阶:resource",
+        "google_suggest:二阶:upgrade",
+        "google_suggest:后缀:base building",
+        "google_suggest:后缀:boss",
+        "google_suggest:后缀:co op",
+        "google_suggest:后缀:demo",
+        "google_suggest:后缀:multiplayer",
+        "google_suggest:后缀:price",
+        "google_suggest:后缀:resources",
+        "google_suggest:后缀:update",
+        "google_suggest:探针:characters",
+        "google_suggest:探针:ps5",
+        "google_suggest:探针:skills"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online game engine": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online game key": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online gameplay": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online gameplay 2026": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:2026",
+        "google_suggest:二阶:gameplay",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online hunting guide": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online interactive map": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:map"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online launch": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online launch date": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online leveling guide": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online map": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online map size": {
+      "category": "Weapons/Gear",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:map"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online market prices": {
+      "category": "Weapons/Gear",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online mods": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online patch": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online patch notes": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:patch",
+        "google_suggest:后缀:update",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online play": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online price history": {
+      "category": "Weapons/Gear",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online progression guide": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online promo codes": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:后缀:codes"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online pvp": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online reddit": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:best",
+        "google_suggest:二阶:resource",
+        "google_suggest:二阶:review",
+        "google_suggest:二阶:upgrade"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online reddit review": {
+      "category": "Weapons/Gear",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online region map": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:map"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online release date": {
+      "category": "Weapons/Gear",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:2026",
+        "google_suggest:二阶:beginner",
+        "google_suggest:二阶:best",
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:full",
+        "google_suggest:二阶:gameplay",
+        "google_suggest:二阶:patch",
+        "google_suggest:二阶:release",
+        "google_suggest:二阶:resource",
+        "google_suggest:二阶:review",
+        "google_suggest:二阶:upgrade",
+        "google_suggest:后缀:base building",
+        "google_suggest:后缀:beginner guide",
+        "google_suggest:后缀:best weapons",
+        "google_suggest:后缀:boss",
+        "google_suggest:后缀:co op",
+        "google_suggest:后缀:codes",
+        "google_suggest:后缀:demo",
+        "google_suggest:后缀:multiplayer",
+        "google_suggest:后缀:price",
+        "google_suggest:后缀:reddit",
+        "google_suggest:后缀:resources",
+        "google_suggest:后缀:update",
+        "google_suggest:品牌+game",
+        "google_suggest:探针:characters",
+        "google_suggest:探针:ps5",
+        "google_suggest:探针:skills",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online reset character": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:character"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online resource locations": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:resource",
+        "google_suggest:后缀:resources"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online resource map": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:map",
+        "google_suggest:后缀:resources"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online resources": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:resource"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online review": {
+      "category": "Weapons/Gear",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online review 2026": {
+      "category": "Weapons/Gear",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:2026",
+        "google_suggest:二阶:review",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online review reddit": {
+      "category": "Weapons/Gear",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": "bitcraft online reddit review"
+    },
+    "bitcraft online roadmap": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online server status": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online settlement guide": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online similar games": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online solo reddit": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online source code": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:resource"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online steam": {
+      "category": "Weapons/Gear",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online steam db": {
+      "category": "Weapons/Gear",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online steam deck": {
+      "category": "Weapons/Gear",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online steam deck reddit": {
+      "category": "Weapons/Gear",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:reddit",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online steam key": {
+      "category": "Weapons/Gear",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online steam player count": {
+      "category": "Weapons/Gear",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online steam price history": {
+      "category": "Weapons/Gear",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online steam stats": {
+      "category": "Weapons/Gear",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online stream": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online taming guide": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online tutorial": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online twitch drops": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online updates": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:patch",
+        "google_suggest:二阶:upgrade",
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online upgrade cart": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:upgrade",
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online upgrade tools": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:upgrade",
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online walkthrough": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:gameplay",
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online wiki": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online wikipedia": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:wiki"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online world map": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:map"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraft online worth it reddit": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "bitcraftonline roadmap": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:map"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    },
+    "is bitcraft online good reddit": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-11-17T15:17:11.325Z"
+}

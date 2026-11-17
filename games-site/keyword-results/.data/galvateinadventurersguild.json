@@ -16,6 +16,21 @@
       "noiseRate": 0.8077,
       "anchorRate": 0.1923,
       "newKeywords": 10
+    },
+    {
+      "at": "2026-11-17T15:12:21.499Z",
+      "locale": "en",
+      "requests": 27,
+      "failures": 0,
+      "raw": 141,
+      "dedup": 52,
+      "valid": 10,
+      "independent": 9,
+      "variants": 1,
+      "noise": 42,
+      "noiseRate": 0.8077,
+      "anchorRate": 0.1923,
+      "newKeywords": 1
     }
   ],
   "keywords": {
@@ -27,7 +42,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "galvatein adventurers guild walkthrough": {
@@ -38,7 +53,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "galvatein adventurers' guild": {
@@ -48,7 +63,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "galvatein adventurers' guild ai": {
@@ -58,7 +73,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "galvatein adventurers' guild demo": {
@@ -69,7 +84,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "galvatein adventurers' guild gameplay": {
@@ -81,7 +96,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "galvatein adventurers' guild guide": {
@@ -94,7 +109,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "galvatein adventurers' guild romance": {
@@ -105,7 +120,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-17",
       "variantOf": null
     },
     "galvatein adventurers' guild walkthrough": {
@@ -116,7 +131,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-17",
       "variantOf": "galvatein adventurers guild walkthrough"
     },
     "galvatein.adventurers.guild.early.access": {
@@ -130,9 +145,21 @@
       "firstSeen": "2026-11-12",
       "lastSeen": "2026-11-12",
       "variantOf": null
+    },
+    "galvatein adventurers guild early access": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:access",
+        "google_suggest:二阶:early",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-12T13:22:31.452Z"
+  "updatedAt": "2026-11-17T15:12:21.499Z"
 }

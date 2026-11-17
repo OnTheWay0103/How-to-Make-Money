@@ -15,9 +15,11 @@
  * ── 一道命令串起四步（2026-11-11 起改为三池并行）────────────────────────────
  *   ① 拉三池    A 前瞻 `filter=comingsoon` T+7~T+21｜B EA `tags=493` 进入 EA 30~180 天且**当前
  *               仍在 EA**（exited 已转正的不算）｜C 发售 `Released_DESC` 最近 30 天
- *   ② 预筛+类型闸 分池窗口/评测门槛 → B 池批量判 EA 状态排掉已转正的 → 取短名单 → store
- *               `appdetails` 判 genres（排 meme/派对/软件）→ A 池另判截图数；采词配额 A 8 / B 6 / C 6
+ *   ② 预筛+类型闸 分池窗口/评测门槛 → B 池批量判 EA 状态排掉已转正的 → 取短名单（同品类最多 2 个）→ store
+ *               `appdetails` 判 genres（排 meme/派对/软件）→ A 池另判截图数
+ *   ②b 采词前预探测 短名单全部先探域名，P ≥ 3 的不进采词队列（2026-11-17 加，省采词预算）
  *   ③ 采词+闸门 A 池独立词 ≥12 且攻略型 ≥8（发售前 Suggest 未饱和）；B/C 池 ≥20 / ≥15
+ *               配额 A 2 / B 6 / C 6，总量 20，余量按 B→C→A 补位（2026-11-17 由 A8 改）
  *   ④ 竞争探测  `{slug}.wiki` / `{slug}.wiki.gg` / `{slug}wiki.com`，P ≥ 3 跳过
  *        ⚠️ 探测只看得见「以游戏名做域名」的站，看不见 Fextralife / Game8 / Fandom 这类品牌
  *        聚合站的游戏页（2026-11-10 Phantom Blade Zero：探测 P=0.5，实际 Fextralife + Game8
@@ -54,6 +56,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { loadVerdicts, loadGate3Rejects, TTL_DAYS as SERP_TTL_DAYS } from './serp-verdict.mjs';
+import { domainAgeDays } from './lib/whois-age.mjs';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const argv = process.argv.slice(2);
@@ -79,10 +82,21 @@ const POOL_A = !has('--no-pre');
 const POOL_B = !has('--no-ea');
 const POOL_C = !has('--no-released');
 const TOP = Math.max(1, Number(val('--top', '5')) || 5);
-const MAX_A = Math.max(0, Number(val('--max-a', '8')) || 8);
-const MAX_B = Math.max(0, Number(val('--max-b', '6')) || 6);
-const MAX_C = Math.max(0, Number(val('--max-c', '6')) || 6);
-const MAX_HARVEST = Math.max(0, Number(val('--max-harvest', String(MAX_A + MAX_B + MAX_C))) || MAX_A + MAX_B + MAX_C);
+/* 采词配额（2026-11-17：A 由 8 改 2）。A 池是唯一「采词前就知道必然没词」的池 ——
+   未发售游戏在 Google Suggest 里还没有 codes / tier list / boss 这些后缀，闸 1 的
+   「独立词 ≥12」在发售前结构上无法满足。当天实测：A 池 8 个名额全部产出 ≤42 词（6 个是 0~1 词），
+   而省下的 6 个名额按 B→C 补位（见下方补位顺序）。A 池重启条件是「有前作/系列词库或 demo 已上线」。 */
+const quota = (flag, def) => {
+  const v = val(flag, String(def));
+  const n = Number(v);
+  return v === null || v === '' || !Number.isFinite(n) ? def : Math.max(0, n);
+};
+const MAX_A = quota('--max-a', 2);
+const MAX_B = quota('--max-b', 6);
+const MAX_C = quota('--max-c', 6);
+/* 总采词预算固定 20，不随 A/B/C 配额之和变 —— 2026-11-17 A 从 8 降到 2 后，
+   总量必须是 20（省下的 6 个按补位顺序给 B/C），否则等于把预算一起砍掉。 */
+const MAX_HARVEST = quota('--max-harvest', 20);
 /* 2026-11-13 由 40 改 80：C 池窗口拉到 30 天后，40 页只翻到 D+17（实测 4000 行 = 2026-10-27~
    11-13，约 235 条/天），10-14~10-26 那 13 天的游戏直接被页数上限截掉、窗口等于没加宽。
    30 天 ≈ 7050 行 ≈ 71 页，留余量取 80。B 池 19 页就到窗口边界、A 池到 T+21 即停，不受影响。 */
@@ -101,6 +115,18 @@ const MIN_GUIDE_WORDS = Math.max(1, Number(val('--min-guide-words', '15')) || 15
 const PRE_MIN_WORDS = Math.max(1, Number(val('--min-words-pre', '12')) || 12);
 const PRE_MIN_GUIDE_WORDS = Math.max(1, Number(val('--min-guide-words-pre', '8')) || 8);
 const P_LIMIT = Number(val('--p-limit', '3')) || 3;
+/* 闸门 2 v2（2026-11-17）：竞对分「老站」与「同批新站」。
+   依据 docs/竞对案例分析-2026-11-17.md：Sandustry / Breathedge 2 的 5 个专属站
+   全部在发行日 ±6 天内注册、域名年龄 1~3 个月 —— 旧口径把这些同批新站按厚站计 1，
+   于是任何有搜索量的新游都被判 P ≥ 3。现在：
+     - 老站（域名 ≥180 天 或 sitemap ≥300 条）按原口径计分（厚 1 / 薄 0.5）
+     - 新站全部合并，最多计 1
+     - 官方 / 发行商 wiki 由 SERP 结论的 --official 直接硬否决，不参与计分
+     - 同批密度（发行 ±14 天注册的新站 ≥3）只做标记，不单独否决 */
+const OLD_MIN_AGE_DAYS = 180;
+const OLD_MIN_URLS = 300;
+const COHORT_WINDOW_DAYS = 14;
+const WHOIS_CACHE = path.join(ROOT, 'logs', 'whois-cache.json');
 /* 原始表（2026-11-17 加）。此前只落 count 聚合 + 队列 5 + 差一点 10，
    「抓了 9,295 行为什么一个都建不了」在事后无法复核 —— 中间 99% 的行蒸发了。
    --dump-rows 把每一行连同「在哪一步被丢掉」写成 JSONL，供人工复核漏斗。 */
@@ -748,10 +774,22 @@ const gate3Rejected = { A: [], B: [], C: [] };
    是名额被已判死的候选锁住了。判据与 ④b 同源（loadVerdicts + TTL）。 */
 const serpVerdictsEarly = loadVerdicts();
 const serpPreRejected = { A: [], B: [], C: [] };
+/* 品类多样化配额（2026-11-17 加）：同池同 genres[0] 在短名单里最多 2 个。
+   失效模式：2026-11-17 的 C 池 12 个短名单里 Football Manager 27 / Football Life Simulator /
+   Horses of Hoofprint Bay 占掉 3 个，都是体育经营模拟，采词结果高度同质；而采词配额只有 20 个，
+   名额比候选稀缺得多。被配额挤掉的候选不丢，主循环填不满时按原排序补回（见 deferred）。 */
+const GENRE_CAP = 2;
 for (const p of ['A', 'B', 'C']) {
   const picked = [];
+  const deferred = [];
+  const genreCount = {};
+  /* 品类配额会让循环往更深处扫（每个候选一次 appdetails），加个上限：
+     扫到 6 倍短名单还没填满就收手，剩下的用 deferred 补。 */
+  const scanCap = SHORTLIST[p] * 6;
+  let scanned = 0;
   for (const row of candidates[p].slice().sort(sortShort[p])) {
-    if (picked.length >= SHORTLIST[p]) break;
+    if (picked.length >= SHORTLIST[p] || scanned >= scanCap) break;
+    scanned++;
     const g3 = gate3Rejects.get(row.slug);
     if (g3 && g3.fresh) {
       row.skip = `闸门3：${g3.reason}`;
@@ -759,13 +797,19 @@ for (const p of ['A', 'B', 'C']) {
       continue;
     }
     const sv = serpVerdictsEarly.get(row.slug);
-    if (sv && sv.fresh && sv.p >= P_LIMIT) {
-      row.skip = `闸门2：SERP P=${sv.p} ≥ ${P_LIMIT}（${sv.note}）`;
-      row.P_serp = sv.p;
+    /* 新口径（2026-11-17 v2）：官方 wiki 直接硬否决；有老/新拆分时按
+       老站 1 + 新站合并 1 计，旧口径条目沿用 p。 */
+    const svP = sv && (sv.old !== undefined || sv.new !== undefined)
+      ? (sv.old ?? 0) + Math.min(sv.new ?? 0, 1)
+      : sv?.p;
+    if (sv && sv.fresh && (sv.official || svP >= P_LIMIT)) {
+      const label = sv.official ? '官方 wiki，硬否决' : `SERP P=${svP} ≥ ${P_LIMIT}`;
+      row.skip = `闸门2：${label}（${sv.note}）`;
+      row.P_serp = sv.official ? null : svP;
       row.serpNote = sv.note;
       row.serpCheckedAt = sv.checkedAt;
-      row.P_eff = sv.p;
-      row.gate2 = `P_eff=${sv.p} ≥ ${P_LIMIT}（探测 — / SERP ${sv.p}）`;
+      row.P_eff = sv.official ? 99 : svP;
+      row.gate2 = sv.official ? '官方 wiki，硬否决' : `P_eff=${svP} ≥ ${P_LIMIT}（探测 — / SERP ${svP}）`;
       serpPreRejected[p].push(row);
       continue;
     }
@@ -775,6 +819,20 @@ for (const p of ['A', 'B', 'C']) {
       typeRejected[p].push(row);
       continue;
     }
+    /* 品类配额只在 appdetails 拿到 genres 时生效。取不到 ≠ 同品类 ——
+       若把 null 当同一个键，store 一断线（本机常见）全池都是 '—'，
+       前 2 个进 picked、其余全 deferred，循环会一路扫完 2,537 个候选的 appdetails。 */
+    const g = row.detail?.genres?.[0];
+    if (g && (genreCount[g] ?? 0) >= GENRE_CAP) {
+      deferred.push(row);
+      continue;
+    }
+    if (g) genreCount[g] = (genreCount[g] ?? 0) + 1;
+    picked.push(row);
+  }
+  /* 品类配额让出来的空位按原排序补回（不丢候选，只是排后面） */
+  for (const row of deferred) {
+    if (picked.length >= SHORTLIST[p]) break;
     picked.push(row);
   }
   shortlist[p] = picked;
@@ -799,6 +857,38 @@ for (const p of ['A', 'B', 'C']) {
   }
 }
 
+/* ①c 竞争预探测（2026-11-17 加）：在花采词预算之前探，`P ≥ 3` 的直接不进采词队列。
+   与 ① 的 SERP 落盘排除互补 —— 那条只覆盖「已经人工复核过」的 slug，新出现的候选没人判过，
+   而域名探测是免费的（3 个域名，sitemap + HEAD），采词是 34 次请求。
+   2026-11-17 实测：20 个采词名额里 6 个给了探测就是 P=3 的候选（Tyr / Sandustry / OpenFront /
+   Breathedge 2 / Phantom Blade Zero / CoD MW4），采完才发现，预算已经花了。 */
+const probePreRejected = { A: [], B: [], C: [] };
+if (DO_HARVEST && DO_PROBE) {
+  const all = ['A', 'B', 'C'].flatMap((p) => shortlist[p]);
+  log(`\n▶ 采词前竞争预探测 ${all.length} 个（${PROBE_DOMAINS('{slug}').join(' / ')}）`);
+  for (const p of ['A', 'B', 'C']) {
+    const kept = [];
+    for (const row of shortlist[p]) {
+      probe(row);
+      if (row.P >= P_LIMIT) {
+        row.skip = `闸门2：探测 P=${row.P} ≥ ${P_LIMIT}`;
+        row.P_eff = row.P;
+        row.decision = 'probeReject';
+        probePreRejected[p].push(row);
+        continue;
+      }
+      kept.push(row);
+    }
+    shortlist[p] = kept;
+  }
+  const pre = [...probePreRejected.A, ...probePreRejected.B, ...probePreRejected.C];
+  log(
+    pre.length
+      ? `  探测命中 P≥${P_LIMIT}，剔除 ${pre.length} 个：${pre.map((r) => `${r.name}(P=${r.P})`).join(' / ')}`
+      : `  探测全部 P<${P_LIMIT}，无剔除`,
+  );
+}
+
 /* 采词预算 A/B/C 固定配额，某池不够时按 A→B→C 顺序把余量让给后面的池 */
 const harvestQueue = [];
 let budgetLeft = MAX_HARVEST;
@@ -807,9 +897,12 @@ for (const [p, cap] of [['A', MAX_A], ['B', MAX_B], ['C', MAX_C]]) {
   harvestQueue.push(...shortlist[p].slice(0, take));
   budgetLeft -= take;
 }
-/* 还有余量（某池没货）→ 用其他池的剩余候选补满 */
+/* 还有余量（某池没货）→ 补满。顺序 B → C → A（2026-11-17 改，原为 A→B→C）：
+   A 池是唯一「采词前就知道必然没词」的池（未发售游戏 Suggest 里没有后缀词），
+   按 A 先补位等于把余量又塞回空转的池子。2026-11-17 实测 A 池 8 个采词全部 ≤42 词、
+   其中 6 个是 0~1 词，而当天 B/C 池还有 1,300+ 个过预筛候选没排上。 */
 if (budgetLeft > 0) {
-  for (const p of ['A', 'B', 'C']) {
+  for (const p of ['B', 'C', 'A']) {
     if (!budgetLeft) break;
     const rest = shortlist[p].filter((r) => !harvestQueue.includes(r));
     const take = Math.min(budgetLeft, rest.length);
@@ -945,17 +1038,23 @@ if (DO_HARVEST) {
   log('\n（未加 --harvest：只做 ①②，不采词）');
 }
 
-/* ─── ④ 竞争探测（域名实测）────────────────────────────────────────────── */
+/* ─── ④ 竞争探测（域名实测）──────────────────────────────────────────────
+   注意：这三个是「函数声明」不是 const 箭头 —— ①c 的采词前预探测在文件更靠前处调用它们，
+   const 会踩 TDZ（`Cannot access before initialization`，node --check 查不出来）。 */
 
-const PROBE_DOMAINS = (slug) => [`${slug}.wiki`, `${slug}.wiki.gg`, `${slug}wiki.com`];
+function PROBE_DOMAINS(slug) {
+  return [`${slug}.wiki`, `${slug}.wiki.gg`, `${slug}wiki.com`];
+}
 
-const SITEMAP_PATHS = ['/sitemap.xml', '/sitemap-index.xml', '/sitemap_index.xml', '/sitemap-0.xml', '/sitemap-pages.xml'];
-const countLocs = (b) => (b.match(/<loc>/g) || []).length;
+function countLocs(b) {
+  return (b.match(/<loc>/g) || []).length;
+}
 
 /* 2026-11-11 实测：zedzone.wiki 用 Astro 默认的 /sitemap-index.xml → /sitemap-0.xml（50 条 URL），
    只试 /sitemap.xml 得 404 就把一个厚站记成了「薄/无站」。所以按常见路径依次试，并展开 sitemap 索引。 */
 function probeSitemap(domain) {
-  for (const p of SITEMAP_PATHS) {
+  const paths = ['/sitemap.xml', '/sitemap-index.xml', '/sitemap_index.xml', '/sitemap-0.xml', '/sitemap-pages.xml'];
+  for (const p of paths) {
     const r = curl(`https://${domain}${p}`, { timeout: 15 });
     if (r.status !== 200) continue;
     if (/<sitemapindex[\s>]/i.test(r.body)) {
@@ -983,13 +1082,43 @@ function probeDomain(domain) {
   return { domain, status: '200', urls, verdict: urls >= 20 ? '厚' : '薄' };
 }
 
+function isOldSite(result) {
+  // 域名读不到时只有 sitemap 规模能判老站；读得到就两条任一满足。
+  return (result.ageDays !== null && result.ageDays >= OLD_MIN_AGE_DAYS) || result.urls >= OLD_MIN_URLS;
+}
+
 function probe(row) {
-  const results = PROBE_DOMAINS(row.slug).map(probeDomain);
-  const T = results.filter((r) => r.verdict === '厚').length;
-  const t = results.filter((r) => r.verdict === '薄').length;
+  const results = PROBE_DOMAINS(row.slug).map((domain) => {
+    const found = probeDomain(domain);
+    if (found.status !== '200') return found;
+    return { ...found, ageDays: domainAgeDays(domain, { cacheFile: WHOIS_CACHE }) };
+  });
+  const live = results.filter((r) => r.verdict === '厚' || r.verdict === '薄');
+  const oldSites = live.filter(isOldSite);
+  const newSites = live.filter((r) => !isOldSite(r));
+
+  const pOld = oldSites.reduce((sum, r) => sum + (r.verdict === '厚' ? 1 : 0.5), 0);
+  const pNew = newSites.length > 0 ? 1 : 0;
+
   row.probe = results;
-  row.P = Number((T + 0.5 * t).toFixed(2));
+  row.P_old = Number(pOld.toFixed(2));
+  row.P_new = pNew;
+  row.P = Number((pOld + pNew).toFixed(2));
   row.gate2 = row.P >= P_LIMIT ? `P=${row.P} ≥ ${P_LIMIT}` : 'PASS';
+
+  // 同批密度：域名注册日落在发行日 ±14 天内 → 「发行周开站潮」。只标记，不单独否决。
+  if (row.releaseDate && newSites.length > 0) {
+    const release = Date.parse(row.releaseDate);
+    if (!Number.isNaN(release)) {
+      const cohort = newSites.filter((r) => {
+        if (r.ageDays === null) return false;
+        const registered = Date.now() - r.ageDays * 86_400_000;
+        return Math.abs(registered - release) <= COHORT_WINDOW_DAYS * 86_400_000;
+      });
+      row.cohortSites = cohort.length;
+      row.cohort = cohort.length >= 3;
+    }
+  }
 }
 
 const pool = DO_HARVEST
@@ -998,9 +1127,11 @@ const pool = DO_HARVEST
 if (DO_PROBE) {
   log(`\n▶ 竞争探测 ${pool.length} 个（${PROBE_DOMAINS('{slug}').join(' / ')}）`);
   for (const row of pool) {
-    probe(row);
-    const hit = row.probe.filter((p) => p.verdict === '厚' || p.verdict === '薄').map((p) => `${p.domain}:${p.urls || 0}`).join(' ') || '无站';
-    log(`  ${row.gate2 === 'PASS' ? '✓' : '✗'} [${row.pool}] ${row.name}：P=${row.P}｜${hit}`);
+    /* 采词前已经探过的（①c）不再重探：一次探测 3 个域名，重复等于白花时间 */
+    if (!row.probe) probe(row);
+    const hit = row.probe.filter((p) => p.verdict === '厚' || p.verdict === '薄').map((p) => `${p.domain}:${p.urls || 0}${p.ageDays === null || p.ageDays === undefined ? '?' : `@${p.ageDays}d`}`).join(' ') || '无站';
+    const cohort = row.cohort ? `｜红海同批 ${row.cohortSites} 站` : '';
+    log(`  ${row.gate2 === 'PASS' ? '✓' : '✗'} [${row.pool}] ${row.name}：P=${row.P}（老 ${row.P_old ?? 0} / 新 ${row.P_new ?? 0}）｜${hit}${cohort}`);
   }
 } else if (DO_HARVEST) {
   log('\n（未加 --probe：跳过竞争探测，P 记 不可判定）');
@@ -1018,13 +1149,32 @@ for (const row of pool) {
   const v = serpVerdicts.get(row.slug);
   if (!v || !v.fresh) continue;
   serpApplied++;
-  row.P_serp = v.p;
   row.serpNote = v.note;
   row.serpCheckedAt = v.checkedAt;
-  const pe = Number(Math.max(row.P ?? 0, v.p).toFixed(2));
+
+  // 官方 / 发行商 wiki：硬否决（2026-11-17 加）。Sandustry 就是被 Hooded Horse 的
+  // 官方维基压死的 —— 这种词再怎么算 P 都不该做。
+  if (v.official) {
+    row.P_serp = v.p ?? null;
+    row.P_eff = 99;
+    row.gate2 = '官方 wiki，硬否决';
+    serpBlocked++;
+    continue;
+  }
+
+  // 有老/新拆分的结论按新口径算：老站 1，全部新站合并最多 1。
+  const pSerp = Number.isFinite(v.old) || Number.isFinite(v.new)
+    ? Number(((v.old ?? 0) + Math.min(v.new ?? 0, 1)).toFixed(2))
+    : v.p;
+  row.P_serp = pSerp;
+  if (v.old !== undefined || v.new !== undefined) {
+    row.P_serpRaw = v.p;
+    row.serpSites = { old: v.old ?? 0, new: v.new ?? 0 };
+  }
+  const pe = Number(Math.max(row.P ?? 0, pSerp ?? 0).toFixed(2));
   row.P_eff = pe;
   if (pe >= P_LIMIT) {
-    row.gate2 = `P_eff=${pe} ≥ ${P_LIMIT}（探测 ${row.P ?? '—'} / SERP ${v.p}）`;
+    row.gate2 = `P_eff=${pe} ≥ ${P_LIMIT}（探测 ${row.P ?? '—'} / SERP ${pSerp}）`;
     serpBlocked++;
   }
 }

@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-11-17T13:22:20.933Z",
+  "scannedAt": "2026-11-17T15:27:38.989Z",
   "unavailable": false,
   "unavailableReason": null,
   "window": {
@@ -29,16 +29,16 @@
     "pLimit": 3
   },
   "counts": {
-    "fetched": 9404,
+    "fetched": 9346,
     "pools": {
-      "A": 1191,
+      "A": 1197,
       "B": 43,
-      "C": 1360
+      "C": 1363
     },
     "typeRejected": {
-      "A": 8,
+      "A": 7,
       "B": 0,
-      "C": 0
+      "C": 5
     },
     "gate3Rejected": {
       "A": 2,
@@ -52,17 +52,31 @@
     },
     "skipped": {
       "built": 32,
-      "noDate": 340,
-      "tooFewReviews": 5700,
-      "outOfWindow": 552
+      "noDate": 270,
+      "tooFewReviews": 5709,
+      "outOfWindow": 550
     },
     "harvested": 20,
     "gate1Pass": 6,
-    "buildable": 0,
+    "buildable": 6,
     "serp": {
-      "applied": 6,
-      "blocked": 6,
+      "applied": 0,
+      "blocked": 0,
       "ttlDays": 30
+    },
+    "serpPreRejected": {
+      "A": 0,
+      "B": 4,
+      "C": 2,
+      "ttlDays": 30,
+      "slugs": [
+        "tyr",
+        "sandustry",
+        "breathedge2",
+        "openfront",
+        "phantombladezero",
+        "callofdutymodernwarfare4"
+      ]
     },
     "eaState": {
       "inEa": 43,
@@ -70,109 +84,272 @@
       "unknown": 0
     }
   },
-  "buildQueue": [],
+  "buildQueue": [
+    {
+      "name": "FINAL FANTASY RESONANCE",
+      "appid": 3259780,
+      "slug": "finalfantasyresonance",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-10-22",
+      "ageDays": 25,
+      "daysToRelease": -25,
+      "reviews": 3657,
+      "words": 275,
+      "guideWords": 88,
+      "guideShare": 30.1,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "finalfantasyresonance.wiki",
+          "status": "200",
+          "urls": 206,
+          "verdict": "厚"
+        },
+        {
+          "domain": "finalfantasyresonance.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "finalfantasyresonancewiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "detail": {
+        "genres": [
+          "RPG"
+        ],
+        "movies": 3,
+        "shots": 11,
+        "developers": [
+          "Square Enix",
+          "LANCARSE Ltd."
+        ],
+        "publishers": [
+          "Square Enix"
+        ]
+      }
+    },
+    {
+      "name": "BitCraft Online",
+      "appid": 3454650,
+      "slug": "bitcraftonline",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-11-13",
+      "ageDays": 3,
+      "daysToRelease": -3,
+      "reviews": 2761,
+      "words": 81,
+      "guideWords": 82,
+      "guideShare": 100,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "bitcraftonline.wiki",
+          "status": "000",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "bitcraftonline.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "bitcraftonlinewiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "detail": {
+        "genres": [
+          "Indie",
+          "Massively Multiplayer",
+          "RPG"
+        ],
+        "movies": 2,
+        "shots": 13,
+        "developers": [
+          "Clockwork Laboratories, Inc."
+        ],
+        "publishers": [
+          "Clockwork Laboratories, Inc."
+        ]
+      }
+    },
+    {
+      "name": "Dirty Business",
+      "appid": 4324480,
+      "slug": "dirtybusiness",
+      "pool": "B",
+      "eaState": "in-ea",
+      "releaseDate": "2026-07-22",
+      "ageDays": 117,
+      "daysToRelease": -117,
+      "reviews": 1093,
+      "words": 192,
+      "guideWords": 30,
+      "guideShare": 14.9,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "dirtybusiness.wiki",
+          "status": "200",
+          "urls": 53,
+          "verdict": "厚"
+        },
+        {
+          "domain": "dirtybusiness.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "dirtybusinesswiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "B",
+      "detail": {
+        "genres": [
+          "Simulation",
+          "Early Access"
+        ],
+        "movies": 1,
+        "shots": 15,
+        "developers": [
+          "Plan Dirty Games"
+        ],
+        "publishers": [
+          "Plan Dirty Games"
+        ]
+      }
+    },
+    {
+      "name": "Funnel Runners",
+      "appid": 3712080,
+      "slug": "funnelrunners",
+      "pool": "B",
+      "eaState": "in-ea",
+      "releaseDate": "2026-07-16",
+      "ageDays": 123,
+      "daysToRelease": -123,
+      "reviews": 2540,
+      "words": 145,
+      "guideWords": 29,
+      "guideShare": 19.1,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "funnelrunners.wiki",
+          "status": "200",
+          "urls": 74,
+          "verdict": "厚"
+        },
+        {
+          "domain": "funnelrunners.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "funnelrunnerswiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "B",
+      "detail": {
+        "genres": [
+          "Action",
+          "Indie",
+          "Simulation",
+          "Early Access"
+        ],
+        "movies": 4,
+        "shots": 13,
+        "developers": [
+          "Supernova Studios LLC"
+        ],
+        "publishers": [
+          "Supernova Studios LLC"
+        ]
+      }
+    },
+    {
+      "name": "1666: Amsterdam",
+      "appid": 3949550,
+      "slug": "1666amsterdam",
+      "pool": "B",
+      "eaState": "in-ea",
+      "releaseDate": "2026-08-25",
+      "ageDays": 83,
+      "daysToRelease": -83,
+      "reviews": 873,
+      "words": 175,
+      "guideWords": 19,
+      "guideShare": 10,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "1666amsterdam.wiki",
+          "status": "302",
+          "verdict": "无站"
+        },
+        {
+          "domain": "1666amsterdam.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "1666amsterdamwiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "B",
+      "detail": {
+        "genres": [
+          "Adventure",
+          "Early Access"
+        ],
+        "movies": 4,
+        "shots": 25,
+        "developers": [
+          "Panache Digital Games"
+        ],
+        "publishers": [
+          "Panache Digital Games"
+        ]
+      }
+    }
+  ],
   "nearMiss": [
     {
-      "name": "Call of Duty®: Modern Warfare® 4",
-      "slug": "callofdutymodernwarfare4",
-      "eaState": null,
-      "reviews": 6537,
-      "words": 321,
-      "guideWords": 143,
-      "guideShare": 39.9,
-      "P": 0,
-      "P_eff": 3,
-      "serp": {
-        "p": 3,
-        "checkedAt": "2026-11-15T23:37:21.105Z",
-        "note": "11-16 SERP: Game8 MW4 wiki + GameRant complete guide hub + Kamigame CoD:MW4 攻略Wiki（3 个厚站，探测 0）"
-      },
-      "why": "P_eff=3 ≥ 3（探测 0 / SERP 3）"
-    },
-    {
-      "name": "Tyr",
-      "slug": "tyr",
+      "name": "The Lantern of the Laughless Saint",
+      "slug": "thelanternofthelaughlesssaint",
       "eaState": "in-ea",
-      "reviews": 3721,
-      "words": 284,
-      "guideWords": 83,
-      "guideShare": 28.5,
-      "P": 0,
-      "P_eff": 3,
-      "serp": {
-        "p": 3,
-        "checkedAt": "2026-11-15T23:37:21.134Z",
-        "note": "11-16 SERP: tyrhq.com 专属厚站 + gamewiki.games + tposegaming 全坦克；另撞名 Mu Online Tyr 套装 / tyr shoes"
-      },
-      "why": "P_eff=3 ≥ 3（探测 0 / SERP 3）"
-    },
-    {
-      "name": "Phantom Blade Zero",
-      "slug": "phantombladezero",
-      "eaState": null,
-      "reviews": 10830,
-      "words": 241,
-      "guideWords": 79,
-      "guideShare": 30.7,
-      "P": 0.5,
-      "P_eff": 3,
-      "serp": {
-        "p": 3,
-        "checkedAt": "2026-11-15T23:37:21.163Z",
-        "note": "11-16 SERP: Game8 PBZ wiki + Fextralife phantomblade0 + GameSpot Guides Hub + GameRant；探测仅 0.5"
-      },
-      "why": "P_eff=3 ≥ 3（探测 0.5 / SERP 3）"
-    },
-    {
-      "name": "OpenFront",
-      "slug": "openfront",
-      "eaState": "in-ea",
-      "reviews": 1325,
-      "words": 186,
-      "guideWords": 57,
-      "guideShare": 29.7,
+      "reviews": 1803,
+      "words": 39,
+      "guideWords": 18,
+      "guideShare": 46.2,
       "P": 1,
-      "P_eff": 3,
-      "serp": {
-        "p": 3,
-        "checkedAt": "2026-11-16T13:30:25.756Z",
-        "note": "11-16 21:00 SERP: openfront.wiki（英文社区主 wiki，跟踪 v0.34.21 + patch notes）｜wikiwiki.jp/openfront（日文非官方 wiki，新手/地图/建筑/模式页齐全）｜openfront.fyi（长文攻略站，FFA rating / lobby 指南）｜openfront.website（strategy/how-to-win）；探测 1，取 max=3"
-      },
-      "why": "P_eff=3 ≥ 3（探测 1 / SERP 3）"
-    },
-    {
-      "name": "Sandustry",
-      "slug": "sandustry",
-      "eaState": "in-ea",
-      "reviews": 3556,
-      "words": 176,
-      "guideWords": 47,
-      "guideShare": 26.3,
-      "P": 2,
-      "P_eff": 3,
-      "serp": {
-        "p": 3,
-        "checkedAt": "2026-11-15T23:37:21.196Z",
-        "note": "11-16 SERP: 官方 wiki.hoodedhorse.com/Sandustry + sandustry.org + sandustry.wiki（官方 wiki 计厚站）"
-      },
-      "why": "P_eff=3 ≥ 3（探测 2 / SERP 3）"
-    },
-    {
-      "name": "Breathedge 2",
-      "slug": "breathedge2",
-      "eaState": "in-ea",
-      "reviews": 1848,
-      "words": 104,
-      "guideWords": 30,
-      "guideShare": 27.8,
-      "P": 1,
-      "P_eff": 3,
-      "serp": {
-        "p": 3,
-        "checkedAt": "2026-11-15T23:37:21.224Z",
-        "note": "11-16 SERP: VG Times Guides hub + TechRaptor 多篇 + breathedge2-wiki.com(36 篇) / breathedge-2.wiki / breathedge2.com"
-      },
-      "why": "P_eff=3 ≥ 3（探测 1 / SERP 3）"
+      "P_eff": 1,
+      "serp": null,
+      "why": "排序靠后（三闸已过）"
     },
     {
       "name": "Shroom and Gloom",
@@ -182,23 +359,49 @@
       "words": 115,
       "guideWords": 13,
       "guideShare": 10.8,
-      "P": null,
-      "P_eff": null,
+      "P": 1,
+      "P_eff": 1,
       "serp": null,
       "why": "攻略型词 13<15"
     },
     {
-      "name": "Queen's Domain",
-      "slug": "queensdomain",
-      "eaState": null,
-      "reviews": 5132,
-      "words": 49,
-      "guideWords": 12,
-      "guideShare": 23.5,
-      "P": null,
-      "P_eff": null,
+      "name": "Rollout Inline",
+      "slug": "rolloutinline",
+      "eaState": "in-ea",
+      "reviews": 496,
+      "words": 29,
+      "guideWords": 9,
+      "guideShare": 31,
+      "P": 1,
+      "P_eff": 1,
       "serp": null,
-      "why": "攻略型词 12<15"
+      "why": "攻略型词 9<15"
+    },
+    {
+      "name": "Sudden Attack Zero Point",
+      "slug": "suddenattackzeropoint",
+      "eaState": "in-ea",
+      "reviews": 1816,
+      "words": 41,
+      "guideWords": 8,
+      "guideShare": 19.5,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 8<15"
+    },
+    {
+      "name": "City Car Driving 2.0",
+      "slug": "citycardriving20",
+      "eaState": "in-ea",
+      "reviews": 1325,
+      "words": 56,
+      "guideWords": 7,
+      "guideShare": 12.5,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 7<15"
     },
     {
       "name": "Gunman Contracts - Stand Alone",
@@ -208,21 +411,60 @@
       "words": 33,
       "guideWords": 7,
       "guideShare": 21.2,
-      "P": null,
-      "P_eff": null,
+      "P": 0.5,
+      "P_eff": 0.5,
       "serp": null,
       "why": "攻略型词 7<15"
+    },
+    {
+      "name": "Japanese Ramen Simulator",
+      "slug": "japaneseramensimulator",
+      "eaState": "in-ea",
+      "reviews": 754,
+      "words": 30,
+      "guideWords": 6,
+      "guideShare": 20,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 6<15"
+    },
+    {
+      "name": "The Guild 1 Remake: Europa 1410",
+      "slug": "theguild1remakeeuropa1410",
+      "eaState": "in-ea",
+      "reviews": 847,
+      "words": 21,
+      "guideWords": 4,
+      "guideShare": 19,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 4<15"
     },
     {
       "name": "ROB RUN",
       "slug": "robrun",
       "eaState": null,
-      "reviews": 23753,
+      "reviews": 23925,
       "words": 28,
       "guideWords": 3,
       "guideShare": 10.7,
-      "P": null,
-      "P_eff": null,
+      "P": 2,
+      "P_eff": 2,
+      "serp": null,
+      "why": "攻略型词 3<15"
+    },
+    {
+      "name": "Moon Sweepers",
+      "slug": "moonsweepers",
+      "eaState": null,
+      "reviews": 5162,
+      "words": 20,
+      "guideWords": 3,
+      "guideShare": 15,
+      "P": 0,
+      "P_eff": 0,
       "serp": null,
       "why": "攻略型词 3<15"
     }

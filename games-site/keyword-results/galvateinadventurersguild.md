@@ -1,8 +1,8 @@
 # Galvatein : Adventurers' Guild — Google Suggest 关键词
 
-> 采集日期: 2026-11-12 | 原始建议: 141 | 去重: 52 | 有效词条数: 10 | 独立词数: 9（近重复变体 1） | 噪声率: 80.8% | 品牌锚定率: 19.2%
+> 采集日期: 2026-11-17 | 原始建议: 141 | 去重: 52 | 有效词条数: 10 | 独立词数: 9（近重复变体 1） | 噪声率: 80.8% | 品牌锚定率: 19.2%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（27 次请求，失败 0；locale=en，锚定词 `Galvatein : Adventurers' Guild`，--resolve suggestqueries.google.com:443:172.217.194.101）
+> 采集方式: script `scripts/harvest-keywords.mjs`（27 次请求，失败 0；locale=en，锚定词 `Galvatein : Adventurers' Guild`，--resolve suggestqueries.google.com:443:142.251.12.102）
 > 别名: — | 品类: sim
 
 > ⚠️ 独立词数 9 < 20（有效词条数 10）→ 可归因数只会更低，门槛 1 必然不过：按规则判「**搜索需求低**」，不进入建站评分。先确认锚定词写法是否正确，再判断是否真的没需求。
@@ -51,14 +51,15 @@
 | galvatein adventurers' guild guide | google_suggest:二阶:walkthrough<br>google_suggest:后缀:guide<br>google_suggest:后缀:tips<br>google_suggest:裸词 | 4 核心机制/Boss |  |
 | galvatein adventurers' guild walkthrough | google_suggest:二阶:walkthrough<br>google_suggest:裸词 | 4 核心机制/Boss | 近重复于「galvatein adventurers guild walkthrough」 |
 
-### Info/发售平台（2）
+### Info/发售平台（3）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
+| galvatein adventurers guild early access | google_suggest:二阶:access<br>google_suggest:二阶:early<br>google_suggest:裸词 | 5 FAQ |  |
 | galvatein adventurers guild steam | google_suggest:探针:steam<br>google_suggest:裸词 | 5 FAQ |  |
 | galvatein adventurers' guild demo | google_suggest:后缀:demo<br>google_suggest:裸词 | 5 FAQ |  |
 
-### Other（5）
+### Other（4）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
@@ -66,7 +67,6 @@
 | galvatein adventurers' guild ai | google_suggest:裸词 | 待定 |  |
 | galvatein adventurers' guild gameplay | google_suggest:二阶:gameplay<br>google_suggest:品牌+game<br>google_suggest:裸词 | 待定 |  |
 | galvatein adventurers' guild romance | google_suggest:二阶:romance<br>google_suggest:裸词 | 待定 |  |
-| galvatein.adventurers.guild.early.access | google_suggest:二阶:access<br>google_suggest:二阶:early<br>google_suggest:裸词 | 待定 |  |
 
 ## 噪声词（已剔除）
 

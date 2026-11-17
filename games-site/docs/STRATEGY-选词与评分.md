@@ -60,9 +60,10 @@ node scripts/daily-scan.mjs --harvest --probe --write
 | 步 | 做什么 | 成本 |
 |---|---|---|
 | ① 拉三池 | A 前瞻 `filter=comingsoon`（T+7~T+21）｜B EA `tags=493&sort_by=Released_DESC`（进入 EA 30~180 天，**2026-11-13 起只留在营 EA**）｜C 发售 `Released_DESC`（最近 **30** 天，2026-11-13 由 14 改） | 每页 100 个 / 1 次请求 |
-| ② 预筛 + 类型闸 | 分池窗口与评测门槛 → **B 池批量判 EA 状态、剔除已转正的** → 每池取 3 倍短名单 → `store/api/appdetails` 判 genres、截图数 | 每个短名单 1 次请求（约 60 次）+ EA 状态每 50 个 appid 1 次请求 |
-| ③ 采词 + 闸门 1 | 配额 A 8 / B 6 / C 6 跑 `harvest-keywords.mjs`，按分池门槛判 | 每个 30~60 次 Suggest 请求 |
-| ④ 竞争探测 | 每个过闸 1 的探 `{slug}.wiki` / `{slug}.wiki.gg` / `{slug}wiki.com` | 每个候选 3~6 次请求 |
+| ② 预筛 + 类型闸 | 分池窗口与评测门槛 → **B 池批量判 EA 状态、剔除已转正的** → 每池取 3 倍短名单（**同品类最多 2 个**，见 2.3）→ `store/api/appdetails` 判 genres、截图数 | 每个短名单 1 次请求（约 60 次）+ EA 状态每 50 个 appid 1 次请求 |
+| ②b 采词前竞争预探测 | 短名单全部先探 `{slug}.wiki` / `.wiki.gg` / `{slug}wiki.com`，`P ≥ 3` 的**不进采词队列**（2026-11-17 加，见 4.2） | 每个候选 3~6 次请求 |
+| ③ 采词 + 闸门 1 | 配额 **A 2** / B 6 / C 6，总量固定 **20**，余量按 **B→C→A** 补位（2026-11-17 改，见 2.4） | 每个 30~60 次 Suggest 请求 |
+| ④ 竞争探测 | 每个过闸 1 的再探一遍（②b 已探过的不重探） | 每个候选 3~6 次请求 |
 | ⑤ 产能闸 | 排序取前 5（`--top`），写 `logs/daily-scan-{date}.{json,md}` | 0 |
 
 **它不做的**：不写候选池、不写 selection 报告、不记复采日、不打分。唯一持久状态是
@@ -168,6 +169,32 @@ Queen's Domain 3,756 / 8、Potato Please 1,877 / 0。旧排序（评测数第一
 
 **取不到 appdetails 时不拦**：`不可判定` 不等于「不是游戏」，记下来但不能当拒绝理由。
 
+### 2.3 短名单品类配额：同池同品类最多 2 个（2026-11-17 加）
+
+短名单每池只有 12~16 个位置，而采词预算只有 20 个，名额比候选稀缺一个数量级。
+按单一排序键取前 12 个时，同质候选会成片占位：2026-11-17 的 C 池短名单里
+Football Manager 27 / Football Life Simulator / Horses of Hoofprint Bay 三个体育经营模拟占掉 3 个，
+采出来的词高度同质，等于把预算花在同一类需求上。
+
+**规则**：用 `appdetails` 的 `genres[0]` 做键，同池同键在短名单里最多 2 个；被配额挤掉的候选
+**不丢**，主循环填不满时按原排序补回（`deferred`）。这是排序约束，不是新闸门 —— 不改变任何通过/不通过判定。
+
+### 2.4 A 池采词配额 8 → 2（2026-11-17 改，实测 8/8 空转）
+
+2026-11-17 实测：A 池 8 个采词名额产出 `0 / 0 / 0 / 0 / 0 / 0 / 1 / 42` 个独立词
+（Ancient Moves、Compost Apocalypse、Cardoom、Abductables、Container Hunter Simulator、
+Coup de Koala、Cash & Stash、Bee Space），全部倒闸 1。
+
+**根因是结构性的**：未发售游戏在 Google Suggest 里还没有 `codes` / `tier list` / `boss` 这些后缀，
+而闸 1 要求「独立词 ≥12」——发售前几乎不可能满足。当天唯一过闸的 2 个 A 池候选
+（Auto Immune / Catacomb）各采出 290 / 153 词，但**全部是撞名**（医学词、同名老游戏），
+闸 3 复核双双击杀。
+
+**改法**：A 池配额 8 → 2；省下的名额**不缩总预算**（总量仍 20），按 **B→C→A** 顺序补位
+（原来按 A→B→C，等于把余量又塞回空转的池子）。
+**A 池重启条件**：候选有前作/系列词库，或 demo/playtest 已上线能采到词。
+触发时用 `--max-a 8` 临时放开，并在当轮报告里记原因。
+
 ---
 
 ## 三、闸门 1：需求
@@ -223,6 +250,43 @@ Queen's Domain 3,756 / 8、Potato Please 1,877 / 0。旧排序（评测数第一
 
 压力值：两段各自算 `P段 = T + 0.5 × t`，取 **`P = max(P_探测, P_SERP)`**，**`P ≥ 3` → 今天跳过**（不是永久放弃，明天窗口还在会重判）。
 
+> **2026-11-17 起改用 4.2 的 v2 口径**：老站与新站分开计分，官方 wiki 硬否决。
+
+### 4.2 竞对分层（2026-11-17 v2，依据 `games-sites-v2/docs/竞对案例分析-2026-11-17.md`）
+
+**触发原因**：2026-11-17 扫描 2,594 个候选、`可建 0`。实地复核 Sandustry 与 Breathedge 2 后发现：
+5 个专属竞对域名**全部在游戏发行日 ±6 天内注册**（−6、−1、+1、+2、+3 天），域名年龄 1–3 个月，
+页面量 12–168，其中一家连 sitemap 都没有。旧口径按「厚 1 / 薄 0.5」把同批新站当成既有竞争，
+于是**任何有搜索量的新游都凑得出 P ≥ 3** —— 量到的是「发行周开站潮」，不是「老站占坑」。
+
+**唯一执行入口仍是 `daily-scan.mjs`；判断口径改成三层：**
+
+| 层 | 判定 | 计分 |
+|---|---|---|
+| `P_official` | 官方 / 发行商 wiki（如 `wiki.hoodedhorse.com/Sandustry`） | **硬否决**，不参与计分 |
+| `P_old` | 域名 ≥180 天 **或** sitemap ≥300 URL | 厚站 1 / 薄站 0.5（原口径不变） |
+| `P_new` | 其余专属站（域名 <180 天或读不到年龄） | **全部合并最多计 1** |
+
+- `P_v2 = P_old + min(P_new, 1)`，仍以 **`P_v2 ≥ 3` → 今天跳过**。
+- **同批密度标记**：域名注册日落在发行日 ±14 天内且 ≥3 个 → 输出里标 `红海同批 N 站`。**只标记不否决**，
+  但建站前必须回答「凭什么比同批强」（深度 2 倍 / 工具 / 多语言 / 收录速度）。
+- **年龄读不到 ≠ 新站也不等于 0**：`whois` 失败时按 sitemap 规模判（≥300 记老站），否则并入 `P_new`，
+  输出里域名带 `?` 标记。缓存 `logs/whois-cache.json`，TTL 30 天。
+
+**SERP 结论的写法**（`scripts/serp-verdict.mjs`）：
+
+```bash
+# 官方 wiki：硬否决
+node scripts/serp-verdict.mjs --set sandustry --official --note "wiki.hoodedhorse.com/Sandustry"
+# 分层计数：老站 0，发行周新站 4
+node scripts/serp-verdict.mjs --set breathedge2 --old 0 --new 4 --note "4 个粉丝站全部发行 ±3 天注册，无官方 wiki"
+# 旧口径仍可用（不带分层信息时按原值）
+node scripts/serp-verdict.mjs --set <slug> --p 3.5 --note "..."
+```
+
+**已知代价**：新站合并计 1 会放过「同批已有 5 个完成度高的站」的红海词。靠同批密度标记 + 人工差异化评估兜底；
+若后续实测「合并计 1 之后建站胜率明显变差」，把合并上限从 1 调回 2 即可，`P_old` 不动。
+
 **为什么必须补 SERP（2026-11-11 实测）**：探测只看得见「拿游戏名做域名」的站，看不见品牌聚合站的
 游戏页，所以**探测值是下界**。Phantom Blade Zero 探测只看到 `phantombladezero.wiki`（18 页，薄）→
 `P=0.5`，看着是一片空白；一条 `Phantom Blade Zero wiki` 搜出来 Fextralife、Game8、IGN Wiki
@@ -275,6 +339,22 @@ node scripts/serp-verdict.mjs --set <slug> --p <P_SERP> --note "<命中的专属
 更深的候选**采不到词就永远过不了闸门 1**。修复后同日预览：C 池短名单 6 → 13（Mycopunk / BitCraft Online /
 ArcheAge Chronicles 等进入）。判据没变，仍是 `P_eff ≥ 3`，只是不再让已判过的候选消耗采词预算。
 证据：`logs/scan-fix-2026-11-17.md`。
+
+### 4.2 采词前先探测（2026-11-17 加）
+
+4.1 只覆盖「已经人工复核过、结论已落盘」的 slug。**新出现的候选没人判过**，而域名探测是免费的
+（3 个域名，sitemap + HEAD），采词是 34 次 Suggest 请求 —— 顺序反了，预算就花在必死的候选上。
+
+**规则**：短名单（每池 12~16 个）在进采词队列前**全部先跑域名探测**，`P ≥ 3` 的直接剔除、不占采词名额。
+判据与闸门 2 完全一致（仍是 `P ≥ 3 → 今天跳过`），**不是新闸门**，只是把同一判据的执行时点提前。
+探测结果留在行上（`row.probe / row.P`），④ 步不再重探。
+
+**实测依据（2026-11-17）**：20 个采词名额里 **6 个**给了探测就是 `P=3` 的候选 ——
+Tyr / Sandustry / OpenFront / Breathedge 2 / Phantom Blade Zero / CoD MW4，
+采完 30~90 次请求才发现，最后全部倒闸 2。这 6 个名额本可以给当天 1,300+ 个还没排上的候选。
+
+**已知局限**：探测看不见 Fextralife / Game8 / IGN Wiki / Fandom 的专属 hub（是**下界**），
+所以探测 `P < 3` 之后仍 MUST 跑 1 条 SERP 复核，`P_eff = max(探测, SERP)` 的规则不变。
 
 ---
 

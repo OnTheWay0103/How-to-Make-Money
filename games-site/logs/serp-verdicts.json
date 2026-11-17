@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-11-16T20:41:07.845Z",
+  "updatedAt": "2026-11-17T15:29:20.629Z",
   "verdicts": {
     "callofdutymodernwarfare4": {
       "name": "Call of Duty: Modern Warfare 4",
@@ -22,15 +22,17 @@
     },
     "sandustry": {
       "name": "Sandustry",
-      "p": 3,
-      "note": "11-16 SERP: 官方 wiki.hoodedhorse.com/Sandustry + sandustry.org + sandustry.wiki（官方 wiki 计厚站）",
-      "checkedAt": "2026-11-15T23:37:21.196Z"
+      "note": "2026-11-17 复核：发行商 Hooded Horse 官方维基 wiki.hoodedhorse.com/Sandustry；另 sandustry.wiki(2026-08-07，发行前6天) / sandustry.org(2026-08-15，发行后2天，162页)",
+      "checkedAt": "2026-11-17T15:23:22.375Z",
+      "official": true
     },
     "breathedge2": {
       "name": "Breathedge 2",
-      "p": 3,
-      "note": "11-16 SERP: VG Times Guides hub + TechRaptor 多篇 + breathedge2-wiki.com(36 篇) / breathedge-2.wiki / breathedge2.com",
-      "checkedAt": "2026-11-15T23:37:21.224Z"
+      "note": "2026-11-17 复核：无官方 wiki；breathedge-2.wiki(08-30)/breathedge2wiki.com(09-01)/breathedge2-wiki.com(09-03，12篇无sitemap)/breathedge2.info —— 全部发行 ±3 天注册，域名 1-3 个月",
+      "checkedAt": "2026-11-17T15:23:22.416Z",
+      "old": 0,
+      "new": 4,
+      "p": 1
     },
     "electoralcarnage": {
       "name": "Electoral Carnage",
@@ -61,6 +63,42 @@
       "p": 0,
       "note": "SERP 无本作专属 hub（命中的是 Catacomb Kids Fandom、Giant Bomb 的 Carmack 系列、Batocera CatacombGL，均非 appid 4794160）。闸门3不通过：154 词 0 条指向本作，全部是 Catacomb Kids/Catacomb Abyss/战锤 command barge/巴黎地下墓穴/Clank 等；2026/demo/early access 命中 0",
       "checkedAt": "2026-11-16T20:41:07.845Z"
+    },
+    "finalfantasyresonance": {
+      "name": "finalfantasyresonance",
+      "note": "Game8 专属 hub + IGN Wiki 专属 wiki + kamigame 攻略 wiki + finalfantasyresonance.org 专属站（各有厚内容）→ P_SERP≥3",
+      "checkedAt": "2026-11-17T15:29:20.448Z",
+      "p": 3.5
+    },
+    "bitcraftonline": {
+      "name": "bitcraftonline",
+      "note": "bitcraft.wiki.gg 厚 wiki + guildorder.com/games/bitcraft 专属 wiki 15 篇 + Maxroll/IGN 攻略 hub",
+      "checkedAt": "2026-11-17T15:29:20.489Z",
+      "p": 3
+    },
+    "funnelrunners": {
+      "name": "funnelrunners",
+      "note": "funnelrunners.co 专属站（含补丁日志）+ funnel-runners.wiki 专属（探测 74 条 URL）+ katkat/ninewiki/intoindiegames 多篇",
+      "checkedAt": "2026-11-17T15:29:20.521Z",
+      "p": 3
+    },
+    "thelanternofthelaughlesssaint": {
+      "name": "thelanternofthelaughlesssaint",
+      "note": "thelanternofthelaughlesssaint.online 专属 wiki + ninewiki + ggguides + thegamesedge + gamewiki 均覆盖",
+      "checkedAt": "2026-11-17T15:29:20.553Z",
+      "p": 3
+    },
+    "dirtybusiness": {
+      "name": "dirtybusiness",
+      "note": "无官方/wiki.gg；仅 gamewiki.games 薄页 + whisperofthehouse 4~6 页子站（薄），其余为单篇",
+      "checkedAt": "2026-11-17T15:29:20.588Z",
+      "p": 1
+    },
+    "1666amsterdam": {
+      "name": "1666amsterdam",
+      "note": "无专属 wiki/hub，仅 Destructoid/AltChar/Sportskeeda/PCGames 单篇（规则不计）",
+      "checkedAt": "2026-11-17T15:29:20.629Z",
+      "p": 0.5
     }
   }
 }
