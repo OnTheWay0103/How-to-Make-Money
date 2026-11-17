@@ -748,5 +748,15 @@
       "hash": "968932b9eda8",
       "deployedAt": "2026-11-16T01:08:33.127Z"
     }
+  },
+  "killerbeanwiki": {
+    "global": {
+      "hash": "8fe3bfcd87fd",
+      "deployedAt": "2026-11-17T23:35:50.339Z"
+    },
+    "guide": {
+      "hash": "52d43fe2e4cd",
+      "deployedAt": "2026-11-17T23:35:50.339Z"
+    }
   }
 }
