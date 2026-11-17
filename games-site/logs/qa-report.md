@@ -353,3 +353,62 @@ QA 结果: ✅ PASS (1/1) | 🟡 WARN (0) | 🔴 FAIL (0)
 ### QA 结论
 
 ✅ PASS — 可交付。无阻断项，无需退回。
+
+---
+
+# QA Report — shiftatmidnightwiki (expansion) — 2026-11-18
+
+**Date:** 2026-11-18
+**Scope:** `shiftatmidnightwiki/content/guides/restocking-stuck-guide.md` (1 new guide, expansion)
+**Mode:** quick
+
+## Verdict: PASS
+
+New page on the reported restocking-screen lock. No fabrication, no template residue, no broken internal links, no duplicate title/description. Lint exits 0 with 0 ERROR / 0 WARN. SEO (local + live) exits 0 with ERROR 0. Ad-slot live check passes. Live page returns HTTP 200 with exactly one `<h1>` and appears in sitemap.
+
+## Per-file results
+
+| 检查 | 结果 |
+|---|---|
+| title / description 长度 | 53 / 157 字符（40–60、140–160 ✅） |
+| H1 | 源码 1 个；线上 `<h1>` 计数 = 1 |
+| 首段 | 57 词（40–60 ✅） |
+| 正文词数 | 1,499（lint 口径，本站 800–1,500 惯例内） |
+| 表格 | 2 个（时间线、联机绕过对照） |
+| related | 块状数组 6 项，目标文件全部存在 |
+| sources | 7 条，含 Official 3（两条 [developer] 回复 + Steam News API 36 条全量扫描） |
+| 站内链接 | 3 个目标均存在 |
+| 中文 / 占位符残留 | 0 |
+| 与其余 51 篇 title/description 重复 | 无 |
+
+## 事实核查
+
+- 正文 10 处直接引语逐条比对来源帖原文，全部一致；错别字（如 `happens to often`）按原文保留。
+- 两条「开发者回复」经 Steam `commentthread_author_developer` 标记 + 与 Bugs 版置顶帖同一 profile（76561198717462403）确认，属官方账号，非自称。
+- 「无已发布修复」限定为「截至 2026-11-18 读取的 36 条公告中无一条命名该问题」，未写成绝对结论。
+- 推断段落标 `[Editorial]`，Xbox 行为标 `[Unconfirmed]`；未出现未溯源的 Boss / 武器 / 角色 / 版本号 / 评分 / 价格。
+
+## 校验命令
+
+- `node scripts/lint-guides.mjs shiftatmidnightwiki --changed` → exit 0，0 ERROR / 0 WARN。
+- `./deploy-wiki-site.sh shiftatmidnightwiki` → exit 0，`logs/deploy-log.jsonl` status=ok。
+- `node scripts/seo-check.mjs --site shiftatmidnightwiki --live --report logs/seo-fix-shiftatmidnightwiki.md` → exit 0，ERROR 0 / WARN 87（均为存量页已知项）。
+- `node scripts/check-ad-slots.mjs shiftatmidnightwiki --live` → exit 0，1 站通过 / 0 失败。
+- 线上内容级验证：`curl --resolve` 抓 `/guides/restocking-stuck-guide`，HTTP 200、`<h1>`=1，命中 `If the restocking action traps you`、`Down the stuck player, then revive them`；sitemap 含新 URL（60 条）。
+
+### 发现清单
+
+| # | 严重度 | 站点 | 文件 | 问题类型 | 描述 | 建议操作 |
+|---|--------|------|------|---------|------|---------|
+| — | — | — | — | — | 无 🔴 / 🟡 问题 | — |
+
+### 备注（非阻断）
+
+1. 线上 `<title>` 为 53 + ` · Shift At Midnight Wiki`（25）= 78 字符，属模板全站既有行为，按 2026-10-29 决定不处理。
+2. 联机绕过（击倒/击杀队友后复活）仅有玩家自述「confirmed」，开发者未背书；正文已按 `[Community]` / `[Editorial]` 标注，未升级为事实。
+3. `store.steampowered.com` 与 `appreviews` API 本轮全部 IP 不可达，**未使用评测数据**；`steamcommunity.com` 评测列表页可读（翻 5 页约 50 条，`restock|shelf` 零命中），仅作旁证未写进正文。
+4. Reddit 直连 403，本轮未使用 Reddit 内容，未编造。
+
+### QA 结论
+
+✅ PASS — 可交付。无阻断项，无需退回。
