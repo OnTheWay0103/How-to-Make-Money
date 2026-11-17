@@ -1,0 +1,34 @@
+{
+  "date": "2026-11-18",
+  "rows": [
+    {
+      "site": "shiftatmidnightwiki",
+      "types": ["扩充"],
+      "guides": ["restocking-stuck-guide"],
+      "qa": "PASS",
+      "url": "https://shiftatmidnightwiki.vercel.app/guides/restocking-stuck-guide",
+      "verify": "200",
+      "commit": "6241d3f5",
+      "words": 1499
+    },
+    {
+      "site": "killerbeanwiki",
+      "types": ["新建站"],
+      "guides": [
+        "beginner-guide",
+        "controls-settings-guide",
+        "weapons-combat-guide",
+        "campaign-bosses-guide",
+        "characters-factions-guide",
+        "maps-game-modes-guide",
+        "multiplayer-coop-guide",
+        "faq-platforms-guide"
+      ],
+      "qa": "PASS",
+      "url": "https://killerbeanwiki.vercel.app",
+      "verify": "200",
+      "commit": "da76cd0e",
+      "words": 11816
+    }
+  ]
+}
