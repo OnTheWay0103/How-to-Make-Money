@@ -740,6 +740,14 @@ const typeRejected = { A: [], B: [], C: [] };
    真正的候选永远轮不到（与 11-14~16 队列空转同一失效模式）。 */
 const gate3Rejects = loadGate3Rejects();
 const gate3Rejected = { A: [], B: [], C: [] };
+/* 闸门 2（竞争）的 SERP 结论同样必须在采词前生效（2026-11-17 加）。
+   失效模式：11-16 21:00 ~ 11-17 21:00 连续 3 轮 `过闸1 6 / 可建 0`，
+   那 6 个候选（CoD MW4 / Tyr / Phantom Blade Zero / OpenFront / Sandustry /
+   Breathedge 2）早已落盘 P_eff=3、30 天内不重判，却每轮仍占 6 个采词名额，
+   更深处的候选采不到词、永远进不了 gate1 —— 队列空转不是「没有游戏」，
+   是名额被已判死的候选锁住了。判据与 ④b 同源（loadVerdicts + TTL）。 */
+const serpVerdictsEarly = loadVerdicts();
+const serpPreRejected = { A: [], B: [], C: [] };
 for (const p of ['A', 'B', 'C']) {
   const picked = [];
   for (const row of candidates[p].slice().sort(sortShort[p])) {
@@ -748,6 +756,17 @@ for (const p of ['A', 'B', 'C']) {
     if (g3 && g3.fresh) {
       row.skip = `闸门3：${g3.reason}`;
       gate3Rejected[p].push(row);
+      continue;
+    }
+    const sv = serpVerdictsEarly.get(row.slug);
+    if (sv && sv.fresh && sv.p >= P_LIMIT) {
+      row.skip = `闸门2：SERP P=${sv.p} ≥ ${P_LIMIT}（${sv.note}）`;
+      row.P_serp = sv.p;
+      row.serpNote = sv.note;
+      row.serpCheckedAt = sv.checkedAt;
+      row.P_eff = sv.p;
+      row.gate2 = `P_eff=${sv.p} ≥ ${P_LIMIT}（探测 — / SERP ${sv.p}）`;
+      serpPreRejected[p].push(row);
       continue;
     }
     const why = typeGate(row);
@@ -769,6 +788,13 @@ for (const p of ['A', 'B', 'C']) {
     log(
       `  闸门3（撞名/可写性）排除 ${g3.length} 个：${g3.map((r) => r.name).join(' / ')}` +
         `（TTL ${SERP_TTL_DAYS} 天；放回用 --unreject3 <slug>）`,
+    );
+  }
+  const pre = [...serpPreRejected.A, ...serpPreRejected.B, ...serpPreRejected.C];
+  if (pre.length) {
+    log(
+      `  闸门2（SERP 结论，采词前生效）排除 ${pre.length} 个：${pre.map((r) => r.name).join(' / ')}` +
+        `（TTL ${SERP_TTL_DAYS} 天；已落盘的不再占采词名额，名额让给更深候选）`,
     );
   }
 }
@@ -1027,7 +1053,10 @@ const rank = (a, b) => {
 
 const buildable = pool.filter((r) => (!r.gate1 || r.gate1 === 'PASS') && (!r.gate2 || r.gate2 === 'PASS')).sort(rank);
 const queue = buildable.slice(0, TOP);
-const nearMissPool = DO_HARVEST ? harvested : pool;
+/* 采词前被 SERP 结论排除的候选也要出现在「差一点」里：它们是「有需求、有攻略型词、
+   但竞争已判死」的证据，MUST NOT 因为不占采词名额就从报告里消失（消失 = 下轮无法复核）。 */
+const serpPreRejectedAll = [...serpPreRejected.A, ...serpPreRejected.B, ...serpPreRejected.C];
+const nearMissPool = DO_HARVEST ? [...harvested, ...serpPreRejectedAll] : pool;
 
 /* ─── 原始表落盘（--dump-rows，2026-11-17 加）────────────────────────────────
    stage 从后往前判：queue（进建站队列）> harvested（占过采词名额）> shortlist（进短名单）
@@ -1124,6 +1153,14 @@ const payload = {
     buildable: DO_PROBE ? buildable.length : null,
     // 闸门 2 的 SERP 回写（logs/serp-verdicts.json）：applied = 生效条数，blocked = 因此被排除的
     serp: { applied: serpApplied, blocked: serpBlocked, ttlDays: SERP_TTL_DAYS },
+    // 采词前就被 SERP 结论排除的（2026-11-17 加）：不占采词名额，但仍出现在「差一点」
+    serpPreRejected: {
+      A: serpPreRejected.A.length,
+      B: serpPreRejected.B.length,
+      C: serpPreRejected.C.length,
+      ttlDays: SERP_TTL_DAYS,
+      slugs: serpPreRejectedAll.map((r) => r.slug),
+    },
     // B 池构成：在营 EA 才是这个池存在的理由；exited = EA 转正，已在前置闸剔除
     eaState: { ...eaStateStat },
   },
@@ -1244,6 +1281,8 @@ if (WRITE) {
     `**闸门3（撞名/可写性）排除**：${payload.counts.gate3Rejected.A + payload.counts.gate3Rejected.B + payload.counts.gate3Rejected.C} 个（有效期 ${payload.counts.gate3Rejected.ttlDays} 天，名单见 \`logs/gate3-rejects.json\`；MUST NOT 靠调 P 来排除撞名候选）`,
     '',
     `**闸门2 SERP 回写**：生效 ${payload.counts.serp.applied} 条，其中 ${payload.counts.serp.blocked} 条 \`P_eff ≥ ${P_LIMIT}\` 已排除（有效期 ${payload.counts.serp.ttlDays} 天，过期自动重判）`,
+    '',
+    `**闸门2 采词前排除**：${payload.counts.serpPreRejected.A + payload.counts.serpPreRejected.B + payload.counts.serpPreRejected.C} 个已落盘结论的候选不占采词名额，名额顺延给更深的候选（有效期 ${payload.counts.serpPreRejected.ttlDays} 天）`,
     '',
     '## 建站队列',
     '',
