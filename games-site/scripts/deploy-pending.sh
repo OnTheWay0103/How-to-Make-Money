@@ -1,6 +1,6 @@
 #!/bin/zsh
 # ============================================================
-# deploy-pending.sh — 消费 .agent/pending-deploys.md 里的待部署清单
+# deploy-pending.sh — 消费 logs/pending-deploys.md 里的待部署清单
 #
 # 存在的理由：Vercel 免费版 100 次部署/日，UTC 日切 = 北京 08:00。
 # 大范围改动（如 48 站 /faq title 修订）一天铺不完，必须跨日：
@@ -19,7 +19,7 @@
 set -euo pipefail
 
 SCRIPT_DIR="$(cd "$(dirname "$0")/.." && pwd)"
-PENDING="$SCRIPT_DIR/.agent/pending-deploys.md"
+PENDING="$SCRIPT_DIR/logs/pending-deploys.md"
 DEPLOY_LOG="$SCRIPT_DIR/logs/deploy-log.jsonl"
 LIMIT=""
 DRY_RUN=false

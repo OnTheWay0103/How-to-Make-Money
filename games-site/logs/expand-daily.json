@@ -189,7 +189,7 @@
       "caughtUpResult": "全站 43 个站点各 +1 篇；名单内 5 站 lastExpanded 已更新为 2026-10-23；无 SKIP。"
     }
   ],
-  "lastRun": "2026-11-06",
+  "lastRun": "2026-11-17",
   "catchUps": [
     {
       "date": "2026-10-23",
@@ -318,8 +318,18 @@
       "produced": 0,
       "skipped": 0,
       "note": "每日扩充当日 08:38–08:53 已完成：nivalis/sephiria/waterpark/shiftatmidnight 各 +1 篇；spiritvale/tearsofmetal/grainrot 各 +1 篇；themound 新页 SKIP + updates-patch-notes 补 1.06 校准。8 站全部 QA 完成、部署并线上 200（.agent/delivery-2026-10-26.json）。本轮按「每站每天 1 篇」不重复产出，改做第二轮发现 + P2 校准。PV 复核：dashboard /api/traffic（2026-09-26→2026-10-26）PV>1000 = nivalis 2413 / sephiria 1201 / waterpark 1201 / shiftatmidnight 1133；提示词里列的 themound(805)/spiritvale(802)/tearsofmetal(712)/grainrot(246) 已跌破 1000，但当日均已产出或记录 SKIP。"
+    },
+    {
+      "date": "2026-11-17",
+      "round": "21:00 CST 第二轮（04:00 轮已完成当日扩充）",
+      "produced": 0,
+      "skipped": 0,
+      "note": "本轮扩充产出 0 篇，属规则要求的正常结果，非运行缺口：expansion-targets.mjs --json 的 eligible[] 只有 shiftatmidnightwiki（PV30=1405，change=+20，状态=加码），当日 04:00 轮已产出 1 篇 accessibility-options-guide.md（commit 6f544b22，04:08–04:11 部署，线上 /guides/accessibility-options-guide 实测 200），按「名单内每站每天各 1 篇」不重复产出。--verify shiftatmidnightwiki exit 0。另：logs/expand-daily.json 的 sites[].lastExpanded 仍写 2026-11-07，与实际（11-14/15/16/17 均有扩充）不一致，属派生记录滞后，未手改（该数组只能由 expansion-targets.mjs --apply 生成）。",
+      "eligible": [
+        "shiftatmidnightwiki"
+      ]
     }
   ],
   "pvCheckedAt": "2026-11-14T20:34:26.823Z",
-  "roundNote": "2026-11-10 补跑（原 04:00 CST 轮因 402 中断，零产出）：eligible 仅 shiftatmidnightwiki（PV30=1266，--verify exit 0），四条件复检均未触发 → SKIP 并记录原因；采集名单为空（check-stale-actions 该采 0）；侦察轮另行补跑。"
+  "roundNote": "本轮扩充产出 0 篇，属规则要求的正常结果，非运行缺口：expansion-targets.mjs --json 的 eligible[] 只有 shiftatmidnightwiki（PV30=1405，change=+20，状态=加码），当日 04:00 轮已产出 1 篇 accessibility-options-guide.md（commit 6f544b22，04:08–04:11 部署，线上 /guides/accessibility-options-guide 实测 200），按「名单内每站每天各 1 篇」不重复产出。--verify shiftatmidnightwiki exit 0。另：logs/expand-daily.json 的 sites[].lastExpanded 仍写 2026-11-07，与实际（11-14/15/16/17 均有扩充）不一致，属派生记录滞后，未手改（该数组只能由 expansion-targets.mjs --apply 生成）。"
 }
