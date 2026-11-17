@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-11-17T15:29:20.629Z",
+  "updatedAt": "2026-11-17T15:59:24.583Z",
   "verdicts": {
     "callofdutymodernwarfare4": {
       "name": "Call of Duty: Modern Warfare 4",
@@ -28,8 +28,9 @@
     },
     "breathedge2": {
       "name": "Breathedge 2",
-      "note": "2026-11-17 复核：无官方 wiki；breathedge-2.wiki(08-30)/breathedge2wiki.com(09-01)/breathedge2-wiki.com(09-03，12篇无sitemap)/breathedge2.info —— 全部发行 ±3 天注册，域名 1-3 个月",
-      "checkedAt": "2026-11-17T15:23:22.416Z",
+      "note": "2026-11-17 复核：无官方 wiki；breathedge-2.wiki(08-30)/breathedge2wiki.com(09-01)/breathedge2-wiki.com(09-03，12篇无sitemap)/breathedge2.info —— 全部发行 ±3 天注册",
+      "checkedAt": "2026-11-17T15:59:24.486Z",
+      "cohort": true,
       "old": 0,
       "new": 4,
       "p": 1
@@ -95,10 +96,29 @@
       "p": 1
     },
     "1666amsterdam": {
-      "name": "1666amsterdam",
-      "note": "无专属 wiki/hub，仅 Destructoid/AltChar/Sportskeeda/PCGames 单篇（规则不计）",
-      "checkedAt": "2026-11-17T15:29:20.629Z",
-      "p": 0.5
+      "name": "1666: Amsterdam",
+      "note": "2026-11-17 SERP：1666-amsterdam.wiki(2026-08-24)/1666amsterdam.top(2026-08-27) 发行 ±2 天注册｜gamewiki.games 薄 hub｜Sportskeeda/AltChar/Tom's HW 单篇不计；无官方 wiki",
+      "checkedAt": "2026-11-17T15:59:24.582Z",
+      "cohort": true,
+      "old": 0,
+      "new": 2,
+      "p": 1
+    },
+    "killerbean": {
+      "name": "Killer Bean",
+      "note": "2026-11-17 SERP：killer-bean.fandom.com（老站厚 hub，lore 为主）｜gamewiki.games（薄 hub）｜katkat/intoindiegames/eathealthy365 单篇不计；无官方 wiki",
+      "checkedAt": "2026-11-17T15:59:24.519Z",
+      "old": 1,
+      "new": 1,
+      "p": 2
+    },
+    "footballlifesimulator": {
+      "name": "Football Life Simulator",
+      "note": "2026-11-17 SERP：无专属 wiki 或品牌 hub；techtudo/download.com.vn/cheats.co/megagames/lastwordongaming 均为单篇；无官方 wiki",
+      "checkedAt": "2026-11-17T15:59:24.550Z",
+      "old": 0,
+      "new": 0,
+      "p": 0
     }
   }
 }

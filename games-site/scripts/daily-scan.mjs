@@ -1170,6 +1170,11 @@ for (const row of pool) {
   if (v.old !== undefined || v.new !== undefined) {
     row.P_serpRaw = v.p;
     row.serpSites = { old: v.old ?? 0, new: v.new ?? 0 };
+    // 同批密度：SERP 确认的新站也计入标记（探测只看 3 个域名模板，看不见 SERP 里的站）
+    if (v.cohort || (v.new ?? 0) >= 3) {
+      row.cohort = true;
+      row.cohortSites = v.new ?? 0;
+    }
   }
   const pe = Number(Math.max(row.P ?? 0, pSerp ?? 0).toFixed(2));
   row.P_eff = pe;

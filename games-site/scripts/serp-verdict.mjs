@@ -18,6 +18,9 @@
  *
  * ── 用法 ───────────────────────────────────────────────────────────────────
  *   node scripts/serp-verdict.mjs --set <slug> --p 3.5 --note "Game8 + Fextralife 两个厚站"
+ *   node scripts/serp-verdict.mjs --set <slug> --old 2 --new 4 --note "2 个老站 + 4 个发行周新站"
+ *   node scripts/serp-verdict.mjs --set <slug> --official --note "发行商官方 wiki: wiki.hoodedhorse.com"   # 硬否决
+ *   node scripts/serp-verdict.mjs --set <slug> --old 0 --new 4 --cohort --note "4 站全部发行 ±3 天注册"       # 红海同批标记
  *   node scripts/serp-verdict.mjs --set <slug> --p 1 --note "SERP 仅单篇，无专属 hub" --name "Game Name"
  *   node scripts/serp-verdict.mjs --list
  *   node scripts/serp-verdict.mjs --list --json
@@ -133,14 +136,30 @@ if (!isMain) {
     const pRaw = val('--p');
     const note = val('--note');
     const name = val('--name');
+    const official = has('--official');
+    const cohort = has('--cohort');
+    const oldRaw = val('--old');
+    const newRaw = val('--new');
     const p = Number(pRaw);
+    const oldCount = oldRaw === undefined ? undefined : Number(oldRaw);
+    const newCount = newRaw === undefined ? undefined : Number(newRaw);
 
     if (!slug || !/^[a-z0-9]+$/.test(slug)) {
       console.error('❌ --set 需要小写字母数字 slug，例如 --set electoralcarnage');
       process.exit(2);
     }
-    if (!Number.isFinite(p) || p < 0) {
-      console.error('❌ --p 需要 ≥ 0 的数字（厚站计 1、薄站 0.5，取 SERP 与探测的最大值）');
+    for (const [flag, value] of [['--old', oldCount], ['--new', newCount]]) {
+      if (value !== undefined && (!Number.isInteger(value) || value < 0)) {
+        console.error(`❌ ${flag} 需要 ≥ 0 的整数（站点个数）`);
+        process.exit(2);
+      }
+    }
+    if (official && pRaw !== undefined) {
+      console.error('❌ --official 与 --p 互斥：官方 wiki 直接硬否决，不参与计分');
+      process.exit(2);
+    }
+    if (!official && oldRaw === undefined && newRaw === undefined && (!Number.isFinite(p) || p < 0)) {
+      console.error('❌ 需要 --p（旧口径）或 --old/--new（新口径）或 --official（官方 wiki）');
       process.exit(2);
     }
     if (!note || !note.trim()) {
@@ -149,16 +168,26 @@ if (!isMain) {
     }
 
     const store = readStore();
-    store.verdicts[slug] = {
+    const entry = {
       name: name || store.verdicts[slug]?.name || slug,
-      p,
       note: note.trim(),
       checkedAt: new Date().toISOString(),
     };
+    if (official) entry.official = true;
+    if (cohort) entry.cohort = true;
+    if (oldCount !== undefined) entry.old = oldCount;
+    if (newCount !== undefined) entry.new = newCount;
+    if (!official) {
+      entry.p = Number.isFinite(p) ? p : Number((((oldCount ?? 0) + Math.min(newCount ?? 0, 1))).toFixed(2));
+    }
+    store.verdicts[slug] = entry;
     writeStore(store);
-    console.log(
-      `✅ ${slug} → P_SERP=${p}（${p >= 3 ? 'P_eff ≥ 3，后续队列将跳过' : 'P_eff < 3，可进队列'}），TTL ${TTL_DAYS} 天`,
-    );
+    const verdict = official
+      ? '官方 wiki，硬否决'
+      : oldCount !== undefined || newCount !== undefined
+        ? `P_SERP=${entry.p}（老 ${oldCount ?? 0} + 新站合并 ${Math.min(newCount ?? 0, 1)}）`
+        : `P_SERP=${p}`;
+    console.log(`✅ ${slug} → ${verdict}（${entry.p >= 3 || official ? '后续队列将跳过' : '可进队列'}），TTL ${TTL_DAYS} 天`);
     console.log(`   文件：${path.relative(ROOT, VERDICT_FILE)}`);
     process.exit(0);
   }
