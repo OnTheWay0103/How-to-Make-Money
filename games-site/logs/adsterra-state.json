@@ -758,5 +758,15 @@
       "hash": "52d43fe2e4cd",
       "deployedAt": "2026-11-17T23:35:50.339Z"
     }
+  },
+  "1666amsterdamwiki": {
+    "global": {
+      "hash": "ab68b2b94ff3",
+      "deployedAt": "2026-11-18T01:17:55.843Z"
+    },
+    "guide": {
+      "hash": "bb75704d5496",
+      "deployedAt": "2026-11-18T01:17:55.843Z"
+    }
   }
 }
