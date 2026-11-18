@@ -768,5 +768,45 @@
       "hash": "bb75704d5496",
       "deployedAt": "2026-11-18T01:17:55.843Z"
     }
+  },
+  "breathedge2wiki": {
+    "global": {
+      "hash": "9ff80281f57c",
+      "deployedAt": "2026-11-18T23:48:23.726Z"
+    },
+    "guide": {
+      "hash": "84949a005e9f",
+      "deployedAt": "2026-11-18T23:48:23.726Z"
+    }
+  },
+  "footballlifesimulatorwiki": {
+    "global": {
+      "hash": "6a920d1b0928",
+      "deployedAt": "2026-11-18T23:49:06.909Z"
+    },
+    "guide": {
+      "hash": "b48300ba428c",
+      "deployedAt": "2026-11-18T23:49:06.909Z"
+    }
+  },
+  "mycopunkwiki": {
+    "global": {
+      "hash": "357da3df99be",
+      "deployedAt": "2026-11-18T23:49:54.561Z"
+    },
+    "guide": {
+      "hash": "b78b59fcb50f",
+      "deployedAt": "2026-11-18T23:49:54.561Z"
+    }
+  },
+  "backroomscodeyellowwiki": {
+    "global": {
+      "hash": "8b3c37c53fbe",
+      "deployedAt": "2026-11-18T23:50:38.752Z"
+    },
+    "guide": {
+      "hash": "8fee790a43af",
+      "deployedAt": "2026-11-18T23:50:38.752Z"
+    }
   }
 }
