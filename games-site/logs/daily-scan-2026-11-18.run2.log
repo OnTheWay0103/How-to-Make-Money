@@ -351,3 +351,8 @@ curl: (28) Failed to connect to store.steampowered.com port 443 after 3149 ms: T
 curl: (28) Failed to connect to store.steampowered.com port 443 after 3142 ms: Timeout was reached
 curl: (28) Failed to connect to store.steampowered.com port 443 after 3151 ms: Timeout was reached
 curl: (28) Failed to connect to store.steampowered.com port 443 after 3142 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3134 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3145 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3149 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3148 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3143 ms: Timeout was reached
