@@ -17,6 +17,8 @@ sources:
     text: "Per-employee upgrade names: Wrangler (Tumbleweed, Landing Roll, Deadeye, Rocket Jump, Yank em!), Bruiser (Get Off Mee, Killcode, Nose Dive), Scrapper (Multithread, Dynamite Deployment, Grapple Pole), Glider (Star Fuel, Kernel Rerouter, salvo rockets) - Steam 1.0 notes and patch 1.0-and-the-Moon, https://store.steampowered.com/news/app/3247750/view/1846651706688126, 2026-10-18"
   - tier: "Official"
     text: "Store page describes each employee as a robot reject with a distinct role; 4-player online co-op - Steam store page, https://store.steampowered.com/app/3247750/Mycopunk/, checked 2026-11-19"
+  - tier: "Official"
+    text: "Scrapper Grapple Pole physics discussed (real line physics vs faked tentacle physics) - Pigeons at Devlog 9/11/26, https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1843481262696596, 2026-09-11"
   - tier: "Community"
     text: "Ability names not individually listed in official notes: Wrangler (Rocket Lasso, Air Dash), Bruiser (Hard-Light Projector), Scrapper (Jetpack), Glider (Rocket Salvo, Wingsuit) - https://bloxodes.com/wiki/mycopunk/employees, checked 2026-11-19"
   - tier: "Editorial"
@@ -59,7 +61,7 @@ That shield reference is the closest the official material comes to naming a def
 
 ## Scrapper: The Mobility Support
 
-The Scrapper's Grapple Pole is one of the few base abilities named in official material. The 2026-10-02 developer log discusses the physics of the grappling line and contrasts it with faked tentacle physics. The 1.0 notes also list Multithread and Dynamite Deployment as Scrapper upgrades, and fixed a bug where Multithread increased energy consumption when stacked in Ouroboros.
+The Scrapper's Grapple Pole is one of the few base abilities named in official material. The 2026-09-11 Pigeons at Devlog discusses the real physics of the grappling line and contrasts it with faked tentacle physics. The 1.0 notes also list Multithread and Dynamite Deployment as Scrapper upgrades, and fixed a bug where Multithread increased energy consumption when stacked in Ouroboros.
 
 Community guides describe a deployable pole any ally can grapple to, plus a Jetpack that gives height when you hold jump `[Community]`. The official mention of the Grapple Pole makes the first half of that description credible; the Jetpack name is community reporting.
 

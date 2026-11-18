@@ -14,7 +14,7 @@ sources:
   - tier: "Official"
     text: "Diffraction Driver unlocked with resources after player level 10; minimum level requirements for Abomination Assault and Ouroboros; Fulfillments retroactive rules; Backlog and Overtime Assignment - Steam 1.0 update notes, https://store.steampowered.com/news/app/3247750/view/1846651706696016, 2026-10-20"
   - tier: "Official"
-    text: "Player level 13 unlocks Incursion and Antimass Substrate; weapon level 32 rewards and second Incursion; Pattern Infuser - Steam 1.9 update notes, https://store.steampowered.com/news/app/3247750/view/1836506165550146, 2026-06-25"
+    text: "Player level 13 unlocks Incursion and Antimass Substrate; weapon level 32 rewards include the Boundary Incursion upgrade (not a second mission); Pattern Infuser - Steam 1.9 update notes, https://store.steampowered.com/news/app/3247750/view/1836506165550146, 2026-06-25"
   - tier: "Official"
     text: "Fulfillment fixes for relay towers, Saxito bags, Cranius and Bunker Buster; cleansed upgrades count toward collection Fulfillments - Steam patches 2.0.1 and 2.0.4, https://store.steampowered.com/news/app/3247750/view/1847920302240090, checked 2026-11-19"
   - tier: "Official"
@@ -32,7 +32,7 @@ Mycopunk has two progression tracks: player level and weapon level. Player level
 | Track | What it unlocks | Confirmed milestones |
 |---|---|---|
 | Player level | Weapons, modes, the Pattern Infuser | Level 10: Diffraction Driver purchase; Level 13: Incursion and Antimass Substrate |
-| Weapon level | Weapon-specific upgrades and rewards | Level 32 reward includes a second Incursion (1.9 notes) |
+| Weapon level | Weapon-specific upgrades and rewards | Level 32 reward includes the Boundary Incursion upgrade (1.9 notes) |
 | Fulfillments | Cosmetics, hats, tracked mastery | In-game achievement system added in 1.0 |
 
 The distinction matters because a high player level does not mean a high weapon level. You can unlock the Diffraction Driver at player level 10 and still have a low-level version of it, because weapon progression is separate.
@@ -50,12 +50,12 @@ That is the whole confirmed ladder. Any guide giving you a level-by-level XP tab
 
 ## Weapon Levels and Level 32
 
-Weapon levels are the slow track. The 1.9 notes say a second Incursion was added to each weapon's level 32 reward, and that players who already earned all level-up rewards would still be able to claim it.
+Weapon levels are the slow track. The 1.9 notes say the Boundary Incursion upgrade was added to each weapon's level 32 reward, and that players who already earned all level-up rewards would still be able to claim it.
 
 What that tells you:
 
 - Weapon levels go at least to 32.
-- The level 32 reward is worth caring about, because it includes a second Incursion.
+- The level 32 reward is worth caring about, because it includes the Boundary Incursion upgrade.
 - Weapon progression is per weapon, not account-wide, so spreading damage across ten guns slows every one of them.
 
 For a new player, the practical advice is to pick two weapons and level them rather than sampling everything. The [weapons guide](/guides/weapons-guide) explains which ones have the most confirmed utility.

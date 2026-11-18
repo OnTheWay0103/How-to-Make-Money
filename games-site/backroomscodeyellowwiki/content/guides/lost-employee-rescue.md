@@ -25,7 +25,7 @@ sources:
 
 # Backrooms: Code Yellow Lost Employee Rescue Guide
 
-The Lost Employee is a hazmat-wearing NPC tied to a task: you find them in the Backrooms and get them back to the lab. The official patch notes confirm the task exists and has been fixed repeatedly, but they do not publish a route, a reward figure, or a timer. This guide separates what is confirmed from what is sensible inference.
+The Lost Employee is a hazmat-wearing NPC tied to a task: you find them in the Backrooms and get them back to the lab. The patch notes confirm the task exists and has been fixed repeatedly, but they do not publish a route, a reward figure, or a timer. This guide separates what is confirmed from what is sensible inference.
 
 ## What the Lost Employee Actually Is
 

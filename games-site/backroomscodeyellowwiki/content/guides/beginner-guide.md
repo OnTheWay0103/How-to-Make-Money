@@ -17,13 +17,15 @@ sources:
     text: "Starting funds increased, 'end day' infinite-money glitch removed, hazmat employee spawn fixes - Steam patch #10, https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1844751498230139, 2026-09-28"
   - tier: "Official"
     text: "Push-to-talk, FPS limit and mouse sensitivity settings added - Steam patch #17, https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1845383656378979, 2026-09-30"
+  - tier: "Official"
+    text: "Temporary 144 FPS cap before the in-game FPS setting existed - Steam patch #15, https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1844751498232618, 2026-09-29"
   - tier: "Community"
     text: "Task key, sprint/crouch/drop controls and the absence of a minimap are community-reported; the official store page does not document keybinds - community wiki, https://www.backrooms-code-yellow.wiki/guide/Backrooms-Code-Yellow-beginner-guide, checked 2026-11-19"
 ---
 
 # Backrooms: Code Yellow Beginner Guide: Your First Shift
 
-Treat your first shift as a paid errand, not a horror sightseeing tour. Go in with a light, learn the route back before you fill your bag, finish one task you can actually turn in, and leave. Funding only lands when you return alive, so a short successful shift beats a long one that ends with your footage on the floor.
+Treat your first shift as a paid errand, not a horror sightseeing tour. Go in light, learn the route back before you fill your bag, finish one task you can actually turn in, and leave. Funding only lands when you return alive, so a short successful shift beats a long one that ends with your footage on the floor.
 
 ## What Backrooms: Code Yellow Actually Is
 

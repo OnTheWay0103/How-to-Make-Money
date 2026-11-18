@@ -1,0 +1,32 @@
+{
+  "date": "2026-11-19",
+  "rows": [
+    {
+      "site": "mycopunkwiki",
+      "article": "progression-guide",
+      "issue": "把 1.9 的 Boundary Incursion（Ouroboros 补丁标为 Oddity 升级）写成 a second Incursion，读者会误解为第二张 Incursion 任务/门票。官方原文 Added Boundary Incursion to each weapon's level 32 reward。位置 progression-guide.md:17,35,53,58",
+      "level": "P1",
+      "status": "待修",
+      "discovered": "2026-11-19",
+      "commit": ""
+    },
+    {
+      "site": "mycopunkwiki",
+      "article": "characters-guide",
+      "issue": "正文写 2026-10-02 developer log 讨论 grapple line 物理；官方新闻流无该日期 devlog，实际出自 Pigeons at Devlog 9/11/26（2026-09-11）。位置 characters-guide.md:62",
+      "level": "P1",
+      "status": "待修",
+      "discovered": "2026-11-19",
+      "commit": ""
+    },
+    {
+      "site": "mycopunkwiki",
+      "article": "-",
+      "issue": "Adsterra 两个 zone（global/SocialBar、guide/NativeBanner）无广告 ID，check-ad-slots 源码与线上均 exit 1，当前零广告收入。按规则由飞书站点台账(人工)两列人工填写后 20:00 回填，非建站缺陷。",
+      "level": "P2",
+      "status": "待修",
+      "discovered": "2026-11-19",
+      "commit": ""
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "date": "2026-11-19",
+  "rows": [
+    {
+      "site": "shiftatmidnightwiki",
+      "types": ["扩充"],
+      "guides": ["thieves-shoplifters-guide"],
+      "qa": "PASS",
+      "url": "https://shiftatmidnightwiki.vercel.app/guides/thieves-shoplifters-guide",
+      "verify": "200",
+      "commit": "ee837621",
+      "words": 1490,
+      "notes": "反馈驱动（Steam 讨论区 4 帖 + 官方公告全量 36 条 0 命中 → 官方从未描述该事件，正文按 [Community]/[Unconfirmed] 标注）。SEO live exit 0，ad-slots live exit 0，线上 200 / H1=1。"
+    },
+    {
+      "site": "mycopunkwiki",
+      "types": ["新建站"],
+      "guides": [
+        "beginner-guide",
+        "characters-guide",
+        "weapons-guide",
+        "upgrades-guide",
+        "builds-guide",
+        "missions-guide",
+        "coop-guide",
+        "progression-guide"
+      ],
+      "qa": "PASS",
+      "url": "https://mycopunkwiki.vercel.app",
+      "verify": "200",
+      "commit": "e1471386",
+      "words": 11506,
+      "notes": "来源=2026-11-19 三池扫描队列 #1（C 池，appid 3247750，1.0 2026-10-20，3,644 评测 91% 好评）。闸门1：独立词 164 / 攻略型 73。闸门2：SERP 复核 P=2（mycopunk.fandom.com + bloxodes.com/wiki/mycopunk 多子页），已回写 serp-verdicts。闸门3：词表人工扫描，无撞名。事实源=Steam 商店/appdetails + 官方公告 100 篇 + PS Store（PS5 $19.99 同日发售）；社区能力名标 [Community]。QA quick：0 阻断，修正 Boundary Incursion 表述 4 处 + devlog 日期。SEO live exit 0，build 21 页；GA4 G-M7BZWLT4JL（property 565042742）脚本自建并注册看板；线上 6 类页面 200 / H1=1 / sitemap 16。广告位待人工填飞书两列。"
+    },
+    {
+      "site": "backroomscodeyellowwiki",
+      "types": ["新建站"],
+      "guides": [
+        "beginner-guide",
+        "how-to-play-with-friends",
+        "entities-and-stuns",
+        "lost-employee-rescue",
+        "tasks-and-funding",
+        "items-and-tools",
+        "map-and-navigation",
+        "faq-guide"
+      ],
+      "qa": "PASS",
+      "url": "https://backroomscodeyellowwiki.vercel.app",
+      "verify": "200",
+      "commit": "fa6585dc",
+      "words": 12534,
+      "notes": "来源=2026-11-19 三池扫描队列 #3（B 池在营 EA，appid 4694270，EA 2026-09-25，498 评测，独立词 37 / 攻略型 38）。闸门2：SERP 复核 P=1（backrooms-code-yellow.wiki 196 URL），已回写。闸门3：词表人工扫描，词全部带完整品牌短语，无撞名；信息词收敛到 FAQ，未拆百科空页。实体名/编号不采信竞站（标 [Community]）。QA quick：0 阻断，三篇首段压到 ≤60 词 + 补 Patch #15 官方来源。SEO live exit 0，build 21 页；GA4 G-3SPELMGGSS（property 565117804）脚本自建并注册看板；线上 6 类页面 200 / H1=1 / sitemap 16。广告位待人工填飞书两列。"
+    }
+  ]
+}

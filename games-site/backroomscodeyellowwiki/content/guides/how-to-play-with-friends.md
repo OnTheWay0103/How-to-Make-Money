@@ -23,7 +23,7 @@ sources:
 
 # Backrooms: Code Yellow Co-Op Guide: Play With Friends
 
-Yes, Backrooms: Code Yellow is built for friends: the store page calls it a 1-6 player online co-op game and Steam lists Online Co-op. But there is a catch added after launch. Since Patch #9 you cannot drop into a session that is already running. You must save, exit to the menu, create a lobby, load the save, and invite from there.
+Yes, Backrooms: Code Yellow is built for friends: the store page calls it a 1-6 player online co-op game and Steam lists Online Co-op. But there is a catch added after launch. Since Patch #9 you cannot drop into a session that is already running. Save, exit to the menu, create a lobby, load the save, and invite from there.
 
 ## What the Store Page Actually Promises
 

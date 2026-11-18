@@ -2285,6 +2285,34 @@
       "url": "https://footballlifesimulatorwiki.vercel.app/",
       "pipeline": "三池 daily-scan 04:40 队列第 4（C 池，appid 3158270，2026-11-04 发售，1,810 评测 70%；独立词 99 / 攻略型 20）→ 21:00 主 Agent SERP 复核 P=1（无专属 hub）→ new-site.mjs（GA4 G-YT371BGHRJ 自动建）→ matrix + sources（IStoreBrowseService + 成就统计 + 9 条官方公告；商店正文不可达已标注）→ 子 Agent 7 页 → lint/build/seo 全 0 → deploy 200",
       "notes": "1.0 清空 EA 存档已写进 FAQ。3 个隐藏成就如实标未公开；属性/工资/车辆数值标 unconfirmed。手机版同名游戏未混入。广告位待人工填飞书两列；GSC 待人工提交。"
+    },
+    {
+      "game": "Mycopunk",
+      "date": "2026-11-19",
+      "genre": "Co-op looter shooter (Pigeons at Play / Devolver Digital, 1.0 2026-10-20)",
+      "template": "wiki-base via new-site.mjs",
+      "mode": "new (daily-scan queue #1, pool C)",
+      "guidesAdded": 8,
+      "guides": 8,
+      "words": 11506,
+      "deployed": true,
+      "pipeline": "daily-scan 11-19 → gate1 164/73 → SERP re-check P=2 (Fandom + bloxodes) → build 8 pages → SEO live exit 0 → deploy ×2 (post-QA sync)",
+      "qa": "QA quick PASS: 0 blockers; fixed Boundary Incursion wording ×4 + devlog date 2026-09-11; ad zones pending human ledger entry",
+      "ga4": "G-M7BZWLT4JL"
+    },
+    {
+      "game": "Backrooms: Code Yellow",
+      "date": "2026-11-19",
+      "genre": "Co-op horror (GameMechanic, EA 2026-09-25)",
+      "template": "wiki-base via new-site.mjs",
+      "mode": "new (daily-scan queue #3, pool B)",
+      "guidesAdded": 8,
+      "guides": 8,
+      "words": 12534,
+      "deployed": true,
+      "pipeline": "daily-scan 11-19 → gate1 37/38 → SERP re-check P=1 (backrooms-code-yellow.wiki) → build 8 pages → SEO live exit 0 → deploy ×2 (post-QA sync)",
+      "qa": "QA quick PASS: 0 blockers; trimmed 3 lead paragraphs to ≤60 words + added Patch #15 source; entity names kept [Community]; ad zones pending human ledger entry",
+      "ga4": "G-3SPELMGGSS"
     }
   ],
   "knownIssues": [
@@ -2428,5 +2456,5 @@
       "note": "Go-Go Town! (8/1) — 无战斗类攻略，内容侧重生产链、工人 AI、经济与游客满意度"
     }
   },
-  "roundNote": "2026-11-12 手动测试轮：三池扫 7300 行，队列 5 个，SERP 复核后仅 TCG Card Shop Simulator 可建并已上线（8 页 14,569 词）；另修 B 池 EA 语义（IStoreBrowseService）与撞名扫描口径。"
+  "roundNote": "2026-11-19 04:00 轮：三池 2713 候选，采词 20，过闸1 3 可建 3。SERP 复核 Mycopunk P=2、Backrooms: Code Yellow P=1 建站；Nazi Zombies 撞名（153 词 0 条指向 appid 3044350，全是 CoD 僵尸模式）闸门3 判死并落盘。扩充 shiftatmidnightwiki +1（thieves-shoplifters-guide）。"
 }
