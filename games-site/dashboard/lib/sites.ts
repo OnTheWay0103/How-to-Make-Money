@@ -453,4 +453,14 @@ export const SITES: SiteConfig[] = [
     propertyId: '564943396',
     gaId: 'G-G9D6YS7VZM',
   },
+  {
+    name: 'Breathedge 2 Wiki',
+    propertyId: '565037739',
+    gaId: 'G-3GEDD6ZYH1',
+  },
+  {
+    name: 'Football Life Simulator Wiki',
+    propertyId: '565012802',
+    gaId: 'G-YT371BGHRJ',
+  },
 ];
