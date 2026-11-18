@@ -31,6 +31,21 @@
       "noiseRate": 0.5447,
       "anchorRate": 0.4553,
       "newKeywords": 0
+    },
+    {
+      "at": "2026-11-18T20:57:54.384Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 272,
+      "dedup": 123,
+      "valid": 56,
+      "independent": 56,
+      "variants": 0,
+      "noise": 67,
+      "noiseRate": 0.5447,
+      "anchorRate": 0.4553,
+      "newKeywords": 0
     }
   ],
   "keywords": {
@@ -41,7 +56,7 @@
         "google_suggest:二阶:car"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "city car driving 2.0 beta": {
@@ -56,7 +71,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "city car driving 2.0 car list": {
@@ -67,7 +82,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "city car driving 2.0 cargo license": {
@@ -77,7 +92,7 @@
         "google_suggest:二阶:car"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "city car driving 2.0 cargo transport license": {
@@ -87,7 +102,7 @@
         "google_suggest:二阶:car"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "city car driving 2.0 cars": {
@@ -97,7 +112,7 @@
         "google_suggest:二阶:car"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "city car driving 2.0 closed beta": {
@@ -107,7 +122,7 @@
         "google_suggest:二阶:beta"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "city car driving 2.0 closed beta download": {
@@ -117,7 +132,7 @@
         "google_suggest:二阶:beta"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "city car driving 2.0 date": {
@@ -127,7 +142,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "city car driving 2.0 date de sortie": {
@@ -138,7 +153,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "city car driving 2.0 download for android": {
@@ -149,7 +164,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "city car driving 2.0 early access": {
@@ -166,7 +181,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "city car driving 2.0 epic games": {
@@ -178,7 +193,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "city car driving 2.0 game": {
@@ -188,7 +203,7 @@
         "google_suggest:二阶:games"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "city car driving 2.0 game engine": {
@@ -199,7 +214,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "city car driving 2.0 game size": {
@@ -210,7 +225,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "city car driving 2.0 gameplay": {
@@ -226,7 +241,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "city car driving 2.0 how to buy car": {
@@ -237,7 +252,7 @@
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "city car driving 2.0 instant gaming": {
@@ -247,7 +262,7 @@
         "google_suggest:二阶:gameplay"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "city car driving 2.0 latest version": {
@@ -257,7 +272,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "city car driving 2.0 mac": {
@@ -271,7 +286,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "city car driving 2.0 macos": {
@@ -281,7 +296,7 @@
         "google_suggest:二阶:mac"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "city car driving 2.0 manual": {
@@ -291,7 +306,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "city car driving 2.0 map": {
@@ -301,7 +316,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "city car driving 2.0 multiplayer": {
@@ -323,7 +338,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "city car driving 2.0 pc": {
@@ -333,7 +348,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "city car driving 2.0 pc game": {
@@ -344,7 +359,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "city car driving 2.0 pc gameplay": {
@@ -355,7 +370,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "city car driving 2.0 price": {
@@ -383,7 +398,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "city car driving 2.0 ps5": {
@@ -393,7 +408,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "city car driving 2.0 reddit": {
@@ -422,7 +437,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "city car driving 2.0 release": {
@@ -432,7 +447,7 @@
         "google_suggest:二阶:date"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "city car driving 2.0 release date": {
@@ -453,7 +468,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "city car driving 2.0 release date 2026": {
@@ -465,7 +480,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "city car driving 2.0 release date reddit": {
@@ -478,7 +493,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "city car driving 2.0 review": {
@@ -488,7 +503,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "city car driving 2.0 review reddit": {
@@ -499,7 +514,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "city car driving 2.0 save game": {
@@ -510,7 +525,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "city car driving 2.0 steam": {
@@ -529,7 +544,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "city car driving 2.0 steam account": {
@@ -539,7 +554,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "city car driving 2.0 steam deck": {
@@ -549,7 +564,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "city car driving 2.0 steam key": {
@@ -560,7 +575,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "city car driving 2.0 steam workshop": {
@@ -570,7 +585,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "city car driving 2.0 steamdb": {
@@ -580,7 +595,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "city car driving 2.0 system requirements": {
@@ -590,7 +605,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "city car driving 2.0 vehicles": {
@@ -600,7 +615,7 @@
         "google_suggest:二阶:car"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "city car driving 2.0 vr": {
@@ -613,7 +628,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "city car driving 2.0 vr support": {
@@ -623,7 +638,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "city car driving 2.0 vs 1": {
@@ -633,7 +648,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "city car driving 2.0 vs city car driving": {
@@ -643,7 +658,7 @@
         "google_suggest:二阶:car"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "city car driving 2.0 wiki": {
@@ -653,7 +668,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "games like city car driving 2.0": {
@@ -664,7 +679,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "how to get city car driving 2.0": {
@@ -674,7 +689,7 @@
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "how to play city car driving 2.0": {
@@ -684,7 +699,7 @@
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "how to unlock sandbox in city car driving 2.0": {
@@ -694,7 +709,7 @@
         "google_suggest:后缀:unlock"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "is city car driving 2.0 release": {
@@ -704,11 +719,11 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-17T20:36:34.150Z"
+  "updatedAt": "2026-11-18T20:57:54.384Z"
 }

@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-11-17T23:53:33.045Z",
+  "updatedAt": "2026-11-18T21:02:30.422Z",
   "rejects": {
     "autoimmune": {
       "name": "Auto Immune",
@@ -16,6 +16,11 @@
       "name": "dirtybusiness",
       "reason": "撞名：321 条非噪声词条里 83 条指向 Channel 4 纪录片/电视剧（channel 4 characters / where to watch / episode guide / parents guide / true story wikipedia / tv wiki），7 条是 Dirty Work（aespa / Steely Dan 歌曲）、1 条 dirty bomb mods；真正的游戏词约 30 条、攻略型约 10~12 < 15。192 独立词是撞名虚高",
       "rejectedAt": "2026-11-17T23:53:33.041Z"
+    },
+    "nazizombies": {
+      "name": "Nazi Zombies",
+      "reason": "撞名：153 独立词 0 条指向本作（appid 3044350），全部是 Call of Duty Nazi Zombies 模式（maps waw / cod ww2 / portable / 3ds / wonder weapons）；攻略型 50 条属分类虚高",
+      "rejectedAt": "2026-11-18T21:02:30.421Z"
     }
   }
 }

@@ -1,0 +1,333 @@
+{
+  "scannedAt": "2026-11-18T21:00:23.615Z",
+  "unavailable": false,
+  "unavailableReason": null,
+  "window": {
+    "A": {
+      "min": 7,
+      "max": 21,
+      "since": "2026-11-25",
+      "until": "2026-12-09"
+    },
+    "B": {
+      "minAge": 30,
+      "maxAge": 180,
+      "since": "2026-05-22"
+    },
+    "C": {
+      "days": 30,
+      "since": "2026-10-19"
+    }
+  },
+  "filters": {
+    "minReviews": 10,
+    "eaMinReviews": 300,
+    "minWords": 20,
+    "minGuideWords": 15,
+    "preMinWords": 12,
+    "preMinGuideWords": 8,
+    "pLimit": 3
+  },
+  "counts": {
+    "fetched": 9847,
+    "pools": {
+      "A": 1251,
+      "B": 39,
+      "C": 1423
+    },
+    "typeRejected": {
+      "A": 1,
+      "B": 0,
+      "C": 4
+    },
+    "gate3Rejected": {
+      "A": 0,
+      "B": 1,
+      "C": 0,
+      "ttlDays": 30,
+      "slugs": [
+        "dirtybusiness"
+      ]
+    },
+    "skipped": {
+      "built": 36,
+      "noDate": 357,
+      "tooFewReviews": 5909,
+      "outOfWindow": 642
+    },
+    "harvested": 20,
+    "gate1Pass": 3,
+    "buildable": 3,
+    "serp": {
+      "applied": 0,
+      "blocked": 0,
+      "ttlDays": 30
+    },
+    "serpPreRejected": {
+      "A": 0,
+      "B": 5,
+      "C": 4,
+      "ttlDays": 30,
+      "slugs": [
+        "tyr",
+        "sandustry",
+        "openfront",
+        "funnelrunners",
+        "thelanternofthelaughlesssaint",
+        "phantombladezero",
+        "callofdutymodernwarfare4",
+        "finalfantasyresonance",
+        "bitcraftonline"
+      ]
+    },
+    "eaState": {
+      "inEa": 39,
+      "exited": 34,
+      "unknown": 0
+    }
+  },
+  "buildQueue": [
+    {
+      "name": "Mycopunk",
+      "appid": 3247750,
+      "slug": "mycopunk",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-10-20",
+      "ageDays": 29,
+      "daysToRelease": -29,
+      "reviews": 3644,
+      "words": 164,
+      "guideWords": 73,
+      "guideShare": 43.5,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "mycopunk.wiki",
+          "status": "404",
+          "verdict": "无站"
+        },
+        {
+          "domain": "mycopunk.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "mycopunkwiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "detail": null
+    },
+    {
+      "name": "Nazi Zombies",
+      "appid": 3044350,
+      "slug": "nazizombies",
+      "pool": "B",
+      "eaState": "in-ea",
+      "releaseDate": "2026-07-30",
+      "ageDays": 111,
+      "daysToRelease": -111,
+      "reviews": 993,
+      "words": 153,
+      "guideWords": 50,
+      "guideShare": 31.6,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "nazizombies.wiki",
+          "status": "000",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "nazizombies.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "nazizombieswiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "B",
+      "detail": null
+    },
+    {
+      "name": "Backrooms: Code Yellow",
+      "appid": 4694270,
+      "slug": "backroomscodeyellow",
+      "pool": "B",
+      "eaState": "in-ea",
+      "releaseDate": "2026-09-25",
+      "ageDays": 54,
+      "daysToRelease": -54,
+      "reviews": 498,
+      "words": 37,
+      "guideWords": 38,
+      "guideShare": 100,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "backroomscodeyellow.wiki",
+          "status": "200",
+          "urls": 14,
+          "verdict": "薄",
+          "ageDays": null
+        },
+        {
+          "domain": "backroomscodeyellow.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "backroomscodeyellowwiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "B",
+      "detail": null
+    }
+  ],
+  "nearMiss": [
+    {
+      "name": "Shroom and Gloom",
+      "slug": "shroomandgloom",
+      "eaState": "in-ea",
+      "reviews": 1585,
+      "words": 115,
+      "guideWords": 13,
+      "guideShare": 10.8,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 13<15"
+    },
+    {
+      "name": "Queen's Domain",
+      "slug": "queensdomain",
+      "eaState": null,
+      "reviews": 5409,
+      "words": 45,
+      "guideWords": 10,
+      "guideShare": 21.3,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 10<15"
+    },
+    {
+      "name": "Rollout Inline",
+      "slug": "rolloutinline",
+      "eaState": "in-ea",
+      "reviews": 497,
+      "words": 29,
+      "guideWords": 9,
+      "guideShare": 31,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 9<15"
+    },
+    {
+      "name": "Sudden Attack Zero Point",
+      "slug": "suddenattackzeropoint",
+      "eaState": "in-ea",
+      "reviews": 1817,
+      "words": 41,
+      "guideWords": 8,
+      "guideShare": 19.5,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 8<15"
+    },
+    {
+      "name": "City Car Driving 2.0",
+      "slug": "citycardriving20",
+      "eaState": "in-ea",
+      "reviews": 1327,
+      "words": 56,
+      "guideWords": 7,
+      "guideShare": 12.5,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 7<15"
+    },
+    {
+      "name": "Withering Realms",
+      "slug": "witheringrealms",
+      "eaState": "in-ea",
+      "reviews": 430,
+      "words": 46,
+      "guideWords": 7,
+      "guideShare": 15.2,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 7<15"
+    },
+    {
+      "name": "Gunman Contracts - Stand Alone",
+      "slug": "gunmancontractsstandalone",
+      "eaState": "in-ea",
+      "reviews": 1786,
+      "words": 33,
+      "guideWords": 7,
+      "guideShare": 21.2,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 7<15"
+    },
+    {
+      "name": "Japanese Ramen Simulator",
+      "slug": "japaneseramensimulator",
+      "eaState": "in-ea",
+      "reviews": 757,
+      "words": 30,
+      "guideWords": 6,
+      "guideShare": 20,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 6<15"
+    },
+    {
+      "name": "The Guild 1 Remake: Europa 1410",
+      "slug": "theguild1remakeeuropa1410",
+      "eaState": "in-ea",
+      "reviews": 849,
+      "words": 21,
+      "guideWords": 4,
+      "guideShare": 19,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 4<15"
+    },
+    {
+      "name": "Moon Sweepers",
+      "slug": "moonsweepers",
+      "eaState": null,
+      "reviews": 5288,
+      "words": 18,
+      "guideWords": 3,
+      "guideShare": 16.7,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 18<20"
+    }
+  ]
+}

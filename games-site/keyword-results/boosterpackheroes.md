@@ -1,8 +1,8 @@
 # Booster Pack Heroes — Google Suggest 关键词
 
-> 采集日期: 2026-11-18 | 原始建议: 165 | 去重: 91 | 有效词条数: 22 | 独立词数: 22（近重复变体 0） | 噪声率: 75.8% | 品牌锚定率: 24.2%
+> 采集日期: 2026-11-19 | 原始建议: 161 | 去重: 88 | 有效词条数: 22 | 独立词数: 22（近重复变体 0） | 噪声率: 75.0% | 品牌锚定率: 25.0%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（33 次请求，失败 0；locale=en，锚定词 `Booster Pack Heroes`，--resolve suggestqueries.google.com:443:142.251.12.138）
+> 采集方式: script `scripts/harvest-keywords.mjs`（33 次请求，失败 0；locale=en，锚定词 `Booster Pack Heroes`，--resolve suggestqueries.google.com:443:142.251.12.113）
 > 别名: — | 品类: roguelite
 
 ## 采集覆盖（证据链）
@@ -17,7 +17,7 @@
 | 后缀:unlock | `Booster Pack Heroes unlock` | 200 | 0 |
 | 后缀:guide | `Booster Pack Heroes guide` | 200 | 0 |
 | 后缀:boss | `Booster Pack Heroes boss` | 200 | 0 |
-| 后缀:wiki | `Booster Pack Heroes wiki` | 200 | 5 |
+| 后缀:wiki | `Booster Pack Heroes wiki` | 200 | 0 |
 | 后缀:beginner guide | `Booster Pack Heroes beginner guide` | 200 | 0 |
 | 后缀:items | `Booster Pack Heroes items` | 200 | 0 |
 | 后缀:characters | `Booster Pack Heroes characters` | 200 | 0 |
@@ -30,6 +30,8 @@
 | 探针:steam | `Booster Pack Heroes steam` | 200 | 7 |
 | 探针:ps5 | `Booster Pack Heroes ps5` | 200 | 6 |
 | 探针:skills | `Booster Pack Heroes skills` | 200 | 0 |
+| 二阶:relics | `Booster Pack Heroes relics` | 200 | 4 |
+| 二阶:all | `Booster Pack Heroes all` | 200 | 7 |
 | 二阶:android | `Booster Pack Heroes android` | 200 | 6 |
 | 二阶:apk | `Booster Pack Heroes apk` | 200 | 7 |
 | 二阶:full | `Booster Pack Heroes full` | 200 | 0 |
@@ -40,14 +42,12 @@
 | 二阶:mobile | `Booster Pack Heroes mobile` | 200 | 4 |
 | 二阶:platforms | `Booster Pack Heroes platforms` | 200 | 6 |
 | 二阶:release | `Booster Pack Heroes release` | 200 | 15 |
-| 二阶:relics | `Booster Pack Heroes relics` | 200 | 4 |
-| 二阶:review | `Booster Pack Heroes review` | 200 | 6 |
 
 ## 有效关键词（22 条，其中近重复变体 0 条）
 
 > 「来源」= 这个词由哪一轮锚定采到；同一词可能来自多轮，全部列出。
 
-### Info/发售平台（11）
+### Info/发售平台（10）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
@@ -57,16 +57,16 @@
 | booster pack heroes ps5 | google_suggest:裸词 | 5 FAQ |  |
 | booster pack heroes reddit | google_suggest:裸词 | 待定 |  |
 | booster pack heroes release date | google_suggest:二阶:release<br>google_suggest:裸词 | 5 FAQ |  |
-| booster pack heroes review gameplay first impression | google_suggest:二阶:review<br>google_suggest:品牌+game | 5 FAQ |  |
+| booster pack heroes review gameplay first impression | google_suggest:品牌+game | 5 FAQ |  |
 | booster pack heroes steam | google_suggest:裸词 | 5 FAQ |  |
 | booster pack heroes steam deck | google_suggest:探针:steam | 5 FAQ |  |
 | booster pack heroes steamdb | google_suggest:探针:steam | 5 FAQ |  |
-| booster pack heroes xbox | google_suggest:裸词 | 5 FAQ |  |
 
-### Other（11）
+### Other（12）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
+| booster pack heroes all relics | google_suggest:二阶:all<br>google_suggest:裸词 | 待定 |  |
 | booster pack heroes android | google_suggest:裸词 | 待定 |  |
 | booster pack heroes android apk | google_suggest:二阶:android<br>google_suggest:二阶:apk | 待定 |  |
 | booster pack heroes apk | google_suggest:裸词 | 待定 |  |
@@ -106,8 +106,10 @@
 | booster box ascended heroes release date | 同名/系列混淆 |
 | booster boyz reddit | 同名/系列混淆 |
 | booster heroclix | 同名/系列混淆 |
-| booster heroes wiki | 同名/系列混淆 |
 | booster pack 2024 | 同名/系列混淆 |
+| booster pack alliance | 同名/系列混淆 |
+| booster pack alliance edition | 同名/系列混淆 |
+| booster pack alpha | 同名/系列混淆 |
 | booster pack ascended heroes price | 同名/系列混淆 |
 | booster pack hot wheels | 同名/系列混淆 |
 | booster pack model | 同名/系列混淆 |
@@ -117,8 +119,6 @@
 | booster pack steam cards | 同名/系列混淆 |
 | booster pack steam market | 同名/系列混淆 |
 | booster pack steam reddit | 同名/系列混淆 |
-| booster pack wiki | 同名/系列混淆 |
-| booster pack wikipedia | 同名/系列混淆 |
 | booster packs reddit | 同名/系列混淆 |
 | boosters ps5 | 近音回退/无关 |
 | difference between booster pack and blister pack | 同名/系列混淆 |
@@ -133,7 +133,6 @@
 | heroes booster pack | 同名/系列混淆 |
 | heroes booster packs | 同名/系列混淆 |
 | heroes packs | 同名/系列混淆 |
-| heroes wiki booster gold | 同名/系列混淆 |
 | how many cards in a booster pack | 同名/系列混淆 |
 | how many packs are in a booster pack | 同名/系列混淆 |
 | how much booster packs are in a booster box | 同名/系列混淆 |
@@ -145,13 +144,11 @@
 | pokemon booster pack names | 同名/系列混淆 |
 | pokemon booster pack release | 同名/系列混淆 |
 | pokemon booster packs release dates | 同名/系列混淆 |
-| prepared hero reviews | 近音回退/无关 |
 | pvz heroes best pack to buy | 同名/系列混淆 |
 | pvz heroes which pack to buy | 同名/系列混淆 |
 | relic booster pack | 同名/系列混淆 |
 | relic boosters | 近音回退/无关 |
 | what is a booster pack | 同名/系列混淆 |
-| wiki booster | 同名/系列混淆 |
 
 ## 历史采集
 

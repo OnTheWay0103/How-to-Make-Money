@@ -150,6 +150,21 @@
       "noiseRate": 0.5897,
       "anchorRate": 0.4103,
       "newKeywords": 1
+    },
+    {
+      "at": "2026-11-18T20:49:33.437Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 176,
+      "dedup": 123,
+      "valid": 47,
+      "independent": 45,
+      "variants": 2,
+      "noise": 76,
+      "noiseRate": 0.6179,
+      "anchorRate": 0.3821,
+      "newKeywords": 1
     }
   ],
   "keywords": {
@@ -157,9 +172,9 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:data",
         "google_suggest:二阶:date",
         "google_suggest:二阶:endings",
+        "google_suggest:二阶:fossilized",
         "google_suggest:后缀:classes",
         "google_suggest:后缀:map",
         "google_suggest:后缀:price",
@@ -168,20 +183,23 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "queen's domain beyond": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:bosses",
         "google_suggest:二阶:gameplay",
         "google_suggest:二阶:release",
         "google_suggest:后缀:beginner guide",
+        "google_suggest:后缀:boss",
+        "google_suggest:后缀:multiplayer",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "queen's domain beyond wonderland": {
@@ -189,32 +207,32 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:beyond",
+        "google_suggest:后缀:multiplayer",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "queen's domain crossword": {
       "category": "Weapons/Gear",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:ancient",
         "google_suggest:二阶:date",
+        "google_suggest:二阶:fossilized",
         "google_suggest:二阶:release",
         "google_suggest:后缀:price",
         "google_suggest:后缀:release date",
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "queen's domain crossword clue": {
       "category": "Weapons/Gear",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:ancient",
         "google_suggest:二阶:crossword",
         "google_suggest:二阶:date",
         "google_suggest:二阶:release",
@@ -223,7 +241,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "queen's domain demo achievements": {
@@ -233,7 +251,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "queen's domain demo review": {
@@ -243,7 +261,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "queen's domain demo secrets": {
@@ -253,7 +271,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "queen's domain demo shop": {
@@ -263,7 +281,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "queen's domain demo walkthrough": {
@@ -274,7 +292,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "queen's domain demo who cooked this": {
@@ -284,7 +302,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "queen's domain game": {
@@ -294,7 +312,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "queen's domain game engine": {
@@ -304,7 +322,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "queen's domain game length": {
@@ -325,7 +343,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "queen's domain game review": {
@@ -345,7 +363,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "queen's domain gargoyle puzzle": {
@@ -375,7 +393,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "queen's domain ps5": {
@@ -385,7 +403,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "queen's domain ps5 release date": {
@@ -395,7 +413,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "queen's domain ratty bug statue": {
@@ -427,7 +445,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": "queen's domain ps5 release date"
     },
     "queen's domain release date reddit": {
@@ -440,7 +458,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "queen's domain review": {
@@ -460,7 +478,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "queen's domain steam release date": {
@@ -472,7 +490,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "queen's domain steamdb": {
@@ -482,7 +500,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "queen's domain storm gem": {
@@ -542,7 +560,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "queen's domain walkthrough": {
@@ -552,7 +570,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "queen's domain weapon evolution": {
@@ -572,7 +590,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "queen's domain xbox game": {
@@ -582,7 +600,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "queen's domain ancient world": {
@@ -603,7 +621,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "queen's domain book puzzle": {
@@ -614,7 +632,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "queen's domain bosses": {
@@ -624,7 +642,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "queen's domain data modules": {
@@ -655,7 +673,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "queen's domain petrified garden": {
@@ -665,7 +683,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "queen's domain steam key": {
@@ -695,7 +713,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "queen's domain best weapons": {
@@ -715,7 +733,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "queen's domain grimoire": {
@@ -745,7 +763,7 @@
         "google_suggest:二阶:crossword"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "queen's domain bestiary 54": {
@@ -786,7 +804,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "queen's domain crossword clue 5 letters": {
@@ -796,7 +814,7 @@
         "google_suggest:二阶:crossword"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "queen's domain crossword clue 7 letters": {
@@ -806,7 +824,7 @@
         "google_suggest:二阶:crossword"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "queen's domain crossword nyt": {
@@ -816,7 +834,7 @@
         "google_suggest:二阶:crossword"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "queen's domain fossilized fish": {
@@ -827,7 +845,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "queen's domain game release date": {
@@ -837,7 +855,7 @@
         "google_suggest:二阶:date"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "queen's domain guide": {
@@ -868,7 +886,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "queen's domain silver skulls": {
@@ -919,7 +937,7 @@
         "google_suggest:二阶:books"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": "queen's domain"
     },
     "queen's domain bestiary 13": {
@@ -929,7 +947,7 @@
         "google_suggest:二阶:bestiary"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "queen's domain bestiary 33": {
@@ -956,10 +974,10 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:memento"
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "queen's domain record of sin": {
@@ -969,7 +987,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-14",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "queen's domain rotting cavern": {
@@ -1113,9 +1131,19 @@
       "firstSeen": "2026-11-18",
       "lastSeen": "2026-11-18",
       "variantOf": null
+    },
+    "queen's domain skull locations": {
+      "category": "Other",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-19",
+      "lastSeen": "2026-11-19",
+      "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-17T20:29:36.668Z"
+  "updatedAt": "2026-11-18T20:49:33.437Z"
 }

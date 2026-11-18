@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-11-18T13:08:38.567Z",
+  "updatedAt": "2026-11-18T21:02:28.460Z",
   "verdicts": {
     "callofdutymodernwarfare4": {
       "name": "Call of Duty: Modern Warfare 4",
@@ -109,6 +109,24 @@
       "note": "11-18 21:00 复核：无专属 wiki/Fandom/hub；TechTudo 指南、mmo13 概览、gamewith 数据库、lastwordongaming 成就、cheats.co 均为单篇；探测全不可读。P=1<3，可建（注意手机版同名游戏，非本作）",
       "checkedAt": "2026-11-18T13:08:38.567Z",
       "p": 1
+    },
+    "mycopunk": {
+      "name": "Mycopunk",
+      "note": "11-19 SERP: mycopunk.fandom.com 专属 Fandom hub + bloxodes.com/wiki/mycopunk 多子页攻略 hub（missions/weapons/employees/upgrades）；探测 mycopunk.wiki 404、wiki.gg 401/不可读 → P_serp=2（>=2 厚站，未知是否 >=3）",
+      "checkedAt": "2026-11-18T21:02:28.403Z",
+      "p": 2
+    },
+    "backroomscodeyellow": {
+      "name": "Backrooms: Code Yellow",
+      "note": "11-19 SERP: backrooms-code-yellow.wiki 专属站 sitemap 196 URL（guide/levels/entities/map + es/pt/de）＝1 厚站；其余为聚合站（slopranks/goblingoblin/indiemag）不计；探测 P=1",
+      "checkedAt": "2026-11-18T21:02:28.432Z",
+      "p": 1
+    },
+    "nazizombies": {
+      "name": "Nazi Zombies",
+      "note": "11-19 SERP: nazizombies.fandom.com（CoD 僵尸模式厚站）+ Call of Duty Wiki + namu.wiki；且 153 独立词全部是 CoD（maps waw / cod ww2 / portable / 3ds），0 条指向 appid 3044350 → 撞名",
+      "checkedAt": "2026-11-18T21:02:28.459Z",
+      "p": 3
     }
   }
 }

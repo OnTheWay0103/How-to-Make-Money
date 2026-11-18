@@ -1,8 +1,8 @@
 # Queen's Domain — Google Suggest 关键词
 
-> 采集日期: 2026-11-18 | 原始建议: 168 | 去重: 117 | 有效词条数: 48 | 独立词数: 46（近重复变体 2） | 噪声率: 59.0% | 品牌锚定率: 41.0%
+> 采集日期: 2026-11-19 | 原始建议: 176 | 去重: 123 | 有效词条数: 47 | 独立词数: 45（近重复变体 2） | 噪声率: 61.8% | 品牌锚定率: 38.2%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（33 次请求，失败 0；locale=en，锚定词 `Queen's Domain`，--resolve suggestqueries.google.com:443:142.251.10.139）
+> 采集方式: script `scripts/harvest-keywords.mjs`（33 次请求，失败 0；locale=en，锚定词 `Queen's Domain`，--resolve suggestqueries.google.com:443:172.253.144.101）
 > 别名: — | 品类: rpg
 
 ## 采集覆盖（证据链）
@@ -16,13 +16,13 @@
 | 后缀:tier list | `Queen's Domain tier list` | 200 | 0 |
 | 后缀:best build | `Queen's Domain best build` | 200 | 0 |
 | 后缀:classes | `Queen's Domain classes` | 200 | 4 |
-| 后缀:boss | `Queen's Domain boss` | 200 | 0 |
+| 后缀:boss | `Queen's Domain boss` | 200 | 4 |
 | 后缀:wiki | `Queen's Domain wiki` | 200 | 5 |
 | 后缀:beginner guide | `Queen's Domain beginner guide` | 200 | 4 |
 | 后缀:map | `Queen's Domain map` | 200 | 4 |
 | 后缀:items | `Queen's Domain items` | 200 | 0 |
 | 后缀:characters | `Queen's Domain characters` | 200 | 0 |
-| 后缀:multiplayer | `Queen's Domain multiplayer` | 200 | 0 |
+| 后缀:multiplayer | `Queen's Domain multiplayer` | 200 | 6 |
 | 后缀:demo | `Queen's Domain demo` | 200 | 11 |
 | 后缀:price | `Queen's Domain price` | 200 | 4 |
 | 后缀:update | `Queen's Domain update` | 200 | 0 |
@@ -35,25 +35,31 @@
 | 二阶:crossword | `Queen's Domain crossword` | 200 | 8 |
 | 二阶:date | `Queen's Domain date` | 200 | 8 |
 | 二阶:walkthrough | `Queen's Domain walkthrough` | 200 | 6 |
-| 二阶:ancient | `Queen's Domain ancient` | 200 | 5 |
-| 二阶:bestiary | `Queen's Domain bestiary` | 200 | 6 |
+| 二阶:bestiary | `Queen's Domain bestiary` | 200 | 5 |
 | 二阶:book | `Queen's Domain book` | 200 | 5 |
 | 二阶:books | `Queen's Domain books` | 200 | 6 |
-| 二阶:data | `Queen's Domain data` | 200 | 4 |
+| 二阶:bosses | `Queen's Domain bosses` | 200 | 4 |
 | 二阶:endings | `Queen's Domain endings` | 200 | 8 |
+| 二阶:fossilized | `Queen's Domain fossilized` | 200 | 4 |
 | 二阶:gameplay | `Queen's Domain gameplay` | 200 | 5 |
 
-## 有效关键词（48 条，其中近重复变体 2 条）
+## 有效关键词（47 条，其中近重复变体 2 条）
 
 > 「来源」= 这个词由哪一轮锚定采到；同一词可能来自多轮，全部列出。
+
+### Boss/Characters（1）
+
+| 关键词 | 来源 | 页型 | 备注 |
+|---|---|---|---|
+| queen's domain bosses | google_suggest:后缀:boss | 4 核心机制/Boss |  |
 
 ### Weapons/Gear（7）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
 | king or queen's domain crossword clue | google_suggest:二阶:crossword | 待定 |  |
-| queen's domain crossword | google_suggest:二阶:ancient<br>google_suggest:二阶:date<br>google_suggest:二阶:release<br>google_suggest:后缀:price<br>google_suggest:后缀:release date<br>google_suggest:后缀:wiki | 待定 |  |
-| queen's domain crossword clue | google_suggest:二阶:ancient<br>google_suggest:二阶:crossword<br>google_suggest:二阶:date<br>google_suggest:二阶:release<br>google_suggest:后缀:classes<br>google_suggest:后缀:price<br>google_suggest:后缀:wiki | 待定 |  |
+| queen's domain crossword | google_suggest:二阶:date<br>google_suggest:二阶:fossilized<br>google_suggest:二阶:release<br>google_suggest:后缀:price<br>google_suggest:后缀:release date<br>google_suggest:后缀:wiki | 待定 |  |
+| queen's domain crossword clue | google_suggest:二阶:crossword<br>google_suggest:二阶:date<br>google_suggest:二阶:release<br>google_suggest:后缀:classes<br>google_suggest:后缀:price<br>google_suggest:后缀:wiki | 待定 |  |
 | queen's domain crossword clue 5 letters | google_suggest:二阶:crossword | 待定 |  |
 | queen's domain crossword clue 7 letters | google_suggest:二阶:crossword | 待定 |  |
 | queen's domain crossword nyt | google_suggest:二阶:crossword | 待定 |  |
@@ -88,30 +94,28 @@
 | queen's domain wiki | google_suggest:裸词 | 待定 |  |
 | queen's domain xbox game | google_suggest:品牌+game | 5 FAQ |  |
 
-### Other（22）
+### Other（20）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
-| queen's domain | google_suggest:二阶:data<br>google_suggest:二阶:date<br>google_suggest:二阶:endings<br>google_suggest:后缀:classes<br>google_suggest:后缀:map<br>google_suggest:后缀:price<br>google_suggest:后缀:reddit<br>google_suggest:后缀:wiki<br>google_suggest:探针:steam | 待定 |  |
-| queen's domain ancient world | google_suggest:二阶:ancient<br>google_suggest:裸词 | 待定 |  |
+| queen's domain | google_suggest:二阶:date<br>google_suggest:二阶:endings<br>google_suggest:二阶:fossilized<br>google_suggest:后缀:classes<br>google_suggest:后缀:map<br>google_suggest:后缀:price<br>google_suggest:后缀:reddit<br>google_suggest:后缀:wiki<br>google_suggest:探针:steam | 待定 |  |
 | queen's domain bestiary | google_suggest:裸词 | 待定 |  |
-| queen's domain bestiary 121 | google_suggest:二阶:bestiary | 待定 |  |
 | queen's domain bestiary 13 | google_suggest:二阶:bestiary | 待定 |  |
-| queen's domain beyond | google_suggest:二阶:gameplay<br>google_suggest:二阶:release<br>google_suggest:后缀:beginner guide<br>google_suggest:后缀:release date | 待定 |  |
-| queen's domain beyond wonderland | google_suggest:二阶:beyond<br>google_suggest:后缀:release date | 待定 |  |
+| queen's domain beyond | google_suggest:二阶:bosses<br>google_suggest:二阶:gameplay<br>google_suggest:二阶:release<br>google_suggest:后缀:beginner guide<br>google_suggest:后缀:boss<br>google_suggest:后缀:multiplayer<br>google_suggest:后缀:release date | 待定 |  |
+| queen's domain beyond wonderland | google_suggest:二阶:beyond<br>google_suggest:后缀:multiplayer<br>google_suggest:后缀:release date | 待定 |  |
 | queen's domain book puzzle | google_suggest:二阶:book<br>google_suggest:裸词 | 待定 |  |
 | queen's domain books | google_suggest:二阶:book<br>google_suggest:裸词 | 待定 |  |
-| queen's domain data module locations | google_suggest:二阶:data | 4 核心机制/Boss |  |
-| queen's domain data modules | google_suggest:二阶:data<br>google_suggest:裸词 | 待定 |  |
 | queen's domain endings | google_suggest:裸词 | 待定 |  |
+| queen's domain fossilized fish | google_suggest:二阶:fossilized<br>google_suggest:裸词 | 待定 |  |
 | queen's domain game | google_suggest:裸词 | 待定 |  |
 | queen's domain game engine | google_suggest:品牌+game | 待定 |  |
 | queen's domain gameplay | google_suggest:品牌+game | 待定 |  |
 | queen's domain memento mirror | google_suggest:裸词 | 待定 |  |
+| queen's domain mementos | google_suggest:裸词 | 待定 |  |
 | queen's domain pc game | google_suggest:品牌+game | 待定 |  |
 | queen's domain petrified garden | google_suggest:裸词 | 待定 |  |
-| queen's domain strange stone block | google_suggest:裸词 | 待定 |  |
-| queen's domain trident keys | google_suggest:裸词 | 待定 |  |
+| queen's domain record of sin | google_suggest:裸词 | 待定 |  |
+| queen's domain skull locations | google_suggest:裸词 | 4 核心机制/Boss |  |
 | queen's domain video game | google_suggest:品牌+game | 待定 |  |
 | the queen's domain | google_suggest:二阶:book<br>google_suggest:二阶:books | 待定 | 近重复于「queen's domain」 |
 
@@ -120,21 +124,24 @@
 | 关键词 | 原因 |
 |---|---|
 | 7th domain ps5 | 同名/系列混淆 |
-| ancient domain | 同名/系列混淆 |
 | beasts domain king of the beasts | 同名/系列混淆 |
 | beginners queen | 同名/系列混淆 |
+| domain boss battle | 同名/系列混淆 |
 | domain endings explained | 同名/系列混淆 |
 | domain endings list | 同名/系列混淆 |
 | domain endings meanings | 同名/系列混淆 |
 | domains endings | 近音回退/无关 |
 | how many pages is the queen's gambit | 同名/系列混淆 |
+| is resident evil 8 multiplayer | 近音回退/无关 |
 | is stray a ps5 exclusive | 近音回退/无关 |
 | ps5 queen | 同名/系列混淆 |
 | queen bee's domain | 同名/系列混淆 |
 | queen bee's domain co | 同名/系列混淆 |
 | queen bee's domain crossword clue | 同名/系列混淆 |
+| queen bosses | 同名/系列混淆 |
 | queen endings | 同名/系列混淆 |
 | queen endings chess | 同名/系列混淆 |
+| queen fossil | 同名/系列混淆 |
 | queen games don | 同名/系列混淆 |
 | queen of blazing domain price | 同名/系列混淆 |
 | queen of the blazing domain reddit | 同名/系列混淆 |
@@ -143,6 +150,7 @@
 | queen of the dome book series in order | 同名/系列混淆 |
 | queen ps4 game | 同名/系列混淆 |
 | queen walkthrough | 同名/系列混淆 |
+| queen's blood multiplayer | 同名/系列混淆 |
 | queen's class | 同名/系列混淆 |
 | queen's crown crossword | 同名/系列混淆 |
 | queen's domains | 同名/系列混淆 |
@@ -162,6 +170,7 @@
 | queendoms guide | 近音回退/无关 |
 | queens book 1 | 近音回退/无关 |
 | queens book series | 近音回退/无关 |
+| queens boss dark cloud | 近音回退/无关 |
 | queens community college classes | 近音回退/无关 |
 | queens domain beyond | 同名/系列混淆 |
 | queens domain console release | 同名/系列混淆 |
@@ -180,13 +189,15 @@
 | queens domain game twitter | 同名/系列混淆 |
 | queens domain game wiki | 同名/系列混淆 |
 | queens domain hobart map | 同名/系列混淆 |
-| queens domain llc | 同名/系列混淆 |
 | queens domain stage | 同名/系列混淆 |
 | queens domain steam game | 同名/系列混淆 |
+| queens group members | 近音回退/无关 |
 | queens map dark cloud | 近音回退/无关 |
+| queens multifandom | 近音回退/无关 |
 | queens of steam | 近音回退/无关 |
 | queens release date | 近音回退/无关 |
 | queens walkthrough dark cloud | 近音回退/无关 |
+| quelaag's domain boss | 同名/系列混淆 |
 | whois domain expiry date | 同名/系列混淆 |
 
 ## 历史采集
