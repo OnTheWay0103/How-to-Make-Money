@@ -82,8 +82,9 @@ MUST NOT 手工往自动化表粘行 —— 字段口径（裸域名、`YYYY-MM-
 
 MUST 以 `check-new-sites.mjs` 的 `看板线上` 列为准（它现取生产 `/api/traffic`）；`看板注册=已注册` 只证明本地文件写了，**不证明线上有数据**
 MUST 看到 `看板线上=未生效` 当天处理：先确认线上最新 production 部署的 commit 是否等于 `origin/main`；不等 = webhook 断了，按下方兜底部署并复验 `/api/traffic` 站数
-MUST 兜底部署走「镜像目录」而不是直接 CLI：`rsync` 出 `/tmp/dashdeploy/games-site/dashboard`（排除 `node_modules/.next/.vercel/.env*`），在 `/tmp/dashdeploy` 用 `VERCEL_ORG_ID=team_Mwrd2QP7hPgKN6pawiY5tOCm VERCEL_PROJECT_ID=prj_eccuoUdTgK3idb3Ei6xzFD1rJtTV vercel deploy --prod --yes` —— 镜像里的 `games-site/dashboard` 正好对齐项目 Root Directory，避免在 `dashboard/` 里跑 CLI 的路径叠加
-MUST NOT 在 `dashboard/` 目录里跑 `vercel --prod`（CWD + Root Directory 叠加成 `dashboard/games-site/dashboard`，2026-11-09 实测报 path does not exist）
+MUST 兜底部署前**先看项目当前的 Root Directory**（`vercel project inspect dashboard`）：2026-11-19 起 dashboard 项目的 Root Directory 是 **`.`**，所以在 `games-site/dashboard/` 里直接 `VERCEL_ORG_ID=team_Mwrd2QP7hPgKN6pawiY5tOCm VERCEL_PROJECT_ID=prj_eccuoUdTgK3idb3Ei6xzFD1rJtTV vercel deploy --prod --yes` 就是对的做法
+MUST NOT 在 Root Directory 已经是 `.` 时再走「镜像目录」：2026-11-19 实测，镜像做法上传的 `/tmp/dashdeploy` 根下没有 `package.json`，构建在 `/vercel/path0` 找不到文件，报 `Command "npm install" exited with 254`（连试 3 次全挂）。**镜像目录只适用于 Root Directory = `games-site/dashboard` 的旧设置**（2026-11-09 的记录），改设置以后这条就反过来了
+MUST NOT 在 Root Directory 是 `games-site/dashboard` 时于 `dashboard/` 里跑 CLI（CWD + Root Directory 叠加，会报 path does not exist）。一句话：**先 inspect，再决定从哪个目录 deploy**
 MUST 把「Vercel ↔ GitHub 集成断开 / webhook 不再触发」写进 `docs/人工任务清单.md` 交用户重连；在重连前每次改 dashboard 源码后都要手工兜底部署一次
 MUST NOT 只因为 `check-dashboard-registry.mjs --site <site>` exit 0 就宣布看板正常 —— 那个脚本只对本地 `sites.ts`
 已脚本化（2026-11-09）：`check-new-sites.mjs` 增加线上 `看板线上` 列；取不到线上数据时报 `不可判定`，不报通过
