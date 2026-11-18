@@ -165,3 +165,46 @@
 - `[Community]`：Victor Hale 是「investigator」；ID 无照片且他自称不让拍照；被误杀后确认是 human；Night 9 有玩家遭遇其开枪并喊「why'd you do it」；同玩家另一次流程里他正常完成交易。
 - `[Unconfirmed]`：袭击触发条件（GUILT / 玩家是 Calendar Killer / 浴室尸体误认成 Dentist）；能否预防（封浴室出口只是单个玩家的预防动作）；击杀他的后果（无成就、无结局 flag 记录）；尸体事件的夜晚归属（C5 记 Night 12，C3 的理论建立在 Night 9）。
 - **未编造**：未虚构触发条件、金额、成就、补丁号或引文；未把单个玩家的理论写成机制；未引用任何 Reddit 或竞对攻略站正文作为事实来源。
+
+---
+
+## 2026-11-19 扩充轮 — thieves-shoplifters-guide
+
+**页面**：`shiftatmidnightwiki/content/guides/thieves-shoplifters-guide.md`
+**触发**：GSC thief 词族合计 ~74 曝光 / 8 点击（`shift at midnight thieves` 28 曝光、排名 3.0，落点 `enemy-bestiary` 只有 1 句）；`how to catch thieves in shift at midnight game`（8 曝光、排名 7.8、0 点击）与 `how to stop thieves`（7 曝光、排名 20.7、0 点击）无落点；Steam 讨论区 4 条独立玩家帖 + 2 条官方/发行方回复。全站 `shoplift` **0 命中**。
+**结论**：满足「≥2 独立来源且 ≥1 官方」——官方 4 条（商店页 + 36 条公告全量 + 开发者回复 + 发行方回复）+ 社区 5 条。
+
+### 抓取环境备忘（复现用）
+
+- `store.steampowered.com/api/appdetails?appids=3722330&l=english` 本轮 **HTTP 200**（4,977 B）。
+- `api.steampowered.com/ISteamNews/GetNewsForApp/v2` 本轮 **HTTP 200**（16,464 B，36 条公告）。
+- `steamcommunity.com` 本轮**可达**：`discussions/search/?q=` 与 `discussions/0|1/*` 均取到正文。
+- **`old.reddit.com` 本轮 403 Blocked**（1,522 B），`www.reddit.com` 未取；未引用任何 Reddit 内容。
+- Steam 讨论区时间戳不带年份，按发售日 2026-07-22 判定：7 月/9 月帖属正式版，2025-12 帖属 demo 期（正文已标注）。
+
+### 来源清单
+
+| # | 来源 | 层级 | URL | 日期 | 关键内容 |
+|---|---|---|---|---|---|
+| O1 | Steam 商店页（appdetails） | Official | `https://store.steampowered.com/app/3722330/Shift_At_Midnight/` | 2026-11-19 抓取 | 「randomly generated shifts」「Make sure they are human before you let them leave」「13 Randomly Generated Shifts」；**全文无 thief / shoplifter / robber** |
+| O2 | Steam 公告 API（36 条全量） | Official | `https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=3722330&count=100&maxlength=0&format=json` | 2026-11-19 抓取 | 逐条检索 thief/thieves/shoplift/steal/robber/theft **0 命中**；2025-09-29 demo FAQ 原文「random silly/scary/funny events」是官方唯一与随机事件相关的表述 |
+| O3 | 讨论区「Severe lag/bugs while playing two-player...」开发者回复 | Official（[developer] 徽章） | `https://steamcommunity.com/app/3722330/discussions/1/581677784229860108/` | 2026-07-26 发帖；2026-07-27 回复；2026-11-19 抓取 | hermionekw：「Thank you for reporting these bugs! I have logged them to be checked」；被回复的原帖写明 thief 对话选项在双人同时对话时 glitch |
+| O4 | 讨论区「screen keeps becoming uninteractable-unplayable」发行方回复 | Official（Kwalee 员工账号） | `https://steamcommunity.com/app/3722330/discussions/0/581677493394813303/` | 2026-07-23 / 2026-07-24 / 2026-11-19 | Jake Kwalee：「ty for the report weve had it a few times! the extra info is allways handy tyvm」 |
+| C1 | 讨论区「Stealing」 | Community | `https://steamcommunity.com/app/3722330/discussions/0/581677493394796899/` | 2026-07-23；2026-11-19 抓取 | OP：「Do we tell them "You may leave" or "Give items back" There are no question marks or anything」；Caybob：「if they don't give the items back, kill them and the game doesn't punish you for it」；Killermajaro：「Treat thieves the same you would as a doppleganger. Neither are human」 |
+| C2 | 讨论区「For Creator, another gamebreaker」 | Community | `https://steamcommunity.com/app/3722330/discussions/0/569298022367931550/` | 2026-09-21；2026-11-19 抓取 | 「when the night comes of the first shoplifters, when i wanna catch them in the store, without alarm ... i catched the thief and the costumer speaked to me, i can't do any action no more」；0 回复 |
+| C3 | 讨论区「screen keeps becoming uninteractable-unplayable」 | Community | `https://steamcommunity.com/app/3722330/discussions/0/581677493394813303/` | 2026-07-23 | 「Just now I went to stop a thief but also got pulled into a conversation by a customer at the exact same time, it froze my screen and both people」 |
+| C4 | 讨论区「Severe lag/bugs...（两人联机）」 | Community | `https://steamcommunity.com/app/3722330/discussions/1/581677784229860108/` | 2026-07-26 | 「If one player talks to a thief while the other talks to a customer at the same time, the thief's dialogue options become glitched」 |
+| C5 | 讨论区「A comprehensive list on doppelgangers」 | Community（demo 期） | `https://steamcommunity.com/app/3722330/discussions/0/690870479611973333/` | 2025-12-23 | 「shoot the robber once in the chest so you don't lose anything」；同帖后续回复称名单在正式版随机化后失效 |
+
+### 事实分级
+
+- `[Official]`：13 个随机班次；doppelganger 判定规则；官方从未在商店页/公告描述偷窃事件；开发者与发行方均已确认 thief 对话 bug 存在。
+- `[Community]`：柜台两个选项；「Give items back」可能被拒；拒绝后击杀不被罚；在店内拦截；联机双对话冻结/glitch；Shift 7 来自社区攻略而非论坛原文；robber 一枪胸口（demo 期）。
+- `[Unconfirmed]`：小偷是否算人类（玩家回帖称「Neither are human」，与站内 `boss-tactics`「human threat」相反）；「You may leave」的代价；被盗数量与计入账户；「without alarm」所指；Shift 7 是否固定；联机 bug 是否已修；Endless 是否有小偷。
+- **未编造**：未虚构金额、数量、成就、补丁号或引文；demo 期内容（2025-12）与正式版（2026-07/09）在正文和来源中双重标注；未引用 Reddit 或竞对攻略站正文作为事实来源。
+
+### 采集限制（如实记录）
+
+1. Reddit 本轮 403 Blocked，玩家反馈全部来自 Steam 讨论区。
+2. 「Shift 7」这个夜晚号只在社区攻略里出现，论坛原帖只说「the first shoplifters」；正文已明确按社区归属处理。
+3. 偷窃事件的具体数值（偷多少、走哪个账户、是否影响评分）无任何一手来源，正文列入 Unconfirmed 而非估算。
