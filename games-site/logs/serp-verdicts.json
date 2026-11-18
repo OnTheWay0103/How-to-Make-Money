@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-11-17T20:40:45.384Z",
+  "updatedAt": "2026-11-18T13:08:38.567Z",
   "verdicts": {
     "callofdutymodernwarfare4": {
       "name": "Call of Duty: Modern Warfare 4",
@@ -28,8 +28,8 @@
     },
     "breathedge2": {
       "name": "Breathedge 2",
-      "note": "11-18 SERP: VGTimes Breathedge 2 专属 guides hub + CriticalHits 多篇 + TechRaptor/Destructoid/GameRant 多篇；无专属 wiki",
-      "checkedAt": "2026-11-17T20:40:45.329Z",
+      "note": "11-18 21:00 复核：breathedge2-wiki.com 粉丝 wiki（getting-started 16 篇 + early-access 36 篇，厚站）+ breathedge2wiki.com 探测 32 URL；VGTimes Breathedge 2 guides hub + CriticalHits/TechRaptor/Destructoid 单篇；无官方 wiki。P=max(探测1, SERP2)=2<3，可建",
+      "checkedAt": "2026-11-18T13:08:37.917Z",
       "p": 2
     },
     "electoralcarnage": {
@@ -106,8 +106,8 @@
     },
     "footballlifesimulator": {
       "name": "Football Life Simulator",
-      "note": "11-18 SERP: Life Simulator Wiki footballer 页（非本作专属）+ Last Word 成就单篇；TechTudo/MegaGames 单篇；无专属 wiki",
-      "checkedAt": "2026-11-17T20:40:45.357Z",
+      "note": "11-18 21:00 复核：无专属 wiki/Fandom/hub；TechTudo 指南、mmo13 概览、gamewith 数据库、lastwordongaming 成就、cheats.co 均为单篇；探测全不可读。P=1<3，可建（注意手机版同名游戏，非本作）",
+      "checkedAt": "2026-11-18T13:08:38.567Z",
       "p": 1
     }
   }

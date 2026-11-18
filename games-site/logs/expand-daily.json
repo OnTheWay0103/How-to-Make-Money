@@ -2,14 +2,14 @@
   "description": "每日内容扩充跟踪（docs/每日内容扩充计划.md）—— 名单由 scripts/expansion-targets.mjs --apply 生成，MUST NOT 手改 sites 数组",
   "mechanism": "daily-per-site",
   "ruleUpdated": "2026-09-02",
-  "pvSnapshotDate": "2026-11-14",
+  "pvSnapshotDate": "2026-11-18",
   "sites": [
     {
       "site": "shiftatmidnightwiki",
-      "pv": 1270,
+      "pv": 1396,
       "lifeStatus": "加码",
-      "lastExpanded": "2026-11-07",
-      "lastProduced": "mods-guide (1,487w)"
+      "lastExpanded": "2026-11-18",
+      "lastProduced": "restocking-stuck-guide (1,499w)"
     }
   ],
   "skips": [
@@ -202,49 +202,49 @@
   "pvSource": "dashboard /api/traffic，窗口 最近 30 天（GA4 30daysAgo → today）",
   "watchlist": [
     {
-      "site": "waterparksimulatorwiki",
-      "pv": 870,
-      "lastExpanded": "2026-11-06",
-      "lastProduced": "ticket-machine-entrance-queue-guide (1,494w)",
-      "note": "PV30=922 已跌破 1000，移出每日名单；复核过线自动回归"
-    },
-    {
       "site": "themoundwiki",
-      "pv": 835,
+      "pv": 881,
       "lastExpanded": "2026-10-24",
       "note": "2026-10-26 复核跌破 1000 移出每日名单；当日新页 SKIP（无 ≥3 独立玩家来源选题），改做 1.06 补丁校准"
     },
     {
       "site": "spiritvalewiki",
-      "pv": 829,
+      "pv": 876,
       "lastExpanded": "2026-10-27",
       "lastProduced": "party-exp-and-loot-sharing-guide (1,335w)",
       "note": "已产出后跌破 1000，下次复核过线自动回归"
     },
     {
-      "site": "sephiriawiki",
-      "pv": 647,
-      "lastExpanded": "2026-10-30",
-      "lastProduced": "mods-workshop-guide (1,287w)",
-      "note": "PV30=937 已跌破 1000，移出每日名单；复核过线自动回归"
+      "site": "waterparksimulatorwiki",
+      "pv": 871,
+      "lastExpanded": "2026-11-06",
+      "lastProduced": "ticket-machine-entrance-queue-guide (1,494w)",
+      "note": "PV30=922 已跌破 1000，移出每日名单；复核过线自动回归"
     },
     {
       "site": "nivalisnightswiki",
-      "pv": 613,
+      "pv": 680,
       "lastExpanded": "2026-11-04",
       "lastProduced": "save-guide (1,337w)",
       "note": "PV30=959 已跌破 1000，移出每日名单；复核过线自动回归"
     },
     {
+      "site": "sephiriawiki",
+      "pv": 660,
+      "lastExpanded": "2026-10-30",
+      "lastProduced": "mods-workshop-guide (1,287w)",
+      "note": "PV30=937 已跌破 1000，移出每日名单；复核过线自动回归"
+    },
+    {
       "site": "tearsofmetalwiki",
-      "pv": 362,
+      "pv": 343,
       "lastExpanded": "2026-10-27",
       "lastProduced": "armor-sets-gear-unlock-guide (1,396w)",
       "note": "已产出后跌破 1000，下次复核过线自动回归"
     },
     {
       "site": "grainrotwiki",
-      "pv": 131,
+      "pv": 122,
       "lastExpanded": "2026-10-26",
       "lastProduced": "save-files-and-coop-progress-guide (1,500w)",
       "note": "已产出后跌破 1000，下次复核过线自动回归"
@@ -330,6 +330,6 @@
       ]
     }
   ],
-  "pvCheckedAt": "2026-11-14T20:34:26.823Z",
+  "pvCheckedAt": "2026-11-18T13:08:55.021Z",
   "roundNote": "本轮扩充产出 0 篇，属规则要求的正常结果，非运行缺口：expansion-targets.mjs --json 的 eligible[] 只有 shiftatmidnightwiki（PV30=1405，change=+20，状态=加码），当日 04:00 轮已产出 1 篇 accessibility-options-guide.md（commit 6f544b22，04:08–04:11 部署，线上 /guides/accessibility-options-guide 实测 200），按「名单内每站每天各 1 篇」不重复产出。--verify shiftatmidnightwiki exit 0。另：logs/expand-daily.json 的 sites[].lastExpanded 仍写 2026-11-07，与实际（11-14/15/16/17 均有扩充）不一致，属派生记录滞后，未手改（该数组只能由 expansion-targets.mjs --apply 生成）。"
 }
