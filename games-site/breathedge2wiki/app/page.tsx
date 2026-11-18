@@ -11,7 +11,38 @@ const FEATURED_LIMIT = 6;
 
 // TODO(per site): add 4–8 verified Q&As. Every answer needs a source; keep the
 // homepage list short and link to /faq for the full set. Empty = section hidden.
-const FAQ_ITEMS: { question: string; answer: string }[] = [];
+const FAQ_ITEMS: { question: string; answer: string }[] = [
+  {
+    question: 'When did Breathedge 2 release?',
+    answer:
+      'Breathedge 2 launched into Steam Early Access on 31 August 2026 at 3:00 PM UTC. It is not a finished release: the official Early Access Q&A estimates 16–20 months in Early Access, and the roadmap puts version 1.0 in 2028.',
+  },
+  {
+    question: 'Does Breathedge 2 have multiplayer or co-op?',
+    answer:
+      'No. The Steam listing lists Single-player only and no Multi-player or Co-op category. The roadmap covers story chapters, vehicles, a personal ship, planetary gameplay, building and warp travel — multiplayer is not mentioned.',
+  },
+  {
+    question: 'How much does Breathedge 2 cost?',
+    answer:
+      'USD 19.99 on Steam in the United States. The Early Access Q&A says the price will rise gradually as major updates ship, and that the launch price was the lowest the game will have.',
+  },
+  {
+    question: 'What platforms is Breathedge 2 on?',
+    answer:
+      'Officially, Windows PC on Steam — the store listing flags Windows only, with macOS and Linux false. PlayStation, Xbox and Epic Games Store versions were reported at launch, but no official store page we verified confirms them, so we list them as unconfirmed.',
+  },
+  {
+    question: 'Is there a demo?',
+    answer:
+      'Not anymore. Breathedge 2 had a Steam Next Fest demo in 2025, and the official demo results post says the demo is over and no longer available. Any "demo download" offering the game today is not official.',
+  },
+  {
+    question: 'How long is the Early Access content?',
+    answer:
+      'The official roadmap estimates around ten hours for the story section that is currently playable, inside "a large area". That is a developer estimate for the shipped chapter, not a total playtime for the finished game.',
+  },
+];
 
 const QUICK_LINKS = [
   {

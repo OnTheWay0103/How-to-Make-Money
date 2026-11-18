@@ -85,6 +85,9 @@
 | 74 | 🆕 cpm2wiki | ❓ | 8 | cpm2wiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 | 75 | 🆕 electoralcarnagewiki | ❓ | 8 | electoralcarnagewiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 | 76 | 🆕 killerbeanwiki | ❓ | 8 | killerbeanwiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
+| 77 | 🆕 1666amsterdamwiki | ❓ | 8 | 1666amsterdamwiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
+| 78 | 🆕 breathedge2wiki | ❓ | 8 | breathedge2wiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
+| 79 | 🆕 footballlifesimulatorwiki | ❓ | 7 | footballlifesimulatorwiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 <!-- AUTO-END:overview-table -->
 
 ---
@@ -174,11 +177,11 @@
 <!-- AUTO-START:summary -->
 | 指标 | 数值 |
 |------|:--:|
-| **总站点数** | 76 |
-| **总攻略数** | 1362 |
-| **Vercel 部署** | 76/76 ✅ |
-| **GA4 已配置** | 76/76 |
-| **GSC 文件部署** | 76/76 ✅（账户级令牌，所有站共用同一文件） |
+| **总站点数** | 79 |
+| **总攻略数** | 1385 |
+| **Vercel 部署** | 79/79 ✅ |
+| **GA4 已配置** | 79/79 |
+| **GSC 文件部署** | 79/79 ✅（账户级令牌，所有站共用同一文件） |
 <!-- AUTO-END:summary -->
 
 | **Dashboard 注册** | 39/41（anomalypresidentwiki 本次已加入，PENDING；⚠️ doloctownwiki/sovereigntowerwiki 未注册 dashboard——预存在缺口，待主 Agent 补）；PENDING 待 GA4 Property 后补 propertyId：bombananawiki/crimsonmoonwiki/welcomeelderfieldwiki/fallentearwiki/anomalypresidentwiki |

@@ -9,9 +9,36 @@ import { getAllGuides } from '@/lib/guides';
 // guides are shown.
 const FEATURED_LIMIT = 6;
 
-// TODO(per site): add 4–8 verified Q&As. Every answer needs a source; keep the
-// homepage list short and link to /faq for the full set. Empty = section hidden.
-const FAQ_ITEMS: { question: string; answer: string }[] = [];
+// Verified against the Steam store data API and official Steam announcements on
+// 2026-11-18 (see keyword-results/footballlifesimulator-sources.md). Keep this
+// list short; the full set lives on /faq.
+const FAQ_ITEMS: { question: string; answer: string }[] = [
+  {
+    question: 'What is Football Life Simulator?',
+    answer:
+      'It is a single-player football life sim from Ludu Arts. You train, play decisive match moments, drive around one continuous city and spend what you earn. Steam describes it as living "a footballer’s whole life".',
+  },
+  {
+    question: 'When did Football Life Simulator release?',
+    answer:
+      'Version 1.0 left Early Access on 4 November 2026. The Early Access build had been live since 11 April 2025, and its saves do not carry over to 1.0.',
+  },
+  {
+    question: 'How much does it cost?',
+    answer:
+      'The Steam list price is $19.99. It was discounted 40% to $11.99 when we checked on 18 November 2026. Prices change, so confirm on the store page before buying.',
+  },
+  {
+    question: 'Is Football Life Simulator multiplayer?',
+    answer:
+      'No. Steam lists a single supported player category, with no co-op or online modes, and the only related Steam features are Cloud saves and Family Sharing.',
+  },
+  {
+    question: 'Is it available on PS5 or Xbox?',
+    answer:
+      'No console version is listed. The Steam build is Windows-only and no official console release has been announced. A separate, simplified mobile game with a similar name exists and is not the same product.',
+  },
+];
 
 const QUICK_LINKS = [
   {
@@ -55,7 +82,7 @@ export default function Home() {
           Football Life Simulator <span className="text-cyan-400">Wiki</span>
         </h1>
         <p className="text-lg text-gray-400 max-w-2xl mx-auto mb-2">
-          Unofficial Football Life Simulator wiki and guide hub — Football Career Life Simulator
+          Unofficial Football Life Simulator wiki — career, money, training, city life and every achievement
         </p>
         <p className="text-sm text-gray-600 mb-8">
           Updated as patches land · Every page lists its sources

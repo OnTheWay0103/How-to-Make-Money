@@ -2257,6 +2257,34 @@
       "url": "https://aviassemblywiki.vercel.app/",
       "pipeline": "三池 daily-scan --harvest --probe --write（140 独立词 / 38 攻略型词，探测 P=0）→ 主 Agent SERP 复核 P=1 → new-site.mjs（GA4 G-NP8MQR482H 自动建，dashboard 注册，飞书补行）→ matrix + sources（Steam 商店页 + 20 篇官方公告 + 日文 wiki）→ 三个子 Agent 分工 3/3/2 页 → lint 0 ERROR → build 21 页 → seo-check 本地+线上 ERROR 0 → deploy 200 → QA quick PASS",
       "notes": "1.0 发售日 D+1 建站。广告位两列待人工填飞书（台账人工 2026-11）；GSC 待人工提交；dashboard 因 Vercel SSO 保护本轮不可读，扩词判不可判定。引文核对：8 篇里 50 条直接引语全部能在官方公告原文找到。"
+    },
+    {
+      "game": "Breathedge 2",
+      "date": "2026-11-18",
+      "genre": "Space survival comedy / crafting (RedRuins Softworks, HypeTrain Digital)",
+      "template": "templates/wiki-base via new-site.mjs",
+      "mode": "new",
+      "guidesAdded": 8,
+      "guides": 8,
+      "words": 10614,
+      "deployed": true,
+      "url": "https://breathedge2wiki.vercel.app/",
+      "pipeline": "三池 daily-scan 04:40 队列第 3（B 池 in-ea，appid 2412960，EA 2026-08-31，1,850 评测；独立词 104 / 攻略型 30）→ 21:00 主 Agent SERP 复核 P=2（breathedge2-wiki.com 厚站 + VGTimes hub）→ new-site.mjs（GA4 G-3GEDD6ZYH1 自动建）→ matrix + sources（Steam 商店/appdetails + EA Q&A + Roadmap + 7 条补丁 + 2 篇设计文，15 官方源）→ 子 Agent 8 页 → lint/build/seo 全 0 → deploy 200",
+      "notes": "无 codes 页（买断制）；无 Boss 页（Suggest boss=0）；tier-list 为编辑型优先级。广告位待人工填飞书两列；GSC 待人工提交；Steam Deck/主机版本标 unconfirmed。"
+    },
+    {
+      "game": "Football Life Simulator",
+      "date": "2026-11-18",
+      "genre": "Football career life sim (Ludu Arts)",
+      "template": "templates/wiki-base via new-site.mjs",
+      "mode": "new",
+      "guidesAdded": 7,
+      "guides": 7,
+      "words": 9755,
+      "deployed": true,
+      "url": "https://footballlifesimulatorwiki.vercel.app/",
+      "pipeline": "三池 daily-scan 04:40 队列第 4（C 池，appid 3158270，2026-11-04 发售，1,810 评测 70%；独立词 99 / 攻略型 20）→ 21:00 主 Agent SERP 复核 P=1（无专属 hub）→ new-site.mjs（GA4 G-YT371BGHRJ 自动建）→ matrix + sources（IStoreBrowseService + 成就统计 + 9 条官方公告；商店正文不可达已标注）→ 子 Agent 7 页 → lint/build/seo 全 0 → deploy 200",
+      "notes": "1.0 清空 EA 存档已写进 FAQ。3 个隐藏成就如实标未公开；属性/工资/车辆数值标 unconfirmed。手机版同名游戏未混入。广告位待人工填飞书两列；GSC 待人工提交。"
     }
   ],
   "knownIssues": [
