@@ -3,8 +3,12 @@
   "rows": [
     {
       "site": "shiftatmidnightwiki",
-      "types": ["扩充"],
-      "guides": ["restocking-stuck-guide"],
+      "types": [
+        "扩充"
+      ],
+      "guides": [
+        "restocking-stuck-guide"
+      ],
       "qa": "PASS",
       "url": "https://shiftatmidnightwiki.vercel.app/guides/restocking-stuck-guide",
       "verify": "200",
@@ -13,7 +17,9 @@
     },
     {
       "site": "killerbeanwiki",
-      "types": ["新建站"],
+      "types": [
+        "新建站"
+      ],
       "guides": [
         "beginner-guide",
         "controls-settings-guide",
@@ -32,7 +38,9 @@
     },
     {
       "site": "1666amsterdamwiki",
-      "types": ["新建站"],
+      "types": [
+        "新建站"
+      ],
       "guides": [
         "beginner-guide",
         "esbat-boss-guide",
@@ -48,6 +56,49 @@
       "verify": "200",
       "words": 12310,
       "notes": "来源=2026-11-17 21:00 测试轮建站队列第 5 名（B 池 in-ea，appid 3949550，EA 2026-08-25，873 推荐，探测 P=0、SERP P=0.5 无专属 hub，`serp-verdict.mjs --set 1666amsterdam --p 0.5` 已落盘）。闸门1：独立词 175 / 攻略型 19（92.7% 品牌锚定，无撞名）。闸门3：词表人工扫过，词全指向本作；无 codes 页（买断制无兑换码，new-site --no-codes）；**无多人页**（Steam 分类仅 Single-player，co op / multiplayer / ps5 multiplayer 三个词是误搜，FAQ 正面回答没有多人）。素材：Steam appdetails 实抓（$29.99 / Adventure / 手柄+Steam Cloud+家庭共享 / 最低配置含 SSD 与硬件光追）+ 6 条官方 Steam 公告（0.2.1 9-14 / 0.2.2 9-30 / 0.2.3 11-16 / Midnight Chronicle #06 #08 / 恐怖游戏奖提名 11-12）+ Panache 官网；社区来源只作线索。官方从未公布 Esbat Boss 名称、真名清单、掉落与伤害数值，正文 39 处标 [Unconfirmed]，未编造任何 Boss 名或掉落表。tier-list 用「该先学什么」的编辑排序（S/A/B/C，每条写官方依据），未做不存在的角色强度榜。8 篇 1,426–1,759 词、合计 12,310。GA4 G-G9D6YS7VZM（property 564943396）脚本自建并已入看板注册表。build 21 页；seo-check 本地 ERROR 0 / WARN 1、--live ERROR 0 / WARN 13（canonical 与 description 长度两项按 2026-10-29 决定不处理）；线上 7 类页面 200、H1=1、sitemap 16 个 <loc>。补记（11-18 09:2x）：人工表两列广告位与 GSC 已填 → `sync-ledger-manual --apply` 注入 zones 并部署（global/guide 两区已写入 `<site>/lib/adsterra-zones.ts`），复验 6 类页面 `container=1` 且为同一 guide zone hash；GSC 属性 `https://1666amsterdamwiki.vercel.app/` 已在账号内验证（permissionLevel=siteOwner，账号 82 属性 / 台账 77 行全对上），sitemap 已提交（PUT 204，lastSubmitted 2026-11-18T01:19:27Z，errors 0 / warnings 0）。"
+    },
+    {
+      "site": "breathedge2wiki",
+      "types": [
+        "新建站"
+      ],
+      "guides": [
+        "beginner-guide",
+        "survival-mechanics",
+        "crafting-and-upgrades",
+        "repairs-and-tools",
+        "locks-and-door-codes",
+        "exploration-and-chapters",
+        "roadmap-and-updates",
+        "faq-guide"
+      ],
+      "qa": "PASS",
+      "url": "https://breathedge2wiki.vercel.app",
+      "verify": "200",
+      "commit": "ec39ac9c",
+      "words": 10614,
+      "notes": "来源=2026-11-18 04:40 三池扫描队列第 3（B 池 in-ea，appid 2412960，EA 2026-08-31，1,850 评测 86% 好评）。闸门1：独立词 104 / 攻略型 30。闸门2：21:00 SERP 复核 P=2（breathedge2-wiki.com 厚站 + breathedge2wiki.com 32 URL + VGTimes hub），已回写 serp-verdicts。闸门3：词表人工扫描，无品牌撞名。无 codes 页（买断制 USD 19.99，门锁密码页明确写无官方密码）；无 Boss 页（Suggest boss 后缀 0 条）；tier-list 为编辑型优先级。素材 15 官方源（商店/appdetails/EA Q&A/Roadmap/7 条补丁/2 篇设计文）+ AUTOMATON 交叉印证。build 21 页 exit 0；SEO 本地+线上 ERROR 0（WARN 12 全是 canonical 与长度，按 2026-10-29 不处理）；线上 5 条关键路径 200、H1=1、sitemap 16 条。GA4 G-3GEDD6ZYH1（property 565037739）脚本自建并注册看板。广告位待人工填飞书两列。"
+    },
+    {
+      "site": "footballlifesimulatorwiki",
+      "types": [
+        "新建站"
+      ],
+      "guides": [
+        "beginner-guide",
+        "money-guide",
+        "training-guide",
+        "match-guide",
+        "city-guide",
+        "relationships-guide",
+        "achievements-guide"
+      ],
+      "qa": "PASS",
+      "url": "https://footballlifesimulatorwiki.vercel.app",
+      "verify": "200",
+      "commit": "ec39ac9c",
+      "words": 9755,
+      "notes": "来源=2026-11-18 04:40 三池扫描队列第 4（C 池，appid 3158270，1.0 发售 2026-11-04，1,810 评测 70% Mostly Positive）。闸门1：独立词 99 / 攻略型 20。闸门2：SERP 复核 P=1（无专属 wiki/hub），已回写。闸门3：词表人工扫描，手机版同名游戏词已剔除。素材：本机 Steam 商店页与 appdetails 全部 IP 超时，改用 IStoreBrowseService + steamcommunity 成就统计 + 9 条官方公告，商店正文经第三方逐句摘录交叉确认并在 sources 标明；29 个成就只写公开可见 26 个，3 个隐藏如实说明。1.0 清空 EA 存档已写进 FAQ。build/seo 本地+线上 ERROR 0；线上 5 条关键路径 200、H1=1、sitemap 15 条。GA4 G-YT371BGHRJ（property 565012802）脚本自建并注册看板。广告位待人工填飞书两列。"
     }
   ]
 }
