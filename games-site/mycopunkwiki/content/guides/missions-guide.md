@@ -1,0 +1,142 @@
+---
+title: "Mycopunk Missions and Modes: Ouroboros, Incursion, Threats"
+description: "Every Mycopunk mission type and mode confirmed by official notes: Incursion, Ouroboros, Blitz, special assignments, threat levels and the regions they run in."
+category: "Missions"
+version: "2.0.5"
+updated: "2026-11-19"
+keywords: ["mycopunk missions", "mycopunk game modes", "mycopunk maps", "mycopunk secret mission", "mycopunk ouroboros", "mycopunk incursion"]
+related:
+  - beginner-guide
+  - coop-guide
+  - progression-guide
+  - upgrades-guide
+sources:
+  - tier: "Official"
+    text: "Mission names and rules: Population Control, Expedition Alpha, The Couch, X11-B, Abomination Assault, Ouroboros minimum level, mission failure when nobody reaches the Drop Pod - Steam 1.0 update notes, https://store.steampowered.com/news/app/3247750/view/1846651706696016, 2026-10-20"
+  - tier: "Official"
+    text: "Incursion (timed descent for Antimass Substrate), Ouroboros Blitz (13 rooms, double upgrades, auto-equip), Prized Possession Redux with Battery Barry - Steam 1.9 update notes, https://store.steampowered.com/news/app/3247750/view/1836506165550146, 2026-06-25"
+  - tier: "Official"
+    text: "Ouroboros described as the roguelike mode; procedural levels and the Ice Floes region - Steam The Roadmap to 1.0, https://store.steampowered.com/news/app/3247750/view/1839676055889174, 2026-07-31"
+  - tier: "Official"
+    text: "The Swamp region with caves, industrial pipelines and forests; ice mounds and the cryo rollout - Steam Freeze and Fester update, https://store.steampowered.com/news/app/3247750/view/1841579228678901, checked 2026-11-19"
+  - tier: "Editorial"
+    text: "Mission priority recommendations are our judgment; the game does not publish a recommended mission order"
+---
+
+# Mycopunk Missions and Modes: Ouroboros, Incursion, Threats
+
+Mycopunk is built from missions rather than one campaign. You pick a contract in the HUB, drop onto New Atlas, complete an objective, and extract through the pod. Alongside the standard list sits a roguelike mode called Ouroboros, a timed descent called Incursion, and several named special assignments.
+
+## The Mission Structure
+
+Every mission follows the same frame:
+
+1. **Select a mission** at the terminal in the HUB.
+2. **Choose the drop and threat level.** Official notes reference threat 3 and threat 4, and higher threat increases enemy pressure.
+3. **Complete the main objective**, plus optional side objectives.
+4. **Extract.** The 1.0 notes state: "If no one successfully gets in the Drop Pod, the mission is failed."
+
+That last rule is the one that catches new players. The objective bar filling is not the win; the pod is.
+
+Side objectives matter because they feed progression. The 1.0 notes increased the chance of Lottery Larry Tokens from side objectives, and one patch fix specifically addresses a Fulfillment for collecting Saxito bags. If you skip every side objective, you are skipping part of the reward loop.
+
+## Standard Mission Types
+
+The official notes name several mission types without publishing a complete list. These are the ones with confirmed names and behaviour:
+
+| Mission | What it asks | Confirmed detail |
+|---|---|---|
+| Population Control | Clear areas of high enemy density | Added in 1.0; may include Abominations |
+| Planetary Defense | Defend a railgun | The 1.0 notes say the railgun "automatically begins rotating after its batteries land" |
+| Oxythane Breach | Fight through an industrial facility | Patch notes fix floating turrets, door sounds and a reactor overload |
+| Paid Time Off (PTO) | Survive timed waves | Patch notes add downtime after large waves and fix objectives spawning outside the map |
+| Prized Possession | Escort an item | Redesigned in 1.9: rescue Battery Barry; holding him speeds up firing but slows movement |
+| Incursion | Descend as far as you can before time runs out | Awards Antimass Substrate; unlocks at player level 13 |
+| Abomination Assault | Dedicated fight against Abominations | 1.0 added a minimum level requirement |
+| Amalgamation Hunt | Repeatable hunt for an Amalgamation | Repeat completions always drop a Uniform skin |
+| Expedition Alpha | Rescue the Mycologist | Added in 1.0; required to unlock her |
+| The Couch | Mini special assignment for Roachard | Added in 1.0; also adds sit emotes |
+
+Two mission names in the notes are story beats rather than repeatable contracts: the intro mission that replaced the old tutorial in the Freeze and Fester update, and Expedition Alpha. If a guide lists a mission name that is not in this table, check whether it comes from an official patch note or from a community walkthrough.
+
+## Ouroboros: The Roguelike Mode
+
+The developers call Ouroboros a "roguelike (I won't call it roguelite, fight me) mode" in the Roadmap to 1.0 post. It is the place where the upgrade grid becomes a run:
+
+- You build power across a run rather than across a save.
+- Upgrades that are normally limited can stack differently. The 1.0 notes say Unstable Recursion "can only be stacked in Ouroboros", and multiple patch notes mention Ouroboros-specific stacking penalties.
+- Lobbies can be joined in progress. The 1.8.6 notes say in-progress lobbies can always be joined, and joining past room 5 grants catch-up upgrades.
+- The final encounter is the Amalgamation. The 1.9.2 notes fix a bug that stopped players continuing a run after killing it.
+
+Ouroboros has a minimum player level, added in 1.0. The exact number is not published in the notes we read.
+
+### Ouroboros Blitz
+
+Blitz is the short version. The 1.9 notes describe it as "a shorter variant of Ouroboros that lasts only 13 rooms, drops double upgrades, and automatically equips any upgrades you pick up". It unlocks after you play Ouroboros once, and patch 1.9.4 removed Contraband Scrap and shops from Blitz to keep it streamlined.
+
+Blitz is the best mode for testing a build quickly. Thirteen rooms is short enough to see whether a stacking plan works before you commit a long run.
+
+## Threat Levels
+
+Missions carry threat levels, and the official notes reference threat 3 and threat 4 as the upper end:
+
+- Playing solo "slightly lowered" the maximum enemy count on threat 3-4.
+- The Overtime Assignment can be played on threat 4.
+- Overclocked enemies appear at higher threat, and their explosions deal increased damage to enemies on higher threat levels.
+
+The notes do not publish a full threat table, so treat any exact scaling numbers you see elsewhere as community measurements.
+
+## Regions and Maps
+
+Mycopunk uses regions rather than a single open map. Confirmed regions include:
+
+- **New Atlas** — the main planet, with multiple biomes and mission nodes.
+- **The Swamp** — added in the Freeze and Fester update; "a more temperate region with caves, industrial pipelines, and verdant forests".
+- **Ice Floes** — added alongside Ouroboros in the roguelike update.
+- **X11-B** — a moonlet added in 1.0, described as a harder region for veteran players; the Snowball Grenade unlocks there.
+- **Titan City** — referenced in patch notes as a location where Ouroboros rooms could spawn outside the level barrier.
+
+Procedural levels were added during Early Access, so some missions rearrange their layout between runs. That is intended, not a bug.
+
+## "Secret Mission" and Hidden Content
+
+The keyword "mycopunk secret mission" is common, and the honest answer is that the game has special assignments rather than a documented secret-mission system.
+
+Confirmed special content includes:
+
+- **Expedition Alpha** — the Mycologist rescue, which is easy to miss if you only play the standard list.
+- **The Couch** — a mini assignment for Roachard that also unlocks sitting in chairs.
+- **Amalgamation Hunt** — a repeatable boss hunt.
+- **The Racetrack** — returned to the HUB in patch 2.0.5; follow Roachard's signs to the Cargo Bay airlock to summon Racetrack V2.
+
+The 2.0.5 notes also mention "Broken Frame locations" and Golden Bruce hiding in a wall, which are HUB easter eggs rather than missions. We have not found an official source for a separate hidden boss location, so any page claiming one should be treated as `[Unconfirmed]` until it cites patch notes or developer posts.
+
+## Which Missions to Play First
+
+There is no official recommended order, but the unlock logic suggests one:
+
+1. **Intro mission.** The Freeze and Fester update replaced the tutorial, so start there.
+2. **Low-threat standard missions** until you have a weapon you like and a grid that fits.
+3. **Population Control and Planetary Defense** to learn objective defence and enemy density.
+4. **Incursion at level 13**, because it unlocks the Pattern Infuser loop.
+5. **Ouroboros once you have a build worth testing**, then Blitz for fast iteration.
+6. **Expedition Alpha** when you want the Mycologist.
+
+That order is editorial, but every step maps to an official unlock or mission description.
+
+## Mission Failure and Extraction
+
+The pod rule deserves its own section because it changes how you play the last minute of every mission:
+
+- The mission fails if nobody reaches the pod.
+- Dead player parts despawn if the player leaves the game, per the 1.0 notes.
+- The team revive screen exists, so co-op expects players to recover each other.
+- A finished objective is not a finished mission. If the team is scattered when the objective completes, the run is still live until someone extracts.
+
+The practical habit: when the objective bar fills, stop fighting and start moving. The enemies do not need to be cleared for the mission to count.
+
+## What We Could Not Confirm
+
+The game does not publish a complete mission list, a threat scaling table, or the minimum level for Ouroboros. It also does not officially document a "secret boss location". We have marked those gaps instead of filling them with guesses.
+
+For the co-op side of missions, read the [co-op guide](/guides/coop-guide). For the systems that make a run easier, the [upgrades guide](/guides/upgrades-guide) covers Antimass and the Pattern Infuser. If you are still deciding what to unlock first, the [progression guide](/guides/progression-guide) lists the confirmed level gates.

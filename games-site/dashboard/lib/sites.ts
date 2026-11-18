@@ -463,4 +463,14 @@ export const SITES: SiteConfig[] = [
     propertyId: '565012802',
     gaId: 'G-YT371BGHRJ',
   },
+  {
+    name: 'Backrooms: Code Yellow Wiki',
+    propertyId: '565117804',
+    gaId: 'G-3SPELMGGSS',
+  },
+  {
+    name: 'Mycopunk Wiki',
+    propertyId: '565042742',
+    gaId: 'G-M7BZWLT4JL',
+  },
 ];
