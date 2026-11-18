@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-11-17T20:41:09.006Z",
+  "updatedAt": "2026-11-17T23:53:33.045Z",
   "rejects": {
     "autoimmune": {
       "name": "Auto Immune",
@@ -14,8 +14,8 @@
     },
     "dirtybusiness": {
       "name": "dirtybusiness",
-      "reason": "撞名：30 条攻略型词里大量 Channel 4 纪录片查询（characters/episode guide/documentary/release date BBC/Netflix/reviews Rotten Tomatoes），Boss/Characters 分类也是电视剧角色；指向本作 appid 4324480 的攻略词不足，属分类虚高",
-      "rejectedAt": "2026-11-17T20:41:09.005Z"
+      "reason": "撞名：321 条非噪声词条里 83 条指向 Channel 4 纪录片/电视剧（channel 4 characters / where to watch / episode guide / parents guide / true story wikipedia / tv wiki），7 条是 Dirty Work（aespa / Steely Dan 歌曲）、1 条 dirty bomb mods；真正的游戏词约 30 条、攻略型约 10~12 < 15。192 独立词是撞名虚高",
+      "rejectedAt": "2026-11-17T23:53:33.041Z"
     }
   }
 }

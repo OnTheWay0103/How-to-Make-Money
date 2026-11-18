@@ -29,6 +29,25 @@
       "verify": "200",
       "commit": "da76cd0e",
       "words": 11816
+    },
+    {
+      "site": "1666amsterdamwiki",
+      "types": ["新建站"],
+      "guides": [
+        "beginner-guide",
+        "esbat-boss-guide",
+        "characters-guide",
+        "combat-witchcraft-guide",
+        "aaron-cat-guide",
+        "amsterdam-map-guide",
+        "updates-roadmap-guide",
+        "faq-guide"
+      ],
+      "qa": "PASS",
+      "url": "https://1666amsterdamwiki.vercel.app",
+      "verify": "200",
+      "words": 12310,
+      "notes": "来源=2026-11-17 21:00 测试轮建站队列第 5 名（B 池 in-ea，appid 3949550，EA 2026-08-25，873 推荐，探测 P=0、SERP P=0.5 无专属 hub，`serp-verdict.mjs --set 1666amsterdam --p 0.5` 已落盘）。闸门1：独立词 175 / 攻略型 19（92.7% 品牌锚定，无撞名）。闸门3：词表人工扫过，词全指向本作；无 codes 页（买断制无兑换码，new-site --no-codes）；**无多人页**（Steam 分类仅 Single-player，co op / multiplayer / ps5 multiplayer 三个词是误搜，FAQ 正面回答没有多人）。素材：Steam appdetails 实抓（$29.99 / Adventure / 手柄+Steam Cloud+家庭共享 / 最低配置含 SSD 与硬件光追）+ 6 条官方 Steam 公告（0.2.1 9-14 / 0.2.2 9-30 / 0.2.3 11-16 / Midnight Chronicle #06 #08 / 恐怖游戏奖提名 11-12）+ Panache 官网；社区来源只作线索。官方从未公布 Esbat Boss 名称、真名清单、掉落与伤害数值，正文 39 处标 [Unconfirmed]，未编造任何 Boss 名或掉落表。tier-list 用「该先学什么」的编辑排序（S/A/B/C，每条写官方依据），未做不存在的角色强度榜。8 篇 1,426–1,759 词、合计 12,310。GA4 G-G9D6YS7VZM（property 564943396）脚本自建并已入看板注册表。build 21 页；seo-check 本地 ERROR 0 / WARN 1、--live ERROR 0 / WARN 13（canonical 与 description 长度两项按 2026-10-29 决定不处理）；线上 7 类页面 200、H1=1、sitemap 16 个 <loc>。待人工：飞书「站点台账(人工)」的 GSC 与两个广告位代码未填 → 广告位 container=0（已确认，不是挂载 bug）。"
     }
   ]
 }

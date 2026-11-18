@@ -448,4 +448,9 @@ export const SITES: SiteConfig[] = [
     propertyId: '564927555',
     gaId: 'G-244HLEHSGZ',
   },
+  {
+    name: '1666: Amsterdam Wiki',
+    propertyId: '564943396',
+    gaId: 'G-G9D6YS7VZM',
+  },
 ];
