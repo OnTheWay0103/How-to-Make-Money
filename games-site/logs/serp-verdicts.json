@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-11-19T13:50:10.101Z",
+  "updatedAt": "2026-11-19T17:25:59.581Z",
   "verdicts": {
     "callofdutymodernwarfare4": {
       "name": "Call of Duty: Modern Warfare 4",
@@ -133,6 +133,14 @@
       "note": "11-19 21:00 SERP: thegameswiki.com/archeage-chronicles/wiki（56+ 篇、8 类目厚 hub）+ wikily.gg/archeage-chronicles（职业/武器/材料 164 条数据库）+ archeagechronicles.wiki（探测 236 URL）；另有 Mobalytics/MetaForge/questlog 专属板块；P=max(探测1, SERP3)=3，今天跳过",
       "checkedAt": "2026-11-19T13:50:10.101Z",
       "p": 3
+    },
+    "carnivalhunt": {
+      "name": "Carnival Hunt",
+      "note": "2026-11-20 SERP：gamerch.com/carnival-hunt 日文专属 wiki（平台老但该 subwiki 新；域名年龄不可读，按新站合并计 1）｜wikiwiki.jp/carnivalhunt 403 不可读不计｜gamewiki.games/carnival-hunt 404｜Roonby/OutputLag 单篇不计｜无官方 wiki",
+      "checkedAt": "2026-11-19T17:25:59.581Z",
+      "old": 0,
+      "new": 1,
+      "p": 1
     }
   }
 }
