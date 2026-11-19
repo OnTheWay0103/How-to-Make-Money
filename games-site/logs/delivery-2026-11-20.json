@@ -1,0 +1,34 @@
+{
+  "date": "2026-11-20",
+  "rows": [
+    {
+      "site": "shiftatmidnightwiki",
+      "types": ["扩充"],
+      "guides": ["forest-limbs-stuck-guide"],
+      "qa": "PASS",
+      "url": "https://shiftatmidnightwiki.vercel.app/guides/forest-limbs-stuck-guide",
+      "verify": "200",
+      "commit": "8814a680",
+      "words": 1601
+    },
+    {
+      "site": "carnivalhuntwiki",
+      "types": ["新建站"],
+      "guides": [
+        "beginner-guide",
+        "bunny-survival-guide",
+        "hunters-guide",
+        "maps-guide",
+        "gears-progression-guide",
+        "multiplayer-crossplay-guide",
+        "release-price-platform-guide",
+        "updates-roadmap-guide"
+      ],
+      "qa": "PASS",
+      "url": "https://carnivalhuntwiki.vercel.app/",
+      "verify": "200",
+      "commit": "a86149b5",
+      "words": 10637
+    }
+  ]
+}
