@@ -223,3 +223,156 @@ curl: (28) Failed to connect to store.steampowered.com port 443 after 3008 ms: T
 curl: (28) Failed to connect to store.steampowered.com port 443 after 3146 ms: Timeout was reached
 curl: (28) Failed to connect to store.steampowered.com port 443 after 3144 ms: Timeout was reached
 curl: (28) Failed to connect to store.steampowered.com port 443 after 3153 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3086 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3088 ms: Timeout was reached
+curl: (28) Operation timed out after 12147 milliseconds with 0 bytes received
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3150 ms: Timeout was reached
+curl: (28) Operation timed out after 12148 milliseconds with 0 bytes received
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3127 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3147 ms: Timeout was reached
+curl: (28) Operation timed out after 12004 milliseconds with 0 bytes received
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3149 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3149 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3166 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3147 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3139 ms: Timeout was reached
+curl: (28) Operation timed out after 12149 milliseconds with 0 bytes received
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3147 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3147 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3147 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3147 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3145 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3145 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3146 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3147 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3149 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3052 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3140 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3150 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3135 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3148 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3142 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3146 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3217 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3148 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3151 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3149 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3145 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3149 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3148 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3140 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3150 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3146 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3150 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3151 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3149 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3140 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3149 ms: Timeout was reached
+  池 C 类型闸拦掉 3 个（例：Scam Line — 非攻略型类型（Indie））
+  闸门3（撞名/可写性）排除 2 个：Dirty Business / Nazi Zombies（TTL 30 天；放回用 --unreject3 <slug>）
+  闸门2（SERP 结论，采词前生效）排除 10 个：Tyr / Sandustry / OpenFront / Funnel Runners / The Lantern of the Laughless Saint / Phantom Blade Zero / Call of Duty®: Modern Warfare® 4 / FINAL FANTASY RESONANCE / BitCraft Online / ArcheAge Chronicles（TTL 30 天；已落盘的不再占采词名额，名额让给更深候选）
+
+▶ 采词前竞争预探测 44 个（{slug}.wiki / {slug}.wiki.gg / {slug}wiki.com）
+curl: (6) Could not resolve host: dibarocryptohunterdicebattleroyal.wiki
+curl: (6) Could not resolve host: dibarocryptohunterdicebattleroyalwiki.com
+curl: (6) Could not resolve host: 10millioncubes.wiki
+curl: (6) Could not resolve host: 10millioncubeswiki.com
+curl: (6) Could not resolve host: 4am.wiki
+curl: (6) Could not resolve host: 4amwiki.com
+curl: (6) Could not resolve host: 999secondssurvivors.wiki
+curl: (6) Could not resolve host: 999secondssurvivorswiki.com
+curl: (6) Could not resolve host: ataleofsandandbone.wiki
+curl: (6) Could not resolve host: ataleofsandandbonewiki.com
+curl: (6) Could not resolve host: ahwaheartoftheazuredragon.wiki
+curl: (6) Could not resolve host: ahwaheartoftheazuredragonwiki.com
+curl: (6) Could not resolve host: aneggcellentsortinggame.wiki
+curl: (6) Could not resolve host: aneggcellentsortinggamewiki.com
+curl: (6) Could not resolve host: boxingtycoon.wiki
+curl: (6) Could not resolve host: boxingtycoonwiki.com
+curl: (6) Could not resolve host: gunmancontractsstandalonewiki.com
+curl: (28) Failed to connect to shroomandgloomwiki.com port 443 after 6076 ms: Timeout was reached
+curl: (6) Could not resolve host: japaneseramensimulatorwiki.com
+curl: (6) Could not resolve host: suddenattackzeropointwiki.com
+curl: (6) Could not resolve host: galvateinadventurersguild.wiki
+curl: (6) Could not resolve host: galvateinadventurersguildwiki.com
+curl: (6) Could not resolve host: theguild1remakeeuropa1410.wiki
+curl: (6) Could not resolve host: theguild1remakeeuropa1410wiki.com
+curl: (6) Could not resolve host: citycardriving20.wiki
+curl: (6) Could not resolve host: citycardriving20wiki.com
+curl: (6) Could not resolve host: rolloutinlinewiki.com
+curl: (6) Could not resolve host: battleforemboliawiki.com
+curl: (6) Could not resolve host: threekingdomsbond.wiki
+curl: (6) Could not resolve host: threekingdomsbondwiki.com
+curl: (6) Could not resolve host: wonderiawiki.com
+curl: (6) Could not resolve host: deepcorp.wiki
+curl: (6) Could not resolve host: deepcorpwiki.com
+curl: (6) Could not resolve host: runningtrain.wiki
+curl: (6) Could not resolve host: runningtrainwiki.com
+curl: (6) Could not resolve host: carnivalhunt.wiki
+curl: (6) Could not resolve host: carnivalhuntwiki.com
+curl: (6) Could not resolve host: riftstormwiki.com
+curl: (6) Could not resolve host: nucleardesignbureauwiki.com
+curl: (6) Could not resolve host: alifeasthemingfades.wiki
+curl: (6) Could not resolve host: alifeasthemingfadeswiki.com
+curl: (6) Could not resolve host: frukt.wiki
+curl: (6) Could not resolve host: fruktwiki.com
+curl: (6) Could not resolve host: probablystolencyberpunkshopkeepersimwiki.com
+curl: (28) Failed to connect to re2irisealone.wiki port 443 after 6150 ms: Timeout was reached
+curl: (6) Could not resolve host: re2irisealonewiki.com
+curl: (6) Could not resolve host: psychosleuthwiki.com
+curl: (6) Could not resolve host: zombiesarentrealwiki.com
+curl: (6) Could not resolve host: horsesofhoofprintbaywiki.com
+curl: (28) Failed to connect to playrooms.wiki port 443 after 6151 ms: Timeout was reached
+curl: (6) Could not resolve host: playroomswiki.com
+curl: (6) Could not resolve host: warriorcatsclansoftheforestwiki.com
+curl: (6) Could not resolve host: nomaddrivewiki.com
+curl: (6) Could not resolve host: ancientwarfarethehandynasty.wiki
+curl: (6) Could not resolve host: ancientwarfarethehandynastywiki.com
+curl: (6) Could not resolve host: blacksmithmaster.wiki
+curl: (6) Could not resolve host: blacksmithmasterwiki.com
+curl: (6) Could not resolve host: epicsevenwiki.com
+curl: (28) Failed to connect to funeralforthesun.wiki port 443 after 6145 ms: Timeout was reached
+curl: (6) Could not resolve host: funeralforthesunwiki.com
+curl: (6) Could not resolve host: tidyupthehalloweenshopwiki.com
+curl: (6) Could not resolve host: ashesofthesingularityiiwiki.com
+curl: (6) Could not resolve host: copbastardwiki.com
+  探测全部 P<3，无剔除
+  采词队列 20 个（配额 A 2 / B 6 / C 6）：A 2 B 12 C 6
+
+▶ 采词队列 20 个（上限 --max-harvest 20）
+  ✗ [A]  DIBARO CryptoHunter Dice Battle Royal：独立词 0｜攻略型 0（0%）｜词不足 0<12
+  ✗ [A] 10 Million Cubes：独立词 0｜攻略型 0（0%）｜词不足 0<12
+  ✗ [B] Gunman Contracts - Stand Alone：独立词 33｜攻略型 7（21.2%）｜攻略型词 7<15
+  ✗ [B] Shroom and Gloom：独立词 115｜攻略型 13（10.8%）｜攻略型词 13<15
+  ✗ [B] Japanese Ramen Simulator：独立词 30｜攻略型 6（20%）｜攻略型词 6<15
+  ✗ [B] Sudden Attack Zero Point：独立词 41｜攻略型 8（19.5%）｜攻略型词 8<15
+  ✗ [B] Galvatein : Adventurers' Guild：独立词 9｜攻略型 3（30%）｜词不足 9<20
+  ✗ [B] The Guild 1 Remake: Europa 1410：独立词 21｜攻略型 4（19%）｜攻略型词 4<15
+  ✗ [C] ROB RUN：独立词 26｜攻略型 1（3.8%）｜攻略型词 1<15
+  ✗ [C] Probably Stolen - Cyberpunk Shopkeeper Sim：独立词 6｜攻略型 0（0%）｜词不足 6<20
+  ✗ [C] Queen's Domain：独立词 46｜攻略型 11（22.9%）｜攻略型词 11<15
+  ✗ [C] Re2 I Rise Alone：独立词 0｜攻略型 0（0%）｜词不足 0<20
+  ✗ [C] Psycho-Sleuth：独立词 14｜攻略型 3（21.4%）｜词不足 14<20
+  ✗ [C] Zombies Aren't Real：独立词 13｜攻略型 0（0%）｜词不足 13<20
+  ✗ [B] City Car Driving 2.0：独立词 56｜攻略型 7（12.5%）｜攻略型词 7<15
+  ✗ [B] Rollout Inline：独立词 29｜攻略型 9（31%）｜攻略型词 9<15
+    Battle For Embolia：genre=default
+  ✗ [B] Battle For Embolia：独立词 17｜攻略型 2（11.8%）｜词不足 17<20
+  ✗ [B] Three Kingdoms:BOND：独立词 0｜攻略型 0（0%）｜词不足 0<20
+  ✗ [B] Wonderia：独立词 50｜攻略型 1（2%）｜攻略型词 1<15
+    Deep Corp：genre=default
+  ✗ [B] Deep Corp：独立词 45｜攻略型 14（31.1%）｜攻略型词 14<15
+
+▶ 竞争探测 0 个（{slug}.wiki / {slug}.wiki.gg / {slug}wiki.com）
+
+── 建站队列（产能闸：每天最多 5 个） ──
+  今日 0 个合格（不是漏做，是三闸全过的没有）
+
+── 差一点（进不了今天队列，明天窗口还在会重扫）──
+  · Deep Corp（评测 423，词 45，攻略型词 14<15）
+  · Shroom and Gloom（评测 1590，词 115，攻略型词 13<15）
+  · Queen's Domain（评测 5571，词 46，攻略型词 11<15）
+  · Rollout Inline（评测 497，词 29，攻略型词 9<15）
+  · Sudden Attack Zero Point（评测 1820，词 41，攻略型词 8<15）
+
+已写入 logs/daily-scan-2026-11-20.json / .md

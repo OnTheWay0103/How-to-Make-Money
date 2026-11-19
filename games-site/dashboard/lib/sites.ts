@@ -473,4 +473,9 @@ export const SITES: SiteConfig[] = [
     propertyId: '565042742',
     gaId: 'G-M7BZWLT4JL',
   },
+  {
+    name: 'Carnival Hunt Wiki',
+    propertyId: '565262856',
+    gaId: 'G-803RVT2F4W',
+  },
 ];

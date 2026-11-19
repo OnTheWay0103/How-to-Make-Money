@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-11-19T17:20:38.395Z",
+  "scannedAt": "2026-11-19T20:31:33.079Z",
   "unavailable": false,
   "unavailableReason": null,
   "window": {
@@ -29,16 +29,16 @@
     "pLimit": 3
   },
   "counts": {
-    "fetched": 9798,
+    "fetched": 9880,
     "pools": {
-      "A": 1334,
+      "A": 1332,
       "B": 38,
-      "C": 1442
+      "C": 1451
     },
     "typeRejected": {
       "A": 0,
       "B": 0,
-      "C": 4
+      "C": 3
     },
     "gate3Rejected": {
       "A": 0,
@@ -52,13 +52,13 @@
     },
     "skipped": {
       "built": 38,
-      "noDate": 278,
-      "tooFewReviews": 5983,
-      "outOfWindow": 492
+      "noDate": 273,
+      "tooFewReviews": 6012,
+      "outOfWindow": 542
     },
     "harvested": 20,
-    "gate1Pass": 1,
-    "buildable": 1,
+    "gate1Pass": 0,
+    "buildable": 0,
     "serp": {
       "applied": 0,
       "blocked": 0,
@@ -88,66 +88,26 @@
       "unknown": 0
     }
   },
-  "buildQueue": [
+  "buildQueue": [],
+  "nearMiss": [
     {
-      "name": "Carnival Hunt",
-      "appid": 1181550,
-      "slug": "carnivalhunt",
-      "pool": "B",
+      "name": "Deep Corp",
+      "slug": "deepcorp",
       "eaState": "in-ea",
-      "releaseDate": "2026-07-23",
-      "ageDays": 119,
-      "daysToRelease": -119,
-      "reviews": 1089,
-      "words": 181,
-      "guideWords": 35,
-      "guideShare": 18.8,
+      "reviews": 423,
+      "words": 45,
+      "guideWords": 14,
+      "guideShare": 31.1,
       "P": 0,
       "P_eff": 0,
       "serp": null,
-      "probe": [
-        {
-          "domain": "carnivalhunt.wiki",
-          "status": "000",
-          "verdict": "不可读"
-        },
-        {
-          "domain": "carnivalhunt.wiki.gg",
-          "status": "401",
-          "verdict": "不可读"
-        },
-        {
-          "domain": "carnivalhuntwiki.com",
-          "status": "000",
-          "verdict": "不可读"
-        }
-      ],
-      "source": "B",
-      "detail": {
-        "genres": [
-          "Action",
-          "Indie",
-          "Strategy",
-          "Early Access"
-        ],
-        "movies": 4,
-        "shots": 20,
-        "developers": [
-          "Crytivo",
-          "Beer Night Studio"
-        ],
-        "publishers": [
-          "Crytivo"
-        ]
-      }
-    }
-  ],
-  "nearMiss": [
+      "why": "攻略型词 14<15"
+    },
     {
       "name": "Shroom and Gloom",
       "slug": "shroomandgloom",
       "eaState": "in-ea",
-      "reviews": 1589,
+      "reviews": 1590,
       "words": 115,
       "guideWords": 13,
       "guideShare": 10.8,
@@ -160,7 +120,7 @@
       "name": "Queen's Domain",
       "slug": "queensdomain",
       "eaState": null,
-      "reviews": 5542,
+      "reviews": 5571,
       "words": 46,
       "guideWords": 11,
       "guideShare": 22.9,
@@ -199,7 +159,7 @@
       "name": "City Car Driving 2.0",
       "slug": "citycardriving20",
       "eaState": "in-ea",
-      "reviews": 1327,
+      "reviews": 1328,
       "words": 56,
       "guideWords": 7,
       "guideShare": 12.5,
@@ -251,7 +211,7 @@
       "name": "Psycho-Sleuth",
       "slug": "psychosleuth",
       "eaState": null,
-      "reviews": 1932,
+      "reviews": 1958,
       "words": 14,
       "guideWords": 3,
       "guideShare": 21.4,
@@ -259,19 +219,6 @@
       "P_eff": 1,
       "serp": null,
       "why": "词不足 14<20"
-    },
-    {
-      "name": "Galvatein : Adventurers' Guild",
-      "slug": "galvateinadventurersguild",
-      "eaState": "in-ea",
-      "reviews": 835,
-      "words": 9,
-      "guideWords": 3,
-      "guideShare": 30,
-      "P": 0,
-      "P_eff": 0,
-      "serp": null,
-      "why": "词不足 9<20"
     }
   ]
 }
