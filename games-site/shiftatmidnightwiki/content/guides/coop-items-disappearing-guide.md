@@ -100,7 +100,7 @@ Nine dated posts across four threads and three languages. That spread is why thi
 
 Nothing specific. The developer's Steam announcement feed is the only official channel we can verify, and it does not mention items vanishing, inventory loss or desync. [Official]
 
-The three changelogs that mention fixes at all are 29 July, 20 August and 1 September 2026, and each closes with generic wording such as "Lots of various bug fixes and crash fixes". [Official] The most recent announcement in the feed is dated 1 September 2026. Every item-loss report above is later than that, so no shipped changelog can be credited with fixing it.
+The three changelogs that mention fixes at all are 29 July, 20 August and 1 September 2026, and each closes with generic wording such as "Lots of various bug fixes and crash fixes". [Official] The most recent changelog in the feed is 1 September 2026; the only later posts are a sale (26 October), a bundle (26 October) and a Horror Game Awards nomination (2 November), none of which is a patch. Every item-loss report above is later than the last changelog, so no shipped fix can be credited with solving it.
 
 There is exactly one published networking fix: the `network-issues-patch` beta branch, announced on 22 July 2026 with the access code `networkissues`. Read the announcement carefully before you pin hopes on it. It is described as a fix for players who cannot join a lobby, and it requires everyone in the party to switch branches. It says nothing about items, inventory or synchronization. [Official] The full opt-in steps, the mixed-build warning and the branch history are on the [Multiplayer FAQ](/guides/multiplayer-faq-guide) and the [Patch Notes guide](/guides/patch-notes-history).
 

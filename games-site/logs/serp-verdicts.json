@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-11-18T21:02:28.460Z",
+  "updatedAt": "2026-11-19T13:50:10.101Z",
   "verdicts": {
     "callofdutymodernwarfare4": {
       "name": "Call of Duty: Modern Warfare 4",
@@ -126,6 +126,12 @@
       "name": "Nazi Zombies",
       "note": "11-19 SERP: nazizombies.fandom.com（CoD 僵尸模式厚站）+ Call of Duty Wiki + namu.wiki；且 153 独立词全部是 CoD（maps waw / cod ww2 / portable / 3ds），0 条指向 appid 3044350 → 撞名",
       "checkedAt": "2026-11-18T21:02:28.459Z",
+      "p": 3
+    },
+    "archeagechronicles": {
+      "name": "archeagechronicles",
+      "note": "11-19 21:00 SERP: thegameswiki.com/archeage-chronicles/wiki（56+ 篇、8 类目厚 hub）+ wikily.gg/archeage-chronicles（职业/武器/材料 164 条数据库）+ archeagechronicles.wiki（探测 236 URL）；另有 Mobalytics/MetaForge/questlog 专属板块；P=max(探测1, SERP3)=3，今天跳过",
+      "checkedAt": "2026-11-19T13:50:10.101Z",
       "p": 3
     }
   }

@@ -61,6 +61,21 @@
       "noiseRate": 0.0989,
       "anchorRate": 0.9011,
       "newKeywords": 60
+    },
+    {
+      "at": "2026-11-19T13:42:24.228Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 283,
+      "dedup": 196,
+      "valid": 178,
+      "independent": 170,
+      "variants": 8,
+      "noise": 18,
+      "noiseRate": 0.0918,
+      "anchorRate": 0.9082,
+      "newKeywords": 32
     }
   ],
   "keywords": {
@@ -71,7 +86,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles 2": {
@@ -79,12 +94,11 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:console",
-        "google_suggest:二阶:map",
         "google_suggest:后缀:guide",
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles 2 release date": {
@@ -95,7 +109,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles 2024": {
@@ -106,7 +120,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles book": {
@@ -133,12 +147,11 @@
       "category": "Boss/Characters",
       "pageType": "4 核心机制/Boss",
       "sources": [
-        "google_suggest:二阶:build",
         "google_suggest:后缀:characters",
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles characters": {
@@ -149,14 +162,13 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles classes": {
       "category": "Build/Class",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:build",
         "google_suggest:后缀:characters",
         "google_suggest:后缀:guide",
         "google_suggest:后缀:tips",
@@ -164,7 +176,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles classes reddit": {
@@ -175,7 +187,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles classes tier list": {
@@ -186,7 +198,7 @@
         "google_suggest:后缀:tier list"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles console": {
@@ -197,7 +209,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles console release date": {
@@ -209,7 +221,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles coop": {
@@ -219,7 +231,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles cost": {
@@ -230,7 +242,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles crimson rift": {
@@ -250,7 +262,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles crossplay": {
@@ -261,7 +273,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles demo classes": {
@@ -271,7 +283,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles demo content": {
@@ -281,18 +293,19 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles demo date": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:beta",
         "google_suggest:二阶:date",
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles demo download": {
@@ -302,7 +315,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles demo max level": {
@@ -312,7 +325,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles demo not launching": {
@@ -322,7 +335,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles demo not loading": {
@@ -332,7 +345,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles demo not working": {
@@ -342,7 +355,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles demo player count": {
@@ -352,7 +365,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles demo ps5": {
@@ -362,7 +375,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles demo reddit": {
@@ -372,18 +385,19 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles demo release date": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:beta",
         "google_suggest:后缀:demo",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles demo review": {
@@ -393,7 +407,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles demo time": {
@@ -403,7 +417,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles demo xbox": {
@@ -413,7 +427,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles expected release date": {
@@ -423,7 +437,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles game": {
@@ -434,7 +448,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles game engine": {
@@ -444,7 +458,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles game pass": {
@@ -454,7 +468,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles game release date": {
@@ -467,7 +481,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles gameplay": {
@@ -475,10 +489,11 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:gamescom",
-        "google_suggest:品牌+game"
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles gameplay 2026": {
@@ -490,7 +505,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles gameplay deutsch": {
@@ -501,7 +516,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles gameplay leak": {
@@ -512,7 +527,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles gameplay pc": {
@@ -523,7 +538,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles gameplay release date": {
@@ -535,7 +550,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles gameplay trailer": {
@@ -546,7 +561,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles gamescom": {
@@ -556,7 +571,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles global release date": {
@@ -566,7 +581,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles guide": {
@@ -576,7 +591,7 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles how to get a house": {
@@ -606,7 +621,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles launch date": {
@@ -617,7 +632,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles life skills": {
@@ -627,7 +642,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles mage build": {
@@ -647,7 +662,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles mmo reddit": {
@@ -657,7 +672,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles new gameplay": {
@@ -668,7 +683,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles news reddit": {
@@ -678,7 +693,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles open world": {
@@ -688,19 +703,18 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles pc": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:player",
         "google_suggest:后缀:price",
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles pc release date": {
@@ -711,7 +725,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles pc requirements": {
@@ -721,7 +735,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles pc specs": {
@@ -731,7 +745,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles pc steam": {
@@ -741,7 +755,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles player count": {
@@ -759,10 +773,11 @@
       "category": "Info/发售平台",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:playtest",
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles ps5 beta": {
@@ -772,8 +787,8 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
-      "variantOf": null
+      "lastSeen": "2026-11-19",
+      "variantOf": "archeage chronicles beta ps5"
     },
     "archeage chronicles ps5 date de sortie": {
       "category": "Info/发售平台",
@@ -782,7 +797,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles ps5 demo": {
@@ -792,7 +807,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": "archeage chronicles demo ps5"
     },
     "archeage chronicles ps5 gameplay": {
@@ -804,7 +819,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles ps5 lanzamiento": {
@@ -814,7 +829,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles ps5 network test": {
@@ -824,7 +839,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles ps5 price": {
@@ -835,7 +850,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles ps5 reddit": {
@@ -846,7 +861,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles ps5 release": {
@@ -856,17 +871,18 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles ps5 release date": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:探针:ps5"
+        "google_suggest:探针:ps5",
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles ps5 release date reddit": {
@@ -876,7 +892,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles ps5 review": {
@@ -887,7 +903,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles ps5 test": {
@@ -897,7 +913,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles reddit": {
@@ -907,7 +923,7 @@
         "google_suggest:二阶:review"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles release": {
@@ -919,7 +935,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles release date": {
@@ -935,7 +951,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": "archeage chronicles date of release"
     },
     "archeage chronicles release date 2026": {
@@ -948,7 +964,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles release date beta": {
@@ -960,7 +976,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles release date europe": {
@@ -972,7 +988,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles release date pc": {
@@ -984,7 +1000,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": "archeage chronicles pc release date"
     },
     "archeage chronicles release date ps5": {
@@ -996,7 +1012,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": "archeage chronicles ps5 release date"
     },
     "archeage chronicles release date reddit": {
@@ -1009,7 +1025,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles release date xbox": {
@@ -1021,7 +1037,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles release date xbox series x": {
@@ -1033,7 +1049,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles review": {
@@ -1041,11 +1057,10 @@
       "pageType": "5 FAQ",
       "sources": [
         "google_suggest:后缀:reddit",
-        "google_suggest:后缀:tips",
-        "google_suggest:裸词"
+        "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles shattered blade farm": {
@@ -1065,7 +1080,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles steam charts": {
@@ -1076,7 +1091,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles steam deck": {
@@ -1086,7 +1101,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles steam demo": {
@@ -1096,7 +1111,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles steam demo dates": {
@@ -1106,7 +1121,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles steam fest": {
@@ -1116,7 +1131,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles steam next fest": {
@@ -1126,7 +1141,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles steam test": {
@@ -1137,7 +1152,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles steamdb": {
@@ -1147,7 +1162,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles story": {
@@ -1157,7 +1172,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles warrior build": {
@@ -1174,11 +1189,10 @@
       "category": "Info/发售平台",
       "pageType": "待定",
       "sources": [
-        "google_suggest:后缀:characters",
-        "google_suggest:裸词"
+        "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles wikipedia": {
@@ -1188,7 +1202,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "gamescom 2026 archeage chronicles": {
@@ -1200,7 +1214,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "kakao games archeage chronicles": {
@@ -1210,7 +1224,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "will archeage chronicles be multiplayer": {
@@ -1220,7 +1234,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles superior ingot": {
@@ -1250,7 +1264,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles illidas": {
@@ -1270,7 +1284,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles 2025": {
@@ -1280,7 +1294,7 @@
         "google_suggest:二阶:2026"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles all classes": {
@@ -1290,7 +1304,7 @@
         "google_suggest:二阶:classes"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles alpha test": {
@@ -1300,7 +1314,7 @@
         "google_suggest:二阶:test"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles berserker build": {
@@ -1317,50 +1331,54 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:build"
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles beta 2026": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:2026"
+        "google_suggest:二阶:2026",
+        "google_suggest:二阶:beta"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles beta gameplay": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:beta",
         "google_suggest:二阶:gameplay"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles beta test": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:beta",
         "google_suggest:二阶:test"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles beta test sign up": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:beta",
         "google_suggest:二阶:test"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles builds": {
@@ -1380,7 +1398,7 @@
         "google_suggest:二阶:classes"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles classes and races": {
@@ -1390,7 +1408,7 @@
         "google_suggest:二阶:classes"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles classes gender locked": {
@@ -1400,7 +1418,7 @@
         "google_suggest:二阶:classes"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles classes guide": {
@@ -1410,7 +1428,7 @@
         "google_suggest:二阶:classes"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles co op": {
@@ -1420,7 +1438,7 @@
         "google_suggest:二阶:gamescom"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles console beta": {
@@ -1430,7 +1448,7 @@
         "google_suggest:二阶:console"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles console demo": {
@@ -1440,7 +1458,7 @@
         "google_suggest:二阶:console"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles console release": {
@@ -1450,7 +1468,7 @@
         "google_suggest:二阶:console"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles date beta": {
@@ -1460,8 +1478,8 @@
         "google_suggest:二阶:date"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-13",
-      "variantOf": null
+      "lastSeen": "2026-11-19",
+      "variantOf": "archeage chronicles beta date"
     },
     "archeage chronicles date de sortie": {
       "category": "Other",
@@ -1470,7 +1488,7 @@
         "google_suggest:二阶:date"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles date of release": {
@@ -1480,7 +1498,7 @@
         "google_suggest:二阶:date"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles gameplay fr": {
@@ -1490,7 +1508,7 @@
         "google_suggest:二阶:gameplay"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles how many classes": {
@@ -1500,7 +1518,7 @@
         "google_suggest:二阶:classes"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles how many players": {
@@ -1520,7 +1538,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles mage": {
@@ -1540,7 +1558,7 @@
         "google_suggest:二阶:gameplay"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles maintenance": {
@@ -1600,7 +1618,7 @@
         "google_suggest:二阶:test"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles network test dates": {
@@ -1611,7 +1629,7 @@
         "google_suggest:二阶:test"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles news 2026": {
@@ -1621,7 +1639,7 @@
         "google_suggest:二阶:2026"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles patch notes": {
@@ -1651,7 +1669,7 @@
         "google_suggest:二阶:test"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles playable races": {
@@ -1678,20 +1696,22 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:date"
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:playtest"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles playtest review": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:playtest",
         "google_suggest:二阶:review"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles ps4": {
@@ -1701,7 +1721,7 @@
         "google_suggest:二阶:console"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles public test": {
@@ -1711,7 +1731,7 @@
         "google_suggest:二阶:test"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles pvp gameplay": {
@@ -1721,7 +1741,7 @@
         "google_suggest:二阶:gameplay"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles q1 2 2026": {
@@ -1731,7 +1751,7 @@
         "google_suggest:二阶:2026"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles q4 2026": {
@@ -1741,7 +1761,7 @@
         "google_suggest:二阶:2026"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles release window": {
@@ -1751,7 +1771,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles release xbox": {
@@ -1761,7 +1781,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles review reddit": {
@@ -1771,7 +1791,7 @@
         "google_suggest:二阶:review"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles single player": {
@@ -1791,7 +1811,7 @@
         "google_suggest:二阶:test"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles test dates": {
@@ -1802,7 +1822,7 @@
         "google_suggest:二阶:test"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles test october": {
@@ -1812,7 +1832,7 @@
         "google_suggest:二阶:test"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles test server": {
@@ -1822,7 +1842,7 @@
         "google_suggest:二阶:test"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles test sign up": {
@@ -1832,7 +1852,7 @@
         "google_suggest:二阶:test"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles test time": {
@@ -1842,7 +1862,7 @@
         "google_suggest:二阶:test"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles testy": {
@@ -1852,7 +1872,7 @@
         "google_suggest:二阶:test"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     },
     "archeage chronicles writings on black iron": {
@@ -1872,11 +1892,333 @@
         "google_suggest:二阶:classes"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-19",
+      "variantOf": null
+    },
+    "archeage chronicles berserker": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-19",
+      "lastSeen": "2026-11-19",
+      "variantOf": null
+    },
+    "archeage chronicles beta access": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:beta"
+      ],
+      "firstSeen": "2026-11-19",
+      "lastSeen": "2026-11-19",
+      "variantOf": null
+    },
+    "archeage chronicles beta date": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:beta"
+      ],
+      "firstSeen": "2026-11-19",
+      "lastSeen": "2026-11-19",
+      "variantOf": null
+    },
+    "archeage chronicles beta key": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:beta"
+      ],
+      "firstSeen": "2026-11-19",
+      "lastSeen": "2026-11-19",
+      "variantOf": null
+    },
+    "archeage chronicles beta ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:beta"
+      ],
+      "firstSeen": "2026-11-19",
+      "lastSeen": "2026-11-19",
+      "variantOf": null
+    },
+    "archeage chronicles beta review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:beta"
+      ],
+      "firstSeen": "2026-11-19",
+      "lastSeen": "2026-11-19",
+      "variantOf": null
+    },
+    "archeage chronicles beta sign up": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:beta"
+      ],
+      "firstSeen": "2026-11-19",
+      "lastSeen": "2026-11-19",
+      "variantOf": null
+    },
+    "archeage chronicles beta time": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:beta"
+      ],
+      "firstSeen": "2026-11-19",
+      "lastSeen": "2026-11-19",
+      "variantOf": null
+    },
+    "archeage chronicles beta xbox": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:beta",
+        "google_suggest:二阶:xbox"
+      ],
+      "firstSeen": "2026-11-19",
+      "lastSeen": "2026-11-19",
+      "variantOf": null
+    },
+    "archeage chronicles coming to xbox": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:xbox"
+      ],
+      "firstSeen": "2026-11-19",
+      "lastSeen": "2026-11-19",
+      "variantOf": null
+    },
+    "archeage chronicles date de sortie xbox": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:xbox"
+      ],
+      "firstSeen": "2026-11-19",
+      "lastSeen": "2026-11-19",
+      "variantOf": null
+    },
+    "archeage chronicles demo": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:beta",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-19",
+      "lastSeen": "2026-11-19",
+      "variantOf": null
+    },
+    "archeage chronicles goldroot branch": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-19",
+      "lastSeen": "2026-11-19",
+      "variantOf": null
+    },
+    "archeage chronicles martyrs square key": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-19",
+      "lastSeen": "2026-11-19",
+      "variantOf": null
+    },
+    "archeage chronicles mods": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-19",
+      "lastSeen": "2026-11-19",
+      "variantOf": null
+    },
+    "archeage chronicles next playtest": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:playtest"
+      ],
+      "firstSeen": "2026-11-19",
+      "lastSeen": "2026-11-19",
+      "variantOf": null
+    },
+    "archeage chronicles playtest": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-19",
+      "lastSeen": "2026-11-19",
+      "variantOf": null
+    },
+    "archeage chronicles playtest account": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:playtest"
+      ],
+      "firstSeen": "2026-11-19",
+      "lastSeen": "2026-11-19",
+      "variantOf": null
+    },
+    "archeage chronicles playtest black screen": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:playtest"
+      ],
+      "firstSeen": "2026-11-19",
+      "lastSeen": "2026-11-19",
+      "variantOf": null
+    },
+    "archeage chronicles playtest key": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:playtest"
+      ],
+      "firstSeen": "2026-11-19",
+      "lastSeen": "2026-11-19",
+      "variantOf": null
+    },
+    "archeage chronicles playtest not loading": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:playtest"
+      ],
+      "firstSeen": "2026-11-19",
+      "lastSeen": "2026-11-19",
+      "variantOf": null
+    },
+    "archeage chronicles playtest not working": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:playtest"
+      ],
+      "firstSeen": "2026-11-19",
+      "lastSeen": "2026-11-19",
+      "variantOf": null
+    },
+    "archeage chronicles playtest october": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:playtest"
+      ],
+      "firstSeen": "2026-11-19",
+      "lastSeen": "2026-11-19",
+      "variantOf": null
+    },
+    "archeage chronicles playtest sign up": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:playtest"
+      ],
+      "firstSeen": "2026-11-19",
+      "lastSeen": "2026-11-19",
+      "variantOf": null
+    },
+    "archeage chronicles playtest time": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:playtest"
+      ],
+      "firstSeen": "2026-11-19",
+      "lastSeen": "2026-11-19",
+      "variantOf": null
+    },
+    "archeage chronicles xbox one": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:xbox"
+      ],
+      "firstSeen": "2026-11-19",
+      "lastSeen": "2026-11-19",
+      "variantOf": null
+    },
+    "archeage chronicles xbox release": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:xbox"
+      ],
+      "firstSeen": "2026-11-19",
+      "lastSeen": "2026-11-19",
+      "variantOf": "archeage chronicles release xbox"
+    },
+    "archeage chronicles xbox release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:xbox"
+      ],
+      "firstSeen": "2026-11-19",
+      "lastSeen": "2026-11-19",
+      "variantOf": "archeage chronicles release date xbox"
+    },
+    "archeage chronicles xbox series x": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:xbox"
+      ],
+      "firstSeen": "2026-11-19",
+      "lastSeen": "2026-11-19",
+      "variantOf": null
+    },
+    "is archeage chronicles playtest over": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:playtest"
+      ],
+      "firstSeen": "2026-11-19",
+      "lastSeen": "2026-11-19",
+      "variantOf": null
+    },
+    "when does archeage chronicles playtest end": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:playtest"
+      ],
+      "firstSeen": "2026-11-19",
+      "lastSeen": "2026-11-19",
+      "variantOf": null
+    },
+    "when does archeage chronicles playtest start": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:playtest"
+      ],
+      "firstSeen": "2026-11-19",
+      "lastSeen": "2026-11-19",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-12T20:37:13.260Z"
+  "updatedAt": "2026-11-19T13:42:24.228Z"
 }
