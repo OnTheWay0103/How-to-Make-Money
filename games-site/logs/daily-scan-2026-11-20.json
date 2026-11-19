@@ -1,0 +1,277 @@
+{
+  "scannedAt": "2026-11-19T17:20:38.395Z",
+  "unavailable": false,
+  "unavailableReason": null,
+  "window": {
+    "A": {
+      "min": 7,
+      "max": 21,
+      "since": "2026-11-26",
+      "until": "2026-12-10"
+    },
+    "B": {
+      "minAge": 30,
+      "maxAge": 180,
+      "since": "2026-05-23"
+    },
+    "C": {
+      "days": 30,
+      "since": "2026-10-20"
+    }
+  },
+  "filters": {
+    "minReviews": 10,
+    "eaMinReviews": 300,
+    "minWords": 20,
+    "minGuideWords": 15,
+    "preMinWords": 12,
+    "preMinGuideWords": 8,
+    "pLimit": 3
+  },
+  "counts": {
+    "fetched": 9798,
+    "pools": {
+      "A": 1334,
+      "B": 38,
+      "C": 1442
+    },
+    "typeRejected": {
+      "A": 0,
+      "B": 0,
+      "C": 4
+    },
+    "gate3Rejected": {
+      "A": 0,
+      "B": 2,
+      "C": 0,
+      "ttlDays": 30,
+      "slugs": [
+        "dirtybusiness",
+        "nazizombies"
+      ]
+    },
+    "skipped": {
+      "built": 38,
+      "noDate": 278,
+      "tooFewReviews": 5983,
+      "outOfWindow": 492
+    },
+    "harvested": 20,
+    "gate1Pass": 1,
+    "buildable": 1,
+    "serp": {
+      "applied": 0,
+      "blocked": 0,
+      "ttlDays": 30
+    },
+    "serpPreRejected": {
+      "A": 0,
+      "B": 5,
+      "C": 5,
+      "ttlDays": 30,
+      "slugs": [
+        "tyr",
+        "sandustry",
+        "openfront",
+        "funnelrunners",
+        "thelanternofthelaughlesssaint",
+        "phantombladezero",
+        "callofdutymodernwarfare4",
+        "finalfantasyresonance",
+        "bitcraftonline",
+        "archeagechronicles"
+      ]
+    },
+    "eaState": {
+      "inEa": 38,
+      "exited": 35,
+      "unknown": 0
+    }
+  },
+  "buildQueue": [
+    {
+      "name": "Carnival Hunt",
+      "appid": 1181550,
+      "slug": "carnivalhunt",
+      "pool": "B",
+      "eaState": "in-ea",
+      "releaseDate": "2026-07-23",
+      "ageDays": 119,
+      "daysToRelease": -119,
+      "reviews": 1089,
+      "words": 181,
+      "guideWords": 35,
+      "guideShare": 18.8,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "carnivalhunt.wiki",
+          "status": "000",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "carnivalhunt.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "carnivalhuntwiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "B",
+      "detail": {
+        "genres": [
+          "Action",
+          "Indie",
+          "Strategy",
+          "Early Access"
+        ],
+        "movies": 4,
+        "shots": 20,
+        "developers": [
+          "Crytivo",
+          "Beer Night Studio"
+        ],
+        "publishers": [
+          "Crytivo"
+        ]
+      }
+    }
+  ],
+  "nearMiss": [
+    {
+      "name": "Shroom and Gloom",
+      "slug": "shroomandgloom",
+      "eaState": "in-ea",
+      "reviews": 1589,
+      "words": 115,
+      "guideWords": 13,
+      "guideShare": 10.8,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 13<15"
+    },
+    {
+      "name": "Queen's Domain",
+      "slug": "queensdomain",
+      "eaState": null,
+      "reviews": 5542,
+      "words": 46,
+      "guideWords": 11,
+      "guideShare": 22.9,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 11<15"
+    },
+    {
+      "name": "Rollout Inline",
+      "slug": "rolloutinline",
+      "eaState": "in-ea",
+      "reviews": 497,
+      "words": 29,
+      "guideWords": 9,
+      "guideShare": 31,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 9<15"
+    },
+    {
+      "name": "Sudden Attack Zero Point",
+      "slug": "suddenattackzeropoint",
+      "eaState": "in-ea",
+      "reviews": 1820,
+      "words": 41,
+      "guideWords": 8,
+      "guideShare": 19.5,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 8<15"
+    },
+    {
+      "name": "City Car Driving 2.0",
+      "slug": "citycardriving20",
+      "eaState": "in-ea",
+      "reviews": 1327,
+      "words": 56,
+      "guideWords": 7,
+      "guideShare": 12.5,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 7<15"
+    },
+    {
+      "name": "Gunman Contracts - Stand Alone",
+      "slug": "gunmancontractsstandalone",
+      "eaState": "in-ea",
+      "reviews": 1787,
+      "words": 33,
+      "guideWords": 7,
+      "guideShare": 21.2,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 7<15"
+    },
+    {
+      "name": "Japanese Ramen Simulator",
+      "slug": "japaneseramensimulator",
+      "eaState": "in-ea",
+      "reviews": 763,
+      "words": 30,
+      "guideWords": 6,
+      "guideShare": 20,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 6<15"
+    },
+    {
+      "name": "The Guild 1 Remake: Europa 1410",
+      "slug": "theguild1remakeeuropa1410",
+      "eaState": "in-ea",
+      "reviews": 850,
+      "words": 21,
+      "guideWords": 4,
+      "guideShare": 19,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 4<15"
+    },
+    {
+      "name": "Psycho-Sleuth",
+      "slug": "psychosleuth",
+      "eaState": null,
+      "reviews": 1932,
+      "words": 14,
+      "guideWords": 3,
+      "guideShare": 21.4,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "词不足 14<20"
+    },
+    {
+      "name": "Galvatein : Adventurers' Guild",
+      "slug": "galvateinadventurersguild",
+      "eaState": "in-ea",
+      "reviews": 835,
+      "words": 9,
+      "guideWords": 3,
+      "guideShare": 30,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 9<20"
+    }
+  ]
+}

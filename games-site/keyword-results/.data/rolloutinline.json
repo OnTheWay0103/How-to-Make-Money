@@ -46,6 +46,21 @@
       "noiseRate": 0.7434,
       "anchorRate": 0.2566,
       "newKeywords": 0
+    },
+    {
+      "at": "2026-11-19T17:16:03.877Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 159,
+      "dedup": 113,
+      "valid": 29,
+      "independent": 29,
+      "variants": 0,
+      "noise": 84,
+      "noiseRate": 0.7434,
+      "anchorRate": 0.2566,
+      "newKeywords": 0
     }
   ],
   "keywords": {
@@ -56,7 +71,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-19",
+      "lastSeen": "2026-11-20",
       "variantOf": null
     },
     "rollout inline custom maps": {
@@ -66,7 +81,7 @@
         "google_suggest:二阶:maps"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-19",
+      "lastSeen": "2026-11-20",
       "variantOf": null
     },
     "rollout inline discord": {
@@ -76,7 +91,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-19",
+      "lastSeen": "2026-11-20",
       "variantOf": null
     },
     "rollout inline discord link": {
@@ -88,7 +103,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-19",
+      "lastSeen": "2026-11-20",
       "variantOf": null
     },
     "rollout inline discord mods": {
@@ -98,7 +113,7 @@
         "google_suggest:二阶:discord"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-19",
+      "lastSeen": "2026-11-20",
       "variantOf": null
     },
     "rollout inline discord server": {
@@ -108,7 +123,7 @@
         "google_suggest:二阶:discord"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-19",
+      "lastSeen": "2026-11-20",
       "variantOf": null
     },
     "rollout inline game": {
@@ -118,7 +133,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-19",
+      "lastSeen": "2026-11-20",
       "variantOf": null
     },
     "rollout inline game console": {
@@ -130,7 +145,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-19",
+      "lastSeen": "2026-11-20",
       "variantOf": null
     },
     "rollout inline game mods": {
@@ -140,7 +155,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-19",
+      "lastSeen": "2026-11-20",
       "variantOf": null
     },
     "rollout inline game platforms": {
@@ -150,7 +165,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-19",
+      "lastSeen": "2026-11-20",
       "variantOf": null
     },
     "rollout inline game price": {
@@ -160,7 +175,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-19",
+      "lastSeen": "2026-11-20",
       "variantOf": null
     },
     "rollout inline game ps5": {
@@ -172,7 +187,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-19",
+      "lastSeen": "2026-11-20",
       "variantOf": null
     },
     "rollout inline game ps5 release date": {
@@ -186,7 +201,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-19",
+      "lastSeen": "2026-11-20",
       "variantOf": null
     },
     "rollout inline game ps5 review": {
@@ -196,7 +211,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-19",
+      "lastSeen": "2026-11-20",
       "variantOf": null
     },
     "rollout inline game release date": {
@@ -207,7 +222,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-19",
+      "lastSeen": "2026-11-20",
       "variantOf": null
     },
     "rollout inline game release date xbox": {
@@ -217,7 +232,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-19",
+      "lastSeen": "2026-11-20",
       "variantOf": null
     },
     "rollout inline game steam": {
@@ -227,7 +242,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-19",
+      "lastSeen": "2026-11-20",
       "variantOf": null
     },
     "rollout inline game xbox": {
@@ -237,7 +252,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-19",
+      "lastSeen": "2026-11-20",
       "variantOf": null
     },
     "rollout inline game xbox series x": {
@@ -247,7 +262,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-19",
+      "lastSeen": "2026-11-20",
       "variantOf": null
     },
     "rollout inline map loader": {
@@ -257,7 +272,7 @@
         "google_suggest:二阶:maps"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-19",
+      "lastSeen": "2026-11-20",
       "variantOf": null
     },
     "rollout inline map mods": {
@@ -267,7 +282,7 @@
         "google_suggest:二阶:maps"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-19",
+      "lastSeen": "2026-11-20",
       "variantOf": null
     },
     "rollout inline maps": {
@@ -277,7 +292,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-19",
+      "lastSeen": "2026-11-20",
       "variantOf": null
     },
     "rollout inline mod maps": {
@@ -289,7 +304,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-19",
+      "lastSeen": "2026-11-20",
       "variantOf": null
     },
     "rollout inline mods": {
@@ -300,7 +315,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-19",
+      "lastSeen": "2026-11-20",
       "variantOf": null
     },
     "rollout inline release date": {
@@ -311,7 +326,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-19",
+      "lastSeen": "2026-11-20",
       "variantOf": null
     },
     "rollout inline review": {
@@ -321,7 +336,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-19",
+      "lastSeen": "2026-11-20",
       "variantOf": null
     },
     "rollout inline steam": {
@@ -331,7 +346,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-19",
+      "lastSeen": "2026-11-20",
       "variantOf": null
     },
     "rollout inline steam key": {
@@ -342,7 +357,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-19",
+      "lastSeen": "2026-11-20",
       "variantOf": null
     },
     "rollout inline xbox": {
@@ -352,11 +367,11 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-19",
+      "lastSeen": "2026-11-20",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-18T20:59:09.703Z"
+  "updatedAt": "2026-11-19T17:16:03.877Z"
 }

@@ -8,8 +8,8 @@
       "site": "shiftatmidnightwiki",
       "pv": 1391,
       "lifeStatus": "加码",
-      "lastExpanded": "2026-11-19",
-      "lastProduced": "coop-items-disappearing-guide (1,462w)"
+      "lastExpanded": "2026-11-20",
+      "lastProduced": "forest-limbs-stuck-guide (1,601w)"
     }
   ],
   "skips": [
@@ -189,7 +189,7 @@
       "caughtUpResult": "全站 43 个站点各 +1 篇；名单内 5 站 lastExpanded 已更新为 2026-10-23；无 SKIP。"
     }
   ],
-  "lastRun": "2026-11-17",
+  "lastRun": "2026-11-20",
   "catchUps": [
     {
       "date": "2026-10-23",
@@ -328,8 +328,18 @@
       "eligible": [
         "shiftatmidnightwiki"
       ]
+    },
+    {
+      "date": "2026-11-20",
+      "round": "04:00 CST（launchd com.games-site.auto-build-site）",
+      "produced": 1,
+      "skipped": 0,
+      "note": "2026-11-20 04:00 轮：eligible[] 只有 shiftatmidnightwiki（PV30=1367，change=+24，状态=加码），已按名单产出 1 篇 forest-limbs-stuck-guide.md（lint 1,601 词，body），并给 bug-fixes-stuck-items-softlocks 增加互链；build/deploy 完成，线上 /guides/forest-limbs-stuck-guide 实测 200（alias 两 IP 均 200），sitemap 已含该 slug，seo-check --live exit 0（ERROR 0/WARN 87），check-ad-slots --live exit 0。选题证据：GSC 窗口 2026-10-14→11-10，「shift at midnight limbs in forest」12 曝光/1 点击/排名 1.3，全部落在 story-walkthrough（该页只有 1 句）；Steam 讨论区 5 帖跨 2026-07-24→10-02，含 Jake Kwalee 2026-07-25 与 hermionekw [developer] 2026-09-17 两条官方回复。",
+      "eligible": [
+        "shiftatmidnightwiki"
+      ]
     }
   ],
   "pvCheckedAt": "2026-11-19T13:10:08.291Z",
-  "roundNote": "本轮扩充产出 0 篇，属规则要求的正常结果，非运行缺口：expansion-targets.mjs --json 的 eligible[] 只有 shiftatmidnightwiki（PV30=1405，change=+20，状态=加码），当日 04:00 轮已产出 1 篇 accessibility-options-guide.md（commit 6f544b22，04:08–04:11 部署，线上 /guides/accessibility-options-guide 实测 200），按「名单内每站每天各 1 篇」不重复产出。--verify shiftatmidnightwiki exit 0。另：logs/expand-daily.json 的 sites[].lastExpanded 仍写 2026-11-07，与实际（11-14/15/16/17 均有扩充）不一致，属派生记录滞后，未手改（该数组只能由 expansion-targets.mjs --apply 生成）。"
+  "roundNote": "2026-11-20 04:00 轮：eligible[] 只有 shiftatmidnightwiki（PV30=1367，change=+24，状态=加码），已按名单产出 1 篇 forest-limbs-stuck-guide.md（lint 1,601 词，body），并给 bug-fixes-stuck-items-softlocks 增加互链；build/deploy 完成，线上 /guides/forest-limbs-stuck-guide 实测 200（alias 两 IP 均 200），sitemap 已含该 slug，seo-check --live exit 0（ERROR 0/WARN 87），check-ad-slots --live exit 0。选题证据：GSC 窗口 2026-10-14→11-10，「shift at midnight limbs in forest」12 曝光/1 点击/排名 1.3，全部落在 story-walkthrough（该页只有 1 句）；Steam 讨论区 5 帖跨 2026-07-24→10-02，含 Jake Kwalee 2026-07-25 与 hermionekw [developer] 2026-09-17 两条官方回复。"
 }

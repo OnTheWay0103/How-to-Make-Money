@@ -16,6 +16,21 @@
       "noiseRate": 0.8182,
       "anchorRate": 0.1818,
       "newKeywords": 8
+    },
+    {
+      "at": "2026-11-19T17:19:18.079Z",
+      "locale": "en",
+      "requests": 25,
+      "failures": 0,
+      "raw": 91,
+      "dedup": 44,
+      "valid": 8,
+      "independent": 8,
+      "variants": 0,
+      "noise": 36,
+      "noiseRate": 0.8182,
+      "anchorRate": 0.1818,
+      "newKeywords": 0
     }
   ],
   "keywords": {
@@ -26,7 +41,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-19",
+      "lastSeen": "2026-11-20",
       "variantOf": null
     },
     "running train 走ル列車 gameplay": {
@@ -37,7 +52,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-19",
+      "lastSeen": "2026-11-20",
       "variantOf": null
     },
     "running train 走ル列車 key": {
@@ -48,7 +63,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-19",
+      "lastSeen": "2026-11-20",
       "variantOf": null
     },
     "running train 走ル列車 map": {
@@ -59,7 +74,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-19",
+      "lastSeen": "2026-11-20",
       "variantOf": null
     },
     "running train 走ル列車 price": {
@@ -69,7 +84,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-19",
+      "lastSeen": "2026-11-20",
       "variantOf": null
     },
     "running train 走ル列車 reddit": {
@@ -79,7 +94,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-19",
+      "lastSeen": "2026-11-20",
       "variantOf": null
     },
     "running train 走ル列車 steam": {
@@ -89,7 +104,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-19",
+      "lastSeen": "2026-11-20",
       "variantOf": null
     },
     "running train 走ル列車 vr": {
@@ -99,11 +114,11 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-19",
+      "lastSeen": "2026-11-20",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-18T20:54:06.594Z"
+  "updatedAt": "2026-11-19T17:19:18.079Z"
 }

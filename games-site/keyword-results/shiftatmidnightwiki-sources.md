@@ -228,3 +228,22 @@
 | Editorial | 排障顺序 / 预防清单 / FAQ | https://shiftatmidnightwiki.vercel.app/guides/coop-items-disappearing-guide | 2026-11-19 |
 
 **事实边界**：官方从未在公告中描述 co-op 物品消失；正文未给技术成因，全部排障步骤标为编辑建议。
+
+---
+
+## 2026-11-20 04:00 轮次 — `forest-limbs-stuck-guide`
+
+**页面**：`shiftatmidnightwiki/content/guides/forest-limbs-stuck-guide.md`
+**结论**：满足「≥2 独立来源且 ≥1 官方」——官方 3 条（发行方回复 + 开发者回复 + Steam News 全量扫描）+ 社区 4 帖 + 编辑整理 1 条（frontmatter `sources:` 内有逐条 URL、日期与引文）。
+
+| 类型 | 来源 | URL | 抓取日 |
+|---|---|---|---|
+| Official | Steam「Can't pickup limbs during the woods mission」Jake Kwalee（发行方）2026-07-25 | https://steamcommunity.com/app/3722330/discussions/1/581677493394875691/ | 2026-11-20 |
+| Official | Steam「i am replaying for another endinge」hermionekw [developer] 2026-09-17 | https://steamcommunity.com/app/3722330/discussions/1/564793766239569354/ | 2026-11-20 |
+| Official | Steam News API 全量 36 条（forest / limb / pick up / pickup / trash bag / woods 扫描，0 条修复） | https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=3722330&count=100&maxlength=0&format=json | 2026-11-20 |
+| Community | Steam「Can't pick up limbs during the forest mission」（General 跨版） | https://steamcommunity.com/app/3722330/discussions/0/581677493394875472/ | 2026-11-20 |
+| Community | Steam「Hey guys, did you know...」（近战打碎肢体 / 装袋给钱） | https://steamcommunity.com/app/3722330/discussions/0/581678423012987432/ | 2026-11-20 |
+| Community | Steam「Night 6 Forest limbs bug」（Windows 10，2026-10-02） | https://steamcommunity.com/app/3722330/discussions/1/581683835681635997/ | 2026-11-20 |
+| Editorial | 排障顺序 / 报告清单 / FAQ | https://shiftatmidnightwiki.vercel.app/guides/forest-limbs-stuck-guide | 2026-11-20 |
+
+**事实边界**：官方从未在公告中描述森林肢体任务或拾取修复；两条官方回复只确认「收到/在查」。正文未声称已修复，未给技术成因；「Shift 6」为社区写法，正文已标注班次随机、无官方任务表。

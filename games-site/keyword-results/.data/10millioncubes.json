@@ -1,0 +1,25 @@
+{
+  "slug": "10millioncubes",
+  "game": "10 Million Cubes",
+  "runs": [
+    {
+      "at": "2026-11-19T16:58:20.624Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 38,
+      "dedup": 24,
+      "valid": 0,
+      "independent": 0,
+      "variants": 0,
+      "noise": 24,
+      "noiseRate": 1,
+      "anchorRate": 0,
+      "newKeywords": 0
+    }
+  ],
+  "keywords": {},
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-11-19T16:58:20.624Z"
+}

@@ -16,6 +16,7 @@ keywords:
   - "shift at midnight item bug"
 related:
   - night-10-bucket-stuck-guide
+  - forest-limbs-stuck-guide
   - pc-performance-guide
   - save-system-and-cloud-guide
   - entity-survival-guide
@@ -100,6 +101,8 @@ A PC player reported on 8 October 2026 that after several playthroughs, every pi
 An Xbox player reported the same shape on 2 October 2026: after Night 8 some items could be picked up while others could not, restarting did not help, and later in the night the items became usable again before failing at random points. [Community]
 
 A third report from 23 August 2026 adds the same late-campaign pattern on Xbox Series hardware: weapons and traps stop responding on later days, shots stop registering, and the entity encounter tells the player to go back inside while they are already indoors. [Community]
+
+One narrower case has its own page: in the forest limb cleanup mission, the task props refuse the bag interaction while the rest of the night plays normally. See the [forest limbs stuck guide](/guides/forest-limbs-stuck-guide). [Community]
 
 In two reports the failure comes with an indoor "go back inside" prompt, a silhouette that moves while watched, and shots that stop registering — interaction, AI state and hit detection failing together. That points at corrupted session state, not a broken mouse or controller; the developer has not confirmed a cause. [Editorial]
 
