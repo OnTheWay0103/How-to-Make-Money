@@ -35,3 +35,23 @@
 1. 飞书「站点台账(人工)2026-11」填 Adsterra `global` / `guide` 两列 → 20:00 `sync-ledger-manual` 自动注入并部署。
 2. GSC 属性核验与 sitemap 提交（验证文件线上已 200）。
 3. `public/icon.png` 仍是模板图，需替换为各自游戏图标。
+
+---
+
+# QA 报告 — 2026-11-19 21:00 轮（追加）
+
+> 模式：quick ｜ 范围：shiftatmidnightwiki 扩充 1 篇（coop-items-disappearing-guide）
+
+## 结论
+
+| 站点 | 结论 | 🔴 阻断 | 🟡 警告 |
+|---|---|---:|---:|
+| shiftatmidnightwiki（扩充） | ✅ 通过（可发布） | 0 | 0 新增 |
+
+## shiftatmidnightwiki
+
+- 门禁：`pnpm build` exit 0（67 页，含新页）；`seo-check --live` exit 0（ERROR 0 / WARN 87，均为既有长度/canonical 项，按 2026-10-29 暂不处理）；`check-ad-slots --live` exit 0；`check-site-residue` exit 0；`lint-guides` 0 ERROR。
+- 编造检查：页面无新造实体，仅使用官方商店名、Steam 公告、Steam 讨论区原帖。机制断言按 `[Official]` / `[Community]` / `[Editorial]` 分列；「官方公告 0 命中」为对 Steam News API 全量 36 条的核对结果。
+- 一致性：与 `bug-fixes-stuck-items-softlocks`、`multiplayer-faq-guide`、`restocking-stuck-guide` 明确切开并互链，无意图重叠。
+- 线上验证：200、H1=1、title 一致；sitemap 含该 slug；`/guides` 已收录；5 条内链目标均存在。
+- 人工待办：无新增（广告位 / GSC 沿用飞书「站点台账(人工)」既有状态）。

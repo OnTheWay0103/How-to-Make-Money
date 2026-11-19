@@ -3,8 +3,12 @@
   "rows": [
     {
       "site": "shiftatmidnightwiki",
-      "types": ["扩充"],
-      "guides": ["thieves-shoplifters-guide"],
+      "types": [
+        "扩充"
+      ],
+      "guides": [
+        "thieves-shoplifters-guide"
+      ],
       "qa": "PASS",
       "url": "https://shiftatmidnightwiki.vercel.app/guides/thieves-shoplifters-guide",
       "verify": "200",
@@ -14,7 +18,9 @@
     },
     {
       "site": "mycopunkwiki",
-      "types": ["新建站"],
+      "types": [
+        "新建站"
+      ],
       "guides": [
         "beginner-guide",
         "characters-guide",
@@ -34,7 +40,9 @@
     },
     {
       "site": "backroomscodeyellowwiki",
-      "types": ["新建站"],
+      "types": [
+        "新建站"
+      ],
       "guides": [
         "beginner-guide",
         "how-to-play-with-friends",
@@ -51,6 +59,21 @@
       "commit": "fa6585dc",
       "words": 12534,
       "notes": "来源=2026-11-19 三池扫描队列 #3（B 池在营 EA，appid 4694270，EA 2026-09-25，498 评测，独立词 37 / 攻略型 38）。闸门2：SERP 复核 P=1（backrooms-code-yellow.wiki 196 URL），已回写。闸门3：词表人工扫描，词全部带完整品牌短语，无撞名；信息词收敛到 FAQ，未拆百科空页。实体名/编号不采信竞站（标 [Community]）。QA quick：0 阻断，三篇首段压到 ≤60 词 + 补 Patch #15 官方来源。SEO live exit 0，build 21 页；GA4 G-3SPELMGGSS（property 565117804）脚本自建并注册看板；线上 6 类页面 200 / H1=1 / sitemap 16。广告位待人工填飞书两列。"
+    },
+    {
+      "site": "shiftatmidnightwiki",
+      "types": [
+        "扩充"
+      ],
+      "guides": [
+        "coop-items-disappearing-guide"
+      ],
+      "qa": "PASS",
+      "url": "https://shiftatmidnightwiki.vercel.app/guides/coop-items-disappearing-guide",
+      "verify": "200",
+      "commit": "PENDING",
+      "words": 1462,
+      "notes": "反馈驱动（Steam 4 帖 / 9 条带日期回复 / 英俄中三语，覆盖 09-30→11-14；Steam News 全量 36 条 0 命中，官方从未描述 co-op 物品消失）。正文不编技术成因，8 条排障全标 [Editorial]。SEO live exit 0，ad-slots live exit 0，线上 200 / H1=1 / sitemap 含新页。"
     }
   ]
 }

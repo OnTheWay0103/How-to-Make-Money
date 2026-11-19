@@ -149,3 +149,51 @@ WARN 说明：87 条全部是存量页的 title/description 长度、词数、ca
 - 附带：`keyword-results/shiftatmidnight-gsc-gaps.md` 被 `node scripts/gsc-gaps.mjs` 重新生成（窗口 2026-10-14 → 2026-11-10），属机器产物，内容为更新后的同站数据
 - 未改动：`lib/seo-config.ts`、`lib/adsterra-zones.ts`、广告代码、`app/layout.tsx`、其他站点
 - 未执行：git commit / push
+
+---
+
+# 扩充记录 — shiftatmidnightwiki — 2026-11-19 21:00 轮（美东上午轮）
+
+> 同一站点同日第二轮扩充（04:00 轮写 `thieves-shoplifters-guide`，本轮写 `coop-items-disappearing-guide`）。
+
+## 1. 本轮结论
+
+- **WROTE**：新增 1 篇 `coop-items-disappearing-guide`
+- 标题：`Shift At Midnight Co-op Items Disappearing: What to Try`（55 字符）
+- 搜索意图：联机物品丢失/消失/desync 排障
+- 词数：正文约 **1,462**（不含表格）；首段 62 词
+- 线上：`https://shiftatmidnightwiki.vercel.app/guides/coop-items-disappearing-guide` **HTTP 200**（H1=1）
+- 证据强度：**中强**——4 条独立 Steam 帖、9 条带日期回复，覆盖 2026-09-30 → 11-14，英文/俄文/中文三组；官方公告全量 0 命中
+
+## 2. 选题理由
+
+1. **高频且跨月跨语言**：不是单帖孤证。
+2. **症状具体**：host 不受影响、guest 掉地/拾取即消失；一条回复给出触发时点（第 5 班后）；俄文帖描述拾取即消失后无法再拾取。
+3. **站内 53 篇全未覆盖**：bug-fixes 只写单人拿不起物品与顾客物品消失，multiplayer-faq 只写入局失败，pc-performance 只写单人性能。
+4. **官方从未描述**：Steam News API 全量 36 条按 item/drop/vanish/disappear/desync/sync/lag 扫描 0 命中；三条含修复的 changelog 均为泛化措辞。
+
+## 3. 内容边界
+
+- 明确写「无官方确认、无 changelog 命名、无公开技术成因」，不编 netcode 解释。
+- 8 条排障步骤全标 `[Editorial]`；官方 `network-issues-patch` 明确标为入局修复、对物品同步未验证。
+- 与单人 pickup bug / 顾客物品消失 / 补货锁屏三个近邻问题切开并互链。
+
+## 4. 校验证据
+
+| 检查 | 结果 |
+|---|---|
+| `pnpm build` | exit 0，67 页，含新页 |
+| `lint-guides shiftatmidnightwiki` | 0 ERROR（23 WARN 为既有文件 H1 告警） |
+| `check-site-residue` | exit 0 |
+| `seo-check --site … --live` | exit 0，ERROR 0 / WARN 87（既有长度/canonical，暂不处理） |
+| `check-ad-slots --live` | exit 0 |
+| 线上页面 | 200、H1=1、title 一致 |
+| sitemap / `/guides` | 均含该 slug |
+| 内链 | 5 个目标 slug 全部存在 |
+
+## 5. 改动文件
+
+- 新增：`shiftatmidnightwiki/content/guides/coop-items-disappearing-guide.md`
+- 更新：`logs/expand-shiftatmidnightwiki-2026-11-19.md`（本文件，追加本节）
+- 更新：`keyword-results/shiftatmidnightwiki-sources.md`（追加本轮来源）
+- 未改动：`lib/seo-config.ts`、`lib/adsterra-zones.ts`、广告代码、`app/layout.tsx`、其他站点

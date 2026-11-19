@@ -208,3 +208,23 @@
 1. Reddit 本轮 403 Blocked，玩家反馈全部来自 Steam 讨论区。
 2. 「Shift 7」这个夜晚号只在社区攻略里出现，论坛原帖只说「the first shoplifters」；正文已明确按社区归属处理。
 3. 偷窃事件的具体数值（偷多少、走哪个账户、是否影响评分）无任何一手来源，正文列入 Unconfirmed 而非估算。
+
+---
+
+## 2026-11-19 21:00 轮次 — `coop-items-disappearing-guide`
+
+**页面**：`shiftatmidnightwiki/content/guides/coop-items-disappearing-guide.md`
+**结论**：满足「≥2 独立来源且 ≥1 官方」——官方 3 条（Steam News 全量扫描 + network-issues 公告 + 6 人房公告）+ 社区 4 帖 + 编辑整理 1 条（frontmatter `sources:` 内有逐条 URL 与日期）。
+
+| 类型 | 来源 | URL | 抓取日 |
+|---|---|---|---|
+| Community | Steam「Vanishing dropped items」 | https://steamcommunity.com/app/3722330/discussions/1/564796840407518317/ | 2026-11-19 |
+| Community | Steam「Исчезают предметы」 | https://steamcommunity.com/app/3722330/discussions/1/567050311117651928/ | 2026-11-19 |
+| Community | Steam「联机太卡了，会吞道具」 | https://steamcommunity.com/app/3722330/discussions/0/581683835681416234/ | 2026-11-19 |
+| Community | Steam「Game Crashes in Multiplayer」 | https://steamcommunity.com/app/3722330/discussions/1/581684470096077110/ | 2026-11-19 |
+| Official | Steam News API 全量 36 条（item/drop/vanish/desync/lag 扫描） | https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=3722330&count=100&maxlength=0&format=json | 2026-11-19 |
+| Official | 「CAN'T JOIN A LOBBY?」network-issues-patch | 同上（2026-07-22 公告） | 2026-11-19 |
+| Official | 「6 PLAYER LOBBIES + FIXES」3 人设计上限 | 同上（2026-07-23 公告） | 2026-11-19 |
+| Editorial | 排障顺序 / 预防清单 / FAQ | https://shiftatmidnightwiki.vercel.app/guides/coop-items-disappearing-guide | 2026-11-19 |
+
+**事实边界**：官方从未在公告中描述 co-op 物品消失；正文未给技术成因，全部排障步骤标为编辑建议。

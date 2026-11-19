@@ -2,7 +2,7 @@
 
 - 数据窗口：2026-10-14 → 2026-11-10（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
-- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 7 条、已有独立页 76 条、已有专门小节 16 条、只在正文提过 35 条。
+- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 7 条、已有独立页 78 条、已有专门小节 16 条、只在正文提过 34 条。
 
 > GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。
 
@@ -26,9 +26,8 @@
 | shift at midnight cobra cola | 10 | 0 | 0.00% | 6.8 | 核心机制 | accessibility-options-guide | 观察 |
 | shift at midnight historia | 10 | 0 | 0.00% | 3.8 | 核心机制 | accessibility-options-guide | 观察 |
 | shift at midnight sad face plant | 10 | 0 | 0.00% | 7.9 | 核心机制 | new-customers-guide | 观察 |
-| shift at midnight shoplifters | 10 | 0 | 0.00% | 6.0 | 核心机制 | accessibility-options-guide | 观察 |
 
-共 17 条候选，其中「该写」0 条。
+共 16 条候选，其中「该写」0 条。
 
 ## 只缺小节（已有页在排名，别新开页）
 
@@ -53,7 +52,6 @@
 | time displacement headaches shift at midnight | 16 | 5.4 | new-customers-guide |
 | deer people shift at midnight | 15 | 6.8 | antler-men-forest-folk-guide |
 | shift at midnight meat man | 15 | 7.5 | antler-men-forest-folk-guide |
-| shift at midnight thief | 15 | 7.9 | advanced-tactics |
 | shift at midnight dia nuur | 15 | 5.6 | new-customers-guide |
 | final warning the never ending shift | 14 | 6.0 | advanced-tactics |
 | shift at midnight run from dentist | 14 | 2.2 | advanced-tactics |
