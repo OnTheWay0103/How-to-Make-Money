@@ -1,7 +1,7 @@
-# SEO 修复清单 — 2026-11-19
+# SEO 修复清单 — 2026-11-20
 
-站点：shiftatmidnightwiki　模式：本地
-ERROR 0 / WARN 77
+站点：shiftatmidnightwiki　模式：本地 + 线上
+ERROR 0 / WARN 87
 
 ## ERROR（必须修）
 
@@ -88,3 +88,13 @@ ERROR 0 / WARN 77
 | P-TITLE-LEN | shiftatmidnightwiki/content/guides/weapons-guide.md | title 67 字符（口径 40–60） |
 | P-DESC-LEN | shiftatmidnightwiki/content/guides/weapons-guide.md | description 172 字符（口径 140–160） |
 | P-WORDS | shiftatmidnightwiki/content/guides/weapons-guide.md | 744 词，低于项目口径 1200 |
+| L-TITLE-LEN | shiftatmidnightwiki.vercel.app/ | title 22 字符（口径 40–60） |
+| L-DESC-LEN | shiftatmidnightwiki.vercel.app/ | description 213 字符（口径 140–160） |
+| L-CANONICAL | shiftatmidnightwiki.vercel.app/ | 没有 rel=canonical（已知缺口，暂不处理） |
+| L-TITLE-LEN | shiftatmidnightwiki.vercel.app/guides | title 35 字符（口径 40–60） |
+| L-CANONICAL | shiftatmidnightwiki.vercel.app/guides | 没有 rel=canonical（已知缺口，暂不处理） |
+| L-TITLE-LEN | shiftatmidnightwiki.vercel.app/faq | title 84 字符（口径 40–60） |
+| L-DESC-LEN | shiftatmidnightwiki.vercel.app/faq | description 161 字符（口径 140–160） |
+| L-CANONICAL | shiftatmidnightwiki.vercel.app/faq | 没有 rel=canonical（已知缺口，暂不处理） |
+| L-CANONICAL | shiftatmidnightwiki.vercel.app/tier-list | 没有 rel=canonical（已知缺口，暂不处理） |
+| L-TITLE-LEN | shiftatmidnightwiki.vercel.app/guides/accessibility-options-guide | title 77 字符（口径 40–60） |

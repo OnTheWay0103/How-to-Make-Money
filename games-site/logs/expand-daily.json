@@ -2,14 +2,14 @@
   "description": "每日内容扩充跟踪（docs/每日内容扩充计划.md）—— 名单由 scripts/expansion-targets.mjs --apply 生成，MUST NOT 手改 sites 数组",
   "mechanism": "daily-per-site",
   "ruleUpdated": "2026-09-02",
-  "pvSnapshotDate": "2026-11-19",
+  "pvSnapshotDate": "2026-11-20",
   "sites": [
     {
       "site": "shiftatmidnightwiki",
-      "pv": 1391,
+      "pv": 1361,
       "lifeStatus": "加码",
-      "lastExpanded": "2026-11-20",
-      "lastProduced": "forest-limbs-stuck-guide (1,601w)"
+      "lastExpanded": "2026-11-21",
+      "lastProduced": "emotion-scanner-missing-guide (1,600w)"
     }
   ],
   "skips": [
@@ -207,49 +207,49 @@
   "pvSource": "dashboard /api/traffic，窗口 最近 30 天（GA4 30daysAgo → today）",
   "watchlist": [
     {
-      "site": "waterparksimulatorwiki",
-      "pv": 867,
-      "lastExpanded": "2026-11-06",
-      "lastProduced": "ticket-machine-entrance-queue-guide (1,494w)",
-      "note": "PV30=922 已跌破 1000，移出每日名单；复核过线自动回归"
-    },
-    {
       "site": "themoundwiki",
-      "pv": 865,
+      "pv": 866,
       "lastExpanded": "2026-10-24",
       "note": "2026-10-26 复核跌破 1000 移出每日名单；当日新页 SKIP（无 ≥3 独立玩家来源选题），改做 1.06 补丁校准"
     },
     {
       "site": "spiritvalewiki",
-      "pv": 860,
+      "pv": 861,
       "lastExpanded": "2026-10-27",
       "lastProduced": "party-exp-and-loot-sharing-guide (1,335w)",
       "note": "已产出后跌破 1000，下次复核过线自动回归"
     },
     {
+      "site": "waterparksimulatorwiki",
+      "pv": 812,
+      "lastExpanded": "2026-11-06",
+      "lastProduced": "ticket-machine-entrance-queue-guide (1,494w)",
+      "note": "PV30=922 已跌破 1000，移出每日名单；复核过线自动回归"
+    },
+    {
       "site": "nivalisnightswiki",
-      "pv": 680,
+      "pv": 656,
       "lastExpanded": "2026-11-04",
       "lastProduced": "save-guide (1,337w)",
       "note": "PV30=959 已跌破 1000，移出每日名单；复核过线自动回归"
     },
     {
       "site": "sephiriawiki",
-      "pv": 660,
+      "pv": 641,
       "lastExpanded": "2026-10-30",
       "lastProduced": "mods-workshop-guide (1,287w)",
       "note": "PV30=937 已跌破 1000，移出每日名单；复核过线自动回归"
     },
     {
       "site": "tearsofmetalwiki",
-      "pv": 335,
+      "pv": 311,
       "lastExpanded": "2026-10-27",
       "lastProduced": "armor-sets-gear-unlock-guide (1,396w)",
       "note": "已产出后跌破 1000，下次复核过线自动回归"
     },
     {
       "site": "grainrotwiki",
-      "pv": 120,
+      "pv": 110,
       "lastExpanded": "2026-10-26",
       "lastProduced": "save-files-and-coop-progress-guide (1,500w)",
       "note": "已产出后跌破 1000，下次复核过线自动回归"
@@ -352,6 +352,6 @@
       "note": "本轮扩充产出 0 篇，属规则要求的正常结果，非运行缺口：expansion-targets.mjs --json 的 eligible[] 只有 shiftatmidnightwiki（PV30=1388，change=+26，状态=加码），当日 04:00 轮已产出 1 篇 forest-limbs-stuck-guide.md（lint 1,601 词，已部署，线上 /guides/forest-limbs-stuck-guide 200），按「名单内每站每天各 1 篇」不重复产出。--verify shiftatmidnightwiki exit 0。"
     }
   ],
-  "pvCheckedAt": "2026-11-19T13:10:08.291Z",
+  "pvCheckedAt": "2026-11-20T20:17:14.391Z",
   "roundNote": "2026-11-20 04:00 轮：eligible[] 只有 shiftatmidnightwiki（PV30=1367，change=+24，状态=加码），已按名单产出 1 篇 forest-limbs-stuck-guide.md（lint 1,601 词，body），并给 bug-fixes-stuck-items-softlocks 增加互链；build/deploy 完成，线上 /guides/forest-limbs-stuck-guide 实测 200（alias 两 IP 均 200），sitemap 已含该 slug，seo-check --live exit 0（ERROR 0/WARN 87），check-ad-slots --live exit 0。选题证据：GSC 窗口 2026-10-14→11-10，「shift at midnight limbs in forest」12 曝光/1 点击/排名 1.3，全部落在 story-walkthrough（该页只有 1 句）；Steam 讨论区 5 帖跨 2026-07-24→10-02，含 Jake Kwalee 2026-07-25 与 hermionekw [developer] 2026-09-17 两条官方回复。"
 }
