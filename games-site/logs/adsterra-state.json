@@ -808,5 +808,15 @@
       "hash": "8fee790a43af",
       "deployedAt": "2026-11-18T23:50:38.752Z"
     }
+  },
+  "carnivalhuntwiki": {
+    "global": {
+      "hash": "55543146147c",
+      "deployedAt": "2026-11-20T12:01:51.365Z"
+    },
+    "guide": {
+      "hash": "2f019515ab47",
+      "deployedAt": "2026-11-20T12:01:51.365Z"
+    }
   }
 }
