@@ -122,3 +122,6 @@ footer.site a { color: var(--ink-2); }
   color: var(--muted); font-size: 11px; letter-spacing: .12em; text-transform: uppercase;
 }
 .ad-slot::before { content: "Advertisement"; }
+
+.ad-slot.filled { border: 0; padding: 0; min-height: 0; background: none; display: block; }
+.ad-slot.filled::before { content: none; }
