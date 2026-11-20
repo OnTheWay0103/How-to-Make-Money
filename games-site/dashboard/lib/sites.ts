@@ -478,4 +478,12 @@ export const SITES: SiteConfig[] = [
     propertyId: '565262856',
     gaId: 'G-803RVT2F4W',
   },
+  {
+    // 非游戏站：hqbtour 是独立的静态站（源码在 ~/DEV/hqbtour），
+    // 只借看板看 PV，不进游戏站台账、不参与三池/止损那套口径。
+    name: 'HQBTour',
+    propertyId: '565283932',
+    gaId: 'G-S7YPDHCSXH',
+    createdAt: '2026-11-20',
+  },
 ];
