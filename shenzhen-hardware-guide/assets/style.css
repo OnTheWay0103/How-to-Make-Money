@@ -114,3 +114,11 @@ footer.site a { color: var(--ink-2); }
   nav.main { display: none; }
   .hero { padding: 44px 0 36px; }
 }
+
+.ad-slot {
+  margin: 26px auto; padding: 14px; min-height: 110px; max-width: 970px;
+  display: flex; align-items: center; justify-content: center;
+  border: 1px dashed var(--line); border-radius: 8px; background: var(--bg-2);
+  color: var(--muted); font-size: 11px; letter-spacing: .12em; text-transform: uppercase;
+}
+.ad-slot::before { content: "Advertisement"; }

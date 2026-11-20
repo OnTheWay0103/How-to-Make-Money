@@ -1,0 +1,4 @@
+# Cloudflare Static Assets 307s /x.html -> /x, so Search Console's HTML-file
+# check gets a redirect instead of a 200. Serve the same content from a .txt
+# asset at the exact URL Google asks for.
+/google12f8715471cef7b7.html /gsc-verify.txt 200
