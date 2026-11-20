@@ -486,4 +486,12 @@ export const SITES: SiteConfig[] = [
     gaId: 'G-S7YPDHCSXH',
     createdAt: '2026-11-20',
   },
+  {
+    // 非游戏站：深圳硬件指南，静态多页站（源码在 games-site/shenzhen-hardware-guide）。
+    // GA4 属性是既有的，站里一直挂着 G-XSE8QH3PB4。
+    name: 'Shenzhen Hardware Guide',
+    propertyId: '565335732',
+    gaId: 'G-XSE8QH3PB4',
+    createdAt: '2026-11-21',
+  },
 ];
