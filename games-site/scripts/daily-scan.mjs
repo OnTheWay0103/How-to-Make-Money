@@ -13,7 +13,7 @@
  *    不需要任何「这条判死了以后怎么办」的状态记录。
  *
  * ── 一道命令串起四步（2026-11-11 起改为三池并行）────────────────────────────
- *   ① 拉三池    A 前瞻 `filter=comingsoon` T+7~T+21｜B EA `tags=493` 进入 EA 30~180 天且**当前
+ *   ① 拉三池    A 前瞻 `filter=comingsoon` T+0~T+21（2026-11-20 由 7 改 0）｜B EA `tags=493` 进入 EA 30~180 天且**当前
  *               仍在 EA**（exited 已转正的不算）｜C 发售 `Released_DESC` 最近 30 天
  *   ② 预筛+类型闸 分池窗口/评测门槛 → B 池批量判 EA 状态排掉已转正的 → 取短名单（同品类最多 2 个）→ store
  *               `appdetails` 判 genres（排 meme/派对/软件）→ A 池另判截图数
@@ -76,7 +76,7 @@ const MIN_REVIEWS = Math.max(0, Number(val('--min-reviews', '10')) || 10); // C 
 const EA_MIN_AGE = Math.max(0, Number(val('--ea-min-age', '30')) || 30); // B 池：进入 EA 已 N 天
 const EA_MAX_AGE = Math.max(EA_MIN_AGE + 1, Number(val('--ea-max-age', '180')) || 180);
 const EA_MIN_REVIEWS = Math.max(0, Number(val('--ea-min-reviews', '300')) || 300);
-const PRE_MIN = Math.max(0, Number(val('--pre-min', '7')) || 7); // A 池：距发售 7~21 天
+const PRE_MIN = Math.max(0, Number(val('--pre-min', '0')) || 0); // A 池：距发售 0~21 天（2026-11-20 由 7 改 0）
 const PRE_MAX = Math.max(PRE_MIN + 1, Number(val('--pre-max', '21')) || 21);
 const POOL_A = !has('--no-pre');
 const POOL_B = !has('--no-ea');
@@ -1025,9 +1025,14 @@ if (DO_HARVEST) {
       ? `不可判定（采词失败：${row.harvestError}）`
       : passWords && passGuide
         ? 'PASS'
-        : !passWords
-          ? `词不足 ${rep.independent}<${needWords}`
-          : `攻略型词 ${rep.guide}<${needGuide}`;
+        /* A 池在发售前采到 0 词是必然的（Suggest 里还没有 codes/tier list 这些后缀），
+           2026-11-20 起记「观察」而不是「未过闸」—— 它不该在统计里冒充一次失败，
+           也不该因为「词不足」被排除出第二天的窗口（窗口每天滚动，本来就会重扫）。 */
+        : row.pool === 'A' && rep.independent === 0
+          ? '发售前无后缀词（观察，不判死）'
+          : !passWords
+            ? `词不足 ${rep.independent}<${needWords}`
+            : `攻略型词 ${rep.guide}<${needGuide}`;
     log(
       `  ${row.gate1 === 'PASS' ? '✓' : '✗'} [${row.pool}] ${row.name}：独立词 ${rep.independent}｜攻略型 ${rep.guide}（${row.guideShare}%）｜${row.gate1}`,
     );
