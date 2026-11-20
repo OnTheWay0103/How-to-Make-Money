@@ -1,0 +1,25 @@
+{
+  "slug": "aplaceforhue",
+  "game": "A Place for Hue",
+  "runs": [
+    {
+      "at": "2026-11-20T17:07:13.258Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 29,
+      "dedup": 25,
+      "valid": 0,
+      "independent": 0,
+      "variants": 0,
+      "noise": 25,
+      "noiseRate": 1,
+      "anchorRate": 0,
+      "newKeywords": 0
+    }
+  ],
+  "keywords": {},
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-11-20T17:07:13.258Z"
+}

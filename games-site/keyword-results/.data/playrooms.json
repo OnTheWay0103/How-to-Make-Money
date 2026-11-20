@@ -46,6 +46,21 @@
       "noiseRate": 0.7767,
       "anchorRate": 0.2233,
       "newKeywords": 5
+    },
+    {
+      "at": "2026-11-20T20:19:26.607Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 236,
+      "dedup": 221,
+      "valid": 54,
+      "independent": 49,
+      "variants": 5,
+      "noise": 167,
+      "noiseRate": 0.7557,
+      "anchorRate": 0.2443,
+      "newKeywords": 18
     }
   ],
   "keywords": {
@@ -57,7 +72,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-21",
       "variantOf": null
     },
     "dreamcore playrooms tips": {
@@ -67,7 +82,7 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-21",
       "variantOf": null
     },
     "dreamcore playrooms update": {
@@ -77,7 +92,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-21",
       "variantOf": null
     },
     "groh playrooms price": {
@@ -87,7 +102,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-21",
       "variantOf": null
     },
     "playrooms achievements": {
@@ -130,7 +145,7 @@
         "google_suggest:后缀:mods"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-21",
       "variantOf": null
     },
     "playrooms for sale": {
@@ -141,7 +156,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-21",
       "variantOf": null
     },
     "playrooms game": {
@@ -151,7 +166,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-21",
       "variantOf": null
     },
     "playrooms game ball pit": {
@@ -161,7 +176,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-21",
       "variantOf": null
     },
     "playrooms game demo": {
@@ -172,7 +187,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-21",
       "variantOf": null
     },
     "playrooms game green office": {
@@ -244,7 +259,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-21",
       "variantOf": null
     },
     "playrooms game where to play": {
@@ -275,7 +290,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-21",
       "variantOf": null
     },
     "playrooms guide": {
@@ -316,7 +331,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-21",
       "variantOf": null
     },
     "playrooms school staircase": {
@@ -367,7 +382,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-21",
       "variantOf": null
     },
     "playrooms steam game": {
@@ -377,7 +392,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-21",
       "variantOf": "playrooms game steam"
     },
     "playrooms update": {
@@ -387,7 +402,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-21",
       "variantOf": null
     },
     "playrooms whale": {
@@ -397,7 +412,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-21",
       "variantOf": null
     },
     "pop playrooms prices": {
@@ -408,7 +423,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-21",
       "variantOf": null
     },
     "rainbow playrooms prices": {
@@ -419,7 +434,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-21",
       "variantOf": null
     },
     "smart playrooms reddit": {
@@ -429,7 +444,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-21",
       "variantOf": null
     },
     "the classrooms playrooms guide": {
@@ -439,7 +454,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-21",
       "variantOf": null
     },
     "custom playrooms": {
@@ -449,7 +464,7 @@
         "google_suggest:二阶:custom"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-21",
       "variantOf": null
     },
     "dreamcore playrooms achievements": {
@@ -459,7 +474,7 @@
         "google_suggest:二阶:dreamcore"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-21",
       "variantOf": null
     },
     "dreamcore playrooms castle": {
@@ -469,7 +484,7 @@
         "google_suggest:二阶:dreamcore"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-21",
       "variantOf": null
     },
     "dreamcore playrooms castle room": {
@@ -479,7 +494,7 @@
         "google_suggest:二阶:dreamcore"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-21",
       "variantOf": null
     },
     "dreamcore playrooms flashlight": {
@@ -489,7 +504,7 @@
         "google_suggest:二阶:dreamcore"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-21",
       "variantOf": null
     },
     "dreamcore playrooms generators": {
@@ -499,7 +514,7 @@
         "google_suggest:二阶:dreamcore"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-21",
       "variantOf": null
     },
     "dreamcore playrooms key locations": {
@@ -509,7 +524,7 @@
         "google_suggest:二阶:dreamcore"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-21",
       "variantOf": null
     },
     "dreamcore playrooms keys": {
@@ -519,7 +534,7 @@
         "google_suggest:二阶:dreamcore"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-21",
       "variantOf": null
     },
     "dreamcore playrooms pastel room generator": {
@@ -529,7 +544,7 @@
         "google_suggest:二阶:dreamcore"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-21",
       "variantOf": null
     },
     "dreamcore playrooms walkthrough": {
@@ -539,7 +554,7 @@
         "google_suggest:二阶:dreamcore"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-21",
       "variantOf": null
     },
     "greenwich playrooms": {
@@ -589,7 +604,7 @@
         "google_suggest:二阶:dreamcore"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-21",
       "variantOf": null
     },
     "playrooms dreamcore map": {
@@ -599,17 +614,17 @@
         "google_suggest:二阶:dreamcore"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-21",
       "variantOf": null
     },
     "playrooms for kids": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:locations"
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-21",
       "variantOf": null
     },
     "playrooms game office phone": {
@@ -668,10 +683,11 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:locations"
+        "google_suggest:二阶:near",
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-21",
       "variantOf": null
     },
     "playrooms office phone": {
@@ -724,7 +740,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-21",
       "variantOf": null
     },
     "playrooms school stairs": {
@@ -735,7 +751,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-21",
       "variantOf": null
     },
     "playrooms stairs": {
@@ -747,9 +763,190 @@
       "firstSeen": "2026-11-13",
       "lastSeen": "2026-11-13",
       "variantOf": null
+    },
+    "baby playrooms near me": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:near"
+      ],
+      "firstSeen": "2026-11-21",
+      "lastSeen": "2026-11-21",
+      "variantOf": null
+    },
+    "backrooms playrooms": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:backrooms"
+      ],
+      "firstSeen": "2026-11-21",
+      "lastSeen": "2026-11-21",
+      "variantOf": null
+    },
+    "backrooms playrooms guardian": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:backrooms"
+      ],
+      "firstSeen": "2026-11-21",
+      "lastSeen": "2026-11-21",
+      "variantOf": null
+    },
+    "best playrooms near me": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:near"
+      ],
+      "firstSeen": "2026-11-21",
+      "lastSeen": "2026-11-21",
+      "variantOf": null
+    },
+    "indoor playrooms near me": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:near"
+      ],
+      "firstSeen": "2026-11-21",
+      "lastSeen": "2026-11-21",
+      "variantOf": null
+    },
+    "kids playrooms near me": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:kids"
+      ],
+      "firstSeen": "2026-11-21",
+      "lastSeen": "2026-11-21",
+      "variantOf": null
+    },
+    "playrooms backrooms": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-21",
+      "lastSeen": "2026-11-21",
+      "variantOf": "backrooms playrooms"
+    },
+    "playrooms backrooms game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:backrooms"
+      ],
+      "firstSeen": "2026-11-21",
+      "lastSeen": "2026-11-21",
+      "variantOf": null
+    },
+    "playrooms backrooms level": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:backrooms"
+      ],
+      "firstSeen": "2026-11-21",
+      "lastSeen": "2026-11-21",
+      "variantOf": null
+    },
+    "playrooms backrooms roblox": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:backrooms"
+      ],
+      "firstSeen": "2026-11-21",
+      "lastSeen": "2026-11-21",
+      "variantOf": null
+    },
+    "playrooms demo": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-21",
+      "lastSeen": "2026-11-21",
+      "variantOf": null
+    },
+    "playrooms dreamcore": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-21",
+      "lastSeen": "2026-11-21",
+      "variantOf": null
+    },
+    "playrooms for kids near me": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-21",
+      "lastSeen": "2026-11-21",
+      "variantOf": "kids playrooms near me"
+    },
+    "playrooms for toddlers": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-21",
+      "lastSeen": "2026-11-21",
+      "variantOf": null
+    },
+    "playrooms for toddlers near me": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:toddlers",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-21",
+      "lastSeen": "2026-11-21",
+      "variantOf": null
+    },
+    "playrooms near me for kids": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:near"
+      ],
+      "firstSeen": "2026-11-21",
+      "lastSeen": "2026-11-21",
+      "variantOf": "kids playrooms near me"
+    },
+    "playrooms near me for toddlers": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:near"
+      ],
+      "firstSeen": "2026-11-21",
+      "lastSeen": "2026-11-21",
+      "variantOf": "playrooms for toddlers near me"
+    },
+    "sensory playrooms near me": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:near"
+      ],
+      "firstSeen": "2026-11-21",
+      "lastSeen": "2026-11-21",
+      "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-13T13:30:31.878Z"
+  "updatedAt": "2026-11-20T20:19:26.607Z"
 }

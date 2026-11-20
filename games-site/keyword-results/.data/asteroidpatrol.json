@@ -1,0 +1,48 @@
+{
+  "slug": "asteroidpatrol",
+  "game": "Asteroid Patrol",
+  "runs": [
+    {
+      "at": "2026-11-20T17:08:06.695Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 22,
+      "dedup": 16,
+      "valid": 2,
+      "independent": 2,
+      "variants": 0,
+      "noise": 14,
+      "noiseRate": 0.875,
+      "anchorRate": 0.125,
+      "newKeywords": 2
+    }
+  ],
+  "keywords": {
+    "3d asteroid patrol": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:co op"
+      ],
+      "firstSeen": "2026-11-21",
+      "lastSeen": "2026-11-21",
+      "variantOf": null
+    },
+    "asteroid patrol": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:co op",
+        "google_suggest:后缀:guide",
+        "google_suggest:探针:skills"
+      ],
+      "firstSeen": "2026-11-21",
+      "lastSeen": "2026-11-21",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-11-20T17:08:06.695Z"
+}
