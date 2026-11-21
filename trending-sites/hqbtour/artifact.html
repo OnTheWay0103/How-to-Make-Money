@@ -1,0 +1,1005 @@
+
+<title>HQBTour Shenzhen</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Guided sourcing trips through Huaqiangbei and Shenzhen's factory belt. English-speaking local guides, supplier shortlists, factory visits, and rapid prototyping for hardware founders and sourcing teams.">
+<link rel="canonical" href="https://hqbtour.vercel.app/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="HQBTour — Shenzhen Hardware Sourcing &amp; Huaqiangbei Tours">
+<meta property="og:description" content="Walk Huaqiangbei with a local sourcing team. Supplier meetings, factory visits, prototyping, and a costed next step before you fly home.">
+<meta property="og:url" content="https://hqbtour.vercel.app/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;display=swap">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TravelAgency",
+  "name": "HQBTour",
+  "url": "https://hqbtour.vercel.app/",
+  "email": "zhaoq8278@gmail.com",
+  "description": "Private sourcing trips and guided tours of the Huaqiangbei electronics market and Shenzhen's factory belt for hardware founders, sourcing agents, and procurement teams.",
+  "areaServed": { "@type": "City", "name": "Shenzhen" },
+  "address": { "@type": "PostalAddress", "addressLocality": "Shenzhen", "addressRegion": "Guangdong", "addressCountry": "CN" },
+  "makesOffer": [
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Huaqiangbei electronics market tour" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Shenzhen supplier and factory visits" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Shenzhen rapid prototyping trip" } }
+  ]
+}
+</script>
+<style>
+/* ============================================================
+   HQBTour — design tokens
+   Palette: cool paper + PCB green + copper, technical datasheet
+   Type: Archivo (display) / IBM Plex Sans (body) / IBM Plex Mono (data)
+   Layout: editorial hero + route card, hairline sections, 12-col feel
+   ============================================================ */
+:root {
+  --bg: #f2f5f1;
+  --surface: #ffffff;
+  --surface-2: #e7ede7;
+  --ink: #0d1a15;
+  --muted: #56665e;
+  --line: #d2dbd4;
+  --line-strong: #b8c6bc;
+  --accent: #0b6b4f;
+  --accent-2: #b45f2a;
+  --accent-ink: #ffffff;
+  --focus: #0b6b4f;
+  --shadow: 0 18px 50px rgba(13, 26, 21, 0.10);
+  --display: "Archivo", "Helvetica Neue", Arial, sans-serif;
+  --body: "IBM Plex Sans", "Helvetica Neue", Arial, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #09120f;
+    --surface: #101d18;
+    --surface-2: #16261f;
+    --ink: #e9f0eb;
+    --muted: #9aafa5;
+    --line: #243830;
+    --line-strong: #355044;
+    --accent: #57d6a4;
+    --accent-2: #e39a63;
+    --accent-ink: #06251a;
+    --focus: #57d6a4;
+    --shadow: 0 18px 50px rgba(0, 0, 0, 0.35);
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #09120f;
+  --surface: #101d18;
+  --surface-2: #16261f;
+  --ink: #e9f0eb;
+  --muted: #9aafa5;
+  --line: #243830;
+  --line-strong: #355044;
+  --accent: #57d6a4;
+  --accent-2: #e39a63;
+  --accent-ink: #06251a;
+  --focus: #57d6a4;
+  --shadow: 0 18px 50px rgba(0, 0, 0, 0.35);
+  color-scheme: dark;
+}
+:root[data-theme="light"] {
+  --bg: #f2f5f1;
+  --surface: #ffffff;
+  --surface-2: #e7ede7;
+  --ink: #0d1a15;
+  --muted: #56665e;
+  --line: #d2dbd4;
+  --line-strong: #b8c6bc;
+  --accent: #0b6b4f;
+  --accent-2: #b45f2a;
+  --accent-ink: #ffffff;
+  --focus: #0b6b4f;
+  --shadow: 0 18px 50px rgba(13, 26, 21, 0.10);
+  color-scheme: light;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--body);
+  font-size: 16px;
+  line-height: 1.6;
+  padding-left: max(20px, env(safe-area-inset-left, 0px));
+  padding-right: max(20px, env(safe-area-inset-right, 0px));
+  padding-block: 0;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0 0 auto;
+  height: env(safe-area-inset-top, 0px);
+  z-index: 40;
+  background: var(--bg);
+}
+img, svg { max-width: 100%; }
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+button, input, select, textarea { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+.skip {
+  position: absolute; left: 16px; top: -80px; z-index: 100;
+  background: var(--accent); color: var(--accent-ink);
+  padding: 10px 14px; border-radius: 2px; font-weight: 600;
+}
+.skip:focus { top: 14px; }
+
+.wrap { width: 100%; max-width: 1180px; margin-inline: auto; }
+.mono { font-family: var(--mono); }
+.eyebrow {
+  display: inline-flex; align-items: center; gap: 9px;
+  font-family: var(--mono); font-size: 11px; font-weight: 500;
+  letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted);
+}
+.eyebrow::before {
+  content: ""; width: 22px; height: 1px; background: var(--accent);
+}
+h1, h2, h3 { font-family: var(--display); text-wrap: balance; margin: 0; }
+h1 { font-size: clamp(2.7rem, 6.4vw, 5.4rem); line-height: 0.94; letter-spacing: -0.035em; font-weight: 800; }
+h2 { font-size: clamp(1.85rem, 3.6vw, 2.9rem); line-height: 1.02; letter-spacing: -0.025em; font-weight: 700; }
+h3 { font-size: 1.12rem; line-height: 1.25; letter-spacing: -0.01em; font-weight: 700; }
+p { margin: 0; }
+.lede { color: var(--muted); font-size: clamp(1.02rem, 1.5vw, 1.18rem); line-height: 1.55; max-width: 58ch; }
+.small { font-size: 0.86rem; color: var(--muted); }
+
+/* Header */
+.site-head {
+  position: sticky; top: 0; z-index: 30;
+  background: color-mix(in srgb, var(--bg) 88%, transparent);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--line);
+}
+.head-inner {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 24px; padding-block: 15px;
+}
+.brand { display: inline-flex; align-items: center; gap: 11px; text-decoration: none; }
+.brand-mark {
+  width: 36px; height: 36px; display: grid; place-items: center;
+  border: 1px solid var(--line-strong); background: var(--surface); border-radius: 3px;
+  color: var(--accent);
+}
+.brand-name { font-family: var(--display); font-weight: 800; letter-spacing: -0.02em; font-size: 1.05rem; line-height: 1; }
+.brand-sub { display: block; font-family: var(--mono); font-size: 9px; letter-spacing: 0.2em; color: var(--muted); margin-top: 3px; }
+.nav { display: flex; align-items: center; gap: 26px; }
+.nav a { font-size: 0.9rem; font-weight: 500; text-decoration: none; color: var(--muted); }
+.nav a:hover { color: var(--ink); }
+.head-cta { display: flex; align-items: center; gap: 10px; }
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 9px;
+  min-height: 44px; padding: 11px 18px; border-radius: 2px;
+  border: 1px solid var(--line-strong); background: transparent; color: var(--ink);
+  font-family: var(--body); font-size: 0.92rem; font-weight: 600;
+  text-decoration: none; cursor: pointer; transition: background .18s ease, border-color .18s ease, color .18s ease, transform .18s ease;
+}
+.btn:hover { border-color: var(--ink); transform: translateY(-1px); }
+.btn-primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.btn-primary:hover { filter: brightness(1.06); border-color: var(--accent); }
+.btn-ghost { background: transparent; }
+.btn .arr { font-family: var(--mono); font-weight: 500; }
+
+/* Hero */
+.hero { padding-block: clamp(48px, 7vw, 88px) clamp(40px, 6vw, 72px); }
+.hero-grid { display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr); gap: clamp(36px, 5vw, 68px); align-items: start; }
+.hero h1 { max-width: 12ch; }
+.hero h1 .accent { color: var(--accent); }
+.hero .lede { margin-top: 22px; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+.hero-points { display: flex; flex-wrap: wrap; gap: 10px 22px; margin-top: 28px; padding-top: 20px; border-top: 1px solid var(--line); }
+.hero-points span { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 11px; letter-spacing: 0.04em; color: var(--muted); }
+.dot { width: 5px; height: 5px; background: var(--accent); border-radius: 50%; flex: none; }
+
+.route-card {
+  background: var(--surface); border: 1px solid var(--line-strong);
+  border-radius: 3px; box-shadow: var(--shadow); overflow: hidden;
+}
+.route-top { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 18px; border-bottom: 1px solid var(--line); }
+.route-top .mono { font-size: 10px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted); }
+.route-status { display: inline-flex; align-items: center; gap: 7px; font-family: var(--mono); font-size: 10px; color: var(--accent); }
+.route-status::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); }
+.route-map { display: block; width: 100%; height: auto; background: var(--surface-2); border-bottom: 1px solid var(--line); }
+.route-days { padding: 6px 18px 16px; }
+.route-day { display: grid; grid-template-columns: 34px minmax(0, 1fr) auto; gap: 12px; align-items: baseline; padding-block: 13px; border-bottom: 1px solid var(--line); }
+.route-day:last-child { border-bottom: 0; }
+.route-day .n { font-family: var(--mono); font-size: 10px; color: var(--accent); letter-spacing: 0.08em; }
+.route-day .t { font-weight: 600; font-size: 0.93rem; }
+.route-day .s { grid-column: 2 / 4; color: var(--muted); font-size: 0.82rem; line-height: 1.4; margin-top: -3px; }
+.route-day .tag { font-family: var(--mono); font-size: 9px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); border: 1px solid var(--line); padding: 2px 6px; border-radius: 2px; white-space: nowrap; }
+.route-foot { padding: 12px 18px; border-top: 1px solid var(--line); background: var(--surface-2); display: flex; justify-content: space-between; gap: 12px; font-family: var(--mono); font-size: 10px; color: var(--muted); }
+
+/* Trust strip */
+.trust { border-block: 1px solid var(--line); background: var(--surface); }
+.trust-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.trust-item { padding: 18px 20px; border-right: 1px solid var(--line); }
+.trust-item:last-child { border-right: 0; }
+.trust-item .k { font-family: var(--mono); font-size: 9px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); }
+.trust-item .v { font-weight: 600; font-size: 0.92rem; margin-top: 4px; line-height: 1.3; }
+
+/* Sections */
+.section { padding-block: clamp(56px, 8vw, 96px); }
+.section-head { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: 24px 48px; align-items: end; margin-bottom: 40px; }
+.section-head .lede { max-width: 52ch; }
+.section-head h2 { max-width: 16ch; }
+.rule { height: 1px; background: var(--line); border: 0; margin: 0; }
+
+/* Services */
+.services { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px 32px; }
+.service { min-width: 0; border-top: 2px solid var(--accent); padding-top: 18px; }
+.service .ico { color: var(--accent); margin-bottom: 16px; }
+.service h3 { margin-bottom: 9px; }
+.service p { color: var(--muted); font-size: 0.94rem; line-height: 1.55; }
+.service .k { font-family: var(--mono); font-size: 9px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); display: block; margin-top: 16px; }
+
+/* Routes */
+.routes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.route { min-width: 0; background: var(--surface); border: 1px solid var(--line); border-radius: 3px; padding: 22px; display: flex; flex-direction: column; }
+.route.featured { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent) inset; }
+.route .route-kicker { display: flex; justify-content: space-between; gap: 10px; align-items: center; }
+.route .route-kicker .mono { font-size: 9px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); }
+.badge { font-family: var(--mono); font-size: 9px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); border: 1px solid var(--accent); padding: 2px 6px; border-radius: 2px; }
+.route h3 { margin-top: 12px; font-size: 1.35rem; }
+.route .price { display: flex; align-items: baseline; gap: 6px; margin-top: 8px; font-family: var(--mono); }
+.route .price strong { font-size: 1.55rem; letter-spacing: -0.03em; font-weight: 500; }
+.route .price span { font-size: 10px; color: var(--muted); letter-spacing: 0.08em; text-transform: uppercase; }
+.route ul { list-style: none; padding: 0; margin: 18px 0 0; display: flex; flex-direction: column; gap: 9px; }
+.route li { position: relative; padding-left: 17px; font-size: 0.9rem; color: var(--muted); line-height: 1.45; }
+.route li::before { content: ""; position: absolute; left: 0; top: 0.55em; width: 6px; height: 1px; background: var(--accent-2); }
+.route .best { margin-top: auto; padding-top: 18px; border-top: 1px solid var(--line); font-family: var(--mono); font-size: 10px; line-height: 1.5; color: var(--muted); letter-spacing: 0.03em; }
+
+/* Included */
+.included { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 0.86fr); gap: clamp(28px, 5vw, 64px); align-items: start; }
+.checklist { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 0; }
+.checklist li { display: grid; grid-template-columns: 24px minmax(0, 1fr); gap: 12px; padding-block: 13px; border-bottom: 1px solid var(--line); font-size: 0.96rem; }
+.checklist li:first-child { border-top: 1px solid var(--line); }
+.checklist .tick { color: var(--accent); font-family: var(--mono); font-size: 13px; line-height: 1.5; }
+.checklist .not { color: var(--muted); }
+.checklist .not .tick { color: var(--muted); }
+.brief {
+  background: var(--surface); border: 1px solid var(--line-strong); border-radius: 3px;
+  padding: 0; overflow: hidden; box-shadow: var(--shadow);
+}
+.brief-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 13px 18px; border-bottom: 1px solid var(--line); background: var(--surface-2); }
+.brief-head .mono { font-size: 9px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted); }
+.brief-body { padding: 8px 18px 14px; }
+.brief-row { display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 12px; padding-block: 10px; border-bottom: 1px solid var(--line); font-size: 0.86rem; }
+.brief-row:last-child { border-bottom: 0; }
+.brief-row .k { font-family: var(--mono); font-size: 9px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); padding-top: 3px; }
+.brief-row .v { font-weight: 500; }
+.brief-note { padding: 10px 18px 16px; font-family: var(--mono); font-size: 9px; letter-spacing: 0.05em; color: var(--muted); }
+
+/* Process */
+.process-band { background: var(--surface-2); border-block: 1px solid var(--line); }
+.process { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; }
+.step { min-width: 0; padding-top: 18px; border-top: 1px solid var(--line-strong); }
+.step .n { font-family: var(--mono); font-size: 11px; letter-spacing: 0.12em; color: var(--accent); }
+.step h3 { margin-top: 10px; font-size: 1.05rem; }
+.step p { margin-top: 7px; color: var(--muted); font-size: 0.9rem; line-height: 1.5; }
+
+/* Who */
+.who { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: clamp(28px, 5vw, 64px); align-items: start; }
+.who-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 28px; list-style: none; padding: 0; margin: 0; }
+.who-list li { padding-block: 14px; border-bottom: 1px solid var(--line); font-size: 0.95rem; }
+.who-list li:first-child, .who-list li:nth-child(2) { border-top: 1px solid var(--line); }
+.who-list .mono { display: block; font-size: 9px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); margin-bottom: 3px; }
+
+/* FAQ */
+.faq { max-width: 860px; }
+.faq details { border-bottom: 1px solid var(--line); }
+.faq details:first-of-type { border-top: 1px solid var(--line); }
+.faq summary {
+  list-style: none; cursor: pointer; display: flex; justify-content: space-between; gap: 18px;
+  padding-block: 17px; font-weight: 600; font-size: 1rem;
+}
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; font-family: var(--mono); color: var(--accent); font-size: 1.1rem; line-height: 1; }
+.faq details[open] summary::after { content: "−"; }
+.faq .answer { color: var(--muted); font-size: 0.94rem; line-height: 1.6; padding-bottom: 18px; max-width: 68ch; }
+
+/* Contact */
+.contact-band { background: var(--surface); border-top: 1px solid var(--line); }
+.contact { display: grid; grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr); gap: clamp(28px, 5vw, 64px); align-items: start; }
+.contact-info { position: sticky; top: 96px; }
+.contact-info h2 { max-width: 12ch; }
+.contact-info .lede { margin-top: 18px; }
+.contact-meta { margin-top: 26px; display: flex; flex-direction: column; gap: 14px; }
+.contact-meta .row { display: grid; grid-template-columns: 76px minmax(0, 1fr); gap: 12px; padding-top: 12px; border-top: 1px solid var(--line); font-size: 0.9rem; }
+.contact-meta .k { font-family: var(--mono); font-size: 9px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); padding-top: 3px; }
+.contact-meta a { color: var(--accent); font-weight: 500; }
+form { min-width: 0; }
+.form-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.field { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.field.full { grid-column: 1 / -1; }
+.field label { font-family: var(--mono); font-size: 9px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+.field input, .field select, .field textarea {
+  width: 100%; min-height: 44px; padding: 10px 12px;
+  background: var(--bg); border: 1px solid var(--line-strong); border-radius: 2px;
+  font-size: 0.94rem; color: var(--ink);
+}
+.field textarea { min-height: 92px; resize: vertical; }
+.field input::placeholder, .field textarea::placeholder { color: var(--muted); opacity: 0.75; }
+.field input:focus, .field select:focus, .field textarea:focus { outline: 2px solid var(--focus); outline-offset: 1px; }
+.checks { display: flex; flex-wrap: wrap; gap: 8px 16px; padding-top: 3px; }
+.checks label { display: inline-flex; align-items: center; gap: 7px; font-family: var(--body); font-size: 0.88rem; letter-spacing: 0; text-transform: none; color: var(--ink); cursor: pointer; }
+.checks input { width: 15px; height: 15px; accent-color: var(--accent); }
+.form-foot { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin-top: 20px; }
+.form-note { font-size: 0.8rem; color: var(--muted); max-width: 46ch; }
+.form-result { margin-top: 18px; border: 1px solid var(--accent); background: var(--surface-2); border-radius: 3px; padding: 16px; }
+.form-result[hidden] { display: none; }
+.form-result h3 { font-size: 1rem; }
+.form-result p { color: var(--muted); font-size: 0.86rem; margin-top: 5px; }
+.brief-out { margin-top: 12px; width: 100%; min-height: 190px; padding: 12px; background: var(--bg); border: 1px solid var(--line); border-radius: 2px; font-family: var(--mono); font-size: 0.78rem; line-height: 1.55; white-space: pre-wrap; }
+.result-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+.copy-state { font-family: var(--mono); font-size: 10px; color: var(--accent); }
+
+/* Footer */
+.site-foot { border-top: 1px solid var(--line); background: var(--surface-2); }
+.foot-inner { display: grid; grid-template-columns: minmax(0, 1.2fr) repeat(2, minmax(0, 0.5fr)); gap: 28px; padding-block: 40px; }
+.foot-brand p { color: var(--muted); font-size: 0.88rem; margin-top: 10px; max-width: 34ch; }
+.foot-col h3 { font-family: var(--mono); font-size: 9px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+.foot-col a { display: block; text-decoration: none; font-size: 0.88rem; color: var(--ink); padding-top: 8px; }
+.foot-col a:hover { color: var(--accent); }
+.foot-bottom { border-top: 1px solid var(--line); padding-block: 16px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 20px; font-family: var(--mono); font-size: 9px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+
+/* Responsive */
+@media (max-width: 980px) {
+  .hero-grid, .section-head, .included, .who, .contact { grid-template-columns: minmax(0, 1fr); }
+  .contact-info { position: static; }
+  .services, .routes { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .process { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .trust-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .trust-item:nth-child(2) { border-right: 0; }
+  .trust-item:nth-child(1), .trust-item:nth-child(2) { border-bottom: 1px solid var(--line); }
+  .nav { display: none; }
+}
+@media (max-width: 640px) {
+  .head-cta .btn-ghost { display: none; }
+  .hero { padding-top: 36px; }
+  .hero h1 { max-width: 100%; }
+  .services, .routes, .process, .who-list, .form-grid { grid-template-columns: minmax(0, 1fr); }
+  .trust-grid { grid-template-columns: minmax(0, 1fr); }
+  .trust-item { border-right: 0; border-bottom: 1px solid var(--line); }
+  .trust-item:last-child { border-bottom: 0; }
+  .route-day { grid-template-columns: 28px minmax(0, 1fr); }
+  .route-day .tag { display: none; }
+  .route-day .s { grid-column: 2 / 3; }
+  .who-list li:first-child { border-top: 1px solid var(--line); }
+  .who-list li:nth-child(2) { border-top: 0; }
+  .foot-inner { grid-template-columns: minmax(0, 1fr); }
+  .field.full { grid-column: auto; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; }
+}
+</style>
+
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="brand" href="#top" aria-label="HQBTour home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
+          <rect x="6" y="6" width="12" height="12" rx="1.5"/>
+          <path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/>
+        </svg>
+      </span>
+      <span>
+        <span class="brand-name">HQBTour</span>
+        <span class="brand-sub">SHENZHEN · CN</span>
+      </span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#services">What we do</a>
+      <a href="#routes">Routes</a>
+      <a href="#included">Included</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="head-cta">
+      <a class="btn btn-ghost" href="#routes">See routes</a>
+      <a class="btn btn-primary" href="#contact">Plan a trip <span class="arr" aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Huaqiangbei · Bao'an · Shenzhen</span>
+        <h1 style="margin-top:18px">Shenzhen hardware, <span class="accent">without the guesswork.</span></h1>
+        <p class="lede">Guided sourcing trips through the Huaqiangbei electronics market and Shenzhen's factory belt — for founders, sourcing agents, and procurement teams who need real suppliers, not a list of websites.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">Plan your sourcing trip <span class="arr" aria-hidden="true">↗</span></a>
+          <a class="btn" href="#routes">Compare routes</a>
+        </div>
+        <div class="hero-points" aria-label="Trip basics">
+          <span><i class="dot" aria-hidden="true"></i>English-speaking local guides</span>
+          <span><i class="dot" aria-hidden="true"></i>Supplier shortlist before you fly</span>
+          <span><i class="dot" aria-hidden="true"></i>Private groups of 2–6</span>
+        </div>
+      </div>
+
+      <aside class="route-card" aria-label="Sample four-day route">
+        <div class="route-top">
+          <span class="mono">Sample route / 04 days</span>
+          <span class="route-status">SZX · 22.54°N 114.08°E</span>
+        </div>
+        <svg class="route-map" viewBox="0 0 520 260" role="img" aria-label="Stylised map of a sourcing route through Huaqiangbei, Nanshan, and Bao'an">
+          <defs>
+            <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
+              <path d="M26 0H0V26" fill="none" stroke="var(--line)" stroke-width="0.7"/>
+            </pattern>
+          </defs>
+          <rect width="520" height="260" fill="url(#grid)"/>
+          <g fill="var(--surface)" stroke="var(--line-strong)" stroke-width="0.8">
+            <rect x="42" y="54" width="86" height="54"/>
+            <rect x="140" y="54" width="64" height="54"/>
+            <rect x="216" y="54" width="96" height="54"/>
+            <rect x="42" y="120" width="64" height="74"/>
+            <rect x="118" y="120" width="112" height="74"/>
+            <rect x="242" y="120" width="70" height="74"/>
+            <rect x="324" y="120" width="62" height="74"/>
+            <rect x="398" y="54" width="80" height="140"/>
+            <rect x="324" y="54" width="62" height="54"/>
+          </g>
+          <g font-family="IBM Plex Mono, monospace" font-size="8" fill="var(--muted)" letter-spacing="0.6">
+            <text x="50" y="48">HUAQIANGBEI</text>
+            <text x="332" y="48">NANSHAN</text>
+            <text x="404" y="208">BAO'AN</text>
+          </g>
+          <path d="M70 84 L170 84 L170 150 L260 150 L260 96 L350 96 L430 96 L430 170" fill="none" stroke="var(--accent)" stroke-width="2"/>
+          <g fill="var(--accent)">
+            <circle cx="70" cy="84" r="4.5"/>
+            <circle cx="170" cy="150" r="4.5"/>
+            <circle cx="260" cy="96" r="4.5"/>
+            <circle cx="430" cy="170" r="4.5"/>
+          </g>
+          <g font-family="IBM Plex Mono, monospace" font-size="7.5" fill="var(--ink)">
+            <text x="78" y="80">SEG / market</text>
+            <text x="178" y="146">supplier</text>
+            <text x="268" y="92">prototype</text>
+            <text x="360" y="186">factory</text>
+          </g>
+        </svg>
+        <div class="route-days">
+          <div class="route-day">
+            <span class="n">D1</span>
+            <span class="t">Huaqiangbei market floorplan</span>
+            <span class="tag">Market</span>
+            <span class="s">SEG, Huaqiang Electronics World, Mingtong — matched to your BOM.</span>
+          </div>
+          <div class="route-day">
+            <span class="n">D2</span>
+            <span class="t">Supplier meetings</span>
+            <span class="tag">Sourcing</span>
+            <span class="s">Shortlisted factories and trading companies, with interpretation and negotiation support.</span>
+          </div>
+          <div class="route-day">
+            <span class="n">D3</span>
+            <span class="t">Prototype run</span>
+            <span class="tag">Build</span>
+            <span class="s">PCB, CNC, or 3D printing partners; compare quotes and lead times in person.</span>
+          </div>
+          <div class="route-day">
+            <span class="n">D4</span>
+            <span class="t">Factory + next step</span>
+            <span class="tag">Production</span>
+            <span class="s">Bao'an factory visit and a costed sourcing report before you leave.</span>
+          </div>
+        </div>
+        <div class="route-foot">
+          <span>Route is tailored after your brief</span>
+          <span>EN / 中文</span>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <div class="trust">
+    <div class="wrap trust-grid">
+      <div class="trust-item"><div class="k">Market access</div><div class="v">Huaqiangbei floor-by-floor sourcing</div></div>
+      <div class="trust-item"><div class="k">Supplier access</div><div class="v">Meetings booked before arrival</div></div>
+      <div class="trust-item"><div class="k">Prototyping</div><div class="v">PCB, CNC, molding, 3D printing</div></div>
+      <div class="trust-item"><div class="k">Follow-through</div><div class="v">Samples consolidated and shipped</div></div>
+    </div>
+  </div>
+
+  <section class="section" id="services">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">What we do</span>
+          <h2 style="margin-top:14px">A local sourcing team, on the ground with you.</h2>
+        </div>
+        <p class="lede">Shenzhen is not hard to reach. It is hard to read. We turn the market, the suppliers, and the prototyping shops into one route you can actually execute.</p>
+      </div>
+      <div class="services">
+        <article class="service">
+          <div class="ico" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+              <path d="M3 9h18M3 15h18M9 3v18M15 3v18"/>
+              <rect x="6" y="6" width="12" height="12" rx="1"/>
+            </svg>
+          </div>
+          <h3>Huaqiangbei, decoded</h3>
+          <p>Walk the malls with someone who knows which floors sell real components and which sell lookalikes. We plan the route around your BOM, not a generic highlight reel.</p>
+          <span class="k">Huaqiangbei electronics market tours</span>
+        </article>
+        <article class="service">
+          <div class="ico" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+              <path d="M3 20V9l6-4v5l6-4v5l6-3v12z"/>
+              <path d="M7 20v-3M12 20v-3M17 20v-3"/>
+            </svg>
+          </div>
+          <h3>Suppliers you can visit</h3>
+          <p>We shortlist factories and trading companies, book the meetings, and sit in on the negotiation. You see the line, the QC room, and the people behind the quote.</p>
+          <span class="k">Shenzhen supplier &amp; factory visits</span>
+        </article>
+        <article class="service">
+          <div class="ico" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+              <path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/>
+              <path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/>
+            </svg>
+          </div>
+          <h3>From sample to production</h3>
+          <p>PCB, CNC, injection molding, and 3D printing partners in one trip. Compare quotes and lead times, then leave with a costed plan for the next build.</p>
+          <span class="k">Shenzhen rapid prototyping</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section process-band" id="process">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">How it works</span>
+          <h2 style="margin-top:14px">Brief, shortlist, walk, ship.</h2>
+        </div>
+        <p class="lede">You do not need to arrive with a finished spec. You need a clear product goal and a few days on the ground. We handle the rest of the route.</p>
+      </div>
+      <div class="process">
+        <div class="step">
+          <span class="n">01</span>
+          <h3>Send your brief</h3>
+          <p>Product category, BOM or sample photos, target price, group size, and travel window.</p>
+        </div>
+        <div class="step">
+          <span class="n">02</span>
+          <h3>Get a route + shortlist</h3>
+          <p>Within two business days: a day-by-day plan and the suppliers worth your time.</p>
+        </div>
+        <div class="step">
+          <span class="n">03</span>
+          <h3>Walk the market</h3>
+          <p>We run interpretation, transport, meeting order, and negotiation support on the day.</p>
+        </div>
+        <div class="step">
+          <span class="n">04</span>
+          <h3>Leave with a plan</h3>
+          <p>Samples consolidated, quotes compared, and a written next-step report within three days.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="routes">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Routes</span>
+          <h2 style="margin-top:14px">Pick the depth you need.</h2>
+        </div>
+        <p class="lede">Every route is private and built around your product. Prices are indicative for a group of 2–6; the final quote depends on itinerary, interpretation, and transport.</p>
+      </div>
+      <div class="routes">
+        <article class="route">
+          <div class="route-kicker"><span class="mono">2 days</span><span class="mono">Sourcing sprint</span></div>
+          <h3>48-hour Sourcing Sprint</h3>
+          <div class="price"><strong>$1,299</strong><span>from / person</span></div>
+          <ul>
+            <li>Day 1: Huaqiangbei market route built around your BOM</li>
+            <li>Day 2: 3–4 supplier meetings and sample collection</li>
+            <li>Bilingual guide and private transport</li>
+            <li>Post-trip supplier shortlist</li>
+          </ul>
+          <div class="best">Best for: validating a BOM or checking a new category before committing.</div>
+        </article>
+        <article class="route featured">
+          <div class="route-kicker"><span class="mono">4 days</span><span class="badge">Most booked</span></div>
+          <h3>Founder's Hardware Week</h3>
+          <div class="price"><strong>$2,499</strong><span>from / person</span></div>
+          <ul>
+            <li>Day 1: market floorplan and component sourcing</li>
+            <li>Days 2–3: supplier and factory visits</li>
+            <li>Day 4: prototyping run and quote review</li>
+            <li>Samples consolidated and shipped</li>
+          </ul>
+          <div class="best">Best for: hardware founders moving from prototype to a real supply chain.</div>
+        </article>
+        <article class="route">
+          <div class="route-kicker"><span class="mono">5 days</span><span class="mono">Deep dive</span></div>
+          <h3>Supply Chain Deep Dive</h3>
+          <div class="price"><strong>$3,999</strong><span>from / person</span></div>
+          <ul>
+            <li>Days 1–2: market and component suppliers</li>
+            <li>Days 3–4: Shenzhen + Dongguan factory belt</li>
+            <li>Day 5: contract manufacturer, QC, and logistics</li>
+            <li>Written sourcing report and cost model</li>
+          </ul>
+          <div class="best">Best for: teams preparing a production run or auditing an existing supplier.</div>
+        </article>
+      </div>
+      <p class="small" style="margin-top:18px">Need a one-day market guide, a larger group, or a remote sourcing desk? <a href="#contact">Tell us the brief</a> — we will quote the scope.</p>
+    </div>
+  </section>
+
+  <section class="section" id="included">
+    <div class="wrap included">
+      <div>
+        <span class="eyebrow">What's included</span>
+        <h2 style="margin-top:14px">The work before, during, and after the trip.</h2>
+        <p class="lede" style="margin-top:16px">A good sourcing trip is mostly preparation. We do the desk research, the calls, and the follow-up so your days in Shenzhen are spent meeting people, not searching.</p>
+        <ul class="checklist" style="margin-top:26px">
+          <li><span class="tick">✓</span><span>Pre-trip sourcing brief and supplier shortlist</span></li>
+          <li><span class="tick">✓</span><span>English–Mandarin interpretation on every visit</span></li>
+          <li><span class="tick">✓</span><span>Private transport between markets, suppliers, and factories</span></li>
+          <li><span class="tick">✓</span><span>Meeting scheduling, negotiation support, and sample collection</span></li>
+          <li><span class="tick">✓</span><span>Post-trip report with quotes, lead times, and next steps</span></li>
+          <li class="not"><span class="tick">–</span><span>Flights, hotels, and meals (we can arrange on request)</span></li>
+          <li class="not"><span class="tick">–</span><span>Product and sample costs, paid directly to suppliers</span></li>
+        </ul>
+      </div>
+      <aside class="brief" aria-label="Sample trip brief">
+        <div class="brief-head">
+          <span class="mono">Sample brief / post-trip</span>
+          <span class="mono">HQBT-042</span>
+        </div>
+        <div class="brief-body">
+          <div class="brief-row"><span class="k">Client</span><span class="v">Northstar Robotics (example)</span></div>
+          <div class="brief-row"><span class="k">BOM</span><span class="v">42 line items · 6 categories</span></div>
+          <div class="brief-row"><span class="k">Route</span><span class="v">SEG → Huaqiang → Nanshan → Bao'an</span></div>
+          <div class="brief-row"><span class="k">Suppliers</span><span class="v">6 shortlisted · 4 visited</span></div>
+          <div class="brief-row"><span class="k">Samples</span><span class="v">11 collected · consolidated</span></div>
+          <div class="brief-row"><span class="k">Next step</span><span class="v">Tooling quote + 2nd-source plan</span></div>
+        </div>
+        <div class="brief-note">Illustrative format. Your brief is built from your product and supplier list.</div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section" id="who">
+    <div class="wrap who">
+      <div>
+        <span class="eyebrow">Who it's for</span>
+        <h2 style="margin-top:14px">Built for people who have to ship.</h2>
+        <p class="lede" style="margin-top:16px">If your next step depends on finding the right supplier, the right component, or the right factory, a few days in Shenzhen with a local team is the fastest way to get there.</p>
+      </div>
+      <ul class="who-list">
+        <li><span class="mono">01 / Founders</span>Hardware founders validating a new product or a second version.</li>
+        <li><span class="mono">02 / Sourcing</span>Sourcing agents who need local eyes, interpretation, and supplier access.</li>
+        <li><span class="mono">03 / Procurement</span>Procurement teams auditing suppliers or building a second source.</li>
+        <li><span class="mono">04 / Investors</span>Investors and accelerators running a China hardware or tech tour.</li>
+        <li><span class="mono">05 / Brands</span>Amazon and Shopify brands moving from a trading company to a factory.</li>
+        <li><span class="mono">06 / Remote</span>Teams that cannot travel yet and need a remote sourcing desk.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">FAQ</span>
+          <h2 style="margin-top:14px">Questions before you fly.</h2>
+        </div>
+        <p class="lede">If your question is not here, send the brief. We answer within one business day.</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>Do I need to speak Chinese?</summary>
+          <div class="answer">No. Every route includes English–Mandarin interpretation. We handle the market conversations, supplier calls, and negotiation, and brief you on what was said.</div>
+        </details>
+        <details>
+          <summary>Can you help with a visa invitation letter?</summary>
+          <div class="answer">Yes. We can provide an invitation letter and guidance for your visa application. Entry rules depend on your nationality and change often, so check the current requirements before booking flights.</div>
+        </details>
+        <details>
+          <summary>Can we visit a specific factory, such as BYD?</summary>
+          <div class="answer">We can request visits to specific manufacturers, but access depends on the company's own approval and scheduling. For most hardware teams, the more useful visits are the suppliers and contract manufacturers that match your product and order size.</div>
+        </details>
+        <details>
+          <summary>What about MOQ, samples, and payment?</summary>
+          <div class="answer">We help you ask the right questions and compare offers. Sample costs, tooling deposits, and production payments go directly to the supplier. We do not mark up your product costs.</div>
+        </details>
+        <details>
+          <summary>How far in advance should we book?</summary>
+          <div class="answer">Two to three weeks is comfortable for supplier scheduling and a tailored route. Urgent trips are possible; tell us the dates and we will confirm what can be arranged.</div>
+        </details>
+        <details>
+          <summary>Can you support a remote sourcing project?</summary>
+          <div class="answer">Yes. If you cannot travel, we can run supplier outreach, sample collection, and factory checks from Shenzhen and report back with quotes and photos.</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section contact-band" id="contact">
+    <div class="wrap contact">
+      <div class="contact-info">
+        <span class="eyebrow">Plan a trip</span>
+        <h2 style="margin-top:14px">Tell us what you need to find.</h2>
+        <p class="lede">Send your product, target price, and travel window. We will reply with a route and a shortlist — usually within one business day.</p>
+        <div class="contact-meta">
+          <div class="row"><span class="k">Email</span><span><a href="mailto:zhaoq8278@gmail.com">zhaoq8278@gmail.com</a></span></div>
+          <div class="row"><span class="k">Base</span><span>Shenzhen, Guangdong, China</span></div>
+          <div class="row"><span class="k">Languages</span><span>English · 中文</span></div>
+          <div class="row"><span class="k">Reply</span><span>Within 1 business day</span></div>
+        </div>
+      </div>
+
+      <form id="trip-form" novalidate>
+        <div class="form-grid">
+          <div class="field">
+            <label for="f-name">Name *</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" placeholder="Your name" required>
+          </div>
+          <div class="field">
+            <label for="f-email">Email *</label>
+            <input id="f-email" name="email" type="email" autocomplete="email" placeholder="you@company.com" required>
+          </div>
+          <div class="field">
+            <label for="f-company">Company</label>
+            <input id="f-company" name="company" type="text" autocomplete="organization" placeholder="Company or project">
+          </div>
+          <div class="field">
+            <label for="f-chat">WhatsApp / WeChat</label>
+            <input id="f-chat" name="chat" type="text" placeholder="Optional — best way to reach you">
+          </div>
+          <div class="field">
+            <label for="f-dates">Travel window</label>
+            <input id="f-dates" name="dates" type="text" placeholder="e.g. March 2027, or exact dates">
+          </div>
+          <div class="field">
+            <label for="f-size">Group size</label>
+            <select id="f-size" name="size">
+              <option value="">Select</option>
+              <option>1</option>
+              <option>2–3</option>
+              <option>4–6</option>
+              <option>7+</option>
+            </select>
+          </div>
+          <div class="field full">
+            <label>What do you need? (select all that apply)</label>
+            <div class="checks">
+              <label><input type="checkbox" name="need" value="Huaqiangbei market"> Huaqiangbei market</label>
+              <label><input type="checkbox" name="need" value="Supplier meetings"> Supplier meetings</label>
+              <label><input type="checkbox" name="need" value="Factory visits"> Factory visits</label>
+              <label><input type="checkbox" name="need" value="Prototyping"> Prototyping</label>
+              <label><input type="checkbox" name="need" value="Remote sourcing"> Remote sourcing</label>
+            </div>
+          </div>
+          <div class="field">
+            <label for="f-budget">Budget per person</label>
+            <select id="f-budget" name="budget">
+              <option value="">Select</option>
+              <option>$1,299–$1,999</option>
+              <option>$2,000–$3,999</option>
+              <option>$4,000+</option>
+              <option>Not sure yet</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="f-product">Product category</label>
+            <input id="f-product" name="product" type="text" placeholder="e.g. robotics, audio, wearables">
+          </div>
+          <div class="field full">
+            <label for="f-notes">Brief</label>
+            <textarea id="f-notes" name="notes" placeholder="What are you building, what do you need to source, and what is the target price?"></textarea>
+          </div>
+        </div>
+        <div class="form-foot">
+          <button class="btn btn-primary" type="submit">Build my trip brief <span class="arr" aria-hidden="true">↗</span></button>
+          <p class="form-note">We use your details only to reply to this inquiry. No newsletter, no resale.</p>
+        </div>
+        <div class="form-result" id="form-result" hidden>
+          <h3 id="result-title">Your trip brief is ready</h3>
+          <p id="result-copy">Copy this brief and send it to <strong>zhaoq8278@gmail.com</strong>. If your mail app opens, you can send it from there too.</p>
+          <textarea class="brief-out" id="brief-out" readonly></textarea>
+          <div class="result-actions">
+            <button class="btn" type="button" id="copy-brief">Copy brief</button>
+            <a class="btn btn-primary" id="mail-brief" href="mailto:zhaoq8278@gmail.com">Open email app</a>
+            <span class="copy-state" id="copy-state" role="status" aria-live="polite"></span>
+          </div>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-inner">
+      <div class="foot-brand">
+        <a class="brand" href="#top" aria-label="HQBTour home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
+              <rect x="6" y="6" width="12" height="12" rx="1.5"/>
+              <path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/>
+            </svg>
+          </span>
+          <span><span class="brand-name">HQBTour</span><span class="brand-sub">SHENZHEN · CN</span></span>
+        </a>
+        <p>Private sourcing trips and guided market tours in Shenzhen. Huaqiangbei, supplier visits, factories, and prototyping.</p>
+      </div>
+      <div class="foot-col">
+        <h3>Explore</h3>
+        <a href="#services">What we do</a>
+        <a href="#routes">Routes</a>
+        <a href="#included">What's included</a>
+        <a href="#faq">FAQ</a>
+      </div>
+      <div class="foot-col">
+        <h3>Contact</h3>
+        <a href="mailto:zhaoq8278@gmail.com">zhaoq8278@gmail.com</a>
+        <a href="#contact">Plan a trip</a>
+        <a href="#top">Back to top</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 HQBTour · Shenzhen, China</span>
+      <span>Huaqiangbei · Bao'an · Nanshan</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+
+  // Set this to your form endpoint (Formspree, Netlify Forms, your API) to submit directly.
+  // Example: "https://formspree.io/f/your-id"
+  var FORM_ENDPOINT = "";
+  var CONTACT_EMAIL = "zhaoq8278@gmail.com";
+
+  var form = document.getElementById("trip-form");
+  if (!form) return;
+
+  var result = document.getElementById("form-result");
+  var out = document.getElementById("brief-out");
+  var copyBtn = document.getElementById("copy-brief");
+  var copyState = document.getElementById("copy-state");
+  var mailLink = document.getElementById("mail-brief");
+  var resultTitle = document.getElementById("result-title");
+  var resultCopy = document.getElementById("result-copy");
+
+  function val(name) {
+    var el = form.elements[name];
+    return el && el.value ? el.value.trim() : "";
+  }
+
+  function needs() {
+    var picked = [];
+    var boxes = form.querySelectorAll('input[name="need"]:checked');
+    for (var i = 0; i < boxes.length; i++) picked.push(boxes[i].value);
+    return picked.join(", ");
+  }
+
+  function buildBrief() {
+    var lines = [];
+    lines.push("HQBTour — trip brief");
+    lines.push("");
+    lines.push("Name: " + (val("name") || "—"));
+    lines.push("Email: " + (val("email") || "—"));
+    lines.push("Company: " + (val("company") || "—"));
+    lines.push("WhatsApp / WeChat: " + (val("chat") || "—"));
+    lines.push("Travel window: " + (val("dates") || "—"));
+    lines.push("Group size: " + (val("size") || "—"));
+    lines.push("Needs: " + (needs() || "—"));
+    lines.push("Budget per person: " + (val("budget") || "—"));
+    lines.push("Product category: " + (val("product") || "—"));
+    lines.push("");
+    lines.push("Brief:");
+    lines.push(val("notes") || "—");
+    lines.push("");
+    lines.push("Sent from hqbtour.vercel.app");
+    return lines.join("\n");
+  }
+
+  function showResult(text, sent) {
+    out.value = text;
+    result.hidden = false;
+    if (sent) {
+      resultTitle.textContent = "Inquiry received";
+      resultCopy.textContent = "We will reply to " + (val("email") || "your email") + " within one business day.";
+    } else {
+      resultTitle.textContent = "Your trip brief is ready";
+      resultCopy.innerHTML = "Copy this brief and send it to <strong>" + CONTACT_EMAIL + "</strong>. If your mail app opens, you can send it from there too.";
+      mailLink.href = "mailto:" + CONTACT_EMAIL +
+        "?subject=" + encodeURIComponent("Sourcing trip inquiry — " + (val("company") || val("name") || "HQBTour")) +
+        "&body=" + encodeURIComponent(text);
+    }
+    result.scrollIntoView({ behavior: "smooth", block: "nearest" });
+  }
+
+  form.addEventListener("submit", function (event) {
+    event.preventDefault();
+    copyState.textContent = "";
+
+    var name = val("name");
+    var email = val("email");
+    if (!name) { form.elements.name.focus(); return; }
+    if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+      form.elements.email.focus();
+      return;
+    }
+
+    var text = buildBrief();
+
+    if (FORM_ENDPOINT) {
+      var payload = {
+        name: name,
+        email: email,
+        company: val("company"),
+        chat: val("chat"),
+        dates: val("dates"),
+        size: val("size"),
+        needs: needs(),
+        budget: val("budget"),
+        product: val("product"),
+        notes: val("notes"),
+        brief: text
+      };
+      fetch(FORM_ENDPOINT, {
+        method: "POST",
+        headers: { "Content-Type": "application/json", "Accept": "application/json" },
+        body: JSON.stringify(payload)
+      }).then(function (res) {
+        if (!res.ok) throw new Error("Request failed");
+        showResult(text, true);
+      }).catch(function () {
+        resultTitle.textContent = "Could not send automatically";
+        resultCopy.innerHTML = "Copy the brief and email it to <strong>" + CONTACT_EMAIL + "</strong>.";
+        showResult(text, false);
+      });
+      return;
+    }
+
+    showResult(text, false);
+  });
+
+  copyBtn.addEventListener("click", function () {
+    var text = out.value;
+    copyState.textContent = "";
+    function fallback() {
+      out.focus();
+      out.select();
+      copyState.textContent = "Selected — press ⌘/Ctrl + C";
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () {
+        copyState.textContent = "Copied";
+      }).catch(fallback);
+    } else {
+      fallback();
+    }
+  });
+})();
+</script>

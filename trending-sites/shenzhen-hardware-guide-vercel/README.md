@@ -1,17 +1,14 @@
-# Shenzhen Hardware Guide (first version)
+# Shenzhen Hardware Guide (Vercel build)
 
-Static HTML site, no build step. Deploy:
+Static HTML site, no build step. Live: https://shenzhenhardwareguide.vercel.app/
 
-    cd ../games-sites-v2
-    ./node_modules/.bin/wrangler deploy --config ../shenzhen-hardware-guide/wrangler.jsonc
-
-Preview: https://shenzhenhardwareguide.guideforge.workers.dev
+This is the archived Vercel build (canonical https://shenzhenhardwareguide.vercel.app/, includes ad slots). The Cloudflare build and its wrangler deploy command live in `../shenzhen-hardware-guide/`.
 
 ## Placeholders to replace before promoting
-- `hello@shenzhenhardwareguide.com` — used on About / Privacy / Terms and in the booking form mailto. Register the domain and create the mailbox first.
+- Contact email in the pages is currently `zhaoq8278@gmail.com`. Switch to `hello@...` once the domain mailbox exists.
 - Prices ($299 / $599 / $2,499) are indicative and must be confirmed as your real rates.
 - Booking form is mailto-only; swap for Calendly / Tally / a Worker endpoint when you have one.
-- Canonicals and sitemap point at https://shenzhenhardwareguide.com (not yet purchased).
+- Canonicals and sitemap point at https://shenzhenhardwareguide.vercel.app/.
 - GA4: G-XSE8QH3PB4 (property 565335732).
 
 ## Content provenance

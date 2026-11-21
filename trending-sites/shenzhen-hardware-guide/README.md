@@ -1,17 +1,17 @@
 # Shenzhen Hardware Guide (first version)
 
-Static HTML site, no build step. Deploy:
+Static HTML site, no build step. Deploy (from the monorepo root):
 
-    cd ../games-sites-v2
-    ./node_modules/.bin/wrangler deploy --config ../shenzhen-hardware-guide/wrangler.jsonc
+    cd games-sites-v2
+    ./node_modules/.bin/wrangler deploy --config ../trending-sites/shenzhen-hardware-guide/wrangler.jsonc
 
 Preview: https://shenzhenhardwareguide.guideforge.workers.dev
 
 ## Placeholders to replace before promoting
-- `hello@shenzhenhardwareguide.com` — used on About / Privacy / Terms and in the booking form mailto. Register the domain and create the mailbox first.
+- Contact email in the pages is currently `zhaoq8278@gmail.com`. Switch to `hello@...` once the domain mailbox exists.
 - Prices ($299 / $599 / $2,499) are indicative and must be confirmed as your real rates.
 - Booking form is mailto-only; swap for Calendly / Tally / a Worker endpoint when you have one.
-- Canonicals and sitemap point at https://shenzhenhardwareguide.com (not yet purchased).
+- Canonicals and sitemap point at https://shenzhenhardwareguide.guideforge.workers.dev/.
 - GA4: G-XSE8QH3PB4 (property 565335732).
 
 ## Content provenance
