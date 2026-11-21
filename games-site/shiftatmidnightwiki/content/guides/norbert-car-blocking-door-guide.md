@@ -126,7 +126,7 @@ Shooting is reported to end the current event, and he returns later. [Community]
 
 ### 2. If you are already locked
 
-No confirmed recovery exists; the 10 September reporter hit the same block on retry. [Community] Quit to the menu: the game checkpoints at shift boundaries, so you lose that shift. The [Save System and Cloud Guide](/guides/save-system-and-cloud-guide) has the details. In co-op, a teammate who can still move can try shooting him — our suggestion, not a reported fix. [Editorial] Do not delete the save; nothing shows it helps. [Editorial]
+No confirmed recovery exists; the 10 September reporter hit the same block again. [Community] Quit to the menu: the game checkpoints at shift boundaries, so you lose that shift. The [Save System and Cloud Guide](/guides/save-system-and-cloud-guide) has the details. In co-op, a teammate who can still move can try shooting him — our suggestion, not a reported fix. [Editorial] Do not delete the save; nothing shows it helps. [Editorial]
 
 ### 3. What does not work
 
@@ -138,11 +138,11 @@ Popular advice says spare him on his first visit and later pranks never fire. [C
 
 ## Co-op notes
 
-No report names solo or co-op, and none describes a player outside and one in. [Community] So three questions stay open: whether a blocked host blocks the guest's door, whether a guest can shoot him, and whether host migration clears it. We will not invent answers. If it happens, have whoever can move shoot him, then quit together if the night does not resume. [Editorial] See the [Co-Op Strategy Guide](/guides/coop-strategy-guide).
+No report names solo or co-op, and none describes one player outside while the other is inside. [Community] So three questions stay open: whether a blocked host blocks the guest's door, whether a guest can shoot him, and whether host migration clears it. We will not invent answers. If it happens, have whoever can move shoot him, then quit together if the night does not resume. [Editorial] See the [Co-Op Strategy Guide](/guides/coop-strategy-guide).
 
 ## What the developer has said
 
-Two acknowledgements, no published fix. On 29 July the developer-badged account replied within the hour: "Thank you for reporting, I have logged this to be investigated", adding that similar NPC-interaction freezes were already being worked on. [Official] On 17 September the same account replied to "Norbert Car Block" with "Thanks for reporting, I have logged this." [Official]
+Two acknowledgements, no fix. On 29 July the developer-badged account replied within the hour: "Thank you for reporting, I have logged this to be investigated", adding that similar NPC-interaction freezes were already being worked on. [Official] On 17 September the same account replied to "Norbert Car Block" with "Thanks for reporting, I have logged this." [Official]
 
 No changelog names it. All 36 announcements were read on 21 November 2026; none contains "Norbert", "gnome", "car", "door" or "softlock". The newest gameplay changelog, 1 September 2026, says only "Lots of various bug fixes and crash fixes". [Official] As of 21 November 2026 there is no published fix, though it could have gone out inside an unnamed pass.
 
