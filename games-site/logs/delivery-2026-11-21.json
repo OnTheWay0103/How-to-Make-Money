@@ -1,0 +1,16 @@
+{
+  "date": "2026-11-21",
+  "rows": [
+    {
+      "site": "shiftatmidnightwiki",
+      "types": ["扩充"],
+      "guides": ["norbert-car-blocking-door-guide"],
+      "qa": "PASS",
+      "url": "https://shiftatmidnightwiki.vercel.app/guides/norbert-car-blocking-door-guide",
+      "verify": "200",
+      "commit": "9b49902d",
+      "words": 1499,
+      "notes": "21:00 轮扩充。反馈驱动：Norbert 的车停在店门口 → NPC 卡在门外、门打不开、夜晚无法结束的 softlock。来源=Steam 讨论区 2026-07-29/09-04/09-10 实帖 + 两条带开发者徽章 hermionekw 的回复（07-29 logged to be investigated；09-17 logged this）+ 官方 36 条公告全量扫描 0 命中（截至 2026-11-21 无公开修复）。GSC 佐证：「norbert blocking door」23 曝光/均排 7.0 落在无此内容的 enemy-bestiary。QA quick：PASS（虚构检测/模板残留/一致性/诚实标注/文风 全过）。SEO live exit 0（ERROR 0，87 WARN 均为存量）；ad-slots exit 0；线上 64.29.17.67 与 216.198.79.67 均 HTTP 200 / H1=1。同日三池扫描 0 可建（差一点全部攻略型词<15，无「三闸已过」可顺延）。"
+    }
+  ]
+}
