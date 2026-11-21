@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-11-20T20:19:26.650Z",
+  "scannedAt": "2026-11-21T13:32:45.644Z",
   "unavailable": false,
   "unavailableReason": null,
   "window": {
@@ -29,14 +29,14 @@
     "pLimit": 3
   },
   "counts": {
-    "fetched": 9879,
+    "fetched": 9997,
     "pools": {
-      "A": 1702,
-      "B": 37,
-      "C": 1480
+      "A": 1717,
+      "B": 38,
+      "C": 1513
     },
     "typeRejected": {
-      "A": 2,
+      "A": 3,
       "B": 0,
       "C": 4
     },
@@ -52,9 +52,9 @@
     },
     "skipped": {
       "built": 38,
-      "noDate": 269,
-      "tooFewReviews": 6080,
-      "outOfWindow": 79
+      "noDate": 273,
+      "tooFewReviews": 6096,
+      "outOfWindow": 124
     },
     "harvested": 20,
     "gate1Pass": 0,
@@ -83,7 +83,7 @@
       ]
     },
     "eaState": {
-      "inEa": 37,
+      "inEa": 38,
       "exited": 35,
       "unknown": 0
     }
@@ -94,7 +94,7 @@
       "name": "Shroom and Gloom",
       "slug": "shroomandgloom",
       "eaState": "in-ea",
-      "reviews": 1593,
+      "reviews": 1594,
       "words": 115,
       "guideWords": 13,
       "guideShare": 10.8,
@@ -107,7 +107,7 @@
       "name": "Queen's Domain",
       "slug": "queensdomain",
       "eaState": null,
-      "reviews": 5753,
+      "reviews": 5878,
       "words": 49,
       "guideWords": 11,
       "guideShare": 21.6,
@@ -133,7 +133,7 @@
       "name": "Playrooms",
       "slug": "playrooms",
       "eaState": null,
-      "reviews": 1807,
+      "reviews": 1844,
       "words": 49,
       "guideWords": 8,
       "guideShare": 14.8,
@@ -146,7 +146,7 @@
       "name": "Sudden Attack Zero Point",
       "slug": "suddenattackzeropoint",
       "eaState": "in-ea",
-      "reviews": 1821,
+      "reviews": 1822,
       "words": 41,
       "guideWords": 8,
       "guideShare": 19.5,
@@ -154,6 +154,19 @@
       "P_eff": 1,
       "serp": null,
       "why": "攻略型词 8<15"
+    },
+    {
+      "name": "Glory To The Heroes™",
+      "slug": "glorytotheheroes",
+      "eaState": "in-ea",
+      "reviews": 300,
+      "words": 103,
+      "guideWords": 7,
+      "guideShare": 6.5,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 7<15"
     },
     {
       "name": "City Car Driving 2.0",
@@ -172,7 +185,7 @@
       "name": "Gunman Contracts - Stand Alone",
       "slug": "gunmancontractsstandalone",
       "eaState": "in-ea",
-      "reviews": 1788,
+      "reviews": 1791,
       "words": 33,
       "guideWords": 7,
       "guideShare": 21.2,
@@ -185,7 +198,7 @@
       "name": "Japanese Ramen Simulator",
       "slug": "japaneseramensimulator",
       "eaState": "in-ea",
-      "reviews": 764,
+      "reviews": 765,
       "words": 30,
       "guideWords": 6,
       "guideShare": 20,
@@ -198,7 +211,7 @@
       "name": "The Guild 1 Remake: Europa 1410",
       "slug": "theguild1remakeeuropa1410",
       "eaState": "in-ea",
-      "reviews": 852,
+      "reviews": 858,
       "words": 21,
       "guideWords": 4,
       "guideShare": 19,
@@ -206,19 +219,6 @@
       "P_eff": 0,
       "serp": null,
       "why": "攻略型词 4<15"
-    },
-    {
-      "name": "RIFTSTORM",
-      "slug": "riftstorm",
-      "eaState": "in-ea",
-      "reviews": 714,
-      "words": 30,
-      "guideWords": 3,
-      "guideShare": 10,
-      "P": 1,
-      "P_eff": 1,
-      "serp": null,
-      "why": "攻略型词 3<15"
     }
   ]
 }
