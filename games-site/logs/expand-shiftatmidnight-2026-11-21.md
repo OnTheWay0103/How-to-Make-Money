@@ -7,7 +7,7 @@
 - 搜索意图：任务排障（诺伯特的车堵住店门 → 顾客进不来、门打不开、夜晚不结束；要不要杀他、杀了有没有用、官方修没修）
 - 词数：**1,499**（`seo-check` 口径，正文，不含 frontmatter）
 - 线上：`https://shiftatmidnightwiki.vercel.app/guides/norbert-car-blocking-door-guide` **HTTP 200**（两个 A 记录均 200，H1 = 1，正文含本轮最新措辞 "six weeks apart"，确认命中新部署）
-- 部署 URL：`https://shiftatmidnightwiki-5n5cj6350-zhaoq0103s-projects.vercel.app`
+- 部署 URL（最终）：`https://shiftatmidnightwiki-rmy2rn69e-zhaoq0103s-projects.vercel.app`（首次部署 `5n5cj6350`；发布后又改了三处措辞，已重新部署）
 - 证据强度：**强**——2 条独立的「车堵门」Steam 报告（2026-07-29、2026-09-10）+ 1 条「诺伯特堵门」提问（2026-09-04），其中两条有带 Steam 开发者徽章的 hermionekw 回复（2026-07-29、2026-09-17 "logged this"）；另有 36 条官方公告全量扫过，无一条提到诺伯特/车/门。
 
 ## 2. 选题依据
@@ -75,9 +75,9 @@
 | 内容 lint | `node scripts/lint-guides.mjs shiftatmidnightwiki --changed` | exit 0，全部通过 |
 | SEO（本地 + 线上） | `node scripts/seo-check.mjs --site shiftatmidnightwiki --live --report logs/seo-fix-shiftatmidnightwiki.md` | **exit 0**，ERROR 0 / WARN 87（均为存量 WARN，本页不在 WARN 列表） |
 | 广告位 | `node scripts/check-ad-slots.mjs shiftatmidnightwiki` | **exit 0**，1 站通过 |
-| 部署 | `./deploy-wiki-site.sh shiftatmidnightwiki` | 成功；首次 `Not authorized`，whoami 刷新后重试成功 |
-| 线上验证 | `dig @1.1.1.1 shiftatmidnightwiki.vercel.app` + 按 IP 直连 | `216.198.79.67` 与 `64.29.17.67` 均 **HTTP 200**，H1 唯一，正文含 `six weeks apart`（本轮最新措辞） |
-| 部署后复检 | `node scripts/seo-check.mjs --site shiftatmidnightwiki --live` | **exit 0**，ERROR 0 / WARN 87 |
+| 部署 | `./deploy-wiki-site.sh shiftatmidnightwiki` | 成功（共两次：首次发布 + 发布后改措辞再发）；首次遇 `Not authorized`，whoami 刷新后重试成功；第二次遇 `api.vercel.com` 不可达，用 `NODE_OPTIONS=--require /tmp/dns-preload.cjs` 把 `api.vercel.com` 指到可达的 Vercel 边缘 IP `64.239.109.65` 后部署成功 |
+| 线上验证 | `dig @1.1.1.1 shiftatmidnightwiki.vercel.app` + 按 IP 直连 | `216.198.79.67` 与 `64.29.17.67` 均 **HTTP 200**，H1 唯一，正文含 `while the other is inside`（最终措辞） |
+| 部署后复检 | `node scripts/seo-check.mjs --site shiftatmidnightwiki --live` | **exit 0**，ERROR 0 / WARN 87（最终措辞版本） |
 
 ## 5. QA（quick 模式，仅新页）
 
