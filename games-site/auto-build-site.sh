@@ -91,6 +91,21 @@ acquire_lock() {
     return 1
 }
 
+# 开跑前先探一次 Claude API（2026-11-23 加）。
+# 事故：2026-11-22 04:00 那轮 DNS 挂了（claude 报 ENOTFOUND），CLI 一直重试到
+# 2026-11-23 08:41 才退出 —— 锁被占 28 小时，11-22 21:00 与 11-23 04:00 两轮全被判「已有轮次在跑」跳过，
+# 两天的扫描等于没跑。连不上就不要启动 Agent：记一条明确原因，本轮退出码 0，不占锁。
+API_BASE="${ANTHROPIC_BASE_URL:-}"
+if [ -z "$API_BASE" ] && [ -f "$HOME/.claude/settings.json" ]; then
+    API_BASE=$(python3 -c "import json;print(json.load(open('$HOME/.claude/settings.json')).get('env',{}).get('ANTHROPIC_BASE_URL',''))" 2>/dev/null || true)
+fi
+API_BASE="${API_BASE:-https://api.anthropic.com}"
+if ! curl -sS -o /dev/null --connect-timeout 8 --max-time 20 "$API_BASE" 2>/dev/null; then
+    log "❌ Claude API 不可达（$API_BASE）—— 本轮不启动 Agent，避免锁被长时间占住（2026-11-22 事故）"
+    exit 0
+fi
+log "✅ Claude API 可达（$API_BASE）"
+
 if ! acquire_lock; then
     log "⏭️  已有轮次在跑（PID $(cat "$LOCK_DIR/pid" 2>/dev/null || echo '?')，起始 $(cat "$LOCK_DIR/started" 2>/dev/null || echo '?')）—— 本轮跳过，退出码 0"
     log "   详见 $LOCK_LOG"
@@ -177,11 +192,33 @@ TMP_OUT=$(mktemp)
 trap "rm -f $TMP_OUT; cleanup_lock" EXIT
 
 set +e  # 暂时关闭 errexit，手动捕获退出码
+# 硬上限（2026-11-23 加）：默认 4 小时。典型一轮 2-3 小时，超时多半是卡在网络或死循环上；
+# 继续挂着只会把锁占住、把下一轮拖掉 —— 11-22 那轮就是这样占了 28 小时，吃掉 11-22 21:00 和 11-23 04:00。
+ROUND_TIMEOUT_SEC="${ROUND_TIMEOUT_SEC:-14400}"
+TIMEOUT_FLAG="$(mktemp)"
 claude -p "$CLAUDE_PROMPT" \
     --permission-mode bypassPermissions \
     --output-format text \
-    > "$TMP_OUT" 2>&1
+    > "$TMP_OUT" 2>&1 &
+CLAUDE_PID=$!
+(
+    sleep "$ROUND_TIMEOUT_SEC"
+    if kill -0 "$CLAUDE_PID" 2>/dev/null; then
+        : > "$TIMEOUT_FLAG"
+        kill -TERM "$CLAUDE_PID" 2>/dev/null
+        sleep 30
+        kill -KILL "$CLAUDE_PID" 2>/dev/null
+    fi
+) &
+WATCHDOG_PID=$!
+wait "$CLAUDE_PID"
 EXIT_CODE=$?
+kill "$WATCHDOG_PID" 2>/dev/null
+if [ -s "$TIMEOUT_FLAG" ]; then
+    log "⏱ 本轮超过 ${ROUND_TIMEOUT_SEC}s 硬上限，已终止 Agent，退出码改判 124"
+    EXIT_CODE=124
+fi
+rm -f "$TIMEOUT_FLAG"
 set -e  # 恢复 errexit
 
 # 输出到日志
