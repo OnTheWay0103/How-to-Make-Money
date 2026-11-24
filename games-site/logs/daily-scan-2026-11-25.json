@@ -1,0 +1,328 @@
+{
+  "scannedAt": "2026-11-24T20:51:11.698Z",
+  "unavailable": false,
+  "unavailableReason": null,
+  "window": {
+    "A": {
+      "min": 0,
+      "max": 21,
+      "since": "2026-11-24",
+      "until": "2026-12-15"
+    },
+    "B": {
+      "minAge": 30,
+      "maxAge": 180,
+      "since": "2026-05-28"
+    },
+    "C": {
+      "days": 30,
+      "since": "2026-10-25"
+    }
+  },
+  "filters": {
+    "minReviews": 10,
+    "eaMinReviews": 300,
+    "minWords": 20,
+    "minGuideWords": 15,
+    "preMinWords": 12,
+    "preMinGuideWords": 8,
+    "pLimit": 3
+  },
+  "counts": {
+    "fetched": 10024,
+    "pools": {
+      "A": 1749,
+      "B": 39,
+      "C": 1518
+    },
+    "typeRejected": {
+      "A": 2,
+      "B": 0,
+      "C": 4
+    },
+    "gate3Rejected": {
+      "A": 0,
+      "B": 2,
+      "C": 0,
+      "ttlDays": 30,
+      "slugs": [
+        "nazizombies",
+        "dirtybusiness"
+      ]
+    },
+    "skipped": {
+      "built": 37,
+      "noDate": 210,
+      "tooFewReviews": 6062,
+      "outOfWindow": 218
+    },
+    "harvested": 20,
+    "gate1Pass": 2,
+    "buildable": 2,
+    "serp": {
+      "applied": 0,
+      "blocked": 0,
+      "ttlDays": 30
+    },
+    "serpPreRejected": {
+      "A": 0,
+      "B": 5,
+      "C": 3,
+      "ttlDays": 30,
+      "slugs": [
+        "tyr",
+        "sandustry",
+        "openfront",
+        "funnelrunners",
+        "thelanternofthelaughlesssaint",
+        "phantombladezero",
+        "bitcraftonline",
+        "archeagechronicles"
+      ]
+    },
+    "eaState": {
+      "inEa": 39,
+      "exited": 34,
+      "unknown": 0
+    }
+  },
+  "buildQueue": [
+    {
+      "name": "Queen's Domain",
+      "appid": 1799840,
+      "slug": "queensdomain",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-10-30",
+      "ageDays": 25,
+      "daysToRelease": -25,
+      "reviews": 7610,
+      "words": 111,
+      "guideWords": 29,
+      "guideShare": 25.9,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "queensdomain.wiki",
+          "status": "200",
+          "urls": 20,
+          "verdict": "厚",
+          "ageDays": null
+        },
+        {
+          "domain": "queensdomain.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "queensdomainwiki.com",
+          "status": "402",
+          "verdict": "无站"
+        }
+      ],
+      "source": "C",
+      "detail": {
+        "genres": [
+          "Action",
+          "Adventure",
+          "Indie",
+          "RPG"
+        ],
+        "movies": 2,
+        "shots": 8,
+        "developers": [
+          "Freshly Baked Games LLC"
+        ],
+        "publishers": [
+          "Future Friends Games"
+        ]
+      }
+    },
+    {
+      "name": "Shroom and Gloom",
+      "appid": 3271280,
+      "slug": "shroomandgloom",
+      "pool": "B",
+      "eaState": "in-ea",
+      "releaseDate": "2026-09-10",
+      "ageDays": 75,
+      "daysToRelease": -75,
+      "reviews": 1678,
+      "words": 122,
+      "guideWords": 17,
+      "guideShare": 13.4,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "shroomandgloom.wiki",
+          "status": "200",
+          "urls": 37,
+          "verdict": "厚",
+          "ageDays": null
+        },
+        {
+          "domain": "shroomandgloom.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "shroomandgloomwiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "B",
+      "detail": {
+        "genres": [
+          "Adventure",
+          "Indie",
+          "Early Access"
+        ],
+        "movies": 3,
+        "shots": 10,
+        "developers": [
+          "Team Lazerbeam"
+        ],
+        "publishers": [
+          "Devolver Digital"
+        ]
+      }
+    }
+  ],
+  "nearMiss": [
+    {
+      "name": "Rollout Inline",
+      "slug": "rolloutinline",
+      "eaState": "in-ea",
+      "reviews": 504,
+      "words": 30,
+      "guideWords": 10,
+      "guideShare": 32.3,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 10<15"
+    },
+    {
+      "name": "Groundwork Simulator",
+      "slug": "groundworksimulator",
+      "eaState": "in-ea",
+      "reviews": 1224,
+      "words": 49,
+      "guideWords": 9,
+      "guideShare": 18.4,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 9<15"
+    },
+    {
+      "name": "ROB RUN",
+      "slug": "robrun",
+      "eaState": null,
+      "reviews": 42718,
+      "words": 55,
+      "guideWords": 8,
+      "guideShare": 14.3,
+      "P": 2,
+      "P_eff": 2,
+      "serp": null,
+      "why": "攻略型词 8<15"
+    },
+    {
+      "name": "Sudden Attack Zero Point",
+      "slug": "suddenattackzeropoint",
+      "eaState": "in-ea",
+      "reviews": 1837,
+      "words": 40,
+      "guideWords": 8,
+      "guideShare": 20,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 8<15"
+    },
+    {
+      "name": "Gunman Contracts - Stand Alone",
+      "slug": "gunmancontractsstandalone",
+      "eaState": "in-ea",
+      "reviews": 1824,
+      "words": 35,
+      "guideWords": 8,
+      "guideShare": 22.9,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 8<15"
+    },
+    {
+      "name": "City Car Driving 2.0",
+      "slug": "citycardriving20",
+      "eaState": "in-ea",
+      "reviews": 1360,
+      "words": 59,
+      "guideWords": 7,
+      "guideShare": 11.9,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 7<15"
+    },
+    {
+      "name": "One Way Tickets",
+      "slug": "onewaytickets",
+      "eaState": "in-ea",
+      "reviews": 1732,
+      "words": 83,
+      "guideWords": 6,
+      "guideShare": 7.2,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 6<15"
+    },
+    {
+      "name": "Japanese Ramen Simulator",
+      "slug": "japaneseramensimulator",
+      "eaState": "in-ea",
+      "reviews": 828,
+      "words": 32,
+      "guideWords": 6,
+      "guideShare": 18.8,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 6<15"
+    },
+    {
+      "name": "Probably Stolen - Cyberpunk Shopkeeper Sim",
+      "slug": "probablystolencyberpunkshopkeepersim",
+      "eaState": null,
+      "reviews": 7709,
+      "words": 34,
+      "guideWords": 5,
+      "guideShare": 14.7,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 5<15"
+    },
+    {
+      "name": "Galvatein : Adventurers' Guild",
+      "slug": "galvateinadventurersguild",
+      "eaState": "in-ea",
+      "reviews": 877,
+      "words": 11,
+      "guideWords": 5,
+      "guideShare": 38.5,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 11<20"
+    }
+  ]
+}

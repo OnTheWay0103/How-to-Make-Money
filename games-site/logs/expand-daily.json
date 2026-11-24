@@ -2,11 +2,11 @@
   "description": "每日内容扩充跟踪（docs/每日内容扩充计划.md）—— 名单由 scripts/expansion-targets.mjs --apply 生成，MUST NOT 手改 sites 数组",
   "mechanism": "daily-per-site",
   "ruleUpdated": "2026-09-02",
-  "pvSnapshotDate": "2026-11-20",
+  "pvSnapshotDate": "2026-11-24",
   "sites": [
     {
       "site": "shiftatmidnightwiki",
-      "pv": 1361,
+      "pv": 1369,
       "lifeStatus": "加码",
       "lastExpanded": "2026-11-21",
       "lastProduced": "emotion-scanner-missing-guide (1,600w)"
@@ -208,48 +208,48 @@
   "watchlist": [
     {
       "site": "themoundwiki",
-      "pv": 866,
+      "pv": 926,
       "lastExpanded": "2026-10-24",
       "note": "2026-10-26 复核跌破 1000 移出每日名单；当日新页 SKIP（无 ≥3 独立玩家来源选题），改做 1.06 补丁校准"
     },
     {
       "site": "spiritvalewiki",
-      "pv": 861,
+      "pv": 920,
       "lastExpanded": "2026-10-27",
       "lastProduced": "party-exp-and-loot-sharing-guide (1,335w)",
       "note": "已产出后跌破 1000，下次复核过线自动回归"
     },
     {
       "site": "waterparksimulatorwiki",
-      "pv": 812,
+      "pv": 745,
       "lastExpanded": "2026-11-06",
       "lastProduced": "ticket-machine-entrance-queue-guide (1,494w)",
       "note": "PV30=922 已跌破 1000，移出每日名单；复核过线自动回归"
     },
     {
-      "site": "nivalisnightswiki",
-      "pv": 656,
-      "lastExpanded": "2026-11-04",
-      "lastProduced": "save-guide (1,337w)",
-      "note": "PV30=959 已跌破 1000，移出每日名单；复核过线自动回归"
-    },
-    {
       "site": "sephiriawiki",
-      "pv": 641,
+      "pv": 670,
       "lastExpanded": "2026-10-30",
       "lastProduced": "mods-workshop-guide (1,287w)",
       "note": "PV30=937 已跌破 1000，移出每日名单；复核过线自动回归"
     },
     {
+      "site": "nivalisnightswiki",
+      "pv": 628,
+      "lastExpanded": "2026-11-04",
+      "lastProduced": "save-guide (1,337w)",
+      "note": "PV30=959 已跌破 1000，移出每日名单；复核过线自动回归"
+    },
+    {
       "site": "tearsofmetalwiki",
-      "pv": 311,
+      "pv": 278,
       "lastExpanded": "2026-10-27",
       "lastProduced": "armor-sets-gear-unlock-guide (1,396w)",
       "note": "已产出后跌破 1000，下次复核过线自动回归"
     },
     {
       "site": "grainrotwiki",
-      "pv": 110,
+      "pv": 115,
       "lastExpanded": "2026-10-26",
       "lastProduced": "save-files-and-coop-progress-guide (1,500w)",
       "note": "已产出后跌破 1000，下次复核过线自动回归"
@@ -362,6 +362,6 @@
       ]
     }
   ],
-  "pvCheckedAt": "2026-11-20T20:17:14.391Z",
+  "pvCheckedAt": "2026-11-24T20:14:59.037Z",
   "roundNote": "2026-11-24 21:00 轮：① check-new-sites 最近 3 天 0 新站；② daily-scan 有效完成（A 1733 / B 39 / C 1504，合计 3276；采词 20，过闸1 0，可建 0，队列 0）；部分候选采词 ETIMEDOUT 记不可判定（非 0 词）；差一点里的 ROB RUN 虽标「三闸已过」，但其报告 keyword-results/robrun.md 明确独立词 18<20，闸1 不过，MUST NOT 建；③ eligible[] 只有 shiftatmidnightwiki（PV30=1410，加码），当日 18:05 已产出 customers-walking-out-doppelgangers-guide（commit 04947e5f，QA PASS，线上 200），本轮不重复产出；④ 本机对外网络受限：Steam 讨论区/评测与 Reddit 不可达，Metacritic 用户评测与 Steam News 可达。"
 }

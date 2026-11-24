@@ -225,6 +225,21 @@
       "noiseRate": 0,
       "anchorRate": 0,
       "newKeywords": 0
+    },
+    {
+      "at": "2026-11-24T20:40:20.619Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 326,
+      "dedup": 261,
+      "valid": 112,
+      "independent": 111,
+      "variants": 1,
+      "noise": 149,
+      "noiseRate": 0.5709,
+      "anchorRate": 0.4291,
+      "newKeywords": 71
     }
   ],
   "keywords": {
@@ -232,32 +247,33 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:data",
         "google_suggest:二阶:date",
-        "google_suggest:二阶:ending",
-        "google_suggest:二阶:petrified",
+        "google_suggest:二阶:physical",
         "google_suggest:后缀:classes",
+        "google_suggest:后缀:codes",
+        "google_suggest:后缀:items",
         "google_suggest:后缀:map",
         "google_suggest:后缀:price",
         "google_suggest:后缀:reddit",
+        "google_suggest:后缀:update",
         "google_suggest:后缀:wiki",
-        "google_suggest:探针:steam"
+        "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "queen's domain beyond": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:gameplay",
-        "google_suggest:二阶:release",
+        "google_suggest:二阶:bosses",
         "google_suggest:后缀:beginner guide",
+        "google_suggest:后缀:multiplayer",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "queen's domain beyond wonderland": {
@@ -265,10 +281,11 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:beyond",
+        "google_suggest:后缀:multiplayer",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "queen's domain crossword": {
@@ -276,14 +293,14 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:date",
-        "google_suggest:二阶:petrified",
-        "google_suggest:二阶:release",
+        "google_suggest:二阶:physical",
+        "google_suggest:后缀:items",
         "google_suggest:后缀:price",
         "google_suggest:后缀:release date",
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "queen's domain crossword clue": {
@@ -292,15 +309,13 @@
       "sources": [
         "google_suggest:二阶:crossword",
         "google_suggest:二阶:date",
-        "google_suggest:二阶:ending",
-        "google_suggest:二阶:petrified",
-        "google_suggest:二阶:release",
         "google_suggest:后缀:classes",
+        "google_suggest:后缀:items",
         "google_suggest:后缀:price",
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "queen's domain demo achievements": {
@@ -310,7 +325,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "queen's domain demo review": {
@@ -330,7 +345,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "queen's domain demo shop": {
@@ -340,7 +355,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "queen's domain demo walkthrough": {
@@ -351,7 +366,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "queen's domain demo who cooked this": {
@@ -361,7 +376,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "queen's domain game": {
@@ -371,7 +386,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "queen's domain game engine": {
@@ -381,7 +396,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "queen's domain game length": {
@@ -391,28 +406,28 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "queen's domain game ps5": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:品牌+game",
-        "google_suggest:探针:ps5"
+        "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "queen's domain game review": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:review",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "queen's domain gameplay": {
@@ -422,7 +437,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "queen's domain gargoyle puzzle": {
@@ -439,11 +454,10 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:pandora",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "queen's domain pc game": {
@@ -473,7 +487,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "queen's domain ratty bug statue": {
@@ -505,7 +519,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": "queen's domain ps5 release date"
     },
     "queen's domain release date reddit": {
@@ -518,7 +532,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "queen's domain review": {
@@ -528,7 +542,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "queen's domain steam deck": {
@@ -538,7 +552,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "queen's domain steam release date": {
@@ -550,7 +564,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "queen's domain steamdb": {
@@ -560,7 +574,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "queen's domain storm gem": {
@@ -577,10 +591,10 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:裸词"
+        "google_suggest:二阶:switch"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "queen's domain tower of knowledge": {
@@ -627,10 +641,11 @@
       "category": "Guide/Beginner",
       "pageType": "4 核心机制/Boss",
       "sources": [
+        "google_suggest:二阶:guide",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "queen's domain weapon evolution": {
@@ -688,11 +703,10 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:book",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "queen's domain bosses": {
@@ -702,7 +716,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "queen's domain data modules": {
@@ -720,10 +734,10 @@
       "category": "Codes",
       "pageType": "1 Codes",
       "sources": [
-        "google_suggest:二阶:grimoire"
+        "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "queen's domain memento mirror": {
@@ -733,7 +747,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "queen's domain petrified garden": {
@@ -754,7 +768,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "queen's domain weapon evolutions": {
@@ -774,7 +788,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "queen's domain best weapons": {
@@ -875,7 +889,7 @@
         "google_suggest:二阶:crossword"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "queen's domain crossword clue 7 letters": {
@@ -885,7 +899,7 @@
         "google_suggest:二阶:crossword"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "queen's domain crossword nyt": {
@@ -895,18 +909,17 @@
         "google_suggest:二阶:crossword"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "queen's domain fossilized fish": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:fossilized",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-19",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "queen's domain game release date": {
@@ -916,17 +929,18 @@
         "google_suggest:二阶:date"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "queen's domain guide": {
       "category": "Guide/Beginner",
       "pageType": "4 核心机制/Boss",
       "sources": [
+        "google_suggest:二阶:walkthrough",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "queen's domain lenses": {
@@ -947,7 +961,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "queen's domain silver skulls": {
@@ -1117,11 +1131,10 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:ending",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "queen's domain fossilized anemone": {
@@ -1148,10 +1161,10 @@
       "category": "Guide/Beginner",
       "pageType": "4 核心机制/Boss",
       "sources": [
-        "google_suggest:二阶:ancient"
+        "google_suggest:二阶:walkthrough"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-20",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "queen's domain data module locations": {
@@ -1283,9 +1296,732 @@
       "firstSeen": "2026-11-22",
       "lastSeen": "2026-11-22",
       "variantOf": null
+    },
+    "queen's domain all bosses": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:bosses",
+        "google_suggest:后缀:boss"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "queen's domain character creation": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:characters"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "queen's domain demo length": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "queen's domain demo progress": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "queen's domain demo save": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "queen's domain final boss": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:boss"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "queen's domain first boss": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:boss"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "queen's domain full map": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:map"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "queen's domain game map": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "queen's domain game pass": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "queen's domain game price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "queen's domain game sales figures": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "queen's domain game wikipedia": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:wiki",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "queen's domain knowledge": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:探针:skills"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "queen's domain knowledge tower": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:knowledge",
+        "google_suggest:探针:skills"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "queen's domain mausoleum walkthrough": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:walkthrough"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "queen's domain mimic": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "queen's domain ost": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "queen's domain patch": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "queen's domain patch notes": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:patch",
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "queen's domain peha": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "queen's domain physical copy": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:physical"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "queen's domain physical release": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:physical",
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "queen's domain physical release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:physical",
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "queen's domain platinum guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:guide"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "queen's domain progression guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:guide"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "queen's domain ps5 demo": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "queen's domain ps5 or pc": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "queen's domain ps5 performance": {
+      "category": "Settings/Controls",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "queen's domain ps5 physical": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:physical",
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "queen's domain ps5 physical copy": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:physical",
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "queen's domain ps5 price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "queen's domain ps5 review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "queen's domain ps5 vs switch 2": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "queen's domain release time": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "queen's domain review ign": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "queen's domain review metacritic": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "queen's domain review reddit": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "queen's domain splash hammer": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "queen's domain starter guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:guide",
+        "google_suggest:后缀:beginner guide"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "queen's domain steam charts": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "queen's domain steam deck performance": {
+      "category": "Settings/Controls",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "queen's domain steam discussion": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "queen's domain switch 1": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "queen's domain switch 2": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "queen's domain switch 2 demo": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "queen's domain switch 2 performance": {
+      "category": "Settings/Controls",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "queen's domain switch 2 physical": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "queen's domain switch 2 price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:switch",
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "queen's domain switch 2 reddit": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:switch",
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "queen's domain switch physical": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "queen's domain switch review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "queen's domain the call from beyond": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:beyond"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "queen's domain the old ones beyond": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:beyond"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "queen's domain tower of knowledge basement": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:knowledge"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "queen's domain tower of knowledge book puzzle": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:knowledge"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "queen's domain tower of knowledge books": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:knowledge"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "queen's domain tower of knowledge faces": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:knowledge"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "queen's domain tower of knowledge flesh": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:knowledge"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "queen's domain tower of knowledge guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:knowledge"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "queen's domain tower of knowledge key": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:knowledge"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "queen's domain tower of knowledge secrets": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:knowledge"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "queen's domain tower of knowledge underground": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:knowledge"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "queen's domain tower of knowledge walkthrough": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:knowledge"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "queen's domain training band": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:classes"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "queen's domain trophy guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:guide"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "queen's domain update": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:patch"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "queen's domain verdant hollow": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "queen's domain weapon tier list": {
+      "category": "Tier List",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:后缀:tier list"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "queen's domain whale boss": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:boss"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "queen's domain wikipedia": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:wiki"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-24T14:14:15.173Z"
+  "updatedAt": "2026-11-24T20:40:20.619Z"
 }

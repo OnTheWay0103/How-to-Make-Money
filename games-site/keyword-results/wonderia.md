@@ -1,8 +1,8 @@
 # Wonderia — Google Suggest 关键词
 
-> 采集日期: 2026-11-22 | 原始建议: 251 | 去重: 236 | 有效词条数: 50 | 独立词数: 50（近重复变体 0） | 噪声率: 78.8% | 品牌锚定率: 21.2%
+> 采集日期: 2026-11-25 | 原始建议: 249 | 去重: 235 | 有效词条数: 51 | 独立词数: 51（近重复变体 0） | 噪声率: 78.3% | 品牌锚定率: 21.7%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `Wonderia`，--resolve suggestqueries.google.com:443:74.125.24.113）
+> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `Wonderia`，--resolve suggestqueries.google.com:443:172.253.158.138）
 > 别名: — | 品类: survival
 
 ## 采集覆盖（证据链）
@@ -36,15 +36,15 @@
 | 二阶:desert | `Wonderia desert` | 200 | 3 |
 | 二阶:drill | `Wonderia drill` | 200 | 4 |
 | 二阶:fishing | `Wonderia fishing` | 200 | 5 |
-| 二阶:font | `Wonderia font` | 200 | 7 |
+| 二阶:font | `Wonderia font` | 200 | 6 |
 | 二阶:gameplay | `Wonderia gameplay` | 200 | 4 |
 | 二阶:semarang | `Wonderia semarang` | 200 | 15 |
 | 二阶:deck | `Wonderia deck` | 200 | 4 |
-| 二阶:download | `Wonderia download` | 200 | 8 |
+| 二阶:download | `Wonderia download` | 200 | 7 |
 | 二阶:key | `Wonderia key` | 200 | 5 |
 | 二阶:maps | `Wonderia maps` | 200 | 6 |
 
-## 有效关键词（50 条，其中近重复变体 0 条）
+## 有效关键词（51 条，其中近重复变体 0 条）
 
 > 「来源」= 这个词由哪一轮锚定采到；同一词可能来自多轮，全部列出。
 
@@ -75,12 +75,11 @@
 | wonderia yokohama ticket price | google_suggest:二阶:yokohama | 5 FAQ |  |
 | 異星開拓記 wonderia ps5 | google_suggest:探针:ps5 | 5 FAQ |  |
 
-### Other（33）
+### Other（34）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
 | konser wonderia semarang | google_suggest:二阶:semarang | 待定 |  |
-| taman wonderia semarang | google_suggest:二阶:semarang | 待定 |  |
 | wonderia desert | google_suggest:裸词 | 待定 |  |
 | wonderia drill | google_suggest:裸词 | 待定 |  |
 | wonderia fishing | google_suggest:裸词 | 待定 |  |
@@ -88,6 +87,7 @@
 | wonderia game | google_suggest:裸词 | 待定 |  |
 | wonderia gameplay | google_suggest:品牌+game<br>google_suggest:裸词 | 待定 |  |
 | wonderia regular font | google_suggest:二阶:font | 待定 |  |
+| wonderia semarang 2007 | google_suggest:二阶:semarang | 待定 |  |
 | wonderia semarang alamat | google_suggest:二阶:semarang | 待定 |  |
 | wonderia semarang angker | google_suggest:二阶:semarang | 待定 |  |
 | wonderia semarang buka tahun berapa | google_suggest:二阶:semarang | 待定 |  |
@@ -108,10 +108,11 @@
 | wonderia yokohama klook | google_suggest:二阶:yokohama | 待定 |  |
 | wonderia yokohama location | google_suggest:二阶:yokohama | 4 核心机制/Boss |  |
 | wonderia yokohama photos | google_suggest:二阶:yokohama | 待定 |  |
+| wonderia yokohama supported | google_suggest:二阶:yokohama | 待定 |  |
 | wonderia yokohama supported by umios | google_suggest:二阶:yokohama | 待定 |  |
 | wonderia yokohama ticket | google_suggest:二阶:yokohama | 待定 |  |
 | wonderia yokohama 的 評論 | google_suggest:二阶:yokohama | 待定 |  |
-| wonderia yokohama 评价 | google_suggest:二阶:yokohama | 待定 |  |
+| wonderia yokohama 门票 | google_suggest:二阶:yokohama | 待定 |  |
 
 ## 噪声词（已剔除）
 
@@ -122,7 +123,6 @@
 | is endless wander multiplayer | 近音回退/无关 |
 | is mario wonder multiplayer good | 近音回退/无关 |
 | is uno wonder multiplayer | 近音回退/无关 |
-| mansion of wonder codes | 近音回退/无关 |
 | mario bros wonder multiplayer | 近音回退/无关 |
 | mario brothers wonder multiplayer | 近音回退/无关 |
 | mario wonder multiplayer | 近音回退/无关 |
@@ -166,6 +166,7 @@
 | wonder codes food | 近音回退/无关 |
 | wonder codes for existing users | 近音回退/无关 |
 | wonder codes for existing users reddit | 近音回退/无关 |
+| wonder codes for new users | 近音回退/无关 |
 | wonder codes fortnite | 近音回退/无关 |
 | wonder codes mystery dungeon dx | 近音回退/无关 |
 | wonder codes not working | 近音回退/无关 |
@@ -216,9 +217,9 @@
 | wonder skills basic 2 | 近音回退/无关 |
 | wonder skills basic 3 | 近音回退/无关 |
 | wonder skills book | 近音回退/无关 |
+| wonder skills consultancy | 近音回退/无关 |
 | wonder skills flipbuilder | 近音回退/无关 |
 | wonder skills pdf | 近音回退/无关 |
-| wonder skills ppt | 近音回退/无关 |
 | wonder skills reading | 近音回退/无关 |
 | wonder steam | 近音回退/无关 |
 | wonder steam deck | 近音回退/无关 |
@@ -235,8 +236,6 @@
 | wonder woman release date 2024 | 近音回退/无关 |
 | wonder woman steam | 近音回退/无关 |
 | wonder woman's demographics | 近音回退/无关 |
-| wonder yokohama fotos | 近音回退/无关 |
-| wondera font free download | 近音回退/无关 |
 | wondera io | 近音回退/无关 |
 | wondera reddit | 近音回退/无关 |
 | wonderai reddit | 近音回退/无关 |

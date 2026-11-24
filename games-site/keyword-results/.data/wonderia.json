@@ -61,6 +61,21 @@
       "noiseRate": 0.7881,
       "anchorRate": 0.2119,
       "newKeywords": 0
+    },
+    {
+      "at": "2026-11-24T20:48:35.928Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 249,
+      "dedup": 235,
+      "valid": 51,
+      "independent": 51,
+      "variants": 0,
+      "noise": 184,
+      "noiseRate": 0.783,
+      "anchorRate": 0.217,
+      "newKeywords": 3
     }
   ],
   "keywords": {
@@ -71,7 +86,7 @@
         "google_suggest:二阶:semarang"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "taman wonderia semarang": {
@@ -91,7 +106,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "wonderia drill": {
@@ -101,7 +116,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "wonderia fishing": {
@@ -111,7 +126,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "wonderia font": {
@@ -122,7 +137,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "wonderia font download": {
@@ -133,7 +148,7 @@
         "google_suggest:二阶:font"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "wonderia font free": {
@@ -143,7 +158,7 @@
         "google_suggest:二阶:font"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "wonderia game": {
@@ -153,7 +168,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "wonderia game download": {
@@ -164,7 +179,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "wonderia game reddit": {
@@ -175,7 +190,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "wonderia game review": {
@@ -186,7 +201,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "wonderia gameplay": {
@@ -197,7 +212,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "wonderia reddit": {
@@ -207,7 +222,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "wonderia regular font": {
@@ -217,7 +232,7 @@
         "google_suggest:二阶:font"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "wonderia review": {
@@ -227,7 +242,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "wonderia semarang alamat": {
@@ -237,7 +252,7 @@
         "google_suggest:二阶:semarang"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "wonderia semarang angker": {
@@ -247,7 +262,7 @@
         "google_suggest:二阶:semarang"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "wonderia semarang buka tahun berapa": {
@@ -257,7 +272,7 @@
         "google_suggest:二阶:semarang"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "wonderia semarang dimana": {
@@ -267,7 +282,7 @@
         "google_suggest:二阶:semarang"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "wonderia semarang ditutup kapan": {
@@ -277,7 +292,7 @@
         "google_suggest:二阶:semarang"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "wonderia semarang ditutup karena": {
@@ -287,7 +302,7 @@
         "google_suggest:二阶:semarang"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "wonderia semarang dulu": {
@@ -297,7 +312,7 @@
         "google_suggest:二阶:semarang"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "wonderia semarang jalan apa": {
@@ -307,7 +322,7 @@
         "google_suggest:二阶:semarang"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "wonderia semarang kecelakaan": {
@@ -317,7 +332,7 @@
         "google_suggest:二阶:semarang"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "wonderia semarang mana": {
@@ -327,7 +342,7 @@
         "google_suggest:二阶:semarang"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "wonderia semarang maps": {
@@ -339,7 +354,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "wonderia semarang sekarang": {
@@ -349,7 +364,7 @@
         "google_suggest:二阶:semarang"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "wonderia semarang terbengkalai": {
@@ -359,7 +374,7 @@
         "google_suggest:二阶:semarang"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "wonderia steam": {
@@ -369,7 +384,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "wonderia steam deck": {
@@ -380,7 +395,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "wonderia steam key": {
@@ -391,7 +406,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "wonderia steam 攻略": {
@@ -401,7 +416,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "wonderia yokohama": {
@@ -411,7 +426,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "wonderia yokohama app": {
@@ -421,7 +436,7 @@
         "google_suggest:二阶:yokohama"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "wonderia yokohama basegate": {
@@ -431,7 +446,7 @@
         "google_suggest:二阶:yokohama"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "wonderia yokohama entrance fee": {
@@ -441,7 +456,7 @@
         "google_suggest:二阶:yokohama"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "wonderia yokohama japan": {
@@ -451,7 +466,7 @@
         "google_suggest:二阶:yokohama"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "wonderia yokohama klook": {
@@ -461,7 +476,7 @@
         "google_suggest:二阶:yokohama"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "wonderia yokohama location": {
@@ -471,7 +486,7 @@
         "google_suggest:二阶:yokohama"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "wonderia yokohama photos": {
@@ -481,7 +496,7 @@
         "google_suggest:二阶:yokohama"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "wonderia yokohama price": {
@@ -491,7 +506,7 @@
         "google_suggest:二阶:yokohama"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "wonderia yokohama prices": {
@@ -501,7 +516,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "wonderia yokohama reviews": {
@@ -513,7 +528,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "wonderia yokohama supported by umios": {
@@ -523,7 +538,7 @@
         "google_suggest:二阶:yokohama"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "wonderia yokohama ticket": {
@@ -533,7 +548,7 @@
         "google_suggest:二阶:yokohama"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "wonderia yokohama ticket price": {
@@ -543,7 +558,7 @@
         "google_suggest:二阶:yokohama"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "wonderia yokohama 的 評論": {
@@ -553,7 +568,7 @@
         "google_suggest:二阶:yokohama"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "wonderia yokohama 评价": {
@@ -573,11 +588,41 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "wonderia semarang 2007": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:semarang"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "wonderia yokohama supported": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:yokohama"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "wonderia yokohama 门票": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:yokohama"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-21T17:21:07.266Z"
+  "updatedAt": "2026-11-24T20:48:35.928Z"
 }

@@ -497,4 +497,14 @@ export const SITES: SiteConfig[] = [
     gaId: 'G-XSE8QH3PB4',
     createdAt: '2026-11-21',
   },
+  {
+    name: 'Queen',
+    propertyId: '565701246',
+    gaId: 'G-09Q43LD5XF',
+  },
+  {
+    name: 'Shroom and Gloom Wiki',
+    propertyId: '565701247',
+    gaId: 'G-48J7Y5NVTH',
+  },
 ];

@@ -120,6 +120,21 @@
       "noiseRate": 1,
       "anchorRate": 0,
       "newKeywords": 0
+    },
+    {
+      "at": "2026-11-24T20:41:23.163Z",
+      "locale": "en",
+      "requests": 27,
+      "failures": 0,
+      "raw": 173,
+      "dedup": 129,
+      "valid": 14,
+      "independent": 14,
+      "variants": 0,
+      "noise": 115,
+      "noiseRate": 0.8915,
+      "anchorRate": 0.1085,
+      "newKeywords": 1
     }
   ],
   "keywords": {
@@ -130,7 +145,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "psycho sleuth characters": {
@@ -141,7 +156,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "psycho sleuth demo": {
@@ -152,7 +167,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "psycho sleuth game": {
@@ -163,7 +178,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "psycho sleuth guide": {
@@ -176,7 +191,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "psycho sleuth reddit": {
@@ -187,7 +202,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "psycho sleuth release date": {
@@ -200,7 +215,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "psycho sleuth steam": {
@@ -211,7 +226,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "psycho sleuth tv tropes": {
@@ -222,7 +237,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "psycho sleuth wiki": {
@@ -233,7 +248,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "psycho-sleuth walkthrough": {
@@ -244,17 +259,18 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "異病偵探 psycho-sleuth": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:異病偵探",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "異病偵探 psycho-sleuth demo": {
@@ -265,7 +281,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "病能探偵 psycho-sleuth": {
@@ -288,9 +304,20 @@
       "firstSeen": "2026-11-13",
       "lastSeen": "2026-11-22",
       "variantOf": null
+    },
+    "psycho sleuth review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-24T14:23:38.188Z"
+  "updatedAt": "2026-11-24T20:41:23.163Z"
 }

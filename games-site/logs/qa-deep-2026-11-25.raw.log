@@ -1,0 +1,28 @@
+=== 1. residue ===
+✓ 1666amsterdamwiki, 9kingswiki, aincradwiki, airframeultrawiki, anomalypresidentwiki, ardentwildswiki, aviassemblywiki, backroomscodeyellowwiki, beastreincarnationwiki, bigwalkwiki, blinddescentwiki, bombananawiki, boneholdwiki, breathedge2wiki, carnivalhuntwiki, castlevaniabelmontscursewiki, casualtiesunknownwiki, cozygamerestorationwiki, cpm2wiki, crimsonmoonwiki, deadlydaysroadtripwiki, deeprockgalacticroguecorewiki, delveriumwiki, demonbluffwiki, dinobladewiki, doloctownwiki, dragonswordwiki, dreadmoorwiki, dressmakerwiki, dwarfdelvewiki, electoralcarnagewiki, enshroudedwiki, expeditionssamuraiwiki, fallentearwiki, footballlifesimulatorwiki, godzillameleewiki, gonefishingwiki, gotownwiki, grainrotwiki, graphitewiki, groundbranchwiki, ironnestwiki, killerbeanwiki, laceysflashgameswiki, lightyearfrontierwiki, lowbudgetrepairswiki, lunariumwiki, minegeonwiki, mistfallhunterwiki, moonlightpeakswiki, mycopunkwiki, mystraliawiki, neonabyss2wiki, nivalisnightswiki, paraliveswiki, phantomtowerwiki, probablystolenwiki, rekawiki, relicfirstguardianwiki, restorywiki, saloonsimulatorwiki, sephiriawiki, shiftatmidnightwiki, silicagamewiki, silverpineswiki, skillsandraidswiki, sovereigntowerwiki, spiritvalewiki, sulfurwiki, taivalwiki, tapetotapewiki, tcgcardshopsimulatorwiki, tearsofmetalwiki, themoundwiki, vahrinscallwiki, voidbreakerwiki, warhammersurvivorswiki, waterparksimulatorwiki, welcomeelderfieldwiki, witchspirewiki, zedzonewiki, zombieassaultresurgencewiki 无模板残留
+RESIDUE_EXIT=0
+=== 2. seo-check all json ===
+SEO_EXIT=0
+seo json bytes:   664332
+seo stderr:
+=== 3. ad-slots ===
+✅ warhammersurvivorswiki
+✅ waterparksimulatorwiki
+✅ welcomeelderfieldwiki
+✅ witchspirewiki
+✅ zedzonewiki
+✅ zombieassaultresurgencewiki
+
+共 82 站，通过 82，失败 0
+ADSLOTS_EXIT=
+=== 4. dashboard registry ===
+站点目录: 82 | dashboard 条目: 85
+站点 GA 不在 dashboard: 无
+dashboard GA 无对应站点: [
+  'The Midterm Ledger G-KG3ZYPCW1W',
+  'HQBTour G-S7YPDHCSXH',
+  'Shenzhen Hardware Guide G-XSE8QH3PB4'
+]
+站点名缺失: 无
+仅大小写/标点不同: [ 'Dinoblade Wiki', 'Iron Nest Wiki', 'Witchspire Wiki' ]
+REGISTRY_EXIT=

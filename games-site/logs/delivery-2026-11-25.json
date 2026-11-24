@@ -1,0 +1,15 @@
+{
+  "date": "2026-11-25",
+  "rows": [
+    {
+      "site": "shiftatmidnightwiki",
+      "types": ["扩充"],
+      "guides": ["music-box-location-guide"],
+      "qa": "PASS",
+      "url": "https://shiftatmidnightwiki.vercel.app/guides/music-box-location-guide",
+      "verify": "200",
+      "commit": "19e9d6ca",
+      "words": 2189
+    }
+  ]
+}

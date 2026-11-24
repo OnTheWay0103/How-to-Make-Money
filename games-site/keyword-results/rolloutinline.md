@@ -1,8 +1,8 @@
 # Rollout Inline — Google Suggest 关键词
 
-> 采集日期: 2026-11-22 | 原始建议: 159 | 去重: 113 | 有效词条数: 29 | 独立词数: 29（近重复变体 0） | 噪声率: 74.3% | 品牌锚定率: 25.7%
+> 采集日期: 2026-11-25 | 原始建议: 162 | 去重: 115 | 有效词条数: 31 | 独立词数: 30（近重复变体 1） | 噪声率: 73.0% | 品牌锚定率: 27.0%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `Rollout Inline`，--resolve suggestqueries.google.com:443:172.253.158.101）
+> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `Rollout Inline`，--resolve suggestqueries.google.com:443:172.253.158.138）
 > 别名: — | 品类: sim
 
 ## 采集覆盖（证据链）
@@ -20,7 +20,7 @@
 | 后缀:unlock | `Rollout Inline unlock` | 200 | 5 |
 | 后缀:beginner guide | `Rollout Inline beginner guide` | 200 | 0 |
 | 后缀:update | `Rollout Inline update` | 200 | 0 |
-| 后缀:mods | `Rollout Inline mods` | 200 | 6 |
+| 后缀:mods | `Rollout Inline mods` | 200 | 7 |
 | 后缀:multiplayer | `Rollout Inline multiplayer` | 200 | 6 |
 | 后缀:demo | `Rollout Inline demo` | 200 | 3 |
 | 后缀:price | `Rollout Inline price` | 200 | 5 |
@@ -31,24 +31,24 @@
 | 探针:ps5 | `Rollout Inline ps5` | 200 | 8 |
 | 探针:characters | `Rollout Inline characters` | 200 | 0 |
 | 探针:skills | `Rollout Inline skills` | 200 | 0 |
-| 二阶:xbox | `Rollout Inline xbox` | 200 | 4 |
 | 二阶:discord | `Rollout Inline discord` | 200 | 8 |
+| 二阶:xbox | `Rollout Inline xbox` | 200 | 5 |
 | 二阶:date | `Rollout Inline date` | 200 | 8 |
 | 二阶:maps | `Rollout Inline maps` | 200 | 10 |
 | 二阶:release | `Rollout Inline release` | 200 | 10 |
 | 二阶:review | `Rollout Inline review` | 200 | 4 |
 | 二阶:controls | `Rollout Inline controls` | 200 | 4 |
-| 二阶:mod | `Rollout Inline mod` | 200 | 6 |
+| 二阶:mod | `Rollout Inline mod` | 200 | 7 |
 | 二阶:console | `Rollout Inline console` | 200 | 5 |
 | 二阶:key | `Rollout Inline key` | 200 | 6 |
 | 二阶:link | `Rollout Inline link` | 200 | 7 |
 | 二阶:platforms | `Rollout Inline platforms` | 200 | 0 |
 
-## 有效关键词（29 条，其中近重复变体 0 条）
+## 有效关键词（31 条，其中近重复变体 1 条）
 
 > 「来源」= 这个词由哪一轮锚定采到；同一词可能来自多轮，全部列出。
 
-### Mods（5）
+### Mods（6）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
@@ -57,6 +57,7 @@
 | rollout inline map mods | google_suggest:二阶:maps | 4 核心机制/Boss |  |
 | rollout inline mod maps | google_suggest:二阶:mod<br>google_suggest:后缀:mods<br>google_suggest:裸词 | 4 核心机制/Boss |  |
 | rollout inline mods | google_suggest:二阶:mod<br>google_suggest:裸词 | 4 核心机制/Boss |  |
+| rollout inline mods discord | google_suggest:二阶:mod<br>google_suggest:后缀:mods | 4 核心机制/Boss | 近重复于「rollout inline discord mods」 |
 
 ### Maps（3）
 
@@ -72,7 +73,7 @@
 |---|---|---|---|
 | rollout inline controls | google_suggest:裸词 | 4 核心机制/Boss |  |
 
-### Info/发售平台（15）
+### Info/发售平台（16）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
@@ -91,6 +92,7 @@
 | rollout inline steam | google_suggest:裸词 | 5 FAQ |  |
 | rollout inline steam key | google_suggest:二阶:key<br>google_suggest:探针:steam | 5 FAQ |  |
 | rollout inline xbox | google_suggest:裸词 | 5 FAQ |  |
+| rollout inline xbox series x | google_suggest:二阶:xbox | 5 FAQ |  |
 
 ### Other（5）
 
