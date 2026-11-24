@@ -1,0 +1,242 @@
+{
+  "scannedAt": "2026-11-23T13:01:18.169Z",
+  "unavailable": false,
+  "unavailableReason": null,
+  "window": {
+    "A": {
+      "min": 0,
+      "max": 21,
+      "since": "2026-11-22",
+      "until": "2026-12-13"
+    },
+    "B": {
+      "minAge": 30,
+      "maxAge": 180,
+      "since": "2026-05-26"
+    },
+    "C": {
+      "days": 30,
+      "since": "2026-10-23"
+    }
+  },
+  "filters": {
+    "minReviews": 10,
+    "eaMinReviews": 300,
+    "minWords": 20,
+    "minGuideWords": 15,
+    "preMinWords": 12,
+    "preMinGuideWords": 8,
+    "pLimit": 3
+  },
+  "counts": {
+    "fetched": 9792,
+    "pools": {
+      "A": 1711,
+      "B": 38,
+      "C": 1485
+    },
+    "typeRejected": {
+      "A": 1,
+      "B": 0,
+      "C": 4
+    },
+    "gate3Rejected": {
+      "A": 0,
+      "B": 2,
+      "C": 0,
+      "ttlDays": 30,
+      "slugs": [
+        "dirtybusiness",
+        "nazizombies"
+      ]
+    },
+    "skipped": {
+      "built": 37,
+      "noDate": 240,
+      "tooFewReviews": 5999,
+      "outOfWindow": 87
+    },
+    "harvested": 20,
+    "gate1Pass": 0,
+    "buildable": 0,
+    "serp": {
+      "applied": 0,
+      "blocked": 0,
+      "ttlDays": 30
+    },
+    "serpPreRejected": {
+      "A": 0,
+      "B": 5,
+      "C": 3,
+      "ttlDays": 30,
+      "slugs": [
+        "tyr",
+        "sandustry",
+        "openfront",
+        "funnelrunners",
+        "thelanternofthelaughlesssaint",
+        "phantombladezero",
+        "bitcraftonline",
+        "archeagechronicles"
+      ]
+    },
+    "eaState": {
+      "inEa": 38,
+      "exited": 35,
+      "unknown": 0
+    }
+  },
+  "buildQueue": [],
+  "nearMiss": [
+    {
+      "name": "ROB RUN",
+      "slug": "robrun",
+      "eaState": null,
+      "reviews": 38012,
+      "words": null,
+      "guideWords": null,
+      "guideShare": null,
+      "P": 2,
+      "P_eff": 2,
+      "serp": null,
+      "why": "排序靠后（三闸已过）"
+    },
+    {
+      "name": "Phantom Blade Zero",
+      "slug": "phantombladezero",
+      "eaState": null,
+      "reviews": 11915,
+      "words": null,
+      "guideWords": null,
+      "guideShare": null,
+      "P": null,
+      "P_eff": 3,
+      "serp": {
+        "p": 3,
+        "checkedAt": "2026-11-15T23:37:21.163Z",
+        "note": "11-16 SERP: Game8 PBZ wiki + Fextralife phantomblade0 + GameSpot Guides Hub + GameRant；探测仅 0.5"
+      },
+      "why": "P_eff=3 ≥ 3（探测 — / SERP 3）"
+    },
+    {
+      "name": "Queen's Domain",
+      "slug": "queensdomain",
+      "eaState": null,
+      "reviews": 6308,
+      "words": null,
+      "guideWords": null,
+      "guideShare": null,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "排序靠后（三闸已过）"
+    },
+    {
+      "name": "Probably Stolen - Cyberpunk Shopkeeper Sim",
+      "slug": "probablystolencyberpunkshopkeepersim",
+      "eaState": null,
+      "reviews": 6144,
+      "words": null,
+      "guideWords": null,
+      "guideShare": null,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "排序靠后（三闸已过）"
+    },
+    {
+      "name": "Tyr",
+      "slug": "tyr",
+      "eaState": "in-ea",
+      "reviews": 3843,
+      "words": null,
+      "guideWords": null,
+      "guideShare": null,
+      "P": null,
+      "P_eff": 3,
+      "serp": {
+        "p": 3,
+        "checkedAt": "2026-11-15T23:37:21.134Z",
+        "note": "11-16 SERP: tyrhq.com 专属厚站 + gamewiki.games + tposegaming 全坦克；另撞名 Mu Online Tyr 套装 / tyr shoes"
+      },
+      "why": "P_eff=3 ≥ 3（探测 — / SERP 3）"
+    },
+    {
+      "name": "Sandustry",
+      "slug": "sandustry",
+      "eaState": "in-ea",
+      "reviews": 3594,
+      "words": null,
+      "guideWords": null,
+      "guideShare": null,
+      "P": null,
+      "P_eff": 99,
+      "serp": null,
+      "why": "官方 wiki，硬否决"
+    },
+    {
+      "name": "BitCraft Online",
+      "slug": "bitcraftonline",
+      "eaState": null,
+      "reviews": 2798,
+      "words": null,
+      "guideWords": null,
+      "guideShare": null,
+      "P": null,
+      "P_eff": 3,
+      "serp": {
+        "p": 3,
+        "checkedAt": "2026-11-17T15:29:20.489Z",
+        "note": "bitcraft.wiki.gg 厚 wiki + guildorder.com/games/bitcraft 专属 wiki 15 篇 + Maxroll/IGN 攻略 hub"
+      },
+      "why": "P_eff=3 ≥ 3（探测 — / SERP 3）"
+    },
+    {
+      "name": "Funnel Runners",
+      "slug": "funnelrunners",
+      "eaState": "in-ea",
+      "reviews": 2553,
+      "words": null,
+      "guideWords": null,
+      "guideShare": null,
+      "P": null,
+      "P_eff": 3,
+      "serp": {
+        "p": 3,
+        "checkedAt": "2026-11-17T15:29:20.521Z",
+        "note": "funnelrunners.co 专属站（含补丁日志）+ funnel-runners.wiki 专属（探测 74 条 URL）+ katkat/ninewiki/intoindiegames 多篇"
+      },
+      "why": "P_eff=3 ≥ 3（探测 — / SERP 3）"
+    },
+    {
+      "name": "ArcheAge Chronicles",
+      "slug": "archeagechronicles",
+      "eaState": null,
+      "reviews": 2393,
+      "words": null,
+      "guideWords": null,
+      "guideShare": null,
+      "P": null,
+      "P_eff": 3,
+      "serp": {
+        "p": 3,
+        "checkedAt": "2026-11-19T13:50:10.101Z",
+        "note": "11-19 21:00 SERP: thegameswiki.com/archeage-chronicles/wiki（56+ 篇、8 类目厚 hub）+ wikily.gg/archeage-chronicles（职业/武器/材料 164 条数据库）+ archeagechronicles.wiki（探测 236 URL）；另有 Mobalytics/MetaForge/questlog 专属板块；P=max(探测1, SERP3)=3，今天跳过"
+      },
+      "why": "P_eff=3 ≥ 3（探测 — / SERP 3）"
+    },
+    {
+      "name": "Psycho-Sleuth",
+      "slug": "psychosleuth",
+      "eaState": null,
+      "reviews": 2352,
+      "words": null,
+      "guideWords": null,
+      "guideShare": null,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "排序靠后（三闸已过）"
+    }
+  ]
+}

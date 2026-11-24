@@ -350,8 +350,18 @@
       "produced": 0,
       "skipped": 0,
       "note": "本轮扩充产出 0 篇，属规则要求的正常结果，非运行缺口：expansion-targets.mjs --json 的 eligible[] 只有 shiftatmidnightwiki（PV30=1388，change=+26，状态=加码），当日 04:00 轮已产出 1 篇 forest-limbs-stuck-guide.md（lint 1,601 词，已部署，线上 /guides/forest-limbs-stuck-guide 200），按「名单内每站每天各 1 篇」不重复产出。--verify shiftatmidnightwiki exit 0。"
+    },
+    {
+      "date": "2026-11-24",
+      "round": "21:00 CST 第二轮（当日 18:05 已完成扩充）",
+      "produced": 0,
+      "skipped": 0,
+      "note": "本轮扩充产出 0 篇，属规则要求的正常结果，非运行缺口：expansion-targets.mjs --json 的 eligible[] 只有 shiftatmidnightwiki（PV30=1410，change=+34，状态=加码），--verify exit 0；当日 18:05 已产出 1 篇 customers-walking-out-doppelgangers-guide.md（1,598 词，commit 04947e5f，QA PASS，seo-check --live ERROR 0/WARN 78，build exit 0，线上 200，见 logs/delivery-2026-11-24.json），按「名单内每站每天各 1 篇」不重复产出。本机对外网络本轮受限：Steam 讨论区/评测与 Reddit 均不可达（curl 000 / DNS 污染），Metacritic 用户评测与 Steam News 官方 feed 可达；因当日配额已满，未另起选题。",
+      "eligible": [
+        "shiftatmidnightwiki"
+      ]
     }
   ],
   "pvCheckedAt": "2026-11-20T20:17:14.391Z",
-  "roundNote": "2026-11-20 04:00 轮：eligible[] 只有 shiftatmidnightwiki（PV30=1367，change=+24，状态=加码），已按名单产出 1 篇 forest-limbs-stuck-guide.md（lint 1,601 词，body），并给 bug-fixes-stuck-items-softlocks 增加互链；build/deploy 完成，线上 /guides/forest-limbs-stuck-guide 实测 200（alias 两 IP 均 200），sitemap 已含该 slug，seo-check --live exit 0（ERROR 0/WARN 87），check-ad-slots --live exit 0。选题证据：GSC 窗口 2026-10-14→11-10，「shift at midnight limbs in forest」12 曝光/1 点击/排名 1.3，全部落在 story-walkthrough（该页只有 1 句）；Steam 讨论区 5 帖跨 2026-07-24→10-02，含 Jake Kwalee 2026-07-25 与 hermionekw [developer] 2026-09-17 两条官方回复。"
+  "roundNote": "2026-11-24 21:00 轮：① check-new-sites 最近 3 天 0 新站；② daily-scan 有效完成（A 1733 / B 39 / C 1504，合计 3276；采词 20，过闸1 0，可建 0，队列 0）；部分候选采词 ETIMEDOUT 记不可判定（非 0 词）；差一点里的 ROB RUN 虽标「三闸已过」，但其报告 keyword-results/robrun.md 明确独立词 18<20，闸1 不过，MUST NOT 建；③ eligible[] 只有 shiftatmidnightwiki（PV30=1410，加码），当日 18:05 已产出 customers-walking-out-doppelgangers-guide（commit 04947e5f，QA PASS，线上 200），本轮不重复产出；④ 本机对外网络受限：Steam 讨论区/评测与 Reddit 不可达，Metacritic 用户评测与 Steam News 可达。"
 }

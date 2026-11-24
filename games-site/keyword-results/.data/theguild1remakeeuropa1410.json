@@ -91,6 +91,21 @@
       "noiseRate": 0.5319,
       "anchorRate": 0.4681,
       "newKeywords": 1
+    },
+    {
+      "at": "2026-11-24T14:38:33.383Z",
+      "locale": "en",
+      "requests": 24,
+      "failures": 23,
+      "raw": 7,
+      "dedup": 7,
+      "valid": 2,
+      "independent": 2,
+      "variants": 0,
+      "noise": 5,
+      "noiseRate": 0.7143,
+      "anchorRate": 0.2857,
+      "newKeywords": 0
     }
   ],
   "keywords": {
@@ -175,23 +190,20 @@
       "category": "Mods",
       "pageType": "4 核心机制/Boss",
       "sources": [
-        "google_suggest:二阶:mod",
         "google_suggest:后缀:mods"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-24",
       "variantOf": null
     },
     "the guild 1 remake europa 1410 mods": {
       "category": "Mods",
       "pageType": "4 核心机制/Boss",
       "sources": [
-        "google_suggest:二阶:mod",
-        "google_suggest:后缀:mods",
-        "google_suggest:裸词"
+        "google_suggest:后缀:mods"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-24",
       "variantOf": null
     },
     "the guild 1 remake europa 1410 multiplayer": {
@@ -338,5 +350,5 @@
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-21T17:08:15.633Z"
+  "updatedAt": "2026-11-24T14:38:33.383Z"
 }

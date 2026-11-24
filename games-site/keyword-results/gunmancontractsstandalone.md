@@ -1,8 +1,8 @@
 # Gunman Contracts - Stand Alone — Google Suggest 关键词
 
-> 采集日期: 2026-11-22 | 原始建议: 166 | 去重: 53 | 有效词条数: 33 | 独立词数: 33（近重复变体 0） | 噪声率: 37.7% | 品牌锚定率: 62.3%
+> 采集日期: 2026-11-24 | 原始建议: 175 | 去重: 58 | 有效词条数: 35 | 独立词数: 35（近重复变体 0） | 噪声率: 39.7% | 品牌锚定率: 60.3%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `Gunman Contracts - Stand Alone`，--resolve suggestqueries.google.com:443:172.253.144.100）
+> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `Gunman Contracts - Stand Alone`，--resolve suggestqueries.google.com:443:172.253.144.139）
 > 别名: — | 品类: shooter
 
 ## 采集覆盖（证据链）
@@ -13,7 +13,7 @@
 | 品牌+game | `Gunman Contracts - Stand Alone game` | 200 | 9 |
 | 后缀:release date | `Gunman Contracts - Stand Alone release date` | 200 | 4 |
 | 后缀:mods | `Gunman Contracts - Stand Alone mods` | 200 | 5 |
-| 后缀:weapons | `Gunman Contracts - Stand Alone weapons` | 200 | 0 |
+| 后缀:weapons | `Gunman Contracts - Stand Alone weapons` | 200 | 8 |
 | 后缀:maps | `Gunman Contracts - Stand Alone maps` | 200 | 3 |
 | 后缀:game modes | `Gunman Contracts - Stand Alone game modes` | 200 | 3 |
 | 后缀:settings | `Gunman Contracts - Stand Alone settings` | 200 | 3 |
@@ -35,7 +35,7 @@
 | 二阶:engine | `Gunman Contracts - Stand Alone engine` | 200 | 5 |
 | 二阶:gameplay | `Gunman Contracts - Stand Alone gameplay` | 200 | 7 |
 | 二阶:download | `Gunman Contracts - Stand Alone download` | 200 | 4 |
-| 二阶:meta | `Gunman Contracts - Stand Alone meta` | 200 | 6 |
+| 二阶:meta | `Gunman Contracts - Stand Alone meta` | 200 | 7 |
 | 二阶:microsoft | `Gunman Contracts - Stand Alone microsoft` | 200 | 5 |
 | 二阶:nexus | `Gunman Contracts - Stand Alone nexus` | 200 | 4 |
 | 二阶:platforms | `Gunman Contracts - Stand Alone platforms` | 200 | 4 |
@@ -44,7 +44,7 @@
 | 二阶:steamdb | `Gunman Contracts - Stand Alone steamdb` | 200 | 5 |
 | 二阶:steamrip | `Gunman Contracts - Stand Alone steamrip` | 200 | 5 |
 
-## 有效关键词（33 条，其中近重复变体 0 条）
+## 有效关键词（35 条，其中近重复变体 0 条）
 
 > 「来源」= 这个词由哪一轮锚定采到；同一词可能来自多轮，全部列出。
 
@@ -55,6 +55,12 @@
 | gunman contracts - stand alone meta | google_suggest:裸词 | 3 Tier List |  |
 | gunman contracts stand alone meta quest | google_suggest:二阶:meta | 3 Tier List |  |
 | gunman contracts stand alone meta quest 3 | google_suggest:二阶:meta | 3 Tier List |  |
+
+### Weapons/Gear（1）
+
+| 关键词 | 来源 | 页型 | 备注 |
+|---|---|---|---|
+| gunman contracts stand alone weapons | google_suggest:后缀:weapons | 待定 |  |
 
 ### Mods（2）
 
@@ -86,7 +92,7 @@
 | gunman contracts - stand alone steam | google_suggest:裸词 | 5 FAQ |  |
 | gunman contracts - stand alone steam key | google_suggest:探针:steam<br>google_suggest:裸词 | 5 FAQ |  |
 | gunman contracts stand alone early access download | google_suggest:二阶:download | 5 FAQ |  |
-| gunman contracts stand alone platforms | google_suggest:二阶:gameplay<br>google_suggest:二阶:meta<br>google_suggest:二阶:microsoft<br>google_suggest:二阶:nexus<br>google_suggest:二阶:non<br>google_suggest:二阶:platforms<br>google_suggest:二阶:release<br>google_suggest:二阶:review<br>google_suggest:后缀:co op<br>google_suggest:后缀:console<br>google_suggest:后缀:controls<br>google_suggest:后缀:multiplayer<br>google_suggest:后缀:price<br>google_suggest:后缀:tips<br>google_suggest:品牌+game<br>google_suggest:探针:characters<br>google_suggest:探针:skills<br>google_suggest:探针:steam | 5 FAQ |  |
+| gunman contracts stand alone platforms | google_suggest:二阶:gameplay<br>google_suggest:二阶:meta<br>google_suggest:二阶:microsoft<br>google_suggest:二阶:nexus<br>google_suggest:二阶:non<br>google_suggest:二阶:platforms<br>google_suggest:二阶:release<br>google_suggest:二阶:review<br>google_suggest:后缀:co op<br>google_suggest:后缀:console<br>google_suggest:后缀:controls<br>google_suggest:后缀:multiplayer<br>google_suggest:后缀:price<br>google_suggest:后缀:tips<br>google_suggest:后缀:weapons<br>google_suggest:品牌+game<br>google_suggest:探针:characters<br>google_suggest:探针:skills<br>google_suggest:探针:steam | 5 FAQ |  |
 | gunman contracts stand alone ps5 | google_suggest:探针:ps5 | 5 FAQ |  |
 | gunman contracts stand alone reddit | google_suggest:后缀:reddit | 待定 |  |
 | gunman contracts stand alone release | google_suggest:二阶:release | 5 FAQ |  |
@@ -95,7 +101,7 @@
 | gunman contracts stand alone steamdb | google_suggest:二阶:steamdb<br>google_suggest:探针:steam | 5 FAQ |  |
 | gunman contracts stand alone steamrip | google_suggest:二阶:steamrip<br>google_suggest:探针:steam | 5 FAQ |  |
 
-### Other（11）
+### Other（12）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
@@ -103,19 +109,21 @@
 | gunman contracts - stand alone gameplay | google_suggest:品牌+game<br>google_suggest:裸词 | 待定 |  |
 | gunman contracts - stand alone microsoft windows store | google_suggest:二阶:microsoft<br>google_suggest:裸词 | 待定 |  |
 | gunman contracts - stand alone non vr | google_suggest:二阶:non<br>google_suggest:裸词 | 待定 |  |
-| gunman contracts stand alone | google_suggest:二阶:engine<br>google_suggest:二阶:meta<br>google_suggest:二阶:microsoft<br>google_suggest:二阶:nexus<br>google_suggest:二阶:non<br>google_suggest:二阶:release<br>google_suggest:二阶:review<br>google_suggest:后缀:co op<br>google_suggest:后缀:controls<br>google_suggest:后缀:game modes<br>google_suggest:后缀:mods<br>google_suggest:后缀:price<br>google_suggest:后缀:reddit<br>google_suggest:后缀:release date<br>google_suggest:后缀:tips<br>google_suggest:品牌+game<br>google_suggest:探针:characters<br>google_suggest:探针:skills<br>google_suggest:探针:steam | 待定 |  |
+| gunman contracts stand alone | google_suggest:二阶:engine<br>google_suggest:二阶:meta<br>google_suggest:二阶:microsoft<br>google_suggest:二阶:nexus<br>google_suggest:二阶:non<br>google_suggest:二阶:release<br>google_suggest:二阶:review<br>google_suggest:后缀:co op<br>google_suggest:后缀:controls<br>google_suggest:后缀:game modes<br>google_suggest:后缀:mods<br>google_suggest:后缀:price<br>google_suggest:后缀:reddit<br>google_suggest:后缀:release date<br>google_suggest:后缀:tips<br>google_suggest:后缀:weapons<br>google_suggest:品牌+game<br>google_suggest:探针:characters<br>google_suggest:探针:skills<br>google_suggest:探针:steam | 待定 |  |
 | gunman contracts stand alone cheat engine | google_suggest:二阶:engine | 待定 |  |
 | gunman contracts stand alone game | google_suggest:品牌+game | 待定 |  |
 | gunman contracts stand alone game engine | google_suggest:二阶:engine<br>google_suggest:品牌+game | 待定 |  |
+| gunman contracts stand alone metacritic | google_suggest:二阶:meta | 待定 |  |
 | gunman contracts stand alone no vr | google_suggest:二阶:non | 待定 |  |
 | gunman contracts stand alone non vr gameplay | google_suggest:二阶:gameplay<br>google_suggest:二阶:non<br>google_suggest:品牌+game | 待定 |  |
-| gunman contracts stand alone videos | google_suggest:二阶:download<br>google_suggest:二阶:engine<br>google_suggest:二阶:gameplay<br>google_suggest:二阶:meta<br>google_suggest:二阶:microsoft<br>google_suggest:二阶:non<br>google_suggest:二阶:platforms<br>google_suggest:二阶:release<br>google_suggest:二阶:review<br>google_suggest:后缀:co op<br>google_suggest:后缀:console<br>google_suggest:后缀:controls<br>google_suggest:后缀:guide<br>google_suggest:后缀:maps<br>google_suggest:后缀:multiplayer<br>google_suggest:后缀:price<br>google_suggest:后缀:reddit<br>google_suggest:后缀:release date<br>google_suggest:后缀:settings<br>google_suggest:后缀:tips<br>google_suggest:品牌+game<br>google_suggest:探针:characters<br>google_suggest:探针:skills | 待定 |  |
+| gunman contracts stand alone videos | google_suggest:二阶:download<br>google_suggest:二阶:engine<br>google_suggest:二阶:gameplay<br>google_suggest:二阶:meta<br>google_suggest:二阶:microsoft<br>google_suggest:二阶:non<br>google_suggest:二阶:platforms<br>google_suggest:二阶:release<br>google_suggest:二阶:review<br>google_suggest:后缀:co op<br>google_suggest:后缀:console<br>google_suggest:后缀:controls<br>google_suggest:后缀:guide<br>google_suggest:后缀:maps<br>google_suggest:后缀:multiplayer<br>google_suggest:后缀:price<br>google_suggest:后缀:reddit<br>google_suggest:后缀:release date<br>google_suggest:后缀:settings<br>google_suggest:后缀:tips<br>google_suggest:后缀:weapons<br>google_suggest:品牌+game<br>google_suggest:探针:characters<br>google_suggest:探针:skills | 待定 |  |
 
 ## 噪声词（已剔除）
 
 | 关键词 | 原因 |
 |---|---|
 | can you play alien isolation multiplayer | 近音回退/无关 |
+| characteristics of an armed gunman | 同名/系列混淆 |
 | gunman contracts - standalone free download | 同名/系列混淆 |
 | gunman contracts - standalone vr | 同名/系列混淆 |
 | gunman contracts – standalone pc gameplay | 同名/系列混淆 |
@@ -129,10 +137,12 @@
 | gunman contracts standalone steam | 同名/系列混淆 |
 | gunman contracts standalone trailer | 同名/系列混淆 |
 | gunman contracts vr standalone release date | 同名/系列混淆 |
+| gunman contracts weapons | 同名/系列混淆 |
 | how much does a contract of sale cost | 近音回退/无关 |
 | how much does an agent cost | 近音回退/无关 |
 | is shieldwall multiplayer | 近音回退/无关 |
 | non lethal alternatives to guns | 近音回退/无关 |
+| non lethal weapons for security officers | 近音回退/无关 |
 | player agent fees | 近音回退/无关 |
 | players without contract | 近音回退/无关 |
 

@@ -1,0 +1,222 @@
+{
+  "scannedAt": "2026-11-24T15:03:08.430Z",
+  "unavailable": false,
+  "unavailableReason": null,
+  "window": {
+    "A": {
+      "min": 0,
+      "max": 21,
+      "since": "2026-11-23",
+      "until": "2026-12-14"
+    },
+    "B": {
+      "minAge": 30,
+      "maxAge": 180,
+      "since": "2026-05-27"
+    },
+    "C": {
+      "days": 30,
+      "since": "2026-10-24"
+    }
+  },
+  "filters": {
+    "minReviews": 10,
+    "eaMinReviews": 300,
+    "minWords": 20,
+    "minGuideWords": 15,
+    "preMinWords": 12,
+    "preMinGuideWords": 8,
+    "pLimit": 3
+  },
+  "counts": {
+    "fetched": 9829,
+    "pools": {
+      "A": 1733,
+      "B": 39,
+      "C": 1504
+    },
+    "typeRejected": {
+      "A": 1,
+      "B": 0,
+      "C": 4
+    },
+    "gate3Rejected": {
+      "A": 0,
+      "B": 2,
+      "C": 0,
+      "ttlDays": 30,
+      "slugs": [
+        "nazizombies",
+        "dirtybusiness"
+      ]
+    },
+    "skipped": {
+      "built": 35,
+      "noDate": 217,
+      "tooFewReviews": 6007,
+      "outOfWindow": 104
+    },
+    "harvested": 20,
+    "gate1Pass": 0,
+    "buildable": 0,
+    "serp": {
+      "applied": 0,
+      "blocked": 0,
+      "ttlDays": 30
+    },
+    "serpPreRejected": {
+      "A": 0,
+      "B": 5,
+      "C": 3,
+      "ttlDays": 30,
+      "slugs": [
+        "tyr",
+        "sandustry",
+        "openfront",
+        "funnelrunners",
+        "thelanternofthelaughlesssaint",
+        "phantombladezero",
+        "bitcraftonline",
+        "archeagechronicles"
+      ]
+    },
+    "eaState": {
+      "inEa": 39,
+      "exited": 35,
+      "unknown": 0
+    }
+  },
+  "buildQueue": [],
+  "nearMiss": [
+    {
+      "name": "Gunman Contracts - Stand Alone",
+      "slug": "gunmancontractsstandalone",
+      "eaState": "in-ea",
+      "reviews": 1818,
+      "words": 35,
+      "guideWords": 8,
+      "guideShare": 22.9,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 8<15"
+    },
+    {
+      "name": "The Guild 1 Remake: Europa 1410",
+      "slug": "theguild1remakeeuropa1410",
+      "eaState": "in-ea",
+      "reviews": 876,
+      "words": 2,
+      "guideWords": 2,
+      "guideShare": 100,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 2<20"
+    },
+    {
+      "name": "Queen's Domain",
+      "slug": "queensdomain",
+      "eaState": null,
+      "reviews": 7376,
+      "words": 0,
+      "guideWords": 0,
+      "guideShare": 0,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "词不足 0<20"
+    },
+    {
+      "name": "Psycho-Sleuth",
+      "slug": "psychosleuth",
+      "eaState": null,
+      "reviews": 2492,
+      "words": 0,
+      "guideWords": 0,
+      "guideShare": 0,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "词不足 0<20"
+    },
+    {
+      "name": "One Way Tickets",
+      "slug": "onewaytickets",
+      "eaState": "in-ea",
+      "reviews": 1713,
+      "words": 0,
+      "guideWords": 0,
+      "guideShare": 0,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "词不足 0<20"
+    },
+    {
+      "name": "Japanese Ramen Simulator",
+      "slug": "japaneseramensimulator",
+      "eaState": "in-ea",
+      "reviews": 807,
+      "words": 0,
+      "guideWords": 0,
+      "guideShare": 0,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "词不足 0<20"
+    },
+    {
+      "name": "THE DEAD WE KNEW: Open World Survival",
+      "slug": "thedeadweknewopenworldsurvival",
+      "eaState": "in-ea",
+      "reviews": 614,
+      "words": 0,
+      "guideWords": 0,
+      "guideShare": 0,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "词不足 0<20"
+    },
+    {
+      "name": "All the Promised Burn - An Yssaia Game",
+      "slug": "allthepromisedburnanyssaiagame",
+      "eaState": null,
+      "reviews": 0,
+      "words": 0,
+      "guideWords": 0,
+      "guideShare": 0,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "发售前无后缀词（观察，不判死）"
+    },
+    {
+      "name": "Astral Industrial Complex",
+      "slug": "astralindustrialcomplex",
+      "eaState": null,
+      "reviews": 0,
+      "words": 0,
+      "guideWords": 0,
+      "guideShare": 0,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "发售前无后缀词（观察，不判死）"
+    },
+    {
+      "name": "ROB RUN",
+      "slug": "robrun",
+      "eaState": null,
+      "reviews": 41539,
+      "words": null,
+      "guideWords": null,
+      "guideShare": null,
+      "P": 2,
+      "P_eff": 2,
+      "serp": null,
+      "why": "排序靠后（三闸已过）"
+    }
+  ]
+}

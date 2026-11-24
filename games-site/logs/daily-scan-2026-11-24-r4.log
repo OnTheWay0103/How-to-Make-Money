@@ -1,0 +1,23 @@
+▶ 三池：A 前瞻 T+0~T+21 ｜ B EA 30~180 天·仅限在营 EA（评测 ≥ 300） ｜ C 发售 最近 30 天（评测 ≥ 10）
+curl: (28) Failed to connect to store.steampowered.com port 443 after 10073 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 10070 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 10072 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 10086 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 10074 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 10032 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 10077 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 10056 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 10069 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 10074 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 10074 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 10071 ms: Timeout was reached
+    …池 C 已翻 10 页 / 1000 行
+    …池 C 已翻 20 页 / 2000 行
+    …池 C 已翻 30 页 / 3000 行
+    …池 C 已翻 40 页 / 4000 行
+curl: (28) SSL connection timeout
+curl: (28) Operation timed out after 15073 milliseconds with 0 bytes received
+curl: (28) SSL connection timeout
+curl: (28) Failed to connect to store.steampowered.com port 443 after 10069 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 10075 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 10076 ms: Timeout was reached

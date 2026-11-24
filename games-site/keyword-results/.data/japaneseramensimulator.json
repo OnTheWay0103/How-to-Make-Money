@@ -135,6 +135,21 @@
       "noiseRate": 0.7368,
       "anchorRate": 0.2632,
       "newKeywords": 0
+    },
+    {
+      "at": "2026-11-24T13:59:51.521Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 22,
+      "raw": 0,
+      "dedup": 0,
+      "valid": 0,
+      "independent": 0,
+      "variants": 0,
+      "noise": 0,
+      "noiseRate": 0,
+      "anchorRate": 0,
+      "newKeywords": 0
     }
   ],
   "keywords": {
@@ -514,5 +529,5 @@
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-21T17:04:07.191Z"
+  "updatedAt": "2026-11-24T13:59:51.521Z"
 }

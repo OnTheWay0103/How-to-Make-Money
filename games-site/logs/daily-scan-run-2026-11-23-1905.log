@@ -1,0 +1,213 @@
+▶ 三池：A 前瞻 T+0~T+21 ｜ B EA 30~180 天·仅限在营 EA（评测 ≥ 300） ｜ C 发售 最近 30 天（评测 ≥ 10）
+    …池 C 已翻 10 页 / 1000 行
+    …池 C 已翻 20 页 / 2000 行
+    …池 C 已翻 30 页 / 3000 行
+    …池 C 已翻 40 页 / 4000 行
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3006 ms: Timeout was reached
+    …池 C 已翻 50 页 / 5000 行
+    …池 C 已翻 60 页 / 6000 行
+  C 池（已发售）：65 页 / 6500 行 / 最早 2026-10-22（已翻到窗口边界）
+    …池 B 已翻 10 页 / 1000 行
+    …池 B 已翻 20 页 / 2000 行
+  B 池（EA 在营）：20 页 / 2000 行 / 最早 2026-05-24（已翻到窗口边界）
+curl: (28) SSL connection timeout
+    …池 A 已翻 10 页 / 1000 行
+curl: (28) Operation timed out after 15003 milliseconds with 0 bytes received
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3001 ms: Timeout was reached
+curl: (28) Operation timed out after 15003 milliseconds with 0 bytes received
+curl: (28) SSL connection timeout
+curl: (28) SSL connection timeout
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3006 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3002 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3006 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3011 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3006 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3003 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3004 ms: Timeout was reached
+curl: (28) SSL connection timeout
+    …池 A 已翻 20 页 / 2000 行
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3002 ms: Timeout was reached
+  A 池（未发售）：21 页 / 2100 行 / 最晚 2026-11-22（已翻到窗口边界）
+  去重后 9792 个（C 6479 / B 1301 / A 2012）
+  预筛：A 1711 / B 73 / C 1485 ｜ 已建站 37 ｜ 无日期 240 ｜ 评测不足 5999 ｜ 窗口外 87
+curl: (28) SSL connection timeout
+    EA 状态 50/73（本批 50 个）
+    EA 状态 73/73（本批 23 个）
+  B 池 EA 判定：在营 38 ｜ 已转正 35（已剔除）｜ 不可判定 0
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3003 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3006 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3006 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3005 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3004 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3004 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3005 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3005 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3005 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3005 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3003 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3006 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3006 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3004 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3006 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3008 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3005 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3001 ms: Timeout was reached
+curl: (28) SSL connection timeout
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3001 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3004 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3006 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3004 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3012 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3004 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3005 ms: Timeout was reached
+  池 A 类型闸拦掉 1 个（例：The Hardest Game Ever — 非攻略型类型（Indie））
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3003 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3005 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3003 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3006 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3006 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3005 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3004 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3005 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3002 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3004 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3009 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3006 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3005 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3016 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3004 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3079 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3001 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3006 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3001 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3002 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3004 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3009 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3006 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3005 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3005 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3004 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3006 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3006 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3006 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3006 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3003 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3004 ms: Timeout was reached
+  池 C 类型闸拦掉 4 个（例：Dice Hoarder — 非攻略型类型（Casual/Indie））
+  闸门3（撞名/可写性）排除 2 个：Dirty Business / Nazi Zombies（TTL 30 天；放回用 --unreject3 <slug>）
+  闸门2（SERP 结论，采词前生效）排除 8 个：Tyr / Sandustry / OpenFront / Funnel Runners / The Lantern of the Laughless Saint / Phantom Blade Zero / BitCraft Online / ArcheAge Chronicles（TTL 30 天；已落盘的不再占采词名额，名额让给更深候选）
+
+▶ 采词前竞争预探测 44 个（{slug}.wiki / {slug}.wiki.gg / {slug}wiki.com）
+curl: (6) Could not resolve host: chickenmustfry.wiki
+curl: (6) Could not resolve host: chickenmustfrywiki.com
+curl: (6) Could not resolve host: evaawakening.wiki
+curl: (6) Could not resolve host: evaawakeningwiki.com
+curl: (6) Could not resolve host: falloffreach.wiki
+curl: (6) Could not resolve host: falloffreachwiki.com
+curl: (6) Could not resolve host: loscuentosdefrox.wiki
+curl: (6) Could not resolve host: loscuentosdefroxwiki.com
+curl: (6) Could not resolve host: sortthelot.wiki
+curl: (6) Could not resolve host: sortthelotwiki.com
+curl: (6) Could not resolve host: dunemechanicsurvivethesteampunkera.wiki
+curl: (6) Could not resolve host: dunemechanicsurvivethesteampunkerawiki.com
+curl: (6) Could not resolve host: generaljeon.wiki
+curl: (6) Could not resolve host: generaljeonwiki.com
+curl: (6) Could not resolve host: aplaceforhue.wiki
+curl: (6) Could not resolve host: aplaceforhuewiki.com
+curl: (6) Could not resolve host: gunmancontractsstandalonewiki.com
+curl: (28) Failed to connect to shroomandgloomwiki.com port 443 after 6001 ms: Timeout was reached
+curl: (6) Could not resolve host: thedeadweknewopenworldsurvivalwiki.com
+curl: (6) Could not resolve host: japaneseramensimulatorwiki.com
+curl: (6) Could not resolve host: galvateinadventurersguild.wiki
+curl: (6) Could not resolve host: galvateinadventurersguildwiki.com
+curl: (6) Could not resolve host: theguild1remakeeuropa1410.wiki
+curl: (6) Could not resolve host: theguild1remakeeuropa1410wiki.com
+curl: (6) Could not resolve host: citycardriving20.wiki
+curl: (6) Could not resolve host: citycardriving20wiki.com
+curl: (6) Could not resolve host: rolloutinlinewiki.com
+curl: (6) Could not resolve host: wonderiawiki.com
+curl: (6) Could not resolve host: suddenattackzeropointwiki.com
+curl: (6) Could not resolve host: glorytotheheroeswiki.com
+curl: (6) Could not resolve host: riftstormwiki.com
+curl: (6) Could not resolve host: nucleardesignbureauwiki.com
+curl: (6) Could not resolve host: alifeasthemingfades.wiki
+curl: (28) SSL connection timeout
+curl: (6) Could not resolve host: alifeasthemingfadeswiki.com
+curl: (6) Could not resolve host: frukt.wiki
+curl: (6) Could not resolve host: fruktwiki.com
+curl: (6) Could not resolve host: witheringrealmswiki.com
+curl: (6) Could not resolve host: soulboundonlinewiki.com
+curl: (6) Could not resolve host: probablystolencyberpunkshopkeepersimwiki.com
+curl: (6) Could not resolve host: psychosleuthwiki.com
+curl: (28) Failed to connect to re2irisealone.wiki port 443 after 6004 ms: Timeout was reached
+curl: (6) Could not resolve host: re2irisealonewiki.com
+curl: (6) Could not resolve host: zombiesarentrealwiki.com
+curl: (28) Failed to connect to playrooms.wiki port 443 after 6006 ms: Timeout was reached
+curl: (6) Could not resolve host: playroomswiki.com
+curl: (6) Could not resolve host: annihilatedwiki.com
+curl: (6) Could not resolve host: nomaddrivewiki.com
+curl: (6) Could not resolve host: blacksmithmasterwiki.com
+curl: (6) Could not resolve host: mycelariumwiki.com
+curl: (6) Could not resolve host: epicsevenwiki.com
+curl: (6) Could not resolve host: motocrossthegamewiki.com
+curl: (6) Could not resolve host: flatout4totalinsanityvr.wiki
+curl: (6) Could not resolve host: flatout4totalinsanityvrwiki.com
+curl: (6) Could not resolve host: dungeonsdynastieswiki.com
+curl: (6) Could not resolve host: canemallwiki.com
+curl: (6) Could not resolve host: slotboundwiki.com
+  探测全部 P<3，无剔除
+  采词队列 20 个（配额 A 2 / B 6 / C 6）：A 2 B 12 C 6
+
+▶ 采词队列 20 个（上限 --max-harvest 20）
+  ✗ Chicken Must Fry 采词失败：spawnSync /Users/zhaoq0103/.nvm/versions/node/v26.13.0/bin/node ETIMEDOUT
+  ✗ EVA Awakening 采词失败：spawnSync /Users/zhaoq0103/.nvm/versions/node/v26.13.0/bin/node ETIMEDOUT
+  · Groundwork Simulator：已有 历史 报告，今天重采（窗口滚动 = 天然复采）
+  ✗ Groundwork Simulator 采词失败：spawnSync /Users/zhaoq0103/.nvm/versions/node/v26.13.0/bin/node ETIMEDOUT
+  · Gunman Contracts - Stand Alone：已有 2026-11-22 报告，今天重采（窗口滚动 = 天然复采）
+  ✗ Gunman Contracts - Stand Alone 采词失败：spawnSync /Users/zhaoq0103/.nvm/versions/node/v26.13.0/bin/node ETIMEDOUT
+  · Shroom and Gloom：已有 2026-11-22 报告，今天重采（窗口滚动 = 天然复采）
+  ✗ Shroom and Gloom 采词失败：spawnSync /Users/zhaoq0103/.nvm/versions/node/v26.13.0/bin/node ETIMEDOUT
+  ✗ THE DEAD WE KNEW: Open World Survival 采词失败：spawnSync /Users/zhaoq0103/.nvm/versions/node/v26.13.0/bin/node ETIMEDOUT
+  · Japanese Ramen Simulator：已有 2026-11-22 报告，今天重采（窗口滚动 = 天然复采）
+  ✗ Japanese Ramen Simulator 采词失败：spawnSync /Users/zhaoq0103/.nvm/versions/node/v26.13.0/bin/node ETIMEDOUT
+  · Galvatein : Adventurers' Guild：已有 2026-11-22 报告，今天重采（窗口滚动 = 天然复采）
+  ✗ Galvatein : Adventurers' Guild 采词失败：spawnSync /Users/zhaoq0103/.nvm/versions/node/v26.13.0/bin/node ETIMEDOUT
+  · ROB RUN：已有 2026-11-22 报告，今天重采（窗口滚动 = 天然复采）
+  ✗ ROB RUN 采词失败：spawnSync /Users/zhaoq0103/.nvm/versions/node/v26.13.0/bin/node ETIMEDOUT
+  · Queen's Domain：已有 2026-11-22 报告，今天重采（窗口滚动 = 天然复采）
+  ✗ Queen's Domain 采词失败：spawnSync /Users/zhaoq0103/.nvm/versions/node/v26.13.0/bin/node ETIMEDOUT
+  · Probably Stolen - Cyberpunk Shopkeeper Sim：已有 2026-11-22 报告，今天重采（窗口滚动 = 天然复采）
+  ✗ Probably Stolen - Cyberpunk Shopkeeper Sim 采词失败：spawnSync /Users/zhaoq0103/.nvm/versions/node/v26.13.0/bin/node ETIMEDOUT
+  · Psycho-Sleuth：已有 2026-11-22 报告，今天重采（窗口滚动 = 天然复采）
+  ✗ Psycho-Sleuth 采词失败：spawnSync /Users/zhaoq0103/.nvm/versions/node/v26.13.0/bin/node ETIMEDOUT
+  · Re2 I Rise Alone：已有 2026-11-22 报告，今天重采（窗口滚动 = 天然复采）
+  ✗ Re2 I Rise Alone 采词失败：spawnSync /Users/zhaoq0103/.nvm/versions/node/v26.13.0/bin/node ETIMEDOUT
+  · Zombies Aren't Real：已有 2026-11-22 报告，今天重采（窗口滚动 = 天然复采）
+  ✗ Zombies Aren't Real 采词失败：spawnSync /Users/zhaoq0103/.nvm/versions/node/v26.13.0/bin/node ETIMEDOUT
+  · The Guild 1 Remake: Europa 1410：已有 2026-11-22 报告，今天重采（窗口滚动 = 天然复采）
+  ✗ The Guild 1 Remake: Europa 1410 采词失败：spawnSync /Users/zhaoq0103/.nvm/versions/node/v26.13.0/bin/node ETIMEDOUT
+  · City Car Driving 2.0：已有 2026-11-22 报告，今天重采（窗口滚动 = 天然复采）
+  ✗ City Car Driving 2.0 采词失败：spawnSync /Users/zhaoq0103/.nvm/versions/node/v26.13.0/bin/node ETIMEDOUT
+  · Rollout Inline：已有 2026-11-22 报告，今天重采（窗口滚动 = 天然复采）
+  ✗ Rollout Inline 采词失败：spawnSync /Users/zhaoq0103/.nvm/versions/node/v26.13.0/bin/node ETIMEDOUT
+  · Wonderia：已有 2026-11-22 报告，今天重采（窗口滚动 = 天然复采）
+  ✗ Wonderia 采词失败：spawnSync /Users/zhaoq0103/.nvm/versions/node/v26.13.0/bin/node ETIMEDOUT
+  · Sudden Attack Zero Point：已有 2026-11-22 报告，今天重采（窗口滚动 = 天然复采）
+  ✗ Sudden Attack Zero Point 采词失败：spawnSync /Users/zhaoq0103/.nvm/versions/node/v26.13.0/bin/node ETIMEDOUT
+  · Glory To The Heroes™：已有 2026-11-22 报告，今天重采（窗口滚动 = 天然复采）
+  ✗ Glory To The Heroes™ 采词失败：spawnSync /Users/zhaoq0103/.nvm/versions/node/v26.13.0/bin/node ETIMEDOUT
+
+▶ 竞争探测 0 个（{slug}.wiki / {slug}.wiki.gg / {slug}wiki.com）
+  原始表：logs/daily-scan-2026-11-23.rows.jsonl（9792 行）
+
+── 建站队列（产能闸：每天最多 5 个） ──
+  今日 0 个合格（不是漏做，是三闸全过的没有）
+
+── 差一点（进不了今天队列，明天窗口还在会重扫）──
+  · ROB RUN（评测 38012，词 —，排序靠后（三闸已过））
+  · Phantom Blade Zero（评测 11915，词 —，P_eff=3 ≥ 3（探测 — / SERP 3））
+  · Queen's Domain（评测 6308，词 —，排序靠后（三闸已过））
+  · Probably Stolen - Cyberpunk Shopkeeper Sim（评测 6144，词 —，排序靠后（三闸已过））
+  · Tyr（评测 3843，词 —，P_eff=3 ≥ 3（探测 — / SERP 3））
+
+已写入 logs/daily-scan-2026-11-23.json / .md
