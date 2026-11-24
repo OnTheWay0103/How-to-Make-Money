@@ -1,0 +1,46 @@
+{
+  "slug": "dunemechanicsurvivethesteampunkera",
+  "game": "Dune Mechanic : Survive The Steampunk Era",
+  "runs": [
+    {
+      "at": "2026-11-21T16:59:52.127Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 48,
+      "dedup": 13,
+      "valid": 1,
+      "independent": 1,
+      "variants": 0,
+      "noise": 12,
+      "noiseRate": 0.9231,
+      "anchorRate": 0.0769,
+      "newKeywords": 1
+    }
+  ],
+  "keywords": {
+    "dune mechanic survive the steampunk era": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:co op",
+        "google_suggest:后缀:controls",
+        "google_suggest:后缀:game modes",
+        "google_suggest:后缀:guide",
+        "google_suggest:后缀:price",
+        "google_suggest:后缀:settings",
+        "google_suggest:后缀:tips",
+        "google_suggest:后缀:update",
+        "google_suggest:后缀:wiki",
+        "google_suggest:探针:steam",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-22",
+      "lastSeen": "2026-11-22",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-11-21T16:59:52.127Z"
+}

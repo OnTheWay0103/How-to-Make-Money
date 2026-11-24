@@ -91,6 +91,21 @@
       "noiseRate": 0.6639,
       "anchorRate": 0.3361,
       "newKeywords": 0
+    },
+    {
+      "at": "2026-11-21T17:05:34.975Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 249,
+      "dedup": 122,
+      "valid": 41,
+      "independent": 41,
+      "variants": 0,
+      "noise": 81,
+      "noiseRate": 0.6639,
+      "anchorRate": 0.3361,
+      "newKeywords": 0
     }
   ],
   "keywords": {
@@ -101,7 +116,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-22",
       "variantOf": null
     },
     "sudden attack zero point aimbot": {
@@ -111,7 +126,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-22",
       "variantOf": null
     },
     "sudden attack zero point anti cheat": {
@@ -121,7 +136,7 @@
         "google_suggest:二阶:cheats"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-22",
       "variantOf": null
     },
     "sudden attack zero point best gun": {
@@ -132,7 +147,7 @@
         "google_suggest:后缀:weapons"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-22",
       "variantOf": null
     },
     "sudden attack zero point chart": {
@@ -142,7 +157,7 @@
         "google_suggest:二阶:charts"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-22",
       "variantOf": null
     },
     "sudden attack zero point cheats": {
@@ -152,7 +167,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-22",
       "variantOf": null
     },
     "sudden attack zero point config": {
@@ -162,7 +177,7 @@
         "google_suggest:后缀:settings"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-22",
       "variantOf": null
     },
     "sudden attack zero point controller support": {
@@ -173,7 +188,7 @@
         "google_suggest:后缀:controls"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-22",
       "variantOf": null
     },
     "sudden attack zero point demo download": {
@@ -183,7 +198,7 @@
         "google_suggest:二阶:demo"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-22",
       "variantOf": null
     },
     "sudden attack zero point demo steam charts": {
@@ -195,7 +210,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-22",
       "variantOf": null
     },
     "sudden attack zero point demo steamdb": {
@@ -206,7 +221,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-22",
       "variantOf": null
     },
     "sudden attack zero point discord": {
@@ -216,7 +231,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-22",
       "variantOf": null
     },
     "sudden attack zero point game engine": {
@@ -226,7 +241,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-22",
       "variantOf": null
     },
     "sudden attack zero point gameplay": {
@@ -237,7 +252,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-22",
       "variantOf": null
     },
     "sudden attack zero point hack": {
@@ -248,7 +263,7 @@
         "google_suggest:二阶:cheats"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-22",
       "variantOf": null
     },
     "sudden attack zero point hacks": {
@@ -259,7 +274,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-22",
       "variantOf": null
     },
     "sudden attack zero point maps": {
@@ -270,7 +285,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-22",
       "variantOf": null
     },
     "sudden attack zero point mod": {
@@ -280,7 +295,7 @@
         "google_suggest:后缀:mods"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-22",
       "variantOf": null
     },
     "sudden attack zero point official release date": {
@@ -292,7 +307,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-22",
       "variantOf": null
     },
     "sudden attack zero point player count": {
@@ -304,7 +319,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-22",
       "variantOf": null
     },
     "sudden attack zero point players": {
@@ -314,7 +329,7 @@
         "google_suggest:二阶:player"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-22",
       "variantOf": null
     },
     "sudden attack zero point ranks": {
@@ -324,7 +339,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-22",
       "variantOf": null
     },
     "sudden attack zero point reddit": {
@@ -334,7 +349,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-22",
       "variantOf": null
     },
     "sudden attack zero point release date": {
@@ -345,7 +360,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-22",
       "variantOf": null
     },
     "sudden attack zero point release date 2026": {
@@ -357,7 +372,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-22",
       "variantOf": null
     },
     "sudden attack zero point release date reddit": {
@@ -370,7 +385,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-22",
       "variantOf": null
     },
     "sudden attack zero point review": {
@@ -380,7 +395,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-22",
       "variantOf": null
     },
     "sudden attack zero point road map": {
@@ -390,7 +405,7 @@
         "google_suggest:后缀:maps"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-22",
       "variantOf": null
     },
     "sudden attack zero point roadmap": {
@@ -400,7 +415,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-22",
       "variantOf": null
     },
     "sudden attack zero point settings": {
@@ -410,7 +425,7 @@
         "google_suggest:二阶:config"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-22",
       "variantOf": null
     },
     "sudden attack zero point steam": {
@@ -420,7 +435,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-22",
       "variantOf": null
     },
     "sudden attack zero point steam charts": {
@@ -432,7 +447,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-22",
       "variantOf": null
     },
     "sudden attack zero point steam db": {
@@ -442,7 +457,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-22",
       "variantOf": null
     },
     "sudden attack zero point steam next fest": {
@@ -452,7 +467,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-22",
       "variantOf": null
     },
     "sudden attack zero point steam player count": {
@@ -464,7 +479,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-22",
       "variantOf": null
     },
     "sudden attack zero point steam release date": {
@@ -477,7 +492,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-22",
       "variantOf": null
     },
     "sudden attack zero point steam stats": {
@@ -487,7 +502,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-22",
       "variantOf": null
     },
     "sudden attack zero point wall hack": {
@@ -499,7 +514,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-22",
       "variantOf": null
     },
     "sudden attack zero point weapon tier": {
@@ -509,7 +524,7 @@
         "google_suggest:后缀:weapons"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-22",
       "variantOf": null
     },
     "sudden attack zero point wikipedia": {
@@ -519,7 +534,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-22",
       "variantOf": null
     },
     "when does sudden attack zero point release": {
@@ -529,11 +544,11 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-22",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-20T17:13:37.735Z"
+  "updatedAt": "2026-11-21T17:05:34.975Z"
 }

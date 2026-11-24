@@ -1,8 +1,8 @@
 # Playrooms — Google Suggest 关键词
 
-> 采集日期: 2026-11-21 | 原始建议: 236 | 去重: 221 | 有效词条数: 54 | 独立词数: 49（近重复变体 5） | 噪声率: 75.6% | 品牌锚定率: 24.4%
+> 采集日期: 2026-11-22 | 原始建议: 246 | 去重: 230 | 有效词条数: 54 | 独立词数: 49（近重复变体 5） | 噪声率: 76.5% | 品牌锚定率: 23.5%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `Playrooms`，--resolve suggestqueries.google.com:443:74.125.24.100）
+> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `Playrooms`，--resolve suggestqueries.google.com:443:74.125.200.138）
 > 别名: — | 品类: sim
 
 ## 采集覆盖（证据链）
@@ -36,9 +36,9 @@
 | 二阶:prices | `Playrooms prices` | 200 | 8 |
 | 二阶:backrooms | `Playrooms backrooms` | 200 | 9 |
 | 二阶:custom | `Playrooms custom` | 200 | 7 |
-| 二阶:endings | `Playrooms endings` | 200 | 5 |
 | 二阶:guardians | `Playrooms guardians` | 200 | 0 |
 | 二阶:kids | `Playrooms kids` | 200 | 15 |
+| 二阶:office | `Playrooms office` | 200 | 15 |
 | 二阶:school | `Playrooms school` | 200 | 8 |
 | 二阶:toddlers | `Playrooms toddlers` | 200 | 8 |
 | 二阶:whale | `Playrooms whale` | 200 | 6 |
@@ -126,7 +126,6 @@
 | playrooms backrooms roblox | google_suggest:二阶:backrooms | 待定 |  |
 | playrooms dreamcore | google_suggest:裸词 | 待定 |  |
 | playrooms dreamcore game | google_suggest:二阶:dreamcore | 待定 |  |
-| playrooms endings | google_suggest:裸词 | 待定 |  |
 | playrooms for kids | google_suggest:裸词 | 待定 |  |
 | playrooms for kids near me | google_suggest:裸词 | 待定 | 近重复于「kids playrooms near me」 |
 | playrooms for sale | google_suggest:二阶:prices<br>google_suggest:后缀:price | 待定 |  |
@@ -138,6 +137,7 @@
 | playrooms near me | google_suggest:二阶:near<br>google_suggest:裸词 | 待定 |  |
 | playrooms near me for kids | google_suggest:二阶:near | 待定 | 近重复于「kids playrooms near me」 |
 | playrooms near me for toddlers | google_suggest:二阶:near | 待定 | 近重复于「playrooms for toddlers near me」 |
+| playrooms office phone | google_suggest:二阶:office<br>google_suggest:裸词 | 待定 |  |
 | playrooms school stairs | google_suggest:二阶:school<br>google_suggest:裸词 | 待定 |  |
 | playrooms whale | google_suggest:裸词 | 待定 |  |
 | sensory playrooms near me | google_suggest:二阶:near | 待定 |  |
@@ -152,9 +152,6 @@
 | astro playroom how to save | 近音回退/无关 |
 | astro's playroom characters | 近音回退/无关 |
 | astro's playroom characters names | 近音回退/无关 |
-| astro's playroom end credits | 近音回退/无关 |
-| astro's playroom ending | 近音回退/无关 |
-| astro's playroom ending theme | 近音回退/无关 |
 | astro's playroom how to beat dinosaur | 近音回退/无关 |
 | astro's playroom how to climb | 近音回退/无关 |
 | astro's playroom how to fly | 近音回退/无关 |
@@ -188,8 +185,6 @@
 | how to play 2 ball | 近音回退/无关 |
 | how to play backrooms | 近音回退/无关 |
 | how to play bucket ball | 近音回退/无关 |
-| inside game alternate ending | 近音回退/无关 |
-| inside game how many endings | 近音回退/无关 |
 | is sky whale a real game | 近音回退/无关 |
 | kids playroom cost | 近音回退/无关 |
 | play areas for 2 year olds | 近音回退/无关 |
@@ -257,6 +252,20 @@
 | playroom near me within 5 mi | 近音回退/无关 |
 | playroom near us | 近音回退/无关 |
 | playroom new update | 近音回退/无关 |
+| playroom office | 近音回退/无关 |
+| playroom office combo | 近音回退/无关 |
+| playroom office combo ideas | 近音回退/无关 |
+| playroom office design | 近音回退/无关 |
+| playroom office design ideas | 近音回退/无关 |
+| playroom office guest room | 近音回退/无关 |
+| playroom office ideas | 近音回退/无关 |
+| playroom office inspo | 近音回退/无关 |
+| playroom office layout | 近音回退/无关 |
+| playroom office rug | 近音回退/无关 |
+| playroom office space | 近音回退/无关 |
+| playroom office storage | 近音回退/无关 |
+| playroom office storage ideas | 近音回退/无关 |
+| playroom office wallpaper | 近音回退/无关 |
 | playroom organization tips | 近音回退/无关 |
 | playroom pdf | 近音回退/无关 |
 | playroom price | 近音回退/无关 |

@@ -1,0 +1,98 @@
+{
+  "slug": "deathcasino",
+  "game": "DEATH CASINO",
+  "runs": [
+    {
+      "at": "2026-11-21T16:58:57.997Z",
+      "locale": "en",
+      "requests": 26,
+      "failures": 0,
+      "raw": 45,
+      "dedup": 41,
+      "valid": 7,
+      "independent": 7,
+      "variants": 0,
+      "noise": 34,
+      "noiseRate": 0.8293,
+      "anchorRate": 0.1707,
+      "newKeywords": 7
+    }
+  ],
+  "keywords": {
+    "death casino": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ost",
+        "google_suggest:品牌+game",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-22",
+      "lastSeen": "2026-11-22",
+      "variantOf": null
+    },
+    "death casino anime": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-22",
+      "lastSeen": "2026-11-22",
+      "variantOf": null
+    },
+    "death casino game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-22",
+      "lastSeen": "2026-11-22",
+      "variantOf": null
+    },
+    "death casino ost": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-22",
+      "lastSeen": "2026-11-22",
+      "variantOf": null
+    },
+    "death casino steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-22",
+      "lastSeen": "2026-11-22",
+      "variantOf": null
+    },
+    "life and death casino game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-22",
+      "lastSeen": "2026-11-22",
+      "variantOf": null
+    },
+    "nicky death casino reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2026-11-22",
+      "lastSeen": "2026-11-22",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-11-21T16:58:57.997Z"
+}

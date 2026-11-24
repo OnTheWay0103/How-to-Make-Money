@@ -1,21 +1,21 @@
 # ROB RUN — Google Suggest 关键词
 
-> 采集日期: 2026-11-21 | 原始建议: 141 | 去重: 116 | 有效词条数: 19 | 独立词数: 19（近重复变体 0） | 噪声率: 83.6% | 品牌锚定率: 16.4%
+> 采集日期: 2026-11-22 | 原始建议: 144 | 去重: 116 | 有效词条数: 18 | 独立词数: 18（近重复变体 0） | 噪声率: 84.5% | 品牌锚定率: 15.5%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `ROB RUN`，--resolve suggestqueries.google.com:443:74.125.68.139）
+> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `ROB RUN`，--resolve suggestqueries.google.com:443:142.250.4.139）
 > 别名: — | 品类: shooter
 
-> ⚠️ 独立词数 19 < 20（有效词条数 19）→ 可归因数只会更低，门槛 1 必然不过：按规则判「**搜索需求低**」，不进入建站评分。先确认锚定词写法是否正确，再判断是否真的没需求。
+> ⚠️ 独立词数 18 < 20（有效词条数 18）→ 可归因数只会更低，门槛 1 必然不过：按规则判「**搜索需求低**」，不进入建站评分。先确认锚定词写法是否正确，再判断是否真的没需求。
 
 ## 采集覆盖（证据链）
 
 | 锚定批次 | 查询 | HTTP | 返回条数 |
 |---|---|---:|---:|
 | 裸词 | `ROB RUN` | 200 | 15 |
-| 品牌+game | `ROB RUN game` | 200 | 13 |
+| 品牌+game | `ROB RUN game` | 200 | 12 |
 | 后缀:release date | `ROB RUN release date` | 200 | 8 |
-| 后缀:mods | `ROB RUN mods` | 200 | 0 |
-| 后缀:weapons | `ROB RUN weapons` | 200 | 3 |
+| 后缀:mods | `ROB RUN mods` | 200 | 4 |
+| 后缀:weapons | `ROB RUN weapons` | 200 | 0 |
 | 后缀:maps | `ROB RUN maps` | 200 | 0 |
 | 后缀:game modes | `ROB RUN game modes` | 200 | 0 |
 | 后缀:settings | `ROB RUN settings` | 200 | 4 |
@@ -29,7 +29,7 @@
 | 后缀:console | `ROB RUN console` | 200 | 4 |
 | 后缀:price | `ROB RUN price` | 200 | 7 |
 | 后缀:reddit | `ROB RUN reddit` | 200 | 3 |
-| 探针:steam | `ROB RUN steam` | 200 | 9 |
+| 探针:steam | `ROB RUN steam` | 200 | 8 |
 | 探针:ps5 | `ROB RUN ps5` | 200 | 1 |
 | 探针:characters | `ROB RUN characters` | 200 | 0 |
 | 探针:skills | `ROB RUN skills` | 200 | 0 |
@@ -41,12 +41,12 @@
 | 二阶:forge | `ROB RUN forge` | 200 | 5 |
 | 二阶:gameplay | `ROB RUN gameplay` | 200 | 5 |
 | 二阶:steamdb | `ROB RUN steamdb` | 200 | 3 |
-| 二阶:charts | `ROB RUN charts` | 200 | 0 |
+| 二阶:charts | `ROB RUN charts` | 200 | 4 |
 | 二阶:deck | `ROB RUN deck` | 200 | 0 |
-| 二阶:engine | `ROB RUN engine` | 200 | 0 |
+| 二阶:notes | `ROB RUN notes` | 200 | 0 |
 | 二阶:run | `ROB RUN run` | 200 | 8 |
 
-## 有效关键词（19 条，其中近重复变体 0 条）
+## 有效关键词（18 条，其中近重复变体 0 条）
 
 > 「来源」= 这个词由哪一轮锚定采到；同一词可能来自多轮，全部列出。
 
@@ -56,32 +56,31 @@
 |---|---|---|---|
 | rob run tips and tricks | google_suggest:后缀:tips | 2 Beginner |  |
 
-### Info/发售平台（6）
+### Info/发售平台（5）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
 | rob run game xbox | google_suggest:品牌+game | 5 FAQ |  |
 | rob run steam charts | google_suggest:探针:steam | 5 FAQ |  |
 | rob run steam deck | google_suggest:探针:steam | 5 FAQ |  |
-| rob run steam game | google_suggest:探针:steam | 5 FAQ |  |
 | rob run steamdb | google_suggest:探针:steam | 5 FAQ |  |
-| rob run update today | google_suggest:后缀:update | 待定 |  |
+| rob run update notes | google_suggest:后缀:update | 待定 |  |
 
 ### Other（12）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
 | rob run | google_suggest:二阶:2026<br>google_suggest:二阶:corleone<br>google_suggest:二阶:forge<br>google_suggest:二阶:run<br>google_suggest:后缀:console<br>google_suggest:后缀:price<br>google_suggest:后缀:release date<br>google_suggest:后缀:update | 待定 |  |
-| rob run 2023 | google_suggest:二阶:2026<br>google_suggest:二阶:forge<br>google_suggest:二阶:pigeon<br>google_suggest:后缀:price<br>google_suggest:后缀:release date | 待定 |  |
-| rob run 2024 | google_suggest:二阶:2026<br>google_suggest:二阶:run<br>google_suggest:后缀:price<br>google_suggest:后缀:release date | 待定 |  |
+| rob run 2023 | google_suggest:二阶:2026<br>google_suggest:二阶:charts<br>google_suggest:二阶:forge<br>google_suggest:二阶:pigeon<br>google_suggest:后缀:price<br>google_suggest:后缀:release date | 待定 |  |
+| rob run 2024 | google_suggest:二阶:2026<br>google_suggest:二阶:charts<br>google_suggest:二阶:run<br>google_suggest:后缀:price<br>google_suggest:后缀:release date | 待定 |  |
 | rob run 2026 | google_suggest:裸词 | 待定 |  |
 | rob run corleone | google_suggest:裸词 | 待定 |  |
 | rob run game | google_suggest:裸词 | 待定 |  |
 | rob run game console | google_suggest:品牌+game | 待定 |  |
-| rob run game engine | google_suggest:品牌+game | 待定 |  |
 | rob run gameplay | google_suggest:品牌+game | 待定 |  |
 | rob run pigeon forge | google_suggest:二阶:forge<br>google_suggest:二阶:pigeon<br>google_suggest:后缀:price | 待定 |  |
 | rob run pigeon forge tn | google_suggest:二阶:pigeon<br>google_suggest:裸词 | 待定 |  |
+| rob run tennessee | google_suggest:二阶:charts | 待定 |  |
 | run rob run | google_suggest:二阶:run<br>google_suggest:后缀:update | 待定 |  |
 
 ## 噪声词（已剔除）
@@ -106,6 +105,10 @@
 | rob for a ps5 | 同名/系列混淆 |
 | rob gameplay | 同名/系列混淆 |
 | rob iron forge | 同名/系列混淆 |
+| rob mod | 同名/系列混淆 |
+| rob mods smash | 同名/系列混淆 |
+| rob mods smash ultimate | 同名/系列混淆 |
+| rob mods ssbu | 同名/系列混淆 |
 | rob n run board game | 同名/系列混淆 |
 | rob opening hours | 同名/系列混淆 |
 | rob reddit | 同名/系列混淆 |
@@ -131,7 +134,6 @@
 | rob tips and tricks ultimate | 同名/系列混淆 |
 | rob tips smash | 同名/系列混淆 |
 | rob update | 同名/系列混淆 |
-| rob weapon | 同名/系列混淆 |
 | rob wiki | 同名/系列混淆 |
 | rob wikipedia | 同名/系列混淆 |
 | rob your neighbor game rules | 同名/系列混淆 |
@@ -145,7 +147,6 @@
 | robert rundo | 近音回退/无关 |
 | robert runyon | 近音回退/无关 |
 | robert tucker run 2026 | 同名/系列混淆 |
-| robert weapons | 近音回退/无关 |
 | roblox run game | 同名/系列混淆 |
 | roblox run smoother | 同名/系列混淆 |
 | roblox run wiki | 同名/系列混淆 |
@@ -176,7 +177,6 @@
 | run roblox on steam deck | 同名/系列混淆 |
 | run run wiki | 同名/系列混淆 |
 | run run wikipedia | 同名/系列混淆 |
-| run weapons | 同名/系列混淆 |
 | running game rules | 近音回退/无关 |
 | spring rod run 2024 | 同名/系列混淆 |
 | steamdb robocraft | 近音回退/无关 |

@@ -1,8 +1,8 @@
 # Glory To The Heroes™ — Google Suggest 关键词
 
-> 采集日期: 2026-11-21 | 原始建议: 252 | 去重: 136 | 有效词条数: 107 | 独立词数: 103（近重复变体 4） | 噪声率: 21.3% | 品牌锚定率: 78.7%
+> 采集日期: 2026-11-22 | 原始建议: 252 | 去重: 136 | 有效词条数: 107 | 独立词数: 103（近重复变体 4） | 噪声率: 21.3% | 品牌锚定率: 78.7%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `Glory To The Heroes™`）
+> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `Glory To The Heroes™`，--resolve suggestqueries.google.com:443:172.253.158.100）
 > 别名: — | 品类: shooter
 
 ## 采集覆盖（证据链）

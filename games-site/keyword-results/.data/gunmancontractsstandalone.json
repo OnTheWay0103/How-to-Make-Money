@@ -121,6 +121,21 @@
       "noiseRate": 0.3774,
       "anchorRate": 0.6226,
       "newKeywords": 0
+    },
+    {
+      "at": "2026-11-21T17:01:14.908Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 166,
+      "dedup": 53,
+      "valid": 33,
+      "independent": 33,
+      "variants": 0,
+      "noise": 20,
+      "noiseRate": 0.3774,
+      "anchorRate": 0.6226,
+      "newKeywords": 0
     }
   ],
   "keywords": {
@@ -131,7 +146,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-22",
       "variantOf": null
     },
     "gunman contracts - stand alone engine": {
@@ -141,7 +156,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-22",
       "variantOf": null
     },
     "gunman contracts - stand alone gameplay": {
@@ -152,7 +167,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-22",
       "variantOf": null
     },
     "gunman contracts - stand alone meta": {
@@ -162,7 +177,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-22",
       "variantOf": null
     },
     "gunman contracts - stand alone microsoft windows store": {
@@ -173,7 +188,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-22",
       "variantOf": null
     },
     "gunman contracts - stand alone mods": {
@@ -183,7 +198,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-22",
       "variantOf": null
     },
     "gunman contracts - stand alone non vr": {
@@ -194,7 +209,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-22",
       "variantOf": null
     },
     "gunman contracts - stand alone price": {
@@ -204,7 +219,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-22",
       "variantOf": null
     },
     "gunman contracts - stand alone release date": {
@@ -215,7 +230,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-22",
       "variantOf": null
     },
     "gunman contracts - stand alone review": {
@@ -225,7 +240,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-22",
       "variantOf": null
     },
     "gunman contracts - stand alone steam": {
@@ -235,7 +250,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-22",
       "variantOf": null
     },
     "gunman contracts - stand alone steam key": {
@@ -246,7 +261,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-22",
       "variantOf": null
     },
     "gunman contracts stand alone": {
@@ -274,7 +289,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-22",
       "variantOf": null
     },
     "gunman contracts stand alone cheat engine": {
@@ -284,7 +299,7 @@
         "google_suggest:二阶:engine"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-22",
       "variantOf": null
     },
     "gunman contracts stand alone early access download": {
@@ -294,7 +309,7 @@
         "google_suggest:二阶:download"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-22",
       "variantOf": null
     },
     "gunman contracts stand alone game": {
@@ -304,7 +319,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-22",
       "variantOf": null
     },
     "gunman contracts stand alone game engine": {
@@ -315,7 +330,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-22",
       "variantOf": null
     },
     "gunman contracts stand alone meta quest": {
@@ -325,7 +340,7 @@
         "google_suggest:二阶:meta"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-22",
       "variantOf": null
     },
     "gunman contracts stand alone meta quest 3": {
@@ -335,7 +350,7 @@
         "google_suggest:二阶:meta"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-22",
       "variantOf": null
     },
     "gunman contracts stand alone multiplayer": {
@@ -345,7 +360,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-22",
       "variantOf": null
     },
     "gunman contracts stand alone nexus mods": {
@@ -356,7 +371,7 @@
         "google_suggest:后缀:mods"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-22",
       "variantOf": null
     },
     "gunman contracts stand alone no vr": {
@@ -366,7 +381,7 @@
         "google_suggest:二阶:non"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-22",
       "variantOf": null
     },
     "gunman contracts stand alone non vr gameplay": {
@@ -378,7 +393,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-22",
       "variantOf": null
     },
     "gunman contracts stand alone platforms": {
@@ -405,7 +420,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-22",
       "variantOf": null
     },
     "gunman contracts stand alone ps5": {
@@ -415,7 +430,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-22",
       "variantOf": null
     },
     "gunman contracts stand alone reddit": {
@@ -425,7 +440,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-22",
       "variantOf": null
     },
     "gunman contracts stand alone release": {
@@ -435,7 +450,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-22",
       "variantOf": null
     },
     "gunman contracts stand alone steam deck": {
@@ -445,7 +460,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-22",
       "variantOf": null
     },
     "gunman contracts stand alone steam frame": {
@@ -455,7 +470,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-22",
       "variantOf": null
     },
     "gunman contracts stand alone steamdb": {
@@ -466,7 +481,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-22",
       "variantOf": null
     },
     "gunman contracts stand alone steamrip": {
@@ -477,7 +492,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-22",
       "variantOf": null
     },
     "gunman contracts stand alone videos": {
@@ -509,7 +524,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-22",
       "variantOf": null
     },
     "gunman contracts stand alone walkthrough": {
@@ -520,11 +535,11 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-22",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-20T17:09:30.295Z"
+  "updatedAt": "2026-11-21T17:01:14.908Z"
 }
