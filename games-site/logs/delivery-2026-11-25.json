@@ -10,6 +10,40 @@
       "verify": "200",
       "commit": "19e9d6ca",
       "words": 2189
+    },
+    {
+      "site": "queensdomainwiki",
+      "types": ["新建站"],
+      "guides": [
+        "beginner-guide",
+        "weapons-and-evolutions",
+        "all-bosses",
+        "tower-of-knowledge-walkthrough",
+        "map-and-treasure-rooms",
+        "endings-and-achievements"
+      ],
+      "qa": "PASS",
+      "url": "https://queensdomainwiki.vercel.app",
+      "verify": "200",
+      "commit": "e584faa6",
+      "words": 9069
+    },
+    {
+      "site": "shroomandgloomwiki",
+      "types": ["新建站"],
+      "guides": [
+        "beginner-guide",
+        "characters-guide",
+        "combat-deck-guide",
+        "explore-deck-guide",
+        "progression-unlocks-guide",
+        "platforms-price-guide"
+      ],
+      "qa": "PASS",
+      "url": "https://shroomandgloomwiki.vercel.app",
+      "verify": "200",
+      "commit": "e584faa6",
+      "words": 9176
     }
   ]
 }
