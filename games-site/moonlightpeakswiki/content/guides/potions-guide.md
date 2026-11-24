@@ -1,9 +1,9 @@
 ---
-title: "Moonlight Peaks Potions Guide — Cauldron, Recipes & Ingredients"
-description: "How to brew potions in Moonlight Peaks: unlock the cauldron via 'Mend it with Magic', every known recipe including the Love Potion and Alter Ego Elixir, ingredients like Luck Dust, and selling values."
+title: "Moonlight Peaks Lucky Dust & Potions Guide"
+description: "How to brew potions in Moonlight Peaks, get Lucky Dust from Rabbicula, and use the cauldron, Love Potion recipe and the full ingredient sources."
 category: "Guides"
 version: "1.0"
-updated: "2026-11-04"
+updated: "2026-11-24"
 keywords: ["moonlight peaks potions", "moonlight peaks cauldron", "moonlight peaks love potion", "moonlight peaks luck dust"]
 related:
   - farming-guide
@@ -81,9 +81,9 @@ From that point you can brew at your cauldron at home — but you must **purchas
 
 **Pro tip:** the Love Potion is the rare item that's simultaneously the best romance accelerant, a 2200 Coin sell, and a loved gift. Once you can reliably source **Luck Dust**, brew Love Potions every night and route them toward whichever goal you need: coins, a partner, or Sabrina's friendship.
 
-## Luck Dust: The Critical Ingredient
+## Moonlight Peaks Lucky Dust — How to Get Luck Dust
 
-**Luck Dust** is the ingredient that gates your Love Potion production, and it has a very specific source:
+**Lucky Dust** (also written **Luck Dust**) is the ingredient that gates your Love Potion production, and it has a very specific source:
 
 1. **Buy a Rabbicula from Luna's Farm** — **2800 Coins** (resells for **2100 Coins**).
 2. **Feed your Rabbicula daily** — Luck Dust only seems to appear when it's well fed.
@@ -157,6 +157,9 @@ Potions take time to brew, like **juice and wine** — set them going early and 
 
 **Can I change my appearance back?**
 The **Alter Ego Elixir** changes your appearance completely; brewing another lets you re-roll again. Your relationships are unaffected either way.
+
+**Where do you get Lucky Dust in Moonlight Peaks?**
+From a fed **Rabbicula** bought at **Luna's Farm (2800 Coins)**. Keep it happy, dig the spiral mounds it leaves, and harvest the **Luck Dust** — each mound costs one crop. It is the gate for Love Potions (2200 Coins each) and a favored gift for Noel and Sabrina.
 
 ## Next Steps
 
