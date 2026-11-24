@@ -166,6 +166,7 @@ function resolveIps() {
 const { hl, gl } = LOCALES[LOCALE];
 
 let GOOD_IP = null;
+const BAD_IPS = new Set(); // 本轮内已超时的边缘：后续查询不再重试，否则 6 个候选 IP 会把 5 分钟预算耗光
 
 /** 逐个 IP 试同一个查询；空数组时退回不带 --resolve 直连。
  *  命中过的 IP 放最前，后续请求直接复用（同一 IP 通常能连续用很久）。 */
@@ -173,15 +174,18 @@ function suggest(query, ips = []) {
   const url =
     `https://${HOST}/complete/search?client=chrome&hl=${hl}&gl=${gl}` +
     `&q=${encodeURIComponent(query)}`;
-  const order = [...(GOOD_IP ? [GOOD_IP] : []), ...ips];
-  if (order.length === 0) order.push(null);
+  const candidates = [
+    ...(GOOD_IP ? [GOOD_IP] : []),
+    ...ips.filter((ip) => ip !== GOOD_IP && !BAD_IPS.has(ip)),
+  ];
+  const order = candidates.length ? candidates : [null];
   let last = { status: 0, items: [], error: 'no IP' };
   for (const ip of order) {
-    const args = ['-sS', '--max-time', '20', '-w', '\n%{http_code}'];
+    const args = ['-sS', '--max-time', '10', '-w', '\n%{http_code}'];
     if (ip) args.push('--resolve', `${HOST}:443:${ip}`);
     args.push(url);
     try {
-      const raw = execFileSync('curl', args, { encoding: 'utf8', maxBuffer: 8 << 20, timeout: 30000 });
+      const raw = execFileSync('curl', args, { encoding: 'utf8', maxBuffer: 8 << 20, timeout: 15000 });
       const cut = raw.lastIndexOf('\n');
       const status = Number(raw.slice(cut + 1).trim());
       const body = raw.slice(0, cut);
@@ -194,6 +198,7 @@ function suggest(query, ips = []) {
       if (ip) GOOD_IP = ip;
       return { status, items: Array.isArray(data?.[1]) ? data[1] : [], error: null };
     } catch (e) {
+      if (ip) BAD_IPS.add(ip);
       last = { status: 0, items: [], error: String(e.message || e).split('\n')[0] };
     }
   }
