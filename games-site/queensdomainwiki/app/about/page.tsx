@@ -3,7 +3,7 @@ import type { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'About Us',
   description:
-    'About Queen's Domain Wiki — an unofficial fan wiki. Learn about our research standards, editorial process, and how we label unconfirmed game information.',
+    "About Queen's Domain Wiki — an unofficial fan wiki. Learn about our research standards, editorial process, and how we label unconfirmed game information.",
 };
 
 export default function AboutPage() {

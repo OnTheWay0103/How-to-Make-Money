@@ -55,7 +55,7 @@ export function videoGameSchema(): Record<string, unknown> {
       'Unofficial wiki and guide hub for Shroom and Gloom, developed by Team Lazerbeam and published by Devolver Digital.',
     url: 'https://store.steampowered.com/app/3271280/',
     applicationCategory: 'Game',
-    operatingSystem: 'Windows',
+    operatingSystem: 'Windows, macOS',
     genre: ['Video Game'],
     author: {
       '@type': 'Organization',
@@ -66,7 +66,7 @@ export function videoGameSchema(): Record<string, unknown> {
       name: 'Devolver Digital',
     },
     datePublished: '2026-09-10',
-    platform: ['Steam', 'PC'],
+    platform: ['Steam', 'PC', 'macOS'],
   };
 }
 

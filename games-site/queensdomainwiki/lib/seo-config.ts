@@ -5,9 +5,9 @@ export const defaultViewport = {
 };
 
 export const SITE_CONFIG = {
-  name: 'Queen's Domain Wiki',
-  shortName: 'Queen's Domain Wiki',
-  description: 'Queen's Domain is a first-person action RPG by Freshly Baked Games. Explore Neasied Island, master stamina-based combat, and defeat Queen Siraatsu.',
+  name: "Queen's Domain Wiki",
+  shortName: "Queen's Domain Wiki",
+  description: "Queen's Domain is a first-person action RPG by Freshly Baked Games. Explore Neasied Island, master stamina-based combat, and defeat Queen Siraatsu.",
   url: 'https://queensdomainwiki.vercel.app',
   ogImage: '/icon.png',
   locale: 'en_US',

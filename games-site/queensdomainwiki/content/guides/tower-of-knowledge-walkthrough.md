@@ -1,0 +1,161 @@
+---
+title: "Queen's Domain Tower of Knowledge Walkthrough"
+description: "A complete Queen's Domain Tower of Knowledge walkthrough: Azure Torch, the seven-gargoyle solution, Manticore, Necronomicon, flesh barriers and six-book shelf."
+category: "Walkthrough"
+version: "1.0"
+updated: "2026-11-25"
+date: "2026-11-25"
+keywords:
+  - "queen's domain tower of knowledge walkthrough"
+  - "queen's domain tower of knowledge guide"
+  - "queen's domain book puzzle"
+  - "queen's domain tower of knowledge basement"
+  - "queen's domain gargoyle puzzle"
+  - "queen's domain necronomicon"
+  - "queen's domain tower of knowledge secrets"
+  - "queen's domain tower of knowledge books"
+related:
+  - beginner-guide
+  - weapons-and-evolutions
+  - all-bosses
+  - map-and-treasure-rooms
+  - endings-and-achievements
+sources:
+  - tier: "Official"
+    title: "Steam store page - Queen's Domain (app 1799840)"
+    url: "https://store.steampowered.com/app/1799840/"
+    date: "2026-11-25 (fetched)"
+    text: "Official description frames the game as an interconnected island with 'hidden secrets' and traversal upgrades tied to the Holy Sword. The store page does not document the Tower of Knowledge layout, puzzles or items, so all room-by-room detail below is community-reported."
+  - tier: "Community"
+    title: "Showgamer - Tower of Knowledge walkthrough"
+    url: "https://showgamer.com/en/guides/7281-prohozhdenie-queen-s-domain-bashnya-znaniy"
+    date: "2026-11-25 (accessed)"
+    text: "Documents the Skeletal Executioner at the entrance, the trapdoor basement, the Azure Torch needed to animate a Gargoyle Warrior, Excavator's Note I and II, the Tourmaline Eye Charm (50% Disease Resistance), the Occult Knives chest, the Occult Spear, the Manticore, the seven-gargoyle puzzle with its three hint slabs, the Poltergeists, the Wind Rapier, the Stairwell Crystal Monument, Knowledge Keeper Wourha, the forbidden archive and the three Orbewa Egg locations."
+  - tier: "Community"
+    title: "Tpose Gaming - Tower of Knowledge books"
+    url: "https://tposegaming.com/queens-domain-books/"
+    date: "2026-11-25 (accessed)"
+    text: "Six books and shelf order: I The Great Work IV - Rubedo; II The History of Dragons; III Dams and Weirs; IV Upim's Fairy Tales; V The Old Ones Beyond; VI Koko's Sapphic Adventure. Completing the puzzle opens Tower Storage with the Mechanical Lance and Wodaso's Embrace. Also lists each book's location."
+  - tier: "Community"
+    title: "Prima Games - Tower of Knowledge gargoyle puzzle solution"
+    url: "https://primagames.com/tips/queens-domain-tower-of-knowledge-gargoyle-puzzle-solution"
+    date: "2026-11-25 (accessed; site blocks automated fetch, solution cross-checked with two other guides)"
+    text: "Seven numbered gargoyle statues, three hint slabs, and the solution: light Gargoyle III and Gargoyle VII with the Azure Torch and leave the rest untouched. Lighting a wrong statue makes it hostile and spawns Book Bugs. Resting at the nearby Crystal Monument resets the puzzle."
+  - tier: "Editorial"
+    title: "Route order, prep checklist and FAQ"
+    url: "https://queensdomainwiki.vercel.app/guides/tower-of-knowledge-walkthrough"
+    date: "2026-11-25"
+    text: "The preparation checklist, the recommended room order and the FAQ answers are our synthesis of the sources above. Where the sources omit a detail, we mark it unconfirmed rather than filling the gap."
+---
+
+# Queen's Domain Tower of Knowledge Walkthrough
+
+The Tower of Knowledge is the third major area and the first true dungeon. Bring the Azure Torch, an Impact weapon, and patience for a seven-statue puzzle whose answer is to light only Gargoyle III and Gargoyle VII. It also hides the Necronomicon, the Acid Vial, and a six-book shelf puzzle that opens Tower Storage.
+
+## Before you enter
+
+- **Bring the Azure Torch.** It ignites puzzle statues and burns flesh. Without it, the basement and the gargoyle balcony are dead ends.
+- **Bring an Impact weapon.** The entrance boss and several armored enemies are much easier with a club or hammer.
+- **Stock healing and save at the Knight's Camp.** The first monument inside unlocks only after the entrance boss.
+- **Expect poison.** Book Bugs, Pus Bags, and Candle Crawlers punish standing still.
+
+## Entrance and the Skeletal Executioner
+
+Save at the Knight's Camp. The boss triggers beyond the second doorway, so there is no ambush before you are ready.
+
+The Skeletal Executioner throws paired axes, spins forward, and leaps into a double-axe strike. The spin covers distance and catches players who circle too early: retreat, wait for the double-axe landing, then punish the recovery with one full-meter hit. Do not charge mid-combo. The fight rewards Freshly Dried Herbs and Ancient Coins, and the nearby Crystal Monument unlocks for resting and saving.
+
+## Ground floor and second floor
+
+Behind the right staircase, a Learned Star Lizard drops a loot bag. South, behind the bookcases, skeletons guard an Elixer, an Ancient Coin, and an Orbewa Egg. Take the egg now; the shelf puzzle and a later collection both want them.
+
+The second floor adds Book Bugs. Break the left barrel for a Large Elixer. Through the central double doors you meet more Book Bugs and a Grand Book Bug; the left door leads to Pus Bags and another, and the poison clouds are the real threat. In the right-hand room, a Crawler drops from above, moves slowly, then lunges. The book cart holds Excavator's Note I: Inha reported loose stairwell boards, prompting a foundation investigation.
+
+## The trapdoor basement
+
+Drop through the trapdoor. A Gargoyle Warrior stands inert until hit with an Azure Torch fireball, the first hard confirmation that the torch is a key.
+
+Past the candles you meet a Crawler and a Candle Crawler. The latter fires a homing fireball, so use walls to break the tracking. The left passage has more of both and a pedestal with a Large Elixer and Excavator's Note II, which describes a week of excavation, stable foundations, and relics moved upstairs.
+
+The northeast tunnel holds three gargoyles, including two Gargoyle Arbelists. Pull one, break line of sight, and finish it before the second reloads. Floating green Cultic Book Bugs use ranged magic later, so control the angle. The tunnels loop. Take the downward ramp, lure clustered enemies one at a time, and open the chest for the Tourmaline Eye Charm (50% Disease Resistance) plus Ancient Coins. Then take the elevator up.
+
+## Occult Knives and the lobby return
+
+At the top, a chest gives three Occult Knives, homing throwing weapons, excellent against flying enemies and switches. Pull the lever to open the foyer grate, land on the chandelier for Ancient Coins, and save at the monument. Back at the trapdoor, the left hallway has a Candle Crawler and the book The End of Epha.
+
+## Occult Spear and the Manticore
+
+The next floor has a Cultic Book Bug and ordinary Book Bugs. The table holds Archivist Inha's Journal II, about a book intended for Wourha. Behind the nearby bookcase, jump the book carts to reach herbs and a chest with the Occult Spear.
+
+The balcony overlooks an Orbewa Egg you cannot reach yet; collect it later from above. A golden lever runs an elevator to the first floor, so save before riding it up. Then comes the Manticore: fast, hard-hitting, and surrounded by other enemies. Clear the room first, keep the fight in open space, and never stand directly in front of it. The locked door with two crystals links to the outdoor gargoyle puzzle.
+
+## The seven-gargoyle puzzle
+
+Seven numbered statues line an outdoor balcony. Three hint slabs define the solution; the first two are easy to spot, and the third is face-down near rubble.
+
+| Hint | What it tells you |
+|---|---|
+| I | Gargoyle II has two neighbours; one wants fire, one does not |
+| II | Gargoyle III differs from both neighbours |
+| III | Gargoyle V and both adjacent statues agree |
+
+The solution is to ignite only **Gargoyle III** and **Gargoyle VII** with the Azure Torch and leave the rest untouched. This unlocks the interior double-jeweled door, not the gate in front of the statues. A wrong statue turns hostile and spawns Book Bugs; rest at the Crystal Monument to reset.
+
+## Exterior route and the Wind Rapier
+
+Past the puzzle, Poltergeists pose as objects, float, then charge; destroy the animated object rather than chasing the ghost. Clear them and the Pus Bags, then find the open south window. Outside, land on the larger left platform and pull the central lever, then air-dash southeast for an Orbewa Egg and south to return to the entrance.
+
+Re-enter and use the normal staircase, not the elevator. At the open trapdoor, jump the gap and take the left hallway; the exterior lever opened a hidden doorway. The chest inside holds the [Wind Rapier](/guides/weapons-and-evolutions). Beyond the sealed door, lower a ramp, follow the west balcony, and activate the Stairwell Crystal Monument.
+
+## Wourha and the forbidden archive
+
+From the fast-travel point, go northeast to two doors; the right one is one-way, so use the left. Knowledge Keeper Wourha says a knight entered the forbidden archive, triggering the fleshy substance. Collect the Ancient Coins to her right and read the Docile Gargoyle note; the bookshelf puzzle pays off here too.
+
+## Flesh barriers and the Acid Vial
+
+The Necronomicon drops the Acid Vial, and the tower's fleshy growths are the reason. A grotesque growth blocks the balcony's far side, and similar barriers seal routes deeper in. The Throwing Dagger can later be enhanced with Acid to destroy flesh faces. If a route ends at flesh and you lack the vial, you are early, not stuck.
+
+## The Necronomicon
+
+The Necronomicon floats, casts ranged magic, and applies status effects. When it drops to the floor, that is the charged-hit window. Its second phase takes fleshy forms, including a goat-like phase, and its binding attack disables magic, including weapon magic. If your plan is Azure Torch fireballs, binding removes it, so carry a physical weapon and disengage when the floor phase ends. It drops the Acid Vial, the Golden Duck Figurine, and the Hell Transcribed achievement.
+
+## The six-book shelf puzzle
+
+The upper library has a separate puzzle: six books, six shelves, and a fixed order. The categories are the clue.
+
+| Shelf | Category | Book |
+|---|---|---|
+| I | Alchemic Recipes | The Great Work IV - Rubedo |
+| II | Fantastical Creatures | The History of Dragons |
+| III | Construction Techniques | Dams and Weirs |
+| IV | Fairy Tales | Upim's Fairy Tales |
+| V | Eldritch Horror | The Old Ones Beyond |
+| VI | Queer Romance | Koko's Sapphic Adventure |
+
+Locations: Upim's Fairy Tales is at Obmuer Temple on the second island, in the cave near the raiders' shipwreck, and needs Air Dash. The Great Work IV - Rubedo is on the starting island beneath the cemetery, in the cave under the pyramid cliffs. The Old Ones Beyond is inside the Tower library, through the secret wall above the entrance. The History of Dragons comes from Wourha after enough Bestiary entries. Koko's Sapphic Adventure is in Wourha's room. Dams and Weirs is on the bottom shelf of the bookcase facing the Tower, near the teleporter.
+
+Completing it opens Tower Storage, containing the [Mechanical Lance](/guides/weapons-and-evolutions) and the book Wodaso's Embrace. These six books do not complete I'm Not Paying the Late Fee; additional books and the four-book Record of Sin puzzle are also required.
+
+## Orbewa Eggs and the exit
+
+Three Orbewa Eggs sit behind the early bookcases, atop the lobby bookcase, and on the exterior ledge from the upper window. Collect all three before you fast-travel out. Then head north from Obmuer Temple's cave entrance to continue the main route.
+
+## FAQ
+
+**How do I solve the seven-gargoyle puzzle?**
+Light only Gargoyle III and Gargoyle VII with the Azure Torch. Leave the other five untouched. The reward is the interior double-jeweled door. Rest at the nearby Crystal Monument to reset.
+
+**Where is the Tower of Knowledge basement?**
+Drop through the trapdoor on the lower floors. It holds the Gargoyle Warrior, Excavator's Notes I and II, the Tourmaline Eye Charm, and the route to the Blood vault. You need the Azure Torch to animate the warrior.
+
+**Do I need the Acid Vial?**
+Yes, for the flesh barriers inside the tower and for upgrading the Throwing Dagger to destroy flesh faces. It drops from the Necronomicon, so those routes open only after that fight.
+
+**What is the bookshelf order?**
+The Great Work IV - Rubedo, The History of Dragons, Dams and Weirs, Upim's Fairy Tales, The Old Ones Beyond, Koko's Sapphic Adventure, in shelves I through VI. The reward is Tower Storage with the Mechanical Lance.
+
+## Bottom line
+
+The Tower of Knowledge is a preparation check wrapped around two puzzles. Bring the Azure Torch and an Impact weapon, save at every monument, and treat the gargoyle balcony and the book shelf as separate locks. Clear the Necronomicon for the Acid Vial, then backtrack for the flesh routes and the vault.
+
+For the fights in order, read the [All Bosses Guide](/guides/all-bosses). For the treasure chain that starts in this tower's basement, see the [Map and Treasure Rooms Guide](/guides/map-and-treasure-rooms).

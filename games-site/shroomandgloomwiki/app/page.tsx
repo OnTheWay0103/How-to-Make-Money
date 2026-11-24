@@ -9,33 +9,83 @@ import { getAllGuides } from '@/lib/guides';
 // guides are shown.
 const FEATURED_LIMIT = 6;
 
-// TODO(per site): add 4–8 verified Q&As. Every answer needs a source; keep the
-// homepage list short and link to /faq for the full set. Empty = section hidden.
-const FAQ_ITEMS: { question: string; answer: string }[] = [];
+// Curated order for the homepage. The cards themselves still come from the
+// markdown frontmatter, so titles and descriptions never drift.
+const FEATURED_GUIDES = [
+  'beginner-guide',
+  'characters-guide',
+  'combat-deck-guide',
+  'explore-deck-guide',
+  'progression-unlocks-guide',
+  'platforms-price-guide',
+];
+
+// Every answer below is supported by the Steam store page or an official
+// Steam announcement (see keyword-results/shroomandgloom-sources.md).
+const FAQ_ITEMS: { question: string; answer: string }[] = [
+  {
+    question: 'What is Shroom and Gloom?',
+    answer:
+      'A moody first-person roguelike double-deckbuilder by Team Lazerbeam, published by Devolver Digital. You build a combat deck for fights and a separate explore deck for navigating dungeons, modifying cards and unlocking weapons. It entered Steam Early Access on 10 September 2026.',
+  },
+  {
+    question: 'How much does Shroom and Gloom cost?',
+    answer:
+      'It was $14.99 on the US Steam store at the time of writing, with no discount active. The developer says it does not currently plan to change the price between Early Access and full release.',
+  },
+  {
+    question: 'Is Shroom and Gloom on PS5, Xbox or Switch?',
+    answer:
+      'No console version is listed or announced. Steam lists Windows and macOS only, and the public roadmap covers content updates rather than console ports.',
+  },
+  {
+    question: 'Does Shroom and Gloom work on Steam Deck?',
+    answer:
+      'Steam rates it Playable rather than Verified. The default controller layout and performance pass, but the compatibility report warns that interface text is not legible on the Deck screen. The developer says it already plays great on the Deck and has Steam Deck verification planned.',
+  },
+  {
+    question: 'Is there multiplayer or co-op?',
+    answer:
+      'No. Steam lists Shroom and Gloom as Single-player only. You control both the combat and explore decks yourself.',
+  },
+  {
+    question: 'Is there a demo?',
+    answer:
+      'Yes. A free demo is available as a separate Steam app. It predates the Early Access build, so it does not include the Facility pathway, the fifth character or the post-launch patches.',
+  },
+  {
+    question: 'How long will Shroom and Gloom be in Early Access?',
+    answer:
+      'The developer plans 12 to 24 months. The current build has two pathways with roughly 300 explore and combat cards each; a third pathway and its first act are scheduled for later updates.',
+  },
+];
 
 const QUICK_LINKS = [
   {
-    heading: 'New to the game?',
-    body: 'Start with the beginner guide: what the first hours expect from you and which early mistakes cost the most time.',
-    href: '/guides',
-    label: 'Browse guides',
+    heading: 'Starting your first run?',
+    body: 'Learn the room order that keeps runs alive: spend the explore deck first, then fight, then turn kills into food.',
+    href: '/guides/beginner-guide',
+    label: 'Read the beginner guide',
   },
   {
-    heading: 'Stuck on a boss or a system?',
-    body: 'Mechanic and boss pages explain the fight or the system step by step, with the patch version noted on every page.',
-    href: '/guides',
-    label: 'Open the guides',
+    heading: 'Stuck in a fight?',
+    body: 'Status keywords, the roast-and-eat engine, soup pots and the three build families that actually work.',
+    href: '/guides/combat-deck-guide',
+    label: 'Open the combat guide',
   },
   {
-    heading: 'Just want the facts?',
-    body: 'Release date, price, platforms, and the questions that come up before buying are collected on the FAQ page.',
-    href: '/faq',
-    label: 'Read the FAQ',
+    heading: 'Buying or installing?',
+    body: 'Price, platforms, Steam Deck status, demo, languages and what Early Access does and does not include.',
+    href: '/guides/platforms-price-guide',
+    label: 'Check the purchase facts',
   },
 ];
 
 export default function Home() {
-  const featured = getAllGuides()
+  const allGuides = getAllGuides();
+  const featured = FEATURED_GUIDES
+    .map((slug) => allGuides.find((guide) => guide.slug === slug))
+    .filter((guide): guide is NonNullable<typeof guide> => Boolean(guide))
     .slice(0, FEATURED_LIMIT)
     .map((guide) => ({
       slug: guide.slug,

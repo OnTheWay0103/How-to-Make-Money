@@ -4,38 +4,82 @@ import JsonLd from '@/components/JsonLd';
 import GuideCard from '@/components/GuideCard';
 import { getAllGuides } from '@/lib/guides';
 
-// Featured cards come straight from content/guides, so a new site needs no
-// edit here: add a .md file and it shows up. The six most recently updated
-// guides are shown.
+// Curated order for the homepage. Slugs that do not exist yet are skipped, so
+// this stays safe while the guide set grows.
+const FEATURED_GUIDES = [
+  'beginner-guide',
+  'weapons-and-evolutions',
+  'all-bosses',
+  'tower-of-knowledge-walkthrough',
+  'map-and-treasure-rooms',
+  'endings-and-achievements',
+];
+
 const FEATURED_LIMIT = 6;
 
-// TODO(per site): add 4–8 verified Q&As. Every answer needs a source; keep the
-// homepage list short and link to /faq for the full set. Empty = section hidden.
-const FAQ_ITEMS: { question: string; answer: string }[] = [];
+// Verified Q&As only. Every answer maps to the Steam store page or the
+// independent platform testing linked from /faq; anything unconfirmed is
+// marked as such on the full FAQ page.
+const FAQ_ITEMS: { question: string; answer: string }[] = [
+  {
+    question: 'When did Queen\'s Domain release?',
+    answer:
+      'Queen\'s Domain released on 30 October 2026 for PC via Steam, PS5, Xbox Series X|S, and Nintendo Switch 2. It is $19.99 and single-player only.',
+  },
+  {
+    question: 'Does Queen\'s Domain have multiplayer or co-op?',
+    answer:
+      'No. The Steam store page lists the game as Single-player, and no co-op or multiplayer mode is advertised.',
+  },
+  {
+    question: 'Does Queen\'s Domain autosave?',
+    answer:
+      'No. You save manually at Crystal Monuments. Death reloads your last save, so unsaved exploration, levels, and pickups are lost.',
+  },
+  {
+    question: 'Is there a map in Queen\'s Domain?',
+    answer:
+      'No. The game has no map screen or minimap, only a compass. Crystal Monuments double as fast-travel points once activated.',
+  },
+  {
+    question: 'How long is Queen\'s Domain?',
+    answer:
+      'Media coverage describes a 40+ hour campaign, though that is an editorial estimate rather than an official playtime. Exploring without a map takes longer.',
+  },
+  {
+    question: 'Is there a Queen\'s Domain demo?',
+    answer:
+      'Yes. The free demo released on 4 December 2025 and covers the opening area, the first dungeon, and a boss in about one hour. Whether demo progress carries over is unconfirmed.',
+  },
+];
 
 const QUICK_LINKS = [
   {
     heading: 'New to the game?',
-    body: 'Start with the beginner guide: what the first hours expect from you and which early mistakes cost the most time.',
-    href: '/guides',
-    label: 'Browse guides',
+    body: 'Start with the Power Meter, the Crystal Monument save rule, and the early route that unlocks the shop and Wind Dash.',
+    href: '/guides/beginner-guide',
+    label: 'Read the beginner guide',
   },
   {
-    heading: 'Stuck on a boss or a system?',
-    body: 'Mechanic and boss pages explain the fight or the system step by step, with the patch version noted on every page.',
-    href: '/guides',
-    label: 'Open the guides',
+    heading: 'Stuck in the Tower?',
+    body: 'The seven-gargoyle solution is Gargoyle III plus Gargoyle VII. The full walkthrough covers the basement, Manticore, and Necronomicon.',
+    href: '/guides/tower-of-knowledge-walkthrough',
+    label: 'Open the walkthrough',
   },
   {
     heading: 'Just want the facts?',
-    body: 'Release date, price, platforms, and the questions that come up before buying are collected on the FAQ page.',
+    body: 'Release date, price, platforms, demo, performance, and the questions that come up before buying are on the FAQ page.',
     href: '/faq',
     label: 'Read the FAQ',
   },
 ];
 
 export default function Home() {
-  const featured = getAllGuides()
+  const allGuides = getAllGuides();
+  const picked = FEATURED_GUIDES
+    .map((slug) => allGuides.find((guide) => guide.slug === slug))
+    .filter((guide): guide is NonNullable<typeof guide> => Boolean(guide));
+  const featured = (picked.length > 0 ? picked : allGuides.slice(0, FEATURED_LIMIT))
     .slice(0, FEATURED_LIMIT)
     .map((guide) => ({
       slug: guide.slug,

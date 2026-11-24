@@ -29,7 +29,6 @@ export const defaultMetadata: Metadata = {
     'Shroom and Gloom walkthrough',
     'Shroom and Gloom tips',
     'Shroom and Gloom tier list',
-    'Shroom and Gloom codes',
     'Shroom and Gloom beginner guide',
     'Shroom and Gloom boss guide',
     'Shroom and Gloom achievements',

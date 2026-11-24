@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'Contact Us',
-  description: 'Contact Queen's Domain Wiki — corrections, suggestions, and feedback.',
+  description: "Contact Queen's Domain Wiki — corrections, suggestions, and feedback.",
 };
 
 export default function ContactPage() {

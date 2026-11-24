@@ -360,8 +360,18 @@
       "eligible": [
         "shiftatmidnightwiki"
       ]
+    },
+    {
+      "date": "2026-11-25",
+      "round": "04:00 CST（launchd com.games-site.auto-build-site）",
+      "produced": 1,
+      "skipped": 0,
+      "note": "2026-11-25 04:00 轮：eligible[] 只有 shiftatmidnightwiki（PV30=1369，change=+26，状态=加码），--verify exit 0，产出 1 篇 music-box-location-guide.md（正文约 1,900 词 / linter 2,189，commit 19e9d6ca，QA PASS 1🟡，seo-check --live ERROR 0/WARN 87，线上两 IP 均 200）。选题证据：Steam 官方公告 2 条 + Steam 商店页 + Reddit 5 帖 + Steam 讨论区，补 music box 定位缺口（原 marionette-guide 只说 box 在 store 里、没给定位方法）。同轮另建 2 个新站（queensdomainwiki / shroomandgloomwiki，见 logs/daily-scan-2026-11-25.md 队列）。",
+      "eligible": [
+        "shiftatmidnightwiki"
+      ]
     }
   ],
   "pvCheckedAt": "2026-11-24T20:14:59.037Z",
-  "roundNote": "2026-11-24 21:00 轮：① check-new-sites 最近 3 天 0 新站；② daily-scan 有效完成（A 1733 / B 39 / C 1504，合计 3276；采词 20，过闸1 0，可建 0，队列 0）；部分候选采词 ETIMEDOUT 记不可判定（非 0 词）；差一点里的 ROB RUN 虽标「三闸已过」，但其报告 keyword-results/robrun.md 明确独立词 18<20，闸1 不过，MUST NOT 建；③ eligible[] 只有 shiftatmidnightwiki（PV30=1410，加码），当日 18:05 已产出 customers-walking-out-doppelgangers-guide（commit 04947e5f，QA PASS，线上 200），本轮不重复产出；④ 本机对外网络受限：Steam 讨论区/评测与 Reddit 不可达，Metacritic 用户评测与 Steam News 可达。"
+  "roundNote": "2026-11-25 04:00 轮：① check-new-sites 最近 3 天 0 新站；② daily-scan 有效完成（A 1749 / B 73 / C 1518，采词 20，过闸1 2，可建 2，队列 2）；③ 队列 Queen's Domain（C，D+25）+ Shroom and Gloom（B EA，D+75），均跑 WebSearch「{Game} wiki」复核，P=max(探测,SERP)=1，已回写 logs/serp-verdicts.json；④ eligible[] 只有 shiftatmidnightwiki（PV30=1369，加码），已产出 music-box-location-guide（1,900 词，commit 19e9d6ca，QA PASS，线上 200）；⑤ 同轮按队列建 2 站：queensdomainwiki / shroomandgloomwiki（new-site.mjs 自动建 GA4 + 看板注册；内容 6 篇/站，建站与 QA 见 logs/qa-report-*-2026-11-25.md）。"
 }

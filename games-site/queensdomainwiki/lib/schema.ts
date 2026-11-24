@@ -50,9 +50,9 @@ export function videoGameSchema(): Record<string, unknown> {
   return {
     '@context': 'https://schema.org',
     '@type': 'VideoGame',
-    name: 'Queen's Domain',
+    name: "Queen's Domain",
     description:
-      'Unofficial wiki and guide hub for Queen's Domain, developed by Freshly Baked Games and published by Future Friends Games.',
+      "Unofficial wiki and guide hub for Queen's Domain, developed by Freshly Baked Games and published by Future Friends Games.",
     url: 'https://store.steampowered.com/app/1799840/',
     applicationCategory: 'Game',
     operatingSystem: 'Windows',

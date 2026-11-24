@@ -7,7 +7,7 @@ import type { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'All Guides',
   description:
-    'Complete Queen's Domain guide collection — codes, beginner guides, tier lists, boss strategies, mechanics explainers, and FAQ answers.',
+    "Complete Queen's Domain guide collection — beginner tips, weapon evolutions, boss strategies, Tower of Knowledge puzzles, treasure rooms, and all four endings.",
 };
 
 export default function GuidesPage() {
