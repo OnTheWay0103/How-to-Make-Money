@@ -1,0 +1,15 @@
+{
+  "date": "2026-11-24",
+  "rows": [
+    {
+      "site": "shiftatmidnightwiki",
+      "types": ["扩充"],
+      "guides": ["customers-walking-out-doppelgangers-guide"],
+      "qa": "PASS",
+      "url": "https://shiftatmidnightwiki.vercel.app/guides/customers-walking-out-doppelgangers-guide",
+      "verify": "200",
+      "commit": "04947e5f",
+      "words": 1598
+    }
+  ]
+}
