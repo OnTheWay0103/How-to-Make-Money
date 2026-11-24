@@ -3,7 +3,7 @@ import type { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'Tier List — What to Prioritise First',
   description:
-    '{{GAME_NAME}} tier list and priority order — an editorial ranking of what to unlock, build, or level first, based on the current build.',
+    "{{GAME_NAME}} tier list and priority order — an editorial ranking of what to unlock, build, or level first, based on the current build.",
 };
 
 // TODO(per site): replace with a ranking you can defend. Rules:

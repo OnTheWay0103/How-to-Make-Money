@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'Terms of Service',
-  description: 'Terms of Service for {{SITE_NAME}} — conditions for using our website.',
+  description: "Terms of Service for {{SITE_NAME}} — conditions for using our website.",
 };
 
 export default function TermsPage() {

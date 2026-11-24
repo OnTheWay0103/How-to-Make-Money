@@ -6,7 +6,7 @@ import FAQ from '@/components/FAQ';
 export const metadata: Metadata = {
   title: 'FAQ',
   description:
-    '{{GAME_NAME}} FAQ — release date, price, platforms, multiplayer support, and the questions that come up before buying.',
+    "{{GAME_NAME}} FAQ — release date, price, platforms, multiplayer support, and the questions that come up before buying.",
 };
 
 // TODO(per site): 4–10 verified Q&As. Same rules as guide pages — no answer

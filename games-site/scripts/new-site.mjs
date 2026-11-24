@@ -139,6 +139,9 @@ function walk(dir) {
     if (!TEXT_EXT.has(path.extname(entry.name))) continue;
     const original = fs.readFileSync(full, 'utf8');
     let next = original;
+    // ⚠️ 模板里凡是放在 JS 字符串里的 token MUST 用双引号（"{{X}}"），不能用单引号。
+    // 游戏名/站名可能含撇号（Queen's Domain），塞进 '...' 会生成语法错误（2026-11-25 实测，
+    // queensdomainwiki 首建时 8 个文件全挂）。JSX 文本节点不受影响。
     for (const [token, value] of Object.entries(TOKENS)) {
       next = next.split(token).join(value);
     }

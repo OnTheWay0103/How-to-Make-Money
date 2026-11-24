@@ -3,7 +3,7 @@ import type { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'About Us',
   description:
-    'About {{SITE_NAME}} — an unofficial fan wiki. Learn about our research standards, editorial process, and how we label unconfirmed game information.',
+    "About {{SITE_NAME}} — an unofficial fan wiki. Learn about our research standards, editorial process, and how we label unconfirmed game information.",
 };
 
 export default function AboutPage() {

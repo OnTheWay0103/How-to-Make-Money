@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'Contact Us',
-  description: 'Contact {{SITE_NAME}} — corrections, suggestions, and feedback.',
+  description: "Contact {{SITE_NAME}} — corrections, suggestions, and feedback.",
 };
 
 export default function ContactPage() {

@@ -50,22 +50,22 @@ export function videoGameSchema(): Record<string, unknown> {
   return {
     '@context': 'https://schema.org',
     '@type': 'VideoGame',
-    name: '{{GAME_NAME}}',
+    name: "{{GAME_NAME}}",
     description:
-      'Unofficial wiki and guide hub for {{GAME_NAME}}, {{DEV_PUB_PHRASE}}.',
-    url: '{{STEAM_URL}}',
+      "Unofficial wiki and guide hub for {{GAME_NAME}}, {{DEV_PUB_PHRASE}}.",
+    url: "{{STEAM_URL}}",
     applicationCategory: 'Game',
     operatingSystem: 'Windows',
     genre: ['Video Game'],
     author: {
       '@type': 'Organization',
-      name: '{{DEVELOPER}}',
+      name: "{{DEVELOPER}}",
     },
     publisher: {
       '@type': 'Organization',
-      name: '{{PUBLISHER}}',
+      name: "{{PUBLISHER}}",
     },
-    datePublished: '{{RELEASE_DATE}}',
+    datePublished: "{{RELEASE_DATE}}",
     platform: ['Steam', 'PC'],
   };
 }

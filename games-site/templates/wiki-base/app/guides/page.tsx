@@ -7,7 +7,7 @@ import type { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'All Guides',
   description:
-    'Complete {{GAME_NAME}} guide collection — codes, beginner guides, tier lists, boss strategies, mechanics explainers, and FAQ answers.',
+    "Complete {{GAME_NAME}} guide collection — codes, beginner guides, tier lists, boss strategies, mechanics explainers, and FAQ answers.",
 };
 
 export default function GuidesPage() {

@@ -6,7 +6,7 @@ const footerLinks = [
   { href: '/faq', label: 'FAQ' },
   { href: '/about', label: 'About' },
   { href: '/contact', label: 'Contact' },
-  { href: '{{STEAM_URL}}', label: 'Steam', external: true },
+  { href: "{{STEAM_URL}}", label: 'Steam', external: true },
 ];
 
 const legalLinks = [

@@ -5,10 +5,10 @@ export const defaultViewport = {
 };
 
 export const SITE_CONFIG = {
-  name: '{{SITE_NAME}}',
-  shortName: '{{SITE_NAME}}',
-  description: '{{SITE_DESCRIPTION}}',
-  url: 'https://{{DOMAIN}}',
+  name: "{{SITE_NAME}}",
+  shortName: "{{SITE_NAME}}",
+  description: "{{SITE_DESCRIPTION}}",
+  url: "https://{{DOMAIN}}",
   ogImage: '/icon.png',
   locale: 'en_US',
   twitterHandle: '',
