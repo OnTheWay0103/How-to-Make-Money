@@ -125,47 +125,79 @@ const ANCHORS = ANCHOR_LIST.filter((a) => {
 
 /* ─── 网络 ─────────────────────────────────────────────────────────── */
 
-/** 每次运行现取 IP：投毒是逐域名且会变的，写死 IP 迟早失效。 */
-function resolveIp() {
-  for (const dns of ['1.1.1.1', '8.8.8.8']) {
+/** 系统解析器（mDNSResponder）——2026-11-24 实测 dig 的 UDP/53 被整段封掉时，
+ *  它仍能给出可用 IP；与 dig 结果合并，多几条路。 */
+function systemIps() {
+  try {
+    const raw = execFileSync('dscacheutil', ['-q', 'host', '-a', 'name', HOST], {
+      encoding: 'utf8',
+      timeout: 5000,
+    });
+    return [...new Set([...raw.matchAll(/ip_address:\s*([0-9.]+)/g)].map((m) => m[1]))];
+  } catch {
+    return [];
+  }
+}
+
+/** 每次运行现取 IP：投毒是逐域名且会变的，写死 IP 迟早失效。
+ *  2026-11-24 修：原来只取「最后一个 IP」且不回落。实测同一域名 6 个 IP 里
+ *  只有 1 个能连（其余 reset/timeout），最后那个恰好是死的 → 整站采词全灭。
+ *  与 daily-scan 的 2026-11-13 教训同源：多个候选地址必须逐个试，不能只赌一个。 */
+function resolveIps() {
+  const out = new Set(systemIps());
+  for (const dns of ['1.1.1.1', '8.8.8.8', '9.9.9.9', '223.5.5.5']) {
     try {
-      const out = execFileSync('dig', [`@${dns}`, '+short', '+time=3', '+tries=1', HOST], {
+      const raw = execFileSync('dig', [`@${dns}`, '+short', '+time=3', '+tries=1', HOST], {
         encoding: 'utf8',
         timeout: 8000,
       });
-      const ips = out
+      raw
         .split('\n')
         .map((s) => s.trim())
-        .filter((s) => /^\d+\.\d+\.\d+\.\d+$/.test(s));
-      if (ips.length > 0) return ips[ips.length - 1];
+        .filter((s) => /^\d+\.\d+\.\d+\.\d+$/.test(s))
+        .forEach((x) => out.add(x));
     } catch {
       /* 换下一个 DNS */
     }
   }
-  return null;
+  return [...out];
 }
 
 const { hl, gl } = LOCALES[LOCALE];
 
-function suggest(query, ip) {
+let GOOD_IP = null;
+
+/** 逐个 IP 试同一个查询；空数组时退回不带 --resolve 直连。
+ *  命中过的 IP 放最前，后续请求直接复用（同一 IP 通常能连续用很久）。 */
+function suggest(query, ips = []) {
   const url =
     `https://${HOST}/complete/search?client=chrome&hl=${hl}&gl=${gl}` +
     `&q=${encodeURIComponent(query)}`;
-  const args = ['-sS', '--max-time', '20', '-w', '\n%{http_code}'];
-  if (ip) args.push('--resolve', `${HOST}:443:${ip}`);
-  args.push(url);
-
-  try {
-    const raw = execFileSync('curl', args, { encoding: 'utf8', maxBuffer: 8 << 20, timeout: 30000 });
-    const cut = raw.lastIndexOf('\n');
-    const status = Number(raw.slice(cut + 1).trim());
-    const body = raw.slice(0, cut);
-    if (status !== 200) return { status, items: [], error: `HTTP ${status}` };
-    const data = JSON.parse(body);
-    return { status, items: Array.isArray(data?.[1]) ? data[1] : [], error: null };
-  } catch (e) {
-    return { status: 0, items: [], error: String(e.message || e).split('\n')[0] };
+  const order = [...(GOOD_IP ? [GOOD_IP] : []), ...ips];
+  if (order.length === 0) order.push(null);
+  let last = { status: 0, items: [], error: 'no IP' };
+  for (const ip of order) {
+    const args = ['-sS', '--max-time', '20', '-w', '\n%{http_code}'];
+    if (ip) args.push('--resolve', `${HOST}:443:${ip}`);
+    args.push(url);
+    try {
+      const raw = execFileSync('curl', args, { encoding: 'utf8', maxBuffer: 8 << 20, timeout: 30000 });
+      const cut = raw.lastIndexOf('\n');
+      const status = Number(raw.slice(cut + 1).trim());
+      const body = raw.slice(0, cut);
+      if (status !== 200) {
+        last = { status, items: [], error: `HTTP ${status}` };
+        if (status >= 400 && status < 500) return last; // 服务端表态，换 IP 没用
+        continue;
+      }
+      const data = JSON.parse(body);
+      if (ip) GOOD_IP = ip;
+      return { status, items: Array.isArray(data?.[1]) ? data[1] : [], error: null };
+    } catch (e) {
+      last = { status: 0, items: [], error: String(e.message || e).split('\n')[0] };
+    }
   }
+  return last;
 }
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -247,14 +279,14 @@ function variantKey(kw) {
 
 /* ─── 采集 ─────────────────────────────────────────────────────────── */
 
-const ip = resolveIp();
-if (!ip) {
+const ips = resolveIps();
+if (ips.length === 0) {
   console.error('⚠️ dig 取不到真实 IP，将不带 --resolve 直连（可能因 DNS 投毒失败）。');
 }
 
 console.log(
   `采集 ${GAME}（slug=${SLUG}，locale=${LOCALE} hl=${hl} gl=${gl}）` +
-    `${ip ? `，--resolve ${HOST}:443:${ip}` : ''}`,
+    `${ips.length ? `，候选 IP ${ips.length} 个（首个 ${ips[0]}）` : ''}`,
 );
 console.log(`锚定批次 ${ANCHORS.length} 个，间隔 ${DELAY}ms，预计 ${Math.ceil((ANCHORS.length * DELAY) / 1000)}s`);
 
@@ -263,7 +295,7 @@ const requests = [];
 const raw = new Map();
 
 for (const anchor of ANCHORS) {
-  const r = suggest(anchor.query, ip);
+  const r = suggest(anchor.query, ips);
   requests.push({ label: anchor.label, query: anchor.query, status: r.status, count: r.items.length, error: r.error });
   for (const kw of r.items) {
     const key = kw.trim();
@@ -337,7 +369,7 @@ if (!BARE_ONLY && EXPAND > 0) {
     for (const s of seeds2) {
       const query = `${GAME} ${s.token}`;
       seenQuery.add(query.toLowerCase().trim());
-      const r = suggest(query, ip);
+      const r = suggest(query, ips);
       requests.push({ label: `二阶:${s.token}`, query, status: r.status, count: r.items.length, error: r.error });
       for (const kw of r.items) {
         const key = kw.trim();
@@ -400,7 +432,7 @@ const summary = {
   locale: LOCALE,
   genre: GENRE,
   collectedAt: now.toISOString(),
-  ip,
+  ip: GOOD_IP || ips[0] || null,
   requests: requests.map((r) => ({ label: r.label, query: r.query, status: r.status, count: r.count })),
   stats: {
     requests: requests.length,

@@ -27,8 +27,10 @@ export const DASHBOARD_HOST =
 
 const ROOT = path.resolve(import.meta.dirname, '..', '..');
 
-/** 绕过本机 DNS 污染，拿一个可用的 IPv4。 */
-export function resolveIp(host) {
+/** 绕过本机 DNS 污染，拿全部可用 IPv4（保持解析器返回顺序）。
+ *  2026-11-24 修：原来只取**最后一个** IP，实测 Vercel 边缘经常只有其中一条能连，
+ *  拿到死 IP 时整条取数链路报「不可判定」。多候选必须逐个试。 */
+export function resolveIps(host) {
   const out = execFileSync('dig', ['@1.1.1.1', '+short', host], {
     encoding: 'utf8',
     timeout: 15_000,
@@ -40,7 +42,12 @@ export function resolveIp(host) {
   if (ips.length === 0) {
     throw new Error(`DNS 解析失败：${host}（dig 返回 ${JSON.stringify(out)}）`);
   }
-  return ips[ips.length - 1];
+  return [...new Set(ips)];
+}
+
+/** 兼容旧调用方：给一个 IP（首个候选）。新代码请用 resolveIps + 逐个重试。 */
+export function resolveIp(host) {
+  return resolveIps(host)[0];
 }
 
 /**
@@ -76,49 +83,65 @@ export const BYPASS_SECRET_FILE = path.join(
 
 /** 返回 `{ sites: [{ site, totals, dailyTrend, topPages }], totals }`。 */
 export function fetchTraffic(host = DASHBOARD_HOST) {
-  const ip = resolveIp(host);
+  const ips = resolveIps(host);
   const url = `https://${host}/api/traffic`;
 
   const secret = bypassSecret();
-  const args = [
-    '-sS',
-    '--resolve',
-    `${host}:443:${ip}`,
-    '--max-time',
-    '180',
-    ...(secret ? ['-H', `x-vercel-protection-bypass: ${secret}`] : []),
-    url,
-  ];
-
-  let raw;
-  try {
-    raw = execFileSync('curl', args, {
-      encoding: 'utf8',
-      maxBuffer: 64 * 1024 * 1024,
-    });
-  } catch (err) {
-    throw new Error(`请求 ${url} 失败：${err.message}`);
-  }
-
-  if (/sso-api|Authentication Required|_next\/static\/.*vercel/i.test(raw) ||
-      raw.trim().startsWith('<')) {
-    throw new Error(
-      `${url} 被 Vercel Deployment Protection 拦截（返回 HTML/SSO 跳转）。` +
-        (secret
-          ? 'bypass 密钥已带但仍被拦，检查密钥是否有效。'
-          : `本机没有 bypass 密钥：在 Vercel 项目 dashboard → Settings → Deployment Protection → Protection Bypass for Automation 生成，写进 ${BYPASS_SECRET_FILE}（chmod 600）；或临时 PATCH ssoProtection=null。`) +
-        ` 响应前 200 字符：${raw.slice(0, 200)}`,
-    );
-  }
 
   let data;
-  try {
-    data = JSON.parse(raw);
-  } catch {
-    throw new Error(`${url} 返回的不是 JSON（前 200 字符）：${raw.slice(0, 200)}`);
+  let ip = null;
+  const failures = [];
+  for (const candidate of ips) {
+    const args = [
+      '-sS',
+      '--resolve',
+      `${host}:443:${candidate}`,
+      '--max-time',
+      '180',
+      ...(secret ? ['-H', `x-vercel-protection-bypass: ${secret}`] : []),
+      url,
+    ];
+
+    let raw;
+    try {
+      raw = execFileSync('curl', args, {
+        encoding: 'utf8',
+        maxBuffer: 64 * 1024 * 1024,
+      });
+    } catch (err) {
+      failures.push(`${candidate}: ${String(err.message || err).split('\n')[0]}`);
+      continue;
+    }
+
+    if (/sso-api|Authentication Required|_next\/static\/.*vercel/i.test(raw) ||
+        raw.trim().startsWith('<')) {
+      throw new Error(
+        `${url} 被 Vercel Deployment Protection 拦截（返回 HTML/SSO 跳转）。` +
+          (secret
+            ? 'bypass 密钥已带但仍被拦，检查密钥是否有效。'
+            : `本机没有 bypass 密钥：在 Vercel 项目 dashboard → Settings → Deployment Protection → Protection Bypass for Automation 生成，写进 ${BYPASS_SECRET_FILE}（chmod 600）；或临时 PATCH ssoProtection=null。`) +
+          ` 响应前 200 字符：${raw.slice(0, 200)}`,
+      );
+    }
+
+    try {
+      data = JSON.parse(raw);
+    } catch {
+      failures.push(`${candidate}: 返回的不是 JSON（前 120 字符：${raw.slice(0, 120)}）`);
+      continue;
+    }
+    if (data.error) throw new Error(`dashboard 报错：${data.error}`);
+    if (!Array.isArray(data.sites)) {
+      failures.push(`${candidate}: 缺少 sites 数组`);
+      continue;
+    }
+    ip = candidate;
+    break;
   }
-  if (data.error) throw new Error(`dashboard 报错：${data.error}`);
-  if (!Array.isArray(data.sites)) throw new Error(`${url} 缺少 sites 数组`);
+
+  if (!data) {
+    throw new Error(`请求 ${url} 失败（${ips.length} 个候选 IP 全不通）：${failures.join(' | ')}`);
+  }
 
   return { ...data, host, ip, fetchedAt: new Date().toISOString() };
 }
