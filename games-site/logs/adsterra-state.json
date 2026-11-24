@@ -818,5 +818,25 @@
       "hash": "2f019515ab47",
       "deployedAt": "2026-11-20T12:01:51.365Z"
     }
+  },
+  "queensdomainwiki": {
+    "global": {
+      "hash": "2984e0d9fe7c",
+      "deployedAt": "2026-11-24T23:34:27.288Z"
+    },
+    "guide": {
+      "hash": "8c8eda074b55",
+      "deployedAt": "2026-11-24T23:34:27.288Z"
+    }
+  },
+  "shroomandgloomwiki": {
+    "global": {
+      "hash": "c18aa45d0d04",
+      "deployedAt": "2026-11-24T23:36:24.604Z"
+    },
+    "guide": {
+      "hash": "f0260b950c6e",
+      "deployedAt": "2026-11-24T23:36:24.604Z"
+    }
   }
 }
