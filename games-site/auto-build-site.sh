@@ -140,12 +140,33 @@ if ! curl -s --connect-timeout 5 https://suggestqueries.google.com >/dev/null 2>
 fi
 
 # --- 先同步代码 ---
+# 2026-11-24 修：git pull 无超时会挂死。11-23 21:00 那轮因 GitHub 不可达，git pull 阻塞约 20 小时、
+# 一直占着单实例锁，把 11-24 04:00 轮次整个拖掉（4h 硬上限只包住后面的 claude，覆盖不到这一步）。
+# 改为：低速中断 + 90s 硬超时，失败则继续用本地代码，绝不阻塞后续预检与 Agent。
 log "📥 同步最新代码..."
 cd "$PROJECT_DIR"
-if git pull 2>&1 | tee -a "$LOG_FILE"; then
+PULL_OUT=$(mktemp)
+PULL_RC=0
+GIT_HTTP_LOW_SPEED_LIMIT=1000 GIT_HTTP_LOW_SPEED_TIME=30 GIT_TERMINAL_PROMPT=0 \
+    git pull > "$PULL_OUT" 2>&1 &
+PULL_PID=$!
+(
+    sleep 90
+    if kill -0 "$PULL_PID" 2>/dev/null; then
+        kill -TERM "$PULL_PID" 2>/dev/null
+        sleep 5
+        kill -KILL "$PULL_PID" 2>/dev/null
+    fi
+) &
+PULL_WD=$!
+wait "$PULL_PID" 2>/dev/null || PULL_RC=$?
+kill "$PULL_WD" 2>/dev/null || true
+cat "$PULL_OUT" | tee -a "$LOG_FILE" || true
+rm -f "$PULL_OUT"
+if [ "$PULL_RC" -eq 0 ]; then
     log "✅ git pull 成功"
 else
-    log "⚠️  git pull 失败，继续使用本地代码"
+    log "⚠️  git pull 失败或超时（rc=$PULL_RC），继续使用本地代码"
 fi
 log ""
 
