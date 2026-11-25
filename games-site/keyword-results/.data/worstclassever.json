@@ -30,6 +30,21 @@
       "noiseRate": 0.8431,
       "anchorRate": 0.1569,
       "newKeywords": 1
+    },
+    {
+      "at": "2026-11-25T12:22:14.243Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 131,
+      "dedup": 85,
+      "valid": 20,
+      "independent": 19,
+      "variants": 1,
+      "noise": 65,
+      "noiseRate": 0.7647,
+      "anchorRate": 0.2353,
+      "newKeywords": 12
     }
   ],
   "keywords": {
@@ -37,26 +52,36 @@
       "category": "Build/Class",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:cheats",
+        "google_suggest:二阶:gameplay",
         "google_suggest:二阶:meaning",
         "google_suggest:二阶:meme",
+        "google_suggest:二阶:mod",
+        "google_suggest:后缀:demo",
+        "google_suggest:后缀:mods",
+        "google_suggest:后缀:price",
         "google_suggest:品牌+game",
         "google_suggest:探针:characters",
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "worst class ever book": {
       "category": "Build/Class",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:cheats",
+        "google_suggest:二阶:download",
         "google_suggest:二阶:meaning",
+        "google_suggest:二阶:mod",
+        "google_suggest:后缀:price",
         "google_suggest:品牌+game",
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-25",
       "variantOf": "the worst class ever book"
     },
     "worst class ever game": {
@@ -66,7 +91,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "worst class ever meaning in hindi": {
@@ -78,7 +103,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "worst class ever meme": {
@@ -86,10 +111,11 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:meaning",
+        "google_suggest:二阶:mod",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "worst class ever reddit": {
@@ -97,11 +123,14 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:meme",
+        "google_suggest:二阶:mod",
+        "google_suggest:后缀:demo",
+        "google_suggest:后缀:price",
         "google_suggest:品牌+game",
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "worst class ever steam": {
@@ -111,7 +140,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     },
     "the worst class ever book": {
@@ -121,11 +150,139 @@
         "google_suggest:二阶:book"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "worst class ever cheats": {
+      "category": "Build/Class",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "worst class ever demo": {
+      "category": "Build/Class",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "worst class ever demo steam": {
+      "category": "Build/Class",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:demo",
+        "google_suggest:探针:steam",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "worst class ever discord": {
+      "category": "Build/Class",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "worst class ever download": {
+      "category": "Build/Class",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "worst class ever game download": {
+      "category": "Build/Class",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:download",
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "worst class ever game steam": {
+      "category": "Build/Class",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game",
+        "google_suggest:探针:steam",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "worst class ever gameplay": {
+      "category": "Build/Class",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "worst class ever mod": {
+      "category": "Build/Class",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:mods"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "worst class ever price": {
+      "category": "Build/Class",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "worst class ever roblox": {
+      "category": "Build/Class",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "variantOf": null
+    },
+    "worst class ever steamdb": {
+      "category": "Build/Class",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-12T14:58:06.169Z"
+  "updatedAt": "2026-11-25T12:22:14.243Z"
 }

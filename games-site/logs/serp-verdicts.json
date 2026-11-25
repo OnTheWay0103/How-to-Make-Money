@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-11-24T20:52:28.509Z",
+  "updatedAt": "2026-11-25T12:04:49.590Z",
   "verdicts": {
     "callofdutymodernwarfare4": {
       "name": "Call of Duty: Modern Warfare 4",
@@ -143,15 +143,20 @@
       "p": 1
     },
     "queensdomain": {
-      "name": "queensdomain",
-      "note": "SERP 2026-11-25: Wikipedia + TechRaptor/Destructoid/Yahoo/GamePro 均为大站单篇（不计），无 Fextralife/Game8/IGN Wiki/Fandom 专属 hub；探测 queensdomain.wiki 20 URL=厚站1；另外 5 个 crossword 词为撞名噪声，已从可写性中剔除。P=max(1,0)=1",
-      "checkedAt": "2026-11-24T20:52:28.478Z",
-      "p": 1
+      "name": "Queen's Domain",
+      "note": "2026-11-25 SERP：TechRaptor（新手/武器/Isle of Neasied 走图）+ Destructoid（188 怪物图鉴/状态效果）两个老站媒体 hub；无官方 wiki；无专属粉丝站",
+      "checkedAt": "2026-11-25T12:04:49.555Z",
+      "old": 2,
+      "new": 0,
+      "p": 2
     },
     "shroomandgloom": {
-      "name": "shroomandgloom",
-      "note": "SERP 2026-11-25: 命中 shroomandgloom.site（sitemap 2 URL=薄站0.5）；探测 shroomandgloom.wiki 37 URL=厚站1；Wikipedia/Giant Bomb/Baidu/namu 不计。P=max(1,0.5)=1",
-      "checkedAt": "2026-11-24T20:52:28.508Z",
+      "name": "Shroom and Gloom",
+      "note": "2026-11-25 SERP：shroomandgloom.site / shroomgloom.online / shroom-and-gloom.github.io 三个专属新站；无官方 wiki；Into Indie Games 单篇不计",
+      "checkedAt": "2026-11-25T12:04:49.590Z",
+      "cohort": true,
+      "old": 0,
+      "new": 3,
       "p": 1
     }
   }
