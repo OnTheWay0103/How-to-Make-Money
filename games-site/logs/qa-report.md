@@ -28,3 +28,30 @@
 - `seo-check --live` 报 ERROR 0 / WARN 87；WARN 为站内既有页的 title/description 长度、少词、静态页 canonical 缺口，按 2026-10-29 决定暂不处理。
 - 首次 `vercel deploy` 因本机 DNS 把 `api.vercel.com` 解析到死 IP（76.76.21.21）而 `fetch failed`；用进程内 `dns.lookup` 覆写（`NODE_OPTIONS=--require`）指向可用 IP 后，CLI 刷新会话并部署成功。详情见本轮摘要「待人工/基础设施」。
 - 无 🔴 阻断项，可提交。
+
+## QA Report — 2026-11-25 21:xx CST
+
+### 执行摘要
+- 模式: quick
+- 范围: 1 站 1 篇 guide（shiftatmidnightwiki / black-screen-stuck-kwalee-logo-guide，本轮扩充）
+- 结果: ✅ 全部通过（0 🔴 / 0 🟡）
+
+### 虚构检测（逐条对源）
+- 开发者原话 4 句、两位玩家的 GPU 修复线索（2400MHz / 功耗 80%）、`sfc /scannow`、等待时长（4–5 分钟 / 20+ 分钟 / 约一小时）、重启 Steam 的有效性分歧、8 月 1 日恢复案例，均回读 Steam 原帖核实；原研究给的日期有误，已按原帖更正为 **2026-07-27**（Kwalee 卡屏）与 **2026-08-04**（无信号黑屏）。
+- 官方补丁措辞（"Lots of various bug fixes and crash fixes" / "Various bug fixes and crash fixes" / "people who crash, and are then unable to interact with the cursor or any buttons in the game."）逐字回读 Steam RSS 核实。
+- 未采信竞对攻略站与搜索摘要（含 allthings.how 等 AI 修复站）作为事实来源；未引用无法核实的「删 Kwalee 文件夹」步骤，改写成备份存档的警告。
+- 全文无官方未发布的修复方法；每条修复均标 [Community]，官方口径单列一段。
+
+### 内部一致性
+- 未宣称游戏引擎（站内旧页写 Unity、第三方口径不一），避免不一致断言。
+- 存档路径与 save-system-and-cloud-guide 一致。
+
+### 基建健康
+| 站点 | Build | Deploy | Sitemap | GA4 | GSC | SEO | AdSlots |
+|------|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+| shiftatmidnightwiki | ✅ exit 0（74 路由） | ✅ 新页线上 200、H1=1、广告容器 2 | ✅ 69 URL（含新 slug） | ✅ G-M8577QD2NQ | ✅ google12f8715471cef7b7.html | ✅ ERROR 0 / WARN 87 | ✅ 通过（--live） |
+
+### 说明
+- 新页指标：title 56 字符、description 159、首段 53 词、正文约 1,915 词、站内链接 9 条、sources 5 条（2 Official / 2 Community / 1 Editorial）。
+- WARN 87 与改前基线相同（77 本地 / 87 线上），新页未新增任何 WARN/ERROR；canonical 与 title/description 长度按 2026-10-29 决定暂不处理。
+- 无 🔴 阻断项，可提交。
