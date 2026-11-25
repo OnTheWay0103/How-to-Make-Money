@@ -61,6 +61,21 @@
       "noiseRate": 0.7018,
       "anchorRate": 0.2982,
       "newKeywords": 5
+    },
+    {
+      "at": "2026-11-25T17:23:25.570Z",
+      "locale": "en",
+      "requests": 29,
+      "failures": 0,
+      "raw": 105,
+      "dedup": 56,
+      "valid": 16,
+      "independent": 16,
+      "variants": 0,
+      "noise": 40,
+      "noiseRate": 0.7143,
+      "anchorRate": 0.2857,
+      "newKeywords": 0
     }
   ],
   "keywords": {
@@ -86,7 +101,6 @@
         "google_suggest:二阶:mobile",
         "google_suggest:二阶:release",
         "google_suggest:后缀:co op",
-        "google_suggest:后缀:demo",
         "google_suggest:后缀:price",
         "google_suggest:后缀:reddit",
         "google_suggest:后缀:release date",
@@ -94,7 +108,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "zombies aren't real": {
@@ -110,7 +124,6 @@
         "google_suggest:二阶:right",
         "google_suggest:二阶:roblox",
         "google_suggest:后缀:co op",
-        "google_suggest:后缀:demo",
         "google_suggest:后缀:price",
         "google_suggest:后缀:reddit",
         "google_suggest:后缀:release date",
@@ -118,7 +131,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "zombies aren't real android": {
@@ -128,7 +141,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "zombies aren't real demo": {
@@ -150,7 +163,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "zombies aren't real game": {
@@ -160,7 +173,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "zombies aren't real game release date": {
@@ -172,7 +185,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "zombies aren't real mobile": {
@@ -182,7 +195,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "zombies aren't real price": {
@@ -192,7 +205,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "zombies aren't real release date": {
@@ -204,7 +217,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "zombies aren't real roblox": {
@@ -214,7 +227,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "zombies aren't real steam": {
@@ -224,7 +237,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "zombies aren t real game android": {
@@ -235,7 +248,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "zombies aren t real game mobile": {
@@ -246,7 +259,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "zombies aren t real roblox game": {
@@ -257,7 +270,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "zombies aren't real game reddit": {
@@ -268,7 +281,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "zombies aren't real roblox clone": {
@@ -278,11 +291,11 @@
         "google_suggest:二阶:roblox"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-24T20:42:30.377Z"
+  "updatedAt": "2026-11-25T17:23:25.570Z"
 }

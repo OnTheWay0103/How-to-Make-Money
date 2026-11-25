@@ -1,8 +1,8 @@
 # Galvatein : Adventurers' Guild — Google Suggest 关键词
 
-> 采集日期: 2026-11-25 | 原始建议: 149 | 去重: 56 | 有效词条数: 13 | 独立词数: 11（近重复变体 2） | 噪声率: 76.8% | 品牌锚定率: 23.2%
+> 采集日期: 2026-11-26 | 原始建议: 149 | 去重: 56 | 有效词条数: 13 | 独立词数: 11（近重复变体 2） | 噪声率: 76.8% | 品牌锚定率: 23.2%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（27 次请求，失败 0；locale=en，锚定词 `Galvatein : Adventurers' Guild`，--resolve suggestqueries.google.com:443:172.253.158.138）
+> 采集方式: script `scripts/harvest-keywords.mjs`（27 次请求，失败 0；locale=en，锚定词 `Galvatein : Adventurers' Guild`，--resolve suggestqueries.google.com:443:172.253.158.100）
 > 别名: — | 品类: sim
 
 > ⚠️ 独立词数 11 < 20（有效词条数 13）→ 可归因数只会更低，门槛 1 必然不过：按规则判「**搜索需求低**」，不进入建站评分。先确认锚定词写法是否正确，再判断是否真的没需求。

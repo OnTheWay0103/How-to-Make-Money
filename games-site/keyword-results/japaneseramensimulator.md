@@ -1,8 +1,8 @@
 # Japanese Ramen Simulator — Google Suggest 关键词
 
-> 采集日期: 2026-11-25 | 原始建议: 234 | 去重: 118 | 有效词条数: 32 | 独立词数: 32（近重复变体 0） | 噪声率: 72.9% | 品牌锚定率: 27.1%
+> 采集日期: 2026-11-26 | 原始建议: 235 | 去重: 119 | 有效词条数: 32 | 独立词数: 32（近重复变体 0） | 噪声率: 73.1% | 品牌锚定率: 26.9%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `Japanese Ramen Simulator`，--resolve suggestqueries.google.com:443:172.253.118.100）
+> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `Japanese Ramen Simulator`，--resolve suggestqueries.google.com:443:74.125.200.113）
 > 别名: — | 品类: shooter
 
 ## 采集覆盖（证据链）
@@ -28,7 +28,7 @@
 | 后缀:price | `Japanese Ramen Simulator price` | 200 | 11 |
 | 后缀:reddit | `Japanese Ramen Simulator reddit` | 200 | 6 |
 | 探针:steam | `Japanese Ramen Simulator steam` | 200 | 10 |
-| 探针:ps5 | `Japanese Ramen Simulator ps5` | 200 | 3 |
+| 探针:ps5 | `Japanese Ramen Simulator ps5` | 200 | 4 |
 | 探针:characters | `Japanese Ramen Simulator characters` | 200 | 0 |
 | 探针:skills | `Japanese Ramen Simulator skills` | 200 | 5 |
 | 二阶:critic | `Japanese Ramen Simulator critic` | 200 | 14 |
@@ -176,6 +176,7 @@
 | ramen mod minecraft | 同名/系列混淆 |
 | ramen mod sims 4 | 同名/系列混淆 |
 | ramen noodle mods | 同名/系列混淆 |
+| ramen ps5 | 同名/系列混淆 |
 | ramen sensei 2 tips | 同名/系列混淆 |
 | ramen sim | 同名/系列混淆 |
 | ramen simulator | 同名/系列混淆 |

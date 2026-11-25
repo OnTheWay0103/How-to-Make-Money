@@ -838,5 +838,15 @@
       "hash": "f0260b950c6e",
       "deployedAt": "2026-11-24T23:36:24.604Z"
     }
+  },
+  "justvolleyballwiki": {
+    "global": {
+      "hash": "847aa58591d0",
+      "deployedAt": "2026-11-25T15:27:35.802Z"
+    },
+    "guide": {
+      "hash": "b0d366f64074",
+      "deployedAt": "2026-11-25T15:27:35.802Z"
+    }
   }
 }

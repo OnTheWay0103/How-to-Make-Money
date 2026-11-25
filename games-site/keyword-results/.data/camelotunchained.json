@@ -16,6 +16,21 @@
       "noiseRate": 0.1024,
       "anchorRate": 0.8976,
       "newKeywords": 114
+    },
+    {
+      "at": "2026-11-25T17:34:00.502Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 263,
+      "dedup": 127,
+      "valid": 114,
+      "independent": 113,
+      "variants": 1,
+      "noise": 13,
+      "noiseRate": 0.1024,
+      "anchorRate": 0.8976,
+      "newKeywords": 0
     }
   ],
   "keywords": {
@@ -27,7 +42,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained 2024": {
@@ -38,7 +53,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained 2025": {
@@ -48,7 +63,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained abilities": {
@@ -58,7 +73,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained alpha": {
@@ -68,7 +83,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained announcement date": {
@@ -78,7 +93,7 @@
         "google_suggest:二阶:date"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained any good": {
@@ -88,7 +103,7 @@
         "google_suggest:二阶:review"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained art update": {
@@ -98,7 +113,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained best classes": {
@@ -108,7 +123,7 @@
         "google_suggest:后缀:classes"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained beta": {
@@ -119,7 +134,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained beta 1": {
@@ -132,7 +147,7 @@
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained beta 2": {
@@ -143,7 +158,7 @@
         "google_suggest:后缀:beginner guide"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained beta access": {
@@ -154,7 +169,7 @@
         "google_suggest:二阶:beta"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained beta download": {
@@ -164,7 +179,7 @@
         "google_suggest:二阶:beta"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained beta gameplay": {
@@ -175,7 +190,7 @@
         "google_suggest:后缀:beginner guide"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained beta video": {
@@ -185,7 +200,7 @@
         "google_suggest:二阶:beta"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained budget": {
@@ -196,7 +211,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained cait sith": {
@@ -206,7 +221,7 @@
         "google_suggest:后缀:items"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained cancelled": {
@@ -220,7 +235,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained character creation": {
@@ -230,7 +245,7 @@
         "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained class tier list": {
@@ -240,7 +255,7 @@
         "google_suggest:后缀:tier list"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained classes": {
@@ -265,7 +280,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained classes tier list": {
@@ -275,7 +290,7 @@
         "google_suggest:后缀:classes"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained date de sortie": {
@@ -285,7 +300,7 @@
         "google_suggest:二阶:date"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained dead": {
@@ -297,7 +312,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained development update": {
@@ -307,7 +322,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained discord": {
@@ -318,7 +333,7 @@
         "google_suggest:后缀:tier list"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained download": {
@@ -330,7 +345,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained early access": {
@@ -342,7 +357,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained early access date": {
@@ -354,7 +369,7 @@
         "google_suggest:二阶:early"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained early access delay": {
@@ -365,7 +380,7 @@
         "google_suggest:二阶:early"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained early access details": {
@@ -376,7 +391,7 @@
         "google_suggest:二阶:early"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained early access download": {
@@ -387,7 +402,7 @@
         "google_suggest:二阶:early"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained early access gameplay": {
@@ -400,7 +415,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained early access launch": {
@@ -411,7 +426,7 @@
         "google_suggest:二阶:early"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained early access price": {
@@ -423,7 +438,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained early access reddit": {
@@ -435,7 +450,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained early access release date": {
@@ -446,7 +461,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained early access review": {
@@ -458,7 +473,7 @@
         "google_suggest:二阶:review"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained early access steam": {
@@ -469,7 +484,7 @@
         "google_suggest:二阶:early"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained early access update": {
@@ -481,7 +496,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained early access weekend": {
@@ -492,7 +507,7 @@
         "google_suggest:二阶:early"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained engine": {
@@ -502,7 +517,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained first announcement": {
@@ -512,7 +527,7 @@
         "google_suggest:二阶:early"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained game": {
@@ -522,7 +537,7 @@
         "google_suggest:二阶:gameplay"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained game engine": {
@@ -532,7 +547,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained gameplay": {
@@ -545,7 +560,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained gameplay 2023": {
@@ -558,7 +573,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained gameplay 2024": {
@@ -569,7 +584,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained gameplay 2025": {
@@ -580,7 +595,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained gameplay 2026": {
@@ -591,7 +606,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained kickstarter": {
@@ -601,7 +616,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained kickstarter date": {
@@ -611,7 +626,7 @@
         "google_suggest:二阶:date"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained launch": {
@@ -621,7 +636,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained lawsuit": {
@@ -631,7 +646,7 @@
         "google_suggest:后缀:tier list"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained login": {
@@ -641,7 +656,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained massively op": {
@@ -651,7 +666,7 @@
         "google_suggest:二阶:mmo"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained mmo": {
@@ -662,7 +677,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained mmo updates": {
@@ -673,7 +688,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained mmorpg": {
@@ -685,7 +700,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained news": {
@@ -695,7 +710,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained open beta": {
@@ -705,7 +720,7 @@
         "google_suggest:二阶:beta"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained other game": {
@@ -715,7 +730,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained pet classes": {
@@ -725,7 +740,7 @@
         "google_suggest:后缀:classes"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained player count": {
@@ -736,7 +751,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained progress": {
@@ -746,7 +761,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained ps5": {
@@ -756,7 +771,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained pvp": {
@@ -767,7 +782,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained races": {
@@ -783,7 +798,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained ragnarok": {
@@ -793,7 +808,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained reddit": {
@@ -803,7 +818,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained release": {
@@ -817,7 +832,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained release 2025": {
@@ -827,7 +842,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained release date": {
@@ -845,7 +860,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained release date ps5": {
@@ -858,7 +873,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained release date reddit": {
@@ -873,7 +888,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained release time": {
@@ -883,7 +898,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained released": {
@@ -893,7 +908,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained review": {
@@ -907,7 +922,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained review reddit": {
@@ -918,7 +933,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained road map": {
@@ -928,7 +943,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained server status": {
@@ -938,7 +953,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained state of the game": {
@@ -948,7 +963,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained steam": {
@@ -958,7 +973,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained steam charts": {
@@ -969,7 +984,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained steam db": {
@@ -979,7 +994,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained steam deck": {
@@ -989,7 +1004,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained steam early access": {
@@ -999,7 +1014,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": "camelot unchained early access steam"
     },
     "camelot unchained steam key": {
@@ -1009,7 +1024,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained steam key issue": {
@@ -1019,7 +1034,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained steam numbers": {
@@ -1029,7 +1044,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained steam player count": {
@@ -1039,7 +1054,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained steam price": {
@@ -1050,7 +1065,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained steam release": {
@@ -1061,7 +1076,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained steam release date": {
@@ -1074,7 +1089,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained steam reviews": {
@@ -1085,7 +1100,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained steam stats": {
@@ -1095,7 +1110,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained system requirements": {
@@ -1105,7 +1120,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained trailer": {
@@ -1115,7 +1130,7 @@
         "google_suggest:二阶:viking"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained ui update": {
@@ -1125,7 +1140,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained unable to reach game servers": {
@@ -1135,7 +1150,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained update stream": {
@@ -1145,7 +1160,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained vaporware": {
@@ -1155,7 +1170,7 @@
         "google_suggest:二阶:viking"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained videos": {
@@ -1166,7 +1181,7 @@
         "google_suggest:二阶:viking"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained viking classes": {
@@ -1177,7 +1192,7 @@
         "google_suggest:后缀:classes"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained viking home update": {
@@ -1188,7 +1203,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained website": {
@@ -1198,7 +1213,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained wiki": {
@@ -1210,7 +1225,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "camelot unchained wikipedia": {
@@ -1220,7 +1235,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "dark age of camelot unchained release date": {
@@ -1231,7 +1246,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "is camelot unchained dead": {
@@ -1241,7 +1256,7 @@
         "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "what happened to camelot unchained": {
@@ -1253,7 +1268,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "what is camelot unchained": {
@@ -1277,7 +1292,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "will camelot unchained ever be released": {
@@ -1292,11 +1307,11 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-25T12:23:47.432Z"
+  "updatedAt": "2026-11-25T17:34:00.502Z"
 }

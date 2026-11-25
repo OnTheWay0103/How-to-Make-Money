@@ -1,0 +1,15 @@
+{
+  "date": "2026-11-26",
+  "rows": [
+    {
+      "site": "shiftatmidnightwiki",
+      "types": ["扩充"],
+      "guides": ["mid-game-crash-black-screen-guide"],
+      "qa": "PASS",
+      "url": "https://shiftatmidnightwiki.vercel.app/guides/mid-game-crash-black-screen-guide",
+      "verify": "200",
+      "commit": "77aa9736",
+      "words": 2999
+    }
+  ]
+}

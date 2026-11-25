@@ -45,6 +45,21 @@
       "noiseRate": 0.7647,
       "anchorRate": 0.2353,
       "newKeywords": 12
+    },
+    {
+      "at": "2026-11-25T17:22:07.721Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 131,
+      "dedup": 85,
+      "valid": 20,
+      "independent": 19,
+      "variants": 1,
+      "noise": 65,
+      "noiseRate": 0.7647,
+      "anchorRate": 0.2353,
+      "newKeywords": 0
     }
   ],
   "keywords": {
@@ -65,7 +80,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "worst class ever book": {
@@ -81,7 +96,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": "the worst class ever book"
     },
     "worst class ever game": {
@@ -91,7 +106,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "worst class ever meaning in hindi": {
@@ -103,7 +118,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "worst class ever meme": {
@@ -115,7 +130,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "worst class ever reddit": {
@@ -130,7 +145,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "worst class ever steam": {
@@ -140,7 +155,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "the worst class ever book": {
@@ -150,7 +165,7 @@
         "google_suggest:二阶:book"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "worst class ever cheats": {
@@ -160,7 +175,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "worst class ever demo": {
@@ -170,7 +185,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "worst class ever demo steam": {
@@ -182,7 +197,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "worst class ever discord": {
@@ -192,7 +207,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "worst class ever download": {
@@ -202,7 +217,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "worst class ever game download": {
@@ -214,7 +229,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "worst class ever game steam": {
@@ -226,7 +241,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "worst class ever gameplay": {
@@ -237,7 +252,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "worst class ever mod": {
@@ -247,7 +262,7 @@
         "google_suggest:后缀:mods"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "worst class ever price": {
@@ -257,7 +272,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "worst class ever roblox": {
@@ -267,7 +282,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "worst class ever steamdb": {
@@ -278,11 +293,11 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-25T12:22:14.243Z"
+  "updatedAt": "2026-11-25T17:22:07.721Z"
 }

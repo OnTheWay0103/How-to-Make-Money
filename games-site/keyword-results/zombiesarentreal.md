@@ -1,18 +1,18 @@
 # Zombies Aren't Real — Google Suggest 关键词
 
-> 采集日期: 2026-11-25 | 原始建议: 111 | 去重: 57 | 有效词条数: 17 | 独立词数: 17（近重复变体 0） | 噪声率: 70.2% | 品牌锚定率: 29.8%
+> 采集日期: 2026-11-26 | 原始建议: 105 | 去重: 56 | 有效词条数: 16 | 独立词数: 16（近重复变体 0） | 噪声率: 71.4% | 品牌锚定率: 28.6%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（29 次请求，失败 0；locale=en，锚定词 `Zombies Aren't Real`，--resolve suggestqueries.google.com:443:172.253.158.138）
+> 采集方式: script `scripts/harvest-keywords.mjs`（29 次请求，失败 0；locale=en，锚定词 `Zombies Aren't Real`，--resolve suggestqueries.google.com:443:172.253.158.101）
 > 别名: — | 品类: default
 
-> ⚠️ 独立词数 17 < 20（有效词条数 17）→ 可归因数只会更低，门槛 1 必然不过：按规则判「**搜索需求低**」，不进入建站评分。先确认锚定词写法是否正确，再判断是否真的没需求。
+> ⚠️ 独立词数 16 < 20（有效词条数 16）→ 可归因数只会更低，门槛 1 必然不过：按规则判「**搜索需求低**」，不进入建站评分。先确认锚定词写法是否正确，再判断是否真的没需求。
 
 ## 采集覆盖（证据链）
 
 | 锚定批次 | 查询 | HTTP | 返回条数 |
 |---|---|---:|---:|
 | 裸词 | `Zombies Aren't Real` | 200 | 15 |
-| 品牌+game | `Zombies Aren't Real game` | 200 | 8 |
+| 品牌+game | `Zombies Aren't Real game` | 200 | 7 |
 | 后缀:release date | `Zombies Aren't Real release date` | 200 | 6 |
 | 后缀:codes | `Zombies Aren't Real codes` | 200 | 0 |
 | 后缀:tier list | `Zombies Aren't Real tier list` | 200 | 0 |
@@ -24,7 +24,7 @@
 | 后缀:tips | `Zombies Aren't Real tips` | 200 | 0 |
 | 后缀:multiplayer | `Zombies Aren't Real multiplayer` | 200 | 0 |
 | 后缀:co op | `Zombies Aren't Real co op` | 200 | 4 |
-| 后缀:demo | `Zombies Aren't Real demo` | 200 | 5 |
+| 后缀:demo | `Zombies Aren't Real demo` | 200 | 0 |
 | 后缀:price | `Zombies Aren't Real price` | 200 | 5 |
 | 后缀:characters | `Zombies Aren't Real characters` | 200 | 0 |
 | 后缀:update | `Zombies Aren't Real update` | 200 | 0 |
@@ -41,15 +41,14 @@
 | 二阶:right | `Zombies Aren't Real right` | 200 | 4 |
 | 二阶:access | `Zombies Aren't Real access` | 200 | 5 |
 
-## 有效关键词（17 条，其中近重复变体 0 条）
+## 有效关键词（16 条，其中近重复变体 0 条）
 
 > 「来源」= 这个词由哪一轮锚定采到；同一词可能来自多轮，全部列出。
 
-### Info/发售平台（7）
+### Info/发售平台（6）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
-| zombies aren t real game demo | google_suggest:后缀:demo<br>google_suggest:品牌+game | 5 FAQ |  |
 | zombies aren't real early access | google_suggest:二阶:access<br>google_suggest:二阶:early<br>google_suggest:裸词 | 5 FAQ |  |
 | zombies aren't real game reddit | google_suggest:后缀:reddit<br>google_suggest:品牌+game | 待定 |  |
 | zombies aren't real game release date | google_suggest:二阶:date<br>google_suggest:后缀:release date<br>google_suggest:品牌+game | 5 FAQ |  |
@@ -63,9 +62,9 @@
 |---|---|---|---|
 | zombies aren t real game android | google_suggest:二阶:android<br>google_suggest:品牌+game | 待定 |  |
 | zombies aren t real game mobile | google_suggest:二阶:mobile<br>google_suggest:品牌+game | 待定 |  |
-| zombies aren t real right | google_suggest:二阶:access<br>google_suggest:二阶:android<br>google_suggest:二阶:date<br>google_suggest:二阶:early<br>google_suggest:二阶:mobile<br>google_suggest:二阶:release<br>google_suggest:后缀:co op<br>google_suggest:后缀:demo<br>google_suggest:后缀:price<br>google_suggest:后缀:reddit<br>google_suggest:后缀:release date<br>google_suggest:后缀:wiki<br>google_suggest:探针:steam | 待定 |  |
+| zombies aren t real right | google_suggest:二阶:access<br>google_suggest:二阶:android<br>google_suggest:二阶:date<br>google_suggest:二阶:early<br>google_suggest:二阶:mobile<br>google_suggest:二阶:release<br>google_suggest:后缀:co op<br>google_suggest:后缀:price<br>google_suggest:后缀:reddit<br>google_suggest:后缀:release date<br>google_suggest:后缀:wiki<br>google_suggest:探针:steam | 待定 |  |
 | zombies aren t real roblox game | google_suggest:二阶:roblox<br>google_suggest:品牌+game | 待定 |  |
-| zombies aren't real | google_suggest:二阶:access<br>google_suggest:二阶:android<br>google_suggest:二阶:date<br>google_suggest:二阶:early<br>google_suggest:二阶:mobile<br>google_suggest:二阶:release<br>google_suggest:二阶:right<br>google_suggest:二阶:roblox<br>google_suggest:后缀:co op<br>google_suggest:后缀:demo<br>google_suggest:后缀:price<br>google_suggest:后缀:reddit<br>google_suggest:后缀:release date<br>google_suggest:后缀:wiki<br>google_suggest:探针:steam | 待定 |  |
+| zombies aren't real | google_suggest:二阶:access<br>google_suggest:二阶:android<br>google_suggest:二阶:date<br>google_suggest:二阶:early<br>google_suggest:二阶:mobile<br>google_suggest:二阶:release<br>google_suggest:二阶:right<br>google_suggest:二阶:roblox<br>google_suggest:后缀:co op<br>google_suggest:后缀:price<br>google_suggest:后缀:reddit<br>google_suggest:后缀:release date<br>google_suggest:后缀:wiki<br>google_suggest:探针:steam | 待定 |  |
 | zombies aren't real android | google_suggest:裸词 | 待定 |  |
 | zombies aren't real game | google_suggest:裸词 | 待定 |  |
 | zombies aren't real mobile | google_suggest:裸词 | 待定 |  |

@@ -1,8 +1,8 @@
 # Rollout Inline — Google Suggest 关键词
 
-> 采集日期: 2026-11-25 | 原始建议: 162 | 去重: 115 | 有效词条数: 31 | 独立词数: 30（近重复变体 1） | 噪声率: 73.0% | 品牌锚定率: 27.0%
+> 采集日期: 2026-11-26 | 原始建议: 162 | 去重: 115 | 有效词条数: 31 | 独立词数: 30（近重复变体 1） | 噪声率: 73.0% | 品牌锚定率: 27.0%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `Rollout Inline`，--resolve suggestqueries.google.com:443:172.253.158.138）
+> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `Rollout Inline`，--resolve suggestqueries.google.com:443:172.253.158.101）
 > 别名: — | 品类: sim
 
 ## 采集覆盖（证据链）

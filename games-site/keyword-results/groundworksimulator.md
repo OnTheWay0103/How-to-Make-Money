@@ -1,8 +1,8 @@
 # Groundwork Simulator — Google Suggest 关键词
 
-> 采集日期: 2026-11-25 | 原始建议: 187 | 去重: 162 | 有效词条数: 49 | 独立词数: 49（近重复变体 0） | 噪声率: 69.8% | 品牌锚定率: 30.3%
+> 采集日期: 2026-11-26 | 原始建议: 188 | 去重: 162 | 有效词条数: 49 | 独立词数: 49（近重复变体 0） | 噪声率: 69.8% | 品牌锚定率: 30.3%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `Groundwork Simulator`，--resolve suggestqueries.google.com:443:172.253.158.101）
+> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `Groundwork Simulator`，--resolve suggestqueries.google.com:443:74.125.200.113）
 > 别名: — | 品类: sim
 
 ## 采集覆盖（证据链）
@@ -34,7 +34,6 @@
 | 二阶:release | `Groundwork Simulator release` | 200 | 9 |
 | 二阶:add | `Groundwork Simulator add` | 200 | 4 |
 | 二阶:android | `Groundwork Simulator android` | 200 | 8 |
-| 二阶:console | `Groundwork Simulator console` | 200 | 5 |
 | 二阶:controller | `Groundwork Simulator controller` | 200 | 13 |
 | 二阶:discord | `Groundwork Simulator discord` | 200 | 5 |
 | 二阶:download | `Groundwork Simulator download` | 200 | 0 |
@@ -43,6 +42,7 @@
 | 二阶:gameplay | `Groundwork Simulator gameplay` | 200 | 4 |
 | 二阶:mobile | `Groundwork Simulator mobile` | 200 | 8 |
 | 二阶:mod | `Groundwork Simulator mod` | 200 | 5 |
+| 二阶:patch | `Groundwork Simulator patch` | 200 | 6 |
 
 ## 有效关键词（49 条，其中近重复变体 0 条）
 
@@ -72,7 +72,7 @@
 | groundwork simulator guide | google_suggest:后缀:tips | 4 核心机制/Boss |  |
 | groundwork simulator tips and tricks | google_suggest:后缀:tips | 2 Beginner |  |
 
-### Info/发售平台（18）
+### Info/发售平台（19）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
@@ -93,9 +93,10 @@
 | groundwork simulator steam key | google_suggest:探针:steam | 5 FAQ |  |
 | groundwork simulator steam price | google_suggest:后缀:price<br>google_suggest:探针:steam | 5 FAQ |  |
 | groundwork simulator steam shovel | google_suggest:探针:steam | 5 FAQ |  |
+| groundwork simulator update | google_suggest:二阶:patch<br>google_suggest:裸词 | 待定 |  |
 | groundwork simulator xbox | google_suggest:裸词 | 5 FAQ |  |
 
-### Other（22）
+### Other（21）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
@@ -103,7 +104,6 @@
 | groundwork simulator add money | google_suggest:二阶:add<br>google_suggest:后缀:money | 待定 |  |
 | groundwork simulator android | google_suggest:裸词 | 待定 |  |
 | groundwork simulator android apk | google_suggest:二阶:android | 待定 |  |
-| groundwork simulator console | google_suggest:裸词 | 待定 |  |
 | groundwork simulator descargar android | google_suggest:二阶:android | 待定 |  |
 | groundwork simulator discord | google_suggest:裸词 | 待定 |  |
 | groundwork simulator epic games | google_suggest:二阶:epic<br>google_suggest:品牌+game | 待定 |  |
@@ -139,10 +139,11 @@
 | epic simulators | 近音回退/无关 |
 | good mobile simulation games | 近音回退/无关 |
 | ground android | 近音回退/无关 |
+| ground branch patch maker | 近音回退/无关 |
 | ground characters | 近音回退/无关 |
 | ground control characters | 近音回退/无关 |
-| ground control console | 近音回退/无关 |
 | ground control mod | 近音回退/无关 |
+| ground control patch | 近音回退/无关 |
 | ground controller roblox | 近音回退/无关 |
 | ground controller roblox studio | 近音回退/无关 |
 | ground controller sim | 近音回退/无关 |
@@ -152,6 +153,7 @@
 | ground game wiki | 近音回退/无关 |
 | ground mods | 近音回退/无关 |
 | ground money | 近音回退/无关 |
+| ground patchwork | 近音回退/无关 |
 | ground simulator | 同名/系列混淆 |
 | ground simulator battles | 同名/系列混淆 |
 | ground simulator battles war thunder | 同名/系列混淆 |
@@ -171,14 +173,11 @@
 | ground zero release tarkov | 近音回退/无关 |
 | grounded android game download | 近音回退/无关 |
 | grounded character builder | 近音回退/无关 |
-| grounded console cheats | 近音回退/无关 |
-| grounded console command | 近音回退/无关 |
-| grounded console commands pc | 近音回退/无关 |
-| grounded console commands steam | 近音回退/无关 |
 | grounded early game | 近音回退/无关 |
 | grounded early game progression | 近音回退/无关 |
 | grounded mod sims 3 | 近音回退/无关 |
 | grounded multiplayer world | 近音回退/无关 |
+| grounded patch 1.3 | 近音回退/无关 |
 | grounded ps5 performance | 近音回退/无关 |
 | grounded ps5 sandbox | 近音回退/无关 |
 | grounded ps5 size | 近音回退/无关 |
@@ -232,6 +231,7 @@
 | is the investopedia simulator good | 同名/系列混淆 |
 | life simulation games for mobile | 近音回退/无关 |
 | multiplayer simulator games free | 同名/系列混淆 |
+| patch simulator | 同名/系列混淆 |
 | price of simulator | 同名/系列混淆 |
 | simulation best practices | 近音回退/无关 |
 | simulation games for mobile | 近音回退/无关 |

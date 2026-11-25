@@ -181,6 +181,21 @@
       "noiseRate": 0.5641,
       "anchorRate": 0.4359,
       "newKeywords": 29
+    },
+    {
+      "at": "2026-11-25T17:20:45.562Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 263,
+      "dedup": 78,
+      "valid": 34,
+      "independent": 34,
+      "variants": 0,
+      "noise": 44,
+      "noiseRate": 0.5641,
+      "anchorRate": 0.4359,
+      "newKeywords": 0
     }
   ],
   "keywords": {
@@ -191,7 +206,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "probably stolen - cyberpunk shopkeeper sim reddit": {
@@ -201,7 +216,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "probably stolen - cyberpunk shopkeeper sim release date": {
@@ -212,7 +227,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "probably stolen - cyberpunk shopkeeper sim 中文": {
@@ -233,7 +248,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "probably stolen cyberpunk shopkeeper sim wiki": {
@@ -244,7 +259,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "probably stolen - cyberpunk shopkeeper sim wiki": {
@@ -274,7 +289,7 @@
         "google_suggest:二阶:key"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "probably stolen - cyberpunk shopkeeper sim free download": {
@@ -286,7 +301,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "probably stolen - cyberpunk shopkeeper sim how long to beat": {
@@ -297,7 +312,7 @@
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "probably stolen - cyberpunk shopkeeper sim steam charts": {
@@ -307,7 +322,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "probably stolen - cyberpunk shopkeeper sim steamrip": {
@@ -317,7 +332,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "probably stolen - cyberpunk shopkeeper sim time to beat": {
@@ -328,7 +343,7 @@
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "probably stolen – cyberpunk shopkeeper sim gameplay": {
@@ -340,7 +355,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "probably stolen cyberpunk shopkeeper sim ai": {
@@ -350,7 +365,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "probably stolen cyberpunk shopkeeper sim cheap key": {
@@ -360,7 +375,7 @@
         "google_suggest:二阶:key"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "probably stolen cyberpunk shopkeeper sim demo": {
@@ -371,7 +386,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "probably stolen cyberpunk shopkeeper sim free": {
@@ -381,7 +396,7 @@
         "google_suggest:二阶:free"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "probably stolen cyberpunk shopkeeper sim game": {
@@ -391,7 +406,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "probably stolen cyberpunk shopkeeper sim guide": {
@@ -402,7 +417,7 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "probably stolen cyberpunk shopkeeper sim igg": {
@@ -413,7 +428,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "probably stolen cyberpunk shopkeeper sim instant gaming": {
@@ -425,7 +440,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "probably stolen cyberpunk shopkeeper sim key": {
@@ -435,7 +450,7 @@
         "google_suggest:二阶:key"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "probably stolen cyberpunk shopkeeper sim mod thai": {
@@ -446,7 +461,7 @@
         "google_suggest:后缀:mods"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "probably stolen cyberpunk shopkeeper sim mod ไทย": {
@@ -457,7 +472,7 @@
         "google_suggest:后缀:mods"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "probably stolen cyberpunk shopkeeper sim mods": {
@@ -469,7 +484,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "probably stolen cyberpunk shopkeeper sim pc key": {
@@ -479,7 +494,7 @@
         "google_suggest:二阶:key"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "probably stolen cyberpunk shopkeeper sim pc steam": {
@@ -490,7 +505,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "probably stolen cyberpunk shopkeeper sim review": {
@@ -501,7 +516,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "probably stolen cyberpunk shopkeeper sim steam": {
@@ -511,7 +526,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "probably stolen cyberpunk shopkeeper sim steam deck": {
@@ -521,7 +536,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "probably stolen cyberpunk shopkeeper sim steam key": {
@@ -533,7 +548,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "probably stolen cyberpunk shopkeeper sim steam key pc global": {
@@ -544,7 +559,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "probably stolen cyberpunk shopkeeper sim steamdb": {
@@ -555,7 +570,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "probably stolen cyberpunk shopkeeper sim switch": {
@@ -565,7 +580,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "probably stolen cyberpunk shopkeeper sim tips": {
@@ -575,11 +590,11 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-24T20:39:05.297Z"
+  "updatedAt": "2026-11-25T17:20:45.562Z"
 }
