@@ -1,11 +1,11 @@
 # THE DEAD WE KNEW: Open World Survival — Google Suggest 关键词
 
-> 采集日期: 2026-11-25 | 原始建议: 169 | 去重: 98 | 有效词条数: 16 | 独立词数: 16（近重复变体 0） | 噪声率: 83.7% | 品牌锚定率: 16.3%
+> 采集日期: 2026-11-26 | 原始建议: 169 | 去重: 97 | 有效词条数: 17 | 独立词数: 17（近重复变体 0） | 噪声率: 82.5% | 品牌锚定率: 17.5%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `THE DEAD WE KNEW: Open World Survival`，--resolve suggestqueries.google.com:443:172.253.158.138）
+> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `THE DEAD WE KNEW: Open World Survival`，--resolve suggestqueries.google.com:443:172.253.158.139）
 > 别名: — | 品类: shooter
 
-> ⚠️ 独立词数 16 < 20（有效词条数 16）→ 可归因数只会更低，门槛 1 必然不过：按规则判「**搜索需求低**」，不进入建站评分。先确认锚定词写法是否正确，再判断是否真的没需求。
+> ⚠️ 独立词数 17 < 20（有效词条数 17）→ 可归因数只会更低，门槛 1 必然不过：按规则判「**搜索需求低**」，不进入建站评分。先确认锚定词写法是否正确，再判断是否真的没需求。
 
 ## 采集覆盖（证据链）
 
@@ -38,15 +38,15 @@
 | 二阶:early | `THE DEAD WE KNEW: Open World Survival early` | 200 | 7 |
 | 二阶:gameplay | `THE DEAD WE KNEW: Open World Survival gameplay` | 200 | 8 |
 | 二阶:map | `THE DEAD WE KNEW: Open World Survival map` | 200 | 7 |
+| 二阶:player | `THE DEAD WE KNEW: Open World Survival player` | 200 | 8 |
 | 二阶:release | `THE DEAD WE KNEW: Open World Survival release` | 200 | 6 |
 | 二阶:review | `THE DEAD WE KNEW: Open World Survival review` | 200 | 6 |
 | 二阶:steamdb | `THE DEAD WE KNEW: Open World Survival steamdb` | 200 | 5 |
 | 二阶:trainer | `THE DEAD WE KNEW: Open World Survival trainer` | 200 | 6 |
 | 二阶:access | `THE DEAD WE KNEW: Open World Survival access` | 200 | 6 |
-| 二阶:date | `THE DEAD WE KNEW: Open World Survival date` | 200 | 6 |
-| 二阶:many | `THE DEAD WE KNEW: Open World Survival many` | 200 | 5 |
+| 二阶:count | `THE DEAD WE KNEW: Open World Survival count` | 200 | 3 |
 
-## 有效关键词（16 条，其中近重复变体 0 条）
+## 有效关键词（17 条，其中近重复变体 0 条）
 
 > 「来源」= 这个词由哪一轮锚定采到；同一词可能来自多轮，全部列出。
 
@@ -60,7 +60,7 @@
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
-| the dead we knew open world survival how many players | google_suggest:二阶:many<br>google_suggest:裸词 | 待定 |  |
+| the dead we knew open world survival how many players | google_suggest:二阶:player<br>google_suggest:裸词 | 待定 |  |
 
 ### Info/发售平台（9）
 
@@ -71,18 +71,19 @@
 | the dead we knew open world survival price | google_suggest:后缀:price<br>google_suggest:裸词 | 5 FAQ |  |
 | the dead we knew open world survival ps5 | google_suggest:探针:ps5<br>google_suggest:裸词 | 5 FAQ |  |
 | the dead we knew open world survival reddit | google_suggest:后缀:reddit<br>google_suggest:裸词 | 待定 |  |
-| the dead we knew open world survival release date | google_suggest:二阶:date<br>google_suggest:二阶:release<br>google_suggest:后缀:release date<br>google_suggest:裸词 | 5 FAQ |  |
+| the dead we knew open world survival release date | google_suggest:二阶:release<br>google_suggest:后缀:release date<br>google_suggest:裸词 | 5 FAQ |  |
 | the dead we knew open world survival review | google_suggest:二阶:review<br>google_suggest:裸词 | 5 FAQ |  |
 | the dead we knew open world survival steam | google_suggest:探针:steam<br>google_suggest:裸词 | 5 FAQ |  |
-| the dead we knew open world survival steamdb | google_suggest:二阶:steamdb<br>google_suggest:探针:steam<br>google_suggest:裸词 | 5 FAQ |  |
+| the dead we knew open world survival steamdb | google_suggest:二阶:steamdb<br>google_suggest:探针:steam | 5 FAQ |  |
 
-### Other（5）
+### Other（6）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
 | the dead we knew open world survival | google_suggest:裸词 | 待定 |  |
 | the dead we knew open world survival cena | google_suggest:二阶:cena<br>google_suggest:裸词 | 待定 |  |
 | the dead we knew open world survival gameplay | google_suggest:二阶:gameplay<br>google_suggest:品牌+game<br>google_suggest:裸词 | 待定 |  |
+| the dead we knew open world survival player count | google_suggest:二阶:player<br>google_suggest:裸词 | 待定 |  |
 | the dead we knew open world survival trainer | google_suggest:二阶:trainer<br>google_suggest:裸词 | 待定 |  |
 | the dead we knew open world survival цена | google_suggest:二阶:cena | 待定 |  |
 
@@ -140,7 +141,6 @@
 | the dead map | 同名/系列混淆 |
 | the dead past reddit | 同名/系列混淆 |
 | the dead woods krypt puzzle | 同名/系列混淆 |
-| the dead world | 同名/系列混淆 |
 | the end of the world 2023 release date | 同名/系列混淆 |
 | the end of the world as we knew it 2008 | 同名/系列混淆 |
 | the end of the world as we knew it documentary | 同名/系列混淆 |
@@ -158,7 +158,6 @@
 | the world we knew review | 同名/系列混淆 |
 | the world we knew sub | 同名/系列混淆 |
 | the world we knew wiki | 同名/系列混淆 |
-| the world we once knew book | 同名/系列混淆 |
 | weapon world dead end | 同名/系列混淆 |
 | what does dead island definitive edition include | 同名/系列混淆 |
 | wiki survival of the dead | 同名/系列混淆 |

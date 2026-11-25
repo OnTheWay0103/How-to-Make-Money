@@ -1,8 +1,8 @@
 # Sudden Attack Zero Point — Google Suggest 关键词
 
-> 采集日期: 2026-11-25 | 原始建议: 248 | 去重: 121 | 有效词条数: 40 | 独立词数: 40（近重复变体 0） | 噪声率: 66.9% | 品牌锚定率: 33.1%
+> 采集日期: 2026-11-26 | 原始建议: 248 | 去重: 122 | 有效词条数: 41 | 独立词数: 41（近重复变体 0） | 噪声率: 66.4% | 品牌锚定率: 33.6%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `Sudden Attack Zero Point`，--resolve suggestqueries.google.com:443:172.253.158.102）
+> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `Sudden Attack Zero Point`，--resolve suggestqueries.google.com:443:172.253.158.139）
 > 别名: — | 品类: shooter
 
 ## 采集覆盖（证据链）
@@ -44,7 +44,7 @@
 | 二阶:count | `Sudden Attack Zero Point count` | 200 | 7 |
 | 二阶:discord | `Sudden Attack Zero Point discord` | 200 | 5 |
 
-## 有效关键词（40 条，其中近重复变体 0 条）
+## 有效关键词（41 条，其中近重复变体 0 条）
 
 > 「来源」= 这个词由哪一轮锚定采到；同一词可能来自多轮，全部列出。
 
@@ -70,7 +70,7 @@
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
-| sudden attack zero point maps | google_suggest:二阶:charts<br>google_suggest:裸词 | 4 核心机制/Boss |  |
+| sudden attack zero point maps | google_suggest:二阶:charts | 4 核心机制/Boss |  |
 | sudden attack zero point road map | google_suggest:后缀:maps | 4 核心机制/Boss |  |
 
 ### Settings/Controls（3）
@@ -81,7 +81,7 @@
 | sudden attack zero point controller support | google_suggest:二阶:controller<br>google_suggest:后缀:controls | 4 核心机制/Boss |  |
 | sudden attack zero point settings | google_suggest:二阶:config | 4 核心机制/Boss |  |
 
-### Info/发售平台（20）
+### Info/发售平台（21）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
@@ -89,12 +89,12 @@
 | sudden attack zero point demo download | google_suggest:二阶:demo | 5 FAQ |  |
 | sudden attack zero point demo steam charts | google_suggest:二阶:charts<br>google_suggest:二阶:demo<br>google_suggest:探针:steam | 5 FAQ |  |
 | sudden attack zero point demo steamdb | google_suggest:二阶:demo<br>google_suggest:探针:steam | 5 FAQ |  |
+| sudden attack zero point download | google_suggest:裸词 | 待定 |  |
 | sudden attack zero point official release date | google_suggest:二阶:date<br>google_suggest:二阶:release<br>google_suggest:后缀:release date | 5 FAQ |  |
 | sudden attack zero point reddit | google_suggest:裸词 | 待定 |  |
 | sudden attack zero point release date | google_suggest:二阶:release<br>google_suggest:裸词 | 5 FAQ |  |
 | sudden attack zero point release date 2026 | google_suggest:二阶:date<br>google_suggest:二阶:release<br>google_suggest:后缀:release date | 5 FAQ |  |
 | sudden attack zero point release date reddit | google_suggest:二阶:date<br>google_suggest:二阶:release<br>google_suggest:后缀:reddit<br>google_suggest:后缀:release date | 5 FAQ |  |
-| sudden attack zero point review | google_suggest:裸词 | 5 FAQ |  |
 | sudden attack zero point roadmap | google_suggest:裸词 | 4 核心机制/Boss |  |
 | sudden attack zero point steam | google_suggest:裸词 | 5 FAQ |  |
 | sudden attack zero point steam charts | google_suggest:二阶:charts<br>google_suggest:探针:steam<br>google_suggest:裸词 | 5 FAQ |  |
@@ -103,6 +103,7 @@
 | sudden attack zero point steam player count | google_suggest:二阶:count<br>google_suggest:二阶:player<br>google_suggest:探针:steam | 5 FAQ |  |
 | sudden attack zero point steam release date | google_suggest:二阶:date<br>google_suggest:二阶:release<br>google_suggest:后缀:release date<br>google_suggest:探针:steam | 5 FAQ |  |
 | sudden attack zero point steam stats | google_suggest:探针:steam | 5 FAQ |  |
+| sudden attack zero point system requirements | google_suggest:裸词 | 5 FAQ |  |
 | sudden attack zero point wikipedia | google_suggest:后缀:wiki | 待定 |  |
 | when does sudden attack zero point release | google_suggest:二阶:release | 5 FAQ |  |
 
