@@ -247,3 +247,24 @@
 | Editorial | 排障顺序 / 报告清单 / FAQ | https://shiftatmidnightwiki.vercel.app/guides/forest-limbs-stuck-guide | 2026-11-20 |
 
 **事实边界**：官方从未在公告中描述森林肢体任务或拾取修复；两条官方回复只确认「收到/在查」。正文未声称已修复，未给技术成因；「Shift 6」为社区写法，正文已标注班次随机、无官方任务表。
+
+---
+
+## 2026-11-26 扩充轮 — `mid-game-crash-black-screen-guide`
+
+**页面**：`shiftatmidnightwiki/content/guides/mid-game-crash-black-screen-guide.md`
+**结论**：满足「≥2 独立来源且 ≥1 官方」——官方 3 条（7/23、8/20、9/1 三条 Steam 公告逐字）+ 社区 3 帖（含开发者 2026-08-03 回复）+ 编辑整理 1 条（frontmatter `sources:` 内有逐条 URL、日期与引文）。
+
+| 类型 | 来源 | URL | 抓取日 |
+|---|---|---|---|
+| Official | 「6 PLAYER LOBBIES + FIXES」（2026-07-23）：day-1 patch；「Next minor patch update will aim to address the issue of people who crash, and are then unable to interact with the cursor or any buttons in the game.」 | https://steamcommunity.com/games/3722330/announcements/detail/1839041357027013 | 2026-11-26 |
+| Official | 「15 CUSTOMERS + BUG FIXES」（2026-08-20）：「Lots of various bug fixes and crash fixes」「If you come across any bugs or crashes, please join the discord and let me know!」 | https://steamcommunity.com/games/3722330/announcements/detail/1841579228665914 | 2026-11-26 |
+| Official | 「30 NEW CUSTOMERS + MORE」（2026-09-01）：同两句；为 Steam News feed 中最新一条 changelog（其后仅促销/捆绑/奖项公告） | https://steamcommunity.com/games/3722330/announcements/detail/1842212951313679 | 2026-11-26 |
+| Community | Steam「Game Crashes with permanent black screen midway through game randomly」：OP 2026-07-31；hermionekw 2026-08-03「Thanks for reporting this, we are looking into this issue!」；后续报告 2026-08-31 / 2026-10-22 / 2026-10-29 | https://steamcommunity.com/app/3722330/discussions/1/581678128090577515/ | 2026-11-26 |
+| Community | Steam「Game Crashes in Multiplayer」：2026-10-06 开帖，10-10、10-20 回复；双主机尝试均崩，后转移至 startup lobby | https://steamcommunity.com/app/3722330/discussions/1/581684470096077110/ | 2026-11-26 |
+| Community | Steam「game crashes repeatedly」：2026-11-11 单人 Story Mode；i9-14900HX / 64GB / RTX 4080 Laptop / DX12；杀第一个 doppelganger 后崩，已更新驱动、验证文件、关 overlay 与 Discord | https://steamcommunity.com/app/3722330/discussions/1/562547345756076522/ | 2026-11-26 |
+| Editorial | 症状分型 / 排障顺序 / 存档保护 / 局限清单 | https://shiftatmidnightwiki.vercel.app/guides/mid-game-crash-black-screen-guide | 2026-11-26 |
+
+**事实边界**：官方从未在公告中点名「mid-game black screen」；唯一直接回应是 2026-08-03 的「looking into this issue」，未给成因、平台或补丁承诺。正文未把任何社区步骤写成官方修复；`-dx11`、GPU 降频/功耗限制均标为通用或未证实，明确说明「未见该故障被此修复的报告」。未声称引擎、未给崩溃率数字、未声称主机版同故障。
+
+**采集环境备忘**：`api.steampowered.com/ISteamNews/GetNewsForApp` 本轮本机 curl 超时（exit 28），改用 WebFetch 成功读取全量 feed；`steamcommunity.com` 讨论区列表与帖子正文经 WebFetch 可读（含发帖/回复日期）；Steam 公告详情页正文经 WebFetch 只返回导航壳，公告原文改从 News API 逐字取得。
