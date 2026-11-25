@@ -70,9 +70,9 @@ The birthday calendar includes your family, not just the romanceable residents. 
 
 Use these dates as calendar markers even if the family member is not a normal gift target. They are useful for planning the season around residents whose birthdays are close.
 
-### Can You Give Mom a Birthday Gift?
+### Mom's Birthday (Spring 22): Can You Give Her a Gift?
 
-**Not directly, according to community reports.** Players have asked whether they can send Mom a gift, a letter, or call her on her birthday; the community answer is that the launch build does not expose a direct way to do it. Mom appears on the calendar, but she is not a standard giftable NPC in the same way as the residents in your town.
+**Mom's birthday is Spring 22. Not directly — according to community reports, there is no confirmed way to send Mom a gift, a letter, or call her on her birthday.** The launch build does not expose a direct family-gift interaction in the same way as the residents in your town.
 
 What to do instead:
 
