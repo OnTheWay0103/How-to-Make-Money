@@ -507,4 +507,9 @@ export const SITES: SiteConfig[] = [
     propertyId: '565701247',
     gaId: 'G-48J7Y5NVTH',
   },
+  {
+    name: 'just volleyball Wiki',
+    propertyId: '565791049',
+    gaId: 'G-35BBGKWE8V',
+  },
 ];
