@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-11-18T21:02:30.422Z",
+  "updatedAt": "2026-11-25T17:34:24.485Z",
   "rejects": {
     "autoimmune": {
       "name": "Auto Immune",
@@ -21,6 +21,11 @@
       "name": "Nazi Zombies",
       "reason": "撞名：153 独立词 0 条指向本作（appid 3044350），全部是 Call of Duty Nazi Zombies 模式（maps waw / cod ww2 / portable / 3ds / wonder weapons）；攻略型 50 条属分类虚高",
       "rejectedAt": "2026-11-18T21:02:30.421Z"
+    },
+    "fish": {
+      "name": "FISH",
+      "reason": "2026-11-26 词表复核：366 条词里绝大多数指向其他游戏（fish codes roblox / fish tier list stardew valley / osrs / sea of thieves / animal crossing / fish boss diablo 4）或鱼类生物学与饮食；指向 Steam appid 4312850（2D 平台射击）的词极少，属通用词撞名，MUST NOT 建站",
+      "rejectedAt": "2026-11-25T17:34:24.484Z"
     }
   }
 }
