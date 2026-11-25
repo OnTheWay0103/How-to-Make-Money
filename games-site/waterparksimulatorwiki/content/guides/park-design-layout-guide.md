@@ -1,22 +1,29 @@
 ---
-title: "Park Design & Layout Tips — Build a Park That Runs Itself"
-description: "Waterpark Simulator park design and layout guide — entrance flow, slide-to-pool ratios, stall placement, trash can coverage, path design, and layout mistakes that wreck your park (1.0)."
+title: "Waterpark Simulator Park Ideas — 5 Theme Layouts That Work"
+description: "Waterpark Simulator park ideas and layout tips: five themed park plans, entrance flow, slide-to-pool ratios, food placement and trash coverage."
 category: "Deep Dive"
-version: "1.0"
-updated: "2026-08-08"
-keywords: ["waterpark simulator layout", "waterpark simulator park design", "waterpark simulator best layout", "waterpark simulator entrance", "waterpark simulator trash can placement", "waterpark simulator path design", "waterpark simulator park planning"]
+version: "1.1"
+updated: "2026-11-25"
+keywords: ["waterpark simulator park ideas", "water park simulator ideas", "waterpark simulator layout", "waterpark simulator park design", "waterpark simulator best layout", "waterpark simulator entrance", "waterpark simulator trash can placement", "waterpark simulator path design", "waterpark simulator park planning"]
 related:
   - slide-ride-tier-list
   - visitor-happiness-guide
   - money-making-guide
   - beginner-guide
+sources:
+  - tier: "Official"
+    text: "Waterpark Simulator's Steam store page and 1.0 build define the park-building, guest-flow, staff and cleaning systems this guide plans around"
+  - tier: "Community"
+    text: "Park tours, layout screenshots and decoration ideas are community-reported from YouTube park tours, Reddit r/waterparksimulator layout threads, Pinterest and TikTok"
+  - tier: "Editorial"
+    text: "The five theme plans and the theme-planning table are our suggestions; the layout rules themselves come from the documented mechanics"
 ---
 
 # Park Design & Layout Tips — Build a Park That Runs Itself
 
 A well-laid-out park is a park that mostly manages itself: guests flow, queues are short, puddles are concentrated, and your cleaning time collapses. A badly laid-out park makes every system in the game fight you. These are the layout principles that work in Waterpark Simulator 1.0.
 
-Last updated August 8, 2026.
+Last updated November 25, 2026.
 
 ## The Three Golden Rules
 
@@ -43,6 +50,63 @@ The most reliable park shape is a **figure-8 or loop**:
 - **Slide exits feed pools.** Every slide should dump its riders into or right beside a pool. That keeps wet guests where they belong and concentrates the puddle problem into one cleanable zone.
 - **Diving boards behind pools**, not in front — boards are a spectator crowd magnet and block the path if front-facing.
 - **Food court mid-loop**, not at the entrance and not at the far end. Guests get hungry after a ride or two; place stalls where the loop's midpoint is.
+
+## Park Ideas: Five Themes That Work
+
+The themes below are editorial plans built on the layout rules above. They are not official modes or DLC — they are ways to organize a park so the mechanics still work while the park looks like something. Pick one theme, build the loop, then decorate inside it.
+
+### 1. Pirate Cove
+
+- **Entrance:** a boardwalk/galleon-style front with the ticket booth and hot dog stand facing the path.
+- **Signature:** one tall "pirate ship" slide at the rear of the park, exiting into a wide pool.
+- **Food:** a tavern-style food court at the loop midpoint, not at the entrance.
+- **Trash:** bins at the entrance plaza, the slide exit and the food court.
+- **Why it works:** one strong visual anchor draws guests through the loop, while the slide sits at the rear so its crowd does not clog the entrance.
+
+### 2. Ocean / Beach Club
+
+- **Entrance:** open, flat plaza with a blue-and-white palette.
+- **Signature:** a wave pool or large pool as the centerpiece, with a lazy river wrapping around it.
+- **Food:** snack and seafood stalls near the pool exit, where wet guests naturally pass.
+- **Trash:** bins at every pool edge and along the loop; puddles concentrate near water, so keep the cleaning route short.
+- **Why it works:** water attractions cluster, which keeps wet guests in one cleanable zone instead of spreading puddles across the whole park.
+
+### 3. Aztec Jungle
+
+- **Entrance:** a stone-gate facade; keep the path wide and flat.
+- **Signature:** temple-style slides at the rear, with greenery used as decoration around the paths.
+- **Food:** a jungle/tiki food court at the midpoint.
+- **Trash:** bins at junctions and slide exits; avoid decor that blocks worker paths.
+- **Why it works:** tall slides at the rear use the vertical space without stealing entrance traffic, and the greenery hides the utility areas.
+
+### 4. Five-Star Showcase
+
+This is the "no theme" theme: the layout that reliably produces a five-star park.
+
+- **One entrance funnel** into one clear main loop.
+- **Slide zone → pool zone → food court**, in that order around the loop.
+- **Two or three medium slides first**, then one signature slide when staff and cleaning coverage can handle the crowd.
+- **Trash coverage and restock paths before decoration.** A five-star park is a clean park with short queues, not a decorated park with long ones.
+- **Why it works:** it follows the core rules exactly — no dead ends, no scattered stalls, no decorative blockage.
+
+### 5. Family / Kids Corner
+
+- **Entrance:** a small kids' pool and two small slides near the front, visible from the ticket booth.
+- **Food:** seating and a snack stall beside the kids' area, so parents do not have to cross the park.
+- **Trash:** bins at the seating area and the pool edge.
+- **Why it works:** families spend the first part of the visit near the entrance; giving them a safe, close loop captures spending before they wander.
+
+### Theme Planning Table
+
+| Theme | Entrance anchor | Signature attraction | Food placement | Main risk |
+|---|---|---|---|---|
+| Pirate Cove | Galleon/boardwalk | Tall ship slide at rear | Tavern court at midpoint | Slide crowd blocking the loop |
+| Ocean Club | Open blue plaza | Wave pool + lazy river | Pool-exit snack stalls | Puddles spreading onto paths |
+| Aztec Jungle | Stone gate | Temple slides at rear | Tiki court at midpoint | Decor blocking worker paths |
+| Five-Star Showcase | One clear funnel | 2–3 medium slides, then one hero slide | Food court mid-loop | Expanding before staff/cleaning coverage |
+| Family Corner | Kids' pool + small slides | Small slide pair | Seating + snack stall | Entrance crowding |
+
+**The theme is cosmetic; the layout is what makes it work.** If a theme forces a dead end, a single-lane main road, or a food court at the far end, change the theme, not the rules.
 
 ## Trash Can Placement (The Missed Detail)
 

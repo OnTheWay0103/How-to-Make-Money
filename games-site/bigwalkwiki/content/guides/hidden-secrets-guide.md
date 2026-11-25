@@ -1,10 +1,13 @@
 ---
-title: "Hidden Secrets, Gourds & Quests Guide — Big Walk Wiki"
-description: "Big Walk secrets and quests — gourd types and locations across the island, the gourd-to-cutter machine questline reported at launch, hidden questlines and secret areas beyond the main path."
+title: "Big Walk Hidden Secrets, Gourds & Pumpkins Guide"
+description: "Big Walk secrets, gourds and pumpkins: gourd types and locations, pumpkin transformations, purple gourd puzzles and hidden areas beyond the main path."
 category: "Secrets"
-version: "1.0"
-updated: "2026-11-04"
+version: "1.1"
+updated: "2026-11-25"
 keywords:
+  - "big walk pumpkin"
+  - "big walk pumpkin locations"
+  - "big walk purple gourd"
   - "big walk hidden quests"
   - "big walk secrets"
   - "big walk gourd locations"
@@ -16,10 +19,12 @@ related:
   - "tools-guide"
   - "endings-guide"
 sources:
+  - tier: "Official"
+    text: "Big Walk is a co-op adventure from House House; the Steam store page and official material confirm the open-island structure, co-op play and the gourd/puzzle reward loop this guide covers"
   - tier: "Community"
-    text: "Gourd types, the gourd-to-cutter machine questline, and hidden areas are community-reported from launch-week play; unverified items are explicitly flagged in the guide"
+    text: "Gourd types, the gourd-to-cutter machine questline, hidden areas, pumpkin transformations and purple gourd puzzle reports are community-sourced from launch-window play; unverified items are explicitly flagged"
   - tier: "Editorial"
-    text: "The gourd-carrying practical rules and hunting strategy are our recommendations"
+    text: "The gourd-carrying rules, pumpkin-hunting approach and hunt strategy are our recommendations"
 ---
 
 # Big Walk Hidden Secrets, Gourds & Quests Guide
@@ -64,6 +69,47 @@ Early mapping suggests gourds come in a few flavors, though the game does not la
 | The ending / finale requirement | Reported |
 
 ---
+
+## Pumpkins: The Orange Gourd Variant
+
+Players often call the orange gourds **pumpkins**. The game does not label them separately, and the community uses “gourd” and “pumpkin” interchangeably — so a search for **Big Walk pumpkin locations** is really a search for the same orange collectible described above.
+
+That said, pumpkins have a few reported behaviours that are worth knowing before you carry one across the island.
+
+### What Pumpkins Do
+
+| Behaviour | Status | What it means in practice |
+|---|---|---|
+| **Pumpkin transformation** | Community-reported | Players report being turned into a pumpkin during exploration. Treat it as a scripted/secret interaction, not a permanent state; if it happens, look for the trigger nearby. |
+| **Gourd puzzles** | Confirmed by play | Gourds/pumpkins are carried into puzzles and fed to towers or machines. If a puzzle has a gourd-shaped socket, the orange object is the key. |
+| **Purple gourd puzzles** | Reported (Polygon) | A distinct puzzle set involving purple gourds. Polygon documents the solutions; we have not reproduced the full solution list here because the puzzle state can vary by group. |
+| **3D-printed fan props** | Community | Players have shared STL files for pumpkin arms/legs; this is fan art, not an in-game item. |
+| **Throwing** | Community | You can throw gourds — including into the sea. Do not do this with a pumpkin you need for a socket. |
+
+### Where to Look for Pumpkins
+
+There is **no official pumpkin-location list**. The practical search pattern is the same as for any gourd:
+
+1. **Follow the main path first.** Path gourds are the ones the group cannot miss; they usually sit near puzzle exits and tower plinths.
+2. **Check every “empty socket” structure.** A pedestal, basket or machine slot that does nothing on the main path is a likely gourd holder.
+3. **Look behind puzzle set-pieces.** Optional puzzle gourds are the bulk of the island's collectibles; they are usually a short detour off the main route, not a hidden pixel-hunt.
+4. **Record the location before you move it.** A screenshot of the map and the surrounding landmark is more useful than a text description when your group splits up.
+
+Community maps and short videos exist for specific pumpkin spots, but they go stale as groups discover new routes. Treat them as leads, not a checklist.
+
+### Pumpkin / Gourd FAQ
+
+**Is a pumpkin different from a gourd?**
+In community usage, no — “pumpkin” is the orange gourd. The game does not expose a separate pumpkin item category in the sources we checked.
+
+**Can you get stuck as a pumpkin?**
+We have not found a confirmed permanent soft-lock. The reports describe a transformation during play; if it happens, check the surrounding trigger and your group's progress before assuming it is a bug.
+
+**Should I carry every pumpkin I find?**
+Yes, until something obvious accepts it. Gourds are not consumed by being carried; the only way to lose one is to drop or throw it. Carry it to the next tower, socket or machine.
+
+**Do pumpkins respawn?**
+We have not confirmed a respawn rule. Assume a collected gourd stays collected for that save until a source says otherwise.
 
 ## Where to Put Extra Gourds: Gourd Holders and Sockets
 

@@ -1,14 +1,21 @@
 ---
-title: "Moonlight Peaks Gift Guide — Loved Gifts, Birthdays & Friendship"
-description: "The complete Moonlight Peaks gift guide: loved and liked gifts for every documented character, birthdays, universal good gifts, and where to buy or farm them."
+title: "Moonlight Peaks Gift Guide — Birthdays, Mom & Loved Gifts"
+description: "Moonlight Peaks gift guide: loved gifts for every documented character, all birthdays including Mom on Spring 22, and where to farm the best presents."
 category: "Guides"
-version: "1.0"
-updated: "2026-11-04"
-keywords: ["moonlight peaks gift guide", "moonlight peaks loved gifts", "moonlight peaks birthdays", "moonlight peaks friendship"]
+version: "1.1"
+updated: "2026-11-25"
+keywords: ["moonlight peaks gift guide", "moonlight peaks loved gifts", "moonlight peaks birthdays", "moonlight peaks moms birthday", "moonlight peaks mom birthday", "moonlight peaks friendship"]
 related:
   - romance-guide
   - characters-guide
   - fishing-guide
+sources:
+  - tier: "Official"
+    text: "Gifting and friendship are core systems in Moonlight Peaks; the Steam store page and the in-game relationship page are the baseline for the gift mechanics"
+  - tier: "Community"
+    text: "The birthday calendar (including Mom on Spring 22 and Dad on Winter 11) is from Eurogamer's birthday list; the character gift tables are community-compiled from launch-window guides"
+  - tier: "Editorial"
+    text: "The two-tier gift economy, the 'check the star icon' rule and the Mom's-birthday workaround are our recommendations"
 ---
 
 # Moonlight Peaks — Gift Guide: Loved Gifts & Birthdays
@@ -47,6 +54,38 @@ Two items are safe bets for almost everyone:
 | **Black Azalea** | Death, Ludo |
 
 **Diamond** is the closest thing the game has to a universal loved gift — it appears on many characters' loved lists and is *liked* by almost everyone else, so it's the ultimate "don't know what they like" panic present. **Trash items** are universally hated — except by **Death, Jada, and Llemi**, who love them.
+
+## Family Birthdays: Mom (Spring 22) and Dad (Winter 11)
+
+The birthday calendar includes your family, not just the romanceable residents. Eurogamer's full birthday list records:
+
+| Resident | Birthday |
+|---|---|
+| **Mom** | **Spring 22** |
+| **Dad** | **Winter 11** |
+| Viktor | Winter 3 |
+| Yabbis | Spring 2 |
+| Noel | Spring 23 |
+| Dragan | Spring 28 |
+
+Use these dates as calendar markers even if the family member is not a normal gift target. They are useful for planning the season around residents whose birthdays are close.
+
+### Can You Give Mom a Birthday Gift?
+
+**Not directly, according to community reports.** Players have asked whether they can send Mom a gift, a letter, or call her on her birthday; the community answer is that the launch build does not expose a direct way to do it. Mom appears on the calendar, but she is not a standard giftable NPC in the same way as the residents in your town.
+
+What to do instead:
+
+1. **Treat Spring 22 as a calendar marker** — a reminder to check the calendar and plan the week, not a gift-delivery deadline.
+2. **Spend the day on reachable residents.** A loved gift to a resident you can visit is worth more than a gift you cannot deliver.
+3. **Watch patch notes.** Family interactions are the kind of system a life-sim can add later; if a patch adds a letter or phone option, this section will be updated.
+4. **Do not save a “Mom gift” in a chest** on the assumption that a delivery option exists. If you want to keep a sentimental item, keep it, but do not plan a birthday delivery around it.
+
+### Birthday Strategy for Family Dates
+
+- **Check the calendar at the start of each season.** Mom (Spring 22) and Dad (Winter 11) sit in otherwise busy birthday months; knowing them helps you batch gift crafting.
+- **Use the birthday spike on the residents you can reach.** A birthday loved gift is still the biggest single friendship gain in the game.
+- **Keep a universal gift ready.** Diamond or a Golden Egg covers most residents when you have not memorized their list.
 
 ## Loved Gifts by Character
 
