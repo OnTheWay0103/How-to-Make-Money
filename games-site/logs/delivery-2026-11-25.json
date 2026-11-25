@@ -44,6 +44,16 @@
       "verify": "200",
       "commit": "e584faa6",
       "words": 9176
+    },
+    {
+      "site": "shiftatmidnightwiki",
+      "types": ["扩充"],
+      "guides": ["black-screen-stuck-kwalee-logo-guide"],
+      "qa": "PASS",
+      "url": "https://shiftatmidnightwiki.vercel.app/guides/black-screen-stuck-kwalee-logo-guide",
+      "verify": "200",
+      "commit": "1b16e73a",
+      "words": 1915
     }
   ]
 }

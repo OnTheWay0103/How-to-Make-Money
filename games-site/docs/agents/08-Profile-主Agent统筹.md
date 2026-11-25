@@ -90,6 +90,15 @@ MUST NOT 只因为 `check-dashboard-registry.mjs --site <site>` exit 0 就宣布
 已脚本化（2026-11-09）：`check-new-sites.mjs` 增加线上 `看板线上` 列；取不到线上数据时报 `不可判定`，不报通过
 责任人：主 Agent（每日验收 + 兜底部署）+ 用户（重连 GitHub 集成）
 
+## 飞书 T1 两次 upsert 会互相覆盖（2026-11-25 起，RULE-007）
+
+依据：2026-11-25 21:00 轮，`shiftatmidnightwiki` 同一天有两篇扩充（music-box + black-screen）加一条部署日志，`feishu-report.mjs --all --apply` 最后把 T1 写成 **1 篇**。root cause 是 `--all` 先跑交付日志 upsert、再跑部署日志 upsert，两次都 `listRecords` 后 union；飞书写入后立刻回读可能还是旧值，部署行 `guides=[]` 的第二次 merge 读到旧的「文章」列（1 篇）并原样写回，把第一次写好的 2 篇覆盖掉。dry-run 两段分别显示 2 篇 / 1 篇就是这个现象。
+
+MUST 让部署日志先写、交付日志最后写（脚本已按此顺序，2026-11-25 修）：改的是 `main()` 里 `processDeploys` 与 journal `upsertDelivery` 的先后；这样即使回读是旧值，最后一次写入仍带着 delivery JSON 的全量 guides
+MUST 每次 `feishu-report.mjs --all --apply` 后抽查同一天有「扩充 + 部署」两类的站：`lark-cli base +record-list --filter-json '{"logic":"and","conditions":[["日期","==","ExactDate(YYYY-MM-DD)"]]}' --field-id 站点 --field-id 文章数 --field-id 文章`，确认「文章数」与 delivery JSON 的 guides 数一致
+MUST NOT 只看脚本打印的「合并成功」就断定 T1 正确 —— 打印的是内存值，不是回读值
+责任人：主 Agent（抽查）+ 脚本（顺序保证）
+
 ## 调度规则
 
 MUST 单点修改（1-2 文件）由主 Agent 直接执行

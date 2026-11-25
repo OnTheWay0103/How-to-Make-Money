@@ -554,6 +554,15 @@ function main() {
   if (mode === 'sites') return syncSites();
   if (mode === 'qa') return syncQa(DATE);
 
+  /* 顺序很重要（2026-11-25 修）：先跑「部署日志」再跑「交付日志」。
+     两次调用各自会 `listRecords` 再 union，而飞书的读接口在一次写入后
+     立刻回读可能还是旧值；若部署日志后跑，它读到旧的文章列（只有 1 篇）
+     并写回，就把交付日志已经写好的 2 篇覆盖成 1 篇。
+     证据：2026-11-25 21:00 轮，shiftatmidnightwiki 同一天有
+     music-box（交付日志）和 black-screen（交付日志）+ 部署日志三行，
+     最终 T1 只剩 1 篇，dry-run 第一段显示 2 篇、第二段显示 1 篇。
+     部署行的 guides=[]，让它先写、交付日志最后写，最终值一定含全量 guides。 */
+  if (mode === 'deploys' || mode === 'all') processDeploys(deployPath, DATE);
   if (mode === 'journal' || mode === 'all') {
     if (!fs.existsSync(journalPath)) {
       console.log(`\n⚠️ 交付日志不存在：${journalPath}（跳过 T1）`);
@@ -564,7 +573,6 @@ function main() {
       upsertDelivery(rows, date);
     }
   }
-  if (mode === 'deploys' || mode === 'all') processDeploys(deployPath, DATE);
 
   if (DRY) console.log('\n（dry-run，未写入。加 --apply 生效）');
 }
