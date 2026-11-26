@@ -1,0 +1,58 @@
+# 事故记录 — Vercel 账户全站 HTTP 402 `Payment required / DEPLOYMENT_DISABLED`
+
+- **发现时间**：2026-11-27 04:00 定时轮（本机 / 美东下午轮）
+- **严重级别**：P0 —— 全部站点下线 + 无法部署 + dashboard 数据不可读
+- **状态**：未恢复，等本人在 Vercel 后台处理计费 / 账户
+
+## 现象
+
+所有 Vercel 部署返回：
+
+```
+HTTP/2 402
+Payment required
+
+DEPLOYMENT_DISABLED
+
+sin1::<reqid>
+```
+
+不是单项目问题，是**账户级**停机。
+
+## 取证（2026-11-27 04:00+，逐 IP `curl --resolve` 绕本机 DNS 污染）
+
+| 主机 | 类型 | 结果 |
+|---|---|---|
+| dashboard-pied-six-31.vercel.app | 内部看板 | 402 |
+| witchspirewiki.vercel.app | 在运营老站 | 402 |
+| justvolleyballwiki.vercel.app | 2026-11-25 新站 | 402 |
+| spiritvalewiki.vercel.app | 在运营老站 | 402 |
+| queensdomainwiki / shroomandgloomwiki | 2026-11-25 新站 | 402（check-new-sites） |
+
+- `node scripts/check-new-sites.mjs`：最近 3 天 3 站线上全 402，GA4 / 广告位 / 看板注册 / GSC 配置本身齐全（缺口是账户停机，不是填表缺陷）。
+- `node scripts/expansion-targets.mjs --json`：取不到 dashboard `/api/traffic`（402）→ 按规则报 `不可判定`、整轮跳过扩充。
+- `logs/deploy-log.jsonl` 最后一条 `ok` = 2026-11-26T04:14:12 `shiftatmidnightwiki`（commit cdaf8540）；此后无成功部署记录。停机发生在 **2026-11-26 04:14 → 2026-11-27 04:00 之间**。
+
+## 影响
+
+1. 全部站点对用户 / 搜索引擎返回 402，等同于下线，无流量、无广告收入。
+2. 无法部署任何新建站 / 扩充文章。
+3. dashboard 无数据 → 扩充名单、PV 判定全部 `不可判定`。
+4. GSC 抓取会因 402 失败（需恢复后复查覆盖率）。
+
+## 需本人处理
+
+- 登录 Vercel 后台，检查 **Billing / 账户状态 / 用量是否触发限制 / 付款方式**，解除 `DEPLOYMENT_DISABLED`。
+- 恢复后验证：任一站点 `curl -I` 返回 200；dashboard `/api/traffic` 返回 JSON；再跑 `node scripts/check-new-sites.mjs` 确认三新站 200。
+
+## 本轮已做（不依赖部署的部分）
+
+- 三池扫描已由当日 00:35 轮完成：`logs/daily-scan-2026-11-27.md`（A 1757 / B 38 / C 1542）。
+- 队列 5 个 SERP 复核全部出局：Epic Seven P=4、Blacksmith Master 官方 wiki 硬否决、Find The Needle P=4、Cursemark P=4、Noble Fates P=3。
+- 顺延候选复核并回写 `logs/serp-verdicts.json`：Nomad Drive P=2、Loftia P=2.5、Chrono CCG P=0（均 `P<3`，恢复后可直接建）。
+- 扫描产物 + 重采报告 + 结论 commit `104b27af` 已 push。
+- 本轮 0 建站：不是没候选，是账户 402 无法部署。
+
+## 下一轮开工先读
+
+若本文件仍标注「未恢复」，先跑一条 `curl -sI --resolve <host>:443:<ip> https://<host>/` 确认是否 200；仍 402 则直接报事故、不要重复诊断，也不要尝试部署。
