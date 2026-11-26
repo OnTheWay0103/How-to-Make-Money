@@ -1,0 +1,223 @@
+{
+  "scannedAt": "2026-11-26T10:13:30.293Z",
+  "unavailable": false,
+  "unavailableReason": null,
+  "window": {
+    "A": {
+      "min": 0,
+      "max": 21,
+      "since": "2026-11-25",
+      "until": "2026-12-16"
+    },
+    "B": {
+      "minAge": 30,
+      "maxAge": 180,
+      "since": "2026-05-29"
+    },
+    "C": {
+      "days": 30,
+      "since": "2026-10-26"
+    }
+  },
+  "filters": {
+    "minReviews": 10,
+    "eaMinReviews": 300,
+    "minWords": 20,
+    "minGuideWords": 15,
+    "preMinWords": 12,
+    "preMinGuideWords": 8,
+    "pLimit": 3
+  },
+  "counts": {
+    "fetched": 10108,
+    "pools": {
+      "A": 1743,
+      "B": 38,
+      "C": 1600
+    },
+    "typeRejected": {
+      "A": 3,
+      "B": 0,
+      "C": 4
+    },
+    "gate3Rejected": {
+      "A": 0,
+      "B": 3,
+      "C": 0,
+      "ttlDays": 30,
+      "slugs": [
+        "nazizombies",
+        "dirtybusiness",
+        "fish"
+      ]
+    },
+    "skipped": {
+      "built": 40,
+      "noDate": 182,
+      "tooFewReviews": 6094,
+      "outOfWindow": 218
+    },
+    "harvested": 20,
+    "gate1Pass": 0,
+    "buildable": 0,
+    "serp": {
+      "applied": 0,
+      "blocked": 0,
+      "ttlDays": 30
+    },
+    "serpPreRejected": {
+      "A": 0,
+      "B": 5,
+      "C": 3,
+      "ttlDays": 30,
+      "slugs": [
+        "tyr",
+        "sandustry",
+        "openfront",
+        "funnelrunners",
+        "thelanternofthelaughlesssaint",
+        "phantombladezero",
+        "bitcraftonline",
+        "archeagechronicles"
+      ]
+    },
+    "eaState": {
+      "inEa": 38,
+      "exited": 33,
+      "unknown": 0
+    }
+  },
+  "buildQueue": [],
+  "nearMiss": [
+    {
+      "name": "Worst Class Ever",
+      "slug": "worstclassever",
+      "eaState": null,
+      "reviews": 3328,
+      "words": 19,
+      "guideWords": 20,
+      "guideShare": 100,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "词不足 19<20"
+    },
+    {
+      "name": "Rollout Inline",
+      "slug": "rolloutinline",
+      "eaState": "in-ea",
+      "reviews": 511,
+      "words": 30,
+      "guideWords": 10,
+      "guideShare": 32.3,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 10<15"
+    },
+    {
+      "name": "Camelot Unchained",
+      "slug": "camelotunchained",
+      "eaState": "in-ea",
+      "reviews": 383,
+      "words": 113,
+      "guideWords": 9,
+      "guideShare": 7.9,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 9<15"
+    },
+    {
+      "name": "Groundwork Simulator",
+      "slug": "groundworksimulator",
+      "eaState": "in-ea",
+      "reviews": 1246,
+      "words": 49,
+      "guideWords": 9,
+      "guideShare": 18.4,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 9<15"
+    },
+    {
+      "name": "Sudden Attack Zero Point",
+      "slug": "suddenattackzeropoint",
+      "eaState": "in-ea",
+      "reviews": 1853,
+      "words": 41,
+      "guideWords": 8,
+      "guideShare": 19.5,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 8<15"
+    },
+    {
+      "name": "Gunman Contracts - Stand Alone",
+      "slug": "gunmancontractsstandalone",
+      "eaState": "in-ea",
+      "reviews": 1858,
+      "words": 35,
+      "guideWords": 8,
+      "guideShare": 22.9,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 8<15"
+    },
+    {
+      "name": "City Car Driving 2.0",
+      "slug": "citycardriving20",
+      "eaState": "in-ea",
+      "reviews": 1391,
+      "words": 59,
+      "guideWords": 7,
+      "guideShare": 11.9,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 7<15"
+    },
+    {
+      "name": "ROB RUN",
+      "slug": "robrun",
+      "eaState": null,
+      "reviews": 47661,
+      "words": 57,
+      "guideWords": 7,
+      "guideShare": 12.1,
+      "P": 2,
+      "P_eff": 2,
+      "serp": null,
+      "why": "攻略型词 7<15"
+    },
+    {
+      "name": "One Way Tickets",
+      "slug": "onewaytickets",
+      "eaState": "in-ea",
+      "reviews": 1758,
+      "words": 83,
+      "guideWords": 6,
+      "guideShare": 7.2,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 6<15"
+    },
+    {
+      "name": "Japanese Ramen Simulator",
+      "slug": "japaneseramensimulator",
+      "eaState": "in-ea",
+      "reviews": 849,
+      "words": 32,
+      "guideWords": 6,
+      "guideShare": 18.8,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 6<15"
+    }
+  ]
+}

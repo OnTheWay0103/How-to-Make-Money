@@ -1,0 +1,400 @@
+▶ 三池：A 前瞻 T+0~T+21 ｜ B EA 30~180 天·仅限在营 EA（评测 ≥ 300） ｜ C 发售 最近 30 天（评测 ≥ 10）
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3000 ms: Timeout was reached
+    …池 C 已翻 10 页 / 1000 行
+    …池 C 已翻 20 页 / 2000 行
+curl: (28) SSL connection timeout
+    …池 C 已翻 30 页 / 3000 行
+    …池 C 已翻 40 页 / 4000 行
+curl: (28) Operation timed out after 15004 milliseconds with 0 bytes received
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3011 ms: Timeout was reached
+curl: (28) SSL connection timeout
+curl: (28) SSL connection timeout
+curl: (28) Operation timed out after 15008 milliseconds with 0 bytes received
+curl: (28) SSL connection timeout
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3010 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3007 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3007 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3010 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3007 ms: Timeout was reached
+curl: (28) SSL connection timeout
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3003 ms: Timeout was reached
+curl: (28) Operation timed out after 15007 milliseconds with 0 bytes received
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3003 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3011 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3004 ms: Timeout was reached
+    …池 C 已翻 50 页 / 5000 行
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3009 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3008 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3004 ms: Timeout was reached
+curl: (28) Operation timed out after 15009 milliseconds with 0 bytes received
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3010 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3006 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3011 ms: Timeout was reached
+curl: (28) SSL connection timeout
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3001 ms: Timeout was reached
+    …池 C 已翻 60 页 / 6000 行
+  C 池（已发售）：66 页 / 6600 行 / 最早 2026-10-25（已翻到窗口边界）
+curl: (28) SSL connection timeout
+    …池 B 已翻 10 页 / 1000 行
+curl: (28) SSL connection timeout
+curl: (28) SSL connection timeout
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3011 ms: Timeout was reached
+    …池 B 已翻 20 页 / 2000 行
+  B 池（EA 在营）：21 页 / 2100 行 / 最早 2026-05-11（已翻到窗口边界）
+curl: (28) SSL connection timeout
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3008 ms: Timeout was reached
+curl: (28) SSL connection timeout
+curl: (28) Operation timed out after 15005 milliseconds with 0 bytes received
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3009 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3009 ms: Timeout was reached
+    …池 A 已翻 10 页 / 1000 行
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3008 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3010 ms: Timeout was reached
+curl: (28) SSL connection timeout
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3009 ms: Timeout was reached
+curl: (28) Operation timed out after 15011 milliseconds with 0 bytes received
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3010 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3009 ms: Timeout was reached
+curl: (28) SSL connection timeout
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3005 ms: Timeout was reached
+    …池 A 已翻 20 页 / 2000 行
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3008 ms: Timeout was reached
+curl: (28) SSL connection timeout
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3010 ms: Timeout was reached
+  A 池（未发售）：21 页 / 2100 行 / 最晚 2026-11-25（已翻到窗口边界）
+  去重后 10014 个（C 6598 / B 1390 / A 2026）
+  预筛：A 1774 / B 71 / C 1557 ｜ 已建站 40 ｜ 无日期 190 ｜ 评测不足 6041 ｜ 窗口外 176
+    EA 状态 50/71（本批 50 个）
+    EA 状态 71/71（本批 21 个）
+  B 池 EA 判定：在营 38 ｜ 已转正 33（已剔除）｜ 不可判定 0
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3008 ms: Timeout was reached
+curl: (28) Operation timed out after 12004 milliseconds with 0 bytes received
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3002 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3009 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3002 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3003 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3008 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3011 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3011 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3004 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3002 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3012 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3010 ms: Timeout was reached
+curl: (28) Operation timed out after 12011 milliseconds with 0 bytes received
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3006 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3003 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3008 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3004 ms: Timeout was reached
+curl: (28) Operation timed out after 12007 milliseconds with 0 bytes received
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3004 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3009 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3012 ms: Timeout was reached
+curl: (28) Operation timed out after 12010 milliseconds with 0 bytes received
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3010 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3009 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3010 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3002 ms: Timeout was reached
+  池 A 类型闸拦掉 2 个（例：Chop Loop — 非攻略型类型（Casual/Indie））
+curl: (28) Operation timed out after 12002 milliseconds with 0 bytes received
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3002 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3008 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3010 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3008 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3009 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3010 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3009 ms: Timeout was reached
+curl: (28) Operation timed out after 12010 milliseconds with 0 bytes received
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3004 ms: Timeout was reached
+curl: (28) Operation timed out after 12005 milliseconds with 0 bytes received
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3007 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3010 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3008 ms: Timeout was reached
+curl: (28) Operation timed out after 12010 milliseconds with 0 bytes received
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3009 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3010 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3013 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3011 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3010 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3009 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3008 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3007 ms: Timeout was reached
+curl: (28) Operation timed out after 12005 milliseconds with 0 bytes received
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3005 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3006 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3009 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3004 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3004 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3010 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3001 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3010 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3007 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3004 ms: Timeout was reached
+curl: (28) Operation timed out after 12011 milliseconds with 0 bytes received
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3008 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3009 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3005 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3005 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3003 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3008 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3006 ms: Timeout was reached
+curl: (28) Operation timed out after 12003 milliseconds with 0 bytes received
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3004 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3006 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3008 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3008 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3010 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3006 ms: Timeout was reached
+curl: (28) Operation timed out after 12011 milliseconds with 0 bytes received
+curl: (28) SSL connection timeout
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3004 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3010 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3008 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3007 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3011 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3010 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3010 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3009 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3004 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3005 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3002 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3004 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3009 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3007 ms: Timeout was reached
+curl: (28) SSL connection timeout
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3008 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3005 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3003 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3011 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3003 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3011 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3005 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3009 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3007 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3002 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3010 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3008 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3005 ms: Timeout was reached
+curl: (28) SSL connection timeout
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3012 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3011 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3009 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3010 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3004 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3006 ms: Timeout was reached
+curl: (28) Operation timed out after 12008 milliseconds with 0 bytes received
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3006 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3010 ms: Timeout was reached
+curl: (28) Operation timed out after 12011 milliseconds with 0 bytes received
+curl: (28) Operation timed out after 12004 milliseconds with 0 bytes received
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3004 ms: Timeout was reached
+curl: (28) SSL connection timeout
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3010 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3009 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3009 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3008 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3004 ms: Timeout was reached
+curl: (28) Operation timed out after 12008 milliseconds with 0 bytes received
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3004 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3009 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3010 ms: Timeout was reached
+curl: (28) SSL connection timeout
+curl: (28) SSL connection timeout
+curl: (28) Operation timed out after 12002 milliseconds with 0 bytes received
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3003 ms: Timeout was reached
+curl: (28) SSL connection timeout
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3004 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3005 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3011 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3003 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3008 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3008 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3009 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3011 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3008 ms: Timeout was reached
+curl: (28) Operation timed out after 12011 milliseconds with 0 bytes received
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3011 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3007 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3011 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3009 ms: Timeout was reached
+curl: (28) Operation timed out after 12011 milliseconds with 0 bytes received
+curl: (28) SSL connection timeout
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3011 ms: Timeout was reached
+curl: (28) SSL connection timeout
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3008 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3002 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3011 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3008 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3008 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3009 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3009 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3010 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3009 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3011 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3011 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3007 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3011 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3009 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3001 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3004 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3008 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3006 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3004 ms: Timeout was reached
+curl: (28) SSL connection timeout
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3009 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3009 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3005 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3006 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3004 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3006 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3007 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3011 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3006 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3007 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3002 ms: Timeout was reached
+curl: (28) SSL connection timeout
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3011 ms: Timeout was reached
+  池 C 类型闸拦掉 4 个（例：Dice Hoarder — 非攻略型类型（Casual/Indie））
+  闸门3（撞名/可写性）排除 2 个：Nazi Zombies / Dirty Business（TTL 30 天；放回用 --unreject3 <slug>）
+  闸门2（SERP 结论，采词前生效）排除 8 个：Tyr / Sandustry / OpenFront / Funnel Runners / The Lantern of the Laughless Saint / Phantom Blade Zero / BitCraft Online / ArcheAge Chronicles（TTL 30 天；已落盘的不再占采词名额，名额让给更深候选）
+
+▶ 采词前竞争预探测 44 个（{slug}.wiki / {slug}.wiki.gg / {slug}wiki.com）
+curl: (6) Could not resolve host: 50trilliongrainsofsand.wiki
+curl: (6) Could not resolve host: 50trilliongrainsofsandwiki.com
+curl: (6) Could not resolve host: agameaboutgames.wiki
+curl: (6) Could not resolve host: agameaboutgameswiki.com
+curl: (6) Could not resolve host: boattrip.wiki
+curl: (6) Could not resolve host: boattripwiki.com
+curl: (6) Could not resolve host: didyouseethat.wiki
+curl: (6) Could not resolve host: didyouseethatwiki.com
+curl: (6) Could not resolve host: dismalnight.wiki
+curl: (6) Could not resolve host: dismalnightwiki.com
+curl: (6) Could not resolve host: fakutori.wiki
+curl: (6) Could not resolve host: fakutoriwiki.com
+curl: (6) Could not resolve host: fantasywarsendlessheroes.wiki
+curl: (6) Could not resolve host: fantasywarsendlessheroeswiki.com
+curl: (6) Could not resolve host: hardpackrallywiki.com
+curl: (6) Could not resolve host: onewayticketswiki.com
+curl: (6) Could not resolve host: gunmancontractsstandalonewiki.com
+curl: (6) Could not resolve host: japaneseramensimulatorwiki.com
+curl: (6) Could not resolve host: galvateinadventurersguild.wiki
+curl: (6) Could not resolve host: galvateinadventurersguildwiki.com
+curl: (6) Could not resolve host: theguild1remakeeuropa1410.wiki
+curl: (6) Could not resolve host: theguild1remakeeuropa1410wiki.com
+curl: (6) Could not resolve host: citycardriving20.wiki
+curl: (6) Could not resolve host: citycardriving20wiki.com
+curl: (6) Could not resolve host: rolloutinlinewiki.com
+curl: (6) Could not resolve host: frukt.wiki
+curl: (6) Could not resolve host: fruktwiki.com
+curl: (6) Could not resolve host: fish.wiki
+curl: (28) SSL connection timeout
+curl: (6) Could not resolve host: wonderiawiki.com
+curl: (6) Could not resolve host: camelotunchainedwiki.com
+curl: (6) Could not resolve host: thedeadweknewopenworldsurvivalwiki.com
+curl: (6) Could not resolve host: suddenattackzeropointwiki.com
+curl: (6) Could not resolve host: glorytotheheroeswiki.com
+curl: (6) Could not resolve host: riftstormwiki.com
+curl: (6) Could not resolve host: nucleardesignbureauwiki.com
+curl: (6) Could not resolve host: alifeasthemingfades.wiki
+curl: (6) Could not resolve host: alifeasthemingfadeswiki.com
+curl: (6) Could not resolve host: probablystolencyberpunkshopkeepersimwiki.com
+curl: (28) SSL connection timeout
+curl: (6) Could not resolve host: worstclasseverwiki.com
+curl: (6) Could not resolve host: zombiesarentrealwiki.com
+curl: (28) Failed to connect to re2irisealone.wiki port 443 after 6002 ms: Timeout was reached
+curl: (6) Could not resolve host: re2irisealonewiki.com
+curl: (6) Could not resolve host: boosterpackheroeswiki.com
+curl: (6) Could not resolve host: nomaddrivewiki.com
+curl: (6) Could not resolve host: crack.wiki
+curl: (6) Could not resolve host: crackwiki.com
+curl: (6) Could not resolve host: ancientwarfarethehandynasty.wiki
+curl: (6) Could not resolve host: ancientwarfarethehandynastywiki.com
+curl: (6) Could not resolve host: mycelariumwiki.com
+curl: (6) Could not resolve host: blacksmithmasterwiki.com
+curl: (6) Could not resolve host: epicsevenwiki.com
+curl: (6) Could not resolve host: mightandmagicthecardgame.wiki
+curl: (6) Could not resolve host: mightandmagicthecardgamewiki.com
+curl: (6) Could not resolve host: motocrossthegamewiki.com
+curl: (6) Could not resolve host: canemallwiki.com
+curl: (6) Could not resolve host: melvoridle2arunescapeadventure.wiki
+curl: (6) Could not resolve host: melvoridle2arunescapeadventurewiki.com
+curl: (6) Could not resolve host: dpsdesktoppensionsquad.wiki
+curl: (6) Could not resolve host: dpsdesktoppensionsquadwiki.com
+curl: (28) Failed to connect to herecomesthehorde.wiki port 443 after 6010 ms: Timeout was reached
+curl: (6) Could not resolve host: herecomesthehordewiki.com
+  探测全部 P<3，无剔除
+  采词队列 20 个（配额 A 2 / B 6 / C 6）：A 2 B 12 C 6
+
+▶ 采词队列 20 个（上限 --max-harvest 20）
+    50 Trillion Grains Of Sand：genre=sim
+  ✗ [A] 50 Trillion Grains Of Sand：独立词 0｜攻略型 0（0%）｜发售前无后缀词（观察，不判死）
+    A Game About Games：genre=sim
+  ✗ [A] A Game About Games：独立词 0｜攻略型 0（0%）｜发售前无后缀词（观察，不判死）
+  · One Way Tickets：已有 2026-11-25 报告，今天重采（窗口滚动 = 天然复采）
+    One Way Tickets：genre=roguelite
+  ✗ [B] One Way Tickets：独立词 83｜攻略型 6（7.2%）｜攻略型词 6<15
+  · Groundwork Simulator：已有 2026-11-25 报告，今天重采（窗口滚动 = 天然复采）
+    Groundwork Simulator：genre=sim
+  ✗ [B] Groundwork Simulator：独立词 49｜攻略型 9（18.4%）｜攻略型词 9<15
+  · Gunman Contracts - Stand Alone：已有 2026-11-25 报告，今天重采（窗口滚动 = 天然复采）
+    Gunman Contracts - Stand Alone：genre=shooter
+  ✗ [B] Gunman Contracts - Stand Alone：独立词 35｜攻略型 8（22.9%）｜攻略型词 8<15
+  · Japanese Ramen Simulator：已有 2026-11-25 报告，今天重采（窗口滚动 = 天然复采）
+    Japanese Ramen Simulator：genre=shooter
+  ✗ [B] Japanese Ramen Simulator：独立词 32｜攻略型 6（18.8%）｜攻略型词 6<15
+  · Galvatein : Adventurers' Guild：已有 2026-11-25 报告，今天重采（窗口滚动 = 天然复采）
+    Galvatein : Adventurers' Guild：genre=sim
+  ✗ [B] Galvatein : Adventurers' Guild：独立词 11｜攻略型 5（38.5%）｜词不足 11<20
+  · The Guild 1 Remake: Europa 1410：已有 2026-11-25 报告，今天重采（窗口滚动 = 天然复采）
+    The Guild 1 Remake: Europa 1410：genre=sim
+  ✗ [B] The Guild 1 Remake: Europa 1410：独立词 23｜攻略型 4（17.4%）｜攻略型词 4<15
+  · ROB RUN：已有 2026-11-25 报告，今天重采（窗口滚动 = 天然复采）
+    ROB RUN：genre=shooter
+  ✗ [C] ROB RUN：独立词 57｜攻略型 7（12.1%）｜攻略型词 7<15
+  · Probably Stolen - Cyberpunk Shopkeeper Sim：已有 2026-11-25 报告，今天重采（窗口滚动 = 天然复采）
+    Probably Stolen - Cyberpunk Shopkeeper Sim：genre=sim
+  ✗ [C] Probably Stolen - Cyberpunk Shopkeeper Sim：独立词 34｜攻略型 5（14.7%）｜攻略型词 5<15
+  · Worst Class Ever：已有 2026-11-25 报告，今天重采（窗口滚动 = 天然复采）
+    Worst Class Ever：genre=coop
+  ✗ [C] Worst Class Ever：独立词 19｜攻略型 20（100%）｜词不足 19<20
+  · Zombies Aren't Real：已有 2026-11-25 报告，今天重采（窗口滚动 = 天然复采）
+    Zombies Aren't Real：genre=default
+  ✗ [C] Zombies Aren't Real：独立词 16｜攻略型 0（0%）｜词不足 16<20
+  · Re2 I Rise Alone：已有 2026-11-25 报告，今天重采（窗口滚动 = 天然复采）
+    Re2 I Rise Alone：genre=sim
+  ✗ [C] Re2 I Rise Alone：独立词 0｜攻略型 0（0%）｜词不足 0<20
+  · Booster Pack Heroes：已有 2026-11-19 报告，今天重采（窗口滚动 = 天然复采）
+    Booster Pack Heroes：genre=roguelite
+  ✗ [C] Booster Pack Heroes：独立词 21｜攻略型 1（4.8%）｜攻略型词 1<15
+  · City Car Driving 2.0：已有 2026-11-25 报告，今天重采（窗口滚动 = 天然复采）
+    City Car Driving 2.0：genre=sim
+  ✗ [B] City Car Driving 2.0：独立词 59｜攻略型 7（11.9%）｜攻略型词 7<15
+  · Rollout Inline：已有 2026-11-25 报告，今天重采（窗口滚动 = 天然复采）
+    Rollout Inline：genre=sim
+  ✗ [B] Rollout Inline：独立词 30｜攻略型 10（32.3%）｜攻略型词 10<15
+  · FRUKT：已有 2026-11-12 报告，今天重采（窗口滚动 = 天然复采）
+    FRUKT：genre=sim
+  ✗ [B] FRUKT：独立词 81｜攻略型 9（10.6%）｜攻略型词 9<15
+    FISH：genre=default
+  ✓ [B] FISH：独立词 360｜攻略型 125（34.2%）｜PASS
+  · Wonderia：已有 2026-11-25 报告，今天重采（窗口滚动 = 天然复采）
+    Wonderia：genre=survival
+  ✗ [B] Wonderia：独立词 51｜攻略型 1（2%）｜攻略型词 1<15
+  · Camelot Unchained：已有 2026-11-25 报告，今天重采（窗口滚动 = 天然复采）
+    Camelot Unchained：genre=rpg
+  ✗ [B] Camelot Unchained：独立词 113｜攻略型 9（7.9%）｜攻略型词 9<15
+
+▶ 竞争探测 1 个（{slug}.wiki / {slug}.wiki.gg / {slug}wiki.com）
+  ✓ [B] FISH：P=0（老 0 / 新 0）｜无站
+
+── 建站队列（产能闸：每天最多 5 个） ──
+  # | 池 | EA | 游戏 | 发售 | 评测 | 独立词 | 攻略型词 | 攻略型占比 | P
+  1 | B | in-ea | FISH | 2026-06-22（D+156） | 837 | 360 | 125 | 34.2% | 0
+
+── 差一点（进不了今天队列，明天窗口还在会重扫）──
+  · Worst Class Ever（评测 3058，词 19，词不足 19<20）
+  · Rollout Inline（评测 509，词 30，攻略型词 10<15）
+  · Camelot Unchained（评测 383，词 113，攻略型词 9<15）
+  · FRUKT（评测 350，词 81，攻略型词 9<15）
+  · Groundwork Simulator（评测 1235，词 49，攻略型词 9<15）
+
+已写入 logs/daily-scan-2026-11-26.json / .md
