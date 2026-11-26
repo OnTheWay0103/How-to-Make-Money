@@ -1,9 +1,9 @@
 ---
-title: "Expeditions: Samurai Companions Guide — All 8 Recruits, Loyalty & Roles"
-description: "All 8 Expeditions: Samurai companions — who they are, what they bring to the party, how loyalty works, and how to recruit and keep them. Includes the 5 named companions and their roles."
+title: "Expeditions: Samurai Companions — All 8 Recruits & Roles"
+description: "All 8 Expeditions: Samurai companions in Early Access — who they are, what they bring to the party, how loyalty works, and how to recruit and keep them."
 category: "Companions"
-version: "1.0"
-updated: "2026-08-05"
+version: "1.1"
+updated: "2026-11-27"
 keywords: ["expeditions samurai companions", "expeditions samurai companion guide", "expeditions samurai party members", "expeditions samurai recruitment", "expeditions samurai loyalty"]
 related:
   - romance-guide
@@ -11,7 +11,7 @@ related:
   - best-builds-guide
 sources:
   - tier: "Official"
-    text: "The eight-companion cast and the five officially named companions (Antje, Johan, Tora-Hime, Etienne Durand, Piet Ruisch) come from the official Companions trailer and press kit"
+    text: "The eight-companion cast and the current official names (Antje, Étienne, Johan, Kage, Piet, Raina, Tora, Ishiko) come from the official Expeditions: Samurai site; earlier press material used Tora-Hime and Piet Ruisch"
   - tier: "Editorial"
     text: "Companion roles and party usage advice are our recommendations"
 ---
@@ -22,48 +22,57 @@ sources:
 
 Eight companions. Eight stories. "Earn their trust and an ally becomes a friend — or something more," reads the official Companions trailer — and in Expeditions: Samurai, that is literal game design. Every companion has a **personal story, a dedicated quest chain, and a relationship with you** that can end as friendship, rivalry, or romance. This guide covers every companion officially named, the roles they fill, and how the loyalty system works.
 
-## The Five Named Companions
+## The Eight Companions
 
-Official materials (the Companions trailer and press kit) have named **five of the eight**. The other three were shown in the trailer and will be revealed at or shortly after launch.
+The official site names all eight. Roles below are from the official companion profiles; earlier press material used “Tora-Hime” and “Piet Ruisch”, while the official site lists **Tora** and **Piet**.
 
-### Antje — The Burglar
+### Antje — Rigger / Burglar
 
-- **Role:** Stealth, infiltration, locks
-- **Confirmed details:** "A skilled burglar who stealthily moves around while rendering pesky locks blocking the way forward obsolete."
-- **How to use her:** Antje is your key to the stealth pillar. She opens locked doors, scouts ahead, and sets up ambush positions. When you need a silent approach, she is the one who makes it happen.
-- **Dedicated guide:** [Antje Companion Guide](/guides/companion-antje) — recruitment, loyalty triggers, and romance path
+- **Role:** mobile, evasive fighter; silent hunting bow; locks and stealth.
+- **Story:** orphaned in the fall of Antwerp, raised in an Amsterdam convent, fell in with burglars, stowed away on De Albatros and became a rigger.
+- **Party use:** the stealth/infiltration backbone; pairs with Ishiko and a Scoundrel Captain.
 
-### Johan — The Swordsman
+### Étienne — Priest / Scholar
 
-- **Role:** Frontline melee damage
-- **Confirmed details:** A swordsman and blood relative of your late captain — "just as arrogant as he is deadly with a blade."
-- **How to use him:** Johan is your strongest pure damage option in melee. His arrogance is a personality trait, not a stat — treat him well and his blade serves you; provoke him and the rivalry system has teeth.
-- **Dedicated guide:** [Johan Companion Guide](/guides/companion-johan) — recruitment, loyalty triggers, and romance path
+- **Role:** Franciscan priest, scholar, tactical and moral support; best kept behind the lines.
+- **Story:** sailed to Japan in search of a lost friend; kind, scholarly, strong morals, unwavering faith; abhors violence but fights to protect friends.
+- **Party use:** diplomacy and support; the natural talker when the Captain is not built for Persuasion.
 
-### Tora-Hime — The Onna-Musha
+### Johan — Duelist
 
-- **Role:** Warrior / story bridge
-- **Confirmed details:** An onna-musha (female samurai of the feudal era) "seeking her place in history."
-- **How to use her:** Tora-Hime bridges combat and story. Her personal quest — carving out a place in the warrior history of Japan — ties directly into the game's Sekigahara-era politics and is likely to open unique story routes.
-- **Dedicated guide:** [Tora-Hime Companion Guide](/guides/companion-tora-hime) — recruitment, loyalty triggers, and romance path
+- **Role:** duelist and great shot; frontline damage.
+- **Story:** son of a Dutch viscount, disowned after abandoning his commission to join his uncle's ship; dreams of regaining his birthright.
+- **Party use:** strong melee damage and a second ranged option; his pride makes loyalty choices matter.
 
-### Étienne Durand — The Priest-Diplomat
+### Kage — Rōnin
 
-- **Role:** Diplomacy, negotiations
-- **Confirmed details:** "A priest who serves as the crew's diplomatic 'superhero,' leading negotiations and talking the party through difficult situations."
-- **How to use him:** Étienne is your talker. When dialogue checks matter — and they matter often — he is your best asset. Keep him in the active party for negotiation-heavy missions.
-- **Dedicated guide:** [Étienne Durand Companion Guide](/guides/companion-etienne-durand) — recruitment, loyalty triggers, and romance path
+- **Role:** yumi, katana and flute; ranged/melee hybrid.
+- **Story:** veteran of the invasion of Korea and former Toyotomi retainer; haunted, vengeful, equally skilled with bow, blade and flute.
+- **Party use:** a flexible damage/utility companion; his recruitment is one of the Act One route locks.
 
-### Piet Ruisch — The Brawler
+### Piet — Quartermaster
 
-- **Role:** Melee / pistol hybrid
-- **Confirmed details:** "A brawler handy with both a sword and pistol."
-- **How to use him:** Piet is the flexible combatant — at home at close range with a blade and at medium range with a pistol. His hybrid nature makes him a good fill-in for any combat-heavy mission.
-- **Dedicated guide:** [Piet Ruisch Companion Guide](/guides/companion-piet-ruisch) — recruitment, loyalty triggers, and romance path
+- **Role:** frontline tank; the crew's most experienced sailor.
+- **Story:** gruff, laconic, protective, loyal to a fault; stands like a wall on the battlefield.
+- **Party use:** the frontline anchor; pair with a Marauder or Scoundrel damage dealer.
 
-### The Three Unnamed Companions
+### Raina — Sawbones
 
-The Companions trailer confirms three more faces with their own stories. Details are expected in the launch-week media cycle. Watch this page — they'll be added here the moment official materials name them, and each will get a dedicated guide page of their own once their names are revealed.
+- **Role:** support at distance; healing and utility.
+- **Story:** joined the crew in Argentina; blunt manner and dry wit, but cares for friends and patients.
+- **Party use:** keep her behind the lines; she is the support half of a sustain-focused party.
+
+### Tora — Onna-Musha
+
+- **Role:** warrior; high priestess of the Shintō shrine in Kanseidō.
+- **Story:** avatar of Hayabusa, kami of the hunt; singular confidence and courage; indomitable on the battlefield.
+- **Party use:** a strong frontline/story bridge; her personal quest ties into the game's politics.
+
+### Ishiko — Shinobi
+
+- **Role:** stealth, disguise and deception; surprise attacks.
+- **Story:** young, observant and inquisitive; a highly trained shinobi who favors stealth and surprise.
+- **Party use:** the other half of the stealth pair; pairs with Antje for split-party ambushes.
 
 ## How Loyalty Works
 
@@ -71,7 +80,7 @@ The official line: companions "may not share the same values," but every one of 
 
 - **Your choices shape their loyalty.** How you treat each companion — in dialogue, in combat, and in the decisions you make as captain — moves their relationship toward friendship, rivalry, or romance.
 - **Each companion has a dedicated quest chain.** Completing them deepens loyalty and rewards you with personal payoff and story context.
-- **Loyalty has mechanical weight.** Companions who trust you are the ones who stand with you when it matters — expect loyalty to gate key story moments, endings, and possibly combat performance (exact mechanics TBD at launch).
+- **Loyalty has mechanical weight.** Companions who trust you are the ones who stand with you when it matters — expect loyalty to gate key story moments, endings, and possibly combat performance (exact mechanics can change in Early Access).
 - **Everyone can go either way.** A companion you alienate can become a lifelong rival — with real consequences in a game about civil war factions.
 
 ## Building Your Ideal Party
@@ -86,6 +95,46 @@ Your active party is four characters from the roster of eight. A strong default:
 | Flex | Your Captain | Cover whatever the mission needs |
 
 Rotate companions to progress their personal quests — loyalty quests are often time-sensitive to story chapters, so check in with everyone regularly.
+
+## Three Party Compositions That Work
+
+Your active party is four characters from the roster of eight. These three shapes cover most Act One situations; swap the flex slot for the companion whose quest you are progressing.
+
+### Balanced Core
+
+| Slot | Companion | Why |
+|---|---|---|
+| Frontline | Piet | Holds the line, protects the backline |
+| Damage | Marauder Captain or Johan | Ranged armor bypass or melee burst |
+| Support | Raina | Healing and distance support |
+| Flex | Étienne or Antje | Diplomacy for talk-heavy missions; stealth for infiltration |
+
+### Stealth Opener
+
+- **Antje + Ishiko** — the two stealth specialists; split the party, scout ahead, and open with a surprise attack.
+- **Scoundrel Captain** — adds mobility and Superiority generation.
+- **Étienne or Raina** — diplomacy/support for after the ambush.
+
+### Sustain and Attrition
+
+- **Piet or a Guardian Captain** — the frontline that does not break.
+- **Raina** — the heal/support engine.
+- **Étienne** — tactical and moral support; diplomacy when a fight can be avoided.
+- **Marauder or Johan** — the damage that finishes fights.
+
+## Recruitment and Loyalty Checklist
+
+- [ ] Recruit **Kage** before leaving the Act One attack scene; he is a route lock.
+- [ ] Keep the companion whose quest you are doing in the active party.
+- [ ] Complete personal quests before advancing the main story too far.
+- [ ] Save before major loyalty conversations; a bad choice can close a route.
+- [ ] Watch for companions whose values conflict with your choices — rivalry is a real outcome.
+- [ ] Do not leave a companion out of every mission; their quest chain stalls.
+- [ ] In co-op, agree on who is pursuing which companion before the session.
+
+### Recruitment order in Act One
+
+**Kage** is the only recruitment tied directly to a route lock; the rest depend on story progress and companion quests. Prioritize the companion whose personal quest matches the current act, and keep one active-party slot free for the companion you are trying to recruit. If a companion's quest has gone quiet, check the journal and your current main-story step before assuming the quest is bugged.
 
 ## Companion Mistakes to Avoid
 

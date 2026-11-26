@@ -1,9 +1,9 @@
 ---
-title: "Expeditions: Samurai Early Access Guide — Act One Content, Roadmap & What's Missing"
-description: "What's actually in Expeditions: Samurai's Early Access launch on August 7, 2026 — Act One content, confirmed features, what arrives later (village management, Act Two, crafting), and the roadmap to 1.0."
+title: "Expeditions: Samurai Early Access Guide — Act Two & Roadmap"
+description: "What's in Expeditions: Samurai's Early Access build now — Act One and Act Two content, confirmed features, what arrives later, and the roadmap to 1.0."
 category: "Game Info"
-version: "1.0"
-updated: "2026-08-11"
+version: "1.1"
+updated: "2026-11-27"
 keywords: ["expeditions samurai early access", "expeditions samurai early access guide", "expeditions samurai act one content", "expeditions samurai roadmap", "expeditions samurai release date", "expeditions samurai what is included", "expeditions samurai 1.0 release"]
 related:
   - launch-day-guide
@@ -14,7 +14,7 @@ related:
   - combat-guide
 sources:
   - tier: "Official"
-    text: "EA content and roadmap (Aug 7, 2026 launch, five main quests and three side quests in Act One, village management arriving during EA, 1.0 targeted for Q1 2027, US$29.99 price with 34% launch discount) verified against the Steam store page, the developer diary series, and THQ Nordic announcements"
+    text: "EA content and roadmap (Aug 7, 2026 launch, five main quests and three side quests in Act One, village management arriving during EA, 1.0 targeted for Q1 2027, US$29.99 price with 34% launch discount) verified against the Steam store page, the developer diary series, and THQ Nordic announcements; Early Access Update 2 (Nov 25, 2026) added Act Two"
   - tier: "Community"
     text: "The 14:00 UTC unlock time is cross-checked with SteamDB listings; community reports track roadmap publication"
   - tier: "Editorial"
@@ -52,11 +52,11 @@ The official launch list — combat, exploration, stealth, world map, and quests
 Being clear about what's missing is half the point of an Early Access guide:
 
 - **Village management and the Hatamoto title** — confirmed to arrive **during Early Access development**, not on day one. The full release includes "rulership of your own village in Japan," unlocked through the Hatamoto rank. See the [Village Management Guide](/guides/village-management-guide) for everything known about the feature.
-- **Act Two** — arrives via a dedicated story update later in Early Access (~10 more hours of quests).
+- **Act Two** — **available now** via Early Access Update 2 (November 25, 2026), roughly 10 more hours of story.
 - **Acts Three and Four** — part of the full 1.0 release.
 - **Crafting (timing TBD)** — official materials describe custom gear crafting as part of the full game ("craft custom gear, experiment with tactical abilities, and leverage weapon skills"), and the Steam page lists crafting among the **full-version additions**, while Early Access "adds quests, weapons, and armor over time." Whether any crafting system is in the EA launch build is **TBD** — don't plan an Act One endgame around it until launch confirms it. Our [Weapons & Armor Guide](/guides/weapons-armor-guide) covers the arsenal and crafting expectations.
 - **More character build options** — the full release adds build customization depth on top of the launch classes.
-- **The complete companion roster** — three of the eight companions are still unnamed; expect reveals in the launch-week media cycle.
+- **The complete companion roster** — all eight companions are now named on the official site: Antje, Étienne, Johan, Kage, Piet, Raina, Tora and Ishiko.
 
 ## The Early Access Roadmap (Confirmed)
 
@@ -66,11 +66,10 @@ The confirmed path from launch to 1.0:
 |-----------|--------------|
 | **EA Launch — Aug 7, 2026** | Act One (~8 hours), full combat / exploration / stealth / world map, fully voiced quests |
 | **Content Update 1** | New content for existing systems |
-| **Content Update 2** | New content for existing systems |
-| **Story Update** | Act Two unlocked (~10 more hours of quests) |
+| **Update 2 — Nov 25, 2026** | Act Two (~10 more hours) plus new gameplay and usability features |
 | **1.0 — Q1 2027** | Four acts, ~60+ hours total, 45+ levels and 100+ events/encounters, fully voiced, village management + Hatamoto, crafting, more build options |
 
-The team promised a more detailed roadmap document before the August 7 launch — **as of August 6, it has not yet been published**. The "Behind the Early Access" developer diary (released August 5, the third in the series) confirmed the three-update structure and that player feedback will shape each update's content. This page tracks the confirmed milestones from the Steam page and official announcements; check back here once the detailed roadmap lands.
+Update 2 shipped on **November 25, 2026**; the remaining roadmap to 1.0 is targeted for **Q1 2027**. The "Behind the Early Access" developer diary (released August 5, 2026) confirmed the update structure and that player feedback shapes each update's content.
 
 ## Co-op: Confirmed for Day One
 

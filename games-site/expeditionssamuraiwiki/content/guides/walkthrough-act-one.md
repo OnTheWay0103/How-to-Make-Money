@@ -2,8 +2,8 @@
 title: "Expeditions: Samurai Act One — Early Access Route"
 description: "Expeditions: Samurai Act One route for the current Early Access build: the five main quests, five route locks, Nagasaki side-quest window and key choices."
 category: "Walkthrough"
-version: "1.1"
-updated: "2026-11-26"
+version: "1.2"
+updated: "2026-11-27"
 keywords: ["expeditions samurai walkthrough", "expeditions samurai act one route", "expeditions samurai act 1", "expeditions samurai perils on the sea", "expeditions samurai procuring friends", "expeditions samurai nagasaki", "expeditions samurai route lock"]
 related:
   - beginner-guide
@@ -20,13 +20,13 @@ sources:
 
 # Expeditions: Samurai Act One — Early Access Route
 
-**Expeditions: Samurai's Act One is playable now in Early Access, and the current opening route runs from Perils on the Sea through Let Fall Our Anchor, Incensed Against Us, the parallel Those Who Endure / License to Do Nothing threads, and Procuring Friends.** The route stops at the present story endpoint; Acts Two–Four are not in the build yet.
+**Expeditions: Samurai's Act One is playable now in Early Access, and the current opening route runs from Perils on the Sea through Let Fall Our Anchor, Incensed Against Us, the parallel Those Who Endure / License to Do Nothing threads, and Procuring Friends.** The Act One route stops at its present endpoint; Act Two is now available via Early Access Update 2 (November 25, 2026).
 
 This page replaces the old pre-launch "expected shape" version. It covers the route as checked on **August 10, 2026** (three days after the August 7 Early Access launch), the five route locks that decide whether the next quest opens, and the choices that are easy to lose. Quest names and balance can move during Early Access, so use **objective names and inventory states** as the checkpoints when a dialogue line or damage value differs.
 
 ## What Ships in Act One
 
-The official Early Access build is **Act One: five main quests and three side quests, roughly 6–8 hours**, with full voice-over, the simultaneous turn-based combat system, real-time exploration, stealth, the world map, and character creation for Captain Flynn. The full game's village management, Act Two, and the 1.0 release arrive later. See the [Early Access Guide](/guides/early-access-guide) for the confirmed content list and roadmap.
+The official Early Access build is **Act One: five main quests and three side quests, roughly 6–8 hours**, with full voice-over, the simultaneous turn-based combat system, real-time exploration, stealth, the world map, and character creation for Captain Flynn. Act Two has since shipped in Update 2 (November 25, 2026); village management and Acts Three–Four remain later. See the [Early Access Guide](/guides/early-access-guide) for the confirmed content list and roadmap.
 
 ## Current EA Route at a Glance
 
@@ -102,7 +102,7 @@ The failure signal is using the manor exit before checking the marked house. The
 
 ## What This Route Does Not Cover
 
-- **Acts Two–Four.** They are not in the Early Access build; Act Two arrives in a later story update, and the full 1.0 release is targeted for Q1 2027.
+- **Acts Three–Four.** Act Two is now available via Update 2 (November 25, 2026); Acts Three–Four remain later, and the full 1.0 release is targeted for Q1 2027.
 - **Village management / Hatamoto.** Added during Early Access development, not at launch.
 - **The full crafting catalog.** The launch build may not include the complete crafting system; do not plan an Act One endgame around it.
 - **Future balance changes.** Early Access patches can rename objectives, move enemies or change damage values. Use objective names and inventory states as the checkpoints, not a specific damage number from a launch-week video.
@@ -117,7 +117,7 @@ The failure signal is using the manor exit before checking the marked house. The
 ## FAQ
 
 **Is Act One complete in Early Access?**
-Yes — the current build contains the full Act One story through its present endpoint. Acts Two–Four are later updates.
+Yes — the current build contains the full Act One story through its present endpoint. Act Two is now available via Update 2; Acts Three–Four are later updates.
 
 **How long is Act One?**
 Roughly 6–8 hours, per the official Early Access material.

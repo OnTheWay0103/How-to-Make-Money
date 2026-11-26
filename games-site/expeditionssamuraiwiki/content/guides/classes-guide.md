@@ -1,75 +1,150 @@
 ---
-title: "Expeditions: Samurai Classes Guide — All 4 Player Classes"
-description: "Every Expeditions: Samurai player class explained — what the four classes mean for combat, which weapons and playstyles they favor, and how your choice shapes your approach to Sengoku Japan."
+title: "Expeditions: Samurai Classes Guide — All 4 Classes"
+description: "All four Expeditions: Samurai classes explained — Guardian, Marauder, Scoundrel and Tactician: roles, resources, weapons, party fit and how to choose."
 category: "Classes"
-version: "1.0"
-updated: "2026-08-01"
-keywords: ["expeditions samurai classes", "expeditions samurai class guide", "expeditions samurai character creation", "expeditions samurai flynn class"]
+version: "1.1"
+updated: "2026-11-27"
+keywords: ["expeditions samurai classes", "expeditions samurai class guide", "expeditions samurai guardian", "expeditions samurai marauder", "expeditions samurai scoundrel", "expeditions samurai tactician", "expeditions samurai best class"]
 related:
   - best-builds-guide
   - beginner-guide
   - combat-guide
 sources:
   - tier: "Official"
-    text: "Four player classes at character creation are confirmed by official materials; class names and ability trees were scheduled to be revealed at the Early Access launch"
+    text: "The Steam page and official site confirm four starting classes for Captain Flynn and eight companions with unique variants and specialized roles; the official site names all eight companions"
+  - tier: "Community"
+    text: "The class names and mechanics (Guardian, Marauder, Scoundrel, Tactician; Focus, Coordination and Superiority; ranged weapons bypassing armor/Guard in Early Access; the shared perk pool) are community-reported from launch-window class guides and discussion"
   - tier: "Editorial"
-    text: "The specialization-branch pattern is our analysis based on the series' design history and is flagged as unconfirmed in the guide"
+    text: "The party-role recommendations and the 'what to pick first' guidance are our suggestions"
 ---
 
-# Expeditions: Samurai — Classes Guide
+# Expeditions: Samurai Classes Guide — All 4 Classes
 
-> Early Access Build (Act One) / Updated: August 1, 2026
+**Expeditions: Samurai has four starting classes for Captain Flynn: Guardian, Marauder, Scoundrel, and Tactician.** Guardian is the frontline tank, Marauder the ranged damage dealer, Scoundrel the mobile stealth fighter, and Tactician the support/control class. Your companions use their own variants of these roles, so the class choice is about how *you* want to play, not about covering every role alone.
 
-At character creation you build **Captain Flynn** — the surname is fixed, but your **first name, appearance, and class** are yours. Official materials confirm **four classes** are available, and that your choice decides your approach to combat. The full class names, ability trees, and stat lines will be revealed with the Early Access launch on **August 7, 2026** — this guide lays out everything officially confirmed plus how class selection works across the Expeditions series, so you can plan your first character now.
+This page replaces the old pre-launch “class names will be revealed at launch” version. It covers each class's role, resource and weapon fit, the shared progression rules, and how to choose for a first Early Access run.
 
-## What We Know About the Four Classes
+## The Four Classes at a Glance
 
-From the official announcements and trailers:
+| Class | Role | Resource | Weapon fit | Best for |
+|---|---|---|---|---|
+| **Guardian** | Frontline tank | **Focus** (spent on Second Wind) | Sword, two-handed, shield | Beginners, holding the line, protecting squishies |
+| **Marauder** | Ranged/offensive damage | **Focus** (built by damage/kills) | Firearms, bows, aggressive melee | Players who want top damage and armor-bypassing ranged attacks |
+| **Scoundrel** | Mobile/evasive | **Superiority** (from positioning) | Dual daggers, bows, agile weapons | Stealth openers, flanking, hit-and-run |
+| **Tactician** | Support/control | **Coordination** (from adjacent allies) | Polearms, halberds | Players who like buffs, debuffs, extra actions and attacks of opportunity |
 
-- **Four classes** are selectable during character creation.
-- The choice **decides your approach to combat** — the class system is combat-facing, not story-facing.
-- Classes pair with **weapon skills**: the game ships an East-meets-West arsenal (flintlocks, cutlasses, grenades, katanas, naginatas, longbows), and your class determines which weapons you are naturally strong with.
-- **Crafting and loadouts** are deep enough that the same class can be played several different ways — "experiment with tactical abilities, and leverage weapon skills to tackle diverse enemy types."
+## Guardian — The Frontline
 
-## How Classes Work in the Expeditions Series
+**Role:** tank, melee, resilience.
 
-Expeditions: Rome and Viking gave classes **three specialization branches** each, chosen as you level. Expect Samurai to follow the same DNA, adapted to the three new pillars:
+The Guardian is the straightforward “hold the line” class: high durability, strong melee, and the tools to survive the first exchange. Its resource is **Focus**, which it can spend on **Second Wind** to restore endurance and stay in the fight. That makes the Guardian forgiving for a first run: you can make a positioning mistake and still recover.
 
-- **A stealth-leaning branch** — movement, silent takedowns, ambush bonuses, firecracker/smoke gadget proficiency.
-- **A weapon-mastery branch** — raw damage, armor-breaking, dual-wielding, and weapon-specific skill unlocks.
-- **A leader branch** — aura effects, dialogue bonuses, initiative control, and support abilities that make the party better.
+Why pick it:
 
-None of this is confirmed for Samurai, but it is how the studio has designed classes in every Expeditions game since Conquistador, and the three-pillar system makes the pattern almost inevitable.
+- You want the simplest frontline class while learning the simultaneous turn-based combat.
+- You want Captain Flynn to be the party's anchor, not its glass cannon.
+- You plan to bring damage companions (Johan, Marauder variants) and need someone to hold attention.
 
-## Choosing a Class: What to Consider
+Trade-off: lower burst than a Marauder or Scoundrel. The Guardian wins by not dying, not by deleting a target in one turn.
 
-Since class names are unconfirmed, choose with these questions in mind:
+## Marauder — The Ranged Damage Dealer
 
-1. **Do you want to lead from the front?** If you plan to fight every battle personally, pick the class that best matches your favorite weapon family — katana duelists will want melee mastery, while flintlock fans will want a ranged-skewed class.
-2. **Do you want to be the party's talker?** Dialogue checks in Expeditions draw on the speaking character's skills. If you want Captain Flynn himself to win negotiations, look for the class with the strongest social skills.
-3. **Do you want to solo stealth?** Stealth lets you split the party, and some of the best ambushes are set up by a lone infiltrator. A stealth-capable class gives you that option.
-4. **Who are your companions?** Your companions are fixed: Antje covers burglary and sneaking, Étienne covers diplomacy, Johan and Piet cover melee. Your class should cover what **they** don't — if you plan to run all five, a flexible class that can do a bit of everything is the safest first choice.
+**Role:** ranged/offensive damage.
 
-## Class Roles Your Party Needs
+The Marauder is the Early Access damage standout. It uses **firearms and bows**, builds **Focus** by dealing damage and scoring kills, and spends it to **mark targets** for extra damage or to restore endurance. Community launch-window guides consistently rank ranged Marauder as the top damage build because **ranged attacks bypass armor and Guard in Early Access** — a major advantage against armored enemies.
 
-Regardless of which class you pick, a balanced four-person party needs:
+Why pick it:
 
-| Role | Why | Who can fill it |
-|------|-----|-----------------|
-| **Frontline** | Holds enemy attention, survives the first exchange | Johan, Piet Ruisch, or your Captain |
-| **Stealth/infiltration** | Opens fights with ambushes, bypasses locks and guards | Antje, or a stealth-built Captain |
-| **Diplomacy** | Wins dialogue checks, opens peaceful routes | Étienne Durand |
-| **Flex** | Ranged damage, gadgets, or backup for any pillar | Your Captain, or a customized companion |
+- You want the highest damage ceiling and a strong stealth opener.
+- You like managing a resource (Focus) and setting up marked targets.
+- You are comfortable carrying a melee backup for when enemies close the gap.
 
-The good news: because companions cover the fixed roles well, your Captain class is the one slot you are free to build however you like.
+Trade-off: ranged is strong but not a substitute for positioning. A Marauder caught in melee without a backup weapon is a dead Marauder.
 
-## Progression: What to Expect After Creation
+## Scoundrel — The Mobile Flanker
 
-Series veterans should plan for:
+**Role:** mobile/evasive, stealth.
 
-- **Leveling into your class tree** — expect three branches with meaningful choices, not a linear skill ladder.
-- **Weapon skills that grow with use** — the more you fight with a katana, the better you get with one.
-- **Crafting your loadout** — custom gear is core to the endgame of Act One, and your class determines which crafted items shine.
-- **Respec availability** — Expeditions games have historically been generous with respec options; check the launch build, but don't fear locking yourself in permanently.
+The Scoundrel is the class for players who want to move. It uses **dual daggers, bows, or agile weapons**, builds **Superiority** from battlefield positioning, and specializes in stealth openers and flanking. The official site describes Antje as a mobile and evasive fighter with the silent hunting bow — the companion version of this playstyle.
 
-**Next up:** pair your class with a plan in the [Best Builds Guide](/guides/best-builds-guide), and see what your [Companions](/guides/companions-guide) bring to the table.
+Why pick it:
+
+- You want to split the party, scout, and open fights from an ambush.
+- You like high mobility and hit-and-run turns.
+- You want a Captain who can reach the backline or escape a bad position.
+
+Trade-off: lower raw durability. A Scoundrel that gets surrounded has fewer recovery tools than a Guardian.
+
+## Tactician — The Support/Control Class
+
+**Role:** support, control, action economy.
+
+The Tactician is the force multiplier. It uses **polearms and halberds**, generates **Coordination** based on adjacent allies, and spends it to buff teammates, hinder enemies, grant extra actions, or trigger attacks of opportunity. Community build guides rank the action-economy Tactician as one of the strongest support builds: pair it with heavy hitters and the party's damage per turn climbs.
+
+Why pick it:
+
+- You like controlling the battlefield more than topping the damage meter.
+- You want to enable a Marauder or Scoundrel's burst.
+- You enjoy positioning-based resources (adjacency matters).
+
+Trade-off: the Tactician's value depends on the party. A Tactician with no hitters to enable is a support with nothing to support.
+
+## Shared Progression Rules
+
+A few rules apply to every class:
+
+- **One point pool.** Perks and abilities share a single point pool across the four classes, so hybrid roles are viable. Community reports put the perk count at around **69**; treat that as a community figure rather than a patch note.
+- **Social skills belong on the main character.** Persuasion and Manipulation only apply to Captain Flynn, so if you want your Captain to win dialogue checks, invest there regardless of class.
+- **Attributes matter.** Community build guides point to **Power, Finesse, Perception, and Wit** as the core attributes for combat role, speech options, and interaction needs.
+- **Companions cover the gaps.** Your companions use variants of the four roles — Raina as a sawbones/support, Piet as a quartermaster/frontline, Johan as a duelist, and so on. You do not need to build the Captain as a solo party.
+
+## How to Choose Your First Class
+
+1. **Want the simplest first run?** Guardian. It survives mistakes and teaches positioning.
+2. **Want the highest damage?** Marauder. Ranged armor bypass is the Early Access meta.
+3. **Want stealth and mobility?** Scoundrel. It pairs naturally with Antje and Ishiko.
+4. **Want to enable the party?** Tactician. It rewards adjacency and coordinated turns.
+
+If you are undecided, pick the class that matches the weapon you most want to use. Weapon skills and gear scale with use, so a class that fits your preferred weapon will feel better than a “stronger” class you do not enjoy.
+
+## Party Roles Your Captain Does Not Need to Cover
+
+| Role | Companions who cover it |
+|---|---|
+| **Stealth/infiltration** | Antje, Ishiko |
+| **Frontline/tank** | Piet, Tora |
+| **Ranged damage** | Johan (duelist/great shot), Marauder variants |
+| **Support/healing** | Raina (sawbones), Étienne (tactical/moral support) |
+| **Diplomacy** | Étienne |
+| **Control/utility** | Tactician variants, Kage |
+
+The practical takeaway: build the Captain you want to play, then use companions to fill the roles you skipped.
+
+## Classes FAQ
+
+**What are the four classes?**
+Guardian, Marauder, Scoundrel, and Tactician.
+
+**Which class is best in Early Access?**
+There is no undisputed best; community guides favor Marauder for ranged damage and Tactician for action economy. Guardian is the easiest first class, and Scoundrel is the mobility/stealth pick.
+
+**Can I respec?**
+Expeditions games have historically offered respec options; check the current build's respec cost before committing to a long-term plan. The shared point pool makes hybrids easier to adjust than a locked class tree.
+
+**Do companions use the same classes?**
+They use unique variants and specialized roles rather than the four player classes. The official site lists each companion's role.
+
+**Should I put Persuasion on my Captain?**
+Yes, if you want the Captain to win dialogue checks. Social skills only apply to the main character.
+
+## Related Guides
+
+- [Best Builds Guide](/guides/best-builds-guide) — the current Early Access builds for each class.
+- [Combat Guide](/guides/combat-guide) — turn order, positioning and interrupts.
+- [Companions Guide](/guides/companions-guide) — the eight companions and their roles.
+
+## Sources and Verification
+
+- **Official:** Steam page and official site (four starting classes; eight companions with unique variants; companion roles and names), checked 2026-11-27.
+- **Community:** Launch-window class guides and discussion (Guardian/Marauder/Scoundrel/Tactician; Focus, Coordination and Superiority; ranged armor bypass in Early Access; shared point pool and ~69 perks), checked 2026-11-27; class balance can change in Early Access.
+- **Editorial:** the party-role recommendations and “what to pick first” guidance are our suggestions.

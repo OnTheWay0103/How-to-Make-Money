@@ -1,9 +1,9 @@
 ---
-title: "Expeditions: Samurai Wiki — Complete Guide Hub"
-description: "The ultimate community wiki for Expeditions: Samurai — the party-based Sengoku-era CRPG by Campfire Cabal / THQ Nordic. Find beginner guides, companion and romance guides, class builds, stealth tactics, village management, co-op and Act One walkthroughs."
+title: "Expeditions: Samurai Wiki — Early Access Guide Hub"
+description: "Expeditions: Samurai wiki for the Early Access build: classes, builds, companions, romance, stealth, co-op and Act One/Act Two walkthroughs."
 category: "Home"
-version: "1.0"
-updated: "2026-08-06"
+version: "1.1"
+updated: "2026-11-27"
 keywords: ["Expeditions: Samurai", "Expeditions Samurai wiki", "Expeditions Samurai guide", "Campfire Cabal", "Sengoku CRPG", "THQ Nordic"]
 related: ["beginner-guide", "companions-guide", "best-builds-guide", "stealth-guide"]
 ---
@@ -12,7 +12,7 @@ related: ["beginner-guide", "companions-guide", "best-builds-guide", "stealth-gu
 
 **Everything you need to write your own legend in Sengoku-era Japan.**
 
-Expeditions: Samurai enters Steam Early Access on **August 7, 2026** — the new party-based tactical CRPG from **Campfire Cabal**, the studio behind Expeditions: Rome, Viking, and Conquistador (1.3M+ combined series sales), published by **THQ Nordic**. This wiki covers every confirmed system, strategy, and secret for the launch build of Act One.
+Expeditions: Samurai is in **Steam Early Access now**. It launched on **August 7, 2026**, and **Early Access Update 2 (November 25, 2026)** added Act Two. This wiki covers the current build — classes, builds, companions, romance, stealth, co-op and the Act One route — with sources and dates on every page.
 
 ---
 
@@ -20,7 +20,7 @@ Expeditions: Samurai enters Steam Early Access on **August 7, 2026** — the new
 
 | Guide | Best For | Difficulty |
 |-------|----------|------------|
-| [Launch Day Guide](/guides/launch-day-guide) | Release time, price & day one | All |
+| [Early Access Guide](/guides/early-access-guide) | Current build, Act Two & roadmap | All |
 | [Beginner Guide](/guides/beginner-guide) | First-time players | Starter |
 | [Classes Guide](/guides/classes-guide) | Character creation | Starter |
 | [Companions Guide](/guides/companions-guide) | Party building | Starter |
@@ -39,8 +39,8 @@ Expeditions: Samurai enters Steam Early Access on **August 7, 2026** — the new
 
 ## Featured Guides
 
-### Launch Day Guide
-Early Access goes live **August 7 at 14:00 UTC** — the confirmed unlock time, price status, what's in the day-one build, the THQ Nordic Digital Showcase, and your first-24-hours plan. [Read the full guide →](/guides/launch-day-guide)
+### Early Access Guide
+The Early Access build is live — launch facts, Act One and Act Two content, and the roadmap to the 1.0 release. [Read the Early Access guide →](/guides/early-access-guide)
 
 ### Beginner Guide
 Arrive in Japan aboard the De Albatros and survive your first hours — the core loop, your crew, and the three pillars of stealth, diplomacy, and steel. [Read the full guide →](/guides/beginner-guide)
@@ -69,12 +69,13 @@ The game is built in **Unreal Engine 5** with dynamic 3D character portraits in 
 ## Key Systems at a Glance
 
 - **Three Pillars** — Stealth (new to the series), Diplomacy, and Violence. Most situations can be resolved with any of them.
-- **8 Companions** — Each with a personal story and quest chain; every one can become a friend, rival, or lover.
+- **8 Companions** — Antje, Étienne, Johan, Kage, Piet, Raina, Tora and Ishiko; each with a personal story and quest chain, and every one can become a friend, rival, or lover.
+- **Act One + Act Two** — Act One shipped at Early Access launch; Act Two arrived in Update 2 on November 25, 2026.
 - **Simultaneous Turn-Based Combat** — Movement, attacks, and interruptions play out at the same time.
 - **East Meets West Arsenal** — Flintlocks, cutlasses, and grenades alongside katanas, naginatas, and longbows, with custom gear crafting.
 - **World Map** — 45+ levels and 100+ events/encounters, quests in any order.
 - **2-Player Co-op** — Full campaign, drop-in/drop-out, twin captains, shared dialogue checks.
-- **Village Management** — Become Hatamoto and rule a village (arriving during Early Access).
+- **Village Management** — Become Hatamoto and rule a village (planned during Early Access; check the Early Access Guide for the current roadmap).
 - **Custom Difficulty** — Combat and resource management tuned independently.
 
 ---
@@ -87,4 +88,4 @@ The game is built in **Unreal Engine 5** with dynamic 3D character portraits in 
 
 ---
 
-*This wiki is community-maintained and reflects official pre-launch information plus the Early Access launch build (Act One). Content will be updated as patches and updates are released.*
+*This wiki is community-maintained and reflects the Early Access build after Update 2 (November 25, 2026). Content will be updated as patches and updates are released.*

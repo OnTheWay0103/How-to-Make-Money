@@ -1,87 +1,171 @@
 ---
-title: "Expeditions: Samurai Best Builds Guide — Character Progression"
-description: "The best character builds for Expeditions: Samurai — build philosophies for stealth, diplomacy, and combat pillars, weapon skill progression, and how to build your Captain for Act One."
+title: "Expeditions: Samurai Best Builds — Early Access Guide"
+description: "Current Expeditions: Samurai builds: ranged Focus Marauder, action-economy Tactician, frontline Guardian and stealth Scoundrel, with attributes and perks."
 category: "Builds"
-version: "1.0"
-updated: "2026-08-01"
-keywords: ["expeditions samurai best build", "expeditions samurai build guide", "expeditions samurai character build", "expeditions samurai progression", "expeditions samurai skills"]
+version: "1.1"
+updated: "2026-11-27"
+keywords: ["expeditions samurai best build", "expeditions samurai build guide", "expeditions samurai marauder build", "expeditions samurai tactician build", "expeditions samurai guardian build", "expeditions samurai scoundrel build", "expeditions samurai attributes"]
 related:
   - classes-guide
   - weapons-armor-guide
   - combat-guide
+sources:
+  - tier: "Official"
+    text: "The Steam page and official site confirm the four starting classes, eight companions, simultaneous turn-based combat and the co-op campaign"
+  - tier: "Community"
+    text: "The current build priorities (ranged firearms/bows bypassing armor and Guard in Early Access, Focus/Mark, Tactician action economy, Guardian frontline, Scoundrel stealth, the shared perk pool, Persuasion/Manipulation on the main character, and the Power/Finesse/Perception/Wit attributes) are community-reported from launch-window build guides and discussion"
+  - tier: "Editorial"
+    text: "The four recommended builds, hybrid notes and build-order checklist are our synthesis"
 ---
 
-# Expeditions: Samurai — Best Builds Guide
+# Expeditions: Samurai Best Builds — Early Access Guide
 
-> Early Access Build (Act One) / Updated: August 1, 2026
+**The strongest Early Access builds in Expeditions: Samurai are ranged Focus Marauder for damage, action-economy Tactician for support and control, frontline Guardian for survivability, and stealth Scoundrel for mobility and flanking.** The shared point pool and hybrid-friendly perks mean you are not locked into a single class identity — but a build still needs one primary job.
 
-Expeditions games live and die by builds. With four player classes, eight companions, three gameplay pillars, and an East-meets-West arsenal, Expeditions: Samurai gives you more build space than any prior entry in the series. Because the full class trees ship with Early Access on **August 7, 2026**, this guide gives you the build **philosophy** and **framework** that will carry through launch week — plus the archetypes that work in every Expeditions game.
+This page replaces the old pre-launch “build philosophy” version. It covers the current class mechanics, the four builds worth starting with, the attributes and social skills that matter, and the mistakes that make a build feel weak.
 
-## The Three Build Pillars
+## What Changed in Early Access
 
-Every build in Expeditions: Samurai leans on one (or more) of the three pillars:
+Three mechanics shape the current build meta:
 
-| Pillar | Core fantasy | Key stats/gear | Best companions |
-|--------|-------------|----------------|-----------------|
-| **Stealth** | Open every fight on your terms | Agility/movement, silence, gadgets (firecrackers confirmed; smoke tools TBD) | Antje |
-| **Diplomacy** | Win without fighting | Social skills, dialogue bonuses, reputation | Étienne Durand |
-| **Steel** | Overwhelm with force | Damage, armor, weapon skills | Johan, Piet Ruisch |
+1. **Ranged weapons bypass armor and Guard.** Community launch-window guides consistently report that firearms and bows hit health directly, which makes ranged damage unusually strong against armored enemies. This is the main reason Marauder is the damage favorite.
+2. **One shared point pool.** Perks and abilities share points across the four classes, so hybrids are viable. Community reports put the perk count at around **69**; treat that as a community figure, not a patch note.
+3. **Social skills only apply to the main character.** Persuasion and Manipulation belong on Captain Flynn if you want the Captain to win dialogue checks.
 
-Pure builds are viable; hybrid builds are *stronger*. A stealth opener followed by a combat clean-up wins fights a pure-combat party would bleed for.
+## The Four Core Builds
 
-## The Five Archetypes to Build Toward
+| Build | Class | Job | Key resource | Best companions |
+|---|---|---|---|---|
+| **Ranged Focus Marauder** | Marauder | Top damage, armor bypass, stealth opener | Focus → Mark / Second Wind | Guardian or Piet to hold the line; Tactician to enable |
+| **Action-Economy Tactician** | Tactician | Buffs, debuffs, extra actions, control | Coordination from adjacent allies | Marauder, Scoundrel or Guardian hitters |
+| **Frontline Guardian** | Guardian | Tank, hold the line, protect squishies | Focus → Second Wind | Marauder/Scoundrel damage; Raina support |
+| **Stealth Scoundrel** | Scoundrel | Mobility, flanking, ambush opener | Superiority from positioning | Antje/Ishiko for stealth; Tactician for extra actions |
 
-### 1. The Shadow Captain (Stealth-first)
+## 1. Ranged Focus Marauder — Top Damage
 
-- **Class pick:** the stealth-leaning class at creation
-- **Build:** movement and ambush bonuses first; gadget proficiency (firecrackers confirmed, smoke tools TBD) early; silent takedown upgrades as soon as available
-- **Playstyle:** split the party, scout with your Captain, position everyone, open combat with a surprise attack
-- **Why it works:** combat is "cerebral" and rewards setup. A surprise attack opener is the single biggest advantage available in the game.
+**How it works:** Use firearms or bows to build **Focus** through damage and kills, then spend it to **mark targets** for extra damage or trigger **Second Wind** to restore endurance. Ranged attacks bypass armor and Guard in Early Access, so the Marauder can hit armored targets that slow melee builds down.
 
-### 2. The Silver Tongue (Diplomacy-first)
+**Why it works:** It is the cleanest damage build in the current build. You can open from stealth, mark a priority target, and delete it before the enemy's first real turn. The resource loop (damage → Focus → more damage) rewards aggressive, accurate play.
 
-- **Class pick:** the social-skilled class (pair with Étienne)
-- **Build:** dialogue skill line, reputation bonuses, follower-buffing auras
-- **Playstyle:** talk past fights entirely; when forced into combat, win with debuffs and control
-- **Why it works:** diplomacy resolves encounters with zero casualties and zero supply burn. In a resource-strained Act One, that matters enormously.
+**How to build it:**
 
-### 3. The Kenshi (Katana duelist)
+- Put points into ranged damage, range, and accuracy perks first.
+- Take **Perception** and **Finesse** to support ranged accuracy and critical play.
+- Keep a melee backup in the second weapon slot for enemies that close the gap.
+- Pair with a Guardian/Piet frontline and a Tactician who can grant extra actions.
 
-- **Build:** katana weapon skills, armor penetration, counter/interrupt talents
-- **Playstyle:** front-line duelist — kill priority targets before they act
-- **Why it works:** the fast simultaneous combat system rewards interrupt-heavy duelists who can punish enemy actions.
+**Weakness:** A Marauder caught in melee without a backup weapon is vulnerable. Positioning and a frontline are part of the build, not optional extras.
 
-### 4. The Ranger (Naginata / longbow)
+## 2. Action-Economy Tactician — Support and Control
 
-- **Build:** reach weapons (naginata) and ranged (longbow), zone control, elevation/positional bonuses
-- **Playstyle:** control space — keep enemies off your squishier characters while whittling them down at range
-- **Why it works:** the world map and encounter design favor positioning; reach weapons thrive in chokepoints.
+**How it works:** The Tactician generates **Coordination** at the start of each turn based on **adjacent allies**, then spends it to buff teammates, hinder enemies, grant extra actions, or trigger attacks of opportunity. Position the Tactician next to the hitters and the party's damage per turn climbs.
 
-### 5. The Gunslinger (Flintlock hybrid)
+**Why it works:** The Tactician does not need to out-damage the Marauder; it makes the Marauder's damage happen more often. Extra attacks and attacks of opportunity are force multipliers, especially in the simultaneous turn-based system.
 
-- **Build:** pistol skills, grenades, quick-draw talents, close-mid range flexibility
-- **Playstyle:** burst damage at the start of every fight, then clean up with melee
-- **Why it works:** East-meets-West gear means powder and steel synergize — open with a flintlock volley, finish with a blade.
+**How to build it:**
 
-## Build Progression Priorities
+- Prioritize Coordination generation and adjacency bonuses.
+- Invest in buff/debuff duration and extra-action effects.
+- Pair with Marauder, Scoundrel or Guardian — any heavy hitter benefits.
+- Keep the Tactician near the front but not *on* the front; it needs allies adjacent, not enemies.
 
-Regardless of archetype, follow this order through Act One:
+**Weakness:** A Tactician with no hitters to enable is a support with nothing to support. Build the party around it.
 
-1. **Starter gear, not starter skills.** Your first purchases should be weapons and armor — crafted gear scales with weapon skills, so a good weapon makes every skill point better.
-2. **One pillar to 70%.** Commit to your primary pillar first. Jack-of-all-trades builds underperform in Expeditions.
-3. **Weapon skills over utility.** Skill lines that boost your chosen weapons beat generic utility early; the game's "weapon skills" system rewards focus.
-4. **Companion synergy at every level.** Your build is four characters, not one. Level companions into roles that complement your Captain's pillar.
-5. **Crafting when it ships.** Official materials describe custom gear crafting as part of the full release — if it's not in the EA build, invest in strong looted and purchased gear instead.
+## 3. Frontline Guardian — Tank and Anchor
+
+**How it works:** The Guardian holds the line with high durability and melee control, spending **Focus** on **Second Wind** to restore endurance and stay in the fight. It is the class that lets the rest of the party do their jobs.
+
+**Why it works:** It is the most forgiving class for a first run. You can make a positioning mistake and recover; you can protect Raina/Étienne while they support; you can hold a chokepoint while the Marauder shoots.
+
+**How to build it:**
+
+- Invest in durability, endurance recovery and melee control.
+- Use **Power** for melee damage and enough **Wit/Perception** for dialogue/interaction checks if the Captain is the talker.
+- Pair with a ranged Marauder and a support Raina or Tactician.
+- Do not try to out-damage the Marauder; your job is to stay alive and keep enemies off the damage dealers.
+
+**Weakness:** Lower burst. A Guardian cannot delete a priority target in one turn the way a Marauder can.
+
+## 4. Stealth Scoundrel — Mobility and Flanking
+
+**How it works:** The Scoundrel builds **Superiority** from battlefield positioning, uses dual daggers, bows or agile weapons, and specializes in stealth openers and flanking. It is the class for splitting the party and starting fights on your terms.
+
+**Why it works:** The game's stealth pillar rewards positioning and ambushes. A Scoundrel can reach the backline, open with a stealth strike, and escape before the enemy reorganizes.
+
+**How to build it:**
+
+- Prioritize mobility, stealth, flanking damage and Superiority generation.
+- Use **Finesse** and **Perception** for accuracy and positional play.
+- Pair with Antje or Ishiko for stealth coverage, and a Tactician for extra actions.
+- Keep an escape route; the Scoundrel's durability is lower than the Guardian's.
+
+**Weakness:** If the ambush fails or the Scoundrel gets surrounded, it has fewer recovery tools than a Guardian.
+
+## Hybrid Builds Worth Trying
+
+The shared point pool makes hybrids viable. Three practical combinations:
+
+- **Marauder + Tactician:** ranged damage plus action economy; the Tactician grants the Marauder extra attacks. High ceiling, but needs careful positioning.
+- **Guardian + Marauder:** a durable Captain who can switch to ranged when the frontline is stable. Good for players who want one character to do both.
+- **Scoundrel + Tactician:** stealth opener plus extra actions; strong in ambush-heavy encounters, weaker in prolonged melee.
+
+Do not hybridize just to cover every role. Pick one primary job and let companions fill the rest.
+
+## Attributes and Social Skills
+
+Community build guides point to four core attributes:
+
+| Attribute | What it supports |
+|---|---|
+| **Power** | Melee damage and physical checks |
+| **Finesse** | Accuracy, agility and ranged/stealth play |
+| **Perception** | Awareness, ranged accuracy and interaction checks |
+| **Wit** | Dialogue, manipulation and mental checks |
+
+**Persuasion and Manipulation only apply to the main character.** If you want Captain Flynn to win negotiations, invest there regardless of class. If you prefer to let Étienne handle diplomacy, you can skip those points and put them into combat.
+
+## Build-Order Checklist
+
+1. **Pick one primary job** — damage, tank, support or stealth.
+2. **Put social skills on the main character** if the Captain is the talker.
+3. **Invest in your weapon family first** — weapon skills and gear scale with use.
+4. **Build the party around the Captain** — a Marauder needs a frontline; a Tactician needs hitters.
+5. **Keep a backup weapon** — ranged builds need a melee option; melee builds need a ranged option.
+6. **Check respec cost** before committing to a long-term plan.
+7. **Do not build for Acts Three–Four** — the current build's content is the priority.
 
 ## Common Build Mistakes
 
-1. **Spreading points across all three pillars.** You end up mediocre at everything.
-2. **Ignoring injuries.** A debuffed build is a broken build. Tend wounds between missions.
-3. **Building for late game in Act One.** Early Access is Act One only — a build that comes online in Act Three is wasted until 1.0. Build for the content that exists.
-4. **Not checking enemy resistances.** "Leverage weapon skills to tackle diverse enemy types" is the game telling you loadouts are matchup-dependent. Carry two weapon families.
+- **Spreading points across all four classes.** You end up mediocre at everything.
+- **Ignoring ranged armor bypass.** In Early Access, firearms/bows are the cleanest answer to armored enemies; a pure-melee party works harder.
+- **No Persuasion on the main character.** If the Captain is the talker, missing social skills locks dialogue routes.
+- **No frontline for the Marauder.** Damage without a screen is a glass cannon with no cannon.
+- **Building for a future act.** Build for the content that exists now; Acts Three–Four are later.
+- **Ignoring injuries and positioning.** A debuffed or surrounded build is a broken build.
 
-## Build Reset Options
+## Build FAQ
 
-Expeditions games have historically provided respec options — the studio knows players experiment. Check the launch build for respec availability early; if respec is cheap, experiment freely in your first run.
+**What is the best build in Early Access?**
+Community guides favor **Ranged Focus Marauder** for damage and **Action-Economy Tactician** for support/control. Guardian is the safest first build; Scoundrel is the mobility/stealth pick.
 
-**Next up:** pair your build with the right gear in the [Weapons & Armor Guide](/guides/weapons-armor-guide), and learn how to execute in the [Combat Guide](/guides/combat-guide).
+**Can I respec?**
+Expeditions games have historically offered respec options; check the current build's cost. The shared point pool makes hybrids easier to adjust.
+
+**Should I put Persuasion on my Captain?**
+Yes, if you want the Captain to win dialogue checks. Social skills only apply to the main character.
+
+**Do I need a hybrid build?**
+No. A focused build with a complementary party usually outperforms a spread-out hybrid.
+
+## Related Guides
+
+- [Classes Guide](/guides/classes-guide) — the four classes and their resources.
+- [Weapons & Armor Guide](/guides/weapons-armor-guide) — weapon families and loadouts.
+- [Combat Guide](/guides/combat-guide) — turn order, positioning and interrupts.
+- [Companions Guide](/guides/companions-guide) — the eight companions and their roles.
+
+## Sources and Verification
+
+- **Official:** Steam page and official site (four starting classes, eight companions, simultaneous turn-based combat, co-op), checked 2026-11-27.
+- **Community:** Launch-window build guides and discussion (ranged armor bypass, Focus/Mark, Tactician action economy, Guardian frontline, Scoundrel stealth, shared perk pool and ~69 perks, Persuasion/Manipulation on the main character, Power/Finesse/Perception/Wit), checked 2026-11-27; balance can change in Early Access.
+- **Editorial:** the four recommended builds, hybrid notes and checklist are our synthesis.
