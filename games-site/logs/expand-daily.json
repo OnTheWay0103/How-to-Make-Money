@@ -172,6 +172,11 @@
       "site": "shiftatmidnightwiki",
       "date": "2026-11-20",
       "reason": "21:00 轮：该站今日 04:00 轮已按名单产出 1 篇（forest-limbs-stuck-guide，1,601 词，已部署并线上 200），按「名单内每站每天各 1 篇」不再当日重复写稿。--verify exit 0（PV30=1388，状态=加码）。"
+    },
+    {
+      "site": "shiftatmidnightwiki",
+      "date": "2026-11-26",
+      "reason": "21:00 轮：expansion-targets.mjs --json 的 eligible[] 只有 shiftatmidnightwiki（PV30=1424，change=+30，状态=加码），--verify exit 0；当日 04:00 轮已于 04:15 产出 1 篇 mid-game-crash-black-screen-guide（commit 77aa9736，check-uncommitted-content 干净=已部署且已提交），按「名单内每站每天各 1 篇」本轮不再重复写稿。其余站 PV30 均 <1000（前五：themound 916 / spiritvale 912 / moonlightpeaks 845 / waterpark 744 / sephiria 698），MUST NOT 扩。"
     }
   ],
   "runGaps": [
@@ -367,6 +372,16 @@
       "produced": 1,
       "skipped": 0,
       "note": "2026-11-25 04:00 轮：eligible[] 只有 shiftatmidnightwiki（PV30=1369，change=+26，状态=加码），--verify exit 0，产出 1 篇 music-box-location-guide.md（正文约 1,900 词 / linter 2,189，commit 19e9d6ca，QA PASS 1🟡，seo-check --live ERROR 0/WARN 87，线上两 IP 均 200）。选题证据：Steam 官方公告 2 条 + Steam 商店页 + Reddit 5 帖 + Steam 讨论区，补 music box 定位缺口（原 marionette-guide 只说 box 在 store 里、没给定位方法）。同轮另建 2 个新站（queensdomainwiki / shroomandgloomwiki，见 logs/daily-scan-2026-11-25.md 队列）。",
+      "eligible": [
+        "shiftatmidnightwiki"
+      ]
+    },
+    {
+      "date": "2026-11-26",
+      "round": "21:00 CST（launchd com.games-site.auto-build-site）",
+      "produced": 0,
+      "skipped": 1,
+      "note": "2026-11-26 21:00 轮：eligible[] 仅 shiftatmidnightwiki（PV30=1424，加码），--verify exit 0；今日 04:15 已产出 mid-game-crash-black-screen-guide（commit 77aa9736），按每站每天 1 篇不重复；产出 0 篇属规则正常结果，非运行缺口。",
       "eligible": [
         "shiftatmidnightwiki"
       ]
