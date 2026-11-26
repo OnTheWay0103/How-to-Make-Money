@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-11-25T12:04:49.590Z",
+  "updatedAt": "2026-11-26T17:24:50.403Z",
   "verdicts": {
     "callofdutymodernwarfare4": {
       "name": "Call of Duty: Modern Warfare 4",
@@ -158,6 +158,60 @@
       "old": 0,
       "new": 3,
       "p": 1
+    },
+    "epicseven": {
+      "name": "Epic Seven",
+      "note": "2026-11-27 SERP：epic-seven.wiki / epicseven.wiki / gamevoyant(818d) / namu.wiki / Fandom 等成熟生态；Steam 版 2026-08 才开页，但攻略竞争是老站存量",
+      "checkedAt": "2026-11-26T17:24:50.213Z",
+      "old": 3,
+      "new": 1,
+      "p": 4
+    },
+    "blacksmithmaster": {
+      "name": "Blacksmith Master",
+      "note": "2026-11-27 SERP：发行商 Hooded Horse 官方维基 wiki.hoodedhorse.com/Blacksmith_Master 存在（含新手/技能树/商店页），另有 gamewiki/blacksmithmaster.com",
+      "checkedAt": "2026-11-26T17:24:50.245Z",
+      "official": true
+    },
+    "findtheneedle": {
+      "name": "Find The Needle",
+      "note": "2026-11-27 SERP：老站 guide 页 windowsmode(4144d)/bigwalkgame(4228d)/steamxo(3708d)；新站 find-the-needle-game.wiki + findtheneedledemo.site；无官方 wiki",
+      "checkedAt": "2026-11-26T17:24:50.276Z",
+      "old": 3,
+      "new": 1,
+      "p": 4
+    },
+    "cursemark": {
+      "name": "Cursemark",
+      "note": "2026-11-27 SERP：老站 guide 页 gamebrief(229d)/intoindiegames(2391d)/enjoy4game(994d)；新站 gamewiki 薄 hub、katkat；无官方 wiki",
+      "checkedAt": "2026-11-26T17:24:50.309Z",
+      "old": 3,
+      "new": 1,
+      "p": 4
+    },
+    "noblefates": {
+      "name": "Noble Fates",
+      "note": "2026-11-27 SERP：noble-fates.fandom.com 厚 hub + TechRaptor 新手 + gamewiki.games 薄 hub；Fandom 是存量老站",
+      "checkedAt": "2026-11-26T17:24:50.339Z",
+      "old": 3,
+      "new": 0,
+      "p": 3
+    },
+    "riftwizard3": {
+      "name": "Rift Wizard 3",
+      "note": "2026-11-27 SERP：gamebrief(229d) + gamewiki.games 老站；新站 hpp3.github.io 资料库、tiflo-games；无官方 wiki",
+      "checkedAt": "2026-11-26T17:24:50.371Z",
+      "old": 2,
+      "new": 1,
+      "p": 3
+    },
+    "nomaddrive": {
+      "name": "Nomad Drive",
+      "note": "2026-11-27 SERP：togame.io(182d) guide + hintloot 新站；PCGamingWiki 仅技术页不计 guide；中文媒体单篇不计；无官方 wiki",
+      "checkedAt": "2026-11-26T17:24:50.403Z",
+      "old": 1,
+      "new": 1,
+      "p": 2
     }
   }
 }
