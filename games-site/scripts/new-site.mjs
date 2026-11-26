@@ -95,6 +95,10 @@ const devPubPhrase = sameDevPub
 
 const TOKENS = {
   '{{SITE_NAME}}': `${args.name} Wiki`,
+  /* 反馈邮箱的 mailto subject 用 URL 编码后的站名（2026-11-27 加）。
+     放进 href 的普通字符串里，MUST NOT 写成 JS 字符串 + encodeURIComponent：
+     站名可能带撇号（Queen's Domain），模板里的单引号字符串会直接语法错误（2026-11-25 教训）。 */
+  '{{SITE_NAME_URL}}': encodeURIComponent(`${args.name} Wiki`).replace(/'/g, '%27'),
   '{{GAME_NAME}}': args.name,
   '{{DOMAIN}}': domain,
   '{{DEVELOPER}}': args.developer,

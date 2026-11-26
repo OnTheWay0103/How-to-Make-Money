@@ -24,6 +24,17 @@ export default function Footer() {
             &copy; 2026 Blind Descent Wiki. Unofficial fan wiki. Blind Descent is a trademark of Pokuch / META Publishing.
           </p>
 
+          {/* Feedback email — 每页可见的反馈通道，subject 带站名便于归类（2026-11-27 加） */}
+          <p className="text-sm text-gray-500 text-center">
+            Feedback:{' '}
+            <a
+              href="mailto:zhaoq8278@gmail.com?subject=Feedback%20-%20Blind%20Descent%20Wiki"
+              className="text-gray-400 hover:text-cyan-400 transition-colors duration-200"
+            >
+              zhaoq8278@gmail.com
+            </a>
+          </p>
+
           {/* Nav Links */}
           <nav className="flex items-center gap-6 flex-wrap justify-center">
             {footerLinks.map((link) => {

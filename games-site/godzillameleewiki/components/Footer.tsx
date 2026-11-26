@@ -24,6 +24,17 @@ export default function Footer() {
             &copy; 2026 Godzilla: Destroy All Monsters Melee Remastered Wiki. Unofficial fan wiki. Godzilla: Destroy All Monsters Melee Remastered is a trademark of Pipeworks Studios / Atari.
           </p>
 
+          {/* Feedback email — 每页可见的反馈通道，subject 带站名便于归类（2026-11-27 加） */}
+          <p className="text-sm text-gray-500 text-center">
+            Feedback:{' '}
+            <a
+              href="mailto:zhaoq8278@gmail.com?subject=Feedback%20-%20Godzilla%3A%20Destroy%20All%20Monsters%20Melee%20Remastered%20Wiki"
+              className="text-gray-400 hover:text-cyan-400 transition-colors duration-200"
+            >
+              zhaoq8278@gmail.com
+            </a>
+          </p>
+
           {/* Nav Links */}
           <nav className="flex items-center gap-6 flex-wrap justify-center">
             {footerLinks.map((link) => {

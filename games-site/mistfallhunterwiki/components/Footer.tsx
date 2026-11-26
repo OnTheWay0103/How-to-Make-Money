@@ -24,6 +24,17 @@ export default function Footer() {
             &copy; 2026 Mistfall Hunter Wiki. Unofficial fan wiki. Mistfall Hunter is a trademark of Bellring Games / Skystone Games.
           </p>
 
+          {/* Feedback email — 每页可见的反馈通道，subject 带站名便于归类（2026-11-27 加） */}
+          <p className="text-sm text-gray-500 text-center">
+            Feedback:{' '}
+            <a
+              href="mailto:zhaoq8278@gmail.com?subject=Feedback%20-%20Mistfall%20Hunter%20Wiki"
+              className="text-gray-400 hover:text-amber-400 transition-colors duration-200"
+            >
+              zhaoq8278@gmail.com
+            </a>
+          </p>
+
           {/* Nav Links */}
           <nav className="flex items-center gap-6 flex-wrap justify-center">
             {footerLinks.map((link) => {

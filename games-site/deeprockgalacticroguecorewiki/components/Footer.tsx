@@ -24,6 +24,17 @@ export default function Footer() {
             &copy; 2026 Deep Rock Galactic: Rogue Core Wiki. Unofficial fan wiki. Deep Rock Galactic: Rogue Core is a trademark of Ghost Ship Games / Ghost Ship Publishing and Coffee Stain Publishing.
           </p>
 
+          {/* Feedback email — 每页可见的反馈通道，subject 带站名便于归类（2026-11-27 加） */}
+          <p className="text-sm text-gray-500 text-center">
+            Feedback:{' '}
+            <a
+              href="mailto:zhaoq8278@gmail.com?subject=Feedback%20-%20Deep%20Rock%20Galactic%3A%20Rogue%20Core%20Wiki"
+              className="text-gray-400 hover:text-cyan-400 transition-colors duration-200"
+            >
+              zhaoq8278@gmail.com
+            </a>
+          </p>
+
           {/* Nav Links */}
           <nav className="flex items-center gap-6 flex-wrap justify-center">
             {footerLinks.map((link) => {
