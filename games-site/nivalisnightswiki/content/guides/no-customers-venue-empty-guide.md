@@ -3,11 +3,14 @@ title: "Nivalis Nights No Customers: Why Your Venue Is Empty"
 description: "Nivalis Nights venue empty? Why customers skip your restaurant: menu, staff shift overlap, seats, weather, popularity rank, and patches that changed traffic."
 category: "Business"
 version: "1.0"
-updated: "2026-10-31"
+updated: "2026-11-26"
 date: "2026-10-31"
 keywords:
   - "nivalis nights no customers"
   - "nivalis nights venue empty"
+  - "nivalis nights honeycomb no customers"
+  - "nivalis nights honeycomb"
+  - "nivalis nights hive mall"
   - "nivalis nights restaurant no customers"
   - "nivalis nights customers not coming"
   - "nivalis nights customer traffic"
@@ -75,6 +78,16 @@ sources:
     url: "https://www.nexusmods.com/nivalisnights/mods/104"
     date: "2026 (accessed 2026-10-31)"
     text: "Community mod description for the early build describes the dead-venue symptom: when manager deliveries fail to arrive, the menu becomes a wall of missing ingredients, dishes cannot be cooked, 'no customers turn up. All day', and the venue only loses money on wages and purchases. The mod is marked retired as of Update #4."
+  - tier: "Community"
+    title: "Honeycomb venue data"
+    url: "https://nivalis-nights.com/wiki/venues/honeycomb/"
+    date: "2026-11-26 (accessed)"
+    text: "Community venue database: Honeycomb is a Tier 2 nightclub in Hive Mall, rent 120/day, requires 100 achievement points and Business Permit Level 2; default NPC hours 8:00–24:00; menu categories Drink and Snack; Lv1 2 dishes/2 staff/4 tables, Lv2 4 dishes/5 tables, Lv3 20 dishes/10 staff/20 tables, with price caps and recipe unlocks."
+  - tier: "Community"
+    title: "Honeycomb customer-volume discussion"
+    url: "https://www.reddit.com/r/NivalisNights/comments/1x72tgz/for_someone_running_a_successful_honeycomb/"
+    date: "2026-11 (accessed)"
+    text: "Reddit r/NivalisNights discussion reports that Honeycomb can see lower customer volume than earlier venues because Hive Mall has many competing venues and its peak hours are later; players compare menus, staff and decor."
   - tier: "Editorial"
     title: "Diagnosis order and checklist"
     url: "https://nivalisnightswiki.vercel.app/guides/no-customers-venue-empty-guide"
@@ -97,6 +110,46 @@ An empty Nivalis Nights venue is usually not random. A customer only considers a
 | 5. Hunger + timing | Customer is at least half hungry; rush window is open | Dead mid-afternoon, busy around opening |
 
 This page diagnoses empty venues. For the opening loop, see the [Beginner Guide](/guides/beginner-guide); for stock that never arrives, see [Fill Venue Inventory Stuck](/guides/fill-venue-inventory-stuck-guide).
+
+## Honeycomb (Hive Mall): Why the Nightclub Is Empty
+
+**Honeycomb is a Tier 2 nightclub in Hive Mall, not a restaurant.** That changes the diagnosis: the same five gates apply, but the menu categories, opening hours, table count and mall competition are different from an early noodle bar.
+
+| Detail | Honeycomb value |
+|---|---|
+| District | Hive Mall (requires 100 achievement points) |
+| Tier / permit | Tier 2; Business Permit Level 2 |
+| Rent | 120 per day |
+| Default NPC hours | 8:00–24:00 (shift-based when self-managed) |
+| Menu categories | **Drink** and **Snack** |
+| Lv 1 | 2 dishes, 2 staff, 4 tables, ×1 price cap |
+| Lv 2 | 4 dishes, 2 staff, 5 tables, ×1.2 price cap; Aurora recipe |
+| Lv 3 | 20 dishes, 10 staff, 20 tables, ×1.4 price cap; PB&J recipe |
+| Lv 4 | 20 dishes, 10 staff, 20 tables, ×1.6 price cap; Black Widow recipe |
+| Lv 5 | 20 dishes, 10 staff, 20 tables, ×2 price cap; Citrus Joos recipe + Business Permit Tier 3 |
+
+### Honeycomb-specific checks
+
+1. **Is anything on the menu cookable?** Honeycomb serves **Drink and Snack**. If the menu is full of dishes whose ingredients are missing, customers treat it as out of stock. At Lv 1 you only have two dish slots; make both reliably cookable before adding variety.
+2. **Do you have cook *and* server overlap?** The generic gate still applies: both roles on shift with more than an hour of overlap left. At Lv 3 the venue jumps to **10 staff and 20 tables**, so a two-person crew that worked at Lv 1 will leave most tables unserved.
+3. **Are there free, covered seats?** Lv 1 has four tables, Lv 2 five, Lv 3 twenty. On rain or storm days the seats must be covered unless the customer is very hungry.
+4. **Is there rotten food in storage?** Community reports for Honeycomb specifically point to spoiled food in fridges/storage dropping customer counts to zero. Clear the rotten items, restock, and check that older ingredients are being used first.
+5. **Is Hive Mall splitting your traffic?** Hive Mall has many venues, and its peak hours are later than the early-game districts. Community discussions report Honeycomb can see lower volume than earlier venues because customers have more nearby options. Popularity, distance and venue tier all feed the ranking; decor and comfort help, but they cannot fix an empty menu.
+6. **Are you running it yourself or via NPCs?** The default NPC window is 8:00–24:00. If you self-manage, the shift overlap is yours to set; if you rely on NPCs, check that the manager is actually buying ingredients and that staff are not burning out.
+
+### Honeycomb five-minute checklist
+
+- [ ] At least one **Drink** and one **Snack** cookable from current stock.
+- [ ] Cook **and** server on shift, with >1 hour overlap.
+- [ ] Free table; covered on rain/storm days.
+- [ ] No rotten food in fridges or storage.
+- [ ] Menu size within the venue level cap (2 / 4 / 20 dishes).
+- [ ] Staff count matches the table count (4 tables at Lv 1; 20 at Lv 3+).
+- [ ] Popularity/ranking screen shows Honeycomb gaining points, not stuck at a deboost.
+- [ ] If the mall is crowded, test a later opening window or a simpler menu before assuming a bug.
+
+**If it is still empty after all eight checks**, the problem is usually not Honeycomb-specific: work through the five gates at the top of this page in order, then check the venue's rating and the latest patch notes.
+
 
 ## Gate 1: The venue is open, but the menu is not cookable
 

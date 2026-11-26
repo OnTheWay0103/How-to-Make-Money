@@ -3,8 +3,8 @@ title: "Moonlight Peaks Gift Guide — Birthdays, Mom & Loved Gifts"
 description: "Moonlight Peaks gift guide: loved gifts for every documented character, all birthdays including Mom on Spring 22, and where to farm the best presents."
 category: "Guides"
 version: "1.1"
-updated: "2026-11-25"
-keywords: ["moonlight peaks gift guide", "moonlight peaks loved gifts", "moonlight peaks birthdays", "moonlight peaks moms birthday", "moonlight peaks mom birthday", "moonlight peaks friendship"]
+updated: "2026-11-26"
+keywords: ["moonlight peaks gift guide", "moonlight peaks loved gifts", "moonlight peaks birthdays", "moonlight peaks moms birthday", "moonlight peaks mom birthday", "moonlight peaks yabbis gifts", "moonlight peaks yabbis loved gifts", "moonlight peaks yabbis", "moonlight peaks friendship"]
 related:
   - romance-guide
   - characters-guide
@@ -13,7 +13,7 @@ sources:
   - tier: "Official"
     text: "Gifting and friendship are core systems in Moonlight Peaks; the Steam store page and the in-game relationship page are the baseline for the gift mechanics"
   - tier: "Community"
-    text: "The birthday calendar (including Mom on Spring 22 and Dad on Winter 11) is from Eurogamer's birthday list; the character gift tables are community-compiled from launch-window guides"
+    text: "The birthday calendar (including Mom on Spring 22 and Dad on Winter 11) is from Eurogamer's birthday list; the character gift tables are community-compiled from launch-window guides; community reports on Yabbis say he does not accept standard gifts and that gift lists often reflect shop inventory or job requests"
   - tier: "Editorial"
     text: "The two-tier gift economy, the 'check the star icon' rule and the Mom's-birthday workaround are our recommendations"
 ---
@@ -86,6 +86,37 @@ What to do instead:
 - **Check the calendar at the start of each season.** Mom (Spring 22) and Dad (Winter 11) sit in otherwise busy birthday months; knowing them helps you batch gift crafting.
 - **Use the birthday spike on the residents you can reach.** A birthday loved gift is still the biggest single friendship gain in the game.
 - **Keep a universal gift ready.** Diamond or a Golden Egg covers most residents when you have not memorized their list.
+
+## Yabbis Gifts: Can You Gift Yabbis?
+
+**Community reports say Yabbis does not accept standard gifts.** That is the key answer behind the “Yabbis gifts” search: the frog with the special shop is a **shop and job NPC**, not a normal gift target.
+
+This matters because several gift lists put items next to Yabbis's name. Those lists often reflect:
+
+- **Yabbis' Shop inventory** — what he sells, not what he likes;
+- **Job requests** — bars, gems, fish or flowers he asks you to retrieve;
+- **generic item tables** — items that are not actually giftable to him.
+
+### What to do instead of gifting Yabbis
+
+1. **Use Yabbis' Shop.** It is the reliable interaction: buy what he sells and use the stock for your own crafting, cooking or gifting.
+2. **Do Yabbis' Jobs.** The frog asks for specific items (bars, gems, fish, flowers) and rewards you for bringing them. This is the progression path tied to him.
+3. **Check the in-game relationship menu.** The relationship page shows a star icon on gifts a character likes or loves. If Yabbis has a star for an item, test it once and record the result; if the menu does not show a gift interaction, do not waste a rare item.
+4. **Do not save a “Yabbis gift” for his birthday.** His birthday is **Spring 2**, but a birthday is only a gift spike if gifting is possible. If the relationship menu does not accept gifts, treat Spring 2 as a calendar marker, not a delivery deadline.
+
+### If a guide lists a “loved gift” for Yabbis
+
+Treat it as **unverified** unless the in-game relationship menu confirms it. The safest test is a universal gift you can spare — a Diamond or a Golden Egg — used once, with the result checked in the relationship menu. If the gift is refused or no affinity changes, the list is probably describing shop stock or a job request.
+
+### Yabbis quick reference
+
+| Question | Answer |
+|---|---|
+| Can you gift Yabbis? | Community reports: no standard gifting; use the shop and jobs |
+| Where is Yabbis? | Rotates between Moonlit Pines pond, Howling Marshes and the beach/shore near Misty Shores / Silverveil Lake |
+| Birthday | Spring 2 |
+| Best interaction | Yabbis' Shop and Yabbis' Jobs |
+| What to verify | The star icon in the relationship menu |
 
 ## Loved Gifts by Character
 

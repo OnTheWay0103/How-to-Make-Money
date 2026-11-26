@@ -1,11 +1,13 @@
 ---
 title: 'Go-Go Town! FAQ — Common Questions, Answered'
-description: 'Straight answers to the most-asked Go-Go Town! questions: how saving works (64 manual slots plus autosaves), why workers stop working, co-op player limits, the free demo, Early Access save compatibility, EGO, vending machines, and more.'
+description: 'Go-Go Town FAQ: saving, workers not working, co-op player limits, crossplay, couch co-op, demo, Early Access saves, EGO and vending machines.'
 category: 'FAQ'
 version: '1.0'
-updated: '2026-08-24'
+updated: '2026-11-26'
 keywords:
   - Go-Go Town FAQ
+  - Go-Go Town crossplay
+  - Go-Go Town cross platform
   - Go-Go Town workers not working
   - Go-Go Town how to save
   - Go-Go Town free demo
@@ -17,6 +19,13 @@ related:
   - money-making-guide
   - townie-guide
   - one-point-zero-update-guide
+sources:
+  - tier: "Official"
+    text: "Co-op limits (up to 4 players on Steam, 1–2 on Switch), the 1.0 release date, price, demo and cross-platform co-op status are from the Steam store page and official 1.0 announcements"
+  - tier: "Community"
+    text: "Save-slot counts, split-screen reports, invitation flow and worker-stuck symptoms are community-reported from Steam Community threads and player reports"
+  - tier: "Editorial"
+    text: "The worker checklist, FAQ wording and crossplay summary are our synthesis"
 ---
 
 # Go-Go Town! FAQ — Common Questions, Answered
@@ -51,6 +60,16 @@ If a specific worker is stuck, unhire and rehire them, or nudge them with a vehi
 ## How Many Players Can Play Co-op?
 
 Up to **4 players on Steam**, in both online co-op and local split-screen, plus Steam Remote Play Together. Nintendo Switch and Switch 2 support 1–2 players locally and online. Cross-platform co-op between PC and consoles is not currently featured — check each platform's store page for its co-op details. See our [Co-op Multiplayer Guide](/guides/coop-multiplayer-guide) for setup and division-of-labor strategies.
+
+## Does Go-Go Town Support Crossplay?
+
+**No — cross-platform co-op between PC and consoles is not currently featured.** The supported combinations are:
+
+- **Steam (PC):** up to 4 players, online, local split-screen, or Steam Remote Play Together.
+- **Nintendo Switch / Switch 2:** 1–2 players locally and online, within the Nintendo ecosystem.
+- **PC ↔ console:** not currently supported.
+
+Cross-platform saves are also unconfirmed; no official statement about console-to-PC save transfer has been published. See the [Co-op Multiplayer Guide](/guides/coop-multiplayer-guide) for the full crossplay table and couch co-op setup.
 
 ## What Is EGO and What Do I Spend It On?
 
