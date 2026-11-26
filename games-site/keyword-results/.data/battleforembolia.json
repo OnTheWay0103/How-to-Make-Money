@@ -16,6 +16,21 @@
       "noiseRate": 0.7763,
       "anchorRate": 0.2237,
       "newKeywords": 17
+    },
+    {
+      "at": "2026-11-26T16:59:33.417Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 181,
+      "dedup": 76,
+      "valid": 17,
+      "independent": 17,
+      "variants": 0,
+      "noise": 59,
+      "noiseRate": 0.7763,
+      "anchorRate": 0.2237,
+      "newKeywords": 0
     }
   ],
   "keywords": {
@@ -26,7 +41,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-20",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "battle for embolia": {
@@ -58,7 +73,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-20",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "battle for embolia charts": {
@@ -68,7 +83,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-20",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "battle for embolia classes": {
@@ -78,7 +93,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-20",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "battle for embolia discord": {
@@ -88,7 +103,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-20",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "battle for embolia early access": {
@@ -100,7 +115,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-20",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "battle for embolia gameplay": {
@@ -111,7 +126,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-20",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "battle for embolia player count": {
@@ -122,7 +137,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-20",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "battle for embolia pvp": {
@@ -132,7 +147,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-20",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "battle for embolia reddit": {
@@ -142,7 +157,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-20",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "battle for embolia requisitos": {
@@ -152,7 +167,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-20",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "battle for embolia review": {
@@ -162,7 +177,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-20",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "battle for embolia steam": {
@@ -172,7 +187,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-20",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "battle for embolia steam charts": {
@@ -182,7 +197,7 @@
         "google_suggest:二阶:charts"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-20",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "battle for embolia twitch": {
@@ -192,7 +207,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-20",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "battle for embolia web": {
@@ -202,7 +217,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-20",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "battle for embolia wiki": {
@@ -212,11 +227,11 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-20",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-19T20:30:21.165Z"
+  "updatedAt": "2026-11-26T16:59:33.417Z"
 }

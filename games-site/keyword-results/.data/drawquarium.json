@@ -15,6 +15,21 @@
       "noiseRate": 0.8692,
       "anchorRate": 0.1308,
       "newKeywords": 14
+    },
+    {
+      "at": "2026-11-26T17:09:26.751Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 207,
+      "dedup": 183,
+      "valid": 48,
+      "independent": 44,
+      "variants": 4,
+      "noise": 135,
+      "noiseRate": 0.7377,
+      "anchorRate": 0.2623,
+      "newKeywords": 36
     }
   ],
   "keywords": {
@@ -35,17 +50,18 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "drawquarium demo download": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:download",
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "drawquarium free play": {
@@ -65,7 +81,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "drawquarium mobile": {
@@ -75,7 +91,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "drawquarium online": {
@@ -85,18 +101,18 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "drawquarium online free": {
       "category": "Info/发售平台",
       "pageType": "待定",
       "sources": [
-        "google_suggest:裸词"
+        "google_suggest:二阶:online"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
-      "variantOf": null
+      "lastSeen": "2026-11-27",
+      "variantOf": "drawquarium free online"
     },
     "drawquarium price": {
       "category": "Info/发售平台",
@@ -105,7 +121,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "drawquarium reddit": {
@@ -115,17 +131,18 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "drawquarium release date": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:release",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "drawquarium steam": {
@@ -135,7 +152,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "drawquarium trailer": {
@@ -145,7 +162,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "drawquarium website": {
@@ -155,11 +172,378 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "cara download drawquarium": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:download"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "drawquarium demo free": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "drawquarium demo free download": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "drawquarium demo game": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "drawquarium download": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "drawquarium download android": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:download"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "drawquarium download mobile": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:download"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "drawquarium free app": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:free"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "drawquarium free demo": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:free"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": "drawquarium demo free"
+    },
+    "drawquarium free mobile": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:free"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "drawquarium free no download": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:free"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "drawquarium free online": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:free",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "drawquarium game apk": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "drawquarium game free": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "drawquarium game online": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "drawquarium game online free": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "drawquarium game price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "drawquarium gameplay": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "drawquarium mac": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "drawquarium macos": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:mac"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "drawquarium mobile apk": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:mobile"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "drawquarium mobile download": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:mobile"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": "drawquarium download mobile"
+    },
+    "drawquarium mobile free": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:mobile"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": "drawquarium free mobile"
+    },
+    "drawquarium mobile free download": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:mobile"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "drawquarium mobile ios": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:mobile"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "drawquarium no download": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:download"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "drawquarium official release date trailer": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:official",
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "drawquarium online free no download": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:online"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "drawquarium release trailer": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release",
+        "google_suggest:二阶:trailer"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "drawquarium steam charts": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "drawquarium steam deck": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "drawquarium steam key": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "drawquarium steam price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "drawquarium switch": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "drawquarium switch 2": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "is drawquarium free on steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:free"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-03T20:21:55.525Z"
+  "updatedAt": "2026-11-26T17:09:26.751Z"
 }

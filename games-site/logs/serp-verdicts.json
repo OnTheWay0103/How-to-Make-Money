@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-11-26T17:24:50.403Z",
+  "updatedAt": "2026-11-26T20:03:29.679Z",
   "verdicts": {
     "callofdutymodernwarfare4": {
       "name": "Call of Duty: Modern Warfare 4",
@@ -212,6 +212,18 @@
       "old": 1,
       "new": 1,
       "p": 2
+    },
+    "loftia": {
+      "name": "Loftia",
+      "note": "2026-11-27 SERP：TheGamesWiki Loftia wiki(~45篇)厚 + Loftia HQ(22指南+角色目录)厚；loftia.gaming.tools 数据站薄；Baidu/3DM/GameRant 单篇不计",
+      "checkedAt": "2026-11-26T20:03:29.649Z",
+      "p": 2.5
+    },
+    "chronoccg": {
+      "name": "Chrono CCG",
+      "note": "2026-11-27 SERP：无专属攻略站/wiki；仅官方 playchrono.com/rules + SteamDB/Kickstarter/Gamersky 单篇，不计",
+      "checkedAt": "2026-11-26T20:03:29.678Z",
+      "p": 0
     }
   }
 }

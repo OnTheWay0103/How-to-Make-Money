@@ -1,8 +1,8 @@
 # Waterpark Simulator Wiki（waterparksimulatorwiki.vercel.app）GSC 缺口词
 
-- 数据窗口：2026-10-06 → 2026-11-02（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-10-28 → 2026-11-24（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
-- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 3 条、已有独立页 43 条、已有专门小节 11 条、只在正文提过 3 条。
+- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 3 条、已有独立页 34 条、已有专门小节 8 条、只在正文提过 6 条。
 
 > GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。
 
@@ -10,14 +10,10 @@
 
 | query | 曝光 | 点击 | CTR | 平均排名 | 建议页型 | 现有最接近的页 | 判定 |
 |---|---|---|---|---|---|---|---|
-| waterpark simulator park ideas | 48 | 1 | 2.08% | 7.3 | 核心机制 | achievements-guide | 观察 |
-| water park layout designer | 45 | 0 | 0.00% | 14.2 | 核心机制 | park-design-layout-guide | 观察 |
-| water park planner | 30 | 0 | 0.00% | 19.1 | 核心机制 | achievements-guide | 观察 |
-| waterpark simulator ideas | 26 | 2 | 7.69% | 8.4 | 核心机制 | achievements-guide | 观察 |
-| water park simulator park ideas | 12 | 0 | 0.00% | 6.4 | 核心机制 | achievements-guide | 观察 |
-| waterpark simulator inspo | 10 | 0 | 0.00% | 9.4 | 核心机制 | achievements-guide | 观察 |
+| water park layout designer | 80 | 0 | 0.00% | 18.4 | 核心机制 | park-design-layout-guide | 该写 |
+| water park planner | 49 | 0 | 0.00% | 23.2 | 核心机制 | achievements-guide | 观察 |
 
-共 6 条候选，其中「该写」0 条。
+共 2 条候选，其中「该写」1 条。
 
 ## 只缺小节（已有页在排名，别新开页）
 
@@ -25,7 +21,10 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| waterpark simulator best number of staff to assign | 42 | 4.1 | chlorine-dirty-pool-water-guide |
-| how to get candy corn waterpark simulator | 19 | 9.8 | halloween-event-candy-guide |
-| waterpark simulator give yogi money | 15 | 7.7 | achievements-guide |
+| waterpark simulator best number of staff to assign | 23 | 4.0 | chlorine-dirty-pool-water-guide |
+| save panicking guests waterpark sim | 15 | 9.6 | achievements-guide |
+| who created waterpark simulator | 15 | 8.3 | stuck-guests-fix-guide |
+| who made waterpark simulator | 14 | 10.6 | lifeguard-drowning-rescue-guide |
+| how to get candy corn waterpark simulator | 11 | 6.4 | halloween-event-candy-guide |
+| waterpark simulator sell items | 10 | 7.1 | achievements-guide |
 

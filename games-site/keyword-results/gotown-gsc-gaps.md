@@ -1,8 +1,8 @@
 # Go-Go Town! Wiki（gotownwiki.vercel.app）GSC 缺口词
 
-- 数据窗口：2026-10-06 → 2026-11-02（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-10-28 → 2026-11-24（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
-- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 4 条、已有独立页 20 条、已有专门小节 5 条、只在正文提过 11 条。
+- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 6 条、已有独立页 20 条、已有专门小节 2 条、只在正文提过 12 条。
 
 > GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。
 
@@ -10,13 +10,13 @@
 
 | query | 曝光 | 点击 | CTR | 平均排名 | 建议页型 | 现有最接近的页 | 判定 |
 |---|---|---|---|---|---|---|---|
-| go go town couch co op | 30 | 0 | 0.00% | 5.6 | 核心机制 | best-layout-guide | 观察 |
-| gogo town layout ideas | 28 | 3 | 10.71% | 3.2 | 核心机制 | best-layout-guide | 观察 |
-| gogo town courier | 18 | 0 | 0.00% | 6.4 | 核心机制 | automation-guide | 观察 |
-| gogo town design | 17 | 1 | 5.88% | 4.8 | 核心机制 | best-layout-guide | 观察 |
-| how to scare people go go town | 15 | 0 | 0.00% | 7.3 | guide | achievement-guide | 观察 |
-| gogo town crossplay | 12 | 0 | 0.00% | 4.7 | 核心机制 | faq | 观察 |
-| gogo town garbage automation | 10 | 0 | 0.00% | 6.3 | 核心机制 | automation-guide | 观察 |
+| gogo town layout ideas | 27 | 4 | 14.81% | 4.1 | 核心机制 | best-layout-guide | 观察 |
+| go go town couch co op | 20 | 0 | 0.00% | 4.1 | 核心机制 | coop-multiplayer-guide | 观察 |
+| gogo town crossplay | 13 | 0 | 0.00% | 3.8 | 核心机制 | faq | 观察 |
+| gogo town courier | 12 | 0 | 0.00% | 5.6 | 核心机制 | automation-guide | 观察 |
+| industry refiners go go town | 12 | 0 | 0.00% | 5.9 | 核心机制 | achievement-guide | 观察 |
+| gogo town ideas | 10 | 2 | 20.00% | 5.7 | 核心机制 | best-layout-guide | 观察 |
+| how to scare people go go town | 10 | 0 | 0.00% | 6.9 | guide | achievement-guide | 观察 |
 
 共 7 条候选，其中「该写」0 条。
 
@@ -26,15 +26,16 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| gogo town | 54 | 10.7 | photo-mode-guide |
-| gogo town wiki | 44 | 2.3 | photo-mode-guide |
-| gogo town layout | 31 | 2.3 | photo-mode-guide |
-| gogo town local coop | 29 | 5.7 | photo-mode-guide |
-| gogo town split screen | 23 | 5.1 | photo-mode-guide |
-| gogo town coop | 22 | 4.7 | photo-mode-guide |
-| gogo town map | 16 | 5.8 | photo-mode-guide |
-| gogo town multiplayer | 16 | 3.4 | photo-mode-guide |
-| gogo town tips | 16 | 6.9 | photo-mode-guide |
-| gogotown wiki | 14 | 11.4 | photo-mode-guide |
-| gogo town co op | 10 | 6.5 | photo-mode-guide |
+| gogo town | 71 | 11.8 | photo-mode-guide |
+| gogo town wiki | 39 | 2.7 | photo-mode-guide |
+| gogotown | 36 | 10.5 | photo-mode-guide |
+| gogo town layout | 28 | 2.3 | photo-mode-guide |
+| gogo town local coop | 21 | 4.7 | photo-mode-guide |
+| gogo town multiplayer | 20 | 2.9 | photo-mode-guide |
+| gogo town coop | 18 | 4.7 | photo-mode-guide |
+| gogo town tips | 18 | 6.2 | photo-mode-guide |
+| gogo town split screen | 17 | 5.4 | photo-mode-guide |
+| gogo town map | 16 | 5.4 | photo-mode-guide |
+| gogotown wiki | 15 | 4.3 | photo-mode-guide |
+| gogo town updates | 12 | 9.1 | photo-mode-guide |
 

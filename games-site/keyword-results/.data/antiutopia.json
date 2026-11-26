@@ -1,0 +1,68 @@
+{
+  "slug": "antiutopia",
+  "game": "Antiutopia",
+  "runs": [
+    {
+      "at": "2026-11-26T16:56:30.027Z",
+      "locale": "en",
+      "requests": 25,
+      "failures": 0,
+      "raw": 132,
+      "dedup": 66,
+      "valid": 4,
+      "independent": 4,
+      "variants": 0,
+      "noise": 62,
+      "noiseRate": 0.9394,
+      "anchorRate": 0.0606,
+      "newKeywords": 4
+    }
+  ],
+  "keywords": {
+    "antiutopia and dystopia": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:dystopia",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "antiutopia pronunciation": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "antiutopia store": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "antiutopia vs dystopia": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:dystopia",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-11-26T16:56:30.027Z"
+}
