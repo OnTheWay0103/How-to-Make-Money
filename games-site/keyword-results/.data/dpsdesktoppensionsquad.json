@@ -1,0 +1,69 @@
+{
+  "slug": "dpsdesktoppensionsquad",
+  "game": "DPS: Desktop Pension Squad",
+  "runs": [
+    {
+      "at": "2026-11-26T14:13:17.778Z",
+      "locale": "en",
+      "requests": 23,
+      "failures": 0,
+      "raw": 68,
+      "dedup": 25,
+      "valid": 4,
+      "independent": 4,
+      "variants": 0,
+      "noise": 21,
+      "noiseRate": 0.84,
+      "anchorRate": 0.16,
+      "newKeywords": 4
+    }
+  ],
+  "keywords": {
+    "dps desktop pension squad": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-26",
+      "lastSeen": "2026-11-26",
+      "variantOf": null
+    },
+    "dps desktop pension squad build": {
+      "category": "Build/Class",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:build",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-26",
+      "lastSeen": "2026-11-26",
+      "variantOf": null
+    },
+    "dps desktop pension squad discord": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:discord",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-26",
+      "lastSeen": "2026-11-26",
+      "variantOf": null
+    },
+    "dps desktop pension squad wiki": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:wiki",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-26",
+      "lastSeen": "2026-11-26",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-11-26T14:13:17.778Z"
+}

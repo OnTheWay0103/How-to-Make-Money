@@ -1,0 +1,25 @@
+{
+  "slug": "1000milliardendollarkohleundstahl",
+  "game": "1000 Milliarden Dollar - Kohle und Stahl",
+  "runs": [
+    {
+      "at": "2026-11-26T14:00:30.183Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 53,
+      "dedup": 33,
+      "valid": 0,
+      "independent": 0,
+      "variants": 0,
+      "noise": 33,
+      "noiseRate": 1,
+      "anchorRate": 0,
+      "newKeywords": 0
+    }
+  ],
+  "keywords": {},
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-11-26T14:00:30.183Z"
+}

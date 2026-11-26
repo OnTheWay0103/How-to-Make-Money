@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-11-25T17:34:24.485Z",
+  "updatedAt": "2026-11-26T14:29:48.263Z",
   "rejects": {
     "autoimmune": {
       "name": "Auto Immune",
@@ -26,6 +26,21 @@
       "name": "FISH",
       "reason": "2026-11-26 词表复核：366 条词里绝大多数指向其他游戏（fish codes roblox / fish tier list stardew valley / osrs / sea of thieves / animal crossing / fish boss diablo 4）或鱼类生物学与饮食；指向 Steam appid 4312850（2D 平台射击）的词极少，属通用词撞名，MUST NOT 建站",
       "rejectedAt": "2026-11-25T17:34:24.484Z"
+    },
+    "crack": {
+      "name": "crack",
+      "reason": "撞名：216 词里 tier list/codes 分散到 clash royale crack、crack ship、forsaken crack 等其它游戏与通用词，非本作",
+      "rejectedAt": "2026-11-26T14:29:48.123Z"
+    },
+    "applecrumble": {
+      "name": "applecrumble",
+      "reason": "撞名：40 个攻略型词全是甜点食谱（best apple crumble recipe / with oats / bbc），非游戏词",
+      "rejectedAt": "2026-11-26T14:29:48.222Z"
+    },
+    "cecilia": {
+      "name": "cecilia",
+      "reason": "撞名：36 个攻略型词指向 Code Geass 角色、动漫与烘焙，非本作",
+      "rejectedAt": "2026-11-26T14:29:48.262Z"
     }
   }
 }

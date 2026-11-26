@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-11-26T13:30:10.470Z",
+  "scannedAt": "2026-11-26T14:29:10.939Z",
   "unavailable": false,
   "unavailableReason": null,
   "window": {
@@ -29,16 +29,16 @@
     "pLimit": 3
   },
   "counts": {
-    "fetched": 10012,
+    "fetched": 10046,
     "pools": {
-      "A": 1726,
+      "A": 1727,
       "B": 38,
-      "C": 1606
+      "C": 1607
     },
     "typeRejected": {
-      "A": 3,
+      "A": 1,
       "B": 0,
-      "C": 4
+      "C": 5
     },
     "gate3Rejected": {
       "A": 0,
@@ -46,20 +46,27 @@
       "C": 0,
       "ttlDays": 30,
       "slugs": [
-        "nazizombies",
         "dirtybusiness",
+        "nazizombies",
         "fish"
       ]
     },
     "skipped": {
       "built": 40,
-      "noDate": 183,
+      "noDate": 212,
       "tooFewReviews": 6093,
-      "outOfWindow": 131
+      "outOfWindow": 133
     },
     "harvested": 20,
-    "gate1Pass": 0,
-    "buildable": 0,
+    "rotation": {
+      "days": 5,
+      "first": 15,
+      "stale": 5,
+      "skipped": 25
+    },
+    "historical": 5,
+    "gate1Pass": 9,
+    "buildable": 9,
     "serp": {
       "applied": 0,
       "blocked": 0,
@@ -68,17 +75,14 @@
     "serpPreRejected": {
       "A": 0,
       "B": 5,
-      "C": 3,
+      "C": 0,
       "ttlDays": 30,
       "slugs": [
         "tyr",
         "sandustry",
         "openfront",
         "funnelrunners",
-        "thelanternofthelaughlesssaint",
-        "phantombladezero",
-        "bitcraftonline",
-        "archeagechronicles"
+        "thelanternofthelaughlesssaint"
       ]
     },
     "eaState": {
@@ -87,137 +91,395 @@
       "unknown": 0
     }
   },
-  "buildQueue": [],
-  "nearMiss": [
+  "buildQueue": [
     {
-      "name": "Worst Class Ever",
-      "slug": "worstclassever",
+      "name": "CRACK",
+      "appid": 4312190,
+      "slug": "crack",
+      "pool": "C",
       "eaState": null,
-      "reviews": 3482,
-      "words": 19,
-      "guideWords": 20,
-      "guideShare": 100,
+      "releaseDate": "2026-10-26",
+      "ageDays": 30,
+      "daysToRelease": -30,
+      "reviews": 1927,
+      "words": 216,
+      "guideWords": 48,
+      "guideShare": 22.1,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "crack.wiki",
+          "status": "000",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "crack.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "crackwiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "detail": {
+        "genres": [
+          "Adventure",
+          "Simulation"
+        ],
+        "movies": 3,
+        "shots": 11,
+        "developers": [
+          "Rafoli"
+        ],
+        "publishers": [
+          "Rafoli"
+        ]
+      }
+    },
+    {
+      "name": "Find The Needle",
+      "appid": 5160800,
+      "slug": "findtheneedle",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-11-06",
+      "ageDays": 19,
+      "daysToRelease": -19,
+      "reviews": 1090,
+      "words": 117,
+      "guideWords": 43,
+      "guideShare": 33.9,
       "P": 1,
       "P_eff": 1,
       "serp": null,
-      "why": "词不足 19<20"
+      "probe": [
+        {
+          "domain": "findtheneedle.wiki",
+          "status": "200",
+          "urls": 60,
+          "verdict": "厚",
+          "ageDays": 84
+        },
+        {
+          "domain": "findtheneedle.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "findtheneedlewiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "detail": {
+        "genres": [
+          "Casual",
+          "Indie",
+          "Simulation",
+          "Early Access"
+        ],
+        "movies": 1,
+        "shots": 7,
+        "developers": [
+          "Needless Games"
+        ],
+        "publishers": [
+          "Needless Games"
+        ]
+      }
     },
     {
-      "name": "Rollout Inline",
-      "slug": "rolloutinline",
+      "name": "Apple Crumble",
+      "appid": 4110770,
+      "slug": "applecrumble",
+      "pool": "A",
+      "eaState": null,
+      "releaseDate": "2026-12-02",
+      "ageDays": -7,
+      "daysToRelease": 7,
+      "reviews": 0,
+      "words": 232,
+      "guideWords": 40,
+      "guideShare": 17.1,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "applecrumble.wiki",
+          "status": "000",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "applecrumble.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "applecrumblewiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "A",
+      "detail": {
+        "genres": [
+          "Adventure",
+          "Casual",
+          "Indie"
+        ],
+        "movies": 1,
+        "shots": 9,
+        "developers": [
+          "Happy Broccoli Games"
+        ],
+        "publishers": [
+          "Happy Broccoli Games"
+        ]
+      }
+    },
+    {
+      "name": "Cecilia",
+      "appid": 5080570,
+      "slug": "cecilia",
+      "pool": "A",
+      "eaState": null,
+      "releaseDate": "2026-12-02",
+      "ageDays": -7,
+      "daysToRelease": 7,
+      "reviews": 0,
+      "words": 148,
+      "guideWords": 36,
+      "guideShare": 24.3,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "cecilia.wiki",
+          "status": "000",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "cecilia.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "ceciliawiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "A",
+      "detail": {
+        "genres": [
+          "Action",
+          "Adventure",
+          "Indie",
+          "RPG"
+        ],
+        "movies": 3,
+        "shots": 8,
+        "developers": [
+          "Okendi Studio"
+        ],
+        "publishers": [
+          "Okendi Studio"
+        ]
+      }
+    },
+    {
+      "name": "Cursemark",
+      "appid": 3219180,
+      "slug": "cursemark",
+      "pool": "B",
       "eaState": "in-ea",
-      "reviews": 511,
-      "words": 30,
-      "guideWords": 10,
-      "guideShare": 32.3,
+      "releaseDate": "2026-06-08",
+      "ageDays": 170,
+      "daysToRelease": -170,
+      "reviews": 644,
+      "words": 99,
+      "guideWords": 34,
+      "guideShare": 33.3,
       "P": 1,
       "P_eff": 1,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "cursemark.wiki",
+          "status": "200",
+          "urls": 15,
+          "verdict": "薄",
+          "ageDays": null
+        },
+        {
+          "domain": "cursemark.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "cursemarkwiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "B",
+      "detail": {
+        "genres": [
+          "Action",
+          "Adventure",
+          "Indie",
+          "RPG",
+          "Early Access"
+        ],
+        "movies": 3,
+        "shots": 17,
+        "developers": [
+          "CLYDE games"
+        ],
+        "publishers": [
+          "Mad Mushroom"
+        ]
+      }
+    }
+  ],
+  "nearMiss": [
+    {
+      "name": "Noble Fates",
+      "slug": "noblefates",
+      "eaState": null,
+      "reviews": 1540,
+      "words": 74,
+      "guideWords": 29,
+      "guideShare": 39.2,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "排序靠后（三闸已过）"
+    },
+    {
+      "name": "Rift Wizard 3",
+      "slug": "riftwizard3",
+      "eaState": "in-ea",
+      "reviews": 459,
+      "words": 42,
+      "guideWords": 24,
+      "guideShare": 57.1,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "排序靠后（三闸已过）"
+    },
+    {
+      "name": "Loftia",
+      "slug": "loftia",
+      "eaState": null,
+      "reviews": 1683,
+      "words": 182,
+      "guideWords": 15,
+      "guideShare": 7.7,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "排序靠后（三闸已过）"
+    },
+    {
+      "name": "Chrono CCG",
+      "slug": "chronoccg",
+      "eaState": "in-ea",
+      "reviews": 719,
+      "words": 53,
+      "guideWords": 15,
+      "guideShare": 28.3,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "排序靠后（三闸已过）"
+    },
+    {
+      "name": "YOU ARE THE MONSTER",
+      "slug": "youarethemonster",
+      "eaState": "in-ea",
+      "reviews": 519,
+      "words": 71,
+      "guideWords": 11,
+      "guideShare": 15.5,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 11<15"
+    },
+    {
+      "name": "Last Pirates: Die Together",
+      "slug": "lastpiratesdietogether",
+      "eaState": "in-ea",
+      "reviews": 444,
+      "words": 36,
+      "guideWords": 11,
+      "guideShare": 29.7,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 11<15"
+    },
+    {
+      "name": "STARSEEKER: Astroneer Expeditions",
+      "slug": "starseekerastroneerexpeditions",
+      "eaState": "in-ea",
+      "reviews": 840,
+      "words": 50,
+      "guideWords": 10,
+      "guideShare": 19.2,
+      "P": 0,
+      "P_eff": 0,
       "serp": null,
       "why": "攻略型词 10<15"
     },
     {
-      "name": "Camelot Unchained",
-      "slug": "camelotunchained",
+      "name": "OFFBEAT",
+      "slug": "offbeat",
       "eaState": "in-ea",
-      "reviews": 383,
-      "words": 113,
+      "reviews": 692,
+      "words": 217,
       "guideWords": 9,
-      "guideShare": 7.9,
+      "guideShare": 4.1,
       "P": 1,
       "P_eff": 1,
       "serp": null,
       "why": "攻略型词 9<15"
     },
     {
-      "name": "Groundwork Simulator",
-      "slug": "groundworksimulator",
-      "eaState": "in-ea",
-      "reviews": 1246,
-      "words": 49,
+      "name": "The Wolf Among Us Remastered",
+      "slug": "thewolfamongusremastered",
+      "eaState": null,
+      "reviews": 1455,
+      "words": 103,
       "guideWords": 9,
-      "guideShare": 18.4,
-      "P": 1,
-      "P_eff": 1,
-      "serp": null,
-      "why": "攻略型词 9<15"
-    },
-    {
-      "name": "Sudden Attack Zero Point",
-      "slug": "suddenattackzeropoint",
-      "eaState": "in-ea",
-      "reviews": 1854,
-      "words": 41,
-      "guideWords": 8,
-      "guideShare": 19.5,
-      "P": 1,
-      "P_eff": 1,
-      "serp": null,
-      "why": "攻略型词 8<15"
-    },
-    {
-      "name": "Gunman Contracts - Stand Alone",
-      "slug": "gunmancontractsstandalone",
-      "eaState": "in-ea",
-      "reviews": 1858,
-      "words": 35,
-      "guideWords": 8,
-      "guideShare": 22.9,
-      "P": 1,
-      "P_eff": 1,
-      "serp": null,
-      "why": "攻略型词 8<15"
-    },
-    {
-      "name": "City Car Driving 2.0",
-      "slug": "citycardriving20",
-      "eaState": "in-ea",
-      "reviews": 1394,
-      "words": 59,
-      "guideWords": 7,
-      "guideShare": 11.9,
+      "guideShare": 8.1,
       "P": 0,
       "P_eff": 0,
       "serp": null,
-      "why": "攻略型词 7<15"
+      "why": "攻略型词 9<15"
     },
     {
-      "name": "ROB RUN",
-      "slug": "robrun",
-      "eaState": null,
-      "reviews": 48055,
-      "words": 57,
-      "guideWords": 7,
-      "guideShare": 12.1,
-      "P": 2,
-      "P_eff": 2,
-      "serp": null,
-      "why": "攻略型词 7<15"
-    },
-    {
-      "name": "One Way Tickets",
-      "slug": "onewaytickets",
+      "name": "Soulbound: Online",
+      "slug": "soulboundonline",
       "eaState": "in-ea",
-      "reviews": 1758,
-      "words": 83,
-      "guideWords": 6,
-      "guideShare": 7.2,
+      "reviews": 643,
+      "words": 50,
+      "guideWords": 9,
+      "guideShare": 18,
       "P": 1,
       "P_eff": 1,
       "serp": null,
-      "why": "攻略型词 6<15"
-    },
-    {
-      "name": "Japanese Ramen Simulator",
-      "slug": "japaneseramensimulator",
-      "eaState": "in-ea",
-      "reviews": 851,
-      "words": 32,
-      "guideWords": 6,
-      "guideShare": 18.8,
-      "P": 1,
-      "P_eff": 1,
-      "serp": null,
-      "why": "攻略型词 6<15"
+      "why": "攻略型词 9<15"
     }
   ]
 }

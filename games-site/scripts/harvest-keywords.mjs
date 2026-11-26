@@ -589,6 +589,19 @@ function archiveLegacyMainReport() {
   }
 }
 
+/* 整轮请求全部失败 ≠ 没有需求（2026-11-26 加）。
+   2026-11-24 Queen's Domain 21/21 请求全失败，脚本照常写了一份 0 词报告，daily-scan 判
+   「词不足 0<20」把它当没需求；次日网络恢复采到 111 词就建站了。全失败时 MUST
+   不写报告、不改 .data，并以退出码 3 让调用方记「不可判定」。
+   只有 failures === requests 才算；部分失败（HTTP 200 但返回 0 条）是真实无词，照常写。 */
+if (summary.stats.requests > 0 && summary.stats.failures >= summary.stats.requests) {
+  console.error(
+    `✗ 采词失败：${summary.stats.failures}/${summary.stats.requests} 次请求全部失败 —— 不写报告、不改数据（退出码 3）。` +
+      `这不是「没有需求」，调用方 MUST 记不可判定，稍后重采。`,
+  );
+  process.exit(3);
+}
+
 if (WRITE) {
   fs.mkdirSync(DATA_DIR, { recursive: true });
   archiveLegacyMainReport();

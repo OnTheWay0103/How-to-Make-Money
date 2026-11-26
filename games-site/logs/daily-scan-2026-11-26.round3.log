@@ -1,0 +1,219 @@
+▶ 三池：A 前瞻 T+0~T+21 ｜ B EA 30~180 天·仅限在营 EA（评测 ≥ 300） ｜ C 发售 最近 30 天（评测 ≥ 10）
+curl: (28) SSL connection timeout
+    …池 C 已翻 10 页 / 1000 行
+    …池 C 已翻 20 页 / 2000 行
+    …池 C 已翻 30 页 / 3000 行
+    …池 C 已翻 40 页 / 4000 行
+    …池 C 已翻 50 页 / 5000 行
+    …池 C 已翻 60 页 / 6000 行
+  C 池（已发售）：67 页 / 6700 行 / 最早 2026-10-25（已翻到窗口边界）
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3003 ms: Timeout was reached
+    …池 B 已翻 10 页 / 1000 行
+    …池 B 已翻 20 页 / 2000 行
+  B 池（EA 在营）：21 页 / 2100 行 / 最早 2026-05-14（已翻到窗口边界）
+curl: (28) SSL connection timeout
+curl: (28) SSL connection timeout
+    …池 A 已翻 10 页 / 1000 行
+    …池 A 已翻 20 页 / 2000 行
+  A 池（未发售）：20 页 / 2000 行 / 最晚 2026-11-26（已翻到窗口边界）
+  去重后 10046 个（C 6700 / B 1381 / A 1965）
+  预筛：A 1727 / B 71 / C 1607 ｜ 已建站 40 ｜ 无日期 212 ｜ 评测不足 6093 ｜ 窗口外 133
+    EA 状态 50/71（本批 50 个）
+    EA 状态 71/71（本批 21 个）
+  B 池 EA 判定：在营 38 ｜ 已转正 33（已剔除）｜ 不可判定 0
+  池 A 类型闸拦掉 1 个（例：4th Supplementary — 非攻略型类型（Indie））
+curl: (28) Operation timed out after 12005 milliseconds with 0 bytes received
+curl: (28) Operation timed out after 12005 milliseconds with 0 bytes received
+curl: (28) SSL connection timeout
+curl: (28) SSL connection timeout
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3003 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3006 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3003 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3002 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3004 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3004 ms: Timeout was reached
+curl: (28) Operation timed out after 12006 milliseconds with 0 bytes received
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3006 ms: Timeout was reached
+curl: (28) Operation timed out after 12000 milliseconds with 0 bytes received
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3003 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3006 ms: Timeout was reached
+curl: (28) Operation timed out after 12004 milliseconds with 0 bytes received
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3004 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3006 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3004 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3006 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3005 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3005 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3005 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3006 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3006 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3006 ms: Timeout was reached
+curl: (28) SSL connection timeout
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3006 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3003 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3006 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3005 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3006 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3006 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3006 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3003 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3005 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3005 ms: Timeout was reached
+  池 C 类型闸拦掉 5 个（例：Dice Hoarder — 非攻略型类型（Casual/Indie））
+  闸门3（撞名/可写性）排除 3 个：Dirty Business / Nazi Zombies / FISH（TTL 30 天；放回用 --unreject3 <slug>）
+  闸门2（SERP 结论，采词前生效）排除 5 个：Tyr / Sandustry / OpenFront / Funnel Runners / The Lantern of the Laughless Saint（TTL 30 天；已落盘的不再占采词名额，名额让给更深候选）
+
+▶ 采词前竞争预探测 44 个（{slug}.wiki / {slug}.wiki.gg / {slug}wiki.com）
+curl: (6) Could not resolve host: 1000milliardendollarkohleundstahl.wiki
+curl: (6) Could not resolve host: 1000milliardendollarkohleundstahlwiki.com
+curl: (6) Could not resolve host: carryontogetherwiki.com
+curl: (6) Could not resolve host: ageoffailonbirthofthehero.wiki
+curl: (6) Could not resolve host: ageoffailonbirthoftheherowiki.com
+curl: (6) Could not resolve host: abandonedbelow.wiki
+curl: (6) Could not resolve host: abandonedbelowwiki.com
+curl: (6) Could not resolve host: arcanarifttactics.wiki
+curl: (6) Could not resolve host: arcanarifttacticswiki.com
+curl: (6) Could not resolve host: astralthroneiiageofthephoenix.wiki
+curl: (6) Could not resolve host: astralthroneiiageofthephoenixwiki.com
+curl: (6) Could not resolve host: awakeorsleepanomaly.wiki
+curl: (6) Could not resolve host: awakeorsleepanomalywiki.com
+curl: (6) Could not resolve host: charmosaic.wiki
+curl: (6) Could not resolve host: charmosaicwiki.com
+curl: (6) Could not resolve host: alifeasthemingfades.wiki
+curl: (6) Could not resolve host: alifeasthemingfadeswiki.com
+curl: (6) Could not resolve host: soulboundonlinewiki.com
+curl: (6) Could not resolve host: starseekerastroneerexpeditions.wiki
+curl: (6) Could not resolve host: starseekerastroneerexpeditionswiki.com
+curl: (6) Could not resolve host: chronoccgwiki.com
+curl: (6) Could not resolve host: gachacapsuleshopsimulatorakihabara.wiki
+curl: (6) Could not resolve host: gachacapsuleshopsimulatorakihabarawiki.com
+curl: (6) Could not resolve host: japaneseramensimulatorwiki.com
+curl: (6) Could not resolve host: theguild1remakeeuropa1410.wiki
+curl: (6) Could not resolve host: theguild1remakeeuropa1410wiki.com
+curl: (6) Could not resolve host: wonderiawiki.com
+curl: (6) Could not resolve host: camelotunchainedwiki.com
+curl: (6) Could not resolve host: lastpiratesdietogether.wiki
+curl: (6) Could not resolve host: lastpiratesdietogetherwiki.com
+curl: (6) Could not resolve host: cursemarkwiki.com
+curl: (6) Could not resolve host: youarethemonster.wiki
+curl: (6) Could not resolve host: youarethemonsterwiki.com
+curl: (6) Could not resolve host: riftwizard3wiki.com
+curl: (6) Could not resolve host: betterminesweeper.wiki
+curl: (6) Could not resolve host: betterminesweeperwiki.com
+curl: (6) Could not resolve host: nucleardesignbureauwiki.com
+curl: (6) Could not resolve host: offbeatwiki.com
+curl: (6) Could not resolve host: witheringrealmswiki.com
+curl: (28) Failed to connect to herecomesthehorde.wiki port 443 after 6004 ms: Timeout was reached
+curl: (6) Could not resolve host: herecomesthehordewiki.com
+curl: (6) Could not resolve host: dpsdesktoppensionsquad.wiki
+curl: (6) Could not resolve host: dpsdesktoppensionsquadwiki.com
+curl: (6) Could not resolve host: crack.wiki
+curl: (6) Could not resolve host: crackwiki.com
+curl: (6) Could not resolve host: ancientwarfarethehandynasty.wiki
+curl: (6) Could not resolve host: ancientwarfarethehandynastywiki.com
+curl: (6) Could not resolve host: dungeonboundwiki.com
+curl: (6) Could not resolve host: thewolfamongusremasteredwiki.com
+curl: (6) Could not resolve host: geoplaneticalwiki.com
+curl: (6) Could not resolve host: blacksmithmasterwiki.com
+curl: (6) Could not resolve host: drawquariumwiki.com
+curl: (28) Failed to connect to scarecrow90scrimestory.wiki port 443 after 6002 ms: Timeout was reached
+curl: (6) Could not resolve host: scarecrow90scrimestorywiki.com
+curl: (6) Could not resolve host: epicsevenwiki.com
+curl: (6) Could not resolve host: mightandmagicthecardgame.wiki
+curl: (6) Could not resolve host: mightandmagicthecardgamewiki.com
+curl: (6) Could not resolve host: motocrossthegamewiki.com
+curl: (6) Could not resolve host: melvoridle2arunescapeadventure.wiki
+curl: (6) Could not resolve host: melvoridle2arunescapeadventurewiki.com
+curl: (6) Could not resolve host: nomaddrivewiki.com
+curl: (6) Could not resolve host: onemorelawnwiki.com
+curl: (28) Failed to connect to monomoon.wiki port 443 after 6004 ms: Timeout was reached
+curl: (6) Could not resolve host: monomoonwiki.com
+curl: (6) Could not resolve host: paopaowiki.com
+  探测全部 P<3，无剔除
+  采词队列 20 个（配额 A 2 / B 6 / C 6；首次 15 / 过期重采 5 / 5 天内已采跳过 5）：A 2 B 12 C 6
+
+▶ 采词队列 20 个（上限 --max-harvest 20）
+    1000 Milliarden Dollar - Kohle und Stahl：genre=default
+  ✗ [A] 1000 Milliarden Dollar - Kohle und Stahl：独立词 0｜攻略型 0（0%）｜发售前无后缀词（观察，不判死）
+  · Carry On Together：已有 历史 报告，今天重采（窗口滚动 = 天然复采）
+    Carry On Together：genre=sim
+  ✗ [A] Carry On Together：独立词 21｜攻略型 0（0%）｜攻略型词 0<8
+    A Life as the Ming Fades：genre=sim
+  ✗ [B] A Life as the Ming Fades：独立词 0｜攻略型 0（0%）｜词不足 0<20
+    Soulbound: Online：genre=roguelite
+  ✗ [B] Soulbound: Online：独立词 50｜攻略型 9（18%）｜攻略型词 9<15
+    STARSEEKER: Astroneer Expeditions：genre=coop
+  ✗ [B] STARSEEKER: Astroneer Expeditions：独立词 50｜攻略型 10（19.2%）｜攻略型词 10<15
+    Chrono CCG：genre=default
+  ✓ [B] Chrono CCG：独立词 53｜攻略型 15（28.3%）｜PASS
+    Gacha Capsule Shop Simulator - Akihabara：genre=sim
+  ✗ [B] Gacha Capsule Shop Simulator - Akihabara：独立词 9｜攻略型 1（11.1%）｜词不足 9<20
+    Last Pirates: Die Together：genre=coop
+  ✗ [B] Last Pirates: Die Together：独立词 36｜攻略型 11（29.7%）｜攻略型词 11<15
+    Here Comes the Horde：genre=roguelite
+  ✗ [C] Here Comes the Horde：独立词 11｜攻略型 0（0%）｜词不足 11<20
+    DPS: Desktop Pension Squad：genre=rpg
+  ✗ [C] DPS: Desktop Pension Squad：独立词 4｜攻略型 1（25%）｜词不足 4<20
+  · CRACK：已有 历史 报告，今天重采（窗口滚动 = 天然复采）
+    CRACK：genre=sim
+  ✓ [C] CRACK：独立词 216｜攻略型 48（22.1%）｜PASS
+    Ancient Warfare: The Han Dynasty：genre=default
+  ✗ [C] Ancient Warfare: The Han Dynasty：独立词 15｜攻略型 1（6.7%）｜词不足 15<20
+  · Dungeonbound：已有 历史 报告，今天重采（窗口滚动 = 天然复采）
+    Dungeonbound：genre=roguelite
+  ✗ [C] Dungeonbound：独立词 1｜攻略型 0（0%）｜词不足 1<20
+    The Wolf Among Us Remastered：genre=default
+  ✗ [C] The Wolf Among Us Remastered：独立词 103｜攻略型 9（8.1%）｜攻略型词 9<15
+    Cursemark：genre=roguelite
+  ✓ [B] Cursemark：独立词 99｜攻略型 34（33.3%）｜PASS
+    YOU ARE THE MONSTER：genre=default
+  ✗ [B] YOU ARE THE MONSTER：独立词 71｜攻略型 11（15.5%）｜攻略型词 11<15
+    Rift Wizard 3：genre=roguelite
+  ✓ [B] Rift Wizard 3：独立词 42｜攻略型 24（57.1%）｜PASS
+    Better Minesweeper：genre=default
+  ✗ [B] Better Minesweeper：独立词 8｜攻略型 0（0%）｜词不足 8<20
+  · Nuclear Design Bureau：已有 2026-11-19 报告，今天重采（窗口滚动 = 天然复采）
+    Nuclear Design Bureau：genre=sim
+  ✗ [B] Nuclear Design Bureau：独立词 18｜攻略型 4（22.2%）｜词不足 18<20
+  · OFFBEAT：已有 2026-11-19 报告，今天重采（窗口滚动 = 天然复采）
+    OFFBEAT：genre=default
+  ✗ [B] OFFBEAT：独立词 217｜攻略型 9（4.1%）｜攻略型词 9<15
+
+▶ 历史已过闸顺延 5 个（窗口内 + 报告 ≤ 14 天 + 未被闸门2/3 排除）：Find The Needle(43/117@13d) / Apple Crumble(40/232@13d) / Cecilia(36/148@13d) / Noble Fates(29/74@12d) / Loftia(15/182@12d)
+
+▶ 竞争探测 9 个（{slug}.wiki / {slug}.wiki.gg / {slug}wiki.com）
+  ✓ [B] Chrono CCG：P=0（老 0 / 新 0）｜无站
+  ✓ [C] CRACK：P=0（老 0 / 新 0）｜无站
+  ✓ [B] Cursemark：P=1（老 0 / 新 1）｜cursemark.wiki:15?
+  ✓ [B] Rift Wizard 3：P=0（老 0 / 新 0）｜无站
+curl: (6) Could not resolve host: findtheneedlewiki.com
+  ✓ [C] Find The Needle：P=1（老 0 / 新 1）｜findtheneedle.wiki:60@84d
+curl: (6) Could not resolve host: applecrumble.wiki
+curl: (6) Could not resolve host: applecrumblewiki.com
+  ✓ [A] Apple Crumble：P=0（老 0 / 新 0）｜无站
+curl: (6) Could not resolve host: cecilia.wiki
+curl: (6) Could not resolve host: ceciliawiki.com
+  ✓ [A] Cecilia：P=0（老 0 / 新 0）｜无站
+curl: (28) Failed to connect to noblefates.wiki port 443 after 6003 ms: Timeout was reached
+curl: (6) Could not resolve host: noblefateswiki.com
+  ✓ [C] Noble Fates：P=0（老 0 / 新 0）｜无站
+curl: (6) Could not resolve host: loftia.wiki
+  ✓ [C] Loftia：P=0（老 0 / 新 0）｜无站
+  原始表：logs/daily-scan-2026-11-26.rows.jsonl（10046 行）
+
+── 建站队列（产能闸：每天最多 5 个） ──
+  # | 池 | EA | 游戏 | 发售 | 评测 | 独立词 | 攻略型词 | 攻略型占比 | P
+  1 | C | — | CRACK | 2026-10-26（D+30） | 1927 | 216 | 48 | 22.1% | 0
+  2 | C | — | Find The Needle | 2026-11-06（D+19） | 1090 | 117 | 43 | 33.9% | 1
+  3 | A | — | Apple Crumble | 2026-12-02（T+7） | 0 | 232 | 40 | 17.1% | 0
+  4 | A | — | Cecilia | 2026-12-02（T+7） | 0 | 148 | 36 | 24.3% | 0
+  5 | B | in-ea | Cursemark | 2026-06-08（D+170） | 644 | 99 | 34 | 33.3% | 1
+
+── 差一点（进不了今天队列，明天窗口还在会重扫）──
+  · Noble Fates（评测 1540，词 74，排序靠后（三闸已过））
+  · Rift Wizard 3（评测 459，词 42，排序靠后（三闸已过））
+  · Loftia（评测 1683，词 182，排序靠后（三闸已过））
+  · Chrono CCG（评测 719，词 53，排序靠后（三闸已过））
+  · YOU ARE THE MONSTER（评测 519，词 71，攻略型词 11<15）
+
+已写入 logs/daily-scan-2026-11-26.json / .md

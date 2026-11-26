@@ -20,6 +20,10 @@
  *   ②b 采词前预探测 短名单全部先探域名，P ≥ 3 的不进采词队列（2026-11-17 加，省采词预算）
  *   ③ 采词+闸门 A 池独立词 ≥12 且攻略型 ≥8（发售前 Suggest 未饱和）；B/C 池 ≥20 / ≥15
  *               配额 A 2 / B 6 / C 6，总量 20，余量按 B→C→A 补位（2026-11-17 由 A8 改）
+ *               **轮转（2026-11-26 加）**：ROTATE_DAYS（默认 5）天内采过的候选不占名额，
+ *               从没采过 / 报告过期的排前 —— 否则队列会连续多日逐字相同（11-20~26 实测）
+ *   ③b 历史顺延  当前窗口内、报告通过闸 1（≤ HISTORICAL_MAX_AGE 天）、未被闸门 2/3 排除的候选
+ *               并进建站池 —— 否则「当天没挤进短名单」的候选永远不再出现（Noble Fates 案例）
  *   ④ 竞争探测  `{slug}.wiki` / `{slug}.wiki.gg` / `{slug}wiki.com`，P ≥ 3 跳过
  *        ⚠️ 探测只看得见「以游戏名做域名」的站，看不见 Fextralife / Game8 / Fandom 这类品牌
  *        聚合站的游戏页（2026-11-10 Phantom Blade Zero：探测 P=0.5，实际 Fextralife + Game8
@@ -97,6 +101,23 @@ const MAX_C = quota('--max-c', 6);
 /* 总采词预算固定 20，不随 A/B/C 配额之和变 —— 2026-11-17 A 从 8 降到 2 后，
    总量必须是 20（省下的 6 个按补位顺序给 B/C），否则等于把预算一起砍掉。 */
 const MAX_HARVEST = quota('--max-harvest', 20);
+/* 采词轮转（2026-11-26 加）：同一候选 ROTATE_DAYS 天内不重复采词。
+   失效模式（2026-11-20~26 实测）：短名单按评测数/速度排序，队列连续 7 天逐字相同 ——
+   ROB RUN / One Way Tickets / Camelot Unchained 这些「评测多、攻略词少」的大作每天占满 20 个
+   名额，C 池 1,485 个候选只采 6 个、B 池 38 个里 29 个已测过却仍天天重测。
+   轮转后：从没采过的排最前（tier 0），报告过期的（≥ ROTATE_DAYS）其次（tier 1），
+   最近测过的排最后且不占名额（tier 2）—— 20 个名额每天推进到更深的候选。
+   MUST NOT 把 ROTATE_DAYS 设成 0 当默认：0 = 全部重采，就是原来的冻结行为。 */
+const rotRaw = Number(val('--rotate-days', '5'));
+const ROTATE_DAYS = Number.isFinite(rotRaw) ? Math.max(0, rotRaw) : 5;
+/* 历史已过闸候选顺延（2026-11-26 加）：建站队列原来只取「当天采词的 20 个」（pool = gate1），
+   于是历史上过了闸 1、但当天没挤进短名单的候选永远不再出现。实测 Noble Fates（74/29，P=0）、
+   Loftia（182/15，P=0）、Find The Needle（117/43）三份报告仍在本轮 C 窗口内、无 gate2/3 排除记录，
+   却一次也没被建。现在把「窗口内 + 报告通过闸 1 + 报告不超过 HISTORICAL_MAX_AGE 天 +
+   未被闸门 2/3 排除」的候选并进 pool，一起过闸门 2 排产能闸。
+   CAP 是为了给 store appdetails 和域名探测留预算；排序取攻略型词最多的一批。 */
+const HISTORICAL_CAP = quota('--historical-cap', 30);
+const HISTORICAL_MAX_AGE = quota('--historical-max-age', 14);
 /* 2026-11-13 由 40 改 80：C 池窗口拉到 30 天后，40 页只翻到 D+17（实测 4000 行 = 2026-10-27~
    11-13，约 235 条/天），10-14~10-26 那 13 天的游戏直接被页数上限截掉、窗口等于没加宽。
    30 天 ≈ 7050 行 ≈ 71 页，留余量取 80。B 池 19 页就到窗口边界、A 池到 T+21 即停，不受影响。 */
@@ -753,11 +774,58 @@ const SHORTLIST = { A: Math.max(MAX_A * 3, 8), B: Math.max(MAX_B * 3, 8), C: Mat
    Rejected Draft（92 / 2 天），绝对值排的是 Enshrouded / Silica / One Way Tickets 这种真量级。 */
 const velocity = (r) => (r.reviews ?? 0) / Math.max(1, r.ageDays ?? 1);
 const sortShort = {
-  // A 池没有评测数可用，先按「离发售越远越先」——留出建站和收录时间
-  A: (a, b) => b.daysToRelease - a.daysToRelease || a.name.localeCompare(b.name),
+  /* A 池没有评测数可用。2026-11-26 把「离发售越远越先」改成「离发售越近越先」：
+     反过来排的话，2 个采词名额每天给的都是 T+21 的候选，而 Suggest 要到临近发售才长出
+     codes / tier list 这类后缀 —— 11-20~26 每天 A 池都采到 0 词，等于 10% 预算稳定空转。
+     近的先采，发售前 3–5 页骨架仍然来得及（A 池不发长文）。 */
+  A: (a, b) => a.daysToRelease - b.daysToRelease || b.reviews - a.reviews || a.name.localeCompare(b.name),
   B: (a, b) => velocity(b) - velocity(a) || b.reviews - a.reviews || a.name.localeCompare(b.name),
   C: (a, b) => b.reviews - a.reviews || a.ageDays - b.ageDays || a.name.localeCompare(b.name),
 };
+
+/* 攻略型/信息型分类正则（2026-11-26 从 ③ 上移到此处）：
+   reportState 在短名单排序里就要读报告，而 parseReport 是函数声明、会提前被调用——
+   原来这两个 const 定义在 ③ 段，早调用会踩 TDZ（`Cannot access before initialization`）。
+   ⚠️ 新增分类 MUST 同步加进这个正则，否则该分类的词既不算攻略型也不算信息型 ——
+   只占总数的空洞，闸门 1 会用偏小的攻略型词去判生死（2026-11-12：Mods/Maps/Modes/Settings
+   四类漏在这里，GROUND BRANCH 攻略型词被算成 61 而不是 138）。当前攻略型 13 类，见 docs 4.3。 */
+const GUIDE_CATS = /^(Codes|Tier List|Best\/Ranking|Boss\/Characters|Build\/Class|Weapons\/Gear|Mods|Maps|Modes\/Missions|Settings\/Controls|How-to|Guide\/Beginner|Co-op\/Multiplayer)/;
+const INFO_CATS = /^(Info|Other)/;
+
+/* ─── 报告状态（2026-11-26 加，服务采词轮转 + 历史候选顺延）──────────────────
+   parseReport 只读 markdown 头，分不出「真没需求」和「整轮请求失败」：
+   2026-11-24 Queen's Domain 21/21 请求全失败，报告头写着 0 词，扫描判「词不足 0<20」，
+   次日采到 111 词就建了站。所以这里同时读 .data/<slug>.json 的 runs[] 最后一条，
+   failures>0 且 raw=0 的一律当「没有可用报告」，让候选回到 tier 0 重采。 */
+const REPORT_STATE_CACHE = new Map();
+function reportState(slug) {
+  if (REPORT_STATE_CACHE.has(slug)) return REPORT_STATE_CACHE.get(slug);
+  const rep = parseReport(slug);
+  let failed = false;
+  if (rep) {
+    try {
+      const data = JSON.parse(fs.readFileSync(path.join(ROOT, 'keyword-results', '.data', `${slug}.json`), 'utf8'));
+      const last = (data.runs ?? []).at(-1);
+      failed = Boolean(last && last.failures > 0 && last.raw === 0);
+    } catch {
+      /* 没有 .data（老报告）→ 不算失败 */
+    }
+  }
+  const usable = rep && !failed ? rep : null;
+  const ageDays = usable?.collectedAt
+    ? Math.max(0, Math.floor((TODAY - new Date(`${usable.collectedAt}T00:00:00Z`)) / 864e5))
+    : Infinity;
+  const state = {
+    rep: usable,
+    failed,
+    ageDays,
+    // tier 0 从没采过（或报告是失败产物）→ 必须采；tier 1 过期 → 该重采；
+    // tier 2 最近测过 → 排最后，且不占今天的采词名额
+    tier: !usable ? 0 : ageDays >= ROTATE_DAYS ? 1 : 2,
+  };
+  REPORT_STATE_CACHE.set(slug, state);
+  return state;
+}
 
 const shortlist = {};
 const typeRejected = { A: [], B: [], C: [] };
@@ -787,7 +855,26 @@ for (const p of ['A', 'B', 'C']) {
      扫到 6 倍短名单还没填满就收手，剩下的用 deferred 补。 */
   const scanCap = SHORTLIST[p] * 6;
   let scanned = 0;
-  for (const row of candidates[p].slice().sort(sortShort[p])) {
+  /* 短名单顺序（2026-11-26 改）：
+     ① 从没采过的（tier 0）与报告过期的（tier 1）按 **2:1 穿插**，tier 1 里最老的先插 ——
+        只按 tier 排的话 C 池 1,364 个 tier 0 会永远占满短名单，过期报告一次也重采不到，
+        而「窗口滚动 = 天然复采」正是靠重采生效的（Queen's Domain 11-22 采到 50 词、
+        11-24 重采到 111 词才过闸）。
+     ② 最近采过的（tier 2）垫底，只在短名单没填满时补位（它们今天不占采词名额）。 */
+  const sortBy = sortShort[p];
+  const t0 = candidates[p].filter((r) => reportState(r.slug).tier === 0).sort(sortBy);
+  const t1 = candidates[p]
+    .filter((r) => reportState(r.slug).tier === 1)
+    .sort((a, b) => reportState(b.slug).ageDays - reportState(a.slug).ageDays || sortBy(a, b));
+  const t2 = candidates[p].filter((r) => reportState(r.slug).tier === 2).sort(sortBy);
+  const ordered = [];
+  for (let i0 = 0, i1 = 0; i0 < t0.length || i1 < t1.length; ) {
+    if (i0 < t0.length) ordered.push(t0[i0++]);
+    if (i0 < t0.length) ordered.push(t0[i0++]);
+    if (i1 < t1.length) ordered.push(t1[i1++]);
+  }
+  ordered.push(...t2);
+  for (const row of ordered) {
     if (picked.length >= SHORTLIST[p] || scanned >= scanCap) break;
     scanned++;
     const g3 = gate3Rejects.get(row.slug);
@@ -889,12 +976,17 @@ if (DO_HARVEST && DO_PROBE) {
   );
 }
 
-/* 采词预算 A/B/C 固定配额，某池不够时按 A→B→C 顺序把余量让给后面的池 */
+/* 采词预算 A/B/C 固定配额，某池不够时把余量让给后面的池。
+   2026-11-26 加轮转闸：最近 ROTATE_DAYS 天测过的候选不占名额（tier 2），名额顺势落到
+   更深的候选上。--force-harvest 时忽略轮转，全部重采（改品类/种子表后仍按老口径）。 */
+const eligibleForHarvest = (p) =>
+  shortlist[p].filter((row) => FORCE_HARVEST || reportState(row.slug).ageDays >= ROTATE_DAYS);
 const harvestQueue = [];
 let budgetLeft = MAX_HARVEST;
 for (const [p, cap] of [['A', MAX_A], ['B', MAX_B], ['C', MAX_C]]) {
-  const take = Math.min(cap, shortlist[p].length, budgetLeft);
-  harvestQueue.push(...shortlist[p].slice(0, take));
+  const eligible = eligibleForHarvest(p);
+  const take = Math.min(cap, eligible.length, budgetLeft);
+  harvestQueue.push(...eligible.slice(0, take));
   budgetLeft -= take;
 }
 /* 还有余量（某池没货）→ 补满。顺序 B → C → A（2026-11-17 改，原为 A→B→C）：
@@ -904,24 +996,27 @@ for (const [p, cap] of [['A', MAX_A], ['B', MAX_B], ['C', MAX_C]]) {
 if (budgetLeft > 0) {
   for (const p of ['B', 'C', 'A']) {
     if (!budgetLeft) break;
-    const rest = shortlist[p].filter((r) => !harvestQueue.includes(r));
+    const rest = eligibleForHarvest(p).filter((r) => !harvestQueue.includes(r));
     const take = Math.min(budgetLeft, rest.length);
     harvestQueue.push(...rest.slice(0, take));
     budgetLeft -= take;
   }
 }
+/* 轮转口径必须在采词前快照：采完报告就是「今天」，tier 会从 0/1 变成 2，
+   采完再算会得到 first=0 / stale=0（2026-11-26 首次验证时踩到）。 */
+const rotationStats = {
+  days: ROTATE_DAYS,
+  first: harvestQueue.filter((r) => reportState(r.slug).tier === 0).length,
+  stale: harvestQueue.filter((r) => reportState(r.slug).tier === 1).length,
+  skipped: ['A', 'B', 'C'].reduce((n, p) => n + shortlist[p].length - eligibleForHarvest(p).length, 0),
+};
 log(
-  `  采词队列 ${harvestQueue.length} 个（配额 A ${MAX_A} / B ${MAX_B} / C ${MAX_C}）` +
+  `  采词队列 ${harvestQueue.length} 个（配额 A ${MAX_A} / B ${MAX_B} / C ${MAX_C}；` +
+    `首次 ${rotationStats.first} / 过期重采 ${rotationStats.stale} / ${ROTATE_DAYS} 天内已采跳过 ${rotationStats.skipped}）` +
     `：${['A', 'B', 'C'].map((p) => `${p} ${harvestQueue.filter((r) => r.pool === p).length}`).join(' ')}`,
 );
 
 /* ─── ③ 采词 + 闸门 1 ──────────────────────────────────────────────────── */
-
-// ⚠️ 新增分类 MUST 同步加进这个正则，否则该分类的词既不算攻略型也不算信息型 ——
-// 只占总数的空洞，闸门 1 会用偏小的攻略型词去判生死（2026-11-12：Mods/Maps/Modes/Settings
-// 四类漏在这里，GROUND BRANCH 攻略型词被算成 61 而不是 138）。当前攻略型 13 类，见 docs 4.3。
-const GUIDE_CATS = /^(Codes|Tier List|Best\/Ranking|Boss\/Characters|Build\/Class|Weapons\/Gear|Mods|Maps|Modes\/Missions|Settings\/Controls|How-to|Guide\/Beginner|Co-op\/Multiplayer)/;
-const INFO_CATS = /^(Info|Other)/;
 
 function parseReport(slug) {
   const file = path.join(ROOT, 'keyword-results', `${slug}.md`);
@@ -979,7 +1074,9 @@ function harvest(row) {
     );
     return { ok: true, genre };
   } catch (e) {
-    return { ok: false, genre, error: String(e.message || e).split('\n')[0] };
+    // stderr 才有 harvest-keywords 的失败原因（退出码 3 = 整轮请求全失败），message 只有 "Command failed"
+    const detail = String(e.stderr || e.message || e).trim().split('\n').filter(Boolean).at(-1) || String(e);
+    return { ok: false, genre, error: detail };
   }
 }
 
@@ -988,7 +1085,9 @@ const harvested = []; // 所有拿到报告的候选（含没过闸的），供�
 if (DO_HARVEST) {
   log(`\n▶ 采词队列 ${harvestQueue.length} 个（上限 --max-harvest ${MAX_HARVEST}）`);
   for (const row of harvestQueue) {
-    const existing = parseReport(row.slug);
+    // 失败产物（整轮请求失败、报告头 0 词）当「没采过」处理，否则会被判成「需求不足」
+    const existing = reportState(row.slug).rep;
+    row.harvestTier = reportState(row.slug).tier;
     const wantGenre = genreOf(row);
     // 品类改判也算「不新鲜」：报告里记的品类 ≠ 今天这张表判出来的，说明种子集变了，必须重采
     // （2026-11-12 加。不做这一步的话，修好品类映射后当天已有报告会被 `fresh` 跳过，修复不生效）
@@ -1001,14 +1100,20 @@ if (DO_HARVEST) {
       if (!r.ok) {
         log(`  ✗ ${row.name} 采词失败：${r.error}`);
         row.harvestError = r.error;
+        /* 采词失败 ≠ 没需求（2026-11-26 加）。原来这里只记 harvestError、不写 gate1，
+           近失误列表就把它当成「三闸已过、排序靠后」，与事实相反。
+           daily-scan 必须写「不可判定」，MUST NOT 当 0 词判死。 */
+        row.gate1 = `不可判定（采词失败：${r.error}）`;
         harvested.push(row);
         continue;
       }
       log(`    ${row.name}：genre=${r.genre}`);
     }
     const rep = parseReport(row.slug);
+    REPORT_STATE_CACHE.delete(row.slug); // 刚写过，缓存里的旧状态作废
     if (!rep) {
       log(`  ✗ ${row.name} 采词后找不到报告`);
+      row.gate1 = '不可判定（采词后没有报告）';
       harvested.push(row);
       continue;
     }
@@ -1041,6 +1146,54 @@ if (DO_HARVEST) {
   }
 } else {
   log('\n（未加 --harvest：只做 ①②，不采词）');
+}
+
+/* ─── ③b 历史已过闸候选顺延（2026-11-26 加）────────────────────────────────
+   建站队列原来只取「当天采到词且过闸 1」的 20 个，历史报告一律不看。失效模式：
+   Noble Fates（74/29）、Loftia（182/15）在 2026-11-13 就三闸全过、P=0，只因当天排第 6/7 没建，
+   之后再也进不了短名单 —— 报告还在、窗口还在，但队列永远看不到它。
+   这里把「当前三池窗口内 + 报告通过本池闸 1 + 报告 ≤ HISTORICAL_MAX_AGE 天 +
+   没被闸门 2（SERP 落盘结论）/闸门 3（撞名）排除」的候选并进来，和当天采词的候选一起
+   过 ④ 竞争探测与 ⑤ 产能闸。MUST NOT 绕过任何闸门：闸 2 仍然跑，闸 3 仍然要先人工扫词表。
+   报告太老的（> HISTORICAL_MAX_AGE）不直接用 —— 它们会走 tier 1 重采，不接受过期数据建站。 */
+const historical = [];
+if (DO_HARVEST) {
+  const inQueue = new Set(harvestQueue.map((r) => r.slug));
+  for (const p of ['A', 'B', 'C']) {
+    const needWords = p === 'A' ? PRE_MIN_WORDS : MIN_WORDS;
+    const needGuide = p === 'A' ? PRE_MIN_GUIDE_WORDS : MIN_GUIDE_WORDS;
+    for (const row of candidates[p]) {
+      if (inQueue.has(row.slug)) continue;
+      const st = reportState(row.slug);
+      if (!st.rep || st.ageDays > HISTORICAL_MAX_AGE) continue;
+      // 品类改判过（报告是用旧种子集采的）→ 不用，等轮转重采，避免按错的种子建站
+      if (st.rep.genre && st.rep.genre !== genreOf(row)) continue;
+      if (st.rep.independent < needWords || st.rep.guide < needGuide) continue;
+      const g3 = gate3Rejects.get(row.slug);
+      if (g3 && g3.fresh) continue;
+      const sv = serpVerdictsEarly.get(row.slug);
+      const svP = sv && (sv.old !== undefined || sv.new !== undefined) ? (sv.old ?? 0) + Math.min(sv.new ?? 0, 1) : sv?.p;
+      if (sv && sv.fresh && (sv.official || svP >= P_LIMIT)) continue;
+      const why = typeGate(row);
+      if (why) continue;
+      row.report = st.rep;
+      row.words = st.rep.independent;
+      row.guideWords = st.rep.guide;
+      row.guideShare = st.rep.total ? Math.round((st.rep.guide / st.rep.total) * 1000) / 10 : 0;
+      row.gate1 = 'PASS';
+      row.historical = true;
+      row.reportAgeDays = st.ageDays;
+      historical.push(row);
+    }
+  }
+}
+historical.sort((a, b) => b.guideWords - a.guideWords || b.words - a.words);
+if (historical.length > HISTORICAL_CAP) historical.length = HISTORICAL_CAP;
+if (historical.length) {
+  log(
+    `\n▶ 历史已过闸顺延 ${historical.length} 个（窗口内 + 报告 ≤ ${HISTORICAL_MAX_AGE} 天 + 未被闸门2/3 排除）：` +
+      historical.map((r) => `${r.name}(${r.guideWords}/${r.words}@${r.reportAgeDays}d)`).join(' / '),
+  );
 }
 
 /* ─── ④ 竞争探测（域名实测）──────────────────────────────────────────────
@@ -1127,12 +1280,13 @@ function probe(row) {
 }
 
 const pool = DO_HARVEST
-  ? gate1
+  ? [...gate1, ...historical]
   : [...candidates.A, ...candidates.B, ...candidates.C].sort((a, b) => b.reviews - a.reviews || b.ageDays - a.ageDays);
 if (DO_PROBE) {
   log(`\n▶ 竞争探测 ${pool.length} 个（${PROBE_DOMAINS('{slug}').join(' / ')}）`);
   for (const row of pool) {
-    /* 采词前已经探过的（①c）不再重探：一次探测 3 个域名，重复等于白花时间 */
+    /* 采词前已经探过的（①c）不再重探：一次探测 3 个域名，重复等于白花时间。
+       历史顺延的候选在这里第一次探测，probe() 会自己写 gate2（P ≥ 3 即排除）。 */
     if (!row.probe) probe(row);
     const hit = row.probe.filter((p) => p.verdict === '厚' || p.verdict === '薄').map((p) => `${p.domain}:${p.urls || 0}${p.ageDays === null || p.ageDays === undefined ? '?' : `@${p.ageDays}d`}`).join(' ') || '无站';
     const cohort = row.cohort ? `｜红海同批 ${row.cohortSites} 站` : '';
@@ -1216,7 +1370,7 @@ const queue = buildable.slice(0, TOP);
 /* 采词前被 SERP 结论排除的候选也要出现在「差一点」里：它们是「有需求、有攻略型词、
    但竞争已判死」的证据，MUST NOT 因为不占采词名额就从报告里消失（消失 = 下轮无法复核）。 */
 const serpPreRejectedAll = [...serpPreRejected.A, ...serpPreRejected.B, ...serpPreRejected.C];
-const nearMissPool = DO_HARVEST ? [...harvested, ...serpPreRejectedAll] : pool;
+const nearMissPool = DO_HARVEST ? [...harvested, ...historical, ...serpPreRejectedAll] : pool;
 
 /* ─── 原始表落盘（--dump-rows，2026-11-17 加）────────────────────────────────
    stage 从后往前判：queue（进建站队列）> harvested（占过采词名额）> shortlist（进短名单）
@@ -1309,7 +1463,13 @@ const payload = {
     },
     skipped: skipCount,
     harvested: DO_HARVEST ? harvestQueue.length : 0,
-    gate1Pass: DO_HARVEST ? gate1.length : null,
+    // 采词轮转口径（2026-11-26 加）：入队时快照，MUST NOT 在采词后重算（那时都已变成 tier 2）
+    rotation: DO_HARVEST
+      ? { days: rotationStats.days, first: rotationStats.first, stale: rotationStats.stale, skipped: rotationStats.skipped }
+      : { days: ROTATE_DAYS, first: null, stale: null, skipped: null },
+    // 历史已过闸顺延（2026-11-26 加）：不占采词名额，只进 pool 一起过闸门 2 / 产能闸
+    historical: DO_HARVEST ? historical.length : null,
+    gate1Pass: DO_HARVEST ? gate1.length + historical.length : null,
     buildable: DO_PROBE ? buildable.length : null,
     // 闸门 2 的 SERP 回写（logs/serp-verdicts.json）：applied = 生效条数，blocked = 因此被排除的
     serp: { applied: serpApplied, blocked: serpBlocked, ttlDays: SERP_TTL_DAYS },
@@ -1436,7 +1596,7 @@ if (WRITE) {
     '',
     `**B 池构成**：在营 EA ${payload.counts.eaState.inEa} ／ EA 转正 ${payload.counts.eaState.exited}（已在前置闸剔除，不计入上表 B 池数）／ 未判定 ${payload.counts.eaState.unknown}（取不到 ≠ 已转正，保留）`,
     '',
-    `已采词 ${payload.counts.harvested} ｜ 过闸1 ${payload.counts.gate1Pass ?? '—'} ｜ 可建 ${payload.counts.buildable ?? '—'} ｜ 已建站跳过 ${payload.counts.skipped.built}`,
+    `已采词 ${payload.counts.harvested}（首次 ${payload.counts.rotation.first ?? '—'} / 过期重采 ${payload.counts.rotation.stale ?? '—'} / ${payload.counts.rotation.days} 天内已采跳过 ${payload.counts.rotation.skipped ?? '—'}） ｜ 历史已过闸顺延 ${payload.counts.historical ?? '—'} ｜ 过闸1 ${payload.counts.gate1Pass ?? '—'} ｜ 可建 ${payload.counts.buildable ?? '—'} ｜ 已建站跳过 ${payload.counts.skipped.built}`,
     '',
     `**闸门3（撞名/可写性）排除**：${payload.counts.gate3Rejected.A + payload.counts.gate3Rejected.B + payload.counts.gate3Rejected.C} 个（有效期 ${payload.counts.gate3Rejected.ttlDays} 天，名单见 \`logs/gate3-rejects.json\`；MUST NOT 靠调 P 来排除撞名候选）`,
     '',

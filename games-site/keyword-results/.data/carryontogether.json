@@ -15,6 +15,21 @@
       "noiseRate": 0.6538,
       "anchorRate": 0.3462,
       "newKeywords": 18
+    },
+    {
+      "at": "2026-11-26T14:02:01.255Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 177,
+      "dedup": 116,
+      "valid": 21,
+      "independent": 21,
+      "variants": 0,
+      "noise": 95,
+      "noiseRate": 0.819,
+      "anchorRate": 0.181,
+      "newKeywords": 11
     }
   ],
   "keywords": {
@@ -22,18 +37,28 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:apk",
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:discord",
+        "google_suggest:二阶:epic",
+        "google_suggest:二阶:fiyat",
+        "google_suggest:二阶:free",
+        "google_suggest:二阶:games",
+        "google_suggest:二阶:mobile",
+        "google_suggest:二阶:release",
+        "google_suggest:二阶:xbox",
         "google_suggest:后缀:beginner guide",
-        "google_suggest:后缀:best class",
-        "google_suggest:后缀:codes",
         "google_suggest:后缀:demo",
         "google_suggest:后缀:guide",
         "google_suggest:后缀:price",
+        "google_suggest:后缀:release date",
+        "google_suggest:后缀:tips",
         "google_suggest:后缀:update",
         "google_suggest:品牌+game",
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "carry on together 4": {
@@ -53,7 +78,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "carry on together crack": {
@@ -73,17 +98,19 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "carry on together epic games": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:epic",
+        "google_suggest:二阶:games",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "carry on together every step of the way": {
@@ -113,7 +140,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "carry on together indir": {
@@ -143,7 +170,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "carry on together price": {
@@ -153,7 +180,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "carry on together ps5": {
@@ -163,7 +190,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "carry on together steam": {
@@ -173,17 +200,18 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "carry on together steam fiyat": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:fiyat",
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-26",
       "variantOf": null
     },
     "chris lloyds - carry on together": {
@@ -205,9 +233,126 @@
       "firstSeen": "2026-11-03",
       "lastSeen": "2026-11-03",
       "variantOf": null
+    },
+    "carry on together apk indir": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:apk"
+      ],
+      "firstSeen": "2026-11-26",
+      "lastSeen": "2026-11-26",
+      "variantOf": null
+    },
+    "carry on together discord": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-26",
+      "lastSeen": "2026-11-26",
+      "variantOf": null
+    },
+    "carry on together free": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-26",
+      "lastSeen": "2026-11-26",
+      "variantOf": null
+    },
+    "carry on together game price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-26",
+      "lastSeen": "2026-11-26",
+      "variantOf": null
+    },
+    "carry on together game ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game",
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-11-26",
+      "lastSeen": "2026-11-26",
+      "variantOf": null
+    },
+    "carry on together game xbox": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-26",
+      "lastSeen": "2026-11-26",
+      "variantOf": null
+    },
+    "carry on together release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-26",
+      "lastSeen": "2026-11-26",
+      "variantOf": null
+    },
+    "carry on together roblox": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-26",
+      "lastSeen": "2026-11-26",
+      "variantOf": null
+    },
+    "carry on together steam game": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-26",
+      "lastSeen": "2026-11-26",
+      "variantOf": null
+    },
+    "carry on together steam price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price",
+        "google_suggest:探针:steam",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-26",
+      "lastSeen": "2026-11-26",
+      "variantOf": null
+    },
+    "carry on together xbox": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-26",
+      "lastSeen": "2026-11-26",
+      "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-03T13:40:54.950Z"
+  "updatedAt": "2026-11-26T14:02:01.255Z"
 }

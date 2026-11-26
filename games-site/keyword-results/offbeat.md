@@ -1,8 +1,8 @@
 # OFFBEAT — Google Suggest 关键词
 
-> 采集日期: 2026-11-19 | 原始建议: 301 | 去重: 252 | 有效词条数: 207 | 独立词数: 202（近重复变体 5） | 噪声率: 17.9% | 品牌锚定率: 82.1%
+> 采集日期: 2026-11-26 | 原始建议: 310 | 去重: 266 | 有效词条数: 221 | 独立词数: 217（近重复变体 4） | 噪声率: 16.9% | 品牌锚定率: 83.1%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（33 次请求，失败 0；locale=en，锚定词 `OFFBEAT`，--resolve suggestqueries.google.com:443:74.125.68.102）
+> 采集方式: script `scripts/harvest-keywords.mjs`（33 次请求，失败 0；locale=en，锚定词 `OFFBEAT`，--resolve suggestqueries.google.com:443:172.253.144.113）
 > 别名: — | 品类: default
 
 ## 采集覆盖（证据链）
@@ -14,7 +14,7 @@
 | 后缀:release date | `OFFBEAT release date` | 200 | 12 |
 | 后缀:codes | `OFFBEAT codes` | 200 | 0 |
 | 后缀:tier list | `OFFBEAT tier list` | 200 | 15 |
-| 后缀:guide | `OFFBEAT guide` | 200 | 6 |
+| 后缀:guide | `OFFBEAT guide` | 200 | 5 |
 | 后缀:wiki | `OFFBEAT wiki` | 200 | 10 |
 | 后缀:best build | `OFFBEAT best build` | 200 | 0 |
 | 后缀:boss | `OFFBEAT boss` | 200 | 0 |
@@ -23,27 +23,27 @@
 | 后缀:multiplayer | `OFFBEAT multiplayer` | 200 | 0 |
 | 后缀:co op | `OFFBEAT co op` | 200 | 15 |
 | 后缀:demo | `OFFBEAT demo` | 200 | 9 |
-| 后缀:price | `OFFBEAT price` | 200 | 13 |
-| 后缀:characters | `OFFBEAT characters` | 200 | 4 |
-| 后缀:update | `OFFBEAT update` | 200 | 6 |
+| 后缀:price | `OFFBEAT price` | 200 | 14 |
+| 后缀:characters | `OFFBEAT characters` | 200 | 3 |
+| 后缀:update | `OFFBEAT update` | 200 | 5 |
 | 后缀:reddit | `OFFBEAT reddit` | 200 | 8 |
 | 探针:steam | `OFFBEAT steam` | 200 | 9 |
 | 探针:ps5 | `OFFBEAT ps5` | 200 | 9 |
 | 探针:skills | `OFFBEAT skills` | 200 | 0 |
-| 二阶:coffee | `OFFBEAT coffee` | 200 | 15 |
 | 二阶:meaning | `OFFBEAT meaning` | 200 | 15 |
+| 二阶:coffee | `OFFBEAT coffee` | 200 | 14 |
 | 二阶:donuts | `OFFBEAT donuts` | 200 | 15 |
 | 二阶:garba | `OFFBEAT garba` | 200 | 15 |
 | 二阶:news | `OFFBEAT news` | 200 | 15 |
 | 二阶:places | `OFFBEAT places` | 200 | 15 |
-| 二阶:travel | `OFFBEAT travel` | 200 | 14 |
+| 二阶:travel | `OFFBEAT travel` | 200 | 13 |
 | 二阶:guides | `OFFBEAT guides` | 200 | 2 |
+| 二阶:location | `OFFBEAT location` | 200 | 15 |
+| 二阶:music | `OFFBEAT music` | 200 | 15 |
 | 二阶:prices | `OFFBEAT prices` | 200 | 13 |
-| 二阶:sacramento | `OFFBEAT sacramento` | 200 | 10 |
 | 二阶:wikipedia | `OFFBEAT wikipedia` | 200 | 8 |
-| 二阶:2024 | `OFFBEAT 2024` | 200 | 7 |
 
-## 有效关键词（207 条，其中近重复变体 5 条）
+## 有效关键词（221 条，其中近重复变体 4 条）
 
 > 「来源」= 这个词由哪一轮锚定采到；同一词可能来自多轮，全部列出。
 
@@ -57,9 +57,9 @@
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
-| offbeat donuts swords | google_suggest:二阶:donuts | 待定 |  |
+| offbeat coffee wifi password | google_suggest:二阶:coffee | 待定 |  |
 
-### Guide/Beginner（8）
+### Guide/Beginner（7）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
@@ -68,11 +68,10 @@
 | offbeat game guide | google_suggest:后缀:guide<br>google_suggest:品牌+game | 4 核心机制/Boss |  |
 | offbeat game tips | google_suggest:后缀:tips | 2 Beginner |  |
 | offbeat guides | google_suggest:后缀:beginner guide<br>google_suggest:后缀:tips | 4 核心机制/Boss |  |
-| offbeat jam guide | google_suggest:后缀:guide | 4 核心机制/Boss |  |
 | offbeat media guide | google_suggest:后缀:guide | 4 核心机制/Boss |  |
 | offbeat travel guides | google_suggest:二阶:guides<br>google_suggest:后缀:beginner guide<br>google_suggest:后缀:guide | 4 核心机制/Boss |  |
 
-### Info/发售平台（48）
+### Info/发售平台（45）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
@@ -80,8 +79,7 @@
 | offbeat coffee reviews | google_suggest:二阶:coffee | 5 FAQ |  |
 | offbeat coffee salem reviews | google_suggest:二阶:coffee | 5 FAQ |  |
 | offbeat digital reddit | google_suggest:后缀:reddit | 待定 |  |
-| offbeat donuts price | google_suggest:二阶:donuts | 5 FAQ |  |
-| offbeat donuts prices | google_suggest:二阶:prices<br>google_suggest:后缀:price | 5 FAQ |  |
+| offbeat donuts prices | google_suggest:二阶:donuts<br>google_suggest:二阶:prices<br>google_suggest:后缀:price | 5 FAQ |  |
 | offbeat donuts prices menu | google_suggest:二阶:prices | 5 FAQ |  |
 | offbeat donuts wikipedia | google_suggest:二阶:wikipedia<br>google_suggest:后缀:wiki | 待定 |  |
 | offbeat game demo | google_suggest:后缀:demo | 5 FAQ |  |
@@ -90,12 +88,10 @@
 | offbeat game ps5 | google_suggest:品牌+game<br>google_suggest:探针:ps5 | 5 FAQ |  |
 | offbeat game reddit | google_suggest:品牌+game | 待定 |  |
 | offbeat game release date | google_suggest:后缀:release date | 5 FAQ |  |
-| offbeat game review | google_suggest:品牌+game | 5 FAQ |  |
 | offbeat game steam | google_suggest:品牌+game | 5 FAQ |  |
 | offbeat game steam deck | google_suggest:探针:steam | 5 FAQ |  |
 | offbeat game switch | google_suggest:品牌+game | 5 FAQ |  |
 | offbeat game wiki | google_suggest:后缀:wiki<br>google_suggest:品牌+game | 待定 |  |
-| offbeat garba ahmedabad pass price | google_suggest:二阶:garba | 5 FAQ |  |
 | offbeat garba pass price | google_suggest:二阶:garba<br>google_suggest:后缀:price | 5 FAQ |  |
 | offbeat garba price | google_suggest:二阶:garba<br>google_suggest:后缀:price | 5 FAQ |  |
 | offbeat garba ticket price | google_suggest:二阶:garba | 5 FAQ |  |
@@ -125,29 +121,25 @@
 | offbeat wikipedia | google_suggest:后缀:wiki | 待定 |  |
 | reddit offbeat news | google_suggest:后缀:reddit | 待定 | 近重复于「offbeat news reddit」 |
 
-### Other（149）
+### Other（167）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
 | latest offbeat news | google_suggest:二阶:news | 待定 |  |
-| meaning of offbeat | google_suggest:二阶:2024<br>google_suggest:二阶:sacramento<br>google_suggest:二阶:wikipedia<br>google_suggest:后缀:demo<br>google_suggest:后缀:reddit<br>google_suggest:后缀:release date<br>google_suggest:后缀:update<br>google_suggest:后缀:wiki | 待定 |  |
+| meaning of offbeat | google_suggest:二阶:wikipedia<br>google_suggest:后缀:demo<br>google_suggest:后缀:reddit<br>google_suggest:后缀:release date<br>google_suggest:后缀:wiki | 待定 |  |
 | offbeat 1 | google_suggest:后缀:beginner guide | 待定 |  |
 | offbeat 2024 | google_suggest:后缀:release date<br>google_suggest:后缀:update | 待定 |  |
-| offbeat 21 | google_suggest:二阶:2024<br>google_suggest:后缀:release date<br>google_suggest:后缀:update | 待定 |  |
-| offbeat awards 2024 | google_suggest:二阶:2024 | 待定 |  |
+| offbeat 21 | google_suggest:后缀:release date<br>google_suggest:后缀:update | 待定 |  |
 | offbeat bar | google_suggest:裸词 | 待定 |  |
 | offbeat blog | google_suggest:后缀:tips | 待定 |  |
 | offbeat bride | google_suggest:裸词 | 待定 |  |
 | offbeat coffee | google_suggest:后缀:co op<br>google_suggest:裸词 | 待定 |  |
-| offbeat coffee broadway sacramento ca | google_suggest:二阶:sacramento | 待定 |  |
 | offbeat coffee co | google_suggest:后缀:co op | 待定 |  |
-| offbeat coffee food | google_suggest:二阶:coffee | 待定 |  |
 | offbeat coffee hours | google_suggest:二阶:coffee | 待定 |  |
 | offbeat coffee menu | google_suggest:二阶:coffee<br>google_suggest:裸词 | 待定 |  |
 | offbeat coffee photos | google_suggest:二阶:coffee | 待定 |  |
-| offbeat coffee sac | google_suggest:二阶:coffee | 待定 |  |
-| offbeat coffee sacramento | google_suggest:二阶:coffee<br>google_suggest:二阶:sacramento<br>google_suggest:裸词 | 待定 |  |
-| offbeat coffee sacramento menu | google_suggest:二阶:coffee<br>google_suggest:二阶:sacramento | 待定 |  |
+| offbeat coffee sacramento | google_suggest:二阶:coffee | 待定 |  |
+| offbeat coffee sai kung | google_suggest:二阶:coffee | 待定 |  |
 | offbeat coffee salem | google_suggest:二阶:coffee<br>google_suggest:裸词 | 待定 |  |
 | offbeat coffee salem menu | google_suggest:二阶:coffee | 待定 |  |
 | offbeat coffee salem oregon | google_suggest:二阶:coffee | 待定 |  |
@@ -159,31 +151,31 @@
 | offbeat deals | google_suggest:二阶:prices<br>google_suggest:后缀:price | 待定 |  |
 | offbeat def | google_suggest:后缀:demo | 待定 |  |
 | offbeat define | google_suggest:后缀:demo | 待定 |  |
-| offbeat definition | google_suggest:二阶:2024<br>google_suggest:二阶:wikipedia<br>google_suggest:后缀:demo<br>google_suggest:后缀:reddit<br>google_suggest:后缀:wiki<br>google_suggest:裸词 | 待定 |  |
+| offbeat definition | google_suggest:二阶:wikipedia<br>google_suggest:后缀:demo<br>google_suggest:后缀:reddit<br>google_suggest:后缀:wiki<br>google_suggest:裸词 | 待定 |  |
 | offbeat denver | google_suggest:后缀:demo | 待定 |  |
 | offbeat derivation | google_suggest:后缀:demo | 待定 |  |
 | offbeat description | google_suggest:后缀:demo | 待定 |  |
-| offbeat donuts calories | google_suggest:二阶:donuts | 待定 |  |
+| offbeat donuts athlone | google_suggest:二阶:donuts | 待定 |  |
 | offbeat donuts careers | google_suggest:二阶:donuts | 待定 |  |
-| offbeat donuts cork | google_suggest:二阶:donuts | 待定 |  |
+| offbeat donuts connolly | google_suggest:二阶:donuts | 待定 |  |
 | offbeat donuts delivery | google_suggest:二阶:donuts | 待定 |  |
+| offbeat donuts douglas | google_suggest:二阶:donuts | 待定 |  |
 | offbeat donuts dublin | google_suggest:二阶:donuts | 待定 |  |
-| offbeat donuts ireland | google_suggest:二阶:donuts | 待定 |  |
+| offbeat donuts dublin city centre | google_suggest:二阶:donuts | 待定 |  |
+| offbeat donuts flavours | google_suggest:二阶:donuts | 待定 |  |
+| offbeat donuts halloween | google_suggest:二阶:donuts | 待定 |  |
 | offbeat donuts jobs | google_suggest:二阶:donuts | 待定 |  |
 | offbeat donuts limerick | google_suggest:二阶:donuts | 待定 |  |
 | offbeat donuts menu | google_suggest:二阶:donuts | 待定 |  |
-| offbeat donuts naas | google_suggest:二阶:donuts | 待定 |  |
 | offbeat donuts near me | google_suggest:二阶:donuts | 待定 |  |
-| offbeat donuts student discount | google_suggest:二阶:donuts | 待定 |  |
 | offbeat donuts the square | google_suggest:二阶:donuts | 待定 |  |
-| offbeat festival 2024 | google_suggest:二阶:2024 | 待定 |  |
-| offbeat festival 2024 performers | google_suggest:二阶:2024 | 待定 |  |
 | offbeat game | google_suggest:裸词 | 待定 |  |
 | offbeat game all instruments | google_suggest:品牌+game | 待定 |  |
 | offbeat game discord | google_suggest:品牌+game | 待定 |  |
 | offbeat game falling sound | google_suggest:品牌+game | 待定 |  |
 | offbeat game instruments | google_suggest:品牌+game | 待定 |  |
 | offbeat game mac | google_suggest:品牌+game | 待定 |  |
+| offbeat game music location | google_suggest:品牌+game | 4 核心机制/Boss |  |
 | offbeat game songs | google_suggest:品牌+game | 待定 |  |
 | offbeat game squeaky sound | google_suggest:品牌+game | 待定 |  |
 | offbeat garba 2026 | google_suggest:二阶:garba | 待定 |  |
@@ -196,14 +188,26 @@
 | offbeat garba pass | google_suggest:二阶:garba | 待定 |  |
 | offbeat garba singer | google_suggest:二阶:garba | 待定 |  |
 | offbeat garba sponsors | google_suggest:二阶:garba | 待定 |  |
+| offbeat garba timings | google_suggest:二阶:garba | 待定 |  |
 | offbeat garba venue | google_suggest:二阶:garba | 待定 |  |
-| offbeat hat co | google_suggest:后缀:co op | 待定 |  |
+| offbeat green sherwin williams | google_suggest:裸词 | 待定 |  |
 | offbeat headlines | google_suggest:后缀:update | 待定 |  |
-| offbeat hindi movies 2024 | google_suggest:二阶:2024 | 待定 |  |
 | offbeat in general | google_suggest:裸词 | 待定 |  |
-| offbeat location meaning | google_suggest:二阶:wikipedia<br>google_suggest:后缀:wiki | 4 核心机制/Boss |  |
+| offbeat location in himachal | google_suggest:二阶:location | 4 核心机制/Boss |  |
+| offbeat location in north bengal | google_suggest:二阶:location | 4 核心机制/Boss |  |
+| offbeat location in rajasthan | google_suggest:二阶:location | 4 核心机制/Boss |  |
+| offbeat location meaning | google_suggest:二阶:location<br>google_suggest:二阶:wikipedia<br>google_suggest:后缀:wiki | 4 核心机制/Boss |  |
+| offbeat location near darjeeling | google_suggest:二阶:location | 4 核心机制/Boss |  |
+| offbeat location near delhi | google_suggest:二阶:location | 4 核心机制/Boss |  |
+| offbeat location near kolkata | google_suggest:二阶:location | 4 核心机制/Boss |  |
+| offbeat location near manali | google_suggest:二阶:location | 4 核心机制/Boss |  |
+| offbeat location near me | google_suggest:二阶:location | 4 核心机制/Boss |  |
+| offbeat location near siliguri | google_suggest:二阶:location | 4 核心机制/Boss |  |
+| offbeat location of darjeeling | google_suggest:二阶:location | 4 核心机制/Boss |  |
+| offbeat locations in india | google_suggest:二阶:location | 4 核心机制/Boss |  |
+| offbeat locations in uttarakhand | google_suggest:二阶:location | 4 核心机制/Boss |  |
+| offbeat locations near shimla | google_suggest:二阶:location | 4 核心机制/Boss |  |
 | offbeat magazine | google_suggest:裸词 | 待定 |  |
-| offbeat matcha sacramento | google_suggest:二阶:sacramento | 待定 |  |
 | offbeat meaning | google_suggest:裸词 | 待定 | 近重复于「meaning of offbeat」 |
 | offbeat meaning in bengali | google_suggest:二阶:meaning | 待定 |  |
 | offbeat meaning in english | google_suggest:二阶:meaning<br>google_suggest:二阶:wikipedia<br>google_suggest:后缀:reddit<br>google_suggest:后缀:release date<br>google_suggest:后缀:wiki | 待定 |  |
@@ -220,7 +224,21 @@
 | offbeat meaning in telugu | google_suggest:二阶:meaning | 待定 |  |
 | offbeat meaning in travel | google_suggest:二阶:meaning | 待定 |  |
 | offbeat meaning in urdu | google_suggest:二阶:meaning | 待定 |  |
-| offbeat music festival | google_suggest:裸词 | 待定 |  |
+| offbeat music (pty) ltd | google_suggest:二阶:music | 待定 |  |
+| offbeat music bar | google_suggest:二阶:music | 待定 |  |
+| offbeat music calendar | google_suggest:二阶:music | 待定 |  |
+| offbeat music examples | google_suggest:二阶:music | 待定 |  |
+| offbeat music festival | google_suggest:二阶:music<br>google_suggest:裸词 | 待定 |  |
+| offbeat music festival 2026 | google_suggest:二阶:music | 待定 |  |
+| offbeat music festival 2026 schedule | google_suggest:二阶:music | 待定 |  |
+| offbeat music festival reno | google_suggest:二阶:music | 待定 |  |
+| offbeat music festival tickets | google_suggest:二阶:music | 待定 |  |
+| offbeat music game | google_suggest:二阶:music | 待定 |  |
+| offbeat music listings | google_suggest:二阶:music | 待定 |  |
+| offbeat music meaning | google_suggest:二阶:music | 待定 |  |
+| offbeat music reno | google_suggest:二阶:music | 待定 |  |
+| offbeat music space | google_suggest:二阶:music | 待定 |  |
+| offbeat music ventures | google_suggest:二阶:music | 待定 |  |
 | offbeat news bangla | google_suggest:二阶:news | 待定 |  |
 | offbeat news in hindi | google_suggest:二阶:news | 待定 |  |
 | offbeat news india | google_suggest:二阶:news | 待定 |  |
@@ -232,9 +250,9 @@
 | offbeat news uk | google_suggest:二阶:news | 待定 |  |
 | offbeat newsletter | google_suggest:二阶:news<br>google_suggest:后缀:update | 待定 |  |
 | offbeat origins | google_suggest:二阶:wikipedia<br>google_suggest:后缀:wiki | 待定 |  |
+| offbeat places in germany 2026 | google_suggest:二阶:places | 待定 |  |
 | offbeat places in goa | google_suggest:二阶:places | 待定 |  |
 | offbeat places in himachal | google_suggest:二阶:places | 待定 |  |
-| offbeat places in india | google_suggest:二阶:places | 待定 |  |
 | offbeat places in kashmir | google_suggest:二阶:places | 待定 |  |
 | offbeat places in north bengal | google_suggest:二阶:places | 待定 |  |
 | offbeat places in sikkim | google_suggest:二阶:places | 待定 |  |
@@ -253,28 +271,24 @@
 | offbeat productions | google_suggest:二阶:prices<br>google_suggest:后缀:price | 待定 |  |
 | offbeat record | google_suggest:后缀:release date | 待定 |  |
 | offbeat sacramento | google_suggest:裸词 | 待定 |  |
-| offbeat sacramento ca | google_suggest:二阶:sacramento | 待定 |  |
-| offbeat sacramento hours | google_suggest:二阶:sacramento | 待定 |  |
-| offbeat san francisco | google_suggest:二阶:sacramento | 待定 |  |
 | offbeat show | google_suggest:后缀:release date | 待定 |  |
+| offbeat singapore | google_suggest:二阶:location | 待定 |  |
 | offbeat synonym | google_suggest:裸词 | 待定 |  |
 | offbeat travel agency | google_suggest:二阶:travel | 待定 |  |
 | offbeat travel blog | google_suggest:二阶:travel | 待定 |  |
 | offbeat travel book | google_suggest:二阶:guides<br>google_suggest:后缀:guide | 待定 |  |
 | offbeat travel destinations | google_suggest:二阶:travel | 待定 |  |
 | offbeat travel destinations in india | google_suggest:二阶:travel | 待定 |  |
-| offbeat travel destinations in kerala | google_suggest:二阶:travel | 待定 |  |
 | offbeat travel destinations in the world | google_suggest:二阶:travel | 待定 |  |
+| offbeat travel india | google_suggest:二阶:travel | 待定 |  |
 | offbeat travel meaning | google_suggest:二阶:travel | 待定 |  |
 | offbeat travel planners | google_suggest:二阶:travel | 待定 |  |
-| offbeat travel quotes | google_suggest:二阶:travel | 待定 |  |
 | offbeat travel youtube | google_suggest:二阶:travel | 待定 |  |
 | offbeat travel youtube channel | google_suggest:二阶:travel | 待定 |  |
 | offbeat travels surat | google_suggest:二阶:travel | 待定 |  |
 | offbeat travels with sweet himalayan beauty | google_suggest:二阶:travel | 待定 |  |
 | offbeat treats | google_suggest:后缀:tips | 待定 |  |
 | offbeat trend | google_suggest:后缀:tips | 待定 |  |
-| sacramento offbeat coffee | google_suggest:二阶:sacramento | 待定 | 近重复于「offbeat coffee sacramento」 |
 | sky offbeat news | google_suggest:二阶:news | 待定 |  |
 | upi offbeat news | google_suggest:二阶:news | 待定 |  |
 | weird offbeat news | google_suggest:二阶:news | 待定 |  |
@@ -296,18 +310,18 @@
 | offbrand ps5 | 近音回退/无关 |
 | offers in co op | 近音回退/无关 |
 | offline co op games | 近音回退/无关 |
+| oneq price history | 近音回退/无关 |
 | poe2 unique tier list | 近音回退/无关 |
-| sacramento off the beaten path | 近音回退/无关 |
 | strong home win tips | 近音回退/无关 |
 | strong tips | 近音回退/无关 |
 | strongest character feature | 近音回退/无关 |
-| strongest character in the outcast | 近音回退/无关 |
 | unconventional tier list | 近音回退/无关 |
 | underrated co op games | 近音回退/无关 |
-| unique co op class ideas | 近音回退/无关 |
+| unique co op | 近音回退/无关 |
 | unique co op games | 近音回退/无关 |
 | unique co op names | 近音回退/无关 |
 | unique co op names for township | 近音回退/无关 |
+| unique co-op class ideas | 近音回退/无关 |
 | unique release date | 近音回退/无关 |
 | unique release date p1harmony | 近音回退/无关 |
 | unique tier list | 近音回退/无关 |

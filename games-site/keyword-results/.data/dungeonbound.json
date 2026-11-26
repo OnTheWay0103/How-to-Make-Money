@@ -15,10 +15,36 @@
       "noiseRate": 1,
       "anchorRate": 0,
       "newKeywords": 0
+    },
+    {
+      "at": "2026-11-26T14:17:51.604Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 91,
+      "dedup": 82,
+      "valid": 1,
+      "independent": 1,
+      "variants": 0,
+      "noise": 81,
+      "noiseRate": 0.9878,
+      "anchorRate": 0.0122,
+      "newKeywords": 1
     }
   ],
-  "keywords": {},
+  "keywords": {
+    "dungeonbound multicast": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-26",
+      "lastSeen": "2026-11-26",
+      "variantOf": null
+    }
+  },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-01T13:29:56.837Z"
+  "updatedAt": "2026-11-26T14:17:51.604Z"
 }
