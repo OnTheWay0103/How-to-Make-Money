@@ -1,106 +1,138 @@
 ---
-title: "Expeditions: Samurai Act One Walkthrough — Complete Story Route"
-description: "The complete Expeditions: Samurai Act One walkthrough — from the De Albatros arrival to the road to Sekigahara, with the confirmed story beats, choices, and what to do in each phase."
+title: "Expeditions: Samurai Act One — Early Access Route"
+description: "Expeditions: Samurai Act One route for the current Early Access build: the five main quests, five route locks, Nagasaki side-quest window and key choices."
 category: "Walkthrough"
-version: "1.0"
-updated: "2026-08-01"
-keywords: ["expeditions samurai walkthrough", "expeditions samurai act 1", "expeditions samurai act one", "expeditions samurai story", "expeditions samurai sekigahara", "expeditions samurai quests"]
+version: "1.1"
+updated: "2026-11-26"
+keywords: ["expeditions samurai walkthrough", "expeditions samurai act one route", "expeditions samurai act 1", "expeditions samurai perils on the sea", "expeditions samurai procuring friends", "expeditions samurai nagasaki", "expeditions samurai route lock"]
 related:
   - beginner-guide
   - companions-guide
   - tips-and-tricks
 sources:
   - tier: "Official"
-    text: "The confirmed Act One opening (the De Albatros arrival in 1600) and the 45+ level / 100+ event world map come from official materials"
+    text: "Early Access launched August 7, 2026; Act One ships five main quests and three side quests (roughly 6–8 hours) according to the Steam store page and the developer's Early Access material"
+  - tier: "Community"
+    text: "The current opening route and its five route locks are from 9Puz's dated external route ('Expeditions: Samurai Opening Walkthrough: Act One Route and Missable Quests', Marvin Tang, August 10, 2026), checked 2026-11-26; quest names and balance can change during Early Access"
   - tier: "Editorial"
-    text: "The phase-by-phase game plan is a preparation framework, explicitly flagged in the guide as not confirmed quest steps"
+    text: "The checkpoint order, save advice and route-lock checklist are our synthesis; objective names and inventory states are the reliable checkpoints when dialogue or balance differs"
 ---
 
-# Expeditions: Samurai — Act One Walkthrough
+# Expeditions: Samurai Act One — Early Access Route
 
-> Early Access Build (Act One, ~8 hours) / Updated: August 1, 2026
+**Expeditions: Samurai's Act One is playable now in Early Access, and the current opening route runs from Perils on the Sea through Let Fall Our Anchor, Incensed Against Us, the parallel Those Who Endure / License to Do Nothing threads, and Procuring Friends.** The route stops at the present story endpoint; Acts Two–Four are not in the build yet.
 
-Act One is the entire Early Access launch content of Expeditions: Samurai — roughly **8 hours** of quests with full voice acting, taking your crew from a shipwrecked arrival to a place in the politics of Japan's final civil war. This walkthrough covers the confirmed story structure, the choices that define Act One, and how to get the most out of the launch build.
+This page replaces the old pre-launch "expected shape" version. It covers the route as checked on **August 10, 2026** (three days after the August 7 Early Access launch), the five route locks that decide whether the next quest opens, and the choices that are easy to lose. Quest names and balance can move during Early Access, so use **objective names and inventory states** as the checkpoints when a dialogue line or damage value differs.
 
-## Act One Structure: What's Confirmed, What's Expected
+## What Ships in Act One
 
-Only the opening beat is fully confirmed by official materials; the rest is the expected arc shape based on official framing (marked **expected** below):
+The official Early Access build is **Act One: five main quests and three side quests, roughly 6–8 hours**, with full voice-over, the simultaneous turn-based combat system, real-time exploration, stealth, the world map, and character creation for Captain Flynn. The full game's village management, Act Two, and the 1.0 release arrive later. See the [Early Access Guide](/guides/early-access-guide) for the confirmed content list and roadmap.
 
-1. **The Arrival (confirmed)** — The battered Dutch frigate *De Albatros* reaches Japan in 1600. You are the newly elected leader of a motley privateer crew, with injuries, low supplies, and no allies.
-2. **The First Alliances (expected)** — Establish a foothold in Japan. Meet the local powers of the civil war era and decide who you can work with.
-3. **The Companions (expected)** — Recruit companions across the world map (8 total; expect the five named ones — Antje, Johan, Tora-Hime, Étienne Durand, Piet Ruisch — early).
-4. **The Power Base (expected)** — Rise in the service of a faction toward the rank that matters for the full game.
-5. **The Road to Sekigahara (expected)** — The game is set in 1600, the year the real Battle of Sekigahara (October 21, 1600) ended the Sengoku era, so Act One is widely expected to build toward it — but the Act One ending has not been officially described. What is confirmed: your choices "can alter the political landscape of Japan and alter the fate of powerful warlords."
+## Current EA Route at a Glance
 
-## The World Map: Your Act One Playground
+| Order | Quest | What it establishes |
+|---|---|---|
+| 1 | **Perils on the Sea** | The ship, the documents, the first combat tutorial, and the boarding confrontation |
+| 2 | **Let Fall Our Anchor** | The beach camp, food, an armed party, and the funeral objective |
+| 3 | **Incensed Against Us** | Kage's recruitment and the church/manor threads |
+| 4 | **Those Who Endure / License to Do Nothing** | The Nagasaki parallel side-quest window |
+| 5 | **Procuring Friends** | The letters, Ishiko's survival, and the smuggler meeting |
 
-Act One is built on the world map structure: **45+ levels and 100+ events/encounters** across the full game, with quests doable in any order. For Act One specifically:
+The dangerous break is not a boss. It is **returning the documents to Dom Sancho before clearing two side quests that can close with that hand-in.** Treat the five route locks below as the real checkpoints.
 
-- **Do side content early.** The world map is open — the game never hard-locks you. If a main quest fight is too hard, go level elsewhere.
-- **Events are replayable resources.** World map events generate supplies, materials, and companion moments.
-- **Rotate destinations.** Different regions of the map offer different encounter types — stealth grounds, diplomatic hotspots, and battlefields.
+## The Five Route Locks
 
-## An Act One Game Plan (Expected Shape — Not Confirmed Quest Steps)
+Do not try to preserve every possible approval result in one run. Preserve the states that prevent the next quest from opening.
 
-> Honest note: the specific quest order, mission locations, and hour breakdowns below are **not confirmed** — no walkthrough of Act One exists yet (the game is pre-launch). This section is a preparation framework built from the confirmed systems (world map structure, three pillars, companion recruitment) so you know what to prioritize when the launch build lands on August 7. We'll replace it with a real step-by-step walkthrough within days of Early Access.
+| Route lock | State to verify before moving on | Failure signal |
+|---|---|---|
+| **Perils on the Sea** | The **rutter** and **Letter of Marque** are collected before the final ship sequence | A document objective is still active when the boarding confrontation advances |
+| **Let Fall Our Anchor** | The crew has food, several members are armed, and the funeral objective is resolved | You return to camp without the bandit equipment, or cannot close the memorial |
+| **Incensed Against Us** | **Kage** has joined and the church/manor conversations point back toward De Albatros | You leave the attack scene without recruiting or looting, then lack a strong scout for the next infiltrations |
+| **Nagasaki parallel quests** | **Those Who Endure**, **Ikigai**, and **Thievery and Some Other Crimes** are handled before the Dom Sancho hand-in | The side quests resolve automatically when **License to Do Nothing** closes |
+| **Procuring Friends** | **Ishiko** survives, both letters are recovered, and the smuggler meeting is reached | The escort condition fails, or the manor exit is used before the marked house is checked |
 
-### Phase 1: Survival (First 1-2 Hours)
+A manual save before each lock lets you explore a personal dialogue choice without replaying an entire mission. The route is short enough that a reload is cheaper than a lost quest chain.
 
-**Goal:** Stabilize the crew.
+## Perils on the Sea
 
-- Tend everyone's injuries — a debuffed crew fails the first checks.
-- Scavenge supplies from the wreck and shore.
-- Do the first tutorial encounters with stealth and combat.
-- **Pro tip:** the first hours teach the three pillars — deliberately try each one at least once to feel the system.
+The ship chapter is where the route's document lock is set.
 
-### Phase 2: First Contact (Hours 2-4)
+- **The medicine choice.** In the sick bay you get one dose of medicine for two patients. The observed route favored **Zeilmaker** for his knowledge at sea, but this is a consequence choice, not a puzzle with a universal correct answer. Take the medicine from the nearby chest, place it in a tactical slot, and use it on the person you intend to save. Do not assume the conversation itself administered it.
+- **The combat tutorial.** When Piet's ration dispute becomes the combat tutorial, treat moving away from an adjacent enemy as a commitment. If the interface previews a reaction or interruption, make the attack that improves your defense or strips armor before relocating.
+- **Antje's treasure-room task.** Switch control to Antje for the lock. Move behind cover while the lookout faces away, open the room, and inspect the barrels to establish what the captain has been hiding. Returning to the recreation room closes the investigation, not the ship chapter.
+- **Boarding preparation.** Collect the pistols from the chest on one side of the lower deck, take the healing supplies from the opposite side, pick up the red gunpowder barrel, and move usable barricade material toward the stairs. Interacting with a cannon can advance the main task, so clear the portable preparation first if the cannon-cleaning prompt behaves oddly.
+- **The documents.** Once boarders reach the upper deck, take the **Letter of Marque** from the fallen boarder and the **rutter** from the captain's-room chest. Confirm both items before handing the documents to Antje.
+- **The captain and ambassador.** They cannot both be rescued by a hidden dialogue sequence in this launch route; leaving cover when Cabral demands it produces a failed state. Stay inside, let the confrontation resolve, then defeat the Portuguese from cover.
 
-**Goal:** Make your first alliances and start recruiting.
+That ends Perils on the Sea and moves the surviving crew ashore.
 
-- Complete the first companion recruitment quests. Having a diplomat (**Étienne**) and a burglar (**Antje**) in your active four early makes the stealth and diplomacy pillars fully available in any given situation.
-- Start companion loyalty quests early — they compound.
-- Pick a faction direction. Every major dialogue choice here has a "can alter the political landscape" flag on it.
+## Let Fall Our Anchor
 
-### Phase 3: The Power Play (Hours 4-6)
+The beach immediately asks for one skill purchase and one perk. If your captain can reach **seven Persuasion** with the four available skill points, that investment pays back before the first village sequence is over. It is not required to finish the quest, but it opens a clean food solution.
 
-**Goal:** Build your standing.
+The route lock is simple: **the crew must have food, several members must be armed, and the funeral objective must be resolved.** If you return to camp without the bandit equipment, or cannot close the memorial, you are not ready for the next chapter.
 
-- Tackle the mid-Act main quests and the hardest optional encounters.
-- Custom gear crafting timing is **TBD** — official materials describe crafting as part of the full release, so if the EA build includes it, mid-Act is when you'll have the materials; if not, invest in strong looted and purchased gear instead.
-- Make the Act's defining choices. Keep saves at chapter boundaries — Expeditions games are famous for consequences that only surface hours later.
+## Incensed Against Us
 
-### Phase 4: The Climax (Hours 6-8)
+This is the **Kage recruitment** chapter. The route lock is that Kage has joined and the church/manor conversations point back toward De Albatros. If you leave the attack scene without recruiting or looting, you lose a strong scout for the next infiltrations.
 
-**Goal:** Reach the Act One ending.
+Practical order:
 
-- Expect a climactic sequence tied to the Sekigahara road — that's the era's defining battle and the game's setting year (1600), but the specific shape of the Act One ending is TBD until launch.
-- Your faction choice and loyalty standings determine who stands with you at the end.
-- The ending sets up Act Two (arriving in the story update) and the village management / Hatamoto thread of the full release.
+1. Clear the attack scene.
+2. Recruit Kage.
+3. Loot the scene before leaving.
+4. Check the church and manor conversations for the pointer back to De Albatros.
 
-## Choices That Matter in Act One
+## The Nagasaki Parallel Quests
 
-Based on the official framing, watch for these choice types:
+The Nagasaki window is the route's most missable section. **Those Who Endure**, **Ikigai**, and **Thievery and Some Other Crimes** are parallel threads that must be handled **before the Dom Sancho hand-in**. If you close **License to Do Nothing** first, the side quests can resolve automatically and the window is gone.
 
-- **Faction allegiance** — who you serve now determines your political starting position in later acts.
-- **Companion loyalty calls** — moments where you can gain a companion's trust or earn their rivalry.
-- **Pillar decisions** — stealth vs. diplomacy vs. steel resolutions that lock how the world remembers you.
-- **Resource gambles** — spending supplies on opportunities that may or may not pay off.
+The email that prompted this update specifically calls this out: protecting the Nagasaki side-quest window is one of the five route locks. If you are following a quest log, do the side threads first, then hand in the documents.
 
-## What You Can't Reach in Act One (Yet)
+## Procuring Friends
 
-Some content is deliberately out of reach in Early Access:
+The final current-EA quest requires:
 
-- **Acts Two-Four** — arriving via the story update and the full 1.0 release (~60 hours total).
-- **Village management** — added during Early Access development, tied to the Hatamoto rank.
-- **The full crafting catalog** — more weapons, armor, and quests arrive in the two content updates.
+- **Ishiko survives.**
+- **Both letters are recovered.**
+- **The smuggler meeting is reached.**
 
-## Act One Completion Checklist
+The failure signal is using the manor exit before checking the marked house. The escort condition can fail if you rush the exit; clear the marked house first.
 
-- [ ] All 8 companions recruited (5 named, 3 revealed at launch)
-- [ ] All companion personal quests started
-- [ ] At least one custom weapon crafted (if the EA build includes crafting — otherwise, a strong upgraded loadout)
-- [ ] Both a stealth success and a diplomacy success on major encounters
-- [ ] Faction allegiance chosen deliberately
-- [ ] Saves kept at chapter boundaries
+## What This Route Does Not Cover
 
-**Next up:** master the systems the walkthrough uses in the [Combat Guide](/guides/combat-guide) and [Stealth Guide](/guides/stealth-guide).
+- **Acts Two–Four.** They are not in the Early Access build; Act Two arrives in a later story update, and the full 1.0 release is targeted for Q1 2027.
+- **Village management / Hatamoto.** Added during Early Access development, not at launch.
+- **The full crafting catalog.** The launch build may not include the complete crafting system; do not plan an Act One endgame around it.
+- **Future balance changes.** Early Access patches can rename objectives, move enemies or change damage values. Use objective names and inventory states as the checkpoints, not a specific damage number from a launch-week video.
+
+## Save and Checkpoint Advice
+
+1. **Manual save before each route lock.** The five locks are the points where a missed state costs the most.
+2. **Keep a save before the Dom Sancho hand-in.** This is the Nagasaki window; a reload is cheaper than losing the side quests.
+3. **Do not overwrite the pre-boarding save.** If a document objective is still active, you may need to replay the final ship sequence.
+4. **Use the objective log, not memory.** The route's checks are inventory states and objective names; the dialogue wording can differ between builds.
+
+## FAQ
+
+**Is Act One complete in Early Access?**
+Yes — the current build contains the full Act One story through its present endpoint. Acts Two–Four are later updates.
+
+**How long is Act One?**
+Roughly 6–8 hours, per the official Early Access material.
+
+**Can I do the Nagasaki side quests after the Dom Sancho hand-in?**
+The route lock says no: handle **Those Who Endure**, **Ikigai**, and **Thievery and Some Other Crimes** before the hand-in, or the window can close.
+
+**Can I save both the captain and the ambassador?**
+The launch route does not provide a hidden dialogue sequence to save both; leaving cover when Cabral demands it produces a failed state.
+
+**Will this route change?**
+Quest names and balance can change during Early Access. The route locks are the stable part; check objective names and inventory states after a patch.
+
+## Sources and Verification
+
+- **Official:** Steam store page and Early Access launch material (August 7, 2026; Act One five main quests and three side quests, roughly 6–8 hours), checked 2026-11-26.
+- **Community:** 9Puz, “Expeditions: Samurai Opening Walkthrough: Act One Route and Missable Quests” by Marvin Tang, August 10, 2026 — a dated external route checked three days after launch; used as a community route source, with quest names and balance subject to Early Access changes.
+- **Editorial:** the route-lock checklist, save advice and checkpoint framing are our synthesis.
