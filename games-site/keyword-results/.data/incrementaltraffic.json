@@ -1,0 +1,322 @@
+{
+  "slug": "incrementaltraffic",
+  "game": "Incremental Traffic",
+  "runs": [
+    {
+      "at": "2026-11-27T20:42:49.623Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 152,
+      "dedup": 63,
+      "valid": 23,
+      "independent": 22,
+      "variants": 1,
+      "noise": 40,
+      "noiseRate": 0.6349,
+      "anchorRate": 0.3651,
+      "newKeywords": 23
+    }
+  ],
+  "keywords": {
+    "incremental traffic": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:assignment",
+        "google_suggest:二阶:cheat",
+        "google_suggest:二阶:download",
+        "google_suggest:二阶:free",
+        "google_suggest:二阶:gameplay",
+        "google_suggest:二阶:games",
+        "google_suggest:二阶:igg",
+        "google_suggest:二阶:meaning",
+        "google_suggest:二阶:mobile",
+        "google_suggest:二阶:review",
+        "google_suggest:后缀:beginner guide",
+        "google_suggest:后缀:demo",
+        "google_suggest:后缀:guide",
+        "google_suggest:后缀:mods",
+        "google_suggest:后缀:reddit",
+        "google_suggest:后缀:release date",
+        "google_suggest:后缀:tips",
+        "google_suggest:后缀:unlock",
+        "google_suggest:品牌+game",
+        "google_suggest:探针:ps5",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "incremental traffic assignment example": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:assignment",
+        "google_suggest:二阶:cheat",
+        "google_suggest:二阶:download",
+        "google_suggest:二阶:free",
+        "google_suggest:二阶:gameplay",
+        "google_suggest:二阶:igg",
+        "google_suggest:二阶:meaning",
+        "google_suggest:二阶:mobile",
+        "google_suggest:二阶:review",
+        "google_suggest:后缀:beginner guide",
+        "google_suggest:后缀:demo",
+        "google_suggest:后缀:guide",
+        "google_suggest:后缀:reddit",
+        "google_suggest:后缀:release date",
+        "google_suggest:后缀:tips",
+        "google_suggest:后缀:unlock",
+        "google_suggest:品牌+game",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "incremental traffic cheat engine": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cheat",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "incremental traffic download": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "incremental traffic download free": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:download"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "incremental traffic free": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "incremental traffic free download": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:free",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": "incremental traffic download free"
+    },
+    "incremental traffic game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:games",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "incremental traffic game download": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:download",
+        "google_suggest:二阶:games",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "incremental traffic game review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "incremental traffic gameplay": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "incremental traffic gratis": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:free"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "incremental traffic guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "incremental traffic igg": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "incremental traffic igg games": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:games",
+        "google_suggest:二阶:igg",
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "incremental traffic meaning": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:assignment",
+        "google_suggest:二阶:cheat",
+        "google_suggest:二阶:download",
+        "google_suggest:二阶:free",
+        "google_suggest:二阶:gameplay",
+        "google_suggest:二阶:games",
+        "google_suggest:二阶:igg",
+        "google_suggest:二阶:mobile",
+        "google_suggest:二阶:review",
+        "google_suggest:后缀:beginner guide",
+        "google_suggest:后缀:demo",
+        "google_suggest:后缀:guide",
+        "google_suggest:后缀:mods",
+        "google_suggest:后缀:reddit",
+        "google_suggest:后缀:release date",
+        "google_suggest:后缀:tips",
+        "google_suggest:后缀:unlock",
+        "google_suggest:品牌+game",
+        "google_suggest:探针:ps5",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "incremental traffic mobile": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "incremental traffic mods": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "incremental traffic reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "incremental traffic review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "incremental traffic steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "incremental traffic steam key": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "incremental traffic steam rip": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-11-27T20:42:49.623Z"
+}

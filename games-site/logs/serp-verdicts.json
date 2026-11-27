@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-11-27T13:52:12.560Z",
+  "updatedAt": "2026-11-27T21:00:21.785Z",
   "verdicts": {
     "callofdutymodernwarfare4": {
       "name": "Call of Duty: Modern Warfare 4",
@@ -215,8 +215,8 @@
     },
     "loftia": {
       "name": "Loftia",
-      "note": "2026-11-27 SERP：TheGamesWiki Loftia wiki(~45篇)厚 + Loftia HQ(22指南+角色目录)厚；loftia.gaming.tools 数据站薄；Baidu/3DM/GameRant 单篇不计",
-      "checkedAt": "2026-11-26T20:03:29.649Z",
+      "note": "2026-11-28 SERP 复核: thegameswiki.com/loftia/wiki(~45 篇)厚 + loftiahq.com(22 指南+角色目录)厚 + loftia.gaming.tools 数据站薄；Baidu/3DM/GameRant 单篇不计 → P=2.5",
+      "checkedAt": "2026-11-27T21:00:21.785Z",
       "p": 2.5
     },
     "chronoccg": {
@@ -233,14 +233,14 @@
     },
     "spiritcrossing": {
       "name": "spiritcrossing",
-      "note": "2026-11-27 21:00 SERP: 中文专属灰机wiki spiritcrossing.huijiwiki.com 多页（荒野/地标/洞穴/山峰/精灵/任务/工具，厚站=1）+ GameRant/Gematsu/DigitalFoundry 仅数据库页不计；无英文 Fandom/官方 wiki；探测 1.5（spiritcrossing.wiki 37 URL）→ P=max(1.5,1)=1.5",
-      "checkedAt": "2026-11-27T13:52:12.502Z",
+      "note": "2026-11-28 SERP 复核: 中文专属灰机wiki spiritcrossing.huijiwiki.com 多页（厚=1）+ GameRant/Gematsu/DigitalFoundry 数据库页不计；无英文 Fandom/官方 wiki；探测 1.5 → P=1.5",
+      "checkedAt": "2026-11-27T21:00:21.728Z",
       "p": 1.5
     },
     "mainsequence": {
       "name": "mainsequence",
-      "note": "2026-11-27 21:00 SERP: 无 Fandom/官方 wiki；gridworksguides/ggguides 为该作单篇指南（通用站，不计专属 hub）；探测 mainsequencewiki.com 3160 URL@25d 计 1 → P=1",
-      "checkedAt": "2026-11-27T13:52:12.531Z",
+      "note": "2026-11-28 SERP 复核: 无 Fandom/官方 wiki；GameRant DB / SteamDB / IGDB / Epic 均为数据库页不计；探测 mainsequencewiki.com 3160 URL@25d（sitemap≥300 计厚 1）→ P=1",
+      "checkedAt": "2026-11-27T21:00:21.756Z",
       "p": 1
     },
     "aminima": {
@@ -248,6 +248,18 @@
       "note": "2026-11-27 21:00 SERP: 无 Fandom/官方 wiki；TV Tropes（tropes 非攻略站）+ GameWith 数据库页不计；探测 P=1 → P=1；差一点因排序靠后（三闸已过）",
       "checkedAt": "2026-11-27T13:52:12.559Z",
       "p": 1
+    },
+    "atmosfar": {
+      "name": "atmosfar",
+      "note": "2026-11-28 SERP: 无专属 wiki（百度百科异星遗航 / GameWith / IGN / DigitalFoundry / Gematsu 均为百科或数据库页，不计）；探测 atmosfarwiki.com 121 URL@42d 为新站计 1 → P=1.5",
+      "checkedAt": "2026-11-27T21:00:21.671Z",
+      "p": 1.5
+    },
+    "ratgame": {
+      "name": "ratgame",
+      "note": "2026-11-28 SERP: 无专属 wiki；Guidexon / 9to5Gaming / GrindNStrat / ProdigyGamers 为该作单篇指南（通用站，不计专属 hub）、GameRoamer 单篇；探测 ratgame.wiki / ratgamewiki.com 均不可读 → P=0",
+      "checkedAt": "2026-11-27T21:00:21.701Z",
+      "p": 0
     }
   }
 }

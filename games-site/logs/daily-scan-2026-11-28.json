@@ -1,0 +1,499 @@
+{
+  "scannedAt": "2026-11-27T20:59:56.865Z",
+  "unavailable": false,
+  "unavailableReason": null,
+  "window": {
+    "A": {
+      "min": 0,
+      "max": 21,
+      "since": "2026-11-27",
+      "until": "2026-12-18"
+    },
+    "B": {
+      "minAge": 30,
+      "maxAge": 180,
+      "since": "2026-05-31"
+    },
+    "C": {
+      "days": 30,
+      "since": "2026-10-28"
+    }
+  },
+  "filters": {
+    "minReviews": 10,
+    "eaMinReviews": 300,
+    "minWords": 20,
+    "minGuideWords": 15,
+    "preMinWords": 12,
+    "preMinGuideWords": 8,
+    "pLimit": 3
+  },
+  "counts": {
+    "fetched": 9737,
+    "pools": {
+      "A": 1644,
+      "B": 38,
+      "C": 1545
+    },
+    "typeRejected": {
+      "A": 2,
+      "B": 0,
+      "C": 9
+    },
+    "gate3Rejected": {
+      "A": 0,
+      "B": 3,
+      "C": 0,
+      "ttlDays": 30,
+      "slugs": [
+        "dirtybusiness",
+        "nazizombies",
+        "fish"
+      ]
+    },
+    "skipped": {
+      "built": 39,
+      "noDate": 142,
+      "tooFewReviews": 6020,
+      "outOfWindow": 115
+    },
+    "harvested": 20,
+    "rotation": {
+      "days": 5,
+      "first": 11,
+      "stale": 9,
+      "skipped": 15
+    },
+    "historical": 4,
+    "gate1Pass": 6,
+    "buildable": 6,
+    "serp": {
+      "applied": 4,
+      "blocked": 0,
+      "ttlDays": 30
+    },
+    "serpPreRejected": {
+      "A": 0,
+      "B": 7,
+      "C": 0,
+      "ttlDays": 30,
+      "slugs": [
+        "tyr",
+        "sandustry",
+        "openfront",
+        "funnelrunners",
+        "thelanternofthelaughlesssaint",
+        "cursemark",
+        "riftwizard3"
+      ]
+    },
+    "eaState": {
+      "inEa": 38,
+      "exited": 33,
+      "unknown": 0
+    }
+  },
+  "buildQueue": [
+    {
+      "name": "Spirit Crossing",
+      "appid": 2321960,
+      "slug": "spiritcrossing",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-11-16",
+      "ageDays": 11,
+      "daysToRelease": -11,
+      "reviews": 518,
+      "words": 127,
+      "guideWords": 32,
+      "guideShare": 24.2,
+      "P": 1.5,
+      "P_eff": 1.5,
+      "serp": {
+        "p": 1.5,
+        "checkedAt": "2026-11-27T13:52:12.502Z",
+        "note": "2026-11-27 21:00 SERP: 中文专属灰机wiki spiritcrossing.huijiwiki.com 多页（荒野/地标/洞穴/山峰/精灵/任务/工具，厚站=1）+ GameRant/Gematsu/DigitalFoundry 仅数据库页不计；无英文 Fandom/官方 wiki；探测 1.5（spiritcrossing.wiki 37 URL）→ P=max(1.5,1)=1.5"
+      },
+      "probe": [
+        {
+          "domain": "spiritcrossing.wiki",
+          "status": "200",
+          "urls": 37,
+          "verdict": "厚",
+          "ageDays": null
+        },
+        {
+          "domain": "spiritcrossing.wiki.gg",
+          "status": "200",
+          "urls": 0,
+          "verdict": "薄",
+          "ageDays": 11069
+        },
+        {
+          "domain": "spiritcrossingwiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "detail": {
+        "genres": [
+          "Adventure",
+          "Casual",
+          "Indie",
+          "Massively Multiplayer",
+          "RPG",
+          "Simulation"
+        ],
+        "movies": 3,
+        "shots": 8,
+        "developers": [
+          "Spry Fox"
+        ],
+        "publishers": [
+          "Spry Fox"
+        ]
+      }
+    },
+    {
+      "name": "Main Sequence",
+      "appid": 2487190,
+      "slug": "mainsequence",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-11-12",
+      "ageDays": 15,
+      "daysToRelease": -15,
+      "reviews": 531,
+      "words": 130,
+      "guideWords": 22,
+      "guideShare": 16.3,
+      "P": 1,
+      "P_eff": 1,
+      "serp": {
+        "p": 1,
+        "checkedAt": "2026-11-27T13:52:12.531Z",
+        "note": "2026-11-27 21:00 SERP: 无 Fandom/官方 wiki；gridworksguides/ggguides 为该作单篇指南（通用站，不计专属 hub）；探测 mainsequencewiki.com 3160 URL@25d 计 1 → P=1"
+      },
+      "probe": [
+        {
+          "domain": "mainsequence.wiki",
+          "status": "000",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "mainsequence.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "mainsequencewiki.com",
+          "status": "200",
+          "urls": 3160,
+          "verdict": "厚",
+          "ageDays": 25
+        }
+      ],
+      "source": "C",
+      "detail": null
+    },
+    {
+      "name": "ATMOSFAR",
+      "appid": 1798230,
+      "slug": "atmosfar",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-10-29",
+      "ageDays": 29,
+      "daysToRelease": -29,
+      "reviews": 745,
+      "words": 79,
+      "guideWords": 19,
+      "guideShare": 23.2,
+      "P": 1.5,
+      "P_eff": 1.5,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "atmosfar.wiki",
+          "status": "301",
+          "verdict": "无站"
+        },
+        {
+          "domain": "atmosfar.wiki.gg",
+          "status": "200",
+          "urls": 0,
+          "verdict": "薄",
+          "ageDays": 11069
+        },
+        {
+          "domain": "atmosfarwiki.com",
+          "status": "200",
+          "urls": 121,
+          "verdict": "厚",
+          "ageDays": 42
+        }
+      ],
+      "source": "C",
+      "detail": {
+        "genres": [
+          "Action",
+          "Adventure",
+          "Indie",
+          "Early Access"
+        ],
+        "movies": 3,
+        "shots": 18,
+        "developers": [
+          "Apog Labs"
+        ],
+        "publishers": [
+          "SHUEISHA GAMES"
+        ]
+      }
+    },
+    {
+      "name": "Rat Game",
+      "appid": 3347910,
+      "slug": "ratgame",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-10-30",
+      "ageDays": 28,
+      "daysToRelease": -28,
+      "reviews": 473,
+      "words": 92,
+      "guideWords": 16,
+      "guideShare": 16.8,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "ratgame.wiki",
+          "status": "000",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "ratgame.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "ratgamewiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "detail": {
+        "genres": [
+          "Action",
+          "Indie"
+        ],
+        "movies": 1,
+        "shots": 8,
+        "developers": [
+          "Sokpop Collective"
+        ],
+        "publishers": [
+          "Sokpop Collective"
+        ]
+      }
+    },
+    {
+      "name": "Loftia",
+      "appid": 2320980,
+      "slug": "loftia",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-11-03",
+      "ageDays": 24,
+      "daysToRelease": -24,
+      "reviews": 1758,
+      "words": 182,
+      "guideWords": 15,
+      "guideShare": 7.7,
+      "P": 0,
+      "P_eff": 2.5,
+      "serp": {
+        "p": 2.5,
+        "checkedAt": "2026-11-26T20:03:29.649Z",
+        "note": "2026-11-27 SERP：TheGamesWiki Loftia wiki(~45篇)厚 + Loftia HQ(22指南+角色目录)厚；loftia.gaming.tools 数据站薄；Baidu/3DM/GameRant 单篇不计"
+      },
+      "probe": [
+        {
+          "domain": "loftia.wiki",
+          "status": "000",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "loftia.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "loftiawiki.com",
+          "status": "301",
+          "verdict": "无站"
+        }
+      ],
+      "source": "C",
+      "detail": {
+        "genres": [
+          "Adventure",
+          "Casual",
+          "Indie",
+          "Massively Multiplayer",
+          "RPG",
+          "Simulation",
+          "Early Access"
+        ],
+        "movies": 2,
+        "shots": 21,
+        "developers": [
+          "Qloud Games"
+        ],
+        "publishers": [
+          "Qloud Games"
+        ]
+      }
+    }
+  ],
+  "nearMiss": [
+    {
+      "name": "Chrono CCG",
+      "slug": "chronoccg",
+      "eaState": "in-ea",
+      "reviews": 723,
+      "words": 53,
+      "guideWords": 15,
+      "guideShare": 28.3,
+      "P": 0,
+      "P_eff": 0,
+      "serp": {
+        "p": 0,
+        "checkedAt": "2026-11-26T20:03:29.678Z",
+        "note": "2026-11-27 SERP：无专属攻略站/wiki；仅官方 playchrono.com/rules + SteamDB/Kickstarter/Gamersky 单篇，不计"
+      },
+      "why": "排序靠后（三闸已过）"
+    },
+    {
+      "name": "HANDS OVER",
+      "slug": "handsover",
+      "eaState": null,
+      "reviews": 522,
+      "words": 119,
+      "guideWords": 14,
+      "guideShare": 10.9,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 14<15"
+    },
+    {
+      "name": "Glory To The Heroes™",
+      "slug": "glorytotheheroes",
+      "eaState": "in-ea",
+      "reviews": 339,
+      "words": 109,
+      "guideWords": 9,
+      "guideShare": 8,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 9<15"
+    },
+    {
+      "name": "RIFTSTORM",
+      "slug": "riftstorm",
+      "eaState": "in-ea",
+      "reviews": 719,
+      "words": 33,
+      "guideWords": 7,
+      "guideShare": 21.2,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 7<15"
+    },
+    {
+      "name": "Never Sort By Color",
+      "slug": "neversortbycolor",
+      "eaState": null,
+      "reviews": 683,
+      "words": 23,
+      "guideWords": 6,
+      "guideShare": 26.1,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 6<15"
+    },
+    {
+      "name": "Dominus Gladiatus",
+      "slug": "dominusgladiatus",
+      "eaState": null,
+      "reviews": 349,
+      "words": 29,
+      "guideWords": 4,
+      "guideShare": 13.8,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 4<15"
+    },
+    {
+      "name": "Punch The Walls",
+      "slug": "punchthewalls",
+      "eaState": null,
+      "reviews": 729,
+      "words": 10,
+      "guideWords": 4,
+      "guideShare": 40,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 10<20"
+    },
+    {
+      "name": "CRYMELIGHT",
+      "slug": "crymelight",
+      "eaState": null,
+      "reviews": 0,
+      "words": 47,
+      "guideWords": 2,
+      "guideShare": 4.3,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 2<8"
+    },
+    {
+      "name": "Incremental Traffic",
+      "slug": "incrementaltraffic",
+      "eaState": null,
+      "reviews": 707,
+      "words": 22,
+      "guideWords": 2,
+      "guideShare": 8.7,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 2<15"
+    },
+    {
+      "name": "Wall World Strategy",
+      "slug": "wallworldstrategy",
+      "eaState": null,
+      "reviews": 243,
+      "words": 14,
+      "guideWords": 2,
+      "guideShare": 14.3,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "词不足 14<20"
+    }
+  ]
+}

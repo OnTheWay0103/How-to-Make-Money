@@ -4,6 +4,22 @@
 - **严重级别**：P0 —— 全部站点下线 + 无法部署 + dashboard 数据不可读
 - **状态**：未恢复，等本人在 Vercel 后台处理计费 / 账户
 
+## 2026-11-28 04:00 定时轮复核（仍 402）
+
+- 逐 IP `curl -sI --resolve`：强制旧 anycast IP（216.198.79.131 / 64.29.17.131）现为 `Connection reset`；
+  DNS 现解析到 `64.29.17.195` / `216.198.79.195`。`check-new-sites.mjs` 经新 IP 仍取回
+  `HTTP 402 Payment required / DEPLOYMENT_DISABLED`（sin1 边缘），确认**账户级停机未恢复**。
+- `check-new-sites.mjs`：最近 3 天 3 站（justvolleyball / queensdomain / shroomandgloom，D+3）线上 402、H1=0；
+  GA4 / 两个广告位 / 看板注册 / GSC 文件均齐全 —— 缺口是账户停机，不是填表缺陷，无人工填表项。
+- `expansion-targets.mjs --json`：dashboard `/api/traffic` 402 → exit 2 → 扩充整轮 `不可判定`，跳过。
+- `check-uncommitted-content.mjs`：exit 0，工作区线上内容与 git 一致。
+- `deploy-pending.sh` **未执行**：按本文件「未恢复不要尝试部署」，`logs/pending-deploys.md`（85 站在运营站页脚反馈邮箱）留待恢复后先跑。
+- Steam 商店本轮 04:00–04:35 断续不可达（system DNS + 5 个公共 DNS 的 IP 成片 connect 超时），重试窗口内恢复；
+  三池扫描 04:59 完成（exit 0）：抓取 9737 / 三池 3227（A 1644 / B 38 / C 1545），采词 20，历史顺延 4，过闸1 6，可建 6。
+- 建站队列 5 个（全部 `P<3` 已 SERP 复核并回写 `logs/serp-verdicts.json`）：Spirit Crossing 127/32 P=1.5、
+  Main Sequence 130/22 P=1、ATMOSFAR 79/19 P=1.5、Rat Game 92/16 P=0、Loftia 182/15 P=2.5。
+- **本轮 0 建站**：不是没候选，是账户 402 无法部署（恢复后可直接按此队列建）。
+
 ## 21:00 定时轮复核（仍 402）
 
 - 逐 IP `curl -sI --resolve` 复测 3 个主机 × 2 个 anycast IP（216.198.79.131 / 64.29.17.131）：dashboard-pied-six-31、witchspirewiki、justvolleyballwiki **全部 402**；停机已持续约 17 小时，非瞬时抖动。

@@ -46,6 +46,21 @@
       "noiseRate": 0.2683,
       "anchorRate": 0.7317,
       "newKeywords": 0
+    },
+    {
+      "at": "2026-11-27T20:36:10.195Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 168,
+      "dedup": 45,
+      "valid": 33,
+      "independent": 33,
+      "variants": 0,
+      "noise": 12,
+      "noiseRate": 0.2667,
+      "anchorRate": 0.7333,
+      "newKeywords": 8
     }
   ],
   "keywords": {
@@ -56,13 +71,14 @@
         "google_suggest:二阶:catalyst"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "riftstorm beta": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:best",
         "google_suggest:二阶:discord",
         "google_suggest:后缀:mods",
         "google_suggest:后缀:multiplayer",
@@ -70,7 +86,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "riftstorm catalyst": {
@@ -83,7 +99,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "riftstorm characters": {
@@ -93,7 +109,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "riftstorm discord": {
@@ -103,7 +119,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "riftstorm early access": {
@@ -115,7 +131,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "riftstorm game": {
@@ -123,12 +139,11 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:date",
+        "google_suggest:二阶:demo",
         "google_suggest:二阶:discord",
         "google_suggest:二阶:early",
         "google_suggest:二阶:gameplay",
-        "google_suggest:二阶:player",
         "google_suggest:二阶:review",
-        "google_suggest:二阶:rift",
         "google_suggest:二阶:rpg",
         "google_suggest:后缀:co op",
         "google_suggest:后缀:console",
@@ -145,7 +160,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "riftstorm game reddit": {
@@ -156,7 +171,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "riftstorm gameplay": {
@@ -167,30 +182,28 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "riftstorm player count": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:player",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "riftstorm ps5": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:player",
         "google_suggest:后缀:console",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "riftstorm ps5 release date": {
@@ -203,20 +216,21 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "riftstorm reddit": {
       "category": "Info/发售平台",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:best",
         "google_suggest:二阶:review",
         "google_suggest:后缀:settings",
         "google_suggest:后缀:tips",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "riftstorm release date": {
@@ -225,13 +239,11 @@
       "sources": [
         "google_suggest:二阶:catalyst",
         "google_suggest:二阶:date",
+        "google_suggest:二阶:demo",
         "google_suggest:二阶:early",
         "google_suggest:二阶:gameplay",
-        "google_suggest:二阶:player",
         "google_suggest:二阶:release",
         "google_suggest:二阶:review",
-        "google_suggest:二阶:rift",
-        "google_suggest:二阶:tier",
         "google_suggest:后缀:co op",
         "google_suggest:后缀:console",
         "google_suggest:后缀:controls",
@@ -247,22 +259,21 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "riftstorm review": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:best",
         "google_suggest:二阶:catalyst",
         "google_suggest:二阶:date",
+        "google_suggest:二阶:demo",
         "google_suggest:二阶:early",
         "google_suggest:二阶:gameplay",
-        "google_suggest:二阶:player",
         "google_suggest:二阶:release",
-        "google_suggest:二阶:rift",
         "google_suggest:二阶:rpg",
-        "google_suggest:二阶:tier",
         "google_suggest:后缀:co op",
         "google_suggest:后缀:console",
         "google_suggest:后缀:controls",
@@ -283,7 +294,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "riftstorm review reddit": {
@@ -294,18 +305,17 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "riftstorm rift exposure zone": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:rift",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "riftstorm riftbound": {
@@ -322,7 +332,6 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:rift",
         "google_suggest:后缀:controls",
         "google_suggest:后缀:game modes",
         "google_suggest:后缀:mods",
@@ -330,7 +339,7 @@
         "google_suggest:后缀:weapons"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "riftstorm rpg mod": {
@@ -341,13 +350,14 @@
         "google_suggest:后缀:mods"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "riftstorm steam": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:demo",
         "google_suggest:二阶:discord",
         "google_suggest:二阶:gameplay",
         "google_suggest:二阶:rpg",
@@ -361,7 +371,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "riftstorm steam charts": {
@@ -382,7 +392,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "riftstorm steam deck": {
@@ -392,7 +402,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "riftstorm steam key": {
@@ -402,7 +412,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "riftstorm tier list": {
@@ -440,11 +450,10 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:后缀:console",
-        "google_suggest:裸词"
+        "google_suggest:后缀:console"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "riftstorm.release": {
@@ -454,11 +463,93 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "riftstorm agate": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "riftstorm best build": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "riftstorm best character": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "riftstorm best class": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "riftstorm best weapon": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "riftstorm best weaver": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "riftstorm cd key": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "riftstorm demo": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-21T17:22:32.097Z"
+  "updatedAt": "2026-11-27T20:36:10.195Z"
 }
