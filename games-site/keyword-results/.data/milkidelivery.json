@@ -1,0 +1,96 @@
+{
+  "slug": "milkidelivery",
+  "game": "Milki Delivery",
+  "runs": [
+    {
+      "at": "2026-11-27T13:28:03.830Z",
+      "locale": "en",
+      "requests": 25,
+      "failures": 0,
+      "raw": 128,
+      "dedup": 103,
+      "valid": 7,
+      "independent": 7,
+      "variants": 0,
+      "noise": 96,
+      "noiseRate": 0.932,
+      "anchorRate": 0.068,
+      "newKeywords": 7
+    }
+  ],
+  "keywords": {
+    "milki delivery demo": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "milki delivery game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "milki delivery game release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "milki delivery price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "milki delivery review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "milki delivery steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "milki delivery switch": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-11-27T13:28:03.830Z"
+}

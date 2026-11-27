@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-11-26T20:03:29.679Z",
+  "updatedAt": "2026-11-27T13:52:12.560Z",
   "verdicts": {
     "callofdutymodernwarfare4": {
       "name": "Call of Duty: Modern Warfare 4",
@@ -224,6 +224,30 @@
       "note": "2026-11-27 SERP：无专属攻略站/wiki；仅官方 playchrono.com/rules + SteamDB/Kickstarter/Gamersky 单篇，不计",
       "checkedAt": "2026-11-26T20:03:29.678Z",
       "p": 0
+    },
+    "deadasdisco": {
+      "name": "deadasdisco",
+      "note": "Fandom hub=1; deadasdisco.wiki 19 URLs (2026-05-01)=0.5; deadasdiscogame.wiki 42 URLs (2026-05-11)=1",
+      "checkedAt": "2026-11-27T00:12:52.205Z",
+      "p": 2.5
+    },
+    "spiritcrossing": {
+      "name": "spiritcrossing",
+      "note": "2026-11-27 21:00 SERP: 中文专属灰机wiki spiritcrossing.huijiwiki.com 多页（荒野/地标/洞穴/山峰/精灵/任务/工具，厚站=1）+ GameRant/Gematsu/DigitalFoundry 仅数据库页不计；无英文 Fandom/官方 wiki；探测 1.5（spiritcrossing.wiki 37 URL）→ P=max(1.5,1)=1.5",
+      "checkedAt": "2026-11-27T13:52:12.502Z",
+      "p": 1.5
+    },
+    "mainsequence": {
+      "name": "mainsequence",
+      "note": "2026-11-27 21:00 SERP: 无 Fandom/官方 wiki；gridworksguides/ggguides 为该作单篇指南（通用站，不计专属 hub）；探测 mainsequencewiki.com 3160 URL@25d 计 1 → P=1",
+      "checkedAt": "2026-11-27T13:52:12.531Z",
+      "p": 1
+    },
+    "aminima": {
+      "name": "aminima",
+      "note": "2026-11-27 21:00 SERP: 无 Fandom/官方 wiki；TV Tropes（tropes 非攻略站）+ GameWith 数据库页不计；探测 P=1 → P=1；差一点因排序靠后（三闸已过）",
+      "checkedAt": "2026-11-27T13:52:12.559Z",
+      "p": 1
     }
   }
 }

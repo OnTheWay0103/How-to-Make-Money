@@ -15,6 +15,21 @@
       "noiseRate": 0.377,
       "anchorRate": 0.623,
       "newKeywords": 76
+    },
+    {
+      "at": "2026-11-27T13:49:44.820Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 312,
+      "dedup": 190,
+      "valid": 132,
+      "independent": 127,
+      "variants": 5,
+      "noise": 58,
+      "noiseRate": 0.3053,
+      "anchorRate": 0.6947,
+      "newKeywords": 65
     }
   ],
   "keywords": {
@@ -22,10 +37,12 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:后缀:price"
+        "google_suggest:二阶:make",
+        "google_suggest:后缀:price",
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "spirit crossing ai": {
@@ -35,7 +52,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "spirit crossing ai reddit": {
@@ -45,19 +62,21 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "spirit crossing amazon": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:make",
         "google_suggest:后缀:demo",
         "google_suggest:后缀:price",
+        "google_suggest:后缀:unlock",
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "spirit crossing beginners guide to collections": {
@@ -68,37 +87,42 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "spirit crossing book": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:novel",
         "google_suggest:后缀:beginner guide",
         "google_suggest:后缀:guide",
-        "google_suggest:后缀:how to",
         "google_suggest:后缀:tips",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "spirit crossing book review": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:book",
+        "google_suggest:二阶:novel",
+        "google_suggest:二阶:review",
+        "google_suggest:二阶:summary",
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "spirit crossing characters": {
       "category": "Boss/Characters",
       "pageType": "4 核心机制/Boss",
       "sources": [
+        "google_suggest:二阶:change",
         "google_suggest:后缀:beginner guide",
         "google_suggest:后缀:demo",
         "google_suggest:后缀:multiplayer",
@@ -107,7 +131,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "spirit crossing clubhouse": {
@@ -117,7 +141,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "spirit crossing currency": {
@@ -127,7 +151,7 @@
         "google_suggest:后缀:money"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "spirit crossing demo": {
@@ -147,34 +171,36 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "spirit crossing ebook": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:book",
         "google_suggest:后缀:beginner guide",
-        "google_suggest:后缀:guide"
+        "google_suggest:后缀:guide",
+        "google_suggest:后缀:unlock"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "spirit crossing game": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:discord",
+        "google_suggest:二阶:get",
         "google_suggest:后缀:best layout",
-        "google_suggest:后缀:how to",
         "google_suggest:后缀:mods",
         "google_suggest:后缀:multiplayer",
         "google_suggest:探针:ps5",
-        "google_suggest:探针:steam",
-        "google_suggest:裸词"
+        "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "spirit crossing game ai": {
@@ -185,7 +211,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "spirit crossing game console": {
@@ -195,17 +221,18 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "spirit crossing game discord": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:discord",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "spirit crossing game download": {
@@ -225,7 +252,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "spirit crossing game multiplayer": {
@@ -235,7 +262,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "spirit crossing game netflix": {
@@ -245,7 +272,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "spirit crossing game platforms": {
@@ -255,7 +282,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "spirit crossing game price": {
@@ -266,17 +293,18 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "spirit crossing game ps5": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:品牌+game",
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "spirit crossing game reddit": {
@@ -287,18 +315,19 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "spirit crossing game release date": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:后缀:release date",
-        "google_suggest:品牌+game"
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "spirit crossing game review": {
@@ -308,7 +337,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "spirit crossing game set": {
@@ -325,10 +354,11 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:品牌+game",
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "spirit crossing game switch": {
@@ -338,7 +368,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "spirit crossing game wiki": {
@@ -348,7 +378,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "spirit crossing gameplay": {
@@ -358,19 +388,21 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "spirit crossing genre": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:get",
+        "google_suggest:二阶:make",
         "google_suggest:后缀:demo",
         "google_suggest:后缀:guide",
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "spirit crossing gift guide": {
@@ -380,7 +412,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "spirit crossing gifts": {
@@ -397,10 +429,14 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:book",
+        "google_suggest:二阶:get",
+        "google_suggest:二阶:novel",
+        "google_suggest:二阶:summary",
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "spirit crossing guide": {
@@ -410,7 +446,7 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "spirit crossing hacks": {
@@ -420,7 +456,7 @@
         "google_suggest:后缀:mods"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "spirit crossing help": {
@@ -430,7 +466,7 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "spirit crossing how to change clothes": {
@@ -450,7 +486,7 @@
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "spirit crossing how to change waystation": {
@@ -460,27 +496,29 @@
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "spirit crossing how to get beacon sparks": {
       "category": "How-to",
       "pageType": "4 核心机制/Boss",
       "sources": [
+        "google_suggest:二阶:get",
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "spirit crossing how to get money": {
       "category": "How-to",
       "pageType": "4 核心机制/Boss",
       "sources": [
+        "google_suggest:二阶:get",
         "google_suggest:后缀:money"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "spirit crossing how to make money": {
@@ -490,7 +528,7 @@
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "spirit crossing how to ride fluffalo": {
@@ -500,7 +538,7 @@
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "spirit crossing large print": {
@@ -510,27 +548,28 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "spirit crossing make money": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:make",
         "google_suggest:后缀:money"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "spirit crossing mod": {
-      "category": "Other",
-      "pageType": "待定",
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
       "sources": [
         "google_suggest:后缀:mods"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "spirit crossing netflix": {
@@ -540,37 +579,45 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "spirit crossing netflix reddit": {
       "category": "Info/发售平台",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:netflix",
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "spirit crossing netflix release date": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:netflix",
+        "google_suggest:二阶:release",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "spirit crossing novel": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:book",
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:get",
+        "google_suggest:二阶:summary",
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-27",
       "variantOf": "spirit crossing a novel"
     },
     "spirit crossing playtest": {
@@ -587,10 +634,11 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:date",
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "spirit crossing reddit": {
@@ -600,7 +648,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "spirit crossing reddit review": {
@@ -610,17 +658,22 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "spirit crossing release date": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:change",
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
+        "google_suggest:二阶:review",
         "google_suggest:后缀:demo",
         "google_suggest:后缀:money",
         "google_suggest:后缀:multiplayer",
         "google_suggest:后缀:reddit",
+        "google_suggest:后缀:unlock",
         "google_suggest:后缀:update",
         "google_suggest:后缀:wiki",
         "google_suggest:探针:ps5",
@@ -628,38 +681,44 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "spirit crossing review": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:change",
+        "google_suggest:二阶:get",
+        "google_suggest:二阶:release",
         "google_suggest:后缀:best layout",
-        "google_suggest:后缀:how to",
         "google_suggest:后缀:reddit",
         "google_suggest:后缀:tips",
-        "google_suggest:探针:skills"
+        "google_suggest:探针:skills",
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "spirit crossing series": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
         "google_suggest:后缀:beginner guide",
         "google_suggest:后缀:best layout",
         "google_suggest:后缀:guide",
         "google_suggest:后缀:release date",
         "google_suggest:后缀:tips",
+        "google_suggest:后缀:unlock",
         "google_suggest:后缀:update",
         "google_suggest:探针:ps5",
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "spirit crossing steam": {
@@ -669,7 +728,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "spirit crossing steam charts": {
@@ -679,7 +738,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "spirit crossing steam deck": {
@@ -689,7 +748,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "spirit crossing steamdb": {
@@ -699,33 +758,34 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "spirit crossing summary": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:change",
         "google_suggest:后缀:best layout",
         "google_suggest:后缀:demo",
-        "google_suggest:后缀:how to",
         "google_suggest:后缀:tips",
         "google_suggest:后缀:wiki",
         "google_suggest:探针:characters",
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "spirit crossing summary spoilers reddit": {
       "category": "Info/发售平台",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:summary",
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "spirit crossing switch": {
@@ -742,11 +802,13 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:change",
+        "google_suggest:二阶:summary",
         "google_suggest:后缀:wiki",
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "spirit crossing walkthrough": {
@@ -756,7 +818,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "spirit crossing where to play": {
@@ -776,7 +838,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "spirit crossing wiki gifts": {
@@ -786,7 +848,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "spirit crossing wikipedia": {
@@ -803,37 +865,703 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:date",
         "google_suggest:后缀:release date",
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "when is spirit crossing coming out": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:release",
         "google_suggest:后缀:release date",
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     },
     "when will spirit crossing be released": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:release",
         "google_suggest:后缀:release date",
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "netflix mmorpg spirit crossing changes": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:change"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "spirit crossing a novel reviews": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:novel",
+        "google_suggest:二阶:review"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "spirit crossing book club questions": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:book",
+        "google_suggest:二阶:novel"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "spirit crossing book club questions pdf": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:book",
+        "google_suggest:二阶:novel"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "spirit crossing book summary": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:book",
+        "google_suggest:二阶:novel",
+        "google_suggest:二阶:summary"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "spirit crossing change appearance": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:change"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "spirit crossing change clothes": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:change",
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "spirit crossing change hair": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:change",
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "spirit crossing change name": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:change",
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "spirit crossing change waystation": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:change",
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "spirit crossing clubhouse reviews": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "spirit crossing demo multiplayer": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:demo",
+        "google_suggest:后缀:multiplayer"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "spirit crossing discord server": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:discord"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "spirit crossing game mobile": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "spirit crossing game switch 2": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "spirit crossing game xbox": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "spirit crossing how to change hair": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "spirit crossing how to dye": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "spirit crossing how to dye hair": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "spirit crossing how to fish": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "spirit crossing how to get clothes": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "spirit crossing how to get coins": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:get"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "spirit crossing how to get pigment": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:get",
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "spirit crossing how to get water": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:get"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "spirit crossing how to play with friends": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "spirit crossing how to purify": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "spirit crossing how to sell items": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "spirit crossing how to water plants": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "spirit crossing money guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:money"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "spirit crossing netflix android": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:netflix"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "spirit crossing netflix android store": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:netflix"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "spirit crossing netflix apk": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:netflix"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "spirit crossing netflix app store": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:netflix"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "spirit crossing netflix early access": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:netflix"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "spirit crossing netflix free download": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:netflix"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "spirit crossing netflix game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:netflix"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": "spirit crossing game netflix"
+    },
+    "spirit crossing netflix game download": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:netflix"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "spirit crossing netflix gameplay": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:netflix"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "spirit crossing netflix ios": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:netflix"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "spirit crossing netflix mod": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:netflix"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "spirit crossing netflix pc": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:netflix"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "spirit crossing netflix review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:netflix",
+        "google_suggest:二阶:review"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "spirit crossing price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "spirit crossing ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "spirit crossing release time": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "spirit crossing review game": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": "spirit crossing game review"
+    },
+    "spirit crossing review reddit": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": "spirit crossing reddit review"
+    },
+    "spirit crossing review switch 2": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "spirit crossing steam key": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "spirit crossing steam price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "spirit crossing summary spoilers": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:summary"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "spirit crossing switch 1": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "spirit crossing switch 2": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:switch",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "spirit crossing switch 2 gameplay": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "spirit crossing switch 2 performance": {
+      "category": "Settings/Controls",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "spirit crossing switch 2 physical": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "spirit crossing switch 2 reddit": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "spirit crossing switch 2 review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": "spirit crossing review switch 2"
+    },
+    "spirit crossing switch physical": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "spirit crossing switch price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "spirit crossing switch review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "spirit crossing switchboard operator": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "spirit crossing unlocked": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:unlock"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "spirit crossing where to get gifts": {
+      "category": "How-to",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:get"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "william kent krueger spirit crossing review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-03T13:28:52.488Z"
+  "updatedAt": "2026-11-27T13:49:44.820Z"
 }

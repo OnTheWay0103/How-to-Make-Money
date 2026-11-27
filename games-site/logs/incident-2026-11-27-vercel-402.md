@@ -4,6 +4,14 @@
 - **严重级别**：P0 —— 全部站点下线 + 无法部署 + dashboard 数据不可读
 - **状态**：未恢复，等本人在 Vercel 后台处理计费 / 账户
 
+## 21:00 定时轮复核（仍 402）
+
+- 逐 IP `curl -sI --resolve` 复测 3 个主机 × 2 个 anycast IP（216.198.79.131 / 64.29.17.131）：dashboard-pied-six-31、witchspirewiki、justvolleyballwiki **全部 402**；停机已持续约 17 小时，非瞬时抖动。
+- `check-new-sites.mjs`：最近 3 天 3 站（justvolleyball / queensdomain / shroomandgloom，D+2）线上 402、H1=0，属 402 错误页症状；GA4 / 两个广告位 / 看板注册（按 GA4 ID 命中）/ GSC 文件均齐全，无人工填表缺口。
+- `expansion-targets.mjs`：dashboard `/api/traffic` 402 → `不可判定`，扩充整轮跳过。
+- 21:00 三池扫描正常完成（不依赖 Vercel）：A 1660 / B 38 / C 1595，采词 20，历史顺延 3，过闸1 6，可建 6；队列 5 个（Spirit Crossing / Nomad Drive / Main Sequence / Loftia / Chrono CCG）SERP 复核均 `P<3`，已回写 `serp-verdicts.json`，全部为**恢复后可直接建**的清单。
+- `logs/pending-deploys.md` 的 84 站页脚反馈邮箱仍待铺；恢复后先跑 `scripts/deploy-pending.sh`。
+
 ## 现象
 
 所有 Vercel 部署返回：

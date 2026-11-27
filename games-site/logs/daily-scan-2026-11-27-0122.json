@@ -1,0 +1,489 @@
+{
+  "scannedAt": "2026-11-26T17:22:27.777Z",
+  "unavailable": false,
+  "unavailableReason": null,
+  "window": {
+    "A": {
+      "min": 0,
+      "max": 21,
+      "since": "2026-11-26",
+      "until": "2026-12-17"
+    },
+    "B": {
+      "minAge": 30,
+      "maxAge": 180,
+      "since": "2026-05-30"
+    },
+    "C": {
+      "days": 30,
+      "since": "2026-10-27"
+    }
+  },
+  "filters": {
+    "minReviews": 10,
+    "eaMinReviews": 300,
+    "minWords": 20,
+    "minGuideWords": 15,
+    "preMinWords": 12,
+    "preMinGuideWords": 8,
+    "pLimit": 3
+  },
+  "counts": {
+    "fetched": 10037,
+    "pools": {
+      "A": 1757,
+      "B": 38,
+      "C": 1542
+    },
+    "typeRejected": {
+      "A": 0,
+      "B": 0,
+      "C": 9
+    },
+    "gate3Rejected": {
+      "A": 0,
+      "B": 3,
+      "C": 0,
+      "ttlDays": 30,
+      "slugs": [
+        "dirtybusiness",
+        "nazizombies",
+        "fish"
+      ]
+    },
+    "skipped": {
+      "built": 39,
+      "noDate": 194,
+      "tooFewReviews": 6008,
+      "outOfWindow": 265
+    },
+    "harvested": 20,
+    "rotation": {
+      "days": 5,
+      "first": 13,
+      "stale": 7,
+      "skipped": 16
+    },
+    "historical": 6,
+    "gate1Pass": 9,
+    "buildable": 9,
+    "serp": {
+      "applied": 0,
+      "blocked": 0,
+      "ttlDays": 30
+    },
+    "serpPreRejected": {
+      "A": 0,
+      "B": 5,
+      "C": 0,
+      "ttlDays": 30,
+      "slugs": [
+        "tyr",
+        "sandustry",
+        "openfront",
+        "funnelrunners",
+        "thelanternofthelaughlesssaint"
+      ]
+    },
+    "eaState": {
+      "inEa": 38,
+      "exited": 33,
+      "unknown": 0
+    }
+  },
+  "buildQueue": [
+    {
+      "name": "Epic Seven",
+      "appid": 5019180,
+      "slug": "epicseven",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-10-28",
+      "ageDays": 29,
+      "daysToRelease": -29,
+      "reviews": 1006,
+      "words": 323,
+      "guideWords": 185,
+      "guideShare": 54.4,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "epicseven.wiki",
+          "status": "000",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "epicseven.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "epicsevenwiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "detail": {
+        "genres": [
+          "RPG",
+          "Strategy",
+          "Free To Play"
+        ],
+        "movies": 1,
+        "shots": 5,
+        "developers": [
+          "Smilegate"
+        ],
+        "publishers": [
+          " Smilegate",
+          "Smilegate STOVE"
+        ]
+      }
+    },
+    {
+      "name": "Blacksmith Master",
+      "appid": 2292800,
+      "slug": "blacksmithmaster",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-11-19",
+      "ageDays": 7,
+      "daysToRelease": -7,
+      "reviews": 1399,
+      "words": 130,
+      "guideWords": 58,
+      "guideShare": 44.6,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "blacksmithmaster.wiki",
+          "status": "200",
+          "urls": 34,
+          "verdict": "厚",
+          "ageDays": null
+        },
+        {
+          "domain": "blacksmithmaster.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "blacksmithmasterwiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "detail": {
+        "genres": [
+          "Simulation",
+          "Strategy"
+        ],
+        "movies": 2,
+        "shots": 10,
+        "developers": [
+          "Untitled Studio"
+        ],
+        "publishers": [
+          "Hooded Horse"
+        ]
+      }
+    },
+    {
+      "name": "Find The Needle",
+      "appid": 5160800,
+      "slug": "findtheneedle",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-11-06",
+      "ageDays": 20,
+      "daysToRelease": -20,
+      "reviews": 1091,
+      "words": 117,
+      "guideWords": 43,
+      "guideShare": 33.9,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "findtheneedle.wiki",
+          "status": "200",
+          "urls": 60,
+          "verdict": "厚",
+          "ageDays": 85
+        },
+        {
+          "domain": "findtheneedle.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "findtheneedlewiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "detail": {
+        "genres": [
+          "Casual",
+          "Indie",
+          "Simulation",
+          "Early Access"
+        ],
+        "movies": 1,
+        "shots": 7,
+        "developers": [
+          "Needless Games"
+        ],
+        "publishers": [
+          "Needless Games"
+        ]
+      }
+    },
+    {
+      "name": "Cursemark",
+      "appid": 3219180,
+      "slug": "cursemark",
+      "pool": "B",
+      "eaState": "in-ea",
+      "releaseDate": "2026-06-08",
+      "ageDays": 171,
+      "daysToRelease": -171,
+      "reviews": 644,
+      "words": 99,
+      "guideWords": 34,
+      "guideShare": 33.3,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "cursemark.wiki",
+          "status": "200",
+          "urls": 15,
+          "verdict": "薄",
+          "ageDays": null
+        },
+        {
+          "domain": "cursemark.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "cursemarkwiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "B",
+      "detail": {
+        "genres": [
+          "Action",
+          "Adventure",
+          "Indie",
+          "RPG",
+          "Early Access"
+        ],
+        "movies": 3,
+        "shots": 17,
+        "developers": [
+          "CLYDE games"
+        ],
+        "publishers": [
+          "Mad Mushroom"
+        ]
+      }
+    },
+    {
+      "name": "Noble Fates",
+      "appid": 1769420,
+      "slug": "noblefates",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-11-12",
+      "ageDays": 14,
+      "daysToRelease": -14,
+      "reviews": 1540,
+      "words": 74,
+      "guideWords": 29,
+      "guideShare": 39.2,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "noblefates.wiki",
+          "status": "000",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "noblefates.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "noblefateswiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "detail": {
+        "genres": [
+          "Action",
+          "Indie",
+          "RPG",
+          "Simulation",
+          "Strategy"
+        ],
+        "movies": 12,
+        "shots": 21,
+        "developers": [
+          "Xobermon, LLC"
+        ],
+        "publishers": [
+          "Living World"
+        ]
+      }
+    }
+  ],
+  "nearMiss": [
+    {
+      "name": "Nomad Drive",
+      "slug": "nomaddrive",
+      "eaState": null,
+      "reviews": 874,
+      "words": 114,
+      "guideWords": 25,
+      "guideShare": 21.2,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "排序靠后（三闸已过）"
+    },
+    {
+      "name": "Rift Wizard 3",
+      "slug": "riftwizard3",
+      "eaState": "in-ea",
+      "reviews": 461,
+      "words": 42,
+      "guideWords": 24,
+      "guideShare": 57.1,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "排序靠后（三闸已过）"
+    },
+    {
+      "name": "Loftia",
+      "slug": "loftia",
+      "eaState": null,
+      "reviews": 1690,
+      "words": 182,
+      "guideWords": 15,
+      "guideShare": 7.7,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "排序靠后（三闸已过）"
+    },
+    {
+      "name": "Chrono CCG",
+      "slug": "chronoccg",
+      "eaState": "in-ea",
+      "reviews": 719,
+      "words": 53,
+      "guideWords": 15,
+      "guideShare": 28.3,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "排序靠后（三闸已过）"
+    },
+    {
+      "name": "One More Lawn",
+      "slug": "onemorelawn",
+      "eaState": null,
+      "reviews": 1483,
+      "words": 112,
+      "guideWords": 13,
+      "guideShare": 11.2,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 13<15"
+    },
+    {
+      "name": "Motocross The Game",
+      "slug": "motocrossthegame",
+      "eaState": null,
+      "reviews": 704,
+      "words": 102,
+      "guideWords": 11,
+      "guideShare": 10.3,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 11<15"
+    },
+    {
+      "name": "Withering Realms",
+      "slug": "witheringrealms",
+      "eaState": "in-ea",
+      "reviews": 444,
+      "words": 45,
+      "guideWords": 8,
+      "guideShare": 17.8,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 8<15"
+    },
+    {
+      "name": "Annihilated",
+      "slug": "annihilated",
+      "eaState": null,
+      "reviews": 598,
+      "words": 72,
+      "guideWords": 5,
+      "guideShare": 6.8,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 5<15"
+    },
+    {
+      "name": "GRAVHOUNDS",
+      "slug": "gravhounds",
+      "eaState": null,
+      "reviews": 576,
+      "words": 32,
+      "guideWords": 5,
+      "guideShare": 15.6,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 5<15"
+    },
+    {
+      "name": "Geoplanetical",
+      "slug": "geoplanetical",
+      "eaState": null,
+      "reviews": 705,
+      "words": 17,
+      "guideWords": 5,
+      "guideShare": 29.4,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 17<20"
+    }
+  ]
+}

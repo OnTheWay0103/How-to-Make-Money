@@ -15,10 +15,56 @@
       "noiseRate": 1,
       "anchorRate": 0,
       "newKeywords": 0
+    },
+    {
+      "at": "2026-11-27T13:42:03.507Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 102,
+      "dedup": 82,
+      "valid": 3,
+      "independent": 3,
+      "variants": 0,
+      "noise": 79,
+      "noiseRate": 0.9634,
+      "anchorRate": 0.0366,
+      "newKeywords": 3
     }
   ],
-  "keywords": {},
+  "keywords": {
+    "project afterfall game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "project afterfall review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    },
+    "project afterfall steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "variantOf": null
+    }
+  },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-03T20:26:13.949Z"
+  "updatedAt": "2026-11-27T13:42:03.507Z"
 }
