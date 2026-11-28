@@ -2,7 +2,7 @@
 # ============================================================
 # deploy-pending.sh — 消费 logs/pending-deploys.md 里的待部署清单
 #
-# 存在的理由：Vercel 免费版 100 次部署/日，UTC 日切 = 北京 08:00。
+# 存在的理由：部署有每日额度（UTC 日切 = 北京 08:00；Hobby 100/日，Pro 6,000/日）。
 # 大范围改动（如 48 站 /faq title 修订）一天铺不完，必须跨日：
 # 源码先全部提交，部署排进清单，之后每一轮按额度取一部分。
 #
@@ -23,8 +23,11 @@ PENDING="$SCRIPT_DIR/logs/pending-deploys.md"
 DEPLOY_LOG="$SCRIPT_DIR/logs/deploy-log.jsonl"
 LIMIT=""
 DRY_RUN=false
-# 每日 100 次部署额度里给当天其余工作留的分量（20:00 台账回填最多 10 站 + 21:00 定时轮）
+# 每日部署额度里给当天其余工作留的分量（20:00 台账回填最多 10 站 + 21:00 定时轮）
 RESERVE=15
+# 2026-11-29：账户已升级 Pro（6,000 次/日，原 Hobby 100 次/日）。
+# 默认值可用 VERCEL_DAILY_DEPLOY_LIMIT 覆盖；真正的上限仍以 Vercel 返回的错误为准。
+DAILY_LIMIT="${VERCEL_DAILY_DEPLOY_LIMIT:-6000}"
 
 while [[ $# -gt 0 ]]; do
   case "$1" in
@@ -50,9 +53,9 @@ if [[ -z "$LIMIT" ]]; then
       }
       console.log(n);' "$TODAY_UTC" "$DEPLOY_LOG")
   fi
-  LIMIT=$((100 - USED - RESERVE))
+  LIMIT=$((DAILY_LIMIT - USED - RESERVE))
   [[ "$LIMIT" -lt 0 ]] && LIMIT=0
-  echo "📊 Vercel 额度（UTC $TODAY_UTC）：已用 $USED / 100，预留 $RESERVE，本轮最多 $LIMIT 站"
+  echo "📊 Vercel 额度（UTC $TODAY_UTC）：已用 $USED / $DAILY_LIMIT，预留 $RESERVE，本轮最多 $LIMIT 站"
 fi
 
 if [[ "$LIMIT" -eq 0 ]]; then
