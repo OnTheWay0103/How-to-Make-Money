@@ -527,4 +527,9 @@ export const SITES: SiteConfig[] = [
     propertyId: '566138949',
     gaId: 'G-E02G0H351X',
   },
+  {
+    name: 'Pixel Gun 2 Wiki',
+    propertyId: '566101634',
+    gaId: 'G-0YTTQ03MJ2',
+  },
 ];
