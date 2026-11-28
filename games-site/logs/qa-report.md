@@ -1,61 +1,44 @@
-## QA Report — 2026-11-28
+## QA Report — 2026-11-28 (shiftatmidnightwiki expand)
 
 ### 执行摘要
 - 模式: quick
-- 范围: 1 站（spiritcrossingwiki）/ 6 篇新增 guide + `/faq` + `/tier-list`
-- 结果: ✅ 内容 PASS（0 阻断 / 0 内容警告）；⚠️ 1 项人工待办（Adsterra 广告位代码未填）
+- 范围: 1 站（shiftatmidnightwiki）/ 1 篇新增 guide
+- 结果: ✅ PASS（0 阻断 / 1 内容警告 / 0 基建缺陷）
 
 ### 变更清单
 
-| 页面 | 页型 | lint 词数 | 来源 |
+| 页面 | 页型 | 词数 | 来源层级 |
 |---|---|---:|---|
-| beginner-guide | beginner | 2,020 | Official 5 / Editorial 1 |
-| money-guide | boss-or-mechanic（经济系统） | 2,070 | Official 4 / Editorial 1 |
-| multiplayer-guide | boss-or-mechanic（社交系统） | 1,691 | Official 4 / Editorial 1 |
-| customization-guide | boss-or-mechanic（外观系统） | 1,677 | Official 5 / Editorial 1 |
-| fluffalo-fishing-guide | boss-or-mechanic（钓鱼系统） | 1,642 | Official 5 / Editorial 1 |
-| platforms-price-faq | faq | 1,645 | Official 6 / Editorial 1 |
-
-合计 10,745 词（lint 口径），每篇 ≥1,200；总词数 ≥8,000。
+| `character-customization-guide` | 核心机制（外观系统） | 1,495 | Official 3 / Community 2 / Editorial 1 |
 
 ### 内容审核
 
 | 项 | 结果 |
 |---|---|
-| 虚构检测 | ✅ 通过。开发商/发行商 Spry Fox、发售 2026-11-16、$29.99、平台 PC/Switch/Switch 2/iOS、527 条评测 Very Positive、灵体报酬 50/200/750、Tiny Scrap 15、锦标赛上限、礼物上限 125,000 均可在 Steam 商店页或官方公告逐条复核 |
-| 专名核验 | ✅ 所有 NPC/地点名（Amano、Candlewic、Hardtack、Kasu、Marj、Nibbit、Roomie、Tanice、Maya、Joule、Rudi、Taylor、Stylesmith、Pascale、Dusty、Mr. Kit、Lars；Entry Lands、Village、Wilderness、Waystation、Crosslands）均出自官方 15.3/15.4/16.0 公告，无自造名 |
-| 诚实标注 | ✅ 改名、改脸/体型、染发、个人 Fluffalo 坐骑、鱼饵、完整鱼表、iOS 价格、Steam Deck 等级均标 `[Unconfirmed]`，未写成事实 |
-| 内部一致性 | ✅ 价格 $29.99 / ¥68、发售日、平台列表、Tiny Scrap 15、灵体 50/200/750 在 6 页与 FAQ 中一致 |
-| 模板残留 | ✅ `check-site-residue.mjs` exit 0；无他站游戏名、无 `{{PLACEHOLDER}}` |
-| AI 套话/占位 | ✅ 无 "In the world of" / "Whether you're a" 类模板句；无空页 |
-| 中文泄漏 | ✅ 正文与 metadata 无中文；仅组件注释保留中文（不渲染） |
-| 页面矩阵 | ✅ `keyword-results/spiritcrossing-matrix.md` 6 行 P0 全部有落地页，P0 覆盖率 100% |
-| 素材双源 | ✅ `keyword-results/spiritcrossing-sources.md` 每页 ≥2 源且 ≥1 Official，URL + 抓取日期齐全 |
+| 虚构检测 | ✅ 通过。角色定制为官方功能（Xbox 商店 feature list "Character customisation"）；帽子来源为官方 2026-02-23 Steam 公告原文 "Uniform Customization: Hats have been added to the dress code."；宠物四选一（猫/哈士奇/小狗/鹅）与前三班药品期限来自官方 2026-07-08 公告；locker/hat locker 与 MODELS/HATS 菜单来自 Thunderstore Disguise 模组页；"My only wish is that I could play as a female." 为 Steam 评测原文（Penelope, 6.9h）。未编造帽子数量、解锁码、价格或数值 |
+| 诚实标注 | ✅ 帽子数量/解锁方式/是否跨班保存、locker 具体位置、原版帽子是否对队友可见均标 `[Unconfirmed]` 或不作断言 |
+| 内部一致性 | ⚠️ 1 项：`coop-strategy-guide.md` 仍写 "exact options ... are not documented in public sources"，与本次官方公告证据不符。建议下一轮把该段改为指向新页，避免两页说法冲突 |
+| 模板残留 | ✅ `check-site-residue.mjs` 通过 |
+| 中英混用 / AI 套话 | ✅ 未发现 |
 
 ### 基建检查
 
-| 站点 | Build | Deploy | 首页 | Guide | Sitemap | GA4 | GSC 文件 | Dashboard |
-|------|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
-| spiritcrossingwiki | ✅ | ✅ | 200 | 200 | 14 loc | G-G18M96ZJ4Z | ✅ | ✅ |
+| 项 | 命令 | 结果 |
+|---|---|---|
+| Build | `pnpm build` | ✅ exit 0，`/guides/character-customization-guide` 出现在 prerender 列表 |
+| Lint（本次改动） | `node scripts/lint-guides.mjs shiftatmidnightwiki --changed` | ✅ exit 0 |
+| SEO 本地 | `node scripts/seo-check.mjs --site shiftatmidnightwiki` | ✅ `ERROR 0 / WARN 77` |
+| SEO 线上 | `node scripts/seo-check.mjs --site shiftatmidnightwiki --live --report logs/seo-fix-shiftatmidnightwiki.md` | ✅ `ERROR 0 / WARN 87` |
+| 广告位 | `node scripts/check-ad-slots.mjs shiftatmidnightwiki` | ✅ exit 0 |
+| 部署 | `./deploy-wiki-site.sh shiftatmidnightwiki` | ✅ exit 0，新部署 `shiftatmidnightwiki-dwxcn8dlf-zhaoq0103s-projects.vercel.app` |
+| 线上页面 | `GET /guides/character-customization-guide` | ✅ HTTP 200，title/description 与 frontmatter 一致 |
 
-### SEO 合规
+### 发现清单
 
-```
-node scripts/seo-check.mjs --site spiritcrossingwiki --live --report logs/seo-fix-spiritcrossingwiki.md
-→ ERROR 0 / WARN 11，exit 0
-```
-
-WARN 全部为已决定暂不处理项：canonical（静态页已知缺口）、title/description 长度、`/guides` description 135 字符。无结构层 ERROR。
-
-### 广告位
-
-```
-node scripts/check-ad-slots.mjs spiritcrossingwiki
-→ FAIL：zone global/SocialBar 无广告 ID；zone guide/NativeBanner 无广告 ID
-```
-
-原因与处理：新站 Adsterra 代码尚未填入飞书「站点台账(人工)」。`adsterra-sync.mjs --site spiritcrossingwiki` dry-run 返回「台账里没有填广告位代码」。按项目规则，广告位是人工任务，建站 Agent MUST NOT 手改 `lib/adsterra-zones.ts`；因此本项记为**人工待办**，不是内容缺陷。渲染层结构（layout global + PageAdBanner + GuideLayout）由模板继承，未改动。
+| # | 严重度 | 文件 | 问题类型 | 描述 | 建议操作 |
+|---|---|---|---|---|---|
+| 1 | 🟡 | `shiftatmidnightwiki/content/guides/coop-strategy-guide.md` | 一致性 | 该页称定制选项未公开，本次已用官方公告与模组文档补上帽子与 locker 事实 | 下一轮把该段改为引用 `character-customization-guide`，不阻塞本次提交 |
 
 ### 结论
 
-✅ 内容与基建 PASS，可提交。⚠️ 人工待办：在飞书人工表填 `spiritcrossingwiki` 的两个 Adsterra 广告位代码，20:00 回填脚本会注入并部署；回填后重跑 `check-ad-slots.mjs --live` 应 exit 0。
+PASS。1 篇新增页面，来源 ≥2 独立且含官方，无虚构；SEO / 广告位 / 构建 / 部署全部通过，线上 200。
