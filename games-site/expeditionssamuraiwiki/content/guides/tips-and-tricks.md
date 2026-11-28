@@ -2,19 +2,26 @@
 title: "Expeditions: Samurai Tips & Tricks — Advanced Strategies"
 description: "Advanced Expeditions: Samurai tips — stealth ambush set-ups, resource economy, dialogue skill checks, companion loyalty, co-op coordination, and the pro moves that separate captains from legends."
 category: "Advanced"
-version: "1.0"
-updated: "2026-08-01"
+version: "1.1"
+updated: "2026-11-28"
 keywords: ["expeditions samurai tips", "expeditions samurai tricks", "expeditions samurai advanced guide", "expeditions samurai strategies", "expeditions samurai secrets"]
 related:
   - best-builds-guide
   - stealth-guide
   - combat-guide
   - coop-multiplayer-guide
+sources:
+  - tier: "Official"
+    text: "The Steam page and official site confirm the stealth pillar, simultaneous turn-based combat, dialogue checks, co-op and the Early Access Act One + Act Two structure"
+  - tier: "Community"
+    text: "Advanced tactics and launch-window play observations are community-reported and can change between patches"
+  - tier: "Editorial"
+    text: "The tips, priorities and pro-move list are our recommendations"
 ---
 
 # Expeditions: Samurai — Tips & Tricks
 
-> Early Access Build (Act One) / Updated: August 1, 2026
+> Early Access (Act One + Act Two) / Updated: November 28, 2026
 
 Beyond the basics, Expeditions: Samurai rewards the kind of thinking the studio has built its reputation on: **planning over luck, positioning over raw stats, and preparation over improvisation.** This guide collects the advanced tactics and pro moves — built from officially confirmed mechanics and the proven Expeditions series formula.
 
@@ -77,7 +84,7 @@ Dialogue is confirmed to draw on character skills (and in co-op, **both characte
 
 ## Difficulty: Use the Knobs
 
-Difficulty customization is one of the most underrated features — press coverage describes combat and resource management tuning **independently** (exact options TBD at launch). Play the game you want:
+Difficulty customization is one of the most underrated features — press coverage describes combat and resource management tuning **independently** (exact options check the current build). Play the game you want:
 
 - **Story-forward players:** ease resource pressure, keep combat at a level that engages you.
 - **Tacticians:** crank combat, ease resources, focus purely on the battlefield.

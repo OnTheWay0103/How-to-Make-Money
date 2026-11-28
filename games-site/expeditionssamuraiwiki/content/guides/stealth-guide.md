@@ -2,8 +2,8 @@
 title: "Expeditions: Samurai Stealth Guide — Ambushes, Distractions & Silent Takedowns"
 description: "Master the stealth pillar in Expeditions: Samurai — real-time sneaking, splitting your party, positioning ambushes, firecracker distractions, smoke bombs, and surprise attacks that win fights before they start."
 category: "Mechanics"
-version: "1.0"
-updated: "2026-08-01"
+version: "1.1"
+updated: "2026-11-28"
 keywords: ["expeditions samurai stealth", "expeditions samurai stealth guide", "expeditions samurai ambush", "expeditions samurai sneaking", "expeditions samurai takedown"]
 related:
   - combat-guide
@@ -13,16 +13,18 @@ sources:
   - tier: "Official"
     text: "Stealth as the series' first full third pillar, party splitting, firecrackers, and surprise-attack combat initiation are confirmed by official materials and developer quotes"
   - tier: "Community"
-    text: "Hitman-veteran involvement in the stealth AI is press-reported and marked TBD in the guide"
+    text: "Hitman-veteran involvement in the stealth AI is press-reported; treat it as an indication of depth, not an official credit"
   - tier: "Editorial"
     text: "Stealth tactics are our recommendations"
 ---
 
 # Expeditions: Samurai — Stealth Guide
 
-> Early Access Build (Act One) / Updated: August 1, 2026
+> Early Access (Act One + Act Two) / Updated: November 28, 2026
 
-Stealth is the biggest new system in Expeditions: Samurai — a full third pillar alongside diplomacy and violence, and the first time the series has had one. Press coverage has credited **veterans of the Hitman series** with work on the stealth AI — a detail we're marking **TBD** until official materials confirm it, though it tells you how much depth to expect. This guide breaks down everything officially confirmed about the system and how to make it your party's deadliest weapon.
+Stealth is the biggest new system in Expeditions: Samurai — a full third pillar alongside diplomacy and violence, and the first time the series has had one. Press coverage has credited **veterans of the Hitman series** with work on the stealth AI — a press-reported detail that we have not seen confirmed in official materials, though it tells you how much depth to expect. This guide breaks down everything officially confirmed about the system and how to make it your party's deadliest weapon.
+
+**Current build note:** stealth is live in Early Access. Antje and Ishiko are the dedicated stealth companions, and a Scoundrel Captain adds mobility and Superiority generation. Check the current build for the full gadget roster — firecrackers are the confirmed baseline.
 
 ## The Stealth Loop: Setup Beats Everything
 
@@ -42,7 +44,7 @@ That last step is the point: **the pre-combat setup phase is where battles are w
 Officially confirmed tools of the trade:
 
 - **Firecrackers** — Officially confirmed: throw one to lure guards away from patrol routes, slip past sentries, or set up silent takedowns.
-- **Smoke bombs** — Conceal movement and break enemy lines of sight for escapes and repositioning (**TBD**: previews have described smoke-type tools, but official materials have only confirmed firecrackers by name — the full gadget roster arrives with the launch build).
+- **Smoke bombs** — Conceal movement and break enemy lines of sight for escapes and repositioning (previews have described smoke-type tools, but official materials have only confirmed firecrackers by name — check the current build for the full gadget roster).
 - **Silent takedowns** — Remove sentries one by one to thin enemy lines before full-scale battle.
 - **Dynamic combat initiation** — You control exactly how (and whether) combat begins — including avoiding combat entirely in many situations.
 - **Party splitting** — The system is built around splitting the party; solo characters are viable at stealth tasks.
@@ -93,7 +95,7 @@ Stealth is not a "win button" — it's a multiplier. The best runs in Expedition
 
 - [ ] Scout the level's sightlines before engaging anything
 - [ ] Identify isolated sentries for takedowns
-- [ ] Carry at least one firecracker per stealth character (plus a smoke-type escape tool if the launch build has one)
+- [ ] Carry at least one firecracker per stealth character (plus a smoke-type escape tool if the current build has one)
 - [ ] Agree on the opener before triggering combat (especially in co-op)
 - [ ] Have a fallback plan — where do you retreat if the ambush fails?
 

@@ -2,8 +2,8 @@
 title: "Expeditions: Samurai Johan Companion Guide — Recruitment, Loyalty & Best Role"
 description: "Everything known about Johan in Expeditions: Samurai — the swordsman companion's background, recruitment, loyalty triggers, best party role, and romance path."
 category: "Companions"
-version: "1.0"
-updated: "2026-08-05"
+version: "1.1"
+updated: "2026-11-28"
 keywords: ["expeditions samurai johan", "expeditions samurai companion guide", "expeditions samurai recruitment", "expeditions samurai loyalty", "expeditions samurai swordsman", "expeditions samurai captain legacy"]
 related:
   - companions-guide
@@ -13,20 +13,20 @@ related:
 
 # Expeditions: Samurai — Johan Companion Guide
 
-> Early Access Build (Act One) / Updated: August 5, 2026
+> Early Access (Act One + Act Two) / Updated: November 28, 2026
 
-Johan is one of the **five officially named companions** in Expeditions: Samurai — officially described as "a swordsman and blood relative of your late captain — just as arrogant as he is deadly with a blade." He is the crew's blade: the strongest pure damage option in melee, a fighting man carrying the family legacy of the captain you replaced, and the personality most likely to test your captaincy. This page collects everything known about him from official materials — details marked **based on pre-release information** will be confirmed or corrected after the Early Access launch on August 7, 2026.
+Johan is one of the **eight companions** in Expeditions: Samurai — officially described as "a swordsman and blood relative of your late captain — just as arrogant as he is deadly with a blade." He is the crew's blade: the strongest pure damage option in melee, a fighting man carrying the family legacy of the captain you replaced, and the personality most likely to test your captaincy. This page collects everything known about him from official materials — details marked **from earlier press material** will be confirmed or corrected in the current Early Access build.
 
 ## Who Is Johan?
 
-- **Background:** a swordsman and **blood relative of your late captain** — the man whose command you inherited. That bloodline is the engine of his character: a legacy he fights under and, perhaps, must reconcile with *(based on pre-release information)*.
+- **Background:** a swordsman and **blood relative of your late captain** — the man whose command you inherited. That bloodline is the engine of his character: a legacy he fights under and, perhaps, must reconcile with *(from earlier press material)*.
 - **Confirmed role:** "A swordsman and blood relative of your late captain — just as arrogant as he is deadly with a blade" *(official)*.
 - **Place in the crew:** the family name. Where you inherited the command, Johan inherited the reputation that came with it — and he expects both to be honored.
 - **Role in the party:** frontline melee damage — the strongest pure damage option in melee.
 
 ## How to Recruit Him
 
-**Recruitment details are TBD** — the specific quest and location are not confirmed. Based on pre-release information and the general companion structure:
+**Recruitment details are not confirmed in the sources we checked** — check the current build and the [Companions Guide](/guides/companions-guide). General companion structure:
 
 - He is expected to be one of the **earliest recruits** — the walkthrough's Act One plan assumes all five named companions join early, and Johan is a core frontline option from the first hours.
 - His recruitment likely involves **his family legacy** — a man whose blood ties to your late captain are his defining fact will care how you honor (or discard) that inheritance.
@@ -41,7 +41,7 @@ Johan is one of the **five officially named companions** in Expeditions: Samurai
 
 ## Loyalty Triggers
 
-Based on pre-release information and the official companion framing:
+From the official companion framing and earlier press material:
 
 | What builds his loyalty | What damages it |
 |-------------------------|-----------------|
@@ -79,10 +79,10 @@ The official romance system treats every companion as a potential partner — "a
 ## Johan Quick Reference
 
 - **Official description:** "A swordsman and blood relative of your late captain — just as arrogant as he is deadly with a blade" *(confirmed)*
-- **Class archetype:** Melee duelist / steel pillar *(based on pre-release information)*
+- **Class archetype:** Melee duelist / steel pillar *(from earlier press material)*
 - **Best for:** Frontline damage, intimidation presence, the captain's legacy story
 - **Avoid:** Provoking his ego; benching him through his personal quest arc
-- **Recruitment:** Expected early in Act One; details TBD at launch
-- **Stats and starting equipment:** TBD — full stat lines and starting loadout will be revealed with the Early Access build
+- **Recruitment:** Expected early in Act One; check the current build
+- **Stats and starting equipment:** Not published in the sources we checked
 
 **Next up:** the full eight-companion roster in the [Companions Guide](/guides/companions-guide), the relationship system's endgame in the [Romance Guide](/guides/romance-guide), or how his blade fits the [Classes Guide](/guides/classes-guide).

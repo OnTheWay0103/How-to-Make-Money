@@ -2,8 +2,8 @@
 title: "Expeditions: Samurai Launch Day Guide — Release Time, Price & First 24 Hours"
 description: "Expeditions: Samurai Early Access launches August 7, 2026. Launch-day guide with the confirmed unlock time (14:00 UTC), price status, what's in the day-one build, the THQ Nordic Digital Showcase, and your first-24-hours plan."
 category: "Game Info"
-version: "1.0"
-updated: "2026-08-11"
+version: "1.1"
+updated: "2026-11-28"
 keywords: ["expeditions samurai launch day", "expeditions samurai release time", "expeditions samurai what time", "expeditions samurai launch guide", "expeditions samurai price", "expeditions samurai day one", "expeditions samurai august 7", "expeditions samurai what to do first"]
 related:
   - early-access-guide
@@ -22,7 +22,7 @@ sources:
 
 # Expeditions: Samurai Launch Day Guide — Release Time, Price & First 24 Hours
 
-Expeditions: Samurai — the party-based tactical CRPG from **Campfire Cabal**, published by **THQ Nordic** — enters **Steam Early Access on Friday, August 7, 2026**. This is the game's first-ever Early Access release for the series, and the launch window is where the community gets shaped. This page collects every confirmed launch-day fact, from the exact unlock time to the price status, plus an honest first-24-hours plan for Act One.
+Expeditions: Samurai — the party-based tactical CRPG from **Campfire Cabal**, published by **THQ Nordic** — entered **Steam Early Access on Friday, August 7, 2026**. This is the game's first-ever Early Access release for the series, and the launch window is where the community gets shaped. This page collects every confirmed launch-day fact, from the exact unlock time to the price status, plus an honest first-24-hours plan for Act One.
 
 ## Confirmed Launch Facts
 
@@ -78,7 +78,7 @@ Everything below is confirmed from the Steam page, the "Behind the Early Access"
 - **Village management and the Hatamoto title** — arrive during Early Access development, not day one.
 - **Act Two** — arrives via a dedicated story update later in Early Access (~10 more hours).
 - **Acts Three and Four** — part of the full 1.0 release (Q1 2027, ~60+ hours total).
-- **Crafting** — official materials tie custom gear crafting to the full version; whether any crafting is in the EA build is still TBD.
+- **Crafting** — official materials tie custom gear crafting to the full version; whether any crafting is in the current EA build is not confirmed in our sources.
 - **Three of the eight companions** — still unnamed until the launch-week reveal cycle.
 
 ## The Launch-Day Event: THQ Nordic Digital Showcase
@@ -111,7 +111,7 @@ Expeditions: Samurai is part of the **THQ Nordic Digital Showcase 2026, streamin
 
 ## Day-One Pitfalls
 
-1. **Trusting pre-launch "build guides" and tier lists.** No verified class/ability data exists before the launch build is playable — any detailed build advice from before August 7 is speculation. Test and learn.
+1. **Trusting pre-launch "build guides" and tier lists.** No verified class/ability data exists before the current build is playable — any detailed build advice from before August 7 is speculation. Test and learn.
 2. **Expecting the full 60 hours.** The launch act is 6–8 hours by design. That's the Early Access model, not a missing feature.
 3. **Assuming crafting or village management is in.** Both are confirmed for later in Early Access — neither is day one.
 4. **Skipping the requirements check.** The game is Unreal Engine 5-based; verify your PC against the [official specs](/guides/system-requirements-guide) before launch, not during.
@@ -123,7 +123,7 @@ Expeditions: Samurai is part of the **THQ Nordic Digital Showcase 2026, streamin
 
 **How much does it cost?** **US$29.99 / €29.99**, with a 34% launch discount to **US$19.79 / €19.79** that ran until August 14 (August 15 for the Japanese store at ¥4,389). The full 1.0 release will carry a higher price.
 
-**Is co-op in on day one?** Yes — full 2-player online co-op with drop-in/drop-out is confirmed for the launch build.
+**Is co-op in on day one?** Yes — full 2-player online co-op with drop-in/drop-out is confirmed for the current build.
 
 **Does my progress carry to the full release?** Yes — save-data compatibility with 1.0 is confirmed.
 

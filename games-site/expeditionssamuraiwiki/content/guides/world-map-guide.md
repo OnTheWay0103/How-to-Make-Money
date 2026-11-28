@@ -2,19 +2,28 @@
 title: "Expeditions: Samurai World Map Guide — 45+ Levels, Events & Encounters"
 description: "How the world map works in Expeditions: Samurai — the free-roam hub, 45+ levels, 100+ events and encounters, exploration rewards, and the key locations of Act One."
 category: "Walkthrough"
-version: "1.0"
-updated: "2026-08-01"
+version: "1.1"
+updated: "2026-11-28"
 keywords: ["expeditions samurai world map", "expeditions samurai exploration", "expeditions samurai events", "expeditions samurai encounters", "expeditions samurai locations", "expeditions samurai free roam", "expeditions samurai levels"]
 related:
   - walkthrough-act-one
   - village-management-guide
+sources:
+  - tier: "Official"
+    text: "The Steam page and official site confirm the free-roam world map, 45+ levels and 100+ events/encounters across the full game, and the Act One/Act Two Early Access structure"
+  - tier: "Community"
+    text: "Region, level-type and travel reports are community-sourced from Early Access play and can change between patches"
+  - tier: "Editorial"
+    text: "The routing and difficulty-valve advice is our recommendation"
 ---
 
 # Expeditions: Samurai — World Map Guide
 
-> Early Access Build (Act One) / Updated: August 1, 2026
+> Early Access (Act One + Act Two) / Updated: November 28, 2026
 
 Between the story beats of Expeditions: Samurai lies Japan itself. The world map is the game's hub: a free-roam structure where you pick destinations, trigger events, and decide when to push the story forward. The full release promises **45+ levels and 100+ events/encounters**, with quests doable in any order — and because the game never hard-locks you, the map is also your difficulty valve: if a fight is too hard, go elsewhere, level up, and come back.
+
+**Current build note:** Act One and Act Two regions are available now; Acts Three–Four are later. The map remains open, so a hard encounter is a routing problem, not a wall. Bank XP on side events before a story push, and use fast travel if your build exposes it. If a region's enemies outlevel you, leave and come back after a side quest or two.
 
 ## How the World Map Works
 
@@ -38,7 +47,7 @@ The confirmed structure:
 
 ## Level Types in Act One
 
-The map's levels are built around the three pillars. Expect each region to favor one approach (level-type details are **TBD** — this is the expected shape from official framing):
+The map's levels are built around the three pillars. Expect each region to favor one approach (level-type details are not fully documented in our sources; this is the shape reported so far):
 
 | Level type | What it's for | Best pillar |
 |------------|---------------|-------------|
@@ -66,7 +75,7 @@ The 100+ events/encounters are how the map feeds you:
 
 ## Key Locations in Act One
 
-An honest note: only the arrival point is fully confirmed — the rest of the Act One location list will be filled in after the August 7 launch. Current map:
+An honest note: only the arrival point is fully confirmed — the rest of the Act One location list will be filled in in the current build. Current map:
 
 | Location | Status | Notes |
 |----------|--------|-------|
@@ -77,7 +86,7 @@ An honest note: only the arrival point is fully confirmed — the rest of the Ac
 
 ## Fast Travel
 
-**TBD** — fast travel has not been officially confirmed for the world map. The series has typically rewarded travel with events rather than punishing it, so expect some form of quick movement to arrive with the launch build — this section will be updated on confirmation. In the meantime, plan routes so a trip serves several objectives: pick up a companion quest, scavenge a region, and advance a faction story in one journey.
+**Not confirmed in our sources** — fast travel has not been officially confirmed for the world map. Check the current build; the series has typically rewarded travel with events rather than punishing it. In the meantime, plan routes so a trip serves several objectives: pick up a companion quest, scavenge a region, and advance a faction story in one journey.
 
 ## World Map Checklist
 

@@ -2,21 +2,28 @@
 title: "Expeditions: Samurai Faction Guide — Which Side to Choose in Act One"
 description: "Which faction should you serve in Expeditions: Samurai? Tokugawa Ieyasu's Eastern Army vs Ishida Mitsunari's Western Army — what each side offers, when you choose, and the consequences."
 category: "Game Info"
-version: "1.0"
-updated: "2026-08-07"
+version: "1.1"
+updated: "2026-11-28"
 keywords: ["expeditions samurai faction", "expeditions samurai which faction", "expeditions samurai tokugawa", "expeditions samurai eastern army", "expeditions samurai western army", "expeditions samurai sekigahara choice", "expeditions samurai ishida mitsunari"]
 related:
   - diplomacy-guide
   - history-guide
   - village-management-guide
   - walkthrough-act-one
+sources:
+  - tier: "Official"
+    text: "The official site and Steam page confirm that your choices can alter the political landscape of Japan and the fate of powerful warlords; the game is set in 1600 during the Sekigahara campaign"
+  - tier: "Community"
+    text: "Act One quest names, faction triggers and route consequences are community-reported from Early Access play and can change between patches"
+  - tier: "Editorial"
+    text: "The Eastern/Western comparison and the decision framework are our recommendations"
 ---
 
 # Expeditions: Samurai — Faction Guide (Which Side to Choose in Act One)
 
-> Early Access Build (Act One) / Updated: August 7, 2026
+> Early Access (Act One + Act Two) / Updated: November 28, 2026
 
-It's 1600 AD. Japan is split into two armed camps over who will rule the nation — and your shipwrecked privateer crew has just walked into the middle of it. The game's central political decision is **whose banners you serve**, and the official framing is blunt: your choices "can alter the political landscape of Japan and alter the fate of powerful warlords." This guide covers the two sides, what each one offers in Act One, when the choice lands, and how to decide. Exact quest and dialogue details are being mapped on launch day — anything unconfirmed is marked **TBD**.
+It's 1600 AD. Japan is split into two armed camps over who will rule the nation — and your shipwrecked privateer crew has just walked into the middle of it. The game's central political decision is **whose banners you serve**, and the official framing is blunt: your choices "can alter the political landscape of Japan and alter the fate of powerful warlords." This guide covers the two sides, what each one offers in Act One, when the choice lands, and how to decide. Exact quest and dialogue details can change during Early Access; anything unconfirmed is marked in this guide.
 
 ## The Two Sides: The Sekigahara Conflict
 
@@ -38,11 +45,11 @@ Faction allegiance is a **carried decision** — it shapes dialogue routes, avai
 - **Dialogue and quest routes change.** Faction seats open their quests to friends and close them to enemies — expect faction-specific missions, allies, and possibly companions to appear depending on your choice.
 - **Reputation is a resource.** What the warlords think of you in Act One is your political starting position in the later acts. Insult a faction now and you'll meet that grudge later.
 - **The Hatamoto thread.** Village management (arriving during Early Access development, tied to the Hatamoto title) is officially framed as **service to Tokugawa Ieyasu** — the Eastern Army is the direct road to the village-rule fantasy of the full release.
-- **Endings.** Act One's ending is expected to hinge on where your loyalty stands when the act's climax lands (exact shape **TBD** at launch).
+- **Endings.** Act One's ending is expected to hinge on where your loyalty stands when the act's climax lands (exact shape not confirmed in our sources).
 
 ## When Does the Choice Land?
 
-The exact trigger is **TBD** — no walkthrough of Act One exists yet beyond the confirmed opening beat. The expected shape, from the [Act One Walkthrough](/guides/walkthrough-act-one):
+The exact trigger is not confirmed in our sources, but the Act One route is now documented in the [Act One Walkthrough](/guides/walkthrough-act-one). Current shape:
 
 1. **First contact (early)** — your crew meets the local powers; early encounters signal each faction's disposition toward foreigners.
 2. **The alliance talks (mid-act)** — the defining commitment: which court you serve publicly.
@@ -64,7 +71,7 @@ There is no objectively correct side — but there are correct choices for your 
 - **Narrative independence** — the coalition is a looser alliance, which may mean more room for the player to define their own politics.
 - **The alternate history** — your arrival is the historical variable; the Western path is where the game's divergence most clearly shows.
 
-**Stay independent (if the option exists — TBD):** the game's framing ("most of the story can be carried by any pillar") suggests neutrality is viable, but a crew of shipwrecked foreigners with no patron faces a harder Act One. Treat neutrality as the expert option.
+**Stay independent (if the option exists — check the current build):** the game's framing ("most of the story can be carried by any pillar") suggests neutrality is viable, but a crew of shipwrecked foreigners with no patron faces a harder Act One. Treat neutrality as the expert option.
 
 ## Reputation Consequences in Later Acts
 

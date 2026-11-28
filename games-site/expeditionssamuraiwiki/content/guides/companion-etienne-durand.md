@@ -2,8 +2,8 @@
 title: "Expeditions: Samurai Étienne Durand Companion Guide — Recruitment, Loyalty & Best Role"
 description: "Everything known about Étienne Durand in Expeditions: Samurai — the priest-diplomat companion's background, recruitment, loyalty triggers, best party role, and romance path."
 category: "Companions"
-version: "1.0"
-updated: "2026-08-05"
+version: "1.1"
+updated: "2026-11-28"
 keywords: ["expeditions samurai etienne durand", "expeditions samurai etienne", "expeditions samurai companion guide", "expeditions samurai recruitment", "expeditions samurai loyalty", "expeditions samurai priest", "expeditions samurai diplomat"]
 related:
   - companions-guide
@@ -13,20 +13,20 @@ related:
 
 # Expeditions: Samurai — Étienne Durand Companion Guide
 
-> Early Access Build (Act One) / Updated: August 5, 2026
+> Early Access (Act One + Act Two) / Updated: November 28, 2026
 
-Étienne Durand is one of the **five officially named companions** in Expeditions: Samurai — officially described as "a priest who serves as the crew's diplomatic 'superhero,' leading negotiations and talking the party through difficult situations." He is the crew's voice: the talker who wins dialogue checks, the conscience of the ship, and the man whose faith and duty the story is expected to weigh against each other. This page collects everything known about him from official materials — details marked **based on pre-release information** will be confirmed or corrected after the Early Access launch on August 7, 2026.
+Étienne Durand is one of the **eight companions** in Expeditions: Samurai — officially described as "a priest who serves as the crew's diplomatic 'superhero,' leading negotiations and talking the party through difficult situations." He is the crew's voice: the talker who wins dialogue checks, the conscience of the ship, and the man whose faith and duty the story is expected to weigh against each other. This page collects everything known about him from official materials — details marked **from earlier press material** will be confirmed or corrected in the current Early Access build.
 
 ## Who Is Étienne Durand?
 
-- **Background:** a priest serving aboard the *De Albatros* — the privateer frigate at the heart of the story. A man of the cloth on a ship of privateers and mercenaries is a contrast the narrative is built to use *(based on pre-release information)*.
+- **Background:** a priest serving aboard the *De Albatros* — the privateer frigate at the heart of the story. A man of the cloth on a ship of privateers and mercenaries is a contrast the narrative is built to use *(from earlier press material)*.
 - **Confirmed role:** "A priest who serves as the crew's diplomatic 'superhero,' leading negotiations and talking the party through difficult situations" *(official)*.
 - **Place in the crew:** the conscience and negotiator — the romance guide frames him as the voice that steadies the crew when talk is needed.
 - **Role in the party:** diplomacy pillar — the lead negotiator, and the only confirmed talker among the named five.
 
 ## How to Recruit Him
 
-**Recruitment details are TBD** — the specific quest and location are not confirmed. Based on pre-release information and the general companion structure:
+**Recruitment details are not confirmed in the sources we checked** — check the current build and the [Companions Guide](/guides/companions-guide). General companion structure:
 
 - He is expected to be one of the **earliest recruits** — the walkthrough's Act One plan assumes a diplomat in the active four early so the diplomacy pillar is fully available.
 - His recruitment likely involves **a difficult situation** — a man who "talks the party through difficult situations" is expected to join in one.
@@ -41,7 +41,7 @@ related:
 
 ## Loyalty Triggers
 
-Based on pre-release information and the official companion framing:
+From the official companion framing and earlier press material:
 
 | What builds his loyalty | What damages it |
 |-------------------------|-----------------|
@@ -79,10 +79,10 @@ The official romance system treats every companion as a potential partner — "a
 ## Étienne Durand Quick Reference
 
 - **Official description:** "A priest who serves as the crew's diplomatic 'superhero,' leading negotiations and talking the party through difficult situations" *(confirmed)*
-- **Class archetype:** Diplomacy / support *(based on pre-release information)*
+- **Class archetype:** Diplomacy / support *(from earlier press material)*
 - **Best for:** Dialogue checks, peaceful routes, negotiation-heavy missions
 - **Avoid:** Benching him through negotiation chapters; skipping his personal quest chain
-- **Recruitment:** Expected early in Act One; details TBD at launch
-- **Stats and starting equipment:** TBD — full stat lines and starting loadout will be revealed with the Early Access build
+- **Recruitment:** Expected early in Act One; check the current build
+- **Stats and starting equipment:** Not published in the sources we checked
 
 **Next up:** the full eight-companion roster in the [Companions Guide](/guides/companions-guide), the relationship system's endgame in the [Romance Guide](/guides/romance-guide), or how his role fits the [Classes Guide](/guides/classes-guide).

@@ -2,8 +2,8 @@
 title: "Expeditions: Samurai Antje Companion Guide — Recruitment, Loyalty & Best Role"
 description: "Everything known about Antje in Expeditions: Samurai — the Dutch burglar companion's background, recruitment, loyalty triggers, best party role, and romance path."
 category: "Companions"
-version: "1.0"
-updated: "2026-08-01"
+version: "1.1"
+updated: "2026-11-28"
 keywords: ["expeditions samurai antje", "expeditions samurai companion guide", "expeditions samurai recruitment", "expeditions samurai loyalty", "expeditions samurai burglar", "expeditions samurai dutch companion"]
 related:
   - companions-guide
@@ -12,20 +12,20 @@ related:
 
 # Expeditions: Samurai — Antje Companion Guide
 
-> Early Access Build (Act One) / Updated: August 1, 2026
+> Early Access (Act One + Act Two) / Updated: November 28, 2026
 
-Antje is one of the **five officially named companions** in Expeditions: Samurai — officially described as "a skilled burglar who stealthily moves around while rendering pesky locks blocking the way forward obsolete." She is the crew's infiltrator: the key to the stealth pillar, the one who makes locked doors a non-issue, and a practical soul on a ship of idealists and fighters. This page collects everything known about her from official materials — details marked **based on pre-release information** will be confirmed or corrected after the Early Access launch on August 7, 2026.
+Antje is one of the **eight companions** in Expeditions: Samurai — officially described as "a skilled burglar who stealthily moves around while rendering pesky locks blocking the way forward obsolete." She is the crew's infiltrator: the key to the stealth pillar, the one who makes locked doors a non-issue, and a practical soul on a ship of idealists and fighters. This page collects everything known about her from official materials — details marked **from earlier press material** will be confirmed or corrected in the current Early Access build.
 
 ## Who Is Antje?
 
-- **Background:** a burglar — her craft is moving unseen and opening what others have locked. Her name and role suggest Dutch origins, consistent with the crew of the *De Albatros*, the privateer frigate at the heart of the story *(based on pre-release information)*.
+- **Background:** a burglar — her craft is moving unseen and opening what others have locked. Her name and role suggest Dutch origins, consistent with the crew of the *De Albatros*, the privateer frigate at the heart of the story *(from earlier press material)*.
 - **Confirmed role:** "A skilled burglar who stealthily moves around while rendering pesky locks blocking the way forward obsolete" *(official)*.
 - **Place in the crew:** the practical specialist. Where the captain dreams and the swordsmen fight, Antje gets the job done quietly and gets out.
 - **Role in the party:** stealth, infiltration, and locks — the operational backbone of the stealth pillar.
 
 ## How to Recruit Her
 
-**Recruitment details are TBD** — the specific quest and location are not confirmed. Based on pre-release information and the general companion structure:
+**Recruitment details are not confirmed in the sources we checked** — check the current build and the [Companions Guide](/guides/companions-guide). General companion structure:
 
 - She is expected to be one of the **earliest recruits** — the beginner guide's party plan assumes you have her in the active four during the first hours of Act One.
 - Her recruitment may well involve **her old profession** — a burglar's loyalty is rarely won through formal ceremony.
@@ -38,11 +38,11 @@ The romance guide's character sketch is the best short summary:
 - **Practical** — she is a working professional in a crew of dreamers; expect her to value results over rhetoric.
 - **Stealthy** — comfortable in the shadows, both literally and socially.
 - **Independent** — a burglar answers to herself; her trust is earned, not owed.
-- **Haunted by a past** — "her past as a thief and what she's running from" are flagged as the engine of her quest chain *(based on pre-release information)*.
+- **Haunted by a past** — "her past as a thief and what she's running from" are flagged as the engine of her quest chain *(from earlier press material)*.
 
 ## Loyalty Triggers
 
-Based on pre-release information and the official companion framing:
+From the official companion framing and earlier press material:
 
 | What builds her loyalty | What damages it |
 |-------------------------|-----------------|
@@ -72,16 +72,16 @@ Practical notes:
 
 The official romance system treats every companion as a potential partner — "an ally becomes a friend — or something more." For Antje specifically:
 
-- **Her past is the door.** Her quest chain — "her past as a thief and what she's running from" — is the expected engine of her romance path *(based on pre-release information)*.
+- **Her past is the door.** Her quest chain — "her past as a thief and what she's running from" — is the expected engine of her romance path *(from earlier press material)*.
 - **Earn her trust through competence.** An independent professional responds to being trusted with the work, not to being charmed.
 - **Practicality over promises.** Expect her romance to reward actions, not speeches.
 
 ## Antje Quick Reference
 
 - **Official description:** "A skilled burglar who stealthily moves around while rendering pesky locks blocking the way forward obsolete" *(confirmed)*
-- **Class archetype:** Stealth / infiltration specialist *(based on pre-release information)*
+- **Class archetype:** Stealth / infiltration specialist *(from earlier press material)*
 - **Best for:** Locked doors, scouting, ambush setups, the ghost run
 - **Avoid:** Open combat exposure; skipping her personal quest chain
-- **Recruitment:** Expected early in Act One; details TBD at launch
+- **Recruitment:** Expected early in Act One; check the current build
 
 **Next up:** the full eight-companion roster in the [Companions Guide](/guides/companions-guide), or the relationship system's endgame in the [Romance Guide](/guides/romance-guide).

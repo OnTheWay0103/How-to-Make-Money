@@ -2,8 +2,8 @@
 title: "Expeditions: Samurai System Requirements & Performance Guide"
 description: "Expeditions: Samurai official minimum and recommended system requirements, release time (August 7, 14:00 UTC), Steam Deck status, graphics settings, and optimization tips. Updated for Early Access."
 category: "Game Info"
-version: "1.0"
-updated: "2026-08-03"
+version: "1.1"
+updated: "2026-11-28"
 keywords: ["expeditions samurai system requirements", "expeditions samurai minimum requirements", "expeditions samurai recommended specs", "expeditions samurai performance", "expeditions samurai specs", "expeditions samurai steam deck", "expeditions samurai optimization", "expeditions samurai graphics settings", "expeditions samurai pc requirements"]
 related:
   - early-access-guide
@@ -17,9 +17,9 @@ sources:
 
 # Expeditions: Samurai — System Requirements & Performance Guide
 
-> Early Access Build (Act One) / Updated: August 3, 2026
+> Early Access (Act One + Act Two) / Updated: November 28, 2026
 
-Expeditions: Samurai launches into **Steam Early Access on August 7, 2026 at 14:00 UTC** on PC. The **official system requirements are now published on the Steam page** — this guide mirrors them, covers what the specs tell you about the launch build, and prepares your machine so launch day is smooth.
+Expeditions: Samurai launched into **Steam Early Access on August 7, 2026 at 14:00 UTC** on PC. The **official system requirements are now published on the Steam page** — this guide mirrors them, covers what the specs tell you about the current build, and prepares your machine so launch day is smooth.
 
 ## Confirmed Platform Details
 
@@ -45,20 +45,20 @@ Expeditions: Samurai launches into **Steam Early Access on August 7, 2026 at 14:
 
 - **12 GB minimum RAM** is on the high side for a 2026 CRPG launch minimum — the real-time stealth exploration and simultaneous combat resolution are the reason. Machines with 8 GB laptops will struggle; check before launch.
 - **The 15 GB install is modest** — the Early Access build is one act of four. Expect the install to grow with each content update and again at 1.0.
-- **GTX 1070 / RX Vega 56 as minimum** points to a 1080p/medium-fidelity target for the launch build; the recommended tier (RTX 2060 Super / RX 6700) targets smooth 1080p high with headroom for the outdoor Sengoku maps.
-- DirectX 11 minimum vs DirectX 12 recommended is the usual modern split — on a DX12-capable card, use the DX12 mode if the launch build exposes the toggle.
+- **GTX 1070 / RX Vega 56 as minimum** points to a 1080p/medium-fidelity target for the current build; the recommended tier (RTX 2060 Super / RX 6700) targets smooth 1080p high with headroom for the outdoor Sengoku maps.
+- DirectX 11 minimum vs DirectX 12 recommended is the usual modern split — on a DX12-capable card, use the DX12 mode if the current build exposes the toggle.
 
 ## Steam Deck Compatibility
 
-**TBD.** Valve's compatibility program for Steam games requires a shipped build — expect a Steam Deck status shortly after Early Access launches. Considerations from what's known:
+**Check the Steam page for the current Steam Deck status.** Valve's compatibility program requires a shipped build; the store listing is authoritative. Considerations from what's known:
 
 - The controls are designed around mouse and keyboard (CRPG convention), but the series has historically offered gamepad support — console-adjacent control schemes are plausible but unconfirmed.
-- The real-time stealth pillar with camera control is demanding on gamepad layouts — check the launch build's control options before relying on Deck play.
+- The real-time stealth pillar with camera control is demanding on gamepad layouts — check the current build's control options before relying on Deck play.
 - If the game is verified, this section gets the full compatibility details — bookmarked and waiting.
 
 ## Graphics Settings: What to Expect
 
-Specific settings are TBD, but the standard modern CRPG roster is a reasonable expectation:
+Specific settings are not confirmed in our sources, but the standard modern CRPG roster is a reasonable expectation:
 
 | Setting | Effect on performance |
 |---------|----------------------|
@@ -87,11 +87,11 @@ General guidance that applies to any Unreal Engine title of this scope — and w
 
 ## Performance FAQ
 
-**Will the Early Access build run differently from 1.0?** Likely yes. Early Access titles typically ship with optimization work still pending — a modestly demanding launch build that improves by full release is the norm. Plan for the launch build's spec sheet, not the final one.
+**Will the Early Access build run differently from 1.0?** Likely yes. Early Access titles typically ship with optimization work still pending — a modestly demanding launch build that improves by full release is the norm. Plan for the current build's spec sheet, not the final one.
 
 **Is the game well-optimized on older hardware?** Unknown until benchmarks exist. The series' previous titles (Expeditions: Rome, Viking) were well-regarded on mid-range hardware, which is a hopeful sign — but each game is its own project.
 
-**Does co-op double the requirements?** No — co-op shares one host's machine; the second player joins the same session (a friend on a lower-spec machine can play in your session, subject to whatever the launch build requires for joining).
+**Does co-op double the requirements?** No — co-op shares one host's machine; the second player joins the same session (a friend on a lower-spec machine can play in your session, subject to whatever the current build requires for joining).
 
 **Can I run it on a laptop?** Compare your machine against the official specs above — laptops with a GTX 1070-or-better-class GPU and 12 GB+ RAM meet the minimum. Expect thermal management to be the real constraint over long sessions; cap the frame rate and keep the machine ventilated.
 
@@ -103,4 +103,4 @@ General guidance that applies to any Unreal Engine title of this scope — and w
 - [ ] Update GPU drivers before launch day (NVIDIA/AMD typically ship game-ready drivers around launch)
 - [ ] Check the Steam Deck compatibility status if you plan portable play
 
-**Next up:** what exactly ships in the launch build in the [Early Access Guide](/guides/early-access-guide), and the first-hours plan in the [Beginner Guide](/guides/beginner-guide).
+**Next up:** what exactly ships in the current build in the [Early Access Guide](/guides/early-access-guide), and the first-hours plan in the [Beginner Guide](/guides/beginner-guide).
