@@ -512,4 +512,9 @@ export const SITES: SiteConfig[] = [
     propertyId: '565791049',
     gaId: 'G-35BBGKWE8V',
   },
+  {
+    name: 'Spirit Crossing Wiki',
+    propertyId: '566118706',
+    gaId: 'G-G18M96ZJ4Z',
+  },
 ];
