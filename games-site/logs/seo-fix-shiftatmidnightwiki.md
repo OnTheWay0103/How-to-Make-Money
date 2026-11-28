@@ -27,7 +27,7 @@ ERROR 0 / WARN 87
 | P-DESC-LEN | shiftatmidnightwiki/content/guides/characters-guide.md | description 211 字符（口径 140–160） |
 | P-TITLE-LEN | shiftatmidnightwiki/content/guides/coop-strategy-guide.md | title 65 字符（口径 40–60） |
 | P-DESC-LEN | shiftatmidnightwiki/content/guides/coop-strategy-guide.md | description 171 字符（口径 140–160） |
-| P-WORDS | shiftatmidnightwiki/content/guides/coop-strategy-guide.md | 1150 词，低于项目口径 1200 |
+| P-WORDS | shiftatmidnightwiki/content/guides/coop-strategy-guide.md | 1170 词，低于项目口径 1200 |
 | P-TITLE-LEN | shiftatmidnightwiki/content/guides/dentist-guide.md | title 63 字符（口径 40–60） |
 | P-DESC-LEN | shiftatmidnightwiki/content/guides/dentist-guide.md | description 171 字符（口径 140–160） |
 | P-TITLE-LEN | shiftatmidnightwiki/content/guides/doppelganger-guide.md | title 64 字符（口径 40–60） |
