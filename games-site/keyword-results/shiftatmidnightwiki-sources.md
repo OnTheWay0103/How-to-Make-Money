@@ -268,3 +268,44 @@
 **事实边界**：官方从未在公告中点名「mid-game black screen」；唯一直接回应是 2026-08-03 的「looking into this issue」，未给成因、平台或补丁承诺。正文未把任何社区步骤写成官方修复；`-dx11`、GPU 降频/功耗限制均标为通用或未证实，明确说明「未见该故障被此修复的报告」。未声称引擎、未给崩溃率数字、未声称主机版同故障。
 
 **采集环境备忘**：`api.steampowered.com/ISteamNews/GetNewsForApp` 本轮本机 curl 超时（exit 28），改用 WebFetch 成功读取全量 feed；`steamcommunity.com` 讨论区列表与帖子正文经 WebFetch 可读（含发帖/回复日期）；Steam 公告详情页正文经 WebFetch 只返回导航壳，公告原文改从 News API 逐字取得。
+
+---
+
+## 2026-11-29 轮次 — `notice-board-not-counting-guide`
+
+**页面**：`shiftatmidnightwiki/content/guides/notice-board-not-counting-guide.md`
+**触发**：Google Suggest 实时出现 `shift at midnight notice board`；Steam Bugs 子论坛 2026-07-29～08-19 有 5 条独立帖报告「Read Notice 计数不涨 / 卡在 2/3、夜晚无法开始」；全站 66 篇 grep `read notice` / `2/3` **0 命中**，现有页面只把 noticeboard 当作例行步骤（`new-customers-guide` 一句），属真空缺口。与当日已发布的 `traps-disappearing-guide` 主题无关。
+**结论**：满足「≥2 独立来源且 ≥1 官方」——官方 7 条（2 条开发者徽章回复 + 4 条官方公告/商店页 + 1 条置顶报错帖）+ 社区 5 条 + 编辑整理 1 条。
+
+### 抓取环境备忘（复现用）
+
+- `api.steampowered.com/ISteamNews/GetNewsForApp/v2` 本轮 **HTTP 200**（60,062 B，37 条公告）。全量检索 `notice` 仅 1 命中，且是 2026-01-27 的虚构 PR 文案，不是补丁说明。
+- `store.steampowered.com/api/appdetails?appids=3722330` 本轮 **HTTP 200**（25,988 B）。
+- `steamcommunity.com` 讨论区搜索端点（`discussions/search/?q=notice|board|read`）与 5 个帖子正文经 WebFetch **可读**，含发帖/回复日期与 `[developer]` 徽章；WebFetch 对长帖有 125 字符引用上限，正文按摘要 + 短引处理。
+- Steam 讨论区时间戳不带年份；按发售日 2026-07-22 判定，本轮 5 帖均为 2026-07/08 正式版窗口。
+- Reddit 本轮未取用，正文未引用任何 Reddit 内容。
+
+### 来源清单
+
+| # | 来源 | 层级 | URL | 日期 | 关键内容 |
+|---|---|---|---|---|---|
+| O1 | Steam「Notice Board」开发者回复（hermionekw，[developer]） | Official | `https://steamcommunity.com/app/3722330/discussions/1/581678128090443821/` | 2026-07-31 回复；2026-11-29 抓取 | 逐字：「Thank you for reporting! It has been logged」。原帖 2026-07-30：通关后继续 post-story，notice board 常只显示「only one of us looked at it」，需关掉重开游戏；原帖称「this happens very often」 |
+| O2 | Steam「Can't start the night」开发者回复（hermionekw，[developer]） | Official | `https://steamcommunity.com/app/3722330/discussions/1/581678128090402632/` | 2026-07-30 回复；2026-11-29 抓取 | 逐字：「Thank you for reporting, I have logged this to be investigated!!」。原帖 2026-07-29：多人 Endless Mode 下，若有人在读 notice board 前先与任何东西交互，夜晚不会开始，并「Keeps the board from being read by other members.」 |
+| O3 | Steam 公告「SHIFT AT MIDNIGHT TOMORROW!!!」（2026-07-21） | Official | `https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=3722330&count=100&maxlength=0&format=json` | 2026-07-21 发布；2026-11-29 抓取 | 逐字：「ENDLESS MODE (BETA): Infinite nights, only unlockable after completing story mode.」确认玩家口中的 Endless / infinite mode 就是官方 post-story 模式 |
+| O4 | Steam 公告「BALANCING, BUG FIXES AND A BITTA CONTENT」（2026-07-29） | Official | 同上（同一 News feed） | 2026-07-29 发布；2026-11-29 抓取 | 使用「ENDLESS MODE / POST-STORY MODE」措辞；结尾「Various bug fixes and crash fixes」，未点名 notice board |
+| O5 | Steam 商店页（app 3722330） | Official | `https://store.steampowered.com/app/3722330/Shift_At_Midnight/` | 2026-11-29 抓取（appdetails HTTP 200） | 「An online co-op detective horror for up to 3 players.」「Story Mode with 13 Randomly Generated Shifts」「Endless Mode (BETA)」。确认 3 人 co-op 与 story/Endless 分层，但**未描述 notice board 机制** |
+| O6 | Steam News 全量 37 条扫描 | Official | `https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=3722330&count=100&maxlength=0&format=json` | 2026-11-29 抓取 | 全部 37 条检索 `notice`：唯一命中是 2026-01-27 虚构 PR 文案；截至 2026-09-01 的 changelog 均未点名 notice board / Read Notice |
+| O7 | Steam 置顶「PLEASE REPORT BUGS IN THE SUB FORUM」（开发者 hermionekw） | Official | `https://steamcommunity.com/app/3722330/discussions/0/581677493394644971/` | 2026-07-22 发布；2026-11-29 抓取 | 开发者徽章置顶帖，要求把 bug 报到 Bugs 子论坛（discussions/1）；本轮 5 帖均在该区 |
+| C1 | Steam「Notice Board」 | Community | `https://steamcommunity.com/app/3722330/discussions/1/581678128090443821/` | 2026-07-30 发帖；2026-11-29 抓取 | post-story；board 常只记录一名玩家；关掉重开可清除；IAmARedHead（07-30）与 thevioletkioti（08-01）均回「same issue」 |
+| C2 | Steam「Can't start the night」 | Community | `https://steamcommunity.com/app/3722330/discussions/1/581678128090402632/` | 2026-07-29 发帖；2026-11-29 抓取 | 多人 Endless；读 board 前先交互会挡住其他人读 board，夜晚无法开始 |
+| C3 | Steam「Notice board not registering properly on endless mode」 | Community | `https://steamcommunity.com/app/3722330/discussions/1/581678695778927093/` | 2026-08-04 发帖；2026-11-29 抓取 | 「the counter did not increment」；「Spamming it worked」；5 日回帖「Getting this problem as well」，多在 Endless Day 18–19，角色离开可结束当天，但次晚复现 |
+| C4 | Steam「"Read Notice" doesn't count」 | Community | `https://steamcommunity.com/app/3722330/discussions/1/418424310691050285/` | 2026-08-16 发帖；2026-11-29 抓取 | 三人 infinite mode，每人须到后方读 notice；两人读后卡 2/3，「the counter remained 2/3, but we could not proceed」；down-and-revive 无效 |
+| C5 | Steam「Endless Mode - Night 15 notice board bug」 | Community | `https://steamcommunity.com/app/3722330/discussions/1/582805931178399204/` | 2026-08-19 发帖；2026-11-29 抓取 | 「1/3 players will never update the counter by looking at the notice board so you're softlocked at 2/3 read notice」；「happened three times in a row with new lobbies」；0 回复 |
+| E1 | 排障顺序、sync 假设、预防清单、FAQ | Editorial | `https://shiftatmidnightwiki.vercel.app/guides/notice-board-not-counting-guide` | 2026-11-29 | 为上述来源的整理与建议，不是开发者声明 |
+
+### 事实分级
+
+- `[Official]`：Endless Mode 是通关后解锁的 post-story 模式；开发者两次在 2026-07-30/31 回复「已记录 / 已转调查」；截至 2026-09-01 无 changelog 点名 notice board；开发者置顶帖要求 bug 报 Bugs 子论坛。
+- `[Community]`：co-op 下每位玩家需各自读后方 notice，计数按人数（3 人局出现 2/3）；一名玩家的读入不计、计数不涨、夜晚无法开始；「spamming」可绕过（单帖）；关掉重开可清（单帖）；down-and-revive 无效（单帖）；新 lobby 连续复现（单帖）；Day 18–19 集中（单帖）。
+- `[Unconfirmed]`：确切成因（客户端读入未同步到 host 只是编辑假设）；计数分母是否恒等于玩家数；Story Mode 是否同样存在该故障（5 帖均指向 Endless / post-story）；2026-09-01 之后是否已修。
+- **未编造**：未虚构补丁号、修复状态、计数器数值上限或开发者未说过的话；未把单帖现象写成通用规则；未把编辑推测写成官方结论；未引用任何 Reddit 或竞对攻略站正文作为事实来源；与当日 `traps-disappearing-guide` 无主题重叠。
