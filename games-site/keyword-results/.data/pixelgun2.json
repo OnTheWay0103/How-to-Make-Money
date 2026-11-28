@@ -1,0 +1,954 @@
+{
+  "slug": "pixelgun2",
+  "game": "Pixel Gun 2",
+  "runs": [
+    {
+      "at": "2026-11-28T20:26:08.198Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 264,
+      "dedup": 204,
+      "valid": 88,
+      "independent": 83,
+      "variants": 5,
+      "noise": 116,
+      "noiseRate": 0.5686,
+      "anchorRate": 0.4314,
+      "newKeywords": 88
+    }
+  ],
+  "keywords": {
+    "apakah game pixel gun 2 offline": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "best character in pixel gun 2": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:探针:characters"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "can you play pixel gun 2 demo with friends": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:demo"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "date sortie pixel gun 2": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:date"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "did pixel gun 2 release": {
+      "category": "Weapons/Gear",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "does pixel gun 2 have. a release date": {
+      "category": "Weapons/Gear",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "games like pixel gun 2": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "how to get pixel gun 2 demo": {
+      "category": "Weapons/Gear",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:demo"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "how to play pixel gun 2 demo": {
+      "category": "Weapons/Gear",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:二阶:demo"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "is pixel gun 2 better": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "is pixel gun 2 coming to ps5": {
+      "category": "Weapons/Gear",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "is pixel gun 2 demo multiplayer": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:demo",
+        "google_suggest:后缀:multiplayer"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "is pixel gun 2 good": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pixel gun 2 active players": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:player"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pixel gun 2 all characters": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:all",
+        "google_suggest:探针:characters"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pixel gun 2 all weapons": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:all",
+        "google_suggest:后缀:weapons"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pixel gun 2 android apk": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:apk"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pixel gun 2 android download": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:download"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pixel gun 2 apk": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pixel gun 2 apk download": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:apk"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pixel gun 2 best build": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pixel gun 2 best character": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pixel gun 2 best guns": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pixel gun 2 best loadout": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pixel gun 2 best settings": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best",
+        "google_suggest:后缀:settings"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pixel gun 2 best weapons": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best",
+        "google_suggest:后缀:weapons"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pixel gun 2 beta download": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:download"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pixel gun 2 beta ios": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ios"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pixel gun 2 codes": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pixel gun 2 codes free": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:codes"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pixel gun 2 concurrent players": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:player"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pixel gun 2 controller support": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pixel gun 2 date": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pixel gun 2 date de sortie": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pixel gun 2 demo android": {
+      "category": "Weapons/Gear",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:demo"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pixel gun 2 demo apk": {
+      "category": "Weapons/Gear",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:apk",
+        "google_suggest:二阶:demo"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pixel gun 2 demo cheat": {
+      "category": "Weapons/Gear",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:demo"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pixel gun 2 demo download": {
+      "category": "Weapons/Gear",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:demo",
+        "google_suggest:二阶:download"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pixel gun 2 demo ios": {
+      "category": "Weapons/Gear",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:demo",
+        "google_suggest:二阶:ios"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pixel gun 2 demo mobile": {
+      "category": "Weapons/Gear",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:demo"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pixel gun 2 demo player count": {
+      "category": "Weapons/Gear",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:demo",
+        "google_suggest:二阶:player"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pixel gun 2 demo steam": {
+      "category": "Weapons/Gear",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:demo",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pixel gun 2 demo steam charts": {
+      "category": "Weapons/Gear",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:charts",
+        "google_suggest:二阶:demo",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pixel gun 2 demo steamdb": {
+      "category": "Weapons/Gear",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:demo",
+        "google_suggest:二阶:steamdb",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pixel gun 2 download": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pixel gun 2 download apk": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:download"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": "pixel gun 2 apk download"
+    },
+    "pixel gun 2 download pc": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:download"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pixel gun 2 epic games": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pixel gun 2 full release date": {
+      "category": "Weapons/Gear",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:all",
+        "google_suggest:二阶:date",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pixel gun 2 gameplay": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pixel gun 2 gift codes": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:codes"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pixel gun 2 hub": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pixel gun 2 ios mod ipa": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:ios",
+        "google_suggest:后缀:mods"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pixel gun 2 iphone": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ios"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pixel gun 2 launch": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pixel gun 2 multiplayer": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:player"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pixel gun 2 next update": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pixel gun 2 pc": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:探针:steam",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pixel gun 2 pc download": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": "pixel gun 2 download pc"
+    },
+    "pixel gun 2 pc release": {
+      "category": "Weapons/Gear",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pixel gun 2 pc release date": {
+      "category": "Weapons/Gear",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pixel gun 2 player count": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:player",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pixel gun 2 promo codes": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:codes"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pixel gun 2 reddit": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pixel gun 2 redeem code": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pixel gun 2 redeem code free": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:codes"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pixel gun 2 redeem codes": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:codes"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pixel gun 2 release date": {
+      "category": "Weapons/Gear",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pixel gun 2 release date android": {
+      "category": "Weapons/Gear",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pixel gun 2 release date console": {
+      "category": "Weapons/Gear",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:console",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pixel gun 2 release date ios": {
+      "category": "Weapons/Gear",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:ios",
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pixel gun 2 release date mobile": {
+      "category": "Weapons/Gear",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pixel gun 2 release date pc": {
+      "category": "Weapons/Gear",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": "pixel gun 2 pc release date"
+    },
+    "pixel gun 2 release date ps5": {
+      "category": "Weapons/Gear",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date",
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pixel gun 2 release date reddit": {
+      "category": "Weapons/Gear",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:reddit",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pixel gun 2 release date steam": {
+      "category": "Weapons/Gear",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pixel gun 2 release pc": {
+      "category": "Weapons/Gear",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": "pixel gun 2 pc release"
+    },
+    "pixel gun 2 reviews": {
+      "category": "Weapons/Gear",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pixel gun 2 steam": {
+      "category": "Weapons/Gear",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pixel gun 2 steam charts": {
+      "category": "Weapons/Gear",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:charts",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pixel gun 2 steam player count": {
+      "category": "Weapons/Gear",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:player",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pixel gun 2 steam release": {
+      "category": "Weapons/Gear",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pixel gun 2 steam release date": {
+      "category": "Weapons/Gear",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": "pixel gun 2 release date steam"
+    },
+    "pixel gun 2 steamdb": {
+      "category": "Weapons/Gear",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pixel gun 2 unlock all": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:all"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pixel gun 2 weapon tier list": {
+      "category": "Tier List",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:后缀:weapons"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "will pixel gun 2 be on console": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:console"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "will pixel gun 2 cost money": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-11-28T20:26:08.198Z"
+}

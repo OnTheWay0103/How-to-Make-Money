@@ -15,6 +15,21 @@
       "noiseRate": 0.7593,
       "anchorRate": 0.2407,
       "newKeywords": 13
+    },
+    {
+      "at": "2026-11-28T20:21:55.956Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 162,
+      "dedup": 94,
+      "valid": 26,
+      "independent": 24,
+      "variants": 2,
+      "noise": 68,
+      "noiseRate": 0.7234,
+      "anchorRate": 0.2766,
+      "newKeywords": 17
     }
   ],
   "keywords": {
@@ -43,6 +58,11 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:city",
+        "google_suggest:二阶:console",
+        "google_suggest:二阶:download",
+        "google_suggest:二阶:free",
+        "google_suggest:二阶:gameplay",
         "google_suggest:后缀:characters",
         "google_suggest:后缀:classes",
         "google_suggest:后缀:codes",
@@ -57,7 +77,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "spellchain demo": {
@@ -67,7 +87,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "spellchain game": {
@@ -77,13 +97,18 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "spellchain monster train": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:chests",
+        "google_suggest:二阶:city",
+        "google_suggest:二阶:free",
+        "google_suggest:二阶:gameplay",
+        "google_suggest:二阶:monster",
         "google_suggest:后缀:boss",
         "google_suggest:后缀:codes",
         "google_suggest:后缀:demo",
@@ -96,23 +121,29 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
-      "variantOf": null
+      "lastSeen": "2026-11-29",
+      "variantOf": "monster train spellchain"
     },
     "spellchain monster train 2": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:裸词"
+        "google_suggest:二阶:monster"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "spellchain mtg": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:city",
+        "google_suggest:二阶:free",
+        "google_suggest:二阶:gameplay",
+        "google_suggest:二阶:monster",
+        "google_suggest:二阶:review",
+        "google_suggest:二阶:scatter",
         "google_suggest:后缀:characters",
         "google_suggest:后缀:classes",
         "google_suggest:后缀:codes",
@@ -126,13 +157,15 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "spellchain scatter": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:hidden",
+        "google_suggest:二阶:monster",
         "google_suggest:后缀:characters",
         "google_suggest:后缀:codes",
         "google_suggest:后缀:items",
@@ -140,26 +173,27 @@
         "google_suggest:后缀:multiplayer",
         "google_suggest:后缀:release date",
         "google_suggest:后缀:update",
-        "google_suggest:品牌+game",
-        "google_suggest:裸词"
+        "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "spellchain scatter mtg": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:hidden",
+        "google_suggest:二阶:monster",
+        "google_suggest:二阶:scatter",
         "google_suggest:后缀:items",
         "google_suggest:后缀:map",
         "google_suggest:后缀:multiplayer",
-        "google_suggest:品牌+game",
-        "google_suggest:裸词"
+        "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
-      "variantOf": null
+      "lastSeen": "2026-11-29",
+      "variantOf": "mtg spellchain scatter"
     },
     "spellchain shadowverse": {
       "category": "Other",
@@ -188,7 +222,181 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "monster train spellchain": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:monster"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "mtg spellchain scatter": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:mtg"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "spellchain chest locations": {
+      "category": "Other",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:chest",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "spellchain city chests": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:city",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "spellchain console": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "spellchain download": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "spellchain free download": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:free",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "spellchain gameplay": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "spellchain hidden chests": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:hidden",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "spellchain llm": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:review"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "spellchain multiplayer": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "spellchain price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "spellchain review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "spellchain scatter combo": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:scatter"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "spellchain scatter urabrask": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:scatter"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "spellchain wiki": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "spellchain xbox": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     }
   },
@@ -196,5 +404,5 @@
     "Spell Chain"
   ],
   "locale": "en",
-  "updatedAt": "2026-11-01T13:25:06.030Z"
+  "updatedAt": "2026-11-28T20:21:55.956Z"
 }

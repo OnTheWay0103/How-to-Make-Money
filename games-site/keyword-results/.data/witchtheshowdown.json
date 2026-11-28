@@ -15,6 +15,21 @@
       "noiseRate": 0.5926,
       "anchorRate": 0.4074,
       "newKeywords": 11
+    },
+    {
+      "at": "2026-11-28T20:28:15.265Z",
+      "locale": "en",
+      "requests": 28,
+      "failures": 0,
+      "raw": 85,
+      "dedup": 49,
+      "valid": 12,
+      "independent": 12,
+      "variants": 0,
+      "noise": 37,
+      "noiseRate": 0.7551,
+      "anchorRate": 0.2449,
+      "newKeywords": 1
     }
   ],
   "keywords": {
@@ -22,14 +37,21 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
+        "google_suggest:二阶:switch",
+        "google_suggest:二阶:xbox",
+        "google_suggest:二阶:発売日",
+        "google_suggest:后缀:co op",
         "google_suggest:后缀:demo",
+        "google_suggest:后缀:reddit",
         "google_suggest:后缀:release date",
         "google_suggest:品牌+game",
         "google_suggest:探针:ps5",
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-10-29",
-      "lastSeen": "2026-10-29",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "witch the showdown demo": {
@@ -39,21 +61,27 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-29",
-      "lastSeen": "2026-10-29",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "witch the showdown game": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
+        "google_suggest:二阶:switch",
+        "google_suggest:二阶:xbox",
+        "google_suggest:后缀:co op",
         "google_suggest:后缀:demo",
+        "google_suggest:后缀:reddit",
         "google_suggest:后缀:release date",
         "google_suggest:探针:ps5",
         "google_suggest:探针:steam",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-29",
-      "lastSeen": "2026-10-29",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "witch the showdown ps5": {
@@ -63,27 +91,30 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-29",
-      "lastSeen": "2026-10-29",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "witch the showdown release date": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-29",
-      "lastSeen": "2026-10-29",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "witch the showdown steam": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:発売日",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-29",
-      "lastSeen": "2026-10-29",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "witch the showdown switch": {
@@ -93,7 +124,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-29",
-      "lastSeen": "2026-10-29",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "witch the showdown xbox": {
@@ -103,7 +134,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-29",
-      "lastSeen": "2026-10-29",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "witch the showdown 体験版": {
@@ -113,7 +144,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-29",
-      "lastSeen": "2026-10-29",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "witch the showdown 東京ゲームダンジョン10": {
@@ -123,7 +154,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-29",
-      "lastSeen": "2026-10-29",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "witch the showdown 発売日": {
@@ -133,11 +164,21 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-29",
-      "lastSeen": "2026-10-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "witch the showdown reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-10-29T13:31:01.326Z"
+  "updatedAt": "2026-11-28T20:28:15.265Z"
 }

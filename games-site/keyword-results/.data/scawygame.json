@@ -1,0 +1,36 @@
+{
+  "slug": "scawygame",
+  "game": "Scawy Game",
+  "runs": [
+    {
+      "at": "2026-11-28T20:15:29.679Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 185,
+      "dedup": 183,
+      "valid": 1,
+      "independent": 1,
+      "variants": 0,
+      "noise": 182,
+      "noiseRate": 0.9945,
+      "anchorRate": 0.0055,
+      "newKeywords": 1
+    }
+  ],
+  "keywords": {
+    "scawy game demo": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-11-28T20:15:29.679Z"
+}

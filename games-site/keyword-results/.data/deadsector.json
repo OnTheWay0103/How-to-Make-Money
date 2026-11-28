@@ -15,6 +15,21 @@
       "noiseRate": 0.8991,
       "anchorRate": 0.1009,
       "newKeywords": 11
+    },
+    {
+      "at": "2026-11-28T20:24:59.470Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 227,
+      "dedup": 145,
+      "valid": 17,
+      "independent": 16,
+      "variants": 1,
+      "noise": 128,
+      "noiseRate": 0.8828,
+      "anchorRate": 0.1172,
+      "newKeywords": 6
     }
   ],
   "keywords": {
@@ -22,6 +37,12 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:dead",
+        "google_suggest:二阶:free",
+        "google_suggest:二阶:meaning",
+        "google_suggest:二阶:outbreak",
+        "google_suggest:二阶:twd",
+        "google_suggest:二阶:walking",
         "google_suggest:后缀:demo",
         "google_suggest:后缀:guide",
         "google_suggest:后缀:how to",
@@ -36,13 +57,14 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "dead sector creations": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:dead",
         "google_suggest:后缀:demo",
         "google_suggest:后缀:price",
         "google_suggest:后缀:release date",
@@ -50,13 +72,18 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "dead sector game": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:data",
+        "google_suggest:二阶:dead",
+        "google_suggest:二阶:free",
+        "google_suggest:二阶:meaning",
+        "google_suggest:二阶:outbreak",
         "google_suggest:后缀:beginner guide",
         "google_suggest:后缀:demo",
         "google_suggest:后缀:guide",
@@ -73,13 +100,15 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "dead sector half life": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:free",
+        "google_suggest:二阶:half",
         "google_suggest:后缀:how to",
         "google_suggest:后缀:mods",
         "google_suggest:后缀:multiplayer",
@@ -89,24 +118,27 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "dead sector meaning": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:data",
+        "google_suggest:二阶:dead",
+        "google_suggest:二阶:free",
+        "google_suggest:二阶:half",
         "google_suggest:后缀:demo",
         "google_suggest:后缀:how to",
         "google_suggest:后缀:money",
         "google_suggest:后缀:price",
         "google_suggest:后缀:reddit",
         "google_suggest:后缀:tips",
-        "google_suggest:后缀:wiki",
-        "google_suggest:裸词"
+        "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "dead sector outbreak": {
@@ -116,23 +148,29 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "dead sector outbreak steam": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:outbreak",
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "dead sector runs": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:data",
+        "google_suggest:二阶:dead",
+        "google_suggest:二阶:half",
+        "google_suggest:二阶:meaning",
+        "google_suggest:二阶:outbreak",
         "google_suggest:后缀:demo",
         "google_suggest:后缀:guide",
         "google_suggest:后缀:how to",
@@ -142,47 +180,112 @@
         "google_suggest:后缀:release date",
         "google_suggest:后缀:unlock",
         "google_suggest:后缀:update",
-        "google_suggest:探针:skills",
-        "google_suggest:裸词"
+        "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "dead sector the walking dead": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:twd",
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "dead sector twd": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:walking",
         "google_suggest:后缀:wiki",
         "google_suggest:探针:characters",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "dead sector walking dead": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:dead",
+        "google_suggest:二阶:walking",
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": "dead sector the walking dead"
+    },
+    "dead sector airsoft": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "dead sector data center game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:data",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "dead sector free download": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:free",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "dead sector nevada": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "dead sector outbreak gameplay": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:outbreak"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "dead sector steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-03T20:21:59.303Z"
+  "updatedAt": "2026-11-28T20:24:59.470Z"
 }

@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-11-28T17:19:43.863Z",
+  "updatedAt": "2026-11-28T20:30:32.585Z",
   "rejects": {
     "autoimmune": {
       "name": "Auto Immune",
@@ -56,6 +56,11 @@
       "name": "Clean Start",
       "reason": "撞名：19 条 Build/Class 全是 Forza Horizon 6 的 clean start skill（fh6/forza），另有 clean start again crossword clue 等习语；指向本作（appid 3577020 清洁模拟）的仅 demo walkthrough / game guide / walkthrough 约 4-5 条，攻略型虚高 29",
       "rejectedAt": "2026-11-28T17:19:43.863Z"
+    },
+    "luckyme": {
+      "name": "lucky me",
+      "reason": "撞名+不可写：词表大量指向 Lucky Me! 菲律宾方便面品牌（pancit/noodles/lomi/canton/promo/products/big）与 Hilary Duff『Lucky Me』；Steam appid 5052710 实为真人互动 FMV 恋爱游戏（无 codes/tier list/boss/classes/items），攻略型 16 条基本是别家『Lucky Me』手游（OMFG Lucky Me 兑换码）或通用噪声，无法据词写页",
+      "rejectedAt": "2026-11-28T20:30:32.585Z"
     }
   }
 }
