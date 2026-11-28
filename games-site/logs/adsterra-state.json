@@ -848,5 +848,15 @@
       "hash": "b0d366f64074",
       "deployedAt": "2026-11-25T15:27:35.802Z"
     }
+  },
+  "spiritcrossingwiki": {
+    "global": {
+      "hash": "f06e929ae3a6",
+      "deployedAt": "2026-11-28T16:24:37.157Z"
+    },
+    "guide": {
+      "hash": "9429d2ed70bf",
+      "deployedAt": "2026-11-28T16:24:37.157Z"
+    }
   }
 }
