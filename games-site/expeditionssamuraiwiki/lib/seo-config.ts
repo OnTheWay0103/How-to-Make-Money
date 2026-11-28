@@ -8,7 +8,7 @@ export const SITE_CONFIG = {
   name: 'Expeditions: Samurai Wiki',
   shortName: 'Expeditions: Samurai Wiki',
   description:
-    'Unofficial Expeditions: Samurai wiki and guide hub — beginner guides, companion and romance guides, class builds, stealth tactics, village management, co-op and Act One walkthrough for the Campfire Cabal Sengoku-era CRPG.',
+    'Unofficial Expeditions: Samurai wiki for Early Access — classes, builds, companions, romance, stealth, co-op and Act One/Act Two walkthroughs for the Campfire Cabal CRPG.',
   url: 'https://expeditionssamuraiwiki.vercel.app',
   ogImage: '/icon.png',
   locale: 'en_US',
