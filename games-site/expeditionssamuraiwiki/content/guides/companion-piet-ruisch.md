@@ -1,21 +1,30 @@
 ---
-title: "Expeditions: Samurai Piet Ruisch Companion Guide — Recruitment, Loyalty & Best Role"
-description: "Everything known about Piet Ruisch in Expeditions: Samurai — the brawler companion's background, recruitment, loyalty triggers, best party role, and romance path."
+title: "Expeditions: Samurai Piet — Quartermaster Companion Guide"
+description: "Piet in Expeditions: Samurai — the Quartermaster and frontline tank: official role, loyalty, party fit and current Early Access plus romance notes."
 category: "Companions"
-version: "1.0"
-updated: "2026-08-05"
-keywords: ["expeditions samurai piet ruisch", "expeditions samurai piet", "expeditions samurai companion guide", "expeditions samurai recruitment", "expeditions samurai loyalty", "expeditions samurai brawler", "expeditions samurai pistol"]
+version: "1.1"
+updated: "2026-11-27"
+keywords: ["expeditions samurai piet", "expeditions samurai piet ruisch", "expeditions samurai companion guide", "expeditions samurai quartermaster", "expeditions samurai tank"]
 related:
   - companions-guide
   - romance-guide
   - classes-guide
+sources:
+  - tier: "Official"
+    text: "The official Expeditions: Samurai site lists Piet as the Quartermaster of De Albatros, the most experienced sailor aboard, a frontline tank who stands like a wall; earlier press material used the name Piet Ruisch"
+  - tier: "Community"
+    text: "Recruitment, loyalty triggers and romance details are community-reported from Early Access play and can change between patches"
+  - tier: "Editorial"
+    text: "The party-role and loyalty advice is our recommendation"
 ---
 
-# Expeditions: Samurai — Piet Ruisch Companion Guide
+# Expeditions: Samurai — Piet Companion Guide
 
-> Early Access Build (Act One) / Updated: August 5, 2026
+> Early Access / Updated: November 27, 2026
 
-Piet Ruisch is one of the **five officially named companions** in Expeditions: Samurai — officially described as "a brawler handy with both a sword and pistol." He is the crew's flexible fighter: at home at close range with a blade and at medium range with a flintlock, a no-nonsense combatant whose arc is expected to run through loyalty and the rough world of privateers. This page collects everything known about him from official materials — details marked **based on pre-release information** will be confirmed or corrected after the Early Access launch on August 7, 2026.
+Piet (listed as **Piet Ruisch** in earlier press material) is the **Quartermaster of De Albatros** and one of the **eight companions** in Expeditions: Samurai. The official site describes him as the most experienced sailor aboard — gruff, laconic and loyal to a fault, with strong protective instincts — and on the battlefield he stands firm like a wall.
+
+This page collects the current official profile and practical party advice. Recruitment specifics can change during Early Access; check the current build rather than relying on launch-week assumptions.
 
 ## Who Is Piet Ruisch?
 
@@ -26,7 +35,7 @@ Piet Ruisch is one of the **five officially named companions** in Expeditions: S
 
 ## How to Recruit Him
 
-**Recruitment details are TBD** — the specific quest and location are not confirmed. Based on pre-release information and the general companion structure:
+**Recruitment details are not confirmed in the sources we checked** — check the current build and the [Companions Guide](/guides/companions-guide) for the current roster and party usage.
 
 - He is expected to be one of the **earliest recruits** — the walkthrough's Act One plan assumes all five named companions join early, and Piet is a frontline option from the first hours.
 - His recruitment may well involve **the privateer world** — a man of the rough seas is expected to be won in a situation that matches his world.
@@ -76,13 +85,13 @@ The official romance system treats every companion as a potential partner — "a
 - **Actions over speeches.** A no-nonsense man responds to what you do, not what you promise.
 - **Romance competes with loyalty.** Friendship, rivalry, and romance are branches of the same relationship system — every choice feeds one of them.
 
-## Piet Ruisch Quick Reference
+## Piet Quick Reference
 
-- **Official description:** "A brawler handy with both a sword and pistol" *(confirmed)*
-- **Class archetype:** Melee / pistol hybrid *(based on pre-release information)*
+- **Official description:** Quartermaster of De Albatros; most experienced sailor aboard; stands firm like a wall *(official site)*
+- **Class archetype:** Quartermaster / frontline tank
 - **Best for:** Flexible combat slots, intimidation presence, combat-heavy missions
 - **Avoid:** Pigeonholing him into one range; benching him through his personal quest arc
-- **Recruitment:** Expected early in Act One; details TBD at launch
-- **Stats and starting equipment:** TBD — full stat lines and starting loadout will be revealed with the Early Access build
+- **Recruitment:** Not confirmed in the sources we checked; check the current build
+- **Stats and starting equipment:** Not published in the sources we checked
 
 **Next up:** the full eight-companion roster in the [Companions Guide](/guides/companions-guide), the relationship system's endgame in the [Romance Guide](/guides/romance-guide), or how his hybrid style fits the [Classes Guide](/guides/classes-guide).

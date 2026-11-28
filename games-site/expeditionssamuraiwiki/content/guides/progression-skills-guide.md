@@ -1,22 +1,29 @@
 ---
-title: "Expeditions: Samurai Progression Guide — Leveling, Skill Points & Weapon Skills"
-description: "How character progression works in Expeditions: Samurai — leveling, skill points, class branches, weapon skills that grow with use, and where to invest in Act One."
+title: "Expeditions: Samurai Progression — Leveling & Skills"
+description: "How progression works in Expeditions: Samurai: leveling, the shared perk pool, class resources, attributes, weapon skills and where to invest."
 category: "Builds"
-version: "1.0"
-updated: "2026-08-07"
+version: "1.1"
+updated: "2026-11-27"
 keywords: ["expeditions samurai progression", "expeditions samurai leveling", "expeditions samurai skill points", "expeditions samurai skill tree", "expeditions samurai weapon skills", "expeditions samurai respec", "expeditions samurai how to level up"]
 related:
   - best-builds-guide
   - classes-guide
   - combat-guide
   - party-composition-guide
+sources:
+  - tier: "Official"
+    text: "The Steam page and official site confirm four starting classes, eight companions and the simultaneous turn-based combat system"
+  - tier: "Community"
+    text: "The shared perk pool (~69 perks), attribute priorities (Power/Finesse/Perception/Wit), class resources (Focus/Coordination/Superiority), Persuasion/Manipulation on the main character, and respec reports are community-sourced from launch-window play and can change in Early Access"
+  - tier: "Editorial"
+    text: "The spending order and progression checklist are our recommendations"
 ---
 
 # Expeditions: Samurai — Progression & Skill System Guide
 
-> Early Access Build (Act One) / Updated: August 7, 2026
+> Early Access / Updated: November 27, 2026
 
-The class trees ship with the Early Access build — and because **your Early Access saves carry to the full 1.0 release**, every skill point you spend in Act One is a down payment on your 60-hour campaign. This guide covers how progression works: leveling, skill points, class branches, weapon skills, and where to invest for an 8-hour act. Where official materials are silent, we follow the studio's confirmed series design (Expeditions: Conquistador, Viking, Rome) and mark the difference.
+**The current Early Access build has four classes and a shared point pool**, so progression is about choosing a role and investing in it, not waiting for a future patch. This guide covers leveling, perks, attributes, weapon skills and where to invest in the current Act One + Act Two build.
 
 ## How Leveling Works
 
@@ -26,7 +33,7 @@ The confirmed backbone: your party "evolves into true masters of the battlefield
 |-------|--------------|
 | **Earn XP** | Combat, quests, stealth resolutions, and diplomatic successes all generate experience — the pillars feed progression equally |
 | **Level up** | Level-ups award skill points to spend in your class's branches |
-| **Branch out** | Classes historically offer **three specialization branches** each, chosen as you level |
+| **Spend perks** | Points go into a shared perk pool; community reports put the perk count around **69**, and hybrids are viable |
 | **Weapon mastery** | Weapon skills grow with use — the more you fight with a katana, the better you are with one |
 
 Level-ups apply to **companions as well as your Captain** — progression is a party-wide project, not a solo one.
@@ -39,17 +46,25 @@ The [Best Builds Guide](/guides/best-builds-guide) has the philosophy; here is t
 2. **Weapon skills over utility.** Skill lines that boost your chosen weapons beat generic utility early — the game's "leverage weapon skills" framing is the designers telling you focus pays.
 3. **Companion synergy at every level.** Your build is four characters, not one — level companions into the roles your lineup needs (see the [Party Composition Guide](/guides/party-composition-guide)).
 4. **Survival secondaries.** A point in injury resistance or mobility protects every other point you've spent.
-5. **Don't bank for late game.** Early Access is Act One only — build for the content that exists, not for a level-40 fantasy that ships at 1.0.
+5. **Don't bank for late game.** The current build includes Act One and Act Two — build for the content that exists, not for a level-40 fantasy that ships at 1.0.
 
-## Class Branches: What to Expect
+## Current Class Resources
 
-The launch build's exact class trees are being documented on launch day (**TBD** details). The studio's confirmed pattern across Conquistador, Viking, and Rome — and the shape the three pillars imply — is three branches per class:
+The four classes use different resources. Build around the resource your class actually generates:
 
-- **A stealth-leaning branch** — movement, silent takedowns, ambush bonuses, gadget proficiency.
-- **A weapon-mastery branch** — raw damage, armor-breaking, weapon-specific unlocks.
-- **A leader branch** — auras, dialogue bonuses, initiative control, support.
+| Class | Role | Resource | What it does |
+|---|---|---|---|
+| **Guardian** | Frontline tank | **Focus** | Spend on **Second Wind** to restore endurance and stay in the fight |
+| **Marauder** | Ranged damage | **Focus** | Build by dealing damage/kills; spend to **mark targets** or restore endurance |
+| **Scoundrel** | Stealth/mobility | **Superiority** | Generated from battlefield positioning; fuels flanking and evasive play |
+| **Tactician** | Support/control | **Coordination** | Generated from **adjacent allies**; buffs, debuffs, extra actions and attacks of opportunity |
 
-Plan your class pick (four available at creation) with this structure in mind: whatever branch names the launch build uses, the pillars will be behind them.
+Two cross-class rules matter more than branch names:
+
+- **Social skills belong on the main character.** Persuasion and Manipulation only apply to Captain Flynn; put points there if the Captain is your talker.
+- **Attributes shape the role.** Community guides point to **Power, Finesse, Perception and Wit** for melee, accuracy, awareness and dialogue/interaction checks.
+
+Perks and abilities share the point pool, so a hybrid is possible — but a focused build with a complementary party usually outperforms a spread-out one.
 
 ## Weapon Skills: Mastery Through Use
 
@@ -63,7 +78,7 @@ The game's "weapon skills" system rewards **focus**:
 
 - **Injuries are a progression tax.** An untreated injury is a compounding debuff on every roll and every skill — the [Injuries & Healing Guide](/guides/injuries-healing-guide) explains why healing is the cheapest skill point you'll ever spend.
 - **Dead companions end branches.** A companion who dies takes their progression (and their story) with them — protect the party.
-- **Respec may or may not exist.** The studio has historically been generous with respec options, but the launch build's availability is **TBD**. Don't spend recklessly assuming a fix is guaranteed — check the options menu early.
+- **Respec availability can change.** The studio has historically offered respec options, but the current build's availability and cost can change during Early Access — check the options menu before committing to a long-term plan.
 - **Difficulty changes progression pressure.** High resource difficulty means fewer supplies and more injuries, which taxes the same skill points you're investing — tune consciously (see the [Difficulty Guide](/guides/difficulty-guide)).
 
 ## Progression in Co-op

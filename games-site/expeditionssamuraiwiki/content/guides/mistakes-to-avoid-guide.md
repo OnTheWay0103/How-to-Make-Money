@@ -1,15 +1,22 @@
 ---
-title: "Expeditions: Samurai Mistakes to Avoid — 12 Early Access Pitfalls"
-description: "The 12 biggest mistakes to avoid in Expeditions: Samurai Early Access — combat, stealth, resources, companions, progression, and Early Access-specific pitfalls for Act One."
+title: "Expeditions: Samurai Mistakes to Avoid"
+description: "The biggest mistakes to avoid in Expeditions: Samurai Early Access — combat, stealth, resources, companions, progression and Act One/Act Two pitfalls."
 category: "Beginner"
-version: "1.0"
-updated: "2026-08-07"
+version: "1.1"
+updated: "2026-11-27"
 keywords: ["expeditions samurai mistakes", "expeditions samurai mistakes to avoid", "expeditions samurai things to know", "expeditions samurai before you play", "expeditions samurai common mistakes", "expeditions samurai beginner mistakes"]
 related:
   - beginner-guide
   - tips-and-tricks
   - launch-day-guide
   - injuries-healing-guide
+sources:
+  - tier: "Official"
+    text: "The Steam page and official site confirm four starting classes, eight companions, stealth/firecrackers, co-op and the Early Access Act One + Act Two structure"
+  - tier: "Community"
+    text: "Combat/stealth behavior, injuries, resource pressure and the common failure modes are community-reported from Early Access play and can change between patches"
+  - tier: "Editorial"
+    text: "The 12-mistake list and the fixes are our recommendations"
 ---
 
 # Expeditions: Samurai — 12 Mistakes to Avoid (Early Access Edition)
@@ -26,7 +33,7 @@ The single biggest swing in any fight is the **surprise attack opener**. A party
 
 ### 2. Ignoring flanking, cover, and facing
 
-The launch build's battlefield is a hex grid with cover, flanking, and attacks of opportunity (preview-reported — see the Combat Mechanics Deep Dive for source marks). Standing in the open and attacking the front is fighting at maximum difficulty. Fix: place everyone in cover before the fight, and use the ambush to choose the enemy's facing — see the [Combat Mechanics Deep Dive](/guides/combat-mechanics-deep-dive).
+The current build's battlefield uses cover, flanking, and attacks of opportunity (community-reported — see the Combat Mechanics Deep Dive for source marks). Standing in the open and attacking the front is fighting at maximum difficulty. Fix: place everyone in cover before the fight, and use the ambush to choose the enemy's facing — see the [Combat Mechanics Deep Dive](/guides/combat-mechanics-deep-dive).
 
 ### 3. Leaving enemy interrupters alive
 
@@ -34,7 +41,7 @@ In the simultaneous combat system, enemies that can cancel your actions will can
 
 ### 4. Spending everything on damage
 
-A party with no frontline and no escape tools bleeds out over a long fight — and gets wounded doing it. Fix: keep someone who can absorb the first exchange, and carry firecrackers (smoke tools reported in previews, official list **TBD**) for breaking contact. Retreating with your party intact is a victory.
+A party with no frontline and no escape tools bleeds out over a long fight — and gets wounded doing it. Fix: keep someone who can absorb the first exchange, and carry firecrackers and other unlocked gadgets for breaking contact. Retreating with your party intact is a victory.
 
 ## Resource & Injury Mistakes
 
@@ -68,7 +75,7 @@ Jack-of-all-trades builds underperform in every Expeditions game. Fix: commit to
 
 ### 11. Banking skill points and resources "for later"
 
-Early Access is Act One only. A build that comes online at level 40 is wasted until 1.0 — and village management and crafting aren't in the launch build at all. Fix: build for the content that exists, spend what you have, and enjoy the tuning patches.
+The current build includes **Act One and Act Two**; Acts Three–Four and village management are later. A build that comes online at level 40 is still wasted until 1.0. Fix: build for the content that exists, spend what you have, and enjoy the tuning patches.
 
 ## Early Access-Specific Mistakes
 

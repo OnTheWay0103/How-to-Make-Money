@@ -1,20 +1,29 @@
 ---
-title: "Expeditions: Samurai Tora-Hime Companion Guide — Recruitment, Loyalty & Best Role"
-description: "Everything known about Tora-Hime in Expeditions: Samurai — the onna-musha companion's background, recruitment, loyalty triggers, best party role, and romance path."
+title: "Expeditions: Samurai Tora — Companion Guide"
+description: "Tora in Expeditions: Samurai — the onna-musha and high priestess companion: official role, loyalty, party fit and current Early Access notes."
 category: "Companions"
-version: "1.0"
-updated: "2026-08-01"
-keywords: ["expeditions samurai tora-hime", "expeditions samurai tora hime", "expeditions samurai companion guide", "expeditions samurai recruitment", "expeditions samurai loyalty", "expeditions samurai onna-musha"]
+version: "1.1"
+updated: "2026-11-27"
+keywords: ["expeditions samurai tora", "expeditions samurai tora-hime", "expeditions samurai tora hime", "expeditions samurai companion guide", "expeditions samurai onna-musha"]
 related:
   - companions-guide
   - romance-guide
+sources:
+  - tier: "Official"
+    text: "The official Expeditions: Samurai site lists Tora as an onna-musha and high priestess of the Shintō shrine in Kanseidō, an avatar of Hayabusa, kami of the hunt; earlier press material used the name Tora-Hime"
+  - tier: "Community"
+    text: "Recruitment, loyalty triggers and romance details are community-reported from Early Access play and can change between patches"
+  - tier: "Editorial"
+    text: "The party-role and loyalty advice is our recommendation"
 ---
 
-# Expeditions: Samurai — Tora-Hime Companion Guide
+# Expeditions: Samurai — Tora Companion Guide
 
-> Early Access Build (Act One) / Updated: August 1, 2026
+> Early Access / Updated: November 27, 2026
 
-Tora-Hime is one of the **five officially named companions** in Expeditions: Samurai — an **onna-musha** (a female samurai of the feudal era) officially described as "seeking her place in history." In a game set in the year 1600, at the climax of Japan's civil war, that search is a story with real stakes: a warrior culture that denies women the warrior's path, and a nation about to be decided by the sword. This page collects everything known about her from official materials — details marked **based on pre-release information** will be confirmed or corrected after the Early Access launch on August 7, 2026.
+Tora (listed as **Tora-Hime** in earlier press material) is one of the **eight companions** in Expeditions: Samurai. The official site describes her as an **onna-musha** and **high priestess of the Shintō shrine in Kanseidō**, an avatar of **Hayabusa, kami of the hunt** — a warrior of singular confidence and courage, and indomitable on the battlefield.
+
+This page collects the current official profile and practical party advice. Recruitment specifics can change during Early Access; check the current build rather than relying on launch-week assumptions.
 
 ## Who Is Tora-Hime?
 
@@ -25,7 +34,7 @@ Tora-Hime is one of the **five officially named companions** in Expeditions: Sam
 
 ## How to Recruit Her
 
-**Recruitment details are TBD** — the specific quest and location are not confirmed. Based on pre-release information and the general companion structure:
+**Recruitment details are not confirmed in the sources we checked** — check the current build and the [Companions Guide](/guides/companions-guide) for the current roster and party usage.
 
 - She is expected to be one of the **earlier recruits** — the five named companions are expected to join during the first half of Act One.
 - Her recruitment likely involves a **demonstration of respect** — an onna-musha "seeking her place in history" is unlikely to join someone who dismisses her ambition.
@@ -67,18 +76,18 @@ Practical notes:
 
 ## Romance Path
 
-The official romance system treats every companion as a potential partner — "an ally becomes a friend — or something more." For Tora-Hime specifically:
+The official romance system treats every companion as a potential partner — "an ally becomes a friend — or something more." For Tora specifically:
 
 - **Support her ambition.** The romance guide's assessment: "Supporting her ambition is the obvious key to her heart." Her romance is expected to run through her quest chain and the moments where her place in history is at stake.
 - **Respect over flattery.** A proud onna-musha is more likely to respond to respect for her warrior path than to generic charm.
 - **Romance competes with loyalty.** Friendship, rivalry, and romance are branches of the same relationship system — every choice feeds one of them.
 
-## Tora-Hime Quick Reference
+## Tora Quick Reference
 
-- **Official description:** "An onna-musha seeking her place in history" *(confirmed)*
-- **Class archetype:** Warrior / story bridge *(based on pre-release information)*
+- **Official description:** Onna-musha and high priestess of the Shintō shrine in Kanseidō; avatar of Hayabusa, kami of the hunt *(official site)*
+- **Class archetype:** Warrior / frontline — official role is onna-musha and high priestess
 - **Best for:** Frontline combat, faction-political story routes
 - **Avoid:** Treating her ambition as a side note; rivalry paths close story content
-- **Recruitment:** Expected early in Act One; details TBD at launch
+- **Recruitment:** Not confirmed in the sources we checked; check the current build
 
 **Next up:** the full eight-companion roster in the [Companions Guide](/guides/companions-guide), or the relationship system's endgame in the [Romance Guide](/guides/romance-guide).
