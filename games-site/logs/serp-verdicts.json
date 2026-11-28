@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-11-28T16:09:25.954Z",
+  "updatedAt": "2026-11-28T17:19:43.779Z",
   "verdicts": {
     "callofdutymodernwarfare4": {
       "name": "Call of Duty: Modern Warfare 4",
@@ -238,10 +238,10 @@
       "p": 1.5
     },
     "mainsequence": {
-      "name": "mainsequence",
-      "note": "2026-11-28 SERP: mainsequencewiki.com 厚站(P_探测1)；gridworksguides/ggguides/grindnstrat/gamers6 均通用站单篇，无 Fandom/Game8 hub → P_serp=0",
-      "checkedAt": "2026-11-28T16:09:25.926Z",
-      "p": 1
+      "name": "Main Sequence",
+      "note": "11-29 SERP: gridworksguides/ggguides/grindnstrat/gamers6 均为通用站单篇，无 Fandom/Game8 专属 hub → P_SERP=0（探测 mainsequencewiki.com P=1）",
+      "checkedAt": "2026-11-28T17:19:43.778Z",
+      "p": 0
     },
     "aminima": {
       "name": "aminima",
@@ -268,15 +268,15 @@
       "official": true
     },
     "nekoparasekaiconnect": {
-      "name": "nekoparasekaiconnect",
-      "note": "2026-11-28 SERP: 无专属 wiki/Fandom hub；LDPlayer 两篇 + GamerBraves tier list + Moegirlpedia 百科，均非该游戏专属攻略站 → P_serp=0",
-      "checkedAt": "2026-11-28T16:09:25.835Z",
-      "p": 1
+      "name": "Nekopara Sekai Connect",
+      "note": "11-29 SERP: 无专属 Fandom/wiki；LDPlayer 3 篇 + GamerBraves tier list + Moegirlpedia 百科，均通用/百科非专属攻略站 → P_SERP=0",
+      "checkedAt": "2026-11-28T17:19:43.721Z",
+      "p": 0
     },
     "cleanstart": {
-      "name": "cleanstart",
-      "note": "2026-11-28 SERP: 无专属 wiki；yekpeak 单篇 walkthrough + Thumb Culture/LadiesGamers 评测，均通用站 → P_serp=0",
-      "checkedAt": "2026-11-28T16:09:25.869Z",
+      "name": "Clean Start",
+      "note": "11-29 SERP: 无专属 wiki；yekpeak 单篇 walkthrough + ThumbCulture/LadiesGamers 评测，均通用站 → P_SERP=0；闸门3不通过（Forza Horizon 6 clean start skill 撞名）",
+      "checkedAt": "2026-11-28T17:19:43.749Z",
       "p": 0
     },
     "huntingsimulator3": {
@@ -284,6 +284,18 @@
       "note": "2026-11-28 SERP: huntingsimulator3.wiki(厚,37物种/地图/装备) + huntingsimulator3-wiki.wiki(厚) 两专属 fan wiki；Nacon 官方博客不计 → P_serp=2",
       "checkedAt": "2026-11-28T16:09:25.897Z",
       "p": 2
+    },
+    "worship": {
+      "name": "Worship",
+      "note": "11-29 SERP: worship.wiki.gg 厚站(~176 篇) + gamewiki.games/gamewikipro 薄 hub = P_SERP 2；但闸门3不通过（词表以宗教音乐为主）",
+      "checkedAt": "2026-11-28T17:19:43.656Z",
+      "p": 2
+    },
+    "ablation": {
+      "name": "ABLATION",
+      "note": "11-29 SERP: 无专属 wiki；仅 questlog.app 数据库页，Vega Conflict/ARK 等撞名无关 → P_SERP=0；闸门3不通过（医疗词撞名）",
+      "checkedAt": "2026-11-28T17:19:43.692Z",
+      "p": 0
     }
   }
 }

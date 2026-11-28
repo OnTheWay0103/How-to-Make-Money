@@ -1,0 +1,516 @@
+{
+  "scannedAt": "2026-11-28T17:18:53.651Z",
+  "unavailable": false,
+  "unavailableReason": null,
+  "window": {
+    "A": {
+      "min": 0,
+      "max": 21,
+      "since": "2026-11-28",
+      "until": "2026-12-19"
+    },
+    "B": {
+      "minAge": 30,
+      "maxAge": 180,
+      "since": "2026-06-01"
+    },
+    "C": {
+      "days": 30,
+      "since": "2026-10-29"
+    }
+  },
+  "filters": {
+    "minReviews": 10,
+    "eaMinReviews": 300,
+    "minWords": 20,
+    "minGuideWords": 15,
+    "preMinWords": 12,
+    "preMinGuideWords": 8,
+    "pLimit": 3
+  },
+  "counts": {
+    "fetched": 9610,
+    "pools": {
+      "A": 1643,
+      "B": 39,
+      "C": 1525
+    },
+    "typeRejected": {
+      "A": 3,
+      "B": 0,
+      "C": 11
+    },
+    "gate3Rejected": {
+      "A": 0,
+      "B": 3,
+      "C": 0,
+      "ttlDays": 30,
+      "slugs": [
+        "dirtybusiness",
+        "nazizombies",
+        "fish"
+      ]
+    },
+    "skipped": {
+      "built": 38,
+      "noDate": 183,
+      "tooFewReviews": 5872,
+      "outOfWindow": 114
+    },
+    "harvested": 20,
+    "rotation": {
+      "days": 5,
+      "first": 11,
+      "stale": 9,
+      "skipped": 18
+    },
+    "historical": 7,
+    "gate1Pass": 10,
+    "buildable": 10,
+    "serp": {
+      "applied": 7,
+      "blocked": 0,
+      "ttlDays": 30
+    },
+    "serpPreRejected": {
+      "A": 0,
+      "B": 7,
+      "C": 0,
+      "ttlDays": 30,
+      "slugs": [
+        "tyr",
+        "sandustry",
+        "openfront",
+        "funnelrunners",
+        "thelanternofthelaughlesssaint",
+        "cursemark",
+        "riftwizard3"
+      ]
+    },
+    "eaState": {
+      "inEa": 39,
+      "exited": 32,
+      "unknown": 0
+    }
+  },
+  "buildQueue": [
+    {
+      "name": "Worship",
+      "appid": 1548180,
+      "slug": "worship",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-11-04",
+      "ageDays": 24,
+      "daysToRelease": -24,
+      "reviews": 290,
+      "words": 326,
+      "guideWords": 79,
+      "guideShare": 24.2,
+      "P": 0.5,
+      "P_eff": 0.5,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "worship.wiki",
+          "status": "000",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "worship.wiki.gg",
+          "status": "200",
+          "urls": 0,
+          "verdict": "薄",
+          "ageDays": 11070
+        },
+        {
+          "domain": "worshipwiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "detail": {
+        "genres": [
+          "Action",
+          "Adventure",
+          "Indie",
+          "Strategy"
+        ],
+        "movies": 4,
+        "shots": 8,
+        "developers": [
+          "Chasing Rats Games"
+        ],
+        "publishers": [
+          "Chasing Rats Games"
+        ]
+      }
+    },
+    {
+      "name": "ABLATION",
+      "appid": 5311780,
+      "slug": "ablation",
+      "pool": "A",
+      "eaState": null,
+      "releaseDate": "2026-11-29",
+      "ageDays": -1,
+      "daysToRelease": 1,
+      "reviews": 0,
+      "words": 291,
+      "guideWords": 46,
+      "guideShare": 15.2,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "ablation.wiki",
+          "status": "000",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "ablation.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "ablationwiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "A",
+      "detail": {
+        "genres": [
+          "Adventure",
+          "Strategy"
+        ],
+        "movies": 1,
+        "shots": 6,
+        "developers": [
+          "zyloxdev"
+        ],
+        "publishers": [
+          "ZYLOXDEV PUBLISHING SOFTWORKS INTERNATIONAL HOLDINGS"
+        ]
+      }
+    },
+    {
+      "name": "Nekopara Sekai Connect",
+      "appid": 4437450,
+      "slug": "nekoparasekaiconnect",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-11-18",
+      "ageDays": 10,
+      "daysToRelease": -10,
+      "reviews": 437,
+      "words": 73,
+      "guideWords": 32,
+      "guideShare": 42.7,
+      "P": 1,
+      "P_eff": 1,
+      "serp": {
+        "p": 1,
+        "checkedAt": "2026-11-28T16:09:25.835Z",
+        "note": "2026-11-28 SERP: 无专属 wiki/Fandom hub；LDPlayer 两篇 + GamerBraves tier list + Moegirlpedia 百科，均非该游戏专属攻略站 → P_serp=0"
+      },
+      "probe": [
+        {
+          "domain": "nekoparasekaiconnect.wiki",
+          "status": "200",
+          "urls": 28,
+          "verdict": "厚",
+          "ageDays": null
+        },
+        {
+          "domain": "nekoparasekaiconnect.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "nekoparasekaiconnectwiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "detail": {
+        "genres": [
+          "Adventure",
+          "RPG",
+          "Free To Play"
+        ],
+        "movies": 2,
+        "shots": 12,
+        "developers": [
+          "GOOD SMILE COMPANY"
+        ],
+        "publishers": [
+          "GOOD SMILE COMPANY"
+        ]
+      }
+    },
+    {
+      "name": "Clean Start",
+      "appid": 3577020,
+      "slug": "cleanstart",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-11-05",
+      "ageDays": 23,
+      "daysToRelease": -23,
+      "reviews": 484,
+      "words": 121,
+      "guideWords": 29,
+      "guideShare": 23.8,
+      "P": 0,
+      "P_eff": 0,
+      "serp": {
+        "p": 0,
+        "checkedAt": "2026-11-28T16:09:25.869Z",
+        "note": "2026-11-28 SERP: 无专属 wiki；yekpeak 单篇 walkthrough + Thumb Culture/LadiesGamers 评测，均通用站 → P_serp=0"
+      },
+      "probe": [
+        {
+          "domain": "cleanstart.wiki",
+          "status": "000",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "cleanstart.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "cleanstartwiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "detail": {
+        "genres": [
+          "Casual",
+          "Indie",
+          "Simulation"
+        ],
+        "movies": 2,
+        "shots": 12,
+        "developers": [
+          "Serious Sim"
+        ],
+        "publishers": [
+          "Amplified Games",
+          "TrueColor Games"
+        ]
+      }
+    },
+    {
+      "name": "Main Sequence",
+      "appid": 2487190,
+      "slug": "mainsequence",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-11-12",
+      "ageDays": 16,
+      "daysToRelease": -16,
+      "reviews": 544,
+      "words": 130,
+      "guideWords": 22,
+      "guideShare": 16.3,
+      "P": 1,
+      "P_eff": 1,
+      "serp": {
+        "p": 1,
+        "checkedAt": "2026-11-28T16:09:25.926Z",
+        "note": "2026-11-28 SERP: mainsequencewiki.com 厚站(P_探测1)；gridworksguides/ggguides/grindnstrat/gamers6 均通用站单篇，无 Fandom/Game8 hub → P_serp=0"
+      },
+      "probe": [
+        {
+          "domain": "mainsequence.wiki",
+          "status": "000",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "mainsequence.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "mainsequencewiki.com",
+          "status": "200",
+          "urls": 3160,
+          "verdict": "厚",
+          "ageDays": 26
+        }
+      ],
+      "source": "C",
+      "detail": {
+        "genres": [
+          "Indie",
+          "Simulation",
+          "Strategy",
+          "Early Access"
+        ],
+        "movies": 3,
+        "shots": 13,
+        "developers": [
+          "Tumbling Dumpling Studio"
+        ],
+        "publishers": [
+          "Mythwright"
+        ]
+      }
+    }
+  ],
+  "nearMiss": [
+    {
+      "name": "Hunting Simulator 3",
+      "slug": "huntingsimulator3",
+      "eaState": null,
+      "reviews": 349,
+      "words": 99,
+      "guideWords": 19,
+      "guideShare": 17.9,
+      "P": 1,
+      "P_eff": 2,
+      "serp": {
+        "p": 2,
+        "checkedAt": "2026-11-28T16:09:25.897Z",
+        "note": "2026-11-28 SERP: huntingsimulator3.wiki(厚,37物种/地图/装备) + huntingsimulator3-wiki.wiki(厚) 两专属 fan wiki；Nacon 官方博客不计 → P_serp=2"
+      },
+      "why": "排序靠后（三闸已过）"
+    },
+    {
+      "name": "ATMOSFAR",
+      "slug": "atmosfar",
+      "eaState": null,
+      "reviews": 748,
+      "words": 79,
+      "guideWords": 19,
+      "guideShare": 23.2,
+      "P": 1.5,
+      "P_eff": 1.5,
+      "serp": {
+        "p": 1.5,
+        "checkedAt": "2026-11-28T16:09:25.954Z",
+        "note": "2026-11-28 SERP: atmosfarwiki.com 121页(厚)；outputlag/gametruth/gamingroute 通用站，无 Fextralife/Game8/Fandom hub → P_serp=0"
+      },
+      "why": "排序靠后（三闸已过）"
+    },
+    {
+      "name": "Rat Game",
+      "slug": "ratgame",
+      "eaState": null,
+      "reviews": 490,
+      "words": 92,
+      "guideWords": 16,
+      "guideShare": 16.8,
+      "P": 0,
+      "P_eff": 0,
+      "serp": {
+        "p": 0,
+        "checkedAt": "2026-11-27T21:00:21.701Z",
+        "note": "2026-11-28 SERP: 无专属 wiki；Guidexon / 9to5Gaming / GrindNStrat / ProdigyGamers 为该作单篇指南（通用站，不计专属 hub）、GameRoamer 单篇；探测 ratgame.wiki / ratgamewiki.com 均不可读 → P=0"
+      },
+      "why": "排序靠后（三闸已过）"
+    },
+    {
+      "name": "Stormforge",
+      "slug": "stormforge",
+      "eaState": null,
+      "reviews": 280,
+      "words": 158,
+      "guideWords": 15,
+      "guideShare": 9,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "排序靠后（三闸已过）"
+    },
+    {
+      "name": "Chrono CCG",
+      "slug": "chronoccg",
+      "eaState": "in-ea",
+      "reviews": 726,
+      "words": 53,
+      "guideWords": 15,
+      "guideShare": 28.3,
+      "P": 0,
+      "P_eff": 0,
+      "serp": {
+        "p": 0,
+        "checkedAt": "2026-11-26T20:03:29.678Z",
+        "note": "2026-11-27 SERP：无专属攻略站/wiki；仅官方 playchrono.com/rules + SteamDB/Kickstarter/Gamersky 单篇，不计"
+      },
+      "why": "排序靠后（三闸已过）"
+    },
+    {
+      "name": "Go Next!",
+      "slug": "gonext",
+      "eaState": null,
+      "reviews": 404,
+      "words": 164,
+      "guideWords": 14,
+      "guideShare": 8.4,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 14<15"
+    },
+    {
+      "name": "Below the Stone",
+      "slug": "belowthestone",
+      "eaState": null,
+      "reviews": 429,
+      "words": 57,
+      "guideWords": 14,
+      "guideShare": 24.1,
+      "P": 1.5,
+      "P_eff": 1.5,
+      "serp": null,
+      "why": "攻略型词 14<15"
+    },
+    {
+      "name": "Moonshiner Simulator",
+      "slug": "moonshinersimulator",
+      "eaState": null,
+      "reviews": 227,
+      "words": 21,
+      "guideWords": 5,
+      "guideShare": 23.8,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 5<15"
+    },
+    {
+      "name": "Malignus",
+      "slug": "malignus",
+      "eaState": null,
+      "reviews": 137,
+      "words": 53,
+      "guideWords": 4,
+      "guideShare": 7.3,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 4<15"
+    },
+    {
+      "name": "Mayday: The Survival Island",
+      "slug": "maydaythesurvivalisland",
+      "eaState": null,
+      "reviews": 235,
+      "words": 21,
+      "guideWords": 4,
+      "guideShare": 19,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 4<15"
+    }
+  ]
+}

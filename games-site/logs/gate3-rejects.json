@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-11-26T14:29:48.263Z",
+  "updatedAt": "2026-11-28T17:19:43.863Z",
   "rejects": {
     "autoimmune": {
       "name": "Auto Immune",
@@ -41,6 +41,21 @@
       "name": "cecilia",
       "reason": "撞名：36 个攻略型词指向 Code Geass 角色、动漫与烘焙，非本作",
       "rejectedAt": "2026-11-26T14:29:48.262Z"
+    },
+    "worship": {
+      "name": "Worship",
+      "reason": "撞名：326 独立词以宗教音乐为主（best worship songs/music/medley/song 81 次、worship team 21、worship items 13 条全为宗教器物、worship guitar skills 等）；指向本作（Steam appid 1548180 邪教 roguelite）的仅 worship game bosses / walkthrough / explained 等约 4 条，攻略型虚高 79",
+      "rejectedAt": "2026-11-28T17:19:43.806Z"
+    },
+    "ablation": {
+      "name": "ABLATION",
+      "reason": "撞名：302 词里医疗词压倒性（surgery 52 / procedure 53 / afib 50 / recovery 45 / cardiac 41 / heart 40 / prostate 39 / guidelines 32）；game 仅 8、tier list 17，codes/wiki 多为医疗 CPT/百科；指向 appid 5311780 的词极少，攻略型虚高 46",
+      "rejectedAt": "2026-11-28T17:19:43.835Z"
+    },
+    "cleanstart": {
+      "name": "Clean Start",
+      "reason": "撞名：19 条 Build/Class 全是 Forza Horizon 6 的 clean start skill（fh6/forza），另有 clean start again crossword clue 等习语；指向本作（appid 3577020 清洁模拟）的仅 demo walkthrough / game guide / walkthrough 约 4-5 条，攻略型虚高 29",
+      "rejectedAt": "2026-11-28T17:19:43.863Z"
     }
   }
 }

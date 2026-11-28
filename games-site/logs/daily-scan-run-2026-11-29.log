@@ -1,0 +1,262 @@
+▶ 三池：A 前瞻 T+0~T+21 ｜ B EA 30~180 天·仅限在营 EA（评测 ≥ 300） ｜ C 发售 最近 30 天（评测 ≥ 10）
+curl: (28) SSL connection timeout
+curl: (28) Operation timed out after 15003 milliseconds with 0 bytes received
+curl: (28) Operation timed out after 15001 milliseconds with 0 bytes received
+curl: (28) Operation timed out after 15006 milliseconds with 0 bytes received
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3002 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3006 ms: Timeout was reached
+curl: (28) SSL connection timeout
+curl: (28) Operation timed out after 15006 milliseconds with 0 bytes received
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3005 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3002 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3003 ms: Timeout was reached
+curl: (28) Operation timed out after 15005 milliseconds with 0 bytes received
+curl: (28) Operation timed out after 15005 milliseconds with 0 bytes received
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3004 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3005 ms: Timeout was reached
+    …池 C 已翻 10 页 / 1000 行
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3005 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3005 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3005 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3005 ms: Timeout was reached
+curl: (28) SSL connection timeout
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3001 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3005 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3002 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3001 ms: Timeout was reached
+curl: (28) Resolving timed out after 3002 milliseconds
+    …池 C 已翻 20 页 / 2000 行
+curl: (28) SSL connection timeout
+curl: (28) SSL connection timeout
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3005 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3002 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3001 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3006 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3006 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3005 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3003 ms: Timeout was reached
+curl: (28) SSL connection timeout
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3003 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3005 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3005 ms: Timeout was reached
+curl: (28) SSL connection timeout
+curl: (28) SSL connection timeout
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3006 ms: Timeout was reached
+curl: (28) SSL connection timeout
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3005 ms: Timeout was reached
+curl: (28) SSL connection timeout
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3004 ms: Timeout was reached
+    …池 C 已翻 30 页 / 3000 行
+curl: (28) SSL connection timeout
+curl: (28) SSL connection timeout
+    …池 C 已翻 40 页 / 4000 行
+curl: (28) SSL connection timeout
+    …池 C 已翻 50 页 / 5000 行
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3006 ms: Timeout was reached
+curl: (28) SSL connection timeout
+curl: (28) SSL connection timeout
+    …池 C 已翻 60 页 / 6000 行
+  C 池（已发售）：63 页 / 6300 行 / 最早 2026-10-28（已翻到窗口边界）
+curl: (28) Resolving timed out after 3005 milliseconds
+curl: (28) SSL connection timeout
+curl: (28) SSL connection timeout
+    …池 B 已翻 10 页 / 1000 行
+    …池 B 已翻 20 页 / 2000 行
+  B 池（EA 在营）：21 页 / 2100 行 / 最早 2026-05-15（已翻到窗口边界）
+    …池 A 已翻 10 页 / 1000 行
+  A 池（未发售）：19 页 / 1900 行 / 最晚 2026-11-27（已翻到窗口边界）
+  去重后 9610 个（C 6300 / B 1434 / A 1876）
+  预筛：A 1643 / B 71 / C 1525 ｜ 已建站 38 ｜ 无日期 183 ｜ 评测不足 5872 ｜ 窗口外 114
+    EA 状态 50/71（本批 50 个）
+curl: (28) Failed to connect to api.steampowered.com port 443 after 3004 ms: Timeout was reached
+curl: (28) Failed to connect to api.steampowered.com port 443 after 3004 ms: Timeout was reached
+    EA 状态 71/71（本批 21 个）
+  B 池 EA 判定：在营 39 ｜ 已转正 32（已剔除）｜ 不可判定 0
+curl: (28) SSL connection timeout
+curl: (28) SSL connection timeout
+  池 A 类型闸拦掉 3 个（例：D.U.B.B.I.O — 非攻略型类型（Casual/Indie））
+curl: (28) SSL connection timeout
+curl: (28) Operation timed out after 12003 milliseconds with 0 bytes received
+curl: (28) SSL connection timeout
+curl: (28) SSL connection timeout
+curl: (28) SSL connection timeout
+curl: (28) Resolving timed out after 3001 milliseconds
+curl: (28) Resolving timed out after 3002 milliseconds
+curl: (28) SSL connection timeout
+  池 C 类型闸拦掉 11 个（例：Dice Hoarder — 非攻略型类型（Casual/Indie））
+  闸门3（撞名/可写性）排除 3 个：Dirty Business / Nazi Zombies / FISH（TTL 30 天；放回用 --unreject3 <slug>）
+  闸门2（SERP 结论，采词前生效）排除 7 个：Tyr / Sandustry / OpenFront / Funnel Runners / The Lantern of the Laughless Saint / Cursemark / Rift Wizard 3（TTL 30 天；已落盘的不再占采词名额，名额让给更深候选）
+
+▶ 采词前竞争预探测 44 个（{slug}.wiki / {slug}.wiki.gg / {slug}wiki.com）
+curl: (6) Could not resolve host: ablation.wiki
+curl: (6) Could not resolve host: ablationwiki.com
+curl: (6) Could not resolve host: arcaneabyss.wiki
+curl: (6) Could not resolve host: arcaneabysswiki.com
+curl: (6) Could not resolve host: emeryhearts.wiki
+curl: (6) Could not resolve host: emeryheartswiki.com
+curl: (6) Could not resolve host: berbrickheroes.wiki
+curl: (6) Could not resolve host: berbrickheroeswiki.com
+curl: (6) Could not resolve host: crystalcore.wiki
+curl: (6) Could not resolve host: crystalcorewiki.com
+curl: (6) Could not resolve host: esperoverload.wiki
+curl: (6) Could not resolve host: esperoverloadwiki.com
+curl: (6) Could not resolve host: alexssketchbookworld.wiki
+curl: (6) Could not resolve host: alexssketchbookworldwiki.com
+curl: (6) Could not resolve host: glidingtogether.wiki
+curl: (6) Could not resolve host: glidingtogetherwiki.com
+curl: (6) Could not resolve host: onewayticketswiki.com
+curl: (6) Could not resolve host: gunmancontractsstandalonewiki.com
+curl: (6) Could not resolve host: geoplaneticalwiki.com
+curl: (6) Could not resolve host: japaneseramensimulatorwiki.com
+curl: (6) Could not resolve host: galvateinadventurersguild.wiki
+curl: (6) Could not resolve host: galvateinadventurersguildwiki.com
+curl: (6) Could not resolve host: theguild1remakeeuropa1410.wiki
+curl: (6) Could not resolve host: theguild1remakeeuropa1410wiki.com
+curl: (6) Could not resolve host: citycardriving20.wiki
+curl: (6) Could not resolve host: citycardriving20wiki.com
+curl: (28) Operation timed out after 15006 milliseconds with 0 bytes received
+curl: (6) Could not resolve host: wonderiawiki.com
+curl: (6) Could not resolve host: camelotunchainedwiki.com
+curl: (6) Could not resolve host: thedeadweknewopenworldsurvivalwiki.com
+curl: (6) Could not resolve host: suddenattackzeropointwiki.com
+curl: (6) Could not resolve host: glorytotheheroeswiki.com
+curl: (6) Could not resolve host: rolloutinlinewiki.com
+curl: (6) Could not resolve host: nucleardesignbureauwiki.com
+curl: (6) Could not resolve host: riftstormwiki.com
+curl: (6) Could not resolve host: alifeasthemingfades.wiki
+curl: (6) Could not resolve host: alifeasthemingfadeswiki.com
+curl: (6) Could not resolve host: frukt.wiki
+curl: (6) Could not resolve host: fruktwiki.com
+curl: (28) Failed to connect to worship.wiki port 443 after 6001 ms: Timeout was reached
+curl: (6) Could not resolve host: worshipwiki.com
+curl: (7) Failed to connect to stormforge.wiki port 443 after 1456 ms: Couldn't connect to server
+curl: (6) Could not resolve host: dicehavenoeyeswiki.com
+curl: (6) Could not resolve host: frontiertalewiki.com
+curl: (6) Could not resolve host: maydaythesurvivalislandwiki.com
+curl: (6) Could not resolve host: metroanomaly.wiki
+curl: (6) Could not resolve host: metroanomalywiki.com
+curl: (6) Could not resolve host: snowresortsimulator.wiki
+curl: (6) Could not resolve host: snowresortsimulatorwiki.com
+curl: (6) Could not resolve host: malignuswiki.com
+curl: (6) Could not resolve host: ramenshopsimulatorwiki.com
+curl: (6) Could not resolve host: dawnapartwiki.com
+curl: (6) Could not resolve host: belowthestonewiki.com
+curl: (6) Could not resolve host: warotailivenexttothedemonkingscastlelol.wiki
+curl: (6) Could not resolve host: warotailivenexttothedemonkingscastlelolwiki.com
+curl: (6) Could not resolve host: moonshinersimulator.wiki
+curl: (6) Could not resolve host: moonshinersimulatorwiki.com
+curl: (6) Could not resolve host: gonext.wiki
+curl: (6) Could not resolve host: gonextwiki.com
+curl: (6) Could not resolve host: neojunkcitywiki.com
+curl: (6) Could not resolve host: trakonius.wiki
+curl: (6) Could not resolve host: trakoniuswiki.com
+curl: (6) Could not resolve host: westealfromoldpeoplethegame.wiki
+curl: (6) Could not resolve host: westealfromoldpeoplethegamewiki.com
+curl: (28) Failed to connect to curseofresthaven.wiki port 443 after 6002 ms: Timeout was reached
+curl: (6) Could not resolve host: curseofresthavenwiki.com
+  探测全部 P<3，无剔除
+  采词队列 20 个（配额 A 2 / B 6 / C 6；首次 11 / 过期重采 9 / 5 天内已采跳过 18）：A 2 B 0 C 18
+
+▶ 采词队列 20 个（上限 --max-harvest 20）
+    ABLATION：genre=default
+  ✓ [A] ABLATION：独立词 291｜攻略型 46（15.2%）｜PASS
+    Arcane Abyss：genre=roguelite
+  ✗ [A] Arcane Abyss：独立词 3｜攻略型 0（0%）｜词不足 3<12
+  · Worship：已有 历史 报告，今天重采（窗口滚动 = 天然复采）
+    Worship：genre=roguelite
+  ✓ [C] Worship：独立词 326｜攻略型 79（24.2%）｜PASS
+  · Stormforge：已有 历史 报告，今天重采（窗口滚动 = 天然复采）
+    Stormforge：genre=survival
+  ✓ [C] Stormforge：独立词 158｜攻略型 15（9%）｜PASS
+    Dice Have No Eyes：genre=roguelite
+  ✗ [C] Dice Have No Eyes：独立词 16｜攻略型 2（12.5%）｜词不足 16<20
+    Frontier Tale：genre=rpg
+  ✗ [C] Frontier Tale：独立词 8｜攻略型 1（12.5%）｜词不足 8<20
+  · Mayday: The Survival Island：已有 历史 报告，今天重采（窗口滚动 = 天然复采）
+    Mayday: The Survival Island：genre=survival
+  ✗ [C] Mayday: The Survival Island：独立词 21｜攻略型 4（19%）｜攻略型词 4<15
+  · Metro Anomaly：已有 历史 报告，今天重采（窗口滚动 = 天然复采）
+    Metro Anomaly：genre=default
+  ✗ [C] Metro Anomaly：独立词 41｜攻略型 3（7%）｜攻略型词 3<15
+  · Snow Resort Simulator：已有 历史 报告，今天重采（窗口滚动 = 天然复采）
+    Snow Resort Simulator：genre=sim
+  ✗ [C] Snow Resort Simulator：独立词 18｜攻略型 2（11.1%）｜词不足 18<20
+  · Malignus：已有 历史 报告，今天重采（窗口滚动 = 天然复采）
+    Malignus：genre=sim
+  ✗ [C] Malignus：独立词 53｜攻略型 4（7.3%）｜攻略型词 4<15
+  · Ramen Shop Simulator：已有 历史 报告，今天重采（窗口滚动 = 天然复采）
+    Ramen Shop Simulator：genre=sim
+  ✗ [C] Ramen Shop Simulator：独立词 19｜攻略型 4（21.1%）｜词不足 19<20
+    Dawn Apart：genre=default
+  ✗ [C] Dawn Apart：独立词 22｜攻略型 1（4.5%）｜攻略型词 1<15
+    Below the Stone：genre=roguelite
+  ✗ [C] Below the Stone：独立词 57｜攻略型 14（24.1%）｜攻略型词 14<15
+    Warota: I Live Next to The Demon King's Castle LOL：genre=default
+  ✗ [C] Warota: I Live Next to The Demon King's Castle LOL：独立词 2｜攻略型 0（0%）｜词不足 2<20
+  · Moonshiner Simulator：已有 历史 报告，今天重采（窗口滚动 = 天然复采）
+    Moonshiner Simulator：genre=sim
+  ✗ [C] Moonshiner Simulator：独立词 21｜攻略型 5（23.8%）｜攻略型词 5<15
+    Go Next!：genre=roguelite
+  ✗ [C] Go Next!：独立词 164｜攻略型 14（8.4%）｜攻略型词 14<15
+    Neo Junk City：genre=rpg
+  ✗ [C] Neo Junk City：独立词 25｜攻略型 3（12%）｜攻略型词 3<15
+    Trakonius：genre=roguelite
+  ✗ [C] Trakonius：独立词 11｜攻略型 3（27.3%）｜词不足 11<20
+    We Steal From Old People: The Game：genre=roguelite
+  ✗ [C] We Steal From Old People: The Game：独立词 3｜攻略型 0（0%）｜词不足 3<20
+  · Curse of Resthaven：已有 历史 报告，今天重采（窗口滚动 = 天然复采）
+    Curse of Resthaven：genre=roguelite
+  ✗ [C] Curse of Resthaven：独立词 16｜攻略型 2（12.5%）｜词不足 16<20
+curl: (28) Operation timed out after 12008 milliseconds with 0 bytes received
+curl: (28) Operation timed out after 12002 milliseconds with 0 bytes received
+curl: (28) Operation timed out after 12008 milliseconds with 0 bytes received
+curl: (28) Operation timed out after 12011 milliseconds with 0 bytes received
+curl: (28) Resolving timed out after 3002 milliseconds
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3009 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3003 ms: Timeout was reached
+curl: (28) Operation timed out after 12002 milliseconds with 0 bytes received
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3002 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3007 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3002 ms: Timeout was reached
+
+▶ 历史已过闸顺延 7 个（窗口内 + 报告 ≤ 14 天 + 未被闸门2/3 排除）：Nekopara Sekai Connect(32/73@0d) / Clean Start(29/121@0d) / Main Sequence(22/130@1d) / Hunting Simulator 3(19/99@0d) / ATMOSFAR(19/79@0d) / Rat Game(16/92@0d) / Chrono CCG(15/53@2d)
+
+▶ 竞争探测 10 个（{slug}.wiki / {slug}.wiki.gg / {slug}wiki.com）
+  ✓ [A] ABLATION：P=0（老 0 / 新 0）｜无站
+  ✓ [C] Worship：P=0.5（老 0.5 / 新 0）｜worship.wiki.gg:0@11070d
+  ✓ [C] Stormforge：P=1（老 0 / 新 1）｜stormforgewiki.com:0@96d
+curl: (6) Could not resolve host: nekoparasekaiconnectwiki.com
+  ✓ [C] Nekopara Sekai Connect：P=1（老 0 / 新 1）｜nekoparasekaiconnect.wiki:28?
+curl: (6) Could not resolve host: cleanstart.wiki
+curl: (6) Could not resolve host: cleanstartwiki.com
+  ✓ [C] Clean Start：P=0（老 0 / 新 0）｜无站
+curl: (28) Operation timed out after 20009 milliseconds with 0 bytes received
+  ✓ [C] Main Sequence：P=1（老 1 / 新 0）｜mainsequencewiki.com:3160@26d
+curl: (6) Could not resolve host: huntingsimulator3wiki.com
+  ✓ [C] Hunting Simulator 3：P=1（老 0 / 新 1）｜huntingsimulator3.wiki:35?
+  ✓ [C] ATMOSFAR：P=1.5（老 0.5 / 新 1）｜atmosfar.wiki.gg:0@11070d atmosfarwiki.com:121@43d
+curl: (6) Could not resolve host: ratgame.wiki
+curl: (6) Could not resolve host: ratgamewiki.com
+  ✓ [C] Rat Game：P=0（老 0 / 新 0）｜无站
+curl: (6) Could not resolve host: chronoccgwiki.com
+  ✓ [B] Chrono CCG：P=0（老 0 / 新 0）｜无站
+
+▶ SERP 结论回写：生效 7 条，其中 0 条 P_eff ≥ 3 已排除（TTL 30 天）
+
+── 建站队列（产能闸：每天最多 5 个） ──
+  # | 池 | EA | 游戏 | 发售 | 评测 | 独立词 | 攻略型词 | 攻略型占比 | P
+  1 | C | — | Worship | 2026-11-04（D+24） | 290 | 326 | 79 | 24.2% | 0.5
+  2 | A | — | ABLATION | 2026-11-29（T+1） | 0 | 291 | 46 | 15.2% | 0
+  3 | C | — | Nekopara Sekai Connect | 2026-11-18（D+10） | 437 | 73 | 32 | 42.7% | 1
+  4 | C | — | Clean Start | 2026-11-05（D+23） | 484 | 121 | 29 | 23.8% | 0
+  5 | C | — | Main Sequence | 2026-11-12（D+16） | 544 | 130 | 22 | 16.3% | 1
+
+── 差一点（进不了今天队列，明天窗口还在会重扫）──
+  · Hunting Simulator 3（评测 349，词 99，排序靠后（三闸已过））
+  · ATMOSFAR（评测 748，词 79，排序靠后（三闸已过））
+  · Rat Game（评测 490，词 92，排序靠后（三闸已过））
+  · Stormforge（评测 280，词 158，排序靠后（三闸已过））
+  · Chrono CCG（评测 726，词 53，排序靠后（三闸已过））
+
+已写入 logs/daily-scan-2026-11-29.json / .md
+EXIT=0
