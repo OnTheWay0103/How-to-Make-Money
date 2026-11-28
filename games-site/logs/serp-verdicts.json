@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-11-28T13:48:11.150Z",
+  "updatedAt": "2026-11-28T14:52:12.855Z",
   "verdicts": {
     "callofdutymodernwarfare4": {
       "name": "Call of Duty: Modern Warfare 4",
@@ -263,9 +263,9 @@
     },
     "kaetram": {
       "name": "kaetram",
-      "note": "wiki.kaetram.com 官方 wiki（厚，guides/regions/NPC/怪物）+ kaetram.wiki.gg 官方 wiki.gg（厚，数千编辑）；无 Fandom 站；探测脚本两处均未命中",
-      "checkedAt": "2026-11-28T13:48:11.149Z",
-      "p": 2
+      "note": "wiki.kaetram.com 官方 wiki（厚，guides/regions/NPC/怪物）+ kaetram.wiki.gg 官方 wiki.gg（厚，数千编辑）；探测脚本两处均未命中",
+      "checkedAt": "2026-11-28T14:52:12.850Z",
+      "official": true
     }
   }
 }
