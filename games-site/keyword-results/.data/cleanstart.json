@@ -1,0 +1,1280 @@
+{
+  "slug": "cleanstart",
+  "game": "Clean Start",
+  "runs": [
+    {
+      "at": "2026-11-28T16:03:55.109Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 281,
+      "dedup": 241,
+      "valid": 122,
+      "independent": 121,
+      "variants": 1,
+      "noise": 119,
+      "noiseRate": 0.4938,
+      "anchorRate": 0.5062,
+      "newKeywords": 122
+    }
+  ],
+  "keywords": {
+    "3 link clean start fh6": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:fh6"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "3 link clean start skills": {
+      "category": "Build/Class",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:skill",
+        "google_suggest:探针:skills"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "3 link clean start skills fh6": {
+      "category": "Build/Class",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:skill",
+        "google_suggest:探针:skills"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start act": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start africa reviews": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:reviews"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start again": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start again crossword": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:again"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start again crossword clue": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:again"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start amazon": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:again"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start anderson reviews": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:reviews"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start anderson sc": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start at 47": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:again"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start atlanta": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start billings mt": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start book": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start canada reviews": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:reviews"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start cet": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:codes"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start chemicals": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:codes"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start cincinnati": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:co op"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start clean": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:codes"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start cleaning services": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start cleanse reviews": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:reviews",
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start cleansing": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start cnbc": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:stock"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start code pyronix": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:后缀:codes"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start collection": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:co op"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start company": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:co op"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start company reviews": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:co op"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start cortland ny": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:co op"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start cost": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:codes",
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start dc": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start definition": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:wiki"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start demo achievements": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:achievements",
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start demo walkthrough": {
+      "category": "Guide/Beginner",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:walkthrough",
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start dermalogica": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start detailing": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start detox": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start detroit": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start express reviews": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:reviews"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start express wash": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start fh5": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:fh6"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start for hot tubs": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:fh6"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start forza 6": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:forza"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start forza horizon 4": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:fh6"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start forza horizon 5": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:fh6",
+        "google_suggest:二阶:forza"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start forza horizon 6": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:forza"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start ga": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:walkthrough",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start game achievements": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start game download": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start game guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start game kaos": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start game martin": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start game mrs green": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start game nintendo switch": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start game orange paint": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start game pack the model kit": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start game price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start game reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start game steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start game switch": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start game walkthrough": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start gameplay": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start lincoln ne": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:link"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start line cleaner": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:link"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start link fh6": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:link"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start link skill fh6": {
+      "category": "Build/Class",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:fh6",
+        "google_suggest:二阶:link"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start llc": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:link"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start llc photos": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:link"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start llc reviews": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:reviews"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start logo": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:link"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start meaning": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:reddit",
+        "google_suggest:后缀:wiki"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start menu windows 10": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:characters"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start nature's sunshine": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start number": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:codes"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start of montana": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start outreach": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start para que sirve": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start products": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start rainsoft reviews": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:reviews"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start show": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:stock",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start skill fh5": {
+      "category": "Build/Class",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:fh6",
+        "google_suggest:二阶:skill"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start skill fh6": {
+      "category": "Build/Class",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:fh6",
+        "google_suggest:二阶:skill"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start skill forza": {
+      "category": "Build/Class",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:forza",
+        "google_suggest:二阶:skill",
+        "google_suggest:探针:skills"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start skill forza horizon 4": {
+      "category": "Build/Class",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:forza",
+        "google_suggest:二阶:skill",
+        "google_suggest:探针:skills"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start skill forza horizon 6": {
+      "category": "Build/Class",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:forza",
+        "google_suggest:二阶:skill",
+        "google_suggest:探针:skills"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start skills": {
+      "category": "Build/Class",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:skill"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start skills fh5": {
+      "category": "Build/Class",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:探针:skills"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start skills fh6": {
+      "category": "Build/Class",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:探针:skills"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start steam game": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": "clean start game steam"
+    },
+    "clean start steamdb": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start stock": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start stock price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:stock",
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start stock symbol": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:stock"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start today": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:again",
+        "google_suggest:后缀:demo",
+        "google_suggest:后缀:release date",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start today irs": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:today"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start today phone calls": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:today"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start today reviews": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:reviews",
+        "google_suggest:二阶:today"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start today reviews reddit": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:today",
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start up windows 10": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:wiki"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start walking": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:walkthrough"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start walkthrough": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start wiki": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:walkthrough",
+        "google_suggest:后缀:characters"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start wikipedia": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:wiki"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "clean start with claire": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "cleanstart reviews": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:reviews"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "earn 3 link clean start skills": {
+      "category": "Build/Class",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:skill",
+        "google_suggest:探针:skills"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "forza 5 clean start skill": {
+      "category": "Build/Class",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:skill"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "forza 6 clean start skill": {
+      "category": "Build/Class",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:skill"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "forza horizon clean start skill": {
+      "category": "Build/Class",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:skill"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "how to get clean start fh6": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:fh6"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "how to get clean start forza horizon 5": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:forza"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "how to get clean start forza horizon 6": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:forza"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "how to get clean start skill fh6": {
+      "category": "Build/Class",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:skill"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "how to get clean start skills fh6": {
+      "category": "Build/Class",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:探针:skills"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "is clean start today legit": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:today"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "link clean start forza": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:forza",
+        "google_suggest:二阶:link"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "link clean start forza 6": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:forza",
+        "google_suggest:二阶:link"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "link clean start skills": {
+      "category": "Build/Class",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:link",
+        "google_suggest:二阶:skill",
+        "google_suggest:探针:skills"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "link clean start skills fh6": {
+      "category": "Build/Class",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:skill",
+        "google_suggest:探针:skills"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "no clean start steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-11-28T16:03:55.109Z"
+}

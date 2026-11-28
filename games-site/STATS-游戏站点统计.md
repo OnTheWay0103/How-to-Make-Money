@@ -28,8 +28,8 @@
 | 17 | Vahrin's Call | 7/28 | 25 | vahrinscallwiki.vercel.app | ✅ | ✅ | ✅ | 7/27 游戏上线；8/4 +2（Stealth+Backstab、Parrying）；8/5 +2（PC Performance、Lore & Story）；8/6 +3（Skill Book Hunting、NPCs & Characters、Unique Weapons），GSC 待验证 |
 | 18 | The Relic | 7/28 | 32 | relicfirstguardianwiki.vercel.app | ✅ | ✅ | ✅ | 7/31 已上线；8/5 Coordinator 扩充 +2（Enemy Types、Status Effects），GSC 待验证 |
 | 19 | Graphite | 7/29 | 17 | graphitewiki.vercel.app | ✅ | ✅ | ✅ | 7/27 游戏上线，GSC 待验证 |
-| 20 | Shift At Midnight | 7/29 | 62 | shiftatmidnightwiki.vercel.app | ✅ | ✅ | ✅ | 7/22 游戏上线；8/4 +2（All Doppelgangers、Special Monsters）；8/5 +2（PC Performance、Patch Notes）；8/25 关键词驱动扩充 +3（结局解析/角色图鉴/联机 FAQ）+ 站级编造元数据修复（Fiddlesticks→Bun Muen/Kwalee、$9.99、3 结局），QA FAIL→修复→重部署验证 |
-| 21 | Moonlight Peaks | 7/31 | 17 | moonlightpeakswiki.vercel.app | ✅ | ✅ | ✅ | 7/7 游戏上线，20万销量，GSC 待验证 |
+| 20 | Shift At Midnight | 7/29 | 63 | shiftatmidnightwiki.vercel.app | ✅ | ✅ | ✅ | 7/22 游戏上线；8/4 +2（All Doppelgangers、Special Monsters）；8/5 +2（PC Performance、Patch Notes）；8/25 关键词驱动扩充 +3（结局解析/角色图鉴/联机 FAQ）+ 站级编造元数据修复（Fiddlesticks→Bun Muen/Kwalee、$9.99、3 结局），QA FAIL→修复→重部署验证 |
+| 21 | Moonlight Peaks | 7/31 | 18 | moonlightpeakswiki.vercel.app | ✅ | ✅ | ✅ | 7/7 游戏上线，20万销量，GSC 待验证 |
 | 22 | Bonehold | 7/30 | 24 | boneholdwiki.vercel.app | ✅ | ✅ | ✅ | 8/6 +3（System Requirements、Review Guide、Similar Games），GSC 待验证 |
 | 23 | Phantom Tower | 7/30 | 21 | phantomtowerwiki.vercel.app | ✅ | ✅ | ✅ | 8/25 关键词驱动扩充 +3（平台购买/道具图鉴/评测社区）+ best-builds 扩充，QA quick PASS 已重部署 |
 | 24 | Ardent Wilds | 7/31 | 26 | ardentwildswiki.vercel.app | ✅ | ✅ | ✅ | 8/4 +2（Enemies+Eldran、Artifacts+Loot）；8/5 +2（Weapons、Story Quests），GSC 待验证 |
@@ -42,7 +42,7 @@
 | 31 | Nivalis Nights | 8/07 | 29 | nivalisnightswiki.vercel.app | ✅ | ✅ | ✅ | 8/7 Coordinator auto-build，22/25，9/29 上线，932K wishlist，ION LANDS/505；GA4 ✅ |
 | 32 | ReStory | 8/08 | 18 | restorywiki.vercel.app | ✅ | ✅ | ✅ | 8/8 auto-build，22/20，8/6 上线，Mandragora/tinyBuild，700K wishlist，98% 好评；8/9 Coordinator 扩充 +10（Cleaning、Soldering、Reprogramming、Valuable Devices、Shop Management、Easter Eggs、Characters、Walkthrough、Game Length、Known Issues）；GA4 ✅ |
 | 33 | Beast of Reincarnation | 8/08 | 25 | beastreincarnationwiki.vercel.app | ✅ | ✅ | ✅ | 8/8 auto-build，21/20，8/4 发售，Game Freak 首款原IP，718K wishlist；8/9 Coordinator 扩充 +12（6 Boss 攻略 + 武器防具 + Bloom Arts + Ch.1-2 Walkthrough + Endings + NG+）；GA4 ✅ |
-| 34 | Waterpark Simulator | 8/08 | 29 | waterparksimulatorwiki.vercel.app | ✅ | ✅ | ✅ | 8/8 auto-build，17/20，7/31 1.0 上线，CayPlay（50M YouTuber），1M+ 下载，96% 好评；GA4 ✅ |
+| 34 | Waterpark Simulator | 8/08 | 30 | waterparksimulatorwiki.vercel.app | ✅ | ✅ | ✅ | 8/8 auto-build，17/20，7/31 1.0 上线，CayPlay（50M YouTuber），1M+ 下载，96% 好评；GA4 ✅ |
 | 35 | DOLOC TOWN | 8/22 | 21 | doloctownwiki.vercel.app | ✅ | ✅ | ✅ | 8/22 BUILD-001，22/20，后末日温馨农场模拟 (RedSaw Games/Logoi Games)，8/6 1.0 发售，95% 好评 2.4K 评测，零 wiki；QA PASS；8/25 deep QA 补 GSC 文件；GA4 ⏳ 待人工配置 |
 | 36 | Sovereign Tower | 8/25 | 19 | sovereigntowerwiki.vercel.app | ✅ | ✅ | ✅ | 8/25 BUILD-002，18/20，圆桌管理模拟 RPG (WILD WITS/Curve Games)，8/6 发售，~1,640 评测 91% Very Positive，$19.99，首周 50K 销量（Curve 官方），英中日零 wiki；8/25 QA quick PASS 已部署；GA4 ⏳ 待人工配置 |
 | 37 | Crimson Moon | 8/28 | 17 | crimsonmoonwiki.vercel.app | ✅ | ✅ | ✅ | 8/28 BUILD-003，18/20，9/1 发售（ProbablyMonsters 魂系动作 RPG，PC/PS5/Xbox，$19.99/$29.99 Deluxe），~365K wishlist 榜#130，英中日韩零 wiki；裸词同名污染→SEO 主攻专属长尾（Gildenarch/Dead Gods/incursions）；16 guides，QA 有条件 PASS；GA4 ⏳ 待人工配置 |
@@ -94,6 +94,7 @@
 | 83 | 🆕 queensdomainwiki | ❓ | 6 | queensdomainwiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 | 84 | 🆕 shroomandgloomwiki | ❓ | 6 | shroomandgloomwiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 | 85 | 🆕 justvolleyballwiki | ❓ | 3 | justvolleyballwiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
+| 86 | 🆕 spiritcrossingwiki | ❓ | 6 | spiritcrossingwiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 <!-- AUTO-END:overview-table -->
 
 ---
@@ -183,11 +184,11 @@
 <!-- AUTO-START:summary -->
 | 指标 | 数值 |
 |------|:--:|
-| **总站点数** | 85 |
-| **总攻略数** | 1436 |
-| **Vercel 部署** | 85/85 ✅ |
-| **GA4 已配置** | 85/85 |
-| **GSC 文件部署** | 85/85 ✅（账户级令牌，所有站共用同一文件） |
+| **总站点数** | 86 |
+| **总攻略数** | 1445 |
+| **Vercel 部署** | 86/86 ✅ |
+| **GA4 已配置** | 86/86 |
+| **GSC 文件部署** | 86/86 ✅（账户级令牌，所有站共用同一文件） |
 <!-- AUTO-END:summary -->
 
 | **Dashboard 注册** | 39/41（anomalypresidentwiki 本次已加入，PENDING；⚠️ doloctownwiki/sovereigntowerwiki 未注册 dashboard——预存在缺口，待主 Agent 补）；PENDING 待 GA4 Property 后补 propertyId：bombananawiki/crimsonmoonwiki/welcomeelderfieldwiki/fallentearwiki/anomalypresidentwiki |

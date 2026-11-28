@@ -1,0 +1,153 @@
+{
+  "slug": "farmtofortune",
+  "game": "Farm to Fortune",
+  "runs": [
+    {
+      "at": "2026-11-28T16:04:58.251Z",
+      "locale": "en",
+      "requests": 30,
+      "failures": 0,
+      "raw": 111,
+      "dedup": 91,
+      "valid": 12,
+      "independent": 12,
+      "variants": 0,
+      "noise": 79,
+      "noiseRate": 0.8681,
+      "anchorRate": 0.1319,
+      "newKeywords": 12
+    }
+  ],
+  "keywords": {
+    "@mthunzidlams3 title from farm to fortune i found it on dailymotion": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:found"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "farm to fortune achievements": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "farm to fortune game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "farm to fortune gameplay": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "farm to fortune igg": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "farm to fortune prestige": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "farm to fortune steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "from farm to fortune chinese drama": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:chinese",
+        "google_suggest:二阶:drama",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "from farm to fortune dailymotion": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:dailymotion",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "from farm to fortune drama": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:drama",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "from farm to fortune i found it on": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:found",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "from farm to fortune i found it on dailymotion": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:found",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-11-28T16:04:58.251Z"
+}

@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-11-28T14:52:12.855Z",
+  "updatedAt": "2026-11-28T16:09:25.954Z",
   "verdicts": {
     "callofdutymodernwarfare4": {
       "name": "Call of Duty: Modern Warfare 4",
@@ -239,8 +239,8 @@
     },
     "mainsequence": {
       "name": "mainsequence",
-      "note": "2026-11-28 SERP 复核: 无 Fandom/官方 wiki；GameRant DB / SteamDB / IGDB / Epic 均为数据库页不计；探测 mainsequencewiki.com 3160 URL@25d（sitemap≥300 计厚 1）→ P=1",
-      "checkedAt": "2026-11-27T21:00:21.756Z",
+      "note": "2026-11-28 SERP: mainsequencewiki.com 厚站(P_探测1)；gridworksguides/ggguides/grindnstrat/gamers6 均通用站单篇，无 Fandom/Game8 hub → P_serp=0",
+      "checkedAt": "2026-11-28T16:09:25.926Z",
       "p": 1
     },
     "aminima": {
@@ -251,8 +251,8 @@
     },
     "atmosfar": {
       "name": "atmosfar",
-      "note": "2026-11-28 SERP: 无专属 wiki（百度百科异星遗航 / GameWith / IGN / DigitalFoundry / Gematsu 均为百科或数据库页，不计）；探测 atmosfarwiki.com 121 URL@42d 为新站计 1 → P=1.5",
-      "checkedAt": "2026-11-27T21:00:21.671Z",
+      "note": "2026-11-28 SERP: atmosfarwiki.com 121页(厚)；outputlag/gametruth/gamingroute 通用站，无 Fextralife/Game8/Fandom hub → P_serp=0",
+      "checkedAt": "2026-11-28T16:09:25.954Z",
       "p": 1.5
     },
     "ratgame": {
@@ -266,6 +266,24 @@
       "note": "wiki.kaetram.com 官方 wiki（厚，guides/regions/NPC/怪物）+ kaetram.wiki.gg 官方 wiki.gg（厚，数千编辑）；探测脚本两处均未命中",
       "checkedAt": "2026-11-28T14:52:12.850Z",
       "official": true
+    },
+    "nekoparasekaiconnect": {
+      "name": "nekoparasekaiconnect",
+      "note": "2026-11-28 SERP: 无专属 wiki/Fandom hub；LDPlayer 两篇 + GamerBraves tier list + Moegirlpedia 百科，均非该游戏专属攻略站 → P_serp=0",
+      "checkedAt": "2026-11-28T16:09:25.835Z",
+      "p": 1
+    },
+    "cleanstart": {
+      "name": "cleanstart",
+      "note": "2026-11-28 SERP: 无专属 wiki；yekpeak 单篇 walkthrough + Thumb Culture/LadiesGamers 评测，均通用站 → P_serp=0",
+      "checkedAt": "2026-11-28T16:09:25.869Z",
+      "p": 0
+    },
+    "huntingsimulator3": {
+      "name": "huntingsimulator3",
+      "note": "2026-11-28 SERP: huntingsimulator3.wiki(厚,37物种/地图/装备) + huntingsimulator3-wiki.wiki(厚) 两专属 fan wiki；Nacon 官方博客不计 → P_serp=2",
+      "checkedAt": "2026-11-28T16:09:25.897Z",
+      "p": 2
     }
   }
 }

@@ -1,0 +1,42 @@
+{
+  "slug": "usagishimabunnyisland",
+  "game": "Usagi Shima: Bunny Island",
+  "runs": [
+    {
+      "at": "2026-11-28T15:47:05.468Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 34,
+      "dedup": 16,
+      "valid": 1,
+      "independent": 1,
+      "variants": 0,
+      "noise": 15,
+      "noiseRate": 0.9375,
+      "anchorRate": 0.0625,
+      "newKeywords": 1
+    }
+  ],
+  "keywords": {
+    "usagi shima bunny island": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:co op",
+        "google_suggest:后缀:demo",
+        "google_suggest:后缀:multiplayer",
+        "google_suggest:后缀:tier list",
+        "google_suggest:探针:ps5",
+        "google_suggest:探针:skills",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-11-28T15:47:05.468Z"
+}

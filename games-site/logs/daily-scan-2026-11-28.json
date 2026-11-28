@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-11-28T13:47:49.283Z",
+  "scannedAt": "2026-11-28T16:08:47.281Z",
   "unavailable": false,
   "unavailableReason": null,
   "window": {
@@ -29,34 +29,33 @@
     "pLimit": 3
   },
   "counts": {
-    "fetched": 9860,
+    "fetched": 9882,
     "pools": {
       "A": 1642,
       "B": 38,
-      "C": 1582
+      "C": 1586
     },
     "typeRejected": {
       "A": 3,
       "B": 0,
-      "C": 10
+      "C": 11
     },
     "gate3Rejected": {
-      "A": 1,
+      "A": 0,
       "B": 3,
       "C": 0,
       "ttlDays": 30,
       "slugs": [
-        "applecrumble",
         "dirtybusiness",
         "nazizombies",
         "fish"
       ]
     },
     "skipped": {
-      "built": 39,
-      "noDate": 162,
-      "tooFewReviews": 6011,
-      "outOfWindow": 187
+      "built": 40,
+      "noDate": 181,
+      "tooFewReviews": 6005,
+      "outOfWindow": 190
     },
     "harvested": 20,
     "rotation": {
@@ -65,11 +64,11 @@
       "stale": 6,
       "skipped": 18
     },
-    "historical": 6,
-    "gate1Pass": 7,
-    "buildable": 7,
+    "historical": 5,
+    "gate1Pass": 8,
+    "buildable": 8,
     "serp": {
-      "applied": 6,
+      "applied": 5,
       "blocked": 0,
       "ttlDays": 30
     },
@@ -96,42 +95,36 @@
   },
   "buildQueue": [
     {
-      "name": "Spirit Crossing",
-      "appid": 2321960,
-      "slug": "spiritcrossing",
+      "name": "Nekopara Sekai Connect",
+      "appid": 4437450,
+      "slug": "nekoparasekaiconnect",
       "pool": "C",
       "eaState": null,
-      "releaseDate": "2026-11-16",
-      "ageDays": 11,
-      "daysToRelease": -11,
-      "reviews": 526,
-      "words": 127,
+      "releaseDate": "2026-11-18",
+      "ageDays": 9,
+      "daysToRelease": -9,
+      "reviews": 434,
+      "words": 73,
       "guideWords": 32,
-      "guideShare": 24.2,
-      "P": 1.5,
-      "P_eff": 1.5,
-      "serp": {
-        "p": 1.5,
-        "checkedAt": "2026-11-27T21:00:21.728Z",
-        "note": "2026-11-28 SERP 复核: 中文专属灰机wiki spiritcrossing.huijiwiki.com 多页（厚=1）+ GameRant/Gematsu/DigitalFoundry 数据库页不计；无英文 Fandom/官方 wiki；探测 1.5 → P=1.5"
-      },
+      "guideShare": 42.7,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
       "probe": [
         {
-          "domain": "spiritcrossing.wiki",
+          "domain": "nekoparasekaiconnect.wiki",
           "status": "200",
-          "urls": 37,
+          "urls": 28,
           "verdict": "厚",
           "ageDays": null
         },
         {
-          "domain": "spiritcrossing.wiki.gg",
-          "status": "200",
-          "urls": 0,
-          "verdict": "薄",
-          "ageDays": 11070
+          "domain": "nekoparasekaiconnect.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
         },
         {
-          "domain": "spiritcrossingwiki.com",
+          "domain": "nekoparasekaiconnectwiki.com",
           "status": "000",
           "verdict": "不可读"
         }
@@ -140,19 +133,67 @@
       "detail": {
         "genres": [
           "Adventure",
-          "Casual",
-          "Indie",
-          "Massively Multiplayer",
           "RPG",
-          "Simulation"
+          "Free To Play"
         ],
-        "movies": 3,
-        "shots": 8,
+        "movies": 2,
+        "shots": 12,
         "developers": [
-          "Spry Fox"
+          "GOOD SMILE COMPANY"
         ],
         "publishers": [
-          "Spry Fox"
+          "GOOD SMILE COMPANY"
+        ]
+      }
+    },
+    {
+      "name": "Clean Start",
+      "appid": 3577020,
+      "slug": "cleanstart",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-11-05",
+      "ageDays": 22,
+      "daysToRelease": -22,
+      "reviews": 484,
+      "words": 121,
+      "guideWords": 29,
+      "guideShare": 23.8,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "cleanstart.wiki",
+          "status": "000",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "cleanstart.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "cleanstartwiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "detail": {
+        "genres": [
+          "Casual",
+          "Indie",
+          "Simulation"
+        ],
+        "movies": 2,
+        "shots": 12,
+        "developers": [
+          "Serious Sim"
+        ],
+        "publishers": [
+          "Amplified Games",
+          "TrueColor Games"
         ]
       }
     },
@@ -165,7 +206,7 @@
       "releaseDate": "2026-11-12",
       "ageDays": 15,
       "daysToRelease": -15,
-      "reviews": 542,
+      "reviews": 544,
       "words": 130,
       "guideWords": 22,
       "guideShare": 16.3,
@@ -210,6 +251,56 @@
         ],
         "publishers": [
           "Mythwright"
+        ]
+      }
+    },
+    {
+      "name": "Hunting Simulator 3",
+      "appid": 2482760,
+      "slug": "huntingsimulator3",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-10-29",
+      "ageDays": 29,
+      "daysToRelease": -29,
+      "reviews": 349,
+      "words": 99,
+      "guideWords": 19,
+      "guideShare": 17.9,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "huntingsimulator3.wiki",
+          "status": "200",
+          "urls": 35,
+          "verdict": "厚",
+          "ageDays": null
+        },
+        {
+          "domain": "huntingsimulator3.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "huntingsimulator3wiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "detail": {
+        "genres": [
+          "Simulation"
+        ],
+        "movies": 3,
+        "shots": 9,
+        "developers": [
+          "Nacon Studio Ghent"
+        ],
+        "publishers": [
+          "Nacon"
         ]
       }
     },
@@ -271,68 +362,14 @@
           "SHUEISHA GAMES"
         ]
       }
-    },
-    {
-      "name": "Kaetram",
-      "appid": 2716120,
-      "slug": "kaetram",
-      "pool": "C",
-      "eaState": null,
-      "releaseDate": "2026-11-24",
-      "ageDays": 3,
-      "daysToRelease": -3,
-      "reviews": 480,
-      "words": 55,
-      "guideWords": 17,
-      "guideShare": 30.9,
-      "P": 0.5,
-      "P_eff": 0.5,
-      "serp": null,
-      "probe": [
-        {
-          "domain": "kaetram.wiki",
-          "status": "301",
-          "verdict": "无站"
-        },
-        {
-          "domain": "kaetram.wiki.gg",
-          "status": "200",
-          "urls": 0,
-          "verdict": "薄",
-          "ageDays": 11070
-        },
-        {
-          "domain": "kaetramwiki.com",
-          "status": "000",
-          "verdict": "不可读"
-        }
-      ],
-      "source": "C",
-      "detail": {
-        "genres": [
-          "Indie",
-          "Massively Multiplayer"
-        ],
-        "movies": 1,
-        "shots": 12,
-        "developers": [
-          "OmniaDev Inc."
-        ],
-        "publishers": [
-          "OmniaDev Inc."
-        ]
-      }
-    },
+    }
+  ],
+  "nearMiss": [
     {
       "name": "Rat Game",
-      "appid": 3347910,
       "slug": "ratgame",
-      "pool": "C",
       "eaState": null,
-      "releaseDate": "2026-10-30",
-      "ageDays": 28,
-      "daysToRelease": -28,
-      "reviews": 487,
+      "reviews": 489,
       "words": 92,
       "guideWords": 16,
       "guideShare": 16.8,
@@ -343,46 +380,13 @@
         "checkedAt": "2026-11-27T21:00:21.701Z",
         "note": "2026-11-28 SERP: 无专属 wiki；Guidexon / 9to5Gaming / GrindNStrat / ProdigyGamers 为该作单篇指南（通用站，不计专属 hub）、GameRoamer 单篇；探测 ratgame.wiki / ratgamewiki.com 均不可读 → P=0"
       },
-      "probe": [
-        {
-          "domain": "ratgame.wiki",
-          "status": "000",
-          "verdict": "不可读"
-        },
-        {
-          "domain": "ratgame.wiki.gg",
-          "status": "401",
-          "verdict": "不可读"
-        },
-        {
-          "domain": "ratgamewiki.com",
-          "status": "000",
-          "verdict": "不可读"
-        }
-      ],
-      "source": "C",
-      "detail": {
-        "genres": [
-          "Action",
-          "Indie"
-        ],
-        "movies": 1,
-        "shots": 8,
-        "developers": [
-          "Sokpop Collective"
-        ],
-        "publishers": [
-          "Sokpop Collective"
-        ]
-      }
-    }
-  ],
-  "nearMiss": [
+      "why": "排序靠后（三闸已过）"
+    },
     {
       "name": "Loftia",
       "slug": "loftia",
       "eaState": null,
-      "reviews": 1795,
+      "reviews": 1800,
       "words": 182,
       "guideWords": 15,
       "guideShare": 7.7,
@@ -413,108 +417,95 @@
       "why": "排序靠后（三闸已过）"
     },
     {
-      "name": "Finals Week ✍🏻",
-      "slug": "finalsweek",
+      "name": "County of Fortune",
+      "slug": "countyoffortune",
       "eaState": null,
-      "reviews": 633,
-      "words": 121,
-      "guideWords": 12,
-      "guideShare": 9.6,
+      "reviews": 317,
+      "words": 29,
+      "guideWords": 7,
+      "guideShare": 24.1,
       "P": 1,
       "P_eff": 1,
-      "serp": null,
-      "why": "攻略型词 12<15"
-    },
-    {
-      "name": "Dirt Clicker",
-      "slug": "dirtclicker",
-      "eaState": null,
-      "reviews": 580,
-      "words": 51,
-      "guideWords": 7,
-      "guideShare": 13.5,
-      "P": 0,
-      "P_eff": 0,
       "serp": null,
       "why": "攻略型词 7<15"
     },
     {
-      "name": "Safari-TV",
-      "slug": "safaritv",
+      "name": "Apotheosis Engine",
+      "slug": "apotheosisengine",
       "eaState": null,
-      "reviews": 413,
-      "words": 101,
-      "guideWords": 5,
-      "guideShare": 4.7,
-      "P": 1,
-      "P_eff": 1,
-      "serp": null,
-      "why": "攻略型词 5<15"
-    },
-    {
-      "name": "Ranger’s Path: National Park Simulator",
-      "slug": "rangerspathnationalparksimulator",
-      "eaState": null,
-      "reviews": 501,
-      "words": 40,
-      "guideWords": 5,
-      "guideShare": 11.9,
+      "reviews": 550,
+      "words": 11,
+      "guideWords": 4,
+      "guideShare": 36.4,
       "P": 0,
       "P_eff": 0,
       "serp": null,
-      "why": "攻略型词 5<15"
+      "why": "词不足 11<20"
     },
     {
-      "name": "DERELIKT",
-      "slug": "derelikt",
+      "name": "WORKS: Motorsport Factory",
+      "slug": "worksmotorsportfactory",
       "eaState": null,
-      "reviews": 366,
-      "words": 43,
-      "guideWords": 4,
-      "guideShare": 9.3,
-      "P": 1,
-      "P_eff": 1,
-      "serp": null,
-      "why": "攻略型词 4<15"
-    },
-    {
-      "name": "Hull Rupture",
-      "slug": "hullrupture",
-      "eaState": null,
-      "reviews": 455,
-      "words": 26,
-      "guideWords": 4,
-      "guideShare": 15.4,
-      "P": 1,
-      "P_eff": 1,
-      "serp": null,
-      "why": "攻略型词 4<15"
-    },
-    {
-      "name": "Traffic Architect",
-      "slug": "trafficarchitect",
-      "eaState": null,
-      "reviews": 225,
-      "words": 24,
-      "guideWords": 4,
-      "guideShare": 16.7,
-      "P": 0,
-      "P_eff": 0,
-      "serp": null,
-      "why": "攻略型词 4<15"
-    },
-    {
-      "name": "Reshine",
-      "slug": "reshine",
-      "eaState": null,
-      "reviews": 568,
-      "words": 68,
+      "reviews": 305,
+      "words": 21,
       "guideWords": 3,
-      "guideShare": 4.3,
-      "P": 1,
-      "P_eff": 1,
+      "guideShare": 14.3,
+      "P": 0,
+      "P_eff": 0,
       "serp": null,
       "why": "攻略型词 3<15"
+    },
+    {
+      "name": "Food Devils",
+      "slug": "fooddevils",
+      "eaState": null,
+      "reviews": 35,
+      "words": 37,
+      "guideWords": 2,
+      "guideShare": 5.4,
+      "P": 1.5,
+      "P_eff": 1.5,
+      "serp": null,
+      "why": "攻略型词 2<15"
+    },
+    {
+      "name": "Civitas: World Simulator",
+      "slug": "civitasworldsimulator",
+      "eaState": null,
+      "reviews": 108,
+      "words": 18,
+      "guideWords": 1,
+      "guideShare": 5.6,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 18<20"
+    },
+    {
+      "name": "What the Buck?!",
+      "slug": "whatthebuck",
+      "eaState": null,
+      "reviews": 467,
+      "words": 41,
+      "guideWords": 0,
+      "guideShare": 0,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 0<15"
+    },
+    {
+      "name": "We March as One",
+      "slug": "wemarchasone",
+      "eaState": null,
+      "reviews": 430,
+      "words": 27,
+      "guideWords": 0,
+      "guideShare": 0,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 0<15"
     }
   ]
 }

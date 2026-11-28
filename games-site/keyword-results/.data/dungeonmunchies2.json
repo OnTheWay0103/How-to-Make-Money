@@ -15,10 +15,36 @@
       "noiseRate": 1,
       "anchorRate": 0,
       "newKeywords": 0
+    },
+    {
+      "at": "2026-11-28T15:45:17.352Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 19,
+      "dedup": 13,
+      "valid": 1,
+      "independent": 1,
+      "variants": 0,
+      "noise": 12,
+      "noiseRate": 0.9231,
+      "anchorRate": 0.0769,
+      "newKeywords": 1
     }
   ],
-  "keywords": {},
+  "keywords": {
+    "dungeon munchies 2 steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    }
+  },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-01T20:34:38.526Z"
+  "updatedAt": "2026-11-28T15:45:17.352Z"
 }

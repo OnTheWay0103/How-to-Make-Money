@@ -15,6 +15,21 @@
       "noiseRate": 0.4146,
       "anchorRate": 0.5854,
       "newKeywords": 24
+    },
+    {
+      "at": "2026-11-28T16:01:59.037Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 153,
+      "dedup": 81,
+      "valid": 37,
+      "independent": 37,
+      "variants": 0,
+      "noise": 44,
+      "noiseRate": 0.5432,
+      "anchorRate": 0.4568,
+      "newKeywords": 14
     }
   ],
   "keywords": {
@@ -22,13 +37,16 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:后缀:classes",
+        "google_suggest:二阶:dessert",
+        "google_suggest:二阶:rating",
+        "google_suggest:二阶:release",
         "google_suggest:后缀:price",
         "google_suggest:后缀:reddit",
-        "google_suggest:后缀:release date"
+        "google_suggest:后缀:release date",
+        "google_suggest:后缀:unlock"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "food devils anime": {
@@ -38,19 +56,21 @@
         "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "food devils characters": {
       "category": "Boss/Characters",
       "pageType": "4 核心机制/Boss",
       "sources": [
+        "google_suggest:二阶:anime",
+        "google_suggest:二阶:rating",
         "google_suggest:后缀:demo",
         "google_suggest:后缀:wiki",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "food devils console": {
@@ -60,17 +80,18 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "food devils dessert devil": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:dessert",
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "food devils game": {
@@ -81,43 +102,51 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "food devils game trailer": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:release",
+        "google_suggest:二阶:trailer",
         "google_suggest:后缀:release date",
         "google_suggest:品牌+game",
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "food devils gameplay": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:console",
+        "google_suggest:二阶:nintendo",
+        "google_suggest:二阶:platforms",
+        "google_suggest:二阶:switch",
         "google_suggest:后缀:demo",
+        "google_suggest:后缀:unlock",
         "google_suggest:品牌+game",
         "google_suggest:探针:ps5",
-        "google_suggest:探针:steam",
-        "google_suggest:裸词"
+        "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "food devils kickstarter": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:console",
+        "google_suggest:二阶:platforms",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "food devils lake": {
@@ -127,27 +156,30 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "food devils lake nd": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:lake",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "food devils nintendo switch store": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:nintendo",
+        "google_suggest:二阶:switch",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "food devils platforms": {
@@ -157,7 +189,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "food devils rating": {
@@ -167,46 +199,56 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "food devils release date": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:后缀:classes",
+        "google_suggest:二阶:kickstarter",
+        "google_suggest:二阶:platforms",
+        "google_suggest:二阶:rating",
+        "google_suggest:二阶:release",
+        "google_suggest:二阶:switch",
+        "google_suggest:二阶:trailer",
         "google_suggest:后缀:demo",
         "google_suggest:后缀:items",
         "google_suggest:后缀:price",
         "google_suggest:后缀:reddit",
+        "google_suggest:后缀:unlock",
         "google_suggest:后缀:wiki",
         "google_suggest:探针:ps5",
         "google_suggest:探针:steam",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "food devils reveal trailer": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:rating",
+        "google_suggest:二阶:release",
+        "google_suggest:二阶:trailer",
         "google_suggest:后缀:reddit",
-        "google_suggest:后缀:release date"
+        "google_suggest:后缀:release date",
+        "google_suggest:后缀:unlock"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "food devils review": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:裸词"
+        "google_suggest:二阶:rating"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "food devils romance": {
@@ -223,58 +265,64 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:后缀:classes",
         "google_suggest:后缀:items",
         "google_suggest:后缀:reddit",
         "google_suggest:后缀:wiki",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "food devils switch 2": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:switch",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "food devils trailer": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:platforms",
+        "google_suggest:二阶:rating",
+        "google_suggest:二阶:release",
         "google_suggest:后缀:price",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "food devils video game": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:gameplay",
+        "google_suggest:二阶:nintendo",
         "google_suggest:后缀:wiki",
         "google_suggest:品牌+game",
         "google_suggest:探针:ps5",
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "food devils voice actors": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:anime",
         "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "kosher food devils game": {
@@ -284,11 +332,158 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "best food devils lake nd": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:lake"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "chinese food devils lake": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:lake"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "chinese food devils lake nd": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:lake"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "fast food devils lake": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:lake"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "fast food devils lake nd": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:lake"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "food devils lake nd open now": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:lake"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "food devils nintendo switch": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:nintendo"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "food devils on horseback": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "food devils ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:console",
+        "google_suggest:二阶:gameplay",
+        "google_suggest:二阶:nintendo",
+        "google_suggest:二阶:platforms",
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "food devils reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "food devils switch": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:console",
+        "google_suggest:二阶:nintendo",
+        "google_suggest:后缀:unlock",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "mexican food devils lake": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:lake"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "mexican food devils lake nd": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:lake"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "prudential center food devils game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-01T13:24:10.412Z"
+  "updatedAt": "2026-11-28T16:01:59.037Z"
 }

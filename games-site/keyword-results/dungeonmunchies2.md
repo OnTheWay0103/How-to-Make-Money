@@ -1,16 +1,17 @@
 # Dungeon Munchies 2 — Google Suggest 关键词
 
-> 采集日期: 2026-11-02 | 原始建议: 12 | 去重: 6 | 有效词: 0 | 噪声率: 100.0% | 品牌锚定率: 0.0%
-> 采集方式: script `scripts/harvest-keywords.mjs`（21 次请求，失败 0；locale=en，锚定词 `Dungeon Munchies 2`，--resolve suggestqueries.google.com:443:142.251.175.113）
+> 采集日期: 2026-11-28 | 原始建议: 19 | 去重: 13 | 有效词条数: 1 | 独立词数: 1（近重复变体 0） | 噪声率: 92.3% | 品牌锚定率: 7.7%
+> **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
+> 采集方式: script `scripts/harvest-keywords.mjs`（21 次请求，失败 0；locale=en，锚定词 `Dungeon Munchies 2`，--resolve suggestqueries.google.com:443:172.253.144.102）
 > 别名: — | 品类: rpg
 
-> ⚠️ 有效词 0 < 20：按规则判「**搜索需求低**」，不进入建站评分。先确认锚定词写法是否正确，再判断是否真的没需求。
+> ⚠️ 独立词数 1 < 20（有效词条数 1）→ 可归因数只会更低，门槛 1 必然不过：按规则判「**搜索需求低**」，不进入建站评分。先确认锚定词写法是否正确，再判断是否真的没需求。
 
 ## 采集覆盖（证据链）
 
 | 锚定批次 | 查询 | HTTP | 返回条数 |
 |---|---|---:|---:|
-| 裸词 | `Dungeon Munchies 2` | 200 | 0 |
+| 裸词 | `Dungeon Munchies 2` | 200 | 4 |
 | 品牌+game | `Dungeon Munchies 2 game` | 200 | 0 |
 | 后缀:release date | `Dungeon Munchies 2 release date` | 200 | 0 |
 | 后缀:codes | `Dungeon Munchies 2 codes` | 200 | 3 |
@@ -28,15 +29,19 @@
 | 后缀:price | `Dungeon Munchies 2 price` | 200 | 0 |
 | 后缀:update | `Dungeon Munchies 2 update` | 200 | 0 |
 | 后缀:reddit | `Dungeon Munchies 2 reddit` | 200 | 0 |
-| 探针:steam | `Dungeon Munchies 2 steam` | 200 | 0 |
+| 探针:steam | `Dungeon Munchies 2 steam` | 200 | 3 |
 | 探针:ps5 | `Dungeon Munchies 2 ps5` | 200 | 0 |
 | 探针:skills | `Dungeon Munchies 2 skills` | 200 | 0 |
 
-## 有效关键词（0 条，其中近重复变体 0 条）
+## 有效关键词（1 条，其中近重复变体 0 条）
 
 > 「来源」= 这个词由哪一轮锚定采到；同一词可能来自多轮，全部列出。
 
-无。MUST NOT 用商店页事实反推关键词。
+### Info/发售平台（1）
+
+| 关键词 | 来源 | 页型 | 备注 |
+|---|---|---|---|
+| dungeon munchies 2 steam | google_suggest:裸词 | 5 FAQ |  |
 
 ## 噪声词（已剔除）
 
@@ -45,7 +50,13 @@
 | dungeon munchies food | 同名/系列混淆 |
 | dungeon munchies grill | 同名/系列混淆 |
 | dungeon munchies guide | 同名/系列混淆 |
+| dungeon munchies release date | 同名/系列混淆 |
+| dungeon munchies steam | 同名/系列混淆 |
+| dungeon munchies steam badge | 同名/系列混淆 |
+| dungeon munchies steam key | 同名/系列混淆 |
+| dungeon munchies trailer | 同名/系列混淆 |
 | dungeon munchies trophy guide | 同名/系列混淆 |
+| dungeon munchies update | 同名/系列混淆 |
 | dungeon munchies walkthrough | 同名/系列混淆 |
 | dungeon munchies weapons | 同名/系列混淆 |
 

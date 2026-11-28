@@ -1,0 +1,58 @@
+{
+  "slug": "mirklurkeverystepmatters",
+  "game": "Mirklurk: Every Step Matters",
+  "runs": [
+    {
+      "at": "2026-11-28T16:02:47.433Z",
+      "locale": "en",
+      "requests": 23,
+      "failures": 0,
+      "raw": 54,
+      "dedup": 41,
+      "valid": 3,
+      "independent": 3,
+      "variants": 0,
+      "noise": 38,
+      "noiseRate": 0.9268,
+      "anchorRate": 0.0732,
+      "newKeywords": 3
+    }
+  ],
+  "keywords": {
+    "mirklurk every step matters": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "mirklurk every step matters download": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:download",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "rpg mirklurk every step matters": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:rpg",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-11-28T16:02:47.433Z"
+}

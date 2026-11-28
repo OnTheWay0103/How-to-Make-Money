@@ -1,0 +1,32 @@
+{
+  "date": "2026-11-28",
+  "rows": [
+    {
+      "site": "spiritcrossingwiki",
+      "types": ["新建"],
+      "guides": [
+        "beginner-guide",
+        "money-guide",
+        "multiplayer-guide",
+        "customization-guide",
+        "fluffalo-fishing-guide",
+        "platforms-price-faq"
+      ],
+      "qa": "PASS",
+      "url": "https://spiritcrossingwiki.vercel.app/",
+      "verify": "200",
+      "commit": "a891fd47",
+      "words": 10745
+    },
+    {
+      "site": "shiftatmidnightwiki",
+      "types": ["扩充"],
+      "guides": ["character-customization-guide"],
+      "qa": "PASS",
+      "url": "https://shiftatmidnightwiki.vercel.app/guides/character-customization-guide",
+      "verify": "200",
+      "commit": "cd7a3c72",
+      "words": 1495
+    }
+  ]
+}
