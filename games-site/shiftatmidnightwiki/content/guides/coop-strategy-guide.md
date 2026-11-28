@@ -30,7 +30,7 @@ This guide covers role division, communication strategy, the discuss-before-shoo
 
 ## Character Customization in Co-Op
 
-**Character customization is a confirmed feature** — the official materials list it alongside 1-3 player online co-op, proximity voice chat, and PC-Xbox cross-platform play. The exact options (cosmetics, outfits, or loadout changes) are not documented in public sources, so treat any list of specific customization parts as unverified.
+**Character customization is a confirmed feature** — the official store listing lists it alongside 1-3 player online co-op, proximity voice chat, and PC-Xbox cross-platform play. The 2026-02-23 demo changelog further confirms **hats** ("Uniform Customization: Hats have been added to the dress code"), changed at the in-game customization locker. For what can and cannot be changed, and what your co-op partner actually sees, see our [Character Customization guide](/guides/character-customization-guide).
 
 For team play, the practical question is not what your character looks like but whether every player can be identified at a glance. The role system below works because each player owns a station: register, stockroom, or float. Decide who is who before the shift starts, and use voice callouts rather than appearance to confirm who is where.
 
