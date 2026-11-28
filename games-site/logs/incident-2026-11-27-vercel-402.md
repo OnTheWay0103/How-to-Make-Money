@@ -4,6 +4,15 @@
 - **严重级别**：P0 —— 全部站点下线 + 无法部署 + dashboard 数据不可读
 - **状态**：未恢复，等本人在 Vercel 后台处理计费 / 账户
 
+## 2026-11-28 21:00 定时轮复核（仍 402，持续约 41 小时）
+
+- `check-new-sites.mjs`（21:00）仍取回 `HTTP 402 Payment required / DEPLOYMENT_DISABLED`（sin1 边缘）；
+  dashboard `/api/traffic` 同样 402 —— `expansion-targets.mjs` exit 2 → 扩充整轮 `不可判定`，跳过（未退回旧名单）。
+- 最近 3 天 3 站（justvolleyball / queensdomain / shroomandgloom，D+3）线上 402、H1=0；GA4 / 广告位 / 看板注册 / GSC 文件本身齐全，**无人工填表项**，缺口就是账户停机。
+- 尝试经 Vercel REST API 查账户状态（`/v2/user`）用于定位原因：`api.vercel.com` 本机 `ECONNRESET` / 超时，**取不到，记 `不可判定`**（与既有「api.vercel.com 解析到死 IP」一致）。
+- `deploy-pending.sh` 未执行；`logs/pending-deploys.md` 85 站页脚反馈邮箱仍待恢复后铺。
+- 三池扫描（21:00 起）Steam store 成片不可达，脚本按 3s→30s 退避重试至 40 分钟预算；结果见下方本轮记录。
+
 ## 2026-11-28 04:00 定时轮复核（仍 402）
 
 - 逐 IP `curl -sI --resolve`：强制旧 anycast IP（216.198.79.131 / 64.29.17.131）现为 `Connection reset`；
@@ -64,9 +73,17 @@ sin1::<reqid>
 3. dashboard 无数据 → 扩充名单、PV 判定全部 `不可判定`。
 4. GSC 抓取会因 402 失败（需恢复后复查覆盖率）。
 
+## 根因（2026-11-28 补，来自 V3 项目的 Vercel 诊断）
+
+- 团队 `zhaoq0103s-projects` 为 **Hobby**，2026-11-27 因 **Edge Requests / ISR Reads 超 fair use** 被
+  **paused 至 2026-12-27**：ISR Reads 1.1M / 1M、CDN Requests 957K / 1M（Pro 上限显示 10M）。
+- 因此这不是付款失败，是 Hobby 公平使用限额触发的账户级暂停。**买域名不是解封手段**。
+
 ## 需本人处理
 
-- 登录 Vercel 后台，检查 **Billing / 账户状态 / 用量是否触发限制 / 付款方式**，解除 `DEPLOYMENT_DISABLED`。
+- 二选一：**升级 Vercel Pro（$20/月，立即恢复）** 或 **迁 Cloudflare Workers**（V2 已有可用的 workers.dev 部署链）。
+- 若选择等待，暂停**到 2026-12-27 自动解除**，期间全站 402、零流量零收入，D+30/D+90 检查点顺延。
+- 登录 Vercel 后台可核对 Billing / 用量页，确认暂停原因与解除时间。
 - 恢复后验证：任一站点 `curl -I` 返回 200；dashboard `/api/traffic` 返回 JSON；再跑 `node scripts/check-new-sites.mjs` 确认三新站 200。
 
 ## 本轮已做（不依赖部署的部分）
