@@ -15,6 +15,21 @@
       "noiseRate": 0.875,
       "anchorRate": 0.125,
       "newKeywords": 3
+    },
+    {
+      "at": "2026-11-28T13:36:50.560Z",
+      "locale": "en",
+      "requests": 28,
+      "failures": 0,
+      "raw": 87,
+      "dedup": 39,
+      "valid": 12,
+      "independent": 12,
+      "variants": 0,
+      "noise": 27,
+      "noiseRate": 0.6923,
+      "anchorRate": 0.3077,
+      "newKeywords": 9
     }
   ],
   "keywords": {
@@ -25,17 +40,19 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-31",
-      "lastSeen": "2026-10-31",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "rise of the merchants release date": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-31",
-      "lastSeen": "2026-10-31",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "rise of the merchants steam": {
@@ -45,11 +62,103 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-31",
-      "lastSeen": "2026-10-31",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "rise of the merchants cheat engine": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cheats"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "rise of the merchants cheats": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "rise of the merchants download": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "rise of the merchants gameplay": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "rise of the merchants reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "rise of the merchants review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "rise of the merchants steam charts": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "rise of the merchants trainer": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cheats"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "rise of the merchants wiki": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-10-30T20:27:36.146Z"
+  "updatedAt": "2026-11-28T13:36:50.560Z"
 }

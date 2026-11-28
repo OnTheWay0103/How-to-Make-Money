@@ -1,0 +1,320 @@
+{
+  "slug": "loveinsummer",
+  "game": "Love in Summer",
+  "runs": [
+    {
+      "at": "2026-11-28T13:45:37.725Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 193,
+      "dedup": 144,
+      "valid": 26,
+      "independent": 26,
+      "variants": 0,
+      "noise": 118,
+      "noiseRate": 0.8194,
+      "anchorRate": 0.1806,
+      "newKeywords": 26
+    }
+  ],
+  "keywords": {
+    "a secret love in summer cast": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cast"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "fell in love in summer movie": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:movie"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "love in summer 2026": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "love in summer book": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:key",
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:beginner guide",
+        "google_suggest:后缀:best layout",
+        "google_suggest:后缀:price",
+        "google_suggest:品牌+game",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "love in summer cast": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "love in summer chinese drama": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:chinese",
+        "google_suggest:二阶:drama",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "love in summer chinese drama 2024": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:chinese",
+        "google_suggest:二阶:drama"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "love in summer chinese drama 2026": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:2026",
+        "google_suggest:二阶:chinese",
+        "google_suggest:二阶:drama",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "love in summer chinese drama cast": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cast",
+        "google_suggest:二阶:chinese",
+        "google_suggest:二阶:drama",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "love in summer chinese drama dailymotion": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:chinese",
+        "google_suggest:二阶:dailymotion",
+        "google_suggest:二阶:drama",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "love in summer chinese drama release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:chinese",
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:drama",
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "love in summer chinese drama where to watch": {
+      "category": "How-to",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:chinese",
+        "google_suggest:二阶:watch",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "love in summer chinese short drama": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:chinese",
+        "google_suggest:二阶:drama"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "love in summer drama": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "love in summer film": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:movie"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "love in summer game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "love in summer korean drama": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:drama"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "love in summer lyrics": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:key"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "love in summer movie": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:mydramalist",
+        "google_suggest:二阶:release",
+        "google_suggest:二阶:watch",
+        "google_suggest:后缀:price",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "love in summer mydramalist": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "love in summer novel": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:book"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "love in summer release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "love in summer song": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:key"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "love in summer steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "love in summer steam key": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:key",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "will love in summer drama": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:drama"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-11-28T13:45:37.725Z"
+}

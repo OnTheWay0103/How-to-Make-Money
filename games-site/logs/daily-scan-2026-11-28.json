@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-11-27T20:59:56.865Z",
+  "scannedAt": "2026-11-28T13:47:49.283Z",
   "unavailable": false,
   "unavailableReason": null,
   "window": {
@@ -29,23 +29,24 @@
     "pLimit": 3
   },
   "counts": {
-    "fetched": 9737,
+    "fetched": 9860,
     "pools": {
-      "A": 1644,
+      "A": 1642,
       "B": 38,
-      "C": 1545
+      "C": 1582
     },
     "typeRejected": {
-      "A": 2,
+      "A": 3,
       "B": 0,
-      "C": 9
+      "C": 10
     },
     "gate3Rejected": {
-      "A": 0,
+      "A": 1,
       "B": 3,
       "C": 0,
       "ttlDays": 30,
       "slugs": [
+        "applecrumble",
         "dirtybusiness",
         "nazizombies",
         "fish"
@@ -53,22 +54,22 @@
     },
     "skipped": {
       "built": 39,
-      "noDate": 142,
-      "tooFewReviews": 6020,
-      "outOfWindow": 115
+      "noDate": 162,
+      "tooFewReviews": 6011,
+      "outOfWindow": 187
     },
     "harvested": 20,
     "rotation": {
       "days": 5,
-      "first": 11,
-      "stale": 9,
-      "skipped": 15
+      "first": 14,
+      "stale": 6,
+      "skipped": 18
     },
-    "historical": 4,
-    "gate1Pass": 6,
-    "buildable": 6,
+    "historical": 6,
+    "gate1Pass": 7,
+    "buildable": 7,
     "serp": {
-      "applied": 4,
+      "applied": 6,
       "blocked": 0,
       "ttlDays": 30
     },
@@ -103,7 +104,7 @@
       "releaseDate": "2026-11-16",
       "ageDays": 11,
       "daysToRelease": -11,
-      "reviews": 518,
+      "reviews": 526,
       "words": 127,
       "guideWords": 32,
       "guideShare": 24.2,
@@ -111,8 +112,8 @@
       "P_eff": 1.5,
       "serp": {
         "p": 1.5,
-        "checkedAt": "2026-11-27T13:52:12.502Z",
-        "note": "2026-11-27 21:00 SERP: 中文专属灰机wiki spiritcrossing.huijiwiki.com 多页（荒野/地标/洞穴/山峰/精灵/任务/工具，厚站=1）+ GameRant/Gematsu/DigitalFoundry 仅数据库页不计；无英文 Fandom/官方 wiki；探测 1.5（spiritcrossing.wiki 37 URL）→ P=max(1.5,1)=1.5"
+        "checkedAt": "2026-11-27T21:00:21.728Z",
+        "note": "2026-11-28 SERP 复核: 中文专属灰机wiki spiritcrossing.huijiwiki.com 多页（厚=1）+ GameRant/Gematsu/DigitalFoundry 数据库页不计；无英文 Fandom/官方 wiki；探测 1.5 → P=1.5"
       },
       "probe": [
         {
@@ -127,7 +128,7 @@
           "status": "200",
           "urls": 0,
           "verdict": "薄",
-          "ageDays": 11069
+          "ageDays": 11070
         },
         {
           "domain": "spiritcrossingwiki.com",
@@ -164,7 +165,7 @@
       "releaseDate": "2026-11-12",
       "ageDays": 15,
       "daysToRelease": -15,
-      "reviews": 531,
+      "reviews": 542,
       "words": 130,
       "guideWords": 22,
       "guideShare": 16.3,
@@ -172,8 +173,8 @@
       "P_eff": 1,
       "serp": {
         "p": 1,
-        "checkedAt": "2026-11-27T13:52:12.531Z",
-        "note": "2026-11-27 21:00 SERP: 无 Fandom/官方 wiki；gridworksguides/ggguides 为该作单篇指南（通用站，不计专属 hub）；探测 mainsequencewiki.com 3160 URL@25d 计 1 → P=1"
+        "checkedAt": "2026-11-27T21:00:21.756Z",
+        "note": "2026-11-28 SERP 复核: 无 Fandom/官方 wiki；GameRant DB / SteamDB / IGDB / Epic 均为数据库页不计；探测 mainsequencewiki.com 3160 URL@25d（sitemap≥300 计厚 1）→ P=1"
       },
       "probe": [
         {
@@ -191,11 +192,26 @@
           "status": "200",
           "urls": 3160,
           "verdict": "厚",
-          "ageDays": 25
+          "ageDays": 26
         }
       ],
       "source": "C",
-      "detail": null
+      "detail": {
+        "genres": [
+          "Indie",
+          "Simulation",
+          "Strategy",
+          "Early Access"
+        ],
+        "movies": 3,
+        "shots": 13,
+        "developers": [
+          "Tumbling Dumpling Studio"
+        ],
+        "publishers": [
+          "Mythwright"
+        ]
+      }
     },
     {
       "name": "ATMOSFAR",
@@ -206,13 +222,17 @@
       "releaseDate": "2026-10-29",
       "ageDays": 29,
       "daysToRelease": -29,
-      "reviews": 745,
+      "reviews": 748,
       "words": 79,
       "guideWords": 19,
       "guideShare": 23.2,
       "P": 1.5,
       "P_eff": 1.5,
-      "serp": null,
+      "serp": {
+        "p": 1.5,
+        "checkedAt": "2026-11-27T21:00:21.671Z",
+        "note": "2026-11-28 SERP: 无专属 wiki（百度百科异星遗航 / GameWith / IGN / DigitalFoundry / Gematsu 均为百科或数据库页，不计）；探测 atmosfarwiki.com 121 URL@42d 为新站计 1 → P=1.5"
+      },
       "probe": [
         {
           "domain": "atmosfar.wiki",
@@ -224,14 +244,14 @@
           "status": "200",
           "urls": 0,
           "verdict": "薄",
-          "ageDays": 11069
+          "ageDays": 11070
         },
         {
           "domain": "atmosfarwiki.com",
           "status": "200",
           "urls": 121,
           "verdict": "厚",
-          "ageDays": 42
+          "ageDays": 43
         }
       ],
       "source": "C",
@@ -253,6 +273,57 @@
       }
     },
     {
+      "name": "Kaetram",
+      "appid": 2716120,
+      "slug": "kaetram",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-11-24",
+      "ageDays": 3,
+      "daysToRelease": -3,
+      "reviews": 480,
+      "words": 55,
+      "guideWords": 17,
+      "guideShare": 30.9,
+      "P": 0.5,
+      "P_eff": 0.5,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "kaetram.wiki",
+          "status": "301",
+          "verdict": "无站"
+        },
+        {
+          "domain": "kaetram.wiki.gg",
+          "status": "200",
+          "urls": 0,
+          "verdict": "薄",
+          "ageDays": 11070
+        },
+        {
+          "domain": "kaetramwiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "detail": {
+        "genres": [
+          "Indie",
+          "Massively Multiplayer"
+        ],
+        "movies": 1,
+        "shots": 12,
+        "developers": [
+          "OmniaDev Inc."
+        ],
+        "publishers": [
+          "OmniaDev Inc."
+        ]
+      }
+    },
+    {
       "name": "Rat Game",
       "appid": 3347910,
       "slug": "ratgame",
@@ -261,13 +332,17 @@
       "releaseDate": "2026-10-30",
       "ageDays": 28,
       "daysToRelease": -28,
-      "reviews": 473,
+      "reviews": 487,
       "words": 92,
       "guideWords": 16,
       "guideShare": 16.8,
       "P": 0,
       "P_eff": 0,
-      "serp": null,
+      "serp": {
+        "p": 0,
+        "checkedAt": "2026-11-27T21:00:21.701Z",
+        "note": "2026-11-28 SERP: 无专属 wiki；Guidexon / 9to5Gaming / GrindNStrat / ProdigyGamers 为该作单篇指南（通用站，不计专属 hub）、GameRoamer 单篇；探测 ratgame.wiki / ratgamewiki.com 均不可读 → P=0"
+      },
       "probe": [
         {
           "domain": "ratgame.wiki",
@@ -300,17 +375,14 @@
           "Sokpop Collective"
         ]
       }
-    },
+    }
+  ],
+  "nearMiss": [
     {
       "name": "Loftia",
-      "appid": 2320980,
       "slug": "loftia",
-      "pool": "C",
       "eaState": null,
-      "releaseDate": "2026-11-03",
-      "ageDays": 24,
-      "daysToRelease": -24,
-      "reviews": 1758,
+      "reviews": 1795,
       "words": 182,
       "guideWords": 15,
       "guideShare": 7.7,
@@ -318,54 +390,16 @@
       "P_eff": 2.5,
       "serp": {
         "p": 2.5,
-        "checkedAt": "2026-11-26T20:03:29.649Z",
-        "note": "2026-11-27 SERP：TheGamesWiki Loftia wiki(~45篇)厚 + Loftia HQ(22指南+角色目录)厚；loftia.gaming.tools 数据站薄；Baidu/3DM/GameRant 单篇不计"
+        "checkedAt": "2026-11-27T21:00:21.785Z",
+        "note": "2026-11-28 SERP 复核: thegameswiki.com/loftia/wiki(~45 篇)厚 + loftiahq.com(22 指南+角色目录)厚 + loftia.gaming.tools 数据站薄；Baidu/3DM/GameRant 单篇不计 → P=2.5"
       },
-      "probe": [
-        {
-          "domain": "loftia.wiki",
-          "status": "000",
-          "verdict": "不可读"
-        },
-        {
-          "domain": "loftia.wiki.gg",
-          "status": "401",
-          "verdict": "不可读"
-        },
-        {
-          "domain": "loftiawiki.com",
-          "status": "301",
-          "verdict": "无站"
-        }
-      ],
-      "source": "C",
-      "detail": {
-        "genres": [
-          "Adventure",
-          "Casual",
-          "Indie",
-          "Massively Multiplayer",
-          "RPG",
-          "Simulation",
-          "Early Access"
-        ],
-        "movies": 2,
-        "shots": 21,
-        "developers": [
-          "Qloud Games"
-        ],
-        "publishers": [
-          "Qloud Games"
-        ]
-      }
-    }
-  ],
-  "nearMiss": [
+      "why": "排序靠后（三闸已过）"
+    },
     {
       "name": "Chrono CCG",
       "slug": "chronoccg",
       "eaState": "in-ea",
-      "reviews": 723,
+      "reviews": 726,
       "words": 53,
       "guideWords": 15,
       "guideShare": 28.3,
@@ -379,121 +413,108 @@
       "why": "排序靠后（三闸已过）"
     },
     {
-      "name": "HANDS OVER",
-      "slug": "handsover",
+      "name": "Finals Week ✍🏻",
+      "slug": "finalsweek",
       "eaState": null,
-      "reviews": 522,
-      "words": 119,
-      "guideWords": 14,
-      "guideShare": 10.9,
+      "reviews": 633,
+      "words": 121,
+      "guideWords": 12,
+      "guideShare": 9.6,
       "P": 1,
       "P_eff": 1,
       "serp": null,
-      "why": "攻略型词 14<15"
+      "why": "攻略型词 12<15"
     },
     {
-      "name": "Glory To The Heroes™",
-      "slug": "glorytotheheroes",
-      "eaState": "in-ea",
-      "reviews": 339,
-      "words": 109,
-      "guideWords": 9,
-      "guideShare": 8,
-      "P": 1,
-      "P_eff": 1,
-      "serp": null,
-      "why": "攻略型词 9<15"
-    },
-    {
-      "name": "RIFTSTORM",
-      "slug": "riftstorm",
-      "eaState": "in-ea",
-      "reviews": 719,
-      "words": 33,
+      "name": "Dirt Clicker",
+      "slug": "dirtclicker",
+      "eaState": null,
+      "reviews": 580,
+      "words": 51,
       "guideWords": 7,
-      "guideShare": 21.2,
-      "P": 1,
-      "P_eff": 1,
+      "guideShare": 13.5,
+      "P": 0,
+      "P_eff": 0,
       "serp": null,
       "why": "攻略型词 7<15"
     },
     {
-      "name": "Never Sort By Color",
-      "slug": "neversortbycolor",
+      "name": "Safari-TV",
+      "slug": "safaritv",
       "eaState": null,
-      "reviews": 683,
-      "words": 23,
-      "guideWords": 6,
-      "guideShare": 26.1,
+      "reviews": 413,
+      "words": 101,
+      "guideWords": 5,
+      "guideShare": 4.7,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 5<15"
+    },
+    {
+      "name": "Ranger’s Path: National Park Simulator",
+      "slug": "rangerspathnationalparksimulator",
+      "eaState": null,
+      "reviews": 501,
+      "words": 40,
+      "guideWords": 5,
+      "guideShare": 11.9,
       "P": 0,
       "P_eff": 0,
       "serp": null,
-      "why": "攻略型词 6<15"
+      "why": "攻略型词 5<15"
     },
     {
-      "name": "Dominus Gladiatus",
-      "slug": "dominusgladiatus",
+      "name": "DERELIKT",
+      "slug": "derelikt",
       "eaState": null,
-      "reviews": 349,
-      "words": 29,
+      "reviews": 366,
+      "words": 43,
       "guideWords": 4,
-      "guideShare": 13.8,
+      "guideShare": 9.3,
       "P": 1,
       "P_eff": 1,
       "serp": null,
       "why": "攻略型词 4<15"
     },
     {
-      "name": "Punch The Walls",
-      "slug": "punchthewalls",
+      "name": "Hull Rupture",
+      "slug": "hullrupture",
       "eaState": null,
-      "reviews": 729,
-      "words": 10,
+      "reviews": 455,
+      "words": 26,
       "guideWords": 4,
-      "guideShare": 40,
-      "P": 0,
-      "P_eff": 0,
-      "serp": null,
-      "why": "词不足 10<20"
-    },
-    {
-      "name": "CRYMELIGHT",
-      "slug": "crymelight",
-      "eaState": null,
-      "reviews": 0,
-      "words": 47,
-      "guideWords": 2,
-      "guideShare": 4.3,
-      "P": 0,
-      "P_eff": 0,
-      "serp": null,
-      "why": "攻略型词 2<8"
-    },
-    {
-      "name": "Incremental Traffic",
-      "slug": "incrementaltraffic",
-      "eaState": null,
-      "reviews": 707,
-      "words": 22,
-      "guideWords": 2,
-      "guideShare": 8.7,
-      "P": 0,
-      "P_eff": 0,
-      "serp": null,
-      "why": "攻略型词 2<15"
-    },
-    {
-      "name": "Wall World Strategy",
-      "slug": "wallworldstrategy",
-      "eaState": null,
-      "reviews": 243,
-      "words": 14,
-      "guideWords": 2,
-      "guideShare": 14.3,
+      "guideShare": 15.4,
       "P": 1,
       "P_eff": 1,
       "serp": null,
-      "why": "词不足 14<20"
+      "why": "攻略型词 4<15"
+    },
+    {
+      "name": "Traffic Architect",
+      "slug": "trafficarchitect",
+      "eaState": null,
+      "reviews": 225,
+      "words": 24,
+      "guideWords": 4,
+      "guideShare": 16.7,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 4<15"
+    },
+    {
+      "name": "Reshine",
+      "slug": "reshine",
+      "eaState": null,
+      "reviews": 568,
+      "words": 68,
+      "guideWords": 3,
+      "guideShare": 4.3,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 3<15"
     }
   ]
 }

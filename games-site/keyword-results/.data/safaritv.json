@@ -15,6 +15,21 @@
       "noiseRate": 0.5042,
       "anchorRate": 0.4958,
       "newKeywords": 59
+    },
+    {
+      "at": "2026-11-28T13:38:00.146Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 240,
+      "dedup": 177,
+      "valid": 106,
+      "independent": 101,
+      "variants": 5,
+      "noise": 71,
+      "noiseRate": 0.4011,
+      "anchorRate": 0.5989,
+      "newKeywords": 53
     }
   ],
   "keywords": {
@@ -35,7 +50,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "is safari tv crossplay": {
@@ -45,17 +60,18 @@
         "google_suggest:后缀:crossplay"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "safari tv ad": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:commercial",
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "safari tv app": {
@@ -72,53 +88,59 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:careers",
         "google_suggest:后缀:wiki",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "safari tv channel": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:channel",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "safari tv channel schedule": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:channel",
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
         "google_suggest:后缀:guide",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "safari tv characters": {
       "category": "Boss/Characters",
       "pageType": "4 核心机制/Boss",
       "sources": [
-        "google_suggest:后缀:best class",
+        "google_suggest:二阶:cheats",
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "safari tv commercial": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:commercial",
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "safari tv game download": {
@@ -128,7 +150,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "safari tv game price": {
@@ -139,7 +161,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "safari tv game ps5": {
@@ -149,28 +171,31 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "safari tv game release": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:release",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "safari tv game release date": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
         "google_suggest:后缀:release date",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "safari tv game steam": {
@@ -180,7 +205,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "safari tv game trailer": {
@@ -190,7 +215,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "safari tv game xbox": {
@@ -200,7 +225,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "safari tv guide": {
@@ -210,37 +235,41 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "safari tv live": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:live",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "safari tv live stream free": {
       "category": "Info/发售平台",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:live",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "safari tv live today": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:live",
+        "google_suggest:二阶:today",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "safari tv net worth": {
@@ -260,7 +289,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "safari tv price": {
@@ -270,18 +299,17 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "safari tv price steam": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:后缀:price",
-        "google_suggest:探针:steam"
+        "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "safari tv production": {
@@ -292,18 +320,21 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "safari tv programs today": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:1960s",
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
         "google_suggest:后缀:guide",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "safari tv ps5": {
@@ -313,7 +344,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "safari tv ps5 game": {
@@ -323,7 +354,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-28",
       "variantOf": "safari tv game ps5"
     },
     "safari tv reddit": {
@@ -333,27 +364,31 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "safari tv release date": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "safari tv release date steam": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "safari tv sancharam": {
@@ -363,7 +398,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "safari tv sancharam full episodes": {
@@ -380,57 +415,67 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:1960s",
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
+        "google_suggest:二阶:schedule",
         "google_suggest:后缀:guide",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "safari tv schedule today": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:schedule",
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "safari tv show": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:后缀:boss",
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
+        "google_suggest:二阶:schedule",
+        "google_suggest:二阶:show",
         "google_suggest:后缀:guide",
         "google_suggest:后缀:release date",
-        "google_suggest:后缀:solo",
         "google_suggest:后缀:wiki",
-        "google_suggest:探针:skills",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "safari tv show 1960s": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:1960s",
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:show",
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "safari tv show 1960s cast": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:1960s",
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "safari tv show for kids": {
@@ -447,12 +492,12 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:后缀:best class",
+        "google_suggest:二阶:schedule",
         "google_suggest:后缀:guide",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "safari tv stand": {
@@ -462,7 +507,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "safari tv steam game": {
@@ -472,17 +517,18 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-28",
       "variantOf": "safari tv game steam"
     },
     "safari tv steam release": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:release",
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "safari tv steam release date": {
@@ -492,7 +538,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-28",
       "variantOf": "safari tv release date steam"
     },
     "safari tv steamdb": {
@@ -502,7 +548,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "safari tv streaming": {
@@ -512,27 +558,29 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "safari tv tour packages": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:tour",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "safari tv tour packages price": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:tour",
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "safari tv tropes": {
@@ -552,7 +600,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "safari tv wiki": {
@@ -562,7 +610,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "safari-tv game": {
@@ -572,7 +620,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "safari-tv game console": {
@@ -582,7 +630,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "safari-tv playtest": {
@@ -592,7 +640,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "safari-tv steam": {
@@ -602,7 +650,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "safari-tv tiktok": {
@@ -612,7 +660,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "tata safari tv price": {
@@ -622,11 +670,548 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "backyard safari tv show": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:show"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "food safari tv show": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:show"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "longleat safari tv show": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:show"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "safari tv careers for freshers": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:careers"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "safari tv channel careers": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:careers",
+        "google_suggest:二阶:channel"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "safari tv channel contact number": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:channel"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "safari tv channel live": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:channel"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "safari tv channel live today": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:channel",
+        "google_suggest:二阶:today"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "safari tv channel number": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:channel"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "safari tv channel number in airtel dth": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:channel"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "safari tv channel number in tata sky": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:channel"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "safari tv channel number kerala vision": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:channel"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "safari tv channel office": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:channel"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "safari tv channel owner": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:channel"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "safari tv channel sancharam": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:channel"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "safari tv channel schedule today": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:channel"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "safari tv channel tour packages": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:channel",
+        "google_suggest:二阶:tour"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "safari tv cheat code": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:cheats"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "safari tv cheats password": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cheats"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "safari tv city tour": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:tour"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "safari tv demo": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "safari tv gameplay": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "safari tv jobs": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:careers"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "safari tv live app": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:live"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "safari tv live online free today": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:today"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "safari tv live stream": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:live"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "safari tv live stream free app": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:live"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "safari tv live stream free youtube": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:live"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "safari tv live today sancharam": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:live",
+        "google_suggest:二阶:today"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "safari tv live today sancharam youtube": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:live",
+        "google_suggest:二阶:today"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "safari tv live today youtube": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:live",
+        "google_suggest:二阶:today"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "safari tv live youtube": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:live"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "safari tv online": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:live"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "safari tv program": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:schedule"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "safari tv program schedule": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:schedule",
+        "google_suggest:二阶:show"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "safari tv programme": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:show"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "safari tv release": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "safari tv series": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:show"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "safari tv series episodes": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:show"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "safari tv show cast": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:schedule"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "safari tv show kids": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:show"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "safari tv show nickelodeon": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:show"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "safari tv steam precio": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "safari tv steam price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": "safari tv price steam"
+    },
+    "safari tv today program": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:today"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "safari tv today program live": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:today"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "safari tv today program time": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:today"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "safari tv today schedule": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:today"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": "safari tv schedule today"
+    },
+    "safari tv tour": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:tour"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "safari tv tour packages from sancharam": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:tour"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "safari tv tours and travels": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:tour"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "safari-tv cheats": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "safari-tv online fix": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-01T13:20:04.375Z"
+  "updatedAt": "2026-11-28T13:38:00.146Z"
 }

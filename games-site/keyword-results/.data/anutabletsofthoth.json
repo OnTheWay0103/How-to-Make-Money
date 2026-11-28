@@ -1,0 +1,36 @@
+{
+  "slug": "anutabletsofthoth",
+  "game": "ANU: Tablets of Thoth",
+  "runs": [
+    {
+      "at": "2026-11-28T13:26:28.096Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 60,
+      "dedup": 14,
+      "valid": 1,
+      "independent": 1,
+      "variants": 0,
+      "noise": 13,
+      "noiseRate": 0.9286,
+      "anchorRate": 0.0714,
+      "newKeywords": 1
+    }
+  ],
+  "keywords": {
+    "anu tablets of thoth": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-11-28T13:26:28.096Z"
+}

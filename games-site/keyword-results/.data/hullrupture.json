@@ -15,6 +15,21 @@
       "noiseRate": 0.6462,
       "anchorRate": 0.3538,
       "newKeywords": 23
+    },
+    {
+      "at": "2026-11-28T13:27:34.874Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 151,
+      "dedup": 102,
+      "valid": 26,
+      "independent": 26,
+      "variants": 0,
+      "noise": 76,
+      "noiseRate": 0.7451,
+      "anchorRate": 0.2549,
+      "newKeywords": 9
     }
   ],
   "keywords": {
@@ -22,20 +37,30 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:android",
+        "google_suggest:二阶:gameplay",
+        "google_suggest:二阶:indie",
+        "google_suggest:二阶:mobile",
+        "google_suggest:二阶:release",
+        "google_suggest:二阶:reproducer",
+        "google_suggest:二阶:review",
         "google_suggest:后缀:beginner guide",
         "google_suggest:后缀:characters",
         "google_suggest:后缀:demo",
         "google_suggest:后缀:guide",
-        "google_suggest:后缀:multiplayer",
+        "google_suggest:后缀:meta",
+        "google_suggest:后缀:price",
         "google_suggest:后缀:reddit",
         "google_suggest:后缀:release date",
+        "google_suggest:后缀:secrets",
+        "google_suggest:后缀:unlock",
         "google_suggest:后缀:wiki",
         "google_suggest:品牌+game",
         "google_suggest:探针:ps5",
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "hull rupture android": {
@@ -45,7 +70,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "hull rupture cheat": {
@@ -75,7 +100,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "hull rupture demo download": {
@@ -85,7 +110,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "hull rupture discord": {
@@ -115,7 +140,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "hull rupture game reddit": {
@@ -126,18 +151,20 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "hull rupture game release date": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
         "google_suggest:后缀:release date",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "hull rupture game steam": {
@@ -147,7 +174,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "hull rupture game wiki": {
@@ -155,10 +182,11 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:后缀:wiki",
-        "google_suggest:品牌+game"
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "hull rupture gameplay": {
@@ -168,28 +196,29 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "hull rupture guide": {
       "category": "Guide/Beginner",
       "pageType": "4 核心机制/Boss",
       "sources": [
-        "google_suggest:后缀:tips",
+        "google_suggest:二阶:tips",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "hull rupture indie game": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:indie",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "hull rupture mobile": {
@@ -199,7 +228,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "hull rupture playtest": {
@@ -219,17 +248,19 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "hull rupture release date": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "hull rupture steam": {
@@ -239,7 +270,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     },
     "hull rupture switch": {
@@ -259,11 +290,102 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "hull rupture game review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "hull rupture game switch": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "hull rupture game tips": {
+      "category": "Guide/Beginner",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "hull rupture metacritic": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:meta"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "hull rupture mods": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "hull rupture reproducer": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "hull rupture review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "hull rupture steam deck": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "variantOf": null
+    },
+    "hull rupture tips": {
+      "category": "Guide/Beginner",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-01T13:18:48.319Z"
+  "updatedAt": "2026-11-28T13:27:34.874Z"
 }

@@ -1,0 +1,25 @@
+{
+  "slug": "geforce8800gtx20yearsofalegend",
+  "game": "GeForce 8800 GTX - 20 Years of a Legend",
+  "runs": [
+    {
+      "at": "2026-11-28T13:30:34.966Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 101,
+      "dedup": 13,
+      "valid": 0,
+      "independent": 0,
+      "variants": 0,
+      "noise": 13,
+      "noiseRate": 1,
+      "anchorRate": 0,
+      "newKeywords": 0
+    }
+  ],
+  "keywords": {},
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-11-28T13:30:34.966Z"
+}

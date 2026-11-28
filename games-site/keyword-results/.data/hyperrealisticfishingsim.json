@@ -1,0 +1,25 @@
+{
+  "slug": "hyperrealisticfishingsim",
+  "game": "Hyper-Realistic Fishing Sim",
+  "runs": [
+    {
+      "at": "2026-11-28T13:25:43.136Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 33,
+      "dedup": 10,
+      "valid": 0,
+      "independent": 0,
+      "variants": 0,
+      "noise": 10,
+      "noiseRate": 1,
+      "anchorRate": 0,
+      "newKeywords": 0
+    }
+  ],
+  "keywords": {},
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-11-28T13:25:43.136Z"
+}

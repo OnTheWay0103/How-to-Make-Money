@@ -11,7 +11,14 @@
 - 最近 3 天 3 站（justvolleyball / queensdomain / shroomandgloom，D+3）线上 402、H1=0；GA4 / 广告位 / 看板注册 / GSC 文件本身齐全，**无人工填表项**，缺口就是账户停机。
 - 尝试经 Vercel REST API 查账户状态（`/v2/user`）用于定位原因：`api.vercel.com` 本机 `ECONNRESET` / 超时，**取不到，记 `不可判定`**（与既有「api.vercel.com 解析到死 IP」一致）。
 - `deploy-pending.sh` 未执行；`logs/pending-deploys.md` 85 站页脚反馈邮箱仍待恢复后铺。
-- 三池扫描（21:00 起）Steam store 成片不可达，脚本按 3s→30s 退避重试至 40 分钟预算；结果见下方本轮记录。
+- 三池扫描（21:00 起）Steam store 前 40 分钟成片不可达，脚本按 3s→30s 退避重试，窗口回来后续跑完成（exit 0）：
+  抓取 9860 / 三池 3262（A 1642 / B 38 / C 1582），类型闸拦 13，采词 20，历史顺延 6，过闸1 7，可建 7；队列 5 个取产能闸上限。
+- 队列与 SERP 复核：Spirit Crossing 127/32 P=1.5、Main Sequence 130/22 P=1、ATMOSFAR 79/19 P=1.5、
+  Rat Game 92/16 P=0（以上沿用 30 天 TTL 内已落盘结论）；**Kaetram 今日新增**，探测两处均未命中，
+  SERP 实查有 `wiki.kaetram.com` 官方 wiki + `kaetram.wiki.gg` 官方 wiki.gg（两处均厚），
+  已 `serp-verdict.mjs --set kaetram --p 2` 回写 → `P_eff=2 < 3`，进恢复后待建清单。
+- 顺延备选：Loftia（182/15，P=2.5）、Chrono CCG（53/15，P=0）。
+- **本轮 0 建站、0 扩充**：候选与队列齐全，卡在账户 402 无法部署（与 11-27 两轮同一处置）。
 
 ## 2026-11-28 04:00 定时轮复核（仍 402）
 

@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-11-27T21:00:21.785Z",
+  "updatedAt": "2026-11-28T13:48:11.150Z",
   "verdicts": {
     "callofdutymodernwarfare4": {
       "name": "Call of Duty: Modern Warfare 4",
@@ -260,6 +260,12 @@
       "note": "2026-11-28 SERP: 无专属 wiki；Guidexon / 9to5Gaming / GrindNStrat / ProdigyGamers 为该作单篇指南（通用站，不计专属 hub）、GameRoamer 单篇；探测 ratgame.wiki / ratgamewiki.com 均不可读 → P=0",
       "checkedAt": "2026-11-27T21:00:21.701Z",
       "p": 0
+    },
+    "kaetram": {
+      "name": "kaetram",
+      "note": "wiki.kaetram.com 官方 wiki（厚，guides/regions/NPC/怪物）+ kaetram.wiki.gg 官方 wiki.gg（厚，数千编辑）；无 Fandom 站；探测脚本两处均未命中",
+      "checkedAt": "2026-11-28T13:48:11.149Z",
+      "p": 2
     }
   }
 }
