@@ -517,4 +517,14 @@ export const SITES: SiteConfig[] = [
     propertyId: '566118706',
     gaId: 'G-G18M96ZJ4Z',
   },
+  {
+    name: 'Nekopara Sekai Connect Wiki',
+    propertyId: '566164422',
+    gaId: 'G-LRG7PMLPWD',
+  },
+  {
+    name: 'Main Sequence Wiki',
+    propertyId: '566138949',
+    gaId: 'G-E02G0H351X',
+  },
 ];
