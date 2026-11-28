@@ -93,7 +93,9 @@ echo "🚀 部署 $SITE_DIR (project=$PROJECT_NAME)"
 # 1. 防御性清空 rootDirectory（应为空，若被意外设置则清除；token 过期则跳过）
 echo "  1) 确保 rootDirectory 为空..."
 if [[ -n "$TOKEN" ]]; then
-  curl -s -X PATCH -H "Authorization: Bearer $TOKEN" \
+  # 2026-11-28：api.vercel.com 在本机可能解析到死 IP，这个防御性 PATCH 没有超时会把每站部署
+  # 拖长到 2 分钟以上（批量铺 85 站时尤其明显）。rootDirectory 本该为空，失败可忽略 → 加硬超时。
+  curl -s --max-time 8 --connect-timeout 5 -X PATCH -H "Authorization: Bearer $TOKEN" \
     -H "Content-Type: application/json" \
     -d '{"rootDirectory":null}' \
     "https://api.vercel.com/v9/projects/$PID" > /dev/null || echo "  ⚠️ rootDirectory PATCH 失败（token 过期？）— 忽略，rootDirectory 本应已为空"

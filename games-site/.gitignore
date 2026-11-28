@@ -25,3 +25,6 @@ logs/qa-seo-all-*.log
 # Python bytecode (scripts/generate-site-icons.py 本地运行产物)
 __pycache__/
 *.pyc
+
+# 每项目 API key（本地配置，MUST NOT 入库）
+.claude/settings.local.json
