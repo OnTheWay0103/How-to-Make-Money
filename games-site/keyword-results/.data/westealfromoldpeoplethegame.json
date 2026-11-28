@@ -1,0 +1,58 @@
+{
+  "slug": "westealfromoldpeoplethegame",
+  "game": "We Steal From Old People: The Game",
+  "runs": [
+    {
+      "at": "2026-11-28T17:14:59.432Z",
+      "locale": "en",
+      "requests": 23,
+      "failures": 0,
+      "raw": 68,
+      "dedup": 46,
+      "valid": 3,
+      "independent": 3,
+      "variants": 0,
+      "noise": 43,
+      "noiseRate": 0.9348,
+      "anchorRate": 0.0652,
+      "newKeywords": 3
+    }
+  ],
+  "keywords": {
+    "we steal from old people the game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "we steal from old people the game sales": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:sales",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "we steal from old people the game steam charts": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-11-28T17:14:59.432Z"
+}

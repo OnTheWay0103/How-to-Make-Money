@@ -15,6 +15,21 @@
       "noiseRate": 0.88,
       "anchorRate": 0.12,
       "newKeywords": 9
+    },
+    {
+      "at": "2026-11-28T17:16:06.253Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 194,
+      "dedup": 121,
+      "valid": 16,
+      "independent": 16,
+      "variants": 0,
+      "noise": 105,
+      "noiseRate": 0.8678,
+      "anchorRate": 0.1322,
+      "newKeywords": 9
     }
   ],
   "keywords": {
@@ -35,7 +50,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-10-30",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "curse of resthaven ps5": {
@@ -45,7 +60,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-10-30",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "curse of resthaven reddit": {
@@ -55,27 +70,29 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-10-30",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "curse of resthaven release date": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:release",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-10-30",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "curse of resthaven review": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:metacritic",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-10-30",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "curse of resthaven steam": {
@@ -85,7 +102,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-10-30",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "curse of resthaven switch": {
@@ -95,7 +112,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-10-30",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "curse of resthaven trailer": {
@@ -107,9 +124,106 @@
       "firstSeen": "2026-10-30",
       "lastSeen": "2026-10-30",
       "variantOf": null
+    },
+    "curse of resthaven endings": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "curse of resthaven gameplay": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "curse of resthaven guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:walkthrough",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "curse of resthaven how long to beat": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:beat",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "curse of resthaven metacritic": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:meta",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "curse of resthaven platforms": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "curse of resthaven voice actors": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:actors",
+        "google_suggest:二阶:voice",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "curse of resthaven walkthrough": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:gameplay",
+        "google_suggest:后缀:guide",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "curse of resthaven xbox": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-10-29T20:32:37.823Z"
+  "updatedAt": "2026-11-28T17:16:06.253Z"
 }

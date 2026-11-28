@@ -1,0 +1,47 @@
+{
+  "slug": "warotailivenexttothedemonkingscastlelol",
+  "game": "Warota: I Live Next to The Demon King's Castle LOL",
+  "runs": [
+    {
+      "at": "2026-11-28T17:09:42.139Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 56,
+      "dedup": 31,
+      "valid": 2,
+      "independent": 2,
+      "variants": 0,
+      "noise": 29,
+      "noiseRate": 0.9355,
+      "anchorRate": 0.0645,
+      "newKeywords": 2
+    }
+  ],
+  "keywords": {
+    "warota i live next to the demon king's castle lol": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "warota i live next to the demon king's castle lol review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-11-28T17:09:42.139Z"
+}

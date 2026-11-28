@@ -73,8 +73,8 @@ This is recorded as a P1 candidate in the matrix; if the coordinator wants a rer
 
 ## Deploy and Live Verification
 
-- Deployment URL: `https://nekoparasekaiconnectwiki-pg4ic2q90-zhaoq0103s-projects.vercel.app`
-- Production alias: `https://nekoparasekaiconnectwiki.vercel.app` (deploy script could not machine-confirm the alias; live content confirms the new build is serving).
+- Final deployment URL: `https://nekoparasekaiconnectwiki-knwvhrqbc-zhaoq0103s-projects.vercel.app` (second deploy, after a source-tier label fix; first was `nekoparasekaiconnectwiki-pg4ic2q90-…`).
+- Production alias: `https://nekoparasekaiconnectwiki.vercel.app` (deploy script could not machine-confirm the alias; live content confirms the new build is serving — the accessories page now shows the "Press release" tier label).
 - Live checks (via `dig` + `curl --resolve`, 216.198.79.195):
 
 | Path | HTTP | `<title>` | H1 count |

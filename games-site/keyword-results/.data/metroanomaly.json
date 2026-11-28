@@ -29,6 +29,21 @@
       "noiseRate": 0.4483,
       "anchorRate": 0.5517,
       "newKeywords": 0
+    },
+    {
+      "at": "2026-11-28T17:03:15.989Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 166,
+      "dedup": 94,
+      "valid": 43,
+      "independent": 41,
+      "variants": 2,
+      "noise": 51,
+      "noiseRate": 0.5426,
+      "anchorRate": 0.4574,
+      "newKeywords": 14
     }
   ],
   "keywords": {
@@ -39,31 +54,38 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "metro anomaly": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:all",
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:explained",
+        "google_suggest:二阶:play",
+        "google_suggest:二阶:release",
         "google_suggest:后缀:demo",
+        "google_suggest:后缀:guide",
         "google_suggest:后缀:price",
         "google_suggest:后缀:reddit",
         "google_suggest:后缀:release date",
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "metro anomaly all anomalies": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:all",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "metro anomaly demo": {
@@ -73,14 +95,24 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "metro anomaly explained": {
       "category": "Guide/Beginner",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:all",
+        "google_suggest:二阶:android",
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:free",
+        "google_suggest:二阶:gameplay",
+        "google_suggest:二阶:horror",
+        "google_suggest:二阶:mobile",
+        "google_suggest:二阶:play",
+        "google_suggest:二阶:release",
         "google_suggest:后缀:demo",
+        "google_suggest:后缀:guide",
         "google_suggest:后缀:multiplayer",
         "google_suggest:后缀:price",
         "google_suggest:后缀:reddit",
@@ -90,7 +122,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "metro anomaly for android": {
@@ -100,17 +132,19 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "metro anomaly free play": {
       "category": "Info/发售平台",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:free",
+        "google_suggest:二阶:play",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "metro anomaly game": {
@@ -120,7 +154,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "metro anomaly game cost": {
@@ -130,7 +164,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "metro anomaly game for android": {
@@ -141,8 +175,8 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
-      "variantOf": null
+      "lastSeen": "2026-11-29",
+      "variantOf": "metro anomaly game android"
     },
     "metro anomaly game mobile": {
       "category": "Other",
@@ -151,7 +185,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "metro anomaly game online": {
@@ -161,7 +195,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "metro anomaly game price": {
@@ -171,7 +205,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "metro anomaly game release date": {
@@ -181,18 +215,17 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "metro anomaly game size": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:品牌+game",
-        "google_suggest:裸词"
+        "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "metro anomaly game steam": {
@@ -202,17 +235,18 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "metro anomaly horror game": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:horror",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "metro anomaly mobile": {
@@ -222,18 +256,17 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "metro anomaly on steam download": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:探针:steam",
-        "google_suggest:裸词"
+        "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "metro anomaly on steam game download": {
@@ -263,17 +296,17 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "metro anomaly play online": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:裸词"
+        "google_suggest:二阶:play"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "metro anomaly price": {
@@ -283,7 +316,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "metro anomaly price on steam": {
@@ -293,17 +326,19 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "metro anomaly release date": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "metro anomaly steam": {
@@ -313,7 +348,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "metro anomaly steam game": {
@@ -323,7 +358,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-29",
       "variantOf": "metro anomaly game steam"
     },
     "metro anomaly steam price": {
@@ -333,18 +368,20 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "metro anomaly steam release date": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
         "google_suggest:后缀:release date",
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "metro anomaly system requirements": {
@@ -364,11 +401,152 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "is metro anomaly free on steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:free"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "is metro anomaly released": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "metro anomaly apk": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "metro anomaly apk android": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:apk"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "metro anomaly apk download for android latest version": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:apk"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "metro anomaly demo download": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "metro anomaly game android": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:android"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "metro anomaly game free": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:free",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "metro anomaly gameplay": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "metro anomaly guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "metro anomaly is free or paid": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:free"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "metro anomaly play store": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:play"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "metro anomaly ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "metro anomaly roblox": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-03T13:36:41.865Z"
+  "updatedAt": "2026-11-28T17:03:15.989Z"
 }

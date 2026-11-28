@@ -15,6 +15,21 @@
       "noiseRate": 0.7292,
       "anchorRate": 0.2708,
       "newKeywords": 13
+    },
+    {
+      "at": "2026-11-28T17:10:51.861Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 133,
+      "dedup": 97,
+      "valid": 21,
+      "independent": 21,
+      "variants": 0,
+      "noise": 76,
+      "noiseRate": 0.7835,
+      "anchorRate": 0.2165,
+      "newKeywords": 8
     }
   ],
   "keywords": {
@@ -22,6 +37,18 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:all",
+        "google_suggest:二阶:android",
+        "google_suggest:二阶:axe",
+        "google_suggest:二阶:best",
+        "google_suggest:二阶:cheat",
+        "google_suggest:二阶:gameplay",
+        "google_suggest:二阶:interest",
+        "google_suggest:二阶:map",
+        "google_suggest:二阶:recipes",
+        "google_suggest:二阶:steamdb",
+        "google_suggest:二阶:trainer",
+        "google_suggest:二阶:vendor",
         "google_suggest:后缀:demo",
         "google_suggest:后缀:guide",
         "google_suggest:后缀:how to",
@@ -35,7 +62,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "moonshiner simulator android": {
@@ -45,17 +72,19 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "moonshiner simulator best recipes": {
       "category": "Best/Ranking",
       "pageType": "3 Tier List",
       "sources": [
+        "google_suggest:二阶:best",
+        "google_suggest:二阶:recipes",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "moonshiner simulator gameplay": {
@@ -65,17 +94,18 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "moonshiner simulator guide": {
       "category": "Guide/Beginner",
       "pageType": "4 核心机制/Boss",
       "sources": [
-        "google_suggest:后缀:tips"
+        "google_suggest:后缀:tips",
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "moonshiner simulator how to get honey": {
@@ -85,17 +115,17 @@
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "moonshiner simulator mods": {
-      "category": "Other",
-      "pageType": "待定",
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
       "sources": [
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "moonshiner simulator pc": {
@@ -105,7 +135,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "moonshiner simulator recipes": {
@@ -115,7 +145,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "moonshiner simulator steam": {
@@ -125,18 +155,17 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "moonshiner simulator steam key": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:探针:steam",
-        "google_suggest:裸词"
+        "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "moonshiner simulator steamdb": {
@@ -146,7 +175,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "moonshiner simulator wiki": {
@@ -156,11 +185,95 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "moonshiner simulator all recipes": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:all",
+        "google_suggest:二阶:recipes",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "moonshiner simulator axe": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "moonshiner simulator cheat": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "moonshiner simulator cheat engine": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cheat"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "moonshiner simulator interest the vendor": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:interest",
+        "google_suggest:二阶:vendor",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "moonshiner simulator map": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "moonshiner simulator trainer": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "moonshiner simulator vendor": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-03T20:25:24.955Z"
+  "updatedAt": "2026-11-28T17:10:51.861Z"
 }

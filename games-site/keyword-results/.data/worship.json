@@ -15,6 +15,21 @@
       "noiseRate": 0.0379,
       "anchorRate": 0.9621,
       "newKeywords": 203
+    },
+    {
+      "at": "2026-11-28T16:57:47.472Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 391,
+      "dedup": 336,
+      "valid": 327,
+      "independent": 326,
+      "variants": 1,
+      "noise": 9,
+      "noiseRate": 0.0268,
+      "anchorRate": 0.9732,
+      "newKeywords": 143
     }
   ],
   "keywords": {
@@ -25,7 +40,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "always gateway worship release date": {
@@ -35,17 +50,18 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "amplifier worship release date": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:release",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "aphrodite worship guide": {
@@ -55,7 +71,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "apollo worship guide": {
@@ -65,7 +81,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "asake worship release date": {
@@ -85,7 +101,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "beginner worship guitar": {
@@ -95,7 +111,7 @@
         "google_suggest:后缀:beginner guide"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "beginner's guide to worship piano": {
@@ -105,7 +121,7 @@
         "google_suggest:后缀:beginner guide"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "best worship build idleon": {
@@ -115,7 +131,7 @@
         "google_suggest:后缀:best build"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "best worship building civ 6": {
@@ -125,7 +141,7 @@
         "google_suggest:后缀:best build"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "body worship wiki": {
@@ -135,17 +151,18 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "braam worship wikipedia": {
       "category": "Info/发售平台",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:wikipedia",
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "buddha worship items": {
@@ -155,7 +172,7 @@
         "google_suggest:后缀:items"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "buddhist worship items": {
@@ -165,7 +182,7 @@
         "google_suggest:后缀:items"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "catholic worship items": {
@@ -175,7 +192,7 @@
         "google_suggest:后缀:items"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "celebrity worship reddit": {
@@ -185,17 +202,18 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "celtic worship wikipedia": {
       "category": "Info/发售平台",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:wikipedia",
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "christian worship items": {
@@ -205,7 +223,7 @@
         "google_suggest:后缀:items"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "copper worship items": {
@@ -215,77 +233,84 @@
         "google_suggest:后缀:items"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "demon worship in the bible": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:demon",
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "demon worship religion": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:demon",
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "demon worship symbol": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:demon",
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "demons worship jesus": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:demon",
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "demons worship shiva": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:demon",
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "demons worship song": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:demon",
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "demons worship song lyrics": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:demon",
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "devil worship reddit": {
@@ -295,7 +320,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "easy worship guide": {
@@ -305,7 +330,7 @@
         "google_suggest:后缀:beginner guide"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "easy worship price": {
@@ -315,7 +340,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "easy worship update": {
@@ -325,7 +350,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "elevation worship price": {
@@ -335,7 +360,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "elevation worship reddit": {
@@ -345,17 +370,18 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "elevation worship release date": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:release",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "elevation worship unlock code": {
@@ -365,7 +391,7 @@
         "google_suggest:后缀:unlock"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "elevation worship wiki": {
@@ -375,7 +401,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "family worship guide": {
@@ -385,7 +411,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "family worship guide joel beeke": {
@@ -395,7 +421,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "female worship reddit": {
@@ -405,7 +431,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "free worship update": {
@@ -415,7 +441,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "guided worship with vlad": {
@@ -425,7 +451,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "heart of worship release date": {
@@ -435,7 +461,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "hillsong worship reddit": {
@@ -445,7 +471,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "hillsong worship wiki": {
@@ -455,7 +481,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "hindu worship items": {
@@ -465,7 +491,7 @@
         "google_suggest:后缀:items"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "how to build a strong worship team": {
@@ -475,7 +501,7 @@
         "google_suggest:后缀:best build"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "idleon how to unlock worship": {
@@ -495,7 +521,7 @@
         "google_suggest:后缀:beginner guide"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "jewish worship items": {
@@ -505,7 +531,7 @@
         "google_suggest:后缀:items"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "jireh elevation worship release date": {
@@ -515,7 +541,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "lion elevation worship release date": {
@@ -525,47 +551,51 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "metal worship lab": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:metal",
         "google_suggest:后缀:meta"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "metal worship project band": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:metal",
         "google_suggest:后缀:meta"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "metal worship project holy forever": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:metal",
         "google_suggest:后缀:meta"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "metal worship project members": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:metal",
         "google_suggest:后缀:meta"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "muscle worship wiki": {
@@ -575,27 +605,29 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "nb worship wikipedia": {
       "category": "Info/发售平台",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:wikipedia",
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "ndc worship wikipedia": {
       "category": "Info/发售平台",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:wikipedia",
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "praise and worship": {
@@ -605,7 +637,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "praise elevation worship release date": {
@@ -615,7 +647,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "priceless worship": {
@@ -625,7 +657,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "priceless worship song": {
@@ -635,7 +667,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "reddit worship guitar": {
@@ -645,7 +677,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "reddit worship leaders": {
@@ -655,7 +687,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "reddit worship music": {
@@ -665,7 +697,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "reddit worship songs": {
@@ -675,7 +707,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "reddit worship taylor swift": {
@@ -685,7 +717,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "reddit worship women": {
@@ -705,7 +737,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "saturn worship wiki": {
@@ -715,7 +747,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "silver worship items": {
@@ -725,7 +757,7 @@
         "google_suggest:后缀:items"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "sun worship wiki": {
@@ -735,7 +767,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "trading of worship items": {
@@ -745,7 +777,7 @@
         "google_suggest:后缀:items"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "tribes victory worship release date": {
@@ -755,7 +787,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "update worship music": {
@@ -765,7 +797,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "updated worship songs": {
@@ -775,7 +807,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "washed elevation worship release date": {
@@ -785,7 +817,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "what is easy worship": {
@@ -795,7 +827,7 @@
         "google_suggest:后缀:beginner guide"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "what is worship and why do we worship": {
@@ -805,7 +837,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "what is worship in the catholic church": {
@@ -815,7 +847,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "who is a worship leader": {
@@ -835,7 +867,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "work is worship examples": {
@@ -845,7 +877,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship and tribute release date": {
@@ -855,7 +887,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship artistry price": {
@@ -865,7 +897,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship beginner piano": {
@@ -875,7 +907,7 @@
         "google_suggest:后缀:beginner guide"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship best": {
@@ -885,7 +917,7 @@
         "google_suggest:后缀:best build"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship best 2024": {
@@ -895,17 +927,18 @@
         "google_suggest:后缀:best build"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship best songs": {
       "category": "Best/Ranking",
       "pageType": "3 Tier List",
       "sources": [
+        "google_suggest:二阶:best",
         "google_suggest:后缀:best build"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship bill graham": {
@@ -925,7 +958,7 @@
         "google_suggest:后缀:best build"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship characteristics": {
@@ -945,7 +978,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship definition": {
@@ -956,7 +989,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship demon": {
@@ -966,17 +999,18 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship demon game": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:demon",
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship demon gameplay": {
@@ -986,7 +1020,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship demon roguelite": {
@@ -996,18 +1030,19 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship demon steam": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:demon",
         "google_suggest:后缀:demo",
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship demon trainer": {
@@ -1017,7 +1052,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship demon trollge": {
@@ -1037,7 +1072,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship dj wiki": {
@@ -1047,7 +1082,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship dnb wiki": {
@@ -1057,7 +1092,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship events near me": {
@@ -1067,7 +1102,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship explained": {
@@ -1077,7 +1112,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship flags price": {
@@ -1087,7 +1122,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship for beginners": {
@@ -1097,7 +1132,7 @@
         "google_suggest:后缀:beginner guide"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship game discord": {
@@ -1137,7 +1172,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship game guide": {
@@ -1168,7 +1203,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship game ps5 release date": {
@@ -1179,18 +1214,18 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship game release date": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:后缀:release date",
-        "google_suggest:品牌+game"
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship game steam": {
@@ -1200,7 +1235,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship game switch": {
@@ -1221,7 +1256,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship game xbox": {
@@ -1241,7 +1276,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship games for kids": {
@@ -1251,7 +1286,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship games for youth": {
@@ -1261,7 +1296,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship guide book": {
@@ -1271,7 +1306,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship guide cookie clicker": {
@@ -1281,7 +1316,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship guide cues": {
@@ -1291,7 +1326,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship guide idleon": {
@@ -1311,7 +1346,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship guide tracks": {
@@ -1321,7 +1356,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship guidelines": {
@@ -1331,17 +1366,18 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship guitar skills": {
       "category": "Build/Class",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:guitar",
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship guitar skills academy": {
@@ -1351,7 +1387,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship guitar skills login": {
@@ -1361,7 +1397,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship guitar skills review": {
@@ -1371,7 +1407,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship guitar skills youtube": {
@@ -1381,7 +1417,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship in spanish": {
@@ -1391,7 +1427,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship in spirit and truth": {
@@ -1401,7 +1437,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship initiative": {
@@ -1411,7 +1447,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship items hsn code": {
@@ -1421,7 +1457,7 @@
         "google_suggest:后缀:items"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship items in english": {
@@ -1431,7 +1467,7 @@
         "google_suggest:后缀:items"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship items meaning in hindi": {
@@ -1441,7 +1477,7 @@
         "google_suggest:后缀:items"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship items near me": {
@@ -1451,7 +1487,7 @@
         "google_suggest:后缀:items"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship items shop": {
@@ -1461,7 +1497,7 @@
         "google_suggest:后缀:items"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship leader description": {
@@ -1479,11 +1515,10 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:后缀:characters",
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship leader skills": {
@@ -1493,7 +1528,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship leader skills resume": {
@@ -1503,7 +1538,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship meaning": {
@@ -1523,87 +1558,95 @@
         "google_suggest:后缀:meta"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship metal archives": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:metal",
         "google_suggest:后缀:meta"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship metal bands": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:metal",
         "google_suggest:后缀:meta"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship metal music": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:metal",
         "google_suggest:后缀:meta"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship metal project": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:metal",
         "google_suggest:后缀:meta"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship metal songs": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:metal",
         "google_suggest:后缀:meta"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship metal website": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:metal",
         "google_suggest:后缀:meta"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship metalcore": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:metal",
         "google_suggest:后缀:meta"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship metallum": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:metal",
         "google_suggest:后缀:meta"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship metaphor": {
@@ -1613,7 +1656,7 @@
         "google_suggest:后缀:meta"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship metaphysical meaning": {
@@ -1623,7 +1666,7 @@
         "google_suggest:后缀:meta"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship mtg price": {
@@ -1633,7 +1676,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship music": {
@@ -1643,7 +1686,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship music top 10": {
@@ -1653,27 +1696,29 @@
         "google_suggest:后缀:tier list"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship music youtube": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:music",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship music. wikipedia": {
       "category": "Info/发售平台",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:wikipedia",
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship online": {
@@ -1683,7 +1728,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship online price": {
@@ -1693,7 +1738,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship perfume price": {
@@ -1703,7 +1748,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship piano skills": {
@@ -1713,7 +1758,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship playstation": {
@@ -1723,7 +1768,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship price in india": {
@@ -1733,7 +1778,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship ps4": {
@@ -1743,7 +1788,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship reddit coachella": {
@@ -1753,7 +1798,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship reddit dnb": {
@@ -1763,7 +1808,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship share price": {
@@ -1773,7 +1818,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship size guide": {
@@ -1783,7 +1828,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship skillfully scripture": {
@@ -1793,7 +1838,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship song tier list": {
@@ -1803,17 +1848,18 @@
         "google_suggest:后缀:tier list"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship songs": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:song",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship steam game": {
@@ -1823,7 +1869,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": "worship game steam"
     },
     "worship steam key": {
@@ -1833,7 +1879,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship steamdb": {
@@ -1843,7 +1889,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship stems": {
@@ -1853,7 +1899,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship synonym": {
@@ -1863,7 +1909,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship tcg": {
@@ -1873,7 +1919,7 @@
         "google_suggest:后缀:tier list"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship tcgplayer": {
@@ -1883,7 +1929,7 @@
         "google_suggest:后缀:tier list"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship team best practices": {
@@ -1893,7 +1939,7 @@
         "google_suggest:后缀:best build"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship team guidelines": {
@@ -1903,7 +1949,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship team guidelines template": {
@@ -1913,7 +1959,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship team skills": {
@@ -1923,7 +1969,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship ticket prices": {
@@ -1933,7 +1979,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship tips": {
@@ -1953,7 +1999,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship tools price": {
@@ -1963,7 +2009,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship tools update": {
@@ -1973,7 +2019,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship unlocked": {
@@ -1983,7 +2029,7 @@
         "google_suggest:后缀:unlock"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship unplugged": {
@@ -1993,7 +2039,7 @@
         "google_suggest:后缀:unlock"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship unscramble": {
@@ -2003,7 +2049,7 @@
         "google_suggest:后缀:unlock"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship unworldly": {
@@ -2013,7 +2059,7 @@
         "google_suggest:后缀:unlock"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship upgrade": {
@@ -2023,7 +2069,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worship wikipedia": {
@@ -2043,7 +2089,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "worthy elevation worship release date": {
@@ -2053,11 +2099,1458 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "athena worship guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "baal worship wikipedia": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:wikipedia"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "best worship beats": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "best worship medley": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "best worship mix": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "best worship music": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "best worship songs 2025": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "best worship songs 2026": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "best worship songs for quiet time": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "best worship songs mix": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "best worship songs non stop luganda": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "best worship songs of all time": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "best worship songs swahili": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "best worship songs tagalog": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "body worship wikipedia": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:wikipedia"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "death worship wikipedia": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:wikipedia"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "demon worship movies": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:demon",
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "demon worship reddit": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:demon"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "elevation worship dates": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:date"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "elevation worship dates 2025": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:date"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "elevation worship dates 2026": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:date"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "elevation worship praise lyrics": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:elevation"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "elevation worship release": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "elevation worship wikipedia": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:wikipedia"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "hillsong worship dates": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:date"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "hillsong worship wikipedia": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:wikipedia"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "idleon unlock worship": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:unlock"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "idleon worship tower tier list": {
+      "category": "Tier List",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:后缀:tier list"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "lo worship wikipedia": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:wikipedia"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "loj worship wikipedia": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:wikipedia"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "metal worship covers": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:metal"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "metal worship project trust in god": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:metal"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "metal worship project way maker": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:metal"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "new worship releases": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "new worship releases 2025": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "new worship releases 2026": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "rattle elevation worship release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "release worship song": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "saturn worship wikipedia": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:wikipedia",
+        "google_suggest:后缀:wiki"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "seu worship dates": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:date"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "symphony worship wikipedia": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:wikipedia"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "women worship reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship 2026 dates": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:date"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship best 2025": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship best bible verse": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship concerts near me": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship conference dates": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:date"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship date auckland": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:date"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship date meaning": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:date"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship dates": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:date"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship elevation 2026": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:elevation"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship elevation album": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:elevation"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship elevation chords": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:elevation"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship elevation church": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:elevation"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship elevation concert": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:elevation"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship elevation lyrics": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:elevation"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship elevation merch": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:elevation"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship elevation music": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:elevation"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship elevation playlist": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:elevation"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship elevation praise": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:elevation"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship elevation songs": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:elevation"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship elevation tickets": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:elevation"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship elevation tour": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:elevation"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship elevation youtube": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:elevation"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship game bell puzzle": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship game bosses": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship game puzzles": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship game reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship game review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship game shape the unspeakable": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship game summoning circle": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship game walkthrough": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship guitar academy": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:guitar"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship guitar chords": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:guitar"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship guitar lessons": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:guitar"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship guitar lessons near me": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:guitar"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship guitar mastery": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:guitar"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship guitar music": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:guitar"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship guitar pedalboard": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:guitar"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship guitar pedals": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:guitar"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship guitar resources": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:guitar"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship guitar songs": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:guitar"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship guitar sound": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:guitar"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship guitar tabs": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:guitar"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship guitar tone": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:guitar"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship guitar tutorials": {
+      "category": "Guide/Beginner",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:guitar"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship house wikipedia": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:wikipedia"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship london date": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:date"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship music 2026": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:music"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship music academy": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:music"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship music academy login": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:music"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship music chords": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:music"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship music definition": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:music"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship music for kids": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:music"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship music hillsong": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:music"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship music in spanish translation": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:music"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship music instrumental": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:music"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship music instrumental only": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:music"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship music playlist": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:music"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship music songs": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:music"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship music to sleep by": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:music"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship music with lyrics": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:music"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship nz dates": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:date"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship song released today": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship songs 2026": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:song",
+        "google_suggest:二阶:songs"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship songs about faith": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:song",
+        "google_suggest:二阶:songs"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship songs about forgiveness": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:song",
+        "google_suggest:二阶:songs"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship songs about peace": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:song",
+        "google_suggest:二阶:songs"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship songs about prayer": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:song",
+        "google_suggest:二阶:songs"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship songs about surrender": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:song",
+        "google_suggest:二阶:songs"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship songs about the holy spirit": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:song",
+        "google_suggest:二阶:songs"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship songs chords": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:song",
+        "google_suggest:二阶:songs"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship songs for kids": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:song",
+        "google_suggest:二阶:songs"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship songs for thanksgiving": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:songs"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship songs list": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:song",
+        "google_suggest:二阶:songs"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship songs playlist": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:song",
+        "google_suggest:二阶:songs"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship songs popular": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:song",
+        "google_suggest:二阶:songs"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship songs released in 2016": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship songs released in 2021": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship songs released in 2024": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship songs released in 2025": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship songs released in 2026": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship songs with lyrics": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:song",
+        "google_suggest:二阶:songs"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship songs youtube": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:song",
+        "google_suggest:二阶:songs"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship team app": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:team"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship team auditions": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:team"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship team devotional": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:team"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship team devotional verses": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:team"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship team devotions free pdf": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:team"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship team gift ideas": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:team"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship team handbook": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:team"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship team login": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:team"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship team logos": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:team"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship team meaning": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:team"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship team memes": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:team"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship team outfits": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:team"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship team outfits ideas": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:team"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship team shirts": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:team"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship team training": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:team"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship tour dates": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:date"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship tour dates 2026": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:date"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "worship your demons": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:demon"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-04T20:27:22.218Z"
+  "updatedAt": "2026-11-28T16:57:47.472Z"
 }

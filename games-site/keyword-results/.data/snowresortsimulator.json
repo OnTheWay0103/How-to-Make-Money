@@ -15,6 +15,21 @@
       "noiseRate": 0.7143,
       "anchorRate": 0.2857,
       "newKeywords": 18
+    },
+    {
+      "at": "2026-11-28T17:04:24.802Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 169,
+      "dedup": 100,
+      "valid": 18,
+      "independent": 18,
+      "variants": 0,
+      "noise": 82,
+      "noiseRate": 0.82,
+      "anchorRate": 0.18,
+      "newKeywords": 0
     }
   ],
   "keywords": {
@@ -22,6 +37,17 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:achievements",
+        "google_suggest:二阶:breakfast",
+        "google_suggest:二阶:engine",
+        "google_suggest:二阶:free",
+        "google_suggest:二阶:hidden",
+        "google_suggest:二阶:key",
+        "google_suggest:二阶:prologue",
+        "google_suggest:二阶:room",
+        "google_suggest:二阶:steamdb",
+        "google_suggest:二阶:switch",
+        "google_suggest:二阶:xbox",
         "google_suggest:后缀:beginner guide",
         "google_suggest:后缀:best layout",
         "google_suggest:后缀:demo",
@@ -42,7 +68,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "snow resort simulator 2": {
@@ -52,7 +78,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "snow resort simulator 3": {
@@ -62,7 +88,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "snow resort simulator breakfast": {
@@ -72,17 +98,19 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "snow resort simulator cheat engine": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:cheat",
+        "google_suggest:二阶:engine",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "snow resort simulator free": {
@@ -92,7 +120,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "snow resort simulator game": {
@@ -102,27 +130,29 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "snow resort simulator hidden achievements": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:achievements",
+        "google_suggest:二阶:hidden",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "snow resort simulator mods": {
-      "category": "Other",
-      "pageType": "待定",
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
       "sources": [
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "snow resort simulator multiplayer": {
@@ -132,7 +162,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "snow resort simulator prologue": {
@@ -142,7 +172,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "snow resort simulator ps5": {
@@ -152,17 +182,18 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "snow resort simulator room service": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:room",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "snow resort simulator steam": {
@@ -172,17 +203,18 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "snow resort simulator steam key": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:key",
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "snow resort simulator steamdb": {
@@ -192,7 +224,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "snow resort simulator switch": {
@@ -202,7 +234,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "snow resort simulator xbox": {
@@ -212,11 +244,11 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-04T20:28:12.947Z"
+  "updatedAt": "2026-11-28T17:04:24.802Z"
 }

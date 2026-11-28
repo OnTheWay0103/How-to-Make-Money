@@ -1,0 +1,50 @@
+{
+  "date": "2026-11-29",
+  "rows": [
+    {
+      "site": "shiftatmidnightwiki",
+      "types": ["扩充", "修正"],
+      "guides": ["traps-disappearing-guide"],
+      "qa": "PASS",
+      "url": "https://shiftatmidnightwiki.vercel.app/guides/traps-disappearing-guide",
+      "verify": "200",
+      "commit": "d5a695ec",
+      "words": 1499
+    },
+    {
+      "site": "nekoparasekaiconnectwiki",
+      "types": ["新建站"],
+      "guides": [
+        "beginner-guide",
+        "codes",
+        "characters",
+        "team-building",
+        "accessories-comm-mode",
+        "platforms-faq"
+      ],
+      "qa": "PASS",
+      "url": "https://nekoparasekaiconnectwiki.vercel.app/",
+      "verify": "200",
+      "commit": "5df33967",
+      "words": 8008
+    },
+    {
+      "site": "mainsequencewiki",
+      "types": ["新建站"],
+      "guides": [
+        "beginner-guide",
+        "research-guide",
+        "conveyor-throughput-factory-ratios",
+        "co-op-multiplayer",
+        "ship-building",
+        "station-building",
+        "faq-controls-performance"
+      ],
+      "qa": "PASS",
+      "url": "https://mainsequencewiki.vercel.app/",
+      "verify": "200",
+      "commit": "e9c27e0b",
+      "words": 9156
+    }
+  ]
+}

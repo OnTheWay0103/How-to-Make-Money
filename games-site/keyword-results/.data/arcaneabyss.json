@@ -1,0 +1,56 @@
+{
+  "slug": "arcaneabyss",
+  "game": "Arcane Abyss",
+  "runs": [
+    {
+      "at": "2026-11-28T16:56:41.030Z",
+      "locale": "en",
+      "requests": 23,
+      "failures": 0,
+      "raw": 34,
+      "dedup": 29,
+      "valid": 3,
+      "independent": 3,
+      "variants": 0,
+      "noise": 26,
+      "noiseRate": 0.8966,
+      "anchorRate": 0.1034,
+      "newKeywords": 3
+    }
+  ],
+  "keywords": {
+    "arcane abyss": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:knife"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "arcane abyss bazaar": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "arcane abyss knife": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-11-28T16:56:41.030Z"
+}
