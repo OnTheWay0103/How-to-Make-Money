@@ -45,6 +45,35 @@
       "verify": "200",
       "commit": "e9c27e0b",
       "words": 9156
+    },
+    {
+      "site": "shiftatmidnightwiki",
+      "types": ["扩充"],
+      "guides": ["private-lobby-guide"],
+      "qa": "PASS",
+      "url": "https://shiftatmidnightwiki.vercel.app/guides/private-lobby-guide",
+      "verify": "200",
+      "commit": "3e1d8cf6",
+      "words": 1322
+    },
+    {
+      "site": "huntingsimulator3wiki",
+      "types": ["新建站"],
+      "guides": [
+        "hunting-simulator-3-beginner-guide",
+        "hunting-simulator-3-animal-list",
+        "hunting-simulator-3-maps-guide",
+        "hunting-simulator-3-money-guide",
+        "hunting-simulator-3-weapons-guide",
+        "hunting-simulator-3-simfauna-guide",
+        "hunting-simulator-3-trophy-guide",
+        "hunting-simulator-3-multiplayer-crossplay"
+      ],
+      "qa": "PASS",
+      "url": "https://huntingsimulator3wiki.vercel.app/",
+      "verify": "200",
+      "commit": "da0fe500",
+      "words": 10338
     }
   ]
 }
