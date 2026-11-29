@@ -858,5 +858,35 @@
       "hash": "9429d2ed70bf",
       "deployedAt": "2026-11-28T16:24:37.157Z"
     }
+  },
+  "nekoparasekaiconnectwiki": {
+    "global": {
+      "hash": "14a58dd925c3",
+      "deployedAt": "2026-11-29T00:34:23.495Z"
+    },
+    "guide": {
+      "hash": "b3206137be08",
+      "deployedAt": "2026-11-29T00:34:23.495Z"
+    }
+  },
+  "mainsequencewiki": {
+    "global": {
+      "hash": "81c4de44974a",
+      "deployedAt": "2026-11-29T00:35:11.033Z"
+    },
+    "guide": {
+      "hash": "38a432dd9fc8",
+      "deployedAt": "2026-11-29T00:35:11.033Z"
+    }
+  },
+  "pixelgun2wiki": {
+    "global": {
+      "hash": "aedd8664d69c",
+      "deployedAt": "2026-11-29T00:35:54.900Z"
+    },
+    "guide": {
+      "hash": "651ee94c003a",
+      "deployedAt": "2026-11-29T00:35:54.900Z"
+    }
   }
 }
