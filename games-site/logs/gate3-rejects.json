@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-11-28T20:30:32.585Z",
+  "updatedAt": "2026-11-29T13:04:45.793Z",
   "rejects": {
     "autoimmune": {
       "name": "Auto Immune",
@@ -61,6 +61,11 @@
       "name": "lucky me",
       "reason": "撞名+不可写：词表大量指向 Lucky Me! 菲律宾方便面品牌（pancit/noodles/lomi/canton/promo/products/big）与 Hilary Duff『Lucky Me』；Steam appid 5052710 实为真人互动 FMV 恋爱游戏（无 codes/tier list/boss/classes/items），攻略型 16 条基本是别家『Lucky Me』手游（OMFG Lucky Me 兑换码）或通用噪声，无法据词写页",
       "rejectedAt": "2026-11-28T20:30:32.585Z"
+    },
+    "ratgame": {
+      "name": "ratgame",
+      "reason": "2026-11-29 21:00 人工扫词表：撞名严重——Codes 6 条全是 Roblox《Rat Game》(rat game roblox code/cheese rat game roblox)，另有 tank rat game / hela rat game / sudoku/board game/PS1/Wii/Gameboy/for cats 等异作与通用词；指向 Sokpop Steam appid 3347910 的仅 steam/co-op/horror/mods/characters/map 少数。92 独立词与 16 攻略型严重虚高，无法据词填 8 页。MUST NOT 建站",
+      "rejectedAt": "2026-11-29T13:04:45.792Z"
     }
   }
 }

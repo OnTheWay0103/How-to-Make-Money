@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-11-28T20:30:32.560Z",
+  "updatedAt": "2026-11-29T13:04:06.862Z",
   "verdicts": {
     "callofdutymodernwarfare4": {
       "name": "Call of Duty: Modern Warfare 4",
@@ -251,14 +251,14 @@
     },
     "atmosfar": {
       "name": "ATMOSFAR",
-      "note": "无专属 wiki，仅商店/媒体/Baike 单篇（Gematsu/IGN/Steam）",
-      "checkedAt": "2026-11-28T20:30:32.532Z",
-      "p": 0
+      "note": "2026-11-29 21:00 SERP: atmosfar-game.wiki 独立粉丝 wiki（Wasp/Cloud Cruiser/exploration/co-op/specs/EA updates，含 /zh/，厚站 1）；无 Fandom/Game8/IGN 专属 hub。P=1<3",
+      "checkedAt": "2026-11-29T13:04:06.834Z",
+      "p": 1
     },
     "ratgame": {
       "name": "Rat Game",
-      "note": "无专属 wiki，仅 Steam/聚合站单篇（4Gamers/Game*Spark/DekuDeals）",
-      "checkedAt": "2026-11-28T20:30:32.560Z",
+      "note": "2026-11-29 21:00 SERP: 无专属 wiki，仅 Steam 商店页与聚合站（weloveit/steampeek/4Gamers 单篇），无 Fandom。P=0<3",
+      "checkedAt": "2026-11-29T13:04:06.861Z",
       "p": 0
     },
     "kaetram": {
@@ -281,8 +281,8 @@
     },
     "huntingsimulator3": {
       "name": "Hunting Simulator 3",
-      "note": "两个专属同域 wiki：huntingsimulator3.wiki + huntingsimulator3-wiki.wiki（均厚站）；官方 nacon 指南不计",
-      "checkedAt": "2026-11-28T20:30:32.504Z",
+      "note": "2026-11-29 21:00 SERP: huntingsimulator3.wiki（动物/地图/武器/SimFauna 厚站）+ huntingsimulator3game.wiki（FAQ 厚站）两独立专属站；Nacon 官方 beginner guide 不计。P=2<3",
+      "checkedAt": "2026-11-29T13:04:06.804Z",
       "p": 2
     },
     "worship": {
