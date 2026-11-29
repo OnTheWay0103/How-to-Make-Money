@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-11-29T14:07:34.411Z",
+  "updatedAt": "2026-11-29T20:50:24.659Z",
   "rejects": {
     "autoimmune": {
       "name": "Auto Immune",
@@ -81,6 +81,11 @@
       "name": "stormforge",
       "reason": "2026-11-29 21:00 人工扫词表：撞名——词表混入 WoW 私服 Stormforge（stormforge wotlk / wow armory / frostmourne / warcraft / character boost / wow leveling guide）与 Materia RPG wiki；指向 Roboto Games 生存游戏 appid 2826790 的攻略型词不足 15，158/15 虚高",
       "rejectedAt": "2026-11-29T14:07:34.410Z"
+    },
+    "crystalcore": {
+      "name": "Crystal Core",
+      "reason": "撞名：80 独立词绝大多数指向其它 Crystal Core —— Genshin Impact（locations/farming/nod krai/fontaine/catcher/trap）、Dying Light 2（blue/green/orange/violet/white locations）、Cobblemon/Minecraft、Hollow Knight、Hearthstone、David Burke LitRPG 书系（book 1-6/goodreads/amazon/david burke），另有 maxi dress/processor/values/meaning；指向 Steam appid 4505410 的词极少，攻略型≥8 属撞名虚高。WebSearch 'Crystal Core wiki' 返回的是 Minecraft SMP/Thaumcraft/GW2/Blade&Sorcery/书系，无本作专属站",
+      "rejectedAt": "2026-11-29T20:50:24.658Z"
     }
   }
 }

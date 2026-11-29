@@ -29,6 +29,21 @@
       "noiseRate": 0.7333,
       "anchorRate": 0.2667,
       "newKeywords": 0
+    },
+    {
+      "at": "2026-11-29T20:37:51.390Z",
+      "locale": "en",
+      "requests": 29,
+      "failures": 0,
+      "raw": 115,
+      "dedup": 65,
+      "valid": 12,
+      "independent": 12,
+      "variants": 0,
+      "noise": 53,
+      "noiseRate": 0.8154,
+      "anchorRate": 0.1846,
+      "newKeywords": 7
     }
   ],
   "keywords": {
@@ -49,17 +64,18 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-30",
       "variantOf": null
     },
     "astra bestiary guide": {
       "category": "Guide/Beginner",
       "pageType": "4 核心机制/Boss",
       "sources": [
+        "google_suggest:后缀:tips",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-30",
       "variantOf": null
     },
     "astra bestiary kickstarter": {
@@ -89,7 +105,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-30",
       "variantOf": null
     },
     "astra bestiary switch": {
@@ -99,7 +115,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-30",
       "variantOf": null
     },
     "astra bestiary wiki": {
@@ -109,11 +125,83 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-30",
+      "variantOf": null
+    },
+    "astra bestiary best starter": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "variantOf": null
+    },
+    "astra bestiary game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "variantOf": null
+    },
+    "astra bestiary instinct": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "variantOf": null
+    },
+    "astra bestiary platforms": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "variantOf": null
+    },
+    "astra bestiary reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "variantOf": null
+    },
+    "astra bestiary review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "variantOf": null
+    },
+    "astra bestiary starters": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:starter",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-03T13:32:15.399Z"
+  "updatedAt": "2026-11-29T20:37:51.390Z"
 }

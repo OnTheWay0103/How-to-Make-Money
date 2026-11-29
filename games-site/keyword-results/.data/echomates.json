@@ -29,6 +29,21 @@
       "noiseRate": 0.8072,
       "anchorRate": 0.1928,
       "newKeywords": 0
+    },
+    {
+      "at": "2026-11-29T20:31:09.915Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 165,
+      "dedup": 117,
+      "valid": 16,
+      "independent": 16,
+      "variants": 0,
+      "noise": 101,
+      "noiseRate": 0.8632,
+      "anchorRate": 0.1368,
+      "newKeywords": 4
     }
   ],
   "keywords": {
@@ -36,6 +51,16 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:download",
+        "google_suggest:二阶:free",
+        "google_suggest:二阶:release",
+        "google_suggest:二阶:выйдет",
+        "google_suggest:二阶:выхода",
+        "google_suggest:二阶:дата",
+        "google_suggest:二阶:когда",
+        "google_suggest:二阶:دانلود",
+        "google_suggest:二阶:گلد",
         "google_suggest:后缀:beginner guide",
         "google_suggest:后缀:codes",
         "google_suggest:后缀:demo",
@@ -49,7 +74,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-30",
       "variantOf": null
     },
     "echo mates demo": {
@@ -59,7 +84,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-30",
       "variantOf": null
     },
     "echo mates game": {
@@ -69,17 +94,19 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-30",
       "variantOf": null
     },
     "echo mates gold team": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:gold",
+        "google_suggest:二阶:team",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-30",
       "variantOf": null
     },
     "echo mates ka� tl": {
@@ -99,7 +126,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-30",
       "variantOf": null
     },
     "echo mates ps5": {
@@ -109,17 +136,19 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-30",
       "variantOf": null
     },
     "echo mates release date": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-30",
       "variantOf": null
     },
     "echo mates steam": {
@@ -129,17 +158,19 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-30",
       "variantOf": null
     },
     "echo mates дата выхода": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:выхода",
+        "google_suggest:二阶:дата",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-30",
       "variantOf": null
     },
     "echo mates скачать": {
@@ -166,20 +197,22 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:دانلود",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-30",
       "variantOf": null
     },
     "echo mates گلد تیم": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:گلد",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-30",
       "variantOf": null
     },
     "echo mates 游戏": {
@@ -189,7 +222,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
+      "lastSeen": "2026-11-30",
       "variantOf": null
     },
     "echo mates 遊戲": {
@@ -201,9 +234,53 @@
       "firstSeen": "2026-11-03",
       "lastSeen": "2026-11-03",
       "variantOf": null
+    },
+    "echo mates download": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:دانلود",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "variantOf": null
+    },
+    "echo mates free tp": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:free",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "variantOf": null
+    },
+    "echo mates mods": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "variantOf": null
+    },
+    "echo mates когда выйдет": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:выйдет",
+        "google_suggest:二阶:когда",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-03T13:35:41.948Z"
+  "updatedAt": "2026-11-29T20:31:09.915Z"
 }

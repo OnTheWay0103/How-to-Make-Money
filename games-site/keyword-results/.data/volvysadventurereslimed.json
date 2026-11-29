@@ -1,0 +1,58 @@
+{
+  "slug": "volvysadventurereslimed",
+  "game": "Volvy’s Adventure: Reslimed",
+  "runs": [
+    {
+      "at": "2026-11-29T20:43:31.635Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 105,
+      "dedup": 52,
+      "valid": 3,
+      "independent": 3,
+      "variants": 0,
+      "noise": 49,
+      "noiseRate": 0.9423,
+      "anchorRate": 0.0577,
+      "newKeywords": 3
+    }
+  ],
+  "keywords": {
+    "volvy’s adventure reslimed": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "variantOf": null
+    },
+    "volvy's adventure reslimed ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "variantOf": null
+    },
+    "volvy's adventure reslimed steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-11-29T20:43:31.635Z"
+}

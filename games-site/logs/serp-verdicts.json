@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-11-29T14:07:34.438Z",
+  "updatedAt": "2026-11-29T20:50:24.699Z",
   "verdicts": {
     "callofdutymodernwarfare4": {
       "name": "Call of Duty: Modern Warfare 4",
@@ -221,9 +221,9 @@
     },
     "chronoccg": {
       "name": "Chrono CCG",
-      "note": "2026-11-27 SERP：无专属攻略站/wiki；仅官方 playchrono.com/rules + SteamDB/Kickstarter/Gamersky 单篇，不计",
-      "checkedAt": "2026-11-26T20:03:29.678Z",
-      "p": 0
+      "note": "2026-11-30 SERP 命中 chronoccg.wiki（社区专属 wiki：294 卡/牌组/攻略/codes/tools，厚站 T=1）+ gamewiki.games/games/chrono-ccg 专属 hub（薄 0.5）；P=1.5<3，可建",
+      "checkedAt": "2026-11-29T20:50:24.698Z",
+      "p": 1.5
     },
     "deadasdisco": {
       "name": "deadasdisco",

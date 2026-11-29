@@ -1,6 +1,6 @@
 {
   "slug": "totalblademythology",
-  "game": "Total Blade",
+  "game": "Total Blade: Mythology",
   "runs": [
     {
       "at": "2026-11-03T20:23:30.225Z",
@@ -15,6 +15,21 @@
       "noiseRate": 0.8636,
       "anchorRate": 0.1364,
       "newKeywords": 6
+    },
+    {
+      "at": "2026-11-29T20:32:01.023Z",
+      "locale": "en",
+      "requests": 24,
+      "failures": 0,
+      "raw": 96,
+      "dedup": 62,
+      "valid": 7,
+      "independent": 7,
+      "variants": 0,
+      "noise": 55,
+      "noiseRate": 0.8871,
+      "anchorRate": 0.1129,
+      "newKeywords": 4
     }
   ],
   "keywords": {
@@ -55,17 +70,18 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-30",
       "variantOf": null
     },
     "total blade mythology demo": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:后缀:demo"
+        "google_suggest:后缀:demo",
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-30",
       "variantOf": null
     },
     "total blade mythology reddit": {
@@ -76,7 +92,52 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-30",
+      "variantOf": null
+    },
+    "total blade mythology cheats": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cheats",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "variantOf": null
+    },
+    "total blade mythology gameplay": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:gameplay",
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "variantOf": null
+    },
+    "total blade mythology review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "variantOf": null
+    },
+    "total blade mythology steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
       "variantOf": null
     }
   },
@@ -84,5 +145,5 @@
     "Total Blade Mythology"
   ],
   "locale": "en",
-  "updatedAt": "2026-11-03T20:23:30.225Z"
+  "updatedAt": "2026-11-29T20:32:01.023Z"
 }
