@@ -542,4 +542,9 @@ export const SITES: SiteConfig[] = [
     propertyId: '566197948',
     gaId: 'G-7SGRM7F6ZG',
   },
+  {
+    name: 'Chrono CCG Wiki',
+    propertyId: '566169857',
+    gaId: 'G-HTHL5KBMY6',
+  },
 ];

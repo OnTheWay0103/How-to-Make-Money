@@ -888,5 +888,25 @@
       "hash": "651ee94c003a",
       "deployedAt": "2026-11-29T00:35:54.900Z"
     }
+  },
+  "huntingsimulator3wiki": {
+    "global": {
+      "hash": "7b4194902399",
+      "deployedAt": "2026-11-29T23:42:26.062Z"
+    },
+    "guide": {
+      "hash": "b5e6966ed551",
+      "deployedAt": "2026-11-29T23:42:26.062Z"
+    }
+  },
+  "foundationgalacticfrontierwiki": {
+    "global": {
+      "hash": "58f1bab8755b",
+      "deployedAt": "2026-11-29T23:43:08.567Z"
+    },
+    "guide": {
+      "hash": "c59bd02fb6e9",
+      "deployedAt": "2026-11-29T23:43:08.567Z"
+    }
   }
 }
