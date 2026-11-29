@@ -15,6 +15,21 @@
       "noiseRate": 0.097,
       "anchorRate": 0.903,
       "newKeywords": 149
+    },
+    {
+      "at": "2026-11-29T13:53:18.730Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 345,
+      "dedup": 293,
+      "valid": 274,
+      "independent": 261,
+      "variants": 13,
+      "noise": 19,
+      "noiseRate": 0.0648,
+      "anchorRate": 0.9352,
+      "newKeywords": 133
     }
   ],
   "keywords": {
@@ -25,7 +40,7 @@
         "google_suggest:后缀:tier list"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "abasi pathos reddit": {
@@ -35,7 +50,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "def of pathos": {
@@ -45,7 +60,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "ethos logos pathos reddit": {
@@ -55,7 +70,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "ethos logos pathos wiki": {
@@ -65,7 +80,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "ethos logos pathos wiki fnf": {
@@ -85,7 +100,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "is pathos a rhetorical strategy": {
@@ -95,7 +110,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "lego pathos release date": {
@@ -105,17 +120,17 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos 2 map": {
-      "category": "Other",
+      "category": "Maps",
       "pageType": "4 核心机制/Boss",
       "sources": [
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos 2023": {
@@ -126,7 +141,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos adrenalin price": {
@@ -136,7 +151,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos ai": {
@@ -146,7 +161,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos ai reddit": {
@@ -156,7 +171,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos amplifier price": {
@@ -166,7 +181,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos artifact tier list": {
@@ -176,7 +191,7 @@
         "google_suggest:后缀:tier list"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos artifacts": {
@@ -186,7 +201,7 @@
         "google_suggest:后缀:items"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos audio price list": {
@@ -196,7 +211,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos aurium price": {
@@ -206,7 +221,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos b": {
@@ -216,7 +231,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos best armor": {
@@ -226,28 +241,30 @@
         "google_suggest:后缀:best build"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos best build": {
       "category": "Best/Ranking",
       "pageType": "3 Tier List",
       "sources": [
+        "google_suggest:二阶:best",
         "google_suggest:后缀:beginner guide"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos best class": {
       "category": "Best/Ranking",
       "pageType": "3 Tier List",
       "sources": [
+        "google_suggest:二阶:best",
         "google_suggest:后缀:beginner guide",
         "google_suggest:后缀:best build"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos best weapon": {
@@ -257,7 +274,7 @@
         "google_suggest:后缀:best build"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos bl": {
@@ -267,7 +284,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos boston": {
@@ -277,7 +294,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos builds": {
@@ -287,7 +304,7 @@
         "google_suggest:后缀:best build"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos character examples": {
@@ -297,7 +314,7 @@
         "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos character meaning": {
@@ -307,7 +324,7 @@
         "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos characteristics": {
@@ -317,7 +334,7 @@
         "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos cla": {
@@ -327,7 +344,7 @@
         "google_suggest:后缀:classes"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos clamp": {
@@ -337,7 +354,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos clamp reddit": {
@@ -347,7 +364,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos clamp warframe": {
@@ -367,7 +384,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos clamp warframe wiki": {
@@ -377,7 +394,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos clamp wiki": {
@@ -387,7 +404,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos clamps": {
@@ -397,7 +414,7 @@
         "google_suggest:后缀:classes"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos code of ethics": {
@@ -427,17 +444,18 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos communications reviews": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:communications",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos communications reviews reddit": {
@@ -447,7 +465,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos communications wiki": {
@@ -457,7 +475,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos cr": {
@@ -477,7 +495,7 @@
         "google_suggest:后缀:items"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos de": {
@@ -487,7 +505,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos debate": {
@@ -497,7 +515,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos debate example": {
@@ -507,7 +525,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos definition": {
@@ -517,17 +535,18 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos definition literature": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:definition",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos definition literature example": {
@@ -537,7 +556,7 @@
         "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos demon": {
@@ -547,7 +566,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos des": {
@@ -557,7 +576,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos discount code reddit": {
@@ -567,37 +586,40 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos ethos logos": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:ethos",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos example in writing": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:example",
         "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos examples": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:example",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos game android": {
@@ -607,7 +629,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos game classes": {
@@ -618,7 +640,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos game download": {
@@ -628,7 +650,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos game guide": {
@@ -638,7 +660,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos game ios": {
@@ -648,7 +670,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos game multiplayer": {
@@ -659,7 +681,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos game of thrones": {
@@ -669,7 +691,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos game pc": {
@@ -679,7 +701,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos game reddit": {
@@ -690,7 +712,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos game review": {
@@ -700,7 +722,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos game roblox": {
@@ -710,7 +732,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos game tips": {
@@ -720,7 +742,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos game wiki": {
@@ -730,7 +752,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos gameplay": {
@@ -740,17 +762,17 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos greece map": {
-      "category": "Other",
+      "category": "Maps",
       "pageType": "4 核心机制/Boss",
       "sources": [
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos guide": {
@@ -760,7 +782,7 @@
         "google_suggest:后缀:beginner guide"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos ii wiki": {
@@ -770,17 +792,17 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos iii map": {
-      "category": "Other",
+      "category": "Maps",
       "pageType": "4 核心机制/Boss",
       "sources": [
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos iii wiki": {
@@ -790,7 +812,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos inpol price": {
@@ -807,10 +829,11 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:ios",
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos ios reddit": {
@@ -820,17 +843,17 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos island map": {
-      "category": "Other",
+      "category": "Maps",
       "pageType": "4 核心机制/Boss",
       "sources": [
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos kratos price": {
@@ -840,7 +863,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos lego": {
@@ -850,7 +873,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos levels": {
@@ -860,18 +883,19 @@
         "google_suggest:后缀:tier list"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos logos ethos meaning": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:logos",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
-      "variantOf": null
+      "lastSeen": "2026-11-29",
+      "variantOf": "pathos ethos logos meaning"
     },
     "pathos logos price": {
       "category": "Info/发售平台",
@@ -880,7 +904,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos ludovico einaudi release date": {
@@ -890,7 +914,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos maple cream wafer rolls": {
@@ -900,7 +924,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos mobile game": {
@@ -911,7 +935,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos mu": {
@@ -921,7 +945,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos nethack beginners guide": {
@@ -931,17 +955,18 @@
         "google_suggest:后缀:beginner guide"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos nethack best build": {
       "category": "Best/Ranking",
       "pageType": "3 Tier List",
       "sources": [
+        "google_suggest:二阶:best",
         "google_suggest:后缀:best build"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos nethack classes": {
@@ -951,57 +976,65 @@
         "google_suggest:后缀:classes"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos nethack codex best build": {
       "category": "Best/Ranking",
       "pageType": "1 Codes",
       "sources": [
+        "google_suggest:二阶:best",
+        "google_suggest:二阶:codex",
         "google_suggest:后缀:best build"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos nethack codex classes": {
       "category": "Codes",
       "pageType": "1 Codes",
       "sources": [
+        "google_suggest:二阶:codex",
         "google_suggest:后缀:classes"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos nethack codex multiplayer": {
       "category": "Codes",
       "pageType": "1 Codes",
       "sources": [
+        "google_suggest:二阶:codex",
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos nethack codex reddit": {
       "category": "Codes",
       "pageType": "1 Codes",
       "sources": [
+        "google_suggest:二阶:codex",
+        "google_suggest:二阶:nethack",
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos nethack codex steam": {
       "category": "Codes",
       "pageType": "1 Codes",
       "sources": [
+        "google_suggest:二阶:codex",
+        "google_suggest:二阶:nethack",
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos nethack codex update": {
@@ -1011,27 +1044,30 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos nethack codex wiki": {
       "category": "Codes",
       "pageType": "1 Codes",
       "sources": [
+        "google_suggest:二阶:codex",
+        "google_suggest:二阶:nethack",
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos nethack multiplayer": {
       "category": "Co-op/Multiplayer",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:nethack",
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos nethack skills": {
@@ -1041,17 +1077,18 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos nethack steam": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:nethack",
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos nethack update": {
@@ -1061,17 +1098,18 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos nethack wiki": {
       "category": "Info/发售平台",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:nethack",
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos new clients": {
@@ -1081,7 +1119,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos pandora's box": {
@@ -1091,7 +1129,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos picture examples": {
@@ -1102,7 +1140,7 @@
         "google_suggest:后缀:items"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos polymorph items": {
@@ -1112,7 +1150,7 @@
         "google_suggest:后缀:items"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos pr reddit": {
@@ -1122,7 +1160,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos price list": {
@@ -1132,7 +1170,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos pronunciation": {
@@ -1142,7 +1180,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos real": {
@@ -1152,7 +1190,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos records": {
@@ -1162,7 +1200,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos review": {
@@ -1172,27 +1210,29 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos roguelike steam": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:roguelike",
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos roguelike wiki": {
       "category": "Info/发售平台",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:roguelike",
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos salon prices": {
@@ -1202,7 +1242,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos share price": {
@@ -1212,7 +1252,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos skit": {
@@ -1222,7 +1262,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos socks": {
@@ -1232,7 +1272,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos speargun price": {
@@ -1242,7 +1282,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos statement examples": {
@@ -1252,7 +1292,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos stock price": {
@@ -1272,7 +1312,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos talents": {
@@ -1283,7 +1323,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos techniques": {
@@ -1293,7 +1333,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos tl": {
@@ -1303,7 +1343,7 @@
         "google_suggest:后缀:tier list"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos training": {
@@ -1313,7 +1353,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos tt price": {
@@ -1323,7 +1363,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos update": {
@@ -1333,7 +1373,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos upgrade": {
@@ -1343,7 +1383,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos utah": {
@@ -1353,7 +1393,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos wiki game": {
@@ -1363,7 +1403,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": "pathos game wiki"
     },
     "pathos wiki roblox": {
@@ -1373,7 +1413,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "pathos wikipedia": {
@@ -1383,7 +1423,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "rakujitsu no pathos reddit": {
@@ -1393,7 +1433,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "rakujitsu no pathos release date": {
@@ -1403,7 +1443,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "reddit pathos communications": {
@@ -1413,7 +1453,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "reddit pathos nethack": {
@@ -1423,17 +1463,17 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
-      "variantOf": null
+      "lastSeen": "2026-11-29",
+      "variantOf": "pathos nethack reddit"
     },
     "sci pathos map": {
-      "category": "Other",
+      "category": "Maps",
       "pageType": "4 核心机制/Boss",
       "sources": [
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "sci pathos wiki": {
@@ -1443,7 +1483,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "scp pathos wiki": {
@@ -1453,7 +1493,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "types of pathos": {
@@ -1464,7 +1504,7 @@
         "google_suggest:后缀:tier list"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "what is pathos": {
@@ -1472,11 +1512,10 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:后缀:classes",
-        "google_suggest:后缀:codes",
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "what is pathos in english": {
@@ -1493,11 +1532,10 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:后缀:characters",
-        "google_suggest:后缀:codes"
+        "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "why is pathos effective": {
@@ -1507,7 +1545,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "why is pathos important": {
@@ -1518,11 +1556,1357 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "benefits of pathos": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:best build",
+        "google_suggest:探针:skills",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "best pathos": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "best pathos ads": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "best pathos clamp farm": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "best pathos clamp farm 2025": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "best pathos clamp farm 2026": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "best pathos clamp farm warframe": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "best pathos clamp weapon": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "best pathos commercials": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "best pathos speargun": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "examples of using pathos": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:items"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "how to play pathos": {
+      "category": "How-to",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:后缀:multiplayer"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos analysis example": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos and ethos": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos clamp circuit": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:clamp"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos clamp farm 2026": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:clamp"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos clamp location": {
+      "category": "Other",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:clamp"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos clamp map": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:map"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos clamp resource booster": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:clamp"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos clamp store": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:clamp"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos clamp weapons": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:clamp"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos clamps farm": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:clamp"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos classes": {
+      "category": "Build/Class",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:clamp"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos codex nethack": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:codex"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos codex wiki": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:codex",
+        "google_suggest:后缀:wiki"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos communications chili piper": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:communications"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos communications cost": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:communications"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos communications email": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:communications"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos communications jeff": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:communications"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos communications laura cunningham": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:communications"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos communications lon news": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:communications"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos communications london": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:communications"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos communications marvin": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:communications"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos communications phone number": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:communications"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos communications plc": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:communications"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos communications spam": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:communications"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos communications stock": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:communications"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos communications text": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:communications"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos communications text message": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:communications"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos def": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": "def of pathos"
+    },
+    "pathos definition and examples": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:definition"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos definition ap lang": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:definition"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos definition deutsch": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:definition"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos definition dictionary": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:definition"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos definition english": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:definition"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos definition english literature": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:definition"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos definition greek": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:definition"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos definition in writing": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:definition"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos definition literature examples": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:definition"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos definition rhetoric": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:definition"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos definition short": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:definition"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos definition simple": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:definition"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos description": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos ethos and logos explained": {
+      "category": "Guide/Beginner",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ethos"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos ethos kairos": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ethos"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos ethos logos definition": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ethos"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos ethos logos examples": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ethos"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos ethos logos in writing": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ethos"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos ethos logos kairos": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ethos"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos ethos logos kairos definition": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ethos"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos ethos logos kairos meaning": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ethos"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos ethos logos meaning": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ethos"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos ethos logos pronunciation": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ethos"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos ethos logos simple definition": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ethos"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos ethos logos triangle": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ethos"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos ethos or logos": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ethos"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos ethos vs logos": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ethos"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos example advertisement": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:example"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos example commercial": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:example"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos examples english": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:examples"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos examples for students": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:example",
+        "google_suggest:二阶:examples"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos examples in ads": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:example",
+        "google_suggest:二阶:examples"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos examples in articles": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:example",
+        "google_suggest:二阶:examples"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos examples in literature": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:example",
+        "google_suggest:二阶:examples"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos examples in persuasive writing": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:example",
+        "google_suggest:二阶:examples"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos examples in real life": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:example",
+        "google_suggest:二阶:examples"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos examples in speeches": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:example",
+        "google_suggest:二阶:examples"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos examples pictures": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:example",
+        "google_suggest:二阶:examples"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos examples rhetoric": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:example",
+        "google_suggest:二阶:examples"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos examples sentences": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:example",
+        "google_suggest:二阶:examples"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos examples sentences for students": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:example",
+        "google_suggest:二阶:examples"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos in english class": {
+      "category": "Build/Class",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:classes"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos ios beach club": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ios"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos ios entry fee": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ios"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos ios events": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ios"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos ios game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ios"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": "pathos game ios"
+    },
+    "pathos ios greece menu": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ios"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos ios island": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ios"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos ios opening": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ios"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos ios owner": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ios"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos ios restaurant": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ios"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos ios restaurant menu": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ios"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos ios sunset": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ios"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos ios wedding": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ios"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos is best defined as": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos logos amp": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:logos"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos logos and ethos explained": {
+      "category": "Guide/Beginner",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:logos"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": "pathos ethos and logos explained"
+    },
+    "pathos logos ethos": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:logos"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": "pathos ethos logos"
+    },
+    "pathos logos ethos examples": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:logos"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": "pathos ethos logos examples"
+    },
+    "pathos logos ethos in advertising": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:logos"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos logos ethos kairos": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:logos"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": "pathos ethos logos kairos"
+    },
+    "pathos logos ethos kairos meaning": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:logos"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": "pathos ethos logos kairos meaning"
+    },
+    "pathos logos ethos mythos": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:logos"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos logos ethos triangle": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:logos"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": "pathos ethos logos triangle"
+    },
+    "pathos logos kairos": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:logos"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos logos meaning": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:logos"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos logos mkii": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:logos"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos logos mkii for sale": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:logos"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos logos or ethos": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:logos"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": "pathos ethos or logos"
+    },
+    "pathos nethack android": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:nethack"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos nethack codex": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:nethack"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": "pathos codex nethack"
+    },
+    "pathos nethack codex discord": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:codex"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos nethack codex guide": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:codex",
+        "google_suggest:二阶:nethack"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos nethack codex mods": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:nethack"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos nethack codex pc download": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:codex"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos nethack codex races": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:codex"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos nethack codex review": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:codex"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos nethack codex tips": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:codex"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos nethack codex windows": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:codex"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos nethack github": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:nethack"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos nethack mods": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:nethack"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos nethack pc": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:nethack"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos nethack polymorph": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:nethack"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos nethack reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:nethack"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos rogue": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:roguelike"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos roguelike guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:roguelike"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos roguelike reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:roguelike",
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos rpg": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:roguelike"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos sentence examples": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:clamp"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos watch price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos.inpol price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "pathos.ios dress code": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:ios"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "warframe best pathos clamps": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-03T20:21:05.279Z"
+  "updatedAt": "2026-11-29T13:53:18.730Z"
 }

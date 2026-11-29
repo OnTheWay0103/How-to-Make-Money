@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-11-29T13:04:06.862Z",
+  "updatedAt": "2026-11-29T14:07:34.438Z",
   "verdicts": {
     "callofdutymodernwarfare4": {
       "name": "Call of Duty: Modern Warfare 4",
@@ -301,6 +301,12 @@
       "name": "Pixel Gun 2",
       "note": "无专属 PG2 wiki：atwiki『ピクセルガン武器庫』武器库算薄站、namu.wiki 单篇文章不计、support.pixelgun2.com 官方不计",
       "checkedAt": "2026-11-28T20:30:32.476Z",
+      "p": 1
+    },
+    "foundationgalacticfrontier": {
+      "name": "foundationgalacticfrontier",
+      "note": "2026-11-29 21:00 SERP: 无专属 wiki/Fandom；clashiverse 有 Foundation wiki+crew 2 篇、murpo port occupation 指南、BlueStacks 多语新手、GameWith JP DB、GameRant DB；官方 foundation.game 指南不计。P=max(探测0, SERP1)=1<3",
+      "checkedAt": "2026-11-29T14:07:34.437Z",
       "p": 1
     }
   }

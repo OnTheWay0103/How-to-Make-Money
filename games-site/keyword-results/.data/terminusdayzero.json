@@ -1,0 +1,58 @@
+{
+  "slug": "terminusdayzero",
+  "game": "Terminus: Day Zero",
+  "runs": [
+    {
+      "at": "2026-11-29T14:00:58.618Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 32,
+      "dedup": 22,
+      "valid": 3,
+      "independent": 3,
+      "variants": 0,
+      "noise": 19,
+      "noiseRate": 0.8636,
+      "anchorRate": 0.1364,
+      "newKeywords": 3
+    }
+  ],
+  "keywords": {
+    "terminus day zero": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "terminus day zero game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "terminus day zero steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-11-29T14:00:58.618Z"
+}

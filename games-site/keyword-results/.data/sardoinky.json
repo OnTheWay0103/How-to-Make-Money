@@ -1,0 +1,25 @@
+{
+  "slug": "sardoinky",
+  "game": "Sardoinky",
+  "runs": [
+    {
+      "at": "2026-11-29T13:59:17.380Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 135,
+      "dedup": 103,
+      "valid": 0,
+      "independent": 0,
+      "variants": 0,
+      "noise": 103,
+      "noiseRate": 1,
+      "anchorRate": 0,
+      "newKeywords": 0
+    }
+  ],
+  "keywords": {},
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-11-29T13:59:17.380Z"
+}

@@ -15,6 +15,21 @@
       "noiseRate": 0.8065,
       "anchorRate": 0.1935,
       "newKeywords": 12
+    },
+    {
+      "at": "2026-11-29T14:05:54.500Z",
+      "locale": "en",
+      "requests": 30,
+      "failures": 0,
+      "raw": 117,
+      "dedup": 88,
+      "valid": 21,
+      "independent": 21,
+      "variants": 0,
+      "noise": 67,
+      "noiseRate": 0.7614,
+      "anchorRate": 0.2386,
+      "newKeywords": 9
     }
   ],
   "keywords": {
@@ -26,17 +41,19 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-10-31",
-      "lastSeen": "2026-10-31",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "into the crypt badge slap battles": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:裸词"
+        "google_suggest:二阶:battle",
+        "google_suggest:二阶:battles",
+        "google_suggest:二阶:slap"
       ],
       "firstSeen": "2026-10-31",
-      "lastSeen": "2026-10-31",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "into the crypt game": {
@@ -46,38 +63,41 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-31",
-      "lastSeen": "2026-10-31",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "into the crypt glove": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:coop",
         "google_suggest:后缀:guide",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-10-31",
-      "lastSeen": "2026-10-31",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "into the crypt of rays": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:裸词"
+        "google_suggest:二阶:rays"
       ],
       "firstSeen": "2026-10-31",
-      "lastSeen": "2026-10-31",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "into the crypt of rays tab": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:rays",
+        "google_suggest:二阶:tab",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-10-31",
-      "lastSeen": "2026-10-31",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "into the crypt review": {
@@ -87,18 +107,19 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-31",
-      "lastSeen": "2026-10-31",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "into the crypt sb": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:steamdb",
         "google_suggest:探针:skills",
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-10-31",
-      "lastSeen": "2026-10-31",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "into the crypt slap": {
@@ -108,7 +129,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-10-31",
-      "lastSeen": "2026-10-31",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "into the crypt slap battle": {
@@ -118,17 +139,20 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-10-31",
-      "lastSeen": "2026-10-31",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "into the crypt slap battles": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:battle",
+        "google_suggest:二阶:battles",
+        "google_suggest:二阶:slap",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-31",
-      "lastSeen": "2026-10-31",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "into the crypt steam": {
@@ -138,11 +162,107 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-31",
-      "lastSeen": "2026-10-31",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "how to get into the crypt badge slap battles": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:slap"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "how to get into the crypt slap battles": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:battle",
+        "google_suggest:二阶:battles",
+        "google_suggest:二阶:slap"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "into the crypt badge": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:battle",
+        "google_suggest:二阶:coop"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "into the crypt badge roblox": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:battle"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "into the crypt coop": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "into the crypt reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "into the crypt slap battles wiki": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:battle",
+        "google_suggest:二阶:battles",
+        "google_suggest:二阶:slap"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "into the crypt steamdb": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "into the crypt wow": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:coop"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-10-30T20:28:24.672Z"
+  "updatedAt": "2026-11-29T14:05:54.500Z"
 }

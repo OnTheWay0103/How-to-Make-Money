@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-11-29T13:04:45.793Z",
+  "updatedAt": "2026-11-29T14:07:34.411Z",
   "rejects": {
     "autoimmune": {
       "name": "Auto Immune",
@@ -66,6 +66,21 @@
       "name": "ratgame",
       "reason": "2026-11-29 21:00 人工扫词表：撞名严重——Codes 6 条全是 Roblox《Rat Game》(rat game roblox code/cheese rat game roblox)，另有 tank rat game / hela rat game / sudoku/board game/PS1/Wii/Gameboy/for cats 等异作与通用词；指向 Sokpop Steam appid 3347910 的仅 steam/co-op/horror/mods/characters/map 少数。92 独立词与 16 攻略型严重虚高，无法据词填 8 页。MUST NOT 建站",
       "rejectedAt": "2026-11-29T13:04:45.792Z"
+    },
+    "hood": {
+      "name": "hood",
+      "reason": "2026-11-29 21:00 人工扫词表：撞名严重——词表以 Roblox《da hood》(da hood codes/tier list/guns)、DC《red hood》(Nikke)、Robin Hood 民间传说/电影、hood mods bonelab、hood wars/rivals 为主；指向 Steam appid 5165390 的词极少。351 独立词/104 攻略型严重虚高，无法据词填 8 页",
+      "rejectedAt": "2026-11-29T14:07:34.356Z"
+    },
+    "pathos": {
+      "name": "pathos",
+      "reason": "2026-11-29 21:00 人工扫词表：撞名严重——词表以 Warframe『Pathos Clamp』(best pathos clamp farm warframe)、Pathos: Nethack Codex（另一款 roguelike，codes/wiki/classes/races）、修辞学术语 pathos（character meaning/characteristics/is best defined as）、best pathos ads 为主；指向 Steam appid 5062560 的仅 pathos artifact tier list 等少数。261/70 虚高",
+      "rejectedAt": "2026-11-29T14:07:34.383Z"
+    },
+    "stormforge": {
+      "name": "stormforge",
+      "reason": "2026-11-29 21:00 人工扫词表：撞名——词表混入 WoW 私服 Stormforge（stormforge wotlk / wow armory / frostmourne / warcraft / character boost / wow leveling guide）与 Materia RPG wiki；指向 Roboto Games 生存游戏 appid 2826790 的攻略型词不足 15，158/15 虚高",
+      "rejectedAt": "2026-11-29T14:07:34.410Z"
     }
   }
 }

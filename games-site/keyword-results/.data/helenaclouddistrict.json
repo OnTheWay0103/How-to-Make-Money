@@ -1,0 +1,80 @@
+{
+  "slug": "helenaclouddistrict",
+  "game": "HELENA : Cloud District",
+  "runs": [
+    {
+      "at": "2026-11-29T14:04:44.139Z",
+      "locale": "en",
+      "requests": 23,
+      "failures": 0,
+      "raw": 65,
+      "dedup": 46,
+      "valid": 5,
+      "independent": 5,
+      "variants": 0,
+      "noise": 41,
+      "noiseRate": 0.8913,
+      "anchorRate": 0.1087,
+      "newKeywords": 5
+    }
+  ],
+  "keywords": {
+    "helena cloud district": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "helena cloud district game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "helena cloud district steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "helena cloud district story": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:story",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "helena cloud district walkthrough": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:walkthrough",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-11-29T14:04:44.139Z"
+}

@@ -31,6 +31,21 @@
       "noiseRate": 0.8667,
       "anchorRate": 0.1333,
       "newKeywords": 2
+    },
+    {
+      "at": "2026-11-29T14:00:07.485Z",
+      "locale": "en",
+      "requests": 23,
+      "failures": 0,
+      "raw": 24,
+      "dedup": 16,
+      "valid": 2,
+      "independent": 2,
+      "variants": 0,
+      "noise": 14,
+      "noiseRate": 0.875,
+      "anchorRate": 0.125,
+      "newKeywords": 0
     }
   ],
   "keywords": {
@@ -41,7 +56,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "captive 3000 review": {
@@ -51,11 +66,11 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-06T00:18:29.185Z"
+  "updatedAt": "2026-11-29T14:00:07.485Z"
 }

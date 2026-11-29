@@ -15,6 +15,21 @@
       "noiseRate": 0.8981,
       "anchorRate": 0.1019,
       "newKeywords": 16
+    },
+    {
+      "at": "2026-11-29T13:49:02.659Z",
+      "locale": "en",
+      "requests": 32,
+      "failures": 0,
+      "raw": 191,
+      "dedup": 174,
+      "valid": 20,
+      "independent": 20,
+      "variants": 0,
+      "noise": 154,
+      "noiseRate": 0.8851,
+      "anchorRate": 0.1149,
+      "newKeywords": 8
     }
   ],
   "keywords": {
@@ -25,7 +40,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-02",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "meadgard discord": {
@@ -42,10 +57,11 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:gameplay",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-02",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "meadgard game ps5": {
@@ -57,7 +73,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-02",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "meadgard game release date": {
@@ -67,17 +83,18 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-02",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "meadgard game switch": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:switch",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-02",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "meadgard nintendo": {
@@ -94,10 +111,10 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:裸词"
+        "google_suggest:二阶:switch"
       ],
       "firstSeen": "2026-11-02",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "meadgard partner": {
@@ -117,7 +134,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-02",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "meadgard ps4": {
@@ -134,10 +151,12 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-02",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "meadgard steam": {
@@ -147,7 +166,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-02",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "meadgard switch": {
@@ -157,32 +176,117 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-02",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "meadgard switch release date": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:后缀:release date",
-        "google_suggest:裸词"
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
+        "google_suggest:二阶:switch",
+        "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-02",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     },
     "meadgard video game": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:video",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-02",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "meadgard game review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "meadgard gameplay": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "meadgard ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "meadgard quests": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "meadgard reviews": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "meadgard switch 2": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "meadgard trailer": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "variantOf": null
+    },
+    "meadgard xbox": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-01T20:37:54.951Z"
+  "updatedAt": "2026-11-29T13:49:02.659Z"
 }
