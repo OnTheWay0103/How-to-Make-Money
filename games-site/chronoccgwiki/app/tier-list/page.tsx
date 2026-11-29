@@ -1,9 +1,9 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Tier List — What to Prioritise First',
+  title: 'Chrono CCG Priority List: What to Build First',
   description:
-    "Chrono CCG tier list and priority order — an editorial ranking of what to unlock, build, or level first, based on the current build.",
+    "An editorial priority order for new Chrono CCG players: which deck pieces to build first, what to learn, and which purchases can wait for later.",
 };
 
 // TODO(per site): replace with a ranking you can defend. Rules:
@@ -12,7 +12,28 @@ export const metadata: Metadata = {
 //     you can describe; otherwise write "not published" instead of guessing.
 //   - If the game has no classes/weapon tiers, rename the page — see the
 //     page-type decision in docs/STRATEGY-内容生产.md.
-const PRIORITY_TIERS: { tier: string; items: string[]; note: string }[] = [];
+const PRIORITY_TIERS: { tier: string; items: string[]; note: string }[] = [
+  {
+    tier: 'S',
+    items: ['One legal Diver pair', 'Cheap Agents (1–3 energy)'],
+    note: 'Start with the deck, not with a single card. A legal deck is 42 cards led by two Divers, and the Divers decide which Syndicates you may use. A same-Syndicate pair narrows the pool but makes every draw more predictable. Cheap Agents matter because the player without the attack token has to block early; the board cap is six Agents.',
+  },
+  {
+    tier: 'A',
+    items: ['One Immortalize payoff', 'Fast and Immediate Actions'],
+    note: 'Pick one Agent whose Immortalize condition you can meet reliably; the transformation upgrades every copy in your hand and deck, so a supported flip is worth more than three half-supported ones. Fast Actions enter the Chain and pass priority; Immediate Actions do neither, which makes them the cleanest way to interact without giving the opponent a window.',
+  },
+  {
+    tier: 'B',
+    items: ['Energy Reserve discipline', 'A second Syndicate (only if needed)'],
+    note: 'Up to three unspent Energy Crystals carry into the next round, and Reserve energy can only pay for Actions. Banking energy before a big Action turn is a skill, not a gimmick. Splashing a second Syndicate widens your card pool but costs consistency; do it for a plan, never for one card.',
+  },
+  {
+    tier: 'C',
+    items: ['Timeline package', 'Expensive finishers', 'Cosmetics and bundles'],
+    note: 'Only one Timeline is active at a time, and its rules apply to both players, so a Timeline package is a commitment rather than a free upgrade. Expensive finishers are worth crafting once your curve can reach them. Store bundles, crystals and cosmetics are optional: finish the functional deck before spending on anything cosmetic.',
+  },
+];
 
 // 2026-11-09：空占位不允许上线。tier-list 在 sitemap 里以 0.8 提交，
 // 留空等于主动让搜索引擎收录一张「The ranking is being built.」的空页
@@ -29,7 +50,7 @@ if (PRIORITY_TIERS.length === 0) {
 export default function TierListPage() {
   return (
     <div className="max-w-3xl mx-auto px-4 py-12">
-      <h1 className="text-3xl md:text-4xl font-bold text-white mb-2">Chrono CCG Tier List</h1>
+      <h1 className="text-3xl md:text-4xl font-bold text-white mb-2">Chrono CCG Priority List: What to Build First</h1>
       <p className="text-gray-400 mb-2">
         An editorial priority order, not a datamined power ranking.
       </p>
