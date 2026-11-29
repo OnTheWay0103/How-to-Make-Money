@@ -537,4 +537,9 @@ export const SITES: SiteConfig[] = [
     propertyId: '566157958',
     gaId: 'G-7XSRGYHKN6',
   },
+  {
+    name: 'Foundation: Galactic Frontier Wiki',
+    propertyId: '566197948',
+    gaId: 'G-7SGRM7F6ZG',
+  },
 ];

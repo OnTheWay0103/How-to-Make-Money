@@ -99,6 +99,7 @@
 | 88 | 🆕 nekoparasekaiconnectwiki | ❓ | 6 | nekoparasekaiconnectwiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 | 89 | 🆕 pixelgun2wiki | ❓ | 7 | pixelgun2wiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 | 90 | 🆕 huntingsimulator3wiki | ❓ | 8 | huntingsimulator3wiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
+| 91 | 🆕 foundationgalacticfrontierwiki | ❓ | 8 | foundationgalacticfrontierwiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 <!-- AUTO-END:overview-table -->
 
 ---
@@ -188,11 +189,11 @@
 <!-- AUTO-START:summary -->
 | 指标 | 数值 |
 |------|:--:|
-| **总站点数** | 90 |
-| **总攻略数** | 1477 |
-| **Vercel 部署** | 90/90 ✅ |
-| **GA4 已配置** | 90/90 |
-| **GSC 文件部署** | 90/90 ✅（账户级令牌，所有站共用同一文件） |
+| **总站点数** | 91 |
+| **总攻略数** | 1485 |
+| **Vercel 部署** | 91/91 ✅ |
+| **GA4 已配置** | 91/91 |
+| **GSC 文件部署** | 91/91 ✅（账户级令牌，所有站共用同一文件） |
 <!-- AUTO-END:summary -->
 
 | **Dashboard 注册** | 39/41（anomalypresidentwiki 本次已加入，PENDING；⚠️ doloctownwiki/sovereigntowerwiki 未注册 dashboard——预存在缺口，待主 Agent 补）；PENDING 待 GA4 Property 后补 propertyId：bombananawiki/crimsonmoonwiki/welcomeelderfieldwiki/fallentearwiki/anomalypresidentwiki |
