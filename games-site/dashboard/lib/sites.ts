@@ -532,4 +532,9 @@ export const SITES: SiteConfig[] = [
     propertyId: '566101634',
     gaId: 'G-0YTTQ03MJ2',
   },
+  {
+    name: 'Hunting Simulator 3 Wiki',
+    propertyId: '566157958',
+    gaId: 'G-7XSRGYHKN6',
+  },
 ];
