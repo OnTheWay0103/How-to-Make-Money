@@ -74,6 +74,25 @@
       "verify": "200",
       "commit": "da0fe500",
       "words": 10338
+    },
+    {
+      "site": "foundationgalacticfrontierwiki",
+      "types": ["新建站"],
+      "guides": [
+        "codes",
+        "beginner-guide",
+        "tier-list",
+        "fleet-power-formations",
+        "crew-system",
+        "port-occupation-stellar-halo",
+        "summoning-pity",
+        "faq-platforms"
+      ],
+      "qa": "PASS",
+      "url": "https://foundationgalacticfrontierwiki.vercel.app/",
+      "verify": "200",
+      "commit": "803ab1f5",
+      "words": 10236
     }
   ]
 }
