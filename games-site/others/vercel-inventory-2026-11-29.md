@@ -9,7 +9,7 @@
 | 账号 | `ontheway0103` |
 | 团队 | `zhaoq0103s-projects`（`team_Mwrd2QP7hPgKN6pawiY5tOCm`，Owner） |
 | 计划 | Pro（2026-11-28 升级；$20/月 credit，超量按需计费） |
-| 项目数 | **95**（2026-11-29 删除 5 个旧实验后） |
+| 项目数 | **94**（2026-11-29 删除 6 个旧项目后） |
 | 自定义域名 | **0**（团队域名列表为空；所有站点都用 `*.vercel.app`） |
 | 用量数据 | `vercel usage` 返回 `Costs not found (404)`（升级初期账单未生成）→ **不可判定** |
 
@@ -20,7 +20,7 @@
 | V1 游戏站 | 89 | 全部在最近 30 天内部署过，均在用 |
 | V2 | 1 | juicegalaxywiki（Vercel 版），仅报告 |
 | trending | 3 | hqbtour / shenzhenhardwareguide / the-midterm-ledger，仅报告 |
-| 未归属 | 2 | 看板 1 + `games-site` 1（5 个旧实验已于 2026-11-29 删除） |
+| 未归属 | 1 | 看板 `dashboard` 1（6 个旧项目已于 2026-11-29 删除） |
 
 ## 已删除（2026-11-29，本人确认）
 
@@ -31,13 +31,14 @@
 | career-path-test | 2026-07-04 | ✅ 204，线上 404 |
 | html-games | 2025-06-10 | ✅ 204，线上 404 |
 | pfpgenerator | 2025-06-13 | ✅ 204，线上 404 |
+| games-site | 2026-07-12 | ✅ 204，项目 GET 404 |
 
-## 待确认：`games-site`
+## 已删除：`games-site`（2026-11-29，本人确认）
 
 - 项目 `prj_eSpOwOJnxU34zsYIZPFAcYzAOPEF`，2026-07-12 创建，3 个 READY 部署，无项目别名。
 - 最新部署的提交是 V1 仓库 `667ce1e9`「feat: SpiritVale Wiki — 10 guides + 116 keywords + deployed」（2026-07-12）。
 - 生产域名 `games-site-snowy.vercel.app` 线上 **404 NOT_FOUND**；部署被 **Vercel Authentication** 保护，非公开。
-- 仓库内无任何引用；当前 V1 已改为每站独立项目，这个项目是旧的整体部署，判断为**可删**，等本人确认。
+- 仓库内无任何引用；当前 V1 已改为每站独立项目，这个项目是旧的整体部署；**已于 2026-11-29 删除（204，项目 GET 404）**。
 
 ## 保留但不再投入（策略要求，不删站）
 
