@@ -9,7 +9,7 @@
 | 账号 | `ontheway0103` |
 | 团队 | `zhaoq0103s-projects`（`team_Mwrd2QP7hPgKN6pawiY5tOCm`，Owner） |
 | 计划 | Pro（2026-11-28 升级；$20/月 credit，超量按需计费） |
-| 项目数 | **100** |
+| 项目数 | **95**（2026-11-29 删除 5 个旧实验后） |
 | 自定义域名 | **0**（团队域名列表为空；所有站点都用 `*.vercel.app`） |
 | 用量数据 | `vercel usage` 返回 `Costs not found (404)`（升级初期账单未生成）→ **不可判定** |
 
@@ -20,20 +20,24 @@
 | V1 游戏站 | 89 | 全部在最近 30 天内部署过，均在用 |
 | V2 | 1 | juicegalaxywiki（Vercel 版），仅报告 |
 | trending | 3 | hqbtour / shenzhenhardwareguide / the-midterm-ledger，仅报告 |
-| 未归属 / 旧实验 | 7 | 7 个：看板 1 + 旧实验 6 |
+| 未归属 | 2 | 看板 1 + `games-site` 1（5 个旧实验已于 2026-11-29 删除） |
 
-## 建议停用/删除（待本人确认，本次未动）
+## 已删除（2026-11-29，本人确认）
 
-| 项目 | 域名 | 最近部署 | 判断依据 |
-|---|---|---:|---|
-| ai_cute_qr | aicuteqr-zhaoq0103s-projects.vercel.app | 2025-06-09（537 天前） | AI 二维码生成器（旧实验），537 天未部署 |
-| blogs-db-comments | blogs-db-comments-zhaoq0103s-projects.vercel.app | 2025-06-18（528 天前） | 旧实验，别名不可达（000），528 天未部署 |
-| career-path-test | career-path-test.vercel.app | 2026-07-04（147 天前） | 职业路径决策测试（测试项目），147 天未部署 |
-| games-site | games-site-snowy.vercel.app | 2026-07-12（139 天前） | 旧 V1 落地页，首页 404，139 天未部署 |
-| html-games | html-games-zhaoq0103s-projects.vercel.app | 2025-06-10（537 天前） | Riot 游戏合集（旧实验），537 天未部署 |
-| pfpgenerator | pfpgenerator-olive.vercel.app | 2025-06-13（533 天前） | AI 头像生成器（旧实验），533 天未部署 |
+| 项目 | 最近部署 | 删除结果 |
+|---|---:|---|
+| ai_cute_qr | 2025-06-09 | ✅ 204，线上 404 |
+| blogs-db-comments | 2025-06-18 | ✅ 204，线上 404 |
+| career-path-test | 2026-07-04 | ✅ 204，线上 404 |
+| html-games | 2025-06-10 | ✅ 204，线上 404 |
+| pfpgenerator | 2025-06-13 | ✅ 204，线上 404 |
 
-**说明**：这 6 个都不属于 V1/V2/V3/trending 任何矩阵，且 139~537 天未更新。删除前建议逐个打开确认无在用推广/外部链接；`games-site` 首页已 404，可优先处理。
+## 待确认：`games-site`
+
+- 项目 `prj_eSpOwOJnxU34zsYIZPFAcYzAOPEF`，2026-07-12 创建，3 个 READY 部署，无项目别名。
+- 最新部署的提交是 V1 仓库 `667ce1e9`「feat: SpiritVale Wiki — 10 guides + 116 keywords + deployed」（2026-07-12）。
+- 生产域名 `games-site-snowy.vercel.app` 线上 **404 NOT_FOUND**；部署被 **Vercel Authentication** 保护，非公开。
+- 仓库内无任何引用；当前 V1 已改为每站独立项目，这个项目是旧的整体部署，判断为**可删**，等本人确认。
 
 ## 保留但不再投入（策略要求，不删站）
 
@@ -44,7 +48,9 @@
 
 > 依据 `docs/STRATEGY-生命周期与止损.md`：D 档 = 停止投入，但 **MUST NOT 删站/下架/改代码**。
 
-## 全量清单（100 个项目）
+## 全量清单（删除前快照，100 个项目）
+
+> 5 个已删项目仍列在下表中，仅作盘点记录。
 
 | 项目 | 绑定域名 | 最近部署 | 未部署天数 | 类别 | 判断 |
 |---|---|---:|---:|---|---|
@@ -178,6 +184,10 @@
 | `shiftatmidnight.site` / `.online` / `.info` / `.store` | ❌ 已被注册 | — | — |
 
 （`vercel domains check` / `vercel domains price` 实测；续费价以 checkout 为准。）
+
+### 能不能用在新领域/不相关的项目？
+
+**可以。** 免费域名是**团队级资产**，与现有 V1/V2/V3 项目无绑定：注册后可以挂到任何新项目（Vercel 上或通过 DNS/自定义 nameserver 指到外部托管），也可以先不挂。限制只在 TLD（16 个）与 premium/一次性/续费；**`.com/.net/.org/.ai` 不在名单内**，新领域若必须要 `.com`，这个权益帮不上。
 
 ### 建议
 
