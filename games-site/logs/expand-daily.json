@@ -177,6 +177,11 @@
       "site": "shiftatmidnightwiki",
       "date": "2026-11-26",
       "reason": "21:00 轮：expansion-targets.mjs --json 的 eligible[] 只有 shiftatmidnightwiki（PV30=1424，change=+30，状态=加码），--verify exit 0；当日 04:00 轮已于 04:15 产出 1 篇 mid-game-crash-black-screen-guide（commit 77aa9736，check-uncommitted-content 干净=已部署且已提交），按「名单内每站每天各 1 篇」本轮不再重复写稿。其余站 PV30 均 <1000（前五：themound 916 / spiritvale 912 / moonlightpeaks 845 / waterpark 744 / sephiria 698），MUST NOT 扩。"
+    },
+    {
+      "site": "shiftatmidnightwiki",
+      "date": "2026-11-30",
+      "reason": "今日 04:00 轮已为该站写 1 篇（camera-view-stuck-guide，commit 3a40ceef，线上 200 已验证），满足「名单内每站每天 1 篇」；本轮 21:00 轮不重复同一站，避免一天两篇。该站其余候选缺口多为已覆盖/饱和或需真实新反馈，宁缺毋滥。"
     }
   ],
   "runGaps": [
