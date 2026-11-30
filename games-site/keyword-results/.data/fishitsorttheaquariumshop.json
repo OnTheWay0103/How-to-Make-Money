@@ -1,0 +1,36 @@
+{
+  "slug": "fishitsorttheaquariumshop",
+  "game": "Fish It!: Sort the Aquarium Shop",
+  "runs": [
+    {
+      "at": "2026-11-30T13:34:28.443Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 22,
+      "dedup": 19,
+      "valid": 1,
+      "independent": 1,
+      "variants": 0,
+      "noise": 18,
+      "noiseRate": 0.9474,
+      "anchorRate": 0.0526,
+      "newKeywords": 1
+    }
+  ],
+  "keywords": {
+    "fish it sort the aquarium shop": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-11-30T13:34:28.443Z"
+}

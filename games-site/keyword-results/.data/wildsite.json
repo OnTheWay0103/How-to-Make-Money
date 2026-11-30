@@ -15,6 +15,21 @@
       "noiseRate": 0.9667,
       "anchorRate": 0.0333,
       "newKeywords": 4
+    },
+    {
+      "at": "2026-11-30T13:36:32.854Z",
+      "locale": "en",
+      "requests": 25,
+      "failures": 0,
+      "raw": 139,
+      "dedup": 134,
+      "valid": 5,
+      "independent": 5,
+      "variants": 0,
+      "noise": 129,
+      "noiseRate": 0.9627,
+      "anchorRate": 0.0373,
+      "newKeywords": 1
     }
   ],
   "keywords": {
@@ -22,20 +37,23 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:humo",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-10-30",
+      "lastSeen": "2026-11-30",
       "variantOf": null
     },
     "wildsite ecological services": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:ecological",
+        "google_suggest:二阶:services",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-10-30",
+      "lastSeen": "2026-11-30",
       "variantOf": null
     },
     "wildsite game": {
@@ -45,7 +63,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-10-30",
+      "lastSeen": "2026-11-30",
       "variantOf": null
     },
     "wildsite steam": {
@@ -55,11 +73,21 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-10-30",
+      "lastSeen": "2026-11-30",
+      "variantOf": null
+    },
+    "wildsite demo": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-10-29T20:33:14.468Z"
+  "updatedAt": "2026-11-30T13:36:32.854Z"
 }

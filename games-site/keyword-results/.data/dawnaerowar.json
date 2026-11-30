@@ -1,0 +1,337 @@
+{
+  "slug": "dawnaerowar",
+  "game": "DAWN AEROWAR",
+  "runs": [
+    {
+      "at": "2026-11-30T13:32:33.071Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 173,
+      "dedup": 41,
+      "valid": 18,
+      "independent": 18,
+      "variants": 0,
+      "noise": 23,
+      "noiseRate": 0.561,
+      "anchorRate": 0.439,
+      "newKeywords": 18
+    }
+  ],
+  "keywords": {
+    "dawn aerowar": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cast",
+        "google_suggest:二阶:ending",
+        "google_suggest:二阶:gameplay",
+        "google_suggest:二阶:map",
+        "google_suggest:二阶:movie",
+        "google_suggest:二阶:ost",
+        "google_suggest:二阶:release",
+        "google_suggest:二阶:soundtrack",
+        "google_suggest:二阶:stream",
+        "google_suggest:后缀:boss",
+        "google_suggest:后缀:characters",
+        "google_suggest:后缀:price",
+        "google_suggest:后缀:reddit",
+        "google_suggest:后缀:release date",
+        "google_suggest:后缀:update",
+        "google_suggest:后缀:wiki",
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "variantOf": null
+    },
+    "dawn aerowar cast": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "variantOf": null
+    },
+    "dawn aerowar ending": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "variantOf": null
+    },
+    "dawn aerowar game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:gameplay",
+        "google_suggest:二阶:map",
+        "google_suggest:后缀:boss",
+        "google_suggest:后缀:co op",
+        "google_suggest:后缀:codes",
+        "google_suggest:后缀:guide",
+        "google_suggest:后缀:multiplayer",
+        "google_suggest:后缀:price",
+        "google_suggest:探针:ps5",
+        "google_suggest:探针:steam",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "variantOf": null
+    },
+    "dawn aerowar gameplay": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "variantOf": null
+    },
+    "dawn aerowar kickstarter": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:探针:skills"
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "variantOf": null
+    },
+    "dawn aerowar map": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:cast",
+        "google_suggest:二阶:movie",
+        "google_suggest:二阶:ost",
+        "google_suggest:后缀:beginner guide",
+        "google_suggest:后缀:characters",
+        "google_suggest:后缀:codes",
+        "google_suggest:后缀:demo",
+        "google_suggest:后缀:guide",
+        "google_suggest:后缀:multiplayer",
+        "google_suggest:后缀:tips",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "variantOf": null
+    },
+    "dawn aerowar movie": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "variantOf": null
+    },
+    "dawn aerowar ost": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:soundtrack",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "variantOf": null
+    },
+    "dawn aerowar reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ending",
+        "google_suggest:二阶:kickstarter",
+        "google_suggest:二阶:release",
+        "google_suggest:二阶:stream",
+        "google_suggest:后缀:beginner guide",
+        "google_suggest:后缀:best build",
+        "google_suggest:后缀:boss",
+        "google_suggest:后缀:co op",
+        "google_suggest:后缀:codes",
+        "google_suggest:后缀:demo",
+        "google_suggest:后缀:guide",
+        "google_suggest:后缀:multiplayer",
+        "google_suggest:后缀:release date",
+        "google_suggest:后缀:tier list",
+        "google_suggest:后缀:tips",
+        "google_suggest:后缀:update",
+        "google_suggest:后缀:wiki",
+        "google_suggest:探针:skills",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "variantOf": null
+    },
+    "dawn aerowar release": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:cast",
+        "google_suggest:二阶:ending",
+        "google_suggest:二阶:gameplay",
+        "google_suggest:二阶:kickstarter",
+        "google_suggest:二阶:map",
+        "google_suggest:二阶:movie",
+        "google_suggest:二阶:ost",
+        "google_suggest:二阶:soundtrack",
+        "google_suggest:二阶:stream",
+        "google_suggest:后缀:beginner guide",
+        "google_suggest:后缀:best build",
+        "google_suggest:后缀:boss",
+        "google_suggest:后缀:co op",
+        "google_suggest:后缀:codes",
+        "google_suggest:后缀:demo",
+        "google_suggest:后缀:guide",
+        "google_suggest:后缀:multiplayer",
+        "google_suggest:后缀:price",
+        "google_suggest:后缀:reddit",
+        "google_suggest:后缀:release date",
+        "google_suggest:后缀:tips",
+        "google_suggest:后缀:update",
+        "google_suggest:后缀:wiki",
+        "google_suggest:品牌+game",
+        "google_suggest:探针:ps5",
+        "google_suggest:探针:skills",
+        "google_suggest:探针:steam",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "variantOf": null
+    },
+    "dawn aerowar release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:cast",
+        "google_suggest:二阶:ending",
+        "google_suggest:二阶:gameplay",
+        "google_suggest:二阶:kickstarter",
+        "google_suggest:二阶:map",
+        "google_suggest:二阶:movie",
+        "google_suggest:二阶:ost",
+        "google_suggest:二阶:release",
+        "google_suggest:二阶:soundtrack",
+        "google_suggest:二阶:stream",
+        "google_suggest:后缀:beginner guide",
+        "google_suggest:后缀:best build",
+        "google_suggest:后缀:boss",
+        "google_suggest:后缀:characters",
+        "google_suggest:后缀:co op",
+        "google_suggest:后缀:codes",
+        "google_suggest:后缀:demo",
+        "google_suggest:后缀:guide",
+        "google_suggest:后缀:multiplayer",
+        "google_suggest:后缀:price",
+        "google_suggest:后缀:reddit",
+        "google_suggest:后缀:tier list",
+        "google_suggest:后缀:tips",
+        "google_suggest:后缀:update",
+        "google_suggest:后缀:wiki",
+        "google_suggest:品牌+game",
+        "google_suggest:探针:ps5",
+        "google_suggest:探针:skills",
+        "google_suggest:探针:steam",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "variantOf": null
+    },
+    "dawn aerowar soundtrack": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "variantOf": null
+    },
+    "dawn aerowar steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:gameplay",
+        "google_suggest:二阶:kickstarter",
+        "google_suggest:二阶:stream",
+        "google_suggest:后缀:co op",
+        "google_suggest:品牌+game",
+        "google_suggest:探针:ps5",
+        "google_suggest:探针:skills",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "variantOf": null
+    },
+    "dawn aerowar stream": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "variantOf": null
+    },
+    "dawn aerowar trailer": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cast",
+        "google_suggest:二阶:ending",
+        "google_suggest:二阶:movie",
+        "google_suggest:二阶:release",
+        "google_suggest:二阶:soundtrack",
+        "google_suggest:后缀:beginner guide",
+        "google_suggest:后缀:characters",
+        "google_suggest:后缀:price",
+        "google_suggest:后缀:release date",
+        "google_suggest:后缀:tips",
+        "google_suggest:后缀:wiki"
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "variantOf": null
+    },
+    "dawn aerowar twitter": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:demo",
+        "google_suggest:后缀:reddit",
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "variantOf": null
+    },
+    "dawn aerowar zodiac": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:characters"
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-11-30T13:32:33.071Z"
+}

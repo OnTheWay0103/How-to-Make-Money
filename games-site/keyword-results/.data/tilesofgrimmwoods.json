@@ -15,10 +15,25 @@
       "noiseRate": 1,
       "anchorRate": 0,
       "newKeywords": 0
+    },
+    {
+      "at": "2026-11-30T13:31:24.747Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 91,
+      "dedup": 71,
+      "valid": 0,
+      "independent": 0,
+      "variants": 0,
+      "noise": 71,
+      "noiseRate": 1,
+      "anchorRate": 0,
+      "newKeywords": 0
     }
   ],
   "keywords": {},
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-10-30T20:30:04.500Z"
+  "updatedAt": "2026-11-30T13:31:24.747Z"
 }

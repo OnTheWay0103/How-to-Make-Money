@@ -1,0 +1,25 @@
+{
+  "slug": "traymonworldtaskbarmonsterrpg",
+  "game": "Traymon World: Taskbar Monster RPG",
+  "runs": [
+    {
+      "at": "2026-11-30T13:39:24.892Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 89,
+      "dedup": 35,
+      "valid": 0,
+      "independent": 0,
+      "variants": 0,
+      "noise": 35,
+      "noiseRate": 1,
+      "anchorRate": 0,
+      "newKeywords": 0
+    }
+  ],
+  "keywords": {},
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-11-30T13:39:24.892Z"
+}

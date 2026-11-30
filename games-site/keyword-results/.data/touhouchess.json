@@ -1,0 +1,62 @@
+{
+  "slug": "touhouchess",
+  "game": "Touhou Chess",
+  "runs": [
+    {
+      "at": "2026-11-30T13:41:10.294Z",
+      "locale": "en",
+      "requests": 23,
+      "failures": 0,
+      "raw": 25,
+      "dedup": 16,
+      "valid": 3,
+      "independent": 3,
+      "variants": 0,
+      "noise": 13,
+      "noiseRate": 0.8125,
+      "anchorRate": 0.1875,
+      "newKeywords": 3
+    }
+  ],
+  "keywords": {
+    "touhou chess": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:meme",
+        "google_suggest:二阶:set",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "variantOf": null
+    },
+    "touhou chess meme": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:set",
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "variantOf": null
+    },
+    "touhou chess set": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:meme",
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-11-30T13:41:10.294Z"
+}

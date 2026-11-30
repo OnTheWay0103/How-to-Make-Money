@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-11-29T20:50:24.699Z",
+  "updatedAt": "2026-11-30T13:43:17.028Z",
   "verdicts": {
     "callofdutymodernwarfare4": {
       "name": "Call of Duty: Modern Warfare 4",
@@ -308,6 +308,12 @@
       "note": "2026-11-29 21:00 SERP: 无专属 wiki/Fandom；clashiverse 有 Foundation wiki+crew 2 篇、murpo port occupation 指南、BlueStacks 多语新手、GameWith JP DB、GameRant DB；官方 foundation.game 指南不计。P=max(探测0, SERP1)=1<3",
       "checkedAt": "2026-11-29T14:07:34.437Z",
       "p": 1
+    },
+    "footballmanager27": {
+      "name": "footballmanager27",
+      "note": "11-30 SERP: footballmanagers27.wiki + fm27.wiki 两个 FM27 专属厚站 + fm-arena.com 战术测试库 + sortitoutsi/metaFM/FMAX 社区库 + 官方 tutorials；探测 footballmanager27.wiki 自身即厚站(756 URL)。P=max(1,≥4)≥3 跳过。",
+      "checkedAt": "2026-11-30T13:43:17.027Z",
+      "p": 4
     }
   }
 }
