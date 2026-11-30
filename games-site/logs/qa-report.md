@@ -76,3 +76,56 @@ PASS。1 篇扩充 + 13 篇新建，来源 ≥2 独立且含官方，无编造�
 
 ### 结论
 PASS。1 篇反馈驱动扩充，来源 ≥2 独立且含官方，无编造、无硬写；SEO / 构建 / 部署 / 线上 200 全部通过。
+
+## QA Report — 2026-12-01（underkeepwiki 新建）
+
+### 执行摘要
+- 模式: quick
+- 范围: 1 站 8 篇 guide + `/faq` / `/tier-list` 两个路由页
+- 结果: ✅ PASS（0 🔴 / 0 🟡 内容问题；基建有 2 项待人工补齐，见下）
+
+### 页面与规格
+| 页面 | 页型 | 词数 | 来源（Official/其他） |
+|---|---|---:|---|
+| underkeep-beginner-guide | beginner | 1,652 | 2 / 2 |
+| underkeep-classes-guide | boss-or-mechanic | 2,040 | 3 / 2 |
+| underkeep-best-party | boss-or-mechanic | 1,658 | 2 / 3 |
+| underkeep-builds-guide | boss-or-mechanic | 2,090 | 2 / 2 |
+| underkeep-best-weapons | tier-list（装备优先级） | 1,548 | 2 / 2 |
+| underkeep-boss-guide | boss-or-mechanic | 1,749 | 2 / 2 |
+| underkeep-maps-guide | boss-or-mechanic | 1,536 | 3 / 2 |
+| underkeep-faq | faq | 1,317 | 4 / 1 |
+
+- 合计 13,590 词；全部 title 40–60、description 140–160、H1=1、related 块状数组、每页 ≥3 条站内攻略链接。
+- `/tier-list` 填了 S/A/B/C 四档七职业（口径 patch 1.0.6，注明"社区分级、非官方"）；`/faq` 填了 8 条买前问答（官方来源，社区估算已标注）。
+
+### 事实核验（quick）
+- 官方骨架：Steam appdetails（发售 2026-11-05、Windows、单机、7 语言、32 成就、$22.95/¥89.95、DLC $4.99、Demo appid 4346510、1764 评测 Very Positive）、开发者官网、Steam 新闻流 10 条公告（1.0.4 / 1.0.5 / 1.0.6、发售日、区域扩展、小地图备注）、Steam Deck 接口（Playable）。
+- 社区内容（职业/种族/技能/Boss 数值/区域）逐条标注 Community，来源为 VoidEngineer《Player's Guide》（patch 1.0.6）、mrbunnyban《In-depth Class Guide》（patch 1.0.6）、dj《Area Maps》；与官方补丁可交叉的项目（Paladin +1 WIS、Stoneborn +4 STR、Ranger DEX×9、Cloak of Shadows 改名、Respec）已对齐。
+- 撞名剔除：报告里 WoW Delves（delve tier 8 / sturdy chest / wow underkeep）、FFXIV、DQ6、Undertale（toriel/undyne）词均未建页，矩阵里写明剔除理由。
+- 未编造：无码（买断制，`--no-codes`）；不确定项标 Community 或写明"非官方口径"；无中文标记泄漏（仅模板注释含中文）。
+
+### 基建检查
+| 项 | 结果 | 证据 |
+|---|---|---|
+| build | ✅ | `pnpm build` exit 0，21 条路由，8 篇 guide 全部 SSG |
+| lint | ✅ | `lint-guides` 0 ERROR / 2 WARN（两篇 >1,600 词，建议区间上限，不阻断） |
+| residue | ✅ | `check-site-residue` exit 0，无 `{{UPPER_SNAKE}}`、无他站游戏名 |
+| seo local | ✅ | exit 0，ERROR 0 / WARN 1（静态页 canonical 已知缺口） |
+| seo live | ✅ | exit 0，ERROR 0 / WARN 9（canonical ×4、静态页 title/desc 长度 ×4、S-CANONICAL-STATIC） |
+| 部署 | ✅ | `deploy-wiki-site.sh` exit 0；线上 /、/faq、/tier-list、8 篇 guide 均 HTTP 200、H1=1 |
+| sitemap | ✅ | 16 条 URL（8 静态 + 8 guide） |
+| 广告位 | ❌ P1 | `check-ad-slots` 静态与 `--live` 均 exit 1：两个 zone 无广告 ID（人工未填飞书） |
+| GA4 | ✅ | G-X5PZ576W5S / property 566352050，seo-config 已写，dashboard 注册 exit 0 |
+| GSC | ❌ P1 | 验证文件在位，但 `gsc-auth --status` 对账无该属性；飞书 GSC 列空 |
+
+### 发现清单
+
+| # | 严重度 | 站点 | 位置 | 问题类型 | 描述 | 建议操作 |
+|---|---|---|---|---|---|---|
+| 1 | 🟡 P1 | underkeepwiki | lib/adsterra-zones.ts | 配置缺口 | 两个 Adsterra zone 为空，广告位不渲染（渲染层挂载正确） | 人工在飞书「站点台账(人工)2026-12」填 global/guide 两列，20:00 回填后重部署 |
+| 2 | 🟡 P1 | underkeepwiki | GSC | 配置缺口 | 属性未建（验证文件在，属性不存在） | 主 Agent 按 SOP 建属性并提交 sitemap |
+| 3 | 🟢 P2 | underkeepwiki | app/guides/page.tsx | 模板文案 | 静态 /guides description 122 字符（WARN） | 模板级问题，未单站改 |
+
+### 结论
+PASS（内容）。8 篇新建，来源 ≥2 独立且含官方，无编造、无跨站残留；build / lint / residue / seo local+live / 部署 / 线上 200 全部通过。广告位与 GSC 属待人工补齐的基建项，已记 `logs/qa-issues-2026-12-01.json`。

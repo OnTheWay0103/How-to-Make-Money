@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-01",
+  "rows": [
+    {
+      "site": "underkeepwiki",
+      "article": "lib/adsterra-zones.ts",
+      "issue": "两个 Adsterra 广告位均未配置（global/Social Bar 与 guide/Native Banner），check-ad-slots 静态与 --live 均 exit 1；渲染层挂载正确，缺的是飞书「站点台账(人工)2026-12」的两列广告代码",
+      "level": "P1",
+      "status": "待修",
+      "discovered": "2026-12-01",
+      "commit": ""
+    },
+    {
+      "site": "underkeepwiki",
+      "article": "GSC property",
+      "issue": "GSC 属性尚未建立：public/google12f8715471cef7b7.html 已在位，但 gsc-auth --status 的逐站对账里没有 underkeepwiki，飞书 GSC 列也为空",
+      "level": "P1",
+      "status": "待修",
+      "discovered": "2026-12-01",
+      "commit": ""
+    },
+    {
+      "site": "underkeepwiki",
+      "article": "app/guides/page.tsx",
+      "issue": "静态路由 /guides 的 description 为 122 字符（口径 140–160），来自模板；属 WARN 级，未改模板以免影响其他站",
+      "level": "P2",
+      "status": "待修",
+      "discovered": "2026-12-01",
+      "commit": ""
+    }
+  ]
+}
