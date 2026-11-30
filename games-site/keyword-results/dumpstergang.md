@@ -1,8 +1,9 @@
 # Dumpster Gang — Google Suggest 关键词
 
-> 采集日期: 2026-10-28 | 原始建议: 108 | 去重: 86 | 有效词: 39 | 噪声率: 54.6% | 品牌锚定率: 45.4%
-> 采集方式: script `scripts/harvest-keywords.mjs`（22 次请求，失败 0；locale=en，锚定词 `Dumpster Gang`，--resolve suggestqueries.google.com:443:142.251.10.102）
-> 别名: — | 品类: coop
+> 采集日期: 2026-12-01 | 原始建议: 216 | 去重: 134 | 有效词条数: 63 | 独立词数: 61（近重复变体 2） | 噪声率: 53.0% | 品牌锚定率: 47.0%
+> **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
+> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `Dumpster Gang`，--resolve suggestqueries.google.com:443:172.253.158.101）
+> 别名: — | 品类: sim
 
 ## 采集覆盖（证据链）
 
@@ -11,29 +12,47 @@
 | 裸词 | `Dumpster Gang` | 200 | 15 |
 | 品牌+game | `Dumpster Gang game` | 200 | 15 |
 | 后缀:release date | `Dumpster Gang release date` | 200 | 8 |
-| 后缀:how to play with friends | `Dumpster Gang how to play with friends` | 200 | 0 |
-| 后缀:crossplay | `Dumpster Gang crossplay` | 200 | 6 |
-| 后缀:codes | `Dumpster Gang codes` | 200 | 0 |
 | 后缀:guide | `Dumpster Gang guide` | 200 | 0 |
-| 后缀:boss | `Dumpster Gang boss` | 200 | 0 |
-| 后缀:wiki | `Dumpster Gang wiki` | 200 | 0 |
+| 后缀:tips | `Dumpster Gang tips` | 200 | 0 |
+| 后缀:money | `Dumpster Gang money` | 200 | 0 |
+| 后缀:wiki | `Dumpster Gang wiki` | 200 | 6 |
+| 后缀:best layout | `Dumpster Gang best layout` | 200 | 0 |
+| 后缀:unlock | `Dumpster Gang unlock` | 200 | 0 |
 | 后缀:beginner guide | `Dumpster Gang beginner guide` | 200 | 0 |
-| 后缀:solo | `Dumpster Gang solo` | 200 | 0 |
-| 后缀:multiplayer | `Dumpster Gang multiplayer` | 200 | 4 |
-| 后缀:demo | `Dumpster Gang demo` | 200 | 7 |
-| 后缀:price | `Dumpster Gang price` | 200 | 11 |
 | 后缀:update | `Dumpster Gang update` | 200 | 5 |
-| 后缀:reddit | `Dumpster Gang reddit` | 200 | 8 |
 | 后缀:mods | `Dumpster Gang mods` | 200 | 0 |
-| 后缀:best class | `Dumpster Gang best class` | 200 | 5 |
+| 后缀:multiplayer | `Dumpster Gang multiplayer` | 200 | 4 |
+| 后缀:demo | `Dumpster Gang demo` | 200 | 8 |
+| 后缀:price | `Dumpster Gang price` | 200 | 11 |
+| 后缀:reddit | `Dumpster Gang reddit` | 200 | 7 |
+| 后缀:tier list | `Dumpster Gang tier list` | 200 | 0 |
+| 后缀:how to | `Dumpster Gang how to` | 200 | 10 |
 | 探针:steam | `Dumpster Gang steam` | 200 | 10 |
-| 探针:ps5 | `Dumpster Gang ps5` | 200 | 9 |
+| 探针:ps5 | `Dumpster Gang ps5` | 200 | 10 |
 | 探针:characters | `Dumpster Gang characters` | 200 | 0 |
 | 探针:skills | `Dumpster Gang skills` | 200 | 5 |
+| 二阶:xbox | `Dumpster Gang xbox` | 200 | 11 |
+| 二阶:switch | `Dumpster Gang switch` | 200 | 15 |
+| 二阶:coming | `Dumpster Gang coming` | 200 | 11 |
+| 二阶:release | `Dumpster Gang release` | 200 | 11 |
+| 二阶:console | `Dumpster Gang console` | 200 | 9 |
+| 二阶:date | `Dumpster Gang date` | 200 | 8 |
+| 二阶:crossplay | `Dumpster Gang crossplay` | 200 | 8 |
+| 二阶:platforms | `Dumpster Gang platforms` | 200 | 6 |
+| 二阶:gameplay | `Dumpster Gang gameplay` | 200 | 7 |
+| 二阶:steamdb | `Dumpster Gang steamdb` | 200 | 4 |
+| 二阶:toys | `Dumpster Gang toys` | 200 | 5 |
+| 二阶:trailer | `Dumpster Gang trailer` | 200 | 7 |
 
-## 有效关键词（39 条，其中近重复变体 1 条）
+## 有效关键词（63 条，其中近重复变体 2 条）
 
 > 「来源」= 这个词由哪一轮锚定采到；同一词可能来自多轮，全部列出。
+
+### How-to（1）
+
+| 关键词 | 来源 | 页型 | 备注 |
+|---|---|---|---|
+| dumpster gang how to play | google_suggest:后缀:how to | 2 Beginner |  |
 
 ### Co-op/Multiplayer（3）
 
@@ -41,88 +60,127 @@
 |---|---|---|---|
 | dumpster gang crossplay | google_suggest:裸词 | 5 FAQ |  |
 | dumpster gang game crossplay | google_suggest:品牌+game | 5 FAQ |  |
-| will dumpster gang be crossplay | google_suggest:后缀:crossplay | 5 FAQ |  |
+| will dumpster gang be crossplay | google_suggest:二阶:crossplay | 5 FAQ |  |
 
-### Info/发售平台（26）
+### Info/发售平台（46）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
-| dumpster gang coming to ps5 | google_suggest:探针:ps5 | 5 FAQ |  |
+| dumpster gang coming to ps5 | google_suggest:二阶:coming<br>google_suggest:后缀:how to<br>google_suggest:探针:ps5 | 5 FAQ |  |
+| dumpster gang coming to xbox | google_suggest:二阶:coming<br>google_suggest:二阶:xbox<br>google_suggest:后缀:how to | 5 FAQ |  |
+| dumpster gang cross platform | google_suggest:二阶:crossplay | 5 FAQ |  |
+| dumpster gang demo | google_suggest:裸词 | 5 FAQ |  |
+| dumpster gang demo xbox | google_suggest:二阶:xbox<br>google_suggest:后缀:demo | 5 FAQ |  |
 | dumpster gang game cross platform | google_suggest:品牌+game | 5 FAQ |  |
 | dumpster gang game pass | google_suggest:品牌+game | 5 FAQ |  |
+| dumpster gang game platforms | google_suggest:二阶:platforms<br>google_suggest:品牌+game | 5 FAQ |  |
 | dumpster gang game price | google_suggest:后缀:price<br>google_suggest:品牌+game | 5 FAQ |  |
-| dumpster gang game ps5 | google_suggest:品牌+game<br>google_suggest:裸词 | 5 FAQ |  |
-| dumpster gang game ps5 release date | google_suggest:品牌+game | 5 FAQ |  |
+| dumpster gang game ps5 | google_suggest:品牌+game | 5 FAQ |  |
+| dumpster gang game release | google_suggest:二阶:release<br>google_suggest:品牌+game | 5 FAQ |  |
 | dumpster gang game release date | google_suggest:品牌+game | 5 FAQ |  |
 | dumpster gang game steam | google_suggest:品牌+game | 5 FAQ |  |
-| dumpster gang game switch | google_suggest:品牌+game<br>google_suggest:裸词 | 5 FAQ |  |
+| dumpster gang game switch | google_suggest:品牌+game | 5 FAQ |  |
+| dumpster gang game switch 2 | google_suggest:二阶:switch<br>google_suggest:品牌+game | 5 FAQ |  |
 | dumpster gang game xbox | google_suggest:品牌+game | 5 FAQ |  |
-| dumpster gang game xbox console | google_suggest:品牌+game | 5 FAQ |  |
-| dumpster gang game xbox one | google_suggest:品牌+game | 5 FAQ |  |
-| dumpster gang nintendo switch | google_suggest:裸词 | 5 FAQ |  |
-| dumpster gang on xbox | google_suggest:裸词 | 5 FAQ |  |
+| dumpster gang game xbox series x | google_suggest:二阶:xbox | 5 FAQ |  |
+| dumpster gang nintendo switch | google_suggest:二阶:switch | 5 FAQ |  |
+| dumpster gang nintendo switch 2 | google_suggest:二阶:switch | 5 FAQ |  |
+| dumpster gang on switch | google_suggest:裸词 | 5 FAQ |  |
 | dumpster gang platforms | google_suggest:裸词 | 5 FAQ |  |
 | dumpster gang price | google_suggest:裸词 | 5 FAQ |  |
-| dumpster gang ps5 release date | google_suggest:后缀:release date<br>google_suggest:探针:ps5 | 5 FAQ |  |
-| dumpster gang release date | google_suggest:裸词 | 5 FAQ |  |
+| dumpster gang ps5 | google_suggest:裸词 | 5 FAQ |  |
+| dumpster gang ps5 price | google_suggest:探针:ps5 | 5 FAQ |  |
+| dumpster gang ps5 release date | google_suggest:二阶:date<br>google_suggest:二阶:release<br>google_suggest:后缀:release date<br>google_suggest:探针:ps5 | 5 FAQ |  |
+| dumpster gang release date | google_suggest:二阶:date<br>google_suggest:二阶:release<br>google_suggest:裸词 | 5 FAQ |  |
 | dumpster gang steam | google_suggest:裸词 | 5 FAQ |  |
 | dumpster gang steam deck | google_suggest:探针:steam | 5 FAQ |  |
 | dumpster gang steam game | google_suggest:探针:steam | 5 FAQ | 近重复于「dumpster gang game steam」 |
 | dumpster gang steam price | google_suggest:后缀:price<br>google_suggest:探针:steam | 5 FAQ |  |
 | dumpster gang steamdb | google_suggest:探针:steam | 5 FAQ |  |
 | dumpster gang switch | google_suggest:裸词 | 5 FAQ |  |
-| dumpster gang xbox price | google_suggest:后缀:price | 5 FAQ |  |
-| dumpster gang xbox release date | google_suggest:后缀:release date | 5 FAQ |  |
+| dumpster gang switch 1 | google_suggest:二阶:switch | 5 FAQ |  |
+| dumpster gang switch 2 | google_suggest:二阶:switch<br>google_suggest:裸词 | 5 FAQ |  |
+| dumpster gang switch 2 release date | google_suggest:二阶:switch | 5 FAQ |  |
+| dumpster gang switch game | google_suggest:二阶:switch | 5 FAQ | 近重复于「dumpster gang game switch」 |
+| dumpster gang xbox | google_suggest:裸词 | 5 FAQ |  |
+| dumpster gang xbox console | google_suggest:二阶:console<br>google_suggest:二阶:xbox | 5 FAQ |  |
+| dumpster gang xbox game pass | google_suggest:二阶:xbox | 5 FAQ |  |
+| dumpster gang xbox one | google_suggest:二阶:xbox | 5 FAQ |  |
+| dumpster gang xbox price | google_suggest:二阶:xbox<br>google_suggest:后缀:price | 5 FAQ |  |
+| dumpster gang xbox release date | google_suggest:二阶:date<br>google_suggest:二阶:release<br>google_suggest:二阶:xbox<br>google_suggest:后缀:release date | 5 FAQ |  |
+| dumpster gang xbox series s | google_suggest:二阶:xbox | 5 FAQ |  |
+| dumpster gang xbox series x | google_suggest:二阶:xbox | 5 FAQ |  |
+| dumpster gang xbox split screen | google_suggest:二阶:xbox | 5 FAQ |  |
+| when does dumpster gang release | google_suggest:二阶:release | 5 FAQ |  |
 
-### Other（10）
+### Other（13）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
-| dumpster gang | google_suggest:后缀:best class<br>google_suggest:后缀:demo<br>google_suggest:后缀:multiplayer<br>google_suggest:后缀:price<br>google_suggest:后缀:reddit<br>google_suggest:后缀:release date<br>google_suggest:后缀:update<br>google_suggest:探针:skills<br>google_suggest:探针:steam | 待定 |  |
+| dumpster gang | google_suggest:二阶:coming<br>google_suggest:二阶:console<br>google_suggest:二阶:date<br>google_suggest:二阶:gameplay<br>google_suggest:二阶:platforms<br>google_suggest:二阶:release<br>google_suggest:二阶:steamdb<br>google_suggest:二阶:trailer<br>google_suggest:后缀:demo<br>google_suggest:后缀:how to<br>google_suggest:后缀:multiplayer<br>google_suggest:后缀:price<br>google_suggest:后缀:reddit<br>google_suggest:后缀:release date<br>google_suggest:后缀:update<br>google_suggest:后缀:wiki<br>google_suggest:探针:skills<br>google_suggest:探针:steam | 待定 |  |
+| dumpster gang coming to console | google_suggest:二阶:coming<br>google_suggest:二阶:console<br>google_suggest:后缀:how to | 待定 |  |
 | dumpster gang console | google_suggest:裸词 | 待定 |  |
 | dumpster gang game | google_suggest:裸词 | 待定 |  |
-| dumpster gang game console | google_suggest:品牌+game | 待定 |  |
+| dumpster gang game console | google_suggest:二阶:console<br>google_suggest:品牌+game | 待定 |  |
 | dumpster gang game playstation | google_suggest:品牌+game | 待定 |  |
+| dumpster gang game trailer | google_suggest:二阶:trailer | 待定 |  |
 | dumpster gang gameplay | google_suggest:品牌+game | 待定 |  |
-| dumpster gang playstation | google_suggest:裸词 | 待定 |  |
-| dumpster gang toys | google_suggest:后缀:demo<br>google_suggest:后缀:release date<br>google_suggest:探针:skills<br>google_suggest:探针:steam | 待定 |  |
+| dumpster gang toys | google_suggest:二阶:coming<br>google_suggest:二阶:console<br>google_suggest:二阶:platforms<br>google_suggest:二阶:release<br>google_suggest:二阶:trailer<br>google_suggest:后缀:demo<br>google_suggest:后缀:how to<br>google_suggest:后缀:release date<br>google_suggest:探针:skills<br>google_suggest:探针:steam | 待定 |  |
 | dumpster gang trailer | google_suggest:裸词 | 待定 |  |
 | dumpster gang video game | google_suggest:裸词 | 待定 |  |
+| is dumpster gang coming to playstation | google_suggest:二阶:coming | 待定 |  |
+| when is dumpster gang coming out | google_suggest:二阶:coming | 待定 |  |
 
 ## 噪声词（已剔除）
 
 | 关键词 | 原因 |
 |---|---|
-| best gang beast clutches | 同名/系列混淆 |
-| best gang beasts combo | 同名/系列混淆 |
-| best gang beasts costumes | 同名/系列混淆 |
 | big dumpster near me | 同名/系列混淆 |
-| biggest gang rappers | 同名/系列混淆 |
 | can xbox and pc play gang beasts together | 同名/系列混淆 |
 | crossplay gang beasts | 同名/系列混淆 |
 | does gang beast have crossplay | 同名/系列混淆 |
 | dump gang | 同名/系列混淆 |
+| dump trailer garbage | 近音回退/无关 |
 | dumpster 2023 | 同名/系列混淆 |
+| dumpster corral gate | 同名/系列混淆 |
 | dumpster cost purchase | 同名/系列混淆 |
 | dumpster demon | 同名/系列混淆 |
 | dumpster diving ps3 | 同名/系列混淆 |
 | dumpster diving steam | 同名/系列混淆 |
 | dumpster donny gang | 同名/系列混淆 |
 | dumpster for public use | 同名/系列混淆 |
+| dumpster gamer | 同名/系列混淆 |
 | dumpster games | 同名/系列混淆 |
 | dumpster gamestop | 同名/系列混淆 |
 | dumpster gaming setup | 同名/系列混淆 |
+| dumpster gate company | 同名/系列混淆 |
 | dumpster gate price | 同名/系列混淆 |
+| dumpster gate stops | 同名/系列混淆 |
 | dumpster girl reddit | 同名/系列混淆 |
+| dumpster gone | 同名/系列混淆 |
+| dumpster how to open | 同名/系列混淆 |
+| dumpster how to use | 同名/系列混淆 |
+| dumpster kid toys | 同名/系列混淆 |
+| dumpster kong | 同名/系列混淆 |
 | dumpster party game | 同名/系列混淆 |
+| dumpster platform | 同名/系列混淆 |
 | dumpster precio | 同名/系列混淆 |
 | dumpster price list | 同名/系列混淆 |
 | dumpster ps5 | 同名/系列混淆 |
 | dumpster release | 同名/系列混淆 |
 | dumpster steam | 同名/系列混淆 |
+| dumpster swing door | 同名/系列混淆 |
+| dumpster swing gate | 同名/系列混淆 |
+| dumpster switch | 同名/系列混淆 |
+| dumpster trailer combo | 同名/系列混淆 |
+| dumpster trailer with dumpsters | 同名/系列混淆 |
 | dumpster types | 同名/系列混淆 |
+| dumpster video game | 同名/系列混淆 |
+| dumpster wiki | 同名/系列混淆 |
+| dumpster wikipedia | 同名/系列混淆 |
 | dumpstergate | 近音回退/无关 |
 | dumpsters reddit | 近音回退/无关 |
+| dumpsters toys | 近音回退/无关 |
 | dumpstreet reddit | 近音回退/无关 |
 | gang beasts crossplay reddit | 同名/系列混淆 |
 | gang crossplay | 同名/系列混淆 |
@@ -132,14 +190,22 @@
 | how much does a dumpster cost | 同名/系列混淆 |
 | how much does a dumpster cost for a day | 同名/系列混淆 |
 | how much does a small dumpster cost | 同名/系列混淆 |
-| junk king dumpster size | 同名/系列混淆 |
+| junk dumpster near me | 同名/系列混淆 |
 | multiplayer gang games | 同名/系列混淆 |
 | ps5 dumpster diving | 同名/系列混淆 |
 | should i throw away my ps5 box | 近音回退/无关 |
+| slang for trailer trash | 近音回退/无关 |
+| steamdb gang beasts | 同名/系列混淆 |
 | trash gang names | 同名/系列混淆 |
+| trash gang wikipedia | 同名/系列混淆 |
 | what does dumpster mean | 同名/系列混淆 |
+| what does scrap mean in gang | 同名/系列混淆 |
+| what gang is drilla in | 同名/系列混淆 |
+| what is a 1 gang and 2 gang switch | 同名/系列混淆 |
+| what is a 1 gang switch | 同名/系列混淆 |
+| what is a 3 gang switch | 同名/系列混淆 |
+| what is a gang switch | 同名/系列混淆 |
 | what is trash gang | 同名/系列混淆 |
-| who is trash gang | 同名/系列混淆 |
 
 ## 历史采集
 

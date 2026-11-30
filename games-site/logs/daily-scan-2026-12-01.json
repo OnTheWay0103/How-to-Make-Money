@@ -1,0 +1,496 @@
+{
+  "scannedAt": "2026-11-30T20:50:21.870Z",
+  "unavailable": false,
+  "unavailableReason": null,
+  "window": {
+    "A": {
+      "min": 0,
+      "max": 21,
+      "since": "2026-11-30",
+      "until": "2026-12-21"
+    },
+    "B": {
+      "minAge": 30,
+      "maxAge": 180,
+      "since": "2026-06-03"
+    },
+    "C": {
+      "days": 30,
+      "since": "2026-10-31"
+    }
+  },
+  "filters": {
+    "minReviews": 10,
+    "eaMinReviews": 300,
+    "minWords": 20,
+    "minGuideWords": 15,
+    "preMinWords": 12,
+    "preMinGuideWords": 8,
+    "pLimit": 3
+  },
+  "counts": {
+    "fetched": 8972,
+    "pools": {
+      "A": 1551,
+      "B": 38,
+      "C": 1433
+    },
+    "typeRejected": {
+      "A": 3,
+      "B": 0,
+      "C": 12
+    },
+    "gate3Rejected": {
+      "A": 0,
+      "B": 3,
+      "C": 0,
+      "ttlDays": 30,
+      "slugs": [
+        "dirtybusiness",
+        "nazizombies",
+        "fish"
+      ]
+    },
+    "skipped": {
+      "built": 40,
+      "noDate": 0,
+      "tooFewReviews": 5570,
+      "outOfWindow": 162
+    },
+    "harvested": 20,
+    "rotation": {
+      "days": 5,
+      "first": 11,
+      "stale": 9,
+      "skipped": 18
+    },
+    "historical": 1,
+    "gate1Pass": 5,
+    "buildable": 5,
+    "serp": {
+      "applied": 1,
+      "blocked": 0,
+      "ttlDays": 30
+    },
+    "serpPreRejected": {
+      "A": 0,
+      "B": 7,
+      "C": 4,
+      "ttlDays": 30,
+      "slugs": [
+        "tyr",
+        "sandustry",
+        "openfront",
+        "funnelrunners",
+        "thelanternofthelaughlesssaint",
+        "cursemark",
+        "riftwizard3",
+        "findtheneedle",
+        "noblefates",
+        "bitcraftonline",
+        "archeagechronicles"
+      ]
+    },
+    "eaState": {
+      "inEa": 38,
+      "exited": 31,
+      "unknown": 0
+    }
+  },
+  "buildQueue": [
+    {
+      "name": "Underkeep",
+      "appid": 2411200,
+      "slug": "underkeep",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-11-05",
+      "ageDays": 25,
+      "daysToRelease": -25,
+      "reviews": 1762,
+      "words": 123,
+      "guideWords": 57,
+      "guideShare": 45.2,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "underkeep.wiki",
+          "status": "200",
+          "urls": 84,
+          "verdict": "厚",
+          "ageDays": null
+        },
+        {
+          "domain": "underkeep.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "underkeepwiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "detail": {
+        "genres": [
+          "Adventure",
+          "Indie",
+          "RPG"
+        ],
+        "movies": 3,
+        "shots": 11,
+        "developers": [
+          "Rake in Grass"
+        ],
+        "publishers": [
+          "Rake in Grass"
+        ]
+      }
+    },
+    {
+      "name": "Theme Hospital™",
+      "appid": 2229820,
+      "slug": "themehospital",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-11-05",
+      "ageDays": 25,
+      "daysToRelease": -25,
+      "reviews": 273,
+      "words": 216,
+      "guideWords": 45,
+      "guideShare": 20.5,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "themehospital.wiki",
+          "status": "000",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "themehospital.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "themehospitalwiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "detail": {
+        "genres": [
+          "Casual",
+          "Simulation"
+        ],
+        "movies": 1,
+        "shots": 12,
+        "developers": [
+          "Bullfrog Productions"
+        ],
+        "publishers": [
+          "Electronic Arts"
+        ]
+      }
+    },
+    {
+      "name": "PIT OF GOBLIN",
+      "appid": 3253530,
+      "slug": "pitofgoblin",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-11-03",
+      "ageDays": 27,
+      "daysToRelease": -27,
+      "reviews": 1122,
+      "words": 60,
+      "guideWords": 23,
+      "guideShare": 38.3,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "pitofgoblin.wiki",
+          "status": "200",
+          "urls": 68,
+          "verdict": "厚",
+          "ageDays": null
+        },
+        {
+          "domain": "pitofgoblin.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "pitofgoblinwiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "detail": {
+        "genres": [
+          "Action",
+          "Adventure",
+          "Indie"
+        ],
+        "movies": 1,
+        "shots": 10,
+        "developers": [
+          "Friendly Foe"
+        ],
+        "publishers": [
+          "Friendly Foe",
+          "Bright Gambit"
+        ]
+      }
+    },
+    {
+      "name": "Football Manager 27",
+      "appid": 4530370,
+      "slug": "footballmanager27",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-11-10",
+      "ageDays": 20,
+      "daysToRelease": -20,
+      "reviews": 1548,
+      "words": 197,
+      "guideWords": 21,
+      "guideShare": 10,
+      "P": 1,
+      "P_eff": 2.5,
+      "serp": {
+        "p": 2.5,
+        "checkedAt": "2026-11-30T20:04:04.824Z",
+        "note": "footballmanagers27.wiki 厚(40+ guides); fm27.wiki 薄(13 articles); ludens 中文FM27专区薄; P=1+0.5+0.5(≤1)=2~2.5"
+      },
+      "probe": [
+        {
+          "domain": "footballmanager27.wiki",
+          "status": "200",
+          "urls": 756,
+          "verdict": "厚",
+          "ageDays": null
+        },
+        {
+          "domain": "footballmanager27.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "footballmanager27wiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "detail": {
+        "genres": [
+          "Simulation",
+          "Sports",
+          "Strategy"
+        ],
+        "movies": 3,
+        "shots": 9,
+        "developers": [
+          "Sports Interactive"
+        ],
+        "publishers": [
+          "SEGA"
+        ]
+      }
+    },
+    {
+      "name": "Potato Please",
+      "appid": 5266240,
+      "slug": "potatoplease",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-11-03",
+      "ageDays": 27,
+      "daysToRelease": -27,
+      "reviews": 1713,
+      "words": 75,
+      "guideWords": 20,
+      "guideShare": 25.6,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "potatoplease.wiki",
+          "status": "200",
+          "urls": 31,
+          "verdict": "厚",
+          "ageDays": null
+        },
+        {
+          "domain": "potatoplease.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "potatopleasewiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "detail": {
+        "genres": [
+          "Casual",
+          "Indie",
+          "Simulation"
+        ],
+        "movies": 2,
+        "shots": 14,
+        "developers": [
+          " Golden Horn Studios"
+        ],
+        "publishers": [
+          " Golden Horn Studios"
+        ]
+      }
+    }
+  ],
+  "nearMiss": [
+    {
+      "name": "Message From Aliens",
+      "slug": "messagefromaliens",
+      "eaState": null,
+      "reviews": 1034,
+      "words": 37,
+      "guideWords": 12,
+      "guideShare": 32.4,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 12<15"
+    },
+    {
+      "name": "BATTLE BEARS GOLD",
+      "slug": "battlebearsgold",
+      "eaState": null,
+      "reviews": 210,
+      "words": 34,
+      "guideWords": 7,
+      "guideShare": 20.6,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 7<15"
+    },
+    {
+      "name": "MycoRelic",
+      "slug": "mycorelic",
+      "eaState": null,
+      "reviews": 282,
+      "words": 19,
+      "guideWords": 7,
+      "guideShare": 36.8,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 19<20"
+    },
+    {
+      "name": "Winx Club - Moonlight Quest",
+      "slug": "winxclubmoonlightquest",
+      "eaState": null,
+      "reviews": 198,
+      "words": 49,
+      "guideWords": 6,
+      "guideShare": 11.1,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 6<15"
+    },
+    {
+      "name": "Death at Fleming Manor",
+      "slug": "deathatflemingmanor",
+      "eaState": null,
+      "reviews": 798,
+      "words": 26,
+      "guideWords": 6,
+      "guideShare": 23.1,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 6<15"
+    },
+    {
+      "name": "Dumpster Gang",
+      "slug": "dumpstergang",
+      "eaState": null,
+      "reviews": 0,
+      "words": 61,
+      "guideWords": 4,
+      "guideShare": 6.3,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 4<8"
+    },
+    {
+      "name": "RIFTFALL",
+      "slug": "riftfall",
+      "eaState": null,
+      "reviews": 10,
+      "words": 9,
+      "guideWords": 2,
+      "guideShare": 22.2,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 9<20"
+    },
+    {
+      "name": "Last Inspection",
+      "slug": "lastinspection",
+      "eaState": null,
+      "reviews": 20,
+      "words": 9,
+      "guideWords": 0,
+      "guideShare": 0,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 9<20"
+    },
+    {
+      "name": "BALL PICKER - Clean Up the Golf Yard",
+      "slug": "ballpickercleanupthegolfyard",
+      "eaState": null,
+      "reviews": 263,
+      "words": 6,
+      "guideWords": 0,
+      "guideShare": 0,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 6<20"
+    },
+    {
+      "name": "Soulstack",
+      "slug": "soulstack",
+      "eaState": null,
+      "reviews": 20,
+      "words": 6,
+      "guideWords": 0,
+      "guideShare": 0,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 6<20"
+    }
+  ]
+}

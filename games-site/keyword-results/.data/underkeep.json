@@ -30,6 +30,21 @@
       "noiseRate": 0.4592,
       "anchorRate": 0.5408,
       "newKeywords": 13
+    },
+    {
+      "at": "2026-11-30T20:36:24.557Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 229,
+      "dedup": 183,
+      "valid": 126,
+      "independent": 123,
+      "variants": 3,
+      "noise": 57,
+      "noiseRate": 0.3115,
+      "anchorRate": 0.6885,
+      "newKeywords": 80
     }
   ],
   "keywords": {
@@ -37,10 +52,11 @@
       "category": "Boss/Characters",
       "pageType": "4 核心机制/Boss",
       "sources": [
+        "google_suggest:二阶:bosses",
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-12-01",
       "variantOf": null
     },
     "the underkeep boss guide": {
@@ -50,7 +66,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-12-01",
       "variantOf": null
     },
     "underkeep armor ffxiv": {
@@ -77,20 +93,22 @@
       "category": "Boss/Characters",
       "pageType": "4 核心机制/Boss",
       "sources": [
+        "google_suggest:二阶:bosses",
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-12-01",
       "variantOf": null
     },
     "underkeep boss wow": {
       "category": "Boss/Characters",
       "pageType": "4 核心机制/Boss",
       "sources": [
+        "google_suggest:二阶:bosses",
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-12-01",
       "variantOf": null
     },
     "underkeep bugged": {
@@ -100,7 +118,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-12-01",
       "variantOf": null
     },
     "underkeep chara": {
@@ -110,48 +128,53 @@
         "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-12-01",
       "variantOf": null
     },
     "underkeep chara theme": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:chara",
         "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-12-01",
       "variantOf": null
     },
     "underkeep chest": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:chara",
         "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-12-01",
       "variantOf": null
     },
     "underkeep chest locations": {
       "category": "Other",
       "pageType": "4 核心机制/Boss",
       "sources": [
+        "google_suggest:二阶:chest",
+        "google_suggest:二阶:chests",
         "google_suggest:后缀:codes",
         "google_suggest:后缀:items"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-12-01",
       "variantOf": null
     },
     "underkeep chests": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:chest",
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-12-01",
       "variantOf": null
     },
     "underkeep definition": {
@@ -162,67 +185,71 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-12-01",
       "variantOf": null
     },
     "underkeep delve": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:date",
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-12-01",
       "variantOf": null
     },
     "underkeep delve boss": {
       "category": "Boss/Characters",
       "pageType": "4 核心机制/Boss",
       "sources": [
+        "google_suggest:二阶:delve",
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-11",
-      "variantOf": null
+      "lastSeen": "2026-12-01",
+      "variantOf": "underkeep boss delve"
     },
     "underkeep delve map": {
-      "category": "Other",
+      "category": "Maps",
       "pageType": "4 核心机制/Boss",
       "sources": [
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-12-01",
       "variantOf": null
     },
     "underkeep delve tier 8": {
       "category": "Tier List",
       "pageType": "3 Tier List",
       "sources": [
+        "google_suggest:二阶:tier",
         "google_suggest:后缀:tier list"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-12-01",
       "variantOf": null
     },
     "underkeep discoveries map": {
-      "category": "Other",
+      "category": "Maps",
       "pageType": "4 核心机制/Boss",
       "sources": [
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-12-01",
       "variantOf": null
     },
     "underkeep dq6": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:date",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-12-01",
       "variantOf": null
     },
     "underkeep ffxiv": {
@@ -242,17 +269,18 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-12-01",
       "variantOf": null
     },
     "underkeep finale": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:date",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-12-01",
       "variantOf": null
     },
     "underkeep frisk": {
@@ -272,7 +300,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-12-01",
       "variantOf": null
     },
     "underkeep game download": {
@@ -292,18 +320,17 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-12-01",
       "variantOf": null
     },
     "underkeep game ps5": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:品牌+game",
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-12-01",
       "variantOf": null
     },
     "underkeep game reddit": {
@@ -314,7 +341,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-12-01",
       "variantOf": null
     },
     "underkeep game release date": {
@@ -324,7 +351,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-12-01",
       "variantOf": null
     },
     "underkeep game review": {
@@ -334,7 +361,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-12-01",
       "variantOf": null
     },
     "underkeep game steam": {
@@ -352,10 +379,11 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:switch",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-12-01",
       "variantOf": null
     },
     "underkeep game wiki": {
@@ -366,7 +394,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-12-01",
       "variantOf": null
     },
     "underkeep gameplay": {
@@ -376,7 +404,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-12-01",
       "variantOf": null
     },
     "underkeep gear ffxiv": {
@@ -408,17 +436,17 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-12-01",
       "variantOf": null
     },
     "underkeep map wow": {
-      "category": "Other",
+      "category": "Maps",
       "pageType": "4 核心机制/Boss",
       "sources": [
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-12-01",
       "variantOf": null
     },
     "underkeep meaning": {
@@ -429,7 +457,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-12-01",
       "variantOf": null
     },
     "underkeep pc game": {
@@ -446,10 +474,12 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-12-01",
       "variantOf": null
     },
     "underkeep sans": {
@@ -469,7 +499,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-12-01",
       "variantOf": null
     },
     "underkeep steam deck": {
@@ -479,28 +509,32 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-12-01",
       "variantOf": null
     },
     "underkeep sturdy chest locations": {
       "category": "Other",
       "pageType": "4 核心机制/Boss",
       "sources": [
+        "google_suggest:二阶:chest",
+        "google_suggest:二阶:chests",
+        "google_suggest:二阶:sturdy",
         "google_suggest:后缀:items"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-12-01",
       "variantOf": null
     },
     "underkeep sturdy chests": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:chests",
         "google_suggest:后缀:items",
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-12-01",
       "variantOf": null
     },
     "underkeep switch": {
@@ -510,27 +544,31 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-12-01",
       "variantOf": null
     },
     "underkeep switch release date": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
+        "google_suggest:二阶:switch",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-12-01",
       "variantOf": null
     },
     "underkeep tier 8": {
       "category": "Tier List",
       "pageType": "3 Tier List",
       "sources": [
+        "google_suggest:二阶:tier",
         "google_suggest:后缀:tier list"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-12-01",
       "variantOf": null
     },
     "underkeep treasure chests": {
@@ -540,7 +578,7 @@
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-12-01",
       "variantOf": null
     },
     "underkeep undertale au": {
@@ -560,7 +598,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-12-01",
       "variantOf": null
     },
     "underkeep video game": {
@@ -580,7 +618,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-12-01",
       "variantOf": null
     },
     "underkeep dragon": {
@@ -634,14 +672,14 @@
       "variantOf": null
     },
     "underkeep maps": {
-      "category": "Other",
+      "category": "Maps",
       "pageType": "4 核心机制/Boss",
       "sources": [
         "google_suggest:后缀:map",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-12-01",
       "variantOf": null
     },
     "underkeep mushroom bond": {
@@ -651,17 +689,17 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-12-01",
       "variantOf": null
     },
     "underkeep puzzle": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:裸词"
+        "google_suggest:二阶:guide"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-12-01",
       "variantOf": null
     },
     "underkeep soulforge": {
@@ -691,7 +729,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-12-01",
       "variantOf": null
     },
     "underkeep wiki": {
@@ -703,9 +741,820 @@
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-11",
       "variantOf": null
+    },
+    "roots of underkeep map": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:map"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "the underkeep delve final.boss": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:delve"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "the underkeep delve guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:delve"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "the underkeep delve quest": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:delve"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "underkeep a price for a fragment": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "underkeep best aura": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "underkeep best build": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "underkeep best classes": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "underkeep best ending": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "underkeep best food": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "underkeep best mutations": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "underkeep best paladin skills": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "underkeep best party": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "underkeep best party composition": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "underkeep best party setup": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "underkeep best skills": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best",
+        "google_suggest:探针:skills"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "underkeep best starting party": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "underkeep best team": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "underkeep best warrior skills": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:探针:skills"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "underkeep best weapons": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "underkeep best wizard skills": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:探针:skills"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "underkeep best wizard spells": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "underkeep boss delve": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:bosses"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "underkeep bosses": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:boss"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "underkeep cemetery map": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:map"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "underkeep character creation": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:chara"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "underkeep character creation guide": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:chara",
+        "google_suggest:二阶:guide"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "underkeep character editor": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:chara"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "underkeep character guide": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:chara",
+        "google_suggest:二阶:guide"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "underkeep characters": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:chara"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "underkeep class tier list": {
+      "category": "Tier List",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:tier",
+        "google_suggest:后缀:tier list"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "underkeep delve boss guide": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:bosses"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "underkeep delve chest locations": {
+      "category": "Other",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:chest",
+        "google_suggest:二阶:delve"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "underkeep delve entrance": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:delve"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "underkeep delve guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:guide"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": "the underkeep delve guide"
+    },
+    "underkeep delve location": {
+      "category": "Other",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:delve"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "underkeep delve treasures": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:delve"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "underkeep delve wow": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:delve"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "underkeep demon name": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "underkeep discoveries": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:date"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "underkeep game ai": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "underkeep game guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "underkeep game length": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "underkeep game map": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:map"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "underkeep game price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "underkeep game races": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "underkeep game tips": {
+      "category": "Guide/Beginner",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "underkeep game walkthrough": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "underkeep game xbox": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "underkeep guide ffxiv": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:guide"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "underkeep guide steam": {
+      "category": "Guide/Beginner",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:guide"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "underkeep hidden chests": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:chest",
+        "google_suggest:二阶:chests"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "underkeep location": {
+      "category": "Other",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:guide"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "underkeep mapa": {
+      "category": "Other",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:map"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "underkeep nintendo switch": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "underkeep ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "underkeep ps5 release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "underkeep puzzle guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:guide"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "underkeep release price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "underkeep review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "underkeep secrets map": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:map"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "underkeep steam charts": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "underkeep steam discussion": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "underkeep steam game": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "underkeep steam guide": {
+      "category": "Guide/Beginner",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": "underkeep guide steam"
+    },
+    "underkeep steam key": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "underkeep steam price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "underkeep sturdy chest": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:chest",
+        "google_suggest:二阶:sturdy"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "underkeep summon demon": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "underkeep switch 2": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "underkeep switch review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "underkeep test of dexterity": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "underkeep toriel": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:tier"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "underkeep treasure room": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "underkeep wizard skills": {
+      "category": "Build/Class",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:探针:skills"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "wow the underkeep chest locations": {
+      "category": "Other",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:chest"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "wow the underkeep delve boss": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:delve"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "wow underkeep chests": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:chest",
+        "google_suggest:二阶:chests"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "wow underkeep delve location": {
+      "category": "Other",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:delve"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "wow underkeep sturdy chests": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:sturdy"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-10T16:31:37.904Z"
+  "updatedAt": "2026-11-30T20:36:24.557Z"
 }

@@ -16,6 +16,21 @@
       "noiseRate": 0.8727,
       "anchorRate": 0.1273,
       "newKeywords": 7
+    },
+    {
+      "at": "2026-11-30T20:35:16.747Z",
+      "locale": "en",
+      "requests": 28,
+      "failures": 0,
+      "raw": 140,
+      "dedup": 117,
+      "valid": 10,
+      "independent": 9,
+      "variants": 1,
+      "noise": 107,
+      "noiseRate": 0.9145,
+      "anchorRate": 0.0855,
+      "newKeywords": 3
     }
   ],
   "keywords": {
@@ -26,32 +41,36 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-12-01",
       "variantOf": null
     },
     "last inspection": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:settlement",
         "google_suggest:后缀:guide",
         "google_suggest:后缀:price",
         "google_suggest:后缀:reddit",
         "google_suggest:后缀:tips",
+        "google_suggest:后缀:unlock",
         "google_suggest:后缀:update",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-12-01",
       "variantOf": null
     },
     "last inspection before settlement": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:before",
+        "google_suggest:二阶:settlement",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-12-01",
       "variantOf": null
     },
     "last inspection date": {
@@ -61,7 +80,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-12-01",
       "variantOf": null
     },
     "last inspection poem": {
@@ -71,7 +90,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-12-01",
       "variantOf": null
     },
     "last inspection report": {
@@ -81,7 +100,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-12-01",
       "variantOf": null
     },
     "my last inspection": {
@@ -91,11 +110,41 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "last inspection game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "the last inspection": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:poem"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": "last inspection"
+    },
+    "vehicle last inspection date": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:date"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-06T00:01:26.855Z"
+  "updatedAt": "2026-11-30T20:35:16.747Z"
 }

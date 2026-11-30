@@ -1,0 +1,25 @@
+{
+  "slug": "scopecreep",
+  "game": "ScopeCreep",
+  "runs": [
+    {
+      "at": "2026-11-30T20:43:15.711Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 113,
+      "dedup": 83,
+      "valid": 0,
+      "independent": 0,
+      "variants": 0,
+      "noise": 83,
+      "noiseRate": 1,
+      "anchorRate": 0,
+      "newKeywords": 0
+    }
+  ],
+  "keywords": {},
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-11-30T20:43:15.711Z"
+}

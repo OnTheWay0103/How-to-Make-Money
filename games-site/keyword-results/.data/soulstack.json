@@ -71,6 +71,21 @@
       "noiseRate": 0.9605,
       "anchorRate": 0.0395,
       "newKeywords": 0
+    },
+    {
+      "at": "2026-11-30T20:32:32.201Z",
+      "locale": "en",
+      "requests": 25,
+      "failures": 0,
+      "raw": 111,
+      "dedup": 76,
+      "valid": 6,
+      "independent": 6,
+      "variants": 0,
+      "noise": 70,
+      "noiseRate": 0.9211,
+      "anchorRate": 0.0789,
+      "newKeywords": 3
     }
   ],
   "keywords": {
@@ -81,7 +96,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-12-01",
       "variantOf": null
     },
     "soulstack game": {
@@ -91,7 +106,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-12-01",
       "variantOf": null
     },
     "soulstack twins": {
@@ -101,11 +116,42 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "soulstack band": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "soulstack beth kempton": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:beth",
+        "google_suggest:二阶:kempton"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "soulstack gg": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-05T13:33:33.200Z"
+  "updatedAt": "2026-11-30T20:32:32.201Z"
 }

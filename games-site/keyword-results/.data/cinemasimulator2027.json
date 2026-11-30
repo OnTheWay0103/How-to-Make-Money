@@ -1,0 +1,25 @@
+{
+  "slug": "cinemasimulator2027",
+  "game": "Cinema Simulator 2027",
+  "runs": [
+    {
+      "at": "2026-11-30T20:33:19.591Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 65,
+      "dedup": 52,
+      "valid": 0,
+      "independent": 0,
+      "variants": 0,
+      "noise": 52,
+      "noiseRate": 1,
+      "anchorRate": 0,
+      "newKeywords": 0
+    }
+  ],
+  "keywords": {},
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-11-30T20:33:19.591Z"
+}

@@ -30,6 +30,21 @@
       "noiseRate": 0.6207,
       "anchorRate": 0.3793,
       "newKeywords": 0
+    },
+    {
+      "at": "2026-11-30T20:40:57.653Z",
+      "locale": "en",
+      "requests": 30,
+      "failures": 8,
+      "raw": 107,
+      "dedup": 54,
+      "valid": 26,
+      "independent": 26,
+      "variants": 0,
+      "noise": 28,
+      "noiseRate": 0.5185,
+      "anchorRate": 0.4815,
+      "newKeywords": 17
     }
   ],
   "keywords": {
@@ -40,7 +55,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-12-01",
       "variantOf": null
     },
     "death at fleming manor demo": {
@@ -57,24 +72,23 @@
       "category": "Guide/Beginner",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:后缀:demo",
+        "google_suggest:二阶:walkthrough",
         "google_suggest:后缀:guide",
         "google_suggest:后缀:tips",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-12-01",
       "variantOf": null
     },
     "death at fleming manor game": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:后缀:tips",
-        "google_suggest:裸词"
+        "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-12-01",
       "variantOf": null
     },
     "death at fleming manor ps5": {
@@ -94,17 +108,18 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-12-01",
       "variantOf": null
     },
     "death at fleming manor release date": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:release",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-12-01",
       "variantOf": null
     },
     "death at fleming manor review": {
@@ -114,7 +129,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-12-01",
       "variantOf": null
     },
     "death at fleming manor steam": {
@@ -124,7 +139,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-12-01",
       "variantOf": null
     },
     "death at fleming manor switch": {
@@ -134,7 +149,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-12-01",
       "variantOf": null
     },
     "death at fleming manor walkthrough": {
@@ -146,11 +161,187 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "death at fleming manor answers": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "death at fleming manor endings": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "death at fleming manor episode 11": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:episode",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "death at fleming manor episode 2": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:episode"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "death at fleming manor episode 3": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:episode"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "death at fleming manor episode 4": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:episode"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "death at fleming manor episode 5": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:episode"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "death at fleming manor episode 6": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:episode"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "death at fleming manor episode 7": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:episode"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "death at fleming manor episode 8": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:episode"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "death at fleming manor episode 9": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:episode"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "death at fleming manor guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:walkthrough",
+        "google_suggest:后缀:tips",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "death at fleming manor price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "death at fleming manor teeth": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "death at fleming manor walkthrough chapter 7": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:walkthrough"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "death at fleming manor walkthrough episode 7": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:episode",
+        "google_suggest:二阶:walkthrough",
+        "google_suggest:后缀:tips",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "death at fleming manor walkthrough episode 8": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:walkthrough"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-10T16:38:01.834Z"
+  "updatedAt": "2026-11-30T20:40:57.653Z"
 }

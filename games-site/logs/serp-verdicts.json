@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-11-30T13:43:17.028Z",
+  "updatedAt": "2026-11-30T20:51:36.828Z",
   "verdicts": {
     "callofdutymodernwarfare4": {
       "name": "Call of Duty: Modern Warfare 4",
@@ -311,9 +311,33 @@
     },
     "footballmanager27": {
       "name": "footballmanager27",
-      "note": "11-30 SERP: footballmanagers27.wiki + fm27.wiki 两个 FM27 专属厚站 + fm-arena.com 战术测试库 + sortitoutsi/metaFM/FMAX 社区库 + 官方 tutorials；探测 footballmanager27.wiki 自身即厚站(756 URL)。P=max(1,≥4)≥3 跳过。",
-      "checkedAt": "2026-11-30T13:43:17.027Z",
-      "p": 4
+      "note": "footballmanagers27.wiki 厚(40+ guides); fm27.wiki 薄(13 articles); ludens 中文FM27专区薄; P=1+0.5+0.5(≤1)=2~2.5",
+      "checkedAt": "2026-11-30T20:04:04.824Z",
+      "p": 2.5
+    },
+    "underkeep": {
+      "name": "underkeep",
+      "note": "probe underkeep.wiki 84u 厚(1); SERP underkeepwiki.info(12页 0.5)+whisperofthehouse(8页 0.5)+intoindiegames(6段 0.5); 无 Fextralife/Game8/IGN/Fandom 专属 hub; P=2.5<3 可建",
+      "checkedAt": "2026-11-30T20:51:36.741Z",
+      "p": 2.5
+    },
+    "themehospital": {
+      "name": "themehospital",
+      "note": "probe 三域名不可读; SERP CorsixTH GitHub Wiki 厚(1, FAQ/Heating 等)+PCGamingWiki 薄(0.5); 无 Theme Hospital 专属 Fandom hub; 注意=1997 经典重发(EA 2026 上架)，建站前须人工复核闸3撞名",
+      "checkedAt": "2026-11-30T20:51:36.771Z",
+      "p": 1.5
+    },
+    "pitofgoblin": {
+      "name": "pitofgoblin",
+      "note": "probe pitofgoblin.wiki 68u 厚(1); SERP 仅 Ludens 中文 3 篇专区(0.5)+PCGamingWiki stub 不计; 无专属 Fandom/Game8/IGN; P=1<3",
+      "checkedAt": "2026-11-30T20:51:36.799Z",
+      "p": 1
+    },
+    "potatoplease": {
+      "name": "potatoplease",
+      "note": "probe potatoplease.wiki 31u 厚(1); SERP potatosplease.wiki 厚(1, 成就/结局/自动化/工具)+whisperofthehouse 薄(0.5); P=2.5<3",
+      "checkedAt": "2026-11-30T20:51:36.828Z",
+      "p": 2.5
     }
   }
 }

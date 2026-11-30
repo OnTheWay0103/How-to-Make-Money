@@ -1,0 +1,67 @@
+{
+  "slug": "plinkidle",
+  "game": "PlinkIdle",
+  "runs": [
+    {
+      "at": "2026-11-30T20:44:00.897Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 101,
+      "dedup": 99,
+      "valid": 4,
+      "independent": 4,
+      "variants": 0,
+      "noise": 95,
+      "noiseRate": 0.9596,
+      "anchorRate": 0.0404,
+      "newKeywords": 4
+    }
+  ],
+  "keywords": {
+    "plinkidle demo": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "plinkidle itch": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "plinkidle itch io": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:itch",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "plinkidle steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-11-30T20:44:00.897Z"
+}

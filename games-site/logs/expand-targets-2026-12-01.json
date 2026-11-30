@@ -1,0 +1,119 @@
+{
+  "table": "站点台账(自动化)2026-12",
+  "threshold": 1000,
+  "trafficRange": "最近 30 天（GA4 30daysAgo → today）",
+  "fetchedAt": "2026-11-30T20:02:51.177Z",
+  "eligible": [
+    {
+      "site": "shiftatmidnightwiki",
+      "host": "shiftatmidnightwiki.vercel.app",
+      "pv": 1381,
+      "change": 34,
+      "lifeStatus": "加码",
+      "ledgerPv": ""
+    }
+  ],
+  "blocked": [],
+  "retiredAll": [
+    {
+      "host": "beastreincarnationwiki.vercel.app",
+      "pv30": ""
+    },
+    {
+      "host": "graphitewiki.vercel.app",
+      "pv30": ""
+    },
+    {
+      "host": "minegeonwiki.vercel.app",
+      "pv30": ""
+    },
+    {
+      "host": "skillsandraidswiki.vercel.app",
+      "pv30": ""
+    }
+  ],
+  "belowThreshold": [
+    {
+      "site": "themoundwiki",
+      "host": "themoundwiki.vercel.app",
+      "pv": 914,
+      "change": 13,
+      "lifeStatus": "加码",
+      "ledgerPv": ""
+    },
+    {
+      "site": "spiritvalewiki",
+      "host": "spiritvalewiki.vercel.app",
+      "pv": 911,
+      "change": 13,
+      "lifeStatus": "加码",
+      "ledgerPv": ""
+    },
+    {
+      "site": "moonlightpeakswiki",
+      "host": "moonlightpeakswiki.vercel.app",
+      "pv": 795,
+      "change": 5,
+      "lifeStatus": "加码",
+      "ledgerPv": ""
+    },
+    {
+      "site": "sephiriawiki",
+      "host": "sephiriawiki.vercel.app",
+      "pv": 735,
+      "change": -20,
+      "lifeStatus": "加码",
+      "ledgerPv": ""
+    },
+    {
+      "site": "waterparksimulatorwiki",
+      "host": "waterparksimulatorwiki.vercel.app",
+      "pv": 666,
+      "change": -36,
+      "lifeStatus": "加码",
+      "ledgerPv": ""
+    },
+    {
+      "site": "godzillameleewiki",
+      "host": "godzillameleewiki.vercel.app",
+      "pv": 650,
+      "change": 0,
+      "lifeStatus": "",
+      "ledgerPv": ""
+    },
+    {
+      "site": "gotownwiki",
+      "host": "gotownwiki.vercel.app",
+      "pv": 595,
+      "change": 11,
+      "lifeStatus": "加码",
+      "ledgerPv": ""
+    },
+    {
+      "site": "nivalisnightswiki",
+      "host": "nivalisnightswiki.vercel.app",
+      "pv": 570,
+      "change": -61,
+      "lifeStatus": "加码",
+      "ledgerPv": ""
+    },
+    {
+      "site": "casualtiesunknownwiki",
+      "host": "casualtiesunknownwiki.vercel.app",
+      "pv": 459,
+      "change": 0,
+      "lifeStatus": "观察中",
+      "ledgerPv": ""
+    },
+    {
+      "site": "tapetotapewiki",
+      "host": "tapetotapewiki.vercel.app",
+      "pv": 420,
+      "change": 0,
+      "lifeStatus": "观察中",
+      "ledgerPv": ""
+    }
+  ],
+  "unmatchedGa": [],
+  "noLedgerRow": []
+}

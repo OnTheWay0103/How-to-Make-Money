@@ -30,6 +30,21 @@
       "noiseRate": 0.2105,
       "anchorRate": 0.7895,
       "newKeywords": 5
+    },
+    {
+      "at": "2026-11-30T20:39:37.516Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 114,
+      "dedup": 47,
+      "valid": 37,
+      "independent": 37,
+      "variants": 0,
+      "noise": 10,
+      "noiseRate": 0.2128,
+      "anchorRate": 0.7872,
+      "newKeywords": 26
     }
   ],
   "keywords": {
@@ -77,16 +92,24 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:answers",
+        "google_suggest:二阶:decoded",
+        "google_suggest:二阶:fractions",
+        "google_suggest:二阶:help",
+        "google_suggest:二阶:hints",
+        "google_suggest:二阶:numbers",
+        "google_suggest:二阶:solution",
+        "google_suggest:二阶:walkthrough",
         "google_suggest:后缀:beginner guide",
         "google_suggest:后缀:best build",
         "google_suggest:后缀:guide",
         "google_suggest:后缀:price",
+        "google_suggest:后缀:reddit",
         "google_suggest:后缀:tips",
-        "google_suggest:品牌+game",
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-12-01",
       "variantOf": null
     },
     "message from aliens 2025": {
@@ -106,7 +129,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-12-01",
       "variantOf": null
     },
     "message from aliens demo": {
@@ -116,7 +139,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-12-01",
       "variantOf": null
     },
     "message from aliens game": {
@@ -126,7 +149,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-12-01",
       "variantOf": null
     },
     "message from aliens movie": {
@@ -143,6 +166,18 @@
       "category": "Info/发售平台",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:answers",
+        "google_suggest:二阶:decoded",
+        "google_suggest:二阶:dictionary",
+        "google_suggest:二阶:fractions",
+        "google_suggest:二阶:help",
+        "google_suggest:二阶:hints",
+        "google_suggest:二阶:numbers",
+        "google_suggest:二阶:review",
+        "google_suggest:二阶:solution",
+        "google_suggest:二阶:start",
+        "google_suggest:二阶:steamdb",
+        "google_suggest:二阶:walkthrough",
         "google_suggest:后缀:beginner guide",
         "google_suggest:后缀:best build",
         "google_suggest:后缀:demo",
@@ -154,7 +189,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-12-01",
       "variantOf": null
     },
     "message from aliens steam": {
@@ -164,7 +199,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-12-01",
       "variantOf": null
     },
     "nasa receives message from aliens": {
@@ -181,56 +216,338 @@
       "category": "Guide/Beginner",
       "pageType": "4 核心机制/Boss",
       "sources": [
+        "google_suggest:后缀:guide",
         "google_suggest:品牌+game",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-12-01",
       "variantOf": null
     },
     "message from aliens game help": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:help",
         "google_suggest:品牌+game",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-12-01",
       "variantOf": null
     },
     "message from aliens guide": {
       "category": "Guide/Beginner",
       "pageType": "4 核心机制/Boss",
       "sources": [
+        "google_suggest:二阶:hints",
+        "google_suggest:二阶:walkthrough",
+        "google_suggest:后缀:tips",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-12-01",
       "variantOf": null
     },
     "message from aliens hints": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:后缀:tips",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-12-01",
       "variantOf": null
     },
     "message from aliens walkthrough": {
       "category": "Guide/Beginner",
       "pageType": "4 核心机制/Boss",
       "sources": [
+        "google_suggest:二阶:hints",
+        "google_suggest:后缀:guide",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "message from aliens answer": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:solution"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "message from aliens answer key": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:answers",
+        "google_suggest:二阶:solution"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "message from aliens answers": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "message from aliens demo guide": {
+      "category": "Guide/Beginner",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "message from aliens demo help": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:help",
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "message from aliens demo walkthrough": {
+      "category": "Guide/Beginner",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "message from aliens demo 攻略": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "message from aliens dictionary": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "message from aliens game answers": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:answers",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "message from aliens game decoded": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:decoded",
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "message from aliens game dictionary": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:dictionary",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "message from aliens game fractions": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "message from aliens game hints": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "message from aliens game how to start": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:start",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "message from aliens game numbers": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "message from aliens game reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:reddit",
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "message from aliens game review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "message from aliens game solution": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:solution",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "message from aliens game tips": {
+      "category": "Guide/Beginner",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:后缀:tips",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "message from aliens game translation": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "message from aliens game walkthrough": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:walkthrough"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "message from aliens game wiki": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:wiki",
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "message from aliens help": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:tips",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "message from aliens how to start": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:start"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "message from aliens steamdb": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "variantOf": null
+    },
+    "message from aliens tips": {
+      "category": "Guide/Beginner",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:二阶:hints"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-10T16:35:11.282Z"
+  "updatedAt": "2026-11-30T20:39:37.516Z"
 }
