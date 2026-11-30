@@ -547,4 +547,9 @@ export const SITES: SiteConfig[] = [
     propertyId: '566169857',
     gaId: 'G-HTHL5KBMY6',
   },
+  {
+    name: 'Underkeep Wiki',
+    propertyId: '566352050',
+    gaId: 'G-X5PZ576W5S',
+  },
 ];
