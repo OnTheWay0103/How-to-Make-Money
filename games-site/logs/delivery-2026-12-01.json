@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-01",
+  "rows": [
+    {
+      "site": "shiftatmidnightwiki",
+      "types": ["扩充"],
+      "guides": ["night-wont-end-after-entity-guide"],
+      "qa": "PASS",
+      "url": "https://shiftatmidnightwiki.vercel.app/guides/night-wont-end-after-entity-guide",
+      "verify": "200",
+      "commit": "c12c19bd",
+      "words": 1494
+    },
+    {
+      "site": "underkeepwiki",
+      "types": ["新建站"],
+      "guides": [
+        "underkeep-beginner-guide",
+        "underkeep-classes-guide",
+        "underkeep-best-party",
+        "underkeep-builds-guide",
+        "underkeep-best-weapons",
+        "underkeep-boss-guide",
+        "underkeep-maps-guide",
+        "underkeep-faq"
+      ],
+      "qa": "PASS",
+      "url": "https://underkeepwiki.vercel.app/",
+      "verify": "200",
+      "commit": "259cdfbf",
+      "words": 13590
+    }
+  ]
+}
