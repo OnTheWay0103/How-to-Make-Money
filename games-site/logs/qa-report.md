@@ -54,3 +54,25 @@
 
 ### 结论
 PASS。1 篇扩充 + 13 篇新建，来源 ≥2 独立且含官方，无编造；SEO / 构建 / 部署 / 线上 200 全部通过。
+
+## QA Report — 2026-12-01
+
+### 执行摘要
+- 模式: quick
+- 范围: 1 站扩充（shiftatmidnightwiki，1 篇）
+- 结果: ✅ PASS（0 🔴 / 0 🟡）
+
+### shiftatmidnightwiki — 扩充
+| 页面 | 页型 | 词数 | 来源 |
+|---|---|---:|---|
+| `night-wont-end-after-entity-guide` | Bug / Soft-lock | 1,494 | Official 2 / Community 3 / Editorial 1 |
+
+- 选题：Endless/后日谈「猎杀结束、实体全死后夜晚不结束」软锁。Steam Bug 区多帖（2026-09-06 Night 19、2026-10-17 巴士离店不结算），其中 Night 19 帖有开发者回复「Thanks for reporting I have logged this」（2026-09-17）。
+- 未覆盖复核：现有 67 篇里 `bug-fixes-stuck-items-softlocks` 只写「最终实体不再掉血」、`night-10-bucket-stuck-guide` 只写森林取桶、`endless-mode-guide` 的 Known Issues 只写联机与平衡，均未覆盖本条。
+- 事实：正文玩家原话均来自可打开的 Steam 帖子并带链接；官方侧仅「开发者已记录」+「截至 2026-12-01 无修复公告」，未宣称已修复；恢复步骤全部标 [Editorial]/[Community]，另有 3 处 `[Unconfirmed]`。
+- 格式：title 56 / description 152 / H1=1 / related 块状数组 / 首段 55 词 / 正文 1,494 词。
+- 基建：build exit 0（新路由已生成）；seo-check local exit 0（ERROR 0），live exit 0（ERROR 0 / WARN 87，均为存量）；check-ad-slots exit 0，`--live` exit 0；线上 `GET /guides/night-wont-end-after-entity-guide` 200，H1=1，sitemap 含该 URL。
+- 存量问题（非本轮引入，未处理）：`pnpm lint` exit 1，24 个 `react/no-unescaped-entities` 全部在 `app/about|contact|privacy|terms`，早于本轮；按「不动其他范围」未改。
+
+### 结论
+PASS。1 篇反馈驱动扩充，来源 ≥2 独立且含官方，无编造、无硬写；SEO / 构建 / 部署 / 线上 200 全部通过。
