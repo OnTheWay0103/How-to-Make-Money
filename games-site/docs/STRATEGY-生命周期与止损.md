@@ -150,7 +150,7 @@
 
 | # | 规则 | 责任人 / 证据 |
 |---|---|---|
-| 1 | 建站队列里每个候选 MUST 写一行「生命周期信号」：命中的绿灯 / 红灯项 + 依据（Steam categories / DLC 数 / 近 90 天 News / 系列）。Steam 取不到时记 `未核`，MUST NOT 凭感觉填或按通过处理 | 候选分析员写，主 Agent 复核队列 |
+| 1 | 建站队列的「生命周期信号」**由 `daily-scan.mjs` 自动生成**（`logs/daily-scan-{date}.md` 的「生命周期信号」节 + JSON `buildQueue[].lifecycle`；`--no-lifecycle` 可关）。脚本只数能核实的字段：store `categories` / `genres` / DLC 数 / Steam News 最近公告日 / B 池 EA 状态；「Build/职业/卡组深度」与「评测集中首月」脚本拿不到，一律记 `未核` 且**不计票**，主 Agent MUST 复核并人工补判后再定档。取不到的数据记 `未核`，MUST NOT 当通过、MUST NOT 凭类型感觉补票 | 脚本生成，主 Agent 复核 |
 | 2 | **长期候选**：首批按现有口径 5–8 页（总词数 ≥8,000）→ D+30 扩到 15–20 页 → 之后每月或每个版本补 1–2 页；D+30 起纳入外链 / 自有域名评估 | 建站协调员 / 内容 Agent |
 | 3 | **周期候选**：首批 6–8 页吃峰值；**D+60 复核**——当前月点击 < 峰值 20% **且** 品牌词曝光同步下滑 → 停止扩词（不删站、不下架、不改代码）；保持 ≥40% 或回升 → 转按长期候选维护。注意这**不是 D 档止损**（D 档判定仍按 §四 / D+90），只是「停止加页」，与 D+30 投入闸同一性质 | 主 Agent，看 `logs/weekly-report-*.md` 第 7 节 |
 | 4 | **产能排序**：写稿 / 扩页名额在**现有名单内**按 `PV30 ÷ 攻略数` 从高到低排（流量高、页少的先补）；MUST NOT 给周期型 / D 档加页；MUST NOT 用本节绕开 `node scripts/expansion-targets.mjs --json` 的 `eligible[]` 名单 | 主 Agent |

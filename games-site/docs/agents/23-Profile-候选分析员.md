@@ -80,11 +80,11 @@ MUST 把没进队列的写进交接（`logs/daily-scan-{date}.md` 的「差一�
 
 ## 生命周期信号标注（2026-12-01 加）
 
-MUST 在 `logs/daily-scan-{date}.md` 的建站队列里，给每个候选写一行「生命周期信号」：命中的绿灯/红灯项 + 依据
-绿灯（≥2 条 → 标 `长期候选`）：多人/合作/在线 PvP、近 90 天更新或 DLC、模拟经营/沙盒、Build/职业/卡组深度、创意工坊、系列/续作
-红灯（≥2 条 → 标 `周期候选`）：纯单机线性 8–20h、发售后无更新、无多人/工坊、评测集中首月、梗/派对一次性、非大 IP 重制合集
-MUST 用 Steam `appdetails` 的 categories / dlc / release_date + Steam News 做依据，MUST NOT 凭类型感觉填
-Steam 商店接口取不到时 MUST 记 `未核`，MUST NOT 按通过处理、MUST NOT 因此剔除候选
+MUST 直接引用 `logs/daily-scan-{date}.md` 的「生命周期信号」节 / JSON `buildQueue[].lifecycle`，那是 `daily-scan.mjs` 自动算的
+脚本只数可核实字段：store categories / genres / DLC 数 / Steam News 最近公告日 / B 池 EA 状态；「Build/职业/卡组深度」与「评测集中首月」一律记 `未核` 且不计票
+MUST 在队列定档前补判 `未核` 项（看商店页描述/官方资料/试玩），并把人工结论写回交接，MUST NOT 把 `未核` 当通过
+MUST NOT 直接改脚本结论，除非有证据并在交接里写明改了哪项、依据是什么
+Steam 取不到时脚本记 `未核`，MUST NOT 因此剔除候选、MUST NOT 按绿灯处理
 MUST NOT 用生命周期信号替代三闸或改变产能闸排序（它只决定建多深、养多久，见 `docs/STRATEGY-生命周期与止损.md` §4.2）
 
 ## 闸门 2 回写与名额顺延（2026-11-16 加）

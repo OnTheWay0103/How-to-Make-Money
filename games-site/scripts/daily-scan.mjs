@@ -30,6 +30,9 @@
  *        两家厚站 → P≈2.5）。所以探测结果只是**下界**，主 Agent MUST 再跑一条
  *        WebSearch `{Game} wiki` 取 SERP 值，按 `P = max(P_探测, P_SERP)` 判。
  *   ⑤ 产能闸    按标准排序取前 5（--top），多出来的明天还在窗口里，不丢
+ *   ⑤b 生命周期  队列每个候选判「长期候选 / 周期候选」（2026-12-01 加，规则见
+ *                docs/STRATEGY-生命周期与止损.md §4.2；只数可核实字段，核不到记未核不计票；
+ *                --no-lifecycle 关闭）
  *
  * ── 口径与诚实边界 ───────────────────────────────────────────────────────────
  * - 「有效词」此处取报告头的**独立词数**（= 有效词条数 − 近重复变体），它是「可归因数」的
@@ -50,6 +53,7 @@
  *   node scripts/daily-scan.mjs --json                # 供定时任务消费
  *   node scripts/daily-scan.mjs --force-harvest       # 忽略「今天已采过」，全部重采（品类/种子表改完用）
  *   node scripts/daily-scan.mjs --write               # 写 logs/daily-scan-YYYY-MM-DD.{json,md}
+ *   node scripts/daily-scan.mjs --no-lifecycle        # 不算生命周期信号（省每个候选 1 次 News 请求）
  *   node scripts/daily-scan.mjs --dump-rows [路径]    # 每行一个 JSONL：它停在哪一步（默认
  *                                                     # logs/daily-scan-YYYY-MM-DD.rows.jsonl）
  *
@@ -154,6 +158,9 @@ const WHOIS_CACHE = path.join(ROOT, 'logs', 'whois-cache.json');
 const DUMP_ROWS = has('--dump-rows');
 /* 路径在这里只存用户给的值，TODAY_ISO 在下面才初始化（直接拼会踩 TDZ） */
 const DUMP_ROWS_ARG = val('--dump-rows', null);
+/* 生命周期信号（2026-12-01 加）：建站队列逐个判「长期候选 / 周期候选」。
+   规则见 docs/STRATEGY-生命周期与止损.md §4.2。--no-lifecycle 关掉（省 5 次 News 请求）。 */
+const LIFECYCLE = !has('--no-lifecycle');
 
 const STORE = 'store.steampowered.com';
 const pad2 = (n) => String(n).padStart(2, '0');
@@ -632,6 +639,7 @@ function appDetails(appid) {
           date: d.release_date?.date || '',
           genres: (d.genres || []).map((g) => g.description),
           categories: (d.categories || []).map((c) => c.description),
+          dlc: (d.dlc || []).length,
           movies: (d.movies || []).length,
           shots: (d.screenshots || []).length,
           developers: d.developers || [],
@@ -736,6 +744,132 @@ function typeGate(row) {  if (NAME_BLACKLIST.test(row.name)) return '名称含 d
   if (!d.genres.some((g) => GUIDE_GENRES.has(g))) return `非攻略型类型（${d.genres.join('/') || '无 genres'}）`;
   if (row.pool === 'A' && d.shots < 3) return `素材不足（截图 ${d.shots} 张）`;
   return null;
+}
+
+/* ─── 生命周期信号（2026-12-01 加，规则见 STRATEGY-生命周期与止损 §4.2）──────
+   绿灯 ≥2 → 长期候选；红灯 ≥2 → 周期候选；其余 → 未定。
+   **只数能核实的字段**，核不到的进 `unchecked` 且不计票 —— MUST NOT 用类型感觉补票。
+
+   数据源与边界：
+   - 多人/合作：store `categories`（Multi-player / Co-op / Online PvP …）+ genres 的
+     Massively Multiplayer。官方字段。
+   - 持续更新：Steam News 最近一条公告是否 ≤90 天（ISteamNews，官方公告）；
+     取不到记 `未核`，MUST NOT 当「没更新」。有 ≥2 个 DLC 或 B 池已判在营 EA 也算。
+   - 模拟/经营/沙盒：genres 含 Simulation / Strategy。官方字段。
+   - 创意工坊：categories 含 Steam Workshop。官方字段。
+   - 系列/续作：标题里的续作编号 / Remaster / Remake —— 是**推断**，报告里带「标题推断」后缀。
+   - Build/职业/卡组深度：**商店页没有这个字段**，脚本一律记未核，由主 Agent 人工判。
+   - 评测是否集中首月：需要历史评测曲线，脚本拿不到 → 未核（不投红灯票）。
+   A 池（未发售）没有「更新频率 / 评测节奏」可言，红灯项一律转未核，不判周期。 */
+const NEWS_CACHE = new Map(); // appid -> {daysAgo} | null
+let newsDown = 0; // 连续请求失败计数：API 断了就别每个候选都等一轮（5 个候选 × 逐 IP 超时会拖几分钟）
+function lastAnnouncementDays(appid) {
+  if (NEWS_CACHE.has(appid)) return NEWS_CACHE.get(appid);
+  if (newsDown >= 3) return null; // 本轮记未核，不再试
+  const url = `https://${API}/ISteamNews/GetNewsForApp/v2/?appid=${appid}&count=5&maxlength=1&feeds=steam_community_announcements`;
+  const r = apiCurl(url, { attempts: 1, timeout: 10 });
+  let out = null;
+  if (r.status === 200) {
+    try {
+      const items = JSON.parse(r.body)?.appnews?.newsitems || [];
+      const latest = items.reduce((m, it) => Math.max(m, Number(it.date) || 0), 0);
+      if (latest) out = { daysAgo: Math.floor((Date.now() / 1000 - latest) / 86400) };
+    } catch {
+      out = null;
+    }
+  } else {
+    newsDown++;
+  }
+  NEWS_CACHE.set(appid, out);
+  return out;
+}
+
+const MP_CATS = new Set([
+  'Multi-player', 'Co-op', 'Online Co-op', 'Online PvP', 'PvP',
+  'Shared/Split Screen Co-op', 'Shared/Split Screen PvP', 'Cross-Platform Multiplayer', 'MMO',
+]);
+const SERIES_TITLE = /\b(?:II|III|IV|V|VI|[2-9])\b|remaster|remake|definitive edition|enhanced edition/i;
+const REMAKE_TITLE = /\bremaster|remake\b/i;
+
+const LIFECYCLE_CACHE = new Map(); // appid -> lifecycle
+function lifecycleSignals(row) {
+  if (LIFECYCLE_CACHE.has(row.appid)) {
+    const hit = LIFECYCLE_CACHE.get(row.appid);
+    row.lifecycle = hit;
+    return hit;
+  }
+  const d = row.detail || appDetails(row.appid);
+  let out;
+  if (!d) {
+    out = {
+      verdict: '未核', green: [], red: [], unchecked: ['商店页取不到（appdetails 不可达）'], sources: [],
+    };
+  } else {
+    const cats = d.categories || [];
+    const gens = d.genres || [];
+    const unreleased = row.pool === 'A' || d.comingSoon;
+    const mp = cats.some((c) => MP_CATS.has(c)) || gens.includes('Massively Multiplayer');
+    const workshop = cats.includes('Steam Workshop');
+    const sim = gens.includes('Simulation') || gens.includes('Strategy');
+    const dlcN = d.dlc ?? 0;
+    const news = lastAnnouncementDays(row.appid); // null = 取不到
+    const inEA = row.eaState === 'in-ea' ? true : row.eaState === 'exited' ? false : null;
+    const green = [];
+    const red = [];
+    const unchecked = [];
+    const sources = ['appdetails'];
+
+    if (mp) green.push('多人/合作/在线PvP');
+
+    /* 「近 90 天有公告」对刚发售的游戏是恒真（发售公告本身就是 0 天前），
+       不构成「持续运营」的证据 → 上线不足 90 天的一律记未核，既不投绿灯也不投红灯。 */
+    const young = unreleased || (row.ageDays != null && row.ageDays < 90);
+    if (news && news.daysAgo <= 90 && !young) {
+      green.push(`近90天更新（${news.daysAgo} 天前）`);
+      sources.push('ISteamNews');
+    } else if (dlcN >= 2) {
+      green.push(`有 DLC（${dlcN} 个）`);
+    } else if (inEA) {
+      green.push('在营 EA（有路线图）');
+      sources.push('IStoreBrowseService');
+    } else if (news === null) {
+      unchecked.push('更新频率（News 接口不可达）');
+    } else if (young) {
+      unchecked.push(unreleased ? '更新频率（未发售）' : '更新频率（上线不足 90 天，无法判定）');
+    } else {
+      red.push(`近90天无公告且无 DLC（最近 ${news.daysAgo} 天前）`);
+      sources.push('ISteamNews');
+    }
+
+    if (sim) green.push('模拟/经营/沙盒');
+    if (workshop) green.push('创意工坊');
+    if (SERIES_TITLE.test(d.name || row.name)) green.push('系列/续作（标题推断）');
+
+    if (!mp && !workshop) {
+      if (unreleased) unchecked.push('多人/工坊（未发售，无法判定运营形态）');
+      else red.push('无多人/无工坊');
+    }
+    if (REMAKE_TITLE.test(d.name || row.name)) {
+      if (unreleased) unchecked.push('重制/合集（未发售）');
+      else red.push('重制/合集（标题推断）');
+    }
+    unchecked.push('Build/职业/卡组深度（商店页无此字段，需人工判）');
+    unchecked.push('评测是否集中首月（无历史评测曲线）');
+
+    const verdict =
+      green.length >= 2 ? '长期候选' : red.length >= 2 ? '周期候选' : unreleased ? '未定（未发售）' : '未定';
+    out = {
+      verdict, green, red, unchecked, sources,
+      newsDays: news ? news.daysAgo : null,
+      dlc: dlcN,
+      multiplayer: mp,
+      workshop,
+      unreleased,
+    };
+  }
+  LIFECYCLE_CACHE.set(row.appid, out);
+  row.lifecycle = out;
+  return out;
 }
 
 /* B 池资格闸（2026-11-13 新增）：只留「当前仍在 EA」。
@@ -1367,6 +1501,20 @@ const rank = (a, b) => {
 
 const buildable = pool.filter((r) => (!r.gate1 || r.gate1 === 'PASS') && (!r.gate2 || r.gate2 === 'PASS')).sort(rank);
 const queue = buildable.slice(0, TOP);
+
+/* ─── 生命周期信号：只对建站队列算（2026-12-01 加）────────────────────────
+   代价 = 每个候选 1 次 News 请求（appdetails 已在上游缓存）。取不到不阻断队列。 */
+if (LIFECYCLE && queue.length) {
+  log('\n▶ 生命周期信号（STRATEGY-生命周期与止损 §4.2）');
+  for (const r of queue) {
+    const lc = lifecycleSignals(r);
+    log(
+      `  · ${r.name}：${lc.verdict}｜绿灯 ${lc.green.length ? lc.green.join('、') : '—'}｜红灯 ${
+        lc.red.length ? lc.red.join('、') : '—'
+      }｜未核 ${lc.unchecked.length} 项`,
+    );
+  }
+}
 /* 采词前被 SERP 结论排除的候选也要出现在「差一点」里：它们是「有需求、有攻略型词、
    但竞争已判死」的证据，MUST NOT 因为不占采词名额就从报告里消失（消失 = 下轮无法复核）。 */
 const serpPreRejectedAll = [...serpPreRejected.A, ...serpPreRejected.B, ...serpPreRejected.C];
@@ -1502,6 +1650,18 @@ const payload = {
     serp: r.P_serp != null ? { p: r.P_serp, checkedAt: r.serpCheckedAt, note: r.serpNote } : null,
     probe: r.probe || null,
     source: r.source,
+    lifecycle: r.lifecycle
+      ? {
+          verdict: r.lifecycle.verdict,
+          green: r.lifecycle.green,
+          red: r.lifecycle.red,
+          unchecked: r.lifecycle.unchecked,
+          newsDays: r.lifecycle.newsDays,
+          dlc: r.lifecycle.dlc,
+          multiplayer: r.lifecycle.multiplayer,
+          workshop: r.lifecycle.workshop,
+        }
+      : null,
     detail: r.detail
       ? {
           genres: r.detail.genres,
@@ -1550,12 +1710,14 @@ if (JSON_OUT) {
           : '  未跑采词（加 --harvest --probe 才出可建清单）',
     );
   } else {
-    log('  # | 池 | EA | 游戏 | 发售 | 评测 | 独立词 | 攻略型词 | 攻略型占比 | P');
+    log('  # | 池 | EA | 游戏 | 发售 | 评测 | 独立词 | 攻略型词 | 攻略型占比 | P | 生命周期');
     queue.forEach((r, i) =>
       log(
         `  ${i + 1} | ${r.pool} | ${r.eaState || '—'} | ${r.name} | ${r.releaseDate}（${
           r.pool === 'A' ? `T${r.daysToRelease >= 0 ? '+' : ''}${r.daysToRelease}` : `D+${r.ageDays}`
-        }） | ${r.reviews} | ${r.words ?? '—'} | ${r.guideWords ?? '—'} | ${r.guideShare ?? '—'}% | ${r.P_eff ?? r.P ?? '—'}`,
+        }） | ${r.reviews} | ${r.words ?? '—'} | ${r.guideWords ?? '—'} | ${r.guideShare ?? '—'}% | ${r.P_eff ?? r.P ?? '—'} | ${
+          r.lifecycle?.verdict ?? '未核'
+        }`,
       ),
     );
   }
@@ -1622,6 +1784,25 @@ if (WRITE) {
         } | ${r.reviews} | ${r.words ?? '—'} | ${r.guideWords ?? '—'} | ${r.guideShare ?? '—'}% | ${r.P_eff ?? r.P ?? '—'} |`,
       ),
     );
+  }
+  if (queue.length && queue.some((r) => r.lifecycle)) {
+    md.push(
+      '',
+      '## 生命周期信号',
+      '',
+      '规则 `docs/STRATEGY-生命周期与止损.md` §4.2：**绿灯 ≥2 → 长期候选**（首批 8 页 → D+30 扩到 15–20 页 → 之后每版本补 1–2 页）；**红灯 ≥2 → 周期候选**（6–8 页吃峰值，D+60 复核，停止扩词但不删站）。',
+      '脚本只数商店页 / Steam News 能核实的字段；`未核` 项**不计票**，其中「Build/职业/卡组深度」MUST 由主 Agent 人工判后再定档。',
+      '',
+      '| 游戏 | 判定 | 绿灯 | 红灯 | 未核 |',
+      '|---|---|---|---|---|',
+    );
+    for (const r of queue) {
+      const lc = r.lifecycle;
+      if (!lc) continue;
+      md.push(
+        `| ${r.name} | **${lc.verdict}** | ${lc.green.join('、') || '—'} | ${lc.red.join('、') || '—'} | ${lc.unchecked.join('、') || '—'} |`,
+      );
+    }
   }
   md.push('', '## 差一点', '');
   if (!payload.nearMiss.length) md.push('无。');
