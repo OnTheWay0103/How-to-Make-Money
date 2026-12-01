@@ -1,0 +1,75 @@
+# Google Trends 上升相关查询（US，2026-11-29，7 天窗口）
+# 来源：trends.google.com/trends/explore 页面直接读取；涨幅为页面显示的相对值
+
+## ai
+google ai pro black friday +1,200%
+emma and nora ai +700%
+nora ai +500%
+ai cyberattack +400%
+nuance labs +300%
+
+## ai app
+app.nuance labs +1,550%
+emma and nora ai app +1,300%
+nora ai +700%
+app.nuancelabs.ai +500%
+app nuance labs ai +500%
+
+## ai tool
+best seo tool +450%
+fbi warning artex ai tool +160%
+best pizza recipe Breakout
+
+## ai agent
+best seo tool +170%
+ai agent orchestration +90%
+
+## calculator
+percent off calculator +130%
+bra size calculator +120%
+life path calculator +80%
+parlay calculator +70%
+discount calculator +60%
+
+## planner
+mise meal planner +110%
+valfre planner +90%
+penny pincher planner +80%
+passionate penny pincher planner +70%
+sterling ink planner +60%
+
+## tracker
+peco outage tracker +2,300%
+when can i register advanced tracker cars +2,450%
+why does jason keep saying tracker +3,900%
+josh holloway +3,100%
+tracker that's the job Breakout
+
+## converter
+cars exhaust converter +500%
+delicate arcanite converter wow forever +250%
+ospho rust converter +200%
+standing desk converter +180%
+delicate arcanite converter +160%
+
+## template
+elf on the shelf letter template free printable +200%
+football squares template +180%
+budget spreadsheet template +120%
+santa letter template +110%
+letter to santa template +100%
+
+## Google Trends Trending Now（US，24 小时，节选）
+auburn vs alabama 500K+
+washington vs oregon 200K+
+earthquake now 2M+
+p. j. gallagher 200K+
+retirement age 50K+
+
+## Google Trends Trending Now（US，7 天，节选）
+bronson reed 1M+
+michigan vs ohio state 2M+
+ibuprofen recall 200K+
+eagles vs cowboys 2M+
+hunting wives 200K+
+hbo max black friday 500K+

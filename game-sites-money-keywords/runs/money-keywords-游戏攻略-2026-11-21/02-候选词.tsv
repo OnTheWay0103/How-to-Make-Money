@@ -1,0 +1,50 @@
+候选词	词根	来源	意图类型	备注
+blacksmith master wiki	blacksmith master	谷歌下拉 --az（233条中）	wiki	官方 wiki 与同名站已占
+blacksmith master best layout	blacksmith master	谷歌下拉 --az	布局攻略	前20有同名站第3
+blacksmith master layout	blacksmith master	谷歌下拉	布局攻略	与 best layout 并组
+blacksmith master steel ingot	blacksmith master	谷歌下拉	配方/材料	AI 摘要直答
+blacksmith master tips	blacksmith master	谷歌下拉	攻略	泛攻略
+blacksmith master achievements	blacksmith master	谷歌下拉	成就	可做清单页
+blacksmith master blueprints	blacksmith master	谷歌下拉	数据库	图纸清单
+blacksmith master warehouse	blacksmith master	谷歌下拉	机制	单机制页
+blacksmith master advanced metalworking	blacksmith master	谷歌下拉	机制/解锁	单机制页
+blacksmith master best build	blacksmith master	谷歌下拉	配装	与 best layout 不同意图
+blacksmith master mods	blacksmith master	谷歌下拉	mod	非攻略站主战场
+queen's domain walkthrough	queen's domain	谷歌下拉	流程攻略	强意图
+queen's domain wiki	queen's domain	谷歌下拉	wiki	同名站+Fandom+Wikipedia
+queen's domain bestiary	queen's domain	谷歌下拉	图鉴	数据库页
+queen's domain weapons	queen's domain	谷歌下拉	武器表	数据库页
+queen's domain grimoire	queen's domain	谷歌下拉	魔法/图鉴	数据库页
+queen's domain pandora blade	queen's domain	谷歌下拉	具体武器	AI 摘要直答+Steam帖
+queen's domain petrified garden	queen's domain	谷歌下拉	区域攻略	区域页
+queen's domain silver skulls	queen's domain	谷歌下拉	敌人/物品	图鉴页
+queen's domain rotting cavern	queen's domain	谷歌下拉	区域攻略	区域页
+dice hoarder wiki	dice hoarder	谷歌下拉	wiki	3个同名域名已注册
+dice hoarder edible dice locations	dice hoarder	谷歌下拉	收集品位置	Steam帖+Yahoo+AI摘要
+dice hoarder floppy disk locations	dice hoarder	谷歌下拉	收集品位置	AI摘要直答
+dice hoarder map	dice hoarder	谷歌下拉	地图	可做交互地图
+dice hoarder all edible dice	dice hoarder	谷歌下拉	收集品清单	与 locations 并组
+dice hoarder endings	dice hoarder	谷歌下拉	结局	叙事页
+dice hoarder achievements	dice hoarder	谷歌下拉	成就	清单页
+dice hoarder floppy disks	dice hoarder	谷歌下拉	技能/收集	与 locations 并组
+booster pack heroes wiki	booster pack heroes	谷歌下拉	wiki	同名站+Fandom
+booster pack heroes all relics	booster pack heroes	谷歌下拉	遗物数据库	媒体+内容农场+同名站
+booster pack heroes release date	booster pack heroes	谷歌下拉	发售信息	资讯词，不做
+booster pack heroes tier list	booster pack heroes	衍生词	排行	可做榜单
+booster pack heroes best builds	booster pack heroes	衍生词	配装	可做 build 页
+booster pack heroes relics list	booster pack heroes	衍生词	数据库	与 all relics 并组
+dice have no eyes wiki	dice have no eyes	谷歌下拉	wiki	无专门 wiki，量小
+dice have no eyes guide	dice have no eyes	衍生词	攻略	需验证
+dice have no eyes tips	dice have no eyes	衍生词	攻略	需验证
+potato please wiki	potato please	谷歌下拉	wiki	同名站已注册
+potato please endings	potato please	谷歌下拉	结局	AI摘要直答+Medium
+potato please achievements	potato please	衍生词	成就	同名站覆盖
+potato please your own executioner	potato please	谷歌下拉	隐藏成就	具体长尾
+potato please guide	potato please	衍生词	攻略	泛攻略
+monomoon wiki	monomoon	谷歌下拉	wiki	下拉被 manamoon 品牌混淆
+monomoon guide	monomoon	衍生词	攻略	意图弱
+monomoon switch	monomoon	谷歌下拉	平台	非攻略
+john gleep wiki	john gleep	谷歌下拉	wiki	下拉无 wiki，意图弱
+john gleep guide	john gleep	衍生词	攻略	需验证
+john gleep achievements	john gleep	衍生词	成就	需验证
+# 备注：谷歌下拉 --az 返回条数 blacksmith master 233、queen's domain 10、monomoon 10、dice have no eyes 10、booster pack heroes 10、dice hoarder 10、dungeonbound 6、potato please 10、john gleep 10。免费路线只保留有明确办事意图的词。

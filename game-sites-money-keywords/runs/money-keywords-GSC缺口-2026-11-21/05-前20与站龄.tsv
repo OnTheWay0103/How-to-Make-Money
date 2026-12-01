@@ -1,0 +1,10 @@
+词	前20专门页	办事专门页	前10有无别站在办同一件事	新站/很新站	主要结果(域名|标题)	域名注册日	谷歌AI摘要	备注
+moonlight peaks casino	0	0	无（没有这个功能）	0	AI摘要|明确说游戏里没有赌场；moonlightpeaks.com|官网；moonlightpeaks.wiki.gg|官方wiki；YouTube	均为老站/官方	有：直接说「没有 Moonlight Peaks Casino」，并解释游戏内赚钱方式	误搜陷阱；不能写「赌场攻略」
+water park layout designer	0（游戏专用）	0	无（前10是现实水上乐园设计公司/Pinterest）	0	AI摘要|解释现实水上乐园设计；Empex Watertoys；WhiteWater West；Pinterest	均为现实行业站	有：把查询解释成现实水上乐园设计，不是游戏	意图模糊；游戏专用页可抢「Waterpark Simulator」语境
+water park planner	0（游戏专用）	0	无（同上）	0	同 layout designer	同上	有：同上	同组
+the mound interactive map	3	3	有（Gamer Guides、moundcodex、Steam）	0	Gamer Guides|809 markers；moundcodex.com|Interactive Map；steamcommunity.com|Interactive Map & Database；reddit.com|WIP map	均为老站/社区	无直接摘要；结果页以地图工具为主	竞品已有成熟交互地图
+gogo town layout ideas	1	1	无（Reddit是UGC，不是专门页）	0	reddit.com|Map Layout；reddit.com|GoGo Town Planner；AI摘要|布局原则	Reddit老站	有：直接给分区/道路/商店布局原则	现有站已排名3.2、CTR10.7%，只缺专门页
+sephira builds	2	2	有（Reddit、Steam）	0	reddit.com|Your favorite builds；steamcommunity.com|Share Your Builds；AI摘要|top builds	Reddit/Steam老站	有：直接给 top build 方向	现有站排名7.2
+moonlight peaks lucky dust	1	1	有（官方wiki/IMDb/YouTube）	0	AI摘要|获取与用途；imdb.com；youtube.com；官方wiki	老站/官方	有：直接给 Rabbicula、掉落、配方、售价	现有站排名7.1；AI摘要已答
+nivalis nights thaddeus retirement	2	2	有（quest guide/wiki）	0	AI摘要|25步任务流程；quest guide；Nivalis Nights Wiki	待核实	有：直接给任务步骤、Gideon/Ava、Harbour Overlook	现有站排名5.6
+# 说明：谷歌前20用本机调试 Chrome（未登录谷歌）读取；只记域名与标题，不做名次微调。GSC 数据窗口 2026-10-06→2026-11-02；SERP 读取 2026-11-21。

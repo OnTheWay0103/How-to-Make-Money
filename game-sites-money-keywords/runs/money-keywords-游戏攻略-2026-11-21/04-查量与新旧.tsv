@@ -1,0 +1,10 @@
+词	月搜索量	出价(美元)	数据来源与查询日期	趋势读数(30天,US)	判新旧	实时信号(极新待验四条)	是否进第5步	备注
+blacksmith master wiki	未知	未知	Google Trends 2026-11-21；Ahrefs 免费页 2026-11-21 未返回结果（要求登录），月量未知	词根均值2.2，最近7期5.0；读数2-7	极新待验	①下拉233条含wiki/layout/steel ingot等；③Steam在线1062、评测1316；④首页有同名站blacksmithmaster.com	是	游戏2026-11-19发售，2天
+blacksmith master best layout	未知	未知	同上	同上（词根读数）	极新待验	①下拉含best layout/layout；③Steam在线1062；④前20同名站排第3	是	长尾布局词
+queen's domain wiki	未知	未知	Google Trends 2026-11-21；Ahrefs 未返回	词根均值49.0，最近7期71.0；近期54-100	新词	③Steam在线5453、评测5863；④同名站queen-s-domain.wiki在2026-10-31注册；①下拉含walkthrough/wiki	是	游戏2026-10-30发售，22天；组内趋势最高
+dice hoarder wiki	未知	未知	Google Trends 2026-11-21；Ahrefs 未返回	词根均值5.8，最近7期19.9；峰值36，近期13-19	极新待验	①下拉含wiki/locations/map/endings；②近5天注册3个同名域名；③Steam评测1279	是	游戏2026-11-13发售，8天
+dice hoarder edible dice locations	未知	未知	同上	同上（词根读数）	极新待验	①下拉含edible dice locations/all edible dice；③Steam评测1279；④Steam帖+Yahoo已在做	是	收集品长尾
+booster pack heroes wiki	未知	未知	Google Trends 2026-11-21；Ahrefs 未返回	词根均值4.6，最近7期8.6；读数7-11	极新待验	①下拉含all relics/wiki；③Steam评测1337；④同名站booster-pack-heroes.wiki在2026-11-11注册	是	游戏2026-11-10发售，11天
+booster pack heroes all relics	未知	未知	同上	同上（词根读数）	极新待验	①下拉含all relics；③Steam评测1337；④媒体/内容农场/同名站已做	是	遗物数据库长尾
+potato please endings	未知	未知	Google Trends 2026-11-21；Ahrefs 未返回	未单查；词根未进趋势组合，量级小于 dice hoarder	极新待验	①下拉含endings/your own executioner；③Steam评测1168；④同名站potatopleasegame.wiki在2026-11-04注册	是	游戏2026-11-03发售，18天
+# 说明：Google Trends 组合（dice hoarder / blacksmith master / queen's domain / booster pack heroes / image splitter）的尺子 image splitter 均值仅2.5，按细则「尺子不到10不作量」不折算绝对搜索量；只记相对走势。Ahrefs 免费页在本机调试浏览器提交后未返回结果（页面要求登录），月量与出价一律写「未知」，不编造。

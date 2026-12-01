@@ -1,0 +1,10 @@
+对标站	域名	类型	注册日/站龄	做哪些词	免费给什么	怎么收费	是否公开在收费	备注
+TBH Index	tbhindex.com	独立工具/数据库	2026-06-11（163天，新站）	TBH calculator/builds/prices/wiki/database	Farming Calculator、Build Planner（拖拽装备/技能树）、Live Prices、Wiki、Rankings	未见价格页/付费入口（本次未读到Stripe/Paddle/订阅）	否	用「导入save+真实通关时间」做差异化；5个月做到多工具
+Probonk	probonk.com	独立工具/数据库	2025-10-15（约13个月，非新站）	TBH farming calc/BIS/party builder/class ranking/skill builder/inventory value/rune planner/Probonk Coach	全套免费工具；Probonk Coach 本地解析 .bak 存档（不上传）	未见价格页；页面有Premium字样但未读到价格，不能写成已收费	未核实	工具矩阵最全；有本地存档解析能力
+Untapped.gg	sts2.untapped.gg	数据平台	老站	STS2 cards/pick rates/stats	全部卡牌+pick/buy/upgrade rates	平台可能有付费档，未核实	未核实	数据护城河：真实对局pick率
+wiki.gg	slaythespire.wiki.gg	平台wiki	老站	STS2 cards list	可排序可搜索卡表	广告/平台	是（广告）	官方社区wiki
+Mobalytics	mobalytics.gg	数据平台	老站	STS2 cards/tier list/builds	卡池/tier/builds	平台可能有付费档，未核实	未核实	大平台
+Fextralife	phantombladezero.wiki.fextralife.com	平台wiki	老站	PBZ weapons/Phantom Edges	全部武器/副武器表	广告	是（广告）	发售当天建wiki
+TechRaptor / TheGamer / IGN	媒体	媒体	老站	QD weapons/PBZ best weapons	攻略文章	广告	是（广告）	AI摘要常引用
+Steam/Reddit/Yahoo	UGC/媒体	社区	老站	Dice Hoarder map/checklist	玩家帖、Yahoo整理文	广告	是（广告）	已把清单类需求答完
+# 结论：本轮没有发现「为计算器/数据库本身公开反复收费」的站。Probonk、tbhindex 全免费；Mobalytics 可能有付费档但未核实。付费项最多1分（广告/旁边产品）。工具方向比wiki方向多了「数据护城河」：save解析、pick率、live prices。

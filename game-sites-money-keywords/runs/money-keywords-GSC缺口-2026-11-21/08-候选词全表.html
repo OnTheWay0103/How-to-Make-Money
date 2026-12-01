@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Money Keywords 候选词全表 — money-keywords-GSC缺口-2026-11-21</title>
+<style>
+  :root { --bg:#f8fafc; --card:#ffffff; --line:#e2e8f0; --text:#0f172a; --muted:#64748b; --acc:#2563eb; }
+  * { box-sizing:border-box; }
+  body { margin:0; padding:20px 24px; font:14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); }
+  h1 { margin:0 0 6px; font-size:20px; }
+  .sub { color:var(--muted); margin-bottom:14px; font-size:13px; }
+  .bar { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin-bottom:14px; background:var(--card); padding:10px 12px; border:1px solid var(--line); border-radius:8px; }
+  .bar input { flex:1; min-width:220px; padding:6px 10px; border:1px solid #cbd5e1; border-radius:6px; font-size:13px; }
+  .pill { padding:5px 10px; border:1px solid #cbd5e1; border-radius:999px; background:#fff; cursor:pointer; font-size:12px; color:#334155; }
+  .pill.active { background:var(--acc); color:#fff; border-color:var(--acc); }
+  .count { margin-left:auto; font-size:12px; color:var(--muted); }
+  .wrap { overflow-x:auto; background:var(--card); border:1px solid var(--line); border-radius:8px; }
+  table { width:100%; border-collapse:collapse; font-size:13px; }
+  th, td { padding:8px 10px; border-bottom:1px solid var(--line); text-align:left; vertical-align:top; }
+  th { position:sticky; top:0; background:#f1f5f9; cursor:pointer; user-select:none; white-space:nowrap; font-weight:600; }
+  th:hover { background:#e2e8f0; }
+  tr:hover td { background:#f8fafc; }
+  .tag-good { color:#15803d; font-weight:600; }
+  .tag-mid { color:#b45309; font-weight:600; }
+  .tag-warn { color:#b91c1c; font-weight:600; }
+</style>
+</head>
+<body>
+<h1>Money Keywords 候选词全表（money-keywords-GSC缺口-2026-11-21）</h1>
+<div class="sub">点击任意表头可按数字或字母升降序排列；输入英文词、中文释义或状态可实时筛选。月搜索量为估算搜索次数，出价单位为美元。</div>
+<div class="bar">
+  <input id="q" type="search" placeholder="输入关键词、对标站、新词、极新待验等筛选…">
+  <button class="pill active" data-f="">全部</button>
+  <button class="pill" data-f="值得做">值得做</button>
+  <button class="pill" data-f="可以备选">可以备选</button>
+  <button class="pill" data-f="极新">极新待验</button>
+  <button class="pill" data-f="新词">新词</button>
+  <button class="pill" data-f="合规风险">有合规风险</button>
+  <span class="count" id="cnt"></span>
+</div>
+<div class="wrap">
+  <table id="tbl">
+    <thead><tr id="thead"></tr></thead>
+    <tbody id="tbody"></tbody>
+  </table>
+</div>
+<script>
+const HEADERS = ["词", "流量", "竞争", "付钱", "差别", "能做", "总分", "纸面分档", "挑刺后建议", "短板/风险", "备注"];
+const ROWS = [["moonlight peaks casino", "2", "0", "0", "0", "2", "4", "先放下", "先放下（不要写假页面）", "游戏里没有赌场；AI摘要直接说没有；写「赌场攻略」就是编造", "GSC曝光最高但意图错误；可写诚实解释页，不列入补页优先级"], ["water park layout designer", "1", "1", "1", "1", "2", "6", "可以备选", "现有站补页（中优先级）", "SERP把查询解释成现实水上乐园设计；游戏专用工具页可抢语境，但意图模糊、量小", "已有站排名14.2，边际成本低"], ["water park planner", "1", "1", "1", "1", "2", "6", "可以备选", "与 layout designer 合并做一页", "同组；AI摘要同样解释成现实设计", "同组"], ["the mound interactive map", "1", "1", "1", "1", "2", "6", "可以备选", "现有站补页（低优先级）", "Gamer Guides 已有809 markers；moundcodex已有交互地图；做地图成本高", "已有站排名8.9，但竞品成熟"], ["gogo town layout ideas", "1", "1", "1", "1", "2", "6", "可以备选", "现有站补页（最高优先级）", "AI摘要已给布局原则；Reddit有UGC；但现有站排名3.2、CTR10.7%，加专门页/小节成本最低、最可能提升点击", "最快见效"], ["sephira builds", "1", "1", "1", "1", "2", "6", "可以备选", "现有站补页（高优先级）", "Reddit/Steam有build分享；AI摘要给top build；现有站排名7.2，缺专门页", "内容页，成本低"], ["moonlight peaks lucky dust", "1", "1", "1", "1", "2", "6", "可以备选", "现有站补页（高优先级）", "AI摘要已给获取/用途；官方wiki覆盖；现有站排名7.1，缺专门页/小节", "补小节即可，不必新开页"], ["nivalis nights thaddeus retirement", "1", "1", "1", "1", "2", "6", "可以备选", "现有站补页（高优先级）", "AI摘要已给25步流程；已有quest guide/wiki；现有站排名5.6，缺任务页", "内容页，成本低"]];
+let sortCol = -1, sortAsc = false, quickFilter = "";
+
+function numVal(s) {
+  if (s === null || s === undefined) return -Infinity;
+  const str = String(s).replace(/,/g, "").trim();
+  if (!str || str.includes("未知") || str.includes("没查") || str.includes("没收录")) return -Infinity;
+  const mRange = str.match(/(\d+(?:\.\d+)?)\s*(?:到|-|–|~)\s*(\d+(?:\.\d+)?)/);
+  if (mRange) return (parseFloat(mRange[1]) + parseFloat(mRange[2])) / 2;
+  const m = str.match(/-?\d+(?:\.\d+)?/);
+  return m ? parseFloat(m[0]) : -Infinity;
+}
+
+function render() {
+  const kw = document.getElementById("q").value.trim().toLowerCase();
+  let list = ROWS.filter(r => {
+    const joined = r.join(" ").toLowerCase();
+    if (kw && !joined.includes(kw)) return false;
+    if (quickFilter && !joined.includes(quickFilter.toLowerCase())) return false;
+    return true;
+  });
+  if (sortCol >= 0) {
+    const numericHits = list.filter(r => numVal(r[sortCol]) !== -Infinity).length;
+    const useNum = numericHits >= Math.max(1, list.length * 0.4);
+    list.sort((a, b) => {
+      if (useNum) {
+        const na = numVal(a[sortCol]), nb = numVal(b[sortCol]);
+        if (na !== nb) return sortAsc ? (na - nb) : (nb - na);
+      }
+      const sa = String(a[sortCol] || ""), sb = String(b[sortCol] || "");
+      return sortAsc ? sa.localeCompare(sb) : sb.localeCompare(sa);
+    });
+  }
+  const thead = document.getElementById("thead");
+  thead.innerHTML = "";
+  HEADERS.forEach((h, i) => {
+    const th = document.createElement("th");
+    const arrow = sortCol === i ? (sortAsc ? " ▲" : " ▼") : "";
+    th.textContent = h + arrow;
+    th.onclick = () => {
+      if (sortCol === i) sortAsc = !sortAsc;
+      else { sortCol = i; sortAsc = false; }
+      render();
+    };
+    thead.appendChild(th);
+  });
+  const tbody = document.getElementById("tbody");
+  tbody.innerHTML = "";
+  list.forEach(r => {
+    const tr = document.createElement("tr");
+    r.forEach(cell => {
+      const td = document.createElement("td");
+      const txt = String(cell || "");
+      td.textContent = txt;
+      if (txt.includes("值得做")) td.className = "tag-good";
+      else if (txt.includes("可以备选") || txt.includes("极新")) td.className = "tag-mid";
+      else if (txt.includes("合规风险") || txt.includes("做烂") || txt.includes("扎堆")) td.className = "tag-warn";
+      tr.appendChild(td);
+    });
+    tbody.appendChild(tr);
+  });
+  document.getElementById("cnt").textContent = `显示 ${list.length} / 共 ${ROWS.length} 个候选词`;
+}
+
+document.getElementById("q").addEventListener("input", render);
+document.querySelectorAll(".pill").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll(".pill").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    quickFilter = btn.getAttribute("data-f") || "";
+    render();
+  });
+});
+render();
+</script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+候选词	结论	理由	并组
+blacksmith master wiki	保留	wiki 强意图；但官方 wiki + 同名站已占，需看前20	blacksmith master wiki
+blacksmith master best layout	保留	布局是玩家高频问题；前20无单一权威页	blacksmith master layout
+blacksmith master layout	并入	与 best layout 同组	blacksmith master layout
+blacksmith master steel ingot	保留观察	配方词，AI 摘要直答	blacksmith master steel ingot
+blacksmith master tips	保留观察	泛攻略，竞争大	blacksmith master guides
+blacksmith master achievements	保留观察	可做成就清单	blacksmith master achievements
+blacksmith master blueprints	保留观察	数据库型内容	blacksmith master database
+blacksmith master warehouse	划掉	单机制词，量太小	-
+blacksmith master advanced metalworking	划掉	单机制词，量太小	-
+blacksmith master best build	保留观察	配装词，与布局不同	blacksmith master builds
+blacksmith master mods	划掉	mod 站不是本方向主战场	-
+queen's domain walkthrough	保留	强流程意图；但同名站覆盖	queen's domain walkthrough
+queen's domain wiki	保留	组内最大词；同名站+Fandom+Wikipedia	queen's domain wiki
+queen's domain bestiary	保留观察	图鉴数据库	queen's domain database
+queen's domain weapons	保留观察	武器表	queen's domain database
+queen's domain grimoire	保留观察	魔法表	queen's domain database
+queen's domain pandora blade	保留观察	具体武器；AI 摘要直答	queen's domain weapons
+queen's domain petrified garden	保留观察	区域页	queen's domain areas
+queen's domain silver skulls	划掉	过窄，量不足	-
+queen's domain rotting cavern	保留观察	区域页	queen's domain areas
+dice hoarder wiki	保留	无 Fandom；3个同名域名已注册	dice hoarder wiki
+dice hoarder edible dice locations	保留	收集品位置强意图	dice hoarder collectibles
+dice hoarder floppy disk locations	保留	收集品位置强意图	dice hoarder collectibles
+dice hoarder map	保留观察	可做交互地图	dice hoarder map
+dice hoarder all edible dice	并入	与 locations 同组	dice hoarder collectibles
+dice hoarder endings	保留观察	叙事结局	dice hoarder endings
+dice hoarder achievements	保留观察	成就清单	dice hoarder achievements
+dice hoarder floppy disks	并入	与 locations 同组	dice hoarder collectibles
+booster pack heroes wiki	保留	同名站+Fandom 已占	booster pack heroes wiki
+booster pack heroes all relics	保留	遗物数据库强意图	booster pack heroes relics
+booster pack heroes release date	划掉	纯资讯，AI 摘要/Steam 直答	-
+booster pack heroes tier list	保留观察	榜单可做	booster pack heroes tier list
+booster pack heroes best builds	保留观察	配装可做	booster pack heroes builds
+booster pack heroes relics list	并入	与 all relics 同组	booster pack heroes relics
+dice have no eyes wiki	保留观察	无专门 wiki，但评测仅291、量小	dice have no eyes wiki
+dice have no eyes guide	划掉	与 wiki 同组且意图更弱	dice have no eyes wiki
+dice have no eyes tips	划掉	与 wiki 同组且意图更弱	dice have no eyes wiki
+potato please wiki	保留	同名站已注册	potato please wiki
+potato please endings	保留	结局强意图	potato please endings
+potato please achievements	并入	与 endings 同组	potato please endings
+potato please your own executioner	并入	隐藏成就，归 endings	potato please endings
+potato please guide	划掉	泛攻略，被 wiki 吸收	-
+monomoon wiki	划掉	下拉被 manamoon 品牌混淆，wiki 意图弱	-
+monomoon guide	划掉	意图弱	-
+monomoon switch	划掉	平台词，非攻略	-
+john gleep wiki	划掉	下拉无 wiki 意图，评测686、量小	-
+john gleep guide	划掉	意图弱	-
+john gleep achievements	划掉	意图弱	-

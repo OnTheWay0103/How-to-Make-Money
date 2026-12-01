@@ -1,0 +1,243 @@
+▶ 三池：A 前瞻 T+0~T+21 ｜ B EA 30~180 天·仅限在营 EA（评测 ≥ 300） ｜ C 发售 最近 30 天（评测 ≥ 10）
+curl: (28) Operation timed out after 15140 milliseconds with 0 bytes received
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3151 ms: Timeout was reached
+curl: (28) Operation timed out after 15117 milliseconds with 0 bytes received
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3149 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3150 ms: Timeout was reached
+curl: (28) SSL connection timeout
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3148 ms: Timeout was reached
+curl: (28) Operation timed out after 15146 milliseconds with 0 bytes received
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3143 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3140 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3143 ms: Timeout was reached
+curl: (28) SSL connection timeout
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3151 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3148 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3150 ms: Timeout was reached
+curl: (28) Operation timed out after 15148 milliseconds with 0 bytes received
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3127 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3150 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3144 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3119 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3150 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3151 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3150 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3148 ms: Timeout was reached
+curl: (28) Operation timed out after 15147 milliseconds with 0 bytes received
+    …池 C 已翻 10 页 / 1000 行
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3133 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3149 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3143 ms: Timeout was reached
+    …池 C 已翻 20 页 / 2000 行
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3147 ms: Timeout was reached
+    …池 C 已翻 30 页 / 3000 行
+curl: (28) SSL connection timeout
+curl: (28) SSL connection timeout
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3123 ms: Timeout was reached
+    …池 C 已翻 40 页 / 4000 行
+    …池 C 已翻 50 页 / 5000 行
+curl: (28) SSL connection timeout
+    …池 C 已翻 60 页 / 6000 行
+  C 池（已发售）：62 页 / 6200 行 / 最早 2026-10-29（已翻到窗口边界）
+    …池 B 已翻 10 页 / 1000 行
+    …池 B 已翻 20 页 / 2000 行
+  B 池（EA 在营）：21 页 / 2100 行 / 最早 2026-05-21（已翻到窗口边界）
+curl: (28) SSL connection timeout
+    …池 A 已翻 10 页 / 1000 行
+  A 池（未发售）：17 页 / 1700 行 / 最晚 2026-11-30（已翻到窗口边界）
+  去重后 9311 个（C 6176 / B 1441 / A 1694）
+  预筛：A 1586 / B 69 / C 1485 ｜ 已建站 41 ｜ 无日期 1 ｜ 评测不足 5679 ｜ 窗口外 292
+    EA 状态 50/69（本批 50 个）
+    EA 状态 69/69（本批 19 个）
+  B 池 EA 判定：在营 38 ｜ 已转正 31（已剔除）｜ 不可判定 0
+curl: (28) SSL connection timeout
+  池 A 类型闸拦掉 2 个（例：52 Card Pickup — 非攻略型类型（Casual/Indie））
+curl: (28) Resolving timed out after 3073 milliseconds
+curl: (28) SSL connection timeout
+curl: (28) Operation timed out after 12061 milliseconds with 0 bytes received
+curl: (28) Operation timed out after 12071 milliseconds with 0 bytes received
+curl: (28) Operation timed out after 12073 milliseconds with 0 bytes received
+curl: (28) Operation timed out after 12073 milliseconds with 0 bytes received
+curl: (28) Operation timed out after 12076 milliseconds with 0 bytes received
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3065 ms: Timeout was reached
+curl: (28) Operation timed out after 12073 milliseconds with 0 bytes received
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3053 ms: Timeout was reached
+curl: (28) Operation timed out after 12075 milliseconds with 0 bytes received
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3075 ms: Timeout was reached
+curl: (28) Operation timed out after 12065 milliseconds with 0 bytes received
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3065 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3076 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3076 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3076 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3072 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3075 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3067 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3075 ms: Timeout was reached
+curl: (28) SSL connection timeout
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3072 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3075 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3071 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3074 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3076 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3076 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3075 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3074 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3075 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3073 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3065 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3075 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3068 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3064 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3075 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3072 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3075 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3068 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3075 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3072 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3075 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3075 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3074 ms: Timeout was reached
+curl: (28) SSL connection timeout
+  池 C 类型闸拦掉 12 个（例：Dice Hoarder — 非攻略型类型（Casual/Indie））
+  闸门3（撞名/可写性）排除 5 个：Apple Crumble / Cecilia / Dirty Business / Nazi Zombies / FISH（TTL 30 天；放回用 --unreject3 <slug>）
+  闸门2（SERP 结论，采词前生效）排除 9 个：Tyr / Sandustry / OpenFront / Funnel Runners / The Lantern of the Laughless Saint / Cursemark / Rift Wizard 3 / Find The Needle / Noble Fates（TTL 30 天；已落盘的不再占采词名额，名额让给更深候选）
+
+▶ 采词前竞争预探测 44 个（{slug}.wiki / {slug}.wiki.gg / {slug}wiki.com）
+curl: (6) Could not resolve host: 4waydriving.wiki
+curl: (6) Could not resolve host: 4waydrivingwiki.com
+curl: (6) Could not resolve host: emeryhearts.wiki
+curl: (6) Could not resolve host: emeryheartswiki.com
+curl: (6) Could not resolve host: allthosedungeonsinalvashead.wiki
+curl: (6) Could not resolve host: allthosedungeonsinalvasheadwiki.com
+curl: (6) Could not resolve host: altitudezero.wiki
+curl: (6) Could not resolve host: altitudezerowiki.com
+curl: (6) Could not resolve host: armorychaostidyup.wiki
+curl: (6) Could not resolve host: armorychaostidyupwiki.com
+curl: (6) Could not resolve host: alexssketchbookworld.wiki
+curl: (6) Could not resolve host: alexssketchbookworldwiki.com
+curl: (6) Could not resolve host: betshopsimulatorprologue.wiki
+curl: (6) Could not resolve host: betshopsimulatorprologuewiki.com
+curl: (6) Could not resolve host: chessmutator.wiki
+curl: (6) Could not resolve host: chessmutatorwiki.com
+curl: (6) Could not resolve host: onewayticketswiki.com
+curl: (6) Could not resolve host: gunmancontractsstandalonewiki.com
+curl: (6) Could not resolve host: geoplaneticalwiki.com
+curl: (6) Could not resolve host: japaneseramensimulatorwiki.com
+curl: (6) Could not resolve host: galvateinadventurersguild.wiki
+curl: (6) Could not resolve host: galvateinadventurersguildwiki.com
+curl: (6) Could not resolve host: theguild1remakeeuropa1410.wiki
+curl: (6) Could not resolve host: theguild1remakeeuropa1410wiki.com
+curl: (6) Could not resolve host: citycardriving20.wiki
+curl: (6) Could not resolve host: citycardriving20wiki.com
+curl: (6) Could not resolve host: wonderiawiki.com
+curl: (6) Could not resolve host: camelotunchainedwiki.com
+curl: (6) Could not resolve host: thedeadweknewopenworldsurvivalwiki.com
+curl: (6) Could not resolve host: suddenattackzeropointwiki.com
+curl: (6) Could not resolve host: glorytotheheroeswiki.com
+curl: (6) Could not resolve host: rolloutinlinewiki.com
+curl: (6) Could not resolve host: nucleardesignbureauwiki.com
+curl: (6) Could not resolve host: riftstormwiki.com
+curl: (6) Could not resolve host: alifeasthemingfades.wiki
+curl: (6) Could not resolve host: alifeasthemingfadeswiki.com
+curl: (6) Could not resolve host: frukt.wiki
+curl: (6) Could not resolve host: fruktwiki.com
+curl: (6) Could not resolve host: draemony.wiki
+curl: (6) Could not resolve host: draemonywiki.com
+curl: (6) Could not resolve host: zonelost.wiki
+curl: (6) Could not resolve host: zonelostwiki.com
+curl: (6) Could not resolve host: muvluvgirlsgardenwiki.com
+curl: (6) Could not resolve host: matethisplaceisamess.wiki
+curl: (6) Could not resolve host: matethisplaceisamesswiki.com
+curl: (6) Could not resolve host: harmawiki.com
+curl: (6) Could not resolve host: tilesofgrimmwoods.wiki
+curl: (6) Could not resolve host: tilesofgrimmwoodswiki.com
+curl: (28) SSL connection timeout
+curl: (6) Could not resolve host: dawnaerowarwiki.com
+curl: (6) Could not resolve host: escapeacademy2back2schoolwiki.com
+curl: (6) Could not resolve host: fishitsorttheaquariumshop.wiki
+curl: (6) Could not resolve host: fishitsorttheaquariumshopwiki.com
+curl: (6) Could not resolve host: footballmanager27wiki.com
+curl: (6) Could not resolve host: wildsite.wiki
+curl: (6) Could not resolve host: wildsitewiki.com
+curl: (6) Could not resolve host: zotenhold.wiki
+curl: (6) Could not resolve host: zotenholdwiki.com
+curl: (6) Could not resolve host: feedtheforest.wiki
+curl: (6) Could not resolve host: feedtheforestwiki.com
+curl: (6) Could not resolve host: traymonworldtaskbarmonsterrpg.wiki
+curl: (6) Could not resolve host: traymonworldtaskbarmonsterrpgwiki.com
+curl: (6) Could not resolve host: undeaddevelopment2.wiki
+curl: (6) Could not resolve host: undeaddevelopment2wiki.com
+curl: (6) Could not resolve host: touhouchess.wiki
+curl: (6) Could not resolve host: touhouchesswiki.com
+curl: (6) Could not resolve host: bottledbybearswiki.com
+curl: (6) Could not resolve host: orcthal.wiki
+curl: (6) Could not resolve host: orcthalwiki.com
+  探测全部 P<3，无剔除
+  采词队列 20 个（配额 A 2 / B 6 / C 6；首次 11 / 过期重采 9 / 5 天内已采跳过 18）：A 2 B 0 C 18
+
+▶ 采词队列 20 个（上限 --max-harvest 20）
+    4Way: Driving：genre=default
+  ✗ [A] 4Way: Driving：独立词 0｜攻略型 0（0%）｜发售前无后缀词（观察，不判死）
+  · Emery Hearts：已有 历史 报告，今天重采（窗口滚动 = 天然复采）
+    Emery Hearts：genre=rpg
+  ✗ [A] Emery Hearts：独立词 8｜攻略型 0（0%）｜词不足 8<12
+  · Draemony：已有 历史 报告，今天重采（窗口滚动 = 天然复采）
+    Draemony：genre=rpg
+  ✗ [C] Draemony：独立词 0｜攻略型 0（0%）｜词不足 0<20
+  · ZONE L.O.S.T.：已有 历史 报告，今天重采（窗口滚动 = 天然复采）
+    ZONE L.O.S.T.：genre=coop
+  ✗ [C] ZONE L.O.S.T.：独立词 0｜攻略型 0（0%）｜词不足 0<20
+    Muv-Luv Girls Garden：genre=rpg
+  ✗ [C] Muv-Luv Girls Garden：独立词 58｜攻略型 12（19.4%）｜攻略型词 12<15
+    MATE, This Place is a MESS!：genre=sim
+  ✗ [C] MATE, This Place is a MESS!：独立词 2｜攻略型 0（0%）｜词不足 2<20
+    HARMA：genre=roguelite
+  ✗ [C] HARMA：独立词 30｜攻略型 3（9.7%）｜攻略型词 3<15
+  · Tiles of Grimmwoods：已有 历史 报告，今天重采（窗口滚动 = 天然复采）
+    Tiles of Grimmwoods：genre=roguelite
+  ✗ [C] Tiles of Grimmwoods：独立词 0｜攻略型 0（0%）｜词不足 0<20
+    DAWN AEROWAR：genre=default
+  ✗ [C] DAWN AEROWAR：独立词 18｜攻略型 1（5.6%）｜词不足 18<20
+    Escape Academy 2: Back 2 School：genre=default
+  ✗ [C] Escape Academy 2: Back 2 School：独立词 22｜攻略型 3（13.6%）｜攻略型词 3<15
+    Fish It!: Sort the Aquarium Shop：genre=sim
+  ✗ [C] Fish It!: Sort the Aquarium Shop：独立词 1｜攻略型 0（0%）｜词不足 1<20
+  · Football Manager 27：已有 2026-11-13 报告，今天重采（窗口滚动 = 天然复采）
+    Football Manager 27：genre=sim
+  ✓ [C] Football Manager 27：独立词 197｜攻略型 21（10%）｜PASS
+  · Wildsite：已有 历史 报告，今天重采（窗口滚动 = 天然复采）
+    Wildsite：genre=survival
+  ✗ [C] Wildsite：独立词 5｜攻略型 0（0%）｜词不足 5<20
+  · Zotenhold：已有 历史 报告，今天重采（窗口滚动 = 天然复采）
+    Zotenhold：genre=survival
+  ✗ [C] Zotenhold：独立词 4｜攻略型 1（25%）｜词不足 4<20
+    Feed The Forest：genre=default
+  ✗ [C] Feed The Forest：独立词 20｜攻略型 0（0%）｜攻略型词 0<15
+    Traymon World: Taskbar Monster RPG：genre=default
+  ✗ [C] Traymon World: Taskbar Monster RPG：独立词 0｜攻略型 0（0%）｜词不足 0<20
+  · Undead Development 2：已有 历史 报告，今天重采（窗口滚动 = 天然复采）
+    Undead Development 2：genre=shooter
+  ✗ [C] Undead Development 2：独立词 4｜攻略型 0（0%）｜词不足 4<20
+    Touhou Chess：genre=default
+  ✗ [C] Touhou Chess：独立词 3｜攻略型 0（0%）｜词不足 3<20
+    Bottled by Bears：genre=default
+  ✗ [C] Bottled by Bears：独立词 7｜攻略型 0（0%）｜词不足 7<20
+  · Orcthal：已有 历史 报告，今天重采（窗口滚动 = 天然复采）
+    Orcthal：genre=roguelite
+  ✗ [C] Orcthal：独立词 0｜攻略型 0（0%）｜词不足 0<20
+
+▶ 竞争探测 1 个（{slug}.wiki / {slug}.wiki.gg / {slug}wiki.com）
+  ✓ [C] Football Manager 27：P=1（老 1 / 新 0）｜footballmanager27.wiki:756?
+
+── 建站队列（产能闸：每天最多 5 个） ──
+  # | 池 | EA | 游戏 | 发售 | 评测 | 独立词 | 攻略型词 | 攻略型占比 | P
+  1 | C | — | Football Manager 27 | 2026-11-10（D+19） | 1536 | 197 | 21 | 10% | 1
+
+── 差一点（进不了今天队列，明天窗口还在会重扫）──
+  · Muv-Luv Girls Garden（评测 303，词 58，攻略型词 12<15）
+  · HARMA（评测 277，词 30，攻略型词 3<15）
+  · Escape Academy 2: Back 2 School（评测 261，词 22，攻略型词 3<15）
+  · DAWN AEROWAR（评测 264，词 18，词不足 18<20）
+  · Zotenhold（评测 25，词 4，词不足 4<20）
+
+已写入 logs/daily-scan-2026-11-30.json / .md

@@ -55,5 +55,38 @@ dkms.conf
 .DS_Store
 *.DS_Store
 
+
 # 本地网络配置记录（含服务器地址/端口，不提交）
 docs/网络与代理/香港中转与V2rayU配置记录.md
+
+# ==== 密钥 / 账号凭据：一律不入库 ====
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+settings.local.json
+.vercel
+.wrangler/
+
+# ==== 依赖与构建产物 ====
+node_modules/
+.next/
+out/
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# ==== Claude 配置备份（可能含 API Key）与外部软链接 ====
+.claude.bak-*/
+/game-sites-money-keywords/.claude
+/games-sites-v2/.claude
+/trending-sites/.claude
+
+# ==== 独立 git 仓库，不纳入父仓库（各自维护、各自推送）====
+games-sites-v2/
+helloAI/
+trending-sites/midterm2026/

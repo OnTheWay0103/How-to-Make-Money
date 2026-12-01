@@ -1,0 +1,25 @@
+候选词	决定	理由
+nora ai	保留（验证）	趋势上升快，但可能是在找某一家官网；先看前 20 再判
+nora ai app	保留（验证）	同上，下载入口意图
+nuance labs	保留（验证）	新 AI 公司，可能只有品牌导航需求
+percent off calculator	保留	工具意图明确，季节上升
+discount calculator with tax	保留	工具变体，竞争可能略低
+elf on the shelf letter generator	保留	模板的工具变体，12 月季节需求
+football squares generator	保留	模板的工具变体，赛季需求
+peco outage tracker	保留（验证）	本地停电查询，可能是导航需求
+best seo tool	保留	购买意图强，付费产品明确
+discount calculator	划掉	与 percent off calculator 同组，合并
+bra size calculator	划掉	工具意图强但巨头已占，且涉及身体数据，先不做
+life path calculator	划掉	数字命理站已饱和，付费项弱
+parlay calculator	划掉	博彩合规风险，且专门站多
+mise meal planner	划掉	品牌导航词
+valfre planner	划掉	实体手账品牌导航
+penny pincher planner	划掉	实体手账品牌导航
+sterling ink planner	划掉	实体手账品牌导航
+santa letter template	划掉	与 elf letter 同一季节簇，先做一个
+football squares template	划掉	与 generator 同组，合并到 generator
+ai cyberattack	划掉	新闻词，搜完即走，无工具意图
+retirement age	划掉	新闻/政策词，媒体与官方占满
+ibuprofen recall	划掉	新闻/健康词，搜索周期短
+emma and nora ai	划掉	与 nora ai 同一品牌簇，合并
+app.nuancelabs.ai	划掉	与 nuance labs 同一品牌簇，合并

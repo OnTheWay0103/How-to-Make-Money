@@ -1,0 +1,57 @@
+  0) lint 本次改动...
+
+🔍 lint ardentwildswiki — 0 篇（本次改动）
+
+结果：全部通过 ✅
+  0b) 模板残留检查...
+✓ ardentwildswiki 无模板残留
+  0d) SEO 合规检查（本地）...
+SEO 合规检查 — 1 站（本地）
+
+⚠️  WARN（口径偏离，不阻塞）
+  P-DESC-LEN  ×25
+    - ardentwildswiki/content/guides/advanced-guide.md: description 199 字符（口径 140–160）
+    - ardentwildswiki/content/guides/armor-guide.md: description 212 字符（口径 140–160）
+    - ardentwildswiki/content/guides/artifacts-loot-guide.md: description 216 字符（口径 140–160）
+    … 另有 22 条
+  P-INTERNAL  ×19
+    - ardentwildswiki/content/guides/base-building-guide.md: 站内攻略链接 0 条（建议 ≥3）
+    - ardentwildswiki/content/guides/biomes-guide.md: 站内攻略链接 0 条（建议 ≥3）
+    - ardentwildswiki/content/guides/boss-guide.md: 站内攻略链接 0 条（建议 ≥3）
+    … 另有 16 条
+  P-WORDS  ×18
+    - ardentwildswiki/content/guides/advanced-guide.md: 874 词，低于项目口径 1200
+    - ardentwildswiki/content/guides/base-building-guide.md: 1102 词，低于项目口径 1200
+    - ardentwildswiki/content/guides/biomes-guide.md: 1006 词，低于项目口径 1200
+    … 另有 15 条
+  P-TITLE-LEN  ×17
+    - ardentwildswiki/content/guides/advanced-guide.md: title 63 字符（口径 40–60）
+    - ardentwildswiki/content/guides/armor-guide.md: title 61 字符（口径 40–60）
+    - ardentwildswiki/content/guides/artifacts-loot-guide.md: title 61 字符（口径 40–60）
+    … 另有 14 条
+  S-CANONICAL-STATIC  ×1
+    - ardentwildswiki/lib/metadata.ts: canonical 只在攻略页生成，静态页（/, /faq, /guides …）没有 canonical（已知缺口，暂不处理）
+  P-HEADING-JUMP  ×1
+    - ardentwildswiki/content/guides/character-builds.md: 标题从 H2 跳到 H4
+
+结果：✅ 通过  ERROR 0 / WARN 81
+🚀 部署 ardentwildswiki (project=ardentwildswiki)
+  1) 确保 rootDirectory 为空...
+  ⚠️ rootDirectory PATCH 失败（token 过期？）— 忽略，rootDirectory 本应已为空
+  2) vercel deploy --prod ...
+❌ 部署失败 (exit 1)，输出末尾：
+<claude-code-hint v="1" type="plugin" value="vercel@claude-plugins-official" />
+Vercel CLI 58.9.4 (Node.js 24.4.0)
+Deploying ardentwildswiki
+{
+  "status": "error",
+  "reason": "deploy_failed",
+  "message": "fetch failed",
+  "next": [
+    {
+      "command": "vercel deploy",
+      "when": "retry deploy"
+    }
+  ]
+}
+Error: fetch failed
