@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-02",
+  "rows": [
+    {
+      "site": "legendofdefenderswiki",
+      "types": ["新建站"],
+      "guides": [
+        "hero-tier-list",
+        "best-teams",
+        "best-builds",
+        "beginner-guide",
+        "all-heroes-list",
+        "tavern-recruitment-guide",
+        "demon-lord-tower-rift-bosses",
+        "gear-blacksmith-guide"
+      ],
+      "qa": "PASS",
+      "url": "https://legendofdefenderswiki.vercel.app",
+      "verify": "200",
+      "commit": "48ced274",
+      "words": 12425
+    },
+    {
+      "site": "shiftatmidnightwiki",
+      "types": ["扩充"],
+      "guides": ["disconnected-from-host-guide"],
+      "qa": "PASS",
+      "url": "https://shiftatmidnightwiki.vercel.app/guides/disconnected-from-host-guide",
+      "verify": "200",
+      "commit": "f56fdbbf",
+      "words": 1404
+    }
+  ]
+}
