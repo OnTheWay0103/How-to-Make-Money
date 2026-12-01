@@ -1,9 +1,9 @@
 ---
-title: "SpiritVale Builds Guide — Paladin, Berserker, Wizard, Gunslinger"
-description: "Meta builds for SpiritVale Early Access. Attribute allocation, skill priority, and card recommendations for Paladin Tank, Berserker DPS, Wizard AoE, and Gunslinger boss killer."
+title: "SpiritVale Builds: Paladin, Berserker, Wizard & Gunslinger"
+description: "SpiritVale builds for Paladin, Berserker, Wizard and Gunslinger: attributes, skills, cards, and what the 0.31.0 patch changed for each one in EA."
 category: "Guides"
-version: "EA"
-updated: "2026-07-12"
+version: "EA 0.31.0"
+updated: "2026-12-01"
 keywords: ["SpiritVale builds", "SpiritVale Paladin build", "SpiritVale Berserker build", "SpiritVale Wizard build", "SpiritVale Gunslinger build"]
 related:
   - classes-guide
@@ -11,6 +11,8 @@ related:
   - cards-guide
   - boss-guide
 sources:
+  - tier: "Official"
+    text: "Steam announcement '[0.31.0] Dark Fortress' (August 25, 2026), app 3767850 — the official balance changes summarised in the 0.31.0 section (Wraith stats, Necronomicon, movespeed cap, skill-chain range, boss gear drops)"
   - tier: "Community"
     text: "Meta build reports (Paladin tank, Berserker DPS, Wizard AoE, Gunslinger boss killer) are community-informed"
   - tier: "Editorial"
@@ -19,7 +21,7 @@ sources:
 
 # SpiritVale Builds Guide — Paladin, Berserker, Wizard, Gunslinger
 
-**SpiritVale EA / Updated: July 12, 2026**
+**SpiritVale EA 0.31.0 / Updated: December 1, 2026**
 
 Recommended endgame builds for the four most popular advanced classes. Each build includes attribute distribution, skill priorities, and card recommendations for optimal performance.
 
@@ -157,6 +159,40 @@ A safe ranged bossing build built on kiting and crits. The Gunslinger trades bur
 - Card bonuses stack — running duplicate card effects is viable
 - Prioritize weapon upgrades over armor for faster clear times
 - Builds above assume Level 50 with ~150 total stat points (Base Level 50 grants 150 points)
+
+---
+
+## Build FAQ
+
+**Are these builds still valid after 0.31.0?**
+The attribute spreads and skill priorities are still the starting point; 0.31.0 changed summon scaling, the movespeed cap, skill-chain range and boss drop rates, not the four classes' core stat requirements. Re-check the accessory and card sections if you use a summoner or a movespeed-dependent build.
+
+**Which build should a new player pick?**
+Paladin Tank is the least gear-dependent and the safest in group content. If you play solo and want faster kills, Gunslinger is the more forgiving ranged option; Wizard is the fastest farmer once you can survive packs.
+
+**How many stat points do these builds assume?**
+About 150 total points at Base Level 50, which is what the allocations in each build add up to. Respec at the Waybinder NPC before committing gear to a new spread.
+
+**Do card bonuses stack?**
+Yes — duplicate card effects are viable, which is why the card recommendations below list multiple copies of the same effect where it matters.
+
+---
+
+## Common build mistakes
+
+- **Spreading stats.** Each build below assumes a focused spread; splitting points between STR and INT gives you a character that is mediocre at both.
+- **Upgrading armor before weapon.** Clear speed comes from damage first; armor is a survival patch, not a damage stat.
+- **Ignoring the respec NPC.** The Waybinder respec is free — test a spread before you commit gear to it.
+- **Copying a card list without checking sources.** Card effects stack, but a card that depends on a weapon or skill you do not use is dead weight.
+- **Building around a patch number.** 0.31.0 changed summon scaling, the movespeed cap and skill-chain range; re-read the patch section before assuming an old breakpoint still exists.
+
+## Build checklist before you commit
+
+1. Confirm the class and advanced class you are actually playing (the four builds below are advanced classes, not base classes).
+2. Put the attribute points in first, then check your skill unlocks against the priority order.
+3. Fill the card slots with effects your build can actually trigger.
+4. Test one dungeon or boss route; if the clear is slower than your previous build, respec before spending more materials.
+5. Re-check the official patch notes after each weekly update — the [Update & Patch Notes guide](/guides/updates-patch-notes) tracks the official announcements.
 
 ---
 

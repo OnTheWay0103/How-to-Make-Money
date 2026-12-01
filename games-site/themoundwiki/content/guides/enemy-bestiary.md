@@ -1,6 +1,6 @@
 ---
-title: "The Mound Enemy Bestiary — What Is Actually Hunting You"
-description: "Evidence-based enemy bestiary for The Mound: Omen of Cthulhu. The creatures the developer actually names — Y'm-bhi, Tue Tue, Mi-Go, Huemul, Crawling Canopy, Centipede and the undead — with their documented behaviour, plus a clearly-labelled third-party creature roster and a full list of the names that were removed from this page and why."
+title: "The Mound Enemies Guide: Bestiary, Behaviour & Counters"
+description: "Every enemy the developer actually names in The Mound: Y'm-bhi, Tue Tue, Mi-Go, Crawling Canopy, centipedes and undead — behaviour and counters."
 category: "Guides"
 version: "1.0"
 updated: "2026-11-04"
@@ -13,7 +13,7 @@ related:
   - stealth-guide
 ---
 
-# The Mound Enemy Bestiary — What Is Actually Hunting You
+# The Mound Enemies Guide: Bestiary, Behaviour & Counters
 
 > **Rewritten September 17, 2026.** Earlier versions of this page invented a tier system — "Y'm-bhi Sentry", "Y'm-bhi Scout", "Y'm-bhi Priest", "Ghost Bat", "Wraith", "Vine Creature", "Leech Swarm", "Bandurria", "Giant Centipede", "Drowned Captain", "High Priest of Cthulhu" — complete with HP values, spawn counts and region tables. None of those names appear anywhere in the developer's announcements or in the Steam review corpus. They were fabricated. This page now lists only what can be sourced, labels what cannot, and shows its working.
 
@@ -22,6 +22,23 @@ The jungle in **The Mound: Omen of Cthulhu** does not present you with a tidy ro
 This page is built from two corpora and nothing else. Where a creature is real, you get the developer's own words. Where a creature is only reported by third-party guide sites, it is labelled as such and kept separate. Where a name was fabricated, it is listed in the removal table so you can see exactly what changed.
 
 ---
+
+## Quick answer: the enemies in The Mound
+
+The developer has not published a numbered enemy roster. These are the creatures that appear in official announcements or the Steam review corpus; everything else on this page is labelled as third-party or removed as fabricated.
+
+| Enemy | What it does | Counter |
+|---|---|---|
+| **Y'm-bhi** | Reanimated sentries: probe before attacking, parry melee, pursue faster than you can sprint | Break line of sight, use ranged damage, do not melee-spam; the Mask of Nyarlathotep lets you walk among them |
+| **Tue Tue** | Territorial skull-headed bird; screams, then releases a blinding green-black cloud | Do not approach or throw near it; run (the cloud does not follow) or shoot it before the cloud closes |
+| **Mi-Go** | Rare enemy that captures players; was bugged at launch and fixed in patches 1.01/1.02 | Avoid fighting alone; break the capture and reposition |
+| **Crawling Canopy** | Officially named spider-type enemy; damage reduced 50% in patch 1.01 | Watch ceilings and canopy lines; treat as a normal melee threat |
+| **Small centipedes** | Ground enemies; some spawn during hallucination sequences | Confirm it is real before committing; do not assume every centipede is a threat |
+| **Huemul** | Officially named creature whose behaviour was patched; little else is documented | Treat as unknown; do not rely on third-party behaviour claims |
+| **Doppelgänger** | Sanity-driven impostor that can look like a teammate | Confirm on voice before shooting anything that looks like a player |
+| **Corrupted teammate** | A dead ally who was not revived returns as a hostile undead | Revive immediately; a downed teammate is a timer, not a corpse |
+
+> If a guide gives you HP values, tiers or spawn tables for these creatures, it is inventing them. The official corpus does not publish those numbers, and earlier versions of this page did the same thing — see the removal table below.
 
 ## Why this page was rewritten
 
@@ -214,6 +231,20 @@ These replace the fabricated per-creature counter tables. They are all traceable
 11. **Check the sky.** Rain disables gunpowder weapons; the Arquebus becomes a club. Nothing in the bestiary matters if your gun will not fire.
 
 ---
+
+## FAQ
+
+**How many enemies does The Mound have?**
+There is no official count. The developer has named the Y'm-bhi, Tue Tue, Mi-Go, Crawling Canopy, Huemul and small centipedes, plus the undead/corrupted-teammate mechanic; doppelgängers are also officially named. Third-party guides list many more names, but those are not developer-confirmed and are kept in a separate table below.
+
+**What are the enemy names in The Mound?**
+The confirmed names are Y'm-bhi, Tue Tue, Mi-Go (also spelled Migo), Crawling Canopy, centipedes (officially "small centipedes"), Huemul, Doppelgänger and the undead. Names such as Ghost Bat, Wraith, Vine Creature, Leech Swarm, Bandurria, Drowned Captain or "Y'm-bhi Sentry" were fabricated by an earlier version of this page and removed.
+
+**Are there bosses in The Mound?**
+The official announcements do not publish a boss roster with names, HP or drops. The [boss weakness and drops chart](/guides/boss-weakness-drops-chart) tracks only what can be sourced; treat any third-party boss list as unverified until the developer names it.
+
+**Why did the old enemy list have HP and tier tables?**
+Because it was invented. The rewrite searched all 40 official announcements and the 576-review Steam corpus for each name and number; the ones with zero hits were removed. The removal table below shows the queries and the results.
 
 ## Related Guides
 
