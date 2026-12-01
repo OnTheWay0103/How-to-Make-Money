@@ -928,5 +928,15 @@
       "hash": "927f1cbec044",
       "deployedAt": "2026-11-30T23:44:31.347Z"
     }
+  },
+  "pitofgoblinwiki": {
+    "global": {
+      "hash": "0aeb77c960a9",
+      "deployedAt": "2026-12-01T14:40:36.881Z"
+    },
+    "guide": {
+      "hash": "3bb6286364d4",
+      "deployedAt": "2026-12-01T14:40:36.881Z"
+    }
   }
 }
