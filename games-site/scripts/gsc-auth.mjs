@@ -118,11 +118,14 @@ async function runAuth() {
   }
 
   const url = authUrl(client);
+  console.log('⚠️  授权账号 MUST 是 zhaoq8278@gmail.com（Chrome Profile 2 / ego Profile 7）。');
+  console.log('    别用默认浏览器直接打开：2026-12-02 就是这么串到别的账号，/sites 变 0 且不报错。');
+  console.log('    推荐：把下面 URL 拿到 ego-browser（profileId=7）里打开；或加 --no-open 只打印。\n');
   console.log('浏览器会打开授权页；没自动打开就手动复制下面这行：\n');
   console.log(`  ${url}\n`);
   console.log(`回调地址固定为 ${REDIRECT}（授权期间这个终端别关）`);
 
-  spawn('open', [url], { stdio: 'ignore', detached: true }).unref?.();
+  if (!has('--no-open')) spawn('open', [url], { stdio: 'ignore', detached: true }).unref?.();
 
   const code = await new Promise((resolve, reject) => {
     const server = http.createServer((req, res) => {
