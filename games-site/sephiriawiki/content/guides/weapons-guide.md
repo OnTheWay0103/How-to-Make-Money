@@ -1,9 +1,9 @@
 ---
 title: "All Weapons Guide — The 6 Weapon Types & Best Use Cases"
-description: "Complete Sephiria weapons guide: all 6 weapon types (Sword & Shield, Greatsword, Dagger, Katana, Crossbow, Staff), how they play, which to start with, and how they rank in our 1.0 tier list."
+description: "Sephiria weapons guide for 1.0.31: all 6 weapon types, roles, best starting picks, and the weapon upgrades the September 10 patch changed for builds."
 category: "Weapons"
-version: "1.0"
-updated: "2026-08-21"
+version: "1.0.31"
+updated: "2026-12-01"
 keywords: ["sephiria weapons", "sephiria weapon guide", "sephiria best weapon", "sephiria sword and shield", "sephiria greatsword", "sephiria dagger", "sephiria katana", "sephiria crossbow", "sephiria staff", "sephiria best starting weapon"]
 related:
   - builds-guide
@@ -14,13 +14,48 @@ related:
 sources:
   - tier: "Official"
     text: "6 weapon types (Sword & Shield, Greatsword, Dagger, Katana, Crossbow, Staff) and 50+ upgrades per weapon — Steam store page"
+  - tier: "Official"
+    text: "Steam Community announcement '1.0.31 Update' (September 10, 2026, app 2436940) — the weapon upgrade changes summarised in the 1.0.31 section: Blinding Silence, Garden of Needle Ice, Prismatic Magic Wand, Bloodletting Gearblade, M-9200 and Cerulean Cloud Sword 'Arges', plus 17 rewritten weapons"
   - tier: "Editorial"
     text: "Tier rankings and best-use recommendations are Sephiria Wiki's assessment, based on weapon mechanics, build interactions, and community discussions"
 ---
 
 # All Weapons Guide — The 6 Weapon Types & Best Use Cases
 
-Sephiria has **6 weapon types**: Sword & Shield, Greatsword, Dagger, Katana, Crossbow, and Staff. Each has its own upgrade tree, and 1.0 added 50+ upgrades per weapon (per the Steam store page). Your weapon choice defines your playstyle more than any other decision in the game — but you are never locked in. You choose your weapon at the start of each run, and weapon mastery grows per weapon, so switching between runs is free.
+**Last verified for patch 1.0.31 (December 1, 2026).** Sephiria has **6 weapon types**: Sword & Shield, Greatsword, Dagger, Katana, Crossbow, and Staff. Each has its own upgrade tree, and 1.0 added 50+ upgrades per weapon (per the Steam store page). Your weapon choice defines your playstyle more than any other decision in the game — but you are never locked in. You choose your weapon at the start of each run, and weapon mastery grows per weapon, so switching between runs is free.
+
+---
+
+## Quick answer: which weapon should you use?
+
+| Weapon | Role | Best for | Watch out |
+|---|---|---|---|
+| **Sword & Shield** | Balanced all-rounder with a reliable block | First runs and co-op | Lowest raw ceiling; you win by not dying |
+| **Greatsword** | Heavy stagger and burst | Boss-focused play | Slow wind-ups punish mistimed commits |
+| **Dagger** | High burst ceiling | Players who know enemy patterns | Inconsistent floor; artifact-dependent |
+| **Katana** | Combo and counterplay | Skill-expression runs | Power is gated behind execution |
+| **Crossbow** | Safe ranged damage | Hard Mode and solo | Lower AoE; positioning still matters |
+| **Staff** | Element synergy and AoE | Element/tablet builds | Needs element support to shine |
+
+[Official] The six branches are the Steam store page's own list; the role summaries are editorial.
+
+---
+
+## What 1.0.31 changed for weapons
+
+Patch 1.0.31 (September 10, 2026) is the most build-relevant update Sephiria has had. These are the weapon changes that can move a build, taken from the official Steam announcement:
+
+| Change (official 1.0.31) | What it means |
+|---|---|
+| **Blinding Silence** (Sword & Shield) — Lightning Damage +5; Thunder's Earring fires 1 extra attack and gains +100 damage; Special Attack: Cleave immediately activates Thunder's Earring | Turns a passive artifact into an on-demand trigger; S&S gains a real lightning line |
+| **Garden of Needle Ice** (Sword & Shield) — Cold Damage +5; Ice Vine now orbits the player and has no cooldown | Ice Vine becomes a persistent orbit instead of a burst tool |
+| **Prismatic Magic Wand** (Sword & Shield) — replaces the removed **Magic Wand** node; Weapon Attack uses Magic Missile, element set by Highest Elemental Damage; a tie between two elements deals Chaos Damage | Plans built on the old Magic Wand node need rewriting |
+| **Bloodletting Gearblade** (Greatsword) — replaces Special Attack: Reassemble; sets Max HP to a fixed value and converts the excess into damage until the effect ends | Spend survivability for a damage window; activate before the dangerous phase |
+| **M-9200** (Crossbow) — added for Special Attack: Ammo Compression; compressing 10+ rounds creates an enhanced round with +20% damage | Rewards ammo management on Crossbow |
+| **Cerulean Cloud Sword 'Arges'** (Blade upgrade) — Weapon Attack damage −20%, but Weapon Attack scales with Lightning Damage; Sheath is replaced by Special Attack: Cloud Slash, which consumes Residual Lightning stacks | A build-defining lightning node that only pays off if Lightning already carries your damage |
+| **17 weapons rewritten** | Re-read the patch notes before spending materials; the **Comprehensive Training Grounds** lets you test unlocked weapons before committing |
+
+> Source: official Steam announcement "1.0.31 Update" (Sep 10, 2026), app 2436940, as compiled on the [1.0.31 patch guide](/guides/patch-1-0-31-build-changes-guide). If a detail is not in that announcement, this page does not assert it.
 
 ---
 
@@ -54,7 +89,7 @@ The Sword & Shield is the most forgiving weapon in the game. Balanced stats, str
 
 **Style:** Heavy melee. **Difficulty:** Medium.
 
-The Greatsword trades speed for raw damage and heavy stagger. It is a boss-shutdown weapon: stagger chains interrupt patterns that would normally force you to dodge. Standout endgame picks like the **Thor Greatsword S3G** and **Red Snake Crusher** are notable 1.0 weapons.
+The Greatsword trades speed for raw damage and heavy stagger. It is a boss-shutdown weapon: stagger chains interrupt patterns that would normally force you to dodge. Community-reported 1.0 standouts include **Thor Greatsword S3G** and **Red Snake Crusher**; neither name appears in the official 1.0.31 announcement we checked, so treat them as community reports rather than developer-confirmed facts.
 
 - **Strengths:** Massive damage per hit, stagger chains, room-clearing sweeps
 - **Weaknesses:** Slow animations — a whiffed heavy attack during a boss's wind-up is how Greatsword players die
@@ -150,7 +185,10 @@ Six: Sword & Shield, Greatsword, Dagger, Katana, Crossbow, and Staff.
 Greatsword (stagger) or Crossbow (safe range) are the recommended picks for the Chapter 6 finale. Full tactics in the [Chapter 6 & Final Boss Guide](/guides/chapter-6-final-boss-guide).
 
 **Q: Does the weapon meta change with updates?**
-Yes — the game received 58 updates during Early Access and balance changes are ongoing. We update this page after major balance patches.
+Yes — 1.0.31 alone rewrote 17 weapons and replaced the Sword & Shield Magic Wand node. We update this page after major balance patches; the [1.0.31 patch guide](/guides/patch-1-0-31-build-changes-guide) tracks the official changes.
+
+**Q: What should I craft after 1.0.31?**
+Check whether your planned node still exists (Magic Wand was removed), then test the replacement in the Comprehensive Training Grounds before spending materials. The official notes also added Blinding Silence, Garden of Needle Ice, Bloodletting Gearblade, M-9200 and Cerulean Cloud Sword 'Arges'.
 
 **Q: Can I change weapons mid-run?**
 Weapon choice happens at the start of each run. Within a run, you upgrade the weapon you chose.

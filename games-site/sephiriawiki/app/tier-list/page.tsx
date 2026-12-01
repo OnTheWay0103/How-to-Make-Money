@@ -1,15 +1,15 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Weapon & Artifact Tier List',
-  description: 'Sephiria weapon and artifact tier list — Sword & Shield, Greatsword, Dagger, Katana, Crossbow and Staff ranked for solo, co-op and beginner play, plus the artifact classes that matter for each build.',
+  title: 'Sephiria Weapon & Artifact Tier List (1.0.31)',
+  description: 'Sephiria weapon and artifact tier list for 1.0.31 — all six branches ranked for solo, co-op and beginner play, plus the artifact classes each build wants.',
 };
 
 const WEAPON_TIERS = [
-  { tier: 'S', weapons: ['Staff'], note: 'The element-synergy king — with the right tablets it has the highest ceiling in the game. Build-dependent: it needs element support to shine.' },
-  { tier: 'S', weapons: ['Sword & Shield'], note: 'The most consistent weapon in 1.0 — balanced stats and a reliable block make it the "no bad matchup" pick. The community\'s default recommendation.' },
-  { tier: 'A', weapons: ['Crossbow'], note: 'Strong sustained DPS and the safest pick for Hard Mode, where positioning matters.' },
-  { tier: 'A', weapons: ['Greatsword'], note: 'Thor Greatsword S3G and Red Snake Crusher are standout weapons; heavy stagger makes boss fights mechanical.' },
+  { tier: 'S', weapons: ['Staff'], note: 'The element-synergy king — with the right tablets it has the highest ceiling. Build-dependent. 1.0.31 note: the Sword & Shield Magic Wand node was removed, so do not plan old element lines around it.' },
+  { tier: 'S', weapons: ['Sword & Shield'], note: 'The most consistent weapon — balanced stats and a reliable block make it the "no bad matchup" pick. 1.0.31 added Blinding Silence and Garden of Needle Ice, strengthening its lightning and ice lines.' },
+  { tier: 'A', weapons: ['Crossbow'], note: 'Strong sustained DPS and the safest pick for Hard Mode. 1.0.31 added M-9200 (Ammo Compression: 10+ rounds → +20% damage).' },
+  { tier: 'A', weapons: ['Greatsword'], note: 'Heavy stagger makes boss fights mechanical. 1.0.31 added Bloodletting Gearblade (converts max HP into a damage window). Community-reported 1.0 standouts (Thor Greatsword S3G, Red Snake Crusher) are not named in the official patch notes we checked.' },
   { tier: 'B', weapons: ['Katana'], note: 'Good combo flow, but its power is skill-gated — mediocre in unskilled hands.' },
   { tier: 'B', weapons: ['Dagger'], note: 'High burst ceiling, inconsistent floor — the artifacts you find decide whether it pays off.' },
 ];
@@ -52,8 +52,8 @@ export default function TierListPage() {
   return (
     <div className="max-w-4xl mx-auto px-4 py-12">
       <h1 className="text-3xl md:text-4xl font-bold text-white mb-2">Tier List</h1>
-      <p className="text-gray-400 mb-2">Sephiria weapon and artifact tier rankings for 1.0 (July 31, 2026).</p>
-      <div className="inline-flex items-center gap-1 text-xs font-medium px-2 py-0.5 rounded bg-purple-900/30 text-purple-400 border border-purple-800/50 mb-8">1.0 Launch — subject to balance changes</div>
+      <p className="text-gray-400 mb-2">Sephiria weapon and artifact tier rankings for 1.0.31 (updated December 1, 2026).</p>
+      <div className="inline-flex items-center gap-1 text-xs font-medium px-2 py-0.5 rounded bg-purple-900/30 text-purple-400 border border-purple-800/50 mb-8">1.0.31 — subject to weekly balance changes</div>
 
       {/* Weapon Tier Lists */}
       {[
@@ -99,6 +99,18 @@ export default function TierListPage() {
           </div>
         ))}
       </section>
+
+      <div className="bg-[#1a0a2e] border border-[#2a1a4e] rounded-lg p-5 mb-4">
+        <h3 className="text-white font-semibold mb-2">Basis &amp; sources</h3>
+        <p className="text-gray-400 text-sm leading-relaxed">
+          The six weapon branches are the official Steam store list. The 1.0.31 changes cited above come from the
+          official Steam announcement “1.0.31 Update” (September 10, 2026, app 2436940). Tier placement is editorial
+          judgement based on each weapon&apos;s mechanics, build interactions and community discussion; weapon-name
+          standouts that are not in the official notes are labelled community-reported. See the
+          <a href="/guides/weapons-guide" className="text-purple-400 hover:underline"> Weapons Guide</a> for the full
+          per-branch breakdown and the <a href="/guides/patch-1-0-31-build-changes-guide" className="text-purple-400 hover:underline">1.0.31 patch guide</a> for the official change list.
+        </p>
+      </div>
 
       <div className="bg-[#1a0a2e] border border-[#2a1a4e] rounded-lg p-5">
         <h3 className="text-white font-semibold mb-2">A Note on Tier Lists</h3>
