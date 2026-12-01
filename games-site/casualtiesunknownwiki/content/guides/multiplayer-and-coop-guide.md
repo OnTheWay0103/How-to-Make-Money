@@ -1,6 +1,6 @@
 ---
-title: 'Casualties: Unknown Multiplayer and Co-op Guide'
-description: 'Casualties: Unknown is single-player only, but a community mod adds co-op. How Casualties: Together works, how to install it, and what breaks in play.'
+title: 'Casualties Unknown Multiplayer: Co-op, Mods & How to Play'
+description: 'Casualties Unknown has no built-in multiplayer; co-op comes from the Casualties: Together mod. How it works, how to install it, and what breaks in play.'
 keywords: ['casualties unknown multiplayer', 'casualties unknown co op', 'casualties unknown multiplayer mod', 'casualties together', 'casualties unknown steam multiplayer', 'coop']
 category: Multiplayer
 version: 'pre-release'
@@ -21,7 +21,7 @@ sources:
     text: "scavprototype.wiki.gg (checked 2026-11-01) — community reference for base-game systems the mod builds on"
 ---
 
-# Casualties: Unknown Multiplayer and Co-op Guide
+# Casualties Unknown Multiplayer: Co-op, Mods & How to Play
 
 Casualties: Unknown has no official multiplayer. The Steam store page lists Single-player and Family Sharing, with no co-op, online PvP or multiplayer categories, and no official announcement mentions a networked mode. If you want to play with a friend, the only route is a community mod.
 

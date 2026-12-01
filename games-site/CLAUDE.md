@@ -181,6 +181,8 @@ games-site/
 | `docs/STRATEGY-域名与部署.md` | **域名账号规范** — 子域/自有域名决策、Vercel Hobby 限额与风险、GA4 流程、Adsterra 两位配置、AdSense 暂缓 |
 | `docs/STRATEGY-内容生产.md` | **内容生产规范** — 页面矩阵 MECE、双源素材、写作规格、批量红线、三层模板、构建门禁（节点 22–34） |
 | `docs/STRATEGY-外链建设.md` | **外链规范（第一版）** — 来源分级、每站 ≥3 条存活口径、节奏、红线，待一个月实测后改第二版 |
+| `docs/SOP-周度数据复盘.md` | **周度数据复盘 SOP** — `scripts/portfolio-report.mjs` 一条命令出周报；问题→动作映射、口径、护栏、与周一复盘轮的关系 |
+| `docs/不再维护站点.md` | **D 档名单与处置** — 不再维护 = 停止投入、保留托管/外链，不删站；仅在合规或明确 301 合并时处理 |
 | `docs/STRATEGY-用户反馈.md` | **用户反馈流程** — 反馈邮箱通道（contact 页 + 页脚 mailto，85/85）、手动导出 mbox → `scripts/feedback-digest.mjs` 摘要、按分类的处理闭环 |
 | `docs/RESEARCH-生财手册内容生产对照.md` | **方法论对照** — 生财航海手册内容生产章节总结与取舍记录（2026-10-25） |
 | `SOP-AI-Agent开发.md` | Agent 开发方法论与成熟度模型 |
@@ -194,7 +196,7 @@ games-site/
 发现轮（每天美东上午 08:00–09:00 + 下午 15:00–16:00）→ 侦察员 → CANDIDATE-POOL.md + discovery-{date}.md
 验证轮（建站决策当天）→ 研究员 → scripts/harvest-keywords.mjs --write → keyword-results/{slug}.md
 扩词轮（周二/周五下午轮内，仅 A/B 档）→ 研究员 → {slug}-expand-{date}.md
-复盘轮（周一上午轮内）→ 研究员 → keyword-results/命中率分析.md（词 → 页面 → PV）
+复盘轮（周一上午轮内）→ 研究员 → keyword-results/命中率分析.md（词 → 页面 → PV）+ 主 Agent → `node scripts/portfolio-report.mjs`（GA4/GSC/Adsterra 周报，见 `docs/SOP-周度数据复盘.md`）
 每月 → node scripts/keyword-index.mjs --check → INDEX.md
 ```
 
