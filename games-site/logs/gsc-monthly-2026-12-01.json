@@ -1,0 +1,2270 @@
+[
+  {
+    "dir": "1666amsterdamwiki",
+    "ms": [
+      "2026-11"
+    ],
+    "months": {
+      "2026-11": {
+        "clicks": 3,
+        "impressions": 43
+      }
+    },
+    "peakC": 3,
+    "peakI": 43,
+    "peakMonth": "2026-11",
+    "lastC": 3,
+    "lastI": 43
+  },
+  {
+    "dir": "9kingswiki",
+    "ms": [
+      "2026-11"
+    ],
+    "months": {
+      "2026-11": {
+        "clicks": 22,
+        "impressions": 2359
+      }
+    },
+    "peakC": 22,
+    "peakI": 2359,
+    "peakMonth": "2026-11",
+    "lastC": 22,
+    "lastI": 2359
+  },
+  {
+    "dir": "aincradwiki",
+    "ms": [
+      "2026-07",
+      "2026-08",
+      "2026-09",
+      "2026-10",
+      "2026-11"
+    ],
+    "months": {
+      "2026-07": {
+        "clicks": 1576,
+        "impressions": 22219
+      },
+      "2026-08": {
+        "clicks": 1004,
+        "impressions": 23468
+      },
+      "2026-09": {
+        "clicks": 581,
+        "impressions": 16988
+      },
+      "2026-10": {
+        "clicks": 421,
+        "impressions": 15043
+      },
+      "2026-11": {
+        "clicks": 473,
+        "impressions": 16333
+      }
+    },
+    "peakC": 1576,
+    "peakI": 23468,
+    "peakMonth": "2026-07",
+    "lastC": 473,
+    "lastI": 16333
+  },
+  {
+    "dir": "airframeultrawiki",
+    "ms": [
+      "2026-11"
+    ],
+    "months": {
+      "2026-11": {
+        "clicks": 47,
+        "impressions": 1873
+      }
+    },
+    "peakC": 47,
+    "peakI": 1873,
+    "peakMonth": "2026-11",
+    "lastC": 47,
+    "lastI": 1873
+  },
+  {
+    "dir": "anomalypresidentwiki",
+    "ms": [
+      "2026-11"
+    ],
+    "months": {
+      "2026-11": {
+        "clicks": 3,
+        "impressions": 66
+      }
+    },
+    "peakC": 3,
+    "peakI": 66,
+    "peakMonth": "2026-11",
+    "lastC": 3,
+    "lastI": 66
+  },
+  {
+    "dir": "ardentwildswiki",
+    "ms": [
+      "2026-07",
+      "2026-08",
+      "2026-09",
+      "2026-10",
+      "2026-11"
+    ],
+    "months": {
+      "2026-07": {
+        "clicks": 0,
+        "impressions": 0
+      },
+      "2026-08": {
+        "clicks": 220,
+        "impressions": 2248
+      },
+      "2026-09": {
+        "clicks": 232,
+        "impressions": 4040
+      },
+      "2026-10": {
+        "clicks": 36,
+        "impressions": 1238
+      },
+      "2026-11": {
+        "clicks": 12,
+        "impressions": 476
+      }
+    },
+    "peakC": 232,
+    "peakI": 4040,
+    "peakMonth": "2026-09",
+    "lastC": 12,
+    "lastI": 476
+  },
+  {
+    "dir": "aviassemblywiki",
+    "ms": [
+      "2026-11"
+    ],
+    "months": {
+      "2026-11": {
+        "clicks": 13,
+        "impressions": 710
+      }
+    },
+    "peakC": 13,
+    "peakI": 710,
+    "peakMonth": "2026-11",
+    "lastC": 13,
+    "lastI": 710
+  },
+  {
+    "dir": "backroomscodeyellowwiki",
+    "ms": [
+      "2026-11"
+    ],
+    "months": {
+      "2026-11": {
+        "clicks": 2,
+        "impressions": 59
+      }
+    },
+    "peakC": 2,
+    "peakI": 59,
+    "peakMonth": "2026-11",
+    "lastC": 2,
+    "lastI": 59
+  },
+  {
+    "dir": "beastreincarnationwiki",
+    "ms": [
+      "2026-08",
+      "2026-09",
+      "2026-10",
+      "2026-11"
+    ],
+    "months": {
+      "2026-08": {
+        "clicks": 82,
+        "impressions": 2448
+      },
+      "2026-09": {
+        "clicks": 95,
+        "impressions": 4053
+      },
+      "2026-10": {
+        "clicks": 32,
+        "impressions": 2578
+      },
+      "2026-11": {
+        "clicks": 26,
+        "impressions": 2420
+      }
+    },
+    "peakC": 95,
+    "peakI": 4053,
+    "peakMonth": "2026-09",
+    "lastC": 26,
+    "lastI": 2420
+  },
+  {
+    "dir": "bigwalkwiki",
+    "ms": [
+      "2026-08",
+      "2026-09",
+      "2026-10",
+      "2026-11"
+    ],
+    "months": {
+      "2026-08": {
+        "clicks": 119,
+        "impressions": 6406
+      },
+      "2026-09": {
+        "clicks": 253,
+        "impressions": 12255
+      },
+      "2026-10": {
+        "clicks": 107,
+        "impressions": 7123
+      },
+      "2026-11": {
+        "clicks": 65,
+        "impressions": 7387
+      }
+    },
+    "peakC": 253,
+    "peakI": 12255,
+    "peakMonth": "2026-09",
+    "lastC": 65,
+    "lastI": 7387
+  },
+  {
+    "dir": "blinddescentwiki",
+    "ms": [
+      "2026-10",
+      "2026-11"
+    ],
+    "months": {
+      "2026-10": {
+        "clicks": 4,
+        "impressions": 33
+      },
+      "2026-11": {
+        "clicks": 7,
+        "impressions": 201
+      }
+    },
+    "peakC": 7,
+    "peakI": 201,
+    "peakMonth": "2026-11",
+    "lastC": 7,
+    "lastI": 201
+  },
+  {
+    "dir": "bombananawiki",
+    "ms": [
+      "2026-11"
+    ],
+    "months": {
+      "2026-11": {
+        "clicks": 26,
+        "impressions": 2499
+      }
+    },
+    "peakC": 26,
+    "peakI": 2499,
+    "peakMonth": "2026-11",
+    "lastC": 26,
+    "lastI": 2499
+  },
+  {
+    "dir": "boneholdwiki",
+    "ms": [
+      "2026-07",
+      "2026-08",
+      "2026-09",
+      "2026-10",
+      "2026-11"
+    ],
+    "months": {
+      "2026-07": {
+        "clicks": 11,
+        "impressions": 80
+      },
+      "2026-08": {
+        "clicks": 104,
+        "impressions": 775
+      },
+      "2026-09": {
+        "clicks": 40,
+        "impressions": 954
+      },
+      "2026-10": {
+        "clicks": 62,
+        "impressions": 1024
+      },
+      "2026-11": {
+        "clicks": 30,
+        "impressions": 818
+      }
+    },
+    "peakC": 104,
+    "peakI": 1024,
+    "peakMonth": "2026-08",
+    "lastC": 30,
+    "lastI": 818
+  },
+  {
+    "dir": "breathedge2wiki",
+    "ms": [
+      "2026-11"
+    ],
+    "months": {
+      "2026-11": {
+        "clicks": 0,
+        "impressions": 135
+      }
+    },
+    "peakC": 0,
+    "peakI": 135,
+    "peakMonth": "2026-11",
+    "lastC": 0,
+    "lastI": 135
+  },
+  {
+    "dir": "carnivalhuntwiki",
+    "ms": [
+      "2026-11"
+    ],
+    "months": {
+      "2026-11": {
+        "clicks": 30,
+        "impressions": 420
+      }
+    },
+    "peakC": 30,
+    "peakI": 420,
+    "peakMonth": "2026-11",
+    "lastC": 30,
+    "lastI": 420
+  },
+  {
+    "dir": "castlevaniabelmontscursewiki",
+    "ms": [
+      "2026-11"
+    ],
+    "months": {
+      "2026-11": {
+        "clicks": 2,
+        "impressions": 28
+      }
+    },
+    "peakC": 2,
+    "peakI": 28,
+    "peakMonth": "2026-11",
+    "lastC": 2,
+    "lastI": 28
+  },
+  {
+    "dir": "casualtiesunknownwiki",
+    "ms": [
+      "2026-11"
+    ],
+    "months": {
+      "2026-11": {
+        "clicks": 340,
+        "impressions": 27896
+      }
+    },
+    "peakC": 340,
+    "peakI": 27896,
+    "peakMonth": "2026-11",
+    "lastC": 340,
+    "lastI": 27896
+  },
+  {
+    "dir": "chronoccgwiki",
+    "ms": [
+      "2026-11"
+    ],
+    "months": {
+      "2026-11": {
+        "clicks": 0,
+        "impressions": 0
+      }
+    },
+    "peakC": 0,
+    "peakI": 0,
+    "peakMonth": "2026-11",
+    "lastC": 0,
+    "lastI": 0
+  },
+  {
+    "dir": "cozygamerestorationwiki",
+    "ms": [
+      "2026-10",
+      "2026-11"
+    ],
+    "months": {
+      "2026-10": {
+        "clicks": 1,
+        "impressions": 40
+      },
+      "2026-11": {
+        "clicks": 35,
+        "impressions": 1067
+      }
+    },
+    "peakC": 35,
+    "peakI": 1067,
+    "peakMonth": "2026-11",
+    "lastC": 35,
+    "lastI": 1067
+  },
+  {
+    "dir": "cpm2wiki",
+    "ms": [
+      "2026-11"
+    ],
+    "months": {
+      "2026-11": {
+        "clicks": 55,
+        "impressions": 2686
+      }
+    },
+    "peakC": 55,
+    "peakI": 2686,
+    "peakMonth": "2026-11",
+    "lastC": 55,
+    "lastI": 2686
+  },
+  {
+    "dir": "crimsonmoonwiki",
+    "ms": [
+      "2026-11"
+    ],
+    "months": {
+      "2026-11": {
+        "clicks": 0,
+        "impressions": 0
+      }
+    },
+    "peakC": 0,
+    "peakI": 0,
+    "peakMonth": "2026-11",
+    "lastC": 0,
+    "lastI": 0
+  },
+  {
+    "dir": "deadlydaysroadtripwiki",
+    "ms": [
+      "2026-10",
+      "2026-11"
+    ],
+    "months": {
+      "2026-10": {
+        "clicks": 3,
+        "impressions": 65
+      },
+      "2026-11": {
+        "clicks": 62,
+        "impressions": 1308
+      }
+    },
+    "peakC": 62,
+    "peakI": 1308,
+    "peakMonth": "2026-11",
+    "lastC": 62,
+    "lastI": 1308
+  },
+  {
+    "dir": "deeprockgalacticroguecorewiki",
+    "ms": [
+      "2026-11"
+    ],
+    "months": {
+      "2026-11": {
+        "clicks": 20,
+        "impressions": 1912
+      }
+    },
+    "peakC": 20,
+    "peakI": 1912,
+    "peakMonth": "2026-11",
+    "lastC": 20,
+    "lastI": 1912
+  },
+  {
+    "dir": "delveriumwiki",
+    "ms": [
+      "2026-08",
+      "2026-09",
+      "2026-10",
+      "2026-11"
+    ],
+    "months": {
+      "2026-08": {
+        "clicks": 11,
+        "impressions": 165
+      },
+      "2026-09": {
+        "clicks": 248,
+        "impressions": 3296
+      },
+      "2026-10": {
+        "clicks": 119,
+        "impressions": 2260
+      },
+      "2026-11": {
+        "clicks": 66,
+        "impressions": 1674
+      }
+    },
+    "peakC": 248,
+    "peakI": 3296,
+    "peakMonth": "2026-09",
+    "lastC": 66,
+    "lastI": 1674
+  },
+  {
+    "dir": "demonbluffwiki",
+    "ms": [
+      "2026-10",
+      "2026-11"
+    ],
+    "months": {
+      "2026-10": {
+        "clicks": 5,
+        "impressions": 41
+      },
+      "2026-11": {
+        "clicks": 27,
+        "impressions": 976
+      }
+    },
+    "peakC": 27,
+    "peakI": 976,
+    "peakMonth": "2026-11",
+    "lastC": 27,
+    "lastI": 976
+  },
+  {
+    "dir": "dinobladewiki",
+    "ms": [
+      "2026-07",
+      "2026-08",
+      "2026-09",
+      "2026-10",
+      "2026-11"
+    ],
+    "months": {
+      "2026-07": {
+        "clicks": 49,
+        "impressions": 741
+      },
+      "2026-08": {
+        "clicks": 106,
+        "impressions": 1926
+      },
+      "2026-09": {
+        "clicks": 58,
+        "impressions": 2762
+      },
+      "2026-10": {
+        "clicks": 36,
+        "impressions": 1679
+      },
+      "2026-11": {
+        "clicks": 39,
+        "impressions": 1366
+      }
+    },
+    "peakC": 106,
+    "peakI": 2762,
+    "peakMonth": "2026-08",
+    "lastC": 39,
+    "lastI": 1366
+  },
+  {
+    "dir": "doloctownwiki",
+    "ms": [
+      "2026-11"
+    ],
+    "months": {
+      "2026-11": {
+        "clicks": 0,
+        "impressions": 0
+      }
+    },
+    "peakC": 0,
+    "peakI": 0,
+    "peakMonth": "2026-11",
+    "lastC": 0,
+    "lastI": 0
+  },
+  {
+    "dir": "dragonswordwiki",
+    "ms": [
+      "2026-07",
+      "2026-08",
+      "2026-09",
+      "2026-10",
+      "2026-11"
+    ],
+    "months": {
+      "2026-07": {
+        "clicks": 9,
+        "impressions": 195
+      },
+      "2026-08": {
+        "clicks": 116,
+        "impressions": 3830
+      },
+      "2026-09": {
+        "clicks": 187,
+        "impressions": 4859
+      },
+      "2026-10": {
+        "clicks": 188,
+        "impressions": 4818
+      },
+      "2026-11": {
+        "clicks": 215,
+        "impressions": 5281
+      }
+    },
+    "peakC": 215,
+    "peakI": 5281,
+    "peakMonth": "2026-11",
+    "lastC": 215,
+    "lastI": 5281
+  },
+  {
+    "dir": "dreadmoorwiki",
+    "ms": [
+      "2026-10",
+      "2026-11"
+    ],
+    "months": {
+      "2026-10": {
+        "clicks": 6,
+        "impressions": 326
+      },
+      "2026-11": {
+        "clicks": 109,
+        "impressions": 3050
+      }
+    },
+    "peakC": 109,
+    "peakI": 3050,
+    "peakMonth": "2026-11",
+    "lastC": 109,
+    "lastI": 3050
+  },
+  {
+    "dir": "dressmakerwiki",
+    "ms": [
+      "2026-10",
+      "2026-11"
+    ],
+    "months": {
+      "2026-10": {
+        "clicks": 0,
+        "impressions": 7
+      },
+      "2026-11": {
+        "clicks": 15,
+        "impressions": 2065
+      }
+    },
+    "peakC": 15,
+    "peakI": 2065,
+    "peakMonth": "2026-11",
+    "lastC": 15,
+    "lastI": 2065
+  },
+  {
+    "dir": "dwarfdelvewiki",
+    "ms": [
+      "2026-07",
+      "2026-08",
+      "2026-09",
+      "2026-10",
+      "2026-11"
+    ],
+    "months": {
+      "2026-07": {
+        "clicks": 3,
+        "impressions": 60
+      },
+      "2026-08": {
+        "clicks": 4,
+        "impressions": 90
+      },
+      "2026-09": {
+        "clicks": 1,
+        "impressions": 355
+      },
+      "2026-10": {
+        "clicks": 2,
+        "impressions": 606
+      },
+      "2026-11": {
+        "clicks": 1,
+        "impressions": 745
+      }
+    },
+    "peakC": 4,
+    "peakI": 745,
+    "peakMonth": "2026-08",
+    "lastC": 1,
+    "lastI": 745
+  },
+  {
+    "dir": "electoralcarnagewiki",
+    "ms": [
+      "2026-11"
+    ],
+    "months": {
+      "2026-11": {
+        "clicks": 6,
+        "impressions": 473
+      }
+    },
+    "peakC": 6,
+    "peakI": 473,
+    "peakMonth": "2026-11",
+    "lastC": 6,
+    "lastI": 473
+  },
+  {
+    "dir": "enshroudedwiki",
+    "ms": [
+      "2026-11"
+    ],
+    "months": {
+      "2026-11": {
+        "clicks": 10,
+        "impressions": 1565
+      }
+    },
+    "peakC": 10,
+    "peakI": 1565,
+    "peakMonth": "2026-11",
+    "lastC": 10,
+    "lastI": 1565
+  },
+  {
+    "dir": "expeditionssamuraiwiki",
+    "ms": [
+      "2026-07",
+      "2026-08",
+      "2026-09",
+      "2026-10",
+      "2026-11"
+    ],
+    "months": {
+      "2026-07": {
+        "clicks": 0,
+        "impressions": 0
+      },
+      "2026-08": {
+        "clicks": 421,
+        "impressions": 3946
+      },
+      "2026-09": {
+        "clicks": 132,
+        "impressions": 2974
+      },
+      "2026-10": {
+        "clicks": 113,
+        "impressions": 2550
+      },
+      "2026-11": {
+        "clicks": 154,
+        "impressions": 2282
+      }
+    },
+    "peakC": 421,
+    "peakI": 3946,
+    "peakMonth": "2026-08",
+    "lastC": 154,
+    "lastI": 2282
+  },
+  {
+    "dir": "fallentearwiki",
+    "ms": [
+      "2026-11"
+    ],
+    "months": {
+      "2026-11": {
+        "clicks": 164,
+        "impressions": 1899
+      }
+    },
+    "peakC": 164,
+    "peakI": 1899,
+    "peakMonth": "2026-11",
+    "lastC": 164,
+    "lastI": 1899
+  },
+  {
+    "dir": "footballlifesimulatorwiki",
+    "ms": [
+      "2026-11"
+    ],
+    "months": {
+      "2026-11": {
+        "clicks": 16,
+        "impressions": 204
+      }
+    },
+    "peakC": 16,
+    "peakI": 204,
+    "peakMonth": "2026-11",
+    "lastC": 16,
+    "lastI": 204
+  },
+  {
+    "dir": "foundationgalacticfrontierwiki",
+    "ms": [
+      "2026-11"
+    ],
+    "months": {
+      "2026-11": {
+        "clicks": 0,
+        "impressions": 0
+      }
+    },
+    "peakC": 0,
+    "peakI": 0,
+    "peakMonth": "2026-11",
+    "lastC": 0,
+    "lastI": 0
+  },
+  {
+    "dir": "godzillameleewiki",
+    "ms": [
+      "2026-11"
+    ],
+    "months": {
+      "2026-11": {
+        "clicks": 596,
+        "impressions": 13775
+      }
+    },
+    "peakC": 596,
+    "peakI": 13775,
+    "peakMonth": "2026-11",
+    "lastC": 596,
+    "lastI": 13775
+  },
+  {
+    "dir": "gonefishingwiki",
+    "ms": [
+      "2026-10",
+      "2026-11"
+    ],
+    "months": {
+      "2026-10": {
+        "clicks": 67,
+        "impressions": 895
+      },
+      "2026-11": {
+        "clicks": 258,
+        "impressions": 5655
+      }
+    },
+    "peakC": 258,
+    "peakI": 5655,
+    "peakMonth": "2026-11",
+    "lastC": 258,
+    "lastI": 5655
+  },
+  {
+    "dir": "gotownwiki",
+    "ms": [
+      "2026-07",
+      "2026-08",
+      "2026-09",
+      "2026-10",
+      "2026-11"
+    ],
+    "months": {
+      "2026-07": {
+        "clicks": 0,
+        "impressions": 0
+      },
+      "2026-08": {
+        "clicks": 117,
+        "impressions": 4676
+      },
+      "2026-09": {
+        "clicks": 440,
+        "impressions": 15127
+      },
+      "2026-10": {
+        "clicks": 323,
+        "impressions": 12421
+      },
+      "2026-11": {
+        "clicks": 350,
+        "impressions": 13812
+      }
+    },
+    "peakC": 440,
+    "peakI": 15127,
+    "peakMonth": "2026-09",
+    "lastC": 350,
+    "lastI": 13812
+  },
+  {
+    "dir": "grainrotwiki",
+    "ms": [
+      "2026-07",
+      "2026-08",
+      "2026-09",
+      "2026-10",
+      "2026-11"
+    ],
+    "months": {
+      "2026-07": {
+        "clicks": 3,
+        "impressions": 117
+      },
+      "2026-08": {
+        "clicks": 543,
+        "impressions": 12746
+      },
+      "2026-09": {
+        "clicks": 196,
+        "impressions": 11899
+      },
+      "2026-10": {
+        "clicks": 76,
+        "impressions": 5809
+      },
+      "2026-11": {
+        "clicks": 62,
+        "impressions": 2983
+      }
+    },
+    "peakC": 543,
+    "peakI": 12746,
+    "peakMonth": "2026-08",
+    "lastC": 62,
+    "lastI": 2983
+  },
+  {
+    "dir": "graphitewiki",
+    "ms": [
+      "2026-07",
+      "2026-08",
+      "2026-09",
+      "2026-10",
+      "2026-11"
+    ],
+    "months": {
+      "2026-07": {
+        "clicks": 1,
+        "impressions": 5
+      },
+      "2026-08": {
+        "clicks": 12,
+        "impressions": 153
+      },
+      "2026-09": {
+        "clicks": 5,
+        "impressions": 296
+      },
+      "2026-10": {
+        "clicks": 7,
+        "impressions": 521
+      },
+      "2026-11": {
+        "clicks": 7,
+        "impressions": 609
+      }
+    },
+    "peakC": 12,
+    "peakI": 609,
+    "peakMonth": "2026-08",
+    "lastC": 7,
+    "lastI": 609
+  },
+  {
+    "dir": "groundbranchwiki",
+    "ms": [
+      "2026-11"
+    ],
+    "months": {
+      "2026-11": {
+        "clicks": 70,
+        "impressions": 2937
+      }
+    },
+    "peakC": 70,
+    "peakI": 2937,
+    "peakMonth": "2026-11",
+    "lastC": 70,
+    "lastI": 2937
+  },
+  {
+    "dir": "huntingsimulator3wiki",
+    "ms": [
+      "2026-11"
+    ],
+    "months": {
+      "2026-11": {
+        "clicks": 0,
+        "impressions": 0
+      }
+    },
+    "peakC": 0,
+    "peakI": 0,
+    "peakMonth": "2026-11",
+    "lastC": 0,
+    "lastI": 0
+  },
+  {
+    "dir": "ironnestwiki",
+    "ms": [
+      "2026-08",
+      "2026-09",
+      "2026-10",
+      "2026-11"
+    ],
+    "months": {
+      "2026-08": {
+        "clicks": 106,
+        "impressions": 5489
+      },
+      "2026-09": {
+        "clicks": 118,
+        "impressions": 7330
+      },
+      "2026-10": {
+        "clicks": 112,
+        "impressions": 9226
+      },
+      "2026-11": {
+        "clicks": 147,
+        "impressions": 13331
+      }
+    },
+    "peakC": 147,
+    "peakI": 13331,
+    "peakMonth": "2026-11",
+    "lastC": 147,
+    "lastI": 13331
+  },
+  {
+    "dir": "justvolleyballwiki",
+    "ms": [
+      "2026-11"
+    ],
+    "months": {
+      "2026-11": {
+        "clicks": 5,
+        "impressions": 65
+      }
+    },
+    "peakC": 5,
+    "peakI": 65,
+    "peakMonth": "2026-11",
+    "lastC": 5,
+    "lastI": 65
+  },
+  {
+    "dir": "killerbeanwiki",
+    "ms": [
+      "2026-11"
+    ],
+    "months": {
+      "2026-11": {
+        "clicks": 3,
+        "impressions": 476
+      }
+    },
+    "peakC": 3,
+    "peakI": 476,
+    "peakMonth": "2026-11",
+    "lastC": 3,
+    "lastI": 476
+  },
+  {
+    "dir": "laceysflashgameswiki",
+    "ms": [
+      "2026-11"
+    ],
+    "months": {
+      "2026-11": {
+        "clicks": 136,
+        "impressions": 4486
+      }
+    },
+    "peakC": 136,
+    "peakI": 4486,
+    "peakMonth": "2026-11",
+    "lastC": 136,
+    "lastI": 4486
+  },
+  {
+    "dir": "lightyearfrontierwiki",
+    "ms": [
+      "2026-11"
+    ],
+    "months": {
+      "2026-11": {
+        "clicks": 5,
+        "impressions": 660
+      }
+    },
+    "peakC": 5,
+    "peakI": 660,
+    "peakMonth": "2026-11",
+    "lastC": 5,
+    "lastI": 660
+  },
+  {
+    "dir": "lowbudgetrepairswiki",
+    "ms": [
+      "2026-08",
+      "2026-09",
+      "2026-10",
+      "2026-11"
+    ],
+    "months": {
+      "2026-08": {
+        "clicks": 83,
+        "impressions": 2582
+      },
+      "2026-09": {
+        "clicks": 38,
+        "impressions": 986
+      },
+      "2026-10": {
+        "clicks": 39,
+        "impressions": 2609
+      },
+      "2026-11": {
+        "clicks": 73,
+        "impressions": 4503
+      }
+    },
+    "peakC": 83,
+    "peakI": 4503,
+    "peakMonth": "2026-08",
+    "lastC": 73,
+    "lastI": 4503
+  },
+  {
+    "dir": "lunariumwiki",
+    "ms": [
+      "2026-07",
+      "2026-08",
+      "2026-09",
+      "2026-10",
+      "2026-11"
+    ],
+    "months": {
+      "2026-07": {
+        "clicks": 8,
+        "impressions": 190
+      },
+      "2026-08": {
+        "clicks": 121,
+        "impressions": 1685
+      },
+      "2026-09": {
+        "clicks": 106,
+        "impressions": 2506
+      },
+      "2026-10": {
+        "clicks": 90,
+        "impressions": 3763
+      },
+      "2026-11": {
+        "clicks": 93,
+        "impressions": 3993
+      }
+    },
+    "peakC": 121,
+    "peakI": 3993,
+    "peakMonth": "2026-08",
+    "lastC": 93,
+    "lastI": 3993
+  },
+  {
+    "dir": "mainsequencewiki",
+    "ms": [
+      "2026-11"
+    ],
+    "months": {
+      "2026-11": {
+        "clicks": 1,
+        "impressions": 7
+      }
+    },
+    "peakC": 1,
+    "peakI": 7,
+    "peakMonth": "2026-11",
+    "lastC": 1,
+    "lastI": 7
+  },
+  {
+    "dir": "minegeonwiki",
+    "ms": [
+      "2026-07",
+      "2026-08",
+      "2026-09",
+      "2026-10",
+      "2026-11"
+    ],
+    "months": {
+      "2026-07": {
+        "clicks": 21,
+        "impressions": 70
+      },
+      "2026-08": {
+        "clicks": 36,
+        "impressions": 245
+      },
+      "2026-09": {
+        "clicks": 6,
+        "impressions": 201
+      },
+      "2026-10": {
+        "clicks": 5,
+        "impressions": 179
+      },
+      "2026-11": {
+        "clicks": 4,
+        "impressions": 107
+      }
+    },
+    "peakC": 36,
+    "peakI": 245,
+    "peakMonth": "2026-08",
+    "lastC": 4,
+    "lastI": 107
+  },
+  {
+    "dir": "mistfallhunterwiki",
+    "ms": [
+      "2026-07",
+      "2026-08",
+      "2026-09",
+      "2026-10",
+      "2026-11"
+    ],
+    "months": {
+      "2026-07": {
+        "clicks": 170,
+        "impressions": 2904
+      },
+      "2026-08": {
+        "clicks": 356,
+        "impressions": 17469
+      },
+      "2026-09": {
+        "clicks": 97,
+        "impressions": 6021
+      },
+      "2026-10": {
+        "clicks": 14,
+        "impressions": 1307
+      },
+      "2026-11": {
+        "clicks": 10,
+        "impressions": 1147
+      }
+    },
+    "peakC": 356,
+    "peakI": 17469,
+    "peakMonth": "2026-08",
+    "lastC": 10,
+    "lastI": 1147
+  },
+  {
+    "dir": "moonlightpeakswiki",
+    "ms": [
+      "2026-07",
+      "2026-08",
+      "2026-09",
+      "2026-10",
+      "2026-11"
+    ],
+    "months": {
+      "2026-07": {
+        "clicks": 0,
+        "impressions": 0
+      },
+      "2026-08": {
+        "clicks": 369,
+        "impressions": 30125
+      },
+      "2026-09": {
+        "clicks": 652,
+        "impressions": 49129
+      },
+      "2026-10": {
+        "clicks": 375,
+        "impressions": 35759
+      },
+      "2026-11": {
+        "clicks": 498,
+        "impressions": 38331
+      }
+    },
+    "peakC": 652,
+    "peakI": 49129,
+    "peakMonth": "2026-09",
+    "lastC": 498,
+    "lastI": 38331
+  },
+  {
+    "dir": "mycopunkwiki",
+    "ms": [
+      "2026-11"
+    ],
+    "months": {
+      "2026-11": {
+        "clicks": 62,
+        "impressions": 3342
+      }
+    },
+    "peakC": 62,
+    "peakI": 3342,
+    "peakMonth": "2026-11",
+    "lastC": 62,
+    "lastI": 3342
+  },
+  {
+    "dir": "mystraliawiki",
+    "ms": [
+      "2026-07",
+      "2026-08",
+      "2026-09",
+      "2026-10",
+      "2026-11"
+    ],
+    "months": {
+      "2026-07": {
+        "clicks": 8,
+        "impressions": 81
+      },
+      "2026-08": {
+        "clicks": 448,
+        "impressions": 5477
+      },
+      "2026-09": {
+        "clicks": 115,
+        "impressions": 3057
+      },
+      "2026-10": {
+        "clicks": 60,
+        "impressions": 1912
+      },
+      "2026-11": {
+        "clicks": 32,
+        "impressions": 1172
+      }
+    },
+    "peakC": 448,
+    "peakI": 5477,
+    "peakMonth": "2026-08",
+    "lastC": 32,
+    "lastI": 1172
+  },
+  {
+    "dir": "nekoparasekaiconnectwiki",
+    "ms": [
+      "2026-11"
+    ],
+    "months": {
+      "2026-11": {
+        "clicks": 0,
+        "impressions": 14
+      }
+    },
+    "peakC": 0,
+    "peakI": 14,
+    "peakMonth": "2026-11",
+    "lastC": 0,
+    "lastI": 14
+  },
+  {
+    "dir": "neonabyss2wiki",
+    "ms": [
+      "2026-10",
+      "2026-11"
+    ],
+    "months": {
+      "2026-10": {
+        "clicks": 14,
+        "impressions": 372
+      },
+      "2026-11": {
+        "clicks": 69,
+        "impressions": 1641
+      }
+    },
+    "peakC": 69,
+    "peakI": 1641,
+    "peakMonth": "2026-11",
+    "lastC": 69,
+    "lastI": 1641
+  },
+  {
+    "dir": "nivalisnightswiki",
+    "ms": [
+      "2026-08",
+      "2026-09",
+      "2026-10",
+      "2026-11"
+    ],
+    "months": {
+      "2026-08": {
+        "clicks": 12,
+        "impressions": 585
+      },
+      "2026-09": {
+        "clicks": 562,
+        "impressions": 15546
+      },
+      "2026-10": {
+        "clicks": 604,
+        "impressions": 36900
+      },
+      "2026-11": {
+        "clicks": 343,
+        "impressions": 24296
+      }
+    },
+    "peakC": 604,
+    "peakI": 36900,
+    "peakMonth": "2026-10",
+    "lastC": 343,
+    "lastI": 24296
+  },
+  {
+    "dir": "paraliveswiki",
+    "ms": [
+      "2026-11"
+    ],
+    "months": {
+      "2026-11": {
+        "clicks": 0,
+        "impressions": 34
+      }
+    },
+    "peakC": 0,
+    "peakI": 34,
+    "peakMonth": "2026-11",
+    "lastC": 0,
+    "lastI": 34
+  },
+  {
+    "dir": "phantomtowerwiki",
+    "ms": [
+      "2026-07",
+      "2026-08",
+      "2026-09",
+      "2026-10",
+      "2026-11"
+    ],
+    "months": {
+      "2026-07": {
+        "clicks": 0,
+        "impressions": 0
+      },
+      "2026-08": {
+        "clicks": 52,
+        "impressions": 427
+      },
+      "2026-09": {
+        "clicks": 41,
+        "impressions": 533
+      },
+      "2026-10": {
+        "clicks": 20,
+        "impressions": 742
+      },
+      "2026-11": {
+        "clicks": 35,
+        "impressions": 802
+      }
+    },
+    "peakC": 52,
+    "peakI": 802,
+    "peakMonth": "2026-08",
+    "lastC": 35,
+    "lastI": 802
+  },
+  {
+    "dir": "pixelgun2wiki",
+    "ms": [
+      "2026-11"
+    ],
+    "months": {
+      "2026-11": {
+        "clicks": 0,
+        "impressions": 3
+      }
+    },
+    "peakC": 0,
+    "peakI": 3,
+    "peakMonth": "2026-11",
+    "lastC": 0,
+    "lastI": 3
+  },
+  {
+    "dir": "probablystolenwiki",
+    "ms": [
+      "2026-10",
+      "2026-11"
+    ],
+    "months": {
+      "2026-10": {
+        "clicks": 4,
+        "impressions": 156
+      },
+      "2026-11": {
+        "clicks": 10,
+        "impressions": 391
+      }
+    },
+    "peakC": 10,
+    "peakI": 391,
+    "peakMonth": "2026-11",
+    "lastC": 10,
+    "lastI": 391
+  },
+  {
+    "dir": "queensdomainwiki",
+    "ms": [
+      "2026-11"
+    ],
+    "months": {
+      "2026-11": {
+        "clicks": 46,
+        "impressions": 4956
+      }
+    },
+    "peakC": 46,
+    "peakI": 4956,
+    "peakMonth": "2026-11",
+    "lastC": 46,
+    "lastI": 4956
+  },
+  {
+    "dir": "rekawiki",
+    "ms": [
+      "2026-10",
+      "2026-11"
+    ],
+    "months": {
+      "2026-10": {
+        "clicks": 19,
+        "impressions": 1615
+      },
+      "2026-11": {
+        "clicks": 55,
+        "impressions": 5436
+      }
+    },
+    "peakC": 55,
+    "peakI": 5436,
+    "peakMonth": "2026-11",
+    "lastC": 55,
+    "lastI": 5436
+  },
+  {
+    "dir": "relicfirstguardianwiki",
+    "ms": [
+      "2026-07",
+      "2026-08",
+      "2026-09",
+      "2026-10",
+      "2026-11"
+    ],
+    "months": {
+      "2026-07": {
+        "clicks": 11,
+        "impressions": 215
+      },
+      "2026-08": {
+        "clicks": 316,
+        "impressions": 6014
+      },
+      "2026-09": {
+        "clicks": 247,
+        "impressions": 5971
+      },
+      "2026-10": {
+        "clicks": 177,
+        "impressions": 5640
+      },
+      "2026-11": {
+        "clicks": 186,
+        "impressions": 5593
+      }
+    },
+    "peakC": 316,
+    "peakI": 6014,
+    "peakMonth": "2026-08",
+    "lastC": 186,
+    "lastI": 5593
+  },
+  {
+    "dir": "restorywiki",
+    "ms": [
+      "2026-08",
+      "2026-09",
+      "2026-10",
+      "2026-11"
+    ],
+    "months": {
+      "2026-08": {
+        "clicks": 70,
+        "impressions": 2265
+      },
+      "2026-09": {
+        "clicks": 39,
+        "impressions": 1479
+      },
+      "2026-10": {
+        "clicks": 98,
+        "impressions": 4386
+      },
+      "2026-11": {
+        "clicks": 177,
+        "impressions": 6849
+      }
+    },
+    "peakC": 177,
+    "peakI": 6849,
+    "peakMonth": "2026-11",
+    "lastC": 177,
+    "lastI": 6849
+  },
+  {
+    "dir": "saloonsimulatorwiki",
+    "ms": [
+      "2026-11"
+    ],
+    "months": {
+      "2026-11": {
+        "clicks": 35,
+        "impressions": 1250
+      }
+    },
+    "peakC": 35,
+    "peakI": 1250,
+    "peakMonth": "2026-11",
+    "lastC": 35,
+    "lastI": 1250
+  },
+  {
+    "dir": "sephiriawiki",
+    "ms": [
+      "2026-07",
+      "2026-08",
+      "2026-09",
+      "2026-10",
+      "2026-11"
+    ],
+    "months": {
+      "2026-07": {
+        "clicks": 367,
+        "impressions": 2357
+      },
+      "2026-08": {
+        "clicks": 6564,
+        "impressions": 99079
+      },
+      "2026-09": {
+        "clicks": 1637,
+        "impressions": 38973
+      },
+      "2026-10": {
+        "clicks": 496,
+        "impressions": 16017
+      },
+      "2026-11": {
+        "clicks": 343,
+        "impressions": 14209
+      }
+    },
+    "peakC": 6564,
+    "peakI": 99079,
+    "peakMonth": "2026-08",
+    "lastC": 343,
+    "lastI": 14209
+  },
+  {
+    "dir": "shiftatmidnightwiki",
+    "ms": [
+      "2026-07",
+      "2026-08",
+      "2026-09",
+      "2026-10",
+      "2026-11"
+    ],
+    "months": {
+      "2026-07": {
+        "clicks": 18,
+        "impressions": 259
+      },
+      "2026-08": {
+        "clicks": 943,
+        "impressions": 24793
+      },
+      "2026-09": {
+        "clicks": 1143,
+        "impressions": 41852
+      },
+      "2026-10": {
+        "clicks": 695,
+        "impressions": 34036
+      },
+      "2026-11": {
+        "clicks": 778,
+        "impressions": 43787
+      }
+    },
+    "peakC": 1143,
+    "peakI": 43787,
+    "peakMonth": "2026-09",
+    "lastC": 778,
+    "lastI": 43787
+  },
+  {
+    "dir": "shroomandgloomwiki",
+    "ms": [
+      "2026-11"
+    ],
+    "months": {
+      "2026-11": {
+        "clicks": 0,
+        "impressions": 8
+      }
+    },
+    "peakC": 0,
+    "peakI": 8,
+    "peakMonth": "2026-11",
+    "lastC": 0,
+    "lastI": 8
+  },
+  {
+    "dir": "silicagamewiki",
+    "ms": [
+      "2026-11"
+    ],
+    "months": {
+      "2026-11": {
+        "clicks": 30,
+        "impressions": 1668
+      }
+    },
+    "peakC": 30,
+    "peakI": 1668,
+    "peakMonth": "2026-11",
+    "lastC": 30,
+    "lastI": 1668
+  },
+  {
+    "dir": "silverpineswiki",
+    "ms": [
+      "2026-11"
+    ],
+    "months": {
+      "2026-11": {
+        "clicks": 0,
+        "impressions": 0
+      }
+    },
+    "peakC": 0,
+    "peakI": 0,
+    "peakMonth": "2026-11",
+    "lastC": 0,
+    "lastI": 0
+  },
+  {
+    "dir": "skillsandraidswiki",
+    "ms": [
+      "2026-07",
+      "2026-08",
+      "2026-09",
+      "2026-10",
+      "2026-11"
+    ],
+    "months": {
+      "2026-07": {
+        "clicks": 8,
+        "impressions": 745
+      },
+      "2026-08": {
+        "clicks": 14,
+        "impressions": 983
+      },
+      "2026-09": {
+        "clicks": 3,
+        "impressions": 659
+      },
+      "2026-10": {
+        "clicks": 3,
+        "impressions": 403
+      },
+      "2026-11": {
+        "clicks": 1,
+        "impressions": 221
+      }
+    },
+    "peakC": 14,
+    "peakI": 983,
+    "peakMonth": "2026-08",
+    "lastC": 1,
+    "lastI": 221
+  },
+  {
+    "dir": "sovereigntowerwiki",
+    "ms": [
+      "2026-11"
+    ],
+    "months": {
+      "2026-11": {
+        "clicks": 34,
+        "impressions": 1505
+      }
+    },
+    "peakC": 34,
+    "peakI": 1505,
+    "peakMonth": "2026-11",
+    "lastC": 34,
+    "lastI": 1505
+  },
+  {
+    "dir": "spiritcrossingwiki",
+    "ms": [
+      "2026-11"
+    ],
+    "months": {
+      "2026-11": {
+        "clicks": 0,
+        "impressions": 0
+      }
+    },
+    "peakC": 0,
+    "peakI": 0,
+    "peakMonth": "2026-11",
+    "lastC": 0,
+    "lastI": 0
+  },
+  {
+    "dir": "spiritvalewiki",
+    "ms": [
+      "2026-07",
+      "2026-08",
+      "2026-09",
+      "2026-10",
+      "2026-11"
+    ],
+    "months": {
+      "2026-07": {
+        "clicks": 509,
+        "impressions": 11273
+      },
+      "2026-08": {
+        "clicks": 1302,
+        "impressions": 34095
+      },
+      "2026-09": {
+        "clicks": 750,
+        "impressions": 23008
+      },
+      "2026-10": {
+        "clicks": 290,
+        "impressions": 9819
+      },
+      "2026-11": {
+        "clicks": 211,
+        "impressions": 6336
+      }
+    },
+    "peakC": 1302,
+    "peakI": 34095,
+    "peakMonth": "2026-08",
+    "lastC": 211,
+    "lastI": 6336
+  },
+  {
+    "dir": "sulfurwiki",
+    "ms": [
+      "2026-11"
+    ],
+    "months": {
+      "2026-11": {
+        "clicks": 31,
+        "impressions": 4636
+      }
+    },
+    "peakC": 31,
+    "peakI": 4636,
+    "peakMonth": "2026-11",
+    "lastC": 31,
+    "lastI": 4636
+  },
+  {
+    "dir": "taivalwiki",
+    "ms": [
+      "2026-07",
+      "2026-08",
+      "2026-09",
+      "2026-10",
+      "2026-11"
+    ],
+    "months": {
+      "2026-07": {
+        "clicks": 3,
+        "impressions": 15
+      },
+      "2026-08": {
+        "clicks": 43,
+        "impressions": 353
+      },
+      "2026-09": {
+        "clicks": 36,
+        "impressions": 1325
+      },
+      "2026-10": {
+        "clicks": 35,
+        "impressions": 1532
+      },
+      "2026-11": {
+        "clicks": 37,
+        "impressions": 1378
+      }
+    },
+    "peakC": 43,
+    "peakI": 1532,
+    "peakMonth": "2026-08",
+    "lastC": 37,
+    "lastI": 1378
+  },
+  {
+    "dir": "tapetotapewiki",
+    "ms": [
+      "2026-11"
+    ],
+    "months": {
+      "2026-11": {
+        "clicks": 303,
+        "impressions": 7351
+      }
+    },
+    "peakC": 303,
+    "peakI": 7351,
+    "peakMonth": "2026-11",
+    "lastC": 303,
+    "lastI": 7351
+  },
+  {
+    "dir": "tcgcardshopsimulatorwiki",
+    "ms": [
+      "2026-11"
+    ],
+    "months": {
+      "2026-11": {
+        "clicks": 3,
+        "impressions": 98
+      }
+    },
+    "peakC": 3,
+    "peakI": 98,
+    "peakMonth": "2026-11",
+    "lastC": 3,
+    "lastI": 98
+  },
+  {
+    "dir": "tearsofmetalwiki",
+    "ms": [
+      "2026-07",
+      "2026-08",
+      "2026-09",
+      "2026-10",
+      "2026-11"
+    ],
+    "months": {
+      "2026-07": {
+        "clicks": 56,
+        "impressions": 1077
+      },
+      "2026-08": {
+        "clicks": 959,
+        "impressions": 13251
+      },
+      "2026-09": {
+        "clicks": 428,
+        "impressions": 5840
+      },
+      "2026-10": {
+        "clicks": 240,
+        "impressions": 6253
+      },
+      "2026-11": {
+        "clicks": 120,
+        "impressions": 3893
+      }
+    },
+    "peakC": 959,
+    "peakI": 13251,
+    "peakMonth": "2026-08",
+    "lastC": 120,
+    "lastI": 3893
+  },
+  {
+    "dir": "themoundwiki",
+    "ms": [
+      "2026-07",
+      "2026-08",
+      "2026-09",
+      "2026-10",
+      "2026-11"
+    ],
+    "months": {
+      "2026-07": {
+        "clicks": 2744,
+        "impressions": 19864
+      },
+      "2026-08": {
+        "clicks": 2446,
+        "impressions": 33729
+      },
+      "2026-09": {
+        "clicks": 644,
+        "impressions": 17436
+      },
+      "2026-10": {
+        "clicks": 450,
+        "impressions": 15592
+      },
+      "2026-11": {
+        "clicks": 576,
+        "impressions": 19557
+      }
+    },
+    "peakC": 2744,
+    "peakI": 33729,
+    "peakMonth": "2026-07",
+    "lastC": 576,
+    "lastI": 19557
+  },
+  {
+    "dir": "underkeepwiki",
+    "ms": [],
+    "months": {},
+    "peakC": null,
+    "peakI": null,
+    "lastC": 0,
+    "lastI": 0
+  },
+  {
+    "dir": "vahrinscallwiki",
+    "ms": [
+      "2026-07",
+      "2026-08",
+      "2026-09",
+      "2026-10",
+      "2026-11"
+    ],
+    "months": {
+      "2026-07": {
+        "clicks": 21,
+        "impressions": 134
+      },
+      "2026-08": {
+        "clicks": 212,
+        "impressions": 1677
+      },
+      "2026-09": {
+        "clicks": 111,
+        "impressions": 1707
+      },
+      "2026-10": {
+        "clicks": 101,
+        "impressions": 1707
+      },
+      "2026-11": {
+        "clicks": 41,
+        "impressions": 879
+      }
+    },
+    "peakC": 212,
+    "peakI": 1707,
+    "peakMonth": "2026-08",
+    "lastC": 41,
+    "lastI": 879
+  },
+  {
+    "dir": "voidbreakerwiki",
+    "ms": [
+      "2026-11"
+    ],
+    "months": {
+      "2026-11": {
+        "clicks": 243,
+        "impressions": 9624
+      }
+    },
+    "peakC": 243,
+    "peakI": 9624,
+    "peakMonth": "2026-11",
+    "lastC": 243,
+    "lastI": 9624
+  },
+  {
+    "dir": "warhammersurvivorswiki",
+    "ms": [
+      "2026-11"
+    ],
+    "months": {
+      "2026-11": {
+        "clicks": 78,
+        "impressions": 4352
+      }
+    },
+    "peakC": 78,
+    "peakI": 4352,
+    "peakMonth": "2026-11",
+    "lastC": 78,
+    "lastI": 4352
+  },
+  {
+    "dir": "waterparksimulatorwiki",
+    "ms": [
+      "2026-08",
+      "2026-09",
+      "2026-10",
+      "2026-11"
+    ],
+    "months": {
+      "2026-08": {
+        "clicks": 741,
+        "impressions": 19346
+      },
+      "2026-09": {
+        "clicks": 1050,
+        "impressions": 32191
+      },
+      "2026-10": {
+        "clicks": 492,
+        "impressions": 20768
+      },
+      "2026-11": {
+        "clicks": 334,
+        "impressions": 18249
+      }
+    },
+    "peakC": 1050,
+    "peakI": 32191,
+    "peakMonth": "2026-09",
+    "lastC": 334,
+    "lastI": 18249
+  },
+  {
+    "dir": "welcomeelderfieldwiki",
+    "ms": [
+      "2026-11"
+    ],
+    "months": {
+      "2026-11": {
+        "clicks": 0,
+        "impressions": 0
+      }
+    },
+    "peakC": 0,
+    "peakI": 0,
+    "peakMonth": "2026-11",
+    "lastC": 0,
+    "lastI": 0
+  },
+  {
+    "dir": "witchspirewiki",
+    "ms": [
+      "2026-07",
+      "2026-08",
+      "2026-09",
+      "2026-10",
+      "2026-11"
+    ],
+    "months": {
+      "2026-07": {
+        "clicks": 63,
+        "impressions": 1336
+      },
+      "2026-08": {
+        "clicks": 76,
+        "impressions": 1284
+      },
+      "2026-09": {
+        "clicks": 111,
+        "impressions": 2431
+      },
+      "2026-10": {
+        "clicks": 230,
+        "impressions": 3870
+      },
+      "2026-11": {
+        "clicks": 208,
+        "impressions": 4218
+      }
+    },
+    "peakC": 230,
+    "peakI": 4218,
+    "peakMonth": "2026-10",
+    "lastC": 208,
+    "lastI": 4218
+  },
+  {
+    "dir": "zedzonewiki",
+    "ms": [
+      "2026-11"
+    ],
+    "months": {
+      "2026-11": {
+        "clicks": 277,
+        "impressions": 7672
+      }
+    },
+    "peakC": 277,
+    "peakI": 7672,
+    "peakMonth": "2026-11",
+    "lastC": 277,
+    "lastI": 7672
+  },
+  {
+    "dir": "zombieassaultresurgencewiki",
+    "ms": [
+      "2026-10",
+      "2026-11"
+    ],
+    "months": {
+      "2026-10": {
+        "clicks": 10,
+        "impressions": 276
+      },
+      "2026-11": {
+        "clicks": 94,
+        "impressions": 2298
+      }
+    },
+    "peakC": 94,
+    "peakI": 2298,
+    "peakMonth": "2026-11",
+    "lastC": 94,
+    "lastI": 2298
+  }
+]

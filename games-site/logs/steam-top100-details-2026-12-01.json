@@ -1,0 +1,2164 @@
+{
+  "440": {
+    "name": "Team Fortress 2",
+    "release": "Oct 10, 2007",
+    "comingSoon": false,
+    "genres": [
+      "Action",
+      "Free To Play"
+    ],
+    "categories": [
+      "Multi-player",
+      "Cross-Platform Multiplayer",
+      "Steam Achievements",
+      "Steam Trading Cards",
+      "Captions available",
+      "Steam Workshop",
+      "In-App Purchases",
+      "Camera Comfort",
+      "Color Alternatives",
+      "Custom Volume Controls",
+      "Stereo Sound",
+      "Surround Sound",
+      "Partial Controller Support",
+      "Valve Anti-Cheat enabled",
+      "Stats",
+      "Includes level editor",
+      "Commentary available",
+      "Remote Play on Phone",
+      "Remote Play on Tablet"
+    ],
+    "dlcCount": 1,
+    "isFree": true,
+    "developers": [
+      "Valve"
+    ],
+    "type": "game"
+  },
+  "550": {
+    "name": "Left 4 Dead 2",
+    "release": "Nov 16, 2009",
+    "comingSoon": false,
+    "genres": [
+      "Action"
+    ],
+    "categories": [
+      "Single-player",
+      "Multi-player",
+      "PvP",
+      "Online PvP",
+      "Co-op",
+      "Online Co-op",
+      "Steam Achievements",
+      "Full controller support",
+      "Steam Trading Cards",
+      "Captions available",
+      "Steam Workshop",
+      "Camera Comfort",
+      "Color Alternatives",
+      "Custom Volume Controls",
+      "Adjustable Difficulty",
+      "Playable without Timed Input",
+      "DualShock Controller Support",
+      "DualShock Controller Support",
+      "DualSense Controller Support",
+      "DualSense Controller Support",
+      "Steam Input API Support",
+      "Stereo Sound",
+      "Surround Sound",
+      "Steam Cloud",
+      "Valve Anti-Cheat enabled",
+      "Stats",
+      "Includes Source SDK",
+      "Commentary available",
+      "Remote Play on Phone",
+      "Remote Play on Tablet",
+      "Remote Play on TV",
+      "Remote Play Together",
+      "Family Sharing",
+      "Steam Timeline"
+    ],
+    "dlcCount": 0,
+    "isFree": false,
+    "developers": [
+      "Valve"
+    ],
+    "type": "game"
+  },
+  "570": {
+    "name": "Dota 2",
+    "release": "Jul 9, 2013",
+    "comingSoon": false,
+    "genres": [
+      "Action",
+      "Strategy",
+      "Free To Play"
+    ],
+    "categories": [
+      "Multi-player",
+      "Co-op",
+      "Steam Trading Cards",
+      "Steam Workshop",
+      "SteamVR Collectibles",
+      "In-App Purchases",
+      "Camera Comfort",
+      "Color Alternatives",
+      "Custom Volume Controls",
+      "Valve Anti-Cheat enabled",
+      "Steam Timeline"
+    ],
+    "dlcCount": 2,
+    "isFree": true,
+    "developers": [
+      "Valve"
+    ],
+    "type": "game"
+  },
+  "730": null,
+  "4000": null,
+  "39210": null,
+  "105600": {
+    "name": "Terraria",
+    "release": "May 16, 2011",
+    "comingSoon": false,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie",
+      "RPG"
+    ],
+    "categories": [
+      "Single-player",
+      "Multi-player",
+      "PvP",
+      "Online PvP",
+      "Co-op",
+      "Online Co-op",
+      "Steam Achievements",
+      "Full controller support",
+      "Steam Trading Cards",
+      "Steam Workshop",
+      "Steam Cloud",
+      "Remote Play on Phone",
+      "Remote Play on Tablet",
+      "Remote Play on TV",
+      "Family Sharing"
+    ],
+    "dlcCount": 2,
+    "isFree": false,
+    "developers": [
+      "Re-Logic"
+    ],
+    "type": "game"
+  },
+  "108600": {
+    "name": "Project Zomboid",
+    "release": "Nov 8, 2013",
+    "comingSoon": false,
+    "genres": [
+      "Indie",
+      "RPG",
+      "Simulation",
+      "Early Access"
+    ],
+    "categories": [
+      "Single-player",
+      "Multi-player",
+      "PvP",
+      "Online PvP",
+      "Co-op",
+      "Online Co-op",
+      "Shared/Split Screen Co-op",
+      "Shared/Split Screen",
+      "Cross-Platform Multiplayer",
+      "Steam Trading Cards",
+      "Steam Workshop",
+      "Partial Controller Support",
+      "Remote Play Together",
+      "Family Sharing"
+    ],
+    "dlcCount": 0,
+    "isFree": false,
+    "developers": [
+      "The Indie Stone"
+    ],
+    "type": "game"
+  },
+  "216150": {
+    "name": "MapleStory",
+    "release": "Aug 9, 2012",
+    "comingSoon": false,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Massively Multiplayer",
+      "RPG",
+      "Free To Play"
+    ],
+    "categories": [
+      "Single-player",
+      "Multi-player",
+      "MMO",
+      "Co-op",
+      "Steam Trading Cards"
+    ],
+    "dlcCount": 0,
+    "isFree": true,
+    "developers": [
+      "NEXON Korea Corporation"
+    ],
+    "type": "game"
+  },
+  "221100": {
+    "name": "DayZ",
+    "release": "Dec 13, 2018",
+    "comingSoon": false,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Massively Multiplayer"
+    ],
+    "categories": [
+      "Multi-player",
+      "MMO",
+      "PvP",
+      "Online PvP",
+      "Co-op",
+      "Online Co-op",
+      "Steam Achievements",
+      "Steam Trading Cards",
+      "Steam Workshop",
+      "Steam Cloud",
+      "Valve Anti-Cheat enabled"
+    ],
+    "dlcCount": 3,
+    "isFree": false,
+    "developers": [
+      "Bohemia Interactive"
+    ],
+    "type": "game"
+  },
+  "230410": {
+    "name": "Warframe",
+    "release": "Mar 25, 2013",
+    "comingSoon": false,
+    "genres": [
+      "Action",
+      "RPG",
+      "Free To Play"
+    ],
+    "categories": [
+      "Single-player",
+      "Multi-player",
+      "Co-op",
+      "Online Co-op",
+      "Cross-Platform Multiplayer",
+      "Steam Achievements",
+      "Full controller support",
+      "Steam Trading Cards",
+      "Steam Workshop",
+      "In-App Purchases",
+      "Camera Comfort",
+      "Color Alternatives",
+      "Custom Volume Controls",
+      "Playable without Timed Input",
+      "DualShock Controller Support",
+      "DualShock Controller Support",
+      "DualSense Controller Support",
+      "DualSense Controller Support",
+      "Steam Input API Support",
+      "Stereo Sound",
+      "Surround Sound",
+      "Remote Play on Phone",
+      "Remote Play on Tablet",
+      "Remote Play on TV",
+      "HDR available"
+    ],
+    "dlcCount": 14,
+    "isFree": true,
+    "developers": [
+      "Digital Extremes"
+    ],
+    "type": "game"
+  },
+  "236390": {
+    "name": "War Thunder",
+    "release": "Aug 15, 2013",
+    "comingSoon": false,
+    "genres": [
+      "Action",
+      "Massively Multiplayer",
+      "Simulation",
+      "Free To Play"
+    ],
+    "categories": [
+      "Single-player",
+      "Multi-player",
+      "MMO",
+      "PvP",
+      "Online PvP",
+      "Co-op",
+      "Online Co-op",
+      "Cross-Platform Multiplayer",
+      "Steam Achievements",
+      "Full controller support",
+      "VR Supported",
+      "Steam Trading Cards",
+      "In-App Purchases",
+      "Adjustable Text Size",
+      "Camera Comfort",
+      "Color Alternatives",
+      "Custom Volume Controls",
+      "Playable without Timed Input",
+      "DualShock Controller Support",
+      "DualSense Controller Support",
+      "Steam Input API Support",
+      "Stereo Sound",
+      "Surround Sound",
+      "Remote Play on Phone",
+      "Remote Play on Tablet"
+    ],
+    "dlcCount": 39,
+    "isFree": true,
+    "developers": [
+      "Gaijin Entertainment"
+    ],
+    "type": "game"
+  },
+  "238960": {
+    "name": "Path of Exile",
+    "release": "Oct 23, 2013",
+    "comingSoon": false,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie",
+      "Massively Multiplayer",
+      "RPG",
+      "Free To Play"
+    ],
+    "categories": [
+      "Single-player",
+      "Multi-player",
+      "MMO",
+      "PvP",
+      "Online PvP",
+      "Co-op",
+      "Online Co-op",
+      "Steam Achievements",
+      "Full controller support",
+      "Steam Trading Cards",
+      "In-App Purchases",
+      "DualShock Controller Support",
+      "DualShock Controller Support",
+      "DualSense Controller Support",
+      "DualSense Controller Support",
+      "Remote Play on Tablet"
+    ],
+    "dlcCount": 6,
+    "isFree": true,
+    "developers": [
+      "Grinding Gear Games"
+    ],
+    "type": "game"
+  },
+  "250900": {
+    "name": "The Binding of Isaac: Rebirth",
+    "release": "Nov 4, 2014",
+    "comingSoon": false,
+    "genres": [
+      "Action"
+    ],
+    "categories": [
+      "Single-player",
+      "Multi-player",
+      "Shared/Split Screen",
+      "Steam Achievements",
+      "Full controller support",
+      "Steam Trading Cards",
+      "Steam Cloud",
+      "Remote Play on TV",
+      "Remote Play Together",
+      "Family Sharing"
+    ],
+    "dlcCount": 5,
+    "isFree": false,
+    "developers": [
+      "Nicalis, Inc.",
+      "Edmund McMillen"
+    ],
+    "type": "game"
+  },
+  "251570": {
+    "name": "7 Days to Die",
+    "release": "Jul 25, 2024",
+    "comingSoon": false,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie",
+      "RPG",
+      "Simulation",
+      "Strategy"
+    ],
+    "categories": [
+      "Single-player",
+      "Multi-player",
+      "PvP",
+      "Online PvP",
+      "LAN PvP",
+      "Co-op",
+      "Online Co-op",
+      "LAN Co-op",
+      "Cross-Platform Multiplayer",
+      "Steam Achievements",
+      "Full controller support",
+      "Steam Trading Cards",
+      "DualShock Controller Support",
+      "DualShock Controller Support",
+      "DualSense Controller Support",
+      "DualSense Controller Support",
+      "Includes level editor",
+      "Remote Play on Tablet",
+      "Remote Play on TV",
+      "Family Sharing"
+    ],
+    "dlcCount": 17,
+    "isFree": false,
+    "developers": [
+      "The Fun Pimps"
+    ],
+    "type": "game"
+  },
+  "252490": {
+    "name": "Rust",
+    "release": "Feb 8, 2018",
+    "comingSoon": false,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie",
+      "Massively Multiplayer",
+      "RPG"
+    ],
+    "categories": [
+      "Multi-player",
+      "MMO",
+      "PvP",
+      "Online PvP",
+      "Co-op",
+      "Online Co-op",
+      "Cross-Platform Multiplayer",
+      "Steam Achievements",
+      "Steam Trading Cards",
+      "Steam Workshop",
+      "In-App Purchases",
+      "Adjustable Text Size",
+      "Camera Comfort",
+      "Color Alternatives",
+      "Custom Volume Controls",
+      "Adjustable Difficulty",
+      "Stereo Sound",
+      "Subtitle Options",
+      "Surround Sound",
+      "Valve Anti-Cheat enabled",
+      "Stats",
+      "Remote Play on Tablet"
+    ],
+    "dlcCount": 5,
+    "isFree": false,
+    "developers": [
+      "Facepunch Studios"
+    ],
+    "type": "game"
+  },
+  "252950": null,
+  "261550": null,
+  "271590": {
+    "name": "Grand Theft Auto V Legacy",
+    "release": "Apr 13, 2015",
+    "comingSoon": false,
+    "genres": [
+      "Action",
+      "Adventure"
+    ],
+    "categories": [
+      "Single-player",
+      "Multi-player",
+      "PvP",
+      "Online PvP",
+      "Co-op",
+      "Online Co-op",
+      "Steam Achievements",
+      "Full controller support",
+      "Remote Play on Phone",
+      "Remote Play on Tablet",
+      "Remote Play on TV"
+    ],
+    "dlcCount": 0,
+    "isFree": false,
+    "developers": [
+      "Rockstar North"
+    ],
+    "type": "game"
+  },
+  "289070": {
+    "name": "Sid Meier’s Civilization® VI",
+    "release": "Oct 20, 2016",
+    "comingSoon": false,
+    "genres": [
+      "Strategy"
+    ],
+    "categories": [
+      "Single-player",
+      "Multi-player",
+      "PvP",
+      "Online PvP",
+      "LAN PvP",
+      "Shared/Split Screen PvP",
+      "Shared/Split Screen",
+      "Cross-Platform Multiplayer",
+      "Steam Achievements",
+      "Steam Trading Cards",
+      "Steam Workshop",
+      "In-App Purchases",
+      "Steam Turn Notifications",
+      "Remote Play on Tablet",
+      "Remote Play Together",
+      "Family Sharing"
+    ],
+    "dlcCount": 10,
+    "isFree": false,
+    "developers": [
+      "Firaxis Games",
+      "Aspyr (Mac)",
+      "Aspyr (Linux)"
+    ],
+    "type": "game"
+  },
+  "294100": {
+    "name": "RimWorld",
+    "release": "Oct 17, 2018",
+    "comingSoon": false,
+    "genres": [
+      "Indie",
+      "Simulation",
+      "Strategy"
+    ],
+    "categories": [
+      "Single-player",
+      "Steam Workshop",
+      "Adjustable Text Size",
+      "Camera Comfort",
+      "Custom Volume Controls",
+      "Adjustable Difficulty",
+      "Mouse Only Option",
+      "Playable without Timed Input",
+      "Save Anytime",
+      "Partial Controller Support",
+      "Steam Cloud",
+      "Remote Play on Tablet",
+      "Family Sharing"
+    ],
+    "dlcCount": 10,
+    "isFree": false,
+    "developers": [
+      "Ludeon Studios"
+    ],
+    "type": "game"
+  },
+  "304930": {
+    "name": "Unturned",
+    "release": "Jul 7, 2017",
+    "comingSoon": false,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Indie",
+      "Free To Play"
+    ],
+    "categories": [
+      "Single-player",
+      "Multi-player",
+      "PvP",
+      "Online PvP",
+      "LAN PvP",
+      "Co-op",
+      "Online Co-op",
+      "LAN Co-op",
+      "Steam Achievements",
+      "Steam Trading Cards",
+      "Steam Workshop",
+      "In-App Purchases",
+      "Camera Comfort",
+      "Custom Volume Controls",
+      "Adjustable Difficulty",
+      "Playable without Timed Input",
+      "Stereo Sound",
+      "Steam Cloud",
+      "Valve Anti-Cheat enabled",
+      "Stats",
+      "Includes level editor",
+      "Remote Play on Tablet",
+      "Family Sharing"
+    ],
+    "dlcCount": 1,
+    "isFree": true,
+    "developers": [
+      "Smartly Dressed Games"
+    ],
+    "type": "game"
+  },
+  "322170": {
+    "name": "Geometry Dash",
+    "release": "Dec 22, 2014",
+    "comingSoon": false,
+    "genres": [
+      "Action",
+      "Indie"
+    ],
+    "categories": [
+      "Single-player",
+      "Steam Achievements",
+      "Steam Trading Cards",
+      "Partial Controller Support",
+      "Includes level editor",
+      "Remote Play on Phone",
+      "Remote Play on Tablet",
+      "Family Sharing"
+    ],
+    "dlcCount": 0,
+    "isFree": false,
+    "developers": [
+      "RobTop Games"
+    ],
+    "type": "game"
+  },
+  "322330": {
+    "name": "Don't Starve Together",
+    "release": "Apr 21, 2016",
+    "comingSoon": false,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie",
+      "RPG",
+      "Simulation",
+      "Strategy"
+    ],
+    "categories": [
+      "Single-player",
+      "Multi-player",
+      "PvP",
+      "Online PvP",
+      "LAN PvP",
+      "Co-op",
+      "Online Co-op",
+      "LAN Co-op",
+      "Full controller support",
+      "Steam Trading Cards",
+      "Steam Workshop",
+      "In-App Purchases",
+      "Adjustable Text Size",
+      "Camera Comfort",
+      "Color Alternatives",
+      "Custom Volume Controls",
+      "Adjustable Difficulty",
+      "Keyboard Only Option",
+      "Mouse Only Option",
+      "Playable without Timed Input",
+      "Save Anytime",
+      "Stereo Sound",
+      "Remote Play on Phone",
+      "Remote Play on Tablet",
+      "Remote Play on TV",
+      "Family Sharing"
+    ],
+    "dlcCount": 49,
+    "isFree": false,
+    "developers": [
+      "Klei Entertainment"
+    ],
+    "type": "game"
+  },
+  "359550": null,
+  "381210": {
+    "name": "Dead by Daylight",
+    "release": "Jun 14, 2016",
+    "comingSoon": false,
+    "genres": [
+      "Action"
+    ],
+    "categories": [
+      "Multi-player",
+      "PvP",
+      "Online PvP",
+      "Co-op",
+      "Online Co-op",
+      "Cross-Platform Multiplayer",
+      "Steam Achievements",
+      "Full controller support",
+      "Steam Trading Cards",
+      "Color Alternatives",
+      "Custom Volume Controls",
+      "Steam Input API Support",
+      "Stereo Sound",
+      "Subtitle Options",
+      "Surround Sound",
+      "Steam Cloud",
+      "Remote Play on Phone",
+      "Remote Play on Tablet",
+      "Remote Play on TV",
+      "Family Sharing"
+    ],
+    "dlcCount": 39,
+    "isFree": false,
+    "developers": [
+      "Behaviour Interactive Inc."
+    ],
+    "type": "game"
+  },
+  "394360": {
+    "name": "Hearts of Iron IV",
+    "release": "Jun 6, 2016",
+    "comingSoon": false,
+    "genres": [
+      "Simulation",
+      "Strategy"
+    ],
+    "categories": [
+      "Single-player",
+      "Multi-player",
+      "Co-op",
+      "Online Co-op",
+      "Cross-Platform Multiplayer",
+      "Steam Achievements",
+      "Steam Trading Cards",
+      "Steam Workshop",
+      "Steam Cloud",
+      "Remote Play on Tablet",
+      "Family Sharing"
+    ],
+    "dlcCount": 29,
+    "isFree": false,
+    "developers": [
+      "Paradox Development Studio"
+    ],
+    "type": "game"
+  },
+  "413150": {
+    "name": "Stardew Valley",
+    "release": "Feb 26, 2016",
+    "comingSoon": false,
+    "genres": [
+      "Indie",
+      "RPG",
+      "Simulation"
+    ],
+    "categories": [
+      "Single-player",
+      "Multi-player",
+      "Co-op",
+      "Online Co-op",
+      "LAN Co-op",
+      "Shared/Split Screen Co-op",
+      "Shared/Split Screen",
+      "Steam Achievements",
+      "Full controller support",
+      "Steam Trading Cards",
+      "Steam Cloud",
+      "Remote Play on Phone",
+      "Remote Play on Tablet",
+      "Remote Play Together",
+      "Family Sharing"
+    ],
+    "dlcCount": 1,
+    "isFree": false,
+    "developers": [
+      "ConcernedApe"
+    ],
+    "type": "game"
+  },
+  "431960": {
+    "name": "Wallpaper Engine",
+    "release": "Nov 16, 2018",
+    "comingSoon": false,
+    "genres": [
+      "Casual",
+      "Indie",
+      "Animation & Modeling",
+      "Design & Illustration",
+      "Photo Editing",
+      "Utilities"
+    ],
+    "categories": [
+      "Steam Achievements",
+      "Steam Trading Cards",
+      "Steam Workshop",
+      "Steam Workshop",
+      "Includes level editor"
+    ],
+    "dlcCount": 1,
+    "isFree": false,
+    "developers": [
+      "Wallpaper Engine Team"
+    ],
+    "type": "game"
+  },
+  "438100": {
+    "name": "VRChat",
+    "release": "Feb 1, 2017",
+    "comingSoon": false,
+    "genres": [
+      "Adventure",
+      "Casual",
+      "Massively Multiplayer",
+      "Simulation",
+      "Sports",
+      "Free To Play",
+      "Early Access"
+    ],
+    "categories": [
+      "Multi-player",
+      "MMO",
+      "PvP",
+      "Online PvP",
+      "Co-op",
+      "Online Co-op",
+      "Cross-Platform Multiplayer",
+      "Full controller support",
+      "Tracked Controller Support",
+      "VR Supported",
+      "In-App Purchases",
+      "DualShock Controller Support",
+      "DualShock Controller Support",
+      "DualSense Controller Support",
+      "DualSense Controller Support",
+      "Family Sharing"
+    ],
+    "dlcCount": 0,
+    "isFree": true,
+    "developers": [
+      "VRChat Inc."
+    ],
+    "type": "game"
+  },
+  "489830": {
+    "name": "The Elder Scrolls V: Skyrim Special Edition",
+    "release": "Oct 27, 2016",
+    "comingSoon": false,
+    "genres": [
+      "RPG"
+    ],
+    "categories": [
+      "Single-player",
+      "Steam Achievements",
+      "Playable without Timed Input",
+      "Save Anytime",
+      "Stereo Sound",
+      "Surround Sound",
+      "Partial Controller Support",
+      "Steam Cloud",
+      "Remote Play on Phone",
+      "Remote Play on Tablet",
+      "Family Sharing"
+    ],
+    "dlcCount": 2,
+    "isFree": false,
+    "developers": [
+      "Bethesda Game Studios"
+    ],
+    "type": "game"
+  },
+  "553850": {
+    "name": "HELLDIVERS™ 2",
+    "release": "Feb 8, 2024",
+    "comingSoon": false,
+    "genres": [
+      "Action"
+    ],
+    "categories": [
+      "Multi-player",
+      "Co-op",
+      "Online Co-op",
+      "Steam Achievements",
+      "In-App Purchases",
+      "Adjustable Text Size",
+      "Camera Comfort",
+      "Chat Speech-to-text",
+      "Chat Text-to-speech",
+      "Color Alternatives",
+      "Custom Volume Controls",
+      "Adjustable Difficulty",
+      "Narrated Game Menus",
+      "Playable without Timed Input",
+      "DualShock Controller Support",
+      "DualSense Controller Support",
+      "DualSense Controller Support",
+      "Stereo Sound",
+      "Subtitle Options",
+      "Surround Sound",
+      "Partial Controller Support",
+      "Family Sharing"
+    ],
+    "dlcCount": 0,
+    "isFree": false,
+    "developers": [
+      "Arrowhead Game Studios"
+    ],
+    "type": "game"
+  },
+  "578080": {
+    "name": "PUBG: BATTLEGROUNDS",
+    "release": "Dec 21, 2017",
+    "comingSoon": false,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Massively Multiplayer",
+      "Free To Play"
+    ],
+    "categories": [
+      "Multi-player",
+      "PvP",
+      "Online PvP",
+      "Custom Volume Controls",
+      "Stereo Sound",
+      "Surround Sound",
+      "Partial Controller Support",
+      "Stats",
+      "Remote Play on Phone",
+      "Remote Play on Tablet",
+      "Family Sharing"
+    ],
+    "dlcCount": 0,
+    "isFree": true,
+    "developers": [
+      "PUBG Corporation"
+    ],
+    "type": "game"
+  },
+  "892970": {
+    "name": "Valheim",
+    "release": "Sep 9, 2026",
+    "comingSoon": false,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie",
+      "RPG"
+    ],
+    "categories": [
+      "Single-player",
+      "Multi-player",
+      "Co-op",
+      "Online Co-op",
+      "Steam Achievements",
+      "Full controller support",
+      "Camera Comfort",
+      "Custom Volume Controls",
+      "Adjustable Difficulty",
+      "DualShock Controller Support",
+      "DualShock Controller Support",
+      "DualSense Controller Support",
+      "DualSense Controller Support",
+      "Save Anytime",
+      "Stereo Sound",
+      "Steam Cloud",
+      "Stats",
+      "Remote Play on Tablet",
+      "Family Sharing"
+    ],
+    "dlcCount": 1,
+    "isFree": false,
+    "developers": [
+      "Iron Gate AB"
+    ],
+    "type": "game"
+  },
+  "1085660": {
+    "name": "Destiny 2",
+    "release": "Oct 1, 2019",
+    "comingSoon": false,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Free To Play"
+    ],
+    "categories": [
+      "Single-player",
+      "Multi-player",
+      "PvP",
+      "Online PvP",
+      "Co-op",
+      "Online Co-op",
+      "Steam Achievements",
+      "In-App Purchases",
+      "Color Alternatives",
+      "Custom Volume Controls",
+      "DualShock Controller Support",
+      "DualSense Controller Support",
+      "Subtitle Options",
+      "Partial Controller Support",
+      "Family Sharing"
+    ],
+    "dlcCount": 12,
+    "isFree": true,
+    "developers": [
+      "Bungie"
+    ],
+    "type": "game"
+  },
+  "1086940": {
+    "name": "Baldur's Gate 3",
+    "release": "Aug 3, 2023",
+    "comingSoon": false,
+    "genres": [
+      "Adventure",
+      "RPG",
+      "Strategy"
+    ],
+    "categories": [
+      "Single-player",
+      "Multi-player",
+      "Co-op",
+      "Online Co-op",
+      "LAN Co-op",
+      "Cross-Platform Multiplayer",
+      "Steam Achievements",
+      "Full controller support",
+      "Steam Trading Cards",
+      "Adjustable Text Size",
+      "Camera Comfort",
+      "Color Alternatives",
+      "Custom Volume Controls",
+      "Adjustable Difficulty",
+      "Playable without Timed Input",
+      "DualShock Controller Support",
+      "DualShock Controller Support",
+      "DualSense Controller Support",
+      "DualSense Controller Support",
+      "Save Anytime",
+      "Stereo Sound",
+      "Subtitle Options",
+      "Surround Sound",
+      "Steam Cloud",
+      "Remote Play on TV",
+      "Remote Play Together",
+      "Family Sharing"
+    ],
+    "dlcCount": 2,
+    "isFree": false,
+    "developers": [
+      "Larian Studios"
+    ],
+    "type": "game"
+  },
+  "1091500": {
+    "name": "Cyberpunk 2077",
+    "release": "Dec 9, 2020",
+    "comingSoon": false,
+    "genres": [
+      "RPG"
+    ],
+    "categories": [
+      "Single-player",
+      "Steam Achievements",
+      "Full controller support",
+      "Steam Trading Cards",
+      "Adjustable Text Size",
+      "Camera Comfort",
+      "Color Alternatives",
+      "Custom Volume Controls",
+      "Adjustable Difficulty",
+      "Playable without Timed Input",
+      "DualShock Controller Support",
+      "DualSense Controller Support",
+      "DualSense Controller Support",
+      "Save Anytime",
+      "Stereo Sound",
+      "Subtitle Options",
+      "Surround Sound",
+      "Steam Cloud",
+      "HDR available",
+      "Family Sharing"
+    ],
+    "dlcCount": 3,
+    "isFree": false,
+    "developers": [
+      "CD PROJEKT RED"
+    ],
+    "type": "game"
+  },
+  "1142710": null,
+  "1158310": {
+    "name": "Crusader Kings III",
+    "release": "Sep 1, 2020",
+    "comingSoon": false,
+    "genres": [
+      "RPG",
+      "Simulation",
+      "Strategy"
+    ],
+    "categories": [
+      "Single-player",
+      "Multi-player",
+      "PvP",
+      "Online PvP",
+      "Steam Achievements",
+      "Steam Trading Cards",
+      "Steam Workshop",
+      "Adjustable Text Size",
+      "Camera Comfort",
+      "Custom Volume Controls",
+      "Adjustable Difficulty",
+      "Mouse Only Option",
+      "#category_playable_at_your_own_pace",
+      "Playable without Timed Input",
+      "Save Anytime",
+      "Steam Cloud",
+      "Remote Play on Tablet",
+      "Family Sharing"
+    ],
+    "dlcCount": 33,
+    "isFree": false,
+    "developers": [
+      "Paradox Development Studio"
+    ],
+    "type": "game"
+  },
+  "1172470": {
+    "name": "Apex Legends™",
+    "release": "Nov 4, 2020",
+    "comingSoon": false,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Free To Play"
+    ],
+    "categories": [
+      "Multi-player",
+      "PvP",
+      "Online PvP",
+      "Co-op",
+      "Online Co-op",
+      "Steam Achievements",
+      "Full controller support",
+      "Steam Trading Cards",
+      "In-App Purchases",
+      "Chat Speech-to-text",
+      "Playable without Timed Input",
+      "DualShock Controller Support",
+      "DualSense Controller Support",
+      "DualSense Controller Support"
+    ],
+    "dlcCount": 0,
+    "isFree": true,
+    "developers": [
+      "Respawn"
+    ],
+    "type": "game"
+  },
+  "1174180": {
+    "name": "Red Dead Redemption 2",
+    "release": "Dec 5, 2019",
+    "comingSoon": false,
+    "genres": [
+      "Action",
+      "Adventure"
+    ],
+    "categories": [
+      "Single-player",
+      "Multi-player",
+      "PvP",
+      "Online PvP",
+      "Co-op",
+      "Online Co-op",
+      "Steam Achievements",
+      "In-App Purchases",
+      "Partial Controller Support",
+      "Remote Play on Phone",
+      "Remote Play on Tablet"
+    ],
+    "dlcCount": 0,
+    "isFree": false,
+    "developers": [
+      "Rockstar Games"
+    ],
+    "type": "game"
+  },
+  "1203220": {
+    "name": "NARAKA: BLADEPOINT",
+    "release": "Aug 11, 2021",
+    "comingSoon": false,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Massively Multiplayer",
+      "Free To Play"
+    ],
+    "categories": [
+      "Multi-player",
+      "PvP",
+      "Online PvP",
+      "Steam Achievements",
+      "Steam Trading Cards",
+      "In-App Purchases",
+      "Partial Controller Support",
+      "HDR available"
+    ],
+    "dlcCount": 4,
+    "isFree": true,
+    "developers": [
+      "24 Entertainment"
+    ],
+    "type": "game"
+  },
+  "1203620": null,
+  "1222670": {
+    "name": "The Sims™ 4",
+    "release": "Jun 18, 2020",
+    "comingSoon": false,
+    "genres": [
+      "Adventure",
+      "Casual",
+      "Simulation",
+      "Free To Play"
+    ],
+    "categories": [
+      "Single-player",
+      "Steam Trading Cards",
+      "In-App Purchases",
+      "Mouse Only Option",
+      "Playable without Timed Input",
+      "Save Anytime",
+      "Stereo Sound",
+      "Surround Sound",
+      "Remote Play on Tablet"
+    ],
+    "dlcCount": 115,
+    "isFree": true,
+    "developers": [
+      "Maxis"
+    ],
+    "type": "game"
+  },
+  "1245620": {
+    "name": "ELDEN RING",
+    "release": "Feb 24, 2022",
+    "comingSoon": false,
+    "genres": [
+      "Action",
+      "RPG"
+    ],
+    "categories": [
+      "Single-player",
+      "Multi-player",
+      "PvP",
+      "Online PvP",
+      "Co-op",
+      "Online Co-op",
+      "Steam Achievements",
+      "Full controller support",
+      "Steam Trading Cards",
+      "Camera Comfort",
+      "Custom Volume Controls",
+      "Playable without Timed Input",
+      "Save Anytime",
+      "Stereo Sound",
+      "Surround Sound",
+      "Steam Cloud",
+      "Family Sharing"
+    ],
+    "dlcCount": 3,
+    "isFree": false,
+    "developers": [
+      "FromSoftware, Inc."
+    ],
+    "type": "game"
+  },
+  "1366800": {
+    "name": "Crosshair X",
+    "release": "Aug 17, 2020",
+    "comingSoon": false,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie",
+      "Software Training",
+      "Utilities"
+    ],
+    "categories": [
+      "Captions available",
+      "Steam Workshop",
+      "DualShock Controller Support",
+      "DualShock Controller Support",
+      "DualSense Controller Support",
+      "DualSense Controller Support",
+      "Partial Controller Support",
+      "Steam Cloud"
+    ],
+    "dlcCount": 0,
+    "isFree": false,
+    "developers": [
+      "CenterPoint Gaming"
+    ],
+    "type": "game"
+  },
+  "1422450": {
+    "name": "Deadlock",
+    "release": "To be announced",
+    "comingSoon": true,
+    "genres": [
+      "Action"
+    ],
+    "categories": [
+      "Multi-player"
+    ],
+    "dlcCount": 0,
+    "isFree": false,
+    "developers": [
+      "Valve"
+    ],
+    "type": "game"
+  },
+  "1623730": {
+    "name": "Palworld",
+    "release": "Jul 9, 2026",
+    "comingSoon": false,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie",
+      "RPG"
+    ],
+    "categories": [
+      "Single-player",
+      "Multi-player",
+      "Co-op",
+      "Online Co-op",
+      "Cross-Platform Multiplayer",
+      "Steam Achievements",
+      "Full controller support",
+      "Steam Trading Cards",
+      "Steam Workshop",
+      "DualShock Controller Support",
+      "DualShock Controller Support",
+      "DualSense Controller Support",
+      "DualSense Controller Support",
+      "Steam Cloud",
+      "Family Sharing"
+    ],
+    "dlcCount": 1,
+    "isFree": false,
+    "developers": [
+      "Pocketpair"
+    ],
+    "type": "game"
+  },
+  "1808500": {
+    "name": "ARC Raiders",
+    "release": "Oct 30, 2025",
+    "comingSoon": false,
+    "genres": [
+      "Action"
+    ],
+    "categories": [
+      "Multi-player",
+      "PvP",
+      "Online PvP",
+      "Co-op",
+      "Online Co-op",
+      "Cross-Platform Multiplayer",
+      "Steam Achievements",
+      "Full controller support",
+      "In-App Purchases",
+      "DualShock Controller Support",
+      "DualShock Controller Support",
+      "DualSense Controller Support",
+      "DualSense Controller Support",
+      "Stats",
+      "Family Sharing"
+    ],
+    "dlcCount": 7,
+    "isFree": false,
+    "developers": [
+      "Embark Studios"
+    ],
+    "type": "game"
+  },
+  "1867240": {
+    "name": "WARDOGS",
+    "release": "Sep 10, 2026",
+    "comingSoon": false,
+    "genres": [
+      "Action",
+      "Indie",
+      "Massively Multiplayer",
+      "Simulation",
+      "Early Access"
+    ],
+    "categories": [
+      "Multi-player",
+      "PvP",
+      "Online PvP",
+      "Steam Achievements",
+      "Steam Trading Cards",
+      "Camera Comfort",
+      "Custom Volume Controls",
+      "Stereo Sound",
+      "Surround Sound"
+    ],
+    "dlcCount": 2,
+    "isFree": false,
+    "developers": [
+      "BULKHEAD"
+    ],
+    "type": "game"
+  },
+  "1905180": null,
+  "1938090": {
+    "name": "Call of Duty®",
+    "release": "Oct 27, 2022",
+    "comingSoon": false,
+    "genres": [
+      "Action"
+    ],
+    "categories": [
+      "Single-player",
+      "Multi-player",
+      "PvP",
+      "Online PvP",
+      "Co-op",
+      "Online Co-op",
+      "Cross-Platform Multiplayer",
+      "Steam Achievements",
+      "Full controller support",
+      "Captions available",
+      "In-App Purchases",
+      "Adjustable Text Size",
+      "Camera Comfort",
+      "Color Alternatives",
+      "Custom Volume Controls",
+      "Playable without Timed Input",
+      "DualShock Controller Support",
+      "DualShock Controller Support",
+      "DualSense Controller Support",
+      "DualSense Controller Support",
+      "Stereo Sound",
+      "Subtitle Options",
+      "Surround Sound",
+      "HDR available"
+    ],
+    "dlcCount": 48,
+    "isFree": false,
+    "developers": [
+      "Treyarch",
+      "Raven Software",
+      "Beenox",
+      "High Moon Studios",
+      "Sledgehammer Games",
+      "Infinity Ward",
+      "Activision Shanghai",
+      "Demonware"
+    ],
+    "type": "game"
+  },
+  "1973530": {
+    "name": "Limbus Company",
+    "release": "Feb 26, 2023",
+    "comingSoon": false,
+    "genres": [
+      "Free To Play"
+    ],
+    "categories": [
+      "Single-player",
+      "In-App Purchases",
+      "Family Sharing"
+    ],
+    "dlcCount": 0,
+    "isFree": true,
+    "developers": [
+      "ProjectMoon"
+    ],
+    "type": "game"
+  },
+  "2357570": {
+    "name": "Overwatch®",
+    "release": "Aug 10, 2023",
+    "comingSoon": false,
+    "genres": [
+      "Action",
+      "Free To Play"
+    ],
+    "categories": [
+      "Multi-player",
+      "PvP",
+      "Online PvP",
+      "Co-op",
+      "Online Co-op",
+      "Cross-Platform Multiplayer",
+      "Steam Achievements",
+      "Full controller support",
+      "In-App Purchases",
+      "Adjustable Text Size",
+      "Camera Comfort",
+      "Chat Speech-to-text",
+      "Chat Text-to-speech",
+      "Color Alternatives",
+      "Custom Volume Controls",
+      "Playable without Timed Input",
+      "DualShock Controller Support",
+      "DualSense Controller Support",
+      "DualSense Controller Support",
+      "Stereo Sound",
+      "Subtitle Options",
+      "Surround Sound"
+    ],
+    "dlcCount": 9,
+    "isFree": true,
+    "developers": [
+      "Blizzard Entertainment, Inc."
+    ],
+    "type": "game"
+  },
+  "2399830": {
+    "name": "ARK: Survival Ascended",
+    "release": "Oct 25, 2023",
+    "comingSoon": false,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie",
+      "Massively Multiplayer",
+      "RPG",
+      "Early Access"
+    ],
+    "categories": [
+      "Single-player",
+      "Multi-player",
+      "MMO",
+      "PvP",
+      "Online PvP",
+      "LAN PvP",
+      "Co-op",
+      "Online Co-op",
+      "LAN Co-op",
+      "Shared/Split Screen Co-op",
+      "Shared/Split Screen",
+      "Cross-Platform Multiplayer",
+      "Steam Achievements",
+      "Full controller support",
+      "Includes level editor",
+      "Remote Play Together",
+      "Family Sharing"
+    ],
+    "dlcCount": 20,
+    "isFree": false,
+    "developers": [
+      "Studio Wildcard",
+      "Grove Street Games",
+      "Instinct Games"
+    ],
+    "type": "game"
+  },
+  "2507950": {
+    "name": "Delta Force",
+    "release": "Dec 4, 2024",
+    "comingSoon": false,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Massively Multiplayer",
+      "Free To Play"
+    ],
+    "categories": [
+      "Single-player",
+      "Multi-player",
+      "MMO",
+      "PvP",
+      "Online PvP",
+      "Co-op",
+      "Online Co-op",
+      "Cross-Platform Multiplayer",
+      "Steam Achievements",
+      "Full controller support",
+      "Steam Trading Cards",
+      "In-App Purchases",
+      "DualShock Controller Support",
+      "DualSense Controller Support",
+      "Family Sharing"
+    ],
+    "dlcCount": 1,
+    "isFree": true,
+    "developers": [
+      "Team Jade"
+    ],
+    "type": "game"
+  },
+  "2767030": {
+    "name": "Marvel Rivals",
+    "release": "Dec 5, 2024",
+    "comingSoon": false,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Massively Multiplayer",
+      "Racing",
+      "RPG",
+      "Strategy",
+      "Free To Play"
+    ],
+    "categories": [
+      "Multi-player",
+      "PvP",
+      "Online PvP",
+      "Co-op",
+      "Online Co-op",
+      "Cross-Platform Multiplayer",
+      "Steam Achievements",
+      "Full controller support",
+      "In-App Purchases",
+      "DualShock Controller Support",
+      "DualShock Controller Support",
+      "DualSense Controller Support",
+      "DualSense Controller Support",
+      "Family Sharing"
+    ],
+    "dlcCount": 2,
+    "isFree": true,
+    "developers": [
+      "NetEase Games"
+    ],
+    "type": "game"
+  },
+  "2807960": {
+    "name": "Battlefield™ 6",
+    "release": "Oct 10, 2025",
+    "comingSoon": false,
+    "genres": [
+      "Action"
+    ],
+    "categories": [
+      "Single-player",
+      "Multi-player",
+      "PvP",
+      "Online PvP",
+      "Cross-Platform Multiplayer",
+      "Steam Achievements",
+      "Full controller support",
+      "In-App Purchases",
+      "Camera Comfort",
+      "Chat Speech-to-text",
+      "Chat Text-to-speech",
+      "Color Alternatives",
+      "Custom Volume Controls",
+      "Adjustable Difficulty",
+      "Keyboard Only Option",
+      "Playable without Timed Input",
+      "DualShock Controller Support",
+      "DualSense Controller Support",
+      "DualSense Controller Support",
+      "Stereo Sound",
+      "Subtitle Options",
+      "Surround Sound",
+      "Steam Cloud",
+      "HDR available"
+    ],
+    "dlcCount": 1,
+    "isFree": false,
+    "developers": [
+      "Battlefield Studios"
+    ],
+    "type": "game"
+  },
+  "2868840": {
+    "name": "Slay the Spire 2",
+    "release": "Mar 5, 2026",
+    "comingSoon": false,
+    "genres": [
+      "Indie",
+      "Strategy",
+      "Early Access"
+    ],
+    "categories": [
+      "Single-player",
+      "Multi-player",
+      "Co-op",
+      "Online Co-op",
+      "Full controller support",
+      "Custom Volume Controls",
+      "Mouse Only Option",
+      "#category_playable_at_your_own_pace",
+      "Playable without Timed Input",
+      "DualSense Controller Support",
+      "Save Anytime",
+      "Steam Input API Support",
+      "Steam Cloud",
+      "Stats",
+      "Steam Leaderboards",
+      "Family Sharing"
+    ],
+    "dlcCount": 0,
+    "isFree": false,
+    "developers": [
+      "Mega Crit"
+    ],
+    "type": "game"
+  },
+  "3218350": {
+    "name": "Melvor Idle 2: A RuneScape Adventure",
+    "release": "Nov 17, 2026",
+    "comingSoon": false,
+    "genres": [
+      "Casual",
+      "Indie",
+      "RPG",
+      "Early Access"
+    ],
+    "categories": [
+      "Single-player",
+      "Steam Cloud",
+      "Family Sharing"
+    ],
+    "dlcCount": 1,
+    "isFree": false,
+    "developers": [
+      "Games by Malcs"
+    ],
+    "type": "game"
+  },
+  "3240220": {
+    "name": "Grand Theft Auto V Enhanced",
+    "release": "Mar 4, 2025",
+    "comingSoon": false,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Racing"
+    ],
+    "categories": [
+      "Single-player",
+      "Multi-player",
+      "PvP",
+      "Online PvP",
+      "Co-op",
+      "Online Co-op",
+      "Steam Achievements",
+      "In-App Purchases",
+      "DualSense Controller Support",
+      "DualSense Controller Support",
+      "Partial Controller Support",
+      "Remote Play on Phone",
+      "Remote Play on Tablet"
+    ],
+    "dlcCount": 0,
+    "isFree": false,
+    "developers": [
+      "Rockstar North"
+    ],
+    "type": "game"
+  },
+  "3321460": null,
+  "3393110": {
+    "name": "AION 2",
+    "release": "Oct 5, 2026",
+    "comingSoon": false,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Massively Multiplayer",
+      "RPG",
+      "Free To Play"
+    ],
+    "categories": [
+      "Multi-player",
+      "MMO",
+      "PvP",
+      "Online PvP",
+      "Co-op",
+      "Online Co-op",
+      "In-App Purchases",
+      "Adjustable Text Size",
+      "Camera Comfort",
+      "Color Alternatives",
+      "#category_contrast_controls",
+      "Custom Volume Controls",
+      "Stereo Sound",
+      "Subtitle Options",
+      "Surround Sound",
+      "Family Sharing"
+    ],
+    "dlcCount": 1,
+    "isFree": true,
+    "developers": [
+      "NC"
+    ],
+    "type": "game"
+  },
+  "3419430": {
+    "name": "Bongo Cat",
+    "release": "Mar 5, 2025",
+    "comingSoon": false,
+    "genres": [
+      "Casual",
+      "Indie",
+      "Massively Multiplayer",
+      "Simulation",
+      "Free To Play"
+    ],
+    "categories": [
+      "Single-player",
+      "Multi-player",
+      "Co-op",
+      "Online Co-op",
+      "Steam Achievements",
+      "DualShock Controller Support",
+      "DualShock Controller Support",
+      "DualSense Controller Support",
+      "DualSense Controller Support",
+      "Partial Controller Support",
+      "Stats",
+      "Family Sharing"
+    ],
+    "dlcCount": 5,
+    "isFree": true,
+    "developers": [
+      "Irox Games"
+    ],
+    "type": "game"
+  },
+  "3678970": {
+    "name": "TBH: Task Bar Hero",
+    "release": "May 27, 2026",
+    "comingSoon": false,
+    "genres": [
+      "Casual",
+      "Indie",
+      "RPG",
+      "Free To Play"
+    ],
+    "categories": [
+      "Single-player",
+      "Steam Achievements",
+      "Custom Volume Controls",
+      "Mouse Only Option",
+      "#category_playable_at_your_own_pace",
+      "Playable without Timed Input",
+      "Steam Cloud",
+      "Stats",
+      "Family Sharing"
+    ],
+    "dlcCount": 8,
+    "isFree": true,
+    "developers": [
+      "Nugem Studio",
+      "Tesseract Studio"
+    ],
+    "type": "game"
+  },
+  "3932890": {
+    "name": "Escape from Tarkov",
+    "release": "Nov 15, 2025",
+    "comingSoon": false,
+    "genres": [
+      "Action",
+      "Massively Multiplayer",
+      "RPG",
+      "Simulation"
+    ],
+    "categories": [
+      "Multi-player",
+      "MMO",
+      "PvP",
+      "Online PvP",
+      "Co-op",
+      "Online Co-op",
+      "Steam Achievements",
+      "Steam Trading Cards",
+      "In-App Purchases",
+      "Camera Comfort",
+      "Color Alternatives",
+      "Custom Volume Controls",
+      "Playable without Timed Input",
+      "Stereo Sound",
+      "Surround Sound"
+    ],
+    "dlcCount": 7,
+    "isFree": false,
+    "developers": [
+      "Battlestate Games"
+    ],
+    "type": "game"
+  },
+  "4080220": {
+    "name": "EA SPORTS FC™ 27",
+    "release": "Sep 24, 2026",
+    "comingSoon": false,
+    "genres": [
+      "Simulation",
+      "Sports"
+    ],
+    "categories": [
+      "Single-player",
+      "Multi-player",
+      "PvP",
+      "Online PvP",
+      "Shared/Split Screen PvP",
+      "Co-op",
+      "Online Co-op",
+      "Shared/Split Screen Co-op",
+      "Shared/Split Screen",
+      "Cross-Platform Multiplayer",
+      "Steam Achievements",
+      "Full controller support",
+      "In-App Purchases",
+      "Chat Speech-to-text",
+      "Color Alternatives",
+      "#category_contrast_controls",
+      "Adjustable Difficulty",
+      "Playable without Timed Input",
+      "DualShock Controller Support",
+      "DualSense Controller Support",
+      "DualSense Controller Support",
+      "Stereo Sound",
+      "Subtitle Options",
+      "HDR available"
+    ],
+    "dlcCount": 0,
+    "isFree": false,
+    "developers": [
+      "EA CANADA",
+      "EA Romania"
+    ],
+    "type": "game"
+  },
+  "4115450": {
+    "name": "Phantom Blade Zero",
+    "release": "Oct 28, 2026",
+    "comingSoon": false,
+    "genres": [
+      "Action",
+      "RPG"
+    ],
+    "categories": [
+      "Single-player",
+      "Steam Achievements",
+      "Full controller support",
+      "Adjustable Text Size",
+      "Custom Volume Controls",
+      "Adjustable Difficulty",
+      "Gamepad Recommended",
+      "DualShock Controller Support",
+      "DualShock Controller Support",
+      "DualSense Controller Support",
+      "DualSense Controller Support",
+      "Steam Input API Support",
+      "Stereo Sound",
+      "Subtitle Options",
+      "Steam Cloud",
+      "Family Sharing"
+    ],
+    "dlcCount": 1,
+    "isFree": false,
+    "developers": [
+      "S-GAME Studio"
+    ],
+    "type": "game"
+  },
+  "4126040": null,
+  "4262460": {
+    "name": "ROB RUN",
+    "release": "Nov 4, 2026",
+    "comingSoon": false,
+    "genres": [
+      "Action",
+      "Massively Multiplayer",
+      "RPG",
+      "Simulation",
+      "Free To Play",
+      "Early Access"
+    ],
+    "categories": [
+      "Multi-player",
+      "MMO",
+      "PvP",
+      "Online PvP",
+      "Co-op",
+      "Online Co-op",
+      "In-App Purchases",
+      "Steam Cloud",
+      "Family Sharing"
+    ],
+    "dlcCount": 0,
+    "isFree": true,
+    "developers": [
+      "Kefir"
+    ],
+    "type": "game"
+  },
+  "4348910": {
+    "name": "Probably Stolen - Cyberpunk Shopkeeper Sim",
+    "release": "Oct 28, 2026",
+    "comingSoon": false,
+    "genres": [
+      "Indie",
+      "RPG",
+      "Simulation",
+      "Strategy"
+    ],
+    "categories": [
+      "Single-player",
+      "Steam Achievements",
+      "Adjustable Text Size",
+      "Custom Volume Controls",
+      "Mouse Only Option",
+      "#category_playable_at_your_own_pace",
+      "Playable without Timed Input",
+      "Stereo Sound",
+      "Steam Cloud",
+      "Family Sharing"
+    ],
+    "dlcCount": 1,
+    "isFree": false,
+    "developers": [
+      "Questing Goose Studio"
+    ],
+    "type": "game"
+  },
+  "4356430": {
+    "name": "NBA 2K27",
+    "release": "Sep 3, 2026",
+    "comingSoon": false,
+    "genres": [
+      "Sports"
+    ],
+    "categories": [
+      "Single-player",
+      "Multi-player",
+      "PvP",
+      "Online PvP",
+      "Shared/Split Screen PvP",
+      "Co-op",
+      "Online Co-op",
+      "Shared/Split Screen Co-op",
+      "Shared/Split Screen",
+      "Steam Achievements",
+      "In-App Purchases",
+      "Gamepad Recommended",
+      "DualShock Controller Support",
+      "DualShock Controller Support",
+      "DualSense Controller Support",
+      "DualSense Controller Support",
+      "Partial Controller Support",
+      "Steam Cloud",
+      "Remote Play Together",
+      "Family Sharing"
+    ],
+    "dlcCount": 4,
+    "isFree": false,
+    "developers": [
+      "Visual Concepts"
+    ],
+    "type": "game"
+  },
+  "4530370": {
+    "name": "Football Manager 27",
+    "release": "Nov 10, 2026",
+    "comingSoon": false,
+    "genres": [
+      "Simulation",
+      "Sports",
+      "Strategy"
+    ],
+    "categories": [
+      "Single-player",
+      "Multi-player",
+      "PvP",
+      "Online PvP",
+      "Cross-Platform Multiplayer",
+      "Steam Achievements",
+      "Full controller support",
+      "Steam Trading Cards",
+      "Steam Workshop",
+      "Adjustable Text Size",
+      "Color Alternatives",
+      "Custom Volume Controls",
+      "#category_playable_at_your_own_pace",
+      "Playable without Timed Input",
+      "DualShock Controller Support",
+      "DualShock Controller Support",
+      "DualSense Controller Support",
+      "DualSense Controller Support",
+      "Save Anytime",
+      "Steam Cloud",
+      "Family Sharing"
+    ],
+    "dlcCount": 1,
+    "isFree": false,
+    "developers": [
+      "Sports Interactive"
+    ],
+    "type": "game"
+  },
+  "4623570": {
+    "name": "Deskrawl: Idle ARPG",
+    "release": "Sep 28, 2026",
+    "comingSoon": false,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Indie",
+      "RPG"
+    ],
+    "categories": [
+      "Single-player",
+      "Steam Achievements",
+      "Camera Comfort",
+      "Custom Volume Controls",
+      "Adjustable Difficulty",
+      "Mouse Only Option",
+      "#category_playable_at_your_own_pace",
+      "Playable without Timed Input",
+      "Save Anytime",
+      "Steam Cloud",
+      "Steam Leaderboards",
+      "Family Sharing"
+    ],
+    "dlcCount": 3,
+    "isFree": false,
+    "developers": [
+      "First Day Games"
+    ],
+    "type": "game"
+  },
+  "5052450": {
+    "name": "Desktop Wallet Heroes",
+    "release": "Nov 4, 2026",
+    "comingSoon": false,
+    "genres": [
+      "Adventure",
+      "Casual",
+      "Indie",
+      "RPG",
+      "Free To Play"
+    ],
+    "categories": [
+      "Single-player",
+      "Steam Achievements",
+      "Adjustable Text Size",
+      "Custom Volume Controls",
+      "Family Sharing"
+    ],
+    "dlcCount": 7,
+    "isFree": true,
+    "developers": [
+      "SUPERCAT"
+    ],
+    "type": "game"
+  }
+}
