@@ -552,4 +552,9 @@ export const SITES: SiteConfig[] = [
     propertyId: '566352050',
     gaId: 'G-X5PZ576W5S',
   },
+  {
+    name: 'PIT OF GOBLIN Wiki',
+    propertyId: '566468898',
+    gaId: 'G-P3P74TKDWV',
+  },
 ];

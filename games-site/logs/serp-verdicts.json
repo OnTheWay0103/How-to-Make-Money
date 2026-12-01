@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-11-30T21:09:18.270Z",
+  "updatedAt": "2026-12-01T13:11:51.579Z",
   "verdicts": {
     "callofdutymodernwarfare4": {
       "name": "Call of Duty: Modern Warfare 4",
@@ -311,9 +311,9 @@
     },
     "footballmanager27": {
       "name": "footballmanager27",
-      "note": "11-30 SERP 复核（保留）：footballmanagers27.wiki + fm27.wiki 两个 FM27 专属厚站 + fm-arena.com 战术测试库 + sortitoutsi/metaFM/FMAX 社区库 + 官方 tutorials；探测 footballmanager27.wiki 自身即厚站(756 URL)。P=max(1,≥4)≥3 跳过。（12-01 04:00 曾误覆盖为 2.5，已按前轮证据恢复）",
-      "checkedAt": "2026-11-30T21:09:18.269Z",
-      "p": 4
+      "note": "12-01 21:00 SERP: footballmanagers27.wiki（专属厚站：tactics/wonderkids/database）+ fm27.wiki（专属 UI/feature wiki）+ TheGamer/Destructoid 系统攻略 + SEGA 官方 tutorial hub；专属厚站 2 个",
+      "checkedAt": "2026-12-01T13:11:51.524Z",
+      "p": 3
     },
     "underkeep": {
       "name": "underkeep",
@@ -323,21 +323,21 @@
     },
     "themehospital": {
       "name": "themehospital",
-      "note": "probe 三域名不可读; SERP CorsixTH GitHub Wiki 厚(1, FAQ/Heating 等)+PCGamingWiki 薄(0.5); 无 Theme Hospital 专属 Fandom hub; 注意=1997 经典重发(EA 2026 上架)，建站前须人工复核闸3撞名",
-      "checkedAt": "2026-11-30T20:51:36.771Z",
-      "p": 1.5
+      "note": "12-01 21:00 SERP: StrategyWiki Theme Hospital hub（Diseases/Rooms/Staff/关卡全流程）+ Bullfrog Productions Fandom 专属 wiki + Giant Bomb wiki + namu.wiki 关卡攻略 + gamingroute 全疾病表；厚站≥4，探测只是下界",
+      "checkedAt": "2026-12-01T13:11:51.495Z",
+      "p": 3
     },
     "pitofgoblin": {
       "name": "pitofgoblin",
-      "note": "probe pitofgoblin.wiki 68u 厚(1); SERP 仅 Ludens 中文 3 篇专区(0.5)+PCGamingWiki stub 不计; 无专属 Fandom/Game8/IGN; P=1<3",
-      "checkedAt": "2026-11-30T20:51:36.799Z",
+      "note": "12-01 21:00 SERP: 无专属 wiki；ludens.com.tw 3 篇（食物/怪物/商店）+ cheats.co 单页 + player2app 单页 + QBNews 新手文 + gry-online 条目，均为媒体单篇/薄 hub，无 Fextralife/Game8/IGN/Fandom 专属站；探测 1，取 max=1",
+      "checkedAt": "2026-12-01T13:11:51.579Z",
       "p": 1
     },
     "potatoplease": {
       "name": "potatoplease",
-      "note": "probe potatoplease.wiki 31u 厚(1); SERP potatosplease.wiki 厚(1, 成就/结局/自动化/工具)+whisperofthehouse 薄(0.5); P=2.5<3",
-      "checkedAt": "2026-11-30T20:51:36.828Z",
-      "p": 2.5
+      "note": "12-01 21:00 SERP: potatosplease.wiki（专属厚站：beginner/tips/Pavel 多页）+ potatoplease.com/guide（专属价格/自动化）+ whisperofthehouse.com 专属 hub + casualgameguides 全流程 + Destructoid 单篇；专属厚站 3 个",
+      "checkedAt": "2026-12-01T13:11:51.551Z",
+      "p": 3
     }
   }
 }

@@ -182,6 +182,11 @@
       "site": "shiftatmidnightwiki",
       "date": "2026-11-30",
       "reason": "今日 04:00 轮已为该站写 1 篇（camera-view-stuck-guide，commit 3a40ceef，线上 200 已验证），满足「名单内每站每天 1 篇」；本轮 21:00 轮不重复同一站，避免一天两篇。该站其余候选缺口多为已覆盖/饱和或需真实新反馈，宁缺毋滥。"
+    },
+    {
+      "site": "shiftatmidnightwiki",
+      "date": "2026-12-01",
+      "reason": "本轮 21:00 不写第 2 篇：2026-12-01 已有 c12c19bd（night-wont-end-after-entity-guide，1,494 词）满足「名单内每站每天 1 篇」。今日复核依据：①官方 Steam News 最新内容更新仍是 2026-09-01「30 NEW CUSTOMERS + MORE」，Q4 更新未上线，无可写的新事实锚点；②GSC 缺口报告「该写 0 条」，前 16 条候选全为角色/实体查名（gnome guy / camo guy / invisible man 等），已由 new-customers-guide、characters-guide、enemy-bestiary 覆盖，新开页会自相残杀；③本轮玩家反馈里的高频问题（菜单/鼠标卡死、networkissues beta、-dx11、黑屏）已分别由 bug-fixes-stuck-items-softlocks、multiplayer-faq-guide、pc-performance-guide、black-screen-stuck-kwalee-logo-guide 覆盖。按宁缺毋滥跳过，次日优先补该站。"
     }
   ],
   "runGaps": [

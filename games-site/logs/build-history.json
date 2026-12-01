@@ -2313,6 +2313,20 @@
       "pipeline": "daily-scan 11-19 → gate1 37/38 → SERP re-check P=1 (backrooms-code-yellow.wiki) → build 8 pages → SEO live exit 0 → deploy ×2 (post-QA sync)",
       "qa": "QA quick PASS: 0 blockers; trimmed 3 lead paragraphs to ≤60 words + added Patch #15 source; entity names kept [Community]; ad zones pending human ledger entry",
       "ga4": "G-3SPELMGGSS"
+    },
+    {
+      "game": "PIT OF GOBLIN",
+      "date": "2026-12-01",
+      "genre": "Co-op horror extraction (Friendly Foe / Bright Gambit; EA 2024-12-17, 1.0 2026-11-03)",
+      "template": "wiki-base via new-site.mjs",
+      "mode": "new (daily-scan 12-01 C pool #3 → SERP re-check P=1)",
+      "guidesAdded": 8,
+      "guides": 8,
+      "words": 10301,
+      "deployed": true,
+      "pipeline": "daily-scan 12-01 → gate1 60 独立词 / 23 攻略型 → SERP P=1（无专属 wiki）→ build 8 pages → lint/residue/SEO local exit 0 → deploy HTTP 200 → SEO live exit 0 → dashboard live 97 sites",
+      "qa": "QA quick PASS：0 阻断；无模板残留、无 ca-pub；事实按官方 Steam News + 社区来源标注；广告位与 GSC 属性待人工台账",
+      "ga4": "G-P3P74TKDWV"
     }
   ],
   "knownIssues": [
