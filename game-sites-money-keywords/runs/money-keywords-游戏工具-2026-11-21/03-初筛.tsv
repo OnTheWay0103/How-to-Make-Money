@@ -1,0 +1,43 @@
+候选词	结论	理由	并组
+tbh task bar hero calculator	保留	明确计算器意图；挂着「exp/farm calculator」长尾	tbh calculator
+tbh task bar hero exp calculator	保留	经验效率计算器，强工具意图	tbh calculator
+tbh taskbar hero farm calculator	并入	拼写变体+同义，并组	tbh calculator
+tbh task bar hero builds	保留观察	内容型，但可做交互 build 库	tbh builds
+tbh task bar hero tier list	保留观察	内容排行	tbh tier list
+tbh task bar hero wiki	划掉	已被wiki内容占，非工具	tbh wiki
+tbh task bar hero sorcerer build	并入	归 tbh builds	tbh builds
+tbh task bar hero priest build	并入	归 tbh builds	tbh builds
+tbh task bar hero ranger build	并入	归 tbh builds	tbh builds
+slay the spire 2 card database	保留	明确数据库意图	sts2 cards
+slay the spire 2 card db	并入	同义	sts2 cards
+slay the spire 2 card list	保留	卡表强意图，可做筛选库	sts2 cards
+slay the spire 2 card list silent	保留观察	角色卡表长尾	sts2 cards
+slay the spire 2 card list ironclad	保留观察	角色卡表长尾	sts2 cards
+slay the spire 2 card list defect	保留观察	角色卡表长尾	sts2 cards
+slay the spire 2 card list regent	保留观察	角色卡表长尾	sts2 cards
+slay the spire 2 card list necrobinder	保留观察	角色卡表长尾	sts2 cards
+slay the spire 2 tier list	保留观察	排行内容	sts2 tier list
+slay the spire 2 new character	划掉	资讯/新角色，非工具	-
+phantom blade zero weapon tier list	保留	武器排行，强工具/数据库意图	pbz weapons
+phantom blade zero best weapons	保留	最佳武器，内容+工具	pbz weapons
+phantom blade zero weapon list	保留	武器表，数据库意图	pbz weapons
+phantom blade zero best phantom edges	并入	具体系统，归武器	pbz weapons
+phantom blade zero backstreet courtyard key	划掉	单钥匙位置，太窄	-
+dice hoarder map	保留	地图，可做交互地图	dice hoarder map
+dice hoarder edible dice locations	保留	收集品位置，可做勾选清单	dice hoarder collectibles
+dice hoarder floppy disk locations	保留观察	收集品位置	dice hoarder collectibles
+dice hoarder endings	划掉	叙事内容，非工具	-
+queen's domain weapons	保留	武器表，数据库意图	qd database
+queen's domain bestiary	保留观察	图鉴数据库	qd database
+queen's domain grimoire	保留观察	魔法表	qd database
+queen's domain walkthrough	划掉	流程攻略，非工具	-
+queen's domain pandora blade	并入	单武器长尾	qd database
+booster pack heroes all relics	保留	遗物数据库，强意图	bph relics
+booster pack heroes relics list	并入	同组	bph relics
+booster pack heroes tier list	保留观察	排行内容	bph tier list
+booster pack heroes best builds	保留观察	配装内容	bph builds
+blacksmith master best layout	保留	布局，可做规划器	bm layout
+blacksmith master layout	并入	同组	bm layout
+blacksmith master steel ingot	保留观察	配方，可做配方计算器	bm recipes
+blacksmith master achievements	划掉	成就清单，非工具	-
+blacksmith master blueprints	保留观察	图纸数据库	bm database

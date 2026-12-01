@@ -1,0 +1,44 @@
+候选词	词根	来源	意图类型	备注
+tbh task bar hero calculator	tbh task bar hero	谷歌下拉	计算器	明确工具意图
+tbh task bar hero exp calculator	tbh task bar hero	谷歌下拉	经验计算器	明确工具意图
+tbh taskbar hero farm calculator	tbh task bar hero	谷歌下拉	农场效率计算器	拼写变体，需并组
+tbh task bar hero builds	tbh task bar hero	谷歌下拉	配装攻略	内容型，可做交互build库
+tbh task bar hero tier list	tbh task bar hero	谷歌下拉	排行	内容型
+tbh task bar hero wiki	tbh task bar hero	谷歌下拉	wiki	内容型
+tbh task bar hero sorcerer build	tbh task bar hero	谷歌下拉	职业build	长尾
+tbh task bar hero priest build	tbh task bar hero	谷歌下拉	职业build	长尾
+tbh task bar hero ranger build	tbh task bar hero	谷歌下拉	职业build	长尾
+slay the spire 2 card database	slay the spire 2	谷歌下拉	卡牌数据库	明确数据库意图
+slay the spire 2 card db	slay the spire 2	谷歌下拉	卡牌数据库	同组
+slay the spire 2 card list	slay the spire 2	谷歌下拉	卡表	同组
+slay the spire 2 card list silent	slay the spire 2	谷歌下拉	角色卡表	长尾
+slay the spire 2 card list ironclad	slay the spire 2	谷歌下拉	角色卡表	长尾
+slay the spire 2 card list defect	slay the spire 2	谷歌下拉	角色卡表	长尾
+slay the spire 2 card list regent	slay the spire 2	谷歌下拉	角色卡表	长尾
+slay the spire 2 card list necrobinder	slay the spire 2	谷歌下拉	角色卡表	长尾
+slay the spire 2 tier list	slay the spire 2	衍生词	排行	内容型
+slay the spire 2 new character	slay the spire 2	谷歌下拉	新角色	资讯/攻略
+phantom blade zero weapon tier list	phantom blade zero	谷歌下拉	武器排行	明确工具/数据库意图
+phantom blade zero best weapons	phantom blade zero	谷歌下拉	最佳武器	内容型
+phantom blade zero weapon list	phantom blade zero	谷歌下拉	武器表	明确数据库意图
+phantom blade zero best phantom edges	phantom blade zero	谷歌下拉	具体系统	长尾
+phantom blade zero backstreet courtyard key	phantom blade zero	谷歌下拉	钥匙位置	长尾
+dice hoarder map	dice hoarder	谷歌下拉	地图	可做交互地图
+dice hoarder edible dice locations	dice hoarder	谷歌下拉	收集品位置	可做勾选清单
+dice hoarder floppy disk locations	dice hoarder	谷歌下拉	收集品位置	可做勾选清单
+dice hoarder endings	dice hoarder	谷歌下拉	结局	内容型
+queen's domain weapons	queen's domain	谷歌下拉	武器表	明确数据库意图
+queen's domain bestiary	queen's domain	谷歌下拉	图鉴	数据库
+queen's domain grimoire	queen's domain	谷歌下拉	魔法表	数据库
+queen's domain walkthrough	queen's domain	谷歌下拉	流程攻略	内容型
+queen's domain pandora blade	queen's domain	谷歌下拉	具体武器	长尾
+booster pack heroes all relics	booster pack heroes	谷歌下拉	遗物数据库	明确数据库意图
+booster pack heroes relics list	booster pack heroes	衍生词	遗物表	同组
+booster pack heroes tier list	booster pack heroes	衍生词	排行	内容型
+booster pack heroes best builds	booster pack heroes	衍生词	配装	内容型
+blacksmith master best layout	blacksmith master	谷歌下拉	最佳布局	可做布局规划器
+blacksmith master layout	blacksmith master	谷歌下拉	布局	同组
+blacksmith master steel ingot	blacksmith master	谷歌下拉	配方	可做配方计算器
+blacksmith master achievements	blacksmith master	谷歌下拉	成就	清单
+blacksmith master blueprints	blacksmith master	谷歌下拉	图纸数据库	数据库
+# 备注：显式工具词的自动补全结果很少或为0（如 blacksmith master layout planner、booster pack heroes relic database、dice hoarder interactive map 均为0条）；真实需求用的是 calculator / exp calculator / card database / card list / weapon list / map / all relics 这些说法。工具站应抢这些「内容型查询」，用交互页承接。
