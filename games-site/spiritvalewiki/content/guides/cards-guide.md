@@ -1,9 +1,9 @@
 ---
-title: "SpiritVale Cards Guide — How to Farm, Slot, and Combine Cards"
-description: "Complete SpiritVale card system guide. Learn how to obtain cards, equip them to your gear, slot plans and stat priorities per class, forge vs exchange math, and farm rare cards efficiently."
+title: "SpiritVale Cards Guide: Farm, Slot & Combine Cards"
+description: "SpiritVale card system guide: how to farm, slot and combine cards, stat priorities, forge vs exchange math, and what the 0.31.0 patch changed."
 category: "Guides"
-version: "EA"
-updated: "2026-08-09"
+version: "EA 0.31.0"
+updated: "2026-12-01"
 keywords: ["SpiritVale cards", "SpiritVale card farming", "SpiritVale card combinations", "SpiritVale card forge", "SpiritVale rare cards", "SpiritVale card system"]
 related:
   - builds-guide
@@ -12,13 +12,33 @@ related:
   - beginner-guide
   - endgame-guide
   - gear-progression
+sources:
+  - tier: "Official"
+    text: "Steam announcement '[0.31.0] Dark Fortress' (August 25, 2026, app 3767850) — the base-class accessory cards and the summon-stat changes summarised below"
+  - tier: "Community"
+    text: "Card farming routes, set bonuses and stat priorities are community-reported from player runs and discussion threads; verify against in-game tooltips"
 ---
 
 # SpiritVale Cards Guide — How to Farm, Slot, and Combine Cards
 
-**SpiritVale EA / Updated: August 9, 2026**
+**SpiritVale EA 0.31.0 / Updated: December 1, 2026**
 
-Cards are the primary horizontal progression system in SpiritVale. There are 227 cards in the game, and a well-optimized card setup can double your effective combat power. This guide covers everything about the card system — from basics to slot plans, upgrade math, and rare card farming routes.
+Cards are the primary horizontal progression system in SpiritVale. A well-optimized card setup can meaningfully raise your effective combat power. This guide covers the card system — basics, slot plans, upgrade math, and rare-card farming routes — and flags what patch 0.31.0 changed.
+
+---
+
+## What 0.31.0 changed for cards and accessories
+
+Patch 0.31.0 "Dark Fortress" (August 25, 2026) added a new set of **base-class accessory cards** and changed summon scaling. These are the official changes that can affect a card plan:
+
+| Change (official 0.31.0) | What it means for cards |
+|---|---|
+| Base-class accessory cards added for **Knight, Scout, Mage, Acolyte, Rogue, Summoner and Warrior** | New accessory-slot options per class; re-check your slot plan before exchanging duplicates |
+| **Summoner** accessory grants **+5 to all summon stats per refine** | Summoner builds gain a scaling accessory line; refine value compounds |
+| **Necronomicon** gains **+1 to all summon stats per refine**; Wraith summon stats shifted (Str 30→45, Luk 45→30) | Summon/necro card priorities shift toward summon stats and the reworked item |
+| **Boss gear drop rates rebalanced** | Boss-farming routes may need fewer runs for the same gear; re-value boss loot against card farming |
+
+> Source: official Steam announcement "[0.31.0] Dark Fortress" (Aug 25, 2026), app 3767850, as compiled on the [Update & Patch Notes guide](/guides/updates-patch-notes). Per-refine numbers are developer-published but not yet community-corroborated; verify in-game tooltips.
 
 ---
 
@@ -194,6 +214,22 @@ Equipping specific card combinations across your gear grants additional set bonu
 3. **Ignoring event cards.** Limited-time events and daily login rewards occasionally grant exclusive cards that beat boss drops of the same rarity — hoard them, they rarely return.
 4. **ASPD overshoot.** Attack speed cards are great until you hit the 193 cap; past it, every ASPD card is dead weight. Re-slot to crit or utility.
 5. **No flex accessory.** Raid bosses have resistances; keeping one spare accessory loaded with a counter-element card costs you nothing and saves wipes.
+
+---
+
+## Card FAQ
+
+**Did 0.31.0 add new cards?**
+It added base-class accessory cards for seven classes (Knight, Scout, Mage, Acolyte, Rogue, Summoner, Warrior) and changed summon scaling (Summoner accessory +5 summon stats per refine; Necronomicon +1; Wraith stats shifted). It did not publish a full new card set.
+
+**Are the 227 cards still accurate?**
+This page no longer asserts an exact card count — the official announcements do not publish one, and community counts change with each patch. Check the in-game collection for the current number.
+
+**Should I exchange duplicate cards?**
+Only spares beyond the copies you actually slot. Exchanging a card you use removes it from your build; see the Forge vs Exchange math above.
+
+**Where do rare cards come from?**
+Boss drops, card exchange, the forge, event drops and daily login rewards; the farming routes section covers the repeatable ones.
 
 ---
 

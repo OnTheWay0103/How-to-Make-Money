@@ -22,6 +22,8 @@ related:
 
 The Mound does not ship a fixed roster of six weapons. The developer's own description of a contract is *"a handful of weapons, a few precious supplies, a single lamp against the oppressive dark"* — and, crucially, *"These are not individual loadouts; they are a shared arsenal."* Which weapons you get is decided per contract, not per player, so the useful question is not "what is the best weapon" but "who takes which piece of the shared rack."
 
+**Quick answer:** Crossbow for stealth and rain, Matchlock Arquebus for burst when your powder is dry, Machete as the reliable melee, Francesca Axe for precision throws, Flintlock Pistol as the panic sidearm, and the Oil Lamp for light and desperation. The rest of this page explains why, including the shared-arsenal rule that makes "best weapon" the wrong question.
+
 **Weapons the developer names directly:** the **Matchlock Arquebus** (*"the most iconic firearm"*), the **Crossbow** (*"brings control to the squad"*), the **Francesca Axe** (*"a weapon of precision"*), the **Machete**, **knives**, **pole weapons**, and the **Oil Lamp** (*"a weapon of desperation"* — throwable). Light sources the game treats as gear include the **torch** and the **lantern**.
 
 > **Not a weapon: the Medallion.** The developer lists it under *"powerful support items like The Medallion to uncover hidden treasures."* Older versions of this page called it a weapon; that was wrong.

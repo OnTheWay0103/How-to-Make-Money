@@ -35,7 +35,7 @@ GSC 与 Adsterra 的「点击」不是同一件事，MUST NOT 相加；「低 CT
 ## 三、每周执行步骤
 
 1. `node scripts/lifecycle-report.mjs --apply`（更新 D 档名单）
-2. `node scripts/portfolio-report.mjs`（生成周报）
+2. `node scripts/portfolio-report.mjs`（生成周报；第 7 节 = 全站 GSC 28 天环比，第 8 节 = 内容更新页观察名单）
 3. 发布到飞书（给本人手机看）：`lark-cli docs +create --doc-format markdown --title "游戏攻略站周报 <日期>" --content @logs/weekly-report-<日期>.md --as user`；把返回的 URL 记进本周周报与台账。
 4. 读周报第 4 节「问题清单」与第 6 节「本周动作」，按下表处理
 5. 处理完在本周周报末尾加一段「执行记录」（做了什么、没做什么、下周接续），commit
@@ -56,6 +56,8 @@ GSC 与 Adsterra 的「点击」不是同一件事，MUST NOT 相加；「低 CT
 | NativeBanner CPM >> SocialBar | 把流量导向攻略页（内链/补高意图攻略），不是加 SocialBar | 广告位只在 layout 挂一次 |
 | 收入 Top5 占比 >50% | 对头部站做「防掉排名」周检（GSC 点击/核心词） | 不要用单站 CPM 给全组合做预算 |
 
+**内容更新页观察**：周报第 8 节固定跟踪最近改过的页面（sephiria weapons/tier-list、spiritvale builds/cards、themound bestiary/weapons）。GSC 数据有 2–3 天延迟，更新当周可能还看不到变化；连续 4 周「未回升」→ 按观察/D 档处理，不再投入。
+
 **升级**：同一问题连续 2 周没改善 → 写进下周周报的「升级」栏，主 Agent 决定是加内容、改结构还是停止投入；MUST NOT 用「下周再看」代替。
 
 ## 五、与现有轮次的关系
@@ -66,6 +68,6 @@ GSC 与 Adsterra 的「点击」不是同一件事，MUST NOT 相加；「低 CT
 
 ## 六、验收
 
-- 周报文件存在且含：总览、广告位结构、问题清单、高机会查询、动作清单、全站明细。
+- 周报文件存在且含：总览、广告位结构、问题清单、高机会查询、动作清单、**全站 GSC 28 天环比**、**内容更新页观察名单**、全站明细。
 - 动作清单每一项都能落到一个命令或一个飞书人工项。
 - 数据取不到时写「不可判定」，MUST NOT 填 0。

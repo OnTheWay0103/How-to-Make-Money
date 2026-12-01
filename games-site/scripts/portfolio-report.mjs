@@ -43,6 +43,10 @@ const gscEnd = new Date(today.getTime() - 2 * 864e5);
 const gscStart = new Date(gscEnd.getTime() - (GSC_DAYS - 1) * 864e5);
 const GSC_START = fmtDate(gscStart);
 const GSC_END = fmtDate(gscEnd);
+const gscPrevEnd = new Date(gscStart.getTime() - 864e5);
+const gscPrevStart = new Date(gscPrevEnd.getTime() - (GSC_DAYS - 1) * 864e5);
+const GSC_PREV_START = fmtDate(gscPrevStart);
+const GSC_PREV_END = fmtDate(gscPrevEnd);
 const TODAY = fmtDate(today);
 
 const dirs = fs.readdirSync(ROOT).filter((d) => d.endsWith('wiki') && fs.statSync(path.join(ROOT, d)).isDirectory());
@@ -130,6 +134,7 @@ await mapLimit(dirs, 4, async (dir) => {
   const ad = adByHost.get(host) || null;
   const gs = gscByUrl.get(url) || null;
   let gsc = null;
+  let gscPrev = null;
   let sitemap = null;
   if (gs && gs.permissionLevel !== 'siteUnverifiedUser') {
     try {
@@ -139,6 +144,11 @@ await mapLimit(dirs, 4, async (dir) => {
     } catch (e) {
       gsc = { error: String(e.message || e).slice(0, 80) };
     }
+    try {
+      const pv = await searchAnalytics(url, { startDate: GSC_PREV_START, endDate: GSC_PREV_END, dimensions: [], rowLimit: 1 });
+      const p = pv.rows?.[0] || { clicks: 0, impressions: 0, ctr: 0, position: null };
+      gscPrev = { clicks: p.clicks, impressions: p.impressions, ctr: p.ctr, position: p.position };
+    } catch {}
     try {
       const maps = await listSitemaps(url);
       const m = maps.find((x) => x.path === `${url}sitemap.xml`) || maps[0] || null;
@@ -157,7 +167,7 @@ await mapLimit(dirs, 4, async (dir) => {
     dir, host,
     pv30: t?.pv ?? 0, users30: t?.users ?? 0, sessions30: t?.sessions ?? 0, pvChange: t?.change ?? null,
     revenue30: ad?.revenue ?? 0, adImpr: ad?.impressions ?? 0, adClicks: ad?.clicks ?? 0,
-    gsc, gscState: gs ? gs.permissionLevel : 'missing', sitemap, guides, zones,
+    gsc, gscPrev, gscState: gs ? gs.permissionLevel : 'missing', sitemap, guides, zones,
   });
 });
 
@@ -169,6 +179,41 @@ for (const r of topByImpr) {
     const q = await searchAnalytics(siteUrlOf(r.host), { startDate: GSC_START, endDate: GSC_END, dimensions: ['query'], rowLimit: 25 });
     for (const row of q.rows || []) queryRows.push({ site: r.host, query: row.keys[0], clicks: row.clicks, impressions: row.impressions, ctr: row.ctr, position: row.position });
   } catch {}
+}
+
+/* ─── 内容更新页观察名单（GSC 当前 28 天 vs 前 28 天）────────────────── */
+const WATCH = [
+  { dir: 'sephiriawiki', page: '/guides/weapons-guide', note: '1.0.31 重写' },
+  { dir: 'sephiriawiki', page: '/tier-list', note: '1.0.31 tier list' },
+  { dir: 'spiritvalewiki', page: '/guides/builds-guide', note: '0.31.0 build 更新' },
+  { dir: 'spiritvalewiki', page: '/guides/cards-guide', note: '0.31.0 cards 更新' },
+  { dir: 'themoundwiki', page: '/guides/enemy-bestiary', note: 'enemies 直答 + FAQ' },
+  { dir: 'themoundwiki', page: '/guides/weapons-guide', note: 'weapons 直答表' },
+];
+async function pageTotals(url, page, start, end) {
+  const expression = url.replace(/\/$/, '') + page;
+  const r = await searchAnalytics(url, {
+    startDate: start,
+    endDate: end,
+    dimensions: [],
+    dimensionFilterGroups: [{ filters: [{ dimension: 'page', operator: 'equals', expression }] }],
+    rowLimit: 1,
+  });
+  const row = r.rows?.[0];
+  return row ? { clicks: row.clicks, impressions: row.impressions, position: row.position } : { clicks: 0, impressions: 0, position: null };
+}
+const watchRows = [];
+for (const w of WATCH) {
+  const url = siteUrlOf(`${w.dir}.vercel.app`);
+  try {
+    const [cur, prev] = await Promise.all([
+      pageTotals(url, w.page, GSC_START, GSC_END),
+      pageTotals(url, w.page, GSC_PREV_START, GSC_PREV_END),
+    ]);
+    watchRows.push({ ...w, cur, prev });
+  } catch (e) {
+    watchRows.push({ ...w, error: String(e.message || e).slice(0, 80) });
+  }
 }
 
 /* ─── D 档名单（读 lifecycle 报告）────────────────────────────────── */
@@ -294,6 +339,38 @@ if (dTier.size) lines.push(`${n++}. D 档（${dTier.size} 站）停止投入：�
 lines.push(`${n++}. 收入结构：若 NativeBanner CPM 显著高于 SocialBar，优先把流量导向攻略页（内链/补高意图攻略），而不是加 SocialBar。`);
 lines.push('');
 
+lines.push('## 7. GSC 28 天环比（全站）', '');
+const movers = rows
+  .filter((r) => r.gsc && !r.gsc.error && r.gscPrev)
+  .map((r) => ({
+    dir: r.dir,
+    clicks: r.gsc.clicks,
+    prevClicks: r.gscPrev.clicks,
+    dClicks: r.gsc.clicks - r.gscPrev.clicks,
+    impr: r.gsc.impressions,
+    prevImpr: r.gscPrev.impressions,
+    pos: r.gsc.position,
+    prevPos: r.gscPrev.position,
+    dPos: r.gsc.position != null && r.gscPrev.position != null ? r.gsc.position - r.gscPrev.position : null,
+  }));
+const topUp = [...movers].sort((a, b) => b.dClicks - a.dClicks).slice(0, 10);
+const topDown = [...movers].sort((a, b) => a.dClicks - b.dClicks).slice(0, 10);
+lines.push('| 站点 | 点击(本28d) | 点击(前28d) | Δ点击 | 排名(本) | 排名(前) | Δ排名 |', '|---|---:|---:|---:|---:|---:|---:|');
+for (const r of topUp) lines.push(`| ↑ ${r.dir} | ${fmt(r.clicks)} | ${fmt(r.prevClicks)} | ${r.dClicks >= 0 ? '+' : ''}${fmt(r.dClicks)} | ${r.pos?.toFixed(1) ?? '—'} | ${r.prevPos?.toFixed(1) ?? '—'} | ${r.dPos == null ? '—' : (r.dPos >= 0 ? '+' : '') + r.dPos.toFixed(1)} |`);
+for (const r of topDown) lines.push(`| ↓ ${r.dir} | ${fmt(r.clicks)} | ${fmt(r.prevClicks)} | ${r.dClicks >= 0 ? '+' : ''}${fmt(r.dClicks)} | ${r.pos?.toFixed(1) ?? '—'} | ${r.prevPos?.toFixed(1) ?? '—'} | ${r.dPos == null ? '—' : (r.dPos >= 0 ? '+' : '') + r.dPos.toFixed(1)} |`);
+lines.push('', '> 排名是 GSC 平均排名，**数字越小越好**；Δ排名为正 = 变差。只列点击变化最大的 10 升 / 10 降。', '');
+
+lines.push('## 8. 内容更新页观察名单（本 28d vs 前 28d）', '');
+lines.push('| 页面 | 更新 | 点击(本/前) | Δ点击 | 曝光(本/前) | 排名(本/前) | Δ排名 | 结论 |', '|---|---|---:|---:|---:|---:|---:|---|');
+for (const w of watchRows) {
+  if (w.error) { lines.push(`| ${w.dir}${w.page} | ${w.note} | — | — | — | — | — | 不可判定 |`); continue; }
+  const dC = w.cur.clicks - w.prev.clicks;
+  const dP = w.cur.position != null && w.prev.position != null ? w.cur.position - w.prev.position : null;
+  const verdict = dC > 0 || (dP != null && dP < -0.5) ? '回升' : dC === 0 && (dP == null || Math.abs(dP) <= 0.5) ? '持平' : '未回升';
+  lines.push(`| ${w.dir}${w.page} | ${w.note} | ${fmt(w.cur.clicks)} / ${fmt(w.prev.clicks)} | ${dC >= 0 ? '+' : ''}${fmt(dC)} | ${fmt(w.cur.impressions)} / ${fmt(w.prev.impressions)} | ${w.cur.position?.toFixed(1) ?? '—'} / ${w.prev.position?.toFixed(1) ?? '—'} | ${dP == null ? '—' : (dP >= 0 ? '+' : '') + dP.toFixed(1)} | ${verdict} |`);
+}
+lines.push('', '> 结论按「点击增加 或 排名改善 >0.5 位」判回升；连续 4 周未回升按 D 档/观察处理。', '');
+
 lines.push('## 附录 A：全站明细', '', '| 站点 | PV | UV | 环比 | GSC曝光 | GSC点击 | CTR | 收入 | 曝光 | eCPM | guides | zones | GSC | 档 |', '|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|---|---|');
 for (const r of sortedByPv) {
   lines.push(`| ${r.dir} | ${fmt(r.pv30)} | ${fmt(r.users30)} | ${r.pvChange == null ? '—' : r.pvChange + '%'} | ${r.gsc && !r.gsc.error ? fmt(r.gsc.impressions) : '—'} | ${r.gsc && !r.gsc.error ? fmt(r.gsc.clicks) : '—'} | ${r.gsc && !r.gsc.error && r.gsc.impressions ? pct(r.gsc.ctr) : '—'} | ${money(r.revenue30)} | ${fmt(r.adImpr)} | ${ecpm(r) == null ? '—' : money(ecpm(r))} | ${r.guides} | ${r.zones.global ? 'G' : '—'}${r.zones.guide ? 'N' : '—'} | ${r.gscState === 'siteOwner' || r.gscState === 'siteFullUser' ? '✓' : r.gscState} | ${dTier.has(r.dir) ? 'D' : ''} |`);
@@ -303,7 +380,7 @@ lines.push('');
 const outPath = OUT || path.join(ROOT, 'logs', `weekly-report-${TODAY}.md`);
 fs.mkdirSync(path.dirname(outPath), { recursive: true });
 fs.writeFileSync(outPath, lines.join('\n'));
-fs.writeFileSync(outPath.replace(/\.md$/, '.json'), JSON.stringify({ generatedAt: new Date().toISOString(), window: { days: DAYS, gsc: [GSC_START, GSC_END] }, totals, placement: placement?.agg ?? null, dTier: [...dTier], rows, queryRows }, null, 2));
+fs.writeFileSync(outPath.replace(/\.md$/, '.json'), JSON.stringify({ generatedAt: new Date().toISOString(), window: { days: DAYS, gsc: [GSC_START, GSC_END], gscPrev: [GSC_PREV_START, GSC_PREV_END] }, totals, placement: placement?.agg ?? null, dTier: [...dTier], rows, queryRows, watchRows }, null, 2));
 
 if (!QUIET) {
   console.log(`✅ 周报：${path.relative(ROOT, outPath)}`);
