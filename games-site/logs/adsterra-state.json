@@ -938,5 +938,15 @@
       "hash": "3bb6286364d4",
       "deployedAt": "2026-12-01T14:40:36.881Z"
     }
+  },
+  "legendofdefenderswiki": {
+    "global": {
+      "hash": "ed31f8ebbe9f",
+      "deployedAt": "2026-12-01T23:21:29.206Z"
+    },
+    "guide": {
+      "hash": "a5b142846189",
+      "deployedAt": "2026-12-01T23:21:29.206Z"
+    }
   }
 }
