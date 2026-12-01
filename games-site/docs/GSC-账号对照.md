@@ -12,7 +12,7 @@
 |---|---|---|---|---|
 | Default | `zhaoq0607@gmail.com` | 0103 zhaoq | **5** | 与本项目无关 |
 | Profile 1 | `zhaocoder550@gmail.com` | coder zhao | **6** | 与本项目无关 |
-| **Profile 2** | **`zhaoq8278@gmail.com`** | 赵强 | **7** | **GSC 主账号**（全部 106 个属性）+ 反馈邮箱 |
+| **Profile 2** | **`zhaoq8278@gmail.com`** | 赵强 | **7** | **GSC 主账号**（全部 GSC 属性，2026-12-02：107 个）+ 反馈邮箱 |
 | Profile 3 | `zhaoq6161@gmail.com` | zhao qiang | **8** | 与本项目无关 |
 
 来源：`~/Library/Application Support/Google/Chrome/Local State` 的 `profile.info_cache`（账号邮箱）+ Chrome→ego 的 profile 导入顺序（2026-11-29 实测，见相关记忆）。
@@ -31,7 +31,7 @@
 3. **重新授权 GSC OAuth 时**：`node scripts/gsc-auth.mjs` 会打印授权 URL 并在本地 8765 等回调。
    MUST 把这行 URL 拿到 **ego Profile 7** 里打开、确认右上角是 `zhaoq8278`，再点允许；
    MUST NOT 直接执行脚本让它 `open` 默认浏览器。
-4. 授权完 MUST 跑 `node scripts/gsc-auth.mjs --status`，**属性数应为 106**；是 0 就是串号，
+4. 授权完 MUST 跑 `node scripts/gsc-auth.mjs --status`，**属性数应与台账 `GSC=是` 行数一致（2026-12-02：107 个属性 / 95 行全对上）**；是 0 就是串号，
    当场重做，不要继续跑提交脚本（它会静默 skip 每个站）。
 5. 新增站点：属性建在 `zhaoq8278` 名下；验证文件从在运营站复制（`public/google12f8715471cef7b7.html`），
    部署后属性验证会立即通过；sitemap 由定时轮自动提交，无需人工。
