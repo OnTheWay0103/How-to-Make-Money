@@ -50,6 +50,7 @@ GSC 与 Adsterra 的「点击」不是同一件事，MUST NOT 相加；「低 CT
 | GSC 属性缺失/未验证 | 建属性/本人在 GSC 点验证 → `gsc-submit-sitemaps.mjs` | 验证只能本人点（API 无 siteverification scope） |
 | 低 CTR（曝光≥500，CTR<1%） | 用周报 5.1 的高曝光查询重写 title（≤60）/description（≤155）/首段直答；1 周后看 CTR | MUST NOT 靠删页/noindex 改 CTR |
 | 排名 4–10 的品牌词（曝光≥200） | 补节 + 内链 + FAQ 结构冲前三 | 比新开站便宜；不降闸门 |
+| 过去 90 天有 GSC 点击的 URL 现在 404/410 且无 301 | 在 `next.config.ts` 补 `statusCode: 301` 到最接近的现页，部署后 curl 验证 | URL 冻结：有曝光/点击的 URL MUST NOT 直接删除 |
 | sitemap lastDownloaded >14 天 | `gsc-submit-sitemaps.mjs --max-age 0 --site <host>` | 提交是幂等的 |
 | D 档（不再维护） | 停止扩词/外链/投入，台账标记；见 `docs/不再维护站点.md` | MUST NOT 删站、下架、改代码 |
 | NativeBanner CPM >> SocialBar | 把流量导向攻略页（内链/补高意图攻略），不是加 SocialBar | 广告位只在 layout 挂一次 |
