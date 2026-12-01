@@ -3,8 +3,12 @@
   "rows": [
     {
       "site": "shiftatmidnightwiki",
-      "types": ["扩充"],
-      "guides": ["night-wont-end-after-entity-guide"],
+      "types": [
+        "扩充"
+      ],
+      "guides": [
+        "night-wont-end-after-entity-guide"
+      ],
       "qa": "PASS",
       "url": "https://shiftatmidnightwiki.vercel.app/guides/night-wont-end-after-entity-guide",
       "verify": "200",
@@ -13,7 +17,9 @@
     },
     {
       "site": "underkeepwiki",
-      "types": ["新建站"],
+      "types": [
+        "新建站"
+      ],
       "guides": [
         "underkeep-beginner-guide",
         "underkeep-classes-guide",
@@ -29,6 +35,27 @@
       "verify": "200",
       "commit": "259cdfbf",
       "words": 13590
+    },
+    {
+      "site": "pitofgoblinwiki",
+      "types": [
+        "新建站"
+      ],
+      "guides": [
+        "pitofgoblin-beginner-guide",
+        "pitofgoblin-enemies-guide",
+        "pitofgoblin-magic-guide",
+        "pitofgoblin-coop-crossplay-guide",
+        "pitofgoblin-food-values-guide",
+        "pitofgoblin-shop-upgrades-guide",
+        "pitofgoblin-patch-notes-guide",
+        "pitofgoblin-faq"
+      ],
+      "qa": "PASS",
+      "url": "https://pitofgoblinwiki.vercel.app/",
+      "verify": "200",
+      "commit": "18f4014d",
+      "words": 10301
     }
   ]
 }
