@@ -557,4 +557,9 @@ export const SITES: SiteConfig[] = [
     propertyId: '566468898',
     gaId: 'G-P3P74TKDWV',
   },
+  {
+    name: 'Legend of Defenders Wiki',
+    propertyId: '566684795',
+    gaId: 'G-4764ZWQG82',
+  },
 ];
