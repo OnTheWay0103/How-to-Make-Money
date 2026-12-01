@@ -289,7 +289,7 @@ if (noZones.length) lines.push(`${n++}. 补 zones：${noZones.map((r) => r.dir).
 if (missingGsc.length || unverified.length) lines.push(`${n++}. 补 GSC：${[...missingGsc, ...unverified].map((r) => r.dir).join('、')} —— 建属性/点验证后 gsc-submit-sitemaps.mjs。`);
 if (lowCtr.length) lines.push(`${n++}. 改低 CTR 站标题与首段：${lowCtr.slice(0, 5).map((r) => r.dir).join('、')} —— 用 5.1 的查询重写 title/description/首段，目标 CTR 翻倍。`);
 if (oppRank.length) lines.push(`${n++}. 冲 4–10 名品牌词：${oppRank.slice(0, 5).map((q) => `\`${q.query}\``).join('、')} —— 补节 + 内链 + FAQ 结构。`);
-if (staleSitemap.length) lines.push(`${n++}. 重提 sitemap：${staleSitemap.map((r) => r.dir).join('、')} —— gsc-submit-sitemaps.mjs --max-age 0 --site <host>。`);
+if (staleSitemap.length) lines.push(`${n++}. 重提 sitemap：${staleSitemap.map((r) => r.dir).join('、')} —— gsc-submit-sitemaps.mjs --max-age 0 --site 站域名。`);
 if (dTier.size) lines.push(`${n++}. D 档（${dTier.size} 站）停止投入：不扩词、不发外链；MUST NOT 删站，按 docs/不再维护站点.md 处理。`);
 lines.push(`${n++}. 收入结构：若 NativeBanner CPM 显著高于 SocialBar，优先把流量导向攻略页（内链/补高意图攻略），而不是加 SocialBar。`);
 lines.push('');

@@ -1,5 +1,7 @@
 # 周度数据复盘 2026-12-01
 
+> 飞书文档：https://jcn5oum2q1jh.feishu.cn/docx/E0cvdunz2oLZl2xwNkKcEjdKn9d
+
 > 窗口：GA4/Adsterra 近 30 天；GSC 2026-11-02 ~ 2026-11-29（28 天）。
 > 口径：PV/UV 取 GA4；GSC 点击/曝光与 Adsterra 点击/曝光分开看，MUST NOT 相加；RPM = 广告收入 ÷ GA4 PV；eCPM = 收入 ÷ Adsterra 曝光。
 > 站点：93 个 V1 目录；GA4 有数据 80 个；D 档（不再维护）8 个。
@@ -158,7 +160,7 @@ beastreincarnationwiki、bombananawiki、crimsonmoonwiki、doloctownwiki、dwarf
 1. 修「有 PV 无收入」：dressmakerwiki —— `node scripts/check-ad-slots.mjs <site> --live`；PV<50 的站先当样本波动观察。
 2. 改低 CTR 站标题与首段：bigwalkwiki、rekawiki、sulfurwiki、bombananawiki、9kingswiki —— 用 5.1 的查询重写 title/description/首段，目标 CTR 翻倍。
 3. 冲 4–10 名品牌词：`casualties unknown multiplayer`、`nivalis nights`、`moonlight peaks wiki`、`norbert shift at midnight`、`the mound` —— 补节 + 内链 + FAQ 结构。
-4. 重提 sitemap：casualtiesunknownwiki、silverpineswiki —— gsc-submit-sitemaps.mjs --max-age 0 --site <host>。
+4. 重提 sitemap：casualtiesunknownwiki、silverpineswiki —— gsc-submit-sitemaps.mjs --max-age 0 --site 站域名。
 5. D 档（8 站）停止投入：不扩词、不发外链；MUST NOT 删站，按 docs/不再维护站点.md 处理。
 6. 收入结构：若 NativeBanner CPM 显著高于 SocialBar，优先把流量导向攻略页（内链/补高意图攻略），而不是加 SocialBar。
 

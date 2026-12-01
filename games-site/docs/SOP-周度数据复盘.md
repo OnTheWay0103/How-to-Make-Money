@@ -36,9 +36,10 @@ GSC 与 Adsterra 的「点击」不是同一件事，MUST NOT 相加；「低 CT
 
 1. `node scripts/lifecycle-report.mjs --apply`（更新 D 档名单）
 2. `node scripts/portfolio-report.mjs`（生成周报）
-3. 读周报第 4 节「问题清单」与第 6 节「本周动作」，按下表处理
-4. 处理完在本周周报末尾加一段「执行记录」（做了什么、没做什么、下周接续），commit
-5. 若某个阈值连续 2 周触发，按第四节「升级」处理
+3. 发布到飞书（给本人手机看）：`lark-cli docs +create --doc-format markdown --title "游戏攻略站周报 <日期>" --content @logs/weekly-report-<日期>.md --as user`；把返回的 URL 记进本周周报与台账。
+4. 读周报第 4 节「问题清单」与第 6 节「本周动作」，按下表处理
+5. 处理完在本周周报末尾加一段「执行记录」（做了什么、没做什么、下周接续），commit
+6. 若某个阈值连续 2 周触发，按第四节「升级」处理
 
 ## 四、问题 → 动作
 
