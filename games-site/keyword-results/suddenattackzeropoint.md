@@ -1,8 +1,8 @@
 # Sudden Attack Zero Point — Google Suggest 关键词
 
-> 采集日期: 2026-11-26 | 原始建议: 248 | 去重: 122 | 有效词条数: 41 | 独立词数: 41（近重复变体 0） | 噪声率: 66.4% | 品牌锚定率: 33.6%
+> 采集日期: 2026-12-02 | 原始建议: 255 | 去重: 120 | 有效词条数: 44 | 独立词数: 44（近重复变体 0） | 噪声率: 63.3% | 品牌锚定率: 36.7%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `Sudden Attack Zero Point`，--resolve suggestqueries.google.com:443:172.253.158.139）
+> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `Sudden Attack Zero Point`，--resolve suggestqueries.google.com:443:142.251.12.101）
 > 别名: — | 品类: shooter
 
 ## 采集覆盖（证据链）
@@ -13,7 +13,7 @@
 | 品牌+game | `Sudden Attack Zero Point game` | 200 | 9 |
 | 后缀:release date | `Sudden Attack Zero Point release date` | 200 | 11 |
 | 后缀:mods | `Sudden Attack Zero Point mods` | 200 | 9 |
-| 后缀:weapons | `Sudden Attack Zero Point weapons` | 200 | 7 |
+| 后缀:weapons | `Sudden Attack Zero Point weapons` | 200 | 6 |
 | 后缀:maps | `Sudden Attack Zero Point maps` | 200 | 9 |
 | 后缀:game modes | `Sudden Attack Zero Point game modes` | 200 | 5 |
 | 后缀:settings | `Sudden Attack Zero Point settings` | 200 | 7 |
@@ -34,17 +34,17 @@
 | 二阶:release | `Sudden Attack Zero Point release` | 200 | 10 |
 | 二阶:date | `Sudden Attack Zero Point date` | 200 | 9 |
 | 二阶:demo | `Sudden Attack Zero Point demo` | 200 | 10 |
+| 二阶:hack | `Sudden Attack Zero Point hack` | 200 | 11 |
 | 二阶:player | `Sudden Attack Zero Point player` | 200 | 9 |
 | 二阶:aimbot | `Sudden Attack Zero Point aimbot` | 200 | 6 |
 | 二阶:best | `Sudden Attack Zero Point best` | 200 | 7 |
 | 二阶:charts | `Sudden Attack Zero Point charts` | 200 | 10 |
-| 二阶:cheats | `Sudden Attack Zero Point cheats` | 200 | 8 |
+| 二阶:cheat | `Sudden Attack Zero Point cheat` | 200 | 10 |
 | 二阶:config | `Sudden Attack Zero Point config` | 200 | 6 |
 | 二阶:controller | `Sudden Attack Zero Point controller` | 200 | 7 |
 | 二阶:count | `Sudden Attack Zero Point count` | 200 | 7 |
-| 二阶:discord | `Sudden Attack Zero Point discord` | 200 | 5 |
 
-## 有效关键词（41 条，其中近重复变体 0 条）
+## 有效关键词（44 条，其中近重复变体 0 条）
 
 > 「来源」= 这个词由哪一轮锚定采到；同一词可能来自多轮，全部列出。
 
@@ -64,7 +64,7 @@
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
-| sudden attack zero point mod | google_suggest:后缀:mods | 4 核心机制/Boss |  |
+| sudden attack zero point mod | google_suggest:二阶:hack<br>google_suggest:后缀:mods | 4 核心机制/Boss |  |
 
 ### Maps（2）
 
@@ -72,6 +72,12 @@
 |---|---|---|---|
 | sudden attack zero point maps | google_suggest:二阶:charts | 4 核心机制/Boss |  |
 | sudden attack zero point road map | google_suggest:后缀:maps | 4 核心机制/Boss |  |
+
+### Modes/Missions（1）
+
+| 关键词 | 来源 | 页型 | 备注 |
+|---|---|---|---|
+| sudden attack zero point vampire mode | google_suggest:裸词 | 4 核心机制/Boss |  |
 
 ### Settings/Controls（3）
 
@@ -81,7 +87,7 @@
 | sudden attack zero point controller support | google_suggest:二阶:controller<br>google_suggest:后缀:controls | 4 核心机制/Boss |  |
 | sudden attack zero point settings | google_suggest:二阶:config | 4 核心机制/Boss |  |
 
-### Info/发售平台（21）
+### Info/发售平台（20）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
@@ -95,7 +101,6 @@
 | sudden attack zero point release date | google_suggest:二阶:release<br>google_suggest:裸词 | 5 FAQ |  |
 | sudden attack zero point release date 2026 | google_suggest:二阶:date<br>google_suggest:二阶:release<br>google_suggest:后缀:release date | 5 FAQ |  |
 | sudden attack zero point release date reddit | google_suggest:二阶:date<br>google_suggest:二阶:release<br>google_suggest:后缀:reddit<br>google_suggest:后缀:release date | 5 FAQ |  |
-| sudden attack zero point roadmap | google_suggest:裸词 | 4 核心机制/Boss |  |
 | sudden attack zero point steam | google_suggest:裸词 | 5 FAQ |  |
 | sudden attack zero point steam charts | google_suggest:二阶:charts<br>google_suggest:探针:steam<br>google_suggest:裸词 | 5 FAQ |  |
 | sudden attack zero point steam db | google_suggest:探针:steam | 5 FAQ |  |
@@ -103,26 +108,29 @@
 | sudden attack zero point steam player count | google_suggest:二阶:count<br>google_suggest:二阶:player<br>google_suggest:探针:steam | 5 FAQ |  |
 | sudden attack zero point steam release date | google_suggest:二阶:date<br>google_suggest:二阶:release<br>google_suggest:后缀:release date<br>google_suggest:探针:steam | 5 FAQ |  |
 | sudden attack zero point steam stats | google_suggest:探针:steam | 5 FAQ |  |
-| sudden attack zero point system requirements | google_suggest:裸词 | 5 FAQ |  |
+| sudden attack zero point update | google_suggest:裸词 | 待定 |  |
 | sudden attack zero point wikipedia | google_suggest:后缀:wiki | 待定 |  |
 | when does sudden attack zero point release | google_suggest:二阶:release | 5 FAQ |  |
 
-### Other（12）
+### Other（15）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
+| hack para sudden attack zero point | google_suggest:二阶:hack | 待定 |  |
 | sudden attack zero point aimbot | google_suggest:裸词 | 待定 |  |
-| sudden attack zero point anti cheat | google_suggest:二阶:cheats | 待定 |  |
-| sudden attack zero point cheats | google_suggest:裸词 | 待定 |  |
+| sudden attack zero point anti cheat | google_suggest:二阶:cheat<br>google_suggest:二阶:hack | 待定 |  |
+| sudden attack zero point cheat | google_suggest:二阶:hack<br>google_suggest:裸词 | 待定 |  |
+| sudden attack zero point cheater | google_suggest:二阶:cheat | 待定 |  |
 | sudden attack zero point discord | google_suggest:裸词 | 待定 |  |
 | sudden attack zero point game engine | google_suggest:品牌+game | 待定 |  |
 | sudden attack zero point gameplay | google_suggest:品牌+game<br>google_suggest:裸词 | 待定 |  |
-| sudden attack zero point hack | google_suggest:二阶:aimbot<br>google_suggest:二阶:cheats | 待定 |  |
-| sudden attack zero point hacks | google_suggest:后缀:mods<br>google_suggest:裸词 | 待定 |  |
+| sudden attack zero point hack | google_suggest:二阶:aimbot<br>google_suggest:二阶:cheat<br>google_suggest:裸词 | 待定 |  |
+| sudden attack zero point hackers | google_suggest:二阶:hack | 待定 |  |
+| sudden attack zero point hacks | google_suggest:后缀:mods | 待定 |  |
 | sudden attack zero point player count | google_suggest:二阶:count<br>google_suggest:二阶:player<br>google_suggest:裸词 | 待定 |  |
 | sudden attack zero point players | google_suggest:二阶:player | 待定 |  |
 | sudden attack zero point ranks | google_suggest:裸词 | 待定 |  |
-| sudden attack zero point wall hack | google_suggest:二阶:aimbot<br>google_suggest:二阶:cheats<br>google_suggest:裸词 | 待定 |  |
+| sudden attack zero point wall hack | google_suggest:二阶:aimbot<br>google_suggest:二阶:cheat<br>google_suggest:二阶:hack<br>google_suggest:裸词 | 待定 |  |
 
 ## 噪声词（已剔除）
 
@@ -131,15 +139,11 @@
 | 100 attack zero damage | 同名/系列混淆 |
 | aimbot 0 | 近音回退/无关 |
 | best defense against zero day attacks | 同名/系列混淆 |
-| cheats zero sievert | 同名/系列混淆 |
 | controller zero delay | 同名/系列混淆 |
-| discord zero day attack | 同名/系列混淆 |
-| discord zero day vulnerability | 同名/系列混淆 |
 | famous zero day attacks | 同名/系列混淆 |
 | how many first responders died in the 9/11 attack | 同名/系列混淆 |
 | how many planes crashed in 9/11 attack | 同名/系列混淆 |
 | how to play sudden attack in north america | 同名/系列混淆 |
-| is an unarmed strike a weapon attack | 同名/系列混淆 |
 | maps attack | 同名/系列混淆 |
 | ps5 attacks | 近音回退/无关 |
 | ps5 sudden power off | 同名/系列混淆 |
@@ -185,7 +189,6 @@
 | zero day vulnerability vs zero day attack | 同名/系列混淆 |
 | zero delay controller settings | 同名/系列混淆 |
 | zero division cheats | 同名/系列混淆 |
-| zero end cheats | 同名/系列混淆 |
 | zero hit points | 同名/系列混淆 |
 | zero hour aimbot | 同名/系列混淆 |
 | zero maps | 同名/系列混淆 |

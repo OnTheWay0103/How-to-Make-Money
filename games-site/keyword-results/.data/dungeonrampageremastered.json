@@ -44,6 +44,21 @@
       "noiseRate": 1,
       "anchorRate": 0,
       "newKeywords": 0
+    },
+    {
+      "at": "2026-12-01T20:31:07.011Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 154,
+      "dedup": 34,
+      "valid": 13,
+      "independent": 13,
+      "variants": 0,
+      "noise": 21,
+      "noiseRate": 0.6176,
+      "anchorRate": 0.3824,
+      "newKeywords": 13
     }
   ],
   "keywords": {
@@ -193,11 +208,150 @@
       "firstSeen": "2026-11-04",
       "lastSeen": "2026-11-04",
       "variantOf": null
+    },
+    "dungeon rampage remastered build": {
+      "category": "Build/Class",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "dungeon rampage remastered cheat": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "dungeon rampage remastered cheat engine": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cheat",
+        "google_suggest:二阶:engine",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "dungeon rampage remastered discord": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "dungeon rampage remastered gameplay": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "dungeon rampage remastered hack": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cheat",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "dungeon rampage remastered reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "dungeon rampage remastered review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "dungeon rampage remastered steam charts": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:charts",
+        "google_suggest:探针:steam",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "dungeon rampage remastered steam key": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:key",
+        "google_suggest:探针:steam",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "dungeon rampage remastered steamdb": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "dungeon rampage remastered tier list": {
+      "category": "Tier List",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:tier",
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "dungeon rampage remastered trainer": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
     }
   },
   "aliases": [
     "Dungeon Rampage"
   ],
   "locale": "en",
-  "updatedAt": "2026-11-10T16:27:44.416Z"
+  "updatedAt": "2026-12-01T20:31:07.011Z"
 }

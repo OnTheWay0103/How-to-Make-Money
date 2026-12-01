@@ -1,0 +1,797 @@
+{
+  "slug": "carflipper",
+  "game": "Car Flipper",
+  "runs": [
+    {
+      "at": "2026-12-01T20:34:33.427Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 219,
+      "dedup": 150,
+      "valid": 71,
+      "independent": 64,
+      "variants": 7,
+      "noise": 79,
+      "noiseRate": 0.5267,
+      "anchorRate": 0.4733,
+      "newKeywords": 71
+    }
+  ],
+  "keywords": {
+    "all car flipper codes": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:codes"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "average car flipper salary": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:salary"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "best car flipper game": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "car flipper car mechanic simulator 2021": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:simulator"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "car flipper cheat engine": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:glitch"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "car flipper codes": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "car flipper codes august": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:codes"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "car flipper codes august 2026": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:codes"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "car flipper codes july": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:codes"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "car flipper codes july 2026": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:codes"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "car flipper codes june 2026": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:codes"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "car flipper codes roblox 2026": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:codes"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "car flipper codes wiki": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:codes",
+        "google_suggest:后缀:wiki"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "car flipper discord": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "car flipper game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:探针:steam",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "car flipper game codes": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:games",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "car flipper game price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "car flipper game roblox": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:games",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "car flipper game roblox codes": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:games",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "car flipper game steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:games",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "car flipper gameplay": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "car flipper games": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:gameplay",
+        "google_suggest:后缀:mods",
+        "google_suggest:后缀:multiplayer",
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "car flipper gta": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:glitch"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "car flipper guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:tips"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "car flipper machine": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:money",
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "car flipper meaning": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:name",
+        "google_suggest:后缀:how to",
+        "google_suggest:后缀:money",
+        "google_suggest:后缀:price",
+        "google_suggest:后缀:wiki",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "car flipper mods": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "car flipper money glitch": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:glitch",
+        "google_suggest:后缀:money"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "car flipper multiplayer": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "car flipper mythical codes": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:codes"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "car flipper name": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:meaning",
+        "google_suggest:后缀:wiki"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "car flipper nintendo switch": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:name",
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "car flipper price steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "car flipper ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "car flipper roblox codes 2026": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:roblox",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": "car flipper codes roblox 2026"
+    },
+    "car flipper roblox discord": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:roblox"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "car flipper roblox discord server": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:discord",
+        "google_suggest:二阶:roblox"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "car flipper roblox drift": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:roblox"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "car flipper roblox game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:roblox"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": "car flipper game roblox"
+    },
+    "car flipper roblox money glitch": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:glitch",
+        "google_suggest:二阶:roblox"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "car flipper roblox script": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:roblox"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "car flipper roblox secrets": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:roblox"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "car flipper roblox wiki": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:roblox"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "car flipper salary": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:gameplay",
+        "google_suggest:二阶:glitch",
+        "google_suggest:二阶:machine",
+        "google_suggest:二阶:name",
+        "google_suggest:后缀:mods",
+        "google_suggest:后缀:money",
+        "google_suggest:后缀:multiplayer",
+        "google_suggest:后缀:price",
+        "google_suggest:后缀:wiki",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "car flipper scams": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:money"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "car flipper script roblox": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": "car flipper roblox script"
+    },
+    "car flipper simulator": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:gameplay",
+        "google_suggest:后缀:mods",
+        "google_suggest:后缀:multiplayer",
+        "google_suggest:探针:steam",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "car flipper simulator 2024": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:simulator"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "car flipper simulator 2024 review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:simulator"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "car flipper simulator 2024 switch": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:simulator",
+        "google_suggest:二阶:switch",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "car flipper simulator 2024 switch review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:simulator",
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "car flipper simulator 2025": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:simulator"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "car flipper simulator 25": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:simulator"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "car flipper simulator 25 steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:simulator",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "car flipper simulator codes": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:simulator"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "car flipper simulator roblox codes": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:simulator"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "car flipper simulator steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:simulator",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "car flipper simulator switch": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:simulator",
+        "google_suggest:二阶:switch",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "car flipper steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "car flipper steam cheats": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "car flipper steam game": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": "car flipper game steam"
+    },
+    "car flipper steam price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": "car flipper price steam"
+    },
+    "car flipper steamdb": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "car flipper switch": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:glitch",
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "car flipper tool dusty trip": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:tips"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "car flipper usa": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "car flipper wiki roblox": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:wiki"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": "car flipper roblox wiki"
+    },
+    "how much does a car flipper make a year": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:salary"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "polish car flipper game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "roblox car flipper money glitch": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:money"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": "car flipper roblox money glitch"
+    },
+    "what is a car flipper": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:discord",
+        "google_suggest:二阶:gameplay",
+        "google_suggest:二阶:glitch",
+        "google_suggest:二阶:machine",
+        "google_suggest:二阶:meaning",
+        "google_suggest:二阶:name",
+        "google_suggest:二阶:switch",
+        "google_suggest:后缀:guide",
+        "google_suggest:后缀:how to",
+        "google_suggest:后缀:mods",
+        "google_suggest:后缀:money",
+        "google_suggest:后缀:multiplayer",
+        "google_suggest:后缀:price",
+        "google_suggest:后缀:reddit",
+        "google_suggest:后缀:tips",
+        "google_suggest:后缀:wiki",
+        "google_suggest:探针:ps5",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-01T20:34:33.427Z"
+}

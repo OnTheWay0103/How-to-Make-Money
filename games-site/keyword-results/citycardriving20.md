@@ -1,8 +1,8 @@
 # City Car Driving 2.0 — Google Suggest 关键词
 
-> 采集日期: 2026-11-26 | 原始建议: 276 | 去重: 127 | 有效词条数: 59 | 独立词数: 59（近重复变体 0） | 噪声率: 53.5% | 品牌锚定率: 46.5%
+> 采集日期: 2026-12-02 | 原始建议: 277 | 去重: 126 | 有效词条数: 59 | 独立词数: 59（近重复变体 0） | 噪声率: 53.2% | 品牌锚定率: 46.8%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `City Car Driving 2.0`，--resolve suggestqueries.google.com:443:172.253.158.101）
+> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `City Car Driving 2.0`，--resolve suggestqueries.google.com:443:172.253.158.138）
 > 别名: — | 品类: sim
 
 ## 采集覆盖（证据链）
@@ -12,7 +12,7 @@
 | 裸词 | `City Car Driving 2.0` | 200 | 15 |
 | 品牌+game | `City Car Driving 2.0 game` | 200 | 15 |
 | 后缀:release date | `City Car Driving 2.0 release date` | 200 | 13 |
-| 后缀:guide | `City Car Driving 2.0 guide` | 200 | 11 |
+| 后缀:guide | `City Car Driving 2.0 guide` | 200 | 10 |
 | 后缀:tips | `City Car Driving 2.0 tips` | 200 | 0 |
 | 后缀:money | `City Car Driving 2.0 money` | 200 | 8 |
 | 后缀:wiki | `City Car Driving 2.0 wiki` | 200 | 8 |
@@ -34,15 +34,15 @@
 | 二阶:date | `City Car Driving 2.0 date` | 200 | 10 |
 | 二阶:release | `City Car Driving 2.0 release` | 200 | 15 |
 | 二阶:review | `City Car Driving 2.0 review` | 200 | 12 |
+| 二阶:android | `City Car Driving 2.0 android` | 200 | 7 |
 | 二阶:car | `City Car Driving 2.0 car` | 200 | 15 |
-| 二阶:gameplay | `City Car Driving 2.0 gameplay` | 200 | 12 |
+| 二阶:gameplay | `City Car Driving 2.0 gameplay` | 200 | 13 |
 | 二阶:beta | `City Car Driving 2.0 beta` | 200 | 8 |
 | 二阶:download | `City Car Driving 2.0 download` | 200 | 5 |
 | 二阶:early | `City Car Driving 2.0 early` | 200 | 7 |
 | 二阶:epic | `City Car Driving 2.0 epic` | 200 | 8 |
 | 二阶:games | `City Car Driving 2.0 games` | 200 | 14 |
 | 二阶:mac | `City Car Driving 2.0 mac` | 200 | 11 |
-| 二阶:manual | `City Car Driving 2.0 manual` | 200 | 6 |
 
 ## 有效关键词（59 条，其中近重复变体 0 条）
 
@@ -73,7 +73,7 @@
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
-| city car driving 2.0 multiplayer | google_suggest:二阶:beta<br>google_suggest:二阶:gameplay<br>google_suggest:二阶:mac<br>google_suggest:二阶:manual<br>google_suggest:后缀:best layout<br>google_suggest:后缀:demo<br>google_suggest:后缀:guide<br>google_suggest:后缀:money<br>google_suggest:后缀:reddit<br>google_suggest:后缀:tier list<br>google_suggest:后缀:wiki<br>google_suggest:探针:characters<br>google_suggest:探针:skills | 5 FAQ |  |
+| city car driving 2.0 multiplayer | google_suggest:二阶:android<br>google_suggest:二阶:beta<br>google_suggest:二阶:gameplay<br>google_suggest:二阶:mac<br>google_suggest:后缀:best layout<br>google_suggest:后缀:demo<br>google_suggest:后缀:guide<br>google_suggest:后缀:money<br>google_suggest:后缀:reddit<br>google_suggest:后缀:tier list<br>google_suggest:后缀:wiki<br>google_suggest:探针:characters<br>google_suggest:探针:skills | 5 FAQ |  |
 
 ### Info/发售平台（22）
 
@@ -84,11 +84,11 @@
 | city car driving 2.0 early access | google_suggest:二阶:early<br>google_suggest:二阶:epic<br>google_suggest:二阶:release<br>google_suggest:后缀:money<br>google_suggest:后缀:release date<br>google_suggest:后缀:unlock<br>google_suggest:后缀:update<br>google_suggest:探针:skills | 5 FAQ |  |
 | city car driving 2.0 game size | google_suggest:二阶:games<br>google_suggest:品牌+game | 5 FAQ |  |
 | city car driving 2.0 pc steam | google_suggest:探针:steam | 5 FAQ |  |
-| city car driving 2.0 price | google_suggest:二阶:beta<br>google_suggest:二阶:early<br>google_suggest:二阶:gameplay<br>google_suggest:二阶:mac<br>google_suggest:二阶:manual<br>google_suggest:二阶:release<br>google_suggest:二阶:review<br>google_suggest:后缀:best layout<br>google_suggest:后缀:demo<br>google_suggest:后缀:guide<br>google_suggest:后缀:money<br>google_suggest:后缀:reddit<br>google_suggest:后缀:release date<br>google_suggest:后缀:tier list<br>google_suggest:后缀:unlock<br>google_suggest:探针:characters<br>google_suggest:探针:ps5<br>google_suggest:探针:skills<br>google_suggest:探针:steam | 5 FAQ |  |
+| city car driving 2.0 price | google_suggest:二阶:beta<br>google_suggest:二阶:early<br>google_suggest:二阶:gameplay<br>google_suggest:二阶:mac<br>google_suggest:二阶:release<br>google_suggest:二阶:review<br>google_suggest:后缀:best layout<br>google_suggest:后缀:demo<br>google_suggest:后缀:guide<br>google_suggest:后缀:money<br>google_suggest:后缀:reddit<br>google_suggest:后缀:release date<br>google_suggest:后缀:tier list<br>google_suggest:后缀:unlock<br>google_suggest:探针:characters<br>google_suggest:探针:ps5<br>google_suggest:探针:skills<br>google_suggest:探针:steam | 5 FAQ |  |
 | city car driving 2.0 ps5 | google_suggest:裸词 | 5 FAQ |  |
-| city car driving 2.0 reddit | google_suggest:二阶:beta<br>google_suggest:二阶:early<br>google_suggest:二阶:epic<br>google_suggest:二阶:mac<br>google_suggest:二阶:release<br>google_suggest:二阶:review<br>google_suggest:后缀:best layout<br>google_suggest:后缀:demo<br>google_suggest:后缀:guide<br>google_suggest:后缀:money<br>google_suggest:后缀:multiplayer<br>google_suggest:后缀:release date<br>google_suggest:后缀:tier list<br>google_suggest:后缀:unlock<br>google_suggest:后缀:update<br>google_suggest:后缀:wiki<br>google_suggest:探针:characters<br>google_suggest:探针:skills<br>google_suggest:探针:steam<br>google_suggest:裸词 | 待定 |  |
+| city car driving 2.0 reddit | google_suggest:二阶:android<br>google_suggest:二阶:beta<br>google_suggest:二阶:early<br>google_suggest:二阶:epic<br>google_suggest:二阶:mac<br>google_suggest:二阶:release<br>google_suggest:二阶:review<br>google_suggest:后缀:best layout<br>google_suggest:后缀:demo<br>google_suggest:后缀:guide<br>google_suggest:后缀:money<br>google_suggest:后缀:multiplayer<br>google_suggest:后缀:release date<br>google_suggest:后缀:tier list<br>google_suggest:后缀:unlock<br>google_suggest:后缀:update<br>google_suggest:后缀:wiki<br>google_suggest:探针:characters<br>google_suggest:探针:skills<br>google_suggest:探针:steam<br>google_suggest:裸词 | 待定 |  |
 | city car driving 2.0 release | google_suggest:二阶:date | 5 FAQ |  |
-| city car driving 2.0 release date | google_suggest:二阶:date<br>google_suggest:二阶:early<br>google_suggest:二阶:manual<br>google_suggest:二阶:release<br>google_suggest:二阶:review<br>google_suggest:后缀:guide<br>google_suggest:后缀:money<br>google_suggest:后缀:price<br>google_suggest:后缀:tier list<br>google_suggest:后缀:update<br>google_suggest:探针:ps5<br>google_suggest:裸词 | 5 FAQ |  |
+| city car driving 2.0 release date | google_suggest:二阶:android<br>google_suggest:二阶:date<br>google_suggest:二阶:early<br>google_suggest:二阶:release<br>google_suggest:二阶:review<br>google_suggest:后缀:guide<br>google_suggest:后缀:money<br>google_suggest:后缀:price<br>google_suggest:后缀:tier list<br>google_suggest:后缀:update<br>google_suggest:探针:ps5<br>google_suggest:裸词 | 5 FAQ |  |
 | city car driving 2.0 release date 2026 | google_suggest:二阶:date<br>google_suggest:二阶:release<br>google_suggest:后缀:release date | 5 FAQ |  |
 | city car driving 2.0 release date reddit | google_suggest:二阶:date<br>google_suggest:二阶:release<br>google_suggest:后缀:reddit<br>google_suggest:后缀:release date | 5 FAQ |  |
 | city car driving 2.0 review | google_suggest:裸词 | 5 FAQ |  |
@@ -107,7 +107,8 @@
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
 | city car driving 2.0 all cars | google_suggest:二阶:car | 待定 |  |
-| city car driving 2.0 beta | google_suggest:二阶:gameplay<br>google_suggest:后缀:best layout<br>google_suggest:后缀:demo<br>google_suggest:后缀:unlock<br>google_suggest:后缀:update<br>google_suggest:探针:steam | 待定 |  |
+| city car driving 2.0 android | google_suggest:裸词 | 待定 |  |
+| city car driving 2.0 beta | google_suggest:二阶:android<br>google_suggest:二阶:gameplay<br>google_suggest:后缀:best layout<br>google_suggest:后缀:demo<br>google_suggest:后缀:unlock<br>google_suggest:后缀:update<br>google_suggest:探针:steam | 待定 |  |
 | city car driving 2.0 car list | google_suggest:二阶:car<br>google_suggest:裸词 | 待定 |  |
 | city car driving 2.0 cargo license | google_suggest:二阶:car | 待定 |  |
 | city car driving 2.0 cargo transport license | google_suggest:二阶:car | 待定 |  |
@@ -122,7 +123,7 @@
 | city car driving 2.0 gameplay | google_suggest:二阶:review<br>google_suggest:后缀:best layout<br>google_suggest:品牌+game<br>google_suggest:探针:characters<br>google_suggest:探针:ps5<br>google_suggest:探针:steam<br>google_suggest:裸词 | 待定 |  |
 | city car driving 2.0 instant gaming | google_suggest:二阶:gameplay | 待定 |  |
 | city car driving 2.0 latest version | google_suggest:二阶:release | 待定 |  |
-| city car driving 2.0 mac | google_suggest:二阶:beta<br>google_suggest:二阶:epic<br>google_suggest:二阶:manual<br>google_suggest:后缀:guide<br>google_suggest:后缀:update | 待定 |  |
+| city car driving 2.0 mac | google_suggest:二阶:android<br>google_suggest:二阶:beta<br>google_suggest:二阶:epic<br>google_suggest:后缀:guide<br>google_suggest:后缀:update | 待定 |  |
 | city car driving 2.0 macos | google_suggest:二阶:mac | 待定 |  |
 | city car driving 2.0 manual | google_suggest:后缀:guide | 待定 |  |
 | city car driving 2.0 money cheat | google_suggest:后缀:money | 待定 |  |
@@ -133,7 +134,6 @@
 | city car driving 2.0 vehicles | google_suggest:二阶:car | 待定 |  |
 | city car driving 2.0 vr | google_suggest:二阶:epic<br>google_suggest:二阶:review<br>google_suggest:后缀:price<br>google_suggest:裸词 | 待定 |  |
 | city car driving 2.0 vr support | google_suggest:裸词 | 待定 |  |
-| city car driving 2.0 vs 1 | google_suggest:裸词 | 待定 |  |
 | city car driving 2.0 vs city car driving | google_suggest:二阶:car | 待定 |  |
 | games like city car driving 2.0 | google_suggest:二阶:games<br>google_suggest:品牌+game | 待定 |  |
 
@@ -146,6 +146,7 @@
 | city car driver 2.0 ps5 | 同名/系列混淆 |
 | city car driving 1 vs 2 reddit | 同名/系列混淆 |
 | city car driving 2 all cars | 同名/系列混淆 |
+| city car driving 2 android | 同名/系列混淆 |
 | city car driving 2 beta | 同名/系列混淆 |
 | city car driving 2 beta test | 同名/系列混淆 |
 | city car driving 2 buy car | 同名/系列混淆 |
@@ -190,9 +191,7 @@
 | city car driving free download for android | 同名/系列混淆 |
 | city car driving free download latest version | 同名/系列混淆 |
 | city car driving free download mobile | 同名/系列混淆 |
-| city car driving manual | 同名/系列混淆 |
 | city car driving minimum requirements | 同名/系列混淆 |
-| city car driving multiplayer | 同名/系列混淆 |
 | city car driving multiplayer 2023 | 同名/系列混淆 |
 | city car driving ps2 | 同名/系列混淆 |
 | city car driving ps5 download | 同名/系列混淆 |
@@ -203,7 +202,7 @@
 | city car driving wiki | 同名/系列混淆 |
 | city car driving wikipedia | 同名/系列混淆 |
 | how much is honda city 2019 | 同名/系列混淆 |
-| how to drive in city car driving | 同名/系列混淆 |
+| is city car driving multiplayer | 同名/系列混淆 |
 | is city car driving worth it | 同名/系列混淆 |
 | is city driving bad for your car | 同名/系列混淆 |
 | safest city car uk | 同名/系列混淆 |

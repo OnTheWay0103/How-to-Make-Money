@@ -16,6 +16,21 @@
       "noiseRate": 0.8537,
       "anchorRate": 0.1463,
       "newKeywords": 6
+    },
+    {
+      "at": "2026-12-01T20:33:25.073Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 173,
+      "dedup": 129,
+      "valid": 30,
+      "independent": 30,
+      "variants": 0,
+      "noise": 99,
+      "noiseRate": 0.7674,
+      "anchorRate": 0.2326,
+      "newKeywords": 25
     }
   ],
   "keywords": {
@@ -23,10 +38,17 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:后缀:release date"
+        "google_suggest:二阶:android",
+        "google_suggest:二阶:gameplay",
+        "google_suggest:二阶:hero",
+        "google_suggest:二阶:heroes",
+        "google_suggest:后缀:characters",
+        "google_suggest:后缀:demo",
+        "google_suggest:后缀:release date",
+        "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "legend of defenders android": {
@@ -36,17 +58,18 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "legend of defenders game": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:gameplay",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "legend of defenders gameplay": {
@@ -56,7 +79,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "legend of defenders release date": {
@@ -76,11 +99,276 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "legend of defenders best build": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "legend of defenders best builds": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:builds"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "legend of defenders best captain": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "legend of defenders best hero": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "legend of defenders best heroes": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:hero",
+        "google_suggest:二阶:heroes"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "legend of defenders best setup": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "legend of defenders best team": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "legend of defenders best units": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "legend of defenders builds": {
+      "category": "Build/Class",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "legend of defenders cheat engine table": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cheat"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "legend of defenders cheat table": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cheat",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "legend of defenders demon lord tower": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:demon",
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "legend of defenders discord": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "legend of defenders guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "legend of defenders guides": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:builds",
+        "google_suggest:二阶:list",
+        "google_suggest:后缀:tips"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "legend of defenders hero tier list": {
+      "category": "Tier List",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:hero",
+        "google_suggest:二阶:heroes",
+        "google_suggest:二阶:list",
+        "google_suggest:二阶:tier",
+        "google_suggest:后缀:characters",
+        "google_suggest:后缀:tier list"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "legend of defenders heroes": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:hero",
+        "google_suggest:后缀:characters"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "legend of defenders mods": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "legend of defenders reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "legend of defenders steam key": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "legend of defenders tavern": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "legend of defenders teams": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "legend of defenders tier list": {
+      "category": "Tier List",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:list",
+        "google_suggest:二阶:tier",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "legend of defenders tips and tricks": {
+      "category": "Guide/Beginner",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:后缀:tips"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "legend of defenders wiki": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-10T16:34:19.651Z"
+  "updatedAt": "2026-12-01T20:33:25.073Z"
 }

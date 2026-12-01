@@ -1,91 +1,96 @@
 {
- "ttlDays": 30,
- "updatedAt": "2026-11-30T13:10:45.000Z",
- "rejects": {
-  "autoimmune": {
-   "name": "Auto Immune",
-   "reason": "撞名：292 词里 143 条医疗/健康词，指向本作仅 3 条（auto immune game download / auto immune steam game / auto immune wiki）；攻略型 39 条含 aasld autoimmune guidelines 等医学指南，属分类虚高",
-   "rejectedAt": "2026-11-16T20:41:51.269Z"
-  },
-  "catacomb": {
-   "name": "Catacomb",
-   "reason": "撞名：154 词 0 条指向 appid 4794160，全部是 Catacomb Kids / Catacomb Abyss / 战锤 command barge / 巴黎地下墓穴 / Clank；2026/demo/early access 命中 0",
-   "rejectedAt": "2026-11-16T20:41:51.298Z"
-  },
-  "dirtybusiness": {
-   "name": "dirtybusiness",
-   "reason": "撞名：321 条非噪声词条里 83 条指向 Channel 4 纪录片/电视剧（channel 4 characters / where to watch / episode guide / parents guide / true story wikipedia / tv wiki），7 条是 Dirty Work（aespa / Steely Dan 歌曲）、1 条 dirty bomb mods；真正的游戏词约 30 条、攻略型约 10~12 < 15。192 独立词是撞名虚高",
-   "rejectedAt": "2026-11-17T23:53:33.041Z"
-  },
-  "nazizombies": {
-   "name": "Nazi Zombies",
-   "reason": "撞名：153 独立词 0 条指向本作（appid 3044350），全部是 Call of Duty Nazi Zombies 模式（maps waw / cod ww2 / portable / 3ds / wonder weapons）；攻略型 50 条属分类虚高",
-   "rejectedAt": "2026-11-18T21:02:30.421Z"
-  },
-  "fish": {
-   "name": "FISH",
-   "reason": "2026-11-26 词表复核：366 条词里绝大多数指向其他游戏（fish codes roblox / fish tier list stardew valley / osrs / sea of thieves / animal crossing / fish boss diablo 4）或鱼类生物学与饮食；指向 Steam appid 4312850（2D 平台射击）的词极少，属通用词撞名，MUST NOT 建站",
-   "rejectedAt": "2026-11-25T17:34:24.484Z"
-  },
-  "crack": {
-   "name": "crack",
-   "reason": "撞名：216 词里 tier list/codes 分散到 clash royale crack、crack ship、forsaken crack 等其它游戏与通用词，非本作",
-   "rejectedAt": "2026-11-26T14:29:48.123Z"
-  },
-  "applecrumble": {
-   "name": "applecrumble",
-   "reason": "撞名：40 个攻略型词全是甜点食谱（best apple crumble recipe / with oats / bbc），非游戏词",
-   "rejectedAt": "2026-11-26T14:29:48.222Z"
-  },
-  "cecilia": {
-   "name": "cecilia",
-   "reason": "撞名：36 个攻略型词指向 Code Geass 角色、动漫与烘焙，非本作",
-   "rejectedAt": "2026-11-26T14:29:48.262Z"
-  },
-  "worship": {
-   "name": "Worship",
-   "reason": "撞名：326 独立词以宗教音乐为主（best worship songs/music/medley/song 81 次、worship team 21、worship items 13 条全为宗教器物、worship guitar skills 等）；指向本作（Steam appid 1548180 邪教 roguelite）的仅 worship game bosses / walkthrough / explained 等约 4 条，攻略型虚高 79",
-   "rejectedAt": "2026-11-28T17:19:43.806Z"
-  },
-  "ablation": {
-   "name": "ABLATION",
-   "reason": "撞名：302 词里医疗词压倒性（surgery 52 / procedure 53 / afib 50 / recovery 45 / cardiac 41 / heart 40 / prostate 39 / guidelines 32）；game 仅 8、tier list 17，codes/wiki 多为医疗 CPT/百科；指向 appid 5311780 的词极少，攻略型虚高 46",
-   "rejectedAt": "2026-11-28T17:19:43.835Z"
-  },
-  "cleanstart": {
-   "name": "Clean Start",
-   "reason": "撞名：19 条 Build/Class 全是 Forza Horizon 6 的 clean start skill（fh6/forza），另有 clean start again crossword clue 等习语；指向本作（appid 3577020 清洁模拟）的仅 demo walkthrough / game guide / walkthrough 约 4-5 条，攻略型虚高 29",
-   "rejectedAt": "2026-11-28T17:19:43.863Z"
-  },
-  "luckyme": {
-   "name": "lucky me",
-   "reason": "撞名+不可写：词表大量指向 Lucky Me! 菲律宾方便面品牌（pancit/noodles/lomi/canton/promo/products/big）与 Hilary Duff『Lucky Me』；Steam appid 5052710 实为真人互动 FMV 恋爱游戏（无 codes/tier list/boss/classes/items），攻略型 16 条基本是别家『Lucky Me』手游（OMFG Lucky Me 兑换码）或通用噪声，无法据词写页",
-   "rejectedAt": "2026-11-28T20:30:32.585Z"
-  },
-  "ratgame": {
-   "name": "ratgame",
-   "reason": "2026-11-29 21:00 人工扫词表：撞名严重——Codes 6 条全是 Roblox《Rat Game》(rat game roblox code/cheese rat game roblox)，另有 tank rat game / hela rat game / sudoku/board game/PS1/Wii/Gameboy/for cats 等异作与通用词；指向 Sokpop Steam appid 3347910 的仅 steam/co-op/horror/mods/characters/map 少数。92 独立词与 16 攻略型严重虚高，无法据词填 8 页。MUST NOT 建站",
-   "rejectedAt": "2026-11-29T13:04:45.792Z"
-  },
-  "hood": {
-   "name": "hood",
-   "reason": "2026-11-29 21:00 人工扫词表：撞名严重——词表以 Roblox《da hood》(da hood codes/tier list/guns)、DC《red hood》(Nikke)、Robin Hood 民间传说/电影、hood mods bonelab、hood wars/rivals 为主；指向 Steam appid 5165390 的词极少。351 独立词/104 攻略型严重虚高，无法据词填 8 页",
-   "rejectedAt": "2026-11-29T14:07:34.356Z"
-  },
-  "pathos": {
-   "name": "pathos",
-   "reason": "2026-11-29 21:00 人工扫词表：撞名严重——词表以 Warframe『Pathos Clamp』(best pathos clamp farm warframe)、Pathos: Nethack Codex（另一款 roguelike，codes/wiki/classes/races）、修辞学术语 pathos（character meaning/characteristics/is best defined as）、best pathos ads 为主；指向 Steam appid 5062560 的仅 pathos artifact tier list 等少数。261/70 虚高",
-   "rejectedAt": "2026-11-29T14:07:34.383Z"
-  },
-  "stormforge": {
-   "name": "stormforge",
-   "reason": "2026-11-29 21:00 人工扫词表：撞名——词表混入 WoW 私服 Stormforge（stormforge wotlk / wow armory / frostmourne / warcraft / character boost / wow leveling guide）与 Materia RPG wiki；指向 Roboto Games 生存游戏 appid 2826790 的攻略型词不足 15，158/15 虚高",
-   "rejectedAt": "2026-11-29T14:07:34.410Z"
-  },
-  "crystalcore": {
-   "name": "Crystal Core",
-   "reason": "撞名（2026-11-30 复核）：'Crystal Core' 绝大多数搜索指向非本作——Genshin 物品（crystal core farming genshin / genshin map / collector）、Minecraft Cobblemon（crystal core minecraft / farm）、Dying Light 2（blue crystal core dying light 2 / dl2）、David Burke 小说系列（crystal core book 1/2/5/6 / david burke / book series）、Amazon 商品与 Thaumcraft 3 / Guild Wars 2 / Blade & Sorcery 物品。SERP 'Crystal Core wiki' 首位是 Minecraft SMP 厚站 wiki.crystalcore.cc（271 条目），非本作。本作 Steam appid 4505410 为 Wonderbounce 免费挂机采矿小游戏（demo 峰值 61 CCU，现~1 人），另有同名无关游戏 appid 4736450（roguelike deckbuilder）。80 独立词为撞名虚高，真实指向本作≈0，闸门1/3 均不成立。",
-   "rejectedAt": "2026-11-30T13:10:45.000Z"
+  "ttlDays": 30,
+  "updatedAt": "2026-12-01T20:44:11.157Z",
+  "rejects": {
+    "autoimmune": {
+      "name": "Auto Immune",
+      "reason": "撞名：292 词里 143 条医疗/健康词，指向本作仅 3 条（auto immune game download / auto immune steam game / auto immune wiki）；攻略型 39 条含 aasld autoimmune guidelines 等医学指南，属分类虚高",
+      "rejectedAt": "2026-11-16T20:41:51.269Z"
+    },
+    "catacomb": {
+      "name": "Catacomb",
+      "reason": "撞名：154 词 0 条指向 appid 4794160，全部是 Catacomb Kids / Catacomb Abyss / 战锤 command barge / 巴黎地下墓穴 / Clank；2026/demo/early access 命中 0",
+      "rejectedAt": "2026-11-16T20:41:51.298Z"
+    },
+    "dirtybusiness": {
+      "name": "dirtybusiness",
+      "reason": "撞名：321 条非噪声词条里 83 条指向 Channel 4 纪录片/电视剧（channel 4 characters / where to watch / episode guide / parents guide / true story wikipedia / tv wiki），7 条是 Dirty Work（aespa / Steely Dan 歌曲）、1 条 dirty bomb mods；真正的游戏词约 30 条、攻略型约 10~12 < 15。192 独立词是撞名虚高",
+      "rejectedAt": "2026-11-17T23:53:33.041Z"
+    },
+    "nazizombies": {
+      "name": "Nazi Zombies",
+      "reason": "撞名：153 独立词 0 条指向本作（appid 3044350），全部是 Call of Duty Nazi Zombies 模式（maps waw / cod ww2 / portable / 3ds / wonder weapons）；攻略型 50 条属分类虚高",
+      "rejectedAt": "2026-11-18T21:02:30.421Z"
+    },
+    "fish": {
+      "name": "FISH",
+      "reason": "2026-11-26 词表复核：366 条词里绝大多数指向其他游戏（fish codes roblox / fish tier list stardew valley / osrs / sea of thieves / animal crossing / fish boss diablo 4）或鱼类生物学与饮食；指向 Steam appid 4312850（2D 平台射击）的词极少，属通用词撞名，MUST NOT 建站",
+      "rejectedAt": "2026-11-25T17:34:24.484Z"
+    },
+    "crack": {
+      "name": "crack",
+      "reason": "撞名：216 词里 tier list/codes 分散到 clash royale crack、crack ship、forsaken crack 等其它游戏与通用词，非本作",
+      "rejectedAt": "2026-11-26T14:29:48.123Z"
+    },
+    "applecrumble": {
+      "name": "applecrumble",
+      "reason": "撞名：40 个攻略型词全是甜点食谱（best apple crumble recipe / with oats / bbc），非游戏词",
+      "rejectedAt": "2026-11-26T14:29:48.222Z"
+    },
+    "cecilia": {
+      "name": "cecilia",
+      "reason": "撞名：36 个攻略型词指向 Code Geass 角色、动漫与烘焙，非本作",
+      "rejectedAt": "2026-11-26T14:29:48.262Z"
+    },
+    "worship": {
+      "name": "Worship",
+      "reason": "撞名：326 独立词以宗教音乐为主（best worship songs/music/medley/song 81 次、worship team 21、worship items 13 条全为宗教器物、worship guitar skills 等）；指向本作（Steam appid 1548180 邪教 roguelite）的仅 worship game bosses / walkthrough / explained 等约 4 条，攻略型虚高 79",
+      "rejectedAt": "2026-11-28T17:19:43.806Z"
+    },
+    "ablation": {
+      "name": "ABLATION",
+      "reason": "撞名：302 词里医疗词压倒性（surgery 52 / procedure 53 / afib 50 / recovery 45 / cardiac 41 / heart 40 / prostate 39 / guidelines 32）；game 仅 8、tier list 17，codes/wiki 多为医疗 CPT/百科；指向 appid 5311780 的词极少，攻略型虚高 46",
+      "rejectedAt": "2026-11-28T17:19:43.835Z"
+    },
+    "cleanstart": {
+      "name": "Clean Start",
+      "reason": "撞名：19 条 Build/Class 全是 Forza Horizon 6 的 clean start skill（fh6/forza），另有 clean start again crossword clue 等习语；指向本作（appid 3577020 清洁模拟）的仅 demo walkthrough / game guide / walkthrough 约 4-5 条，攻略型虚高 29",
+      "rejectedAt": "2026-11-28T17:19:43.863Z"
+    },
+    "luckyme": {
+      "name": "lucky me",
+      "reason": "撞名+不可写：词表大量指向 Lucky Me! 菲律宾方便面品牌（pancit/noodles/lomi/canton/promo/products/big）与 Hilary Duff『Lucky Me』；Steam appid 5052710 实为真人互动 FMV 恋爱游戏（无 codes/tier list/boss/classes/items），攻略型 16 条基本是别家『Lucky Me』手游（OMFG Lucky Me 兑换码）或通用噪声，无法据词写页",
+      "rejectedAt": "2026-11-28T20:30:32.585Z"
+    },
+    "ratgame": {
+      "name": "ratgame",
+      "reason": "2026-11-29 21:00 人工扫词表：撞名严重——Codes 6 条全是 Roblox《Rat Game》(rat game roblox code/cheese rat game roblox)，另有 tank rat game / hela rat game / sudoku/board game/PS1/Wii/Gameboy/for cats 等异作与通用词；指向 Sokpop Steam appid 3347910 的仅 steam/co-op/horror/mods/characters/map 少数。92 独立词与 16 攻略型严重虚高，无法据词填 8 页。MUST NOT 建站",
+      "rejectedAt": "2026-11-29T13:04:45.792Z"
+    },
+    "hood": {
+      "name": "hood",
+      "reason": "2026-11-29 21:00 人工扫词表：撞名严重——词表以 Roblox《da hood》(da hood codes/tier list/guns)、DC《red hood》(Nikke)、Robin Hood 民间传说/电影、hood mods bonelab、hood wars/rivals 为主；指向 Steam appid 5165390 的词极少。351 独立词/104 攻略型严重虚高，无法据词填 8 页",
+      "rejectedAt": "2026-11-29T14:07:34.356Z"
+    },
+    "pathos": {
+      "name": "pathos",
+      "reason": "2026-11-29 21:00 人工扫词表：撞名严重——词表以 Warframe『Pathos Clamp』(best pathos clamp farm warframe)、Pathos: Nethack Codex（另一款 roguelike，codes/wiki/classes/races）、修辞学术语 pathos（character meaning/characteristics/is best defined as）、best pathos ads 为主；指向 Steam appid 5062560 的仅 pathos artifact tier list 等少数。261/70 虚高",
+      "rejectedAt": "2026-11-29T14:07:34.383Z"
+    },
+    "stormforge": {
+      "name": "stormforge",
+      "reason": "2026-11-29 21:00 人工扫词表：撞名——词表混入 WoW 私服 Stormforge（stormforge wotlk / wow armory / frostmourne / warcraft / character boost / wow leveling guide）与 Materia RPG wiki；指向 Roboto Games 生存游戏 appid 2826790 的攻略型词不足 15，158/15 虚高",
+      "rejectedAt": "2026-11-29T14:07:34.410Z"
+    },
+    "crystalcore": {
+      "name": "Crystal Core",
+      "reason": "撞名（2026-11-30 复核）：'Crystal Core' 绝大多数搜索指向非本作——Genshin 物品（crystal core farming genshin / genshin map / collector）、Minecraft Cobblemon（crystal core minecraft / farm）、Dying Light 2（blue crystal core dying light 2 / dl2）、David Burke 小说系列（crystal core book 1/2/5/6 / david burke / book series）、Amazon 商品与 Thaumcraft 3 / Guild Wars 2 / Blade & Sorcery 物品。SERP 'Crystal Core wiki' 首位是 Minecraft SMP 厚站 wiki.crystalcore.cc（271 条目），非本作。本作 Steam appid 4505410 为 Wonderbounce 免费挂机采矿小游戏（demo 峰值 61 CCU，现~1 人），另有同名无关游戏 appid 4736450（roguelike deckbuilder）。80 独立词为撞名虚高，真实指向本作≈0，闸门1/3 均不成立。",
+      "rejectedAt": "2026-11-30T13:10:45.000Z"
+    },
+    "carflipper": {
+      "name": "carflipper",
+      "reason": "撞名：'Car Flipper wiki' 首条 carflippers.wiki 是 Roblox 同名游戏；词表被 Roblox codes/scripts/money glitch + 现实二手车买卖/薪资词（average car flipper salary, what is a car flipper）占满，指向 Steam appid 5343400（Pine Hollow 4人合作修车模拟）的可归因词极少，攻略型 19 属撞名虚高，MUST NOT 建站",
+      "rejectedAt": "2026-12-01T20:44:11.156Z"
+    }
   }
- }
 }

@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-12-01T13:11:51.579Z",
+  "updatedAt": "2026-12-01T20:44:13.101Z",
   "verdicts": {
     "callofdutymodernwarfare4": {
       "name": "Call of Duty: Modern Warfare 4",
@@ -338,6 +338,12 @@
       "note": "12-01 21:00 SERP: potatosplease.wiki（专属厚站：beginner/tips/Pavel 多页）+ potatoplease.com/guide（专属价格/自动化）+ whisperofthehouse.com 专属 hub + casualgameguides 全流程 + Destructoid 单篇；专属厚站 3 个",
       "checkedAt": "2026-12-01T13:11:51.551Z",
       "p": 3
+    },
+    "legendofdefenders": {
+      "name": "legendofdefenders",
+      "note": "SERP 命中专属站：legend-of-defenders.wiki（同作专属 wiki，heroes/guide/gear 多页厚站）+ eovant.com/wiki/legend-of-defenders（同作 hub）→ 厚站×2；域探测 P=1（legendofdefenders.wiki:10? 疑似），取 max=2。无 Fextralife/Game8/IGN/Fandom hub。",
+      "checkedAt": "2026-12-01T20:44:13.101Z",
+      "p": 2
     }
   }
 }

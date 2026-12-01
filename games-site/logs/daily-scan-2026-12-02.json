@@ -1,0 +1,373 @@
+{
+  "scannedAt": "2026-12-01T20:43:30.463Z",
+  "unavailable": false,
+  "unavailableReason": null,
+  "window": {
+    "A": {
+      "min": 0,
+      "max": 21,
+      "since": "2026-12-01",
+      "until": "2026-12-22"
+    },
+    "B": {
+      "minAge": 30,
+      "maxAge": 180,
+      "since": "2026-06-04"
+    },
+    "C": {
+      "days": 30,
+      "since": "2026-11-01"
+    }
+  },
+  "filters": {
+    "minReviews": 10,
+    "eaMinReviews": 300,
+    "minWords": 20,
+    "minGuideWords": 15,
+    "preMinWords": 12,
+    "preMinGuideWords": 8,
+    "pLimit": 3
+  },
+  "counts": {
+    "fetched": 9051,
+    "pools": {
+      "A": 1387,
+      "B": 38,
+      "C": 1473
+    },
+    "typeRejected": {
+      "A": 4,
+      "B": 0,
+      "C": 14
+    },
+    "gate3Rejected": {
+      "A": 1,
+      "B": 3,
+      "C": 0,
+      "ttlDays": 30,
+      "slugs": [
+        "applecrumble",
+        "dirtybusiness",
+        "nazizombies",
+        "fish"
+      ]
+    },
+    "skipped": {
+      "built": 41,
+      "noDate": 0,
+      "tooFewReviews": 5750,
+      "outOfWindow": 184
+    },
+    "harvested": 20,
+    "rotation": {
+      "days": 5,
+      "first": 4,
+      "stale": 16,
+      "skipped": 0
+    },
+    "historical": 0,
+    "gate1Pass": 2,
+    "buildable": 2,
+    "serp": {
+      "applied": 0,
+      "blocked": 0,
+      "ttlDays": 30
+    },
+    "serpPreRejected": {
+      "A": 0,
+      "B": 7,
+      "C": 4,
+      "ttlDays": 30,
+      "slugs": [
+        "tyr",
+        "sandustry",
+        "openfront",
+        "funnelrunners",
+        "thelanternofthelaughlesssaint",
+        "cursemark",
+        "riftwizard3",
+        "findtheneedle",
+        "noblefates",
+        "bitcraftonline",
+        "archeagechronicles"
+      ]
+    },
+    "eaState": {
+      "inEa": 38,
+      "exited": 31,
+      "unknown": 0
+    }
+  },
+  "buildQueue": [
+    {
+      "name": "Car Flipper",
+      "appid": 5343400,
+      "slug": "carflipper",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-11-12",
+      "ageDays": 19,
+      "daysToRelease": -19,
+      "reviews": 258,
+      "words": 64,
+      "guideWords": 19,
+      "guideShare": 26.8,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "carflipper.wiki",
+          "status": "301",
+          "verdict": "无站"
+        },
+        {
+          "domain": "carflipper.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "carflipperwiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "lifecycle": {
+        "verdict": "长期候选",
+        "green": [
+          "多人/合作/在线PvP",
+          "模拟/经营/沙盒"
+        ],
+        "red": [],
+        "unchecked": [
+          "更新频率（上线不足 90 天，无法判定）",
+          "Build/职业/卡组深度（商店页无此字段，需人工判）",
+          "评测是否集中首月（无历史评测曲线）"
+        ],
+        "newsDays": 5,
+        "dlc": 1,
+        "multiplayer": true,
+        "workshop": false
+      },
+      "detail": {
+        "genres": [
+          "Casual",
+          "Indie",
+          "Simulation",
+          "Early Access"
+        ],
+        "movies": 2,
+        "shots": 14,
+        "developers": [
+          "Dynyx Interactive Inc"
+        ],
+        "publishers": [
+          "Dynyx Interactive Inc"
+        ]
+      }
+    },
+    {
+      "name": "Legend of Defenders",
+      "appid": 4740930,
+      "slug": "legendofdefenders",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-11-02",
+      "ageDays": 29,
+      "daysToRelease": -29,
+      "reviews": 914,
+      "words": 30,
+      "guideWords": 15,
+      "guideShare": 50,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "legendofdefenders.wiki",
+          "status": "200",
+          "urls": 10,
+          "verdict": "薄",
+          "ageDays": null
+        },
+        {
+          "domain": "legendofdefenders.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "legendofdefenderswiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "lifecycle": {
+        "verdict": "长期候选",
+        "green": [
+          "有 DLC（2 个）",
+          "模拟/经营/沙盒"
+        ],
+        "red": [
+          "无多人/无工坊"
+        ],
+        "unchecked": [
+          "Build/职业/卡组深度（商店页无此字段，需人工判）",
+          "评测是否集中首月（无历史评测曲线）"
+        ],
+        "newsDays": 2,
+        "dlc": 2,
+        "multiplayer": false,
+        "workshop": false
+      },
+      "detail": {
+        "genres": [
+          "Casual",
+          "Indie",
+          "Strategy"
+        ],
+        "movies": 3,
+        "shots": 8,
+        "developers": [
+          "KaiPlay Studio"
+        ],
+        "publishers": [
+          "Gamersky Games"
+        ]
+      }
+    }
+  ],
+  "nearMiss": [
+    {
+      "name": "Groundwork Simulator",
+      "slug": "groundworksimulator",
+      "eaState": "in-ea",
+      "reviews": 1352,
+      "words": 60,
+      "guideWords": 12,
+      "guideShare": 19.7,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 12<15"
+    },
+    {
+      "name": "Rollout Inline",
+      "slug": "rolloutinline",
+      "eaState": "in-ea",
+      "reviews": 519,
+      "words": 32,
+      "guideWords": 10,
+      "guideShare": 30.3,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 10<15"
+    },
+    {
+      "name": "Sudden Attack Zero Point",
+      "slug": "suddenattackzeropoint",
+      "eaState": "in-ea",
+      "reviews": 1871,
+      "words": 44,
+      "guideWords": 9,
+      "guideShare": 20.5,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 9<15"
+    },
+    {
+      "name": "Terracards",
+      "slug": "terracards",
+      "eaState": null,
+      "reviews": 728,
+      "words": 40,
+      "guideWords": 8,
+      "guideShare": 20,
+      "P": 0.5,
+      "P_eff": 0.5,
+      "serp": null,
+      "why": "攻略型词 8<15"
+    },
+    {
+      "name": "Gunman Contracts - Stand Alone",
+      "slug": "gunmancontractsstandalone",
+      "eaState": "in-ea",
+      "reviews": 1887,
+      "words": 37,
+      "guideWords": 8,
+      "guideShare": 21.6,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 8<15"
+    },
+    {
+      "name": "City Car Driving 2.0",
+      "slug": "citycardriving20",
+      "eaState": "in-ea",
+      "reviews": 1449,
+      "words": 59,
+      "guideWords": 7,
+      "guideShare": 11.9,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 7<15"
+    },
+    {
+      "name": "Wielders of the Essence",
+      "slug": "wieldersoftheessence",
+      "eaState": null,
+      "reviews": 990,
+      "words": 31,
+      "guideWords": 7,
+      "guideShare": 22.6,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 7<15"
+    },
+    {
+      "name": "Japanese Ramen Simulator",
+      "slug": "japaneseramensimulator",
+      "eaState": "in-ea",
+      "reviews": 902,
+      "words": 32,
+      "guideWords": 6,
+      "guideShare": 18.8,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 6<15"
+    },
+    {
+      "name": "One Way Tickets",
+      "slug": "onewaytickets",
+      "eaState": "in-ea",
+      "reviews": 1809,
+      "words": 80,
+      "guideWords": 5,
+      "guideShare": 6.3,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 5<15"
+    },
+    {
+      "name": "Galvatein : Adventurers' Guild",
+      "slug": "galvateinadventurersguild",
+      "eaState": "in-ea",
+      "reviews": 922,
+      "words": 11,
+      "guideWords": 5,
+      "guideShare": 38.5,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 11<20"
+    }
+  ]
+}

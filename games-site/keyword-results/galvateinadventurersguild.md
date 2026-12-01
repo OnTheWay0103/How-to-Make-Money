@@ -1,8 +1,8 @@
 # Galvatein : Adventurers' Guild — Google Suggest 关键词
 
-> 采集日期: 2026-11-26 | 原始建议: 149 | 去重: 56 | 有效词条数: 13 | 独立词数: 11（近重复变体 2） | 噪声率: 76.8% | 品牌锚定率: 23.2%
+> 采集日期: 2026-12-02 | 原始建议: 148 | 去重: 55 | 有效词条数: 13 | 独立词数: 11（近重复变体 2） | 噪声率: 76.4% | 品牌锚定率: 23.6%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（27 次请求，失败 0；locale=en，锚定词 `Galvatein : Adventurers' Guild`，--resolve suggestqueries.google.com:443:172.253.158.100）
+> 采集方式: script `scripts/harvest-keywords.mjs`（27 次请求，失败 0；locale=en，锚定词 `Galvatein : Adventurers' Guild`，--resolve suggestqueries.google.com:443:172.253.158.113）
 > 别名: — | 品类: sim
 
 > ⚠️ 独立词数 11 < 20（有效词条数 13）→ 可归因数只会更低，门槛 1 必然不过：按规则判「**搜索需求低**」，不进入建站评分。先确认锚定词写法是否正确，再判断是否真的没需求。
@@ -31,7 +31,7 @@
 | 后缀:how to | `Galvatein : Adventurers' Guild how to` | 200 | 0 |
 | 探针:steam | `Galvatein : Adventurers' Guild steam` | 200 | 5 |
 | 探针:ps5 | `Galvatein : Adventurers' Guild ps5` | 200 | 5 |
-| 探针:characters | `Galvatein : Adventurers' Guild characters` | 200 | 9 |
+| 探针:characters | `Galvatein : Adventurers' Guild characters` | 200 | 8 |
 | 探针:skills | `Galvatein : Adventurers' Guild skills` | 200 | 3 |
 | 二阶:walkthrough | `Galvatein : Adventurers' Guild walkthrough` | 200 | 6 |
 | 二阶:early | `Galvatein : Adventurers' Guild early` | 200 | 8 |
@@ -58,15 +58,14 @@
 | galvatein adventurers' guild guide | google_suggest:后缀:guide<br>google_suggest:裸词 | 4 核心机制/Boss | 近重复于「galvatein adventurers guild guide」 |
 | galvatein adventurers' guild walkthrough | google_suggest:二阶:walkthrough<br>google_suggest:裸词 | 4 核心机制/Boss | 近重复于「galvatein adventurers guild walkthrough」 |
 
-### Info/发售平台（3）
+### Info/发售平台（2）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
 | galvatein adventurers guild demo | google_suggest:后缀:demo<br>google_suggest:裸词 | 5 FAQ |  |
-| galvatein adventurers guild early access | google_suggest:二阶:access<br>google_suggest:二阶:early<br>google_suggest:裸词 | 5 FAQ |  |
 | galvatein adventurers guild steam | google_suggest:探针:steam<br>google_suggest:裸词 | 5 FAQ |  |
 
-### Other（5）
+### Other（6）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
@@ -75,6 +74,7 @@
 | galvatein adventurers' guild ai | google_suggest:裸词 | 待定 |  |
 | galvatein adventurers' guild gameplay | google_suggest:二阶:gameplay<br>google_suggest:品牌+game<br>google_suggest:裸词 | 待定 |  |
 | galvatein adventurers' guild romance | google_suggest:二阶:romance<br>google_suggest:裸词 | 待定 |  |
+| galvatein.adventurers.guild.early.access | google_suggest:二阶:access<br>google_suggest:二阶:early<br>google_suggest:裸词 | 待定 |  |
 
 ## 噪声词（已剔除）
 
@@ -98,7 +98,6 @@
 | adventurers guildhall | 同名/系列混淆 |
 | adventures guild mod | 同名/系列混淆 |
 | adventuring guild names | 同名/系列混淆 |
-| authors guild members | 同名/系列混淆 |
 | best adventurers guild weapon | 同名/系列混淆 |
 | fantasy adventurers guild names | 同名/系列混淆 |
 | fantasy adventurers guild ranks | 同名/系列混淆 |
