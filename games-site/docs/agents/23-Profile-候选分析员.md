@@ -78,6 +78,15 @@ MUST NOT 用「评测数第一」的旧排序 —— 那会挑出 ROB RUN（8,59
 MUST NOT 因为「这个看起来会火」把排序靠后的塞进队列
 MUST 把没进队列的写进交接（`logs/daily-scan-{date}.md` 的「差一点」段），明天窗口会重扫，不需要复采
 
+## 生命周期信号标注（2026-12-01 加）
+
+MUST 在 `logs/daily-scan-{date}.md` 的建站队列里，给每个候选写一行「生命周期信号」：命中的绿灯/红灯项 + 依据
+绿灯（≥2 条 → 标 `长期候选`）：多人/合作/在线 PvP、近 90 天更新或 DLC、模拟经营/沙盒、Build/职业/卡组深度、创意工坊、系列/续作
+红灯（≥2 条 → 标 `周期候选`）：纯单机线性 8–20h、发售后无更新、无多人/工坊、评测集中首月、梗/派对一次性、非大 IP 重制合集
+MUST 用 Steam `appdetails` 的 categories / dlc / release_date + Steam News 做依据，MUST NOT 凭类型感觉填
+Steam 商店接口取不到时 MUST 记 `未核`，MUST NOT 按通过处理、MUST NOT 因此剔除候选
+MUST NOT 用生命周期信号替代三闸或改变产能闸排序（它只决定建多深、养多久，见 `docs/STRATEGY-生命周期与止损.md` §4.2）
+
 ## 闸门 2 回写与名额顺延（2026-11-16 加）
 
 MUST 每复核完一个候选就落盘：`node scripts/serp-verdict.mjs --set <slug> --p <值> --note "<证据>"`
