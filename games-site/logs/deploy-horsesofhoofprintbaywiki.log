@@ -1,0 +1,24 @@
+  0) lint 本次改动...
+
+🔍 lint horsesofhoofprintbaywiki — 0 篇（本次改动）
+
+结果：全部通过 ✅
+  0b) 模板残留检查...
+✓ horsesofhoofprintbaywiki 无模板残留
+  0d) SEO 合规检查（本地）...
+SEO 合规检查 — 1 站（本地）
+
+⚠️  WARN（口径偏离，不阻塞）
+  S-CANONICAL-STATIC  ×1
+    - horsesofhoofprintbaywiki/lib/metadata.ts: canonical 只在攻略页生成，静态页（/, /faq, /guides …）没有 canonical（已知缺口，暂不处理）
+
+结果：✅ 通过  ERROR 0 / WARN 1
+🚀 部署 horsesofhoofprintbaywiki (project=horsesofhoofprintbaywiki)
+  1) 确保 rootDirectory 为空...
+  ⚠️ rootDirectory PATCH 失败（token 过期？）— 忽略，rootDirectory 本应已为空
+  2) vercel deploy --prod ...
+  新部署: https://horsesofhoofprintbaywiki-kpo8s7z8m-zhaoq0103s-projects.vercel.app
+  ⚠️ vercel inspect 3 次都取不到生产别名（horsesofhoofprintbaywiki.vercel.app）— 无法确认 alias 是否指向本次部署
+     部署本身成功与否请看上面的 HTTP 码与下线内容，别把「未知」当成「已验证」
+✅ 部署完成: https://horsesofhoofprintbaywiki.vercel.app/ (HTTP 200, alias → 未知)
+✓ horsesofhoofprintbaywiki 已在 dashboard 注册

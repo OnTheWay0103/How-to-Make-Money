@@ -562,4 +562,9 @@ export const SITES: SiteConfig[] = [
     propertyId: '566684795',
     gaId: 'G-4764ZWQG82',
   },
+  {
+    name: 'Horses of Hoofprint Bay Wiki',
+    propertyId: '566927207',
+    gaId: 'G-6JW0V4Y8RC',
+  },
 ];
