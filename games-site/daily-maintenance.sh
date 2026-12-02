@@ -116,12 +116,25 @@ fi
 
 cd "$PROJECT_DIR"
 
-# 1. GSC 全量拉取（失败不阻断后续：脚本会把无权限站标记 forbidden）
-log "拉取 GSC..."
-if node scripts/gsc-pull.mjs --days 28 >>"$LOG_FILE" 2>&1; then
-    log "GSC 拉取完成"
+# 1. GSC 分批拉取：只拉今天这一批站点，合并进 logs/gsc-raw.json
+#    （2026-12-03 改：全量 96 站约 1 小时，分批后约 10 分钟）
+log "计算本批站点..."
+set +e
+BATCH_SITES=$(node scripts/maintenance-queue.mjs --print-batch --batch "$MAINTENANCE_BATCH" --no-autocomplete 2>>"$LOG_FILE")
+BATCH_RC=$?
+set -e
+if [[ $BATCH_RC -ne 0 || -z "$BATCH_SITES" ]]; then
+    log "无法计算本批站点（rc=$BATCH_RC），跳过 GSC 拉取"
 else
-    log "GSC 拉取失败（继续用旧 logs/gsc-raw.json）"
+    log "本批 GSC：$(echo "$BATCH_SITES" | tr '\n' ' ')"
+    while IFS= read -r site; do
+        [[ -z "$site" ]] && continue
+        if node scripts/gsc-pull.mjs --site "$site" --days 28 >>"$LOG_FILE" 2>&1; then
+            log "GSC ok：$site"
+        else
+            log "GSC 失败：$site（继续下一站）"
+        fi
+    done <<< "$BATCH_SITES"
 fi
 
 # 2. 缺口词 / 弱页报告

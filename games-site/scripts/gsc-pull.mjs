@@ -149,6 +149,7 @@ async function pullSite(dir) {
     siteUrl,
     status: 'ok',
     error: null,
+    window: { start: startDate, end: endDate },
     totals: null,
     totalsPrev: null,
     daily: [],
@@ -209,6 +210,7 @@ function writeReport(results) {
   lines.push(`- 对照窗口：${prevStart} → ${prevEnd}（${DAYS} 天）`);
   lines.push(`- 拉取时间：${new Date().toISOString()}`);
   lines.push('- 数据来自 GSC API，未估算；`—` = 该窗口没有数据或没有权限，不是 0。');
+  lines.push('- 分批拉取时各站窗口可能不同；`logs/gsc-raw.json` 里每个站有自己的 `window` 字段。');
   lines.push('');
   lines.push('| 站点 | 状态 | 曝光 | 点击 | CTR | 平均排名 | 曝光环比 |');
   lines.push('|---|---|---|---|---|---|---|');
@@ -341,9 +343,11 @@ async function main() {
     }
   }
 
-  // --site 只重拉一个站，但 raw 是**整批**分析的输入：直接覆盖会让其余 55 站从
+  // --site 只重拉一个站，但 raw 是**整批**分析的输入：直接覆盖会让其余站从
   // gsc-gaps / gsc-weak-pages 里静默消失（2026-11-04 实际踩到，报告只剩 1 站）。
-  // 所以同窗口时合并，窗口变了才整份替换。
+  // 2026-12-03 起维护任务按天分批拉：窗口每天会变一天，不能再用「同窗口才合并」
+  // 的旧条件，否则每天第一站都会把整份 raw 替换掉。现在一律按站点合并，每个站
+  // 记录自己的 window；全局 window 只表示「最近一次拉取」。
   fs.mkdirSync(AGENT_DIR, { recursive: true });
   const rawPath = path.join(AGENT_DIR, 'gsc-raw.json');
   let sitesOut = sites;
@@ -351,14 +355,10 @@ async function main() {
   if (SITE_ARG && fs.existsSync(rawPath)) {
     try {
       const prev = JSON.parse(fs.readFileSync(rawPath, 'utf8'));
-      if (prev.window?.start === startDate && prev.window?.end === endDate) {
-        sitesOut = { ...prev.sites, ...sites };
-        note = `（合并进已有快照，共 ${Object.keys(sitesOut).length} 站）`;
-      } else {
-        note = '（窗口与已有快照不同，整份替换）';
-      }
+      sitesOut = { ...prev.sites, ...sites };
+      note = `（合并进已有快照，共 ${Object.keys(sitesOut).length} 站；各站窗口见 window 字段）`;
     } catch {
-      note = '（已有快照读取失败，整份替换）';
+      note = '（已有快照读取失败，仅写本次站点）';
     }
   }
 

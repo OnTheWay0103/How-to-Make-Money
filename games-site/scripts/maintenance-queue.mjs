@@ -47,6 +47,7 @@ const opt = (name) => {
 const BATCH = Math.max(1, Number(opt('--batch')) || 12);
 const ONLY_SITE = opt('--site');
 const NO_AUTOCOMPLETE = args.includes('--no-autocomplete');
+const PRINT_BATCH = args.includes('--print-batch');
 const DRY_RUN = args.includes('--dry-run');
 const DATE = opt('--date') || localDate();
 const MIN_IMPRESSIONS = Math.max(1, Number(opt('--min-impressions')) || 15);
@@ -362,6 +363,12 @@ function main() {
   if (!batch.length) {
     console.error(`没有可处理的站点（--site ${ONLY_SITE || ''}）`);
     process.exit(2);
+  }
+
+  // 供 daily-maintenance.sh 先拉「今天这一批」的 GSC；不分析、不写文件。
+  if (PRINT_BATCH) {
+    console.log(batch.join('\n'));
+    return;
   }
 
   const analyzed = [];
