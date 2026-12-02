@@ -2327,6 +2327,20 @@
       "pipeline": "daily-scan 12-01 → gate1 60 独立词 / 23 攻略型 → SERP P=1（无专属 wiki）→ build 8 pages → lint/residue/SEO local exit 0 → deploy HTTP 200 → SEO live exit 0 → dashboard live 97 sites",
       "qa": "QA quick PASS：0 阻断；无模板残留、无 ca-pub；事实按官方 Steam News + 社区来源标注；广告位与 GSC 属性待人工台账",
       "ga4": "G-P3P74TKDWV"
+    },
+    {
+      "game": "HORSES OF HOOFPRINT BAY",
+      "date": "2026-12-03",
+      "genre": "Horse-care / barn-building / breeding sim (Thogli Studios / The Mane Quest; released 2026-11-04)",
+      "template": "wiki-base via new-site.mjs",
+      "mode": "new (daily-scan 12-03 C pool #2 -> SERP re-check P=2)",
+      "guidesAdded": 8,
+      "guides": 8,
+      "words": 13125,
+      "deployed": true,
+      "pipeline": "daily-scan 12-03 gate1 100 indep / 35 guide -> SERP P=2 (horsesofhoofprintbayguide.wiki thick; Loftia P=3 skip, Engagement gate-3 name collision) -> build 8 pages -> static/seo local exit 0 -> deploy HTTP 200 -> seo live exit 0 -> dashboard redeployed + live",
+      "qa": "QA quick PASS: 0 blocker; no template residue, no ca-pub; official Steam store+News as factual base, third-party guides as second source (recommend Steam reviews corroboration on future pages); ad zones + GSC property pending human ledger",
+      "ga4": "G-6JW0V4Y8RC"
     }
   ],
   "knownIssues": [
@@ -2470,5 +2484,5 @@
       "note": "Go-Go Town! (8/1) — 无战斗类攻略，内容侧重生产链、工人 AI、经济与游客满意度"
     }
   },
-  "roundNote": "2026-11-19 04:00 轮：三池 2713 候选，采词 20，过闸1 3 可建 3。SERP 复核 Mycopunk P=2、Backrooms: Code Yellow P=1 建站；Nazi Zombies 撞名（153 词 0 条指向 appid 3044350，全是 CoD 僵尸模式）闸门3 判死并落盘。扩充 shiftatmidnightwiki +1（thieves-shoplifters-guide）。"
+  "roundNote": "2026-12-03 04:00 轮：三池 A1358/B38/C1500 候选，采词 20，过闸1 3 可建 1。SERP 复核 Loftia P=3（loftiahq/loftians/loftiadex/loftiagame/eovant/bwiki 多专属厚站）跳过；Engagement 闸门3 撞名（engagement ring/marketing/Rules of Engagement，指本作近0）排除并落盘；Horses of Hoofprint Bay P=2 建站 8 篇 13,125 词。扩充 shiftatmidnightwiki +1（customer-stuck-duplicate-guide）。新建站广告位待人工台账、GSC 属性待验证。"
 }

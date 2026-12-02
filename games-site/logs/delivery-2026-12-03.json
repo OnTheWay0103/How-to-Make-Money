@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-03",
+  "rows": [
+    {
+      "site": "shiftatmidnightwiki",
+      "types": [
+        "扩充"
+      ],
+      "guides": [
+        "customer-stuck-duplicate-guide"
+      ],
+      "qa": "PASS",
+      "url": "https://shiftatmidnightwiki.vercel.app/guides/customer-stuck-duplicate-guide",
+      "verify": "200",
+      "commit": "167fca07",
+      "words": 1447
+    },
+    {
+      "site": "horsesofhoofprintbaywiki",
+      "types": [
+        "新建站"
+      ],
+      "guides": [
+        "beginner-guide",
+        "money-guide",
+        "breeding-guide",
+        "traits-and-quirks-guide",
+        "coats-colors-guide",
+        "prestige-stable-upgrades-guide",
+        "achievements-guide",
+        "locations-guide"
+      ],
+      "qa": "PASS",
+      "url": "https://horsesofhoofprintbaywiki.vercel.app",
+      "verify": "200",
+      "commit": "7e794f4d",
+      "words": 13125
+    }
+  ]
+}

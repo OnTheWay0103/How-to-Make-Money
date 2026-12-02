@@ -1,65 +1,33 @@
-## QA Report — 2026-12-02
+# QA 报告 — 2026-12-03（04:00 轮，quick）
 
-### 执行摘要
-- 模式: quick
-- 范围: 1 站（legendofdefenderswiki）| 8 篇 guide + 首页/FAQ/Tier List
-- 结果: ✅ PASS（内容与基建） | ⚠️ 1 项人工缺口（Adsterra 广告位未注入）
+> 范围：本轮扩充 1 站 + 新建 1 站。全量审计未到期。
 
-### 内容审查
+## 1. shiftatmidnightwiki — 扩充 `customer-stuck-duplicate-guide`
 
-| 检查项 | 结果 | 说明 |
-|---|---|---|
-| 虚构检测 | ✅ | 所有英雄/炮台/大炮/队长/宝石名称均可追溯到官方公告或社区 roster；未编造数值、掉率、概率 |
-| 排名诚实标注 | ✅ | 所有强度排名标 `[Editorial]`，页面写版本 1.1.4（2026-11-29）与 "subject to change" |
-| 社区数据限定 | ✅ | Red Dragon ~106,000 HP、~100,000 金币、矿收入等均标为社区单次存档观察 |
-| 内部一致性 | ✅ | 修正了「城堡 10 级解锁自动战斗」与「清 wave 10 解锁自动战斗」的冲突，全站统一为后者 |
-| 模板残留 | ✅ | `check-site-residue.mjs` exit 0；无其他游戏名、无模板描述、无错误发行商 |
-| 单机事实 | ✅ | 全站明确 Single-player，无 co-op/PvP/Workshop/codes 暗示 |
+**结论：PASS**
 
-### 页面与字数
+- 反馈来源真实且可追溯：itch.io demo 评论（TheBeesKnees259，标注为 demo 期、约 1 年前）、Steam「Bug with the camera view」讨论帖、社区 wiki；官方侧为 Steam 商店页 + Steam News API（已扫全部公告，确认无客服队列修复记录）。
+- 诚实标注：demo 期证据明确降级为 [Community]，未把未确认的触发条件写成事实；FAQ 与正文均带来源标签。
+- 事实核验：无编造数值/名称；[Unconfirmed] 处保留不确定。
+- 基建：seo-check `--live` ERROR 0；check-ad-slots exit 0；线上 200、1 个 H1、title/description 正确。
 
-| 页面 | 词数 | title 字符 | description 字符 | H1 |
-|---|---:|---:|---:|---:|
-| guides/hero-tier-list | 1,952 | 48 | 155 | 1 |
-| guides/best-teams | 1,496 | 42 | 155 | 1 |
-| guides/best-builds | 1,724 | 53 | 154 | 1 |
-| guides/beginner-guide | 1,529 | 43 | 157 | 1 |
-| guides/all-heroes-list | 1,383 | 46 | 153 | 1 |
-| guides/tavern-recruitment-guide | 1,261 | 48 | 160 | 1 |
-| guides/demon-lord-tower-rift-bosses | 1,541 | 52 | 143 | 1 |
-| guides/gear-blacksmith-guide | 1,539 | 45 | 160 | 1 |
+## 2. horsesofhoofprintbaywiki — 新建站（8 篇）
 
-全部 ≥1,200 词；title 40–60；description 140–160；渲染后 H1 均为 1（frontmatter 标题由 GuideLayout 渲染，正文 markdown 无 H1）。
+**结论：PASS（附 🟡 警告，不阻断）**
 
-### 基建检查
+- 结构：8 篇 / 13,125 词（每篇 1,517–1,836）；title 46–55 字符、description 149–156、H1=1、`related` 块状数组、sources 块状数组。
+- 基建：`pnpm build` exit 0（21 静态页）；template 残留 grep 干净；无 `ca-pub`；GA4 `G-6JW0V4Y8RC` 已写入 seo-config；dashboard 已注册并**重新部署后线上生效**；SEO 本地/线上 ERROR 0；线上首页/攻略/faq/tier-list/sitemap 均 200，sitemap 含 8 条攻略 URL。
+- 事实核验：数值/专名均带来源（Steam 商店页 + Steam News 官方公告 + 第三方攻略站），未知项集中列在 `-sources.md` 的 Unconfirmed 节；未发现明显编造。
 
-| 检查 | 命令 | 结果 |
-|---|---|---|
-| Build | `pnpm build` | ✅ exit 0，21 个静态页，8 篇 guide 全部 SSG |
-| 本地 SEO | `seo-check.mjs --site legendofdefenderswiki` | ✅ ERROR 0 / WARN 1（canonical 静态页，已知缺口） |
-| 线上 SEO | `seo-check.mjs --site ... --live --report logs/seo-fix-legendofdefenderswiki.md` | ✅ ERROR 0 / WARN 12（canonical + 静态页/部分页 title·description 长度，按 2026-10-29 决定暂不处理） |
-| 模板残留 | `check-site-residue.mjs legendofdefenderswiki` | ✅ exit 0 |
-| Dashboard 注册 | `check-dashboard-registry.mjs --site legendofdefenderswiki` | ✅ exit 0 |
-| 广告位 | `check-ad-slots.mjs legendofdefenderswiki` | ❌ exit 1 — 两个 zone 无广告 ID（人工缺口，见下） |
-| 线上可达 | `curl --resolve` 首页 + 8 篇 guide + /faq + /tier-list + /guides | ✅ 全部 HTTP 200，首页 title 正确，每页 H1=1 |
-| Sitemap | `/sitemap.xml` | ✅ HTTP 200，16 条 URL（8 静态 + 8 guide） |
-| Robots | `/robots.txt` | ✅ Allow: /，Sitemap 指向本站 |
+**🟡 警告（不阻断，记录备查）**
+1. **广告位缺**（zone global/SocialBar、guide/NativeBanner 无 ID）——人工缺口，唯一入口是飞书「站点台账(人工)」两列；MUST NOT 编造 ID。20:00 `sync-ledger-manual` 回填并部署。
+2. **来源构成偏第三方**：每页均有 ≥1 官方（Steam 商店/News），但第二来源多为竞对攻略站（GrindNStrat / GamerBlurb / TposeGaming 等）。按 `docs/STRATEGY-挖词与词库.md`「竞对正文不算事实来源」，后续补页应优先用 Steam 评测/讨论等玩家报告佐证。
+3. **来源 tier 标注不一致**：指南 frontmatter 把第三方攻略站标成 `Editorial`（应为 `Community`）；`-sources.md` 里已正确标 `C`。属元数据口径问题，不影响事实。
+4. **title 长度 WARN**：线上 title 因后缀 `· Horses of Hoofprint Bay Wiki` 超 60 字符——按 2026-10-29 决定暂不处理。
+5. **GSC**：验证文件已就位；属性创建/验证与 sitemap 提交待确认（未验证的属性会被 `gsc-submit-sitemaps.mjs` 跳过并点名）。
 
-### 部署
+## 3. 选品复核（本轮落盘）
 
-- 生产 URL: https://legendofdefenderswiki.vercel.app
-- 最新部署: https://legendofdefenderswiki-a4oagu6c8-zhaoq0103s-projects.vercel.app
-- 线上内容已复验：beginner-guide 含修正后的 "clear wave 10 for auto battle"；FAQ 已改为 demo/语言问题，全站无 codes 关键词。
-- alias 已确认：`vercel inspect legendofdefenderswiki.vercel.app` 显示 Aliases 指向 `legendofdefenderswiki-a4oagu6c8-...`（脚本内的 project-name inspect 写法取不到，已手工复核）。
-- Root Directory：API 返回 `rootDirectory: null`（CLI inspect 显示 "." 为无 Git 项目默认值）。
-
-### 人工缺口（不阻断内容，但需本人/20:00 回填）
-
-1. **Adsterra 两个广告位为空**：`lib/adsterra-zones.ts` 是模板空数组；需在飞书「站点台账(人工)2026-12」的 `广告位1-SocialBar-code` / `广告位2-NativeBanner-code` 填入，等 `sync-ledger-manual`（每日 20:00）回填并部署。`check-ad-slots.mjs` 在此之前必然 exit 1；MUST NOT 手改 zones 文件。
-2. **GSC 属性**：`public/google12f8715471cef7b7.html` 已随模板部署；GSC 属性本身尚未创建/验证，需按 `gsc-auth.mjs --status` 对账后处理。
-3. **GA4**：已由 `new-site.mjs` 自动创建（propertyId 566684795，measurementId G-4764ZWQG82），Dashboard 注册已通过，飞书人工表已回填两列。
-4. **站点图标**：`public/icon.png` 仍是模板图，建议后续替换。
-
-### 结论
-
-内容层与结构层 PASS，可交主 Agent commit。广告位缺口按项目既定流程等待飞书回填，不影响本次上线。
+- Loftia：SERP P=3（loftiahq / loftians / loftiadex / loftiagame / eovant / bwiki 多专属厚站）→ 今日跳过，已写 `serp-verdicts.json`。
+- Engagement：闸门 3 撞名（engagement ring / engagement marketing / Rules of Engagement，指向本作近 0）→ 排除，已写 `gate3-rejects.json`。
+- Horses of Hoofprint Bay：SERP P=2（horsesofhoofprintbayguide.wiki + 探测站）→ 可建，已建。
