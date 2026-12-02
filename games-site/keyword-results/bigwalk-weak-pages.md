@@ -1,6 +1,6 @@
 # Big Walk Wiki（bigwalkwiki.vercel.app）弱页 — CTR 自参照
 
-- 数据窗口：2026-10-06 → 2026-11-02（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-11-04 → 2026-12-01（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算。
 - 筛选：曝光 ≥ 100；按平均排名分桶（1-3 / 4-10 / 11-20 / 21-50）；桶内少于 3 页一律「样本不足」不判定。
 - 判定：页面 CTR < 同桶中位数 × 0.5 → 改标题；倍数 = 本页 CTR ÷ 同桶中位数。
@@ -9,10 +9,13 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/controls-guide | 3088 | 46 | 1.49% | 6.1 | 1.03% | 1.45 | big walk controls | — |
-| /guides/hidden-secrets-guide | 921 | 10 | 1.09% | 8.2 | 1.03% | 1.06 | big walk pumpkin | — |
-| /guides/inventory-carrying-guide | 621 | 6 | 0.97% | 7.0 | 1.03% | 0.94 | big walk inventory | — |
-| / | 373 | 2 | 0.54% | 13.0 | — | — | big walk wiki | 样本不足 |
-| /guides/multiplayer-coop-guide | 341 | 0 | 0.00% | 14.5 | — | — | can you beat big walk with 2 people | 样本不足 |
-| /guides/beginner-guide | 271 | 0 | 0.00% | 9.9 | 1.03% | 0.00 | big walk day night cycle | 改 title/description |
+| /guides/controls-guide | 2015 | 29 | 1.44% | 6.2 | 0.38% | 3.82 | big walk controls | — |
+| /guides/multiplayer-coop-guide | 1767 | 2 | 0.11% | 9.4 | 0.38% | 0.30 | can you play big walk with 2 players | 改 title/description |
+| /guides/hidden-secrets-guide | 1511 | 13 | 0.86% | 6.8 | 0.38% | 2.28 | big walk how many gourds | — |
+| /guides/inventory-carrying-guide | 796 | 3 | 0.38% | 6.9 | 0.38% | 1.00 | is there an inventory in big walk | — |
+| / | 318 | 4 | 1.26% | 14.7 | — | — | big walk wiki | 样本不足 |
+| /faq | 249 | 1 | 0.40% | 14.6 | — | — | big walk faq | 样本不足 |
+| /guides/island-exploration-guide | 193 | 1 | 0.52% | 8.4 | 0.38% | 1.37 | big walk island | — |
+| /guides/how-long-to-beat | 147 | 0 | 0.00% | 7.7 | 0.38% | 0.00 | — | 改 title/description |
+| /guides/tools-guide | 145 | 0 | 0.00% | 6.7 | 0.38% | 0.00 | walkie talkie vs laser pointer | 改 title/description |
 
