@@ -1,0 +1,208 @@
+▶ 三池：A 前瞻 T+0~T+21 ｜ B EA 30~180 天·仅限在营 EA（评测 ≥ 300） ｜ C 发售 最近 30 天（评测 ≥ 10）
+curl: (28) Operation timed out after 15145 milliseconds with 0 bytes received
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3149 ms: Timeout was reached
+curl: (28) Operation timed out after 15143 milliseconds with 0 bytes received
+curl: (28) Operation timed out after 15148 milliseconds with 0 bytes received
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3141 ms: Timeout was reached
+curl: (28) SSL connection timeout
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3151 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3147 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3140 ms: Timeout was reached
+curl: (28) Operation timed out after 15151 milliseconds with 0 bytes received
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3141 ms: Timeout was reached
+curl: (28) Operation timed out after 15148 milliseconds with 0 bytes received
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3143 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3141 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3134 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3149 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3141 ms: Timeout was reached
+    …池 C 已翻 10 页 / 1000 行
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3138 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3144 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3147 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3146 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3148 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3150 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3146 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3147 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3148 ms: Timeout was reached
+    …池 C 已翻 20 页 / 2000 行
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3140 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3142 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3139 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3143 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3148 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3132 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3147 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3146 ms: Timeout was reached
+    …池 C 已翻 30 页 / 3000 行
+    …池 C 已翻 40 页 / 4000 行
+    …池 C 已翻 50 页 / 5000 行
+    …池 C 已翻 60 页 / 6000 行
+  C 池（已发售）：62 页 / 6200 行 / 最早 2026-10-31（已翻到窗口边界）
+    …池 B 已翻 10 页 / 1000 行
+    …池 B 已翻 20 页 / 2000 行
+  B 池（EA 在营）：21 页 / 2100 行 / 最早 2026-05-28（已翻到窗口边界）
+    …池 A 已翻 10 页 / 1000 行
+curl: (28) SSL connection timeout
+curl: (28) Resolving timed out after 3140 milliseconds
+  A 池（未发售）：14 页 / 1400 行 / 最晚 2026-12-02（已翻到窗口边界）
+  去重后 9050 个（C 6199 / B 1452 / A 1399）
+  预筛：A 1382 / B 69 / C 1504 ｜ 已建站 42 ｜ 无日期 4 ｜ 评测不足 5785 ｜ 窗口外 117
+curl: (28) Operation timed out after 15077 milliseconds with 0 bytes received
+curl: (28) SSL connection timeout
+    EA 状态 50/69（本批 50 个）
+curl: (28) Operation timed out after 15144 milliseconds with 0 bytes received
+curl: (28) Operation timed out after 15142 milliseconds with 0 bytes received
+    EA 状态 69/69（本批 19 个）
+  B 池 EA 判定：在营 38 ｜ 已转正 31（已剔除）｜ 不可判定 0
+  池 A 类型闸拦掉 4 个（例：Nothing Unusual — 非攻略型类型（Casual/Indie））
+curl: (28) SSL connection timeout
+curl: (28) SSL connection timeout
+curl: (28) SSL connection timeout
+  池 C 类型闸拦掉 17 个（例：Dice Hoarder — 非攻略型类型（Casual/Indie））
+  闸门3（撞名/可写性）排除 4 个：Apple Crumble / Dirty Business / Nazi Zombies / FISH（TTL 30 天；放回用 --unreject3 <slug>）
+  闸门2（SERP 结论，采词前生效）排除 11 个：Tyr / Sandustry / OpenFront / Funnel Runners / The Lantern of the Laughless Saint / Cursemark / Rift Wizard 3 / Find The Needle / Noble Fates / BitCraft Online / ArcheAge Chronicles（TTL 30 天；已落盘的不再占采词名额，名额让给更深候选）
+
+▶ 采词前竞争预探测 44 个（{slug}.wiki / {slug}.wiki.gg / {slug}wiki.com）
+curl: (6) Could not resolve host: ascensiontrailidlecrusade.wiki
+curl: (6) Could not resolve host: ascensiontrailidlecrusadewiki.com
+curl: (6) Could not resolve host: awzwrestlingthevideogame.wiki
+curl: (6) Could not resolve host: awzwrestlingthevideogamewiki.com
+curl: (6) Could not resolve host: buythedipmilady.wiki
+curl: (6) Could not resolve host: buythedipmiladywiki.com
+curl: (6) Could not resolve host: alexssketchbookworld.wiki
+curl: (6) Could not resolve host: alexssketchbookworldwiki.com
+curl: (6) Could not resolve host: deathfall.wiki
+curl: (6) Could not resolve host: deathfallwiki.com
+curl: (6) Could not resolve host: demigodislandsapuzzletodiefor.wiki
+curl: (6) Could not resolve host: demigodislandsapuzzletodieforwiki.com
+curl: (6) Could not resolve host: kommunalka.wiki
+curl: (6) Could not resolve host: kommunalkawiki.com
+curl: (6) Could not resolve host: daimyoreign.wiki
+curl: (6) Could not resolve host: daimyoreignwiki.com
+curl: (6) Could not resolve host: alifeasthemingfades.wiki
+curl: (6) Could not resolve host: alifeasthemingfadeswiki.com
+curl: (6) Could not resolve host: offbeatwiki.com
+curl: (6) Could not resolve host: frukt.wiki
+curl: (6) Could not resolve host: fruktwiki.com
+curl: (6) Could not resolve host: starseekerastroneerexpeditions.wiki
+curl: (6) Could not resolve host: starseekerastroneerexpeditionswiki.com
+curl: (6) Could not resolve host: soulboundonlinewiki.com
+curl: (6) Could not resolve host: gachacapsuleshopsimulatorakihabara.wiki
+curl: (6) Could not resolve host: gachacapsuleshopsimulatorakihabarawiki.com
+curl: (6) Could not resolve host: theguild1remakeeuropa1410.wiki
+curl: (6) Could not resolve host: theguild1remakeeuropa1410wiki.com
+curl: (6) Could not resolve host: wonderiawiki.com
+curl: (6) Could not resolve host: lastpiratesdietogether.wiki
+curl: (6) Could not resolve host: lastpiratesdietogetherwiki.com
+curl: (6) Could not resolve host: youarethemonster.wiki
+curl: (6) Could not resolve host: youarethemonsterwiki.com
+curl: (6) Could not resolve host: betterminesweeper.wiki
+curl: (6) Could not resolve host: betterminesweeperwiki.com
+curl: (6) Could not resolve host: onewayticketswiki.com
+curl: (6) Could not resolve host: gunmancontractsstandalonewiki.com
+curl: (6) Could not resolve host: geoplaneticalwiki.com
+curl: (6) Could not resolve host: japaneseramensimulatorwiki.com
+curl: (6) Could not resolve host: thedeadweknewopenworldsurvivalwiki.com
+curl: (6) Could not resolve host: suddenattackzeropointwiki.com
+curl: (6) Could not resolve host: onceintimesofchaos.wiki
+curl: (6) Could not resolve host: onceintimesofchaoswiki.com
+curl: (6) Could not resolve host: signsoflifewiki.com
+curl: (6) Could not resolve host: desktopwalletheroeswiki.com
+curl: (6) Could not resolve host: boxroom.wiki
+curl: (6) Could not resolve host: boxroomwiki.com
+curl: (6) Could not resolve host: scrapscrapwiki.com
+curl: (28) Failed to connect to zombieapocalypsetogether.wiki port 443 after 6148 ms: Timeout was reached
+curl: (6) Could not resolve host: zombieapocalypsetogetherwiki.com
+curl: (6) Could not resolve host: whenchestsraintonsoflootwiki.com
+curl: (6) Could not resolve host: ailabtycoon.wiki
+curl: (6) Could not resolve host: ailabtycoonwiki.com
+curl: (6) Could not resolve host: mosimulator.wiki
+curl: (6) Could not resolve host: mosimulatorwiki.com
+curl: (6) Could not resolve host: zombiesarentrealwiki.com
+curl: (6) Could not resolve host: cardaireeternalaces.wiki
+curl: (6) Could not resolve host: cardaireeternalaceswiki.com
+curl: (6) Could not resolve host: arcticgrave.wiki
+curl: (6) Could not resolve host: arcticgravewiki.com
+curl: (6) Could not resolve host: blindphobia.wiki
+curl: (6) Could not resolve host: blindphobiawiki.com
+curl: (6) Could not resolve host: engagement.wiki
+curl: (6) Could not resolve host: engagementwiki.com
+curl: (6) Could not resolve host: takeover2wiki.com
+curl: (6) Could not resolve host: sabadowiki.com
+curl: (6) Could not resolve host: goldminerpartyrush.wiki
+curl: (6) Could not resolve host: goldminerpartyrushwiki.com
+curl: (6) Could not resolve host: loftia.wiki
+  探测全部 P<3，无剔除
+  采词队列 20 个（配额 A 2 / B 6 / C 6；首次 7 / 过期重采 13 / 5 天内已采跳过 9）：A 2 B 9 C 9
+
+▶ 采词队列 20 个（上限 --max-harvest 20）
+    Ascension Trail: Idle Crusade：genre=roguelite
+  ✗ [A] Ascension Trail: Idle Crusade：独立词 0｜攻略型 0（0%）｜发售前无后缀词（观察，不判死）
+    AWZ Wrestling : THE VIDEO GAME：genre=sim
+  ✗ [A] AWZ Wrestling : THE VIDEO GAME：独立词 0｜攻略型 0（0%）｜发售前无后缀词（观察，不判死）
+  · A Life as the Ming Fades：已有 2026-11-26 报告，今天重采（窗口滚动 = 天然复采）
+    A Life as the Ming Fades：genre=sim
+  ✗ [B] A Life as the Ming Fades：独立词 0｜攻略型 0（0%）｜词不足 0<20
+  · OFFBEAT：已有 2026-11-26 报告，今天重采（窗口滚动 = 天然复采）
+    OFFBEAT：genre=default
+  ✗ [B] OFFBEAT：独立词 219｜攻略型 11（4.9%）｜攻略型词 11<15
+  · FRUKT：已有 2026-11-26 报告，今天重采（窗口滚动 = 天然复采）
+    FRUKT：genre=sim
+  ✗ [B] FRUKT：独立词 71｜攻略型 9（11.8%）｜攻略型词 9<15
+  · STARSEEKER: Astroneer Expeditions：已有 2026-11-26 报告，今天重采（窗口滚动 = 天然复采）
+    STARSEEKER: Astroneer Expeditions：genre=coop
+  ✗ [B] STARSEEKER: Astroneer Expeditions：独立词 53｜攻略型 10（18.2%）｜攻略型词 10<15
+  · Soulbound: Online：已有 2026-11-26 报告，今天重采（窗口滚动 = 天然复采）
+    Soulbound: Online：genre=roguelite
+  ✗ [B] Soulbound: Online：独立词 50｜攻略型 10（20%）｜攻略型词 10<15
+  · Gacha Capsule Shop Simulator - Akihabara：已有 2026-11-26 报告，今天重采（窗口滚动 = 天然复采）
+    Gacha Capsule Shop Simulator - Akihabara：genre=sim
+  ✗ [B] Gacha Capsule Shop Simulator - Akihabara：独立词 9｜攻略型 1（11.1%）｜词不足 9<20
+    Once,in Times of Chaos：genre=rpg
+  ✗ [C] Once,in Times of Chaos：独立词 1｜攻略型 0（0%）｜词不足 1<20
+  · Signs of Life：已有 2026-11-12 报告，今天重采（窗口滚动 = 天然复采）
+    Signs of Life：genre=survival
+  ✗ [C] Signs of Life：独立词 173｜攻略型 13（7.5%）｜攻略型词 13<15
+  · Desktop Wallet Heroes：已有 2026-11-12 报告，今天重采（窗口滚动 = 天然复采）
+    Desktop Wallet Heroes：genre=roguelite
+  ✗ [C] Desktop Wallet Heroes：独立词 8｜攻略型 2（25%）｜词不足 8<20
+  · BOXROOM：已有 2026-11-12 报告，今天重采（窗口滚动 = 天然复采）
+    BOXROOM：genre=sim
+  ✗ [C] BOXROOM：独立词 55｜攻略型 3（5.3%）｜攻略型词 3<15
+    SCRAPSCRAP：genre=sim
+  ✗ [C] SCRAPSCRAP：独立词 0｜攻略型 0（0%）｜词不足 0<20
+    Zombie Apocalypse Together：genre=survival
+  ✗ [C] Zombie Apocalypse Together：独立词 0｜攻略型 0（0%）｜词不足 0<20
+  · Last Pirates: Die Together：已有 2026-11-26 报告，今天重采（窗口滚动 = 天然复采）
+    Last Pirates: Die Together：genre=coop
+  ✗ [B] Last Pirates: Die Together：独立词 35｜攻略型 9（25%）｜攻略型词 9<15
+  · YOU ARE THE MONSTER：已有 2026-11-26 报告，今天重采（窗口滚动 = 天然复采）
+    YOU ARE THE MONSTER：genre=default
+  ✗ [B] YOU ARE THE MONSTER：独立词 71｜攻略型 11（15.5%）｜攻略型词 11<15
+  · Better Minesweeper：已有 2026-11-26 报告，今天重采（窗口滚动 = 天然复采）
+    Better Minesweeper：genre=default
+  ✗ [B] Better Minesweeper：独立词 8｜攻略型 0（0%）｜词不足 8<20
+    When Chests Rain Tons of Loot：genre=roguelite
+  ✗ [C] When Chests Rain Tons of Loot：独立词 0｜攻略型 0（0%）｜词不足 0<20
+  · AI Lab Tycoon：已有 2026-11-12 报告，今天重采（窗口滚动 = 天然复采）
+    AI Lab Tycoon：genre=sim
+  ✗ [C] AI Lab Tycoon：独立词 0｜攻略型 0（0%）｜词不足 0<20
+    MoSimulator：genre=sim
+  ✗ [C] MoSimulator：独立词 1｜攻略型 0（0%）｜词不足 1<20
+
+▶ 竞争探测 0 个（{slug}.wiki / {slug}.wiki.gg / {slug}wiki.com）
+
+── 建站队列（产能闸：每天最多 5 个） ──
+  今日 0 个合格（不是漏做，是三闸全过的没有）
+
+── 差一点（进不了今天队列，明天窗口还在会重扫）──
+  · Signs of Life（评测 784，词 173，攻略型词 13<15）
+  · OFFBEAT（评测 734，词 219，攻略型词 11<15）
+  · YOU ARE THE MONSTER（评测 528，词 71，攻略型词 11<15）
+  · STARSEEKER: Astroneer Expeditions（评测 857，词 53，攻略型词 10<15）
+  · Soulbound: Online（评测 651，词 50，攻略型词 10<15）
+
+已写入 logs/daily-scan-2026-12-02.json / .md
+DAILY_SCAN_EXIT=0

@@ -16,6 +16,21 @@
       "noiseRate": 0.7154,
       "anchorRate": 0.2846,
       "newKeywords": 37
+    },
+    {
+      "at": "2026-12-02T13:29:18.895Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 247,
+      "dedup": 183,
+      "valid": 57,
+      "independent": 55,
+      "variants": 2,
+      "noise": 126,
+      "noiseRate": 0.6885,
+      "anchorRate": 0.3115,
+      "newKeywords": 21
     }
   ],
   "keywords": {
@@ -23,60 +38,70 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:gameplay",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "boxroom box art": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:art",
+        "google_suggest:二阶:box",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "boxroom box wizard": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:box",
+        "google_suggest:二阶:wizard",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "boxroom def": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:define",
+        "google_suggest:二阶:definition",
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "boxroom define": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:definition",
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "boxroom definition": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:def",
+        "google_suggest:二阶:define",
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "boxroom demo download": {
@@ -86,7 +111,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "boxroom demo steam": {
@@ -97,69 +122,82 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "boxroom early access release date": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:early",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "boxroom escape": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:裸词"
+        "google_suggest:二阶:early"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "boxroom escape games": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:escape",
+        "google_suggest:二阶:gameplay",
+        "google_suggest:二阶:games",
         "google_suggest:品牌+game",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "boxroom escape games hollywood": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:escape",
+        "google_suggest:二阶:games",
+        "google_suggest:二阶:hollywood",
         "google_suggest:品牌+game",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "boxroom escape games hollywood reviews": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:escape",
+        "google_suggest:二阶:games",
+        "google_suggest:二阶:hollywood",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "boxroom escape games hollywood tickets": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:escape",
+        "google_suggest:二阶:games",
+        "google_suggest:二阶:hollywood",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "boxroom game": {
@@ -169,27 +207,29 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "boxroom game art": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:art",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "boxroom game box art": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:art",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "boxroom game covers": {
@@ -199,7 +239,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "boxroom game mods": {
@@ -220,7 +260,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "boxroom game reddit": {
@@ -231,7 +271,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "boxroom game room builder": {
@@ -241,7 +281,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "boxroom game steam": {
@@ -251,17 +291,17 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "boxroom mods": {
-      "category": "Other",
-      "pageType": "待定",
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
       "sources": [
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "boxroom organize steam library": {
@@ -271,7 +311,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "boxroom steam": {
@@ -281,7 +321,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "boxroom steam deck": {
@@ -291,7 +331,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "boxroom steam free": {
@@ -301,18 +341,17 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "boxroom steam game": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:探针:steam",
-        "google_suggest:裸词"
+        "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-02",
       "variantOf": "boxroom game steam"
     },
     "boxroom steam key": {
@@ -322,7 +361,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "boxroom steam library software": {
@@ -332,7 +371,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "boxroom steam not initialized": {
@@ -342,7 +381,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "boxroom steam price": {
@@ -353,7 +392,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "boxroom steam reddit": {
@@ -364,7 +403,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "boxroom tracking": {
@@ -374,7 +413,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "boxroom wikipedia": {
@@ -384,7 +423,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "boxroom wizard": {
@@ -394,11 +433,238 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "boxroom amazon": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:box"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "boxroom cambridge": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "boxroom com": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cambridge"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "boxroom early access": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:early"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "boxroom escape games coupon": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:escape"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "boxroom escape games hollywood fotos": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:escape",
+        "google_suggest:二阶:hollywood"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "boxroom escape games hollywood hollywood fl": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:escape",
+        "google_suggest:二阶:games"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "boxroom escape games hollywood photos": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:escape",
+        "google_suggest:二阶:games",
+        "google_suggest:二阶:hollywood",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "boxroom escape games promo code": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:games"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "boxroom escape hollywood": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:escape",
+        "google_suggest:二阶:hollywood"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "boxroom escape room": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:early",
+        "google_suggest:二阶:escape"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "boxroom escape room coupon": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:escape"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "boxroom escape room hollywood": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:hollywood"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "boxroom gameplay": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "boxroom meaning": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:box",
+        "google_suggest:二阶:def",
+        "google_suggest:二阶:definition",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "boxroom movie": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "boxroom no box art": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:art"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "boxroom no game art": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:art"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "boxroom video": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:gameplay"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "define boxroom": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:def",
+        "google_suggest:二阶:define"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": "boxroom define"
+    },
+    "what is boxroom": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:box",
+        "google_suggest:二阶:def",
+        "google_suggest:二阶:define",
+        "google_suggest:二阶:definition",
+        "google_suggest:后缀:guide",
+        "google_suggest:后缀:mods",
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-11T20:17:25.847Z"
+  "updatedAt": "2026-12-02T13:29:18.895Z"
 }

@@ -1,8 +1,8 @@
 # Last Pirates: Die Together — Google Suggest 关键词
 
-> 采集日期: 2026-11-26 | 原始建议: 251 | 去重: 127 | 有效词条数: 37 | 独立词数: 36（近重复变体 1） | 噪声率: 70.9% | 品牌锚定率: 29.1%
+> 采集日期: 2026-12-02 | 原始建议: 252 | 去重: 129 | 有效词条数: 36 | 独立词数: 35（近重复变体 1） | 噪声率: 72.1% | 品牌锚定率: 27.9%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `Last Pirates: Die Together`，--resolve suggestqueries.google.com:443:74.125.200.101）
+> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `Last Pirates: Die Together`，--resolve suggestqueries.google.com:443:172.253.144.138）
 > 别名: — | 品类: coop
 
 ## 采集覆盖（证据链）
@@ -36,23 +36,17 @@
 | 二阶:more | `Last Pirates: Die Together more` | 200 | 11 |
 | 二阶:cards | `Last Pirates: Die Together cards` | 200 | 9 |
 | 二阶:discord | `Last Pirates: Die Together discord` | 200 | 7 |
-| 二阶:enemies | `Last Pirates: Die Together enemies` | 200 | 8 |
-| 二阶:many | `Last Pirates: Die Together many` | 200 | 11 |
-| 二阶:monsters | `Last Pirates: Die Together monsters` | 200 | 11 |
+| 二阶:many | `Last Pirates: Die Together many` | 200 | 10 |
+| 二阶:monsters | `Last Pirates: Die Together monsters` | 200 | 12 |
+| 二阶:playtest | `Last Pirates: Die Together playtest` | 200 | 9 |
 | 二阶:release | `Last Pirates: Die Together release` | 200 | 10 |
 | 二阶:review | `Last Pirates: Die Together review` | 200 | 10 |
 | 二阶:xbox | `Last Pirates: Die Together xbox` | 200 | 7 |
 | 二阶:charts | `Last Pirates: Die Together charts` | 200 | 8 |
 
-## 有效关键词（37 条，其中近重复变体 1 条）
+## 有效关键词（36 条，其中近重复变体 1 条）
 
 > 「来源」= 这个词由哪一轮锚定采到；同一词可能来自多轮，全部列出。
-
-### Boss/Characters（1）
-
-| 关键词 | 来源 | 页型 | 备注 |
-|---|---|---|---|
-| last pirates die together enemies | google_suggest:二阶:enemies<br>google_suggest:裸词 | 4 核心机制/Boss |  |
 
 ### Mods（3）
 
@@ -62,13 +56,12 @@
 | last pirates die together mods | google_suggest:二阶:mod<br>google_suggest:后缀:mods<br>google_suggest:裸词 | 4 核心机制/Boss |  |
 | last pirates die together more players mod | google_suggest:二阶:more<br>google_suggest:裸词 | 4 核心机制/Boss | 近重复于「last pirates die together mod more players」 |
 
-### How-to（4）
+### How-to（3）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
 | how many people can play last pirates die together | google_suggest:二阶:many | 待定 |  |
 | last pirates die together demo how many players | google_suggest:二阶:many<br>google_suggest:后缀:demo | 5 FAQ |  |
-| last pirates die together how many | google_suggest:二阶:many | 待定 |  |
 | last pirates die together how many players | google_suggest:二阶:many<br>google_suggest:二阶:players<br>google_suggest:裸词 | 待定 |  |
 
 ### Guide/Beginner（1）
@@ -107,7 +100,7 @@
 | last pirates die together xbox | google_suggest:二阶:xbox<br>google_suggest:裸词 | 5 FAQ |  |
 | play last pirates die together demo | google_suggest:后缀:demo | 5 FAQ |  |
 
-### Other（8）
+### Other（9）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
@@ -119,12 +112,14 @@
 | last pirates die together game | google_suggest:品牌+game<br>google_suggest:裸词 | 待定 |  |
 | last pirates die together monsters | google_suggest:二阶:monsters<br>google_suggest:裸词 | 待定 |  |
 | last pirates die together more players | google_suggest:二阶:more | 待定 |  |
+| last pirates die together playtest | google_suggest:二阶:playtest<br>google_suggest:裸词 | 待定 |  |
 
 ## 噪声词（已剔除）
 
 | 关键词 | 原因 |
 |---|---|
 | did calypso die in pirates of the caribbean | 同名/系列混淆 |
+| did davy jones die in pirates of the caribbean | 同名/系列混淆 |
 | does davy jones die in pirates of the caribbean | 同名/系列混淆 |
 | ex pirates players | 同名/系列混淆 |
 | how did captain barbossa come back in pirates 2 | 同名/系列混淆 |
@@ -166,11 +161,13 @@
 | last pirates of the car | 同名/系列混淆 |
 | last pirates of the caribbean 5 | 同名/系列混淆 |
 | last pirates of the caribbean release date | 同名/系列混淆 |
-| last pirates of the caribbean villain | 同名/系列混淆 |
 | last pirates perfect game | 同名/系列混淆 |
 | last pirates playoff | 同名/系列混淆 |
+| last pirates playoff appearance | 同名/系列混淆 |
 | last pirates playoff series win | 同名/系列混淆 |
+| last pirates playoff win | 同名/系列混淆 |
 | last pirates tier list | 同名/系列混淆 |
+| last pirates triple play | 同名/系列混淆 |
 | last pirates wiki | 同名/系列混淆 |
 | last pirates world series | 同名/系列混淆 |
 | last pirates world series win | 同名/系列混淆 |
@@ -181,19 +178,20 @@
 | mod pirates uber alles | 同名/系列混淆 |
 | monster pirates | 同名/系列混淆 |
 | multiplayer pirates | 同名/系列混淆 |
+| orlando pirates left matches | 同名/系列混淆 |
 | pirate crossplay game | 近音回退/无关 |
 | pirate games cross platform | 近音回退/无关 |
 | pirate games tomorrow | 近音回退/无关 |
 | pirates cards | 同名/系列混淆 |
 | pirates discord server | 同名/系列混淆 |
 | pirates last wild card game | 同名/系列混淆 |
+| pirates live score | 同名/系列混淆 |
 | pirates mods | 同名/系列混淆 |
 | pirates multiplayer game | 同名/系列混淆 |
 | pirates of the caribbean xbox backwards compatible | 同名/系列混淆 |
 | pirates player dies in plane crash | 同名/系列混淆 |
 | pirates ps5 | 同名/系列混淆 |
 | pirates ps5 game | 同名/系列混淆 |
-| pirates who don't do anything ending | 同名/系列混淆 |
 | pirates who don't do anything rock monster | 同名/系列混淆 |
 | pirates xbox x | 同名/系列混淆 |
 | reddit pirates 2 | 同名/系列混淆 |
@@ -211,7 +209,6 @@
 | which players are leaving pirates | 同名/系列混淆 |
 | who was the last pirate alive | 同名/系列混淆 |
 | who was the last pirate to die | 同名/系列混淆 |
-| who were the enemies of pirates | 同名/系列混淆 |
 | who were the last pirates | 同名/系列混淆 |
 | xbox pirates game | 同名/系列混淆 |
 

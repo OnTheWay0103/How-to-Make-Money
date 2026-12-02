@@ -1,0 +1,25 @@
+{
+  "slug": "zombieapocalypsetogether",
+  "game": "Zombie Apocalypse Together",
+  "runs": [
+    {
+      "at": "2026-12-02T13:30:54.929Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 34,
+      "dedup": 30,
+      "valid": 0,
+      "independent": 0,
+      "variants": 0,
+      "noise": 30,
+      "noiseRate": 1,
+      "anchorRate": 0,
+      "newKeywords": 0
+    }
+  ],
+  "keywords": {},
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-02T13:30:54.929Z"
+}

@@ -1,8 +1,8 @@
 # Better Minesweeper — Google Suggest 关键词
 
-> 采集日期: 2026-11-26 | 原始建议: 96 | 去重: 62 | 有效词条数: 8 | 独立词数: 8（近重复变体 0） | 噪声率: 87.1% | 品牌锚定率: 12.9%
+> 采集日期: 2026-12-02 | 原始建议: 95 | 去重: 61 | 有效词条数: 8 | 独立词数: 8（近重复变体 0） | 噪声率: 86.9% | 品牌锚定率: 13.1%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（26 次请求，失败 0；locale=en，锚定词 `Better Minesweeper`，--resolve suggestqueries.google.com:443:172.253.144.113）
+> 采集方式: script `scripts/harvest-keywords.mjs`（26 次请求，失败 0；locale=en，锚定词 `Better Minesweeper`，--resolve suggestqueries.google.com:443:74.125.200.102）
 > 别名: — | 品类: default
 
 > ⚠️ 独立词数 8 < 20（有效词条数 8）→ 可归因数只会更低，门槛 1 必然不过：按规则判「**搜索需求低**」，不进入建站评分。先确认锚定词写法是否正确，再判断是否真的没需求。
@@ -32,7 +32,7 @@
 | 探针:steam | `Better Minesweeper steam` | 200 | 8 |
 | 探针:ps5 | `Better Minesweeper ps5` | 200 | 0 |
 | 探针:skills | `Better Minesweeper skills` | 200 | 0 |
-| 二阶:achievements | `Better Minesweeper achievements` | 200 | 10 |
+| 二阶:achievements | `Better Minesweeper achievements` | 200 | 9 |
 | 二阶:hidden | `Better Minesweeper hidden` | 200 | 10 |
 | 二阶:seeds | `Better Minesweeper seeds` | 200 | 5 |
 | 二阶:skins | `Better Minesweeper skins` | 200 | 8 |
@@ -64,7 +64,6 @@
 
 | 关键词 | 原因 |
 |---|---|
-| advanced minesweeper strategies | 同名/系列混淆 |
 | advanced minesweeper techniques | 同名/系列混淆 |
 | beat minesweeper | 同名/系列混淆 |
 | benefits of playing minesweeper | 同名/系列混淆 |

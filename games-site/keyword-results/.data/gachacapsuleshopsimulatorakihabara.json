@@ -16,6 +16,21 @@
       "noiseRate": 0.7097,
       "anchorRate": 0.2903,
       "newKeywords": 9
+    },
+    {
+      "at": "2026-12-02T13:25:11.571Z",
+      "locale": "en",
+      "requests": 28,
+      "failures": 0,
+      "raw": 152,
+      "dedup": 32,
+      "valid": 9,
+      "independent": 9,
+      "variants": 0,
+      "noise": 23,
+      "noiseRate": 0.7188,
+      "anchorRate": 0.2813,
+      "newKeywords": 0
     }
   ],
   "keywords": {
@@ -26,7 +41,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "gacha capsule shop simulator akihabara ai": {
@@ -36,7 +51,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "gacha capsule shop simulator akihabara cheat": {
@@ -47,7 +62,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "gacha capsule shop simulator akihabara download": {
@@ -58,7 +73,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "gacha capsule shop simulator akihabara key": {
@@ -69,7 +84,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "gacha capsule shop simulator akihabara release date": {
@@ -82,7 +97,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "gacha capsule shop simulator akihabara steam": {
@@ -93,7 +108,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "gacha capsule shop simulator akihabara steam key": {
@@ -105,7 +120,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "gacha capsule shop simulator akihabara trainer": {
@@ -116,11 +131,11 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-26T14:09:06.563Z"
+  "updatedAt": "2026-12-02T13:25:11.571Z"
 }

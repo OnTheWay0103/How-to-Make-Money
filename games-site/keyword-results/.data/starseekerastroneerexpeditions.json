@@ -16,6 +16,21 @@
       "noiseRate": 0.7347,
       "anchorRate": 0.2653,
       "newKeywords": 52
+    },
+    {
+      "at": "2026-12-02T13:22:57.720Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 273,
+      "dedup": 198,
+      "valid": 55,
+      "independent": 53,
+      "variants": 2,
+      "noise": 143,
+      "noiseRate": 0.7222,
+      "anchorRate": 0.2778,
+      "newKeywords": 4
     }
   ],
   "keywords": {
@@ -26,7 +41,7 @@
         "google_suggest:后缀:solo"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "is starseeker astroneer expeditions cross platform": {
@@ -37,7 +52,7 @@
         "google_suggest:后缀:crossplay"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "starseeker astroneer expeditions": {
@@ -47,7 +62,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "starseeker astroneer expeditions backpack": {
@@ -57,7 +72,7 @@
         "google_suggest:二阶:backpack"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "starseeker astroneer expeditions backpack upgrade": {
@@ -68,7 +83,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "starseeker astroneer expeditions backpack v2": {
@@ -78,7 +93,7 @@
         "google_suggest:二阶:backpack"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "starseeker astroneer expeditions backpack v3": {
@@ -88,7 +103,7 @@
         "google_suggest:二阶:backpack"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "starseeker astroneer expeditions codes": {
@@ -98,7 +113,7 @@
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "starseeker astroneer expeditions crossplay": {
@@ -110,7 +125,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "starseeker astroneer expeditions demo": {
@@ -120,7 +135,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "starseeker astroneer expeditions exo updates": {
@@ -131,7 +146,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "starseeker astroneer expeditions game": {
@@ -141,7 +156,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "starseeker astroneer expeditions game engine": {
@@ -151,7 +166,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "starseeker astroneer expeditions game pass": {
@@ -161,7 +176,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "starseeker astroneer expeditions game preview": {
@@ -171,7 +186,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "starseeker astroneer expeditions gameplay": {
@@ -183,7 +198,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "starseeker astroneer expeditions gameplay reveal": {
@@ -194,7 +209,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "starseeker astroneer expeditions guide": {
@@ -204,7 +219,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "starseeker astroneer expeditions metacritic": {
@@ -215,7 +230,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "starseeker astroneer expeditions mods": {
@@ -225,7 +240,7 @@
         "google_suggest:后缀:mods"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "starseeker astroneer expeditions multiplayer": {
@@ -235,7 +250,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "starseeker astroneer expeditions nintendo switch 2 store": {
@@ -245,7 +260,7 @@
         "google_suggest:二阶:switch"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "starseeker astroneer expeditions player count": {
@@ -256,17 +271,18 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "starseeker astroneer expeditions price": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:后缀:price"
+        "google_suggest:后缀:price",
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "starseeker astroneer expeditions ps5": {
@@ -276,7 +292,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "starseeker astroneer expeditions ps5 release date": {
@@ -286,18 +302,17 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "starseeker astroneer expeditions redeem code": {
       "category": "Codes",
       "pageType": "1 Codes",
       "sources": [
-        "google_suggest:二阶:redeem",
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "starseeker astroneer expeditions release": {
@@ -307,7 +322,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "starseeker astroneer expeditions release date": {
@@ -320,7 +335,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "starseeker astroneer expeditions release date ps5": {
@@ -332,7 +347,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-02",
       "variantOf": "starseeker astroneer expeditions ps5 release date"
     },
     "starseeker astroneer expeditions release date xbox": {
@@ -344,7 +359,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "starseeker astroneer expeditions release time": {
@@ -354,7 +369,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "starseeker astroneer expeditions review reddit": {
@@ -365,7 +380,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "starseeker astroneer expeditions single player": {
@@ -376,7 +391,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "starseeker astroneer expeditions solo": {
@@ -386,7 +401,7 @@
         "google_suggest:后缀:solo"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "starseeker astroneer expeditions steam": {
@@ -396,7 +411,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "starseeker astroneer expeditions steam key": {
@@ -406,7 +421,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "starseeker astroneer expeditions switch": {
@@ -416,7 +431,7 @@
         "google_suggest:二阶:switch"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "starseeker astroneer expeditions switch 1": {
@@ -426,17 +441,18 @@
         "google_suggest:二阶:switch"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "starseeker astroneer expeditions switch 2": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:switch"
+        "google_suggest:二阶:switch",
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "starseeker astroneer expeditions switch 2 performance": {
@@ -446,7 +462,7 @@
         "google_suggest:二阶:switch"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "starseeker astroneer expeditions switch 2 release date": {
@@ -459,7 +475,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "starseeker astroneer expeditions switch 2 review": {
@@ -471,7 +487,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "starseeker astroneer expeditions switch review": {
@@ -482,7 +498,7 @@
         "google_suggest:二阶:switch"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "starseeker astroneer expeditions trailer": {
@@ -502,7 +518,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "starseeker astroneer expeditions vs astroneer": {
@@ -512,7 +528,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "starseeker astroneer expeditions walkthrough": {
@@ -523,7 +539,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "starseeker astroneer expeditions wikipedia": {
@@ -533,7 +549,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "starseeker astroneer expeditions xbox": {
@@ -543,7 +559,7 @@
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "starseeker astroneer expeditions xbox gamepass": {
@@ -551,10 +567,11 @@
       "pageType": "5 FAQ",
       "sources": [
         "google_suggest:二阶:xbox",
-        "google_suggest:品牌+game"
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-02",
       "variantOf": null
     },
     "starseeker astroneer expeditions xbox release date": {
@@ -564,11 +581,52 @@
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-02",
       "variantOf": "starseeker astroneer expeditions release date xbox"
+    },
+    "starseeker astroneer expeditions beta": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:beta",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "starseeker astroneer expeditions open beta": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:beta"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "starseeker astroneer expeditions playstation 5 store": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    },
+    "starseeker astroneer expeditions playtest": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-26T14:06:16.146Z"
+  "updatedAt": "2026-12-02T13:22:57.720Z"
 }

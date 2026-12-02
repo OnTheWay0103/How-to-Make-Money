@@ -1,0 +1,36 @@
+{
+  "slug": "onceintimesofchaos",
+  "game": "Once,in Times of Chaos",
+  "runs": [
+    {
+      "at": "2026-12-02T13:26:01.719Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 4,
+      "dedup": 4,
+      "valid": 1,
+      "independent": 1,
+      "variants": 0,
+      "noise": 3,
+      "noiseRate": 0.75,
+      "anchorRate": 0.25,
+      "newKeywords": 1
+    }
+  ],
+  "keywords": {
+    "once in times of chaos": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-02T13:26:01.719Z"
+}

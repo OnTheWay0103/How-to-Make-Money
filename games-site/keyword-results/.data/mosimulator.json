@@ -1,0 +1,38 @@
+{
+  "slug": "mosimulator",
+  "game": "MoSimulator",
+  "runs": [
+    {
+      "at": "2026-12-02T13:36:32.323Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 255,
+      "dedup": 252,
+      "valid": 1,
+      "independent": 1,
+      "variants": 0,
+      "noise": 251,
+      "noiseRate": 0.996,
+      "anchorRate": 0.004,
+      "newKeywords": 1
+    }
+  ],
+  "keywords": {
+    "mosimulator": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:mods",
+        "google_suggest:后缀:price",
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-02T13:36:32.323Z"
+}

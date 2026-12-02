@@ -1,8 +1,8 @@
 # Gacha Capsule Shop Simulator - Akihabara — Google Suggest 关键词
 
-> 采集日期: 2026-11-26 | 原始建议: 150 | 去重: 31 | 有效词条数: 9 | 独立词数: 9（近重复变体 0） | 噪声率: 71.0% | 品牌锚定率: 29.0%
+> 采集日期: 2026-12-02 | 原始建议: 152 | 去重: 32 | 有效词条数: 9 | 独立词数: 9（近重复变体 0） | 噪声率: 71.9% | 品牌锚定率: 28.1%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（28 次请求，失败 0；locale=en，锚定词 `Gacha Capsule Shop Simulator - Akihabara`，--resolve suggestqueries.google.com:443:172.253.144.139）
+> 采集方式: script `scripts/harvest-keywords.mjs`（28 次请求，失败 0；locale=en，锚定词 `Gacha Capsule Shop Simulator - Akihabara`，--resolve suggestqueries.google.com:443:172.253.144.102）
 > 别名: — | 品类: sim
 
 > ⚠️ 独立词数 9 < 20（有效词条数 9）→ 可归因数只会更低，门槛 1 必然不过：按规则判「**搜索需求低**」，不进入建站评分。先确认锚定词写法是否正确，再判断是否真的没需求。
@@ -13,7 +13,7 @@
 |---|---|---:|---:|
 | 裸词 | `Gacha Capsule Shop Simulator - Akihabara` | 200 | 9 |
 | 品牌+game | `Gacha Capsule Shop Simulator - Akihabara game` | 200 | 5 |
-| 后缀:release date | `Gacha Capsule Shop Simulator - Akihabara release date` | 200 | 7 |
+| 后缀:release date | `Gacha Capsule Shop Simulator - Akihabara release date` | 200 | 8 |
 | 后缀:guide | `Gacha Capsule Shop Simulator - Akihabara guide` | 200 | 5 |
 | 后缀:tips | `Gacha Capsule Shop Simulator - Akihabara tips` | 200 | 5 |
 | 后缀:money | `Gacha Capsule Shop Simulator - Akihabara money` | 200 | 5 |
@@ -36,7 +36,7 @@
 | 二阶:key | `Gacha Capsule Shop Simulator - Akihabara key` | 200 | 7 |
 | 二阶:cheat | `Gacha Capsule Shop Simulator - Akihabara cheat` | 200 | 6 |
 | 二阶:download | `Gacha Capsule Shop Simulator - Akihabara download` | 200 | 6 |
-| 二阶:release | `Gacha Capsule Shop Simulator - Akihabara release` | 200 | 6 |
+| 二阶:release | `Gacha Capsule Shop Simulator - Akihabara release` | 200 | 7 |
 | 二阶:trainer | `Gacha Capsule Shop Simulator - Akihabara trainer` | 200 | 6 |
 | 二阶:date | `Gacha Capsule Shop Simulator - Akihabara date` | 200 | 6 |
 
@@ -94,6 +94,7 @@
 | gashapon capsule near me | 同名/系列混淆 |
 | gashapon simulator | 同名/系列混淆 |
 | how much is anime merch in japan | 近音回退/无关 |
+| is gacha life from japan | 同名/系列混淆 |
 
 ## 历史采集
 
