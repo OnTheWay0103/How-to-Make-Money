@@ -3,7 +3,9 @@
   "rows": [
     {
       "site": "legendofdefenderswiki",
-      "types": ["新建站"],
+      "types": [
+        "新建站"
+      ],
       "guides": [
         "hero-tier-list",
         "best-teams",
@@ -22,13 +24,31 @@
     },
     {
       "site": "shiftatmidnightwiki",
-      "types": ["扩充"],
-      "guides": ["disconnected-from-host-guide"],
+      "types": [
+        "扩充"
+      ],
+      "guides": [
+        "disconnected-from-host-guide"
+      ],
       "qa": "PASS",
       "url": "https://shiftatmidnightwiki.vercel.app/guides/disconnected-from-host-guide",
       "verify": "200",
       "commit": "f56fdbbf",
       "words": 1404
+    },
+    {
+      "site": "shiftatmidnightwiki",
+      "types": [
+        "扩充"
+      ],
+      "guides": [
+        "camouflage-entity-guide"
+      ],
+      "qa": "PASS",
+      "url": "https://shiftatmidnightwiki.vercel.app/guides/camouflage-entity-guide",
+      "verify": "200",
+      "commit": "17eae68d",
+      "words": 2089
     }
   ]
 }
