@@ -75,6 +75,21 @@
       "noiseRate": 0.7391,
       "anchorRate": 0.2609,
       "newKeywords": 1
+    },
+    {
+      "at": "2026-12-02T20:22:11.001Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 270,
+      "dedup": 189,
+      "valid": 100,
+      "independent": 100,
+      "variants": 0,
+      "noise": 89,
+      "noiseRate": 0.4709,
+      "anchorRate": 0.5291,
+      "newKeywords": 75
     }
   ],
   "keywords": {
@@ -85,7 +100,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-12-03",
       "variantOf": null
     },
     "horses of hoofprint bay demo": {
@@ -95,7 +110,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-12-03",
       "variantOf": null
     },
     "horses of hoofprint bay discord": {
@@ -105,7 +120,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-12-03",
       "variantOf": null
     },
     "horses of hoofprint bay full game release date": {
@@ -115,7 +130,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-12-03",
       "variantOf": null
     },
     "horses of hoofprint bay full release date": {
@@ -128,7 +143,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-12-03",
       "variantOf": null
     },
     "horses of hoofprint bay game": {
@@ -138,7 +153,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-12-03",
       "variantOf": null
     },
     "horses of hoofprint bay game release date": {
@@ -148,7 +163,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-12-03",
       "variantOf": null
     },
     "horses of hoofprint bay gamescom": {
@@ -158,7 +173,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-12-03",
       "variantOf": null
     },
     "horses of hoofprint bay how to praise horse": {
@@ -168,7 +183,7 @@
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-12-03",
       "variantOf": null
     },
     "horses of hoofprint bay mac": {
@@ -178,7 +193,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-12-03",
       "variantOf": null
     },
     "horses of hoofprint bay mobile": {
@@ -188,17 +203,18 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-12-03",
       "variantOf": null
     },
     "horses of hoofprint bay mods": {
       "category": "Mods",
       "pageType": "4 核心机制/Boss",
       "sources": [
+        "google_suggest:二阶:mod",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-12-03",
       "variantOf": null
     },
     "horses of hoofprint bay money glitch": {
@@ -228,7 +244,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-12-03",
       "variantOf": null
     },
     "horses of hoofprint bay release": {
@@ -250,7 +266,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-12-03",
       "variantOf": null
     },
     "horses of hoofprint bay release date reddit": {
@@ -263,17 +279,17 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-12-03",
       "variantOf": null
     },
     "horses of hoofprint bay release time": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:裸词"
+        "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-05",
+      "lastSeen": "2026-12-03",
       "variantOf": null
     },
     "horses of hoofprint bay steam": {
@@ -290,10 +306,11 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:探针:steam"
+        "google_suggest:探针:steam",
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-12-03",
       "variantOf": null
     },
     "horses of hoofprint bay switch": {
@@ -303,7 +320,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-12-03",
       "variantOf": null
     },
     "horses of hoofprint bay trailer": {
@@ -323,18 +340,17 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-12-03",
       "variantOf": null
     },
     "horses of hoofprint bay where to play": {
       "category": "How-to",
       "pageType": "待定",
       "sources": [
-        "google_suggest:后缀:how to",
-        "google_suggest:裸词"
+        "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-12-03",
       "variantOf": null
     },
     "how to buy horses in horses of hoofprint bay": {
@@ -351,10 +367,10 @@
       "category": "How-to",
       "pageType": "4 核心机制/Boss",
       "sources": [
-        "google_suggest:后缀:how to"
+        "google_suggest:二阶:get"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-12-03",
       "variantOf": null
     },
     "horses of hoofprint bay ferry": {
@@ -394,7 +410,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-12-03",
       "variantOf": null
     },
     "can you play horses of hoofprint bay on mac": {
@@ -445,7 +461,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-12-03",
       "variantOf": null
     },
     "horses of hoofprint bay macbook": {
@@ -476,7 +492,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-12-03",
       "variantOf": null
     },
     "horses of hoofprint bay traits": {
@@ -496,7 +512,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-12-03",
       "variantOf": null
     },
     "will horses of hoofprint bay be on mobile": {
@@ -518,9 +534,784 @@
       "firstSeen": "2026-11-13",
       "lastSeen": "2026-11-13",
       "variantOf": null
+    },
+    "can you get horses of hoofprint bay on mac": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:get"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "can you rescue horses in horses of hoofprint bay": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:rescue"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "does horses of hoofprint bay cost money": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "find the hoof boot horses of hoofprint bay": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:get"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "horses of hoofprint bay age": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "horses of hoofprint bay breeding": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "horses of hoofprint bay breeding guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:breeding",
+        "google_suggest:后缀:guide",
+        "google_suggest:后缀:tips"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "horses of hoofprint bay breeding station": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:breeding"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "horses of hoofprint bay breeding tips": {
+      "category": "Guide/Beginner",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:二阶:breeding",
+        "google_suggest:后缀:tips"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "horses of hoofprint bay buy hay": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:hay"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "horses of hoofprint bay can yearlings breed": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:breeding"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "horses of hoofprint bay cheat codes": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:cheats"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "horses of hoofprint bay cheat engine": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cheats"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "horses of hoofprint bay cheats": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "horses of hoofprint bay custom horse": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:horses"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "horses of hoofprint bay demo update": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:demo",
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "horses of hoofprint bay do horses die": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:horses"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "horses of hoofprint bay export horses": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:horses"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "horses of hoofprint bay find the phone": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:get"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "horses of hoofprint bay find the phone quest": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:get"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "horses of hoofprint bay fully upgraded": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:full"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "horses of hoofprint bay game price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "horses of hoofprint bay gameplay": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "horses of hoofprint bay guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:tips"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "horses of hoofprint bay horse age": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:horse",
+        "google_suggest:二阶:horses"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "horses of hoofprint bay horse colors": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:horse"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "horses of hoofprint bay horse creator": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:horse",
+        "google_suggest:二阶:horses"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "horses of hoofprint bay horse download": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:horse"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "horses of hoofprint bay horse files": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:horse",
+        "google_suggest:二阶:horses"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "horses of hoofprint bay horse imports": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:horse"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "horses of hoofprint bay horse is too wild": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:horses"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "horses of hoofprint bay horse mods": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:horse"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "horses of hoofprint bay horse names": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:horse",
+        "google_suggest:二阶:horses"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "horses of hoofprint bay horse stats": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:horses"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "horses of hoofprint bay horse too wild": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:horse",
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "horses of hoofprint bay horses": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:horse"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "horses of hoofprint bay horses download": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:horses"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "horses of hoofprint bay horses to import": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:horses"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "horses of hoofprint bay how old do horses get": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:get"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "horses of hoofprint bay how to buy hay": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "horses of hoofprint bay how to change stable groups": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "horses of hoofprint bay how to earn money": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:how to",
+        "google_suggest:后缀:money"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "horses of hoofprint bay how to get better horses": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:get",
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "horses of hoofprint bay how to get hay": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:get",
+        "google_suggest:二阶:hay",
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "horses of hoofprint bay how to get more hay": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "horses of hoofprint bay how to import horses": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "horses of hoofprint bay how to make money": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "horses of hoofprint bay how to mod": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "horses of hoofprint bay how to separate horses": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "horses of hoofprint bay how to treat exhaustion": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "horses of hoofprint bay instant gaming": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "horses of hoofprint bay making money": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:money"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "horses of hoofprint bay mods money": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:mod",
+        "google_suggest:后缀:mods"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "horses of hoofprint bay mods patreon": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:mod",
+        "google_suggest:后缀:mods"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "horses of hoofprint bay mods rescue horses": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:mod",
+        "google_suggest:后缀:mods"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "horses of hoofprint bay mods steam": {
+      "category": "Mods",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:mod",
+        "google_suggest:后缀:mods",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "horses of hoofprint bay money guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:guide",
+        "google_suggest:后缀:money",
+        "google_suggest:后缀:tips"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "horses of hoofprint bay money mod": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:money"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "horses of hoofprint bay old horses": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:horses"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "horses of hoofprint bay release date price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "horses of hoofprint bay rescue horses": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:horses",
+        "google_suggest:二阶:rescue"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "horses of hoofprint bay rescue horses mod": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:horses"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "horses of hoofprint bay steam charts": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "horses of hoofprint bay steam key": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "horses of hoofprint bay tack mods": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:mod",
+        "google_suggest:后缀:mods"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "horses of hoofprint bay tips and tricks": {
+      "category": "Guide/Beginner",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:后缀:tips"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "horses of hoofprint bay walkthrough": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "horses of hoofprint bay what age do horses retire": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:age"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "horses of hoofprint bay yearling to adult": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "how does breeding work in horses of hoofprint bay": {
+      "category": "How-to",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:breeding"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "how to add money in horses of hoofprint bay": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:money"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "how to download mods for horses of hoofprint bay": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:mod",
+        "google_suggest:后缀:mods"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "how to get more hay in horses of hoofprint bay": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:get",
+        "google_suggest:二阶:hay"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "when do horses retire horses of hoofprint bay": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:horses"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "where can you get horses of hoofprint bay": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:get"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-13T13:24:08.040Z"
+  "updatedAt": "2026-12-02T20:22:11.001Z"
 }

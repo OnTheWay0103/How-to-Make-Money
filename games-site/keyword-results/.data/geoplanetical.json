@@ -30,6 +30,21 @@
       "noiseRate": 0.9171,
       "anchorRate": 0.0829,
       "newKeywords": 17
+    },
+    {
+      "at": "2026-12-02T20:13:15.883Z",
+      "locale": "en",
+      "requests": 32,
+      "failures": 0,
+      "raw": 233,
+      "dedup": 206,
+      "valid": 19,
+      "independent": 19,
+      "variants": 0,
+      "noise": 187,
+      "noiseRate": 0.9078,
+      "anchorRate": 0.0922,
+      "newKeywords": 3
     }
   ],
   "keywords": {
@@ -37,12 +52,10 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:cheat",
-        "google_suggest:二阶:engine",
-        "google_suggest:裸词"
+        "google_suggest:二阶:cheat"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-03",
       "variantOf": null
     },
     "geoplanetical cheat table": {
@@ -52,7 +65,7 @@
         "google_suggest:二阶:cheat"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-03",
       "variantOf": null
     },
     "geoplanetical discord": {
@@ -62,7 +75,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-03",
       "variantOf": null
     },
     "geoplanetical game": {
@@ -72,7 +85,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-03",
       "variantOf": null
     },
     "geoplanetical game review": {
@@ -82,7 +95,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-03",
       "variantOf": null
     },
     "geoplanetical guide": {
@@ -92,7 +105,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-03",
       "variantOf": null
     },
     "geoplanetical how to play": {
@@ -102,18 +115,17 @@
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-03",
       "variantOf": null
     },
     "geoplanetical mods download": {
       "category": "Mods",
       "pageType": "4 核心机制/Boss",
       "sources": [
-        "google_suggest:二阶:download",
         "google_suggest:后缀:mods"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-03",
       "variantOf": null
     },
     "geoplanetical price": {
@@ -123,7 +135,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-03",
       "variantOf": null
     },
     "geoplanetical reddit": {
@@ -133,7 +145,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-03",
       "variantOf": null
     },
     "geoplanetical review": {
@@ -143,7 +155,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-03",
       "variantOf": null
     },
     "geoplanetical steam": {
@@ -153,18 +165,17 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-03",
       "variantOf": null
     },
     "geoplanetical steam key": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:key",
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-03",
       "variantOf": null
     },
     "geoplanetical steam unlocked": {
@@ -184,7 +195,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-03",
       "variantOf": null
     },
     "geoplanetical updates": {
@@ -194,7 +205,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-03",
       "variantOf": null
     },
     "geoplanetical war": {
@@ -204,11 +215,42 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "geoplanetical cheat": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "geoplanetical mod download": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:download"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "geoplanetical steam rip": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:rip",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-26T17:05:05.407Z"
+  "updatedAt": "2026-12-02T20:13:15.883Z"
 }

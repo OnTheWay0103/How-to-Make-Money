@@ -1,0 +1,297 @@
+▶ 三池：A 前瞻 T+0~T+21 ｜ B EA 30~180 天·仅限在营 EA（评测 ≥ 300） ｜ C 发售 最近 30 天（评测 ≥ 10）
+curl: (28) Operation timed out after 15144 milliseconds with 0 bytes received
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3140 ms: Timeout was reached
+curl: (28) Operation timed out after 15149 milliseconds with 0 bytes received
+curl: (28) Operation timed out after 15147 milliseconds with 0 bytes received
+curl: (28) Operation timed out after 15145 milliseconds with 0 bytes received
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3137 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3146 ms: Timeout was reached
+curl: (28) Operation timed out after 15145 milliseconds with 0 bytes received
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3148 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3150 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3140 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3151 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3150 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3129 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3138 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3148 ms: Timeout was reached
+curl: (28) Operation timed out after 15147 milliseconds with 0 bytes received
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3142 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3145 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3151 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3136 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3151 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3149 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3146 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3127 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3151 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3150 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3142 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3144 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3145 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3142 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3147 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3136 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3149 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3150 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3151 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3141 ms: Timeout was reached
+    …池 C 已翻 10 页 / 1000 行
+    …池 C 已翻 20 页 / 2000 行
+    …池 C 已翻 30 页 / 3000 行
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3146 ms: Timeout was reached
+    …池 C 已翻 40 页 / 4000 行
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3144 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3147 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3134 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3146 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3146 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3149 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3141 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3148 ms: Timeout was reached
+    …池 C 已翻 50 页 / 5000 行
+    …池 C 已翻 60 页 / 6000 行
+  C 池（已发售）：61 页 / 6100 行 / 最早 2026-10-31（已翻到窗口边界）
+    …池 B 已翻 10 页 / 1000 行
+    …池 B 已翻 20 页 / 2000 行
+  B 池（EA 在营）：21 页 / 2100 行 / 最早 2026-05-26（已翻到窗口边界）
+    …池 A 已翻 10 页 / 1000 行
+  A 池（未发售）：15 页 / 1500 行 / 最晚 2026-12-01（已翻到窗口边界）
+  去重后 9051 个（C 6100 / B 1463 / A 1488）
+  预筛：A 1387 / B 69 / C 1473 ｜ 已建站 41 ｜ 无日期 0 ｜ 评测不足 5750 ｜ 窗口外 184
+    EA 状态 50/69（本批 50 个）
+    EA 状态 69/69（本批 19 个）
+  B 池 EA 判定：在营 38 ｜ 已转正 31（已剔除）｜ 不可判定 0
+  池 A 类型闸拦掉 4 个（例：Nothing Unusual — 非攻略型类型（Casual/Indie））
+curl: (28) Operation timed out after 12145 milliseconds with 0 bytes received
+curl: (28) Operation timed out after 12024 milliseconds with 0 bytes received
+curl: (28) Operation timed out after 12150 milliseconds with 0 bytes received
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3085 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3144 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3138 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3148 ms: Timeout was reached
+curl: (28) Operation timed out after 12151 milliseconds with 0 bytes received
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3145 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3151 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3146 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3140 ms: Timeout was reached
+curl: (28) Operation timed out after 12145 milliseconds with 0 bytes received
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3141 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3109 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3112 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3143 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3134 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3146 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3150 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3147 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3149 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3151 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3147 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3142 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3143 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3150 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3139 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3146 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3145 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3151 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3147 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3139 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3140 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3123 ms: Timeout was reached
+curl: (28) Operation timed out after 12147 milliseconds with 0 bytes received
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3129 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3109 ms: Timeout was reached
+curl: (28) Operation timed out after 12012 milliseconds with 0 bytes received
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3150 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3145 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3147 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3142 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3131 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3150 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3147 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3151 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3141 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3151 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3148 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3147 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3149 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3144 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3145 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3147 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3147 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3141 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3149 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3151 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3139 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3146 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3146 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3146 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3149 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3146 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3150 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3144 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3139 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3147 ms: Timeout was reached
+curl: (28) Operation timed out after 12148 milliseconds with 0 bytes received
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3139 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3129 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3144 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3144 ms: Timeout was reached
+curl: (28) Operation timed out after 12144 milliseconds with 0 bytes received
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3149 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3144 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3149 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3135 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3149 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3118 ms: Timeout was reached
+  池 C 类型闸拦掉 14 个（例：Dice Hoarder — 非攻略型类型（Casual/Indie））
+  闸门3（撞名/可写性）排除 4 个：Apple Crumble / Dirty Business / Nazi Zombies / FISH（TTL 30 天；放回用 --unreject3 <slug>）
+  闸门2（SERP 结论，采词前生效）排除 11 个：Tyr / Sandustry / OpenFront / Funnel Runners / The Lantern of the Laughless Saint / Cursemark / Rift Wizard 3 / Find The Needle / Noble Fates / BitCraft Online / ArcheAge Chronicles（TTL 30 天；已落盘的不再占采词名额，名额让给更深候选）
+
+▶ 采词前竞争预探测 44 个（{slug}.wiki / {slug}.wiki.gg / {slug}wiki.com）
+curl: (6) Could not resolve host: almartitradeinthewoods.wiki
+curl: (6) Could not resolve host: almartitradeinthewoodswiki.com
+curl: (6) Could not resolve host: anasozasanothersurrealworld.wiki
+curl: (6) Could not resolve host: anasozasanothersurrealworldwiki.com
+curl: (6) Could not resolve host: ashramonline.wiki
+curl: (6) Could not resolve host: ashramonlinewiki.com
+curl: (6) Could not resolve host: augmentmahjong.wiki
+curl: (6) Could not resolve host: augmentmahjongwiki.com
+curl: (6) Could not resolve host: alexssketchbookworld.wiki
+curl: (6) Could not resolve host: alexssketchbookworldwiki.com
+curl: (6) Could not resolve host: botjump.wiki
+curl: (6) Could not resolve host: botjumpwiki.com
+curl: (6) Could not resolve host: metalmelee.wiki
+curl: (6) Could not resolve host: metalmeleewiki.com
+curl: (6) Could not resolve host: mycity.wiki
+curl: (6) Could not resolve host: onewayticketswiki.com
+curl: (6) Could not resolve host: gunmancontractsstandalonewiki.com
+curl: (6) Could not resolve host: japaneseramensimulatorwiki.com
+curl: (6) Could not resolve host: galvateinadventurersguild.wiki
+curl: (6) Could not resolve host: galvateinadventurersguildwiki.com
+curl: (6) Could not resolve host: theguild1remakeeuropa1410.wiki
+curl: (6) Could not resolve host: theguild1remakeeuropa1410wiki.com
+curl: (6) Could not resolve host: citycardriving20.wiki
+curl: (6) Could not resolve host: citycardriving20wiki.com
+curl: (6) Could not resolve host: rolloutinlinewiki.com
+curl: (6) Could not resolve host: wonderiawiki.com
+curl: (6) Could not resolve host: thedeadweknewopenworldsurvivalwiki.com
+curl: (6) Could not resolve host: suddenattackzeropointwiki.com
+curl: (6) Could not resolve host: nucleardesignbureauwiki.com
+curl: (6) Could not resolve host: alifeasthemingfades.wiki
+curl: (6) Could not resolve host: alifeasthemingfadeswiki.com
+curl: (6) Could not resolve host: offbeatwiki.com
+curl: (6) Could not resolve host: frukt.wiki
+curl: (6) Could not resolve host: fruktwiki.com
+curl: (6) Could not resolve host: starseekerastroneerexpeditions.wiki
+curl: (6) Could not resolve host: starseekerastroneerexpeditionswiki.com
+curl: (6) Could not resolve host: soulboundonlinewiki.com
+curl: (6) Could not resolve host: lastpiratesdietogether.wiki
+curl: (6) Could not resolve host: lastpiratesdietogetherwiki.com
+curl: (6) Could not resolve host: terracards.wiki
+curl: (6) Could not resolve host: terracardswiki.com
+curl: (6) Could not resolve host: dungeonrampageremastered.wiki
+curl: (6) Could not resolve host: dungeonrampageremasteredwiki.com
+curl: (6) Could not resolve host: wieldersoftheessencewiki.com
+curl: (6) Could not resolve host: legendofdefenderswiki.com
+curl: (6) Could not resolve host: carflipperwiki.com
+curl: (28) Failed to connect to dreamworksshrek2remastered.wiki port 443 after 6142 ms: Timeout was reached
+curl: (6) Could not resolve host: dreamworksshrek2remasteredwiki.com
+curl: (6) Could not resolve host: sabadowiki.com
+curl: (6) Could not resolve host: desktopwalletheroeswiki.com
+curl: (6) Could not resolve host: boxroom.wiki
+curl: (6) Could not resolve host: boxroomwiki.com
+curl: (28) Failed to connect to playrooms.wiki port 443 after 6149 ms: Timeout was reached
+curl: (6) Could not resolve host: playroomswiki.com
+curl: (6) Could not resolve host: zombiesarentrealwiki.com
+curl: (6) Could not resolve host: cardaireeternalaces.wiki
+curl: (6) Could not resolve host: cardaireeternalaceswiki.com
+curl: (6) Could not resolve host: takeover2wiki.com
+curl: (6) Could not resolve host: engagement.wiki
+curl: (6) Could not resolve host: engagementwiki.com
+curl: (6) Could not resolve host: signsoflifewiki.com
+curl: (6) Could not resolve host: whenchestsraintonsoflootwiki.com
+curl: (6) Could not resolve host: goldminerpartyrush.wiki
+curl: (6) Could not resolve host: goldminerpartyrushwiki.com
+  探测全部 P<3，无剔除
+  采词队列 20 个（配额 A 2 / B 6 / C 6；首次 4 / 过期重采 16 / 5 天内已采跳过 0）：A 2 B 12 C 6
+
+▶ 采词队列 20 个（上限 --max-harvest 20）
+    Almarti: Trade in the Woods：genre=default
+  ✗ [A] Almarti: Trade in the Woods：独立词 0｜攻略型 0（0%）｜发售前无后缀词（观察，不判死）
+    Anasozas: Another Surreal World：genre=rpg
+  ✗ [A] Anasozas: Another Surreal World：独立词 0｜攻略型 0（0%）｜发售前无后缀词（观察，不判死）
+  · One Way Tickets：已有 2026-11-26 报告，今天重采（窗口滚动 = 天然复采）
+    One Way Tickets：genre=roguelite
+  ✗ [B] One Way Tickets：独立词 80｜攻略型 5（6.3%）｜攻略型词 5<15
+  · Groundwork Simulator：已有 2026-11-26 报告，今天重采（窗口滚动 = 天然复采）
+    Groundwork Simulator：genre=sim
+  ✗ [B] Groundwork Simulator：独立词 60｜攻略型 12（19.7%）｜攻略型词 12<15
+  · Gunman Contracts - Stand Alone：已有 2026-11-26 报告，今天重采（窗口滚动 = 天然复采）
+    Gunman Contracts - Stand Alone：genre=shooter
+  ✗ [B] Gunman Contracts - Stand Alone：独立词 37｜攻略型 8（21.6%）｜攻略型词 8<15
+  · Japanese Ramen Simulator：已有 2026-11-26 报告，今天重采（窗口滚动 = 天然复采）
+    Japanese Ramen Simulator：genre=sim
+  ✗ [B] Japanese Ramen Simulator：独立词 32｜攻略型 6（18.8%）｜攻略型词 6<15
+  · Galvatein : Adventurers' Guild：已有 2026-11-26 报告，今天重采（窗口滚动 = 天然复采）
+    Galvatein : Adventurers' Guild：genre=sim
+  ✗ [B] Galvatein : Adventurers' Guild：独立词 11｜攻略型 5（38.5%）｜词不足 11<20
+  · The Guild 1 Remake: Europa 1410：已有 2026-11-26 报告，今天重采（窗口滚动 = 天然复采）
+    The Guild 1 Remake: Europa 1410：genre=sim
+  ✗ [B] The Guild 1 Remake: Europa 1410：独立词 22｜攻略型 4（18.2%）｜攻略型词 4<15
+    Terracards：genre=roguelite
+  ✗ [C] Terracards：独立词 40｜攻略型 8（20%）｜攻略型词 8<15
+  · Dungeon Rampage Remastered：已有 2026-11-11 报告，今天重采（窗口滚动 = 天然复采）
+    Dungeon Rampage Remastered：genre=coop
+  ✗ [C] Dungeon Rampage Remastered：独立词 13｜攻略型 2（15.4%）｜词不足 13<20
+  · Wielders of the Essence：已有 2026-11-11 报告，今天重采（窗口滚动 = 天然复采）
+    Wielders of the Essence：genre=roguelite
+  ✗ [C] Wielders of the Essence：独立词 31｜攻略型 7（22.6%）｜攻略型词 7<15
+  · Legend of Defenders：已有 2026-11-11 报告，今天重采（窗口滚动 = 天然复采）
+    Legend of Defenders：genre=default
+  ✓ [C] Legend of Defenders：独立词 30｜攻略型 15（50%）｜PASS
+    Car Flipper：genre=sim
+  ✓ [C] Car Flipper：独立词 64｜攻略型 19（26.8%）｜PASS
+  · DreamWorks Shrek 2 Remastered：已有 2026-11-12 报告，今天重采（窗口滚动 = 天然复采）
+    DreamWorks Shrek 2 Remastered：genre=coop
+  ✗ [C] DreamWorks Shrek 2 Remastered：独立词 21｜攻略型 3（14.3%）｜攻略型词 3<15
+  · City Car Driving 2.0：已有 2026-11-26 报告，今天重采（窗口滚动 = 天然复采）
+    City Car Driving 2.0：genre=sim
+  ✗ [B] City Car Driving 2.0：独立词 59｜攻略型 7（11.9%）｜攻略型词 7<15
+  · Rollout Inline：已有 2026-11-26 报告，今天重采（窗口滚动 = 天然复采）
+    Rollout Inline：genre=sim
+  ✗ [B] Rollout Inline：独立词 32｜攻略型 10（30.3%）｜攻略型词 10<15
+  · Wonderia：已有 2026-11-26 报告，今天重采（窗口滚动 = 天然复采）
+    Wonderia：genre=survival
+  ✗ [B] Wonderia：独立词 51｜攻略型 1（2%）｜攻略型词 1<15
+  · THE DEAD WE KNEW: Open World Survival：已有 2026-11-26 报告，今天重采（窗口滚动 = 天然复采）
+    THE DEAD WE KNEW: Open World Survival：genre=shooter
+  ✗ [B] THE DEAD WE KNEW: Open World Survival：独立词 15｜攻略型 2（13.3%）｜词不足 15<20
+  · Sudden Attack Zero Point：已有 2026-11-26 报告，今天重采（窗口滚动 = 天然复采）
+    Sudden Attack Zero Point：genre=shooter
+  ✗ [B] Sudden Attack Zero Point：独立词 44｜攻略型 9（20.5%）｜攻略型词 9<15
+  · Nuclear Design Bureau：已有 2026-11-26 报告，今天重采（窗口滚动 = 天然复采）
+    Nuclear Design Bureau：genre=sim
+  ✗ [B] Nuclear Design Bureau：独立词 18｜攻略型 4（22.2%）｜词不足 18<20
+
+▶ 竞争探测 2 个（{slug}.wiki / {slug}.wiki.gg / {slug}wiki.com）
+  ✓ [C] Legend of Defenders：P=1（老 0 / 新 1）｜legendofdefenders.wiki:10?
+  ✓ [C] Car Flipper：P=0（老 0 / 新 0）｜无站
+
+▶ 生命周期信号（STRATEGY-生命周期与止损 §4.2）
+  · Car Flipper：长期候选｜绿灯 多人/合作/在线PvP、模拟/经营/沙盒｜红灯 —｜未核 3 项
+  · Legend of Defenders：长期候选｜绿灯 有 DLC（2 个）、模拟/经营/沙盒｜红灯 无多人/无工坊｜未核 2 项
+
+── 建站队列（产能闸：每天最多 5 个） ──
+  # | 池 | EA | 游戏 | 发售 | 评测 | 独立词 | 攻略型词 | 攻略型占比 | P | 生命周期
+  1 | C | — | Car Flipper | 2026-11-12（D+19） | 258 | 64 | 19 | 26.8% | 0 | 长期候选
+  2 | C | — | Legend of Defenders | 2026-11-02（D+29） | 914 | 30 | 15 | 50% | 1 | 长期候选
+
+── 差一点（进不了今天队列，明天窗口还在会重扫）──
+  · Groundwork Simulator（评测 1352，词 60，攻略型词 12<15）
+  · Rollout Inline（评测 519，词 32，攻略型词 10<15）
+  · Sudden Attack Zero Point（评测 1871，词 44，攻略型词 9<15）
+  · Terracards（评测 728，词 40，攻略型词 8<15）
+  · Gunman Contracts - Stand Alone（评测 1887，词 37，攻略型词 8<15）
+
+已写入 logs/daily-scan-2026-12-02.json / .md

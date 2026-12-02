@@ -1,0 +1,170 @@
+▶ 三池：A 前瞻 T+0~T+21 ｜ B EA 30~180 天·仅限在营 EA（评测 ≥ 300） ｜ C 发售 最近 30 天（评测 ≥ 10）
+    …池 C 已翻 10 页 / 1000 行
+    …池 C 已翻 20 页 / 2000 行
+    …池 C 已翻 30 页 / 3000 行
+    …池 C 已翻 40 页 / 4000 行
+    …池 C 已翻 50 页 / 5000 行
+    …池 C 已翻 60 页 / 6000 行
+  C 池（已发售）：62 页 / 6200 行 / 最早 2026-11-01（已翻到窗口边界）
+    …池 B 已翻 10 页 / 1000 行
+    …池 B 已翻 20 页 / 2000 行
+  B 池（EA 在营）：21 页 / 2100 行 / 最早 2026-05-29（已翻到窗口边界）
+    …池 A 已翻 10 页 / 1000 行
+  A 池（未发售）：14 页 / 1400 行 / 最晚 2026-12-02（已翻到窗口边界）
+  去重后 9042 个（C 6200 / B 1450 / A 1392）
+  预筛：A 1358 / B 69 / C 1500 ｜ 已建站 41 ｜ 无日期 1 ｜ 评测不足 5790 ｜ 窗口外 138
+    EA 状态 50/69（本批 50 个）
+    EA 状态 69/69（本批 19 个）
+  B 池 EA 判定：在营 38 ｜ 已转正 31（已剔除）｜ 不可判定 0
+  池 A 类型闸拦掉 1 个（例：Nothing Unusual — 非攻略型类型（Casual/Indie））
+  池 C 类型闸拦掉 15 个（例：Dice Hoarder — 非攻略型类型（Casual/Indie））
+  闸门3（撞名/可写性）排除 3 个：Dirty Business / Nazi Zombies / FISH（TTL 30 天；放回用 --unreject3 <slug>）
+  闸门2（SERP 结论，采词前生效）排除 11 个：Tyr / Sandustry / OpenFront / Funnel Runners / The Lantern of the Laughless Saint / Cursemark / Rift Wizard 3 / Find The Needle / Noble Fates / BitCraft Online / ArcheAge Chronicles（TTL 30 天；已落盘的不再占采词名额，名额让给更深候选）
+
+▶ 采词前竞争预探测 44 个（{slug}.wiki / {slug}.wiki.gg / {slug}wiki.com）
+curl: (6) Could not resolve host: dinghaitheoceanpillar.wiki
+curl: (6) Could not resolve host: dinghaitheoceanpillarwiki.com
+curl: (6) Could not resolve host: godsavethequeens.wiki
+curl: (6) Could not resolve host: godsavethequeenswiki.com
+curl: (6) Could not resolve host: lastcard.wiki
+curl: (6) Could not resolve host: lastcardwiki.com
+curl: (6) Could not resolve host: alexssketchbookworld.wiki
+curl: (6) Could not resolve host: alexssketchbookworldwiki.com
+curl: (6) Could not resolve host: mors.wiki
+curl: (6) Could not resolve host: morswiki.com
+curl: (6) Could not resolve host: neonovista.wiki
+curl: (6) Could not resolve host: neonovistawiki.com
+curl: (6) Could not resolve host: possessedkingdom.wiki
+curl: (6) Could not resolve host: possessedkingdomwiki.com
+curl: (6) Could not resolve host: sevendaysstrangelockedroomlife.wiki
+curl: (6) Could not resolve host: sevendaysstrangelockedroomlifewiki.com
+curl: (6) Could not resolve host: geoplaneticalwiki.com
+curl: (6) Could not resolve host: witheringrealmswiki.com
+curl: (6) Could not resolve host: battleforemboliawiki.com
+curl: (6) Could not resolve host: japaneseramensimulatorwiki.com
+curl: (6) Could not resolve host: galvateinadventurersguild.wiki
+curl: (6) Could not resolve host: galvateinadventurersguildwiki.com
+curl: (6) Could not resolve host: theguild1remakeeuropa1410.wiki
+curl: (6) Could not resolve host: theguild1remakeeuropa1410wiki.com
+curl: (6) Could not resolve host: citycardriving20.wiki
+curl: (6) Could not resolve host: citycardriving20wiki.com
+curl: (6) Could not resolve host: wonderiawiki.com
+curl: (6) Could not resolve host: onewayticketswiki.com
+curl: (6) Could not resolve host: gunmancontractsstandalonewiki.com
+curl: (6) Could not resolve host: thedeadweknewopenworldsurvivalwiki.com
+curl: (6) Could not resolve host: suddenattackzeropointwiki.com
+curl: (6) Could not resolve host: cinderwakewiki.com
+curl: (6) Could not resolve host: glorytotheheroeswiki.com
+curl: (6) Could not resolve host: rolloutinlinewiki.com
+curl: (6) Could not resolve host: nucleardesignbureauwiki.com
+curl: (6) Could not resolve host: riftstormwiki.com
+curl: (6) Could not resolve host: exosector.wiki
+curl: (6) Could not resolve host: exosectorwiki.com
+curl: (6) Could not resolve host: arcticgrave.wiki
+curl: (6) Could not resolve host: arcticgravewiki.com
+curl: (6) Could not resolve host: blindphobia.wiki
+curl: (6) Could not resolve host: blindphobiawiki.com
+curl: (6) Could not resolve host: takeover2wiki.com
+curl: (28) Failed to connect to sabado.wiki port 443 after 6112 ms: Timeout was reached
+curl: (6) Could not resolve host: sabadowiki.com
+curl: (6) Could not resolve host: minilegendsidlewiki.com
+curl: (6) Could not resolve host: horsesofhoofprintbaywiki.com
+curl: (6) Could not resolve host: chinesestyleexams.wiki
+curl: (6) Could not resolve host: chinesestyleexamswiki.com
+curl: (6) Could not resolve host: 99daysurvivalguide.wiki
+curl: (6) Could not resolve host: 99daysurvivalguidewiki.com
+curl: (6) Could not resolve host: zombiesarentrealwiki.com
+curl: (6) Could not resolve host: cardaireeternalaces.wiki
+curl: (6) Could not resolve host: cardaireeternalaceswiki.com
+curl: (6) Could not resolve host: goldminerpartyrush.wiki
+curl: (6) Could not resolve host: goldminerpartyrushwiki.com
+curl: (6) Could not resolve host: cannonkeep.wiki
+curl: (6) Could not resolve host: cannonkeepwiki.com
+curl: (6) Could not resolve host: engagement.wiki
+curl: (6) Could not resolve host: engagementwiki.com
+curl: (6) Could not resolve host: loftia.wiki
+curl: (6) Could not resolve host: boostvectorexwiki.com
+curl: (6) Could not resolve host: arkheron.wiki
+curl: (6) Could not resolve host: arkheronwiki.com
+curl: (6) Could not resolve host: grimkeepwiki.com
+  探测全部 P<3，无剔除
+  采词队列 20 个（配额 A 2 / B 6 / C 6；首次 10 / 过期重采 10 / 5 天内已采跳过 15）：A 2 B 3 C 15
+
+▶ 采词队列 20 个（上限 --max-harvest 20）
+    Dinghai: The Ocean Pillar：genre=roguelite
+  ✗ [A] Dinghai: The Ocean Pillar：独立词 13｜攻略型 0（0%）｜攻略型词 0<8
+    God, Save the Queens!：genre=roguelite
+  ✗ [A] God, Save the Queens!：独立词 47｜攻略型 3（6.3%）｜攻略型词 3<8
+  · Geoplanetical：已有 2026-11-27 报告，今天重采（窗口滚动 = 天然复采）
+    Geoplanetical：genre=sim
+  ✗ [B] Geoplanetical：独立词 19｜攻略型 5（26.3%）｜词不足 19<20
+  · Withering Realms：已有 2026-11-27 报告，今天重采（窗口滚动 = 天然复采）
+    Withering Realms：genre=rpg
+  ✗ [B] Withering Realms：独立词 45｜攻略型 8（17.8%）｜攻略型词 8<15
+  · Battle For Embolia：已有 2026-11-27 报告，今天重采（窗口滚动 = 天然复采）
+    Battle For Embolia：genre=default
+  ✗ [B] Battle For Embolia：独立词 17｜攻略型 2（11.8%）｜词不足 17<20
+  · EXOSECTOR：已有 2026-11-12 报告，今天重采（窗口滚动 = 天然复采）
+    EXOSECTOR：genre=default
+  ✗ [C] EXOSECTOR：独立词 0｜攻略型 0（0%）｜词不足 0<20
+  · Arctic Grave：已有 2026-11-12 报告，今天重采（窗口滚动 = 天然复采）
+    Arctic Grave：genre=default
+  ✗ [C] Arctic Grave：独立词 8｜攻略型 0（0%）｜词不足 8<20
+  · Blind Phobia：已有 2026-11-12 报告，今天重采（窗口滚动 = 天然复采）
+    Blind Phobia：genre=default
+  ✗ [C] Blind Phobia：独立词 2｜攻略型 0（0%）｜词不足 2<20
+    Takeover 2：genre=coop
+  ✗ [C] Takeover 2：独立词 62｜攻略型 7（10.4%）｜攻略型词 7<15
+    Sabado：genre=sim
+  ✗ [C] Sabado：独立词 218｜攻略型 5（2.3%）｜攻略型词 5<15
+    Mini Legends Idle：genre=roguelite
+  ✗ [C] Mini Legends Idle：独立词 0｜攻略型 0（0%）｜词不足 0<20
+  · Horses of Hoofprint Bay：已有 2026-11-13 报告，今天重采（窗口滚动 = 天然复采）
+    Horses of Hoofprint Bay：genre=sim
+  ✓ [C] Horses of Hoofprint Bay：独立词 100｜攻略型 35（35%）｜PASS
+    Chinese-Style Exams：genre=sim
+  ✗ [C] Chinese-Style Exams：独立词 0｜攻略型 0（0%）｜词不足 0<20
+    99Day Survival Guide：genre=roguelite
+  ✗ [C] 99Day Survival Guide：独立词 1｜攻略型 1（100%）｜词不足 1<20
+  · Zombies Aren't Real：已有 2026-11-26 报告，今天重采（窗口滚动 = 天然复采）
+    Zombies Aren't Real：genre=default
+  ✗ [C] Zombies Aren't Real：独立词 49｜攻略型 12（23.1%）｜攻略型词 12<15
+    Cardaire: Eternal Aces：genre=rpg
+  ✗ [C] Cardaire: Eternal Aces：独立词 4｜攻略型 0（0%）｜词不足 4<20
+    Gold Miner: Party Rush：genre=coop
+  ✗ [C] Gold Miner: Party Rush：独立词 1｜攻略型 0（0%）｜词不足 1<20
+  · Cannon Keep：已有 2026-11-12 报告，今天重采（窗口滚动 = 天然复采）
+    Cannon Keep：genre=roguelite
+  ✗ [C] Cannon Keep：独立词 2｜攻略型 0（0%）｜词不足 2<20
+    Engagement：genre=roguelite
+  ✓ [C] Engagement：独立词 356｜攻略型 97（26.7%）｜PASS
+  · Loftia：已有 2026-11-13 报告，今天重采（窗口滚动 = 天然复采）
+    Loftia：genre=default
+  ✓ [C] Loftia：独立词 217｜攻略型 29（12.6%）｜PASS
+
+▶ 竞争探测 3 个（{slug}.wiki / {slug}.wiki.gg / {slug}wiki.com）
+  ✓ [C] Horses of Hoofprint Bay：P=1（老 0 / 新 1）｜horsesofhoofprintbay.wiki:75?
+  ✓ [C] Engagement：P=0（老 0 / 新 0）｜无站
+  ✓ [C] Loftia：P=0（老 0 / 新 0）｜无站
+
+▶ SERP 结论回写：生效 1 条，其中 0 条 P_eff ≥ 3 已排除（TTL 30 天）
+
+▶ 生命周期信号（STRATEGY-生命周期与止损 §4.2）
+  · Engagement：长期候选｜绿灯 多人/合作/在线PvP、模拟/经营/沙盒、创意工坊｜红灯 —｜未核 3 项
+  · Horses of Hoofprint Bay：长期候选｜绿灯 有 DLC（2 个）、模拟/经营/沙盒｜红灯 无多人/无工坊｜未核 2 项
+  · Loftia：长期候选｜绿灯 多人/合作/在线PvP、有 DLC（2 个）、模拟/经营/沙盒｜红灯 —｜未核 2 项
+
+── 建站队列（产能闸：每天最多 5 个） ──
+  # | 池 | EA | 游戏 | 发售 | 评测 | 独立词 | 攻略型词 | 攻略型占比 | P | 生命周期
+  1 | C | — | Engagement | 2026-11-12（D+20） | 259 | 356 | 97 | 26.7% | 0 | 长期候选
+  2 | C | — | Horses of Hoofprint Bay | 2026-11-04（D+28） | 1583 | 100 | 35 | 35% | 1 | 长期候选
+  3 | C | — | Loftia | 2026-11-03（D+29） | 1891 | 217 | 29 | 12.6% | 2.5 | 长期候选
+
+── 差一点（进不了今天队列，明天窗口还在会重扫）──
+  · Zombies Aren't Real（评测 3299，词 49，攻略型词 12<15）
+  · Withering Realms（评测 452，词 45，攻略型词 8<15）
+  · Takeover 2（评测 260，词 62，攻略型词 7<15）
+  · Sabado（评测 258，词 218，攻略型词 5<15）
+  · Geoplanetical（评测 757，词 19，词不足 19<20）
+
+已写入 logs/daily-scan-2026-12-03.json / .md

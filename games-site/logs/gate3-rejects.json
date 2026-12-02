@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-12-01T20:44:11.157Z",
+  "updatedAt": "2026-12-02T20:30:29.151Z",
   "rejects": {
     "autoimmune": {
       "name": "Auto Immune",
@@ -91,6 +91,11 @@
       "name": "carflipper",
       "reason": "撞名：'Car Flipper wiki' 首条 carflippers.wiki 是 Roblox 同名游戏；词表被 Roblox codes/scripts/money glitch + 现实二手车买卖/薪资词（average car flipper salary, what is a car flipper）占满，指向 Steam appid 5343400（Pine Hollow 4人合作修车模拟）的可归因词极少，攻略型 19 属撞名虚高，MUST NOT 建站",
       "rejectedAt": "2026-12-01T20:44:11.156Z"
+    },
+    "engagement": {
+      "name": "engagement",
+      "reason": "撞名：356 独立词/97 攻略型几乎全是 engagement ring（tier list/builder）、engagement meta ads/rate（营销）、rules of engagement（剧集）、Hugo Boss/Bigg Boss；指向本作(appid 5195200)的词接近 0，属通用词撞名虚高",
+      "rejectedAt": "2026-12-02T20:30:29.151Z"
     }
   }
 }

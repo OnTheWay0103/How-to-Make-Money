@@ -1,19 +1,19 @@
 # Geoplanetical — Google Suggest 关键词
 
-> 采集日期: 2026-11-27 | 原始建议: 242 | 去重: 205 | 有效词条数: 17 | 独立词数: 17（近重复变体 0） | 噪声率: 91.7% | 品牌锚定率: 8.3%
+> 采集日期: 2026-12-03 | 原始建议: 233 | 去重: 206 | 有效词条数: 19 | 独立词数: 19（近重复变体 0） | 噪声率: 90.8% | 品牌锚定率: 9.2%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（33 次请求，失败 0；locale=en，锚定词 `Geoplanetical`，--resolve suggestqueries.google.com:443:172.253.158.100）
+> 采集方式: script `scripts/harvest-keywords.mjs`（32 次请求，失败 0；locale=en，锚定词 `Geoplanetical`，--resolve suggestqueries.google.com:443:172.253.158.101）
 > 别名: — | 品类: sim
 
-> ⚠️ 独立词数 17 < 20（有效词条数 17）→ 可归因数只会更低，门槛 1 必然不过：按规则判「**搜索需求低**」，不进入建站评分。先确认锚定词写法是否正确，再判断是否真的没需求。
+> ⚠️ 独立词数 19 < 20（有效词条数 19）→ 可归因数只会更低，门槛 1 必然不过：按规则判「**搜索需求低**」，不进入建站评分。先确认锚定词写法是否正确，再判断是否真的没需求。
 
 ## 采集覆盖（证据链）
 
 | 锚定批次 | 查询 | HTTP | 返回条数 |
 |---|---|---:|---:|
 | 裸词 | `Geoplanetical` | 200 | 15 |
-| 品牌+game | `Geoplanetical game` | 200 | 13 |
-| 后缀:release date | `Geoplanetical release date` | 200 | 5 |
+| 品牌+game | `Geoplanetical game` | 200 | 11 |
+| 后缀:release date | `Geoplanetical release date` | 200 | 8 |
 | 后缀:guide | `Geoplanetical guide` | 200 | 5 |
 | 后缀:tips | `Geoplanetical tips` | 200 | 7 |
 | 后缀:money | `Geoplanetical money` | 200 | 9 |
@@ -22,46 +22,45 @@
 | 后缀:unlock | `Geoplanetical unlock` | 200 | 5 |
 | 后缀:beginner guide | `Geoplanetical beginner guide` | 200 | 5 |
 | 后缀:update | `Geoplanetical update` | 200 | 5 |
-| 后缀:mods | `Geoplanetical mods` | 200 | 5 |
+| 后缀:mods | `Geoplanetical mods` | 200 | 7 |
 | 后缀:multiplayer | `Geoplanetical multiplayer` | 200 | 11 |
 | 后缀:demo | `Geoplanetical demo` | 200 | 8 |
 | 后缀:price | `Geoplanetical price` | 200 | 4 |
 | 后缀:reddit | `Geoplanetical reddit` | 200 | 4 |
 | 后缀:tier list | `Geoplanetical tier list` | 200 | 6 |
-| 后缀:how to | `Geoplanetical how to` | 200 | 10 |
+| 后缀:how to | `Geoplanetical how to` | 200 | 9 |
 | 探针:steam | `Geoplanetical steam` | 200 | 8 |
-| 探针:ps5 | `Geoplanetical ps5` | 200 | 11 |
+| 探针:ps5 | `Geoplanetical ps5` | 200 | 10 |
 | 探针:characters | `Geoplanetical characters` | 200 | 11 |
 | 探针:skills | `Geoplanetical skills` | 200 | 7 |
-| 二阶:review | `Geoplanetical review` | 200 | 6 |
-| 二阶:cheat | `Geoplanetical cheat` | 200 | 10 |
+| 二阶:review | `Geoplanetical review` | 200 | 5 |
+| 二阶:cheat | `Geoplanetical cheat` | 200 | 9 |
 | 二阶:discord | `Geoplanetical discord` | 200 | 4 |
 | 二阶:updates | `Geoplanetical updates` | 200 | 4 |
 | 二阶:war | `Geoplanetical war` | 200 | 5 |
-| 二阶:download | `Geoplanetical download` | 200 | 9 |
-| 二阶:engine | `Geoplanetical engine` | 200 | 10 |
+| 二阶:download | `Geoplanetical download` | 200 | 8 |
 | 二阶:key | `Geoplanetical key` | 200 | 6 |
 | 二阶:play | `Geoplanetical play` | 200 | 15 |
-| 二阶:unlocked | `Geoplanetical unlocked` | 200 | 5 |
+| 二阶:rip | `Geoplanetical rip` | 200 | 8 |
 | 二阶:workshop | `Geoplanetical workshop` | 200 | 5 |
 
-## 有效关键词（17 条，其中近重复变体 0 条）
+## 有效关键词（19 条，其中近重复变体 0 条）
 
 > 「来源」= 这个词由哪一轮锚定采到；同一词可能来自多轮，全部列出。
 
-### Mods（2）
+### Mods（3）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
-| geoplanetical mods download | google_suggest:二阶:download<br>google_suggest:后缀:mods | 4 核心机制/Boss |  |
+| geoplanetical mod download | google_suggest:二阶:download | 4 核心机制/Boss |  |
+| geoplanetical mods download | google_suggest:后缀:mods | 4 核心机制/Boss |  |
 | geoplanetical steam workshop | google_suggest:探针:steam | 5 FAQ |  |
 
-### How-to（2）
+### How-to（1）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
 | geoplanetical how to play | google_suggest:后缀:how to | 2 Beginner |  |
-| geoplanetical steam unlocked | google_suggest:探针:steam | 5 FAQ |  |
 
 ### Guide/Beginner（1）
 
@@ -69,7 +68,7 @@
 |---|---|---|---|
 | geoplanetical guide | google_suggest:裸词 | 4 核心机制/Boss |  |
 
-### Info/发售平台（7）
+### Info/发售平台（8）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
@@ -78,14 +77,16 @@
 | geoplanetical reddit | google_suggest:裸词 | 待定 |  |
 | geoplanetical review | google_suggest:裸词 | 5 FAQ |  |
 | geoplanetical steam | google_suggest:裸词 | 5 FAQ |  |
-| geoplanetical steam key | google_suggest:二阶:key<br>google_suggest:探针:steam | 5 FAQ |  |
+| geoplanetical steam key | google_suggest:探针:steam | 5 FAQ |  |
+| geoplanetical steam rip | google_suggest:二阶:rip<br>google_suggest:探针:steam | 5 FAQ |  |
 | geoplanetical updates | google_suggest:后缀:update | 待定 |  |
 
-### Other（5）
+### Other（6）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
-| geoplanetical cheat engine | google_suggest:二阶:cheat<br>google_suggest:二阶:engine<br>google_suggest:裸词 | 待定 |  |
+| geoplanetical cheat | google_suggest:裸词 | 待定 |  |
+| geoplanetical cheat engine | google_suggest:二阶:cheat | 待定 |  |
 | geoplanetical cheat table | google_suggest:二阶:cheat | 待定 |  |
 | geoplanetical discord | google_suggest:裸词 | 待定 |  |
 | geoplanetical game | google_suggest:裸词 | 待定 |  |
@@ -97,9 +98,8 @@
 |---|---|
 | beginners guide to geopolitics | 近音回退/无关 |
 | best geopolitical maps | 近音回退/无关 |
-| cheat engine geopolitical simulator 2026 | 近音回退/无关 |
-| difference between geopolitics and geoeconomics | 近音回退/无关 |
 | download planet data | 近音回退/无关 |
+| faramis release date | 近音回退/无关 |
 | gene key planets | 近音回退/无关 |
 | geo cheat | 近音回退/无关 |
 | geo cheat sheet | 近音回退/无关 |
@@ -144,6 +144,7 @@
 | geoplanner tutorial | 近音回退/无关 |
 | geoplastic planet | 近音回退/无关 |
 | geopolitica best book | 近音回退/无关 |
+| geopolítica download gratis | 近音回退/无关 |
 | geopolitical | 近音回退/无关 |
 | geopolitical analyst skills | 近音回退/无关 |
 | geopolitical best sellers | 近音回退/无关 |
@@ -153,10 +154,8 @@
 | geopolitical boys manga characters | 近音回退/无关 |
 | geopolitical changes | 近音回退/无关 |
 | geopolitical characteristics | 近音回退/无关 |
-| geopolitical cheat | 近音回退/无关 |
-| geopolitical cheat code | 近音回退/无关 |
-| geopolitical cheat engine | 近音回退/无关 |
-| geopolitical cheat menu | 近音回退/无关 |
+| geopolitical cheat codes | 近音回退/无关 |
+| geopolitical cheats | 近音回退/无关 |
 | geopolitical conflict examples | 近音回退/无关 |
 | geopolitical conflicts in the world today | 近音回退/无关 |
 | geopolitical de | 近音回退/无关 |
@@ -168,37 +167,31 @@
 | geopolitical discord | 近音回退/无关 |
 | geopolitical discord server | 近音回退/无关 |
 | geopolitical download free | 近音回退/无关 |
-| geopolitical download game | 近音回退/无关 |
-| geopolitical empire | 近音回退/无关 |
-| geopolitical encyclopedia | 近音回退/无关 |
-| geopolitical engineering | 近音回退/无关 |
 | geopolitical expertise | 近音回退/无关 |
 | geopolitical features | 近音回退/无关 |
 | geopolitical finance | 近音回退/无关 |
 | geopolitical financial tools | 近音回退/无关 |
 | geopolitical futures | 近音回退/无关 |
 | geopolitical game | 近音回退/无关 |
-| geopolitical game cheats | 近音回退/无关 |
 | geopolitical game free | 近音回退/无关 |
-| geopolitical game free download | 近音回退/无关 |
+| geopolitical game mods | 近音回退/无关 |
 | geopolitical game online | 近音回退/无关 |
-| geopolitical game review | 近音回退/无关 |
+| geopolitical game steam | 近音回退/无关 |
 | geopolitical game theory | 近音回退/无关 |
 | geopolitical gameplay | 近音回退/无关 |
 | geopolitical games | 近音回退/无关 |
 | geopolitical games android | 近音回退/无关 |
-| geopolitical games on steam | 近音回退/无关 |
 | geopolitical games online | 近音回退/无关 |
 | geopolitical games pc | 近音回退/无关 |
 | geopolitical games ps4 | 近音回退/无关 |
 | geopolitical games ps5 | 近音回退/无关 |
 | geopolitical games reddit | 近音回退/无关 |
-| geopolitical genius | 近音回退/无关 |
 | geopolitical graphics | 近音回退/无关 |
+| geopolitical how to lower inflation | 近音回退/无关 |
 | geopolitical how to pronounce | 近音回退/无关 |
-| geopolitical how to reduce inflation | 近音回退/无关 |
 | geopolitical meaning | 近音回退/无关 |
 | geopolitical mods | 近音回退/无关 |
+| geopolitical mods download | 近音回退/无关 |
 | geopolitical money | 近音回退/无关 |
 | geopolitical news | 近音回退/无关 |
 | geopolitical news moneycontrol | 近音回退/无关 |
@@ -210,6 +203,11 @@
 | geopolitical power tier list | 近音回退/无关 |
 | geopolitical ps5 | 近音回退/无关 |
 | geopolitical ranking | 近音回退/无关 |
+| geopolitical release date | 近音回退/无关 |
+| geopolitical ripple effect | 近音回退/无关 |
+| geopolitical risk | 近音回退/无关 |
+| geopolitical rivalries | 近音回退/无关 |
+| geopolitical rivals | 近音回退/无关 |
 | geopolitical simulator 2026 ps5 | 近音回退/无关 |
 | geopolitical simulator 5 (ps5) | 近音回退/无关 |
 | geopolitical simulator 5 money cheat | 近音回退/无关 |
@@ -220,6 +218,7 @@
 | geopolitical simulator ps5 | 近音回退/无关 |
 | geopolitical skills | 近音回退/无关 |
 | geopolitical standings | 近音回退/无关 |
+| geopolitical steam | 近音回退/无关 |
 | geopolitical strategy books | 近音回退/无关 |
 | geopolitical strategy games | 近音回退/无关 |
 | geopolitical strengths | 近音回退/无关 |
@@ -248,7 +247,6 @@
 | guide planet | 近音回退/无关 |
 | guidebook series planet | 近音回退/无关 |
 | how many geopolitical | 近音回退/无关 |
-| how to lower inflation in geopolitical | 近音回退/无关 |
 | how to play geopolitical | 近音回退/无关 |
 | how to play geopolitical simulator | 近音回退/无关 |
 | luzac kosten | 近音回退/无关 |
@@ -264,22 +262,24 @@
 | planetaries mods | 近音回退/无关 |
 | planets tips and tricks | 近音回退/无关 |
 | planisphere how to make | 近音回退/无关 |
+| political chat | 近音回退/无关 |
 | political tier list | 近音回退/无关 |
 | prices of planets | 近音回退/无关 |
 | reddit planetary boundaries | 近音回退/无关 |
 | state tier list | 近音回退/无关 |
 | steam planetaries | 近音回退/无关 |
 | unlocking geopolitical secrets | 近音回退/无关 |
+| wegovy release date | 近音回退/无关 |
 | what are geopolitical factors | 近音回退/无关 |
 | what are geopolitical problems | 近音回退/无关 |
 | what are some geopolitical issues | 近音回退/无关 |
+| what does geopolitical tensions mean | 近音回退/无关 |
 | what geopolitical mean | 近音回退/无关 |
 | what is a geopolitical event | 近音回退/无关 |
 | what is geopolitical analysis | 近音回退/无关 |
 | what is geopolitical community | 近音回退/无关 |
 | what is geopolitical competition | 近音回退/无关 |
 | what is geopolitical conflict | 近音回退/无关 |
-| what is geopolitical futures | 近音回退/无关 |
 | what is geopolitical means | 近音回退/无关 |
 | what is geopolitical news | 近音回退/无关 |
 | what is geopolitical strategy | 近音回退/无关 |

@@ -1,0 +1,36 @@
+{
+  "slug": "goldminerpartyrush",
+  "game": "Gold Miner: Party Rush",
+  "runs": [
+    {
+      "at": "2026-12-02T20:26:34.097Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 10,
+      "dedup": 8,
+      "valid": 1,
+      "independent": 1,
+      "variants": 0,
+      "noise": 7,
+      "noiseRate": 0.875,
+      "anchorRate": 0.125,
+      "newKeywords": 1
+    }
+  ],
+  "keywords": {
+    "gold miner party rush": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-02T20:26:34.097Z"
+}

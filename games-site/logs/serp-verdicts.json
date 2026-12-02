@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-12-01T20:44:13.101Z",
+  "updatedAt": "2026-12-02T20:30:29.122Z",
   "verdicts": {
     "callofdutymodernwarfare4": {
       "name": "Call of Duty: Modern Warfare 4",
@@ -215,9 +215,9 @@
     },
     "loftia": {
       "name": "Loftia",
-      "note": "2026-11-28 SERP 复核: thegameswiki.com/loftia/wiki(~45 篇)厚 + loftiahq.com(22 指南+角色目录)厚 + loftia.gaming.tools 数据站薄；Baidu/3DM/GameRant 单篇不计 → P=2.5",
-      "checkedAt": "2026-11-27T21:00:21.785Z",
-      "p": 2.5
+      "note": "12-03 SERP: loftiahq.com + loftians.com + loftiadex.com + loftiagame.com + eovant.com/wiki/loftia + bilibili BWIKI，≥3 专属厚站（探测 0，旧判 2.5 低估）",
+      "checkedAt": "2026-12-02T20:30:29.121Z",
+      "p": 3
     },
     "chronoccg": {
       "name": "Chrono CCG",
@@ -343,6 +343,12 @@
       "name": "legendofdefenders",
       "note": "SERP 命中专属站：legend-of-defenders.wiki（同作专属 wiki，heroes/guide/gear 多页厚站）+ eovant.com/wiki/legend-of-defenders（同作 hub）→ 厚站×2；域探测 P=1（legendofdefenders.wiki:10? 疑似），取 max=2。无 Fextralife/Game8/IGN/Fandom hub。",
       "checkedAt": "2026-12-01T20:44:13.101Z",
+      "p": 2
+    },
+    "horsesofhoofprintbay": {
+      "name": "horsesofhoofprintbay",
+      "note": "12-03 SERP: horsesofhoofprintbayguide.wiki 专属厚站 + 探测 horsesofhoofprintbay.wiki；其余 grindnstrat/dq7reimagined/tposegaming/gamerblurb 为多游戏站不计",
+      "checkedAt": "2026-12-02T20:30:29.092Z",
       "p": 2
     }
   }

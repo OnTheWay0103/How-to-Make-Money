@@ -1,0 +1,44 @@
+  0) lint 本次改动...
+
+🔍 lint shiftatmidnightwiki — 3 篇（本次改动）
+
+结果：全部通过 ✅
+  0b) 模板残留检查...
+✓ shiftatmidnightwiki 无模板残留
+  0d) SEO 合规检查（本地）...
+SEO 合规检查 — 1 站（本地）
+
+⚠️  WARN（口径偏离，不阻塞）
+  P-TITLE-LEN  ×28
+    - shiftatmidnightwiki/content/guides/advanced-tactics.md: title 69 字符（口径 40–60）
+    - shiftatmidnightwiki/content/guides/all-doppelgangers-list.md: title 76 字符（口径 40–60）
+    - shiftatmidnightwiki/content/guides/beginner-guide.md: title 65 字符（口径 40–60）
+    … 另有 25 条
+  P-DESC-LEN  ×28
+    - shiftatmidnightwiki/content/guides/advanced-tactics.md: description 179 字符（口径 140–160）
+    - shiftatmidnightwiki/content/guides/all-doppelgangers-list.md: description 200 字符（口径 140–160）
+    - shiftatmidnightwiki/content/guides/beginner-guide.md: description 174 字符（口径 140–160）
+    … 另有 25 条
+  P-WORDS  ×17
+    - shiftatmidnightwiki/content/guides/advanced-tactics.md: 1106 词，低于项目口径 1200
+    - shiftatmidnightwiki/content/guides/boss-tactics.md: 1084 词，低于项目口径 1200
+    - shiftatmidnightwiki/content/guides/coop-strategy-guide.md: 1170 词，低于项目口径 1200
+    … 另有 14 条
+  P-LEAD-LEN  ×2
+    - shiftatmidnightwiki/content/guides/endings-explained-guide.md: 首段 19 词（口径 40–60）
+    - shiftatmidnightwiki/content/guides/marionette-guide.md: 首段 96 词（口径 40–60）
+  S-CANONICAL-STATIC  ×1
+    - shiftatmidnightwiki/lib/metadata.ts: canonical 只在攻略页生成，静态页（/, /faq, /guides …）没有 canonical（已知缺口，暂不处理）
+  P-INTERNAL  ×1
+    - shiftatmidnightwiki/content/guides/money-guide.md: 站内攻略链接 1 条（建议 ≥3）
+
+结果：✅ 通过  ERROR 0 / WARN 77
+🚀 部署 shiftatmidnightwiki (project=shiftatmidnightwiki)
+  1) 确保 rootDirectory 为空...
+  ⚠️ rootDirectory PATCH 失败（token 过期？）— 忽略，rootDirectory 本应已为空
+  2) vercel deploy --prod ...
+  新部署: https://shiftatmidnightwiki-hpxfs09c9-zhaoq0103s-projects.vercel.app
+  ⚠️ vercel inspect 3 次都取不到生产别名（shiftatmidnightwiki.vercel.app）— 无法确认 alias 是否指向本次部署
+     部署本身成功与否请看上面的 HTTP 码与下线内容，别把「未知」当成「已验证」
+✅ 部署完成: https://shiftatmidnightwiki.vercel.app/ (HTTP 200, alias → 未知)
+✓ shiftatmidnightwiki 已在 dashboard 注册
