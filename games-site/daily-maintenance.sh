@@ -177,7 +177,7 @@ fi
 
 # 5. 提交报告与队列
 cd "$PROJECT_DIR"
-git add logs/maintenance logs/maintenance-state.json logs/gsc-raw.json \
+git add logs/maintenance logs/maintenance-state.json \
     keyword-results/*gsc-gaps.md keyword-results/*weak-pages.md 2>/dev/null || true
 
 if git diff --cached --quiet; then
