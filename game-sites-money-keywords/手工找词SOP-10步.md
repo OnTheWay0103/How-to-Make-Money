@@ -60,6 +60,38 @@
 - 词根太宽（`game calculator`）→ 候选全是不同游戏，没法做深。
 - 词根太窄（只有一个长尾）→ 下拉跑不出 20 条，直接换。
 
+### 词根判断标准（以 Dawn of War IV 为例）
+
+官方名是 `Warhammer 40,000: Dawn of War IV`，但**词根不是它**。
+
+| 层级 | 写法 | 能不能当词根 | 原因 |
+|---|---|---|---|
+| 品牌/系列前缀 | `warhammer 40k` | ❌ | 太泛，包含几十个游戏、小说、桌游 |
+| 系列名 | `dawn of war` | ⚠️ 只能当「系列站」的词根 | 会混进 DoW 1/2/3，不唯一指向这一作 |
+| **作品名（推荐）** | **`dawn of war 4`** | ✅ | 用户实际这么搜，唯一指向这一作，能扩出 factions / army painter codes / system requirements |
+| 官方全名 | `Warhammer 40,000: Dawn of War IV` | ❌ | 实体名，不是搜索词干；太长、带标点和罗马数字，下拉扩不出来 |
+
+**六条标准：**
+
+1. **能扩词**：谷歌下拉 ≥5 条；加 a–z 能凑 ≥20 条不同搜法。
+2. **唯一指向**：词根单独拿出来，指向「这一个东西」，不是一类东西。
+3. **是用户原话**：取搜索框里打的那串，不取商店页标题。官方全名放页面 title/H1 做实体信号。
+4. **足够短**：工具/产品词根 1–3 个单词；游戏名可以超过 3 个词，但要取「最短的唯一搜索形式」。
+5. **能接意图后缀**：词根 + factions / tier list / codes / map / system requirements，要能组出真实候选。
+6. **不含平台/版本/营销词**：`PC`、`Steam`、`Xbox`、`Commander Edition`、`2026` 都不进词根，它们是候选词的后缀。
+
+**三步手工测试：**
+
+1. 下拉测试：输入词根，下拉是否 ≥5 条且都指向这个游戏。
+2. a–z 测试：词根 + a 到 z，数不同搜法；<20 条说明太窄或写法不对。
+3. 后缀测试：加 `guide / tier list / codes / map / system requirements` 五个后缀，看是否都有真实下拉或搜索结果。
+
+三条都过 → 词根可用。
+
+**词根 vs 候选词**：`dawn of war 4` 是词根；`dawn of war 4 factions` 是候选词。不要把候选词当词根。
+
+**站点范围决定词根**：单游戏站用 `dawn of war 4`；系列站用 `dawn of war` 并把 1/2/3/4 当子词根；战锤 IP 站用 `warhammer 40k`（太大，不适合小站）。
+
 ---
 
 ## 第 2 步：找候选词（20 分钟）
@@ -101,6 +133,23 @@
 **常见坑**
 - 只跑下拉不跑趋势 → 漏掉正在涨的新说法。
 - 把下拉里的品牌词全记进来 → 第 3 步会累死，先只记工具/办事词。
+
+### 补充：向前拓词（前缀法）
+
+谷歌下拉只补「词根后面」，不补「词根前面」。要拿 `X + 词根`，用前缀模板去反查：
+
+```bash
+python3 scripts/suggest.py \
+  "best dawn of war 4" "is dawn of war 4" "how to dawn of war 4" \
+  "how much is dawn of war 4" "why dawn of war 4" \
+  "should i buy dawn of war 4" "dawn of war 4 worth it"
+```
+
+**前缀五类**：问句（how/what/why/is/can/should）、商业（best/cheap/free/vs/worth it）、故障（fix/not working/crash）、时间（release date/update）、游戏专用（canon/multiplayer/co-op/crossplay）。
+
+**补充来源**：谷歌趋势 Related queries、People Also Ask、底部 Related searches、Reddit/Steam/YouTube 标题（`site:reddit.com "词根"`）。
+
+**注意**：游戏词仍以「词根在前」为主，前缀法补的是问句和购买意图；不要对前缀跑 a–z。完整前缀清单和实测例子见 `前缀拓词模板.txt`。
 
 ---
 

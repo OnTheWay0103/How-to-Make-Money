@@ -1,0 +1,171 @@
+# 向前拓词：前缀模板法
+
+> 用途：谷歌下拉只会补全「词根后面」的内容，不会补全「词根前面」。要拿「X + 词根」，就用这张前缀表去反查。
+> 适用：游戏攻略、工具、产品、服务类词都可用。
+> 花费：0 元。
+
+---
+
+## 一、为什么不能直接反向
+
+- 谷歌下拉是**前缀补全**：你打 `dawn of war 4`，它补后面；你打 `best`，它补 `best ...`，不会补 `... dawn of war 4`。
+- 谷歌搜索的 `*` 通配符也不能稳定用来找「前面是什么词」。
+- 所以「X + 词根」要靠**猜前缀 + 验证**，不是靠一个反向接口。
+
+---
+
+## 二、前缀清单（直接复制）
+
+### 1. 问句类（最容易出攻略/解释词）
+
+```
+how
+how to
+how much
+how long
+how many
+how does
+what
+what is
+what happens
+why
+why is
+why does
+when
+where
+which
+who
+can
+can you
+do
+does
+is
+are
+will
+should
+should i
+```
+
+### 2. 商业/购买类
+
+```
+best
+top
+cheap
+cheapest
+free
+alternative
+alternatives to
+vs
+review
+worth it
+legit
+safe
+buy
+```
+
+### 3. 问题/故障类（游戏、工具都常用）
+
+```
+fix
+error
+not working
+stuck
+crash
+crashing
+lag
+low fps
+black screen
+missing
+won't load
+```
+
+### 4. 时间/版本类
+
+```
+release date
+release time
+update
+patch
+roadmap
+2026
+```
+
+### 5. 游戏专用前缀
+
+```
+is [游戏] canon
+is [游戏] multiplayer
+is [游戏] co-op
+is [游戏] on game pass
+is [游戏] on ps5
+is [游戏] crossplay
+how long to beat [游戏]
+should i buy [游戏]
+```
+
+---
+
+## 三、命令模板
+
+把前缀和词根拼在一起，作为 `suggest.py` 的参数。**不要加 `--az`**，前缀本身已经限定了范围。
+
+```bash
+python3 /Users/zhaoq0103/.claude/skills/money-keywords/scripts/suggest.py \
+  "best dawn of war 4" \
+  "is dawn of war 4" \
+  "how to dawn of war 4" \
+  "how much is dawn of war 4" \
+  "why dawn of war 4" \
+  "can you dawn of war 4" \
+  "should i buy dawn of war 4" \
+  "dawn of war 4 worth it" \
+  "dawn of war 4 vs"
+```
+
+输出：每个前缀一段，下面是谷歌下拉的真实搜法。
+
+---
+
+## 四、2026-11-30 的实测结果（DoW4）
+
+| 前缀 | 新出现的词 |
+|---|---|
+| best dawn of war 4 | dawn of war 4 best faction / best price / best units |
+| is dawn of war 4 | is dawn of war 4 good / canon / multiplayer / like starcraft / worth it |
+| how to dawn of war 4 | how to play / how to sign up for beta / playtest / alpha |
+| how much is dawn of war 4 | how much will dawn of war 4 cost / how much is it |
+| why dawn of war 4 | why was dawn of war 4 delayed |
+| should i buy dawn of war 4 | should i buy dawn of war 4（量小，只 3 条） |
+| dawn of war 4 worth it | worth it / commander edition worth it / will it be good |
+
+**结论**：前缀法补出了后缀法漏掉的词——
+`canon`、`multiplayer`、`like starcraft`、`beta/playtest/alpha`、`how much will it cost`、`why was it delayed`、`will it be good`。
+
+这些词大多是**问句/解释型**，适合做 FAQ、对比段、购买建议；不适合单独做工具页。
+
+---
+
+## 五、除了前缀表，还有 4 个免费来源
+
+1. **谷歌趋势 Related queries**
+   - 相关查询里天然混着前缀词，如 `is X worth it`、`best X`。
+2. **谷歌 People Also Ask（PAA）**
+   - 搜索结果里的「人们还问」，几乎全是问句前缀。
+3. **谷歌底部 Related searches**
+   - 会给词序变体，如 `dawn of war 4 best faction` ↔ `best dawn of war 4 faction`。
+4. **社区标题**
+   - `site:reddit.com "dawn of war 4"`
+   - `site:steamcommunity.com "dawn of war 4"`
+   - `site:youtube.com "dawn of war 4"`
+   - 读帖子/视频标题，真实用户怎么写前缀，一目了然。
+
+---
+
+## 六、注意事项
+
+1. **游戏词以「词根在前」为主**：`dawn of war 4 best faction` 比 `best dawn of war 4 faction` 更常见。前缀法补的是问句和购买意图，不是替代后缀法。
+2. **谷歌会重排词序**：你搜 `best dawn of war 4`，它可能返回 `dawn of war 4 best faction`。这不是失败，词序变体本身就是候选。
+3. **前缀词多为信息型**：`is it good`、`canon`、`beta` 这类词靠广告变现，不适合做工具；评估时看「付钱」和「能做」两项。
+4. **不要对前缀跑 a–z**：27 倍请求，噪音大；前缀本身已经把范围缩小了。
+5. **前缀词生命周期短**：`release date`、`delayed`、`beta` 在发售前后有效，发售后迅速回落；长期词是 `best`、`how to`、`worth it`、`canon`。
