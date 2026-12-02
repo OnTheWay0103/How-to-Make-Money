@@ -948,5 +948,15 @@
       "hash": "a5b142846189",
       "deployedAt": "2026-12-01T23:21:29.206Z"
     }
+  },
+  "horsesofhoofprintbaywiki": {
+    "global": {
+      "hash": "2e8cecb194e1",
+      "deployedAt": "2026-12-02T23:20:38.355Z"
+    },
+    "guide": {
+      "hash": "acceae1d6fd5",
+      "deployedAt": "2026-12-02T23:20:38.355Z"
+    }
   }
 }
