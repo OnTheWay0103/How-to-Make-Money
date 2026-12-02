@@ -1,0 +1,413 @@
+#!/usr/bin/env node
+/**
+ * maintenance-queue.mjs — 旧站每日维护队列。
+ *
+ * 做什么：
+ *   1. 按「最久没处理」轮转一批站点（默认 12 个/天，约 7 天覆盖全部）。
+ *   2. 读 logs/gsc-raw.json：曝光够、排名 4–30、站内没覆盖的词 → 补页/补节。
+ *   3. 对每个站跑谷歌下拉（游戏名 + 站内高曝光 query），找下拉里出现、站内没覆盖的词。
+ *   4. 合并、打分、输出 logs/maintenance/{date}/queue.json + report.md。
+ *
+ * 用法：
+ *   node scripts/maintenance-queue.mjs                     # 默认 batch 12
+ *   node scripts/maintenance-queue.mjs --batch 20
+ *   node scripts/maintenance-queue.mjs --site witchspirewiki
+ *   node scripts/maintenance-queue.mjs --no-autocomplete   # 只跑 GSC
+ *   node scripts/maintenance-queue.mjs --dry-run           # 不写 state
+ *
+ * 前置：先跑 node scripts/gsc-pull.mjs（默认全部站）刷新 logs/gsc-raw.json。
+ *
+ * 口径：
+ *   - 只处理内容缺口，不改代码、不部署；写入/部署由后续 Agent 或人工执行。
+ *   - coverageLevel 与 keyword-coverage / gsc-gaps 同源（lib/site-pages.mjs），
+ *     meta = 已有独立页；heading/body = 有页但缺这一节；null = 真缺口。
+ *   - 谷歌下拉只证明「有人这么搜」，不证明游戏里有这个东西；写页前仍要双源核实。
+ */
+
+import fs from 'node:fs';
+import path from 'node:path';
+import { execFileSync } from 'node:child_process';
+import { coverageLevel, gameNameOf, indexSitePages, siteNameOf, tokensOf } from './lib/site-pages.mjs';
+import { ledgerHostOfDir } from './lib/month-ledger.mjs';
+
+const REPO = path.resolve(import.meta.dirname, '..');
+const RAW_FILE = path.join(REPO, 'logs', 'gsc-raw.json');
+const STATE_FILE = path.join(REPO, 'logs', 'maintenance-state.json');
+const OUT_ROOT = path.join(REPO, 'logs', 'maintenance');
+const SUGGEST_PY =
+  process.env.MONEY_KEYWORDS_SUGGEST ||
+  '/Users/zhaoq0103/.claude/skills/money-keywords/scripts/suggest.py';
+
+const args = process.argv.slice(2);
+const opt = (name) => {
+  const i = args.indexOf(name);
+  return i >= 0 ? args[i + 1] : null;
+};
+
+const BATCH = Math.max(1, Number(opt('--batch')) || 12);
+const ONLY_SITE = opt('--site');
+const NO_AUTOCOMPLETE = args.includes('--no-autocomplete');
+const DRY_RUN = args.includes('--dry-run');
+const DATE = opt('--date') || localDate();
+const MIN_IMPRESSIONS = Math.max(1, Number(opt('--min-impressions')) || 15);
+const MAX_AUTOCOMPLETE_SEEDS = Math.max(1, Number(opt('--max-seeds')) || 6);
+
+/* ─── 基础工具 ─────────────────────────────────────────────────── */
+
+function localDate(d = new Date()) {
+  const y = d.getFullYear();
+  const m = String(d.getMonth() + 1).padStart(2, '0');
+  const day = String(d.getDate()).padStart(2, '0');
+  return `${y}-${m}-${day}`;
+}
+
+function readJson(file, fallback) {
+  try {
+    return JSON.parse(fs.readFileSync(file, 'utf8'));
+  } catch {
+    return fallback;
+  }
+}
+
+function writeJson(file, data) {
+  fs.mkdirSync(path.dirname(file), { recursive: true });
+  fs.writeFileSync(file, JSON.stringify(data, null, 2) + '\n');
+}
+
+function normHost(s) {
+  return String(s || '')
+    .trim()
+    .replace(/^https?:\/\//i, '')
+    .replace(/\/.*$/, '')
+    .toLowerCase();
+}
+
+function esc(s) {
+  return String(s ?? '').replace(/\|/g, '\\|').replace(/\n/g, ' ');
+}
+
+/* ─── 站点枚举与轮转 ───────────────────────────────────────────── */
+
+function listSites() {
+  return fs
+    .readdirSync(REPO, { withFileTypes: true })
+    .filter((d) => d.isDirectory() && d.name.endsWith('wiki'))
+    .map((d) => d.name)
+    .filter((name) => fs.existsSync(path.join(REPO, name, 'content', 'guides')))
+    .filter((name) => fs.existsSync(path.join(REPO, name, 'lib', 'schema.ts')))
+    .sort();
+}
+
+function pickBatch(sites, state, gscByHost) {
+  if (ONLY_SITE) return sites.includes(ONLY_SITE) ? [ONLY_SITE] : [];
+  const scoreOf = (site) => {
+    const host = ledgerHostOfDir(site);
+    const g = gscByHost.get(host);
+    return Number(g?.totals?.impressions) || 0;
+  };
+  return [...sites]
+    .sort((a, b) => {
+      const la = state.sites?.[a]?.lastProcessed || '';
+      const lb = state.sites?.[b]?.lastProcessed || '';
+      if (la !== lb) return la < lb ? -1 : 1; // 最久没处理的优先
+      return scoreOf(b) - scoreOf(a); // 同一天没处理过，曝光高的优先
+    })
+    .slice(0, BATCH);
+}
+
+/* ─── 词过滤与打分 ─────────────────────────────────────────────── */
+
+const SOURCE_WORDS = new Set([
+  'reddit', 'youtube', 'steam', 'discord', 'twitch', 'forum', 'wiki', 'fandom',
+  'ps5', 'ps4', 'xbox', 'switch', 'pc', 'download', 'release', 'review',
+  'gameplay', 'trailer', 'price', 'buy', 'sale', 'demo', 'update', 'patch',
+]);
+
+const INTENT_RE =
+  /\b(guide|walkthrough|tier|list|best|build|builds|codes?|map|location|locations|how|why|can|worth|vs|puzzle|boss|ending|secret|recipe|craft|crafting|resource|farm|calculator|tracker|interactive|wiki|explained)\b/i;
+
+const PLATFORM_RE = /^(when|what time|is it out|release date|release time|preload|download|steam deck|ps5|xbox|switch)\b/i;
+
+const BRAND_STOP = new Set(['wiki', 'guide', 'game', 'the', 'of', 'and']);
+
+function brandOnly(query, gameName, siteName) {
+  const brand = new Set([...tokensOf(gameName), ...tokensOf(siteName), ...BRAND_STOP]);
+  const q = tokensOf(query);
+  return q.length > 0 && q.every((t) => brand.has(t));
+}
+
+function usefulQuery(query, gameName, siteName) {
+  const q = String(query || '').trim().toLowerCase();
+  if (q.length < 3 || q.length > 90) return false;
+  const toks = tokensOf(q);
+  if (toks.length < 2 || toks.length > 10) return false;
+  if (toks.some((t) => SOURCE_WORDS.has(t))) return false;
+  if (PLATFORM_RE.test(q)) return false;
+  if (brandOnly(q, gameName, siteName)) return false;
+  return true;
+}
+
+function scoreGsc(impressions, position, level) {
+  const pos = Number(position) || 100;
+  const posFactor = pos >= 4 && pos <= 30 ? 1 + (30 - pos) / 30 : 0.4;
+  const coverageWeight = level == null ? 1 : level === 'body' ? 0.7 : 0.5;
+  return Math.round(Math.max(1, impressions) * posFactor * coverageWeight);
+}
+
+function scoreSuggestion(query, gameName) {
+  const q = query.toLowerCase();
+  let score = 25;
+  if (INTENT_RE.test(q)) score += 15;
+  if (q.startsWith('how') || q.startsWith('why') || q.startsWith('what') || q.startsWith('is')) score += 5;
+  if (gameName && q.includes(String(gameName).toLowerCase())) score += 5;
+  return score;
+}
+
+/* ─── 谷歌下拉 ─────────────────────────────────────────────────── */
+
+function parseSuggestOutput(text) {
+  const out = new Map();
+  let current = null;
+  for (const raw of String(text || '').split('\n')) {
+    const line = raw.trim();
+    const m = line.match(/^##\s+(.+?)（(\d+)\s*条）/);
+    if (m) {
+      current = m[1].trim();
+      out.set(current, []);
+      continue;
+    }
+    if (!current || !line || line.startsWith('!!')) continue;
+    out.get(current).push(line.replace(/^[-*]\s*/, ''));
+  }
+  return out;
+}
+
+function googleSuggest(seeds) {
+  if (!seeds.length) return { map: new Map(), error: null };
+  try {
+    const text = execFileSync('python3', [SUGGEST_PY, ...seeds], {
+      encoding: 'utf8',
+      timeout: 120_000,
+      maxBuffer: 4 * 1024 * 1024,
+    });
+    return { map: parseSuggestOutput(text), error: null };
+  } catch (e) {
+    return { map: new Map(), error: String(e.message || e).slice(0, 200) };
+  }
+}
+
+/* ─── 单站分析 ─────────────────────────────────────────────────── */
+
+function analyzeSite(site, gsc, state) {
+  const siteDir = path.join(REPO, site);
+  const host = ledgerHostOfDir(site);
+  const gameName = gameNameOf(siteDir) || '';
+  const siteName = siteNameOf(siteDir) || '';
+  const pages = indexSitePages(siteDir);
+  const tasks = [];
+  const gaps = [];
+
+  const queries = Array.isArray(gsc?.queries) ? gsc.queries : [];
+  for (const row of queries) {
+    const impressions = Number(row.impressions) || 0;
+    const position = Number(row.position) || 0;
+    if (impressions < MIN_IMPRESSIONS || position < 4 || position > 30) continue;
+    const query = String(row.query || '').trim();
+    if (!usefulQuery(query, gameName, siteName)) continue;
+
+    const { level, page } = coverageLevel(tokensOf(query), pages);
+    if (level === 'meta') continue; // 已有独立页，跳过
+
+    const action = level == null ? 'new-page' : 'add-section';
+    const task = {
+      site,
+      host,
+      type: 'gsc-gap',
+      source: 'gsc',
+      query,
+      impressions,
+      clicks: Number(row.clicks) || 0,
+      ctr: Number(row.ctr) || 0,
+      position: Number(position.toFixed(2)),
+      coverage: level || 'none',
+      action,
+      targetPage: page?.slug || '',
+      score: scoreGsc(impressions, position, level),
+    };
+    tasks.push(task);
+    gaps.push(task);
+  }
+
+  // 谷歌下拉：游戏名 + 站内高曝光 query（最多 6 个种子）
+  let autocompleteError = null;
+  let suggestions = 0;
+  if (!NO_AUTOCOMPLETE && gameName) {
+    const seeds = [gameName];
+    for (const row of [...queries].sort((a, b) => (b.impressions || 0) - (a.impressions || 0))) {
+      if (seeds.length >= MAX_AUTOCOMPLETE_SEEDS) break;
+      const q = String(row.query || '').trim();
+      if (!q || !usefulQuery(q, gameName, siteName)) continue;
+      if (!seeds.includes(q)) seeds.push(q);
+    }
+    const { map, error } = googleSuggest(seeds);
+    autocompleteError = error;
+    for (const [seed, words] of map) {
+      for (const query of words) {
+        suggestions += 1;
+        const q = query.trim();
+        if (q.toLowerCase() === seed.toLowerCase()) continue;
+        if (!usefulQuery(q, gameName, siteName)) continue;
+        if (!INTENT_RE.test(q)) continue;
+        const { level, page } = coverageLevel(tokensOf(q), pages);
+        if (level === 'meta') continue;
+        tasks.push({
+          site,
+          host,
+          type: 'autocomplete',
+          source: 'suggest',
+          seed,
+          query: q,
+          impressions: null,
+          clicks: null,
+          ctr: null,
+          position: null,
+          coverage: level || 'none',
+          action: level == null ? 'new-page' : 'add-section',
+          targetPage: page?.slug || '',
+          score: scoreSuggestion(q, gameName),
+        });
+      }
+    }
+  }
+
+  // 去重：同一站同一 query 只留分最高的
+  const byQuery = new Map();
+  for (const t of tasks) {
+    const key = `${t.site}||${t.query.toLowerCase()}`;
+    const prev = byQuery.get(key);
+    if (!prev || t.score > prev.score) byQuery.set(key, t);
+  }
+  const deduped = [...byQuery.values()].sort((a, b) => b.score - a.score);
+
+  return {
+    site,
+    host,
+    gameName,
+    siteName,
+    gscStatus: gsc?.status || 'missing',
+    gscImpressions: Number(gsc?.totals?.impressions) || 0,
+    pages: pages.length,
+    queries: queries.length,
+    gaps: gaps.length,
+    suggestions,
+    autocompleteError,
+    tasks: deduped,
+    lastProcessed: state.sites?.[site]?.lastProcessed || '',
+  };
+}
+
+/* ─── 报告 ─────────────────────────────────────────────────────── */
+
+function renderReport(result) {
+  const { date, batch, sites, tasks } = result;
+  const lines = [];
+  lines.push(`# 旧站维护队列 ${date}`);
+  lines.push('');
+  lines.push(`- 本批站点：${batch.length} 个（${batch.join(', ')}）`);
+  lines.push(`- 任务总数：${tasks.length}`);
+  lines.push(`- GSC 窗口：${result.window?.start || '?'} → ${result.window?.end || '?'}`);
+  lines.push(`- 生成时间：${new Date().toISOString()}`);
+  lines.push('');
+  lines.push('## 优先任务 Top 30');
+  lines.push('');
+  lines.push('| # | 站点 | 类型 | 关键词 | 曝光 | 排名 | 覆盖 | 动作 | 目标页 | 分数 |');
+  lines.push('|---|---|---|---|---:|---:|---|---|---|---:|');
+  tasks.slice(0, 30).forEach((t, i) => {
+    lines.push(
+      `| ${i + 1} | ${esc(t.site)} | ${t.type} | ${esc(t.query)} | ${t.impressions ?? '-'} | ${t.position ?? '-'} | ${t.coverage} | ${t.action} | ${esc(t.targetPage || '-')} | ${t.score} |`,
+    );
+  });
+  lines.push('');
+  lines.push('## 分站摘要');
+  lines.push('');
+  lines.push('| 站点 | 游戏名 | GSC | 曝光 | 页面数 | 缺口 | 下拉数 | 任务数 | 下拉错误 |');
+  lines.push('|---|---|---|---:|---:|---:|---:|---:|---|');
+  for (const s of sites) {
+    lines.push(
+      `| ${esc(s.site)} | ${esc(s.gameName || '-')} | ${s.gscStatus} | ${s.gscImpressions} | ${s.pages} | ${s.gaps} | ${s.suggestions} | ${s.tasks.length} | ${s.autocompleteError ? esc(s.autocompleteError) : '-'} |`,
+    );
+  }
+  lines.push('');
+  lines.push('## 规则');
+  lines.push('');
+  lines.push('- `new-page`：站内没有这个话题，建新页。');
+  lines.push('- `add-section`：已有页但缺这一节，在原页补 H2/H3，不要新开页。');
+  lines.push('- GSC 曝光只证明有人搜，不证明游戏里有这个东西；写页前按双源规则核实。');
+  lines.push('- 下拉词没有绝对搜索量，只作补充线索，优先级低于 GSC 缺口。');
+  lines.push('');
+  return lines.join('\n');
+}
+
+/* ─── 主流程 ───────────────────────────────────────────────────── */
+
+function main() {
+  const raw = readJson(RAW_FILE, { sites: {}, window: {} });
+  const state = readJson(STATE_FILE, { sites: {}, lastRun: '' });
+  const gscByHost = new Map(
+    Object.entries(raw.sites || {}).map(([k, v]) => [normHost(k), v]),
+  );
+
+  const allSites = listSites();
+  const batch = pickBatch(allSites, state, gscByHost);
+  if (!batch.length) {
+    console.error(`没有可处理的站点（--site ${ONLY_SITE || ''}）`);
+    process.exit(2);
+  }
+
+  const analyzed = [];
+  for (const site of batch) {
+    const host = ledgerHostOfDir(site);
+    const gsc = gscByHost.get(host) || null;
+    analyzed.push(analyzeSite(site, gsc, state));
+  }
+
+  const tasks = analyzed
+    .flatMap((s) => s.tasks)
+    .sort((a, b) => b.score - a.score);
+
+  const result = {
+    date: DATE,
+    generatedAt: new Date().toISOString(),
+    window: raw.window || null,
+    batch,
+    sites: analyzed,
+    tasks,
+  };
+
+  const outDir = path.join(OUT_ROOT, DATE);
+  fs.mkdirSync(outDir, { recursive: true });
+  writeJson(path.join(outDir, 'queue.json'), result);
+  fs.writeFileSync(path.join(outDir, 'report.md'), renderReport(result));
+
+  if (!DRY_RUN) {
+    state.lastRun = DATE;
+    state.sites = state.sites || {};
+    for (const s of analyzed) {
+      state.sites[s.site] = {
+        lastProcessed: DATE,
+        lastTasks: s.tasks.length,
+        lastGscStatus: s.gscStatus,
+      };
+    }
+    writeJson(STATE_FILE, state);
+  }
+
+  console.log(`维护队列：${path.join(outDir, 'queue.json')}`);
+  console.log(`报告：${path.join(outDir, 'report.md')}`);
+  console.log(`本批 ${batch.length} 站，任务 ${tasks.length} 条（Top 5）：`);
+  for (const t of tasks.slice(0, 5)) {
+    console.log(`  ${t.score}\t${t.site}\t${t.action}\t${t.query}\t曝光=${t.impressions ?? '-'}\t覆盖=${t.coverage}`);
+  }
+}
+
+main();

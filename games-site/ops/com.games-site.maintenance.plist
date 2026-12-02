@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.games-site.maintenance</string>
+
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/zsh</string>
+    <string>/Users/zhaoq0103/DEV/Personal/How-to-Make-Money/games-site/daily-maintenance.sh</string>
+  </array>
+
+  <key>StartCalendarInterval</key>
+  <dict>
+    <key>Hour</key>
+    <integer>7</integer>
+    <key>Minute</key>
+    <integer>30</integer>
+  </dict>
+
+  <key>RunAtLoad</key>
+  <false/>
+
+  <key>EnvironmentVariables</key>
+  <dict>
+    <key>PATH</key>
+    <string>/Users/zhaoq0103/.nvm/versions/node/v26.13.0/bin:/Users/zhaoq0103/.local/bin:/opt/homebrew/bin:/opt/homebrew/sbin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+    <key>MAINTENANCE_BATCH</key>
+    <string>12</string>
+    <key>MAINTENANCE_WRITE</key>
+    <string>0</string>
+  </dict>
+
+  <key>StandardOutPath</key>
+  <string>/Users/zhaoq0103/Library/Logs/games-maintenance/launchd.out.log</string>
+
+  <key>StandardErrorPath</key>
+  <string>/Users/zhaoq0103/Library/Logs/games-maintenance/launchd.err.log</string>
+</dict>
+</plist>
