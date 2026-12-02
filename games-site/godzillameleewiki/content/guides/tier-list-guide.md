@@ -2,8 +2,8 @@
 title: "Godzilla Melee Remastered Tier List: All 12 Kaiju Ranked"
 description: "Every monster ranked by competitive value and unlock priority, with the reasoning behind each tier and the specific matchups that flip the order."
 category: "Guides"
-version: "1.0"
-updated: "2026-11-11"
+version: "1.1"
+updated: "2026-12-03"
 date: "2026-11-11"
 keywords:
   - "godzilla destroy all monsters melee remastered tier list"
@@ -39,6 +39,19 @@ sources:
 There is **no official tier list** for *Godzilla: Destroy All Monsters Melee Remastered*, and no published frame data to build one from. What follows is an editorial ranking in two lenses: **how strong a monster is once you can play it**, and **how much it is worth unlocking early**. They are not the same order, and the second one matters more for most players.
 
 Read the tiers as "how hard is this monster to play badly", not as a damage chart. A monster that needs perfect energy management is a bad early unlock and a good late one.
+
+## Quick Answer: Tier List at a Glance
+
+If you only need the short version, this is the full ranking in one table. The reasoning and matchups follow below.
+
+| Tier | Kaiju |
+|---|---|
+| **S** | King Ghidorah, Anguirus, Heisei Godzilla |
+| **A** | Kiryu, Mecha-King Ghidorah, Gigan, Mechagodzilla (Showa) |
+| **B** | Orga, Megalon, Destoroyah, Rodan |
+| **C** | Godzilla 2000 |
+
+The order is editorial, not official — there is no published tier list or frame data for the remaster. Use it as an unlock-priority guide first and a competitive ranking second.
 
 ## The Ranking
 

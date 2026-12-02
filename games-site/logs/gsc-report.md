@@ -1,15 +1,22 @@
 # GSC 总览
 
-- 数据窗口：2026-10-29 → 2026-11-25（28 天）
-- 对照窗口：2026-10-01 → 2026-10-28（28 天）
-- 拉取时间：2026-11-26T23:27:09.974Z
+- 数据窗口：2026-11-04 → 2026-12-01（28 天）
+- 对照窗口：2026-10-07 → 2026-11-03（28 天）
+- 拉取时间：2026-12-02T23:43:55.607Z
 - 数据来自 GSC API，未估算；`—` = 该窗口没有数据或没有权限，不是 0。
+- 分批拉取时各站窗口可能不同；`logs/gsc-raw.json` 里每个站有自己的 `window` 字段。
 
 | 站点 | 状态 | 曝光 | 点击 | CTR | 平均排名 | 曝光环比 |
 |---|---|---|---|---|---|---|
+| casualtiesunknownwiki.vercel.app | ok | 29,168 | 343 | 1.18% | 7.4 | +153415.8% |
+| aincradwiki.vercel.app | ok | 15,319 | 438 | 2.86% | 6.6 | +12.7% |
+| godzillameleewiki.vercel.app | ok | 14,492 | 625 | 4.31% | 5.8 | — |
+| gotownwiki.vercel.app | ok | 12,257 | 313 | 2.55% | 5.5 | +0.9% |
+| bigwalkwiki.vercel.app | ok | 7,127 | 64 | 0.90% | 8.3 | +29.2% |
+| gonefishingwiki.vercel.app | ok | 5,421 | 227 | 4.19% | 6.1 | +286.4% |
 | expeditionssamuraiwiki.vercel.app | ok | 1,621 | 90 | 5.55% | 6.7 | -31.3% |
 
-合计：ok 1 / no-data 0 / forbidden 0 / error 0
+合计：ok 7 / no-data 0 / forbidden 0 / error 0
 
 ## 无权限的站
 

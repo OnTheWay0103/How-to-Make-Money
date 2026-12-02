@@ -2,8 +2,8 @@
 title: "Godzilla Melee Remastered Combat Mechanics Explained"
 description: "Edged versus blunt damage, energy sharing, Rage pickups, destructible cover and military aggro — the systems that decide fights in the 2026 remaster."
 category: "Guides"
-version: "1.0"
-updated: "2026-11-11"
+version: "1.1"
+updated: "2026-12-03"
 date: "2026-11-11"
 keywords:
   - "godzilla destroy all monsters melee remastered combat"
@@ -89,6 +89,10 @@ Pickups spawn in the city and change the shape of a round.
 - **Health and energy** pickups reward map control. If you are losing, the pickup is usually more valuable than the combo.
 - **Mothra** is a summon that harasses the opponent until a beam scares her off. She is disruption, not damage.
 - **Vortaak gadgets** can freeze a monster. When frozen, mash the get-up option rather than holding block.
+
+### How do you use Rage in Godzilla Melee Remastered?
+
+Rage is a pickup, not a meter. Find the Rage pickup on the map, walk over it to collect it, then use the Rage command. The effect is kaiju-specific — a nuclear pulse, the Oxygen Destroyer, a Deathstorm, or doubled melee for the duration — and the window is short. Do not spend it on a blocked poke; use it when the opponent is committed or out of position. [Official / Community]
 
 ## Weather and Readability
 

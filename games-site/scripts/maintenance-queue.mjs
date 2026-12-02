@@ -27,7 +27,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
-import { coverageLevel, gameNameOf, indexSitePages, siteNameOf, tokensOf } from './lib/site-pages.mjs';
+import { coversTokens, gameNameOf, indexSitePages, siteNameOf, tokensOf } from './lib/site-pages.mjs';
 import { ledgerHostOfDir } from './lib/month-ledger.mjs';
 
 const REPO = path.resolve(import.meta.dirname, '..');
@@ -199,6 +199,27 @@ function googleSuggest(seeds) {
 
 /* ─── 单站分析 ─────────────────────────────────────────────────── */
 
+/**
+ * 多个页面都提到同一个词时，选「主题最匹配」的那一页，而不是数组里第一个命中的。
+ * 2026-12-03 首跑：`godzilla ... tier list` 同时命中 all-characters-guide（正文提过）
+ * 和 tier-list-guide（slug/title 就是 tier list），旧逻辑选了前者，补节会补错页。
+ */
+function bestCoverage(tokens, pages) {
+  let best = { level: null, page: null, score: -1 };
+  for (const p of pages) {
+    let level = null;
+    if (coversTokens(p.haystack, p.tokens, tokens)) level = 'meta';
+    else if (coversTokens(p.headingText, p.headingTokens, tokens)) level = 'heading';
+    else if (coversTokens(p.bodyText, p.bodyTokens, tokens)) level = 'body';
+    if (!level) continue;
+    const metaOverlap = tokens.filter((t) => p.haystack.includes(t)).length;
+    const score = (level === 'meta' ? 30 : level === 'heading' ? 20 : 10) + metaOverlap * 2;
+    if (score > best.score) best = { level, page: p, score };
+  }
+  return { level: best.level, page: best.page };
+}
+
+
 function analyzeSite(site, gsc, state) {
   const siteDir = path.join(REPO, site);
   const host = ledgerHostOfDir(site);
@@ -216,7 +237,7 @@ function analyzeSite(site, gsc, state) {
     const query = String(row.query || '').trim();
     if (!usefulQuery(query, gameName, siteName)) continue;
 
-    const { level, page } = coverageLevel(tokensOf(query), pages);
+    const { level, page } = bestCoverage(tokensOf(query), pages);
     if (level === 'meta') continue; // 已有独立页，跳过
 
     const action = level == null ? 'new-page' : 'add-section';
@@ -259,7 +280,7 @@ function analyzeSite(site, gsc, state) {
         if (q.toLowerCase() === seed.toLowerCase()) continue;
         if (!usefulQuery(q, gameName, siteName)) continue;
         if (!INTENT_RE.test(q)) continue;
-        const { level, page } = coverageLevel(tokensOf(q), pages);
+        const { level, page } = bestCoverage(tokensOf(q), pages);
         if (level === 'meta') continue;
         tasks.push({
           site,

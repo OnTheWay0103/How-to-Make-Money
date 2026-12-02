@@ -3,8 +3,8 @@ title: 'Best Builds Guide & Tier List — All Weapons Ranked for Echoes of Aincr
 description: 'Meta build guide and full tier list for Echoes of Aincrad. All 6 weapons ranked S/A/B for solo and partner play, with stat priorities, EX-Mods, combat flow, gear recommendations, and build FAQs.'
 keywords: ['builds guide', 'best build', 'build tier list', 'best class', 'weapon ranking', 'dexterity build', 'strength build', 'stat priority', 'meta build', 'echoes of aincrad builds', 'hybrid build', 'sword and shield build', 'build comparison']
 category: Builds
-version: '1.0'
-updated: '2026-11-04'
+version: '1.1'
+updated: '2026-12-03'
 related:
   - weapons-guide
   - ex-mod-guide
@@ -336,6 +336,10 @@ The meta shifts as you unlock more EX-Mod slots and Sword Skills. Do not judge a
 ### Can I respec my build in Echoes of Aincrad?
 
 Growth Point allocation is widely reported as permanent, so plan ahead before committing to a build direction. Some community posts describe limited respec options, but these have not been verified — treat every GP spent as final. Use the first 5 levels to experiment with different weapons and playstyles before committing to a specific build path.
+
+### Can you dual wield in Echoes of Aincrad?
+
+Yes, but not from the start. Dual-wield is a late-game unlock gated behind the one-handed sword line: level 25+, DEX 20+, One-handed Sword rank 10+, and the quest "The Black Swordsman." You cannot dual-wield two daggers; the combination players usually mean is a Rapier main hand with a Dagger off hand. See [Dual-Wield Daggers — What Actually Unlocks](#dual-wield-daggers--what-actually-unlocks) for the full requirements and the Dual Vortex combo.
 
 ### Which build is best in Echoes of Aincrad?
 
