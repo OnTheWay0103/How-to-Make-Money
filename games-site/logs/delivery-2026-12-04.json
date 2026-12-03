@@ -14,6 +14,27 @@
       "verify": "200",
       "commit": "d7baf418",
       "words": 2375
+    },
+    {
+      "site": "arestheironvanguardwiki",
+      "types": [
+        "新建站"
+      ],
+      "guides": [
+        "beginner-guide",
+        "codes",
+        "tier-list",
+        "best-builds",
+        "suit-change-guide",
+        "classes-guide",
+        "progression-guide",
+        "faq"
+      ],
+      "qa": "PASS",
+      "url": "https://arestheironvanguardwiki.vercel.app",
+      "verify": "200",
+      "commit": "c918306b",
+      "words": 16718
     }
   ]
 }
