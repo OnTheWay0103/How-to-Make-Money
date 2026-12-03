@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-12-03T14:17:08.206Z",
+  "updatedAt": "2026-12-03T20:34:57.285Z",
   "verdicts": {
     "callofdutymodernwarfare4": {
       "name": "Call of Duty: Modern Warfare 4",
@@ -376,9 +376,15 @@
       "p": 3
     },
     "paydayaceshigh": {
-      "name": "paydayaceshigh",
-      "note": "WebSearch 'PAYDAY Aces High wiki': payday.fandom.com franchise hub thick(1, has Ace of Hearts etc) + PCGamingWiki tech-only(not a guide site, not counted). P_serp=1, P=max(0,1)=1.",
-      "checkedAt": "2026-12-03T14:17:08.206Z",
+      "name": "PAYDAY: Aces High",
+      "note": "SERP: 官方 paydaythegame.com（官方不计）+ PCGamingWiki 专属技术页（不计攻略厚站）+ payday.fandom.com 角色页（系列 wiki，非本作专属 hub）+ Gematsu/Wikidata 收录页；无 Fextralife/Game8/IGN 专属 hub → P=1",
+      "checkedAt": "2026-12-03T20:34:57.285Z",
+      "p": 1
+    },
+    "arestheironvanguard": {
+      "name": "ARES: THE IRON VANGUARD",
+      "note": "SERP: 官方 Hive 社区（官方不计）+ 1 个日文 ARES攻略wiki（专属厚站，计 1）+ togame/allthings.how/mumuplayer/Skich/Mobi.gg 均为单页（不计厚站）；无 Fextralife/Game8/IGN/Fandom 专属 hub → P=1",
+      "checkedAt": "2026-12-03T20:34:57.252Z",
       "p": 1
     }
   }

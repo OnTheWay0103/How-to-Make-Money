@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-12-03T14:17:27.844Z",
+  "updatedAt": "2026-12-03T20:34:56.218Z",
   "rejects": {
     "autoimmune": {
       "name": "Auto Immune",
@@ -101,6 +101,11 @@
       "name": "walkers",
       "reason": "撞名：254 独立词几乎全是 Walkers crisps/shortbread、walkers mod minecraft、white walkers(Game of Thrones)、dog/mobility walkers、walkers arms hotel、另一款游戏 Midnight Walkers；指向本作(appid 4779470 僵尸生存)的词接近 0，属通用词撞名虚高",
       "rejectedAt": "2026-12-03T14:17:27.844Z"
+    },
+    "hunger": {
+      "name": "hunger",
+      "reason": "撞名：428 词条里 98 条 The Hunger Games 系列、60 条 Fear & Hunger、32 条 Minecraft 饥饿值、11 条生物学（what controls hunger in the brain）、12 条 Palworld/Skyrim/GTA/Zomboid；指向本作（Good Fun Corporation extraction RPG, appid 1752080）的 'hunger extraction game/shooter' 仅 17 条，攻略型 218 属分类虚高 → 实际可归因攻略型 <15，闸门3 不过",
+      "rejectedAt": "2026-12-03T20:34:56.217Z"
     }
   }
 }

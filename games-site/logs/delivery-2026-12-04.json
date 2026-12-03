@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-04",
+  "rows": [
+    {
+      "site": "shiftatmidnightwiki",
+      "types": [
+        "扩充"
+      ],
+      "guides": [
+        "driver-flamez-guide"
+      ],
+      "qa": "PASS",
+      "url": "https://shiftatmidnightwiki.vercel.app/guides/driver-flamez-guide",
+      "verify": "200",
+      "commit": "d7baf418",
+      "words": 2375
+    }
+  ]
+}
