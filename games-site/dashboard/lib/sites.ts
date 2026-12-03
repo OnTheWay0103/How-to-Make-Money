@@ -567,4 +567,9 @@ export const SITES: SiteConfig[] = [
     propertyId: '566927207',
     gaId: 'G-6JW0V4Y8RC',
   },
+  {
+    name: 'Arkheron Wiki',
+    propertyId: '567087705',
+    gaId: 'G-VKMMK66YDV',
+  },
 ];
