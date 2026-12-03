@@ -16,10 +16,46 @@
       "noiseRate": 1,
       "anchorRate": 0,
       "newKeywords": 0
+    },
+    {
+      "at": "2026-12-03T14:03:35.563Z",
+      "locale": "en",
+      "requests": 23,
+      "failures": 0,
+      "raw": 106,
+      "dedup": 63,
+      "valid": 2,
+      "independent": 2,
+      "variants": 0,
+      "noise": 61,
+      "noiseRate": 0.9683,
+      "anchorRate": 0.0317,
+      "newKeywords": 2
     }
   ],
-  "keywords": {},
+  "keywords": {
+    "auto mechanic tidy up game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "auto mechanic tidy up xbox": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    }
+  },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-12T20:21:38.016Z"
+  "updatedAt": "2026-12-03T14:03:35.563Z"
 }

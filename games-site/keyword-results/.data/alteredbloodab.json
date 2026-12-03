@@ -1,0 +1,36 @@
+{
+  "slug": "alteredbloodab",
+  "game": "ALTEREDBLOOD+ [AB+]",
+  "runs": [
+    {
+      "at": "2026-12-03T14:11:03.685Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 76,
+      "dedup": 43,
+      "valid": 1,
+      "independent": 1,
+      "variants": 0,
+      "noise": 42,
+      "noiseRate": 0.9767,
+      "anchorRate": 0.0233,
+      "newKeywords": 1
+    }
+  ],
+  "keywords": {
+    "alteredblood+ ab +": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-03T14:11:03.685Z"
+}

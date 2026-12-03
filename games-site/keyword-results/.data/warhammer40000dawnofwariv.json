@@ -1,0 +1,374 @@
+{
+  "slug": "warhammer40000dawnofwariv",
+  "game": "Warhammer 40,000: Dawn of War IV",
+  "runs": [
+    {
+      "at": "2026-12-03T13:56:45.368Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 287,
+      "dedup": 150,
+      "valid": 33,
+      "independent": 33,
+      "variants": 0,
+      "noise": 117,
+      "noiseRate": 0.78,
+      "anchorRate": 0.22,
+      "newKeywords": 33
+    }
+  ],
+  "keywords": {
+    "warhammer 40 000 dawn of war iv": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv - ork cgi trailer": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:trailer"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv - year 1 expansion": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv all factions": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:factions"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv beta": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:beta",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv closed beta": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:beta"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv commander": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:commander"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv commander edition": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:commander",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv commander edition pc": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:commander"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv commander edition купить": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:commander"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv demo": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv factions": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:factions",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv gameplay": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:gameplay",
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv gameplay trailer": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:gameplay",
+        "google_suggest:二阶:trailer",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv microsoft windows store": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:microsoft",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv multiplayer": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:multiplayer"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv official trailer": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:trailer"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv playable factions": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:factions"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:reddit",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv release": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv release day": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv steam key": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv steamdb": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:steamdb",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv story trailer": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:trailer"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv system requirements": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:system",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv trailer": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:trailer",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv wiki": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:wiki"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv xbox": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:xbox",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-03T13:56:45.368Z"
+}

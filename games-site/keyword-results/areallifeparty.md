@@ -1,8 +1,8 @@
 # A Real Life Party — Google Suggest 关键词
 
-> 采集日期: 2026-11-13 | 原始建议: 34 | 去重: 16 | 有效词条数: 2 | 独立词数: 2（近重复变体 0） | 噪声率: 87.5% | 品牌锚定率: 12.5%
+> 采集日期: 2026-12-03 | 原始建议: 33 | 去重: 15 | 有效词条数: 2 | 独立词数: 2（近重复变体 0） | 噪声率: 86.7% | 品牌锚定率: 13.3%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（22 次请求，失败 0；locale=en，锚定词 `A Real Life Party`，--resolve suggestqueries.google.com:443:64.233.170.100）
+> 采集方式: script `scripts/harvest-keywords.mjs`（22 次请求，失败 0；locale=en，锚定词 `A Real Life Party`，--resolve suggestqueries.google.com:443:142.251.10.102）
 > 别名: — | 品类: sim
 
 > ⚠️ 独立词数 2 < 20（有效词条数 2）→ 可归因数只会更低，门槛 1 必然不过：按规则判「**搜索需求低**」，不进入建站评分。先确认锚定词写法是否正确，再判断是否真的没需求。
@@ -12,7 +12,7 @@
 | 锚定批次 | 查询 | HTTP | 返回条数 |
 |---|---|---:|---:|
 | 裸词 | `A Real Life Party` | 200 | 6 |
-| 品牌+game | `A Real Life Party game` | 200 | 6 |
+| 品牌+game | `A Real Life Party game` | 200 | 5 |
 | 后缀:release date | `A Real Life Party release date` | 200 | 0 |
 | 后缀:guide | `A Real Life Party guide` | 200 | 4 |
 | 后缀:tips | `A Real Life Party tips` | 200 | 2 |
@@ -63,7 +63,6 @@
 | real life party | 同名/系列混淆 |
 | real life party games | 同名/系列混淆 |
 | real simple 30 party games | 同名/系列混淆 |
-| single player party games | 同名/系列混淆 |
 | steam real life | 同名/系列混淆 |
 | steam real life game | 同名/系列混淆 |
 | what are some good games to play in real life | 同名/系列混淆 |

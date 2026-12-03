@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-12-02T20:30:29.122Z",
+  "updatedAt": "2026-12-03T14:17:08.206Z",
   "verdicts": {
     "callofdutymodernwarfare4": {
       "name": "Call of Duty: Modern Warfare 4",
@@ -215,8 +215,8 @@
     },
     "loftia": {
       "name": "Loftia",
-      "note": "12-03 SERP: loftiahq.com + loftians.com + loftiadex.com + loftiagame.com + eovant.com/wiki/loftia + bilibili BWIKI，≥3 专属厚站（探测 0，旧判 2.5 低估）",
-      "checkedAt": "2026-12-02T20:30:29.121Z",
+      "note": "WebSearch 'Loftia game wiki': dedicated hubs loftiahq.com (thick), loftians.com (1230 items), loftiagame.com, loftiadex.com, eovant.com/wiki/loftia -> P_serp>=3. Skip.",
+      "checkedAt": "2026-12-03T13:23:28.225Z",
       "p": 3
     },
     "chronoccg": {
@@ -350,6 +350,36 @@
       "note": "12-03 SERP: horsesofhoofprintbayguide.wiki 专属厚站 + 探测 horsesofhoofprintbay.wiki；其余 grindnstrat/dq7reimagined/tposegaming/gamerblurb 为多游戏站不计",
       "checkedAt": "2026-12-02T20:30:29.092Z",
       "p": 2
+    },
+    "engagement": {
+      "name": "engagement",
+      "note": "WebSearch 'Engagement game wiki Steam 2026': no dedicated wiki; only Steam store/community, SteamDB, press (Push Square/Game Chosun/4Gamer). P_serp=0.",
+      "checkedAt": "2026-12-03T13:23:28.196Z",
+      "p": 0
+    },
+    "walkers": {
+      "name": "walkers",
+      "note": "WebSearch 'Walkers game wiki': no dedicated wiki; only SteamDB/weloveit/steampeek/dekudeals/igamemag/3dmgame. P_serp=0, P=max(probe1,0)=1.",
+      "checkedAt": "2026-12-03T14:17:08.116Z",
+      "p": 1
+    },
+    "arkheron": {
+      "name": "arkheron",
+      "note": "WebSearch 'Arkheron game wiki': dedicated arkheronwiki.wiki (thick) + Giant Bomb stub(0.5); GameSpot/GameRant/dlcompare/gamerfuzion are multi-game outlets not counted. P_serp=1.5, P=max(probe0.5,1.5)=1.5.",
+      "checkedAt": "2026-12-03T14:17:08.147Z",
+      "p": 1.5
+    },
+    "dragonquestmonstersthewitheredworld": {
+      "name": "dragonquestmonstersthewitheredworld",
+      "note": "WebSearch: Game8 full dedicated hub + IGN Wiki Monsterpedia + Dragon Quest Fandom (franchise, covers DQM4) = 3 thick dedicated hubs. P_eff>=3 -> skip.",
+      "checkedAt": "2026-12-03T14:17:08.177Z",
+      "p": 3
+    },
+    "paydayaceshigh": {
+      "name": "paydayaceshigh",
+      "note": "WebSearch 'PAYDAY Aces High wiki': payday.fandom.com franchise hub thick(1, has Ace of Hearts etc) + PCGamingWiki tech-only(not a guide site, not counted). P_serp=1, P=max(0,1)=1.",
+      "checkedAt": "2026-12-03T14:17:08.206Z",
+      "p": 1
     }
   }
 }

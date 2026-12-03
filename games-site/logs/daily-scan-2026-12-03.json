@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-02T20:29:37.133Z",
+  "scannedAt": "2026-12-03T14:16:22.968Z",
   "unavailable": false,
   "unavailableReason": null,
   "window": {
@@ -29,53 +29,54 @@
     "pLimit": 3
   },
   "counts": {
-    "fetched": 9042,
+    "fetched": 9135,
     "pools": {
-      "A": 1358,
+      "A": 1314,
       "B": 38,
-      "C": 1500
+      "C": 1537
     },
     "typeRejected": {
-      "A": 1,
+      "A": 3,
       "B": 0,
-      "C": 15
+      "C": 18
     },
     "gate3Rejected": {
       "A": 0,
       "B": 3,
-      "C": 0,
+      "C": 1,
       "ttlDays": 30,
       "slugs": [
         "dirtybusiness",
         "nazizombies",
-        "fish"
+        "fish",
+        "applecrumble"
       ]
     },
     "skipped": {
-      "built": 41,
-      "noDate": 1,
-      "tooFewReviews": 5790,
-      "outOfWindow": 138
+      "built": 42,
+      "noDate": 0,
+      "tooFewReviews": 5810,
+      "outOfWindow": 216
     },
     "harvested": 20,
     "rotation": {
       "days": 5,
-      "first": 10,
-      "stale": 10,
-      "skipped": 15
+      "first": 14,
+      "stale": 6,
+      "skipped": 18
     },
     "historical": 0,
-    "gate1Pass": 3,
-    "buildable": 3,
+    "gate1Pass": 4,
+    "buildable": 4,
     "serp": {
-      "applied": 1,
+      "applied": 0,
       "blocked": 0,
       "ttlDays": 30
     },
     "serpPreRejected": {
       "A": 0,
       "B": 7,
-      "C": 4,
+      "C": 5,
       "ttlDays": 30,
       "slugs": [
         "tyr",
@@ -88,7 +89,8 @@
         "findtheneedle",
         "noblefates",
         "bitcraftonline",
-        "archeagechronicles"
+        "archeagechronicles",
+        "blacksmithmaster"
       ]
     },
     "eaState": {
@@ -99,180 +101,107 @@
   },
   "buildQueue": [
     {
-      "name": "Engagement",
-      "appid": 5195200,
-      "slug": "engagement",
-      "pool": "C",
-      "eaState": null,
-      "releaseDate": "2026-11-12",
-      "ageDays": 20,
-      "daysToRelease": -20,
-      "reviews": 259,
-      "words": 356,
-      "guideWords": 97,
-      "guideShare": 26.7,
-      "P": 0,
-      "P_eff": 0,
-      "serp": null,
-      "probe": [
-        {
-          "domain": "engagement.wiki",
-          "status": "000",
-          "verdict": "不可读"
-        },
-        {
-          "domain": "engagement.wiki.gg",
-          "status": "401",
-          "verdict": "不可读"
-        },
-        {
-          "domain": "engagementwiki.com",
-          "status": "000",
-          "verdict": "不可读"
-        }
-      ],
-      "source": "C",
-      "lifecycle": {
-        "verdict": "长期候选",
-        "green": [
-          "多人/合作/在线PvP",
-          "模拟/经营/沙盒",
-          "创意工坊"
-        ],
-        "red": [],
-        "unchecked": [
-          "更新频率（上线不足 90 天，无法判定）",
-          "Build/职业/卡组深度（商店页无此字段，需人工判）",
-          "评测是否集中首月（无历史评测曲线）"
-        ],
-        "newsDays": 0,
-        "dlc": 1,
-        "multiplayer": true,
-        "workshop": true
-      },
-      "detail": {
-        "genres": [
-          "Action",
-          "Indie",
-          "RPG",
-          "Strategy"
-        ],
-        "movies": 5,
-        "shots": 11,
-        "developers": [
-          "Trevor Parker"
-        ],
-        "publishers": [
-          "Trevor Games"
-        ]
-      }
-    },
-    {
-      "name": "Horses of Hoofprint Bay",
-      "appid": 3727090,
-      "slug": "horsesofhoofprintbay",
-      "pool": "C",
-      "eaState": null,
-      "releaseDate": "2026-11-04",
-      "ageDays": 28,
-      "daysToRelease": -28,
-      "reviews": 1583,
-      "words": 100,
-      "guideWords": 35,
-      "guideShare": 35,
-      "P": 1,
-      "P_eff": 1,
-      "serp": null,
-      "probe": [
-        {
-          "domain": "horsesofhoofprintbay.wiki",
-          "status": "200",
-          "urls": 75,
-          "verdict": "厚",
-          "ageDays": null
-        },
-        {
-          "domain": "horsesofhoofprintbay.wiki.gg",
-          "status": "401",
-          "verdict": "不可读"
-        },
-        {
-          "domain": "horsesofhoofprintbaywiki.com",
-          "status": "000",
-          "verdict": "不可读"
-        }
-      ],
-      "source": "C",
-      "lifecycle": {
-        "verdict": "长期候选",
-        "green": [
-          "有 DLC（2 个）",
-          "模拟/经营/沙盒"
-        ],
-        "red": [
-          "无多人/无工坊"
-        ],
-        "unchecked": [
-          "Build/职业/卡组深度（商店页无此字段，需人工判）",
-          "评测是否集中首月（无历史评测曲线）"
-        ],
-        "newsDays": 19,
-        "dlc": 2,
-        "multiplayer": false,
-        "workshop": false
-      },
-      "detail": {
-        "genres": [
-          "Casual",
-          "Simulation",
-          "Sports"
-        ],
-        "movies": 4,
-        "shots": 13,
-        "developers": [
-          "Thogli Studios"
-        ],
-        "publishers": [
-          "The Mane Quest",
-          "FinPlay (CN/JP)"
-        ]
-      }
-    },
-    {
-      "name": "Loftia",
-      "appid": 2320980,
-      "slug": "loftia",
+      "name": "Walkers",
+      "appid": 4779470,
+      "slug": "walkers",
       "pool": "C",
       "eaState": null,
       "releaseDate": "2026-11-03",
       "ageDays": 29,
       "daysToRelease": -29,
-      "reviews": 1891,
-      "words": 217,
-      "guideWords": 29,
-      "guideShare": 12.6,
-      "P": 0,
-      "P_eff": 2.5,
-      "serp": {
-        "p": 2.5,
-        "checkedAt": "2026-11-27T21:00:21.785Z",
-        "note": "2026-11-28 SERP 复核: thegameswiki.com/loftia/wiki(~45 篇)厚 + loftiahq.com(22 指南+角色目录)厚 + loftia.gaming.tools 数据站薄；Baidu/3DM/GameRant 单篇不计 → P=2.5"
-      },
+      "reviews": 218,
+      "words": 254,
+      "guideWords": 40,
+      "guideShare": 15.6,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
       "probe": [
         {
-          "domain": "loftia.wiki",
-          "status": "000",
-          "verdict": "不可读"
+          "domain": "walkers.wiki",
+          "status": "200",
+          "urls": 10,
+          "verdict": "薄",
+          "ageDays": null
         },
         {
-          "domain": "loftia.wiki.gg",
+          "domain": "walkers.wiki.gg",
           "status": "401",
           "verdict": "不可读"
         },
         {
-          "domain": "loftiawiki.com",
-          "status": "301",
-          "verdict": "无站"
+          "domain": "walkerswiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "lifecycle": {
+        "verdict": "未定",
+        "green": [],
+        "red": [
+          "无多人/无工坊"
+        ],
+        "unchecked": [
+          "更新频率（上线不足 90 天，无法判定）",
+          "Build/职业/卡组深度（商店页无此字段，需人工判）",
+          "评测是否集中首月（无历史评测曲线）"
+        ],
+        "newsDays": 2,
+        "dlc": 1,
+        "multiplayer": false,
+        "workshop": false
+      },
+      "detail": {
+        "genres": [
+          "Action",
+          "Adventure",
+          "Indie",
+          "Early Access"
+        ],
+        "movies": 1,
+        "shots": 18,
+        "developers": [
+          "Punch Interactive"
+        ],
+        "publishers": [
+          "Punch Interactive"
+        ]
+      }
+    },
+    {
+      "name": "Arkheron",
+      "appid": 3333850,
+      "slug": "arkheron",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-11-27",
+      "ageDays": 5,
+      "daysToRelease": -5,
+      "reviews": 260,
+      "words": 155,
+      "guideWords": 27,
+      "guideShare": 16.3,
+      "P": 0.5,
+      "P_eff": 0.5,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "arkheron.wiki",
+          "status": "000",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "arkheron.wiki.gg",
+          "status": "200",
+          "urls": 0,
+          "verdict": "薄",
+          "ageDays": 11075
+        },
+        {
+          "domain": "arkheronwiki.com",
+          "status": "000",
+          "verdict": "不可读"
         }
       ],
       "source": "C",
@@ -280,170 +209,297 @@
         "verdict": "长期候选",
         "green": [
           "多人/合作/在线PvP",
-          "有 DLC（2 个）",
-          "模拟/经营/沙盒"
+          "有 DLC（2 个）"
         ],
         "red": [],
         "unchecked": [
           "Build/职业/卡组深度（商店页无此字段，需人工判）",
           "评测是否集中首月（无历史评测曲线）"
         ],
-        "newsDays": 7,
+        "newsDays": 0,
         "dlc": 2,
         "multiplayer": true,
         "workshop": false
       },
       "detail": {
         "genres": [
-          "Adventure",
-          "Casual",
-          "Indie",
-          "Massively Multiplayer",
-          "RPG",
-          "Simulation",
+          "Action",
           "Early Access"
         ],
-        "movies": 2,
-        "shots": 21,
+        "movies": 6,
+        "shots": 10,
         "developers": [
-          "Qloud Games"
+          "Bonfire Studios"
         ],
         "publishers": [
-          "Qloud Games"
+          "Bonfire Studios"
+        ]
+      }
+    },
+    {
+      "name": "DRAGON QUEST MONSTERS: The Withered World",
+      "appid": 3681610,
+      "slug": "dragonquestmonstersthewitheredworld",
+      "pool": "A",
+      "eaState": null,
+      "releaseDate": "2026-12-03",
+      "ageDays": -1,
+      "daysToRelease": 1,
+      "reviews": 89,
+      "words": 98,
+      "guideWords": 27,
+      "guideShare": 27.3,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "dragonquestmonstersthewitheredworld.wiki",
+          "status": "200",
+          "urls": 32,
+          "verdict": "厚",
+          "ageDays": null
+        },
+        {
+          "domain": "dragonquestmonstersthewitheredworld.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "dragonquestmonstersthewitheredworldwiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "A",
+      "lifecycle": {
+        "verdict": "未定（未发售）",
+        "green": [
+          "多人/合作/在线PvP"
+        ],
+        "red": [],
+        "unchecked": [
+          "更新频率（未发售）",
+          "Build/职业/卡组深度（商店页无此字段，需人工判）",
+          "评测是否集中首月（无历史评测曲线）"
+        ],
+        "newsDays": 84,
+        "dlc": 0,
+        "multiplayer": true,
+        "workshop": false
+      },
+      "detail": {
+        "genres": [
+          "Action",
+          "Adventure",
+          "RPG"
+        ],
+        "movies": 3,
+        "shots": 6,
+        "developers": [
+          "Square Enix",
+          "TOSE CO., LTD."
+        ],
+        "publishers": [
+          "Square Enix"
+        ]
+      }
+    },
+    {
+      "name": "PAYDAY: Aces High",
+      "appid": 3456660,
+      "slug": "paydayaceshigh",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-11-05",
+      "ageDays": 27,
+      "daysToRelease": -27,
+      "reviews": 216,
+      "words": 56,
+      "guideWords": 17,
+      "guideShare": 30.4,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "paydayaceshigh.wiki",
+          "status": "000",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "paydayaceshigh.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "paydayaceshighwiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "lifecycle": {
+        "verdict": "长期候选",
+        "green": [
+          "多人/合作/在线PvP",
+          "有 DLC（10 个）"
+        ],
+        "red": [],
+        "unchecked": [
+          "Build/职业/卡组深度（商店页无此字段，需人工判）",
+          "评测是否集中首月（无历史评测曲线）"
+        ],
+        "newsDays": 6,
+        "dlc": 10,
+        "multiplayer": true,
+        "workshop": false
+      },
+      "detail": {
+        "genres": [
+          "Action"
+        ],
+        "movies": 4,
+        "shots": 13,
+        "developers": [
+          "Fast Travel Games"
+        ],
+        "publishers": [
+          "Fast Travel Games"
         ]
       }
     }
   ],
   "nearMiss": [
     {
-      "name": "Zombies Aren't Real",
-      "slug": "zombiesarentreal",
+      "name": "BOOST VECTOR EX",
+      "slug": "boostvectorex",
       "eaState": null,
-      "reviews": 3299,
-      "words": 49,
-      "guideWords": 12,
-      "guideShare": 23.1,
-      "P": 1,
-      "P_eff": 1,
-      "serp": null,
-      "why": "攻略型词 12<15"
-    },
-    {
-      "name": "Withering Realms",
-      "slug": "witheringrealms",
-      "eaState": "in-ea",
-      "reviews": 452,
-      "words": 45,
-      "guideWords": 8,
-      "guideShare": 17.8,
-      "P": 1,
-      "P_eff": 1,
-      "serp": null,
-      "why": "攻略型词 8<15"
-    },
-    {
-      "name": "Takeover 2",
-      "slug": "takeover2",
-      "eaState": null,
-      "reviews": 260,
-      "words": 62,
-      "guideWords": 7,
-      "guideShare": 10.4,
-      "P": 1,
-      "P_eff": 1,
-      "serp": null,
-      "why": "攻略型词 7<15"
-    },
-    {
-      "name": "Sabado",
-      "slug": "sabado",
-      "eaState": null,
-      "reviews": 258,
-      "words": 218,
-      "guideWords": 5,
-      "guideShare": 2.3,
-      "P": 0,
-      "P_eff": 0,
-      "serp": null,
-      "why": "攻略型词 5<15"
-    },
-    {
-      "name": "Geoplanetical",
-      "slug": "geoplanetical",
-      "eaState": "in-ea",
-      "reviews": 757,
+      "reviews": 251,
       "words": 19,
-      "guideWords": 5,
-      "guideShare": 26.3,
+      "guideWords": 4,
+      "guideShare": 21.1,
       "P": 0,
       "P_eff": 0,
       "serp": null,
       "why": "词不足 19<20"
     },
     {
-      "name": "God, Save the Queens!",
-      "slug": "godsavethequeens",
+      "name": "Arctic Drive",
+      "slug": "arcticdrive",
       "eaState": null,
-      "reviews": 0,
-      "words": 47,
-      "guideWords": 3,
-      "guideShare": 6.3,
-      "P": 0,
-      "P_eff": 0,
-      "serp": null,
-      "why": "攻略型词 3<8"
-    },
-    {
-      "name": "Battle For Embolia",
-      "slug": "battleforembolia",
-      "eaState": "in-ea",
-      "reviews": 506,
-      "words": 17,
+      "reviews": 220,
+      "words": 41,
       "guideWords": 2,
-      "guideShare": 11.8,
+      "guideShare": 4.9,
       "P": 1,
       "P_eff": 1,
       "serp": null,
-      "why": "词不足 17<20"
+      "why": "攻略型词 2<15"
     },
     {
-      "name": "99Day Survival Guide",
-      "slug": "99daysurvivalguide",
+      "name": "GrimKeep",
+      "slug": "grimkeep",
       "eaState": null,
-      "reviews": 198,
-      "words": 1,
+      "reviews": 287,
+      "words": 14,
+      "guideWords": 2,
+      "guideShare": 14.3,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "词不足 14<20"
+    },
+    {
+      "name": "Colonials",
+      "slug": "colonials",
+      "eaState": null,
+      "reviews": 16,
+      "words": 49,
       "guideWords": 1,
-      "guideShare": 100,
+      "guideShare": 2,
       "P": 0,
       "P_eff": 0,
       "serp": null,
-      "why": "词不足 1<20"
+      "why": "攻略型词 1<15"
     },
     {
-      "name": "Dinghai: The Ocean Pillar",
-      "slug": "dinghaitheoceanpillar",
+      "name": "Warhammer 40,000: Dawn of War IV",
+      "slug": "warhammer40000dawnofwariv",
       "eaState": null,
-      "reviews": 0,
-      "words": 13,
+      "reviews": 2739,
+      "words": 33,
+      "guideWords": 1,
+      "guideShare": 3,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 1<8"
+    },
+    {
+      "name": "Road Rash™: 30th Anniversary Edition",
+      "slug": "roadrash30thanniversaryedition",
+      "eaState": null,
+      "reviews": 1157,
+      "words": 18,
+      "guideWords": 1,
+      "guideShare": 5.6,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "词不足 18<20"
+    },
+    {
+      "name": "One More Floor",
+      "slug": "onemorefloor",
+      "eaState": null,
+      "reviews": 238,
+      "words": 11,
+      "guideWords": 1,
+      "guideShare": 9.1,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 11<20"
+    },
+    {
+      "name": "The Brave Few",
+      "slug": "thebravefew",
+      "eaState": null,
+      "reviews": 246,
+      "words": 24,
+      "guideWords": 0,
+      "guideShare": 0,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 0<15"
+    },
+    {
+      "name": "Appulse",
+      "slug": "appulse",
+      "eaState": null,
+      "reviews": 93,
+      "words": 22,
       "guideWords": 0,
       "guideShare": 0,
       "P": 0,
       "P_eff": 0,
       "serp": null,
-      "why": "攻略型词 0<8"
+      "why": "攻略型词 0<15"
     },
     {
-      "name": "Arctic Grave",
-      "slug": "arcticgrave",
+      "name": "KILLDOZER SIMULATOR",
+      "slug": "killdozersimulator",
       "eaState": null,
-      "reviews": 23,
-      "words": 8,
+      "reviews": 328,
+      "words": 4,
       "guideWords": 0,
       "guideShare": 0,
       "P": 0,
       "P_eff": 0,
       "serp": null,
-      "why": "词不足 8<20"
+      "why": "词不足 4<20"
     }
   ]
 }

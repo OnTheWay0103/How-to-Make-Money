@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-12-02T20:30:29.151Z",
+  "updatedAt": "2026-12-03T14:17:27.844Z",
   "rejects": {
     "autoimmune": {
       "name": "Auto Immune",
@@ -96,6 +96,11 @@
       "name": "engagement",
       "reason": "撞名：356 独立词/97 攻略型几乎全是 engagement ring（tier list/builder）、engagement meta ads/rate（营销）、rules of engagement（剧集）、Hugo Boss/Bigg Boss；指向本作(appid 5195200)的词接近 0，属通用词撞名虚高",
       "rejectedAt": "2026-12-02T20:30:29.151Z"
+    },
+    "walkers": {
+      "name": "walkers",
+      "reason": "撞名：254 独立词几乎全是 Walkers crisps/shortbread、walkers mod minecraft、white walkers(Game of Thrones)、dog/mobility walkers、walkers arms hotel、另一款游戏 Midnight Walkers；指向本作(appid 4779470 僵尸生存)的词接近 0，属通用词撞名虚高",
+      "rejectedAt": "2026-12-03T14:17:27.844Z"
     }
   }
 }
