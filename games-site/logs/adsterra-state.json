@@ -958,5 +958,25 @@
       "hash": "acceae1d6fd5",
       "deployedAt": "2026-12-02T23:20:38.355Z"
     }
+  },
+  "arkheronwiki": {
+    "global": {
+      "hash": "3ee91deb3a96",
+      "deployedAt": "2026-12-03T23:27:17.607Z"
+    },
+    "guide": {
+      "hash": "73bddf65a9b0",
+      "deployedAt": "2026-12-03T23:27:17.607Z"
+    }
+  },
+  "arestheironvanguardwiki": {
+    "global": {
+      "hash": "8db137453ba6",
+      "deployedAt": "2026-12-03T23:28:01.505Z"
+    },
+    "guide": {
+      "hash": "f2165eebcc5f",
+      "deployedAt": "2026-12-03T23:28:01.505Z"
+    }
   }
 }
