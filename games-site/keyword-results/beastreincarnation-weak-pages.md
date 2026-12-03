@@ -1,6 +1,6 @@
 # Beast of Reincarnation Wiki（beastreincarnationwiki.vercel.app）弱页 — CTR 自参照
 
-- 数据窗口：2026-10-06 → 2026-11-02（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-11-05 → 2026-12-02（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算。
 - 筛选：曝光 ≥ 100；按平均排名分桶（1-3 / 4-10 / 11-20 / 21-50）；桶内少于 3 页一律「样本不足」不判定。
 - 判定：页面 CTR < 同桶中位数 × 0.5 → 改标题；倍数 = 本页 CTR ÷ 同桶中位数。
@@ -9,9 +9,10 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/endgame-post-game-guide | 974 | 8 | 0.82% | 7.2 | 0.82% | 1.00 | beast of reincarnation new game plus | — |
-| /guides/secrets-collectibles-guide | 232 | 10 | 4.31% | 7.2 | 0.82% | 5.25 | beast of reincarnation secrets | — |
-| /guides | 188 | 0 | 0.00% | 8.5 | 0.82% | 0.00 | beast of reincarnation walkthrough | 改 title/description |
-| /guides/faq | 102 | 0 | 0.00% | 7.8 | 0.82% | 0.00 | what does increasing the bond level do in beast of reincarnation | 改 title/description |
-| / | 101 | 2 | 1.98% | 9.9 | 0.82% | 2.41 | beast of reincarnation wiki | — |
+| /guides/endgame-post-game-guide | 1249 | 6 | 0.48% | 5.8 | 0.24% | 2.00 | beast of reincarnation new game plus | — |
+| /guides/secrets-collectibles-guide | 268 | 9 | 3.36% | 8.4 | 0.24% | 13.98 | beast of reincarnation collectibles | — |
+| /guides/bloom-arts-guide | 192 | 2 | 1.04% | 17.3 | — | — | petals of reincarnation bloom | 样本不足 |
+| /guides/koo-rapport-guide | 118 | 0 | 0.00% | 6.2 | 0.24% | 0.00 | what does increasing the bond level do in beast of reincarnation | 改 title/description |
+| / | 110 | 2 | 1.82% | 12.6 | — | — | beast of reincarnation wiki | 样本不足 |
+| /guides/difficulty-modes-guide | 106 | 0 | 0.00% | 5.8 | 0.24% | 0.00 | beast of reincarnation | 改 title/description |
 

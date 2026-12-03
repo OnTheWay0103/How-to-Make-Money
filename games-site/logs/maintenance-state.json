@@ -44,7 +44,67 @@
       "lastProcessed": "2026-12-03",
       "lastTasks": 0,
       "lastGscStatus": "ok"
+    },
+    "shiftatmidnightwiki": {
+      "lastProcessed": "2026-12-04",
+      "lastTasks": 46,
+      "lastGscStatus": "ok"
+    },
+    "bombananawiki": {
+      "lastProcessed": "2026-12-04",
+      "lastTasks": 4,
+      "lastGscStatus": "ok"
+    },
+    "beastreincarnationwiki": {
+      "lastProcessed": "2026-12-04",
+      "lastTasks": 4,
+      "lastGscStatus": "ok"
+    },
+    "airframeultrawiki": {
+      "lastProcessed": "2026-12-04",
+      "lastTasks": 3,
+      "lastGscStatus": "ok"
+    },
+    "aviassemblywiki": {
+      "lastProcessed": "2026-12-04",
+      "lastTasks": 3,
+      "lastGscStatus": "ok"
+    },
+    "boneholdwiki": {
+      "lastProcessed": "2026-12-04",
+      "lastTasks": 0,
+      "lastGscStatus": "ok"
+    },
+    "ardentwildswiki": {
+      "lastProcessed": "2026-12-04",
+      "lastTasks": 1,
+      "lastGscStatus": "ok"
+    },
+    "blinddescentwiki": {
+      "lastProcessed": "2026-12-04",
+      "lastTasks": 8,
+      "lastGscStatus": "ok"
+    },
+    "backroomscodeyellowwiki": {
+      "lastProcessed": "2026-12-04",
+      "lastTasks": 7,
+      "lastGscStatus": "ok"
+    },
+    "anomalypresidentwiki": {
+      "lastProcessed": "2026-12-04",
+      "lastTasks": 0,
+      "lastGscStatus": "ok"
+    },
+    "arestheironvanguardwiki": {
+      "lastProcessed": "2026-12-04",
+      "lastTasks": 0,
+      "lastGscStatus": "no-data"
+    },
+    "arkheronwiki": {
+      "lastProcessed": "2026-12-04",
+      "lastTasks": 0,
+      "lastGscStatus": "no-data"
     }
   },
-  "lastRun": "2026-12-03"
+  "lastRun": "2026-12-04"
 }
