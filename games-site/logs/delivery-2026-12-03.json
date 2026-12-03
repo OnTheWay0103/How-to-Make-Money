@@ -35,6 +35,27 @@
       "verify": "200",
       "commit": "7e794f4d",
       "words": 13125
+    },
+    {
+      "site": "arkheronwiki",
+      "types": [
+        "新建站"
+      ],
+      "guides": [
+        "beginner-guide",
+        "tier-list",
+        "best-builds-relics",
+        "all-eternals",
+        "relics-and-sets",
+        "game-modes",
+        "progression-and-friend-pass",
+        "faq"
+      ],
+      "qa": "PASS",
+      "url": "https://arkheronwiki.vercel.app",
+      "verify": "200",
+      "commit": "72e69b47",
+      "words": 14014
     }
   ]
 }

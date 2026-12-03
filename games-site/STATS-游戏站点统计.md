@@ -105,6 +105,7 @@
 | 94 | 🆕 pitofgoblinwiki | ❓ | 8 | pitofgoblinwiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 | 95 | 🆕 legendofdefenderswiki | ❓ | 8 | legendofdefenderswiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 | 96 | 🆕 horsesofhoofprintbaywiki | ❓ | 8 | horsesofhoofprintbaywiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
+| 97 | 🆕 arkheronwiki | ❓ | 8 | arkheronwiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 <!-- AUTO-END:overview-table -->
 
 ---
@@ -194,11 +195,11 @@
 <!-- AUTO-START:summary -->
 | 指标 | 数值 |
 |------|:--:|
-| **总站点数** | 96 |
-| **总攻略数** | 1528 |
-| **Vercel 部署** | 96/96 ✅ |
-| **GA4 已配置** | 96/96 |
-| **GSC 文件部署** | 96/96 ✅（账户级令牌，所有站共用同一文件） |
+| **总站点数** | 97 |
+| **总攻略数** | 1536 |
+| **Vercel 部署** | 97/97 ✅ |
+| **GA4 已配置** | 97/97 |
+| **GSC 文件部署** | 97/97 ✅（账户级令牌，所有站共用同一文件） |
 <!-- AUTO-END:summary -->
 
 | **Dashboard 注册** | 39/41（anomalypresidentwiki 本次已加入，PENDING；⚠️ doloctownwiki/sovereigntowerwiki 未注册 dashboard——预存在缺口，待主 Agent 补）；PENDING 待 GA4 Property 后补 propertyId：bombananawiki/crimsonmoonwiki/welcomeelderfieldwiki/fallentearwiki/anomalypresidentwiki |
