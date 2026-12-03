@@ -1,0 +1,129 @@
+{
+  "code": "money-keywords",
+  "version": "1.3.1",
+  "type": "skill",
+  "displayName": "Money Keywords：找新词、新站",
+  "description": "围绕一个词、领域或对标新站，从谷歌趋势、前排新站导航页、社媒与 Steam 里找出刚冒头的英文搜索词，查月搜索量与出价（支持 Glasser、DataForSEO 或纯免费路线）、判新旧，用日常登录的浏览器看真实谷歌前 20 名与域名注册日期，拆解对标站怎么收费并生成可排序筛选的候选词全表；有真机会时给出押注、第一版方案与候选域名，没机会时明确劝退并提炼前排独立站的付费产品机会；并强制记录、拆解注册 ≤180 天且自然排名前 5 的新站，学习其工具与数据资产。",
+  "examplePrompts": [
+    "帮我找英文词：kling 4.0 刚出来，围绕它有哪些新词能做",
+    "我想做 AI 视频方向的英文工具站，帮我找三个有流量、竞争没那么激烈的词",
+    "我最近看到一个刚上线的小工具站，帮我从它在做的词找起，看看我能不能做一个对标的",
+    "ai product video generator、product video maker、ugc video generator 这几个词哪个最值得做",
+    "我平时做跨境电商，熟悉给网店卖家用的工具，帮我在这一块找三个能做的英文词"
+  ],
+  "itCanHelpYou": [
+    "从谷歌趋势、前排新站导航页与 Steam/应用商店里找出刚冒头的英文搜索词，查月搜索量与广告出价（CPC）、按逐月搜索量判新旧，并保护近 30 天极新词不被误杀",
+    "支持 Glasser（免 50 美元起充）、DataForSEO 官方直连或纯免费路线三选一，开工先报预算、3 美元预算硬拦截，不乱花钱",
+    "用独立运行目录与两道脚本硬检查（gate5 / gate9）防跳步，生成单文件可点击表头排序和筛选的 08-候选词全表.html",
+    "用真实浏览器核对谷歌前 20 名、批量查域名注册日期与老域名重注册；有真机会时按实际过线数押注（绝不硬凑三个），没机会时明确劝退并拆解前排独立站的免费引流与付费产品打法",
+    "强制记录并拆解注册 ≤180 天且自然排名前 5 的独立新站（181–200 天算半年边缘），重点学习交互工具、结构化数据、内容厚度与更新节奏，避免只做纯文字站"
+  ],
+  "dependsOn": [],
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "80a5a7be4df3e2d995233d97f6e367ac1f91344adf90ca4a2a243c958e28fdb3"
+    },
+    {
+      "path": "references/从抱怨里找.md",
+      "sha256": "7bc3e8f8041ac87d716534ef82a0fe5432011267d56c143a6033d625190768d4"
+    },
+    {
+      "path": "references/去哪发现新词和新站.md",
+      "sha256": "10ba995ddb3847f49086c5f41a13f890b6af39e81a582c34921cf7ca036f7e95"
+    },
+    {
+      "path": "references/取谷歌前20名的办法.md",
+      "sha256": "70cc9d4c642463597eb984a15a1264e2399b3ee03484708389c77b328f929632"
+    },
+    {
+      "path": "references/新词的几条规律.md",
+      "sha256": "b8a87a038a0900a76182230781f693fd7081ba6668e477437664aaae05da019a"
+    },
+    {
+      "path": "references/查询词怎么出.md",
+      "sha256": "069f81db0d3473387f9620a8684cab918373e6d4f0282785f9702d111af34ccd"
+    },
+    {
+      "path": "references/查量与判新旧细则.md",
+      "sha256": "6e8554284396c8455660dbdc19a08cf8feea55f09571a9317934a8e808c48ef4"
+    },
+    {
+      "path": "references/游戏与新名字走法.md",
+      "sha256": "9b6d5925d952c76ad7a9e7be5e2b1aa740c8229e30060075caca1a7e2a745085"
+    },
+    {
+      "path": "references/看站打分与押注细则.md",
+      "sha256": "6b82cbdaac558829c68f3e237845551c13428a527c2eb596bdfd2edf6b259716"
+    },
+    {
+      "path": "references/读真人原帖的办法.md",
+      "sha256": "0ae0546db37be8b2458d62f8479f781b6cbe3149a463445bd7ceaee946f17112"
+    },
+    {
+      "path": "scripts/appstore_new.py",
+      "sha256": "1e9c55eeb59a21258369b95010d63b556318a47b4edc3e8d56894ba61f3c0273"
+    },
+    {
+      "path": "scripts/appstore_reviews.py",
+      "sha256": "205ae6311044eb71b4f2942529affe13683b06132fa29728dfd06f703db4eacb"
+    },
+    {
+      "path": "scripts/check_step.py",
+      "sha256": "4f7a6da64387e55edcccb79cab581b9878a2b52f5af7ad44d45ac3a1360d3a63"
+    },
+    {
+      "path": "scripts/dfs.py",
+      "sha256": "48c491cfc290ab43f1137cc46cb02115ef914b5b8428425dbf360290dcf9e4b3"
+    },
+    {
+      "path": "scripts/domain_check.py",
+      "sha256": "d0aa881a4187a574863cfd5da83748ae0ecb0a42d44c1ecc5b5e7a0c8fdc7e8f"
+    },
+    {
+      "path": "scripts/google_top20.js",
+      "sha256": "6762a5ebe3b1ca17598d22461833193579537ad91d2bf11ca8ca40b15d177f56"
+    },
+    {
+      "path": "scripts/playstore_check.py",
+      "sha256": "9d024e6a8f46cc501da97e552fb8e952366d5a86cdceae132c6eb02ec3b7415d"
+    },
+    {
+      "path": "scripts/serp_table.py",
+      "sha256": "bfd3848e074eca8c720fd33f8dd24d6302102ed125e67195773e3049dda4b5ed"
+    },
+    {
+      "path": "scripts/steam_check.py",
+      "sha256": "30eeff1af3c4f408b19fd11a1b31e314c9096dceb4acdbbba77c0e8f03d69e53"
+    },
+    {
+      "path": "scripts/suggest.py",
+      "sha256": "8204638a0c34bc8eee06847db8d5a30f54713647c70585e9800ca14dd4ad9714"
+    },
+    {
+      "path": "scripts/trends_related.js",
+      "sha256": "7468d7830276ba0a0ef03f1a1c910b3b02d84c07c27a0ef4d53e1c53254c3c89"
+    },
+    {
+      "path": "scripts/trends_table.js",
+      "sha256": "1ec009eea5006b70c5dcf5752d63c42adea5158ba1237d7d1611cbf319447c0c"
+    },
+    {
+      "path": "scripts/whois_date.py",
+      "sha256": "58a1a488558193e89592f9af4c63cfd7cd689ecaaf0e16059df0f7dcb3fdb854"
+    },
+    {
+      "path": "references/新站观察与拆解.md",
+      "sha256": "e3894184046bfbe7793c23273b19cd9f97d82b1c76c402dfacd2e7541e1d5899"
+    },
+    {
+      "path": "templates/新站观察表.tsv",
+      "sha256": "4c7ddfc9bde138c9b569f96e22f58ba458d3c1afe6776d6f5fd2ec6016dd38e7"
+    },
+    {
+      "path": "scripts/new_site_watch.py",
+      "sha256": "764267643b46f09f0717452b61094a9cb1d0e3d28f95c0640f6c80eb6b523e08"
+    }
+  ],
+  "changelog": "1. 精简 SKILL.md 正文（743 行减至 86 行）并拆出三份按步读取参考文档，避免长提示截断漏步；新增独立运行目录（01–09 固定序号产物）与 check_step.py 两道硬核对（gate5 / gate9）及可点击排序筛选的 08-候选词全表.html；2. 新增 Glasser 查量通道支持（免 50 美元起充，在 .env 填 GLASSER_API_KEY 或挂远程 MCP），dfs.py 新增 status 零费用检查、大词参照物自动拆批、未知参数零费用拦截与 3 美元预算提示，并校准小尺子基数；3. 查量与报告新增出价（CPC）列，有逐月搜索量时判新旧优先听逐月的量，新增近 30 天「极新待验」保护；4. 第 2 步前置扫前排新站导航页，新增 steam_check.py（查 Steam 在线人数、24h 峰值、评测与词尾规律）和 playstore_check.py（查安卓安装量级），优化 whois_date.py 为 4 路轻并发防批量超时；5. 严禁硬凑 3 个押注（0 过线时押 0 个并明确劝退），词本身不适合建站时改为去重拆解前排收费独立站的免费引流与旁边付费产品打法；挑刺不重复扣分，保留带地区英语需求词，去除易撞车的默认示例词。 6. 新增「新站观察与拆解」：方向固定为游戏攻略站/游戏工具站/热点工具站；Top 5 里注册 ≤180 天（181–200 天算半年边缘）的独立站必须记入 05b-新站观察.tsv 并写 06a-新站拆解.md，重点学交互工具/结构化数据/内容厚度/更新节奏；新增 new_site_watch.py 批量算域名年龄与半年标记。 7. 新站拆解新增「站点结构」维度：页面类型组合、层级导航、URL/模板化、内链、单页模板、SEO 技术、用户留存；并解释「50 页/一周一更 vs 5 页/一月一更」是投入承诺比较，不是数字崇拜。"
+}
