@@ -1,0 +1,4352 @@
+{
+  "slug": "hunger",
+  "game": "HUNGER",
+  "runs": [
+    {
+      "at": "2026-12-03T20:19:45.845Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 491,
+      "dedup": 445,
+      "valid": 428,
+      "independent": 420,
+      "variants": 8,
+      "noise": 17,
+      "noiseRate": 0.0382,
+      "anchorRate": 0.9618,
+      "newKeywords": 428
+    }
+  ],
+  "keywords": {
+    "air hunger tips": {
+      "category": "Guide/Beginner",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:后缀:tips"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "ark hunger settings": {
+      "category": "Settings/Controls",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:settings"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "barony hunger multiplayer": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:multiplayer"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "calorie deficit hunger tips": {
+      "category": "Guide/Beginner",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:后缀:tips"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "catching hunger games": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:catching"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "cato skills hunger games": {
+      "category": "Build/Class",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:探针:skills"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "characters hunger games 1": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:探针:characters"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "characters hunger games 2": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:探针:characters"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "characters hunger games 3": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:探针:characters"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "characters hunger games ballad of songbirds and snakes": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:探针:characters"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "characters hunger games book": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:探针:characters"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "characters hunger games book 1": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:探针:characters"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "characters hunger games catching fire": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:探针:characters"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "characters hunger games mockingjay": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:探针:characters"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "characters hunger games songbirds and snakes": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:探针:characters"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "characters hunger games sunrise on the reaping": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:探针:characters"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "cheshire's fear & hunger mods": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:mods"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "controls hunger and thirst": {
+      "category": "Settings/Controls",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:controls"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "controls hunger thirst and body temperature": {
+      "category": "Settings/Controls",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:controls"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "curb hunger tips": {
+      "category": "Guide/Beginner",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:后缀:tips"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "dates hunger games": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:date"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "dread hunger mods": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:mods"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "dread hunger weapons": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:weapons"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "fasting hunger tips": {
+      "category": "Guide/Beginner",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:后缀:tips"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "fear & hunger 2 termina": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:fear"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "fear & hunger 2 termina wiki": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:fear"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "fear & hunger 2 wiki": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:fear"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "fear & hunger 3": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:fear"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "fear & hunger apk": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:fear"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "fear & hunger co op": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:co op"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "fear & hunger console": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:console"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "fear & hunger controls": {
+      "category": "Settings/Controls",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:controls"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "fear & hunger guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "fear & hunger key": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:fear"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "fear & hunger maps": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:maps"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "fear & hunger mods": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:fear",
+        "google_suggest:后缀:mods"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "fear & hunger multiplayer": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:multiplayer"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "fear & hunger multiplayer mod": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:multiplayer"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "fear & hunger price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "fear & hunger ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "fear & hunger steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:fear"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "fear & hunger steam key": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:fear"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "fear & hunger termina": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:fear"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "fear &hunger wiki": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:fear"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "fear and hunger console commands": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:console"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "fear and hunger console port": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:console"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "fear and hunger console release": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:console"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "fear and hunger console release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:console"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "fear and hunger controls keyboard": {
+      "category": "Settings/Controls",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:controls"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "fear and hunger controls pc": {
+      "category": "Settings/Controls",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:controls"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "fear and hunger game modes": {
+      "category": "Modes/Missions",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:game modes"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "fear and hunger guide mahabre": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "fear and hunger guide no spoilers": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "fear and hunger mods nexus": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:mods"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "fear and hunger mods steam": {
+      "category": "Mods",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:mods"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "fear and hunger mods termina": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:mods"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "fear and hunger multiplayer mod discord": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:multiplayer"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "fear and hunger multiplayer mod github": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:multiplayer"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "fear and hunger multiplayer mod mobile": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:multiplayer"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "fear and hunger multiplayer mod reddit": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:multiplayer"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "fear and hunger multiplayer mod tutorial": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:multiplayer"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "fear and hunger multiplayer reddit": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:multiplayer"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "fear and hunger multiplayer roblox": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:multiplayer"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "fear and hunger multiplayer tutorial": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:multiplayer"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "fear and hunger ps5 release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "fear and hunger settings": {
+      "category": "Settings/Controls",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:settings"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "fear and hunger skills 2": {
+      "category": "Build/Class",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:探针:skills"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "fear and hunger skills list": {
+      "category": "Build/Class",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:探针:skills"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "fear and hunger skills termina": {
+      "category": "Build/Class",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:探针:skills"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "fear and hunger skills tier list": {
+      "category": "Tier List",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:探针:skills"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "fear and hunger skills tree": {
+      "category": "Build/Class",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:探针:skills"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "fear and hunger skills wiki": {
+      "category": "Build/Class",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:探针:skills"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "fear and hunger tips and tricks": {
+      "category": "Guide/Beginner",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:后缀:tips"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "fear and hunger tips for beginner": {
+      "category": "Guide/Beginner",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:后缀:tips"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "fear and hunger tips no spoilers": {
+      "category": "Guide/Beginner",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:后缀:tips"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "fear and hunger tips reddit": {
+      "category": "Guide/Beginner",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:后缀:tips"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "fear hunger skills": {
+      "category": "Build/Class",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:探针:skills"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "fear hunger tips": {
+      "category": "Guide/Beginner",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:后缀:tips"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "fear hunger update": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "fear hunger weapons": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:weapons"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "great hunger update": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hordes of hunger mods": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:mods"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hordes of hunger multiplayer": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:multiplayer"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hordes of hunger ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hordes of hunger ps5 release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hormone controls hunger": {
+      "category": "Settings/Controls",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:controls"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger all weapons": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:weapons"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger bar jolt": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:bar"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger bar low": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:bar"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger bar mc": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:bar"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger bar minecraft": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:bar"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger bar minecraft png": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:bar"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger bar minecraft texture pack": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:bar"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger bar mod": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:bar"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger bar mod minecraft": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:bar"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger bar mods": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:mods"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger bar mods minecraft": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:mods"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger bar nte": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:bar"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger bar resource pack": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:bar"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger bar saturation texture pack": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:bar"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger bar skyrim": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:bar"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger bar texture pack": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:bar"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger bar texture pack bedrock": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:bar"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger bar update minecraft": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger bare necessities": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:bar"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger best settings": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:后缀:settings"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger buster price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger catching fire": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:catching"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger catching fire cast": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:catching"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger characters abilities": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:探针:characters"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger characters game": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:探针:characters"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger characters thailand": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:探针:characters"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger chocolate price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger co op game": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:co op"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger code tips": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:后缀:tips"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger coming to console": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:console"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger coming to ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger console game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:console"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger console release": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:console"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger console release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:console"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger control tips": {
+      "category": "Guide/Beginner",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:后缀:tips"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger controls are located within the brain's": {
+      "category": "Settings/Controls",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:controls"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger date de sortie": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:date"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger date de sortie jeu": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:date"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger date de sortie ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger date release": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger dev update": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger extraction game": {
+      "category": "Modes/Missions",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:extraction"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger extraction game characters": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:extraction"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger extraction game console": {
+      "category": "Modes/Missions",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:extraction",
+        "google_suggest:后缀:console"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger extraction game discord": {
+      "category": "Modes/Missions",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:extraction"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger extraction game price": {
+      "category": "Modes/Missions",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:extraction"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger extraction game ps5": {
+      "category": "Modes/Missions",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:extraction",
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger extraction game reddit": {
+      "category": "Modes/Missions",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:extraction"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger extraction game release date": {
+      "category": "Modes/Missions",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:extraction"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger extraction game weapons": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:extraction"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger extraction game xbox": {
+      "category": "Modes/Missions",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:extraction"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger extraction rpg": {
+      "category": "Modes/Missions",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:extraction"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger extraction shooter": {
+      "category": "Modes/Missions",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:extraction"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger extraction shooter console": {
+      "category": "Modes/Missions",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:console"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger extraction shooter ps5": {
+      "category": "Modes/Missions",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:extraction"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger extraction shooter reddit": {
+      "category": "Modes/Missions",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:extraction"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger extraction shooter release date": {
+      "category": "Modes/Missions",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:extraction"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger fear and hunger": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:fear"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger fear and hunger 2": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:fear"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger fear book": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:fear"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger fear game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:fear"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger for the guide district 13": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger game console release": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:console"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger game mod": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:game modes"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger game release ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger game summary": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:game modes"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger games": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger games 2023": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:games",
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger games arena ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger games bonus features": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:game modes"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger games books": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:games",
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger games cast": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:games",
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger games catching fire": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:catching",
+        "google_suggest:二阶:games",
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger games catching fire audiobook": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:catching"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger games catching fire book": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:catching"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger games catching fire cast": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:games",
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger games catching fire cast prim": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:catching"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger games catching fire characters": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:catching"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": "characters hunger games catching fire"
+    },
+    "hunger games catching fire gloss": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:catching"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger games catching fire movie": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:catching"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger games catching fire part 2": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:catching"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger games catching fire plot": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:catching"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger games catching fire trailer": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:catching"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger games catching fire tributes": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:catching"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger games catching fire where to watch": {
+      "category": "How-to",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:catching"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger games date of publication": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:date"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger games district skills": {
+      "category": "Build/Class",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:探针:skills"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger games districts": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:games",
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger games guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger games in order": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:games",
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger games maps download": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:maps"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger games minecraft mods": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:mods"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger games mockingjay part 1": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:games"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger games mode fortnite": {
+      "category": "Modes/Missions",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:game modes"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger games mode minecraft": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:game modes"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger games mode tarkov": {
+      "category": "Modes/Missions",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:game modes"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger games modesto": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:game modes"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger games mods": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:mods"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger games movies": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:games",
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger games movies in order": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:games",
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger games multiplayer minecraft": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:multiplayer"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger games naming guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger games new movie": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:games",
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger games parents guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger games parents guide book": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger games reading guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger games showtimes": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:games",
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger games simulator": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:games",
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger games skills": {
+      "category": "Build/Class",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:探针:skills"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger games skills list": {
+      "category": "Build/Class",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:探针:skills"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger games skills test": {
+      "category": "Build/Class",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:探针:skills"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger games special skills": {
+      "category": "Build/Class",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:探针:skills"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger games study guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger games study guide pdf": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger games sunrise on the reaping": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:games",
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger games sunrise on the reaping cast": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:games",
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger games survival.skills": {
+      "category": "Build/Class",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:探针:skills"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger games tribute guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger games update": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger games update today": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger games weapons area": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:weapons"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger games weapons ideas": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:weapons"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger games weapons list": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:weapons"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger games weapons of choice": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:weapons"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger games weapons quiz": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:weapons"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger games wikihow": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:wiki"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger guide ring": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger is the best source": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:后缀:maps"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger knife moonlighter 2 price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger launch date": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:date"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger map world": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:maps"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger maps game": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:maps"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger maps map": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:maps"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger minecraft bar": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:minecraft"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": "hunger bar minecraft"
+    },
+    "hunger minecraft bedrock": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:minecraft"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger minecraft command": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:minecraft"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger minecraft effect": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:minecraft"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger minecraft gif": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:minecraft"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger minecraft icon": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:minecraft"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger minecraft id": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:minecraft"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger minecraft mod": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:minecraft"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger minecraft png": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:minecraft"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger minecraft texture pack": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:minecraft"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger mod cyberpunk": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:mod"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger mod d2": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:mod"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger mod gta 5": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:mod"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger mod minecraft": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:mod"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": "hunger minecraft mod"
+    },
+    "hunger mod skyrim": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:mod"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger mode": {
+      "category": "Modes/Missions",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:mod"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger mode morpeko": {
+      "category": "Modes/Missions",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:mod"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger mode yandere simulator": {
+      "category": "Modes/Missions",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:mod"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger modifier": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:mod"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger modifier d2": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:mod"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger modifier destiny 2": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:mod"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger modifier destiny 2 where to find": {
+      "category": "How-to",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:mod"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger mods minecraft": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:mods"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger mods skyrim": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:mods"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger mountain children's center": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:mountain"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger mountain christian assembly": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:mountain"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger mountain co op": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:co op"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger mountain co op deli": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:co op"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger mountain co op deli menu": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:co op"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger mountain co op hours": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:co op"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger mountain co op jobs": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:co op"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger mountain co op menu": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:co op"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger mountain co op montpelier": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:co op"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger mountain co op montpelier vermont": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:co op"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger mountain co op photos": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:co op"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger mountain co op reviews": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:co op"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger mountain co op shop online": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:co op"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger mountain co op vermont": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:co op"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger mountain coop": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:mountain"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger mountain coop jobs": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:mountain"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger mountain food coop": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:mountain"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger mountain hike": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:mountain"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger mountain hut": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:mountain"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger mountain orchard": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:mountain"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger mountain orchard photos": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:mountain"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger mountain orchard vt": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:mountain"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger mountain review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:mountain"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger mountain review submissions": {
+      "category": "Modes/Missions",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:mountain"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger mountain submissions": {
+      "category": "Modes/Missions",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:mountain"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger mountain trail": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:mountain"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger mountain vermont": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:mountain"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger multiplayer game": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:multiplayer"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger new game ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger playtest best settings": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:后缀:settings"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger playtest date": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:date"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger price game": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger price steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger ps5 game": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger ps5 release": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger ps5 release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger ps5 release date reddit": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger published date": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:date"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger reddit game": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger reddit movie": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger reddit netflix": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": "hunger date release"
+    },
+    "hunger release date 2026": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger release date and price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger release date console": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": "hunger console release date"
+    },
+    "hunger release date early access": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger release date game": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger release date game ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger release date game reddit": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger release date game xbox": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger release date pc": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger release date ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": "hunger ps5 release date"
+    },
+    "hunger release date reddit": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger release date steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger release date video game": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger release date xbox": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger release price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger release time": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger scale when to eat": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:maps"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger settings guide": {
+      "category": "Settings/Controls",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:settings"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger steam charts": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger steam game": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger steam game price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger steam game release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger steam game review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger steam key": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger steam page": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger steam player count": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger steam playtest": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger steam price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": "hunger price steam"
+    },
+    "hunger steam reddit": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger steam release": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger steam release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": "hunger release date steam"
+    },
+    "hunger steam reviews": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger steamdb": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger strike amp settings": {
+      "category": "Settings/Controls",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:settings"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger strike chords": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:strike"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger strike guitar tab": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:strike"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger strike lyrics": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:strike"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger strike lyrics meaning": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:strike"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger strike meaning": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:strike"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger strike price sisters": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger strike ready or not": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:strike"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger strike soft objectives": {
+      "category": "Modes/Missions",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:strike"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger strike song": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:strike"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger strike song meaning": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:strike"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger strike stephen wilson jr": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:strike"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger strike tabs": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:strike"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger strike temple of the dog": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:strike"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger strike temple of the dog lyrics": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:strike"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger strike temple of the dog meaning": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:strike"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger strike update": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger strike update today": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger strike video": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:strike"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger strikers dates of death": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:date"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger tamers price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger tips and tricks": {
+      "category": "Guide/Beginner",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:后缀:tips"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger tips reddit": {
+      "category": "Guide/Beginner",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:后缀:tips"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger update minecraft": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger video game console": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:console"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger video game ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger weapons damage": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:weapons"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger weapons list": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:weapons"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger wiki film": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:wiki"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger wiki game": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:wiki"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger wiki minecraft": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:wiki"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger wiki movie": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:wiki"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger wiki weapons": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:wiki"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger wikipedia": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:wiki"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger wikipedia movie": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:wiki"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hunger zone near me": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:maps"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hypothalamus controls hunger": {
+      "category": "Settings/Controls",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:controls"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hypothalamus controls hunger and thirst": {
+      "category": "Settings/Controls",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:controls"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "infinite hunger guide poe": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "medulla controls hunger": {
+      "category": "Settings/Controls",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:controls"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "minecraft console hunger games": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:console"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "minecraft console hunger games maps": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:console"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "minecraft hunger games": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:minecraft"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "minecraft hunger games map": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:minecraft"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "minecraft hunger games server": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:minecraft"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "minecraft hunger games server 2025": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:minecraft"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "minecraft hunger games server 2026": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:minecraft"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "minecraft hunger settings": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:settings"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "no hunger mods": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:mods"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "palworld hunger settings": {
+      "category": "Settings/Controls",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:settings"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "palworld hunger skills": {
+      "category": "Build/Class",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:探针:skills"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "palworld pal hunger settings": {
+      "category": "Settings/Controls",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:settings"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "palworld settings hunger depletion rate": {
+      "category": "Settings/Controls",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:settings"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "parents guide hunger games 2": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "peaceful hunger updated": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "pons controls hunger": {
+      "category": "Settings/Controls",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:controls"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "price hunger games books": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "price hunger strike": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "project zomboid hunger settings": {
+      "category": "Settings/Controls",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:settings"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "reddit hunger games ballad of songbirds and snakes": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "reddit hunger games catching fire": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "reddit hunger games ending": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "reddit hunger games gale": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "reddit hunger games movies": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "reddit hunger games on stage": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "reddit hunger games sunrise on the reaping": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "reddit hunger games theories": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "reddit hunger strike": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "reddit hunger suppressant": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "scum hunger settings": {
+      "category": "Settings/Controls",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:settings"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "settings hunger games": {
+      "category": "Settings/Controls",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:settings"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "stalker gamma hunger settings": {
+      "category": "Settings/Controls",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:settings"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "suppressing hunger tips": {
+      "category": "Guide/Beginner",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:后缀:tips"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "teleena hunger update": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "they hunger": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:they"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "they hunger 2": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:they"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "they hunger android": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:they"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "they hunger co op": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:co op"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "they hunger download": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:they"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "they hunger dreamcast": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:they"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "they hunger game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:they"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "they hunger half life": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:they"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "they hunger half life mod": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:they"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "they hunger lost souls": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:they"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "they hunger mod": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:they"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "they hunger moddb": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:they"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "they hunger mods": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:mods"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "they hunger multiplayer": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:multiplayer"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "they hunger relit": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:they"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "they hunger source": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:they"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "they hunger steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:they"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "they hunger trilogy": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:they"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "they hunger weapons": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:weapons"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "they hunger weapons mod": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:weapons"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "they hunger weapons pack": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:weapons"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "update hunger strikers": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "updated hunger games simulator": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "vintage story hunger settings": {
+      "category": "Settings/Controls",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:settings"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "weapons hunger games": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:weapons"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "what controls hunger and thirst in the brain": {
+      "category": "Settings/Controls",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:controls"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "what controls hunger in the body": {
+      "category": "Settings/Controls",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:controls"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "what controls hunger in the brain": {
+      "category": "Settings/Controls",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:controls"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "what controls hunger signals": {
+      "category": "Settings/Controls",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:controls"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "what is the hunger game series": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:game modes"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "wiki hunger games ballad of songbirds and snakes": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:wiki"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "wiki hunger games catching fire": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:wiki"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "wiki hunger games film": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:wiki"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "wiki hunger games movies": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:wiki"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "wikipedia hunger games": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:wiki"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "world hunger price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-03T20:19:45.845Z"
+}

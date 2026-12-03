@@ -1,8 +1,8 @@
 # Glory To The Heroes™ — Google Suggest 关键词
 
-> 采集日期: 2026-11-28 | 原始建议: 251 | 去重: 144 | 有效词条数: 113 | 独立词数: 109（近重复变体 4） | 噪声率: 21.5% | 品牌锚定率: 78.5%
+> 采集日期: 2026-12-04 | 原始建议: 253 | 去重: 145 | 有效词条数: 114 | 独立词数: 110（近重复变体 4） | 噪声率: 21.4% | 品牌锚定率: 78.6%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `Glory To The Heroes™`，--resolve suggestqueries.google.com:443:74.125.200.113）
+> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `Glory To The Heroes™`，--resolve suggestqueries.google.com:443:172.217.194.101）
 > 别名: — | 品类: shooter
 
 ## 采集覆盖（证据链）
@@ -12,10 +12,10 @@
 | 裸词 | `Glory To The Heroes™` | 200 | 15 |
 | 品牌+game | `Glory To The Heroes™ game` | 200 | 15 |
 | 后缀:release date | `Glory To The Heroes™ release date` | 200 | 13 |
-| 后缀:mods | `Glory To The Heroes™ mods` | 200 | 3 |
+| 后缀:mods | `Glory To The Heroes™ mods` | 200 | 4 |
 | 后缀:weapons | `Glory To The Heroes™ weapons` | 200 | 5 |
 | 后缀:maps | `Glory To The Heroes™ maps` | 200 | 7 |
-| 后缀:game modes | `Glory To The Heroes™ game modes` | 200 | 5 |
+| 后缀:game modes | `Glory To The Heroes™ game modes` | 200 | 6 |
 | 后缀:settings | `Glory To The Heroes™ settings` | 200 | 7 |
 | 后缀:controls | `Glory To The Heroes™ controls` | 200 | 4 |
 | 后缀:multiplayer | `Glory To The Heroes™ multiplayer` | 200 | 6 |
@@ -44,7 +44,7 @@
 | 二阶:all | `Glory To The Heroes™ all` | 200 | 0 |
 | 二阶:available | `Glory To The Heroes™ available` | 200 | 6 |
 
-## 有效关键词（113 条，其中近重复变体 4 条）
+## 有效关键词（114 条，其中近重复变体 4 条）
 
 > 「来源」= 这个词由哪一轮锚定采到；同一词可能来自多轮，全部列出。
 
@@ -61,11 +61,23 @@
 | glory to the heroes all weapons | google_suggest:后缀:guide<br>google_suggest:探针:skills | 待定 |  |
 | glory to the heroes weapons | google_suggest:后缀:weapons | 待定 |  |
 
+### Mods（1）
+
+| 关键词 | 来源 | 页型 | 备注 |
+|---|---|---|---|
+| glory to the heroes mods | google_suggest:后缀:mods | 4 核心机制/Boss |  |
+
 ### Maps（1）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
 | glory to the heroes maps | google_suggest:后缀:maps | 4 核心机制/Boss |  |
+
+### Modes/Missions（1）
+
+| 关键词 | 来源 | 页型 | 备注 |
+|---|---|---|---|
+| glory to the heroes game modes | google_suggest:后缀:game modes<br>google_suggest:品牌+game | 4 核心机制/Boss |  |
 
 ### Settings/Controls（2）
 
@@ -87,7 +99,7 @@
 |---|---|---|---|
 | glory to the heroes multiplayer | google_suggest:二阶:player<br>google_suggest:后缀:co op<br>google_suggest:后缀:mods<br>google_suggest:后缀:multiplayer<br>google_suggest:后缀:settings | 5 FAQ |  |
 
-### Info/发售平台（65）
+### Info/发售平台（64）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
@@ -101,7 +113,6 @@
 | glory to the heroes demo | google_suggest:二阶:discord | 5 FAQ |  |
 | glory to the heroes film release date | google_suggest:二阶:2023<br>google_suggest:二阶:wikipedia | 5 FAQ |  |
 | glory to the heroes game download | google_suggest:后缀:game modes<br>google_suggest:后缀:mods<br>google_suggest:后缀:multiplayer<br>google_suggest:品牌+game | 待定 |  |
-| glory to the heroes game price | google_suggest:品牌+game | 5 FAQ |  |
 | glory to the heroes game ps4 | google_suggest:二阶:ps4<br>google_suggest:品牌+game | 待定 |  |
 | glory to the heroes game ps4 release date | google_suggest:二阶:ps4 | 5 FAQ |  |
 | glory to the heroes game ps5 | google_suggest:二阶:playtest<br>google_suggest:品牌+game<br>google_suggest:探针:ps5 | 5 FAQ |  |

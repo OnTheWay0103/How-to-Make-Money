@@ -1,0 +1,25 @@
+{
+  "slug": "amazingslotsurvivorass",
+  "game": "Amazing Slot Survivor (A.S.S.)",
+  "runs": [
+    {
+      "at": "2026-12-03T20:13:49.591Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 53,
+      "dedup": 22,
+      "valid": 0,
+      "independent": 0,
+      "variants": 0,
+      "noise": 22,
+      "noiseRate": 1,
+      "anchorRate": 0,
+      "newKeywords": 0
+    }
+  ],
+  "keywords": {},
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-03T20:13:49.591Z"
+}

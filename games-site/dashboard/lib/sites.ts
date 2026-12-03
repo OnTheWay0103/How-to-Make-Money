@@ -572,4 +572,9 @@ export const SITES: SiteConfig[] = [
     propertyId: '567087705',
     gaId: 'G-VKMMK66YDV',
   },
+  {
+    name: 'ARES: The Iron Vanguard Wiki',
+    propertyId: '567165395',
+    gaId: 'G-68RM60G2JD',
+  },
 ];

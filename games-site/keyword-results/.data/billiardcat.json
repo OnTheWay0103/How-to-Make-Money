@@ -1,0 +1,36 @@
+{
+  "slug": "billiardcat",
+  "game": "Billiard Cat",
+  "runs": [
+    {
+      "at": "2026-12-03T20:14:33.699Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 26,
+      "dedup": 22,
+      "valid": 1,
+      "independent": 1,
+      "variants": 0,
+      "noise": 21,
+      "noiseRate": 0.9545,
+      "anchorRate": 0.0455,
+      "newKeywords": 1
+    }
+  ],
+  "keywords": {
+    "billiard cat": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-03T20:14:33.699Z"
+}

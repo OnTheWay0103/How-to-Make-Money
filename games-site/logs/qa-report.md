@@ -27,3 +27,18 @@
   - **看板线上未生效** → 本轮已 `vercel --prod` 重新部署 dashboard，线上 `/api/traffic` 站数由 99 → 100，`G-VKMMK66YDV` 已出现，缺口关闭。
 - horsesofhoofprintbaywiki / legendofdefenderswiki / pitofgoblinwiki / underkeepwiki：两位齐全、看板线上有、GSC 文件有、SEO ERROR 0，无缺口。
 - GSC sitemap 提交：检查 97 个属性，提交 0、已是最新 96、跳过 1（arkheronwiki 属性尚未建立 —— 人工活，属性建好后下一轮自动补提交）。
+
+## 3. arestheironvanguardwiki — 新建站（8 篇）
+
+**结论：PASS（附 🟡 广告位缺口，不阻断）**
+
+- **来源面**：Steam appdetails API（官方，SECONDDIVE 开发 / Com2uS Holdings 发行，Steam 2026-11-18）+ Com2uS 全球上线新闻稿（官方，2026-09-15、iOS/Android/PC、跨平台）+ Hive 官方 minisite/社区（官方，四职业、Suit Change、PC 配置、兑换路径）+ 社区 allthings.how / togame.io / jupigameblog / free-apps-android + 媒体 Slopranks 更新稿。`keyword-results/arestheironvanguard-sources.md` 逐条记 URL 与抓取日。
+- **独立复核**：开发/发行、9-15 全球上线、11-18 Steam 上线、Ranger（Long Bow + Chain Sword、Lunar 冰属性）四项经主 Agent 另跑 WebSearch 对官方新闻稿核对一致。
+- **诚实标注**：代码 `U6NEWHAVEN / LLQ4RMFF / K7Q9M2VX` 明确标为社区追踪、未获 Com2uS 公开确认，并保留两站奖励口径冲突；移动端安装大小、手柄支持标 `[Unconfirmed]`；tier list 标为社区共识 + 编辑判断，Ranger 不排名。
+- **格式**：8 篇 1,441–2,588 词（合计 16,718）；title 45–58、description 147–158、首段 51–60、H1=1、`related`/`sources` 块状数组。
+- **模板残留**：其他游戏名 / 模板短语 grep 干净；sitemap 16 条 URL（8 攻略 + 8 静态）。
+- **基建**：`pnpm build` exit 0（21 静态页）；`seo-check --live` ERROR 0 / WARN 8（canonical 静态页与站名后缀 title 超长，均为已知延迟项）；线上两个解析 IP 均 200、1 个 H1；dashboard 注册 exit 0；GA4 `G-68RM60G2JD` / property 567165395 已建。
+
+**🟡 警告（不阻断）**
+1. **广告位缺**（global/SocialBar、guide/NativeBanner 均无 ID）：人工活，唯一入口是飞书「站点台账(人工)」两列，20:00 sync-ledger-manual 回填并部署；本轮未编造 ID。
+2. 全球上线日（2026-09-15）与 Steam 上线日（2026-11-18）不同：站点 schema 用全球上线日，FAQ 同时解释两者，与扫描的 D+15（Steam 口径）不冲突。

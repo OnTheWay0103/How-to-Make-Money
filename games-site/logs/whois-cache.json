@@ -78,5 +78,13 @@
   "terracards.wiki.gg": {
     "createdAt": "1996-08-07T00:00:00.000Z",
     "checkedAt": "2026-12-01T20:19:27.897Z"
+  },
+  "hunger.wiki.gg": {
+    "createdAt": "1996-08-07T00:00:00.000Z",
+    "checkedAt": "2026-12-03T20:12:11.913Z"
+  },
+  "sushiamo.wiki": {
+    "createdAt": "2026-11-13T15:28:36.000Z",
+    "checkedAt": "2026-12-03T20:12:31.929Z"
   }
 }
