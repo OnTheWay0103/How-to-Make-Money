@@ -20,6 +20,7 @@ related:
   - tower-of-knowledge-walkthrough
   - map-and-treasure-rooms
   - endings-and-achievements
+  - shop-and-ancient-coins
 sources:
   - tier: "Official"
     title: "Steam store page - Queen's Domain (app 1799840)"

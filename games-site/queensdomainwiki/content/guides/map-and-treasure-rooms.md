@@ -1,13 +1,16 @@
 ---
-title: "Queen's Domain Map and All 5 Treasure Rooms"
-description: "Queen's Domain has no in-game map, only a compass. Here is how to navigate the Isle of Neasied and open all five Blood, Velvet and Jade treasure rooms."
+title: "Queen's Domain Map, All Chests & 5 Treasure Rooms"
+description: "Queen's Domain has no in-game map, only a compass. All chest types, the Emptied Coffers rule, and how to open the five Blood, Velvet and Jade treasure rooms."
 category: "Exploration"
 version: "1.0"
-updated: "2026-11-25"
+updated: "2026-12-05"
 date: "2026-11-25"
 keywords:
   - "queen's domain full map"
   - "queen's domain game map"
+  - "queen's domain all chests"
+  - "queen's domain all chest locations"
+  - "queen's domain every chest"
   - "queen's domain treasure rooms"
   - "queen's domain blood key stone"
   - "queen's domain velvet key stone"
@@ -20,6 +23,8 @@ related:
   - all-bosses
   - tower-of-knowledge-walkthrough
   - endings-and-achievements
+  - key-items-and-lenses
+  - silver-skulls-and-mementos
 sources:
   - tier: "Official"
     title: "Steam store page - Queen's Domain (app 1799840)"
@@ -41,6 +46,21 @@ sources:
     url: "https://games.gg/zh-CN/queens-domain/guides/queens-domain-%E6%8C%87%E5%8D%97%E6%89%80%E6%9C%89%E5%AE%9D%E7%AE%B1%E6%88%BF%E9%97%B4%E4%BD%8D%E7%BD%AE/"
     date: "2026-11-25 (accessed)"
     text: "Independently lists the same five vaults, the same key chain and the same rewards, and adds the level-10 shop unlocks (10 Ancient Coins for the matching weapon, 30 for the Ring of Wind). Two sources disagree on the evolved weapon names, so this page treats the exact evolution names as community-reported."
+  - tier: "Community"
+    title: "QueensDomain.org - items, achievements and chest tracking"
+    url: "https://queensdomain.org/wiki/items/"
+    date: "2026-12-05 (accessed)"
+    text: "Achievement list includes 'Emptied Coffers - Open every chest' (6.9% of players at the time of the page's global stats, 2026-11-23) and 'Concealed Passages - Open every secret door' (4.2%). The page treats chests and secret doors as separate completion goals and notes the game gives no chest counter."
+  - tier: "Community"
+    title: "outputlag - key items, upgrades and chest-gated pickups"
+    url: "https://outputlag.com/guides/queens-domain-key-items-upgrades/"
+    date: "2026-12-05 (accessed)"
+    text: "Names several chest-gated key items: the Growth Apparatus sits in a chest inside a sealed room off the green-carpet corridor on the second floor of Siraatsu Castle; other key items are described as coming from chests in the Mausoleum and the castle library."
+  - tier: "Community"
+    title: "QueensDomain.org - Mask of Second Sight and lens chests"
+    url: "https://queensdomain.org/guides/mask-of-second-sight/"
+    date: "2026-12-05 (accessed)"
+    text: "Two of the four God Lenses come from chests: Wodaso's Lens is in the chest inside the round house on the starting island (opened with the Deimpo roof key), and Sipeha's Lens is in the gilded chest behind the altar at the summit of Verdant Hollow's temple."
   - tier: "Editorial"
     title: "Navigation habits, route order and FAQ"
     url: "https://queensdomainwiki.vercel.app/guides/map-and-treasure-rooms"
@@ -48,7 +68,7 @@ sources:
     text: "The landmark-navigation method, recommended vault order and FAQ answers are our synthesis. They are practical recommendations, not developer statements."
 ---
 
-# Queen's Domain Map and All 5 Treasure Rooms
+# Queen's Domain Map, All Chests & 5 Treasure Rooms
 
 Queen's Domain has no in-game map. Navigation is a compass, landmarks, and memory. It does have five treasure rooms across three key tiers: two Blood vaults, two Velvet vaults, and one Jade vault. The keys chain together, so opening the first Blood vault is what eventually unlocks the Jade one.
 
@@ -77,6 +97,26 @@ Two habits make this bearable. Save at every monument you pass, even when you ar
 ## The treasure system in one paragraph
 
 Treasure rooms are sealed vaults opened by Keystones. There are three tiers: Blood, Velvet, and Jade. Each Keystone opens both vaults of its tier, so you only need one Blood Key Stone for the two Blood rooms. The keys are not bought in sequence from a vendor; they are found, and each vault's reward is often the next key. That makes the five rooms a chain rather than five separate locks.
+
+## All chests vs the five treasure rooms
+
+If you searched for "all chests" and landed here, the short answer is: the five treasure rooms below are the only *sealed vaults*, but they are not the only chests. Ordinary chests are scattered across every area, and many of them hold weapons, key items or upgrade materials rather than treasure to sell.
+
+The game tracks this separately. "Emptied Coffers - Open every chest" is its own achievement, and at the time of writing it sat at roughly 6.9% of players, which is far below the 35%+ who finish the main route. Community trackers do not agree on a total chest count, the game has no chest counter, and we could not find a complete public chest map: the guides that exist list the notable, locked or key-item chests rather than every pickup.
+
+Chests you can verify from community sources, and why they matter:
+
+| Chest | Where | Why it matters |
+|---|---|---|
+| Wodaso's Lens chest | Round house on the starting island, opened with the Deimpo roof key | One of the four God Lenses |
+| Sipeha's Lens chest | Gilded chest behind the altar at the summit of Verdant Hollow's temple | One of the four God Lenses |
+| Growth Apparatus chest | Sealed room off the green-carpet corridor on the second floor of Siraatsu Castle | Late-game upgrade item |
+| Soldiers' chest | The starting camp, opened with the Expedition Key that Nu lost | A maul and an amulet early on |
+| Castle library chest | Northwest corner of the Siraatsu Castle library | Seal Breaker of Cups |
+| Red chest, Swords apartment | Siraatsu Castle, needs the Blood Angel Josami Key from after the credits | Post-credits pickup |
+| Summit chest | Top of the Tower of Knowledge, beside a Strange Silver Etched Skull | Collectible route marker |
+
+So: use this page for the five vaults and the Keystone chain, and treat "open every chest" as a long-tail goal that needs your own notes. If a chest is locked, the key is usually in the same area, and the key items guide covers the ones tied to progression.
 
 ## All five treasure rooms
 

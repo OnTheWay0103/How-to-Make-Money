@@ -1,25 +1,27 @@
 ---
-title: "Queen's Domain Tower of Knowledge Walkthrough"
-description: "A complete Queen's Domain Tower of Knowledge walkthrough: Azure Torch, the seven-gargoyle solution, Manticore, Necronomicon, flesh barriers and six-book shelf."
+title: "Queen's Domain Tower of Knowledge Walkthrough & Puzzles"
+description: "Queen's Domain Tower of Knowledge walkthrough: the full route, seven-gargoyle puzzle, Manticore, Necronomicon, flesh barriers and six-book shelf order."
 category: "Walkthrough"
 version: "1.0"
-updated: "2026-11-25"
+updated: "2026-12-05"
 date: "2026-11-25"
 keywords:
   - "queen's domain tower of knowledge walkthrough"
+  - "queen's domain tower of knowledge puzzle"
+  - "queen's domain tower of knowledge books"
   - "queen's domain tower of knowledge guide"
   - "queen's domain book puzzle"
   - "queen's domain tower of knowledge basement"
   - "queen's domain gargoyle puzzle"
   - "queen's domain necronomicon"
   - "queen's domain tower of knowledge secrets"
-  - "queen's domain tower of knowledge books"
 related:
   - beginner-guide
   - weapons-and-evolutions
   - all-bosses
   - map-and-treasure-rooms
   - endings-and-achievements
+  - key-items-and-lenses
 sources:
   - tier: "Official"
     title: "Steam store page - Queen's Domain (app 1799840)"
@@ -48,9 +50,25 @@ sources:
     text: "The preparation checklist, the recommended room order and the FAQ answers are our synthesis of the sources above. Where the sources omit a detail, we mark it unconfirmed rather than filling the gap."
 ---
 
-# Queen's Domain Tower of Knowledge Walkthrough
+# Queen's Domain Tower of Knowledge Walkthrough & Puzzles
 
 The Tower of Knowledge is the third major area and the first true dungeon. Bring the Azure Torch, an Impact weapon, and patience for a seven-statue puzzle whose answer is to light only Gargoyle III and Gargoyle VII. It also hides the Necronomicon, the Acid Vial, and a six-book shelf puzzle that opens Tower Storage.
+
+## Route at a glance
+
+| Step | Where | What happens |
+|---|---|---|
+| 1 | Entrance | Skeletal Executioner; punish after the double-axe landing |
+| 2 | Ground and second floor | Orbewa Egg, Excavator's Note I, Book Bugs and poison clouds |
+| 3 | Trapdoor basement | Azure Torch wakes the Gargoyle Warrior; Tourmaline Eye Charm chest; elevator back up |
+| 4 | Upper floors | Occult Knives, Occult Spear, then the Manticore |
+| 5 | Gargoyle balcony | Seven-statue puzzle: light only III and VII |
+| 6 | Exterior | Wind Rapier route off the balcony |
+| 7 | Archive | Wourha and the forbidden archive |
+| 8 | Flesh barriers | Needs the Acid Vial, which drops from the Necronomicon |
+| 9 | Necronomicon | Third major boss; opens the flesh routes and the basement vault |
+| 10 | Six-book shelf | Shelf order opens Tower Storage and the Mechanical Lance |
+| 11 | Exit | Orbewa Eggs, the basement vault and the way out |
 
 ## Before you enter
 

@@ -1,9 +1,9 @@
 ---
-title: "Queen's Domain All Bosses: Order, Weaknesses, Drops"
-description: "A full Queen's Domain boss list in progression order, with weaknesses, drops, HP where reported, and the fights that gate the Tower, castle and every ending."
+title: "Queen's Domain All Bosses in Order: Weaknesses & Rewards"
+description: "Queen's Domain bosses in order, from Shrine Guardian and the whale boss Dagoom to Queen Siraatsu: weaknesses, rewards and the fights that gate each ending."
 category: "Bosses"
 version: "1.0"
-updated: "2026-11-25"
+updated: "2026-12-05"
 date: "2026-11-25"
 keywords:
   - "queen's domain all bosses"
@@ -20,6 +20,9 @@ related:
   - tower-of-knowledge-walkthrough
   - map-and-treasure-rooms
   - endings-and-achievements
+  - siraatsu-castle-walkthrough
+  - deimpo-mausoleum-walkthrough
+  - ancient-world-walkthrough
 sources:
   - tier: "Official"
     title: "Steam store page - Queen's Domain (app 1799840)"
@@ -48,9 +51,9 @@ sources:
     text: "The preparation checklist, the 'when to leave' rule and the FAQ answers are our synthesis. Boss order follows the community sources above; where those sources disagree, we say so instead of presenting a single order as official."
 ---
 
-# Queen's Domain All Bosses: Order, Weaknesses, Drops
+# Queen's Domain All Bosses in Order: Weaknesses & Rewards
 
-Queen's Domain has over 100 enemies, mini bosses, and bosses, but the critical path is much shorter. Community guides agree on the opening three: Shrine Guardian, Dagoom the Sea King, and the Necronomicon. After that the route fans out toward the castle lords, Queen Siraatsu, and the Soul of Sipeha. No official boss list exists, so treat these names as community-reported.
+Queen's Domain has over 100 enemies, mini bosses, and bosses, but the critical path is much shorter. Community guides agree on the opening three: Shrine Guardian, Dagoom the Sea King (the "whale boss"), and the Necronomicon. After that the route fans out toward the castle lords, Queen Siraatsu, and the Soul of Sipeha. No official boss list exists, so treat these names as community-reported.
 
 ## The main path at a glance
 

@@ -59,3 +59,29 @@
 - 7 个 P0 行逐行 1:1 落地：6 个 slug 与 `queensdomainwiki/content/guides/*.md` 同名；`faq` 行落到 `queensdomainwiki/app/faq/page.tsx`。
 - 每篇 `keywords` 数组必须含本行「目标搜索词」的实词，便于 `scripts/keyword-coverage.mjs` 复核。
 - 事实词（release / price / platform / performance / demo / multiplayer / sales）只出现在 `/faq` 与 `beginner-guide` 的一句交叉引用里，MUST NOT 在 6 篇攻略里重复成段。
+
+## 2026-12-05 改进落地（P0 + P1）
+
+数据依据：GSC 11-07~12-05（8,867 曝光 / 72 点击 / CTR 0.8%），详见 `others/queensdomain-改进计划-2026-12-05.md`。
+
+### P0：已有页面改造（不新增 URL）
+
+| 页面 | 改动 | 目标词 |
+|---|---|---|
+| `map-and-treasure-rooms` | 标题加 All Chests；新增「All chests vs 5 treasure rooms」节（Emptied Coffers 成就、可核实特殊宝箱、公开地图不完整） | queen's domain all chests / all chest locations / every chest |
+| `endings-and-achievements` | 标题改 How to Get Each；首屏加 ending 2/3/4 速查 | queen's domain ending 2 / how to get ending 2 |
+| `all-bosses` | 标题加 in Order；首屏注明 whale boss = Dagoom | queen's domain all bosses in order / whale boss |
+| `tower-of-knowledge-walkthrough` | 标题加 Puzzles；首屏加 11 步路线表 | tower of knowledge walkthrough / puzzle / books |
+
+### P1：新增页面
+
+| slug | 目标词 | 来源 | 状态 |
+|---|---|---|---|
+| `shop-and-ancient-coins` | what to buy first / ancient coins / sell treasures | queensdomain.org NPC&shop + outputlag key items + Steam | 已写 |
+| `key-items-and-lenses` | trident keys / storm gem / mask of second sight | queensdomain.org trident/mask + outputlag key items + Steam | 已写 |
+| `ancient-world-walkthrough` | ancient world walkthrough / lost king ojama | queensdomain.org ancient world + areas | 已写 |
+| `deimpo-mausoleum-walkthrough` | mausoleum walkthrough / mausoleum boss | outputlag mausoleum + queensdomain.org areas | 已写 |
+| `siraatsu-castle-walkthrough` | siraatsu castle bosses / castle lords | outputlag castle + 站内 all-bosses | 已写 |
+| `silver-skulls-and-mementos` | silver skull locations / memento mirror / all heads | outputlag skulls + mementos | 已写 |
+
+> 口径：新页每篇 ≥1,200 词、≥2 来源且 ≥1 官方（Steam 商店页）；社区数字标 `community-reported`；MUST NOT 编造数量/HP/名称。

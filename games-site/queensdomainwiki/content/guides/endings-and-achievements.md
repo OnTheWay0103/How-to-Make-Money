@@ -1,13 +1,16 @@
 ---
-title: "Queen's Domain All Endings and 53 Achievements"
-description: "All four Queen's Domain endings explained, from the default Queen Siraatsu fight to the secret Eat route, plus 53 achievements and the order that saves time."
+title: "Queen's Domain All Endings (1-4): How to Get Each"
+description: "How to get every Queen's Domain ending: ending 2 with Akunra, ending 3 with Okbujo's Judgement and Banish, ending 4 with all 69 skulls, plus 53 achievements."
 category: "Endings"
 version: "1.0"
-updated: "2026-11-25"
+updated: "2026-12-05"
 date: "2026-11-25"
 keywords:
-  - "queen's domain ending 4"
   - "queen's domain all endings"
+  - "queen's domain ending 2"
+  - "how to get ending 2 queens domain"
+  - "queen's domain ending 3"
+  - "queen's domain ending 4"
   - "queen's domain true ending"
   - "queen's domain platinum guide"
   - "queen's domain trophy guide"
@@ -20,6 +23,8 @@ related:
   - all-bosses
   - tower-of-knowledge-walkthrough
   - map-and-treasure-rooms
+  - silver-skulls-and-mementos
+  - siraatsu-castle-walkthrough
 sources:
   - tier: "Official"
     title: "Steam store page - Queen's Domain (app 1799840)"
@@ -48,7 +53,7 @@ sources:
     text: "The save-first workflow, the achievement priority list and the FAQ answers are our synthesis. Ending conditions remain community-reported and may change if the developer patches or documents them."
 ---
 
-# Queen's Domain All Endings and 53 Achievements
+# Queen's Domain All Endings (1-4): How to Get Each
 
 Queen's Domain has four endings, decided by the weapon that lands the finishing blow on Queen Siraatsu. The default fight gives Most Unfortunate; the reforged True Holy Sword Akunra gives A Kingdom Free From Darkness; Okbujo's Judgement plus Banish gives God Slayer; the same sword plus Eat gives the secret ending. No official conditions exist, so treat them as community-verified.
 
@@ -62,6 +67,14 @@ Queen's Domain has four endings, decided by the weapon that lands the finishing 
 | 4 | Eat (secret) | Hand in all 69 Strange Silver Etched Skulls, complete the Petrified Garden ritual, then repeat ending 3 and choose Eat | Highest |
 
 The weapon must be the one doing the work. Owning Akunra is not enough; it has to be equipped and used for the finishing blow. That single rule is the most common reason players get the wrong ending after a long preparation.
+
+## Quick answers: ending 2, 3 and 4
+
+- **Ending 2 - A Kingdom Free From Darkness:** reforge Endu into the True Holy Sword Akunra, then use Akunra for the damage and the final blow on Queen Siraatsu.
+- **Ending 3 - God Slayer:** collect eight Mementos with the Memento Mirror, forge Okbujo's Judgement, beat Queen Siraatsu and the Soul of Sipeha with it, then choose **Banish**.
+- **Ending 4 - Eat:** hand all 69 Strange Silver Etched Skulls to the door under the Petrified Garden, complete the ritual, repeat the God Slayer route, and choose **Eat** instead of Banish.
+
+Two warnings that save a replay. First, the final dialogue choice only exists after the Soul of Sipeha, so ending 3 and ending 4 are decided in the same run. Second, the weapon check looks at what actually lands the finishing blow, not what is in your inventory; swapping to Akunra for the last hit is supposed to work, but finishing with your normal weapon does not.
 
 ## Ending 1: Most Unfortunate
 
