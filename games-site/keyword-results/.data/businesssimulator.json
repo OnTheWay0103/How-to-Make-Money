@@ -1,0 +1,1451 @@
+{
+  "slug": "businesssimulator",
+  "game": "Business Simulator",
+  "runs": [
+    {
+      "at": "2026-12-04T13:49:52.038Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 333,
+      "dedup": 275,
+      "valid": 138,
+      "independent": 135,
+      "variants": 3,
+      "noise": 137,
+      "noiseRate": 0.4982,
+      "anchorRate": 0.5018,
+      "newKeywords": 138
+    }
+  ],
+  "keywords": {
+    "best business simulator": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "best business simulator android": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "best business simulator games for android": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "best business simulator games ios": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "best business simulator games on roblox": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "best business simulator games on steam": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "best business simulator games reddit": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best",
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "best business simulator games steam": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "best business simulator on steam": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "best business simulator pc": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "best business simulator ps5": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best",
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "best business simulator reddit": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best",
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "best business simulator steam": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "business simulator 2": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "business simulator 2 roblox": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "business simulator 2026": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "business simulator 2026 android": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:2026"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "business simulator 2026 cheat engine": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:2026"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "business simulator 2026 cheats": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:2026"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "business simulator 2026 early access": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:2026"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "business simulator 2026 game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:2026"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "business simulator 2026 gameplay": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:2026"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "business simulator 2026 mobile": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:2026"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "business simulator 2026 mods": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:2026",
+        "google_suggest:后缀:mods"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "business simulator 2026 online": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:online"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "business simulator 2026 pc": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:2026"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "business simulator 2026 reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "business simulator 2026 review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:2026"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "business simulator 2026 steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:2026",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "business simulator 2026 steamdb": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:2026",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "business simulator 2026 trainer": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:2026"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "business simulator 3 wiki": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:wiki"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "business simulator apk": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "business simulator free": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "business simulator game 2026": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": "business simulator 2026 game"
+    },
+    "business simulator game android": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "business simulator game download": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "business simulator game mobile": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "business simulator game offline": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "business simulator game online": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "business simulator game online free": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:online"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "business simulator gameplay": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "business simulator games": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "business simulator games android": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:games"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "business simulator games free": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:games",
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "business simulator games ios": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:games"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "business simulator games mod": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:games"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "business simulator games on switch": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:games",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "business simulator games online": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:games"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "business simulator games pc": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:games",
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "business simulator games steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:games",
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "business simulator online": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "business simulator online free": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:online"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "business simulator online game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:online"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": "business simulator game online"
+    },
+    "business simulator pc": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "business simulator ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "business simulator realistic": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "business simulator reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "business simulator roblox": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "business simulator steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "business simulator steam games": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": "business simulator games steam"
+    },
+    "business simulator tips": {
+      "category": "Guide/Beginner",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "business simulator unblocked": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "business simulator unlimited money": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:unlimited",
+        "google_suggest:后缀:money"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "business simulator website": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "cafe business simulator mods": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:mods"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "cafe business simulator steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "car business simulator unlimited money": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:unlimited",
+        "google_suggest:后缀:money"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "car dealership business simulator online": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:online"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "car dealership business simulator ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "car dealership business simulator ps5 release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "cash is king business simulator guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "cash is king business simulator wiki": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:wiki"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "game & console supermarket business simulator trophy": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:trophy"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "gas station business simulator unlimited money": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:unlimited"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hotel business simulator apk": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:hotel"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hotel business simulator cheats": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:hotel"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hotel business simulator download android": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:hotel"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hotel business simulator for android": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:hotel"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hotel business simulator free": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:hotel"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hotel business simulator game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:hotel"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hotel business simulator mods": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:mods"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hotel business simulator money cheat": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:money"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hotel business simulator nintendo switch": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:hotel"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hotel business simulator pc": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:hotel"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hotel business simulator ps4": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:hotel"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hotel business simulator review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:hotel"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hotel business simulator steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:hotel",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hotel business simulator switch": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:hotel"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hotel business simulator switch review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:hotel"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hotel business simulator trophy guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:trophy",
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "hotel business simulator unlimited money": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:hotel",
+        "google_suggest:二阶:unlimited",
+        "google_suggest:后缀:money"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "mafia business simulator ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "mafia business simulator ps5 review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "mafia business simulator steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "mafia business simulator trophy guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:trophy",
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "miners business simulator release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "mobile shop business simulator unlimited money": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:unlimited"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "motel business simulator": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:motel"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "motel business simulator game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:motel"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "motel business simulator nintendo switch": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:motel"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "motel business simulator ps4": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:motel"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "motel business simulator ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:motel",
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "motel business simulator ps5 review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:motel",
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "motel business simulator ps5 trophy guide": {
+      "category": "Guide/Beginner",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:trophy",
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "motel business simulator reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:motel",
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "motel business simulator review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:motel"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "motel business simulator steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:motel",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "motel business simulator switch": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:motel"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "motel business simulator switch review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:motel"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "motel business simulator tips": {
+      "category": "Guide/Beginner",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:二阶:motel",
+        "google_suggest:后缀:tips"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "motel business simulator trophy guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:motel",
+        "google_suggest:二阶:trophy",
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "motel.business simulator trophies": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:motel"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "multiplayer business simulator": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:multiplayer"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "multiplayer business simulator games": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:multiplayer"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "online business simulator 3": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:online"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "online business simulator 3 codes": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:online"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "online business simulator 3 guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "online business simulator 3 wiki": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:wiki"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "parking business simulator": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:parking"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "parking tycoon business simulator mods": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:mods"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "parking tycoon business simulator money cheat": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:money"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "parking tycoon business simulator multiplayer": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:multiplayer"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "parking tycoon business simulator ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "parking tycoon business simulator steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "reddit business simulator games": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:games",
+        "google_suggest:后缀:reddit",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rich man business simulator tips": {
+      "category": "Guide/Beginner",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:后缀:tips"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "simlife business simulator guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "simlife business simulator tips": {
+      "category": "Guide/Beginner",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:后缀:tips"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "simlife business simulator unlimited money": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:unlimited",
+        "google_suggest:后缀:money"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "tycoon business simulator unlimited money": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:unlimited",
+        "google_suggest:后缀:money"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "vending machine business simulator mods": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:mods"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "vending machine business simulator ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "vending machine business simulator steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "village business simulator unlimited money": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:unlimited",
+        "google_suggest:后缀:money"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "wash business simulator ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "wash business simulator release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "wash business simulator release date ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-04T13:49:52.038Z"
+}

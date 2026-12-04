@@ -1,0 +1,195 @@
+{
+  "slug": "elvenhuntresssunveil",
+  "game": "Elven Huntress: Sunveil",
+  "runs": [
+    {
+      "at": "2026-12-04T13:48:40.819Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 202,
+      "dedup": 36,
+      "valid": 15,
+      "independent": 15,
+      "variants": 0,
+      "noise": 21,
+      "noiseRate": 0.5833,
+      "anchorRate": 0.4167,
+      "newKeywords": 15
+    }
+  ],
+  "keywords": {
+    "elven huntress sunveil": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "elven huntress sunveil cheat engine": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cheat",
+        "google_suggest:二阶:cheats",
+        "google_suggest:二阶:engine",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "elven huntress sunveil cheats": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cheat",
+        "google_suggest:二阶:cheats",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "elven huntress sunveil download": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:download",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "elven huntress sunveil game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "elven huntress sunveil gameplay": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:gameplay",
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "elven huntress sunveil key": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:key",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "elven huntress sunveil mods": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:mods",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "elven huntress sunveil patch": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:patch",
+        "google_suggest:后缀:update",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "elven huntress sunveil ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "elven huntress sunveil steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "elven huntress sunveil test": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:test",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "elven huntress sunveil trainer": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:trainer",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "elven huntress sunveil купить": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:купить",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "elven huntress sunveil моды": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:моды",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-04T13:48:40.819Z"
+}

@@ -1,0 +1,117 @@
+{
+  "slug": "waifucurator",
+  "game": "Waifu Curator",
+  "runs": [
+    {
+      "at": "2026-12-04T13:37:11.522Z",
+      "locale": "en",
+      "requests": 27,
+      "failures": 0,
+      "raw": 46,
+      "dedup": 31,
+      "valid": 9,
+      "independent": 9,
+      "variants": 0,
+      "noise": 22,
+      "noiseRate": 0.7097,
+      "anchorRate": 0.2903,
+      "newKeywords": 9
+    }
+  ],
+  "keywords": {
+    "waifu curator android": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "waifu curator cheats": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "waifu curator descargar": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "waifu curator descargar gratis": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:descargar"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "waifu curator game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "waifu curator gameplay": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "waifu curator steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "waifu curator скачать": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "waifu curator скачать на пк": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:скачать"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-04T13:37:11.522Z"
+}

@@ -1,0 +1,2376 @@
+{
+  "slug": "raymanlegendsretold",
+  "game": "Rayman Legends Retold",
+  "runs": [
+    {
+      "at": "2026-12-04T13:34:02.699Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 398,
+      "dedup": 315,
+      "valid": 229,
+      "independent": 212,
+      "variants": 17,
+      "noise": 86,
+      "noiseRate": 0.273,
+      "anchorRate": 0.727,
+      "newKeywords": 229
+    }
+  ],
+  "keywords": {
+    "can you play rayman legends retold online with friends": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:online"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "does rayman legends retold have crossplay": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:crossplay"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "does rayman legends retold have multiplayer": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:multiplayer"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "does rayman legends retold have online co op": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:online"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "does rayman legends retold have online multiplayer": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:online",
+        "google_suggest:后缀:multiplayer"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "how to get rayman legends retold demo": {
+      "category": "How-to",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "how to play rayman legends retold demo": {
+      "category": "How-to",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "instant gaming rayman legends retold": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:gameplay"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "is there a rayman legends retold demo": {
+      "category": "How-to",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold all bosses": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:boss"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold all characters": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:探针:characters"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold announcement date": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:date"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold bosses": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:boss"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold character skins": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:探针:characters"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold characters barbara": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:探针:characters"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold cross platform": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:crossplay"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold cross platform multiplayer": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:crossplay",
+        "google_suggest:后缀:multiplayer"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold date de sortie": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:date"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold date release": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold deluxe edition": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:deluxe",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold deluxe edition physical": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:deluxe"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold deluxe edition physical copy": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:deluxe",
+        "google_suggest:二阶:edition"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold deluxe edition ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:deluxe",
+        "google_suggest:二阶:edition"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold deluxe edition ps5 physical copy": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:deluxe"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold deluxe edition switch": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:deluxe"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold deluxe edition switch 2": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:deluxe",
+        "google_suggest:二阶:edition"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold deluxe edition vs standard": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:deluxe"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold deluxe price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold deluxe skins": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:deluxe"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold deluxe upgrade": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:deluxe",
+        "google_suggest:二阶:upgrade",
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold deluxe upgrade pack": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:deluxe",
+        "google_suggest:二阶:upgrade",
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold deluxe upgrade ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:deluxe"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold deluxe vs standard": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:deluxe"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold demo pc": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold demo ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold demo release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:demo",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold demo switch": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold demo switch 2": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold demo xbox": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold edition collector": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:edition"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold edition de lancement": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:edition"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold edition deluxe": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:edition"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": "rayman legends retold deluxe edition"
+    },
+    "rayman legends retold editions": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:edition"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold eshop price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold extended demo": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold features online multiplayer and a physical release": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:online",
+        "google_suggest:后缀:multiplayer"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold final boss": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:boss"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold full gameplay": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:gameplay"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold game engine": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold game key": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold game key card": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold game length": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold game overview": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold game overview trailer": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold game review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold game size": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold gamepass": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold gameplay": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold gameplay trailer": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:gameplay",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold gamescom": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold gamescom demo": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:demo",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold gameshare": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold gamestop": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold ign review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:characters"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold internet required": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:online"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold is it a new game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:will"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold is it a remake": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:will"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold is it a remaster": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:will"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold is it co op": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:will"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold is it multiplayer": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:will"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold is it online": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:will"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold is it out": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:will"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold is it out yet": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:will"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold is there a demo": {
+      "category": "How-to",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:will"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": "is there a rayman legends retold demo"
+    },
+    "rayman legends retold launch date": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:launch"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold launch edition": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:edition",
+        "google_suggest:二阶:launch",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold launch edition amazon": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:launch"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold launch edition nintendo switch 2": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:edition",
+        "google_suggest:二阶:launch"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold launch edition pc": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:launch"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold launch edition playstation 5": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:launch"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold launch edition pre order": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:edition",
+        "google_suggest:二阶:launch"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold launch edition price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold launch edition ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:edition",
+        "google_suggest:二阶:launch"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold launch edition reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:launch",
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold launch edition release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:launch"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold launch edition steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold launch edition switch 2": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:launch"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold launch edition vs deluxe edition": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:launch"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold launch edition vs standard": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:launch"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold launch edition xbox": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:launch"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold launch trailer": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:launch"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold limited edition": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:edition"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold local multiplayer": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:multiplayer"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold looks bad reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold metacritic": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold mods": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold multiplayer online": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:multiplayer"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold music levels": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold new boss": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:boss"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold new characters": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:探针:characters"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold new gameplay": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:gameplay"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold online challenges": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:online"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold online co op": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:online",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold online koop": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:online"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold online multiplayer": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:online"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": "rayman legends retold multiplayer online"
+    },
+    "rayman legends retold online play": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:online"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold pc": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold pc price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold physical copy": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:physical"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold physical copy ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:physical"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold physical copy xbox": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:physical"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold physical deluxe edition": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:physical"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": "rayman legends retold deluxe edition physical"
+    },
+    "rayman legends retold physical disc": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:physical"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold physical edition": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:physical"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold physical launch edition": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:physical"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold physical pre order": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:physical"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold physical ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:physical"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold physical reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:physical",
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold physical release": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:physical"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold physical switch": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:physical"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold physical switch 2": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:physical"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold physical xbox": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:physical"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold physical.release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:physical"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold playable characters": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:探针:characters"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold pre order price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold pre order steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold price canada": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold price ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold price switch 2": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold price uk": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold price xbox": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold pricerunner": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold ps5 amazon": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold ps5 code": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:后缀:codes"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold ps5 deluxe edition": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": "rayman legends retold deluxe edition ps5"
+    },
+    "rayman legends retold ps5 disc": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold ps5 gameplay": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:gameplay",
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold ps5 internet required": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:online"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold ps5 launch edition": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": "rayman legends retold launch edition ps5"
+    },
+    "rayman legends retold ps5 multiplayer": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:multiplayer"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold ps5 or switch 2": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold ps5 physical": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": "rayman legends retold physical ps5"
+    },
+    "rayman legends retold ps5 physical copy": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": "rayman legends retold physical copy ps5"
+    },
+    "rayman legends retold ps5 pre order": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold ps5 price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": "rayman legends retold price ps5"
+    },
+    "rayman legends retold ps5 pro": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold ps5 pro enhanced": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold ps5 release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold ps5 review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review",
+        "google_suggest:探针:characters",
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold ps5 vs switch 2": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold public demo": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold release contents": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": "rayman legends retold date release"
+    },
+    "rayman legends retold release date change": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold release date delay": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold release date delayed": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold release date moved": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold release date october": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold release date pc": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold release date price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold release date ps4": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold release date ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": "rayman legends retold ps5 release date"
+    },
+    "rayman legends retold release date pushed back": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold release date steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold release date switch": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold release date switch 2": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold release date uk": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold release date xbox": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold release delayed": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold release time": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:characters",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold review embargo": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review",
+        "google_suggest:探针:characters"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold review ign": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": "rayman legends retold ign review"
+    },
+    "rayman legends retold review scores": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold special edition": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:edition"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold standard edition": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:edition"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold steam achievements": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold steam charts": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold steam deck": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold steam deck performance": {
+      "category": "Settings/Controls",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold steam demo": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:demo",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold steam key": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold steam page": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold steam price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold steam release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": "rayman legends retold release date steam"
+    },
+    "rayman legends retold steamdb": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold switch 1": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold switch 2": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:switch",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold switch 2 digital": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold switch 2 fps": {
+      "category": "Settings/Controls",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold switch 2 gameplay": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:gameplay"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold switch 2 handheld": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold switch 2 launch edition": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": "rayman legends retold launch edition switch 2"
+    },
+    "rayman legends retold switch 2 or ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": "rayman legends retold ps5 or switch 2"
+    },
+    "rayman legends retold switch 2 patch": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold switch 2 performance": {
+      "category": "Settings/Controls",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:switch",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold switch 2 physical copy": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold switch 2 reddit": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:switch",
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold switch 2 release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": "rayman legends retold release date switch 2"
+    },
+    "rayman legends retold switch 2 resolution": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold switch 2 review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review",
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold switch 2 vs ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": "rayman legends retold ps5 vs switch 2"
+    },
+    "rayman legends retold switch price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold tem crossplay": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:crossplay"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold tiene demo": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold trophy guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:guide",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold upgrade": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold upgrade path": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:upgrade",
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold vai ter crossplay": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:crossplay"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold versions": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:edition"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold walkthrough": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:gameplay",
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold what is it": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:will"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold what is new": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:will"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold when does it come out": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:will"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold will be on ps4": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:will"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold will it be on pc": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:will"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold will it have online multiplayer": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:will"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "rayman legends retold xbox": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "will rayman legends retold be crossplay": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:crossplay"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "will rayman legends retold be multiplayer": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:multiplayer"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "will rayman legends retold be on steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "will rayman legends retold have a demo": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "will rayman legends retold have online": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:online"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "will rayman legends retold have online challenges": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:online"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "will rayman legends retold have online co op": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:online"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "will rayman legends retold have online multiplayer": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:online",
+        "google_suggest:后缀:multiplayer"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "will rayman legends retold have steam achievements": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-04T13:34:02.699Z"
+}

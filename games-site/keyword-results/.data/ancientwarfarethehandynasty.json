@@ -16,6 +16,21 @@
       "noiseRate": 0.1667,
       "anchorRate": 0.8333,
       "newKeywords": 15
+    },
+    {
+      "at": "2026-12-04T13:39:53.774Z",
+      "locale": "en",
+      "requests": 32,
+      "failures": 0,
+      "raw": 115,
+      "dedup": 22,
+      "valid": 17,
+      "independent": 17,
+      "variants": 0,
+      "noise": 5,
+      "noiseRate": 0.2273,
+      "anchorRate": 0.7727,
+      "newKeywords": 2
     }
   ],
   "keywords": {
@@ -26,7 +41,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-04",
       "variantOf": null
     },
     "ancient warfare the han dynasty cheat": {
@@ -38,7 +53,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-04",
       "variantOf": null
     },
     "ancient warfare the han dynasty cheat engine": {
@@ -50,7 +65,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-04",
       "variantOf": null
     },
     "ancient warfare the han dynasty english": {
@@ -60,6 +75,7 @@
         "google_suggest:二阶:engine",
         "google_suggest:二阶:gameplay",
         "google_suggest:二阶:hoa",
+        "google_suggest:二阶:tenoke",
         "google_suggest:二阶:viet",
         "google_suggest:二阶:ไทย",
         "google_suggest:后缀:beginner guide",
@@ -69,7 +85,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-04",
       "variantOf": null
     },
     "ancient warfare the han dynasty game": {
@@ -81,10 +97,11 @@
         "google_suggest:后缀:price",
         "google_suggest:后缀:release date",
         "google_suggest:品牌+game",
-        "google_suggest:探针:ps5"
+        "google_suggest:探针:ps5",
+        "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-04",
       "variantOf": null
     },
     "ancient warfare the han dynasty gameplay": {
@@ -93,6 +110,7 @@
       "sources": [
         "google_suggest:二阶:engine",
         "google_suggest:二阶:gameplay",
+        "google_suggest:二阶:review",
         "google_suggest:二阶:viet",
         "google_suggest:二阶:ไทย",
         "google_suggest:后缀:co op",
@@ -103,10 +121,11 @@
         "google_suggest:后缀:update",
         "google_suggest:品牌+game",
         "google_suggest:探针:ps5",
+        "google_suggest:探针:steam",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-04",
       "variantOf": null
     },
     "ancient warfare the han dynasty mod": {
@@ -117,7 +136,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-04",
       "variantOf": null
     },
     "ancient warfare the han dynasty reddit": {
@@ -128,6 +147,8 @@
         "google_suggest:二阶:engine",
         "google_suggest:二阶:hoa",
         "google_suggest:二阶:mod",
+        "google_suggest:二阶:review",
+        "google_suggest:二阶:tenoke",
         "google_suggest:后缀:beginner guide",
         "google_suggest:后缀:boss",
         "google_suggest:后缀:co op",
@@ -139,10 +160,11 @@
         "google_suggest:后缀:tips",
         "google_suggest:后缀:update",
         "google_suggest:探针:ps5",
-        "google_suggest:探针:skills"
+        "google_suggest:探针:skills",
+        "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-04",
       "variantOf": null
     },
     "ancient warfare the han dynasty review": {
@@ -152,6 +174,8 @@
         "google_suggest:二阶:engine",
         "google_suggest:二阶:gameplay",
         "google_suggest:二阶:hoa",
+        "google_suggest:二阶:review",
+        "google_suggest:二阶:tenoke",
         "google_suggest:二阶:trainer",
         "google_suggest:二阶:viet",
         "google_suggest:后缀:beginner guide",
@@ -166,10 +190,12 @@
         "google_suggest:后缀:update",
         "google_suggest:品牌+game",
         "google_suggest:探针:ps5",
-        "google_suggest:探针:skills"
+        "google_suggest:探针:skills",
+        "google_suggest:探针:steam",
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-04",
       "variantOf": null
     },
     "ancient warfare the han dynasty trainer": {
@@ -181,7 +207,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-04",
       "variantOf": null
     },
     "ancient warfare the han dynasty viet hoa": {
@@ -193,7 +219,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-04",
       "variantOf": null
     },
     "ancient warfare the han dynasty wemod": {
@@ -205,7 +231,7 @@
         "google_suggest:二阶:trainer"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-04",
       "variantOf": null
     },
     "ancient warfare the han dynasty wiki": {
@@ -221,7 +247,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-04",
       "variantOf": null
     },
     "ancient warfare the han dynasty ไทย": {
@@ -232,7 +258,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-04",
       "variantOf": null
     },
     "ancient warfare the han dynasty 한글": {
@@ -242,11 +268,33 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "ancient warfare the han dynasty steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "ancient warfare the han dynasty tenoke": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:tenoke",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-26T14:16:26.963Z"
+  "updatedAt": "2026-12-04T13:39:53.774Z"
 }

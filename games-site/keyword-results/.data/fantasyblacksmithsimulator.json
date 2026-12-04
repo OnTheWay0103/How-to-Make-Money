@@ -16,6 +16,21 @@
       "noiseRate": 0.7206,
       "anchorRate": 0.2794,
       "newKeywords": 19
+    },
+    {
+      "at": "2026-12-04T13:35:13.253Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 214,
+      "dedup": 70,
+      "valid": 19,
+      "independent": 19,
+      "variants": 0,
+      "noise": 51,
+      "noiseRate": 0.7286,
+      "anchorRate": 0.2714,
+      "newKeywords": 3
     }
   ],
   "keywords": {
@@ -25,12 +40,13 @@
       "sources": [
         "google_suggest:二阶:console",
         "google_suggest:二阶:coop",
-        "google_suggest:二阶:crossplay",
         "google_suggest:二阶:date",
         "google_suggest:二阶:discord",
+        "google_suggest:二阶:friends",
+        "google_suggest:二阶:invite",
         "google_suggest:二阶:playtest",
         "google_suggest:二阶:release",
-        "google_suggest:二阶:reputation",
+        "google_suggest:二阶:review",
         "google_suggest:二阶:sortie",
         "google_suggest:二阶:warehouse",
         "google_suggest:二阶:xbox",
@@ -38,6 +54,7 @@
         "google_suggest:后缀:best layout",
         "google_suggest:后缀:demo",
         "google_suggest:后缀:guide",
+        "google_suggest:后缀:how to",
         "google_suggest:后缀:mods",
         "google_suggest:后缀:money",
         "google_suggest:后缀:multiplayer",
@@ -53,7 +70,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-04",
       "variantOf": null
     },
     "fantasy blacksmith simulator co op": {
@@ -64,7 +81,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-04",
       "variantOf": null
     },
     "fantasy blacksmith simulator console": {
@@ -74,7 +91,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-04",
       "variantOf": null
     },
     "fantasy blacksmith simulator crossplay": {
@@ -96,7 +113,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-04",
       "variantOf": null
     },
     "fantasy blacksmith simulator demo coop": {
@@ -104,11 +121,10 @@
       "pageType": "5 FAQ",
       "sources": [
         "google_suggest:二阶:coop",
-        "google_suggest:后缀:demo",
-        "google_suggest:裸词"
+        "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-04",
       "variantOf": null
     },
     "fantasy blacksmith simulator demo multiplayer": {
@@ -121,7 +137,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-04",
       "variantOf": null
     },
     "fantasy blacksmith simulator discord": {
@@ -131,7 +147,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-04",
       "variantOf": null
     },
     "fantasy blacksmith simulator multiplayer": {
@@ -142,7 +158,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-04",
       "variantOf": null
     },
     "fantasy blacksmith simulator playtest": {
@@ -152,7 +168,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-04",
       "variantOf": null
     },
     "fantasy blacksmith simulator ps5": {
@@ -162,7 +178,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-04",
       "variantOf": null
     },
     "fantasy blacksmith simulator reddit": {
@@ -184,7 +200,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-04",
       "variantOf": null
     },
     "fantasy blacksmith simulator reputation": {
@@ -201,10 +217,10 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:reputation"
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-04",
       "variantOf": null
     },
     "fantasy blacksmith simulator steam": {
@@ -214,7 +230,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-04",
       "variantOf": null
     },
     "fantasy blacksmith simulator warehouse": {
@@ -224,7 +240,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-04",
       "variantOf": null
     },
     "fantasy blacksmith simulator warehouse bug": {
@@ -234,7 +250,7 @@
         "google_suggest:二阶:warehouse"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-04",
       "variantOf": null
     },
     "fantasy blacksmith simulator xbox": {
@@ -244,11 +260,42 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "fantasy blacksmith simulator demo": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "fantasy blacksmith simulator how to invite friends": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:how to",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "fantasy blacksmith simulator price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-12T14:38:45.285Z"
+  "updatedAt": "2026-12-04T13:35:13.253Z"
 }

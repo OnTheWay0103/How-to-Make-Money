@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-12-03T20:34:56.218Z",
+  "updatedAt": "2026-12-04T13:56:00.879Z",
   "rejects": {
     "autoimmune": {
       "name": "Auto Immune",
@@ -106,6 +106,21 @@
       "name": "hunger",
       "reason": "撞名：428 词条里 98 条 The Hunger Games 系列、60 条 Fear & Hunger、32 条 Minecraft 饥饿值、11 条生物学（what controls hunger in the brain）、12 条 Palworld/Skyrim/GTA/Zomboid；指向本作（Good Fun Corporation extraction RPG, appid 1752080）的 'hunger extraction game/shooter' 仅 17 条，攻略型 218 属分类虚高 → 实际可归因攻略型 <15，闸门3 不过",
       "rejectedAt": "2026-12-03T20:34:56.217Z"
+    },
+    "cucumber": {
+      "name": "Cucumber",
+      "reason": "撞名（2026-12-04 21:00 人工扫词表）：361 独立词/74 攻略型全部指向蔬菜种植（cucumber how to grow/planting guide/fertilization）、Cucumber Quest 漫画角色、Minecraft cucumber mod、纸牌游戏 Cucumber(card game)、The Infected/PZ 食物物品；指向 Steam 免费 meme 游戏 appid 3058500（空格跳跃+合成收集）的可归因词≈0。攻略型 74 属分类虚高，闸门3 不过",
+      "rejectedAt": "2026-12-04T13:55:26.227Z"
+    },
+    "undertone": {
+      "name": "Undertone",
+      "reason": "撞名（2026-12-04 21:00 人工扫词表）：276 词绝大多数是化妆肤色 undertone（cool/warm/neutral/olive undertone guide、best undertone for blonde hair）、2026 恐怖片 Undertone（movie ending explained）、Undertale AU；指向 Steam 互动叙事游戏 appid 5129220 的可归因词极少，攻略型 71 属分类虚高，闸门3 不过",
+      "rejectedAt": "2026-12-04T13:55:26.227Z"
+    },
+    "businesssimulator": {
+      "name": "Business Simulator",
+      "reason": "撞名（2026-12-04 21:00 人工扫词表）：词表分散在 Roblox / Hotel Business Simulator / Parking Tycoon / Motel Business Simulator / Online Business Simulator 3 / Cash is King / simlife 等至少 8 款同名或近名游戏；指向 Steam appid 3098060（2026-11-25 发售）的仅 business simulator 2026 少数几条，且与 2020 年 Wenay Studio 同名作混淆。135 独立词/34 攻略型严重虚高，无法据词填 8 页，闸门3 不过",
+      "rejectedAt": "2026-12-04T13:55:26.227Z"
     }
   }
 }

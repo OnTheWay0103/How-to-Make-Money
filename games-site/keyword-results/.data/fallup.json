@@ -16,6 +16,21 @@
       "noiseRate": 0.8512,
       "anchorRate": 0.1488,
       "newKeywords": 32
+    },
+    {
+      "at": "2026-12-04T13:36:14.676Z",
+      "locale": "en",
+      "requests": 29,
+      "failures": 0,
+      "raw": 234,
+      "dedup": 216,
+      "valid": 30,
+      "independent": 29,
+      "variants": 1,
+      "noise": 186,
+      "noiseRate": 0.8611,
+      "anchorRate": 0.1389,
+      "newKeywords": 3
     }
   ],
   "keywords": {
@@ -26,7 +41,7 @@
         "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-04",
       "variantOf": null
     },
     "fall up game": {
@@ -36,7 +51,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-04",
       "variantOf": null
     },
     "fall up lyrics voila": {
@@ -46,7 +61,7 @@
         "google_suggest:二阶:lyrics"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-04",
       "variantOf": null
     },
     "fall up meaning": {
@@ -59,7 +74,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-04",
       "variantOf": null
     },
     "fall up meaning in bengali": {
@@ -69,7 +84,7 @@
         "google_suggest:二阶:meaning"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-04",
       "variantOf": null
     },
     "fall up meaning in hindi": {
@@ -79,7 +94,7 @@
         "google_suggest:二阶:meaning"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-04",
       "variantOf": null
     },
     "fall up meaning in marathi": {
@@ -89,7 +104,7 @@
         "google_suggest:二阶:meaning"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-04",
       "variantOf": null
     },
     "fall up meaning in tamil": {
@@ -99,7 +114,7 @@
         "google_suggest:二阶:meaning"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-04",
       "variantOf": null
     },
     "fall up meaning in telugu": {
@@ -109,7 +124,7 @@
         "google_suggest:二阶:meaning"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-04",
       "variantOf": null
     },
     "fall up meaning in urdu": {
@@ -119,7 +134,7 @@
         "google_suggest:二阶:meaning"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-04",
       "variantOf": null
     },
     "fall up movie": {
@@ -129,7 +144,7 @@
         "google_suggest:二阶:cast"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-04",
       "variantOf": null
     },
     "fall up stairs gif": {
@@ -190,7 +205,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-04",
       "variantOf": null
     },
     "fall up viola": {
@@ -200,7 +215,7 @@
         "google_suggest:二阶:voila"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-04",
       "variantOf": null
     },
     "fall up viola lyrics": {
@@ -210,7 +225,7 @@
         "google_suggest:二阶:voila"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-04",
       "variantOf": null
     },
     "fall up voila": {
@@ -220,7 +235,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-04",
       "variantOf": null
     },
     "fall up voila chords": {
@@ -230,7 +245,7 @@
         "google_suggest:二阶:voila"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-04",
       "variantOf": null
     },
     "fall up voila letra": {
@@ -240,7 +255,7 @@
         "google_suggest:二阶:voila"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-04",
       "variantOf": null
     },
     "fall up voila lyrics": {
@@ -251,7 +266,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-04",
       "variantOf": "fall up lyrics voila"
     },
     "fall up voila lyrics deutsch": {
@@ -261,7 +276,7 @@
         "google_suggest:二阶:voila"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-04",
       "variantOf": null
     },
     "fall up voila lyrics meaning": {
@@ -271,7 +286,7 @@
         "google_suggest:二阶:voila"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-04",
       "variantOf": null
     },
     "fall up voila meaning": {
@@ -281,7 +296,7 @@
         "google_suggest:二阶:voila"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-04",
       "variantOf": null
     },
     "fall up voila song meaning": {
@@ -291,7 +306,7 @@
         "google_suggest:二阶:voila"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-04",
       "variantOf": null
     },
     "fall up voila перевод": {
@@ -301,7 +316,7 @@
         "google_suggest:二阶:voila"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-04",
       "variantOf": null
     },
     "fall up with meaning": {
@@ -311,7 +326,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-04",
       "variantOf": null
     },
     "to fall up 2002 videos": {
@@ -321,7 +336,7 @@
         "google_suggest:二阶:video"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-04",
       "variantOf": null
     },
     "voila fall up release date": {
@@ -333,7 +348,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-04",
       "variantOf": null
     },
     "voila fall up скачать": {
@@ -343,11 +358,41 @@
         "google_suggest:二阶:voila"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "fall up north": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "fall up north michigan": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:north"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "variantOf": null
+    },
+    "fall up voila tradução": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:voila"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-12T14:37:13.730Z"
+  "updatedAt": "2026-12-04T13:36:14.676Z"
 }

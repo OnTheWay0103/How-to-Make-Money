@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-12-03T20:34:57.285Z",
+  "updatedAt": "2026-12-04T13:55:26.289Z",
   "verdicts": {
     "callofdutymodernwarfare4": {
       "name": "Call of Duty: Modern Warfare 4",
@@ -377,14 +377,26 @@
     },
     "paydayaceshigh": {
       "name": "PAYDAY: Aces High",
-      "note": "SERP: 官方 paydaythegame.com（官方不计）+ PCGamingWiki 专属技术页（不计攻略厚站）+ payday.fandom.com 角色页（系列 wiki，非本作专属 hub）+ Gematsu/Wikidata 收录页；无 Fextralife/Game8/IGN 专属 hub → P=1",
-      "checkedAt": "2026-12-03T20:34:57.285Z",
+      "note": "SERP 'PAYDAY Aces High wiki': official site + PCGamingWiki (technical) + payday.fandom.com franchise hub with Ace of Hearts page (thick=1); no Aces-High-dedicated Fextralife/Game8/IGN hub. P=max(probe 1, serp 1)=1.",
+      "checkedAt": "2026-12-04T13:04:16.027Z",
       "p": 1
     },
     "arestheironvanguard": {
       "name": "ARES: THE IRON VANGUARD",
       "note": "SERP: 官方 Hive 社区（官方不计）+ 1 个日文 ARES攻略wiki（专属厚站，计 1）+ togame/allthings.how/mumuplayer/Skich/Mobi.gg 均为单页（不计厚站）；无 Fextralife/Game8/IGN/Fandom 专属 hub → P=1",
       "checkedAt": "2026-12-03T20:34:57.252Z",
+      "p": 1
+    },
+    "raymanlegendsretold": {
+      "name": "raymanlegendsretold",
+      "note": "SERP: dedicated raymanlegendsretold.wiki (thick=1) + RayWiki raymanpc.com official-ish Rayman encyclopedia with Retold news (thick=1); no rayman.fandom.com Retold page; GameRant/TheGamer are multi-game single articles (not counted). P=max(probe 0, SERP 2)=2 < 3.",
+      "checkedAt": "2026-12-04T13:55:26.261Z",
+      "p": 2
+    },
+    "monomoon": {
+      "name": "monomoon",
+      "note": "SERP: wikiwiki.jp/monomoon dedicated JP unofficial wiki (thick=1); GGGuides/Yekpeak/Guidexon are single-page articles; IGN/MobyGames metadata. P=max(probe 0, SERP 1)=1 < 3.",
+      "checkedAt": "2026-12-04T13:55:26.289Z",
       "p": 1
     }
   }

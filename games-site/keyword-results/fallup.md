@@ -1,8 +1,8 @@
 # Fall Up — Google Suggest 关键词
 
-> 采集日期: 2026-11-12 | 原始建议: 233 | 去重: 215 | 有效词条数: 32 | 独立词数: 31（近重复变体 1） | 噪声率: 85.1% | 品牌锚定率: 14.9%
+> 采集日期: 2026-12-04 | 原始建议: 234 | 去重: 216 | 有效词条数: 30 | 独立词数: 29（近重复变体 1） | 噪声率: 86.1% | 品牌锚定率: 13.9%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（29 次请求，失败 0；locale=en，锚定词 `Fall Up`，--resolve suggestqueries.google.com:443:142.251.10.138）
+> 采集方式: script `scripts/harvest-keywords.mjs`（29 次请求，失败 0；locale=en，锚定词 `Fall Up`，--resolve suggestqueries.google.com:443:172.217.194.139）
 > 别名: — | 品类: default
 
 ## 采集覆盖（证据链）
@@ -22,24 +22,24 @@
 | 后缀:tips | `Fall Up tips` | 200 | 11 |
 | 后缀:multiplayer | `Fall Up multiplayer` | 200 | 0 |
 | 后缀:co op | `Fall Up co op` | 200 | 0 |
-| 后缀:demo | `Fall Up demo` | 200 | 8 |
-| 后缀:price | `Fall Up price` | 200 | 9 |
+| 后缀:demo | `Fall Up demo` | 200 | 9 |
+| 后缀:price | `Fall Up price` | 200 | 8 |
 | 后缀:characters | `Fall Up characters` | 200 | 8 |
 | 后缀:update | `Fall Up update` | 200 | 6 |
 | 后缀:reddit | `Fall Up reddit` | 200 | 11 |
 | 探针:steam | `Fall Up steam` | 200 | 6 |
 | 探针:ps5 | `Fall Up ps5` | 200 | 5 |
 | 探针:skills | `Fall Up skills` | 200 | 0 |
-| 二阶:voila | `Fall Up voila` | 200 | 12 |
+| 二阶:voila | `Fall Up voila` | 200 | 13 |
 | 二阶:meaning | `Fall Up meaning` | 200 | 15 |
 | 二阶:cast | `Fall Up cast` | 200 | 9 |
+| 二阶:north | `Fall Up north` | 200 | 15 |
 | 二阶:release | `Fall Up release` | 200 | 9 |
 | 二阶:video | `Fall Up video` | 200 | 9 |
 | 二阶:date | `Fall Up date` | 200 | 15 |
 | 二阶:lyrics | `Fall Up lyrics` | 200 | 15 |
-| 二阶:stairs | `Fall Up stairs` | 200 | 15 |
 
-## 有效关键词（32 条，其中近重复变体 1 条）
+## 有效关键词（30 条，其中近重复变体 1 条）
 
 > 「来源」= 这个词由哪一轮锚定采到；同一词可能来自多轮，全部列出。
 
@@ -49,7 +49,7 @@
 |---|---|---|---|
 | voila fall up release date | google_suggest:二阶:release<br>google_suggest:二阶:voila<br>google_suggest:后缀:release date | 5 FAQ |  |
 
-### Other（31）
+### Other（29）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
@@ -64,11 +64,8 @@
 | fall up meaning in telugu | google_suggest:二阶:meaning | 待定 |  |
 | fall up meaning in urdu | google_suggest:二阶:meaning | 待定 |  |
 | fall up movie | google_suggest:二阶:cast | 待定 |  |
-| fall up stairs gif | google_suggest:二阶:stairs | 待定 |  |
-| fall up stairs icd 10 | google_suggest:二阶:stairs | 待定 |  |
-| fall up stairs meaning | google_suggest:二阶:stairs | 待定 |  |
-| fall up stairs meme | google_suggest:二阶:stairs | 待定 |  |
-| fall up the stairs | google_suggest:裸词 | 待定 |  |
+| fall up north | google_suggest:裸词 | 待定 |  |
+| fall up north michigan | google_suggest:二阶:north | 待定 |  |
 | fall up video game | google_suggest:二阶:video<br>google_suggest:品牌+game | 待定 |  |
 | fall up viola | google_suggest:二阶:voila | 待定 |  |
 | fall up viola lyrics | google_suggest:二阶:voila | 待定 |  |
@@ -80,6 +77,7 @@
 | fall up voila lyrics meaning | google_suggest:二阶:voila | 待定 |  |
 | fall up voila meaning | google_suggest:二阶:voila | 待定 |  |
 | fall up voila song meaning | google_suggest:二阶:voila | 待定 |  |
+| fall up voila tradução | google_suggest:二阶:voila | 待定 |  |
 | fall up voila перевод | google_suggest:二阶:voila | 待定 |  |
 | fall up with meaning | google_suggest:后缀:reddit | 待定 |  |
 | to fall up 2002 videos | google_suggest:二阶:video | 待定 |  |
@@ -95,6 +93,7 @@
 | fall 2024 release | 同名/系列混淆 |
 | fall 2024 release schedule | 同名/系列混淆 |
 | fall 2024 steam | 同名/系列混淆 |
+| fall activities up north michigan | 同名/系列混淆 |
 | fall album releases | 同名/系列混淆 |
 | fall apart reddit | 同名/系列混淆 |
 | fall back game meaning | 同名/系列混淆 |
@@ -107,9 +106,13 @@
 | fall clean up safety tips | 同名/系列混淆 |
 | fall clean up tips | 同名/系列混淆 |
 | fall codes roblox | 同名/系列混淆 |
+| fall colors up north | 同名/系列混淆 |
+| fall colors up north michigan | 同名/系列混淆 |
+| fall contributing factors | 同名/系列混淆 |
 | fall dress up games | 同名/系列混淆 |
 | fall events | 同名/系列混淆 |
 | fall events for adults | 同名/系列混淆 |
+| fall festivals up north | 同名/系列混淆 |
 | fall fitness tips | 同名/系列混淆 |
 | fall for definition | 同名/系列混淆 |
 | fall game releases | 同名/系列混淆 |
@@ -127,14 +130,19 @@
 | fall guys update required | 同名/系列混淆 |
 | fall ideas | 同名/系列混淆 |
 | fall in the fall meaning | 同名/系列混淆 |
+| fall in the north | 同名/系列混淆 |
+| fall in the north cascades | 同名/系列混淆 |
+| fall in the northeast | 同名/系列混淆 |
+| fall in the northeast us | 同名/系列混淆 |
+| fall in the northern hemisphere | 同名/系列混淆 |
+| fall in the northwest | 同名/系列混淆 |
+| fall in the northwest market | 同名/系列混淆 |
+| fall in the northwest market 2026 | 同名/系列混淆 |
 | fall jump up characters craft kit | 同名/系列混淆 |
+| fall leaves up north | 同名/系列混淆 |
 | fall list of things to do | 同名/系列混淆 |
 | fall of demon1 | 同名/系列混淆 |
 | fall of usher cast netflix | 同名/系列混淆 |
-| fall on stairs | 同名/系列混淆 |
-| fall on stairs back pain | 同名/系列混淆 |
-| fall on stairs icd | 同名/系列混淆 |
-| fall on stairs icd 10 | 同名/系列混淆 |
 | fall out boy light em up release date | 同名/系列混淆 |
 | fall out meaning | 同名/系列混淆 |
 | fall out meaning in bengali | 同名/系列混淆 |
@@ -163,6 +171,7 @@
 | fall tip | 同名/系列混淆 |
 | fall tips and tricks | 同名/系列混淆 |
 | fall tips prevention | 同名/系列混淆 |
+| fall upbeat songs | 同名/系列混淆 |
 | fall upcoming | 同名/系列混淆 |
 | fall upcoming games | 同名/系列混淆 |
 | fall update | 同名/系列混淆 |
@@ -174,14 +183,13 @@
 | fall update grounded 2 2026 | 同名/系列混淆 |
 | fall update grounded 2 release date | 同名/系列混淆 |
 | fall update grow a garden | 同名/系列混淆 |
-| fall update mc | 同名/系列混淆 |
 | fall update minecraft | 同名/系列混淆 |
 | fall update minecraft bedrock | 同名/系列混淆 |
 | fall update minecraft date | 同名/系列混淆 |
+| fall update tds | 同名/系列混淆 |
 | fall update tesla | 同名/系列混淆 |
 | fall update tomodachi life | 同名/系列混淆 |
 | fall updos | 同名/系列混淆 |
-| fall upholstery fabric | 同名/系列混淆 |
 | fall upon deaf ears | 同名/系列混淆 |
 | fall upside down cake | 同名/系列混淆 |
 | fall upstate ny | 同名/系列混淆 |
@@ -221,7 +229,7 @@
 | falling up guide | 同名/系列混淆 |
 | falling up guide gd | 同名/系列混淆 |
 | falling up insane demon | 同名/系列混淆 |
-| falling up lyrics dean | 同名/系列混淆 |
+| falling up lyrics anabel englund | 同名/系列混淆 |
 | falling up lyrics dean lewis | 同名/系列混淆 |
 | falling up lyrics dr dre | 同名/系列混淆 |
 | falling up lyrics english | 同名/系列混淆 |
@@ -246,16 +254,8 @@
 | falling up parents guide | 同名/系列混淆 |
 | falling up prime video | 同名/系列混淆 |
 | falling up publication date | 同名/系列混淆 |
-| falling up reddit | 同名/系列混淆 |
 | falling up release date | 同名/系列混淆 |
 | falling up skz release date | 同名/系列混淆 |
-| falling up stairs gif funny | 同名/系列混淆 |
-| falling up stairs good luck | 同名/系列混淆 |
-| falling up stairs meaning superstitions | 同名/系列混淆 |
-| falling up stairs spiritual meaning | 同名/系列混淆 |
-| falling up stairs superstition | 同名/系列混淆 |
-| falling up stairs symptom | 同名/系列混淆 |
-| falling up stairs while pregnant | 同名/系列混淆 |
 | falling up video | 同名/系列混淆 |
 | falling up wiki | 同名/系列混淆 |
 | falling up wiki gd | 同名/系列混淆 |
@@ -263,11 +263,12 @@
 | fallout 4 update unplayable | 近音回退/无关 |
 | fallout 76 codes 2024 | 近音回退/无关 |
 | fallout 76 update drop | 近音回退/无关 |
+| falls up north mi | 同名/系列混淆 |
 | first fallout release date | 近音回退/无关 |
 | fun fall questions to ask | 同名/系列混淆 |
-| how much is 1 fall | 同名/系列混淆 |
 | imdb falling up cast | 同名/系列混淆 |
 | landscaping fall clean up price | 同名/系列混淆 |
+| reddit falling up | 同名/系列混淆 |
 | ultimate guide to fall | 同名/系列混淆 |
 | up fall color guide | 同名/系列混淆 |
 | up fall color update | 同名/系列混淆 |

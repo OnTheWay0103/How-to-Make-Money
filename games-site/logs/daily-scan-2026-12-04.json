@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-03T20:34:07.309Z",
+  "scannedAt": "2026-12-04T13:53:15.615Z",
   "unavailable": false,
   "unavailableReason": null,
   "window": {
@@ -29,11 +29,11 @@
     "pLimit": 3
   },
   "counts": {
-    "fetched": 8847,
+    "fetched": 9027,
     "pools": {
-      "A": 1269,
+      "A": 1229,
       "B": 37,
-      "C": 1503
+      "C": 1543
     },
     "typeRejected": {
       "A": 1,
@@ -53,21 +53,21 @@
       ]
     },
     "skipped": {
-      "built": 42,
+      "built": 43,
       "noDate": 0,
-      "tooFewReviews": 5753,
-      "outOfWindow": 69
+      "tooFewReviews": 5779,
+      "outOfWindow": 217
     },
     "harvested": 20,
     "rotation": {
       "days": 5,
-      "first": 13,
-      "stale": 7,
-      "skipped": 14
+      "first": 15,
+      "stale": 5,
+      "skipped": 18
     },
     "historical": 1,
-    "gate1Pass": 3,
-    "buildable": 3,
+    "gate1Pass": 6,
+    "buildable": 6,
     "serp": {
       "applied": 1,
       "blocked": 0,
@@ -101,36 +101,34 @@
   },
   "buildQueue": [
     {
-      "name": "HUNGER",
-      "appid": 1752080,
-      "slug": "hunger",
+      "name": "Cucumber",
+      "appid": 3058500,
+      "slug": "cucumber",
       "pool": "C",
       "eaState": null,
-      "releaseDate": "2026-12-03",
-      "ageDays": 0,
-      "daysToRelease": 0,
-      "reviews": 504,
-      "words": 420,
-      "guideWords": 218,
-      "guideShare": 50.9,
-      "P": 0.5,
-      "P_eff": 0.5,
+      "releaseDate": "2026-11-25",
+      "ageDays": 8,
+      "daysToRelease": -8,
+      "reviews": 197,
+      "words": 361,
+      "guideWords": 74,
+      "guideShare": 20.4,
+      "P": 0,
+      "P_eff": 0,
       "serp": null,
       "probe": [
         {
-          "domain": "hunger.wiki",
+          "domain": "cucumber.wiki",
           "status": "000",
           "verdict": "不可读"
         },
         {
-          "domain": "hunger.wiki.gg",
-          "status": "200",
-          "urls": 0,
-          "verdict": "薄",
-          "ageDays": 11075
+          "domain": "cucumber.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
         },
         {
-          "domain": "hungerwiki.com",
+          "domain": "cucumberwiki.com",
           "status": "000",
           "verdict": "不可读"
         }
@@ -140,63 +138,131 @@
         "verdict": "长期候选",
         "green": [
           "多人/合作/在线PvP",
-          "有 DLC（3 个）"
+          "模拟/经营/沙盒"
         ],
         "red": [],
         "unchecked": [
+          "更新频率（上线不足 90 天，无法判定）",
           "Build/职业/卡组深度（商店页无此字段，需人工判）",
           "评测是否集中首月（无历史评测曲线）"
         ],
         "newsDays": 0,
-        "dlc": 3,
+        "dlc": 0,
         "multiplayer": true,
         "workshop": false
       },
       "detail": {
         "genres": [
-          "Action",
-          "RPG",
-          "Early Access"
+          "Casual",
+          "Simulation",
+          "Free To Play"
         ],
-        "movies": 2,
-        "shots": 9,
+        "movies": 0,
+        "shots": 5,
         "developers": [
-          "GOOD FUN CORP"
+          "Garden"
         ],
         "publishers": [
-          "GOOD FUN CORP"
+          "BobGame"
         ]
       }
     },
     {
-      "name": "ARES: THE IRON VANGUARD",
-      "appid": 5366290,
-      "slug": "arestheironvanguard",
+      "name": "Undertone",
+      "appid": 5129220,
+      "slug": "undertone",
       "pool": "C",
       "eaState": null,
-      "releaseDate": "2026-11-18",
-      "ageDays": 15,
-      "daysToRelease": -15,
-      "reviews": 203,
-      "words": 87,
-      "guideWords": 45,
-      "guideShare": 51.1,
+      "releaseDate": "2026-11-17",
+      "ageDays": 16,
+      "daysToRelease": -16,
+      "reviews": 196,
+      "words": 276,
+      "guideWords": 71,
+      "guideShare": 24.7,
       "P": 0,
       "P_eff": 0,
       "serp": null,
       "probe": [
         {
-          "domain": "arestheironvanguard.wiki",
+          "domain": "undertone.wiki",
           "status": "000",
           "verdict": "不可读"
         },
         {
-          "domain": "arestheironvanguard.wiki.gg",
+          "domain": "undertone.wiki.gg",
           "status": "401",
           "verdict": "不可读"
         },
         {
-          "domain": "arestheironvanguardwiki.com",
+          "domain": "undertonewiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "lifecycle": {
+        "verdict": "未定",
+        "green": [],
+        "red": [
+          "无多人/无工坊"
+        ],
+        "unchecked": [
+          "更新频率（上线不足 90 天，无法判定）",
+          "Build/职业/卡组深度（商店页无此字段，需人工判）",
+          "评测是否集中首月（无历史评测曲线）"
+        ],
+        "newsDays": 1,
+        "dlc": 1,
+        "multiplayer": false,
+        "workshop": false
+      },
+      "detail": {
+        "genres": [
+          "Action",
+          "Casual",
+          "RPG"
+        ],
+        "movies": 1,
+        "shots": 5,
+        "developers": [
+          "互影派"
+        ],
+        "publishers": [
+          "水思维",
+          "互影派"
+        ]
+      }
+    },
+    {
+      "name": "Rayman Legends Retold",
+      "appid": 4084710,
+      "slug": "raymanlegendsretold",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-12-03",
+      "ageDays": 0,
+      "daysToRelease": 0,
+      "reviews": 557,
+      "words": 212,
+      "guideWords": 41,
+      "guideShare": 17.9,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "raymanlegendsretold.wiki",
+          "status": "301",
+          "verdict": "无站"
+        },
+        {
+          "domain": "raymanlegendsretold.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "raymanlegendsretoldwiki.com",
           "status": "000",
           "verdict": "不可读"
         }
@@ -214,36 +280,146 @@
           "评测是否集中首月（无历史评测曲线）"
         ],
         "newsDays": 0,
-        "dlc": 0,
+        "dlc": 1,
         "multiplayer": true,
         "workshop": false
       },
       "detail": {
         "genres": [
           "Action",
-          "Massively Multiplayer",
-          "Free To Play"
+          "Adventure",
+          "Casual"
         ],
-        "movies": 6,
-        "shots": 10,
+        "movies": 2,
+        "shots": 15,
         "developers": [
-          "SECONDDIVE"
+          "Ubisoft"
         ],
         "publishers": [
-          "Com2uS Holdings"
+          "Ubisoft"
         ]
       }
     },
     {
-      "name": "PAYDAY: Aces High",
-      "appid": 3456660,
-      "slug": "paydayaceshigh",
+      "name": "Business Simulator",
+      "appid": 3098060,
+      "slug": "businesssimulator",
       "pool": "C",
       "eaState": null,
-      "releaseDate": "2026-11-05",
-      "ageDays": 28,
-      "daysToRelease": -28,
-      "reviews": 216,
+      "releaseDate": "2026-11-25",
+      "ageDays": 8,
+      "daysToRelease": -8,
+      "reviews": 197,
+      "words": 135,
+      "guideWords": 34,
+      "guideShare": 24.6,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "businesssimulator.wiki",
+          "status": "000",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "businesssimulator.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "businesssimulatorwiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "lifecycle": {
+        "verdict": "未定",
+        "green": [
+          "模拟/经营/沙盒"
+        ],
+        "red": [
+          "无多人/无工坊"
+        ],
+        "unchecked": [
+          "更新频率（上线不足 90 天，无法判定）",
+          "Build/职业/卡组深度（商店页无此字段，需人工判）",
+          "评测是否集中首月（无历史评测曲线）"
+        ],
+        "newsDays": 4,
+        "dlc": 0,
+        "multiplayer": false,
+        "workshop": false
+      },
+      "detail": {
+        "genres": [
+          "Casual",
+          "Indie",
+          "Simulation",
+          "Strategy"
+        ],
+        "movies": 1,
+        "shots": 13,
+        "developers": [
+          "HOGO Games"
+        ],
+        "publishers": [
+          "HOGO Games"
+        ]
+      }
+    },
+    {
+      "name": "MONOMOON",
+      "appid": 3285880,
+      "slug": "monomoon",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-11-11",
+      "ageDays": 22,
+      "daysToRelease": -22,
+      "reviews": 1790,
+      "words": 88,
+      "guideWords": 22,
+      "guideShare": 24.7,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "monomoon.wiki",
+          "status": "301",
+          "verdict": "无站"
+        },
+        {
+          "domain": "monomoon.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "monomoonwiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "lifecycle": {
+        "verdict": "未核",
+        "green": [],
+        "red": [],
+        "unchecked": [
+          "商店页取不到（appdetails 不可达）"
+        ]
+      },
+      "detail": null
+    }
+  ],
+  "nearMiss": [
+    {
+      "name": "PAYDAY: Aces High",
+      "slug": "paydayaceshigh",
+      "eaState": null,
+      "reviews": 217,
       "words": 56,
       "guideWords": 17,
       "guideShare": 30.4,
@@ -251,188 +427,127 @@
       "P_eff": 1,
       "serp": {
         "p": 1,
-        "checkedAt": "2026-12-03T14:17:08.206Z",
-        "note": "WebSearch 'PAYDAY Aces High wiki': payday.fandom.com franchise hub thick(1, has Ace of Hearts etc) + PCGamingWiki tech-only(not a guide site, not counted). P_serp=1, P=max(0,1)=1."
+        "checkedAt": "2026-12-04T13:04:16.027Z",
+        "note": "SERP 'PAYDAY Aces High wiki': official site + PCGamingWiki (technical) + payday.fandom.com franchise hub with Ace of Hearts page (thick=1); no Aces-High-dedicated Fextralife/Game8/IGN hub. P=max(probe 1, serp 1)=1."
       },
-      "probe": [
-        {
-          "domain": "paydayaceshigh.wiki",
-          "status": "000",
-          "verdict": "不可读"
-        },
-        {
-          "domain": "paydayaceshigh.wiki.gg",
-          "status": "401",
-          "verdict": "不可读"
-        },
-        {
-          "domain": "paydayaceshighwiki.com",
-          "status": "000",
-          "verdict": "不可读"
-        }
-      ],
-      "source": "C",
-      "lifecycle": {
-        "verdict": "长期候选",
-        "green": [
-          "多人/合作/在线PvP",
-          "有 DLC（10 个）"
-        ],
-        "red": [],
-        "unchecked": [
-          "Build/职业/卡组深度（商店页无此字段，需人工判）",
-          "评测是否集中首月（无历史评测曲线）"
-        ],
-        "newsDays": 7,
-        "dlc": 10,
-        "multiplayer": true,
-        "workshop": false
-      },
-      "detail": {
-        "genres": [
-          "Action"
-        ],
-        "movies": 4,
-        "shots": 13,
-        "developers": [
-          "Fast Travel Games"
-        ],
-        "publishers": [
-          "Fast Travel Games"
-        ]
-      }
-    }
-  ],
-  "nearMiss": [
-    {
-      "name": "Motocross The Game",
-      "slug": "motocrossthegame",
-      "eaState": null,
-      "reviews": 841,
-      "words": 111,
-      "guideWords": 14,
-      "guideShare": 12.1,
-      "P": 1,
-      "P_eff": 1,
-      "serp": null,
-      "why": "攻略型词 14<15"
+      "why": "排序靠后（三闸已过）"
     },
     {
-      "name": "Glory To The Heroes™",
-      "slug": "glorytotheheroes",
-      "eaState": "in-ea",
-      "reviews": 383,
-      "words": 110,
-      "guideWords": 11,
-      "guideShare": 9.6,
-      "P": 1,
-      "P_eff": 1,
+      "name": "Warpack",
+      "slug": "warpack",
+      "eaState": null,
+      "reviews": 156,
+      "words": 31,
+      "guideWords": 9,
+      "guideShare": 28.1,
+      "P": 0,
+      "P_eff": 0,
       "serp": null,
-      "why": "攻略型词 11<15"
+      "why": "攻略型词 9<15"
     },
     {
-      "name": "FreeStyle Football 2",
-      "slug": "freestylefootball2",
+      "name": "Fantasy Blacksmith Simulator",
+      "slug": "fantasyblacksmithsimulator",
       "eaState": null,
-      "reviews": 396,
-      "words": 68,
-      "guideWords": 7,
-      "guideShare": 9.5,
-      "P": 1,
-      "P_eff": 1,
+      "reviews": 81,
+      "words": 19,
+      "guideWords": 5,
+      "guideShare": 26.3,
+      "P": 0,
+      "P_eff": 0,
       "serp": null,
-      "why": "攻略型词 7<15"
+      "why": "词不足 19<20"
     },
     {
-      "name": "Cash is King! Business Simulator",
-      "slug": "cashiskingbusinesssimulator",
+      "name": "Orion Blue",
+      "slug": "orionblue",
       "eaState": null,
-      "reviews": 205,
-      "words": 18,
+      "reviews": 156,
+      "words": 46,
       "guideWords": 4,
-      "guideShare": 22.2,
+      "guideShare": 8.5,
       "P": 0,
       "P_eff": 0,
       "serp": null,
-      "why": "词不足 18<20"
+      "why": "攻略型词 4<15"
     },
     {
-      "name": "Hela: of Mice & Magic",
-      "slug": "helaofmicemagic",
+      "name": "Idle King: Loot Together",
+      "slug": "idlekingloottogether",
       "eaState": null,
-      "reviews": 206,
-      "words": 28,
-      "guideWords": 3,
-      "guideShare": 10.7,
-      "P": 0,
-      "P_eff": 0,
-      "serp": null,
-      "why": "攻略型词 3<15"
-    },
-    {
-      "name": "Cinderwake",
-      "slug": "cinderwake",
-      "eaState": "in-ea",
-      "reviews": 364,
-      "words": 9,
+      "reviews": 192,
+      "words": 2,
       "guideWords": 2,
-      "guideShare": 22.2,
-      "P": 0,
-      "P_eff": 0,
+      "guideShare": 100,
+      "P": 1,
+      "P_eff": 1,
       "serp": null,
-      "why": "词不足 9<20"
+      "why": "词不足 2<20"
     },
     {
-      "name": "RIFTSTORM",
-      "slug": "riftstorm",
-      "eaState": "in-ea",
-      "reviews": 719,
-      "words": 27,
+      "name": "Drawquarium",
+      "slug": "drawquarium",
+      "eaState": null,
+      "reviews": 828,
+      "words": 43,
       "guideWords": 1,
-      "guideShare": 3.7,
+      "guideShare": 2,
       "P": 1,
       "P_eff": 1,
       "serp": null,
       "why": "攻略型词 1<15"
     },
     {
-      "name": "Water TD",
-      "slug": "watertd",
+      "name": "9 Layers of Hell",
+      "slug": "9layersofhell",
       "eaState": null,
-      "reviews": 208,
-      "words": 18,
+      "reviews": 0,
+      "words": 28,
       "guideWords": 1,
-      "guideShare": 5.3,
-      "P": 1,
-      "P_eff": 1,
-      "serp": null,
-      "why": "词不足 18<20"
-    },
-    {
-      "name": "Sushiamo",
-      "slug": "sushiamo",
-      "eaState": null,
-      "reviews": 205,
-      "words": 16,
-      "guideWords": 1,
-      "guideShare": 6.3,
-      "P": 1,
-      "P_eff": 1,
-      "serp": null,
-      "why": "词不足 16<20"
-    },
-    {
-      "name": "Ski-E-O! Ski Resort Tycoon",
-      "slug": "skieoskiresorttycoon",
-      "eaState": null,
-      "reviews": 949,
-      "words": 4,
-      "guideWords": 1,
-      "guideShare": 25,
+      "guideShare": 3.6,
       "P": 0,
       "P_eff": 0,
       "serp": null,
-      "why": "词不足 4<20"
+      "why": "攻略型词 1<8"
+    },
+    {
+      "name": "Graveyard Orbit",
+      "slug": "graveyardorbit",
+      "eaState": null,
+      "reviews": 201,
+      "words": 26,
+      "guideWords": 1,
+      "guideShare": 3.8,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 1<15"
+    },
+    {
+      "name": "Ancient Warfare: The Han Dynasty",
+      "slug": "ancientwarfarethehandynasty",
+      "eaState": null,
+      "reviews": 1756,
+      "words": 17,
+      "guideWords": 1,
+      "guideShare": 5.9,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 17<20"
+    },
+    {
+      "name": "Elven Huntress: Sunveil",
+      "slug": "elvenhuntresssunveil",
+      "eaState": null,
+      "reviews": 200,
+      "words": 15,
+      "guideWords": 1,
+      "guideShare": 6.7,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 15<20"
     }
   ]
 }
