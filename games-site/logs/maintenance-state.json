@@ -104,7 +104,67 @@
       "lastProcessed": "2026-12-04",
       "lastTasks": 0,
       "lastGscStatus": "no-data"
+    },
+    "cpm2wiki": {
+      "lastProcessed": "2026-12-05",
+      "lastTasks": 10,
+      "lastGscStatus": "ok"
+    },
+    "deeprockgalacticroguecorewiki": {
+      "lastProcessed": "2026-12-05",
+      "lastTasks": 5,
+      "lastGscStatus": "ok"
+    },
+    "delveriumwiki": {
+      "lastProcessed": "2026-12-05",
+      "lastTasks": 2,
+      "lastGscStatus": "ok"
+    },
+    "dinobladewiki": {
+      "lastProcessed": "2026-12-05",
+      "lastTasks": 1,
+      "lastGscStatus": "ok"
+    },
+    "cozygamerestorationwiki": {
+      "lastProcessed": "2026-12-05",
+      "lastTasks": 0,
+      "lastGscStatus": "ok"
+    },
+    "deadlydaysroadtripwiki": {
+      "lastProcessed": "2026-12-05",
+      "lastTasks": 3,
+      "lastGscStatus": "ok"
+    },
+    "demonbluffwiki": {
+      "lastProcessed": "2026-12-05",
+      "lastTasks": 1,
+      "lastGscStatus": "ok"
+    },
+    "carnivalhuntwiki": {
+      "lastProcessed": "2026-12-05",
+      "lastTasks": 4,
+      "lastGscStatus": "ok"
+    },
+    "breathedge2wiki": {
+      "lastProcessed": "2026-12-05",
+      "lastTasks": 1,
+      "lastGscStatus": "ok"
+    },
+    "chronoccgwiki": {
+      "lastProcessed": "2026-12-05",
+      "lastTasks": 6,
+      "lastGscStatus": "ok"
+    },
+    "castlevaniabelmontscursewiki": {
+      "lastProcessed": "2026-12-05",
+      "lastTasks": 1,
+      "lastGscStatus": "ok"
+    },
+    "crimsonmoonwiki": {
+      "lastProcessed": "2026-12-05",
+      "lastTasks": 0,
+      "lastGscStatus": "ok"
     }
   },
-  "lastRun": "2026-12-04"
+  "lastRun": "2026-12-05"
 }

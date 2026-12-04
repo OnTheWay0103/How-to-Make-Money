@@ -1,8 +1,8 @@
 # Shift At Midnight Wiki（shiftatmidnightwiki.vercel.app）GSC 缺口词
 
-- 数据窗口：2026-11-05 → 2026-12-02（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-11-06 → 2026-12-03（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
-- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 6 条、已有独立页 94 条、已有专门小节 15 条、只在正文提过 49 条。
+- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 6 条、已有独立页 94 条、已有专门小节 15 条、只在正文提过 50 条。
 
 > GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。
 
@@ -18,14 +18,13 @@
 | shift at midnight gnome guy | 19 | 0 | 0.00% | 3.7 | 核心机制 | enemy-bestiary | 观察 |
 | shift at midnight trainer | 17 | 0 | 0.00% | 32.8 | 核心机制 | accessibility-options-guide | 观察 |
 | shift at midnight tropes | 15 | 0 | 0.00% | 8.5 | 核心机制 | accessibility-options-guide | 观察 |
-| shift at midnight explore the forest | 14 | 1 | 7.14% | 3.4 | 核心机制 | antler-men-forest-folk-guide | 观察 |
 | bubblzexe (shift at night - day 1 or shift at night - day 2 or shift at night - day 4) | 13 | 0 | 0.00% | 8.8 | 核心机制 | faq | 观察 |
 | misaki ono shift at midnight | 13 | 0 | 0.00% | 7.9 | 核心机制 | accessibility-options-guide | 观察 |
 | shift at midnight net monk | 13 | 0 | 0.00% | 8.5 | 核心机制 | beginner-guide | 观察 |
 | imani green shift at midnight | 12 | 0 | 0.00% | 9.4 | 核心机制 | accessibility-options-guide | 观察 |
 | bubblzexe (shift at night - day 4 or shift at night - day 3 or spit roasting spider twink) | 10 | 0 | 0.00% | 7.6 | 核心机制 | faq | 观察 |
 
-共 14 条候选，其中「该写」0 条。
+共 13 条候选，其中「该写」0 条。
 
 ## 只缺小节（已有页在排名，别新开页）
 
@@ -65,6 +64,7 @@
 | dave buster shift at midnight | 15 | 8.0 | new-customers-guide |
 | deer people shift at midnight | 15 | 6.5 | antler-men-forest-folk-guide |
 | is the dentist the mayor shift at midnight | 15 | 5.1 | characters-guide |
+| shift at midnight explore the forest | 14 | 3.4 | outdoor-tasks-forest-guide |
 | shift at midnight run from dentist | 14 | 2.5 | advanced-tactics |
 | andal khan shift at midnight | 14 | 6.9 | advanced-tactics |
 | shift at midnight dia nuur | 13 | 5.9 | new-customers-guide |
