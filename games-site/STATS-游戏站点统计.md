@@ -107,6 +107,8 @@
 | 96 | 🆕 horsesofhoofprintbaywiki | ❓ | 8 | horsesofhoofprintbaywiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 | 97 | 🆕 arkheronwiki | ❓ | 8 | arkheronwiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 | 98 | 🆕 arestheironvanguardwiki | ❓ | 8 | arestheironvanguardwiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
+| 99 | 🆕 monomoonwiki | ❓ | 7 | monomoonwiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
+| 100 | 🆕 raymanlegendsretoldwiki | ❓ | 8 | raymanlegendsretoldwiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 <!-- AUTO-END:overview-table -->
 
 ---
@@ -196,11 +198,11 @@
 <!-- AUTO-START:summary -->
 | 指标 | 数值 |
 |------|:--:|
-| **总站点数** | 98 |
-| **总攻略数** | 1545 |
-| **Vercel 部署** | 98/98 ✅ |
-| **GA4 已配置** | 98/98 |
-| **GSC 文件部署** | 98/98 ✅（账户级令牌，所有站共用同一文件） |
+| **总站点数** | 100 |
+| **总攻略数** | 1560 |
+| **Vercel 部署** | 100/100 ✅ |
+| **GA4 已配置** | 100/100 |
+| **GSC 文件部署** | 100/100 ✅（账户级令牌，所有站共用同一文件） |
 <!-- AUTO-END:summary -->
 
 | **Dashboard 注册** | 39/41（anomalypresidentwiki 本次已加入，PENDING；⚠️ doloctownwiki/sovereigntowerwiki 未注册 dashboard——预存在缺口，待主 Agent 补）；PENDING 待 GA4 Property 后补 propertyId：bombananawiki/crimsonmoonwiki/welcomeelderfieldwiki/fallentearwiki/anomalypresidentwiki |

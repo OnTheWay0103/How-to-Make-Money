@@ -35,6 +35,47 @@
       "verify": "200",
       "commit": "c918306b",
       "words": 16718
+    },
+    {
+      "site": "monomoonwiki",
+      "types": [
+        "新建站"
+      ],
+      "guides": [
+        "beginner-guide",
+        "runes-translation-guide",
+        "red-temple-puzzle-solutions",
+        "elevator-codes-guide",
+        "golden-feathers-locations",
+        "map-coordinates-guide",
+        "faq"
+      ],
+      "qa": "PASS",
+      "url": "https://monomoonwiki.vercel.app",
+      "verify": "200",
+      "commit": "6073b7ad",
+      "words": 10683
+    },
+    {
+      "site": "raymanlegendsretoldwiki",
+      "types": [
+        "新建站"
+      ],
+      "guides": [
+        "beginner-guide",
+        "all-characters-guide",
+        "bosses-guide",
+        "teensie-locations-guide",
+        "land-of-the-livid-dead-guide",
+        "golden-chest-guide",
+        "multiplayer-crossplay-faq",
+        "faq"
+      ],
+      "qa": "PASS",
+      "url": "https://raymanlegendsretoldwiki.vercel.app",
+      "verify": "200",
+      "commit": "42728a38",
+      "words": 10678
     }
   ]
 }
