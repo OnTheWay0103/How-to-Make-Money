@@ -35,6 +35,12 @@
    当场重做，不要继续跑提交脚本（它会静默 skip 每个站）。
 5. 新增站点：属性建在 `zhaoq8278` 名下；验证文件从在运营站复制（`public/google12f8715471cef7b7.html`），
    部署后属性验证会立即通过；sitemap 由定时轮自动提交，无需人工。
+   **前提：站点必须先部署上线**——文件在本地仓库但线上 404 时，GSC 验证一定失败（2026-12-04 monomoonwiki / raymanlegendsretoldwiki 就是这样）。
+6. **建属性的标准流程（2026-12-04 实测可用）**：ego-browser `profileId="Profile 7"` →
+   `https://search.google.com/search-console/welcome` → 「添加网站」→ 选「网址前缀」→
+   填 `https://{site}.vercel.app/` → 焦点在输入框按 Enter（页面有两个「继续」按钮，按 Enter 最稳）→
+   出现「已自动完成所有权验证（HTML 文件）」→ 完成。两个站依次做，之后跑
+   `node scripts/gsc-submit-sitemaps.mjs --site <域名>` 提交 sitemap，再用 `gsc-auth --status` 复核属性数与台账行数。
 
 ## 三、事故记录（2026-12-02）
 
