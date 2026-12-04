@@ -1,0 +1,36 @@
+{
+  "slug": "moonlightcornelia",
+  "game": "Moonlight Cornelia",
+  "runs": [
+    {
+      "at": "2026-12-04T20:26:54.316Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 66,
+      "dedup": 55,
+      "valid": 1,
+      "independent": 1,
+      "variants": 0,
+      "noise": 54,
+      "noiseRate": 0.9818,
+      "anchorRate": 0.0182,
+      "newKeywords": 1
+    }
+  ],
+  "keywords": {
+    "moonlight cornelia game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-04T20:26:54.316Z"
+}

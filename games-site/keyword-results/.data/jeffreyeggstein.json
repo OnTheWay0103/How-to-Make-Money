@@ -1,0 +1,87 @@
+{
+  "slug": "jeffreyeggstein",
+  "game": "Jeffrey Eggstein",
+  "runs": [
+    {
+      "at": "2026-12-04T20:28:36.534Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 81,
+      "dedup": 76,
+      "valid": 6,
+      "independent": 5,
+      "variants": 1,
+      "noise": 70,
+      "noiseRate": 0.9211,
+      "anchorRate": 0.0789,
+      "newKeywords": 6
+    }
+  ],
+  "keywords": {
+    "jeffrey eggstein ending": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "variantOf": null
+    },
+    "jeffrey eggstein game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "variantOf": null
+    },
+    "jeffrey eggstein game reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:reddit",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "variantOf": null
+    },
+    "jeffrey eggstein game steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "variantOf": null
+    },
+    "jeffrey eggstein steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "variantOf": null
+    },
+    "jeffrey eggstein steam game": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "variantOf": "jeffrey eggstein game steam"
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-04T20:28:36.534Z"
+}

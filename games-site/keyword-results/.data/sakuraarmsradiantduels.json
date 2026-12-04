@@ -1,0 +1,36 @@
+{
+  "slug": "sakuraarmsradiantduels",
+  "game": "Sakura Arms ~Radiant Duels~ ",
+  "runs": [
+    {
+      "at": "2026-12-04T20:40:34.119Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 6,
+      "raw": 71,
+      "dedup": 31,
+      "valid": 1,
+      "independent": 1,
+      "variants": 0,
+      "noise": 30,
+      "noiseRate": 0.9677,
+      "anchorRate": 0.0323,
+      "newKeywords": 1
+    }
+  ],
+  "keywords": {
+    "sakura arms radiant duels": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-04T20:40:34.119Z"
+}

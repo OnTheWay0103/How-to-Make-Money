@@ -1,0 +1,58 @@
+{
+  "slug": "itthinksbuildyourowngpu",
+  "game": "IT THINKS! - Build Your Own GPU",
+  "runs": [
+    {
+      "at": "2026-12-04T20:39:31.455Z",
+      "locale": "en",
+      "requests": 24,
+      "failures": 0,
+      "raw": 79,
+      "dedup": 21,
+      "valid": 3,
+      "independent": 3,
+      "variants": 0,
+      "noise": 18,
+      "noiseRate": 0.8571,
+      "anchorRate": 0.1429,
+      "newKeywords": 3
+    }
+  ],
+  "keywords": {
+    "it thinks - build your own gpu": {
+      "category": "Build/Class",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "variantOf": null
+    },
+    "it thinks - build your own gpu download": {
+      "category": "Build/Class",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:download",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "variantOf": null
+    },
+    "it thinks - build your own gpu free download": {
+      "category": "Build/Class",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:free",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-04T20:39:31.455Z"
+}

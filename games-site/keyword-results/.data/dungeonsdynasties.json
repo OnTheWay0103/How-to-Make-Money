@@ -30,6 +30,21 @@
       "noiseRate": 0.863,
       "anchorRate": 0.137,
       "newKeywords": 4
+    },
+    {
+      "at": "2026-12-04T20:27:50.330Z",
+      "locale": "en",
+      "requests": 27,
+      "failures": 0,
+      "raw": 94,
+      "dedup": 71,
+      "valid": 10,
+      "independent": 10,
+      "variants": 0,
+      "noise": 61,
+      "noiseRate": 0.8592,
+      "anchorRate": 0.1408,
+      "newKeywords": 1
     }
   ],
   "keywords": {
@@ -51,7 +66,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-05",
       "variantOf": null
     },
     "dungeons & dynasties game": {
@@ -61,7 +76,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-05",
       "variantOf": null
     },
     "dungeons & dynasties guide": {
@@ -72,7 +87,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-05",
       "variantOf": null
     },
     "dungeons & dynasties itch io": {
@@ -103,7 +118,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-05",
       "variantOf": null
     },
     "dungeons & dynasties wiki": {
@@ -113,7 +128,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-05",
       "variantOf": null
     },
     "dungeons and dynasties": {
@@ -204,7 +219,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-05",
       "variantOf": null
     },
     "dungeons & dynasties demo": {
@@ -214,7 +229,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-05",
       "variantOf": null
     },
     "dungeons & dynasties gameplay": {
@@ -225,7 +240,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-05",
       "variantOf": null
     },
     "dungeons & dynasties review": {
@@ -235,7 +250,17 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-05",
+      "variantOf": null
+    },
+    "dungeons & dynasties tips": {
+      "category": "Guide/Beginner",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
       "variantOf": null
     }
   },
@@ -243,5 +268,5 @@
     "Dungeons and Dynasties"
   ],
   "locale": "en",
-  "updatedAt": "2026-11-27T13:37:36.278Z"
+  "updatedAt": "2026-12-04T20:27:50.330Z"
 }

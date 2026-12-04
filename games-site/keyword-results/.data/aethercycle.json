@@ -31,6 +31,21 @@
       "noiseRate": 0.8769,
       "anchorRate": 0.1231,
       "newKeywords": 0
+    },
+    {
+      "at": "2026-12-04T20:31:35.499Z",
+      "locale": "en",
+      "requests": 30,
+      "failures": 0,
+      "raw": 172,
+      "dedup": 129,
+      "valid": 16,
+      "independent": 16,
+      "variants": 0,
+      "noise": 113,
+      "noiseRate": 0.876,
+      "anchorRate": 0.124,
+      "newKeywords": 2
     }
   ],
   "keywords": {
@@ -41,7 +56,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-12-05",
       "variantOf": null
     },
     "aethercycle console": {
@@ -51,7 +66,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-12-05",
       "variantOf": null
     },
     "aethercycle coop": {
@@ -61,7 +76,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-12-05",
       "variantOf": null
     },
     "aethercycle game": {
@@ -71,7 +86,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-12-05",
       "variantOf": null
     },
     "aethercycle game release date": {
@@ -85,7 +100,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-12-05",
       "variantOf": null
     },
     "aethercycle gameplay": {
@@ -96,7 +111,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-12-05",
       "variantOf": null
     },
     "aethercycle multiplayer": {
@@ -106,7 +121,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-12-05",
       "variantOf": null
     },
     "aethercycle platforms": {
@@ -126,7 +141,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-12-05",
       "variantOf": null
     },
     "aethercycle reddit": {
@@ -136,7 +151,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-12-05",
       "variantOf": null
     },
     "aethercycle release date": {
@@ -148,7 +163,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-12-05",
       "variantOf": null
     },
     "aethercycle release date ps5": {
@@ -160,7 +175,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-12-05",
       "variantOf": null
     },
     "aethercycle review": {
@@ -170,7 +185,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-12-05",
       "variantOf": null
     },
     "aethercycle steam": {
@@ -180,7 +195,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-12-05",
       "variantOf": null
     },
     "aethercycle trailer": {
@@ -200,11 +215,33 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-12-05",
+      "variantOf": null
+    },
+    "aethercycle early access": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:access",
+        "google_suggest:二阶:early",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "variantOf": null
+    },
+    "aethercycle price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-14T20:16:47.753Z"
+  "updatedAt": "2026-12-04T20:31:35.499Z"
 }

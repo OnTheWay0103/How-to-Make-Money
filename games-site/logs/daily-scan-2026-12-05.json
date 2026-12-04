@@ -1,0 +1,442 @@
+{
+  "scannedAt": "2026-12-04T20:45:28.613Z",
+  "unavailable": false,
+  "unavailableReason": null,
+  "window": {
+    "A": {
+      "min": 0,
+      "max": 21,
+      "since": "2026-12-04",
+      "until": "2026-12-25"
+    },
+    "B": {
+      "minAge": 30,
+      "maxAge": 180,
+      "since": "2026-06-07"
+    },
+    "C": {
+      "days": 30,
+      "since": "2026-11-04"
+    }
+  },
+  "filters": {
+    "minReviews": 10,
+    "eaMinReviews": 300,
+    "minWords": 20,
+    "minGuideWords": 15,
+    "preMinWords": 12,
+    "preMinGuideWords": 8,
+    "pLimit": 3
+  },
+  "counts": {
+    "fetched": 8863,
+    "pools": {
+      "A": 1210,
+      "B": 38,
+      "C": 1497
+    },
+    "typeRejected": {
+      "A": 1,
+      "B": 0,
+      "C": 16
+    },
+    "gate3Rejected": {
+      "A": 0,
+      "B": 3,
+      "C": 1,
+      "ttlDays": 30,
+      "slugs": [
+        "dirtybusiness",
+        "nazizombies",
+        "fish",
+        "applecrumble"
+      ]
+    },
+    "skipped": {
+      "built": 44,
+      "noDate": 0,
+      "tooFewReviews": 5773,
+      "outOfWindow": 124
+    },
+    "harvested": 20,
+    "rotation": {
+      "days": 5,
+      "first": 13,
+      "stale": 7,
+      "skipped": 17
+    },
+    "historical": 1,
+    "gate1Pass": 3,
+    "buildable": 3,
+    "serp": {
+      "applied": 1,
+      "blocked": 0,
+      "ttlDays": 30
+    },
+    "serpPreRejected": {
+      "A": 0,
+      "B": 7,
+      "C": 4,
+      "ttlDays": 30,
+      "slugs": [
+        "tyr",
+        "sandustry",
+        "openfront",
+        "funnelrunners",
+        "thelanternofthelaughlesssaint",
+        "cursemark",
+        "riftwizard3",
+        "findtheneedle",
+        "noblefates",
+        "bitcraftonline",
+        "blacksmithmaster"
+      ]
+    },
+    "eaState": {
+      "inEa": 38,
+      "exited": 32,
+      "unknown": 0
+    }
+  },
+  "buildQueue": [
+    {
+      "name": "Horse Racing Manager",
+      "appid": 2740170,
+      "slug": "horseracingmanager",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-12-04",
+      "ageDays": 0,
+      "daysToRelease": 0,
+      "reviews": 268,
+      "words": 59,
+      "guideWords": 21,
+      "guideShare": 35.6,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "horseracingmanager.wiki",
+          "status": "000",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "horseracingmanager.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "horseracingmanagerwiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "lifecycle": {
+        "verdict": "长期候选",
+        "green": [
+          "模拟/经营/沙盒",
+          "创意工坊"
+        ],
+        "red": [],
+        "unchecked": [
+          "更新频率（上线不足 90 天，无法判定）",
+          "Build/职业/卡组深度（商店页无此字段，需人工判）",
+          "评测是否集中首月（无历史评测曲线）"
+        ],
+        "newsDays": 0,
+        "dlc": 1,
+        "multiplayer": false,
+        "workshop": true
+      },
+      "detail": {
+        "genres": [
+          "Indie",
+          "Racing",
+          "RPG",
+          "Simulation",
+          "Sports",
+          "Strategy"
+        ],
+        "movies": 1,
+        "shots": 19,
+        "developers": [
+          "Sheep Meadow Road Games"
+        ],
+        "publishers": [
+          "Sheep Meadow Road Games"
+        ]
+      }
+    },
+    {
+      "name": "PAYDAY: Aces High",
+      "appid": 3456660,
+      "slug": "paydayaceshigh",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-11-05",
+      "ageDays": 29,
+      "daysToRelease": -29,
+      "reviews": 217,
+      "words": 56,
+      "guideWords": 17,
+      "guideShare": 30.4,
+      "P": 0,
+      "P_eff": 1,
+      "serp": {
+        "p": 1,
+        "checkedAt": "2026-12-04T13:04:16.027Z",
+        "note": "SERP 'PAYDAY Aces High wiki': official site + PCGamingWiki (technical) + payday.fandom.com franchise hub with Ace of Hearts page (thick=1); no Aces-High-dedicated Fextralife/Game8/IGN hub. P=max(probe 1, serp 1)=1."
+      },
+      "probe": [
+        {
+          "domain": "paydayaceshigh.wiki",
+          "status": "000",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "paydayaceshigh.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "paydayaceshighwiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "lifecycle": {
+        "verdict": "长期候选",
+        "green": [
+          "多人/合作/在线PvP",
+          "有 DLC（10 个）"
+        ],
+        "red": [],
+        "unchecked": [
+          "Build/职业/卡组深度（商店页无此字段，需人工判）",
+          "评测是否集中首月（无历史评测曲线）"
+        ],
+        "newsDays": 8,
+        "dlc": 10,
+        "multiplayer": true,
+        "workshop": false
+      },
+      "detail": {
+        "genres": [
+          "Action"
+        ],
+        "movies": 4,
+        "shots": 13,
+        "developers": [
+          "Fast Travel Games"
+        ],
+        "publishers": [
+          "Fast Travel Games"
+        ]
+      }
+    },
+    {
+      "name": "Psycho-Sleuth",
+      "appid": 3432860,
+      "slug": "psychosleuth",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-11-04",
+      "ageDays": 30,
+      "daysToRelease": -30,
+      "reviews": 262,
+      "words": 54,
+      "guideWords": 16,
+      "guideShare": 27.1,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "psychosleuth.wiki",
+          "status": "200",
+          "urls": 31,
+          "verdict": "厚",
+          "ageDays": null
+        },
+        {
+          "domain": "psychosleuth.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "psychosleuthwiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "lifecycle": {
+        "verdict": "未定",
+        "green": [
+          "有 DLC（2 个）"
+        ],
+        "red": [
+          "无多人/无工坊"
+        ],
+        "unchecked": [
+          "Build/职业/卡组深度（商店页无此字段，需人工判）",
+          "评测是否集中首月（无历史评测曲线）"
+        ],
+        "newsDays": 9,
+        "dlc": 2,
+        "multiplayer": false,
+        "workshop": false
+      },
+      "detail": {
+        "genres": [
+          "Adventure",
+          "Indie"
+        ],
+        "movies": 2,
+        "shots": 8,
+        "developers": [
+          "PHOSEPO"
+        ],
+        "publishers": [
+          "Thermite Games",
+          "Smilegate"
+        ]
+      }
+    }
+  ],
+  "nearMiss": [
+    {
+      "name": "Quadrillion Carrots",
+      "slug": "quadrillioncarrots",
+      "eaState": null,
+      "reviews": 209,
+      "words": 18,
+      "guideWords": 6,
+      "guideShare": 33.3,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "词不足 18<20"
+    },
+    {
+      "name": "How They Built the Pyramids",
+      "slug": "howtheybuiltthepyramids",
+      "eaState": null,
+      "reviews": 1550,
+      "words": 39,
+      "guideWords": 4,
+      "guideShare": 10,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 4<15"
+    },
+    {
+      "name": "Grounds Crew",
+      "slug": "groundscrew",
+      "eaState": null,
+      "reviews": 0,
+      "words": 62,
+      "guideWords": 3,
+      "guideShare": 4.5,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 3<8"
+    },
+    {
+      "name": "System Arrival",
+      "slug": "systemarrival",
+      "eaState": null,
+      "reviews": 141,
+      "words": 13,
+      "guideWords": 3,
+      "guideShare": 23.1,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 13<20"
+    },
+    {
+      "name": "IT THINKS! - Build Your Own GPU",
+      "slug": "itthinksbuildyourowngpu",
+      "eaState": null,
+      "reviews": 132,
+      "words": 3,
+      "guideWords": 3,
+      "guideShare": 100,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 3<20"
+    },
+    {
+      "name": "AetherCycle",
+      "slug": "aethercycle",
+      "eaState": null,
+      "reviews": 64,
+      "words": 16,
+      "guideWords": 2,
+      "guideShare": 12.5,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "词不足 16<20"
+    },
+    {
+      "name": "Dungeons & Dynasties",
+      "slug": "dungeonsdynasties",
+      "eaState": "in-ea",
+      "reviews": 503,
+      "words": 10,
+      "guideWords": 2,
+      "guideShare": 20,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 10<20"
+    },
+    {
+      "name": "Thief: The Dark Project Remastered",
+      "slug": "thiefthedarkprojectremastered",
+      "eaState": null,
+      "reviews": 212,
+      "words": 28,
+      "guideWords": 1,
+      "guideShare": 3.6,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 1<15"
+    },
+    {
+      "name": "Nocturnal 2",
+      "slug": "nocturnal2",
+      "eaState": null,
+      "reviews": 190,
+      "words": 17,
+      "guideWords": 1,
+      "guideShare": 5.9,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 17<20"
+    },
+    {
+      "name": "Might and Magic The Card Game",
+      "slug": "mightandmagicthecardgame",
+      "eaState": null,
+      "reviews": 792,
+      "words": 10,
+      "guideWords": 0,
+      "guideShare": 0,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 10<20"
+    }
+  ]
+}

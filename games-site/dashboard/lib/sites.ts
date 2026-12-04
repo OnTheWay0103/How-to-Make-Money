@@ -587,4 +587,9 @@ export const SITES: SiteConfig[] = [
     propertyId: '567392805',
     gaId: 'G-17R3HT6TF5',
   },
+  {
+    name: 'PAYDAY: Aces High Wiki',
+    propertyId: '567356198',
+    gaId: 'G-SXN9QZT1ZY',
+  },
 ];

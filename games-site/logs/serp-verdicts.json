@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-12-04T13:55:26.289Z",
+  "updatedAt": "2026-12-04T20:46:24.782Z",
   "verdicts": {
     "callofdutymodernwarfare4": {
       "name": "Call of Duty: Modern Warfare 4",
@@ -377,8 +377,8 @@
     },
     "paydayaceshigh": {
       "name": "PAYDAY: Aces High",
-      "note": "SERP 'PAYDAY Aces High wiki': official site + PCGamingWiki (technical) + payday.fandom.com franchise hub with Ace of Hearts page (thick=1); no Aces-High-dedicated Fextralife/Game8/IGN hub. P=max(probe 1, serp 1)=1.",
-      "checkedAt": "2026-12-04T13:04:16.027Z",
+      "note": "PAYDAY franchise Fandom 有 Aces High 页(计1厚)；PCGamingWiki 泛技术站/官方站不计；无 Aces 专属攻略站",
+      "checkedAt": "2026-12-04T20:46:24.754Z",
       "p": 1
     },
     "arestheironvanguard": {
@@ -398,6 +398,18 @@
       "note": "SERP: wikiwiki.jp/monomoon dedicated JP unofficial wiki (thick=1); GGGuides/Yekpeak/Guidexon are single-page articles; IGN/MobyGames metadata. P=max(probe 0, SERP 1)=1 < 3.",
       "checkedAt": "2026-12-04T13:55:26.289Z",
       "p": 1
+    },
+    "horseracingmanager": {
+      "name": "horseracingmanager",
+      "note": "SERP 无 2026 PC 版专属 hub；命中的 Fandom/百科均为 2018 手游/2003 PC 旧作（不同游戏），不计",
+      "checkedAt": "2026-12-04T20:46:24.726Z",
+      "p": 0
+    },
+    "psychosleuth": {
+      "name": "psychosleuth",
+      "note": "NineWiki + Commonsense Gamer 两个章节 walkthrough 站(计2厚)；Namu/Moegirl/Baidu 百科不计",
+      "checkedAt": "2026-12-04T20:46:24.782Z",
+      "p": 2
     }
   }
 }

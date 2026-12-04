@@ -1,0 +1,66 @@
+{
+  "slug": "farmersdiary",
+  "game": "Farmer's Diary",
+  "runs": [
+    {
+      "at": "2026-12-04T20:43:38.520Z",
+      "locale": "en",
+      "requests": 23,
+      "failures": 0,
+      "raw": 76,
+      "dedup": 65,
+      "valid": 3,
+      "independent": 3,
+      "variants": 0,
+      "noise": 62,
+      "noiseRate": 0.9538,
+      "anchorRate": 0.0462,
+      "newKeywords": 3
+    }
+  ],
+  "keywords": {
+    "farmer's diary": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:how to",
+        "google_suggest:后缀:reddit",
+        "google_suggest:后缀:release date",
+        "google_suggest:后缀:update",
+        "google_suggest:后缀:wiki",
+        "google_suggest:品牌+game",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "variantOf": null
+    },
+    "farmer's diary game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "variantOf": null
+    },
+    "farmer's diary gameplay": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:how to",
+        "google_suggest:后缀:release date",
+        "google_suggest:后缀:update",
+        "google_suggest:品牌+game",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-04T20:43:38.520Z"
+}

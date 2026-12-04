@@ -16,6 +16,21 @@
       "noiseRate": 0.6579,
       "anchorRate": 0.3421,
       "newKeywords": 26
+    },
+    {
+      "at": "2026-12-04T20:37:31.183Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 193,
+      "dedup": 85,
+      "valid": 40,
+      "independent": 39,
+      "variants": 1,
+      "noise": 45,
+      "noiseRate": 0.5294,
+      "anchorRate": 0.4706,
+      "newKeywords": 20
     }
   ],
   "keywords": {
@@ -25,34 +40,39 @@
       "sources": [
         "google_suggest:后缀:demo",
         "google_suggest:后缀:tips",
-        "google_suggest:后缀:update"
+        "google_suggest:后缀:update",
+        "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-05",
       "variantOf": null
     },
     "how they built the pyramids animation": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:automation",
+        "google_suggest:二阶:steamdb",
         "google_suggest:二阶:video",
+        "google_suggest:后缀:mods",
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-05",
       "variantOf": null
     },
     "how they built the pyramids diagram": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:date",
+        "google_suggest:二阶:automation",
         "google_suggest:后缀:best layout",
         "google_suggest:后缀:demo",
-        "google_suggest:探针:characters"
+        "google_suggest:探针:characters",
+        "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-05",
       "variantOf": null
     },
     "how they built the pyramids documentary": {
@@ -60,11 +80,10 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:video",
-        "google_suggest:后缀:release date",
-        "google_suggest:裸词"
+        "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-05",
       "variantOf": null
     },
     "how they built the pyramids game": {
@@ -74,7 +93,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-05",
       "variantOf": null
     },
     "how they built the pyramids game achievements": {
@@ -96,18 +115,20 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-05",
       "variantOf": null
     },
     "how they built the pyramids game cheats": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:cheat",
+        "google_suggest:二阶:cheats",
         "google_suggest:品牌+game",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-05",
       "variantOf": null
     },
     "how they built the pyramids game free download": {
@@ -125,22 +146,25 @@
       "category": "Guide/Beginner",
       "pageType": "4 核心机制/Boss",
       "sources": [
+        "google_suggest:后缀:guide",
+        "google_suggest:后缀:tips",
         "google_suggest:品牌+game",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-05",
       "variantOf": null
     },
     "how they built the pyramids game reddit": {
       "category": "Info/发售平台",
       "pageType": "待定",
       "sources": [
+        "google_suggest:后缀:reddit",
         "google_suggest:品牌+game",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-05",
       "variantOf": null
     },
     "how they built the pyramids game release date": {
@@ -158,24 +182,25 @@
       "category": "Info/发售平台",
       "pageType": "待定",
       "sources": [
+        "google_suggest:后缀:wiki",
         "google_suggest:品牌+game",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-05",
       "variantOf": null
     },
     "how they built the pyramids in egypt": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:cheat",
         "google_suggest:二阶:step",
         "google_suggest:探针:characters",
-        "google_suggest:探针:steam",
-        "google_suggest:裸词"
+        "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-05",
       "variantOf": null
     },
     "how they built the pyramids meme": {
@@ -192,11 +217,10 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:release",
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-05",
       "variantOf": null
     },
     "how they built the pyramids release date": {
@@ -218,7 +242,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-05",
       "variantOf": null
     },
     "how they built the pyramids steam game": {
@@ -229,15 +253,15 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-05",
       "variantOf": null
     },
     "how they built the pyramids step by step": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:achievements",
         "google_suggest:二阶:cheats",
+        "google_suggest:二阶:steamdb",
         "google_suggest:后缀:beginner guide",
         "google_suggest:后缀:best layout",
         "google_suggest:后缀:guide",
@@ -245,25 +269,30 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-05",
       "variantOf": null
     },
     "how they built the pyramids theories": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:automation",
+        "google_suggest:二阶:cheat",
         "google_suggest:二阶:cheats",
-        "google_suggest:二阶:release",
+        "google_suggest:二阶:steamdb",
         "google_suggest:后缀:best layout",
         "google_suggest:后缀:demo",
+        "google_suggest:后缀:mods",
         "google_suggest:后缀:multiplayer",
         "google_suggest:后缀:release date",
         "google_suggest:后缀:tips",
         "google_suggest:后缀:update",
-        "google_suggest:探针:characters"
+        "google_suggest:后缀:wiki",
+        "google_suggest:探针:characters",
+        "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-05",
       "variantOf": null
     },
     "how they built the pyramids tips": {
@@ -280,17 +309,20 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:release",
+        "google_suggest:二阶:speedrun",
+        "google_suggest:二阶:steamdb",
         "google_suggest:后缀:best layout",
         "google_suggest:后缀:guide",
+        "google_suggest:后缀:mods",
         "google_suggest:后缀:multiplayer",
         "google_suggest:后缀:release date",
         "google_suggest:后缀:tips",
         "google_suggest:后缀:update",
+        "google_suggest:探针:ps5",
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-05",
       "variantOf": null
     },
     "how they built the pyramids water": {
@@ -300,7 +332,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-05",
       "variantOf": null
     },
     "theories on how they built the pyramids": {
@@ -310,7 +342,7 @@
         "google_suggest:二阶:theories"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-05",
       "variantOf": null
     },
     "video of how they built the pyramids": {
@@ -320,11 +352,220 @@
         "google_suggest:二阶:video"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-05",
       "variantOf": "how they built the pyramids video"
+    },
+    "how they built the pyramids cheat engine": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cheat",
+        "google_suggest:二阶:cheats",
+        "google_suggest:后缀:tips"
+      ],
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "variantOf": null
+    },
+    "how they built the pyramids cheats": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cheat",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "variantOf": null
+    },
+    "how they built the pyramids game automation": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:automation",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "variantOf": null
+    },
+    "how they built the pyramids game demo": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "variantOf": null
+    },
+    "how they built the pyramids game grand pyramid": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "variantOf": null
+    },
+    "how they built the pyramids game lunch hearth": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "variantOf": null
+    },
+    "how they built the pyramids game mods": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:mods",
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "variantOf": null
+    },
+    "how they built the pyramids game prestige": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "variantOf": null
+    },
+    "how they built the pyramids game printing press": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "variantOf": null
+    },
+    "how they built the pyramids game ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "variantOf": null
+    },
+    "how they built the pyramids game recipes": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "variantOf": null
+    },
+    "how they built the pyramids game shabti": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "variantOf": null
+    },
+    "how they built the pyramids game speedrun": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:speedrun"
+      ],
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "variantOf": null
+    },
+    "how they built the pyramids game xbox": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "variantOf": null
+    },
+    "how they built the pyramids guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:tips"
+      ],
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "variantOf": null
+    },
+    "how they built the pyramids mods": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "variantOf": null
+    },
+    "how they built the pyramids speedrun": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "variantOf": null
+    },
+    "how they built the pyramids steam key": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "variantOf": null
+    },
+    "how they built the pyramids steamdb": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "variantOf": null
+    },
+    "how they built the pyramids video game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:video"
+      ],
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-26T17:20:29.408Z"
+  "updatedAt": "2026-12-04T20:37:31.183Z"
 }

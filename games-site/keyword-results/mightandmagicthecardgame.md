@@ -1,9 +1,11 @@
 # Might and Magic The Card Game — Google Suggest 关键词
 
-> 采集日期: 2026-11-27 | 原始建议: 175 | 去重: 98 | 有效词条数: 10 | 独立词数: 10（近重复变体 0） | 噪声率: 89.8% | 品牌锚定率: 10.2%
+> 采集日期: 2026-12-05 | 原始建议: 151 | 去重: 94 | 有效词条数: 10 | 独立词数: 10（近重复变体 0） | 噪声率: 89.4% | 品牌锚定率: 10.6%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（27 次请求，失败 0；locale=en，锚定词 `Might and Magic The Card Game`，--resolve suggestqueries.google.com:443:172.253.158.102）
+> 采集方式: script `scripts/harvest-keywords.mjs`（27 次请求，失败 6；locale=en，锚定词 `Might and Magic The Card Game`，--resolve suggestqueries.google.com:443:74.125.200.139）
 > 别名: — | 品类: default
+
+> ⚠️ **6 次请求失败** —— 失败不等于 0 词，本报告的有效词数不可当作完整需求。
 
 > ⚠️ 独立词数 10 < 20（有效词条数 10）→ 可归因数只会更低，门槛 1 必然不过：按规则判「**搜索需求低**」，不进入建站评分。先确认锚定词写法是否正确，再判断是否真的没需求。
 
@@ -20,22 +22,22 @@
 | 后缀:wiki | `Might and Magic The Card Game wiki` | 200 | 7 |
 | 后缀:best build | `Might and Magic The Card Game best build` | 200 | 0 |
 | 后缀:boss | `Might and Magic The Card Game boss` | 200 | 0 |
-| 后缀:beginner guide | `Might and Magic The Card Game beginner guide` | 200 | 0 |
-| 后缀:tips | `Might and Magic The Card Game tips` | 200 | 9 |
-| 后缀:multiplayer | `Might and Magic The Card Game multiplayer` | 200 | 0 |
-| 后缀:co op | `Might and Magic The Card Game co op` | 200 | 0 |
-| 后缀:demo | `Might and Magic The Card Game demo` | 200 | 8 |
-| 后缀:price | `Might and Magic The Card Game price` | 200 | 9 |
+| 后缀:beginner guide | `Might and Magic The Card Game beginner guide` | — | 0 |
+| 后缀:tips | `Might and Magic The Card Game tips` | — | 0 |
+| 后缀:multiplayer | `Might and Magic The Card Game multiplayer` | — | 0 |
+| 后缀:co op | `Might and Magic The Card Game co op` | — | 0 |
+| 后缀:demo | `Might and Magic The Card Game demo` | — | 0 |
+| 后缀:price | `Might and Magic The Card Game price` | — | 0 |
 | 后缀:characters | `Might and Magic The Card Game characters` | 200 | 0 |
 | 后缀:update | `Might and Magic The Card Game update` | 200 | 0 |
 | 后缀:reddit | `Might and Magic The Card Game reddit` | 200 | 8 |
-| 探针:steam | `Might and Magic The Card Game steam` | 200 | 9 |
+| 探针:steam | `Might and Magic The Card Game steam` | 200 | 10 |
 | 探针:ps5 | `Might and Magic The Card Game ps5` | 200 | 0 |
 | 探针:skills | `Might and Magic The Card Game skills` | 200 | 0 |
 | 二阶:heroes | `Might and Magic The Card Game heroes` | 200 | 12 |
 | 二阶:decks | `Might and Magic The Card Game decks` | 200 | 11 |
 | 二阶:gamefound | `Might and Magic The Card Game gamefound` | 200 | 11 |
-| 二阶:review | `Might and Magic The Card Game review` | 200 | 10 |
+| 二阶:review | `Might and Magic The Card Game review` | 200 | 11 |
 | 二阶:rules | `Might and Magic The Card Game rules` | 200 | 13 |
 | 二阶:charts | `Might and Magic The Card Game charts` | 200 | 5 |
 
@@ -60,7 +62,7 @@
 | heroes might and magic the card game | google_suggest:二阶:heroes<br>google_suggest:裸词 | 待定 |  |
 | heroes of might and magic the card game bgg | google_suggest:二阶:heroes | 待定 |  |
 | heroes of might and magic the card game gamefound | google_suggest:二阶:gamefound<br>google_suggest:二阶:heroes<br>google_suggest:品牌+game | 待定 |  |
-| heroes of might and magic the card game rules | google_suggest:二阶:heroes<br>google_suggest:二阶:rules<br>google_suggest:后缀:demo<br>google_suggest:后缀:guide<br>google_suggest:后缀:tips | 待定 |  |
+| heroes of might and magic the card game rules | google_suggest:二阶:heroes<br>google_suggest:二阶:rules<br>google_suggest:后缀:guide | 待定 |  |
 | might and magic the card game decks | google_suggest:裸词 | 待定 |  |
 
 ## 噪声词（已剔除）
@@ -81,7 +83,6 @@
 | heroes of might and magic board game gamefound | 同名/系列混淆 |
 | heroes of might and magic board game gameplay | 同名/系列混淆 |
 | heroes of might and magic board game guide | 同名/系列混淆 |
-| heroes of might and magic board game price | 同名/系列混淆 |
 | heroes of might and magic board game release date | 同名/系列混淆 |
 | heroes of might and magic board game rules pdf | 同名/系列混淆 |
 | heroes of might and magic board game tier list | 同名/系列混淆 |
@@ -101,6 +102,7 @@
 | is mtg the best card game | 同名/系列混淆 |
 | magic card game rules pdf | 同名/系列混淆 |
 | magic the gathering card game rules pdf | 同名/系列混淆 |
+| magic the gathering what happens when you run out of cards | 同名/系列混淆 |
 | might & magic fates the trading card game decks | 同名/系列混淆 |
 | might & magic fates the trading card game release date | 同名/系列混淆 |
 | might and magic 1 steam deck | 同名/系列混淆 |
@@ -108,13 +110,11 @@
 | might and magic 6 card game | 同名/系列混淆 |
 | might and magic 6 release date | 同名/系列混淆 |
 | might and magic 6 steam deck | 同名/系列混淆 |
-| might and magic 6 tips and tricks | 同名/系列混淆 |
 | might and magic 7 card game | 同名/系列混淆 |
 | might and magic 7 castle gryphonheart | 同名/系列混淆 |
 | might and magic 7 class tier list | 同名/系列混淆 |
 | might and magic 7 release date | 同名/系列混淆 |
 | might and magic 7 steam deck | 同名/系列混淆 |
-| might and magic 7 tips and tricks | 同名/系列混淆 |
 | might and magic 8 card game | 同名/系列混淆 |
 | might and magic 8 class tier list | 同名/系列混淆 |
 | might and magic best game | 同名/系列混淆 |
@@ -123,13 +123,11 @@
 | might and magic card game android | 同名/系列混淆 |
 | might and magic card game meta | 同名/系列混淆 |
 | might and magic card game mobile | 同名/系列混淆 |
-| might and magic card game old | 同名/系列混淆 |
 | might and magic card game online | 同名/系列混淆 |
 | might and magic card game pc | 同名/系列混淆 |
 | might and magic card game steam | 同名/系列混淆 |
 | might and magic card game tier list | 同名/系列混淆 |
 | might and magic card game ubisoft | 同名/系列混淆 |
-| might and magic clash of heroes demon puzzle | 同名/系列混淆 |
 | might and magic clash of heroes tier list | 同名/系列混淆 |
 | might and magic clash of heroes wiki | 同名/系列混淆 |
 | might and magic deck | 同名/系列混淆 |
@@ -144,7 +142,6 @@
 | might and magic review | 同名/系列混淆 |
 | might and magic starter deck list | 同名/系列混淆 |
 | might and magic steam deck | 同名/系列混淆 |
-| might and magic tcg | 同名/系列混淆 |
 | might and magic the board game | 同名/系列混淆 |
 | might and magic tier list | 同名/系列混淆 |
 | might and magic tower card game | 同名/系列混淆 |
@@ -152,6 +149,7 @@
 | might and magic wiki fandom | 同名/系列混淆 |
 | might and magic wikipedia | 同名/系列混淆 |
 | might magic reddit | 同名/系列混淆 |
+| old might and magic card game | 同名/系列混淆 |
 | reddit heroes of might and magic board game | 同名/系列混淆 |
 | rules of magic card game | 同名/系列混淆 |
 | types of magic card decks | 同名/系列混淆 |

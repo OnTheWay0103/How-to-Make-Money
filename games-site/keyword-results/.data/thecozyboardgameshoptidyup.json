@@ -1,0 +1,36 @@
+{
+  "slug": "thecozyboardgameshoptidyup",
+  "game": "The Cozy Board Game Shop: Tidy Up",
+  "runs": [
+    {
+      "at": "2026-12-04T20:34:30.591Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 92,
+      "dedup": 34,
+      "valid": 1,
+      "independent": 1,
+      "variants": 0,
+      "noise": 33,
+      "noiseRate": 0.9706,
+      "anchorRate": 0.0294,
+      "newKeywords": 1
+    }
+  ],
+  "keywords": {
+    "the cozy board game shop tidy up": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-04T20:34:30.591Z"
+}
