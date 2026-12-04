@@ -577,4 +577,14 @@ export const SITES: SiteConfig[] = [
     propertyId: '567165395',
     gaId: 'G-68RM60G2JD',
   },
+  {
+    name: 'MONOMOON Wiki',
+    propertyId: '567395110',
+    gaId: 'G-R2VWQVZEYH',
+  },
+  {
+    name: 'Rayman Legends Retold Wiki',
+    propertyId: '567392805',
+    gaId: 'G-17R3HT6TF5',
+  },
 ];
