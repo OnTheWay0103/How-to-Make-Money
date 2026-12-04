@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-05",
+  "rows": [
+    {
+      "site": "shiftatmidnightwiki",
+      "types": ["扩充"],
+      "guides": ["outdoor-tasks-forest-guide"],
+      "qa": "PASS",
+      "url": "https://shiftatmidnightwiki.vercel.app/guides/outdoor-tasks-forest-guide",
+      "verify": "200",
+      "commit": "46633321",
+      "words": 1407
+    },
+    {
+      "site": "paydayaceshighwiki",
+      "types": ["新建站"],
+      "guides": [
+        "beginner-guide",
+        "the-aces",
+        "weapons-gadgets",
+        "heists-maps",
+        "skills-progression",
+        "vr-platforms-crossplay",
+        "co-op-multiplayer",
+        "faq"
+      ],
+      "qa": "PASS",
+      "url": "https://paydayaceshighwiki.vercel.app",
+      "verify": "200",
+      "commit": "104baabb",
+      "words": 12038
+    }
+  ]
+}
