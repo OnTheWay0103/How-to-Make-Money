@@ -978,5 +978,25 @@
       "hash": "f2165eebcc5f",
       "deployedAt": "2026-12-03T23:28:01.505Z"
     }
+  },
+  "monomoonwiki": {
+    "global": {
+      "hash": "f12049c00c00",
+      "deployedAt": "2026-12-04T14:34:39.089Z"
+    },
+    "guide": {
+      "hash": "a5a6cd6eb90f",
+      "deployedAt": "2026-12-04T14:34:39.089Z"
+    }
+  },
+  "raymanlegendsretoldwiki": {
+    "global": {
+      "hash": "b53f0d7fffe5",
+      "deployedAt": "2026-12-04T14:35:37.122Z"
+    },
+    "guide": {
+      "hash": "869e382ef1b4",
+      "deployedAt": "2026-12-04T14:35:37.122Z"
+    }
   }
 }
