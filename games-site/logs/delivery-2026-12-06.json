@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-06",
+  "rows": [
+    {
+      "site": "shiftatmidnightwiki",
+      "types": ["扩充"],
+      "guides": ["spin-wheel-guide"],
+      "qa": "PASS",
+      "url": "https://shiftatmidnightwiki.vercel.app/guides/spin-wheel-guide",
+      "verify": "200",
+      "commit": "9efb929e",
+      "words": 1823
+    },
+    {
+      "site": "dirttownwiki",
+      "types": ["新建站"],
+      "guides": [
+        "beginner-guide",
+        "controls-guide",
+        "grade-sticks-guide",
+        "machines-guide",
+        "money-guide",
+        "demo-walkthrough-guide",
+        "multiplayer-guide",
+        "faq"
+      ],
+      "qa": "PASS",
+      "url": "https://dirttownwiki.vercel.app",
+      "verify": "200",
+      "commit": "cc458814",
+      "words": 11800
+    }
+  ]
+}
