@@ -1,0 +1,5 @@
+# 原因：本案例以单个游戏为对象，词根只有 1 个；不套用「5–8 个词根」的多方向门槛。
+# 不用的写法：aces high（歧义：歌/电影/其他游戏）；payday（系列，混 Payday 2/3）；payday aces high wiki（品牌/站点词，不是词根）。
+# 官方全名 PAYDAY: Aces High 只用于 title/H1，不做扩词词干。
+词根	搜的人是谁	办什么事	官方名/备注
+payday aces high	VR 合作劫案玩家、Payday 系列粉丝、Quest 2/3 与 PC VR 玩家	先查发售/测试/Discord/VR 支持/跨平台/价格/评测，再查 heist、武器、技能、Aces	官方名 PAYDAY: Aces High；Steam appid 3456660；2026-11-05 发售；Fast Travel Games；VR co-op 1–4 人

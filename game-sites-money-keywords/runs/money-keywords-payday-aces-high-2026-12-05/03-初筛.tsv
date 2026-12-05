@@ -1,0 +1,79 @@
+候选词	决定	理由	并组到/备注
+payday aces high heists	保留	攻略核心；heists 是游戏主结构	并 maps / missions / levels / horizon / safe tutorial
+payday aces high weapons	保留	装备/武器是 Payday 核心需求	并 silencer / meta
+payday aces high characters	保留	角色/敌人/特殊敌人有搜索	并 enemies / bulldozer
+payday aces high masks	保留	面具/外观是 Payday 系列标志	并 kitty mask
+payday aces high tips	保留	攻略型高频词	并 tips and tricks / tutorial / difficulty / stealth
+payday aces high walkthrough	保留	流程攻略主词	并 safe tutorial（若 heists 不覆盖）
+payday aces high solo	保留	合作游戏里的高频问题「能不能单人」	并 single player / can you play solo
+payday aces high crossplay	保留	VR 跨平台是核心购买问题	并 vr / quest 2 / quest 3 / meta quest / psvr2 / ps5 / platforms / cross platform / is multiplayer
+payday aces high quest 3	保留	设备特定问题，Quest 3 是主 VR 设备	并 quest 2 / meta quest 3 / quest 3 review（review 另并入评测）
+payday aces high price	保留	购买问句（价格/免费/多少钱），可按规则保留	并 cost / free / will it be free / how much
+payday aces high review	保留	评测/值不值，购买决策词	并 rating / metacritic / is it good / is it worth it / vr review
+payday aces high player count	保留	数据工具意图（在线/热度）	并 steam charts
+payday aces high mods	保留	工具/Mod 意图	-
+payday aces high skills	保留观察	站内已有页，但谷歌下拉 0 条；不删，留待第 5 步验证	skills-progression
+payday aces high the aces	保留观察	站内已有页，但谷歌下拉 0 条；不删，留待第 5 步验证	the-aces
+payday aces high cheats	保留（风险）	合规风险词，保留在表内标风险，不进默认押注	-
+payday aces high promo code	保留（风险）	可能是促销/兑换码，标风险	-
+payday aces high apk	保留（风险）	APK/侧载风险，标风险	-
+payday aces high free download	保留（风险）	盗版风险，标风险	-
+payday aces high key	保留（风险）	Key 站/激活码风险	-
+payday aces high steam key	保留（风险）	同上	-
+payday aces high release date	划掉	资讯词，官方/Steam 已覆盖，发售即失效	-
+payday aces high release	划掉	同上	-
+payday aces high release time	划掉	同上	-
+payday aces high vr release date	划掉	同上	-
+payday aces high early access	划掉	资讯词	-
+payday aces high beta	划掉	测试资讯，生命周期短	-
+payday aces high closed beta	划掉	同上	-
+payday aces high open beta	划掉	同上	-
+payday aces high playtest	划掉	测试资讯，Discord/Steam 已覆盖	-
+payday aces high open playtest	划掉	同上	-
+payday aces high meta playtest	划掉	同上	-
+payday aces high vr playtest	划掉	同上	-
+payday aces high playtest date	划掉	同上	-
+payday aces high playtest sign up	划掉	同上	-
+how to join payday aces high playtest	划掉	同上	-
+payday aces high discord	划掉	社区入口，不做内容页	-
+payday aces high vr discord	划掉	同上	-
+payday aces high twitter	划掉	社区	-
+payday aces high twitch	划掉	社区	-
+payday aces high steam	划掉	平台词，找商店	-
+payday aces high steamdb	划掉	数据平台，非内容需求	-
+payday aces high com	划掉	品牌/官网	-
+payday aces high wiki	划掉	品牌词，搜的是 wiki 本身	-
+payday aces high website	划掉	品牌/官网	-
+payday aces high logo	划掉	品牌素材	-
+payday aces high news	划掉	资讯	-
+payday aces high trailer	划掉	资讯	-
+payday aces high gameplay	划掉	资讯/视频	-
+payday aces high update	划掉	资讯	-
+payday aces high roadmap	划掉	资讯	-
+payday aces high free heists roadmap	划掉	资讯	-
+payday aces high dlc	划掉	资讯	-
+payday aces high voice actors	划掉	资讯	-
+payday aces high developer	划掉	资讯	-
+payday aces high devs	划掉	资讯	-
+payday aces high engine	划掉	资讯	-
+payday aces high game engine	划掉	资讯	-
+payday aces high soundtrack	划掉	资讯	-
+payday aces high ost	划掉	资讯	-
+payday aces high original soundtrack	划掉	资讯	-
+payday aces high demo	划掉	资讯/测试	-
+payday aces high test	划掉	资讯/测试	-
+payday aces high play test	划掉	资讯/测试	-
+payday aces high direct	划掉	语义不明	-
+payday ace is high	划掉	同义变体，合并到主词	-
+is payday aces high canon	划掉	解释/品牌，并入 FAQ 即可	faq
+is payday aces high official	划掉	同上	faq
+is payday aces high an official payday game	划掉	同上	faq
+payday aces high vs payday 2 vr	划掉	对比词，先不做	-
+highest scoring aces	划掉	歧义：不是游戏	-
+high aces score	划掉	歧义：不是游戏	-
+highest scoring aces of all time	划掉	歧义：不是游戏	-
+highest scoring jet ace	划掉	歧义：不是游戏	-
+how many aces in chase the ace	划掉	歧义：不是游戏	-
+does ace do payday loans	划掉	歧义：贷款品牌	-
+does ace payday loans check credit	划掉	歧义：贷款品牌	-
+does ace cash express do payday loans	划掉	歧义：贷款品牌	-
