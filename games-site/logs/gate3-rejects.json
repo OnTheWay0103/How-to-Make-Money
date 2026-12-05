@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-12-04T13:56:00.879Z",
+  "updatedAt": "2026-12-05T13:02:18.741Z",
   "rejects": {
     "autoimmune": {
       "name": "Auto Immune",
@@ -121,6 +121,11 @@
       "name": "Business Simulator",
       "reason": "撞名（2026-12-04 21:00 人工扫词表）：词表分散在 Roblox / Hotel Business Simulator / Parking Tycoon / Motel Business Simulator / Online Business Simulator 3 / Cash is King / simlife 等至少 8 款同名或近名游戏；指向 Steam appid 3098060（2026-11-25 发售）的仅 business simulator 2026 少数几条，且与 2020 年 Wenay Studio 同名作混淆。135 独立词/34 攻略型严重虚高，无法据词填 8 页，闸门3 不过",
       "rejectedAt": "2026-12-04T13:55:26.227Z"
+    },
+    "horseracingmanager": {
+      "name": "horseracingmanager",
+      "reason": "撞名：59 独立词以年份变体与移动/旧作词为主（2019/2021/2024/2025 download、cheats、online、jobs、salary、breeding 多为 2018 移动版与 2003 Cyanide 版），SERP 'Horse Racing Manager wiki' 首位是同名移动版 Fandom（horseracingmanager.fandom.com），指向 Steam appid 2740170 的干净攻略词不足；闸门3兜底排除",
+      "rejectedAt": "2026-12-05T13:02:18.740Z"
     }
   }
 }

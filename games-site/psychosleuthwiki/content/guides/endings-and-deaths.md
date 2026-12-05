@@ -1,0 +1,86 @@
+---
+title: "Psycho-Sleuth Endings and Deaths: Every Bad End Explained"
+description: "Psycho-Sleuth's endings and deaths: how HP game overs work, the achievement-linked bad endings in chapters 1, 3 and 4, and how to avoid missing them."
+category: "Endings"
+version: "1.0"
+updated: "2026-12-05"
+keywords: ["psycho sleuth all deaths", "psycho sleuth bad endings", "psycho sleuth multiple endings", "psycho sleuth game over", "psycho sleuth achievements", "psycho sleuth ending guide"]
+related:
+  - chapter-structure
+  - characters-guide
+  - beginner-guide
+  - debate-and-truth-reconstruction
+sources:
+  - tier: "Official"
+    text: "Multiple Endings tag, punishments themed to the culprit's disorder, 13 Afflicted death game — Steam store page, https://store.steampowered.com/app/3432860/ (fetched 2026-12-05)"
+  - tier: "Community"
+    text: "HP penalties for wrong answers; reaching zero requires reloading a save; largely linear structure — NoisyPixel review, https://noisypixel.net/psycho-sleuth-review/ (fetched 2026-12-05)"
+  - tier: "Community"
+    text: "Perception-distorted cases and the consequences of trusting the wrong evidence — MonsterVine review, https://monstervine.com/2026/11/psycho-sleuth-review/ (fetched 2026-12-05)"
+  - tier: "Community"
+    text: "Chapter-by-chapter GAME OVER branches and four achievement-linked bad endings (Lena's Death, Paradox, Death of the Beloved, Death of Eirys) — Ludens Media, https://www.ludens.com.tw/psycho-sleuth-bad-endings/ (fetched 2026-12-05)"
+  - tier: "Community"
+    text: "Chapter 4 bad-ending triggers; save-before-choice advice — YekPeak, https://yekpeak.com/psycho-sleuth-chapter-four-walkthrough/ (fetched 2026-12-05)"
+  - tier: "Community"
+    text: "Five-chapter structure, 12 achievements and the November 18 chapter-select patch — WarpNav, https://warpnav.com/psycho-sleuth-game-guide (fetched 2026-12-05)"
+---
+
+# Psycho-Sleuth Endings and Deaths: Every Bad End Explained
+
+Psycho-Sleuth is a death game, so death is part of the design. The Steam page tags the game Multiple Endings, and the story resolves each chapter with a punishment shaped by the culprit's own disorder (Steam store page, fetched 2026-12-05). Alongside the main story, there are two distinct kinds of failure: losing a debate until your HP runs out, and choosing a branch that ends the chapter early.
+
+This guide separates those two systems, lists the bad-ending branches that community guides have documented, and explains how to avoid losing progress to them. It keeps culprits and solutions out of the text. Specific ending names and chapter placements are community-reported rather than official, because the game reveals them through play and the store page does not list them.
+
+## Two Kinds of Failure
+
+The first kind is mechanical. Debate Mode runs on an HP-style penalty: challenge a statement with the wrong evidence and you lose health, and if it reaches zero you have to reload a save (NoisyPixel, fetched 2026-12-05). This is not a story ending. It is a fail state, and the correct response is to load the save you made before the trial and try again with better evidence.
+
+The second kind is narrative. At certain points the game offers a choice to conclude, give up or act rashly, and choosing it produces a bad ending or a game over. Community guides consistently describe these branches as traps: the option that ends the chapter is usually the one that sounds decisive or expedient, while the safe option is the one that keeps investigating ([Community-reported]; Ludens Media; Common Sense Gamer, fetched 2026-12-05). The two systems feel different in play, and it helps to know which one you are in.
+
+## How the HP System Works
+
+HP in Psycho-Sleuth is a patience meter, not a combat stat. You lose it by presenting the wrong evidence or judging a statement incorrectly, and you do not regenerate it by exploring (NoisyPixel, fetched 2026-12-05). That means a sloppy debate can leave you unable to survive the next one, even if you understand the case.
+
+The practical rule is to save manually at the start of every trial and again before any prompt that sounds like a conclusion. The autosave is not enough, because the trap is saving after you have already spent most of your HP. Reviewers explicitly warn about getting stuck after saving with low HP (NoisyPixel), and the fix is simply to keep a clean save from before the debate.
+
+HP also changes how you should approach uncertainty. If you are not sure which clue answers a statement, re-read the testimony and the evidence descriptions rather than guessing. A guess costs HP; a few seconds of reading usually does not. The [Debate Mode guide](/guides/debate-and-truth-reconstruction) explains how to match evidence to statements more reliably.
+
+## The Achievement-Linked Bad Endings
+
+Community ending guides document four bad endings that are tied to Steam achievements. They are worth knowing about because they are missable and because they are the branches completionists most often overlook.
+
+**Lena's Death (Chapter 1).** The first chapter has a bad-ending choice connected to Lena, and it is one of the achievement-linked ends ([Community-reported]; Ludens Media, fetched 2026-12-05). It establishes early that the game will punish a rush to judgement, and it is the branch to watch for if you are trying to clear every ending.
+
+**Paradox (Chapter 3).** The third chapter has an achievement-linked bad end reported under the name Paradox ([Community-reported]; Ludens Media). It sits in the part of the game where the cases become more confident, so it is easy to walk into while trying to be clever.
+
+**Death of the Beloved (Chapter 4).** One of two chapter-four achievement endings. Community guides describe it as triggered by a choice during the chapter's emotional climax, involving the past and the central characters ([Community-reported]; YekPeak; Ludens Media, fetched 2026-12-05). It is the ending most likely to hit players emotionally rather than mechanically.
+
+**Death of Eirys (Chapter 4).** The second chapter-four achievement ending, reported as triggered by choosing to run during a specific sequence rather than staying and fighting ([Community-reported]; YekPeak). It is a branch point, not a debate failure, which is why saving before the choice matters.
+
+## The Ordinary Game Overs
+
+Not every bad end has an achievement. Community guides list several standard game overs that end the chapter without a trophy, including a wrong accusation in chapter two, allowing a character to leave in chapter three, and refusing the final selection in chapter five ([Community-reported]; Ludens Media; WarpNav, fetched 2026-12-05). These are the branches that cost time rather than completion percentage.
+
+The common thread is that they are all "stop investigating" choices. When the game offers you a way to shortcut the case, the safe move is almost always to keep going. If a prompt asks you to accuse, conclude, abandon or refuse, treat it as a fork and save first. If the chapter ends immediately, reload and take the other path.
+
+## How Many Achievements and Endings Are There?
+
+Community guides report twelve Steam achievements in total, with the four bad-ending achievements above among the missable ones ([Community-reported]; WarpNav, fetched 2026-12-05). The Steam page confirms Steam Achievements as a feature but does not enumerate them (Steam store page). Treat the exact count as community-reported rather than official, and check your own achievement list if you are chasing completion.
+
+A November 18, 2026 patch is reported to let chapter select grant prior S-ranks, which matters for cleanup ([Community-reported]; WarpNav). In practice, the efficient route is to finish the story once, then use chapter select to revisit the specific branch points rather than replaying whole chapters from scratch.
+
+## How to Avoid Missing Endings Without Spoiling Yourself
+
+The lowest-spoiler method is to save at the start of every chapter and before every prompt that sounds final, then play naturally. When a chapter ends in a way that feels abrupt, reload and look for the option that continues the investigation. That single habit catches most of the non-achievement game overs.
+
+For the achievement endings, the chapter-level guidance is enough: chapter one has a Lena-related branch, chapter three has Paradox, and chapter four has two branches tied to the past and to Eirys ([Community-reported]; Ludens Media; YekPeak). You do not need a full solution to reach them; you need a save before the choice and the willingness to pick the option that looks wrong. If you want the exact prompts, the community walkthroughs linked in the sources section list them, but they contain heavy spoilers.
+
+## Endings and the Story's Thesis
+
+The bad endings are not arbitrary. They tend to punish the same mistake the game's mysteries punish: trusting a surface explanation too quickly. A character who concludes before the evidence is complete, or who gives up when the truth is uncomfortable, gets an ending that reflects that failure. The good path is the one where Lyle keeps asking what the disorder is hiding.
+
+That is why the [cognitive disorders guide](/guides/cognitive-disorders-guide) and the [chapter structure guide](/guides/chapter-structure) are useful alongside this page. The endings are the story's argument about perception, and the mechanic is how that argument is made. If you understand the disorders and the five-round rhythm, the branch points stop feeling random and start feeling like the same lesson in a different form.
+
+## What to Read Next
+
+The [chapter structure guide](/guides/chapter-structure) explains where each round sits and what it is testing, and the [characters guide](/guides/characters-guide) covers who the endings involve. The [beginner guide](/guides/beginner-guide) explains the loop and the saving habits that prevent most game overs, and the [Debate Mode guide](/guides/debate-and-truth-reconstruction) helps you avoid losing HP in the first place. For release and platform facts, see the [platforms and release guide](/guides/platforms-and-release).

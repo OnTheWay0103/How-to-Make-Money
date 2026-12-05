@@ -592,4 +592,9 @@ export const SITES: SiteConfig[] = [
     propertyId: '567356198',
     gaId: 'G-SXN9QZT1ZY',
   },
+  {
+    name: 'Psycho-Sleuth Wiki',
+    propertyId: '567398514',
+    gaId: 'G-3EWFMPE4F5',
+  },
 ];
