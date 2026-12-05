@@ -1,0 +1,238 @@
+{
+  "slug": "revengeofthemage",
+  "game": "Revenge of the Mage",
+  "runs": [
+    {
+      "at": "2026-12-05T20:31:27.066Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 140,
+      "dedup": 83,
+      "valid": 17,
+      "independent": 17,
+      "variants": 0,
+      "noise": 66,
+      "noiseRate": 0.7952,
+      "anchorRate": 0.2048,
+      "newKeywords": 17
+    }
+  ],
+  "keywords": {
+    "revenge of the mage": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cheat",
+        "google_suggest:二阶:class",
+        "google_suggest:二阶:deck",
+        "google_suggest:二阶:review",
+        "google_suggest:二阶:trainer",
+        "google_suggest:后缀:boss",
+        "google_suggest:后缀:classes",
+        "google_suggest:后缀:reddit",
+        "google_suggest:后缀:release date",
+        "google_suggest:后缀:wiki",
+        "google_suggest:探针:ps5",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "revenge of the mage best class": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best",
+        "google_suggest:二阶:class",
+        "google_suggest:后缀:classes",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "revenge of the mage cheat engine": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cheat",
+        "google_suggest:二阶:cheats",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "revenge of the mage cheats": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cheat",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "revenge of the mage console": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "revenge of the mage game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:best",
+        "google_suggest:二阶:cheat",
+        "google_suggest:二阶:cheats",
+        "google_suggest:二阶:class",
+        "google_suggest:二阶:console",
+        "google_suggest:二阶:deck",
+        "google_suggest:二阶:gameplay",
+        "google_suggest:二阶:mods",
+        "google_suggest:二阶:review",
+        "google_suggest:二阶:steamdb",
+        "google_suggest:二阶:trainer",
+        "google_suggest:二阶:xbox",
+        "google_suggest:后缀:boss",
+        "google_suggest:后缀:classes",
+        "google_suggest:后缀:items",
+        "google_suggest:后缀:multiplayer",
+        "google_suggest:后缀:price",
+        "google_suggest:后缀:reddit",
+        "google_suggest:后缀:release date",
+        "google_suggest:后缀:wiki",
+        "google_suggest:探针:ps5",
+        "google_suggest:探针:steam",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "revenge of the mage gameplay": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "revenge of the mage mods": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "revenge of the mage multiplayer": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "revenge of the mage ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "revenge of the mage reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "revenge of the mage review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "revenge of the mage steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "revenge of the mage steam deck": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:deck",
+        "google_suggest:探针:steam",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "revenge of the mage steamdb": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "revenge of the mage trainer": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "revenge of the mage xbox": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-05T20:31:27.066Z"
+}

@@ -16,10 +16,36 @@
       "noiseRate": 1,
       "anchorRate": 0,
       "newKeywords": 0
+    },
+    {
+      "at": "2026-12-05T20:24:29.397Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 77,
+      "dedup": 31,
+      "valid": 1,
+      "independent": 1,
+      "variants": 0,
+      "noise": 30,
+      "noiseRate": 0.9677,
+      "anchorRate": 0.0323,
+      "newKeywords": 1
     }
   ],
-  "keywords": {},
+  "keywords": {
+    "bleeding nightmare 血に染まる悪夢": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    }
+  },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-13T20:19:31.454Z"
+  "updatedAt": "2026-12-05T20:24:29.397Z"
 }

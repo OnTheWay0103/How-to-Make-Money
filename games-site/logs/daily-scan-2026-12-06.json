@@ -1,0 +1,302 @@
+{
+  "scannedAt": "2026-12-05T20:34:39.941Z",
+  "unavailable": false,
+  "unavailableReason": null,
+  "window": {
+    "A": {
+      "min": 0,
+      "max": 21,
+      "since": "2026-12-05",
+      "until": "2026-12-26"
+    },
+    "B": {
+      "minAge": 30,
+      "maxAge": 180,
+      "since": "2026-06-08"
+    },
+    "C": {
+      "days": 30,
+      "since": "2026-11-05"
+    }
+  },
+  "filters": {
+    "minReviews": 10,
+    "eaMinReviews": 300,
+    "minWords": 20,
+    "minGuideWords": 15,
+    "preMinWords": 12,
+    "preMinGuideWords": 8,
+    "pLimit": 3
+  },
+  "counts": {
+    "fetched": 8766,
+    "pools": {
+      "A": 1246,
+      "B": 39,
+      "C": 1494
+    },
+    "typeRejected": {
+      "A": 2,
+      "B": 0,
+      "C": 18
+    },
+    "gate3Rejected": {
+      "A": 0,
+      "B": 3,
+      "C": 1,
+      "ttlDays": 30,
+      "slugs": [
+        "dirtybusiness",
+        "nazizombies",
+        "fish",
+        "applecrumble"
+      ]
+    },
+    "skipped": {
+      "built": 42,
+      "noDate": 0,
+      "tooFewReviews": 5632,
+      "outOfWindow": 134
+    },
+    "harvested": 20,
+    "rotation": {
+      "days": 5,
+      "first": 13,
+      "stale": 7,
+      "skipped": 17
+    },
+    "historical": 0,
+    "gate1Pass": 1,
+    "buildable": 1,
+    "serp": {
+      "applied": 0,
+      "blocked": 0,
+      "ttlDays": 30
+    },
+    "serpPreRejected": {
+      "A": 0,
+      "B": 7,
+      "C": 4,
+      "ttlDays": 30,
+      "slugs": [
+        "tyr",
+        "sandustry",
+        "openfront",
+        "funnelrunners",
+        "thelanternofthelaughlesssaint",
+        "cursemark",
+        "riftwizard3",
+        "findtheneedle",
+        "noblefates",
+        "bitcraftonline",
+        "blacksmithmaster"
+      ]
+    },
+    "eaState": {
+      "inEa": 39,
+      "exited": 32,
+      "unknown": 0
+    }
+  },
+  "buildQueue": [
+    {
+      "name": "Dirt Town",
+      "appid": 5275590,
+      "slug": "dirttown",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-12-04",
+      "ageDays": 1,
+      "daysToRelease": -1,
+      "reviews": 618,
+      "words": 100,
+      "guideWords": 28,
+      "guideShare": 26.7,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "dirttown.wiki",
+          "status": "000",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "dirttown.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "dirttownwiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "lifecycle": {
+        "verdict": "长期候选",
+        "green": [
+          "多人/合作/在线PvP",
+          "模拟/经营/沙盒"
+        ],
+        "red": [],
+        "unchecked": [
+          "更新频率（News 接口不可达）",
+          "Build/职业/卡组深度（商店页无此字段，需人工判）",
+          "评测是否集中首月（无历史评测曲线）"
+        ],
+        "newsDays": null,
+        "dlc": 0,
+        "multiplayer": true,
+        "workshop": false
+      },
+      "detail": {
+        "genres": [
+          "Indie",
+          "Simulation",
+          "Early Access"
+        ],
+        "movies": 1,
+        "shots": 10,
+        "developers": [
+          "Skyturns"
+        ],
+        "publishers": [
+          "Skyturns"
+        ]
+      }
+    }
+  ],
+  "nearMiss": [
+    {
+      "name": "Armory Keeper",
+      "slug": "armorykeeper",
+      "eaState": null,
+      "reviews": 185,
+      "words": 16,
+      "guideWords": 16,
+      "guideShare": 100,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 16<20"
+    },
+    {
+      "name": "Lost Bitcoin",
+      "slug": "lostbitcoin",
+      "eaState": null,
+      "reviews": 280,
+      "words": 86,
+      "guideWords": 7,
+      "guideShare": 8,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 7<15"
+    },
+    {
+      "name": "Revenge of the Mage",
+      "slug": "revengeofthemage",
+      "eaState": null,
+      "reviews": 187,
+      "words": 17,
+      "guideWords": 3,
+      "guideShare": 17.6,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 17<20"
+    },
+    {
+      "name": "Ashes of the Singularity II",
+      "slug": "ashesofthesingularityii",
+      "eaState": null,
+      "reviews": 625,
+      "words": 21,
+      "guideWords": 2,
+      "guideShare": 9.5,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 2<15"
+    },
+    {
+      "name": "No Such Person",
+      "slug": "nosuchperson",
+      "eaState": null,
+      "reviews": 376,
+      "words": 56,
+      "guideWords": 1,
+      "guideShare": 1.8,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 1<15"
+    },
+    {
+      "name": "Dawn of Defense",
+      "slug": "dawnofdefense",
+      "eaState": null,
+      "reviews": 397,
+      "words": 27,
+      "guideWords": 1,
+      "guideShare": 3.7,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 1<15"
+    },
+    {
+      "name": "Horns of Deliverance",
+      "slug": "hornsofdeliverance",
+      "eaState": "in-ea",
+      "reviews": 300,
+      "words": 15,
+      "guideWords": 1,
+      "guideShare": 6.7,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 15<20"
+    },
+    {
+      "name": "Last Bake",
+      "slug": "lastbake",
+      "eaState": null,
+      "reviews": 126,
+      "words": 15,
+      "guideWords": 1,
+      "guideShare": 6.7,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 15<20"
+    },
+    {
+      "name": "Mayday Airways",
+      "slug": "maydayairways",
+      "eaState": null,
+      "reviews": 229,
+      "words": 11,
+      "guideWords": 1,
+      "guideShare": 9.1,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "词不足 11<20"
+    },
+    {
+      "name": "Grand Theft Timeline",
+      "slug": "grandthefttimeline",
+      "eaState": null,
+      "reviews": 185,
+      "words": 38,
+      "guideWords": 0,
+      "guideShare": 0,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 0<15"
+    }
+  ]
+}

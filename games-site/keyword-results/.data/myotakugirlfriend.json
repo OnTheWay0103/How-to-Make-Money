@@ -16,6 +16,21 @@
       "noiseRate": 0.2,
       "anchorRate": 0.8,
       "newKeywords": 8
+    },
+    {
+      "at": "2026-12-05T20:25:22.889Z",
+      "locale": "en",
+      "requests": 26,
+      "failures": 0,
+      "raw": 45,
+      "dedup": 10,
+      "valid": 8,
+      "independent": 8,
+      "variants": 0,
+      "noise": 2,
+      "noiseRate": 0.2,
+      "anchorRate": 0.8,
+      "newKeywords": 0
     }
   ],
   "keywords": {
@@ -27,7 +42,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-15",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-12-06",
       "variantOf": null
     },
     "my otaku girlfriend": {
@@ -36,15 +51,15 @@
       "sources": [
         "google_suggest:二阶:anime",
         "google_suggest:二阶:cast",
+        "google_suggest:后缀:co op",
         "google_suggest:后缀:demo",
-        "google_suggest:后缀:map",
         "google_suggest:后缀:multiplayer",
         "google_suggest:后缀:price",
         "google_suggest:品牌+game",
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-15",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-12-06",
       "variantOf": null
     },
     "my otaku girlfriend anime": {
@@ -52,8 +67,8 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:cast",
+        "google_suggest:后缀:co op",
         "google_suggest:后缀:demo",
-        "google_suggest:后缀:map",
         "google_suggest:后缀:multiplayer",
         "google_suggest:后缀:price",
         "google_suggest:品牌+game",
@@ -61,7 +76,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-15",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-12-06",
       "variantOf": null
     },
     "my otaku girlfriend film": {
@@ -71,7 +86,7 @@
         "google_suggest:二阶:cast"
       ],
       "firstSeen": "2026-11-15",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-12-06",
       "variantOf": null
     },
     "my otaku girlfriend game": {
@@ -81,7 +96,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-15",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-12-06",
       "variantOf": null
     },
     "my otaku girlfriend manga": {
@@ -89,15 +104,15 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:anime",
+        "google_suggest:后缀:co op",
         "google_suggest:后缀:demo",
-        "google_suggest:后缀:map",
         "google_suggest:后缀:multiplayer",
         "google_suggest:后缀:price",
         "google_suggest:品牌+game",
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-15",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-12-06",
       "variantOf": null
     },
     "my otaku girlfriend movie": {
@@ -106,15 +121,15 @@
       "sources": [
         "google_suggest:二阶:anime",
         "google_suggest:二阶:cast",
+        "google_suggest:后缀:co op",
         "google_suggest:后缀:demo",
-        "google_suggest:后缀:map",
         "google_suggest:后缀:multiplayer",
         "google_suggest:后缀:price",
         "google_suggest:品牌+game",
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-15",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-12-06",
       "variantOf": null
     },
     "my otaku girlfriend trailer": {
@@ -123,19 +138,19 @@
       "sources": [
         "google_suggest:二阶:anime",
         "google_suggest:二阶:cast",
+        "google_suggest:后缀:co op",
         "google_suggest:后缀:demo",
-        "google_suggest:后缀:map",
         "google_suggest:后缀:multiplayer",
         "google_suggest:后缀:price",
         "google_suggest:品牌+game",
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-15",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-12-06",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-14T20:13:57.598Z"
+  "updatedAt": "2026-12-05T20:25:22.889Z"
 }
