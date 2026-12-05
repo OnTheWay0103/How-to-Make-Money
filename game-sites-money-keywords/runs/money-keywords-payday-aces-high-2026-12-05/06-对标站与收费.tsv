@@ -1,0 +1,12 @@
+站	做哪些词	收费方式	证据	备注
+paydaythegame.com	heists / characters / price	官方站；卖游戏/导流 Steam/Meta	官方 Aces High 页面；Cloudflare 拦截直抓，按 SERP 标题确认	官方内容免费，收入来自游戏销售
+store.steampowered.com	price / crossplay / heists	商店；游戏 $24.99	Steam appid 3456660；SERP 第 1/2	无广告，卖游戏
+meta.com	price / characters / heists	Quest 商店；游戏 $24.99	Meta 体验页；SERP 多条	无广告，卖游戏
+payday.fandom.com	characters / heists	免费 wiki + 广告	Fandom 页面；Cloudflare 拦截直抓，按 SERP 确认	广告变现，行业常规
+vrcricketguy.com	heists / roadmap	免费博客 + affiliate + sponsored	首页出现 affiliate 1、sponsored 5	2023-08-02（1221 天），老站
+allvirtualreality.com	weapons / tips / walkthrough	免费教程 + Amazon affiliate + subscribe	首页 Amazon 2、subscribe 2；教程页「How to Move and Turn」「How to Pick Up and Shoot Guns」	2013-11-11（4772 天），老站
+roadtovr.com	tips / solo / review	免费新闻/评测 + 广告 + subscribe	首页 adsbygoogle 2、subscribe 1	2012 年注册，大媒体
+uploadvr.com	crossplay / review	免费评测 + Amazon affiliate + sponsored + subscribe	评测页 Amazon 2、sponsored 1、subscribe 39	2014 年注册，大媒体
+player.gg	characters / price	未核价；页面未检出 adsbygoogle/affiliate	SERP 第 5/5	年龄未知，不当新站
+vrdb.app	crossplay / price	免费数据库 + affiliate + Amazon	vrdb 页面 affiliate 2、Amazon 1	2019-12-12
+aof.gg	price	免费游戏库 + affiliate + Amazon + Fanatical	页面 affiliate 1、Amazon 2、Fanatical 2	年龄未知，不当新站

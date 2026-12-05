@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Money Keywords 候选词全表 — money-keywords-payday-aces-high-2026-12-05</title>
+<style>
+  :root { --bg:#f8fafc; --card:#ffffff; --line:#e2e8f0; --text:#0f172a; --muted:#64748b; --acc:#2563eb; }
+  * { box-sizing:border-box; }
+  body { margin:0; padding:20px 24px; font:14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); }
+  h1 { margin:0 0 6px; font-size:20px; }
+  .sub { color:var(--muted); margin-bottom:14px; font-size:13px; }
+  .bar { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin-bottom:14px; background:var(--card); padding:10px 12px; border:1px solid var(--line); border-radius:8px; }
+  .bar input { flex:1; min-width:220px; padding:6px 10px; border:1px solid #cbd5e1; border-radius:6px; font-size:13px; }
+  .pill { padding:5px 10px; border:1px solid #cbd5e1; border-radius:999px; background:#fff; cursor:pointer; font-size:12px; color:#334155; }
+  .pill.active { background:var(--acc); color:#fff; border-color:var(--acc); }
+  .count { margin-left:auto; font-size:12px; color:var(--muted); }
+  .wrap { overflow-x:auto; background:var(--card); border:1px solid var(--line); border-radius:8px; }
+  table { width:100%; border-collapse:collapse; font-size:13px; }
+  th, td { padding:8px 10px; border-bottom:1px solid var(--line); text-align:left; vertical-align:top; }
+  th { position:sticky; top:0; background:#f1f5f9; cursor:pointer; user-select:none; white-space:nowrap; font-weight:600; }
+  th:hover { background:#e2e8f0; }
+  tr:hover td { background:#f8fafc; }
+  .tag-good { color:#15803d; font-weight:600; }
+  .tag-mid { color:#b45309; font-weight:600; }
+  .tag-warn { color:#b91c1c; font-weight:600; }
+</style>
+</head>
+<body>
+<h1>Money Keywords 候选词全表（money-keywords-payday-aces-high-2026-12-05）</h1>
+<div class="sub">点击任意表头可按数字或字母升降序排列；输入英文词、中文释义或状态可实时筛选。月搜索量为估算搜索次数，出价单位为美元。</div>
+<div class="bar">
+  <input id="q" type="search" placeholder="输入关键词、对标站、新词、极新待验等筛选…">
+  <button class="pill active" data-f="">全部</button>
+  <button class="pill" data-f="值得做">值得做</button>
+  <button class="pill" data-f="可以备选">可以备选</button>
+  <button class="pill" data-f="极新">极新待验</button>
+  <button class="pill" data-f="新词">新词</button>
+  <button class="pill" data-f="合规风险">有合规风险</button>
+  <span class="count" id="cnt"></span>
+</div>
+<div class="wrap">
+  <table id="tbl">
+    <thead><tr id="thead"></tr></thead>
+    <tbody id="tbody"></tbody>
+  </table>
+</div>
+<script>
+const HEADERS = ["关键词", "流量", "竞争", "付钱", "差别", "能做", "总分", "分档", "挑刺与反证"];
+const ROWS = [["payday aces high heists", "0", "1", "1", "0", "2", "4", "先放下", "官方/Steam/Fandom/AI 概览已覆盖；roadmap 官方说清；无缺口；流量 <100"], ["payday aces high weapons", "0", "2", "1", "0", "2", "5", "可以备选", "Fandom 有通用 Weapons 页 + 官方 + YouTube/AI 概览；Aces 专属数值表缺口存疑，无真人抱怨证据"], ["payday aces high characters", "0", "2", "1", "0", "2", "5", "可以备选", "Fandom The Aces + 官方 Meet the Aces 已覆盖角色/声优/定位；无数据库缺口"], ["payday aces high tips", "0", "2", "1", "0", "2", "5", "可以备选", "YouTube 多条 + allvirtualreality 教程 + AI 概览；没有文字清单，但视频/AI 已满足，无真人抱怨"], ["payday aces high walkthrough", "0", "2", "1", "0", "2", "5", "可以备选", "YouTube 多条 + AI 概览；搜索意图偏视频，没有文字页不等于缺口"], ["payday aces high solo", "0", "2", "1", "0", "2", "5", "可以备选", "AI 直答「可 solo + AI 队友」；YouTube 已覆盖 solo 路线；无文字页但不构成缺口"], ["payday aces high crossplay", "0", "2", "1", "0", "2", "5", "可以备选", "AI 直答「Quest 3/3S 与 PC VR 跨平台」；YouTube/Steam/UploadVR 已覆盖；无文字页但不构成缺口"], ["payday aces high price", "0", "1", "0", "0", "2", "3", "先放下", "Steam/Meta/官方/SteamDB + AI 直答 $24.99；无付费产品机会"]];
+let sortCol = -1, sortAsc = false, quickFilter = "";
+
+function numVal(s) {
+  if (s === null || s === undefined) return -Infinity;
+  const str = String(s).replace(/,/g, "").trim();
+  if (!str || str.includes("未知") || str.includes("没查") || str.includes("没收录")) return -Infinity;
+  const mRange = str.match(/(\d+(?:\.\d+)?)\s*(?:到|-|–|~)\s*(\d+(?:\.\d+)?)/);
+  if (mRange) return (parseFloat(mRange[1]) + parseFloat(mRange[2])) / 2;
+  const m = str.match(/-?\d+(?:\.\d+)?/);
+  return m ? parseFloat(m[0]) : -Infinity;
+}
+
+function render() {
+  const kw = document.getElementById("q").value.trim().toLowerCase();
+  let list = ROWS.filter(r => {
+    const joined = r.join(" ").toLowerCase();
+    if (kw && !joined.includes(kw)) return false;
+    if (quickFilter && !joined.includes(quickFilter.toLowerCase())) return false;
+    return true;
+  });
+  if (sortCol >= 0) {
+    const numericHits = list.filter(r => numVal(r[sortCol]) !== -Infinity).length;
+    const useNum = numericHits >= Math.max(1, list.length * 0.4);
+    list.sort((a, b) => {
+      if (useNum) {
+        const na = numVal(a[sortCol]), nb = numVal(b[sortCol]);
+        if (na !== nb) return sortAsc ? (na - nb) : (nb - na);
+      }
+      const sa = String(a[sortCol] || ""), sb = String(b[sortCol] || "");
+      return sortAsc ? sa.localeCompare(sb) : sb.localeCompare(sa);
+    });
+  }
+  const thead = document.getElementById("thead");
+  thead.innerHTML = "";
+  HEADERS.forEach((h, i) => {
+    const th = document.createElement("th");
+    const arrow = sortCol === i ? (sortAsc ? " ▲" : " ▼") : "";
+    th.textContent = h + arrow;
+    th.onclick = () => {
+      if (sortCol === i) sortAsc = !sortAsc;
+      else { sortCol = i; sortAsc = false; }
+      render();
+    };
+    thead.appendChild(th);
+  });
+  const tbody = document.getElementById("tbody");
+  tbody.innerHTML = "";
+  list.forEach(r => {
+    const tr = document.createElement("tr");
+    r.forEach(cell => {
+      const td = document.createElement("td");
+      const txt = String(cell || "");
+      td.textContent = txt;
+      if (txt.includes("值得做")) td.className = "tag-good";
+      else if (txt.includes("可以备选") || txt.includes("极新")) td.className = "tag-mid";
+      else if (txt.includes("合规风险") || txt.includes("做烂") || txt.includes("扎堆")) td.className = "tag-warn";
+      tr.appendChild(td);
+    });
+    tbody.appendChild(tr);
+  });
+  document.getElementById("cnt").textContent = `显示 ${list.length} / 共 ${ROWS.length} 个候选词`;
+}
+
+document.getElementById("q").addEventListener("input", render);
+document.querySelectorAll(".pill").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll(".pill").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    quickFilter = btn.getAttribute("data-f") || "";
+    render();
+  });
+});
+render();
+</script>
+</body>
+</html>
