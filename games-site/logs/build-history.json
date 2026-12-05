@@ -2341,6 +2341,20 @@
       "pipeline": "daily-scan 12-03 gate1 100 indep / 35 guide -> SERP P=2 (horsesofhoofprintbayguide.wiki thick; Loftia P=3 skip, Engagement gate-3 name collision) -> build 8 pages -> static/seo local exit 0 -> deploy HTTP 200 -> seo live exit 0 -> dashboard redeployed + live",
       "qa": "QA quick PASS: 0 blocker; no template residue, no ca-pub; official Steam store+News as factual base, third-party guides as second source (recommend Steam reviews corroboration on future pages); ad zones + GSC property pending human ledger",
       "ga4": "G-6JW0V4Y8RC"
+    },
+    {
+      "game": "DIRT TOWN",
+      "date": "2026-12-06",
+      "genre": "Physics-based heavy-machinery sandbox / sim (Skyturns; Early Access 2026-12-04)",
+      "template": "wiki-base via new-site.mjs",
+      "mode": "new (daily-scan 12-06 C pool #1 -> SERP re-check P=1)",
+      "guidesAdded": 8,
+      "guides": 8,
+      "words": 11800,
+      "deployed": true,
+      "pipeline": "daily-scan 12-06 C #1 Dirt Town appid 5275590 (D+1, 618 reviews, 100 indep / 28 guide) -> SERP P=1 (dirttowngame.wiki thick 134 URL; no Fandom/Game8/Fextralife/wiki.gg hub) -> 8 pages -> build 21 pages -> seo local exit 0 -> deploy HTTP 200 -> 11 routes 200 H1=1 -> sitemap 16 URL -> seo live exit 0",
+      "qa": "QA quick PASS: 0 blocker; no residue, no ca-pub; every guide has Official source; host/join, dedicated servers, crossplay, mods, demo availability, console/DLC marked Unconfirmed; ad zones + GSC property pending human ledger",
+      "ga4": "G-9S6HQHK4V9"
     }
   ],
   "knownIssues": [

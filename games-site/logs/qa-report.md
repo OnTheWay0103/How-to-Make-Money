@@ -66,3 +66,25 @@
 2. 本机 Steam 商店与 API 全天超时，官方原文取自已记录的 2026-11-28 逐字读取，非本轮重拉。
 3. seo-check 的 canonical 与 title/description 长度 WARN 按 2026-10-29 决定继续不处理。
 4. 部署脚本 `vercel inspect` 取不到生产别名，但生产 URL 200 且内容正确；未把未知写成已验证。
+
+---
+
+# QA 报告 — 2026-12-06（04:00 轮，新建站 quick）
+
+## 1. dirttownwiki — 新建站（8 篇）
+
+**结论：PASS（附 🟡 广告位/GSC 待人工，不阻断）**
+
+- **选品链路**：`daily-scan 2026-12-06` C 池 #1 Dirt Town（appid 5275590，D+1，618 评测，独立词 100 / 攻略型 28，P_探测 0）。主 Agent SERP 复核：`dirttowngame.wiki` 为厚站（sitemap 134 URL / 54 攻略），无 Fandom/Game8/Fextralife/wiki.gg 专属 hub，`P = max(0,1) = 1 < 3` → 过闸 2；已 `serp-verdict --set dirttown --p 1` 回写 30 天。类型 `sim`，生命周期「长期候选」（绿灯：多人/合作、模拟经营沙盒）。
+- **来源面**：每页 ≥2 源且 ≥1 官方（Steam 商店页 O1）；社区/媒体为 dirttowngame.wiki（键位/机器/价格/合约/demo 坐标）、GrindNStrat（grade sticks）、NineWiki（新手流程/联机分工/18 成就）、AUTOMATON（demo 反响/雪地图路线图）、gry-online、IndieDB。`keyword-results/dirttown-{matrix,sources}.md` 逐页记录。
+- **诚实标注**：host/join 步骤、专用服务器、跨平台（Steam↔macOS）、mod/Workshop、demo 上线后是否仍可下载、主机版/DLC 一律 `[Unconfirmed]`；未编造补丁号、DLC、移动版。Steam 官方 news feed 本轮为空 → 不引用任何补丁说明。
+- **格式**：8 篇 1,286–1,796 词（合计 ≈11,800），title 44–55、description 142–159、首段 50–59 词、H1=1、`related`/`sources` 块状数组；`lint-guides` 0 error / 0 warn。
+- **模板残留**：其他游戏名 / placeholder / TODO grep 全 none；无 `ca-pub`；GA 组件读 `SITE_CONFIG`（G-9S6HQHK4V9）。
+- **基建**：`pnpm build` exit 0（21 静态页，8 攻略预渲染）；`seo-check --site` exit 0（ERROR 0 / WARN 3）；部署 HTTP 200；线上 `/`、`/faq`、`/tier-list` 与 8 篇攻略共 11 路由 200 且 H1=1；sitemap 16 URL（8 攻略 + 8 静态）；`seo-check --live` exit 0（ERROR 0 / WARN 14）；dashboard 注册 exit 0；GA4 G-9S6HQHK4V9 / property 567525453；飞书人工表已补 GA4 两列。
+
+**🟡 警告（不阻断）**
+
+1. **广告位两 zone 空**：唯一入口是飞书「站点台账(人工)2026-12」两列，20:00 回填脚本注入后重跑 `check-ad-slots --live`；本轮未编造广告代码。
+2. **GSC 属性**：新站属性需人工在建（验证文件 `public/google12f8715471cef7b7.html` 已在位）；建好后 `gsc-submit-sitemaps.mjs` 自动补提交。
+3. 2 条 `P-INTERNAL`（controls 1 条、grade-sticks 2 条内链，建议 ≥3）与 canonical / 静态页 description 长度属已知延迟 WARN，按 2026-10-29 决定不处理。
+4. 竞品 `dirttowngame.wiki` 很厚，按闸门 2 的 `P=1 < 3` 仍然建站；后续靠 D+30/D+60 的 GSC 留存验证，不用单站预期收入加码。

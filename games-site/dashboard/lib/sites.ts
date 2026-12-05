@@ -597,4 +597,9 @@ export const SITES: SiteConfig[] = [
     propertyId: '567398514',
     gaId: 'G-3EWFMPE4F5',
   },
+  {
+    name: 'Dirt Town Wiki',
+    propertyId: '567525453',
+    gaId: 'G-9S6HQHK4V9',
+  },
 ];

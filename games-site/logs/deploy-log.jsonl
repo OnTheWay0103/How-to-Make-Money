@@ -745,3 +745,5 @@
 {"ts":"2026-12-05T21:11:53+0800","site":"psychosleuthwiki","commit":"uncommitted","status":"ok","url":"https://psychosleuthwiki.vercel.app"}
 {"ts":"2026-12-05T23:13:35+0800","site":"psychosleuthwiki","commit":"29f64138","status":"ok","url":"https://psychosleuthwiki.vercel.app"}
 {"ts":"2026-12-06T04:08:04+0800","site":"shiftatmidnightwiki","commit":"792761fc","status":"ok","url":"https://shiftatmidnightwiki.vercel.app"}
+{"ts":"2026-12-06T04:42:55+0800","site":"dirttownwiki","commit":"8a17afa0","status":"fail","url":"https://dirttownwiki.vercel.app"}
+{"ts":"2026-12-06T04:44:27+0800","site":"dirttownwiki","commit":"8a17afa0","status":"ok","url":"https://dirttownwiki.vercel.app"}
