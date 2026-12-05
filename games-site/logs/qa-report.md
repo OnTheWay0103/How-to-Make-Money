@@ -42,3 +42,27 @@
 **🟡 警告（不阻断）**
 1. **广告位缺**（global/SocialBar、guide/NativeBanner 均无 ID）：人工活，唯一入口是飞书「站点台账(人工)」两列，20:00 sync-ledger-manual 回填并部署；本轮未编造 ID。
 2. 全球上线日（2026-09-15）与 Steam 上线日（2026-11-18）不同：站点 schema 用全球上线日，FAQ 同时解释两者，与扫描的 D+15（Steam 口径）不冲突。
+
+---
+
+# QA 报告 — 2026-12-06（04:00 轮，quick）
+
+> 范围：本轮扩充 1 站（shiftatmidnightwiki）。全量审计未到期。
+
+## 1. shiftatmidnightwiki — 扩充 `spin-wheel-guide`
+
+**结论：PASS（附 🟡 警告，不阻断）**
+
+- **需求来源可追溯**：Overheard 对 12 场 Twitch 直播的试玩分析（104 条问题）中，转盘相关 5 条：back-room roulette 难找且开局锁定、赌博机吃掉治疗用 token、货币/奖励不清、外观穿戴不清、不会全损。站内 73 篇 guide 中 `roulette`/`lottery`/`gacha` 0 命中，`spin wheel` 仅两处引文/转述，判定无自噬。
+- **事实来源**：官方 1 条（Steam 公告 2026-02-23 原文 “The ‘Spin Wheel’: A game of chance has been installed in the break room.”）+ 社区 3 条（Overheard 直播分析、Thunderstore SpinWheelCustomizer、GameRant/SmartCDKeys/Niche Game Guides）+ 编辑整理 1 条。`keyword-results/` 未新增（扩充不写词表）。
+- **诚实标注**：约 5 token/次、$10 奖励、帽子集齐返还 token 均标 `[Community]`；解锁 shift、精确赔率、联机共享 token 池标 `[Unconfirmed]`；未把社区数值写成官方。
+- **格式**：title 54 字符、description 148 字符、首段 52 词、H1=1、正文 ≈1,823 词；`related` 块状数组（6 条，slug 全部存在）、`sources` 块状数组（5 条）。
+- **模板残留**：其他游戏名 / placeholder / TBD / XXX grep 均为 none。
+- **基建**：`pnpm build` exit 0（87 静态页，含 `/guides/spin-wheel-guide`）；`seo-check --site` exit 0（ERROR 0 / WARN 77，存量）；`check-ad-slots` exit 0；部署后线上 `GET /guides/spin-wheel-guide` HTTP 200、title 正确、H1=1、含 “Spin Wheel”/“break room”；`seo-check --live` exit 0（ERROR 0 / WARN 87）；`check-ad-slots --live` exit 0。
+
+**🟡 警告（不阻断，记录备查）**
+
+1. 转盘精确 token 成本、赔率、解锁班次无官方口径，页面按社区/未确认分级。
+2. 本机 Steam 商店与 API 全天超时，官方原文取自已记录的 2026-11-28 逐字读取，非本轮重拉。
+3. seo-check 的 canonical 与 title/description 长度 WARN 按 2026-10-29 决定继续不处理。
+4. 部署脚本 `vercel inspect` 取不到生产别名，但生产 URL 200 且内容正确；未把未知写成已验证。

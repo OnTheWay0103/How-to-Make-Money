@@ -1,4 +1,4 @@
-# SEO 修复清单 — 2026-12-04
+# SEO 修复清单 — 2026-12-05
 
 站点：shiftatmidnightwiki　模式：本地 + 线上
 ERROR 0 / WARN 87
