@@ -1,0 +1,7 @@
+page_id	page_type	primary_query	query_group	title	h1	priority	internal_links	required_features	source
+heists-maps	guide/hub	payday aces high heists	maps|missions|levels|horizon	PAYDAY: Aces High Heists & Maps	Heists & Maps	P0	weapons-gadgets|vr-platforms-crossplay	heist list + map checklist	03 heists
+weapons-gadgets	guide/tool	payday aces high weapons	silencer|meta	PAYDAY: Aces High Weapons & Gadgets	Weapons & Gadgets	P0	heists-maps|the-aces	weapon table + filter	03 weapons
+vr-platforms-crossplay	guide/faq	payday aces high crossplay	vr|quest 2|quest 3|psvr2|platforms	PAYDAY: Aces High Crossplay & VR Platforms	Crossplay & VR Platforms	P0	beginner-guide|co-op-multiplayer	platform matrix	03 crossplay
+price	faq/comparison	payday aces high price	cost|free|how much	PAYDAY: Aces High Price & Editions	Price & Editions	P1	review	price table	03 price
+review	guide	payday aces high review	rating|worth it|metacritic	PAYDAY: Aces High Review Roundup	Review Roundup	P1	price	score table	03 review
+skills-progression	guide	payday aces high skills	-	PAYDAY: Aces High Skills & Progression	Skills & Progression	P2 观察	the-aces	skill tree table	03 skills（下拉 0 条，待验证）
