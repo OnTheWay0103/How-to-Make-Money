@@ -1008,5 +1008,15 @@
       "hash": "26314e960036",
       "deployedAt": "2026-12-05T02:30:54.576Z"
     }
+  },
+  "psychosleuthwiki": {
+    "global": {
+      "hash": "a39deb508cdf",
+      "deployedAt": "2026-12-05T15:13:35.097Z"
+    },
+    "guide": {
+      "hash": "e97fe8c14411",
+      "deployedAt": "2026-12-05T15:13:35.097Z"
+    }
   }
 }
