@@ -3,8 +3,12 @@
   "rows": [
     {
       "site": "shiftatmidnightwiki",
-      "types": ["扩充"],
-      "guides": ["spin-wheel-guide"],
+      "types": [
+        "扩充"
+      ],
+      "guides": [
+        "spin-wheel-guide"
+      ],
       "qa": "PASS",
       "url": "https://shiftatmidnightwiki.vercel.app/guides/spin-wheel-guide",
       "verify": "200",
@@ -13,7 +17,9 @@
     },
     {
       "site": "dirttownwiki",
-      "types": ["新建站"],
+      "types": [
+        "新建站"
+      ],
       "guides": [
         "beginner-guide",
         "controls-guide",
@@ -29,6 +35,27 @@
       "verify": "200",
       "commit": "cc458814",
       "words": 11800
+    },
+    {
+      "site": "sailwindwiki",
+      "types": [
+        "新建站"
+      ],
+      "guides": [
+        "beginner-guide",
+        "navigation-guide",
+        "ships-guide",
+        "sails-rigging-guide",
+        "money-trading-guide",
+        "fishing-cooking-guide",
+        "mods-coop-guide",
+        "faq-guide"
+      ],
+      "qa": "PASS",
+      "url": "https://sailwindwiki.vercel.app",
+      "verify": "200",
+      "commit": "0c448f1d",
+      "words": 10395
     }
   ]
 }

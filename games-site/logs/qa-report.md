@@ -1,6 +1,28 @@
-# QA 报告 — 2026-12-04（04:00 轮，quick）
+# QA 报告 — 2026-12-06（21:00 轮，quick）
 
-> 范围：本轮扩充 1 站（shiftatmidnightwiki）。全量审计未到期。新建站队列见下方第 2 节（待 daily-scan 完成后补）。
+> 本轮：新建 sailwindwiki（8 篇）。上方 12-04 / 12-06 04:00 的扩充与体检记录保留在下方。
+
+## 0. sailwindwiki — 新建站（本轮，quick）
+
+**结论：PASS（附 🟡 警告，不阻断）**
+
+- **事实来源**：每页 ≥1 个 Official 来源（Steam 商店 / 1.0 新闻 / 0.29–0.41 patch notes）+ 社区交叉核验（Fandom / PCGamingWiki / Steam 讨论 / Nexus / namu.wiki）。矩阵与来源清单：`keyword-results/sailwind-matrix.md`、`keyword-results/sailwind-sources.md`。
+- **闸门 3 排除已落盘**：队列 #1 Paint the Town（词实为 Paint the Town Red，含 FH6 车查询）、#2 Magic Kingdom（词实为迪士尼乐园 rides/lightning lane）、#5 Worst Class Ever（70.3% 噪声、guide/wiki 后缀 0 条、无法填满 8 页）→ `logs/gate3-rejects.json`；#3 Sailwind P=1、#4 LYSSA P=1 结论回写 `logs/serp-verdicts.json`。
+- **诚实标注**：船价/容量/航速/鱼种纬度/贸易路线利润均标 [Community]；官方未公布的地图尺寸、通关时长在 FAQ 写 "not published"，未编数字；SailwindCoop 的版本要求明确警告 1.0 后可能失效。
+- **无编造 / 无残留**：其他游戏名与模板占位符 grep 均为 none；无 ca-pub；`deploy-wiki-site.sh` 的 lint 与 residue 检查通过。
+- **格式**：8 篇正文 1,202–1,430 词（seo-check 口径最低 1,177 词）；title 54–58 字符、description 142–155 字符、H1=1、related 均为块状列表、每篇 ≥3 条站内链接（ships 页已补到 3 条）。
+- **基建**：`pnpm build` exit 0（21 路由）；`seo-check` 本地与线上 ERROR 0；部署 HTTP 200；sitemap 16 条 URL；6 条抽样路由 200；dashboard 注册 ✓；GA4 `G-6PYYR6FXX0` 已自动创建并回填飞书人工表。
+
+**🟡 警告（不阻断，记录备查）**
+
+1. **广告位缺失**：`check-ad-slots --live` 报 global/SocialBar 与 guide/NativeBanner 均无 ID。这是人工活，唯一入口是飞书「站点台账(人工)」两列；本报告不编造广告代码，也未手改 zones 文件。
+2. **GSC 属性待建/验证**：`public/google12f8715471cef7b7.html` 已就位；属性建立并验证后，下一轮 `gsc-submit-sitemaps.mjs` 会自动提交 sitemap。
+3. canonical 与 title/description 长度 WARN 按 2026-10-29 决定继续不处理。
+4. SailwindCoop / DiamondMiner99 fork 的版本要求写于 1.0 之前（0.40 / 0.38），页面已明确提示需核对 1.0 兼容性。
+
+---
+
+> 范围：12-04 / 12-06 04:00 轮扩充 1 站（shiftatmidnightwiki）。全量审计未到期。新建站队列见下方第 2 节（待 daily-scan 完成后补）。
 
 ## 1. shiftatmidnightwiki — 扩充 `driver-flamez-guide`
 

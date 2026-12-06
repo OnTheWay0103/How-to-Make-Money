@@ -2355,6 +2355,20 @@
       "pipeline": "daily-scan 12-06 C #1 Dirt Town appid 5275590 (D+1, 618 reviews, 100 indep / 28 guide) -> SERP P=1 (dirttowngame.wiki thick 134 URL; no Fandom/Game8/Fextralife/wiki.gg hub) -> 8 pages -> build 21 pages -> seo local exit 0 -> deploy HTTP 200 -> 11 routes 200 H1=1 -> sitemap 16 URL -> seo live exit 0",
       "qa": "QA quick PASS: 0 blocker; no residue, no ca-pub; every guide has Official source; host/join, dedicated servers, crossplay, mods, demo availability, console/DLC marked Unconfirmed; ad zones + GSC property pending human ledger",
       "ga4": "G-9S6HQHK4V9"
+    },
+    {
+      "game": "SAILWIND",
+      "date": "2026-12-06",
+      "genre": "Realistic sailing simulator / open-world trading sim (Raw Lion Workshop; 1.0 released 2026-12-05)",
+      "template": "wiki-base via new-site.mjs",
+      "mode": "new (daily-scan 12-06 21:00 C pool #3; #1 Paint the Town / #2 Magic Kingdom gate3 brand-collision rejected)",
+      "guidesAdded": 8,
+      "guides": 8,
+      "words": 10395,
+      "deployed": true,
+      "pipeline": "daily-scan 21:00 C #3 Sailwind appid 1764530 (D+0, 1871 reviews, 211 indep / 64 guide) -> SERP P=1 (sailwind.fandom.com thick; PCGamingWiki technical not counted) -> 8 pages -> build 21 pages -> seo local exit 0 -> deploy HTTP 200 -> 6 routes 200 -> sitemap 16 URL -> seo live exit 0",
+      "qa": "QA quick PASS: no residue, no ca-pub, every guide has Official Steam source + community cross-check; ship stats/prices/latitudes labelled community; save paths from PCGamingWiki; mods version-matching warning explicit; ad zones + GSC property pending human ledger",
+      "ga4": "G-6PYYR6FXX0"
     }
   ],
   "knownIssues": [
@@ -2498,5 +2512,5 @@
       "note": "Go-Go Town! (8/1) — 无战斗类攻略，内容侧重生产链、工人 AI、经济与游客满意度"
     }
   },
-  "roundNote": "2026-12-03 04:00 轮：三池 A1358/B38/C1500 候选，采词 20，过闸1 3 可建 1。SERP 复核 Loftia P=3（loftiahq/loftians/loftiadex/loftiagame/eovant/bwiki 多专属厚站）跳过；Engagement 闸门3 撞名（engagement ring/marketing/Rules of Engagement，指本作近0）排除并落盘；Horses of Hoofprint Bay P=2 建站 8 篇 13,125 词。扩充 shiftatmidnightwiki +1（customer-stuck-duplicate-guide）。新建站广告位待人工台账、GSC 属性待验证。"
+  "roundNote": "2026-12-06 21:00 轮：三池 A1250/B40/C1529 候选，采词 20，过闸1 8 可建 8。SERP+闸3复核：Paint the Town（词实为 Paint the Town Red）、Magic Kingdom（词实为迪士尼乐园）、Worst Class Ever（70% 噪声、无攻略词）闸3排除并落盘；Sailwind P=1 建站 8 篇 10,395 词；LYSSA P=1 顺延明日。扩充名单仅 shiftatmidnightwiki（今日 04:00 已做 spin-wheel-guide）。新建站广告位与 GSC 属性待人工台账。"
 }

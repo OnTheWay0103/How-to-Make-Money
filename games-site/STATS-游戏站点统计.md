@@ -112,6 +112,7 @@
 | 101 | 🆕 paydayaceshighwiki | ❓ | 8 | paydayaceshighwiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 | 102 | 🆕 psychosleuthwiki | ❓ | 8 | psychosleuthwiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 | 103 | 🆕 dirttownwiki | ❓ | 8 | dirttownwiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
+| 104 | 🆕 sailwindwiki | ❓ | 8 | sailwindwiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 <!-- AUTO-END:overview-table -->
 
 ---
@@ -201,11 +202,11 @@
 <!-- AUTO-START:summary -->
 | 指标 | 数值 |
 |------|:--:|
-| **总站点数** | 103 |
-| **总攻略数** | 1592 |
-| **Vercel 部署** | 103/103 ✅ |
-| **GA4 已配置** | 103/103 |
-| **GSC 文件部署** | 103/103 ✅（账户级令牌，所有站共用同一文件） |
+| **总站点数** | 104 |
+| **总攻略数** | 1600 |
+| **Vercel 部署** | 104/104 ✅ |
+| **GA4 已配置** | 104/104 |
+| **GSC 文件部署** | 104/104 ✅（账户级令牌，所有站共用同一文件） |
 <!-- AUTO-END:summary -->
 
 | **Dashboard 注册** | 39/41（anomalypresidentwiki 本次已加入，PENDING；⚠️ doloctownwiki/sovereigntowerwiki 未注册 dashboard——预存在缺口，待主 Agent 补）；PENDING 待 GA4 Property 后补 propertyId：bombananawiki/crimsonmoonwiki/welcomeelderfieldwiki/fallentearwiki/anomalypresidentwiki |
