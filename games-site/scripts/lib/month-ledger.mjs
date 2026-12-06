@@ -17,6 +17,10 @@
  */
 
 import { execFileSync } from 'node:child_process';
+import fs from 'node:fs';
+import path from 'node:path';
+
+const ROOT = path.resolve(import.meta.dirname, '..', '..');
 
 export const BASE_TOKEN = 'Zl7cb6Bz9ajsPdsQRbRci1QZnkg';
 export const MONTH_RE = /^\d{4}-\d{2}$/;
@@ -273,5 +277,14 @@ export function siteDirOf(value, knownDirs = null) {
   const host = ledgerHost(value);
   if (!host) return '';
   if (knownDirs?.has(host)) return host; // 老口径：列里写的就是目录名
-  return host.replace(/\.vercel\.app$/, '');
+  const dir = host.replace(/\.vercel\.app$/, '');
+  if (knownDirs?.has(dir)) return dir;
+  if (fs.existsSync(path.join(ROOT, dir))) return dir;
+  /* 2026-12-07 加：台账里可能用不带 wiki 的短域名登记（如
+     `steclassbuilds.vercel.app` 实际目录是 `steclassbuildswiki`）。
+     精确目录不存在时回退到 `<dir>wiki`，仍不存在再按原值返回，
+     让调用方照常报「本地不存在的站点目录」。 */
+  const alt = `${dir}wiki`;
+  if (fs.existsSync(path.join(ROOT, alt))) return alt;
+  return dir;
 }
