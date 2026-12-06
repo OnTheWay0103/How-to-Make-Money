@@ -1048,5 +1048,15 @@
       "hash": "37950061550e",
       "deployedAt": "2026-12-06T23:28:26.414Z"
     }
+  },
+  "steclassbuildswiki": {
+    "global": {
+      "hash": "344fd62c2d0e",
+      "deployedAt": "2026-12-06T23:33:08.022Z"
+    },
+    "guide": {
+      "hash": "eeb2cd035dfd",
+      "deployedAt": "2026-12-06T23:33:08.022Z"
+    }
   }
 }

@@ -4,6 +4,6 @@ export const ADSTERRA_ZONES = {
     { name: "steclassbuildswiki-global", html: "<script data-cfasync=\"false\" src=\"https://bauval.org/14/b76a943d38a84136f405f82ed3b63af7\"></script>" },
   ],
   guide: [
-    { name: "steclassbuildswiki-guide", html: "<script async fetchpriority=\"high\" data-cfasync=\"false\" src=\"https://bauval.org/21/b9056d009633e0e56b236ff9229022f8\"></script><div id=\"container-b9056d009633e0e56b236ff9229022f8\"></div>" },
+    { name: "steclassbuildswiki-guide", html: "<script async fetchpriority=\"high\" data-cfasync=\"false\" src=\"https://bauval.org/21/b9056d009633e0e56b236ff9229022f8\"></script>\n<div id=\"container-b9056d009633e0e56b236ff9229022f8\"></div>" },
   ],
 } as const;
