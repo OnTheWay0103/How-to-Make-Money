@@ -1018,5 +1018,15 @@
       "hash": "e97fe8c14411",
       "deployedAt": "2026-12-05T15:13:35.097Z"
     }
+  },
+  "dirttownwiki": {
+    "global": {
+      "hash": "624e743e003f",
+      "deployedAt": "2026-12-06T00:35:00.718Z"
+    },
+    "guide": {
+      "hash": "b03282614475",
+      "deployedAt": "2026-12-06T00:35:00.718Z"
+    }
   }
 }
