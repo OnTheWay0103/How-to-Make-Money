@@ -1,6 +1,6 @@
 # Dressmaker Wiki（dressmakerwiki.vercel.app）弱页 — CTR 自参照
 
-- 数据窗口：2026-10-06 → 2026-11-02（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-11-07 → 2026-12-04（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算。
 - 筛选：曝光 ≥ 100；按平均排名分桶（1-3 / 4-10 / 11-20 / 21-50）；桶内少于 3 页一律「样本不足」不判定。
 - 判定：页面 CTR < 同桶中位数 × 0.5 → 改标题；倍数 = 本页 CTR ÷ 同桶中位数。
@@ -9,5 +9,9 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| （无符合条件的页） | — | — | — | — | — | — | — | — |
+| /guides/dressmaker-platforms-mac-console-mobile | 490 | 0 | 0.00% | 9.6 | 0.88% | 0.00 | dressmaker game on ps5 | 改 title/description |
+| /guides/dressmaker-grain-direction-bias-cut | 312 | 3 | 0.96% | 9.2 | 0.88% | 1.09 | dressmaker game bias | — |
+| /guides/dressmaker-order-fails-quality-requirements | 249 | 2 | 0.80% | 7.8 | 0.88% | 0.91 | dressmaker max stat | — |
+| / | 109 | 1 | 0.92% | 16.8 | — | — | is dressmaker multiplayer | 样本不足 |
+| /guides/dressmaker-fabric-guide | 102 | 2 | 1.96% | 8.7 | 0.88% | 2.22 | dressmaker fabrics | — |
 

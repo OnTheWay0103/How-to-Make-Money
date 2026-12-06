@@ -1,6 +1,6 @@
 # Grain Rot Wiki（grainrotwiki.vercel.app）弱页 — CTR 自参照
 
-- 数据窗口：2026-10-06 → 2026-11-02（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-11-07 → 2026-12-04（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算。
 - 筛选：曝光 ≥ 100；按平均排名分桶（1-3 / 4-10 / 11-20 / 21-50）；桶内少于 3 页一律「样本不足」不判定。
 - 判定：页面 CTR < 同桶中位数 × 0.5 → 改标题；倍数 = 本页 CTR ÷ 同桶中位数。
@@ -9,15 +9,12 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| / | 2312 | 24 | 1.04% | 8.2 | 1.26% | 0.82 | grain rot | — |
-| /guides/outpost-upgrade-guide | 650 | 7 | 1.08% | 7.5 | 1.26% | 0.85 | grain rot upgrades | — |
-| /guides/game-mechanics-systems-guide | 453 | 5 | 1.10% | 8.7 | 1.26% | 0.87 | grain rot | — |
-| /guides/elevator-modifiers-fuse-guide | 337 | 4 | 1.19% | 7.4 | 1.26% | 0.94 | grain rot elevator symbol meaning | — |
-| /guides/all-enemies-guide | 322 | 9 | 2.80% | 7.7 | 1.26% | 2.21 | grain rot enemies | — |
-| /guides/solo-guide | 224 | 3 | 1.34% | 8.1 | 1.26% | 1.06 | grain rot solo | — |
-| /guides/beginner-guide | 222 | 1 | 0.45% | 15.4 | — | — | grain rot | 样本不足 |
-| /guides/weapons-tools-guide | 168 | 4 | 2.38% | 7.5 | 1.26% | 1.88 | grain rot constructs | — |
-| /guides/how-to-repair-weapons-guide | 140 | 2 | 1.43% | 5.6 | 1.26% | 1.13 | grain rot repair items | — |
-| /guides/crafting-resources-guide | 128 | 2 | 1.56% | 8.0 | 1.26% | 1.24 | grain rot furniture | — |
-| /guides/multiplayer-matchmaking-guide | 127 | 1 | 0.79% | 7.3 | 1.26% | 0.62 | how many people can play grain rot | — |
+| / | 555 | 13 | 2.34% | 11.0 | — | — | grain rot | 样本不足 |
+| /guides/how-to-repair-weapons-guide | 426 | 7 | 1.64% | 5.6 | 1.64% | 1.00 | grain rot how to repair weapons | — |
+| /guides/elevator-modifiers-fuse-guide | 301 | 6 | 1.99% | 8.1 | 1.64% | 1.21 | grain rot elevator symbol meaning | — |
+| /guides/all-enemies-guide | 203 | 8 | 3.94% | 8.6 | 1.64% | 2.40 | grain rot enemies | — |
+| /guides/beginner-guide | 165 | 1 | 0.61% | 25.2 | — | — | grain rot | 样本不足 |
+| /guides/multiplayer-matchmaking-guide | 163 | 2 | 1.23% | 8.4 | 1.64% | 0.75 | grain rot player limit | — |
+| /guides/outpost-upgrade-guide | 147 | 2 | 1.36% | 9.7 | 1.64% | 0.83 | upgrade outpost | — |
+| /guides/solo-guide | 133 | 0 | 0.00% | 13.3 | — | — | grain rot solo | 样本不足 |
 

@@ -1,6 +1,6 @@
 # DragonSword Wiki（dragonswordwiki.vercel.app）弱页 — CTR 自参照
 
-- 数据窗口：2026-10-06 → 2026-11-02（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-11-07 → 2026-12-04（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算。
 - 筛选：曝光 ≥ 100；按平均排名分桶（1-3 / 4-10 / 11-20 / 21-50）；桶内少于 3 页一律「样本不足」不判定。
 - 判定：页面 CTR < 同桶中位数 × 0.5 → 改标题；倍数 = 本页 CTR ÷ 同桶中位数。
@@ -9,13 +9,14 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/hero-builds-guide | 1213 | 53 | 4.37% | 6.4 | 3.79% | 1.15 | dragonsword awakening ryza build | — |
-| /guides/leveling-guide | 1089 | 20 | 1.84% | 5.7 | 3.79% | 0.48 | dragonsword awakening max level | 改 title/description |
-| /guides/endgame-guide | 963 | 31 | 3.22% | 5.2 | 3.79% | 0.85 | dragonsword awakening tower of trials | — |
-| /guides/boss-guide | 501 | 22 | 4.39% | 4.9 | 3.79% | 1.16 | dragonsword awakening boss weakness | — |
-| /guides/team-compositions | 328 | 22 | 6.71% | 6.6 | 3.79% | 1.77 | dragonsword ryza team | — |
-| /guides/kalsion-guide | 180 | 5 | 2.78% | 5.9 | 3.79% | 0.73 | dragon sword awakening kalsion | — |
-| /guides/beginner-guide | 176 | 2 | 1.14% | 12.1 | — | — | dragonsword awakening guide | 样本不足 |
-| /guides/quest-guide | 174 | 8 | 4.60% | 7.6 | 3.79% | 1.21 | dragonsword awakening sudden missions | — |
-| /guides/system-requirements | 132 | 0 | 0.00% | 7.2 | 3.79% | 0.00 | dragon sword awakening requirements | 改 title/description |
+| /guides/team-compositions | 2001 | 89 | 4.45% | 6.2 | 2.71% | 1.64 | dragon sword awakening best team | — |
+| /guides/hero-builds-guide | 1430 | 54 | 3.78% | 6.7 | 2.71% | 1.39 | dragonsword awakening ryza build | — |
+| /guides/endgame-guide | 848 | 23 | 2.71% | 6.3 | 2.71% | 1.00 | dragonsword awakening tower of trials | — |
+| /guides/leveling-guide | 841 | 16 | 1.90% | 6.4 | 2.71% | 0.70 | dragonsword awakening max level | — |
+| /guides/boss-guide | 608 | 17 | 2.80% | 5.5 | 2.71% | 1.03 | dragonsword awakening ursula | — |
+| /guides/quest-guide | 499 | 15 | 3.01% | 9.5 | 2.71% | 1.11 | dragonsword awakening walkthrough | — |
+| /guides/kalsion-guide | 377 | 9 | 2.39% | 5.2 | 2.71% | 0.88 | kalsion | — |
+| /guides/beginner-guide | 171 | 1 | 0.58% | 18.9 | — | — | a sword summoned for a friend dragonsword awakening | 样本不足 |
+| /guides/system-requirements | 160 | 0 | 0.00% | 6.0 | 2.71% | 0.00 | dragonsword awakening system requirements | 改 title/description |
+| /guides/cerese-guide | 153 | 3 | 1.96% | 5.5 | 2.71% | 0.72 | dragonsword awakening cerese | — |
 

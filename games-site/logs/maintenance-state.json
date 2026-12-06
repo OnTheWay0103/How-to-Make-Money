@@ -164,7 +164,67 @@
       "lastProcessed": "2026-12-05",
       "lastTasks": 0,
       "lastGscStatus": "ok"
+    },
+    "dragonswordwiki": {
+      "lastProcessed": "2026-12-06",
+      "lastTasks": 3,
+      "lastGscStatus": "ok"
+    },
+    "dreadmoorwiki": {
+      "lastProcessed": "2026-12-06",
+      "lastTasks": 3,
+      "lastGscStatus": "ok"
+    },
+    "grainrotwiki": {
+      "lastProcessed": "2026-12-06",
+      "lastTasks": 1,
+      "lastGscStatus": "ok"
+    },
+    "dressmakerwiki": {
+      "lastProcessed": "2026-12-06",
+      "lastTasks": 6,
+      "lastGscStatus": "ok"
+    },
+    "fallentearwiki": {
+      "lastProcessed": "2026-12-06",
+      "lastTasks": 9,
+      "lastGscStatus": "ok"
+    },
+    "enshroudedwiki": {
+      "lastProcessed": "2026-12-06",
+      "lastTasks": 16,
+      "lastGscStatus": "ok"
+    },
+    "electoralcarnagewiki": {
+      "lastProcessed": "2026-12-06",
+      "lastTasks": 5,
+      "lastGscStatus": "ok"
+    },
+    "dwarfdelvewiki": {
+      "lastProcessed": "2026-12-06",
+      "lastTasks": 5,
+      "lastGscStatus": "ok"
+    },
+    "footballlifesimulatorwiki": {
+      "lastProcessed": "2026-12-06",
+      "lastTasks": 1,
+      "lastGscStatus": "ok"
+    },
+    "dirttownwiki": {
+      "lastProcessed": "2026-12-06",
+      "lastTasks": 0,
+      "lastGscStatus": "forbidden"
+    },
+    "doloctownwiki": {
+      "lastProcessed": "2026-12-06",
+      "lastTasks": 0,
+      "lastGscStatus": "ok"
+    },
+    "foundationgalacticfrontierwiki": {
+      "lastProcessed": "2026-12-06",
+      "lastTasks": 0,
+      "lastGscStatus": "ok"
     }
   },
-  "lastRun": "2026-12-05"
+  "lastRun": "2026-12-06"
 }
