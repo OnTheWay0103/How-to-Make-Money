@@ -1,0 +1,11 @@
+page_id	page_type	primary_query	query_group	title	h1	priority	internal_links	required_features	source
+class-builds	hub	starship troopers extermination class builds	best build|best loadout|classes|best class	Starship Troopers Extermination Class Builds (Current Patch)	Class Builds	P0	guardian-build|sniper-build|medic-build|weapon-tier-list	六职业对比表	03 class builds
+guardian-build	guide	starship troopers extermination guardian build	best guardian build	Starship Troopers Extermination Guardian Build	Guardian Build	P0	class-builds|weapon-tier-list	配装表	03 guardian
+sniper-build	guide	starship troopers extermination sniper build	-	Starship Troopers Extermination Sniper Build	Sniper Build	P0	class-builds|weapon-tier-list	配装表	03 sniper
+medic-build	guide	starship troopers extermination medic build	-	Starship Troopers Extermination Medic Build	Medic Build	P0	class-builds|weapon-tier-list	配装表	03 medic
+weapon-tier-list	tool	starship troopers extermination weapon tier list	weapons list|best weapons	Starship Troopers Extermination Weapon Tier List (Current Patch)	Weapon Tier List	P1	class-builds|guardian-build|sniper-build	当前版本 tier 表	03 weapon tier
+engineer-build	guide	starship troopers extermination engineer build	-	Starship Troopers Extermination Engineer Build	Engineer Build	P2	class-builds	配装表	03 engineer（第二版）
+ranger-build	guide	starship troopers extermination ranger build	-	Starship Troopers Extermination Ranger Build	Ranger Build	P2	class-builds	配装表	03 ranger（第二版）
+demolisher-build	guide	starship troopers extermination demolisher build	-	Starship Troopers Extermination Demolisher Build	Demolisher Build	P2	class-builds	配装表	03 demolisher（第二版）
+base-building	guide	starship troopers extermination base building	-	Starship Troopers Extermination Base Building Guide	Base Building	P2	class-builds	基地布局表	03 base building（第二版）
+bug-weak-spots	guide	starship troopers extermination bug weak spots	bug types|all bugs	Starship Troopers Extermination Bug Weak Spots	Bug Weak Spots	P2	weapon-tier-list	虫子弱点表	03 bug weak spots（第二版）
