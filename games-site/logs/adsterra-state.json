@@ -1028,5 +1028,15 @@
       "hash": "b03282614475",
       "deployedAt": "2026-12-06T00:35:00.718Z"
     }
+  },
+  "sailwindwiki": {
+    "global": {
+      "hash": "ba4300363fb1",
+      "deployedAt": "2026-12-06T15:00:30.631Z"
+    },
+    "guide": {
+      "hash": "de79d865b273",
+      "deployedAt": "2026-12-06T15:00:30.631Z"
+    }
   }
 }
