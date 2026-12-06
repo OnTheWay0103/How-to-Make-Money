@@ -16,6 +16,21 @@
       "noiseRate": 0.84,
       "anchorRate": 0.16,
       "newKeywords": 4
+    },
+    {
+      "at": "2026-12-06T20:38:36.063Z",
+      "locale": "en",
+      "requests": 27,
+      "failures": 0,
+      "raw": 99,
+      "dedup": 32,
+      "valid": 8,
+      "independent": 8,
+      "variants": 0,
+      "noise": 24,
+      "noiseRate": 0.75,
+      "anchorRate": 0.25,
+      "newKeywords": 4
     }
   ],
   "keywords": {
@@ -26,7 +41,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-07",
       "variantOf": null
     },
     "dps desktop pension squad build": {
@@ -37,7 +52,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-07",
       "variantOf": null
     },
     "dps desktop pension squad discord": {
@@ -48,7 +63,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-07",
       "variantOf": null
     },
     "dps desktop pension squad wiki": {
@@ -59,11 +74,56 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "dps desktop pension squad cheat": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cheat",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "dps desktop pension squad cheat engine": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cheat",
+        "google_suggest:二阶:engine",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "dps desktop pension squad guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:guide",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "dps desktop pension squad trainer": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:trainer",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-26T14:13:17.778Z"
+  "updatedAt": "2026-12-06T20:38:36.063Z"
 }

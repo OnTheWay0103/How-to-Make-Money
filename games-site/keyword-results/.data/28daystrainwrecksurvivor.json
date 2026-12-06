@@ -16,6 +16,21 @@
       "noiseRate": 0.7353,
       "anchorRate": 0.2647,
       "newKeywords": 18
+    },
+    {
+      "at": "2026-12-06T20:28:42.666Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 160,
+      "dedup": 65,
+      "valid": 17,
+      "independent": 17,
+      "variants": 0,
+      "noise": 48,
+      "noiseRate": 0.7385,
+      "anchorRate": 0.2615,
+      "newKeywords": 0
     }
   ],
   "keywords": {
@@ -28,7 +43,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-12-07",
       "variantOf": null
     },
     "28 days train wreck survivor crowbar location": {
@@ -41,7 +56,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-12-07",
       "variantOf": null
     },
     "28 days train wreck survivor game": {
@@ -51,7 +66,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-12-07",
       "variantOf": null
     },
     "28 days train wreck survivor gameplay": {
@@ -61,7 +76,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-12-07",
       "variantOf": null
     },
     "28 days train wreck survivor guide": {
@@ -73,7 +88,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-12-07",
       "variantOf": null
     },
     "28 days train wreck survivor moose": {
@@ -83,7 +98,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-12-07",
       "variantOf": null
     },
     "28 days train wreck survivor moose location": {
@@ -96,7 +111,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-12-07",
       "variantOf": null
     },
     "28 days train wreck survivor nintendo switch": {
@@ -117,7 +132,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-12-07",
       "variantOf": null
     },
     "28 days train wreck survivor reddit": {
@@ -127,7 +142,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-12-07",
       "variantOf": null
     },
     "28 days train wreck survivor review": {
@@ -137,7 +152,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-12-07",
       "variantOf": null
     },
     "28 days train wreck survivor review ps5": {
@@ -149,7 +164,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-12-07",
       "variantOf": null
     },
     "28 days train wreck survivor steam": {
@@ -159,17 +174,18 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-12-07",
       "variantOf": null
     },
     "28 days train wreck survivor tips": {
       "category": "Guide/Beginner",
       "pageType": "2 Beginner",
       "sources": [
-        "google_suggest:后缀:guide"
+        "google_suggest:后缀:guide",
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-12-07",
       "variantOf": null
     },
     "28 days train wreck survivor trophies": {
@@ -179,7 +195,7 @@
         "google_suggest:二阶:trophy"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-12-07",
       "variantOf": null
     },
     "28 days train wreck survivor trophy guide": {
@@ -193,7 +209,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-12-07",
       "variantOf": null
     },
     "28 days train wreck survivor walkthrough": {
@@ -205,7 +221,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-12-07",
       "variantOf": null
     },
     "28 days train wreck survivor wrench": {
@@ -215,11 +231,11 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-12-07",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-13T15:49:09.721Z"
+  "updatedAt": "2026-12-06T20:28:42.666Z"
 }

@@ -1,0 +1,87 @@
+{
+  "slug": "vibetrain",
+  "game": "Vibe Train",
+  "runs": [
+    {
+      "at": "2026-12-06T20:40:50.543Z",
+      "locale": "en",
+      "requests": 24,
+      "failures": 12,
+      "raw": 48,
+      "dedup": 37,
+      "valid": 5,
+      "independent": 5,
+      "variants": 0,
+      "noise": 32,
+      "noiseRate": 0.8649,
+      "anchorRate": 0.1351,
+      "newKeywords": 5
+    }
+  ],
+  "keywords": {
+    "roblox vibe train music": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:roblox"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "vibe train": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:music",
+        "google_suggest:二阶:roblox",
+        "google_suggest:二阶:station",
+        "google_suggest:后缀:codes",
+        "google_suggest:探针:skills"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "vibe train music": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:roblox",
+        "google_suggest:二阶:station",
+        "google_suggest:探针:skills"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "vibe train roblox": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:station",
+        "google_suggest:后缀:codes",
+        "google_suggest:探针:skills",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "vibe train station roblox": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:roblox",
+        "google_suggest:二阶:station",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-06T20:40:50.543Z"
+}

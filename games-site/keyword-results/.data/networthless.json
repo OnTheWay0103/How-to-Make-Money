@@ -1,0 +1,64 @@
+{
+  "slug": "networthless",
+  "game": "Net Worthless",
+  "runs": [
+    {
+      "at": "2026-12-06T20:31:25.145Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 187,
+      "dedup": 178,
+      "valid": 3,
+      "independent": 3,
+      "variants": 0,
+      "noise": 175,
+      "noiseRate": 0.9831,
+      "anchorRate": 0.0169,
+      "newKeywords": 3
+    }
+  ],
+  "keywords": {
+    "net worthless": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:best layout",
+        "google_suggest:后缀:guide",
+        "google_suggest:后缀:mods",
+        "google_suggest:后缀:release date",
+        "google_suggest:后缀:tier list",
+        "google_suggest:后缀:tips",
+        "google_suggest:探针:characters",
+        "google_suggest:探针:skills",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "net worthless game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "net worthless steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-06T20:31:25.145Z"
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "hellolove2binary",
+  "game": "HelloLove2:Binary",
+  "runs": [
+    {
+      "at": "2026-12-06T20:35:22.137Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 0,
+      "dedup": 0,
+      "valid": 0,
+      "independent": 0,
+      "variants": 0,
+      "noise": 0,
+      "noiseRate": 0,
+      "anchorRate": 0,
+      "newKeywords": 0
+    }
+  ],
+  "keywords": {},
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-06T20:35:22.137Z"
+}

@@ -1,0 +1,37 @@
+{
+  "slug": "goobies2",
+  "game": "Goobies 2",
+  "runs": [
+    {
+      "at": "2026-12-06T20:26:50.992Z",
+      "locale": "en",
+      "requests": 24,
+      "failures": 0,
+      "raw": 134,
+      "dedup": 94,
+      "valid": 1,
+      "independent": 1,
+      "variants": 0,
+      "noise": 93,
+      "noiseRate": 0.9894,
+      "anchorRate": 0.0106,
+      "newKeywords": 1
+    }
+  ],
+  "keywords": {
+    "goobies 2 release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-06T20:26:50.992Z"
+}

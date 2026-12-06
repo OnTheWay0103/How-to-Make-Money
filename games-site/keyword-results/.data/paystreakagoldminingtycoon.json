@@ -1,0 +1,36 @@
+{
+  "slug": "paystreakagoldminingtycoon",
+  "game": "Paystreak: A Gold Mining Tycoon",
+  "runs": [
+    {
+      "at": "2026-12-06T20:32:11.890Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 78,
+      "dedup": 24,
+      "valid": 1,
+      "independent": 1,
+      "variants": 0,
+      "noise": 23,
+      "noiseRate": 0.9583,
+      "anchorRate": 0.0417,
+      "newKeywords": 1
+    }
+  ],
+  "keywords": {
+    "paystreak a gold mining tycoon": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-06T20:32:11.890Z"
+}

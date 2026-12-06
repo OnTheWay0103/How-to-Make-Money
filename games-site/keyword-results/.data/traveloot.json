@@ -1,0 +1,46 @@
+{
+  "slug": "traveloot",
+  "game": "Traveloot",
+  "runs": [
+    {
+      "at": "2026-12-06T20:27:35.507Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 108,
+      "dedup": 107,
+      "valid": 2,
+      "independent": 2,
+      "variants": 0,
+      "noise": 105,
+      "noiseRate": 0.9813,
+      "anchorRate": 0.0187,
+      "newKeywords": 2
+    }
+  ],
+  "keywords": {
+    "traveloot game": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "traveloot steam": {
+      "category": "Weapons/Gear",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-06T20:27:35.507Z"
+}

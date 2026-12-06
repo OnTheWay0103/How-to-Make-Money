@@ -30,6 +30,21 @@
       "noiseRate": 0.9878,
       "anchorRate": 0.0122,
       "newKeywords": 1
+    },
+    {
+      "at": "2026-12-06T20:29:31.650Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 120,
+      "dedup": 109,
+      "valid": 3,
+      "independent": 3,
+      "variants": 0,
+      "noise": 106,
+      "noiseRate": 0.9725,
+      "anchorRate": 0.0275,
+      "newKeywords": 3
     }
   ],
   "keywords": {
@@ -42,9 +57,39 @@
       "firstSeen": "2026-11-26",
       "lastSeen": "2026-11-26",
       "variantOf": null
+    },
+    "dungeonbound game ai": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "dungeonbound game reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "dungeonbound game review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-26T14:17:51.604Z"
+  "updatedAt": "2026-12-06T20:29:31.650Z"
 }
