@@ -45,6 +45,15 @@ const CLASSES: Record<ClassKey, { role: string; priority: string; avoid: string;
   },
 };
 
+const CLASS_META: Record<ClassKey, { symbol: string; short: string; color: string }> = {
+  Ranger: { symbol: '➤', short: 'Move', color: '#22d3ee' },
+  Sniper: { symbol: '◎', short: 'Sightline', color: '#a78bfa' },
+  Demolisher: { symbol: '✹', short: 'Pressure', color: '#fb923c' },
+  Guardian: { symbol: '▣', short: 'Hold', color: '#4ade80' },
+  Engineer: { symbol: '⚒', short: 'Build', color: '#facc15' },
+  Medic: { symbol: '✚', short: 'Recover', color: '#f472b6' },
+};
+
 const JOB_TIPS: Record<JobKey, string> = {
   'Hold the asset': 'Anchor the shortest path to the asset. A quiet lane is not the same as a safe lane.',
   'Push the objective': 'Move with the objective, not ahead of it. The squad still needs someone covering the asset.',
@@ -65,6 +74,7 @@ export default function BuildPlanner() {
   const [copied, setCopied] = useState(false);
 
   const profile = CLASSES[cls];
+  const meta = CLASS_META[cls];
 
   const notes = useMemo(
     () =>
@@ -93,22 +103,44 @@ export default function BuildPlanner() {
 
   return (
     <div className="bg-[#0e1b20] border border-[#1d3038] rounded-xl p-5 md:p-7">
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-5">
-        <label className="block">
-          <span className="block text-xs uppercase tracking-wide text-gray-500 mb-2">Class</span>
-          <select
-            value={cls}
-            onChange={(e) => setCls(e.target.value as ClassKey)}
-            className="w-full bg-[#071013] border border-[#2a414b] rounded-lg px-3 py-2 text-sm text-white focus:outline-none focus:border-cyan-500"
-          >
-            {(Object.keys(CLASSES) as ClassKey[]).map((key) => (
-              <option key={key} value={key}>{key}</option>
-            ))}
-          </select>
-        </label>
+      <div className="mb-5">
+        <span className="block text-xs uppercase tracking-wide text-gray-500 mb-2">1. Pick a class</span>
+        <div className="grid grid-cols-2 sm:grid-cols-3 gap-2">
+          {(Object.keys(CLASSES) as ClassKey[]).map((key) => {
+            const m = CLASS_META[key];
+            const selected = key === cls;
+            return (
+              <button
+                key={key}
+                type="button"
+                onClick={() => setCls(key)}
+                aria-pressed={selected}
+                className="flex items-center gap-3 rounded-lg border px-3 py-2 text-left transition-colors"
+                style={{
+                  borderColor: selected ? m.color : '#2a414b',
+                  backgroundColor: selected ? `${m.color}14` : '#071013',
+                }}
+              >
+                <span
+                  className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-base font-bold"
+                  style={{ color: m.color, border: `1px solid ${m.color}80`, backgroundColor: `${m.color}18` }}
+                  aria-hidden="true"
+                >
+                  {m.symbol}
+                </span>
+                <span>
+                  <span className="block text-sm font-semibold text-white">{key}</span>
+                  <span className="block text-[11px] text-gray-400">{m.short}</span>
+                </span>
+              </button>
+            );
+          })}
+        </div>
+      </div>
 
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-5">
         <label className="block">
-          <span className="block text-xs uppercase tracking-wide text-gray-500 mb-2">Squad job</span>
+          <span className="block text-xs uppercase tracking-wide text-gray-500 mb-2">2. Squad job</span>
           <select
             value={job}
             onChange={(e) => setJob(e.target.value as JobKey)}
@@ -121,7 +153,7 @@ export default function BuildPlanner() {
         </label>
 
         <label className="block">
-          <span className="block text-xs uppercase tracking-wide text-gray-500 mb-2">Fight range</span>
+          <span className="block text-xs uppercase tracking-wide text-gray-500 mb-2">3. Fight range</span>
           <select
             value={range}
             onChange={(e) => setRange(e.target.value as RangeKey)}
@@ -135,7 +167,10 @@ export default function BuildPlanner() {
       </div>
 
       <div className="rounded-lg bg-[#071013] border border-[#2a414b] p-4">
-        <h3 className="text-white font-semibold mb-3">{cls} build checklist</h3>
+        <h3 className="text-white font-semibold mb-3 flex items-center gap-2">
+          <span style={{ color: meta.color }} aria-hidden="true">{meta.symbol}</span>
+          {cls} build checklist
+        </h3>
         <dl className="space-y-3 text-sm">
           <div>
             <dt className="text-cyan-400 text-xs uppercase tracking-wide mb-1">Role</dt>

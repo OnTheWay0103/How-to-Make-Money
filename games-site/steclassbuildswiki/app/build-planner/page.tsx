@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import BuildPlanner from '@/components/BuildPlanner';
+import ClassRoleMap from '@/components/ClassRoleMap';
 
 export const metadata: Metadata = {
   title: 'Starship Troopers Extermination Build Planner (Update 13)',
@@ -20,6 +21,10 @@ export default function BuildPlannerPage() {
       </p>
       <div className="inline-flex items-center gap-1 text-xs font-medium px-2 py-0.5 rounded bg-cyan-900/30 text-cyan-400 border border-cyan-800/50 mb-8">
         Update 13 · checked 2026-12-06 · exact gear depends on class progression
+      </div>
+
+      <div className="mb-8">
+        <ClassRoleMap />
       </div>
 
       <BuildPlanner />
