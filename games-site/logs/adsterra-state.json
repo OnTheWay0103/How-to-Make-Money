@@ -1038,5 +1038,15 @@
       "hash": "de79d865b273",
       "deployedAt": "2026-12-06T15:00:30.631Z"
     }
+  },
+  "boosterpackheroeswiki": {
+    "global": {
+      "hash": "ae74e685132c",
+      "deployedAt": "2026-12-06T23:28:26.414Z"
+    },
+    "guide": {
+      "hash": "37950061550e",
+      "deployedAt": "2026-12-06T23:28:26.414Z"
+    }
   }
 }
