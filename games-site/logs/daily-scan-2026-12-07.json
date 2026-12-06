@@ -1,0 +1,587 @@
+{
+  "scannedAt": "2026-12-06T20:41:22.626Z",
+  "unavailable": false,
+  "unavailableReason": null,
+  "window": {
+    "A": {
+      "min": 0,
+      "max": 21,
+      "since": "2026-12-06",
+      "until": "2026-12-27"
+    },
+    "B": {
+      "minAge": 30,
+      "maxAge": 180,
+      "since": "2026-06-09"
+    },
+    "C": {
+      "days": 30,
+      "since": "2026-11-06"
+    }
+  },
+  "filters": {
+    "minReviews": 10,
+    "eaMinReviews": 300,
+    "minWords": 20,
+    "minGuideWords": 15,
+    "preMinWords": 12,
+    "preMinGuideWords": 8,
+    "pLimit": 3
+  },
+  "counts": {
+    "fetched": 8491,
+    "pools": {
+      "A": 1263,
+      "B": 40,
+      "C": 1420
+    },
+    "typeRejected": {
+      "A": 3,
+      "B": 0,
+      "C": 21
+    },
+    "gate3Rejected": {
+      "A": 0,
+      "B": 3,
+      "C": 1,
+      "ttlDays": 30,
+      "slugs": [
+        "dirtybusiness",
+        "nazizombies",
+        "fish",
+        "applecrumble"
+      ]
+    },
+    "skipped": {
+      "built": 39,
+      "noDate": 0,
+      "tooFewReviews": 5426,
+      "outOfWindow": 128
+    },
+    "harvested": 20,
+    "rotation": {
+      "days": 5,
+      "first": 14,
+      "stale": 6,
+      "skipped": 16
+    },
+    "historical": 3,
+    "gate1Pass": 5,
+    "buildable": 5,
+    "serp": {
+      "applied": 1,
+      "blocked": 0,
+      "ttlDays": 30
+    },
+    "serpPreRejected": {
+      "A": 0,
+      "B": 6,
+      "C": 4,
+      "ttlDays": 30,
+      "slugs": [
+        "tyr",
+        "sandustry",
+        "openfront",
+        "funnelrunners",
+        "thelanternofthelaughlesssaint",
+        "riftwizard3",
+        "findtheneedle",
+        "noblefates",
+        "bitcraftonline",
+        "blacksmithmaster"
+      ]
+    },
+    "eaState": {
+      "inEa": 40,
+      "exited": 31,
+      "unknown": 0
+    }
+  },
+  "buildQueue": [
+    {
+      "name": "Flick",
+      "appid": 4450660,
+      "slug": "flick",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-11-19",
+      "ageDays": 17,
+      "daysToRelease": -17,
+      "reviews": 156,
+      "words": 288,
+      "guideWords": 68,
+      "guideShare": 23.2,
+      "P": 1.5,
+      "P_eff": 1.5,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "flick.wiki",
+          "status": "200",
+          "urls": 154,
+          "verdict": "厚",
+          "ageDays": 5
+        },
+        {
+          "domain": "flick.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "flickwiki.com",
+          "status": "200",
+          "urls": 1,
+          "verdict": "薄",
+          "ageDays": 4161
+        }
+      ],
+      "source": "C",
+      "lifecycle": {
+        "verdict": "长期候选",
+        "green": [
+          "有 DLC（2 个）",
+          "模拟/经营/沙盒"
+        ],
+        "red": [
+          "无多人/无工坊"
+        ],
+        "unchecked": [
+          "Build/职业/卡组深度（商店页无此字段，需人工判）",
+          "评测是否集中首月（无历史评测曲线）"
+        ],
+        "newsDays": 2,
+        "dlc": 2,
+        "multiplayer": false,
+        "workshop": false
+      },
+      "detail": {
+        "genres": [
+          "Adventure",
+          "Indie",
+          "Simulation"
+        ],
+        "movies": 3,
+        "shots": 13,
+        "developers": [
+          "Inqdrop Studios"
+        ],
+        "publishers": [
+          "Inqdrop Studios"
+        ]
+      }
+    },
+    {
+      "name": "LYSSA: Goddess of Rage",
+      "appid": 5096020,
+      "slug": "lyssagoddessofrage",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-12-04",
+      "ageDays": 2,
+      "daysToRelease": -2,
+      "reviews": 206,
+      "words": 76,
+      "guideWords": 40,
+      "guideShare": 52.6,
+      "P": 1,
+      "P_eff": 1,
+      "serp": {
+        "p": 1,
+        "checkedAt": "2026-12-06T13:52:40.347Z",
+        "note": "SERP: lyssa.wiki.gg 官方/社区 wiki（内容尚薄），无第二专属站；探测 1"
+      },
+      "probe": [
+        {
+          "domain": "lyssagoddessofrage.wiki",
+          "status": "200",
+          "urls": 44,
+          "verdict": "厚",
+          "ageDays": null
+        },
+        {
+          "domain": "lyssagoddessofrage.wiki.gg",
+          "status": "000",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "lyssagoddessofragewiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "lifecycle": {
+        "verdict": "长期候选",
+        "green": [
+          "多人/合作/在线PvP",
+          "模拟/经营/沙盒"
+        ],
+        "red": [],
+        "unchecked": [
+          "更新频率（上线不足 90 天，无法判定）",
+          "Build/职业/卡组深度（商店页无此字段，需人工判）",
+          "评测是否集中首月（无历史评测曲线）"
+        ],
+        "newsDays": 2,
+        "dlc": 0,
+        "multiplayer": true,
+        "workshop": false
+      },
+      "detail": {
+        "genres": [
+          "Action",
+          "Adventure",
+          "Massively Multiplayer",
+          "RPG",
+          "Strategy",
+          "Free To Play"
+        ],
+        "movies": 2,
+        "shots": 9,
+        "developers": [
+          "PANORAMIK GAMES LTD"
+        ],
+        "publishers": [
+          "PANORAMIK GAMES LTD"
+        ]
+      }
+    },
+    {
+      "name": "Dig Up",
+      "appid": 5595120,
+      "slug": "digup",
+      "pool": "A",
+      "eaState": null,
+      "releaseDate": "2026-12-06",
+      "ageDays": 0,
+      "daysToRelease": 0,
+      "reviews": 0,
+      "words": 131,
+      "guideWords": 33,
+      "guideShare": 25,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "digup.wiki",
+          "status": "000",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "digup.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "digupwiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "A",
+      "lifecycle": {
+        "verdict": "长期候选",
+        "green": [
+          "多人/合作/在线PvP",
+          "模拟/经营/沙盒"
+        ],
+        "red": [],
+        "unchecked": [
+          "更新频率（News 接口不可达）",
+          "Build/职业/卡组深度（商店页无此字段，需人工判）",
+          "评测是否集中首月（无历史评测曲线）"
+        ],
+        "newsDays": null,
+        "dlc": 0,
+        "multiplayer": true,
+        "workshop": false
+      },
+      "detail": {
+        "genres": [
+          "Casual",
+          "Indie",
+          "Simulation"
+        ],
+        "movies": 2,
+        "shots": 9,
+        "developers": [
+          "berkthedev"
+        ],
+        "publishers": [
+          "berkthedev"
+        ]
+      }
+    },
+    {
+      "name": "Booster Pack Heroes",
+      "appid": 4618570,
+      "slug": "boosterpackheroes",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-11-10",
+      "ageDays": 26,
+      "daysToRelease": -26,
+      "reviews": 2467,
+      "words": 63,
+      "guideWords": 17,
+      "guideShare": 27,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "boosterpackheroes.wiki",
+          "status": "000",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "boosterpackheroes.wiki.gg",
+          "status": "000",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "boosterpackheroeswiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "lifecycle": {
+        "verdict": "未定",
+        "green": [
+          "模拟/经营/沙盒"
+        ],
+        "red": [
+          "无多人/无工坊"
+        ],
+        "unchecked": [
+          "更新频率（上线不足 90 天，无法判定）",
+          "Build/职业/卡组深度（商店页无此字段，需人工判）",
+          "评测是否集中首月（无历史评测曲线）"
+        ],
+        "newsDays": 2,
+        "dlc": 1,
+        "multiplayer": false,
+        "workshop": false
+      },
+      "detail": {
+        "genres": [
+          "Casual",
+          "Strategy"
+        ],
+        "movies": 1,
+        "shots": 8,
+        "developers": [
+          "zup"
+        ],
+        "publishers": [
+          "Funday Games"
+        ]
+      }
+    },
+    {
+      "name": "FrontWars",
+      "appid": 4002270,
+      "slug": "frontwars",
+      "pool": "B",
+      "eaState": "in-ea",
+      "releaseDate": "2026-10-04",
+      "ageDays": 63,
+      "daysToRelease": -63,
+      "reviews": 304,
+      "words": 53,
+      "guideWords": 16,
+      "guideShare": 28.1,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "frontwars.wiki",
+          "status": "200",
+          "urls": 84,
+          "verdict": "厚",
+          "ageDays": null
+        },
+        {
+          "domain": "frontwars.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "frontwarswiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "B",
+      "lifecycle": {
+        "verdict": "长期候选",
+        "green": [
+          "多人/合作/在线PvP",
+          "在营 EA（有路线图）",
+          "模拟/经营/沙盒"
+        ],
+        "red": [],
+        "unchecked": [
+          "Build/职业/卡组深度（商店页无此字段，需人工判）",
+          "评测是否集中首月（无历史评测曲线）"
+        ],
+        "newsDays": 45,
+        "dlc": 0,
+        "multiplayer": true,
+        "workshop": false
+      },
+      "detail": {
+        "genres": [
+          "Massively Multiplayer",
+          "Strategy",
+          "Free To Play",
+          "Early Access"
+        ],
+        "movies": 1,
+        "shots": 5,
+        "developers": [
+          "Phoenix",
+          "VexxusArts"
+        ],
+        "publishers": [
+          "XTARZAN MEDIA SL"
+        ]
+      }
+    }
+  ],
+  "nearMiss": [
+    {
+      "name": "Grandma Left Me A Building",
+      "slug": "grandmaleftmeabuilding",
+      "eaState": null,
+      "reviews": 164,
+      "words": 16,
+      "guideWords": 16,
+      "guideShare": 100,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 16<20"
+    },
+    {
+      "name": "WORKS: Motorsport Factory",
+      "slug": "worksmotorsportfactory",
+      "eaState": "in-ea",
+      "reviews": 339,
+      "words": 26,
+      "guideWords": 5,
+      "guideShare": 19.2,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 5<15"
+    },
+    {
+      "name": "Shark Mart",
+      "slug": "sharkmart",
+      "eaState": null,
+      "reviews": 163,
+      "words": 40,
+      "guideWords": 4,
+      "guideShare": 9.5,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 4<15"
+    },
+    {
+      "name": "28 Days Train Wreck Survivor",
+      "slug": "28daystrainwrecksurvivor",
+      "eaState": null,
+      "reviews": 10,
+      "words": 17,
+      "guideWords": 4,
+      "guideShare": 23.5,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 17<20"
+    },
+    {
+      "name": "WE'RE ALL IN!",
+      "slug": "wereallin",
+      "eaState": null,
+      "reviews": 115,
+      "words": 93,
+      "guideWords": 2,
+      "guideShare": 1.9,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 2<15"
+    },
+    {
+      "name": "The Roast - Coffee Shop Simulator",
+      "slug": "theroastcoffeeshopsimulator",
+      "eaState": null,
+      "reviews": 169,
+      "words": 17,
+      "guideWords": 2,
+      "guideShare": 11.8,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 17<20"
+    },
+    {
+      "name": "DPS: Desktop Pension Squad",
+      "slug": "dpsdesktoppensionsquad",
+      "eaState": null,
+      "reviews": 2000,
+      "words": 8,
+      "guideWords": 2,
+      "guideShare": 25,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 8<20"
+    },
+    {
+      "name": "Traveloot",
+      "slug": "traveloot",
+      "eaState": null,
+      "reviews": 170,
+      "words": 2,
+      "guideWords": 2,
+      "guideShare": 100,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "词不足 2<20"
+    },
+    {
+      "name": "Zero Mass",
+      "slug": "zeromass",
+      "eaState": null,
+      "reviews": 166,
+      "words": 56,
+      "guideWords": 1,
+      "guideShare": 1.8,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 1<15"
+    },
+    {
+      "name": "Dungeon Munchies 2",
+      "slug": "dungeonmunchies2",
+      "eaState": "in-ea",
+      "reviews": 340,
+      "words": 7,
+      "guideWords": 0,
+      "guideShare": 0,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 7<20"
+    }
+  ]
+}

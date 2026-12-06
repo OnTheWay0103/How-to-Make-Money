@@ -98,5 +98,17 @@
   "maydayairways.wiki": {
     "createdAt": "2026-11-13T19:39:48.000Z",
     "checkedAt": "2026-12-05T20:14:31.870Z"
+  },
+  "flick.wiki": {
+    "createdAt": "2026-12-01T09:52:08.000Z",
+    "checkedAt": "2026-12-06T20:20:18.318Z"
+  },
+  "flickwiki.com": {
+    "createdAt": "2015-07-16T15:37:55.000Z",
+    "checkedAt": "2026-12-06T20:20:25.256Z"
+  },
+  "sharkmart.wiki": {
+    "createdAt": "2026-11-13T19:47:17.000Z",
+    "checkedAt": "2026-12-06T20:20:56.757Z"
   }
 }

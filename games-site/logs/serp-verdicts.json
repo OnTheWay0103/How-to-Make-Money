@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-12-06T13:52:40.440Z",
+  "updatedAt": "2026-12-06T20:42:14.323Z",
   "verdicts": {
     "callofdutymodernwarfare4": {
       "name": "Call of Duty: Modern Warfare 4",
@@ -425,9 +425,9 @@
     },
     "lyssagoddessofrage": {
       "name": "lyssagoddessofrage",
-      "note": "SERP: lyssa.wiki.gg 官方/社区 wiki（内容尚薄），无第二专属站；探测 1",
-      "checkedAt": "2026-12-06T13:52:40.347Z",
-      "p": 1
+      "note": "12-07 SERP: lyssa.wiki.gg 专属 wiki（官方认可、wiki.gg 平台，含新手/reboot/meta 指南）——厚站",
+      "checkedAt": "2026-12-06T20:42:14.263Z",
+      "p": 3
     },
     "paintthetown": {
       "name": "paintthetown",
@@ -446,6 +446,18 @@
       "note": "SERP: wikily.gg 专属 hub(1) + worst-class-ever.wiki ~17 页(0.5) + 多篇单页攻略；撞名噪声另见 gate3",
       "checkedAt": "2026-12-06T13:52:40.440Z",
       "p": 1.5
+    },
+    "boosterpackheroes": {
+      "name": "boosterpackheroes",
+      "note": "12-07 SERP: booster-pack-heroes.wiki 专属厚站(1) + tposegaming/IndiaTimes/gamerblurb 单篇(不计/薄)；探测 0",
+      "checkedAt": "2026-12-06T20:42:14.293Z",
+      "p": 1.5
+    },
+    "frontwars": {
+      "name": "frontwars",
+      "note": "12-07 SERP: frontwars-game.com（buildings/rules 专属参考）+ frontwarsio.com/database（专属武器库）各计厚站；官方 frontwars.org 不计",
+      "checkedAt": "2026-12-06T20:42:14.323Z",
+      "p": 2
     }
   }
 }

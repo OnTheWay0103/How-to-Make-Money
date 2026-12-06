@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-12-06T13:52:40.534Z",
+  "updatedAt": "2026-12-06T20:42:14.233Z",
   "rejects": {
     "autoimmune": {
       "name": "Auto Immune",
@@ -141,6 +141,16 @@
       "name": "worstclassever",
       "reason": "可写性：35 有效词绝大多数是通用短语（book/mobile/roblox/steamdb/worst characters ever），品牌锚定率 29.7%、噪声 70.3%；guide/wiki 后缀均 0 条；无法填满首批 8 页",
       "rejectedAt": "2026-12-06T13:52:40.534Z"
+    },
+    "flick": {
+      "name": "flick",
+      "reason": "撞名：288 独立词几乎全是通用词/他作——rainbow flick / drag flick（足球·曲棍球）、chick flick（电影）、dvd flick（软件）、blight flick（Dead by Daylight）、flick shot rogues（另一款游戏）、flick stick（手柄输入法）、dance flick（电影）；指向 Steam appid 4450660（bodycam 恐怖）的词极少，攻略型 68 属分类虚高",
+      "rejectedAt": "2026-12-06T20:42:14.203Z"
+    },
+    "digup": {
+      "name": "digup",
+      "reason": "撞名：131 独立词以在别处为主——dig up crossword clue（填字）、Misfits《dig up her bones》、Terraria「don't dig up」种子、MTG 卡、board game、ACNH/Core Keeper；指向 Steam appid 5595120（berkthedev 独立挖掘）的词极少，攻略型 33 属分类虚高",
+      "rejectedAt": "2026-12-06T20:42:14.233Z"
     }
   }
 }
