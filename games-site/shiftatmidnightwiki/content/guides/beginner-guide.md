@@ -1,6 +1,6 @@
 ---
-title: "Shift At Midnight Beginner Guide: How to Survive Your First Shift"
-description: "Complete beginner guide for Shift At Midnight. Learn how to survive your first shift with controls, the register, the NET database, stock quotas, and doppelganger encounters."
+title: "How to Play Shift At Midnight: Beginner's Guide to Night 1"
+description: "Learn how to play Shift At Midnight: controls, the register, ID checks, the NET Database, stocking, doppelganger tells, and how to survive your first shift."
 category: "Guides"
 version: "1.0"
 updated: "2026-11-04"

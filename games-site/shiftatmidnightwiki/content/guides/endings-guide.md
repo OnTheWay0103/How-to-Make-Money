@@ -1,6 +1,6 @@
 ---
-title: "Shift At Midnight Endings Guide: How to Get the True Ending"
-description: "How to get the True Ending in Shift At Midnight. All three endings explained — True Ending, Grave Decision, and Empty Home — the $250 personal cash requirement, whether to call Sheriff Clyde, and the ending achievements."
+title: "Shift At Midnight Endings: True Ending & All 3 Outcomes"
+description: "How to get the True Ending in Shift At Midnight: the $250 personal-cash rule, when to call Clyde, and what causes the Grave Decision and Empty Home endings."
 category: "Guides"
 version: "1.1"
 updated: '2026-08-25'

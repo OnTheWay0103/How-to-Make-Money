@@ -2,14 +2,37 @@
 title: "All Doppelgangers in Shift At Midnight: Complete List & How to Spot Each One"
 description: "Every doppelganger in Shift At Midnight and the tell that gives each one away. Tommy Delgado, Nathan Calloway, Agnes Wells, Harold Brant, Linda Carver and more — plus which shift each fake appears on."
 category: "Guides"
-version: "1.0"
-updated: "2026-11-04"
-keywords: ["shift at midnight all doppelgangers", "shift at midnight doppelganger list", "every doppelganger shift at midnight", "how to spot doppelgangers shift at midnight", "tommy delgado shift at midnight", "agnes wells shift at midnight"]
+version: "1.1"
+updated: "2026-12-07"
+keywords: ["shift at midnight all doppelgangers", "shift at midnight doppelganger list", "every doppelganger shift at midnight", "how to spot doppelgangers shift at midnight", "tommy delgado shift at midnight", "agnes wells shift at midnight", "shift at midnight herbert", "herbert the bear shift at midnight", "is herbert the bear a doppelganger"]
 related:
   - doppelganger-guide
   - story-walkthrough
   - enemy-bestiary
   - beginner-guide
+sources:
+  - tier: "Official"
+    title: "Steam store page — Shift At Midnight (app 3722330)"
+    url: "https://store.steampowered.com/app/3722330/Shift_At_Midnight/"
+    date: "2026-12-07 (fetched)"
+    text: "Official description establishes that some customers 'are not human and are in fact doppelgangers' and instructs players to 'execute on site if you think they are not human.' The store page does not name Herbert or the bear."
+  - tier: "Community"
+    title: "shiftatmidnight.wiki — customers & NPCs roster"
+    url: "https://shiftatmidnight.wiki/guide/customers/"
+    date: "2026-12-07 (fetched)"
+    text: "Identifies Herbert as a 'Talking bear.' States: 'Community reports he cannot be killed and does not trigger the Hunt if he runs off.'"
+  - tier: "Community"
+    title: "CheckpointGuides — Shift at Midnight all doppelgangers by night"
+    url: "https://checkpointguides.com/shift-at-midnight-all-doppelgangers-night-list/"
+    date: "2026-12-07 (fetched)"
+    text: "Lists Night 7 as 'Herbert | Doppelganger'."
+  - tier: "Community"
+    title: "AllThings.How — Every doppelganger across all 12 nights"
+    url: "https://allthings.how/shift-at-midnight-every-doppelganger-across-all-12-nights/"
+    date: "2026-12-07 (fetched)"
+    text: "Lists Herbert as a Night 7 doppelganger and names 'a well-mannered bear' as an example of an obvious fake."
+  - tier: "Editorial"
+    text: "The separation of confirmed facts from community claims, and the 'obvious fake' framing, are our own editorial work built on the sources above."
 ---
 
 ## The Complete Doppelganger List
@@ -69,7 +92,27 @@ Community walkthroughs (including our own [Story Walkthrough](/guides/story-walk
 
 ---
 
-## Named Doppelganger Profiles
+## Herbert the Bear: Is Herbert a Doppelganger?
+
+**Yes — Herbert is a doppelganger, and he is the talking bear.** Community rosters identify Herbert as the well-mannered, talking bear that appears on **Shift 7**: the same night the Dentist arrives, thieves try to skip payment, and the first Louisa Mari is a fake. The "the bear is also fake" note in the shift table above refers to him.
+
+Herbert is the rare fake whose tell does not hide in a contradiction. Most doppelgangers slip on a detail you have to dig out of the NET Database — a dead sister, a wrong-side tattoo, an impossible age. Herbert skips all of that. When a bear walks up to the register and acts like a customer, the tell is the species. It is an obvious fake, closer to the naked man rolling down the aisles than to Tommy Delgado's buried sister tell.
+
+### What the community agrees on (and what is still debated)
+
+- **Multiple rosters agree:** Herbert is a doppelganger on Night/Shift 7, and the tell is that he is a talking bear. Our own [Story Walkthrough](/guides/story-walkthrough) and the shift table above both place him on Shift 7.
+- **Community-reported behavior:** At least one community catalogue states Herbert **cannot be killed and does not trigger the Hunt if he runs off** — a few shots clear him without summoning the Entity. Treat this as player-reported, not an official rule.
+- **[Unconfirmed] exact tell details:** not every guide agrees on the fine print — at least one write-up assigns the talking-bear tell to a different customer — so treat the small details as unconfirmed and lean on the normal routine.
+
+The only part every source agrees on: **Herbert is a Shift 7 fake tied to the bear.** Beyond that, verify rather than assume.
+
+### How to handle Herbert
+
+1. **Treat the Shift 7 bear as a fake, not scenery.** A bear that walks in and shops is not a normal animal and not a prop — it is a doppelganger.
+2. **Do not abandon screening just because the tell is obvious.** If a bear-shaped customer roams off before you resolve it, community reports say it may not start the usual hunt — but do not rely on that to let a confirmed non-human walk free.
+3. **Cross-check before you shoot anything that is *not* a bear.** Shift 7 is built around name traps (the first Louisa Mari is the fake, the second is real). Read the database entry, then act.
+
+For the general method, read the [Doppelganger Guide](/guides/doppelganger-guide). For the rest of Shift 7's threats, the [Dentist Guide](/guides/dentist-guide) and the [Story Walkthrough](/guides/story-walkthrough) cover that night.
 
 The names below are the ones players look up most often. Each entry repeats the roster fact and adds the shift context from our [Story Walkthrough](/guides/story-walkthrough), so you know what else is happening on that night.
 
@@ -95,7 +138,7 @@ Anita Varma is listed as a fake on **Shift 5**, the first blood-rain night, alon
 
 ### Is the Bear a Doppelganger?
 
-**Yes — the bear on Shift 7 is fake.** It is not a customer at the register, but our [Enemy Bestiary](/guides/enemy-bestiary) classifies it as an infiltrator and says to treat it like a doppelganger. Shift 7 is already the busiest threat night in the campaign: the Dentist arrives, thieves try to skip payment, and the first Louisa Mari is a fake. Do not mistake the bear for scenery or for a normal animal.
+**Yes — the bear on Shift 7 is fake, and community rosters give that talking bear the name Herbert** (see the Herbert section above). It is not a customer at the register in the usual sense, but our [Enemy Bestiary](/guides/enemy-bestiary) classifies it as an infiltrator and says to treat it like a doppelganger. Shift 7 is already the busiest threat night in the campaign: the Dentist arrives, thieves try to skip payment, and the first Louisa Mari is a fake. Do not mistake the bear for scenery or for a normal animal.
 
 ## The Patterns Behind the List
 

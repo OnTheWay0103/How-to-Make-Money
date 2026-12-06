@@ -1,7 +1,7 @@
-# SEO 修复清单 — 2026-12-05
+# SEO 修复清单 — 2026-12-06
 
 站点：shiftatmidnightwiki　模式：本地 + 线上
-ERROR 0 / WARN 87
+ERROR 0 / WARN 83
 
 ## ERROR（必须修）
 
@@ -17,8 +17,6 @@ ERROR 0 / WARN 87
 | P-WORDS | shiftatmidnightwiki/content/guides/advanced-tactics.md | 1106 词，低于项目口径 1200 |
 | P-TITLE-LEN | shiftatmidnightwiki/content/guides/all-doppelgangers-list.md | title 76 字符（口径 40–60） |
 | P-DESC-LEN | shiftatmidnightwiki/content/guides/all-doppelgangers-list.md | description 200 字符（口径 140–160） |
-| P-TITLE-LEN | shiftatmidnightwiki/content/guides/beginner-guide.md | title 65 字符（口径 40–60） |
-| P-DESC-LEN | shiftatmidnightwiki/content/guides/beginner-guide.md | description 174 字符（口径 140–160） |
 | P-TITLE-LEN | shiftatmidnightwiki/content/guides/boss-tactics.md | title 74 字符（口径 40–60） |
 | P-DESC-LEN | shiftatmidnightwiki/content/guides/boss-tactics.md | description 217 字符（口径 140–160） |
 | P-WORDS | shiftatmidnightwiki/content/guides/boss-tactics.md | 1084 词，低于项目口径 1200 |
@@ -36,7 +34,6 @@ ERROR 0 / WARN 87
 | P-DESC-LEN | shiftatmidnightwiki/content/guides/endings-explained-guide.md | description 213 字符（口径 140–160） |
 | P-WORDS | shiftatmidnightwiki/content/guides/endings-explained-guide.md | 1025 词，低于项目口径 1200 |
 | P-LEAD-LEN | shiftatmidnightwiki/content/guides/endings-explained-guide.md | 首段 19 词（口径 40–60） |
-| P-DESC-LEN | shiftatmidnightwiki/content/guides/endings-guide.md | description 220 字符（口径 140–160） |
 | P-TITLE-LEN | shiftatmidnightwiki/content/guides/endless-mode-guide.md | title 65 字符（口径 40–60） |
 | P-DESC-LEN | shiftatmidnightwiki/content/guides/endless-mode-guide.md | description 185 字符（口径 140–160） |
 | P-TITLE-LEN | shiftatmidnightwiki/content/guides/enemy-bestiary.md | title 67 字符（口径 40–60） |
@@ -47,7 +44,6 @@ ERROR 0 / WARN 87
 | P-TITLE-LEN | shiftatmidnightwiki/content/guides/escape-routes.md | title 82 字符（口径 40–60） |
 | P-DESC-LEN | shiftatmidnightwiki/content/guides/escape-routes.md | description 180 字符（口径 140–160） |
 | P-WORDS | shiftatmidnightwiki/content/guides/escape-routes.md | 815 词，低于项目口径 1200 |
-| P-DESC-LEN | shiftatmidnightwiki/content/guides/faq-content.md | description 168 字符（口径 140–160） |
 | P-TITLE-LEN | shiftatmidnightwiki/content/guides/hunt-special-monsters-guide.md | title 73 字符（口径 40–60） |
 | P-DESC-LEN | shiftatmidnightwiki/content/guides/hunt-special-monsters-guide.md | description 200 字符（口径 140–160） |
 | P-WORDS | shiftatmidnightwiki/content/guides/hunt-special-monsters-guide.md | 845 词，低于项目口径 1200 |

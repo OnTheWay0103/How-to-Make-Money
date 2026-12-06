@@ -1,6 +1,6 @@
 ---
-title: "Shift At Midnight New Customers: 45 Added NPCs & Tells"
-description: "Shift At Midnight added 45 customers after launch: named faces from the Aug 20 and Sep 1 updates, the tell that exposes each fake, and what is unconfirmed."
+title: "Shift At Midnight New Customers: 45 NPCs & Their Tells"
+description: "All 45 customers added to Shift At Midnight after launch, the tell that exposes each doppelganger, and the names still unconfirmed as of the Sep 1 update."
 category: "Guides"
 version: "1.0"
 updated: "2026-11-11"

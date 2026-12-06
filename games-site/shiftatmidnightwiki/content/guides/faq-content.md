@@ -1,6 +1,6 @@
 ---
-title: "Shift At Midnight FAQ: Common Questions Answered"
-description: "Frequently asked questions about Shift At Midnight. Price, platforms, co-op, solo play, endings, Endless Mode, crossplay, system requirements, Xbox Game Pass, and more."
+title: "Shift At Midnight FAQ: Price, Co-op, Endings & More Answered"
+description: "Answers to the most common Shift At Midnight questions: price, platforms, co-op and crossplay, Game Pass, endings, Endless Mode, and system requirements."
 category: "Guides"
 version: "1.0"
 updated: '2026-10-31'
