@@ -224,7 +224,67 @@
       "lastProcessed": "2026-12-06",
       "lastTasks": 0,
       "lastGscStatus": "ok"
+    },
+    "ironnestwiki": {
+      "lastProcessed": "2026-12-07",
+      "lastTasks": 8,
+      "lastGscStatus": "ok"
+    },
+    "laceysflashgameswiki": {
+      "lastProcessed": "2026-12-07",
+      "lastTasks": 4,
+      "lastGscStatus": "ok"
+    },
+    "groundbranchwiki": {
+      "lastProcessed": "2026-12-07",
+      "lastTasks": 7,
+      "lastGscStatus": "ok"
+    },
+    "lowbudgetrepairswiki": {
+      "lastProcessed": "2026-12-07",
+      "lastTasks": 6,
+      "lastGscStatus": "ok"
+    },
+    "killerbeanwiki": {
+      "lastProcessed": "2026-12-07",
+      "lastTasks": 2,
+      "lastGscStatus": "ok"
+    },
+    "lightyearfrontierwiki": {
+      "lastProcessed": "2026-12-07",
+      "lastTasks": 4,
+      "lastGscStatus": "ok"
+    },
+    "graphitewiki": {
+      "lastProcessed": "2026-12-07",
+      "lastTasks": 16,
+      "lastGscStatus": "ok"
+    },
+    "justvolleyballwiki": {
+      "lastProcessed": "2026-12-07",
+      "lastTasks": 4,
+      "lastGscStatus": "ok"
+    },
+    "boosterpackheroeswiki": {
+      "lastProcessed": "2026-12-07",
+      "lastTasks": 0,
+      "lastGscStatus": "no-data"
+    },
+    "horsesofhoofprintbaywiki": {
+      "lastProcessed": "2026-12-07",
+      "lastTasks": 0,
+      "lastGscStatus": "ok"
+    },
+    "huntingsimulator3wiki": {
+      "lastProcessed": "2026-12-07",
+      "lastTasks": 1,
+      "lastGscStatus": "ok"
+    },
+    "legendofdefenderswiki": {
+      "lastProcessed": "2026-12-07",
+      "lastTasks": 0,
+      "lastGscStatus": "ok"
     }
   },
-  "lastRun": "2026-12-06"
+  "lastRun": "2026-12-07"
 }

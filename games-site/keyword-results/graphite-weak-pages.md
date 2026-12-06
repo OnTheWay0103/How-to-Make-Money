@@ -1,6 +1,6 @@
 # Graphite Wiki（graphitewiki.vercel.app）弱页 — CTR 自参照
 
-- 数据窗口：2026-10-06 → 2026-11-02（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-11-08 → 2026-12-05（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算。
 - 筛选：曝光 ≥ 100；按平均排名分桶（1-3 / 4-10 / 11-20 / 21-50）；桶内少于 3 页一律「样本不足」不判定。
 - 判定：页面 CTR < 同桶中位数 × 0.5 → 改标题；倍数 = 本页 CTR ÷ 同桶中位数。
@@ -9,6 +9,7 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| / | 186 | 4 | 2.15% | 5.7 | — | — | graphite wiki | 样本不足 |
-| /guides/builds-artifacts-guide | 101 | 0 | 0.00% | 9.3 | — | — | my artifacts stat stack infinity | 样本不足 |
+| / | 291 | 2 | 0.69% | 12.6 | 0.69% | 1.00 | graphite game | — |
+| /guides/builds-artifacts-guide | 119 | 0 | 0.00% | 11.8 | 0.69% | 0.00 | build artifacts | 改 title/description |
+| /guides | 118 | 2 | 1.69% | 17.0 | 0.69% | 2.47 | graphite wiki | — |
 

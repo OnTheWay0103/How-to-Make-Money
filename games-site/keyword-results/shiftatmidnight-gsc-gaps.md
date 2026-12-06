@@ -1,8 +1,8 @@
 # Shift At Midnight Wiki（shiftatmidnightwiki.vercel.app）GSC 缺口词
 
-- 数据窗口：2026-11-07 → 2026-12-04（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-11-08 → 2026-12-05（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
-- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 6 条、已有独立页 94 条、已有专门小节 15 条、只在正文提过 50 条。
+- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 6 条、已有独立页 97 条、已有专门小节 14 条、只在正文提过 48 条。
 
 > GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。
 
@@ -32,9 +32,7 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| shift at midnight herbert | 40 | 8.1 | all-doppelgangers-list |
 | shift at midnight deer man | 39 | 6.7 | antler-men-forest-folk-guide |
-| herbert shift at midnight | 39 | 8.0 | all-doppelgangers-list |
 | trey banks shift at midnight | 39 | 6.1 | new-customers-guide |
 | frank park shift at midnight | 28 | 6.8 | new-customers-guide |
 | shift at midnight why does the detective attack you | 28 | 7.3 | antler-men-forest-folk-guide |
