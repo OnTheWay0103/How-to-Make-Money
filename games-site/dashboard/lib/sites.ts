@@ -612,4 +612,9 @@ export const SITES: SiteConfig[] = [
     propertyId: '567606901',
     gaId: 'G-BBFE41SJF5',
   },
+  {
+    name: 'Booster Pack Heroes Wiki',
+    propertyId: '567571282',
+    gaId: 'G-P7YSY33KVB',
+  },
 ];
