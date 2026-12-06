@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-07",
+  "rows": [
+    {
+      "site": "shiftatmidnightwiki",
+      "types": ["扩充", "修正"],
+      "guides": [
+        "beginner-guide",
+        "endings-guide",
+        "new-customers-guide",
+        "faq-content",
+        "all-doppelgangers-list"
+      ],
+      "qa": "PASS",
+      "url": "https://shiftatmidnightwiki.vercel.app/guides/all-doppelgangers-list",
+      "verify": "200",
+      "commit": "bdd39b24"
+    },
+    {
+      "site": "boosterpackheroeswiki",
+      "types": ["新建站"],
+      "guides": [
+        "beginner-guide",
+        "relic-tier-list",
+        "best-relic-builds",
+        "unit-synergies",
+        "how-to-get-all-relics",
+        "boss-walkthrough-guide",
+        "achievements-guide",
+        "faq-guide"
+      ],
+      "qa": "PASS",
+      "url": "https://boosterpackheroeswiki.vercel.app/",
+      "verify": "200",
+      "commit": "9a182913",
+      "words": 14504
+    }
+  ]
+}
