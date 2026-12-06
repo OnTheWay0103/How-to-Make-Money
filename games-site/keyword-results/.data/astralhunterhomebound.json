@@ -1,0 +1,47 @@
+{
+  "slug": "astralhunterhomebound",
+  "game": "Astral Hunter: Homebound",
+  "runs": [
+    {
+      "at": "2026-12-06T13:38:18.769Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 88,
+      "dedup": 22,
+      "valid": 2,
+      "independent": 2,
+      "variants": 0,
+      "noise": 20,
+      "noiseRate": 0.9091,
+      "anchorRate": 0.0909,
+      "newKeywords": 2
+    }
+  ],
+  "keywords": {
+    "astral hunter homebound": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "astral hunter homebound steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-06T13:38:18.769Z"
+}

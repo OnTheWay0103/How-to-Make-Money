@@ -121,10 +121,127 @@
       "noiseRate": 1,
       "anchorRate": 0,
       "newKeywords": 0
+    },
+    {
+      "at": "2026-12-06T13:47:13.235Z",
+      "locale": "en",
+      "requests": 30,
+      "failures": 0,
+      "raw": 121,
+      "dedup": 68,
+      "valid": 9,
+      "independent": 9,
+      "variants": 0,
+      "noise": 59,
+      "noiseRate": 0.8676,
+      "anchorRate": 0.1324,
+      "newKeywords": 9
     }
   ],
-  "keywords": {},
+  "keywords": {
+    "re2 i rise alone cast": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:探针:characters",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "re2 i rise alone cheat engine": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cheat",
+        "google_suggest:二阶:cheats",
+        "google_suggest:二阶:engine",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "re2 i rise alone cheats": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cheat",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "re2 i rise alone gameplay": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "re2 i rise alone guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:walkthrough",
+        "google_suggest:后缀:tips",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "re2 i rise alone password": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "re2 i rise alone password box": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:password"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "re2 i rise alone review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "re2 i rise alone walkthrough": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:cheats",
+        "google_suggest:二阶:gameplay",
+        "google_suggest:后缀:guide",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    }
+  },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-25T17:24:19.347Z"
+  "updatedAt": "2026-12-06T13:47:13.235Z"
 }

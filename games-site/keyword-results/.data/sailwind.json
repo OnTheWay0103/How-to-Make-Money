@@ -1,0 +1,2186 @@
+{
+  "slug": "sailwind",
+  "game": "Sailwind",
+  "runs": [
+    {
+      "at": "2026-12-06T13:32:23.082Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 276,
+      "dedup": 236,
+      "valid": 212,
+      "independent": 211,
+      "variants": 1,
+      "noise": 24,
+      "noiseRate": 0.1017,
+      "anchorRate": 0.8983,
+      "newKeywords": 212
+    }
+  ],
+  "keywords": {
+    "games like sailwind reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "is sailwind clothing a good brand": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:clothing"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "men's sailwind clothing": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:clothing"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind 2024": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind all boats": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:boat"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind backup save": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:save"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind beds": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:base building"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind beginner guide": {
+      "category": "Guide/Beginner",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:二阶:beginner",
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind beginner tips": {
+      "category": "Guide/Beginner",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:二阶:beginner",
+        "google_suggest:后缀:beginner guide"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind best boat": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:后缀:best weapons"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind best food": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind best mods": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best",
+        "google_suggest:二阶:mods"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind best sail configuration": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind best sails": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best",
+        "google_suggest:后缀:best weapons"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind best ship": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best",
+        "google_suggest:后缀:best weapons"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind best small ship": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind best spyglass": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind best start": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:beginner",
+        "google_suggest:二阶:best",
+        "google_suggest:后缀:beginner guide"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind best starter ship": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind best starting location": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind best starting region": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind best starting ship": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind best stove": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind best tobacco": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind best way to make money": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind boat damage": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:boat"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind boat damage fix": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:boat"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind boat mods": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:boat",
+        "google_suggest:二阶:mods"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind boat not moving": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:boat"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind boat prices": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:boat",
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind boat stuck": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:boat"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind boat types": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:boat"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind boat update hack": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:boat",
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind boats": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:boat",
+        "google_suggest:后缀:base building",
+        "google_suggest:后缀:boss"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind bottle": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:boss"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind brand reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind brig": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:base building",
+        "google_suggest:后缀:boss"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind brig 3 mast": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:brig"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind brig cargo capacity": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:brig"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind brig cost": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:brig"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind brig or sanbuq": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:brig"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind brig price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind brig sail plan": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:brig"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind brig sails": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:brig"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind brig schooner": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:brig"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind brig setup": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:brig"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind brig speed": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:brig"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind brig upgrade": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:brig"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind brigantine": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:brig"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind buy new ship": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:new"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind celestial navigation": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:navigation"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind charts": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:探针:characters"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind clothing": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind clothing brand": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:clothing"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind clothing canada": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:clothing"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind clothing company": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:clothing"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind clothing reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:clothing",
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind clothing reviews": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:clothing",
+        "google_suggest:二阶:review"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind clothing website": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:clothing"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind cloud save": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:save"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind co op mod": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:co op"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind cog": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:co op"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind cog configuration": {
+      "category": "Settings/Controls",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:cog"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind cog customization": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cog"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind cog guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:cog",
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind cog rig": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cog"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind cog sails": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cog"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind cog setup": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cog"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind cog upgrade": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cog"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind cog weight limit": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cog"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind company": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:co op"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind construction": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:base building"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind cooking guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind coop": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:multiplayer"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind copper": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:co op"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind dead reckoning": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind death": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind debug": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind delete save": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:save"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind developer": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind discord": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind edit save file": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:save"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind emerald map": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:map"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind fastest boat": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:boat"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind fishing guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind food guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind full map": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:map"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind game cheats": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind game engine": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind game guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:guide",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind game map": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:map"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind game mods": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:mods",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind game multiplayer": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:multiplayer",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind game ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game",
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind game reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:reddit",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind game review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind game ships": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind game steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind game wiki": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:wiki"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind game xbox": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind gameplay": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:beginner guide"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind heated jacket review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind install mods": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:mods"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind linen pants review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind load previous save": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:save"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind manual save": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:save"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind map": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind map charting": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:map"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind map interactive": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:map"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind map mod": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:map"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind map online": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:map"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind map size": {
+      "category": "Maps",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:map"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind map tool": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:map"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind modding guide": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind mods": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind mods console": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:mods"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind mods discord": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:mods"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind mods github": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:mods"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind mods nexus": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:mods"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind mods reddit": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:mods",
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind mods ships": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:mods"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind money guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind multiplayer mod": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:multiplayer"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind multiple ships": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:multiplayer"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind navigation guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:navigation",
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind navigation manual": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:navigation"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind navigation map": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:navigation",
+        "google_suggest:后缀:map"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind navigation tools": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:navigation"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind new boat": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:boat",
+        "google_suggest:二阶:new"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind new islands": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:new"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind new large ship": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:new"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind new port": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:new"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind new ship": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:new",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind new ship 2026": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:new"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind new ship oasis": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:new"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind new update": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:new",
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind news": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:new"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind next update": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind nutrition guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind ocean map": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:map"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind patch notes": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind pc": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind polo review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind price history": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind ps4": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind ps5 release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:release date",
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind receipt": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:resources"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind recovery boat": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:boat"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind regions": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:release date",
+        "google_suggest:后缀:resources"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind reputation": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:resources"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind requirements": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:resources"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:reddit",
+        "google_suggest:后缀:release date",
+        "google_suggest:后缀:resources"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind review 2024": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review",
+        "google_suggest:后缀:reddit",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind rigging guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind roadmap": {
+      "category": "Info/发售平台",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:map"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind sailing": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:探针:skills"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind sailing guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind save cleaner": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:save"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind save data": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:save"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind save editing": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:save"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind save editor": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:save",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind save file": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:save"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind save file location": {
+      "category": "Other",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:save"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind save folder": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:save"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind save game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:save",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind save game location": {
+      "category": "Other",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind sell boat": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:boat"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind ship capacity": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ships"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind ship comparison": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ships"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind ship customization": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ships"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind ship damage": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ships"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind ship locations": {
+      "category": "Other",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:ships"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind ship prices": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:ships",
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind ship repair": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ships"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind ship speed": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ships"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind ship types": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ships"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind ship upgrades": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ships"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind ship weight limit": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ships"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind ships": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind ships list": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ships"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind ships mod": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:ships"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind ships ranked": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ships"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind ships wiki": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ships"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind shipyard prices": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind shirts reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind shirts review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind skip time": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:探针:skills"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind star navigation": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:navigation"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind steam charts": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind steam cloud": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind steam community": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind steam deck": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind steam key": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind steam price history": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind steam workshop": {
+      "category": "Mods",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind trade map": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:map"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind trading guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind updates": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind upgrades": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind video game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind wiki": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind wiki navigation": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:navigation",
+        "google_suggest:后缀:wiki"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind wiki sails": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:wiki"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind wiki ships": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:wiki"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": "sailwind ships wiki"
+    },
+    "sailwind wikipedia": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:wiki"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind wind chart": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:探针:characters"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind wind map": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:map"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "sailwind world map": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:map"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "where is sailwind clothing made": {
+      "category": "How-to",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:clothing"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    },
+    "who makes sailwind clothing": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:clothing"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-06T13:32:23.082Z"
+}

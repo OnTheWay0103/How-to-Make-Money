@@ -602,4 +602,9 @@ export const SITES: SiteConfig[] = [
     propertyId: '567525453',
     gaId: 'G-9S6HQHK4V9',
   },
+  {
+    name: 'Sailwind Wiki',
+    propertyId: '567584290',
+    gaId: 'G-6PYYR6FXX0',
+  },
 ];

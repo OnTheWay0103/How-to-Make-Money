@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-12-05T20:35:43.789Z",
+  "updatedAt": "2026-12-06T13:52:40.440Z",
   "verdicts": {
     "callofdutymodernwarfare4": {
       "name": "Call of Duty: Modern Warfare 4",
@@ -416,6 +416,36 @@
       "note": "dirttowngame.wiki 厚站（134 URL / 54 攻略 / 17 机器 / 19 材料，专属 Dirt Town wiki）；无 Fandom/Game8/Fextralife/wiki.gg 专属 hub；ninewiki 等为多游戏站单篇，不计",
       "checkedAt": "2026-12-05T20:35:43.788Z",
       "p": 1
+    },
+    "sailwind": {
+      "name": "sailwind",
+      "note": "SERP: sailwind.fandom.com 专属厚站（Shipyards/navigation/cargo/ships 等），PCGamingWiki 技术页不计；探测 0",
+      "checkedAt": "2026-12-06T13:52:40.316Z",
+      "p": 1
+    },
+    "lyssagoddessofrage": {
+      "name": "lyssagoddessofrage",
+      "note": "SERP: lyssa.wiki.gg 官方/社区 wiki（内容尚薄），无第二专属站；探测 1",
+      "checkedAt": "2026-12-06T13:52:40.347Z",
+      "p": 1
+    },
+    "paintthetown": {
+      "name": "paintthetown",
+      "note": "SERP 无本作(appid 5569910)专属站，结果全是 Paint the Town Red / LoL 漫画；撞名另见 gate3",
+      "checkedAt": "2026-12-06T13:52:40.379Z",
+      "p": 1
+    },
+    "magickingdom": {
+      "name": "magickingdom",
+      "note": "SERP 全是迪士尼 Magic Kingdom 主题公园，无本作游戏攻略站；撞名另见 gate3",
+      "checkedAt": "2026-12-06T13:52:40.409Z",
+      "p": 0
+    },
+    "worstclassever": {
+      "name": "worstclassever",
+      "note": "SERP: wikily.gg 专属 hub(1) + worst-class-ever.wiki ~17 页(0.5) + 多篇单页攻略；撞名噪声另见 gate3",
+      "checkedAt": "2026-12-06T13:52:40.440Z",
+      "p": 1.5
     }
   }
 }

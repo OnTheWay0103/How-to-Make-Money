@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-12-05T13:02:18.741Z",
+  "updatedAt": "2026-12-06T13:52:40.534Z",
   "rejects": {
     "autoimmune": {
       "name": "Auto Immune",
@@ -126,6 +126,21 @@
       "name": "horseracingmanager",
       "reason": "撞名：59 独立词以年份变体与移动/旧作词为主（2019/2021/2024/2025 download、cheats、online、jobs、salary、breeding 多为 2018 移动版与 2003 Cyanide 版），SERP 'Horse Racing Manager wiki' 首位是同名移动版 Fandom（horseracingmanager.fandom.com），指向 Steam appid 2740170 的干净攻略词不足；闸门3兜底排除",
       "rejectedAt": "2026-12-05T13:02:18.740Z"
+    },
+    "paintthetown": {
+      "name": "paintthetown",
+      "reason": "撞名：296 有效词绝大多数是 Paint the Town Red（另一款 2021 体素游戏）的词（tier list/weapons/beneath/classes），含 fh6 paint the town red best car；指向本作 appid 5569910 的词几乎为 0",
+      "rejectedAt": "2026-12-06T13:52:40.471Z"
+    },
+    "magickingdom": {
+      "name": "magickingdom",
+      "reason": "撞名：324 有效词几乎全是迪士尼 Magic Kingdom 主题公园（rides/lightning lane/tier 1 rides/fast pass/food/fireworks），指向 Steam appid 3700120 的游戏词为 0",
+      "rejectedAt": "2026-12-06T13:52:40.503Z"
+    },
+    "worstclassever": {
+      "name": "worstclassever",
+      "reason": "可写性：35 有效词绝大多数是通用短语（book/mobile/roblox/steamdb/worst characters ever），品牌锚定率 29.7%、噪声 70.3%；guide/wiki 后缀均 0 条；无法填满首批 8 页",
+      "rejectedAt": "2026-12-06T13:52:40.534Z"
     }
   }
 }

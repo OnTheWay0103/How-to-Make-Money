@@ -16,6 +16,21 @@
       "noiseRate": 0.9375,
       "anchorRate": 0.0625,
       "newKeywords": 4
+    },
+    {
+      "at": "2026-12-06T13:33:10.668Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 110,
+      "dedup": 64,
+      "valid": 4,
+      "independent": 4,
+      "variants": 0,
+      "noise": 60,
+      "noiseRate": 0.9375,
+      "anchorRate": 0.0625,
+      "newKeywords": 0
     }
   ],
   "keywords": {
@@ -37,7 +52,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-06",
       "variantOf": null
     },
     "deep space observatory canberra": {
@@ -47,7 +62,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-06",
       "variantOf": null
     },
     "deep space observatory game": {
@@ -57,7 +72,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-06",
       "variantOf": null
     },
     "deep space observatory steam": {
@@ -67,11 +82,11 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-06",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-12T14:29:57.303Z"
+  "updatedAt": "2026-12-06T13:33:10.668Z"
 }

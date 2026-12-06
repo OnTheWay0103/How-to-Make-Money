@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-05T20:34:39.941Z",
+  "scannedAt": "2026-12-06T13:49:43.926Z",
   "unavailable": false,
   "unavailableReason": null,
   "window": {
@@ -29,16 +29,16 @@
     "pLimit": 3
   },
   "counts": {
-    "fetched": 8766,
+    "fetched": 8761,
     "pools": {
-      "A": 1246,
-      "B": 39,
-      "C": 1494
+      "A": 1250,
+      "B": 40,
+      "C": 1529
     },
     "typeRejected": {
       "A": 2,
       "B": 0,
-      "C": 18
+      "C": 20
     },
     "gate3Rejected": {
       "A": 0,
@@ -55,19 +55,19 @@
     "skipped": {
       "built": 42,
       "noDate": 0,
-      "tooFewReviews": 5632,
-      "outOfWindow": 134
+      "tooFewReviews": 5621,
+      "outOfWindow": 98
     },
     "harvested": 20,
     "rotation": {
       "days": 5,
-      "first": 13,
-      "stale": 7,
+      "first": 15,
+      "stale": 5,
       "skipped": 17
     },
     "historical": 0,
-    "gate1Pass": 1,
-    "buildable": 1,
+    "gate1Pass": 8,
+    "buildable": 8,
     "serp": {
       "applied": 0,
       "blocked": 0,
@@ -93,41 +93,250 @@
       ]
     },
     "eaState": {
-      "inEa": 39,
-      "exited": 32,
+      "inEa": 40,
+      "exited": 31,
       "unknown": 0
     }
   },
   "buildQueue": [
     {
-      "name": "Dirt Town",
-      "appid": 5275590,
-      "slug": "dirttown",
+      "name": "Paint the Town",
+      "appid": 5569910,
+      "slug": "paintthetown",
       "pool": "C",
       "eaState": null,
-      "releaseDate": "2026-12-04",
-      "ageDays": 1,
-      "daysToRelease": -1,
-      "reviews": 618,
-      "words": 100,
-      "guideWords": 28,
-      "guideShare": 26.7,
+      "releaseDate": "2026-11-27",
+      "ageDays": 8,
+      "daysToRelease": -8,
+      "reviews": 188,
+      "words": 287,
+      "guideWords": 105,
+      "guideShare": 35.5,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "paintthetown.wiki",
+          "status": "200",
+          "urls": 13,
+          "verdict": "薄",
+          "ageDays": null
+        },
+        {
+          "domain": "paintthetown.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "paintthetownwiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "lifecycle": {
+        "verdict": "未定",
+        "green": [
+          "模拟/经营/沙盒"
+        ],
+        "red": [
+          "无多人/无工坊"
+        ],
+        "unchecked": [
+          "更新频率（上线不足 90 天，无法判定）",
+          "Build/职业/卡组深度（商店页无此字段，需人工判）",
+          "评测是否集中首月（无历史评测曲线）"
+        ],
+        "newsDays": 6,
+        "dlc": 0,
+        "multiplayer": false,
+        "workshop": false
+      },
+      "detail": {
+        "genres": [
+          "Casual",
+          "Indie",
+          "Simulation"
+        ],
+        "movies": 1,
+        "shots": 7,
+        "developers": [
+          "ThePainter"
+        ],
+        "publishers": [
+          "ThePainter"
+        ]
+      }
+    },
+    {
+      "name": "Magic Kingdom",
+      "appid": 3700120,
+      "slug": "magickingdom",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-11-30",
+      "ageDays": 5,
+      "daysToRelease": -5,
+      "reviews": 171,
+      "words": 317,
+      "guideWords": 92,
+      "guideShare": 28.4,
       "P": 0,
       "P_eff": 0,
       "serp": null,
       "probe": [
         {
-          "domain": "dirttown.wiki",
+          "domain": "magickingdom.wiki",
           "status": "000",
           "verdict": "不可读"
         },
         {
-          "domain": "dirttown.wiki.gg",
+          "domain": "magickingdom.wiki.gg",
           "status": "401",
           "verdict": "不可读"
         },
         {
-          "domain": "dirttownwiki.com",
+          "domain": "magickingdomwiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "lifecycle": {
+        "verdict": "未定",
+        "green": [
+          "模拟/经营/沙盒"
+        ],
+        "red": [
+          "无多人/无工坊"
+        ],
+        "unchecked": [
+          "更新频率（上线不足 90 天，无法判定）",
+          "Build/职业/卡组深度（商店页无此字段，需人工判）",
+          "评测是否集中首月（无历史评测曲线）"
+        ],
+        "newsDays": 15,
+        "dlc": 0,
+        "multiplayer": false,
+        "workshop": false
+      },
+      "detail": {
+        "genres": [
+          "Indie",
+          "RPG",
+          "Strategy"
+        ],
+        "movies": 1,
+        "shots": 6,
+        "developers": [
+          "Shanghai Lingwen Huanyu Game Co., Ltd."
+        ],
+        "publishers": [
+          "Shanghai Lingwen Huanyu Game Co., Ltd."
+        ]
+      }
+    },
+    {
+      "name": "Sailwind",
+      "appid": 1764530,
+      "slug": "sailwind",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-12-05",
+      "ageDays": 0,
+      "daysToRelease": 0,
+      "reviews": 1871,
+      "words": 211,
+      "guideWords": 64,
+      "guideShare": 30.2,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "sailwind.wiki",
+          "status": "000",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "sailwind.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "sailwindwiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "lifecycle": {
+        "verdict": "未定",
+        "green": [
+          "模拟/经营/沙盒"
+        ],
+        "red": [
+          "无多人/无工坊"
+        ],
+        "unchecked": [
+          "更新频率（上线不足 90 天，无法判定）",
+          "Build/职业/卡组深度（商店页无此字段，需人工判）",
+          "评测是否集中首月（无历史评测曲线）"
+        ],
+        "newsDays": 0,
+        "dlc": 0,
+        "multiplayer": false,
+        "workshop": false
+      },
+      "detail": {
+        "genres": [
+          "Adventure",
+          "Casual",
+          "Indie",
+          "Simulation"
+        ],
+        "movies": 1,
+        "shots": 20,
+        "developers": [
+          "Raw Lion Workshop"
+        ],
+        "publishers": [
+          "Raw Lion Workshop"
+        ]
+      }
+    },
+    {
+      "name": "LYSSA: Goddess of Rage",
+      "appid": 5096020,
+      "slug": "lyssagoddessofrage",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-12-04",
+      "ageDays": 1,
+      "daysToRelease": -1,
+      "reviews": 174,
+      "words": 76,
+      "guideWords": 40,
+      "guideShare": 52.6,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "lyssagoddessofrage.wiki",
+          "status": "200",
+          "urls": 44,
+          "verdict": "厚",
+          "ageDays": null
+        },
+        {
+          "domain": "lyssagoddessofrage.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "lyssagoddessofragewiki.com",
           "status": "000",
           "verdict": "不可读"
         }
@@ -141,162 +350,238 @@
         ],
         "red": [],
         "unchecked": [
-          "更新频率（News 接口不可达）",
+          "更新频率（上线不足 90 天，无法判定）",
           "Build/职业/卡组深度（商店页无此字段，需人工判）",
           "评测是否集中首月（无历史评测曲线）"
         ],
-        "newsDays": null,
+        "newsDays": 1,
         "dlc": 0,
         "multiplayer": true,
         "workshop": false
       },
       "detail": {
         "genres": [
-          "Indie",
-          "Simulation",
-          "Early Access"
+          "Action",
+          "Adventure",
+          "Massively Multiplayer",
+          "RPG",
+          "Strategy",
+          "Free To Play"
         ],
-        "movies": 1,
-        "shots": 10,
+        "movies": 2,
+        "shots": 9,
         "developers": [
-          "Skyturns"
+          "PANORAMIK GAMES LTD"
         ],
         "publishers": [
-          "Skyturns"
+          "PANORAMIK GAMES LTD"
+        ]
+      }
+    },
+    {
+      "name": "Worst Class Ever",
+      "appid": 5175310,
+      "slug": "worstclassever",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-11-09",
+      "ageDays": 26,
+      "daysToRelease": -26,
+      "reviews": 5184,
+      "words": 33,
+      "guideWords": 35,
+      "guideShare": 100,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "worstclassever.wiki",
+          "status": "200",
+          "urls": 12,
+          "verdict": "薄",
+          "ageDays": null
+        },
+        {
+          "domain": "worstclassever.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "worstclasseverwiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "lifecycle": {
+        "verdict": "长期候选",
+        "green": [
+          "多人/合作/在线PvP",
+          "模拟/经营/沙盒",
+          "创意工坊"
+        ],
+        "red": [],
+        "unchecked": [
+          "更新频率（上线不足 90 天，无法判定）",
+          "Build/职业/卡组深度（商店页无此字段，需人工判）",
+          "评测是否集中首月（无历史评测曲线）"
+        ],
+        "newsDays": 10,
+        "dlc": 0,
+        "multiplayer": true,
+        "workshop": true
+      },
+      "detail": {
+        "genres": [
+          "Action",
+          "Adventure",
+          "Casual",
+          "Indie",
+          "Simulation"
+        ],
+        "movies": 1,
+        "shots": 18,
+        "developers": [
+          "Funcore Games"
+        ],
+        "publishers": [
+          "2P Games",
+          " Elegoose Games"
         ]
       }
     }
   ],
   "nearMiss": [
     {
-      "name": "Armory Keeper",
-      "slug": "armorykeeper",
+      "name": "Beeline",
+      "slug": "beeline",
       "eaState": null,
-      "reviews": 185,
-      "words": 16,
-      "guideWords": 16,
-      "guideShare": 100,
+      "reviews": 0,
+      "words": 242,
+      "guideWords": 17,
+      "guideShare": 7,
       "P": 0,
       "P_eff": 0,
       "serp": null,
-      "why": "词不足 16<20"
+      "why": "排序靠后（三闸已过）"
     },
     {
-      "name": "Lost Bitcoin",
-      "slug": "lostbitcoin",
+      "name": "Booster Pack Heroes",
+      "slug": "boosterpackheroes",
       "eaState": null,
-      "reviews": 280,
-      "words": 86,
-      "guideWords": 7,
-      "guideShare": 8,
+      "reviews": 2463,
+      "words": 63,
+      "guideWords": 17,
+      "guideShare": 27,
       "P": 1,
       "P_eff": 1,
+      "serp": null,
+      "why": "排序靠后（三闸已过）"
+    },
+    {
+      "name": "FrontWars",
+      "slug": "frontwars",
+      "eaState": "in-ea",
+      "reviews": 301,
+      "words": 53,
+      "guideWords": 16,
+      "guideShare": 28.1,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "排序靠后（三闸已过）"
+    },
+    {
+      "name": "Imperial Grace",
+      "slug": "imperialgrace",
+      "eaState": null,
+      "reviews": 175,
+      "words": 29,
+      "guideWords": 7,
+      "guideShare": 24.1,
+      "P": 0,
+      "P_eff": 0,
       "serp": null,
       "why": "攻略型词 7<15"
     },
     {
-      "name": "Revenge of the Mage",
-      "slug": "revengeofthemage",
+      "name": "Granule",
+      "slug": "granule",
       "eaState": null,
-      "reviews": 187,
-      "words": 17,
-      "guideWords": 3,
-      "guideShare": 17.6,
+      "reviews": 190,
+      "words": 118,
+      "guideWords": 6,
+      "guideShare": 5,
       "P": 0,
       "P_eff": 0,
       "serp": null,
-      "why": "词不足 17<20"
+      "why": "攻略型词 6<15"
     },
     {
-      "name": "Ashes of the Singularity II",
-      "slug": "ashesofthesingularityii",
+      "name": "Split Brain Samsara",
+      "slug": "splitbrainsamsara",
       "eaState": null,
-      "reviews": 625,
-      "words": 21,
+      "reviews": 191,
+      "words": 18,
+      "guideWords": 5,
+      "guideShare": 27.8,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 18<20"
+    },
+    {
+      "name": "Re2 I Rise Alone",
+      "slug": "re2irisealone",
+      "eaState": null,
+      "reviews": 2699,
+      "words": 9,
+      "guideWords": 4,
+      "guideShare": 44.4,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 9<20"
+    },
+    {
+      "name": "Clear the Snow",
+      "slug": "clearthesnow",
+      "eaState": null,
+      "reviews": 133,
+      "words": 20,
       "guideWords": 2,
-      "guideShare": 9.5,
+      "guideShare": 10,
       "P": 1,
       "P_eff": 1,
       "serp": null,
       "why": "攻略型词 2<15"
     },
     {
-      "name": "No Such Person",
-      "slug": "nosuchperson",
+      "name": "Fat Goblins",
+      "slug": "fatgoblins",
       "eaState": null,
-      "reviews": 376,
-      "words": 56,
+      "reviews": 171,
+      "words": 20,
       "guideWords": 1,
-      "guideShare": 1.8,
+      "guideShare": 5,
       "P": 0,
       "P_eff": 0,
       "serp": null,
       "why": "攻略型词 1<15"
     },
     {
-      "name": "Dawn of Defense",
-      "slug": "dawnofdefense",
+      "name": "Fleshborn",
+      "slug": "fleshborn",
       "eaState": null,
-      "reviews": 397,
-      "words": 27,
-      "guideWords": 1,
-      "guideShare": 3.7,
-      "P": 0,
-      "P_eff": 0,
-      "serp": null,
-      "why": "攻略型词 1<15"
-    },
-    {
-      "name": "Horns of Deliverance",
-      "slug": "hornsofdeliverance",
-      "eaState": "in-ea",
-      "reviews": 300,
-      "words": 15,
-      "guideWords": 1,
-      "guideShare": 6.7,
-      "P": 0,
-      "P_eff": 0,
-      "serp": null,
-      "why": "词不足 15<20"
-    },
-    {
-      "name": "Last Bake",
-      "slug": "lastbake",
-      "eaState": null,
-      "reviews": 126,
-      "words": 15,
-      "guideWords": 1,
-      "guideShare": 6.7,
-      "P": 0,
-      "P_eff": 0,
-      "serp": null,
-      "why": "词不足 15<20"
-    },
-    {
-      "name": "Mayday Airways",
-      "slug": "maydayairways",
-      "eaState": null,
-      "reviews": 229,
-      "words": 11,
-      "guideWords": 1,
-      "guideShare": 9.1,
-      "P": 1,
-      "P_eff": 1,
-      "serp": null,
-      "why": "词不足 11<20"
-    },
-    {
-      "name": "Grand Theft Timeline",
-      "slug": "grandthefttimeline",
-      "eaState": null,
-      "reviews": 185,
-      "words": 38,
+      "reviews": 184,
+      "words": 10,
       "guideWords": 0,
       "guideShare": 0,
-      "P": 1,
-      "P_eff": 1,
+      "P": 0,
+      "P_eff": 0,
       "serp": null,
-      "why": "攻略型词 0<15"
+      "why": "词不足 10<20"
     }
   ]
 }
