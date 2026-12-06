@@ -607,4 +607,9 @@ export const SITES: SiteConfig[] = [
     propertyId: '567584290',
     gaId: 'G-6PYYR6FXX0',
   },
+  {
+    name: 'Starship Troopers: Extermination Wiki',
+    propertyId: '567606901',
+    gaId: 'G-BBFE41SJF5',
+  },
 ];

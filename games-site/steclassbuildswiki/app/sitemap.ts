@@ -28,6 +28,7 @@ interface StaticRoute {
 const STATIC_ROUTES: StaticRoute[] = [
   { path: '', priority: 1.0 }, // Homepage
   { path: '/guides', priority: 0.8 },
+  { path: '/build-planner', priority: 0.8 },
   { path: '/faq', priority: 0.8 },
   { path: '/tier-list', priority: 0.8 },
   { path: '/about', priority: 0.5 },

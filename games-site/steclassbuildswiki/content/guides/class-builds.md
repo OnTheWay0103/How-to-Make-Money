@@ -28,6 +28,8 @@ There are **six current classes**: Ranger, Sniper, Demolisher, Guardian, Enginee
 
 This page is a **role-build hub**, not a damage tier list. It tells you what each class is for, what to check before deploying, and which mistakes to avoid.
 
+**Want a checklist instead of a table?** Use the [Build Planner](/build-planner): pick a class, squad job and fight range, and it returns a current-patch role checklist.
+
 ## The six-class comparison
 
 | Class | Squad job | Pick it when | Check before deploying |
