@@ -309,3 +309,44 @@
 - `[Community]`：co-op 下每位玩家需各自读后方 notice，计数按人数（3 人局出现 2/3）；一名玩家的读入不计、计数不涨、夜晚无法开始；「spamming」可绕过（单帖）；关掉重开可清（单帖）；down-and-revive 无效（单帖）；新 lobby 连续复现（单帖）；Day 18–19 集中（单帖）。
 - `[Unconfirmed]`：确切成因（客户端读入未同步到 host 只是编辑假设）；计数分母是否恒等于玩家数；Story Mode 是否同样存在该故障（5 帖均指向 Endless / post-story）；2026-09-01 之后是否已修。
 - **未编造**：未虚构补丁号、修复状态、计数器数值上限或开发者未说过的话；未把单帖现象写成通用规则；未把编辑推测写成官方结论；未引用任何 Reddit 或竞对攻略站正文作为事实来源；与当日 `traps-disappearing-guide` 无主题重叠。
+
+---
+
+## 2026-12-07 扩充轮 — `stuck-escape-menu-mouse-cursor-guide`
+
+**页面**：`shiftatmidnightwiki/content/guides/stuck-escape-menu-mouse-cursor-guide.md`
+**触发**：Steam Bugs/General 论坛 2026-07-22～10-19 共 9 条独立帖报告同一类问题——**Esc/暂停菜单打开后关不掉、鼠标失效、只能强退**；另有 2026-07-22～24 的 5 条「主菜单无鼠标指针 + 显示 DEMO」同类帖。全站 74 篇 grep `escape menu` / `pause menu` / `cursor` / `can't click` **无任何专门页**，只有 `black-screen` / `mid-game-crash` / `camera-view-stuck` 顺带引用过 7-23 补丁里的一句「unable to interact with the cursor or any buttons」。与 `camera-view-stuck`（CCTV 视角锁）、`restocking-stuck`（补货界面锁）是不同触发点，属真空缺口。
+**结论**：满足「≥2 独立来源且 ≥1 官方」——官方 6 条（7-23 day-1 补丁 + 3 条带 [developer]/Kwalee 徽章的回复 + Steam News 全量扫描 + 商店页）+ 社区 7 条 + 编辑整理 1 条。
+
+### 抓取环境备忘（复现用）
+
+- `store.steampowered.com` 的 reviews API（`/appreviews/3722330`）本机 curl 超时（exit 28，直连与 `--resolve` 到 23.41.38.92 / 2.23.246.108 均失败）；Steam 评测原文本轮未取到。
+- `www.reddit.com` / `old.reddit.com` WebFetch 被拒；`site:reddit.com` 搜索返回 0 条。Reddit 原文本轮未取用，正文未引用任何 Reddit 内容。
+- `steamcommunity.com` 讨论区列表、`discussions/search/?q=menu|escape|mouse|cursor|demo` 与帖子正文经 WebFetch **可读**，含发帖/回复日期与 `[developer]` 徽章；WebFetch 对长帖单条引用有 125 字符上限，正文按摘要 + 短引处理。
+- 讨论区时间戳不带年份；按发售日 2026-07-22 判定，本轮所引帖子均为 2026 年。
+
+### 来源清单
+
+| # | 来源 | 层级 | URL | 日期 | 关键内容 |
+|---|---|---|---|---|---|
+| O1 | Steam 公告「6 PLAYER LOBBIES + FIXES」（day-1 补丁） | Official | `https://steamcommunity.com/games/3722330/announcements/detail/1839041357027013` | 2026-07-23 发布；2026-12-07 抓取 | 逐字：「Next minor patch update will aim to address the issue of people who crash, and are then unable to interact with the cursor or any buttons in the game.」唯一官方承认「光标/按钮失效」的文本；明确是崩溃之后，未点名 Escape 菜单或主菜单 |
+| O2 | Steam「Menu Bug」开发者回复（hermionekw，[developer]） | Official | `https://steamcommunity.com/app/3722330/discussions/1/581678128090547431/` | 2026-08-03 回复；2026-12-07 抓取 | 逐字：「I have logged it to be investigated!」并要求「Do you have a screenshot or recording you could provide?」。原帖 2026-07-31：与电脑/NPC 交互时按 Esc 卡在菜单，「I can't close the escape menu」；08-01 回帖「stuck on screed, cant close it, cant interact with anything」 |
+| O3 | Steam「cant see my mouse in menu」Kwalee 回复（Jake Kwalee） | Official | `https://steamcommunity.com/app/3722330/discussions/1/581677493394804213/` | 2026-07-24 回复；2026-12-07 抓取 | 逐字：「Tryign to figure this one out rn sorry you ran into it! ty for the report」。原帖 2026-07-23：菜单里没有光标、打不开存档/设置，「game doesnt use my mouse」「all i can do is alt+f4」，但 Steam 覆盖层里指针正常 |
+| O4 | Steam「Stuck in dialog」开发者回复（hermionekw，[developer]） | Official | `https://steamcommunity.com/app/3722330/discussions/1/581677784229956897/` | 2026-07-28 回复；2026-12-07 抓取 | 逐字：「Thanks for reporting! I have logged this」。原帖 2026-07-27：NPC 对话中按 Esc 进入「dialog mode」无选项、无法退出，「had to restart my game a few times」；同日另一玩家确认 |
+| O5 | Steam News feed 全量 changelog 扫描（menu / cursor / mouse / escape） | Official | `https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=3722330&count=100&maxlength=0&format=json` | 2026-12-07 抓取 | 最新 gameplay changelog 为 2026-09-01「30 NEW CUSTOMERS + MORE」，bug 段只有「Lots of various bug fixes and crash fixes」；其后均为促销/捆绑/奖项。未发现点名 Escape 菜单、菜单锁或鼠标光标的修复 |
+| O6 | Steam 商店页（app 3722330） | Official | `https://store.steampowered.com/app/3722330/Shift_At_Midnight/` | 2026-12-07 抓取 | 仅用于产品背景：「An online co-op detective horror for up to 3 players.」；未描述菜单输入或光标 bug |
+| C1 | Steam「Esc Menu Causes Freezing」 | Community | `https://steamcommunity.com/app/3722330/discussions/1/582804934666237930/` | 2026-08-07 发帖；2026-12-07 抓取 | 扫描顾客 ID 时误按 Esc →「the menu bar is stuck and you cannot close out of it」；能动但「will not allow you to look around with your mouse, close out of the tab or interact with the game」；两次均「had to close the game completely and restart」；0 回复 |
+| C2 | Steam「Get stuck in the mene bug」 | Community | `https://steamcommunity.com/app/3722330/discussions/1/581680955258899829/` | 2026-08-29 发帖；2026-12-07 抓取 | 与 PC/NPC 交互后按 Esc 卡菜单：「I can't close the escape menu or move my mouse」；人物仍可动；重开游戏两次仍要重开当天；demo 无此问题。09-01 回帖：「Tab and escape (together) for some reason fixed it for me.」 |
+| C3 | Steam「computer/pause menu bug」 | Community | `https://steamcommunity.com/app/3722330/discussions/1/564797030489204461/` | 2026-10-19 发帖；2026-12-07 抓取 | 离开电脑时按 Esc 同时触发暂停菜单，但游戏不认为菜单开着：「you can't get out of the pause menu and are just stuck」；手持枪时点击仍开火；「does require force quitting because nothing in the pause menu can actually be clicked on」；0 回复 |
+| C4 | Steam「cant see my mouse in menu」（原帖者后续） | Community | `https://steamcommunity.com/app/3722330/discussions/1/581677493394804213/` | 2026-07-24 后续；2026-12-07 抓取 | 原帖者报告 `MainMenu.Awake()` / `LanguageManager.Start()` / `KeybindsManager.Start()` / `PlayerPrefsManager.AddOrReplace(...)` 的 NullReferenceException；自称修复：删除 `HKEY_CURRENT_USER\Software\kwalee` + `%USERPROFILE%\AppData\LocalLow\kwalee` 后重启，光标恢复，卡在 1.0 的音量也恢复。单人报告，非官方流程 |
+| C5 | Steam「Stuck on menu "Demo" bug」 | Community | `https://steamcommunity.com/app/3722330/discussions/1/581677493394710680/` | 2026-07-22 发帖；2026-12-07 抓取 | 崩溃后菜单左上角显示「demo」、光标不可见、无法交互；手柄能进 credits/settings 但「the play button never worked」；4 条回复确认同状态；1 条建议删 LocalLow 下游戏文件夹，无人确认有效 |
+| C6 | Steam「cursor and porfomance issuse」 | Community | `https://steamcommunity.com/app/3722330/discussions/1/581677493394703784/` | 2026-07-22 发帖；2026-12-07 抓取 | 崩溃后光标不可见；在好友主机 lobby 里光标出现但仍「could not interact with anything」；单帖，无成因/修复 |
+| C7 | Steam「I bought the game, but it's showing up as a demo.」 | Community | `https://steamcommunity.com/app/3722330/discussions/1/581677493394782549/` | 2026-07-23 发帖；2026-12-07 抓取 | 发行商画面「the cursor turns blue and then vanishes」，且「shows the demo version even though I paid」；与其他 7 月「无光标 + DEMO」报告同型；帖内无确认修复 |
+| E1 | 症状分型、修复顺序、存档警告与 FAQ | Editorial | `https://shiftatmidnightwiki.vercel.app/guides/stuck-escape-menu-mouse-cursor-guide` | 2026-12-07 | 为上述来源的整理与建议，不是开发者声明；所有修复均标 Community |
+
+### 事实分级
+
+- `[Official]`：7-23 day-1 补丁承认「崩溃后无法操作光标或按钮」；开发者/发行商在 7-24、7-28、8-03 三次回复说「在查 / 已记录」，并要求截图或录像；截至 2026-09-01 无 changelog 点名菜单锁或光标丢失；其后只有促销公告。
+- `[Community]`：游戏内 Esc/暂停菜单会在电脑、NPC、ID 扫描交互中卡住且关不掉，鼠标同时失效；强退是主要恢复方式；`Tab + Escape` 单帖可解；主菜单无光标常与「DEMO」标签同时出现；删 `HKCU\Software\kwalee` + LocalLow `kwalee` 文件夹可恢复光标（单帖）。
+- `[Unconfirmed]`：两类症状是否同因；9-01 补丁是否已修；注册表/LocalLow 重置是否对他人有效；`Tab + Escape` 是否稳定；Xbox/Game Pass 是否有同故障；co-op host/client 是否影响。
+- **未编造**：未虚构补丁号、修复状态、成因或开发者未说过的话；未把单帖现象写成通用规则；未把编辑推测写成官方结论；未引用 Reddit 或竞对攻略站正文作为事实来源；与 `camera-view-stuck-guide`（CCTV 视角锁）、`restocking-stuck-guide`（补货界面锁）无主题重叠。
