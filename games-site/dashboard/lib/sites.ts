@@ -622,4 +622,14 @@ export const SITES: SiteConfig[] = [
     propertyId: '567736895',
     gaId: 'G-SK1BN9QF2X',
   },
+  {
+    name: 'Am I Nima Wiki',
+    propertyId: '567904928',
+    gaId: 'G-806FY60H2W',
+  },
+  {
+    name: 'Groundwork Simulator Wiki',
+    propertyId: '567909267',
+    gaId: 'G-815F21N072',
+  },
 ];

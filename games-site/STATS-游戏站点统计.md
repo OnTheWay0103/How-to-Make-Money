@@ -116,6 +116,8 @@
 | 105 | 🆕 boosterpackheroeswiki | ❓ | 8 | boosterpackheroeswiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 | 106 | 🆕 steclassbuildswiki | ❓ | 4 | steclassbuildswiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 | 107 | 🆕 lyssawiki | ❓ | 8 | lyssawiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
+| 108 | 🆕 aminimawiki | ❓ | 8 | aminimawiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
+| 109 | 🆕 groundworksimulatorwiki | ❓ | 8 | groundworksimulatorwiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 <!-- AUTO-END:overview-table -->
 
 ---
@@ -205,11 +207,11 @@
 <!-- AUTO-START:summary -->
 | 指标 | 数值 |
 |------|:--:|
-| **总站点数** | 107 |
-| **总攻略数** | 1621 |
-| **Vercel 部署** | 107/107 ✅ |
-| **GA4 已配置** | 107/107 |
-| **GSC 文件部署** | 107/107 ✅（账户级令牌，所有站共用同一文件） |
+| **总站点数** | 109 |
+| **总攻略数** | 1637 |
+| **Vercel 部署** | 109/109 ✅ |
+| **GA4 已配置** | 109/109 |
+| **GSC 文件部署** | 109/109 ✅（账户级令牌，所有站共用同一文件） |
 <!-- AUTO-END:summary -->
 
 | **Dashboard 注册** | 39/41（anomalypresidentwiki 本次已加入，PENDING；⚠️ doloctownwiki/sovereigntowerwiki 未注册 dashboard——预存在缺口，待主 Agent 补）；PENDING 待 GA4 Property 后补 propertyId：bombananawiki/crimsonmoonwiki/welcomeelderfieldwiki/fallentearwiki/anomalypresidentwiki |

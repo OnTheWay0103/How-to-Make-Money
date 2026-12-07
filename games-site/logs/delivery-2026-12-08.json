@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-08",
+  "rows": [
+    {
+      "site": "aminimawiki",
+      "types": ["新建站"],
+      "guides": [
+        "aminima-beginner-guide",
+        "aminima-words",
+        "aminima-endings",
+        "aminima-memories",
+        "aminima-puzzle-solutions",
+        "aminima-characters",
+        "aminima-story-explained",
+        "aminima-faq"
+      ],
+      "qa": "PASS",
+      "url": "https://aminimawiki.vercel.app/guides/aminima-beginner-guide",
+      "verify": "200",
+      "commit": ""
+    },
+    {
+      "site": "groundworksimulatorwiki",
+      "types": ["新建站"],
+      "guides": [
+        "beginner-guide",
+        "gold-mining-guide",
+        "machines-guide",
+        "drilling-and-prospecting-guide",
+        "wash-plant-and-water-guide",
+        "map-and-gold-locations-guide",
+        "multiplayer-coop-guide",
+        "controls-and-settings-guide"
+      ],
+      "qa": "PASS",
+      "url": "https://groundworksimulatorwiki.vercel.app/guides/beginner-guide",
+      "verify": "200",
+      "commit": ""
+    }
+  ]
+}
