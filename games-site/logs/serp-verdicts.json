@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-12-06T20:42:14.323Z",
+  "updatedAt": "2026-12-07T13:07:15.986Z",
   "verdicts": {
     "callofdutymodernwarfare4": {
       "name": "Call of Duty: Modern Warfare 4",
@@ -425,9 +425,9 @@
     },
     "lyssagoddessofrage": {
       "name": "lyssagoddessofrage",
-      "note": "12-07 SERP: lyssa.wiki.gg 专属 wiki（官方认可、wiki.gg 平台，含新手/reboot/meta 指南）——厚站",
-      "checkedAt": "2026-12-06T20:42:14.263Z",
-      "p": 3
+      "note": "12-07 SERP: official community wiki lyssa.wiki.gg (thick, covers modes/guides/7.0.0); gamebrain/weloveit/skich are databases not guide hubs; probe=1",
+      "checkedAt": "2026-12-07T13:07:15.888Z",
+      "p": 1
     },
     "paintthetown": {
       "name": "paintthetown",
@@ -455,9 +455,21 @@
     },
     "frontwars": {
       "name": "frontwars",
-      "note": "12-07 SERP: frontwars-game.com（buildings/rules 专属参考）+ frontwarsio.com/database（专属武器库）各计厚站；官方 frontwars.org 不计",
-      "checkedAt": "2026-12-06T20:42:14.323Z",
+      "note": "12-07 SERP: frontwars.org official site+FAQ, frontwarsio.com/database, frontwars-game.com guides (2 independent thick-ish hubs) => T~2; same-game .io browser version",
+      "checkedAt": "2026-12-07T13:07:15.955Z",
       "p": 2
+    },
+    "digup": {
+      "name": "digup",
+      "note": "12-07 SERP: no dedicated wiki/hub; only IGDB/Metacritic/Questlog/Gamelude databases; mild collision with Gimkit 'Dig It Up' (other game)",
+      "checkedAt": "2026-12-07T13:07:15.922Z",
+      "p": 0
+    },
+    "flick": {
+      "name": "flick",
+      "note": "12-07 SERP: game itself has no wiki, but name collides with Roblox Flick/Flicker/Flick Club; keyword list polluted (roblox codes, chick flick, flick shot rogues, flick mice)",
+      "checkedAt": "2026-12-07T13:07:15.985Z",
+      "p": 1.5
     }
   }
 }

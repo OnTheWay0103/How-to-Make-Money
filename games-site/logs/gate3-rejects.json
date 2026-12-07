@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-12-06T20:42:14.233Z",
+  "updatedAt": "2026-12-07T13:07:16.017Z",
   "rejects": {
     "autoimmune": {
       "name": "Auto Immune",
@@ -144,8 +144,8 @@
     },
     "flick": {
       "name": "flick",
-      "reason": "撞名：288 独立词几乎全是通用词/他作——rainbow flick / drag flick（足球·曲棍球）、chick flick（电影）、dvd flick（软件）、blight flick（Dead by Daylight）、flick shot rogues（另一款游戏）、flick stick（手柄输入法）、dance flick（电影）；指向 Steam appid 4450660（bodycam 恐怖）的词极少，攻略型 68 属分类虚高",
-      "rejectedAt": "2026-12-06T20:42:14.203Z"
+      "reason": "撞名：288 独立词里 guide/tier/codes 大量指向 Roblox Flick、Flick Shot Rogues、Chick Flick、Flick mice discount codes；SERP 'Flick game wiki' 全是 Roblox Flicker 专属 wiki，本作(Steam 4450660 bodycam horror)仅 Steam 页，属通用词撞名，不可写",
+      "rejectedAt": "2026-12-07T13:07:16.017Z"
     },
     "digup": {
       "name": "digup",
