@@ -17,7 +17,7 @@
       "qa": "PASS",
       "url": "https://aminimawiki.vercel.app/guides/aminima-beginner-guide",
       "verify": "200",
-      "commit": ""
+      "commit": "1c50c629"
     },
     {
       "site": "groundworksimulatorwiki",
@@ -35,7 +35,7 @@
       "qa": "PASS",
       "url": "https://groundworksimulatorwiki.vercel.app/guides/beginner-guide",
       "verify": "200",
-      "commit": ""
+      "commit": "1c50c629"
     }
   ]
 }

@@ -1,3 +1,20 @@
+# QA 报告 — 2026-12-08（04:00 轮，quick）
+
+> 本轮：新建 aminimawiki + groundworksimulatorwiki（各 8 篇）。下方 12-06 / 12-04 记录保留。
+
+## 0. aminimawiki + groundworksimulatorwiki — 新建站（本轮，quick）
+
+**结论：PASS（0 🔴；各 1 项 🟡 = Adsterra 广告位待人工飞书回填，不阻断上线）**
+
+- **aminimawiki**（Am I Nima，appid 3224600，HO! Games/Outersloth，2026-11-27）：8 篇 ~10,599 词；`pnpm build` / `seo-check --live` / `check-dashboard-registry` 均 exit 0，`seo-check` ERROR 0（WARN 全为 title/desc 长度 + canonical，按 2026-10-29 决定不处理）；每篇 3 来源（≥1 官方）；GA4 自动建 `G-806FY60H2W`（propertyId 567904928）；线上 200、H1=1、sitemap 16 条含 8 slug。结局数 11/7/13 来源冲突按 disputed 标注，未二选一。
+- **groundworksimulatorwiki**（Groundwork Simulator，appid 5306540，XYZ STUDIO，EA 2026-10-22）：8 篇 ~10.6k 词；lint/residue/`seo-check --live`/dashboard 均 exit 0，seo-check ERROR 0；每篇 4 来源（3 官方）；GA4 自动建 `G-815F21N072`（propertyId 567909267）；线上 200、H1=1、sitemap 16 条。机器功率/坐标/售价等未公布项均 `[Unconfirmed]`，未编造。
+- 🟡 **广告位**：两站 `check-ad-slots` 均仅「zone 无广告 ID」，渲染层接线正确 → 人工飞书「站点台账(人工)」两列，20:00 `sync-ledger-manual` 注入；MUST NOT 手改 zones / 编造代码。
+- **看板线上**：本地注册已推 + dashboard 已重新部署，`check-new-sites` 两站「看板线上=有」。
+- **主动跳过**：booknook 闸门3撞名（实体手工书角 / LEGO 书角套件）；frontwars P=3（frontwars.wiki + frontwarsio.com + frontwars-game.com 三个专属厚站）。
+- **扩充 SKIP**：shiftatmidnightwiki 75 篇饱和，无真实未覆盖高频缺口（GSC gap 报告「该写页=0」+ Steam Bugs 296 主题全部映射到现存页）。
+
+---
+
 # QA 报告 — 2026-12-06（21:00 轮，quick）
 
 > 本轮：新建 sailwindwiki（8 篇）。上方 12-04 / 12-06 04:00 的扩充与体检记录保留在下方。
