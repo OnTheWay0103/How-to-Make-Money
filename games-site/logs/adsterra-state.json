@@ -1068,5 +1068,25 @@
       "hash": "733fab1d82a3",
       "deployedAt": "2026-12-07T14:31:23.411Z"
     }
+  },
+  "aminimawiki": {
+    "global": {
+      "hash": "8f76bb31d975",
+      "deployedAt": "2026-12-07T23:36:16.135Z"
+    },
+    "guide": {
+      "hash": "8dced15a4c4b",
+      "deployedAt": "2026-12-07T23:36:16.135Z"
+    }
+  },
+  "groundworksimulatorwiki": {
+    "global": {
+      "hash": "f55991faae09",
+      "deployedAt": "2026-12-07T23:37:01.963Z"
+    },
+    "guide": {
+      "hash": "6c1b1ab7da55",
+      "deployedAt": "2026-12-07T23:37:01.963Z"
+    }
   }
 }
