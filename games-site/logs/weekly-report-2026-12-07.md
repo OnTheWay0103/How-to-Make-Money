@@ -1,5 +1,6 @@
 # 周度数据复盘 2026-12-07
 
+> 飞书文档：https://jcn5oum2q1jh.feishu.cn/docx/T6BgdnTC0oeQufxGBXtcO1sbnge
 > 窗口：GA4/Adsterra 近 30 天；GSC 2026-11-08 ~ 2026-12-05（28 天）。
 > 口径：PV/UV 取 GA4；GSC 点击/曝光与 Adsterra 点击/曝光分开看，MUST NOT 相加；RPM = 广告收入 ÷ GA4 PV；eCPM = 收入 ÷ Adsterra 曝光。
 > 站点：106 个 V1 目录；GA4 有数据 90 个；D 档（不再维护）9 个。
