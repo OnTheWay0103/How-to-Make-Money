@@ -1,0 +1,1247 @@
+{
+  "slug": "arteria",
+  "game": "Arteria",
+  "runs": [
+    {
+      "at": "2026-12-07T13:51:30.720Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 237,
+      "dedup": 210,
+      "valid": 120,
+      "independent": 120,
+      "variants": 0,
+      "noise": 90,
+      "noiseRate": 0.4286,
+      "anchorRate": 0.5714,
+      "newKeywords": 120
+    }
+  ],
+  "keywords": {
+    "armored core arteria carpals": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:armored"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria 3d": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:multiplayer"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria ai reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria aorta wikipedia": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:wikipedia"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria armored core": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:armored",
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria band": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria banda": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:band"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria carotida comun": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:carotida"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria carotida comun derecha": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:carotida"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria carotida comun izquierda": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:carotida"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria carotida del cuello": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:carotida"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria carotida donde esta": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:carotida"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria carotida e veia jugular": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:carotida"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria carotida en ingles": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:carotida"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria carotida externa": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:carotida"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria carotida externa ramas": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:carotida"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria carotida interna": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:carotida"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria carotida interna e externa": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:carotida"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria carotida interna segmentos": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:carotida"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria carotida primitiva": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:carotida"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria carotida wikipedia": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:wikipedia",
+        "google_suggest:后缀:wiki"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria carotida y vena yugular": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:carotida"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria carpals": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:armored"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria dahlan adalah": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:dahlan"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria dahlan belum menikah": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:dahlan"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria dahlan emil salim": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:dahlan"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria dahlan istri": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:dahlan"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria dahlan jabatan sekarang": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:dahlan"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria dahlan kasus": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:dahlan"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria dahlan komisaris": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:dahlan"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria dahlan lawyers": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:dahlan"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria dahlan lulusan mana": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:dahlan"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria dahlan mundur": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:dahlan"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria dahlan partai apa": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:dahlan"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria dahlan sekarang": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:dahlan"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria dahlan sekarang jadi apa": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:dahlan"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria dahlan sitinjau lauik": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:dahlan"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria dahlan viral": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:dahlan"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria dahlan wikipedia": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:wikipedia",
+        "google_suggest:后缀:wiki"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria definition": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:wikipedia"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria game download": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria game review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria gameplay": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria gaming": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:gameplay",
+        "google_suggest:后缀:multiplayer"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria ggv": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria iliaca interna wikipedia": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:wikipedia"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria leaf reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria mexico": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:money"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria morana": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:money"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria motor": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:mods"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria music": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:multiplayer"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria parktown prices": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:prices",
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria pc game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria prices": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria pronunciation": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:prices",
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria prostate": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria pulmonalis banding": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:band"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria quest line": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:unlock"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria quests": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:unlock"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria records": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria restart tier list": {
+      "category": "Tier List",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:后缀:tier list"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria rs3": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria share price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:share",
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria sterns": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria studios": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria technologies bangalore": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:technologies"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria technologies careers": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:technologies"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria technologies careers for freshers": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:technologies"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria technologies ceo": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:technologies"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria technologies employee count": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:technologies"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria technologies hyderabad": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:technologies"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria technologies linkedin": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:technologies"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria technologies photos": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:technologies"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria technologies private limited": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:technologies"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria technologies private limited careers": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:technologies"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria technologies pune": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:technologies"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria technologies revenue": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:technologies"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria technologies reviews": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:technologies"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria technologies salary": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:technologies"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria technologies share price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:share",
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria technologies turnover": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:technologies"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria technologies wikipedia": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:wikipedia",
+        "google_suggest:后缀:wiki"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria training": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:beginner guide",
+        "google_suggest:探针:skills"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria ulna": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:armored",
+        "google_suggest:后缀:unlock"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria vertebralis wikipedia": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:wikipedia"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "arteria word root": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:wikipedia",
+        "google_suggest:后缀:wiki"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "atlas arteria annual report": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:atlas"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "atlas arteria asx": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:atlas"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "atlas arteria distribution increase": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:atlas"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "atlas arteria dividend history": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:atlas"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "atlas arteria dividend yield": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:atlas"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "atlas arteria group": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:atlas"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "atlas arteria ifm": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:atlas"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "atlas arteria investor relations": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:atlas"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "atlas arteria limited": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:atlas"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "atlas arteria market cap": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:atlas"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "atlas arteria news": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:atlas"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "atlas arteria price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "atlas arteria reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "atlas arteria share price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:atlas",
+        "google_suggest:二阶:share"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "atlas arteria share price asx": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:atlas",
+        "google_suggest:二阶:share"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "atlas arteria share price history": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:share"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "atlas arteria share price news": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:share"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "atlas arteria share price today": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:share"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "atlas arteria share register": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:share"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "atlas arteria share registry": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:share"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "atlas arteria shareholders": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:share"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "atlas arteria shares": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:share"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "atlas arteria shares outstanding": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:share"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "atlas arteria stock": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:atlas"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "atlas arteria takeover": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:atlas"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "atlas arteria wiki": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:wiki"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "atlas arteria wikipedia": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:wikipedia"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "bandagem arteria pulmonar": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:band"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "banding arteria pulmonar": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:band"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "gamewith arteria": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "gamewith arteria 株式 会社": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "maplestory arteria release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "what is arteria": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:release",
+        "google_suggest:二阶:wikipedia",
+        "google_suggest:后缀:guide",
+        "google_suggest:后缀:wiki"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-07T13:51:30.720Z"
+}

@@ -1,8 +1,8 @@
 # Carry On Together — Google Suggest 关键词
 
-> 采集日期: 2026-11-26 | 原始建议: 177 | 去重: 116 | 有效词条数: 21 | 独立词数: 21（近重复变体 0） | 噪声率: 81.9% | 品牌锚定率: 18.1%
+> 采集日期: 2026-12-07 | 原始建议: 181 | 去重: 118 | 有效词条数: 21 | 独立词数: 21（近重复变体 0） | 噪声率: 82.2% | 品牌锚定率: 17.8%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（33 次请求，失败 0；locale=en，锚定词 `Carry On Together`，--resolve suggestqueries.google.com:443:172.253.144.113）
+> 采集方式: script `scripts/harvest-keywords.mjs`（33 次请求，失败 0；locale=en，锚定词 `Carry On Together`，--resolve suggestqueries.google.com:443:172.217.194.100）
 > 别名: — | 品类: sim
 
 ## 采集覆盖（证据链）
@@ -39,7 +39,7 @@
 | 二阶:mobile | `Carry On Together mobile` | 200 | 10 |
 | 二阶:release | `Carry On Together release` | 200 | 10 |
 | 二阶:roblox | `Carry On Together roblox` | 200 | 6 |
-| 二阶:date | `Carry On Together date` | 200 | 3 |
+| 二阶:date | `Carry On Together date` | 200 | 7 |
 | 二阶:fiyat | `Carry On Together fiyat` | 200 | 9 |
 | 二阶:games | `Carry On Together games` | 200 | 9 |
 
@@ -58,7 +58,7 @@
 | carry on together game xbox | google_suggest:品牌+game<br>google_suggest:裸词 | 5 FAQ |  |
 | carry on together price | google_suggest:裸词 | 5 FAQ |  |
 | carry on together ps5 | google_suggest:裸词 | 5 FAQ |  |
-| carry on together release date | google_suggest:二阶:release<br>google_suggest:裸词 | 5 FAQ |  |
+| carry on together release date | google_suggest:二阶:date<br>google_suggest:二阶:release<br>google_suggest:裸词 | 5 FAQ |  |
 | carry on together steam | google_suggest:裸词 | 5 FAQ |  |
 | carry on together steam fiyat | google_suggest:二阶:fiyat<br>google_suggest:探针:steam | 5 FAQ |  |
 | carry on together steam game | google_suggest:品牌+game<br>google_suggest:探针:steam | 5 FAQ |  |
@@ -85,6 +85,8 @@
 | 2 player games to play on a plane | 同名/系列混淆 |
 | can i bring matches in my carry on | 同名/系列混淆 |
 | can i bring my xbox in my carry on | 同名/系列混淆 |
+| can i carry dates in cabin baggage | 同名/系列混淆 |
+| can i carry dates in hand luggage | 同名/系列混淆 |
 | can legend play with epic | 近音回退/无关 |
 | can you bring a ps5 on a plane as a carry-on | 同名/系列混淆 |
 | can you bring an xbox in a carry on bag | 同名/系列混淆 |
@@ -167,7 +169,7 @@
 | how to pack carry on only | 同名/系列混淆 |
 | how to play carry on | 同名/系列混淆 |
 | how to play it takes two on steam | 同名/系列混淆 |
-| how to play it takes two with a friend steam | 近音回退/无关 |
+| how to play it takes two with a friend on steam | 同名/系列混淆 |
 | how to play two players on ps5 | 同名/系列混淆 |
 | how to watch together discord | 同名/系列混淆 |
 | is it takes two cross play | 近音回退/无关 |

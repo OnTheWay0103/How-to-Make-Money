@@ -1,0 +1,238 @@
+{
+  "slug": "putoutthesun",
+  "game": "Put Out The Sun",
+  "runs": [
+    {
+      "at": "2026-12-07T13:45:59.817Z",
+      "locale": "en",
+      "requests": 28,
+      "failures": 0,
+      "raw": 82,
+      "dedup": 54,
+      "valid": 19,
+      "independent": 19,
+      "variants": 0,
+      "noise": 35,
+      "noiseRate": 0.6481,
+      "anchorRate": 0.3519,
+      "newKeywords": 19
+    }
+  ],
+  "keywords": {
+    "can water put out the sun": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:water",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "can you put out the sun": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:you",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "can you put out the sun with water": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:water",
+        "google_suggest:二阶:you",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "could enough water put out the sun": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:water"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "could water put out the sun": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:water",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "how much water can put out the sun": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:much"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "how much water needed to put out the sun": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:much",
+        "google_suggest:二阶:needed",
+        "google_suggest:二阶:water",
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "how much water to put out the sun": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:much",
+        "google_suggest:二阶:water",
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "how much water would put out the sun": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:much"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "how would you put out the sun": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:you"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "put out the sun": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:water",
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "put out the sun game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "put out the sun meaning": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:much",
+        "google_suggest:二阶:needed",
+        "google_suggest:二阶:poem",
+        "google_suggest:二阶:water",
+        "google_suggest:二阶:you",
+        "google_suggest:后缀:money",
+        "google_suggest:后缀:price",
+        "google_suggest:探针:skills",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "put out the sun poem": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:much",
+        "google_suggest:二阶:you",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "put out the sun steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "what can put out the sun": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "what does put out the sun mean": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:meaning"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "would you put out the sun with water": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:water",
+        "google_suggest:二阶:you"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "you shoot the moon put out the sun": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:you"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-07T13:45:59.817Z"
+}

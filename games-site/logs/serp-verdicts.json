@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-12-07T13:07:15.986Z",
+  "updatedAt": "2026-12-07T13:56:17.265Z",
   "verdicts": {
     "callofdutymodernwarfare4": {
       "name": "Call of Duty: Modern Warfare 4",
@@ -470,6 +470,18 @@
       "note": "12-07 SERP: game itself has no wiki, but name collides with Roblox Flick/Flicker/Flick Club; keyword list polluted (roblox codes, chick flick, flick shot rogues, flick mice)",
       "checkedAt": "2026-12-07T13:07:15.985Z",
       "p": 1.5
+    },
+    "herecomesthehorde": {
+      "name": "herecomesthehorde",
+      "note": "12-07 SERP: 3+ dedicated fan wikis — herecomesthehordegame.wiki, herecomesthehorde.org, here--comes--the--horde.wiki, ggguides.com; probe missed them => P=3 skip",
+      "checkedAt": "2026-12-07T13:56:17.234Z",
+      "p": 3
+    },
+    "meandyou": {
+      "name": "meandyou",
+      "note": "12-07 SERP: no dedicated wiki (databases only); severe name collision — codes are Airtel/MTN USSD/verification/QR/morse, plus YOU and ME and HER VN",
+      "checkedAt": "2026-12-07T13:56:17.264Z",
+      "p": 0
     }
   }
 }

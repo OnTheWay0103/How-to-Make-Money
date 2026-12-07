@@ -1,0 +1,37 @@
+{
+  "slug": "underbloom",
+  "game": "Underbloom",
+  "runs": [
+    {
+      "at": "2026-12-07T13:52:20.098Z",
+      "locale": "en",
+      "requests": 23,
+      "failures": 0,
+      "raw": 111,
+      "dedup": 88,
+      "valid": 1,
+      "independent": 1,
+      "variants": 0,
+      "noise": 87,
+      "noiseRate": 0.9886,
+      "anchorRate": 0.0114,
+      "newKeywords": 1
+    }
+  ],
+  "keywords": {
+    "underbloom definition": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:wiki",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-07T13:52:20.098Z"
+}

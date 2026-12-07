@@ -1,0 +1,25 @@
+{
+  "slug": "averytidychristmas",
+  "game": "A Very Tidy Christmas",
+  "runs": [
+    {
+      "at": "2026-12-07T13:35:15.088Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 35,
+      "dedup": 19,
+      "valid": 0,
+      "independent": 0,
+      "variants": 0,
+      "noise": 19,
+      "noiseRate": 1,
+      "anchorRate": 0,
+      "newKeywords": 0
+    }
+  ],
+  "keywords": {},
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-07T13:35:15.088Z"
+}

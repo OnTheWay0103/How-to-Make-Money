@@ -1,0 +1,56 @@
+{
+  "slug": "disky",
+  "game": "DISK-Y",
+  "runs": [
+    {
+      "at": "2026-12-07T13:42:40.543Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 137,
+      "dedup": 137,
+      "valid": 3,
+      "independent": 3,
+      "variants": 0,
+      "noise": 134,
+      "noiseRate": 0.9781,
+      "anchorRate": 0.0219,
+      "newKeywords": 3
+    }
+  ],
+  "keywords": {
+    "disk-y game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "disk-y steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "disk-y viv": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-07T13:42:40.543Z"
+}

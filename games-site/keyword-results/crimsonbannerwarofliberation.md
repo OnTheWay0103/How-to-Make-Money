@@ -1,9 +1,9 @@
 # Crimson Banner: War of Liberation — Google Suggest 关键词
 
-> 采集日期: 2026-11-16 | 原始建议: 34 | 去重: 15 | 有效词条数: 1 | 独立词数: 1（近重复变体 0） | 噪声率: 93.3% | 品牌锚定率: 6.7%
+> 采集日期: 2026-12-07 | 原始建议: 38 | 去重: 15 | 有效词条数: 1 | 独立词数: 1（近重复变体 0） | 噪声率: 93.3% | 品牌锚定率: 6.7%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（21 次请求，失败 0；locale=en，锚定词 `Crimson Banner: War of Liberation`，--resolve suggestqueries.google.com:443:142.251.12.102）
-> 别名: — | 品类: default
+> 采集方式: script `scripts/harvest-keywords.mjs`（22 次请求，失败 0；locale=en，锚定词 `Crimson Banner: War of Liberation`，--resolve suggestqueries.google.com:443:142.251.10.101）
+> 别名: — | 品类: sim
 
 > ⚠️ 独立词数 1 < 20（有效词条数 1）→ 可归因数只会更低，门槛 1 必然不过：按规则判「**搜索需求低**」，不进入建站评分。先确认锚定词写法是否正确，再判断是否真的没需求。
 
@@ -14,23 +14,24 @@
 | 裸词 | `Crimson Banner: War of Liberation` | 200 | 6 |
 | 品牌+game | `Crimson Banner: War of Liberation game` | 200 | 0 |
 | 后缀:release date | `Crimson Banner: War of Liberation release date` | 200 | 0 |
-| 后缀:codes | `Crimson Banner: War of Liberation codes` | 200 | 5 |
-| 后缀:tier list | `Crimson Banner: War of Liberation tier list` | 200 | 0 |
 | 后缀:guide | `Crimson Banner: War of Liberation guide` | 200 | 0 |
-| 后缀:wiki | `Crimson Banner: War of Liberation wiki` | 200 | 0 |
-| 后缀:best build | `Crimson Banner: War of Liberation best build` | 200 | 0 |
-| 后缀:boss | `Crimson Banner: War of Liberation boss` | 200 | 0 |
-| 后缀:beginner guide | `Crimson Banner: War of Liberation beginner guide` | 200 | 0 |
 | 后缀:tips | `Crimson Banner: War of Liberation tips` | 200 | 0 |
+| 后缀:money | `Crimson Banner: War of Liberation money` | 200 | 5 |
+| 后缀:wiki | `Crimson Banner: War of Liberation wiki` | 200 | 0 |
+| 后缀:best layout | `Crimson Banner: War of Liberation best layout` | 200 | 0 |
+| 后缀:unlock | `Crimson Banner: War of Liberation unlock` | 200 | 4 |
+| 后缀:beginner guide | `Crimson Banner: War of Liberation beginner guide` | 200 | 0 |
+| 后缀:update | `Crimson Banner: War of Liberation update` | 200 | 0 |
+| 后缀:mods | `Crimson Banner: War of Liberation mods` | 200 | 0 |
 | 后缀:multiplayer | `Crimson Banner: War of Liberation multiplayer` | 200 | 5 |
-| 后缀:co op | `Crimson Banner: War of Liberation co op` | 200 | 5 |
 | 后缀:demo | `Crimson Banner: War of Liberation demo` | 200 | 4 |
 | 后缀:price | `Crimson Banner: War of Liberation price` | 200 | 4 |
-| 后缀:characters | `Crimson Banner: War of Liberation characters` | 200 | 0 |
-| 后缀:update | `Crimson Banner: War of Liberation update` | 200 | 0 |
 | 后缀:reddit | `Crimson Banner: War of Liberation reddit` | 200 | 0 |
+| 后缀:tier list | `Crimson Banner: War of Liberation tier list` | 200 | 0 |
+| 后缀:how to | `Crimson Banner: War of Liberation how to` | 200 | 5 |
 | 探针:steam | `Crimson Banner: War of Liberation steam` | 200 | 0 |
 | 探针:ps5 | `Crimson Banner: War of Liberation ps5` | 200 | 0 |
+| 探针:characters | `Crimson Banner: War of Liberation characters` | 200 | 0 |
 | 探针:skills | `Crimson Banner: War of Liberation skills` | 200 | 5 |
 
 ## 有效关键词（1 条，其中近重复变体 0 条）
@@ -48,19 +49,19 @@
 | 关键词 | 原因 |
 |---|---|
 | crimson alliance vengeance map pack | 同名/系列混淆 |
+| crimson ban | 同名/系列混淆 |
 | crimson banner | 同名/系列混淆 |
 | crimson banner game | 同名/系列混淆 |
 | crimson banner of conflict | 同名/系列混淆 |
 | crimson banner wotr | 同名/系列混淆 |
-| crimson emblem warzone | 同名/系列混淆 |
 | crimson final liberation | 同名/系列混淆 |
 | crimson fists banner | 同名/系列混淆 |
-| crimson legion last war | 同名/系列混淆 |
 | crimson liberation final dawn | 同名/系列混淆 |
 | crimson shield final liberation | 同名/系列混淆 |
-| crimson slaughter codex pdf | 同名/系列混淆 |
-| operation crimson alliance | 同名/系列混淆 |
+| crimson warmonger blasphemous 2 | 同名/系列混淆 |
+| crimson warmonger not working | 同名/系列混淆 |
 | sun and moon crimson invasion card list | 同名/系列混淆 |
+| unlock banner of war destiny 2 | 同名/系列混淆 |
 
 ## 历史采集
 

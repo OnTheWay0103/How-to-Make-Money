@@ -349,4 +349,4 @@ anomalypresidentwiki、beastreincarnationwiki、bombananawiki、crimsonmoonwiki�
 ### 未执行 / 下轮
 - §6 动作 4「补节 + 内链」的大盘品牌词推进（casualties unknown / zed zone / moonlight peaks 等）除上述两页外未展开，本轮产能已用于扩充 + 建站。
 - §6 动作 6 收入结构（NativeBanner vs SocialBar CPM）未做，需结构侧数据。
-- 21:00 复扫：Steam 整机不可达（DNS 投毒），记「不可判定」；今日 04:00 成功扫描保留并已备份，若被覆盖会自动还原为 `.network-fail.*`。
+- 21:00 复扫**成功**（Steam 先成片超时、后恢复）：8,492 行；类型闸 A4 / C22，闸3 排除 5，闸2 采词前排除 10；采词 20。队列：LYSSA（本轮已建）/ Me and You（闸3 撞名排除：codes 为 Airtel/MTN 通讯码 + VN 混入）/ Here Comes the Horde（P=3，3+ 专属 fan wiki）/ FrontWars（P=2，下轮可建）。

@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-12-07T13:07:16.017Z",
+  "updatedAt": "2026-12-07T13:56:17.295Z",
   "rejects": {
     "autoimmune": {
       "name": "Auto Immune",
@@ -151,6 +151,11 @@
       "name": "digup",
       "reason": "撞名：131 独立词以在别处为主——dig up crossword clue（填字）、Misfits《dig up her bones》、Terraria「don't dig up」种子、MTG 卡、board game、ACNH/Core Keeper；指向 Steam appid 5595120（berkthedev 独立挖掘）的词极少，攻略型 33 属分类虚高",
       "rejectedAt": "2026-12-06T20:42:14.233Z"
+    },
+    "meandyou": {
+      "name": "meandyou",
+      "reason": "撞名: 182 独立词虚高 — codes 13 条全是 airtel/mtn 通讯促销/verification/QR/morse；wiki/steam 词混入 YOU and ME and HER 视觉小说与 cassie/imagine 同名内容；品牌锚定率仅 58.4%、噪声 41.6%，指向本作(Steam 4933500 co-op puzzle)的攻略词极少",
+      "rejectedAt": "2026-12-07T13:56:17.294Z"
     }
   }
 }

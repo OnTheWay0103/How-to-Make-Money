@@ -16,6 +16,21 @@
       "noiseRate": 0.913,
       "anchorRate": 0.087,
       "newKeywords": 8
+    },
+    {
+      "at": "2026-12-07T13:50:21.960Z",
+      "locale": "en",
+      "requests": 29,
+      "failures": 0,
+      "raw": 167,
+      "dedup": 104,
+      "valid": 15,
+      "independent": 13,
+      "variants": 2,
+      "noise": 89,
+      "noiseRate": 0.8558,
+      "anchorRate": 0.1442,
+      "newKeywords": 7
     }
   ],
   "keywords": {
@@ -27,7 +42,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-07",
       "variantOf": null
     },
     "gold mining simulator definitive edition multiplayer": {
@@ -38,7 +53,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-07",
       "variantOf": null
     },
     "gold mining simulator definitive edition playstation": {
@@ -49,7 +64,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-07",
       "variantOf": null
     },
     "gold mining simulator definitive edition price": {
@@ -60,7 +75,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-07",
       "variantOf": null
     },
     "gold mining simulator definitive edition ps5": {
@@ -71,7 +86,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-07",
       "variantOf": null
     },
     "gold mining simulator definitive edition release date": {
@@ -81,7 +96,7 @@
         "google_suggest:二阶:date"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-07",
       "variantOf": "gold mining simulator - definitive edition release date"
     },
     "gold mining simulator definitive edition release date ps5": {
@@ -95,7 +110,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-07",
       "variantOf": null
     },
     "gold mining simulator definitive edition xbox": {
@@ -106,11 +121,91 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-07",
       "variantOf": null
+    },
+    "gold mining simulator definitive edition cheats": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cheats",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "gold mining simulator definitive edition mods": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:mods",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "gold mining simulator definitive edition ps5 upgrade": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:upgrade",
+        "google_suggest:探针:ps5",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "gold mining simulator definitive edition release date xbox": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "gold mining simulator definitive edition release time": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release",
+        "google_suggest:二阶:time",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "gold mining simulator definitive edition steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "gold mining simulator definitive edition xbox release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:xbox"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": "gold mining simulator definitive edition release date xbox"
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-27T20:46:15.544Z"
+  "updatedAt": "2026-12-07T13:50:21.960Z"
 }

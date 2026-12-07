@@ -16,6 +16,21 @@
       "noiseRate": 0.6,
       "anchorRate": 0.4,
       "newKeywords": 60
+    },
+    {
+      "at": "2026-12-07T13:49:19.349Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 226,
+      "dedup": 140,
+      "valid": 43,
+      "independent": 43,
+      "variants": 0,
+      "noise": 97,
+      "noiseRate": 0.6929,
+      "anchorRate": 0.3071,
+      "newKeywords": 18
     }
   ],
   "keywords": {
@@ -26,7 +41,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-07",
       "variantOf": null
     },
     "danzig korridor frage": {
@@ -43,12 +58,11 @@
       "category": "Info/发售平台",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:danzig",
         "google_suggest:二阶:wikipedia",
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-07",
       "variantOf": null
     },
     "danziger korridor karte": {
@@ -86,18 +100,22 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:africa",
+        "google_suggest:二阶:best",
+        "google_suggest:二阶:bullet",
         "google_suggest:二阶:fuel",
-        "google_suggest:二阶:login",
-        "google_suggest:二阶:ost",
-        "google_suggest:二阶:prices",
-        "google_suggest:二阶:set",
+        "google_suggest:二阶:gameplay",
+        "google_suggest:二阶:map",
+        "google_suggest:二阶:soundtrack",
         "google_suggest:二阶:wikipedia",
         "google_suggest:后缀:co op",
+        "google_suggest:后缀:guide",
         "google_suggest:后缀:maps",
+        "google_suggest:后缀:mods",
         "google_suggest:后缀:multiplayer",
         "google_suggest:后缀:price",
         "google_suggest:后缀:reddit",
         "google_suggest:后缀:settings",
+        "google_suggest:后缀:tips",
         "google_suggest:后缀:wiki",
         "google_suggest:品牌+game",
         "google_suggest:探针:ps5",
@@ -105,7 +123,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-07",
       "variantOf": null
     },
     "korridor africa": {
@@ -113,16 +131,16 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:fuel",
-        "google_suggest:二阶:login",
-        "google_suggest:二阶:prices",
+        "google_suggest:二阶:map",
         "google_suggest:后缀:co op",
         "google_suggest:后缀:maps",
         "google_suggest:后缀:multiplayer",
         "google_suggest:后缀:price",
+        "google_suggest:后缀:tips",
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-07",
       "variantOf": null
     },
     "korridor b wiki": {
@@ -132,7 +150,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-07",
       "variantOf": null
     },
     "korridor band": {
@@ -141,17 +159,19 @@
       "sources": [
         "google_suggest:二阶:africa",
         "google_suggest:二阶:bandcamp",
-        "google_suggest:二阶:ost",
-        "google_suggest:二阶:set",
+        "google_suggest:二阶:best",
+        "google_suggest:二阶:map",
+        "google_suggest:二阶:soundtrack",
         "google_suggest:二阶:wikipedia",
         "google_suggest:后缀:co op",
+        "google_suggest:后缀:guide",
         "google_suggest:后缀:maps",
         "google_suggest:后缀:multiplayer",
         "google_suggest:后缀:reddit",
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-07",
       "variantOf": null
     },
     "korridor bandcamp": {
@@ -159,12 +179,13 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:band",
-        "google_suggest:二阶:ost",
-        "google_suggest:二阶:set",
+        "google_suggest:二阶:best",
+        "google_suggest:二阶:soundtrack",
+        "google_suggest:后缀:tips",
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-07",
       "variantOf": null
     },
     "korridor branches south africa": {
@@ -174,7 +195,7 @@
         "google_suggest:二阶:africa"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-07",
       "variantOf": null
     },
     "korridor deutsches reich ostpreußen": {
@@ -191,10 +212,11 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:bandcamp"
+        "google_suggest:二阶:bandcamp",
+        "google_suggest:二阶:soundtrack"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-07",
       "variantOf": null
     },
     "korridor fuel prices": {
@@ -202,18 +224,20 @@
       "pageType": "5 FAQ",
       "sources": [
         "google_suggest:二阶:fuel",
-        "google_suggest:二阶:prices",
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-07",
       "variantOf": null
     },
     "korridor game": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:cheat",
+        "google_suggest:二阶:gameplay",
         "google_suggest:后缀:co op",
+        "google_suggest:后缀:guide",
         "google_suggest:后缀:multiplayer",
         "google_suggest:探针:ps5",
         "google_suggest:探针:skills",
@@ -221,18 +245,17 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-07",
       "variantOf": null
     },
     "korridor game ost": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:ost",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-07",
       "variantOf": null
     },
     "korridor in einem ostseehafen": {
@@ -252,7 +275,7 @@
         "google_suggest:二阶:africa"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-07",
       "variantOf": null
     },
     "korridor login": {
@@ -279,11 +302,10 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:africa",
-        "google_suggest:二阶:login"
+        "google_suggest:二阶:africa"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-07",
       "variantOf": null
     },
     "korridor möbel set": {
@@ -363,7 +385,7 @@
         "google_suggest:后缀:settings"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-07",
       "variantOf": null
     },
     "korridor set tank": {
@@ -383,7 +405,7 @@
         "google_suggest:二阶:africa"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-07",
       "variantOf": null
     },
     "korridor south africa address": {
@@ -393,7 +415,7 @@
         "google_suggest:二阶:africa"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-07",
       "variantOf": null
     },
     "korridor south africa pty ltd": {
@@ -403,7 +425,7 @@
         "google_suggest:二阶:africa"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-07",
       "variantOf": null
     },
     "korridor steam": {
@@ -413,7 +435,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-07",
       "variantOf": null
     },
     "korridor transport forex login": {
@@ -443,7 +465,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-07",
       "variantOf": null
     },
     "korridor zambia fuel limited": {
@@ -453,7 +475,7 @@
         "google_suggest:二阶:fuel"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-07",
       "variantOf": null
     },
     "korridor zimbabwe fuel": {
@@ -463,7 +485,7 @@
         "google_suggest:二阶:fuel"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-07",
       "variantOf": null
     },
     "nord ost korridor": {
@@ -611,12 +633,11 @@
       "category": "Info/发售平台",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:polnischer",
         "google_suggest:二阶:wikipedia",
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-07",
       "variantOf": null
     },
     "suwalki korridor": {
@@ -653,11 +674,11 @@
       "category": "Maps",
       "pageType": "4 核心机制/Boss",
       "sources": [
-        "google_suggest:二阶:suwałki",
+        "google_suggest:二阶:map",
         "google_suggest:后缀:maps"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-07",
       "variantOf": null
     },
     "wakhan korridor maps": {
@@ -667,11 +688,195 @@
         "google_suggest:后缀:maps"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "korridor best build": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "korridor builds": {
+      "category": "Build/Class",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "korridor bullet noise": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:bullet",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "korridor cheat engine": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cheat",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "korridor cheat table": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cheat"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "korridor game download": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "korridor game map": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "korridor game music": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "korridor game review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "korridor game soundtrack": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "korridor game wiki": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "korridor gameplay": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "korridor guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "korridor map": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "korridor reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "korridor runes": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "korridor soundtrack": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "variantOf": null
+    },
+    "korridor tips": {
+      "category": "Guide/Beginner",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-28T13:40:05.276Z"
+  "updatedAt": "2026-12-07T13:49:19.349Z"
 }

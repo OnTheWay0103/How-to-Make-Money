@@ -1,8 +1,8 @@
 # Ad Iterum — Google Suggest 关键词
 
-> 采集日期: 2026-11-13 | 原始建议: 125 | 去重: 90 | 有效词条数: 6 | 独立词数: 6（近重复变体 0） | 噪声率: 93.3% | 品牌锚定率: 6.7%
+> 采集日期: 2026-12-07 | 原始建议: 124 | 去重: 89 | 有效词条数: 6 | 独立词数: 6（近重复变体 0） | 噪声率: 93.3% | 品牌锚定率: 6.7%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（24 次请求，失败 0；locale=en，锚定词 `Ad Iterum`，--resolve suggestqueries.google.com:443:142.250.4.113）
+> 采集方式: script `scripts/harvest-keywords.mjs`（24 次请求，失败 0；locale=en，锚定词 `Ad Iterum`，--resolve suggestqueries.google.com:443:172.217.194.139）
 > 别名: — | 品类: roguelite
 
 > ⚠️ 独立词数 6 < 20（有效词条数 6）→ 可归因数只会更低，门槛 1 必然不过：按规则判「**搜索需求低**」，不进入建站评分。先确认锚定词写法是否正确，再判断是否真的没需求。
@@ -24,17 +24,17 @@
 | 后缀:items | `Ad Iterum items` | 200 | 5 |
 | 后缀:characters | `Ad Iterum characters` | 200 | 4 |
 | 后缀:demo | `Ad Iterum demo` | 200 | 5 |
-| 后缀:price | `Ad Iterum price` | 200 | 5 |
+| 后缀:price | `Ad Iterum price` | 200 | 4 |
 | 后缀:update | `Ad Iterum update` | 200 | 4 |
 | 后缀:reddit | `Ad Iterum reddit` | 200 | 0 |
 | 后缀:meta | `Ad Iterum meta` | 200 | 5 |
 | 后缀:secrets | `Ad Iterum secrets` | 200 | 5 |
-| 探针:steam | `Ad Iterum steam` | 200 | 7 |
+| 探针:steam | `Ad Iterum steam` | 200 | 6 |
 | 探针:ps5 | `Ad Iterum ps5` | 200 | 5 |
 | 探针:skills | `Ad Iterum skills` | 200 | 5 |
 | 二阶:meaning | `Ad Iterum meaning` | 200 | 7 |
 | 二阶:reductio | `Ad Iterum reductio` | 200 | 9 |
-| 二阶:usque | `Ad Iterum usque` | 200 | 7 |
+| 二阶:usque | `Ad Iterum usque` | 200 | 8 |
 
 ## 有效关键词（6 条，其中近重复变体 0 条）
 
@@ -93,7 +93,6 @@
 | ad mortem iterum | 同名/系列混淆 |
 | ad mortem iterum meaning | 同名/系列混淆 |
 | ad mortem iterum translation | 同名/系列混淆 |
-| ad primum | 同名/系列混淆 |
 | ad secretum | 同名/系列混淆 |
 | ad skills | 同名/系列混淆 |
 | ad skills abyss | 同名/系列混淆 |
@@ -136,12 +135,12 @@
 | best int build armor | 近音回退/无关 |
 | best int build armor elden ring | 近音回退/无关 |
 | diminish vs reduce | 近音回退/无关 |
-| framework cos'� | 近音回退/无关 |
+| framework cos'è | 近音回退/无关 |
 | is changing steam region bannable | 近音回退/无关 |
 | iterum ad proelium | 同名/系列混淆 |
 | release date ad | 同名/系列混淆 |
-| steam cos'� | 近音回退/无关 |
 | what is a reductio | 近音回退/无关 |
+| what is aeq | 近音回退/无关 |
 | what is reduct | 近音回退/无关 |
 | what is the difference between ad and bd | 同名/系列混淆 |
 
