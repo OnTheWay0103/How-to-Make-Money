@@ -1,6 +1,6 @@
 # Mistfall Hunter Wiki（mistfallhunterwiki.vercel.app）弱页 — CTR 自参照
 
-- 数据窗口：2026-10-06 → 2026-11-02（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-11-09 → 2026-12-06（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算。
 - 筛选：曝光 ≥ 100；按平均排名分桶（1-3 / 4-10 / 11-20 / 21-50）；桶内少于 3 页一律「样本不足」不判定。
 - 判定：页面 CTR < 同桶中位数 × 0.5 → 改标题；倍数 = 本页 CTR ÷ 同桶中位数。
@@ -9,8 +9,8 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/team-composition-guide | 249 | 4 | 1.61% | 6.6 | 1.61% | 1.00 | mistfall hunter duos | — |
-| /guides/seer-guide | 115 | 2 | 1.74% | 8.6 | 1.61% | 1.08 | seer guide | — |
-| /guides/shadowstrix-build-guide | 113 | 0 | 0.00% | 12.5 | — | — | mistfall hunter shadowstrix pvp build | 样本不足 |
-| /guides/economy-guide | 112 | 1 | 0.89% | 9.0 | 1.61% | 0.56 | gold mistfall hunter | — |
+| /guides/team-composition-guide | 386 | 4 | 1.04% | 8.4 | — | — | mistfall hunter duos | 样本不足 |
+| /guides/economy-guide | 144 | 0 | 0.00% | 12.3 | 0.00% | — | auction house | — |
+| /guides/weapons-guide | 143 | 0 | 0.00% | 16.6 | 0.00% | — | mistfall hunter wiki | — |
+| /guides/sorcerer-build-guide | 131 | 0 | 0.00% | 19.5 | 0.00% | — | mistfall sorcerer build | — |
 

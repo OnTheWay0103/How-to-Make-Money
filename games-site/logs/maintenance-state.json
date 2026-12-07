@@ -284,7 +284,67 @@
       "lastProcessed": "2026-12-07",
       "lastTasks": 0,
       "lastGscStatus": "ok"
+    },
+    "moonlightpeakswiki": {
+      "lastProcessed": "2026-12-08",
+      "lastTasks": 65,
+      "lastGscStatus": "ok"
+    },
+    "mycopunkwiki": {
+      "lastProcessed": "2026-12-08",
+      "lastTasks": 6,
+      "lastGscStatus": "ok"
+    },
+    "lunariumwiki": {
+      "lastProcessed": "2026-12-08",
+      "lastTasks": 9,
+      "lastGscStatus": "ok"
+    },
+    "mystraliawiki": {
+      "lastProcessed": "2026-12-08",
+      "lastTasks": 0,
+      "lastGscStatus": "ok"
+    },
+    "mistfallhunterwiki": {
+      "lastProcessed": "2026-12-08",
+      "lastTasks": 2,
+      "lastGscStatus": "ok"
+    },
+    "monomoonwiki": {
+      "lastProcessed": "2026-12-08",
+      "lastTasks": 2,
+      "lastGscStatus": "ok"
+    },
+    "mainsequencewiki": {
+      "lastProcessed": "2026-12-08",
+      "lastTasks": 0,
+      "lastGscStatus": "ok"
+    },
+    "minegeonwiki": {
+      "lastProcessed": "2026-12-08",
+      "lastTasks": 0,
+      "lastGscStatus": "ok"
+    },
+    "nekoparasekaiconnectwiki": {
+      "lastProcessed": "2026-12-08",
+      "lastTasks": 6,
+      "lastGscStatus": "ok"
+    },
+    "aminimawiki": {
+      "lastProcessed": "2026-12-08",
+      "lastTasks": 0,
+      "lastGscStatus": "forbidden"
+    },
+    "groundworksimulatorwiki": {
+      "lastProcessed": "2026-12-08",
+      "lastTasks": 0,
+      "lastGscStatus": "forbidden"
+    },
+    "lyssawiki": {
+      "lastProcessed": "2026-12-08",
+      "lastTasks": 0,
+      "lastGscStatus": "no-data"
     }
   },
-  "lastRun": "2026-12-07"
+  "lastRun": "2026-12-08"
 }

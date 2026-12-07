@@ -1,26 +1,29 @@
 # GSC 总览
 
-- 数据窗口：2026-11-08 → 2026-12-05（28 天）
-- 对照窗口：2026-10-11 → 2026-11-07（28 天）
-- 拉取时间：2026-12-06T23:31:07.953Z
+- 数据窗口：2026-11-09 → 2026-12-06（28 天）
+- 对照窗口：2026-10-12 → 2026-11-08（28 天）
+- 拉取时间：2026-12-07T23:30:57.120Z
 - 数据来自 GSC API，未估算；`—` = 该窗口没有数据或没有权限，不是 0。
 - 分批拉取时各站窗口可能不同；`logs/gsc-raw.json` 里每个站有自己的 `window` 字段。
 
 | 站点 | 状态 | 曝光 | 点击 | CTR | 平均排名 | 曝光环比 |
 |---|---|---|---|---|---|---|
 | shiftatmidnightwiki.vercel.app | ok | 39,277 | 645 | 1.64% | 5.7 | +17.1% |
+| moonlightpeakswiki.vercel.app | ok | 35,663 | 446 | 1.25% | 7.8 | +4.4% |
 | casualtiesunknownwiki.vercel.app | ok | 29,168 | 343 | 1.18% | 7.4 | +153415.8% |
 | aincradwiki.vercel.app | ok | 15,319 | 438 | 2.86% | 6.6 | +12.7% |
 | godzillameleewiki.vercel.app | ok | 14,492 | 625 | 4.31% | 5.8 | — |
 | ironnestwiki.vercel.app | ok | 12,358 | 129 | 1.04% | 8.5 | +40.6% |
 | gotownwiki.vercel.app | ok | 12,257 | 313 | 2.55% | 5.5 | +0.9% |
 | bigwalkwiki.vercel.app | ok | 7,127 | 64 | 0.90% | 8.3 | +29.2% |
+| mycopunkwiki.vercel.app | ok | 6,083 | 99 | 1.63% | 7.5 | — |
 | dragonswordwiki.vercel.app | ok | 5,780 | 237 | 4.10% | 7.2 | +27.5% |
 | gonefishingwiki.vercel.app | ok | 5,421 | 227 | 4.19% | 6.1 | +286.4% |
 | laceysflashgameswiki.vercel.app | ok | 5,372 | 145 | 2.70% | 6.4 | +1065.3% |
 | groundbranchwiki.vercel.app | ok | 4,392 | 97 | 2.21% | 6.8 | — |
 | lowbudgetrepairswiki.vercel.app | ok | 3,951 | 56 | 1.42% | 8.6 | +30.2% |
 | cpm2wiki.vercel.app | ok | 3,638 | 71 | 1.95% | 7.2 | — |
+| lunariumwiki.vercel.app | ok | 3,444 | 85 | 2.47% | 7.1 | -9.2% |
 | dreadmoorwiki.vercel.app | ok | 3,306 | 108 | 3.27% | 6.8 | +690.9% |
 | bombananawiki.vercel.app | ok | 2,682 | 27 | 1.01% | 10.9 | — |
 | grainrotwiki.vercel.app | ok | 2,658 | 50 | 1.88% | 10.5 | -44.6% |
@@ -32,7 +35,9 @@
 | enshroudedwiki.vercel.app | ok | 2,225 | 16 | 0.72% | 12.2 | — |
 | airframeultrawiki.vercel.app | ok | 1,950 | 48 | 2.46% | 7.1 | +64900.0% |
 | expeditionssamuraiwiki.vercel.app | ok | 1,621 | 90 | 5.55% | 6.7 | -31.3% |
+| mystraliawiki.vercel.app | ok | 1,603 | 37 | 2.31% | 10.4 | +31.7% |
 | delveriumwiki.vercel.app | ok | 1,537 | 62 | 4.03% | 7.5 | -15.5% |
+| mistfallhunterwiki.vercel.app | ok | 1,253 | 9 | 0.72% | 14.1 | +26.7% |
 | dinobladewiki.vercel.app | ok | 1,202 | 35 | 2.91% | 11.0 | -22.7% |
 | cozygamerestorationwiki.vercel.app | ok | 1,120 | 36 | 3.21% | 8.0 | +700.0% |
 | deadlydaysroadtripwiki.vercel.app | ok | 1,037 | 58 | 5.59% | 8.1 | +116.9% |
@@ -44,13 +49,17 @@
 | graphitewiki.vercel.app | ok | 729 | 5 | 0.69% | 13.8 | +41.8% |
 | boneholdwiki.vercel.app | ok | 727 | 28 | 3.85% | 5.1 | -22.2% |
 | dwarfdelvewiki.vercel.app | ok | 675 | 1 | 0.15% | 8.3 | +33.4% |
+| monomoonwiki.vercel.app | ok | 606 | 16 | 2.64% | 7.9 | — |
 | carnivalhuntwiki.vercel.app | ok | 581 | 41 | 7.06% | 8.5 | — |
 | ardentwildswiki.vercel.app | ok | 423 | 9 | 2.13% | 10.3 | -51.9% |
 | breathedge2wiki.vercel.app | ok | 343 | 0 | 0.00% | 37.8 | — |
 | footballlifesimulatorwiki.vercel.app | ok | 270 | 19 | 7.04% | 7.3 | — |
 | blinddescentwiki.vercel.app | ok | 182 | 3 | 1.65% | 10.1 | +109.2% |
+| mainsequencewiki.vercel.app | ok | 145 | 9 | 6.21% | 10.3 | — |
 | justvolleyballwiki.vercel.app | ok | 128 | 9 | 7.03% | 11.0 | — |
 | chronoccgwiki.vercel.app | ok | 122 | 1 | 0.82% | 15.7 | — |
+| minegeonwiki.vercel.app | ok | 111 | 4 | 3.60% | 13.2 | -14.0% |
+| nekoparasekaiconnectwiki.vercel.app | ok | 77 | 1 | 1.30% | 16.0 | — |
 | backroomscodeyellowwiki.vercel.app | ok | 76 | 2 | 2.63% | 11.3 | — |
 | anomalypresidentwiki.vercel.app | ok | 72 | 3 | 4.17% | 8.3 | — |
 | 1666amsterdamwiki.vercel.app | ok | 49 | 3 | 6.12% | 7.7 | — |
@@ -61,12 +70,15 @@
 | horsesofhoofprintbaywiki.vercel.app | ok | 0 | 0 | 0.00% | 0.0 | — |
 | huntingsimulator3wiki.vercel.app | ok | 0 | 0 | 0.00% | 0.0 | — |
 | legendofdefenderswiki.vercel.app | ok | 0 | 0 | 0.00% | 0.0 | — |
+| aminimawiki.vercel.app | forbidden | — | — | — | — | — |
 | arestheironvanguardwiki.vercel.app | no-data | — | — | — | — | — |
 | arkheronwiki.vercel.app | no-data | — | — | — | — | — |
 | boosterpackheroeswiki.vercel.app | no-data | — | — | — | — | — |
 | dirttownwiki.vercel.app | forbidden | — | — | — | — | — |
+| groundworksimulatorwiki.vercel.app | forbidden | — | — | — | — | — |
+| lyssawiki.vercel.app | no-data | — | — | — | — | — |
 
-合计：ok 53 / no-data 3 / forbidden 1 / error 0
+合计：ok 62 / no-data 4 / forbidden 3 / error 0
 
 ## 无权限的站
 
@@ -74,6 +86,8 @@ GSC 返回 403：这个 Google 账号不是该属性的用户 —— 后台没�
 2026-11-04 排查 8 个 8–9 月老站的结论是**前者**：用户确认是同一个账号，验证文件 56 站同名同文件，当年很可能只部署了文件、后台没建属性。
 
 - dirttownwiki.vercel.app
+- aminimawiki.vercel.app
+- groundworksimulatorwiki.vercel.app
 
 ## 出错的站
 
