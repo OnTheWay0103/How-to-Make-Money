@@ -1,0 +1,690 @@
+{
+  "slug": "billiardsclub",
+  "game": "Billiards Club",
+  "runs": [
+    {
+      "at": "2026-12-07T20:30:20.279Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 216,
+      "dedup": 175,
+      "valid": 63,
+      "independent": 63,
+      "variants": 0,
+      "noise": 112,
+      "noiseRate": 0.64,
+      "anchorRate": 0.36,
+      "newKeywords": 63
+    }
+  ],
+  "keywords": {
+    "8 billiards club price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "ace billiards club liverpool": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:liverpool"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "annex billiards club": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:annex"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "annex billiards club hours": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:annex"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "annex billiards club menu": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:annex"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "annex billiards club photos": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:annex"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "annex billiards club prices": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:annex",
+        "google_suggest:二阶:prices",
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "annex billiards club reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:annex",
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "annex billiards club reviews": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:annex"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "annex billiards club toronto": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:annex"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "arena billiards club price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "billiards club ayer": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:annex"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "billiards club bangalore": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:bengaluru",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "billiards club bangalore contact number": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:bangalore"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "billiards club bangalore membership fees": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:bangalore"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "billiards club bangalore price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:bangalore",
+        "google_suggest:二阶:bengaluru"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "billiards club bangalore rooms": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:bangalore",
+        "google_suggest:二阶:bengaluru",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "billiards club bangalore rooms rates": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:bangalore",
+        "google_suggest:二阶:bengaluru"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "billiards club bangalore vasanth nagar": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:bangalore",
+        "google_suggest:二阶:bengaluru",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "billiards club bangalore vasanth nagar price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:bangalore",
+        "google_suggest:二阶:bengaluru"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "billiards club bengaluru reviews": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:bengaluru",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "billiards club berkeley": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:bengaluru"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "billiards club edmonton": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "billiards club game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:guide",
+        "google_suggest:后缀:multiplayer"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "billiards club kigali": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "billiards club kigali photos": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:kigali"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "billiards club la": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:liverpool"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "billiards club las vegas": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:liverpool"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "billiards club liverpool": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "billiards club los angeles": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:liverpool"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "billiards club meaning": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "billiards club melbourne": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "billiards club membership": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:prices",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "billiards club membership price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:membership",
+        "google_suggest:二阶:prices"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "billiards club miami lakes": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:miami",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "billiards club millers road bangalore": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:bangalore"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "billiards club mobile al": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:mobile",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "billiards club mobile alabama": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:mobile"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "billiards club nashville": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "billiards club near me": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:annex",
+        "google_suggest:二阶:bangalore",
+        "google_suggest:二阶:bengaluru",
+        "google_suggest:二阶:edmonton",
+        "google_suggest:二阶:liverpool",
+        "google_suggest:二阶:meaning",
+        "google_suggest:二阶:membership",
+        "google_suggest:二阶:miami",
+        "google_suggest:二阶:mobile",
+        "google_suggest:二阶:prices",
+        "google_suggest:后缀:reddit",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "billiards club nyc": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "billiards club pool": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:annex"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "billiards club sf": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:bengaluru"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "bills billiards club melbourne": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:melbourne"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "cafe billiards club prices": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:prices"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "cm billiards club melbourne": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:melbourne"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "cm billiards club price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "cue 8 bar billiards club price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:bangalore",
+        "google_suggest:二阶:bengaluru",
+        "google_suggest:二阶:membership",
+        "google_suggest:二阶:prices",
+        "google_suggest:后缀:guide",
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "eden billiards club melbourne": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:melbourne"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "eden billiards club price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "eden billiards club prices": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:prices"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "embassy billiards club price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "king billiards club price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "legend billiards club price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "m8 billiards club melbourne": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:melbourne"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "m8 billiards club melbourne photos": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:melbourne"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "m8 billiards club melbourne reviews": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:melbourne"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "m8 billiards club prices": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:prices",
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "owl billiards club price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "players billiards club melbourne fl": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:melbourne"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "zz joy billiards club melbourne": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:melbourne"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "zz joy billiards club melbourne photos": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:melbourne"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "zz joy billiards club melbourne reviews": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:melbourne"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-07T20:30:20.279Z"
+}

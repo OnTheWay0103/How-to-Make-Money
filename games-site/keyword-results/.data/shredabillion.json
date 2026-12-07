@@ -16,6 +16,21 @@
       "noiseRate": 0.8558,
       "anchorRate": 0.1442,
       "newKeywords": 15
+    },
+    {
+      "at": "2026-12-07T20:41:56.444Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 10,
+      "raw": 156,
+      "dedup": 98,
+      "valid": 34,
+      "independent": 32,
+      "variants": 2,
+      "noise": 64,
+      "noiseRate": 0.6531,
+      "anchorRate": 0.3469,
+      "newKeywords": 23
     }
   ],
   "keywords": {
@@ -37,7 +52,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "shred a billion bucket": {
@@ -57,7 +72,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "shred a billion demo": {
@@ -67,7 +82,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "shred a billion dollar game": {
@@ -85,11 +100,10 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:dollar",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "shred a billion game": {
@@ -99,7 +113,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "shred a billion guide": {
@@ -119,7 +133,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "shred a billion price": {
@@ -129,7 +143,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "shred a billion roblox": {
@@ -139,7 +153,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "shred a billion speed shredder": {
@@ -150,7 +164,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "shred a billion speedrun": {
@@ -161,7 +175,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "shred a billion steam": {
@@ -171,11 +185,247 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "games like shred a billion": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "shred a billion codes roblox": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:codes"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "shred a billion full game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:full",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "shred a billion full version": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:full"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "shred a billion game price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "shred a billion game ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game",
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "shred a billion gameplay": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "shred a billion how to get bucket": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:bucket",
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "shred a billion how to unlock bucket": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:how to",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "shred a billion interactive game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:interactive",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "shred a billion mods": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "shred a billion online": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:interactive"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "shred a billion online fix": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:interactive"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "shred a billion online fix me": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:interactive"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "shred a billion roblox codes": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:roblox"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": "shred a billion codes roblox"
+    },
+    "shred a billion roblox script": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:roblox",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "shred a billion script": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "shred a billion script roblox": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:script"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": "shred a billion roblox script"
+    },
+    "shred a billion steam charts": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "shred a billion steam game": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "shred a billion steam key": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "shred a billion steam price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "shred a billion unlock bucket": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:bucket"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-26T17:19:01.069Z"
+  "updatedAt": "2026-12-07T20:41:56.444Z"
 }

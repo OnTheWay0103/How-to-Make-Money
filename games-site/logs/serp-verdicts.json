@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-12-07T13:56:17.265Z",
+  "updatedAt": "2026-12-07T20:52:31.500Z",
   "verdicts": {
     "callofdutymodernwarfare4": {
       "name": "Call of Duty: Modern Warfare 4",
@@ -245,9 +245,9 @@
     },
     "aminima": {
       "name": "aminima",
-      "note": "2026-11-27 21:00 SERP: 无 Fandom/官方 wiki；TV Tropes（tropes 非攻略站）+ GameWith 数据库页不计；探测 P=1 → P=1；差一点因排序靠后（三闸已过）",
-      "checkedAt": "2026-11-27T13:52:12.559Z",
-      "p": 1
+      "note": "aminima.wiki (26p, dedicated) + aminima-guide.wiki (dedicated all-words/endings) = 2 thick dedicated; KosGames/NeoSeeker/VKPlay are general walkthrough sites (not counted); no Fandom hub; P_serp=2",
+      "checkedAt": "2026-12-07T20:52:31.440Z",
+      "p": 2
     },
     "atmosfar": {
       "name": "ATMOSFAR",
@@ -455,9 +455,9 @@
     },
     "frontwars": {
       "name": "frontwars",
-      "note": "12-07 SERP: frontwars.org official site+FAQ, frontwarsio.com/database, frontwars-game.com guides (2 independent thick-ish hubs) => T~2; same-game .io browser version",
-      "checkedAt": "2026-12-07T13:07:15.955Z",
-      "p": 2
+      "note": "frontwars.wiki(84p) + frontwarsio.com(database) + frontwars-game.com(trade-ship articles) = 3 dedicated thick sites; frontwars.org is official game site; P>=3 SKIP",
+      "checkedAt": "2026-12-07T20:52:31.500Z",
+      "p": 3
     },
     "digup": {
       "name": "digup",
@@ -482,6 +482,18 @@
       "note": "12-07 SERP: no dedicated wiki (databases only); severe name collision — codes are Airtel/MTN USSD/verification/QR/morse, plus YOU and ME and HER VN",
       "checkedAt": "2026-12-07T13:56:17.264Z",
       "p": 0
+    },
+    "booknook": {
+      "name": "booknook",
+      "note": "SERP: only general walkthrough/DB sites (intoindiegames Candy Shop, showgamer RU walkthroughs, gematsu, baike) — no dedicated Fextralife/Game8/IGN/Fandom hub; P_serp=0",
+      "checkedAt": "2026-12-07T20:52:31.409Z",
+      "p": 0
+    },
+    "groundworksimulator": {
+      "name": "groundworksimulator",
+      "note": "groundworksimulatorwiki.com (32p) + groundworksimulator-game.wiki (dedicated map/machines/EA guides) both thick = 2; gamewikipro/weloveit are aggregators; P_serp=2",
+      "checkedAt": "2026-12-07T20:52:31.470Z",
+      "p": 2
     }
   }
 }

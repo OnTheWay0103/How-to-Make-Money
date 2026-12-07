@@ -16,6 +16,21 @@
       "noiseRate": 0.3939,
       "anchorRate": 0.6061,
       "newKeywords": 60
+    },
+    {
+      "at": "2026-12-07T20:31:32.923Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 137,
+      "dedup": 94,
+      "valid": 57,
+      "independent": 56,
+      "variants": 1,
+      "noise": 37,
+      "noiseRate": 0.3936,
+      "anchorRate": 0.6064,
+      "newKeywords": 7
     }
   ],
   "keywords": {
@@ -26,7 +41,7 @@
         "google_suggest:二阶:album"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "beth nielsen chapman deeper still lyrics": {
@@ -46,7 +61,7 @@
         "google_suggest:二阶:lyrics"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "deeper deeper still chords": {
@@ -56,7 +71,7 @@
         "google_suggest:二阶:chords"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "deeper deeper still lyrics": {
@@ -67,7 +82,7 @@
         "google_suggest:二阶:chords"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "deeper deeper still lyrics and chords": {
@@ -78,7 +93,7 @@
         "google_suggest:二阶:lyrics"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "deeper still": {
@@ -90,7 +105,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "deeper still abigail miller lyrics": {
@@ -100,7 +115,7 @@
         "google_suggest:二阶:lyrics"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "deeper still album": {
@@ -108,10 +123,11 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:book",
+        "google_suggest:二阶:fuller",
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "deeper still bebo norman": {
@@ -121,7 +137,7 @@
         "google_suggest:二阶:ben"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "deeper still ben fuller": {
@@ -129,20 +145,23 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:ben",
+        "google_suggest:二阶:fuller",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "deeper still ben fuller chords": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:ben"
+        "google_suggest:二阶:ben",
+        "google_suggest:二阶:fuller",
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "deeper still ben fuller letra espa�ol": {
@@ -159,10 +178,11 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:ben"
+        "google_suggest:二阶:ben",
+        "google_suggest:二阶:fuller"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "deeper still ben fuller tradu��o": {
@@ -182,7 +202,7 @@
         "google_suggest:二阶:ben"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "deeper still bible study": {
@@ -194,7 +214,7 @@
         "google_suggest:二阶:book"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "deeper still bible verse": {
@@ -205,7 +225,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "deeper still book": {
@@ -213,11 +233,10 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:ben",
-        "google_suggest:二阶:fallbrook",
         "google_suggest:后缀:console"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "deeper still central illinois": {
@@ -227,7 +246,7 @@
         "google_suggest:二阶:chicago"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "deeper still chicago": {
@@ -237,7 +256,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "deeper still chords": {
@@ -250,7 +269,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "deeper still conference": {
@@ -263,7 +282,7 @@
         "google_suggest:后缀:console"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "deeper still events": {
@@ -273,17 +292,17 @@
         "google_suggest:二阶:conference"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "deeper still fallbrook": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:裸词"
+        "google_suggest:二阶:fuller"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "deeper still game": {
@@ -295,7 +314,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "deeper still game steam": {
@@ -306,7 +325,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "deeper still kickstarter": {
@@ -318,18 +337,19 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "deeper still lyrics": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:meaning",
+        "google_suggest:二阶:fuller",
+        "google_suggest:二阶:inland",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "deeper still lyrics bebo norman": {
@@ -339,7 +359,7 @@
         "google_suggest:二阶:lyrics"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "deeper still lyrics ben fuller": {
@@ -349,7 +369,7 @@
         "google_suggest:二阶:lyrics"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-08",
       "variantOf": "deeper still ben fuller lyrics"
     },
     "deeper still lyrics brandon lake": {
@@ -359,28 +379,27 @@
         "google_suggest:二阶:lyrics"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "deeper still lyrics english": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:meaning"
+        "google_suggest:二阶:inland"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "deeper still lyrics meaning": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:lyrics",
-        "google_suggest:二阶:meaning"
+        "google_suggest:二阶:lyrics"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "deeper still lyrics ty bello": {
@@ -390,7 +409,7 @@
         "google_suggest:二阶:lyrics"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "deeper still meaning": {
@@ -398,10 +417,11 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:ben",
+        "google_suggest:二阶:inland",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "deeper still ministries": {
@@ -411,7 +431,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "deeper still ministries cookeville tn": {
@@ -422,7 +442,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "deeper still missions": {
@@ -433,7 +453,7 @@
         "google_suggest:后缀:console"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "deeper still northern indiana": {
@@ -453,7 +473,7 @@
         "google_suggest:二阶:conference"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "deeper still photography": {
@@ -474,7 +494,7 @@
         "google_suggest:二阶:album"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "deeper still rick james": {
@@ -491,10 +511,11 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:bible"
+        "google_suggest:二阶:bible",
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "deeper still solomon keys": {
@@ -512,11 +533,11 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:album",
-        "google_suggest:二阶:meaning",
+        "google_suggest:二阶:inland",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "deeper still upper cumberland": {
@@ -536,7 +557,7 @@
         "google_suggest:二阶:bible"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "deeper still women's conference": {
@@ -546,7 +567,7 @@
         "google_suggest:二阶:conference"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "deeper still worship": {
@@ -556,7 +577,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "dive down deeper still lyrics": {
@@ -566,7 +587,7 @@
         "google_suggest:二阶:lyrics"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "go deeper still meaning": {
@@ -586,7 +607,7 @@
         "google_suggest:二阶:lyrics"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "play deeper still by ben fuller": {
@@ -596,7 +617,7 @@
         "google_suggest:二阶:ben"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "rick james deeper still album": {
@@ -606,7 +627,7 @@
         "google_suggest:二阶:album"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "rick james deeper still lyrics": {
@@ -616,7 +637,7 @@
         "google_suggest:二阶:lyrics"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "take me deeper still lyrics": {
@@ -626,7 +647,7 @@
         "google_suggest:二阶:lyrics"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "welove to the deeper still lyrics": {
@@ -636,7 +657,7 @@
         "google_suggest:二阶:lyrics"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "what does deeper still mean": {
@@ -648,9 +669,82 @@
       "firstSeen": "2026-11-12",
       "lastSeen": "2026-11-12",
       "variantOf": null
+    },
+    "deeper still ben fuller letra español": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ben",
+        "google_suggest:二阶:fuller"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "deeper still ben fuller tradução": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ben",
+        "google_suggest:二阶:fuller"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "deeper still inland empire": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:inland",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "deeper still lyrics jeff and sheri easter": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:lyrics"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "deeper still nicolai lyrics": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "deeper still north central texas": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "deeper still san diego": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-12T14:31:36.252Z"
+  "updatedAt": "2026-12-07T20:31:32.923Z"
 }

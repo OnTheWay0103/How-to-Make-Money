@@ -16,6 +16,21 @@
       "noiseRate": 0.7066,
       "anchorRate": 0.2934,
       "newKeywords": 49
+    },
+    {
+      "at": "2026-12-07T20:43:04.534Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 271,
+      "dedup": 191,
+      "valid": 70,
+      "independent": 69,
+      "variants": 1,
+      "noise": 121,
+      "noiseRate": 0.6335,
+      "anchorRate": 0.3665,
+      "newKeywords": 27
     }
   ],
   "keywords": {
@@ -23,10 +38,13 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:endings"
+        "google_suggest:二阶:all",
+        "google_suggest:二阶:ending",
+        "google_suggest:二阶:endings",
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "am i nima code": {
@@ -36,7 +54,7 @@
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "am i nima cost": {
@@ -46,7 +64,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "am i nima demo": {
@@ -68,17 +86,18 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "am i nima demo endings": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:ending",
         "google_suggest:二阶:endings"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "am i nima demo guide": {
@@ -89,7 +108,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "am i nima demo length": {
@@ -99,7 +118,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "am i nima demo walkthrough": {
@@ -107,11 +126,10 @@
       "pageType": "5 FAQ",
       "sources": [
         "google_suggest:二阶:walkthrough",
-        "google_suggest:后缀:demo",
-        "google_suggest:裸词"
+        "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "am i nima demo русификатор": {
@@ -121,27 +139,28 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "am i nima ending explained": {
       "category": "Guide/Beginner",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:endings"
+        "google_suggest:二阶:ending"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "am i nima endings": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:ending",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "am i nima fossil": {
@@ -159,11 +178,10 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:full",
-        "google_suggest:二阶:games",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "am i nima full game release": {
@@ -171,12 +189,11 @@
       "pageType": "5 FAQ",
       "sources": [
         "google_suggest:二阶:full",
-        "google_suggest:二阶:games",
         "google_suggest:二阶:release",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "am i nima full game release date": {
@@ -184,11 +201,10 @@
       "pageType": "5 FAQ",
       "sources": [
         "google_suggest:二阶:full",
-        "google_suggest:二阶:games",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "am i nima full release": {
@@ -199,7 +215,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "am i nima full release date": {
@@ -209,52 +225,49 @@
         "google_suggest:二阶:full"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "am i nima game": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:games",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "am i nima game ending": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:ending",
         "google_suggest:二阶:endings",
-        "google_suggest:二阶:games",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "am i nima game engine": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:games",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "am i nima game explained": {
       "category": "Guide/Beginner",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:games",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "am i nima game release date": {
@@ -262,13 +275,12 @@
       "pageType": "5 FAQ",
       "sources": [
         "google_suggest:二阶:date",
-        "google_suggest:二阶:games",
         "google_suggest:二阶:release",
         "google_suggest:后缀:release date",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "am i nima gameplay": {
@@ -278,17 +290,18 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "am i nima good ending": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:ending",
         "google_suggest:二阶:endings"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "am i nima guide": {
@@ -300,40 +313,38 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "am i nima ho games": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:games",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "am i nima horror game": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:games",
-        "google_suggest:二阶:horror",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "am i nima how many endings": {
       "category": "How-to",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:ending",
         "google_suggest:二阶:endings"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "am i nima locker code": {
@@ -341,12 +352,10 @@
       "pageType": "1 Codes",
       "sources": [
         "google_suggest:二阶:code",
-        "google_suggest:二阶:locker",
-        "google_suggest:后缀:codes",
-        "google_suggest:裸词"
+        "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "am i nima locker password": {
@@ -373,11 +382,10 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:cost",
-        "google_suggest:裸词"
+        "google_suggest:二阶:cost"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "am i nima reddit": {
@@ -387,7 +395,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "am i nima release date": {
@@ -395,11 +403,10 @@
       "pageType": "5 FAQ",
       "sources": [
         "google_suggest:二阶:date",
-        "google_suggest:二阶:release",
-        "google_suggest:裸词"
+        "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "am i nima release date full game": {
@@ -411,7 +418,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-08",
       "variantOf": "am i nima full game release date"
     },
     "am i nima release date reddit": {
@@ -424,7 +431,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "am i nima review": {
@@ -445,7 +452,7 @@
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "am i nima steam": {
@@ -465,7 +472,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "am i nima updates": {
@@ -475,29 +482,27 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "am i nima video game": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:games",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "am i nima walkthrough": {
       "category": "Guide/Beginner",
       "pageType": "4 核心机制/Boss",
       "sources": [
-        "google_suggest:二阶:gameplay",
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "am i nima wiki": {
@@ -507,18 +512,17 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "games like am i nima": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:games",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "how long is am i nima demo": {
@@ -528,7 +532,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "how much will am i nima cost": {
@@ -538,22 +542,304 @@
         "google_suggest:二阶:cost"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "when is am i nima full game coming out": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:full",
-        "google_suggest:品牌+game"
+        "google_suggest:二阶:full"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "am i nima all endings explained": {
+      "category": "Guide/Beginner",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:all"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "am i nima all endings guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:all"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "am i nima all memories": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:all"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "am i nima all prophetic words": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:all"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "am i nima all words": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:all"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "am i nima basement code": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:basement",
+        "google_suggest:二阶:code",
+        "google_suggest:后缀:codes"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "am i nima basement door": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:basement",
+        "google_suggest:二阶:door"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "am i nima basement door code": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:basement"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "am i nima basement lock": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:basement"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "am i nima dad": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "am i nima demo ending": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "am i nima door code": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:code",
+        "google_suggest:二阶:door",
+        "google_suggest:后缀:codes",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "am i nima endings explained": {
+      "category": "Guide/Beginner",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:endings"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "am i nima endings guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:ending",
+        "google_suggest:二阶:endings",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "am i nima fissure ending": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "am i nima full story": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:full"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "am i nima game length": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "am i nima game price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "am i nima game reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "am i nima lab code": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:code",
+        "google_suggest:后缀:codes"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "am i nima lab door code": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:code",
+        "google_suggest:二阶:door"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "am i nima parasite": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "am i nima steam price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "am i nima steamdb": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "am i nima symbiosis ending": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ending",
+        "google_suggest:二阶:endings",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "am i nima true ending": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "am i nima words": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-27T13:22:29.710Z"
+  "updatedAt": "2026-12-07T20:43:04.534Z"
 }

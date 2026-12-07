@@ -187,6 +187,11 @@
       "site": "shiftatmidnightwiki",
       "date": "2026-12-01",
       "reason": "本轮 21:00 不写第 2 篇：2026-12-01 已有 c12c19bd（night-wont-end-after-entity-guide，1,494 词）满足「名单内每站每天 1 篇」。今日复核依据：①官方 Steam News 最新内容更新仍是 2026-09-01「30 NEW CUSTOMERS + MORE」，Q4 更新未上线，无可写的新事实锚点；②GSC 缺口报告「该写 0 条」，前 16 条候选全为角色/实体查名（gnome guy / camo guy / invisible man 等），已由 new-customers-guide、characters-guide、enemy-bestiary 覆盖，新开页会自相残杀；③本轮玩家反馈里的高频问题（菜单/鼠标卡死、networkissues beta、-dx11、黑屏）已分别由 bug-fixes-stuck-items-softlocks、multiplayer-faq-guide、pc-performance-guide、black-screen-stuck-kwalee-logo-guide 覆盖。按宁缺毋滥跳过，次日优先补该站。"
+    },
+    {
+      "site": "shiftatmidnightwiki",
+      "date": "2026-12-08",
+      "reason": "SKIP（宁缺毋滥，0 篇，无站点改动，未 build/deploy）：站内已 75 篇攻略，饱和。本轮做诚实缺口检索后确认无「高频 + 具体 + 未覆盖」的真题：①GSC 缺口报告 `keyword-results/shiftatmidnight-gsc-gaps.md`（窗口 2026-11-08→12-05，真实曝光，非估算）13 条候选「该写 0 条」，全是 tv tropes/wikipedia/northernlion/trainer/主播名/查名等观察词；②Steam Bugs 子论坛 296 活跃串（查了第 1–4 页）的高频题全部已有专页：崩溃/黑屏/il2cpp→pc-performance-guide + black-screen-stuck-kwalee-logo-guide + mid-game-crash-black-screen-guide；CONNECTIVITY/连不上→disconnected-from-host-guide + multiplayer-faq-guide；Stuck Restocking→restocking-stuck-guide；Bear Traps vanished→traps-disappearing-guide；Vanishing dropped items→coop-items-disappearing-guide；Night 10 softlock→night-10-bucket-stuck-guide；Unable to finish day after entity→night-wont-end-after-entity-guide；Norbert Car Block→norbert-car-blocking-door-guide；Emotion scanner missing→emotion-scanner-missing-guide；Night 6 Forest limbs→forest-limbs-stuck-guide；computer/pause menu bug→stuck-escape-menu-mouse-cursor-guide；can't save→save-system-and-cloud-guide；endless not unlocked/无法过 night 19→endless-mode-guide + after-night-13-guide；4:3 aspect ratio / Cannot rebind T→accessibility-options-guide；③Steam Feedback 子论坛高频主题（Steam Deck、crossplay、成就、mod、难度、剧情深度）分别由 controller-support-steam-deck-guide / multiplayer-faq-guide / achievements-guide / mods-guide / accessibility-options-guide / story-walkthrough 覆盖；④剩下的未覆盖项都是低频一次性个例（COW 无限刷牛、License plate bug、I am the wrong person、Infinity money 刷钱、德文翻译、主菜单无退出按钮），写页=稀释页型、自相残杀；⑤keyword-results 里 Codes 簇是 Suggest 噪声（roblox/steam/xbox code），付费游戏本无兑换码、GSC 无曝光，写「无码」页属 filler。结论：无真缺口，不造假页。"
     }
   ],
   "runGaps": [

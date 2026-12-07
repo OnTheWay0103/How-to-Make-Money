@@ -1,8 +1,8 @@
 # Wonderia — Google Suggest 关键词
 
-> 采集日期: 2026-12-02 | 原始建议: 257 | 去重: 244 | 有效词条数: 51 | 独立词数: 51（近重复变体 0） | 噪声率: 79.1% | 品牌锚定率: 20.9%
+> 采集日期: 2026-12-08 | 原始建议: 247 | 去重: 232 | 有效词条数: 51 | 独立词数: 51（近重复变体 0） | 噪声率: 78.0% | 品牌锚定率: 22.0%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `Wonderia`，--resolve suggestqueries.google.com:443:172.253.158.138）
+> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `Wonderia`，--resolve suggestqueries.google.com:443:142.251.10.139）
 > 别名: — | 品类: survival
 
 ## 采集覆盖（证据链）
@@ -33,12 +33,12 @@
 | 探针:skills | `Wonderia skills` | 200 | 15 |
 | 二阶:yokohama | `Wonderia yokohama` | 200 | 15 |
 | 二阶:semarang | `Wonderia semarang` | 200 | 15 |
+| 二阶:font | `Wonderia font` | 200 | 6 |
 | 二阶:desert | `Wonderia desert` | 200 | 3 |
 | 二阶:discord | `Wonderia discord` | 200 | 5 |
-| 二阶:font | `Wonderia font` | 200 | 6 |
 | 二阶:gameplay | `Wonderia gameplay` | 200 | 4 |
+| 二阶:regular | `Wonderia regular` | 200 | 5 |
 | 二阶:review | `Wonderia review` | 200 | 4 |
-| 二阶:ticket | `Wonderia ticket` | 200 | 15 |
 | 二阶:worm | `Wonderia worm` | 200 | 4 |
 | 二阶:deck | `Wonderia deck` | 200 | 4 |
 | 二阶:download | `Wonderia download` | 200 | 7 |
@@ -70,7 +70,7 @@
 | wonderia steam 攻略 | google_suggest:探针:steam | 5 FAQ |  |
 | wonderia yokohama prices | google_suggest:后缀:price | 5 FAQ |  |
 | wonderia yokohama reviews | google_suggest:二阶:review | 5 FAQ |  |
-| wonderia yokohama ticket price | google_suggest:二阶:yokohama<br>google_suggest:裸词 | 5 FAQ |  |
+| wonderia yokohama ticket price | google_suggest:二阶:yokohama | 5 FAQ |  |
 | 異星開拓記 wonderia ps5 | google_suggest:探针:ps5 | 5 FAQ |  |
 
 ### Other（36）
@@ -80,10 +80,10 @@
 | konser wonderia semarang | google_suggest:二阶:semarang | 待定 |  |
 | wonderia desert | google_suggest:裸词 | 待定 |  |
 | wonderia discord | google_suggest:裸词 | 待定 |  |
-| wonderia font | google_suggest:二阶:download<br>google_suggest:裸词 | 待定 |  |
+| wonderia font | google_suggest:二阶:download<br>google_suggest:二阶:regular<br>google_suggest:裸词 | 待定 |  |
 | wonderia game | google_suggest:裸词 | 待定 |  |
 | wonderia gameplay | google_suggest:品牌+game<br>google_suggest:裸词 | 待定 |  |
-| wonderia regular font | google_suggest:二阶:font | 待定 |  |
+| wonderia regular font | google_suggest:二阶:font<br>google_suggest:二阶:regular<br>google_suggest:裸词 | 待定 |  |
 | wonderia semarang | google_suggest:裸词 | 待定 |  |
 | wonderia semarang 2007 | google_suggest:二阶:semarang | 待定 |  |
 | wonderia semarang alamat | google_suggest:二阶:semarang | 待定 |  |
@@ -131,6 +131,7 @@
 | mario wonder multiplayer online | 近音回退/无关 |
 | mario wonder multiplayer reddit | 近音回退/无关 |
 | mario wonder multiplayer review | 近音回退/无关 |
+| regular wonder | 近音回退/无关 |
 | super mario wonder multiplayer | 近音回退/无关 |
 | switch mario wonder multiplayer | 近音回退/无关 |
 | wiki fandom wonder | 近音回退/无关 |
@@ -230,6 +231,7 @@
 | wonder woman pricecharting | 近音回退/无关 |
 | wonder woman ps5 2024 | 近音回退/无关 |
 | wonder woman ps5 controller | 近音回退/无关 |
+| wonder woman regular name | 近音回退/无关 |
 | wonder woman release date 2024 | 近音回退/无关 |
 | wonder woman steam | 近音回退/无关 |
 | wonder woman's demographics | 近音回退/无关 |
@@ -277,22 +279,8 @@
 | wonderland gameplay | 近音回退/无关 |
 | wonderland key | 近音回退/无关 |
 | wonderland online beginner guide | 近音回退/无关 |
+| wonderland regular font | 近音回退/无关 |
 | wonderland steam | 近音回退/无关 |
-| wonderland ticket price 2026 | 近音回退/无关 |
-| wonderland ticket price jalandhar | 近音回退/无关 |
-| wonderland ticket price jalandhar 2026 | 近音回退/无关 |
-| wonderland ticket price jalandhar 2026 with food | 近音回退/无关 |
-| wonderland ticket price karachi | 近音回退/无关 |
-| wonderland tickets | 近音回退/无关 |
-| wonderland tickets 2026 | 近音回退/无关 |
-| wonderland tickets 2027 | 近音回退/无关 |
-| wonderland tickets canada | 近音回退/无关 |
-| wonderland tickets costco | 近音回退/无关 |
-| wonderland tickets discount | 近音回退/无关 |
-| wonderland tickets halloween | 近音回退/无关 |
-| wonderland tickets halloween haunt | 近音回退/无关 |
-| wonderland tickets price | 近音回退/无关 |
-| wonderland tickets toronto | 近音回退/无关 |
 | wonderlands best weapon | 近音回退/无关 |
 | wonderlands best weapon type | 近音回退/无关 |
 | wonderlands best weapons 2023 | 近音回退/无关 |

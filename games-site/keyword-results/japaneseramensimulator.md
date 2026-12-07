@@ -1,8 +1,8 @@
 # Japanese Ramen Simulator — Google Suggest 关键词
 
-> 采集日期: 2026-12-02 | 原始建议: 225 | 去重: 122 | 有效词条数: 32 | 独立词数: 32（近重复变体 0） | 噪声率: 73.8% | 品牌锚定率: 26.2%
+> 采集日期: 2026-12-08 | 原始建议: 223 | 去重: 120 | 有效词条数: 32 | 独立词数: 32（近重复变体 0） | 噪声率: 73.3% | 品牌锚定率: 26.7%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `Japanese Ramen Simulator`，--resolve suggestqueries.google.com:443:172.253.158.113）
+> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `Japanese Ramen Simulator`，--resolve suggestqueries.google.com:443:142.251.10.139）
 > 别名: — | 品类: sim
 
 ## 采集覆盖（证据链）
@@ -32,8 +32,8 @@
 | 探针:characters | `Japanese Ramen Simulator characters` | 200 | 0 |
 | 探针:skills | `Japanese Ramen Simulator skills` | 200 | 5 |
 | 二阶:critic | `Japanese Ramen Simulator critic` | 200 | 13 |
-| 二阶:broth | `Japanese Ramen Simulator broth` | 200 | 8 |
 | 二阶:designs | `Japanese Ramen Simulator designs` | 200 | 6 |
+| 二阶:disposal | `Japanese Ramen Simulator disposal` | 200 | 6 |
 | 二阶:gameplay | `Japanese Ramen Simulator gameplay` | 200 | 5 |
 | 二阶:mod | `Japanese Ramen Simulator mod` | 200 | 11 |
 | 二阶:modไทย | `Japanese Ramen Simulator modไทย` | 200 | 6 |
@@ -47,12 +47,6 @@
 ## 有效关键词（32 条，其中近重复变体 0 条）
 
 > 「来源」= 这个词由哪一轮锚定采到；同一词可能来自多轮，全部列出。
-
-### Best/Ranking（1）
-
-| 关键词 | 来源 | 页型 | 备注 |
-|---|---|---|---|
-| japanese ramen simulator best broth | google_suggest:二阶:broth | 3 Tier List |  |
 
 ### Mods（2）
 
@@ -92,14 +86,15 @@
 | japanese ramen simulator wiki | google_suggest:裸词 | 待定 |  |
 | japanese ramen simulator xbox | google_suggest:裸词 | 5 FAQ |  |
 
-### Other（13）
+### Other（14）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
-| japanese ramen simulator broth recipe | google_suggest:二阶:broth<br>google_suggest:二阶:recipes<br>google_suggest:裸词 | 待定 |  |
+| japanese ramen simulator broth recipe | google_suggest:二阶:recipes | 待定 |  |
 | japanese ramen simulator critic | google_suggest:裸词 | 待定 |  |
 | japanese ramen simulator critics bowl | google_suggest:二阶:critic | 待定 |  |
 | japanese ramen simulator designs | google_suggest:裸词 | 待定 |  |
+| japanese ramen simulator disposal bin | google_suggest:二阶:disposal<br>google_suggest:裸词 | 待定 |  |
 | japanese ramen simulator first critic | google_suggest:二阶:critic | 待定 |  |
 | japanese ramen simulator food critic | google_suggest:二阶:critic | 待定 |  |
 | japanese ramen simulator game | google_suggest:裸词 | 待定 |  |
@@ -120,14 +115,12 @@
 | chinese ramen vs japanese ramen | 同名/系列混淆 |
 | cold ramen in japan | 同名/系列混淆 |
 | demo ramen | 同名/系列混淆 |
-| do japanese drink ramen broth | 同名/系列混淆 |
 | how much is a bowl of ramen in japan | 同名/系列混淆 |
 | how much is a bowl of ramen in tokyo | 同名/系列混淆 |
 | is ramen cheap in japan | 同名/系列混淆 |
 | is ramen expensive in japan | 同名/系列混淆 |
 | japan ramen prices | 同名/系列混淆 |
 | japan simulator steam | 同名/系列混淆 |
-| japanese broth for ramen | 同名/系列混淆 |
 | japanese food mod sims 4 | 同名/系列混淆 |
 | japanese rail sim 3d journey to kyoto | 同名/系列混淆 |
 | japanese rail sim 3ds reddit | 同名/系列混淆 |
@@ -138,10 +131,6 @@
 | japanese rail sim wikipedia | 同名/系列混淆 |
 | japanese rail sim xbox | 同名/系列混淆 |
 | japanese rail simulator | 同名/系列混淆 |
-| japanese ramen broth ingredients | 同名/系列混淆 |
-| japanese ramen broth packet | 同名/系列混淆 |
-| japanese ramen broth recipe | 同名/系列混淆 |
-| japanese ramen broth types | 同名/系列混淆 |
 | japanese ramen cost | 同名/系列混淆 |
 | japanese ramen drawings | 同名/系列混淆 |
 | japanese ramen for beginners | 同名/系列混淆 |
@@ -164,6 +153,7 @@
 | japanese ramen subscription | 同名/系列混淆 |
 | japanese ramen training | 同名/系列混淆 |
 | japanese ramen tutorial | 同名/系列混淆 |
+| japanese ramen vending | 同名/系列混淆 |
 | japanese ramen wiki | 同名/系列混淆 |
 | japanese ramen wikipedia | 同名/系列混淆 |
 | japanese restaurant simulator game | 同名/系列混淆 |
@@ -175,6 +165,9 @@
 | monkey ramen simi | 同名/系列混淆 |
 | oni ramen hours | 同名/系列混淆 |
 | ramen beginner guide | 同名/系列混淆 |
+| ramen dispenser | 同名/系列混淆 |
+| ramen dispenser 3d print | 同名/系列混淆 |
+| ramen dispensing machine | 同名/系列混淆 |
 | ramen game online free | 同名/系列混淆 |
 | ramen game pc | 同名/系列混淆 |
 | ramen game playstation | 同名/系列混淆 |

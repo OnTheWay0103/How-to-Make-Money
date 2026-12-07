@@ -1,8 +1,8 @@
 # Groundwork Simulator — Google Suggest 关键词
 
-> 采集日期: 2026-12-02 | 原始建议: 195 | 去重: 175 | 有效词条数: 61 | 独立词数: 60（近重复变体 1） | 噪声率: 65.1% | 品牌锚定率: 34.9%
+> 采集日期: 2026-12-08 | 原始建议: 195 | 去重: 176 | 有效词条数: 58 | 独立词数: 58（近重复变体 0） | 噪声率: 67.0% | 品牌锚定率: 33.0%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `Groundwork Simulator`，--resolve suggestqueries.google.com:443:172.253.158.113）
+> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `Groundwork Simulator`，--resolve suggestqueries.google.com:443:142.251.10.139）
 > 别名: — | 品类: sim
 
 ## 采集覆盖（证据链）
@@ -10,11 +10,11 @@
 | 锚定批次 | 查询 | HTTP | 返回条数 |
 |---|---|---:|---:|
 | 裸词 | `Groundwork Simulator` | 200 | 15 |
-| 品牌+game | `Groundwork Simulator game` | 200 | 11 |
+| 品牌+game | `Groundwork Simulator game` | 200 | 9 |
 | 后缀:release date | `Groundwork Simulator release date` | 200 | 6 |
 | 后缀:guide | `Groundwork Simulator guide` | 200 | 4 |
 | 后缀:tips | `Groundwork Simulator tips` | 200 | 8 |
-| 后缀:money | `Groundwork Simulator money` | 200 | 9 |
+| 后缀:money | `Groundwork Simulator money` | 200 | 10 |
 | 后缀:wiki | `Groundwork Simulator wiki` | 200 | 5 |
 | 后缀:best layout | `Groundwork Simulator best layout` | 200 | 5 |
 | 后缀:unlock | `Groundwork Simulator unlock` | 200 | 3 |
@@ -28,23 +28,23 @@
 | 后缀:tier list | `Groundwork Simulator tier list` | 200 | 5 |
 | 后缀:how to | `Groundwork Simulator how to` | 200 | 8 |
 | 探针:steam | `Groundwork Simulator steam` | 200 | 8 |
-| 探针:ps5 | `Groundwork Simulator ps5` | 200 | 6 |
+| 探针:ps5 | `Groundwork Simulator ps5` | 200 | 7 |
 | 探针:characters | `Groundwork Simulator characters` | 200 | 4 |
 | 探针:skills | `Groundwork Simulator skills` | 200 | 0 |
-| 二阶:gameplay | `Groundwork Simulator gameplay` | 200 | 7 |
 | 二阶:download | `Groundwork Simulator download` | 200 | 1 |
-| 二阶:map | `Groundwork Simulator map` | 200 | 5 |
+| 二阶:gameplay | `Groundwork Simulator gameplay` | 200 | 5 |
+| 二阶:map | `Groundwork Simulator map` | 200 | 6 |
 | 二阶:release | `Groundwork Simulator release` | 200 | 8 |
-| 二阶:android | `Groundwork Simulator android` | 200 | 8 |
-| 二阶:apk | `Groundwork Simulator apk` | 200 | 5 |
+| 二阶:android | `Groundwork Simulator android` | 200 | 7 |
 | 二阶:cheats | `Groundwork Simulator cheats` | 200 | 6 |
+| 二阶:controller | `Groundwork Simulator controller` | 200 | 6 |
 | 二阶:date | `Groundwork Simulator date` | 200 | 6 |
 | 二阶:discord | `Groundwork Simulator discord` | 200 | 6 |
-| 二阶:free | `Groundwork Simulator free` | 200 | 5 |
+| 二阶:free | `Groundwork Simulator free` | 200 | 6 |
 | 二阶:fuel | `Groundwork Simulator fuel` | 200 | 5 |
 | 二阶:gold | `Groundwork Simulator gold` | 200 | 8 |
 
-## 有效关键词（61 条，其中近重复变体 1 条）
+## 有效关键词（58 条，其中近重复变体 0 条）
 
 > 「来源」= 这个词由哪一轮锚定采到；同一词可能来自多轮，全部列出。
 
@@ -52,7 +52,7 @@
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
-| groundwork simulator best gold spot | google_suggest:二阶:gold | 3 Tier List |  |
+| groundwork simulator best gold location | google_suggest:二阶:gold | 3 Tier List |  |
 
 ### Mods（2）
 
@@ -61,18 +61,22 @@
 | groundwork simulator mods | google_suggest:裸词 | 4 核心机制/Boss |  |
 | groundwork simulator mods download | google_suggest:后缀:mods | 4 核心机制/Boss |  |
 
-### Maps（2）
+### Maps（3）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
 | groundwork simulator gold map | google_suggest:二阶:gold<br>google_suggest:二阶:map<br>google_suggest:裸词 | 4 核心机制/Boss |  |
+| groundwork simulator interactive map | google_suggest:二阶:map | 4 核心机制/Boss |  |
 | groundwork simulator map | google_suggest:裸词 | 4 核心机制/Boss |  |
 
-### Settings/Controls（1）
+### Settings/Controls（4）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
+| groundwork simulator controller not working | google_suggest:二阶:controller | 4 核心机制/Boss |  |
+| groundwork simulator controller support | google_suggest:二阶:controller | 4 核心机制/Boss |  |
 | groundwork simulator ps5 controller | google_suggest:探针:ps5 | 5 FAQ |  |
+| groundwork simulator ps5 controller not working | google_suggest:探针:ps5 | 5 FAQ |  |
 
 ### How-to（4）
 
@@ -90,13 +94,11 @@
 | groundwork simulator guide | google_suggest:后缀:tips | 4 核心机制/Boss |  |
 | groundwork simulator tips and tricks | google_suggest:后缀:tips | 2 Beginner |  |
 
-### Info/发售平台（29）
+### Info/发售平台（26）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
-| groundwork simulator apk download for android | google_suggest:二阶:apk | 待定 |  |
-| groundwork simulator apk free | google_suggest:二阶:apk | 待定 |  |
-| groundwork simulator download mobile free | google_suggest:二阶:download | 待定 |  |
+| groundwork simulator download mobile free | google_suggest:二阶:download<br>google_suggest:二阶:free | 待定 |  |
 | groundwork simulator download para android | google_suggest:二阶:android | 待定 |  |
 | groundwork simulator free dozer | google_suggest:二阶:free | 待定 |  |
 | groundwork simulator free dozer location | google_suggest:二阶:free | 4 核心机制/Boss |  |
@@ -109,29 +111,24 @@
 | groundwork simulator game release date | google_suggest:品牌+game | 5 FAQ |  |
 | groundwork simulator game size | google_suggest:品牌+game | 5 FAQ |  |
 | groundwork simulator gameplay download | google_suggest:二阶:gameplay<br>google_suggest:品牌+game | 待定 |  |
-| groundwork simulator gameplay download apk | google_suggest:二阶:gameplay<br>google_suggest:品牌+game | 待定 |  |
 | groundwork simulator price | google_suggest:裸词 | 5 FAQ |  |
 | groundwork simulator ps5 | google_suggest:裸词 | 5 FAQ |  |
 | groundwork simulator reddit | google_suggest:裸词 | 待定 |  |
 | groundwork simulator release date | google_suggest:二阶:date<br>google_suggest:二阶:release<br>google_suggest:裸词 | 5 FAQ |  |
 | groundwork simulator release time | google_suggest:二阶:release | 5 FAQ |  |
-| groundwork simulator review | google_suggest:裸词 | 5 FAQ |  |
 | groundwork simulator roadmap | google_suggest:裸词 | 4 核心机制/Boss |  |
 | groundwork simulator steam | google_suggest:裸词 | 5 FAQ |  |
 | groundwork simulator steam charts | google_suggest:探针:steam | 5 FAQ |  |
 | groundwork simulator steam deck | google_suggest:探针:steam | 5 FAQ |  |
 | groundwork simulator steam key | google_suggest:探针:steam | 5 FAQ |  |
 | groundwork simulator steam shovel | google_suggest:探针:steam | 5 FAQ |  |
+| groundwork simulator update | google_suggest:裸词 | 待定 |  |
 | groundwork simulator xbox | google_suggest:裸词 | 5 FAQ |  |
 
-### Other（20）
+### Other（16）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
-| groundwork simulator android apk | google_suggest:二阶:android | 待定 |  |
-| groundwork simulator apk android | google_suggest:二阶:apk | 待定 | 近重复于「groundwork simulator android apk」 |
-| groundwork simulator apk indir | google_suggest:二阶:apk | 待定 |  |
-| groundwork simulator apk mobile | google_suggest:二阶:apk | 待定 |  |
 | groundwork simulator cheat engine | google_suggest:二阶:cheats | 待定 |  |
 | groundwork simulator cheats | google_suggest:裸词 | 待定 |  |
 | groundwork simulator date de sortie | google_suggest:二阶:date | 待定 |  |
@@ -143,8 +140,8 @@
 | groundwork simulator game engine | google_suggest:品牌+game | 待定 |  |
 | groundwork simulator game for android | google_suggest:二阶:android<br>google_suggest:品牌+game | 待定 |  |
 | groundwork simulator gameplay | google_suggest:品牌+game | 待定 |  |
-| groundwork simulator gameplay apk | google_suggest:二阶:gameplay<br>google_suggest:品牌+game | 待定 |  |
 | groundwork simulator gold locations | google_suggest:二阶:gold | 4 核心机制/Boss |  |
+| groundwork simulator money cheat | google_suggest:后缀:money | 待定 |  |
 | groundwork simulator money glitch | google_suggest:后缀:money | 待定 |  |
 | groundwork simulator para android | google_suggest:二阶:android | 待定 |  |
 | groundwork simulator vs dirt town | google_suggest:裸词 | 待定 |  |
@@ -175,6 +172,10 @@
 | ground characters | 近音回退/无关 |
 | ground control characters | 近音回退/无关 |
 | ground control mod | 近音回退/无关 |
+| ground controller roblox | 近音回退/无关 |
+| ground controller roblox studio | 近音回退/无关 |
+| ground controller sim | 近音回退/无关 |
+| ground controller simulator | 同名/系列混淆 |
 | ground crew simulator steam | 同名/系列混淆 |
 | ground discord | 近音回退/无关 |
 | ground game wiki | 近音回退/无关 |

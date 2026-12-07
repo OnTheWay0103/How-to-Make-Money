@@ -1,8 +1,8 @@
 # The Guild 1 Remake: Europa 1410 — Google Suggest 关键词
 
-> 采集日期: 2026-12-02 | 原始建议: 216 | 去重: 48 | 有效词条数: 22 | 独立词数: 22（近重复变体 0） | 噪声率: 54.2% | 品牌锚定率: 45.8%
+> 采集日期: 2026-12-08 | 原始建议: 218 | 去重: 49 | 有效词条数: 22 | 独立词数: 22（近重复变体 0） | 噪声率: 55.1% | 品牌锚定率: 44.9%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `The Guild 1 Remake: Europa 1410`，--resolve suggestqueries.google.com:443:172.253.158.100）
+> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `The Guild 1 Remake: Europa 1410`，--resolve suggestqueries.google.com:443:142.251.10.102）
 > 别名: — | 品类: sim
 
 ## 采集覆盖（证据链）
@@ -10,7 +10,7 @@
 | 锚定批次 | 查询 | HTTP | 返回条数 |
 |---|---|---:|---:|
 | 裸词 | `The Guild 1 Remake: Europa 1410` | 200 | 15 |
-| 品牌+game | `The Guild 1 Remake: Europa 1410 game` | 200 | 8 |
+| 品牌+game | `The Guild 1 Remake: Europa 1410 game` | 200 | 9 |
 | 后缀:release date | `The Guild 1 Remake: Europa 1410 release date` | 200 | 8 |
 | 后缀:guide | `The Guild 1 Remake: Europa 1410 guide` | 200 | 5 |
 | 后缀:tips | `The Guild 1 Remake: Europa 1410 tips` | 200 | 4 |
@@ -42,7 +42,7 @@
 | 二阶:trainer | `The Guild 1 Remake: Europa 1410 trainer` | 200 | 7 |
 | 二阶:date | `The Guild 1 Remake: Europa 1410 date` | 200 | 6 |
 | 二阶:deck | `The Guild 1 Remake: Europa 1410 deck` | 200 | 5 |
-| 二阶:gaming | `The Guild 1 Remake: Europa 1410 gaming` | 200 | 8 |
+| 二阶:gaming | `The Guild 1 Remake: Europa 1410 gaming` | 200 | 9 |
 
 ## 有效关键词（22 条，其中近重复变体 0 条）
 
@@ -100,6 +100,7 @@
 | 关键词 | 原因 |
 |---|---|
 | can i gift r6 credits on xbox | 近音回退/无关 |
+| can u gift r6 credits on xbox | 近音回退/无关 |
 | can you buy r6 credits with a steam gift card | 近音回退/无关 |
 | can you gift r6 credits on steam | 近音回退/无关 |
 | can you play modern warfare remastered on ps5 | 近音回退/无关 |

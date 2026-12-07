@@ -1,17 +1,17 @@
 # Nuclear Design Bureau — Google Suggest 关键词
 
-> 采集日期: 2026-12-02 | 原始建议: 120 | 去重: 76 | 有效词条数: 18 | 独立词数: 18（近重复变体 0） | 噪声率: 76.3% | 品牌锚定率: 23.7%
+> 采集日期: 2026-12-08 | 原始建议: 122 | 去重: 77 | 有效词条数: 19 | 独立词数: 19（近重复变体 0） | 噪声率: 75.3% | 品牌锚定率: 24.7%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（30 次请求，失败 0；locale=en，锚定词 `Nuclear Design Bureau`，--resolve suggestqueries.google.com:443:74.125.200.100）
+> 采集方式: script `scripts/harvest-keywords.mjs`（30 次请求，失败 0；locale=en，锚定词 `Nuclear Design Bureau`，--resolve suggestqueries.google.com:443:142.251.10.139）
 > 别名: — | 品类: sim
 
-> ⚠️ 独立词数 18 < 20（有效词条数 18）→ 可归因数只会更低，门槛 1 必然不过：按规则判「**搜索需求低**」，不进入建站评分。先确认锚定词写法是否正确，再判断是否真的没需求。
+> ⚠️ 独立词数 19 < 20（有效词条数 19）→ 可归因数只会更低，门槛 1 必然不过：按规则判「**搜索需求低**」，不进入建站评分。先确认锚定词写法是否正确，再判断是否真的没需求。
 
 ## 采集覆盖（证据链）
 
 | 锚定批次 | 查询 | HTTP | 返回条数 |
 |---|---|---:|---:|
-| 裸词 | `Nuclear Design Bureau` | 200 | 14 |
+| 裸词 | `Nuclear Design Bureau` | 200 | 15 |
 | 品牌+game | `Nuclear Design Bureau game` | 200 | 3 |
 | 后缀:release date | `Nuclear Design Bureau release date` | 200 | 6 |
 | 后缀:guide | `Nuclear Design Bureau guide` | 200 | 5 |
@@ -33,7 +33,7 @@
 | 探针:ps5 | `Nuclear Design Bureau ps5` | 200 | 4 |
 | 探针:characters | `Nuclear Design Bureau characters` | 200 | 5 |
 | 探针:skills | `Nuclear Design Bureau skills` | 200 | 5 |
-| 二阶:directive | `Nuclear Design Bureau directive` | 200 | 7 |
+| 二阶:directive | `Nuclear Design Bureau directive` | 200 | 8 |
 | 二阶:walkthrough | `Nuclear Design Bureau walkthrough` | 200 | 6 |
 | 二阶:blocked | `Nuclear Design Bureau blocked` | 200 | 5 |
 | 二阶:discord | `Nuclear Design Bureau discord` | 200 | 3 |
@@ -42,7 +42,7 @@
 | 二阶:download | `Nuclear Design Bureau download` | 200 | 0 |
 | 二阶:free | `Nuclear Design Bureau free` | 200 | 0 |
 
-## 有效关键词（18 条，其中近重复变体 0 条）
+## 有效关键词（19 条，其中近重复变体 0 条）
 
 > 「来源」= 这个词由哪一轮锚定采到；同一词可能来自多轮，全部列出。
 
@@ -64,7 +64,7 @@
 | nuclear design bureau steam | google_suggest:裸词 | 5 FAQ |  |
 | nuclear design bureau wiki | google_suggest:裸词 | 待定 |  |
 
-### Other（10）
+### Other（11）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
@@ -73,6 +73,7 @@
 | nuclear design bureau 4-3 | google_suggest:裸词 | 待定 |  |
 | nuclear design bureau banned | google_suggest:二阶:blocked | 待定 |  |
 | nuclear design bureau blocked | google_suggest:裸词 | 待定 |  |
+| nuclear design bureau directive 1-4 | google_suggest:二阶:directive<br>google_suggest:裸词 | 待定 |  |
 | nuclear design bureau directive 3-1 | google_suggest:二阶:directive<br>google_suggest:裸词 | 待定 |  |
 | nuclear design bureau directive 4-3 | google_suggest:二阶:directive<br>google_suggest:裸词 | 待定 |  |
 | nuclear design bureau discord | google_suggest:裸词 | 待定 |  |

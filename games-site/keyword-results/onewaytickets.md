@@ -1,8 +1,8 @@
 # One Way Tickets — Google Suggest 关键词
 
-> 采集日期: 2026-12-02 | 原始建议: 263 | 去重: 194 | 有效词条数: 80 | 独立词数: 80（近重复变体 0） | 噪声率: 58.8% | 品牌锚定率: 41.2%
+> 采集日期: 2026-12-08 | 原始建议: 263 | 去重: 194 | 有效词条数: 80 | 独立词数: 80（近重复变体 0） | 噪声率: 58.8% | 品牌锚定率: 41.2%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（33 次请求，失败 0；locale=en，锚定词 `One Way Tickets`，--resolve suggestqueries.google.com:443:172.253.158.113）
+> 采集方式: script `scripts/harvest-keywords.mjs`（33 次请求，失败 0；locale=en，锚定词 `One Way Tickets`，--resolve suggestqueries.google.com:443:142.251.10.139）
 > 别名: — | 品类: roguelite
 
 ## 采集覆盖（证据链）
@@ -47,7 +47,7 @@
 
 > 「来源」= 这个词由哪一轮锚定采到；同一词可能来自多轮，全部列出。
 
-### How-to（5）
+### How-to（6）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
@@ -56,6 +56,7 @@
 | why are one way tickets more expensive reddit | google_suggest:二阶:more<br>google_suggest:后缀:reddit | 待定 |  |
 | why are one way tickets more expensive than roundtrip | google_suggest:二阶:expensive<br>google_suggest:二阶:more | 待定 |  |
 | why are one way tickets so expensive | google_suggest:二阶:expensive | 待定 |  |
+| why one way tickets are expensive | google_suggest:二阶:expensive | 待定 |  |
 
 ### Info/发售平台（6）
 
@@ -68,7 +69,7 @@
 | two one way tickets reddit | google_suggest:二阶:two<br>google_suggest:后缀:reddit | 待定 |  |
 | two one way tickets vs round trip reddit | google_suggest:二阶:round<br>google_suggest:二阶:two<br>google_suggest:后缀:reddit | 待定 |  |
 
-### Other（69）
+### Other（68）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
@@ -77,7 +78,6 @@
 | are one way tickets cheaper or more expensive | google_suggest:二阶:cheaper | 待定 |  |
 | are one way tickets cheaper than return | google_suggest:二阶:cheaper | 待定 |  |
 | are one way tickets cheaper than roundtrip | google_suggest:二阶:cheaper | 待定 |  |
-| are one way tickets expensive | google_suggest:二阶:expensive | 待定 |  |
 | are one way tickets more expensive | google_suggest:二阶:concert<br>google_suggest:后缀:reddit<br>google_suggest:后缀:release date<br>google_suggest:后缀:update | 待定 |  |
 | are one way tickets more expensive than return | google_suggest:二阶:expensive<br>google_suggest:二阶:more | 待定 |  |
 | are one way tickets more expensive than round trips | google_suggest:二阶:expensive | 待定 |  |
@@ -116,8 +116,8 @@
 | one way tickets or round trip | google_suggest:二阶:round<br>google_suggest:二阶:trip<br>google_suggest:后缀:guide<br>google_suggest:后缀:items | 待定 |  |
 | one way tickets rojo | google_suggest:裸词 | 待定 |  |
 | one way tickets to atlanta | google_suggest:裸词 | 待定 |  |
-| one way tickets to california | google_suggest:裸词 | 待定 |  |
 | one way tickets to chicago | google_suggest:裸词 | 待定 |  |
+| one way tickets to denver | google_suggest:裸词 | 待定 |  |
 | one way tickets to destin florida | google_suggest:二阶:florida | 待定 |  |
 | one way tickets to florida | google_suggest:裸词 | 待定 |  |
 | one way tickets to hawaii | google_suggest:裸词 | 待定 |  |
@@ -149,7 +149,6 @@
 | 1 way flight tickets | 同名/系列混淆 |
 | amtrak tickets one way price | 同名/系列混淆 |
 | are 1 way tickets cheaper | 同名/系列混淆 |
-| are 1 way tickets cheaper than round trip | 同名/系列混淆 |
 | are one way flights more expensive than roundtrip | 同名/系列混淆 |
 | are one way plane tickets more expensive | 同名/系列混淆 |
 | booking one way flights reddit | 同名/系列混淆 |
@@ -260,6 +259,7 @@
 | one-way flight baka updates | 同名/系列混淆 |
 | what does single game tickets mean | 同名/系列混淆 |
 | why are one way flight tickets more expensive | 同名/系列混淆 |
+| why are round trip tickets cheaper than 1 way | 同名/系列混淆 |
 
 ## 历史采集
 

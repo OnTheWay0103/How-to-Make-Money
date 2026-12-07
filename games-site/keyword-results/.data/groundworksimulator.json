@@ -60,6 +60,21 @@
       "noiseRate": 0.6514,
       "anchorRate": 0.3486,
       "newKeywords": 35
+    },
+    {
+      "at": "2026-12-07T20:33:49.198Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 195,
+      "dedup": 176,
+      "valid": 58,
+      "independent": 58,
+      "variants": 0,
+      "noise": 118,
+      "noiseRate": 0.6705,
+      "anchorRate": 0.3295,
+      "newKeywords": 1
     }
   ],
   "keywords": {
@@ -67,10 +82,10 @@
       "category": "Best/Ranking",
       "pageType": "3 Tier List",
       "sources": [
-        "google_suggest:裸词"
+        "google_suggest:二阶:gold"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "groundwork simulator download for android": {
@@ -121,7 +136,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "groundwork simulator game download": {
@@ -141,7 +156,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "groundwork simulator map": {
@@ -151,7 +166,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "groundwork simulator mobile": {
@@ -182,7 +197,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "groundwork simulator ps5": {
@@ -192,7 +207,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "groundwork simulator release date": {
@@ -204,7 +219,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "groundwork simulator steam": {
@@ -214,7 +229,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "groundwork simulator work in progress": {
@@ -244,7 +259,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "does groundwork simulator have controller support": {
@@ -325,7 +340,7 @@
         "google_suggest:二阶:controller"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "groundwork simulator controller settings": {
@@ -345,7 +360,7 @@
         "google_suggest:二阶:controller"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "groundwork simulator descargar android": {
@@ -355,7 +370,7 @@
         "google_suggest:二阶:android"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "groundwork simulator discord": {
@@ -365,7 +380,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "groundwork simulator download para android": {
@@ -375,7 +390,7 @@
         "google_suggest:二阶:android"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "groundwork simulator epic games": {
@@ -396,7 +411,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "groundwork simulator game free download": {
@@ -406,7 +421,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "groundwork simulator gameplay": {
@@ -416,7 +431,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "groundwork simulator guide": {
@@ -426,7 +441,7 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "groundwork simulator joystick": {
@@ -486,7 +501,7 @@
         "google_suggest:后缀:money"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "groundwork simulator money glitch": {
@@ -496,7 +511,7 @@
         "google_suggest:后缀:money"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "groundwork simulator para android": {
@@ -506,7 +521,7 @@
         "google_suggest:二阶:android"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "groundwork simulator patch": {
@@ -526,18 +541,17 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "groundwork simulator ps5 controller not working": {
       "category": "Settings/Controls",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:controller",
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "groundwork simulator release": {
@@ -557,7 +571,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "groundwork simulator release today": {
@@ -587,7 +601,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "groundwork simulator steam deck": {
@@ -597,7 +611,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "groundwork simulator steam key": {
@@ -607,7 +621,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "groundwork simulator steam price": {
@@ -628,7 +642,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "groundwork simulator tips and tricks": {
@@ -638,18 +652,17 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "groundwork simulator update": {
       "category": "Info/发售平台",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:patch",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "groundwork simulator apk android": {
@@ -709,7 +722,7 @@
         "google_suggest:二阶:cheats"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "groundwork simulator cheats": {
@@ -719,7 +732,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "groundwork simulator date de sortie": {
@@ -729,7 +742,7 @@
         "google_suggest:二阶:date"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "groundwork simulator discord server": {
@@ -739,17 +752,18 @@
         "google_suggest:二阶:discord"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "groundwork simulator download mobile free": {
       "category": "Info/发售平台",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:download"
+        "google_suggest:二阶:download",
+        "google_suggest:二阶:free"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "groundwork simulator free dozer": {
@@ -759,7 +773,7 @@
         "google_suggest:二阶:free"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "groundwork simulator free dozer location": {
@@ -769,7 +783,7 @@
         "google_suggest:二阶:free"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "groundwork simulator free excavator": {
@@ -779,7 +793,7 @@
         "google_suggest:二阶:free"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "groundwork simulator free vehicle locations": {
@@ -789,7 +803,7 @@
         "google_suggest:二阶:free"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "groundwork simulator free vehicles": {
@@ -799,7 +813,7 @@
         "google_suggest:二阶:free"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "groundwork simulator fuel trailer": {
@@ -809,7 +823,7 @@
         "google_suggest:二阶:fuel"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "groundwork simulator game for android": {
@@ -820,7 +834,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "groundwork simulator game for android free download": {
@@ -830,7 +844,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "groundwork simulator game release date": {
@@ -840,7 +854,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "groundwork simulator game size": {
@@ -850,7 +864,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "groundwork simulator gameplay apk": {
@@ -872,7 +886,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "groundwork simulator gameplay download apk": {
@@ -893,7 +907,7 @@
         "google_suggest:二阶:gold"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "groundwork simulator gold map": {
@@ -905,7 +919,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "groundwork simulator how to fill fuel trailer": {
@@ -915,7 +929,7 @@
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "groundwork simulator how to get fuel": {
@@ -925,7 +939,7 @@
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "groundwork simulator how to refuel": {
@@ -935,7 +949,7 @@
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "groundwork simulator how to use rigging rope": {
@@ -945,7 +959,7 @@
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "groundwork simulator mods": {
@@ -955,7 +969,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "groundwork simulator mods download": {
@@ -965,7 +979,7 @@
         "google_suggest:后缀:mods"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "groundwork simulator reddit": {
@@ -975,7 +989,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "groundwork simulator review": {
@@ -995,7 +1009,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "groundwork simulator vs dirt town": {
@@ -1005,11 +1019,21 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "groundwork simulator interactive map": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:map"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-12-01T20:24:23.216Z"
+  "updatedAt": "2026-12-07T20:33:49.198Z"
 }

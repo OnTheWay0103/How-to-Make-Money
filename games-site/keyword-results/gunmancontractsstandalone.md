@@ -1,8 +1,8 @@
 # Gunman Contracts - Stand Alone — Google Suggest 关键词
 
-> 采集日期: 2026-12-02 | 原始建议: 177 | 去重: 60 | 有效词条数: 37 | 独立词数: 37（近重复变体 0） | 噪声率: 38.3% | 品牌锚定率: 61.7%
+> 采集日期: 2026-12-08 | 原始建议: 177 | 去重: 60 | 有效词条数: 37 | 独立词数: 37（近重复变体 0） | 噪声率: 38.3% | 品牌锚定率: 61.7%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `Gunman Contracts - Stand Alone`，--resolve suggestqueries.google.com:443:172.253.158.113）
+> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `Gunman Contracts - Stand Alone`，--resolve suggestqueries.google.com:443:142.251.10.139）
 > 别名: — | 品类: shooter
 
 ## 采集覆盖（证据链）
