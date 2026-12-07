@@ -110,3 +110,22 @@
 2. **GSC 属性**：新站属性需人工在建（验证文件 `public/google12f8715471cef7b7.html` 已在位）；建好后 `gsc-submit-sitemaps.mjs` 自动补提交。
 3. 2 条 `P-INTERNAL`（controls 1 条、grade-sticks 2 条内链，建议 ≥3）与 canonical / 静态页 description 长度属已知延迟 WARN，按 2026-10-29 决定不处理。
 4. 竞品 `dirttowngame.wiki` 很厚，按闸门 2 的 `P=1 < 3` 仍然建站；后续靠 D+30/D+60 的 GSC 留存验证，不用单站预期收入加码。
+
+---
+
+## QA Report — 2026-12-07 — LYSSA: Goddess of Rage Wiki（lyssawiki，新站）
+
+**结论：PASS（附 🟡 广告位待人工，不阻断；无 🔴 阻断）**
+
+- **范围**：`lyssawiki/content/guides/*.md` 共 8 篇（codes / beginner / tier-list / characters / battle / progression / tips / faq），新建站。
+- **虚构检测**：6 名指挥官（Ethan/Rachie/Ceres/Melissa/Roxie/Gia）与其解锁联赛、三阵营（Peacekeepers/Freemen/Syndicate）、melee/ranged 行规则、四档稀有度、143 merc/41 Legendary、Captain's Path 三个免费 Epic、League 23 联盟均来自官方 wiki / Steam，逐条可追溯。**未编造任何兑换码**（官方 wiki 检索 codes/redeem/promo 均 0 命中，页面明写「暂无官方确认码」）。PS5/主机版、co-op、cross-save 三处标 `[Unconfirmed]`。Steam「real-time PvP」措辞与回合制标签的冲突已在 FAQ + battle guide 显式标注，未二选一当事实。
+- **一致性**：指挥官解锁联赛、阵营倾向、稀有度命名在 beginner / characters / tier-list / battle / faq 之间一致。
+- **格式**：8 篇 1,378–1,665 词（合计 ≈12,189），title 48–54、description 142–159、H1=1、首段 40–60 词、`related`/`sources` 块状数组（每页 ≥2 源含 ≥1 Official）。
+- **模板残留**：其他游戏名 / placeholder / TODO grep 仅命中 `app/tier-list/page.tsx` 一条源码注释（不渲染，`check-site-residue` exit 0）；无中文标记泄漏；无 `ca-pub` / AdSense 注入（`googleAdsenseId: ''`，线上 `<head>` 无 pagead2）。
+- **基建**：`pnpm install` + `pnpm build` exit 0（21 静态页，8 攻略 SSG）；`seo-check --site` exit 0（ERROR 0 / WARN 1 canonical）；部署 HTTP 200；线上 11 路由（`/`、`/faq`、`/tier-list`、`/guides` + 8 攻略）全部 200 且 H1=1；sitemap 16 URL；`seo-check --live` exit 0（ERROR 0 / WARN 10：title/desc 长度 + canonical，按 2026-10-29 不处理）；dashboard 注册 exit 0；GA4 `G-SK1BN9QF2X` / property `567736895`；飞书人工表已补 GA4 两列；GSC 验证文件线上 200。
+
+**🟡 警告（不阻断）**
+
+1. **Adsterra 两 zone 空**：`check-ad-slots lyssawiki --live` 仅报 `zone global/SocialBar 无广告 ID` / `zone guide/NativeBanner 无广告 ID`；渲染接线正确（layout global + PageAdBanner + GuideLayout inline 均无结构问题）。唯一入口是飞书「站点台账(人工)2026-12」两列，20:00 回填脚本注入后重跑即可；本轮未手改 `adsterra-zones.ts`。
+2. **静态页 title/description 长度与 canonical**：属 2026-10-29 已决定不处理的 WARN；首页 description 169 字符来自 `new-site.mjs` 自动生成，`lib/seo-config.ts` 不手改。
+3. **GSC 属性**：验证文件已在位，属性需按其流程建立后由 `gsc-submit-sitemaps.mjs` 自动提交。

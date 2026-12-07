@@ -617,4 +617,9 @@ export const SITES: SiteConfig[] = [
     propertyId: '567571282',
     gaId: 'G-P7YSY33KVB',
   },
+  {
+    name: 'LYSSA: Goddess of Rage Wiki',
+    propertyId: '567736895',
+    gaId: 'G-SK1BN9QF2X',
+  },
 ];
