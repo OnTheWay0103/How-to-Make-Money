@@ -3,7 +3,7 @@ title: "Queen's Domain Tower of Knowledge Walkthrough & Puzzles"
 description: "Queen's Domain Tower of Knowledge walkthrough: the full route, seven-gargoyle puzzle, Manticore, Necronomicon, flesh barriers and six-book shelf order."
 category: "Walkthrough"
 version: "1.0"
-updated: "2026-12-05"
+updated: "2026-12-07"
 date: "2026-11-25"
 keywords:
   - "queen's domain tower of knowledge walkthrough"
@@ -160,17 +160,26 @@ Three Orbewa Eggs sit behind the early bookcases, atop the lobby bookcase, and o
 
 ## FAQ
 
-**How do I solve the seven-gargoyle puzzle?**
+### What is the Tower of Knowledge in Queen's Domain?
+The Tower of Knowledge is the third major area of Queen's Domain and the game's first true dungeon. It wraps a seven-gargoyle balcony puzzle and a six-book library puzzle around the Necronomicon fight, and it hides the Acid Vial and the Tourmaline Eye Charm.
+
+### How do I solve the seven-gargoyle puzzle?
 Light only Gargoyle III and Gargoyle VII with the Azure Torch. Leave the other five untouched. The reward is the interior double-jeweled door. Rest at the nearby Crystal Monument to reset.
 
-**Where is the Tower of Knowledge basement?**
+### Where is the Tower of Knowledge basement?
 Drop through the trapdoor on the lower floors. It holds the Gargoyle Warrior, Excavator's Notes I and II, the Tourmaline Eye Charm, and the route to the Blood vault. You need the Azure Torch to animate the warrior.
 
-**Do I need the Acid Vial?**
+### Do I need the Acid Vial?
 Yes, for the flesh barriers inside the tower and for upgrading the Throwing Dagger to destroy flesh faces. It drops from the Necronomicon, so those routes open only after that fight.
 
-**What is the bookshelf order?**
+### What is the bookshelf order?
 The Great Work IV - Rubedo, The History of Dragons, Dams and Weirs, Upim's Fairy Tales, The Old Ones Beyond, Koko's Sapphic Adventure, in shelves I through VI. The reward is Tower Storage with the Mechanical Lance.
+
+### What about ending 2 in Queen's Domain?
+This walkthrough covers the Tower of Knowledge dungeon, not the ending routes. Ending 2, "A Kingdom Free From Darkness", and the other endings are explained in the [endings and achievements guide](/guides/endings-and-achievements).
+
+### Where can I find the Queen's Domain wiki?
+This page is part of the Queen's Domain wiki. New players should start with the [beginner guide](/guides/beginner-guide), and the [map and treasure rooms guide](/guides/map-and-treasure-rooms) tracks the collectibles this tower's basement feeds into.
 
 ## Bottom line
 

@@ -4,7 +4,7 @@ description: 'Casualties Unknown has no built-in multiplayer; co-op comes from t
 keywords: ['casualties unknown multiplayer', 'casualties unknown co op', 'casualties unknown multiplayer mod', 'casualties together', 'casualties unknown steam multiplayer', 'coop']
 category: Multiplayer
 version: 'pre-release'
-updated: '2026-11-01'
+updated: '2026-12-07'
 related:
   - beginner-guide
   - console-commands-and-cheats
@@ -27,7 +27,21 @@ Casualties: Unknown has no official multiplayer. The Steam store page lists Sing
 
 This guide covers both halves honestly: what the base game does and does not support, and how the Casualties: Together mod works — including the flaws its own author documents.
 
-## Does Casualties: Unknown have multiplayer?
+## Quick answers
+
+### Is Casualties: Unknown multiplayer?
+No. The Steam store page lists Single-player and Family Sharing only, with no co-op or multiplayer category, so there is no built-in way to play with a friend.
+
+### Does Casualties: Unknown have multiplayer?
+Not in the base game. Online co-op comes only from the community Casualties: Together mod, which is built against the demo rather than the full release.
+
+### Is there a Casualties: Unknown multiplayer mod?
+Yes. Casualties: Together is a BepInEx online co-op mod distributed on GitHub and Nexus Mods; it needs BepInEx 5.4.23.5, and its own author notes missing client prediction and desync.
+
+### What is the Casualties: Unknown wiki?
+This site is an unofficial fan-made Casualties: Unknown wiki. New players should start with the [beginner guide](/guides/beginner-guide), and the [console commands and cheats page](/guides/console-commands-and-cheats) covers debug tools if you are experimenting.
+
+## Why the base game has no built-in multiplayer
 
 No. The store page categories are the clearest evidence: Single-player and Family Sharing, nothing else. There is no lobby, no invite flow and no host option in the demo.
 
