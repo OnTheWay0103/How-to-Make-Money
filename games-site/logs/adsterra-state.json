@@ -1058,5 +1058,15 @@
       "hash": "eeb2cd035dfd",
       "deployedAt": "2026-12-06T23:33:08.022Z"
     }
+  },
+  "lyssawiki": {
+    "global": {
+      "hash": "c0111833be0a",
+      "deployedAt": "2026-12-07T14:31:23.411Z"
+    },
+    "guide": {
+      "hash": "733fab1d82a3",
+      "deployedAt": "2026-12-07T14:31:23.411Z"
+    }
   }
 }
