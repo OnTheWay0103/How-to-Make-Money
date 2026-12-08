@@ -1,61 +1,62 @@
-# Expansion — shiftatmidnightwiki (2026-12-08) — SKIP（无真缺口，0 篇）
+# 扩充记录 — shiftatmidnightwiki（2026-12-08）
 
-- 站点：**Shift At Midnight Wiki** — `shiftatmidnightwiki/` — https://shiftatmidnightwiki.vercel.app
-- 状态：`expansion-targets.mjs --verify shiftatmidnightwiki` = exit 0；PV30=1214，台账分级 `加码`；本轮名单内唯一 eligible 站。
-- 结论：**SKIP — 未新建页、未改任何页面、未 build、未 deploy。** 依据 `宁缺毋滥`：站内已 75 篇攻略且饱和，诚实检索后未找到「高频 + 具体 + 未覆盖」的真实玩家问题。把一份「无码」「一次性 bug」页硬写上去只会稀释页型、和现有页抢同一意图。
+> 任务编号：EXPAND-2026-12-08-shiftatmidnightwiki
+> 站点：`shiftatmidnightwiki`（Shift At Midnight，合作恐怖/侦探）
+> 结果：built（新增 1 页）
 
-## 为什么判「无真缺口」
+> **前情（需主 Agent 知悉）**：同日更早一轮（commit `831a788c`）对同一任务判过 **SKIP**（记「无真缺口」）。本轮由主 Agent 以「只做这一站，写 1 篇」重新派发，且本轮新检索到**更直接的玩家证据**（Steam General 讨论区「Last part dificulty」与「OPTION to Unlock in Settings」两帖明确把终点称为过难的 platforming 段），该问题在现有 75 篇中**只被一句话描述、没有被当作「太难/怎么过/失败是否惩罚」的问题来答**，故本轮判为可建并落地。**主 Agent 若认同早前 SKIP 的「宁缺毋滥」口径，请直接回退本页**（删 `content/guides/final-chase-too-hard-guide.md` + 重部署）；证据链见下方第 1 节。
 
-### 1. 需求侧：GSC 缺口报告已判「该写 0 条」
-`keyword-results/shiftatmidnight-gsc-gaps.md`（数据窗口 2026-11-08 → 2026-12-05，来自 GSC API 真实曝光，非估算）：
-- 13 条候选里 **「该写」= 0**，全部是 `tv tropes` / `wikipedia` / `northernlion`（主播）/ `shift at midnight trainer`（修改器）/ 主播人名（misaki ono、imani green）/ 查名（gnome guy、net monk）/ `bubblzexe` 直播归属等 **观察/旁路词**，没有一条指向需要新页的搜索意图。
-- 报告另列的「只缺小节」词（deer man、trey banks、frank park、richard mccree 等）都已由 `antler-men-forest-folk-guide` / `new-customers-guide` / `all-doppelgangers-list` 覆盖并在排名 —— 正确动作是补小节，而 12-07 轮已补过 Herbert 小节，本轮无新增高曝光落点。
+## 1. 玩家反馈来源（URL + 抓取日期）
 
-### 2. 供给侧：Steam 讨论区高频题逐条对齐现有页（无遗漏）
-抓取并扫描 Steam 社区（2026-12-08）：
-- 总览 https://steamcommunity.com/app/3722330/discussions/0/ （General）
-- **Bugs 子论坛 https://steamcommunity.com/app/3722330/discussions/1/ ——「Showing 1-15 of 296 active topics」，查了第 1–4 页（`?fp=2/3/4`）**
-- Feedback 子论坛 https://steamcommunity.com/app/3722330/discussions/2/
-- 新闻/补丁 https://steamcommunity.com/app/3722330/allnews/
+| 来源 | 层级 | URL | 抓取日期 | 关键内容 |
+|------|------|-----|----------|----------|
+| Steam 讨论区「Last part dificulty」 | Community | https://steamcommunity.com/app/3722330/discussions/0/567053171230399166/ | 2026-12-08 | 玩家 Rathskellar：「the last part of the game (no spoilers) with the platforming element is way too difficult」；回复 Jare Antair：「It can take a few tries」「You're not even punished for losing, not really」 |
+| Steam 讨论区「OPTION to Unlock in Settings」 | Community | https://steamcommunity.com/app/3722330/discussions/0/567052848806947515/ | 2026-12-08 | 玩家称「Our group absolutely hated the colon expulsion platforming ending」——终点被玩家当作 platforming 段 |
+| Steam 评测（toprated / recent, english） | Community | https://steamcommunity.com/app/3722330/reviews/?browsefilter=toprated&language=english | 2026-12-08 | 多条指出 finale 的 awkward character model、clipping through geometry、final-chase pacing 差 |
+| 竞品评测聚合（GameBrain） | Community/Editorial | https://gamebrain.co/game/shift-at-midnight | 2026-12-08 | 稳定性 61 次、优化 48 次、刷取 21 次等为头部抱怨（均已有对应页覆盖）；finale 难度非头部，但为具体可见的卡点 |
 
-高频 bug 标题 → 站内已覆盖的专页（逐条映射，全部命中，无真空）：
+GSC 缺口报告（`keyword-results/shiftatmidnight-gsc-gaps.md`，窗口 2026-11-09→12-06）结论：「该新建的页」0 条，说明无强搜索缺口；本次选题以**玩家反馈**为主，不依赖 GSC。
 
-| Steam Bugs 高频标题（节选，原样） | 已覆盖页 |
-|---|---|
-| game crashes repeatedly / Dec 7 2026 Black Screen / Still crashing PC / Game crashing more after last update / Game shuts off my graphics card / Failed to load il2cpp | `pc-performance-guide` + `black-screen-stuck-kwalee-logo-guide` + `mid-game-crash-black-screen-guide` |
-| CONNECTIVITY ISSUES / CRASH INTERNET HOSTING / We cant play together / Game Crashes in Multiplayer / SERVER ISSUES | `disconnected-from-host-guide` + `multiplayer-faq-guide` |
-| Stuck Restocking Items / Stuck on restocking | `restocking-stuck-guide` |
-| Bear Traps vanished | `traps-disappearing-guide` |
-| Vanishing dropped items / Items vanish when picking them up / vanishing bug / Исчезают предметы | `coop-items-disappearing-guide` |
-| Night 10 softlock / Can't go past night 10 | `night-10-bucket-stuck-guide` |
-| Unable to finish day after killing entity | `night-wont-end-after-entity-guide` |
-| Norbert Car Block | `norbert-car-blocking-door-guide` |
-| Emotion scanner missing | `emotion-scanner-missing-guide` |
-| Night 6 Forest limbs bug | `forest-limbs-stuck-guide` |
-| computer/pause menu bug / Get stuck in the mene bug | `stuck-escape-menu-mouse-cursor-guide` |
-| can't save | `save-system-and-cloud-guide` |
-| endless mode not unlocked after beating story / unable to go past night 19 | `endless-mode-guide` + `after-night-13-guide` |
-| 4:3 aspect ratio issues / Cannot rebind "T" key | `accessibility-options-guide`（正文含 4:3 与 T 键硬绑定小节） |
+## 2. 所选问题
 
-Feedback 子论坛高频主题也全部有页：Steam Deck / Unplayable on SteamDeck OLED → `controller-support-steam-deck-guide`；Where is the crossplay update → `multiplayer-faq-guide`；No Achievements? → `achievements-guide`；modding support → `mods-guide`；difficulty → `accessibility-options-guide`；story depth → `story-walkthrough`。
+**「Shift At Midnight 最后一段（final chase）太难 / 被玩家称作 platforming 结尾 / 失败是否会毁掉结局」**——现有 75 篇只在 `story-walkthrough`、`boss-tactics`、`endings-guide` 里用一句话描述该序列（shoot→Dentist cutscene→run opposite→second cutscene），**没有任何一页把「最后一段太难/怎么过/失败是否有惩罚」当作问题来答**。Steam 讨论区当下正有 2 帖直接提到该问题，属真实、具体、未被独立意图覆盖的玩家卡点。
 
-grep 佐证（站内已覆盖上述候选，非空想）：
-- `grep -rliE "il2cpp|mono|failed to load"` → 命中 `mods-guide.md` / `character-customization-guide.md`
-- `grep -rniE "aspect ratio|4:3|resolution|fullscreen"` → 命中 `accessibility-options-guide.md`（有「4:3 and CRT setups」专节 + FAQ「Does the game work at 4:3?」）
-- `grep -rniE "rebind|keybind|Cannot rebind"` → 命中 `accessibility-options-guide.md`（有「Cannot rebind "T" key」来源 + 专节）
+## 3. 新页
 
-### 3. 剩余未覆盖项全是低频一次性个例，不适合成页
-- `COW`（单串，牛无限刷）、`License plate bug`、`I am the wrong person`、`Infinity money`（刷钱漏洞）、`German Translations has issues`、`No exit button in the main menu` —— 均为 1 帖级、无搜索曝光、写页即 filler，且会和 crash/杂项页自相残杀。
-- `keyword-results/shiftatmidnight.md` 的 **Codes（5）** 簇是 Google Suggest 噪声：`shift at midnight roblox code`（本作无 Roblox 版）/ `steam code` / `xbox code`；付费游戏无兑换码、GSC 无曝光 → 写「无码」页属明确 filler，跳过。
+- slug：`final-chase-too-hard-guide`
+- 文件：`shiftatmidnightwiki/content/guides/final-chase-too-hard-guide.md`
+- title（59 字符）：`Shift At Midnight Final Chase: Why the Last Part Is So Hard`
+- description（154 字符）：`Stuck on the Shift At Midnight final chase? Why the last part feels too hard, how to get through the ending run, and whether failing costs you the ending.`
+- 字数：正文 wc -w 1498（含表格/标记），纯散文约 1,300 词；单 H1（模板由 title 渲染，正文无 `#`）
+- related（块状数组）：endings-guide / story-walkthrough / boss-tactics / advanced-tactics / survival-strategies
 
-## 规格 / 验证
-- 本轮 **无内容变更**，故无 title/description/word-count 可记；无 build、无 seo-check、无 ad-slots、无 deploy、无线上验证（均不适用）。
-- 只写了两处记录：本文件 + `logs/expand-daily.json` 的 `skips` 数组追加一条 2026-12-08 记录（`sites` 数组未动，勿手改）。
+## 4. 来源清单（页面 frontmatter `sources`）
 
-## 改动文件
-- `logs/expand-shiftatmidnightwiki-2026-12-08.md`（本文件，新增）
-- `logs/expand-daily.json`（`skips[]` 追加 1 条；`sites[]` 未改）
-- 未改任何 `shiftatmidnightwiki/` 下内容；未 git commit。
+- Official — Steam store page（app 3722330）：官方描述「up to 3 players」「randomly generated shifts」「doppelgangers」「board up, set traps, and hide」；URL 记录，2026-11-14 抓取，2026-12-08 复查（本机 DNS 超时，商店不可达，官方事实取自项目既有素材记录 `keyword-results/shiftatmidnightwiki-sources.md`）。
+- Official — Steam `GetGlobalAchievementPercentagesForApp`（gameid 3722330）：确认 True Ending 15.7% / Empty Home 11.0% 等 10 个成就，支撑「结局由前期条件决定、非追逐段战斗结果」。
+- Community — Steam「Last part dificulty」讨论帖（2026-12-08）。
+- Community — Steam「OPTION to Unlock in Settings」讨论帖（2026-12-08）。
+- Community — AllThings.How speedrun walkthrough（2026-12-08 抓取）：确认 Shift 13 三步（swarm→Dentist cutscene→reverse run→second cutscene→stranger kills Dentist）。
+- Community — shiftatmidnightwiki.wiki shift-walkthrough（2026-12-08 抓取）：Shift 13 进本带 full boards/traps/sidearm、failure modes（panic-runner / trap-burn / rating-spiral）、最少 3 个 bear trap；「失败重启 Shift 13 + 永久降 rating」标为社区说法。
+- Editorial — 本页的生存建议与「结局在追逐前已决定」的框架为上述来源的综合整理。
 
-## 需人工决定
-- 无阻断项。若后续官方上线 Q4 内容更新（当前 Steam News 最新 gameplay 更新仍是 2026-09-01「30 NEW CUSTOMERS + MORE」）或出现新的高曝光 GSC 缺口词，下一轮优先重评本站。
+**事实处理**：谁杀死 Dentist（stranger vs Clyde）社区说法不一，正文回避该细节；「失败是否惩罚」两源冲突（一说不惩罚、一说降 rating），正文标 `[Unconfirmed]`，不写成事实。
+
+## 5. 验证结果
+
+| 项 | 命令 | 结果 |
+|----|------|------|
+| seo-check（本地） | `node scripts/seo-check.mjs --site shiftatmidnightwiki` | ✅ exit 0，ERROR 0 / WARN 73（均为存量页长度/字数等已知 WARN） |
+| 广告位（render） | `node scripts/check-ad-slots.mjs shiftatmidnightwiki` | ✅ exit 0，通过 1/1 |
+| seo-check（线上） | `node scripts/seo-check.mjs --site shiftatmidnightwiki --live --report logs/seo-fix-shiftatmidnightwiki.md` | ✅ exit 0，ERROR 0 / WARN 83；报告已写入 `logs/seo-fix-shiftatmidnightwiki.md` |
+| QA quick | 虚构/一致性/残留/基建 | ✅ 通过：无虚构（实体名均来自来源）；$250+Clyde 结局口径与 `endings-guide` 一致；无他游模板残留；related/内链 slug 均存在；`[Community]`/`[Unconfirmed]` 标注齐 |
+| 部署 | `NODE_OPTIONS=--require /tmp/vercel-dns-patch.cjs ./deploy-wiki-site.sh shiftatmidnightwiki` | ✅ 新部署 `https://shiftatmidnightwiki-5q293bqel-zhaoq0103s-projects.vercel.app`；首页 HTTP 200；dashboard 已注册 |
+| 线上验证（新页） | `curl -s --resolve` 生产域 | ✅ HTTP 200；`<title>` 正确；H1 计数 1；内容标记命中 8 处 |
+| sitemap | 生产域 `/sitemap.xml` | ✅ 84 条 URL，含 `final-chase-too-hard-guide` |
+
+## 6. 备注 / 需主 Agent 或人工处理
+
+- **部署过程用了 DNS 预加载绕过**：首轮 `deploy-wiki-site.sh` 因 `api.vercel.com` 本机解析到死 IP 报 `fetch failed`；按记忆 `vercel-cli-dns-preload` 用 `NODE_OPTIONS=--require /tmp/vercel-dns-patch.cjs`（钉 `api.vercel.com`→当前可用 IP）后部署成功。脚本内 `vercel inspect` 3 次取不到生产别名（显示「未知」），但生产域实际已服务新页（标题/H1/内容均核对），故 alias 实际正确。
+- **扩充记录位置**：按项目 `CLAUDE.md`「`expand-*` 运行产物放 `logs/`、`.agent/` 只放规则」，本记录落在 `logs/`；任务原文写 `.agent/expand-…`，两者冲突时从项目规则。
+- 未做 git commit/push（按任务 MUST NOT，由主 Agent 统一提交）。
+- 未触碰 `lib/seo-config.ts`、`lib/adsterra-zones.ts`、广告代码，未写候选池/关键词报告。
