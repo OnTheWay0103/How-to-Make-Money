@@ -1,0 +1,398 @@
+{
+  "slug": "ashramonline",
+  "game": "Ashram Online",
+  "runs": [
+    {
+      "at": "2026-12-08T13:39:12.473Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 198,
+      "dedup": 134,
+      "valid": 35,
+      "independent": 34,
+      "variants": 1,
+      "noise": 99,
+      "noiseRate": 0.7388,
+      "anchorRate": 0.2612,
+      "newKeywords": 35
+    }
+  ],
+  "keywords": {
+    "anath ashram online registration": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:registration"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "ashram online apply": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:form",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "ashram online booking": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "ashram online com ltd": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:com",
+        "google_suggest:二阶:ltd"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "ashram online com ltd products": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ltd"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "ashram online com ltd share price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:com",
+        "google_suggest:二阶:ltd",
+        "google_suggest:二阶:share",
+        "google_suggest:后缀:price",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "ashram online com ltd share price target": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:ltd",
+        "google_suggest:二阶:share",
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "ashram online form": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:registration",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "ashram online gameplay": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "ashram online products": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:shopping",
+        "google_suggest:后缀:items",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "ashram online registration": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:apply",
+        "google_suggest:二阶:form",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "ashram online series": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "ashram online share": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "ashram online share price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:share",
+        "google_suggest:后缀:price",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "ashram online shopping": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:products",
+        "google_suggest:二阶:store",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "ashram online steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "ashram online store": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:products",
+        "google_suggest:二阶:shopping",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "ashram online.com ltd": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": "ashram online com ltd"
+    },
+    "aurobindo ashram online store": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:store"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "bhatia ashram online classes": {
+      "category": "Build/Class",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:classes"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "bhatia ashram online test series": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:series"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "fogla ashram online booking": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:booking"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "gandhi ashram online shopping": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:shopping"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "gandhi ashram online shopping offers today": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:shopping"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "gandhi ashram online store": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:store"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "gandhi ashram online store price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:store",
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "khadi ashram online shopping": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:shopping"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "nisargopchar ashram online booking": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:booking"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "nisargopchar ashram online booking availability": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:booking"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "nisargopchar ashram online booking price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:booking",
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "ramana ashram online store": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:store"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "sai ashram online booking": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:booking"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "shegaon ashram online booking": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:booking"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "shirdi ashram online booking": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:booking"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "vanprastha ashram online booking": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:booking"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-08T13:39:12.473Z"
+}

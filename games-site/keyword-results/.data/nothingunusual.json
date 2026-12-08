@@ -15,6 +15,21 @@
       "noiseRate": 0.5556,
       "anchorRate": 0.4444,
       "newKeywords": 20
+    },
+    {
+      "at": "2026-12-08T13:35:59.427Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 188,
+      "dedup": 145,
+      "valid": 41,
+      "independent": 40,
+      "variants": 1,
+      "noise": 104,
+      "noiseRate": 0.7172,
+      "anchorRate": 0.2828,
+      "newKeywords": 22
     }
   ],
   "keywords": {
@@ -25,7 +40,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-10-30",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "nothing unusual asumi": {
@@ -35,27 +50,30 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-10-30",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "nothing unusual crossword clue": {
       "category": "Weapons/Gear",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:clue",
+        "google_suggest:二阶:crossword",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-10-30",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "nothing unusual gif": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:meme",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-10-30",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "nothing unusual happened": {
@@ -65,23 +83,28 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-10-30",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "nothing unusual happened in tagalog": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:happened",
+        "google_suggest:二阶:tagalog",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-10-30",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "nothing unusual here": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:clue",
+        "google_suggest:二阶:meme",
+        "google_suggest:二阶:run",
         "google_suggest:后缀:characters",
         "google_suggest:后缀:reddit",
         "google_suggest:后缀:wiki",
@@ -90,7 +113,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-10-30",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "nothing unusual here game": {
@@ -100,7 +123,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-10-30",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "nothing unusual in tagalog": {
@@ -110,7 +133,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-10-30",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "nothing unusual karita": {
@@ -130,65 +153,78 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-10-30",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "nothing unusual meaning": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:movie",
+        "google_suggest:二阶:synonym",
+        "google_suggest:二阶:tagalog",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-10-30",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "nothing unusual meaning in hindi": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:meaning",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-10-30",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "nothing unusual meme": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:gif",
+        "google_suggest:二阶:movie",
         "google_suggest:后缀:reddit",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-10-30",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "nothing unusual movie": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:asumi",
         "google_suggest:后缀:characters",
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-10-30",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "nothing unusual run of the mill": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:run",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-10-30",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "nothing unusual synonym": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:asumi",
+        "google_suggest:二阶:clue",
+        "google_suggest:二阶:meme",
+        "google_suggest:二阶:movie",
+        "google_suggest:二阶:run",
         "google_suggest:后缀:characters",
         "google_suggest:后缀:reddit",
         "google_suggest:后缀:wiki",
@@ -196,7 +232,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-10-30",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "nothing unusual to report": {
@@ -206,7 +242,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-10-30",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "nothing unusual was found": {
@@ -217,7 +253,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-10-30",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "nothing unusual wiki": {
@@ -227,11 +263,238 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-10-30",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "nothing unusual": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:asumi",
+        "google_suggest:二阶:movie"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "nothing unusual 2024": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:run"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "nothing unusual characters": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "nothing unusual crossword clue 8 letters": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:clue",
+        "google_suggest:二阶:crossword"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "nothing unusual found": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:clue",
+        "google_suggest:二阶:gif",
+        "google_suggest:二阶:run"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "nothing unusual happened meaning": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:happened"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "nothing unusual happened today": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:happened"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "nothing unusual here meme": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:gif",
+        "google_suggest:二阶:meme"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "nothing unusual in tagalog meaning": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:tagalog"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "nothing unusual in tagalog sentence": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:tagalog"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "nothing unusual meaning in bengali": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:meaning"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "nothing unusual meaning in malayalam": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:meaning"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "nothing unusual meaning in tagalog": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:meaning"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": "nothing unusual in tagalog meaning"
+    },
+    "nothing unusual meaning in urdu": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:meaning"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "nothing unusual meaning synonym": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:meaning",
+        "google_suggest:二阶:synonym"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "nothing unusual memes": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:meme"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "nothing unusual problem in tagalog": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:tagalog"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "nothing unusual run of the mill 8": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:run"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "nothing unusual run of the mill 8 letters": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:run"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "nothing unusual run of the mill crossword clue": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:run"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "nothing unusual song": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:movie"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "ordinary nothing unusual crossword clue": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:clue",
+        "google_suggest:二阶:crossword"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-10-29T20:37:14.735Z"
+  "updatedAt": "2026-12-08T13:35:59.427Z"
 }

@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-07T20:51:59.414Z",
+  "scannedAt": "2026-12-08T13:47:40.434Z",
   "unavailable": false,
   "unavailableReason": null,
   "window": {
@@ -29,16 +29,16 @@
     "pLimit": 3
   },
   "counts": {
-    "fetched": 8326,
+    "fetched": 8403,
     "pools": {
-      "A": 1218,
-      "B": 40,
-      "C": 1375
+      "A": 1178,
+      "B": 39,
+      "C": 1401
     },
     "typeRejected": {
-      "A": 2,
+      "A": 5,
       "B": 0,
-      "C": 20
+      "C": 19
     },
     "gate3Rejected": {
       "A": 0,
@@ -53,29 +53,29 @@
       ]
     },
     "skipped": {
-      "built": 38,
-      "noDate": 15,
-      "tooFewReviews": 5405,
-      "outOfWindow": 64
+      "built": 39,
+      "noDate": 47,
+      "tooFewReviews": 5428,
+      "outOfWindow": 99
     },
     "harvested": 20,
     "rotation": {
       "days": 5,
-      "first": 5,
-      "stale": 15,
-      "skipped": 5
+      "first": 7,
+      "stale": 13,
+      "skipped": 11
     },
-    "historical": 1,
-    "gate1Pass": 4,
-    "buildable": 4,
+    "historical": 0,
+    "gate1Pass": 0,
+    "buildable": 0,
     "serp": {
-      "applied": 2,
+      "applied": 0,
       "blocked": 0,
       "ttlDays": 30
     },
     "serpPreRejected": {
       "A": 0,
-      "B": 6,
+      "B": 7,
       "C": 4,
       "ttlDays": 30,
       "slugs": [
@@ -85,6 +85,7 @@
         "funnelrunners",
         "thelanternofthelaughlesssaint",
         "riftwizard3",
+        "frontwars",
         "noblefates",
         "bitcraftonline",
         "blacksmithmaster",
@@ -92,402 +93,142 @@
       ]
     },
     "eaState": {
-      "inEa": 40,
+      "inEa": 39,
       "exited": 32,
       "unknown": 0
     }
   },
-  "buildQueue": [
+  "buildQueue": [],
+  "nearMiss": [
     {
-      "name": "Book Nook",
-      "appid": 4414620,
-      "slug": "booknook",
-      "pool": "C",
-      "eaState": null,
-      "releaseDate": "2026-12-01",
-      "ageDays": 6,
-      "daysToRelease": -6,
-      "reviews": 339,
-      "words": 226,
-      "guideWords": 58,
-      "guideShare": 25.2,
+      "name": "YOU ARE THE MONSTER",
+      "slug": "youarethemonster",
+      "eaState": "in-ea",
+      "reviews": 529,
+      "words": 71,
+      "guideWords": 11,
+      "guideShare": 15.5,
       "P": 0,
       "P_eff": 0,
       "serp": null,
-      "probe": [
-        {
-          "domain": "booknook.wiki",
-          "status": "301",
-          "verdict": "无站"
-        },
-        {
-          "domain": "booknook.wiki.gg",
-          "status": "401",
-          "verdict": "不可读"
-        },
-        {
-          "domain": "booknookwiki.com",
-          "status": "000",
-          "verdict": "不可读"
-        }
-      ],
-      "source": "C",
-      "lifecycle": {
-        "verdict": "未核",
-        "green": [],
-        "red": [],
-        "unchecked": [
-          "商店页取不到（appdetails 不可达）"
-        ]
-      },
-      "detail": null
+      "why": "攻略型词 11<15"
     },
     {
-      "name": "Am I Nima",
-      "appid": 3224600,
-      "slug": "aminima",
-      "pool": "C",
-      "eaState": null,
-      "releaseDate": "2026-11-27",
-      "ageDays": 10,
-      "daysToRelease": -10,
-      "reviews": 2391,
-      "words": 69,
-      "guideWords": 20,
-      "guideShare": 28.6,
-      "P": 1,
-      "P_eff": 1,
-      "serp": {
-        "p": 1,
-        "checkedAt": "2026-11-27T13:52:12.559Z",
-        "note": "2026-11-27 21:00 SERP: 无 Fandom/官方 wiki；TV Tropes（tropes 非攻略站）+ GameWith 数据库页不计；探测 P=1 → P=1；差一点因排序靠后（三闸已过）"
-      },
-      "probe": [
-        {
-          "domain": "aminima.wiki",
-          "status": "200",
-          "urls": 26,
-          "verdict": "厚",
-          "ageDays": null
-        },
-        {
-          "domain": "aminima.wiki.gg",
-          "status": "401",
-          "verdict": "不可读"
-        },
-        {
-          "domain": "aminimawiki.com",
-          "status": "000",
-          "verdict": "不可读"
-        }
-      ],
-      "source": "C",
-      "lifecycle": {
-        "verdict": "未定",
-        "green": [],
-        "red": [
-          "无多人/无工坊"
-        ],
-        "unchecked": [
-          "更新频率（上线不足 90 天，无法判定）",
-          "Build/职业/卡组深度（商店页无此字段，需人工判）",
-          "评测是否集中首月（无历史评测曲线）"
-        ],
-        "newsDays": 7,
-        "dlc": 1,
-        "multiplayer": false,
-        "workshop": false
-      },
-      "detail": {
-        "genres": [
-          "Adventure",
-          "Indie"
-        ],
-        "movies": 2,
-        "shots": 6,
-        "developers": [
-          "HO! Games"
-        ],
-        "publishers": [
-          "HO! Games",
-          "Outersloth"
-        ]
-      }
-    },
-    {
-      "name": "Groundwork Simulator",
-      "appid": 5306540,
-      "slug": "groundworksimulator",
-      "pool": "B",
+      "name": "OFFBEAT",
+      "slug": "offbeat",
       "eaState": "in-ea",
-      "releaseDate": "2026-10-22",
-      "ageDays": 46,
-      "daysToRelease": -46,
-      "reviews": 1443,
-      "words": 58,
-      "guideWords": 16,
-      "guideShare": 27.6,
-      "P": 1,
-      "P_eff": 1,
-      "serp": null,
-      "probe": [
-        {
-          "domain": "groundworksimulator.wiki",
-          "status": "301",
-          "verdict": "无站"
-        },
-        {
-          "domain": "groundworksimulator.wiki.gg",
-          "status": "401",
-          "verdict": "不可读"
-        },
-        {
-          "domain": "groundworksimulatorwiki.com",
-          "status": "200",
-          "urls": 32,
-          "verdict": "厚",
-          "ageDays": 33
-        }
-      ],
-      "source": "B",
-      "lifecycle": {
-        "verdict": "长期候选",
-        "green": [
-          "多人/合作/在线PvP",
-          "在营 EA（有路线图）",
-          "模拟/经营/沙盒"
-        ],
-        "red": [],
-        "unchecked": [
-          "Build/职业/卡组深度（商店页无此字段，需人工判）",
-          "评测是否集中首月（无历史评测曲线）"
-        ],
-        "newsDays": 4,
-        "dlc": 0,
-        "multiplayer": true,
-        "workshop": false
-      },
-      "detail": {
-        "genres": [
-          "Simulation",
-          "Early Access"
-        ],
-        "movies": 2,
-        "shots": 11,
-        "developers": [
-          "XYZ STUDIO"
-        ],
-        "publishers": [
-          "XYZ STUDIO"
-        ]
-      }
-    },
-    {
-      "name": "FrontWars",
-      "appid": 4002270,
-      "slug": "frontwars",
-      "pool": "B",
-      "eaState": "in-ea",
-      "releaseDate": "2026-10-04",
-      "ageDays": 64,
-      "daysToRelease": -64,
-      "reviews": 307,
-      "words": 53,
-      "guideWords": 16,
-      "guideShare": 28.1,
-      "P": 1,
-      "P_eff": 2,
-      "serp": {
-        "p": 2,
-        "checkedAt": "2026-12-07T13:07:15.955Z",
-        "note": "12-07 SERP: frontwars.org official site+FAQ, frontwarsio.com/database, frontwars-game.com guides (2 independent thick-ish hubs) => T~2; same-game .io browser version"
-      },
-      "probe": [
-        {
-          "domain": "frontwars.wiki",
-          "status": "200",
-          "urls": 84,
-          "verdict": "厚",
-          "ageDays": null
-        },
-        {
-          "domain": "frontwars.wiki.gg",
-          "status": "401",
-          "verdict": "不可读"
-        },
-        {
-          "domain": "frontwarswiki.com",
-          "status": "000",
-          "verdict": "不可读"
-        }
-      ],
-      "source": "B",
-      "lifecycle": {
-        "verdict": "长期候选",
-        "green": [
-          "多人/合作/在线PvP",
-          "在营 EA（有路线图）",
-          "模拟/经营/沙盒"
-        ],
-        "red": [],
-        "unchecked": [
-          "Build/职业/卡组深度（商店页无此字段，需人工判）",
-          "评测是否集中首月（无历史评测曲线）"
-        ],
-        "newsDays": 46,
-        "dlc": 0,
-        "multiplayer": true,
-        "workshop": false
-      },
-      "detail": {
-        "genres": [
-          "Massively Multiplayer",
-          "Strategy",
-          "Free To Play",
-          "Early Access"
-        ],
-        "movies": 1,
-        "shots": 5,
-        "developers": [
-          "Phoenix",
-          "VexxusArts"
-        ],
-        "publishers": [
-          "XTARZAN MEDIA SL"
-        ]
-      }
-    }
-  ],
-  "nearMiss": [
-    {
-      "name": "Rollout Inline",
-      "slug": "rolloutinline",
-      "eaState": "in-ea",
-      "reviews": 519,
-      "words": 32,
+      "reviews": 743,
+      "words": 218,
       "guideWords": 10,
-      "guideShare": 30.3,
+      "guideShare": 4.5,
       "P": 1,
       "P_eff": 1,
       "serp": null,
       "why": "攻略型词 10<15"
     },
     {
-      "name": "Sudden Attack Zero Point",
-      "slug": "suddenattackzeropoint",
+      "name": "STARSEEKER: Astroneer Expeditions",
+      "slug": "starseekerastroneerexpeditions",
       "eaState": "in-ea",
-      "reviews": 1878,
-      "words": 44,
+      "reviews": 860,
+      "words": 55,
+      "guideWords": 10,
+      "guideShare": 17.5,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 10<15"
+    },
+    {
+      "name": "No Asteroids",
+      "slug": "noasteroids",
+      "eaState": null,
+      "reviews": 2164,
+      "words": 73,
       "guideWords": 9,
-      "guideShare": 20.5,
+      "guideShare": 11.5,
       "P": 1,
       "P_eff": 1,
       "serp": null,
       "why": "攻略型词 9<15"
     },
     {
-      "name": "City Car Driving 2.0",
-      "slug": "citycardriving20",
+      "name": "FRUKT",
+      "slug": "frukt",
       "eaState": "in-ea",
-      "reviews": 1458,
-      "words": 58,
+      "reviews": 375,
+      "words": 71,
+      "guideWords": 9,
+      "guideShare": 11.8,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 9<15"
+    },
+    {
+      "name": "Last Pirates: Die Together",
+      "slug": "lastpiratesdietogether",
+      "eaState": "in-ea",
+      "reviews": 452,
+      "words": 39,
       "guideWords": 8,
-      "guideShare": 13.8,
+      "guideShare": 20,
       "P": 0,
       "P_eff": 0,
       "serp": null,
       "why": "攻略型词 8<15"
     },
     {
-      "name": "Gunman Contracts - Stand Alone",
-      "slug": "gunmancontractsstandalone",
-      "eaState": "in-ea",
-      "reviews": 1912,
-      "words": 37,
-      "guideWords": 8,
-      "guideShare": 21.6,
-      "P": 1,
-      "P_eff": 1,
-      "serp": null,
-      "why": "攻略型词 8<15"
-    },
-    {
-      "name": "SHRED A BILLION",
-      "slug": "shredabillion",
+      "name": "Slotbound",
+      "slug": "slotbound",
       "eaState": null,
-      "reviews": 2916,
-      "words": 32,
-      "guideWords": 7,
-      "guideShare": 20.6,
-      "P": 1,
-      "P_eff": 1,
-      "serp": null,
-      "why": "攻略型词 7<15"
-    },
-    {
-      "name": "One Way Tickets",
-      "slug": "onewaytickets",
-      "eaState": "in-ea",
-      "reviews": 1817,
-      "words": 80,
+      "reviews": 704,
+      "words": 53,
       "guideWords": 6,
-      "guideShare": 7.5,
+      "guideShare": 10.9,
       "P": 1,
       "P_eff": 1,
       "serp": null,
       "why": "攻略型词 6<15"
     },
     {
-      "name": "Japanese Ramen Simulator",
-      "slug": "japaneseramensimulator",
-      "eaState": "in-ea",
-      "reviews": 915,
-      "words": 32,
+      "name": "Nothing Unusual",
+      "slug": "nothingunusual",
+      "eaState": null,
+      "reviews": 16,
+      "words": 40,
       "guideWords": 5,
-      "guideShare": 15.6,
-      "P": 1,
-      "P_eff": 1,
+      "guideShare": 12.2,
+      "P": 0,
+      "P_eff": 0,
       "serp": null,
       "why": "攻略型词 5<15"
     },
     {
-      "name": "Galvatein : Adventurers' Guild",
-      "slug": "galvateinadventurersguild",
-      "eaState": "in-ea",
-      "reviews": 936,
-      "words": 11,
-      "guideWords": 5,
-      "guideShare": 38.5,
-      "P": 0,
-      "P_eff": 0,
-      "serp": null,
-      "why": "词不足 11<20"
-    },
-    {
-      "name": "The Guild 1 Remake: Europa 1410",
-      "slug": "theguild1remakeeuropa1410",
-      "eaState": "in-ea",
-      "reviews": 914,
-      "words": 22,
+      "name": "Moomin: Midsummer Madness",
+      "slug": "moominmidsummermadness",
+      "eaState": null,
+      "reviews": 109,
+      "words": 37,
       "guideWords": 4,
-      "guideShare": 18.2,
+      "guideShare": 10.5,
       "P": 0,
       "P_eff": 0,
       "serp": null,
       "why": "攻略型词 4<15"
     },
     {
-      "name": "Nuclear Design Bureau",
-      "slug": "nucleardesignbureau",
-      "eaState": "in-ea",
-      "reviews": 543,
-      "words": 19,
-      "guideWords": 4,
-      "guideShare": 21.1,
-      "P": 1,
-      "P_eff": 1,
+      "name": "Ashram Online",
+      "slug": "ashramonline",
+      "eaState": null,
+      "reviews": 144,
+      "words": 34,
+      "guideWords": 1,
+      "guideShare": 2.9,
+      "P": 0,
+      "P_eff": 0,
       "serp": null,
-      "why": "词不足 19<20"
+      "why": "攻略型词 1<15"
     }
   ]
 }

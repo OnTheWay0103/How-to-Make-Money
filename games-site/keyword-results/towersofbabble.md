@@ -1,72 +1,83 @@
 # Towers of Babble — Google Suggest 关键词
 
-> 采集日期: 2026-11-28 | 原始建议: 231 | 去重: 162 | 有效词条数: 8 | 独立词数: 8（近重复变体 0） | 噪声率: 95.1% | 品牌锚定率: 4.9%
+> 采集日期: 2026-12-08 | 原始建议: 252 | 去重: 176 | 有效词条数: 11 | 独立词数: 11（近重复变体 0） | 噪声率: 93.8% | 品牌锚定率: 6.3%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（27 次请求，失败 0；locale=en，锚定词 `Towers of Babble`，--resolve suggestqueries.google.com:443:172.253.158.102）
+> 采集方式: script `scripts/harvest-keywords.mjs`（28 次请求，失败 0；locale=en，锚定词 `Towers of Babble`，--resolve suggestqueries.google.com:443:142.251.10.113）
 > 别名: — | 品类: default
 
-> ⚠️ 独立词数 8 < 20（有效词条数 8）→ 可归因数只会更低，门槛 1 必然不过：按规则判「**搜索需求低**」，不进入建站评分。先确认锚定词写法是否正确，再判断是否真的没需求。
+> ⚠️ 独立词数 11 < 20（有效词条数 11）→ 可归因数只会更低，门槛 1 必然不过：按规则判「**搜索需求低**」，不进入建站评分。先确认锚定词写法是否正确，再判断是否真的没需求。
 
 ## 采集覆盖（证据链）
 
 | 锚定批次 | 查询 | HTTP | 返回条数 |
 |---|---|---:|---:|
-| 裸词 | `Towers of Babble` | 200 | 12 |
+| 裸词 | `Towers of Babble` | 200 | 15 |
 | 品牌+game | `Towers of Babble game` | 200 | 15 |
-| 后缀:release date | `Towers of Babble release date` | 200 | 12 |
+| 后缀:release date | `Towers of Babble release date` | 200 | 13 |
 | 后缀:codes | `Towers of Babble codes` | 200 | 6 |
 | 后缀:tier list | `Towers of Babble tier list` | 200 | 13 |
-| 后缀:guide | `Towers of Babble guide` | 200 | 11 |
-| 后缀:wiki | `Towers of Babble wiki` | 200 | 9 |
+| 后缀:guide | `Towers of Babble guide` | 200 | 12 |
+| 后缀:wiki | `Towers of Babble wiki` | 200 | 8 |
 | 后缀:best build | `Towers of Babble best build` | 200 | 12 |
 | 后缀:boss | `Towers of Babble boss` | 200 | 8 |
 | 后缀:beginner guide | `Towers of Babble beginner guide` | 200 | 10 |
-| 后缀:tips | `Towers of Babble tips` | 200 | 9 |
+| 后缀:tips | `Towers of Babble tips` | 200 | 10 |
 | 后缀:multiplayer | `Towers of Babble multiplayer` | 200 | 9 |
 | 后缀:co op | `Towers of Babble co op` | 200 | 6 |
-| 后缀:demo | `Towers of Babble demo` | 200 | 10 |
+| 后缀:demo | `Towers of Babble demo` | 200 | 9 |
 | 后缀:price | `Towers of Babble price` | 200 | 6 |
 | 后缀:characters | `Towers of Babble characters` | 200 | 5 |
 | 后缀:update | `Towers of Babble update` | 200 | 9 |
 | 后缀:reddit | `Towers of Babble reddit` | 200 | 9 |
 | 探针:steam | `Towers of Babble steam` | 200 | 9 |
 | 探针:ps5 | `Towers of Babble ps5` | 200 | 10 |
-| 探针:skills | `Towers of Babble skills` | 200 | 9 |
+| 探针:skills | `Towers of Babble skills` | 200 | 8 |
+| 二阶:curse | `Towers of Babble curse` | 200 | 8 |
 | 二阶:discord | `Towers of Babble discord` | 200 | 5 |
-| 二阶:indie | `Towers of Babble indie` | 200 | 7 |
-| 二阶:mobile | `Towers of Babble mobile` | 200 | 9 |
-| 二阶:review | `Towers of Babble review` | 200 | 5 |
+| 二阶:mobile | `Towers of Babble mobile` | 200 | 8 |
 | 二阶:semantic | `Towers of Babble semantic` | 200 | 6 |
-| 二阶:bonus | `Towers of Babble bonus` | 200 | 0 |
+| 二阶:strategy | `Towers of Babble strategy` | 200 | 7 |
+| 二阶:bonus | `Towers of Babble bonus` | 200 | 8 |
+| 二阶:words | `Towers of Babble words` | 200 | 8 |
 
-## 有效关键词（8 条，其中近重复变体 0 条）
+## 有效关键词（11 条，其中近重复变体 0 条）
 
 > 「来源」= 这个词由哪一轮锚定采到；同一词可能来自多轮，全部列出。
 
-### Info/发售平台（3）
+### Best/Ranking（1）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
+| towers of babble best words | google_suggest:二阶:words | 3 Tier List |  |
+
+### Info/发售平台（4）
+
+| 关键词 | 来源 | 页型 | 备注 |
+|---|---|---|---|
+| towers of babble game reddit | google_suggest:裸词 | 待定 |  |
 | towers of babble price | google_suggest:裸词 | 5 FAQ |  |
 | towers of babble reddit | google_suggest:裸词 | 待定 |  |
-| towers of babble review | google_suggest:裸词 | 5 FAQ |  |
+| towers of babble wiki | google_suggest:裸词 | 待定 |  |
 
-### Other（5）
+### Other（6）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
 | towers of babble ai | google_suggest:裸词 | 待定 |  |
+| towers of babble curse words | google_suggest:裸词 | 待定 |  |
 | towers of babble discord | google_suggest:裸词 | 待定 |  |
-| towers of babble indie game | google_suggest:二阶:indie<br>google_suggest:品牌+game<br>google_suggest:裸词 | 待定 |  |
 | towers of babble mobile | google_suggest:裸词 | 待定 |  |
-| towers of babble semantic bonus | google_suggest:二阶:semantic<br>google_suggest:裸词 | 待定 |  |
+| towers of babble semantic bonus | google_suggest:二阶:bonus<br>google_suggest:二阶:semantic<br>google_suggest:裸词 | 待定 |  |
+| towers of babble strategy | google_suggest:裸词 | 待定 |  |
 
 ## 噪声词（已剔除）
 
 | 关键词 | 原因 |
 |---|---|
 | 10 facts about tower bridge | 近音回退/无关 |
+| 3 letter words from tower | 近音回退/无关 |
 | are there any ruins of the tower of babel | 同名/系列混淆 |
+| babel bonus chapter | 近音回退/无关 |
 | best babel tower | 近音回退/无关 |
 | bo2 tower of babble guide | 同名/系列混淆 |
 | building a tower bible verse | 近音回退/无关 |
@@ -76,14 +87,17 @@
 | description of tower of babel | 同名/系列混淆 |
 | does steam have oxygen | 近音回退/无关 |
 | explain the tower of babel | 同名/系列混淆 |
+| funny language words | 近音回退/无关 |
 | how big was the base of the tower of babel | 同名/系列混淆 |
 | how many types of mobile tower | 同名/系列混淆 |
+| is fawlty towers funny | 同名/系列混淆 |
 | is the tower of babel being rebuilt | 同名/系列混淆 |
 | is tower of babel still existing | 同名/系列混淆 |
 | jla tower of babel release date | 同名/系列混淆 |
 | main characters in tower of babel | 同名/系列混淆 |
 | mobile phone tower of babel | 同名/系列混淆 |
 | mobile tower contact number | 近音回退/无关 |
+| old head of kinsale signal tower | 同名/系列混淆 |
 | oxley tower price | 近音回退/无关 |
 | strongest tower structure | 近音回退/无关 |
 | the perfect tower codes | 近音回退/无关 |
@@ -91,6 +105,7 @@
 | tokyo tower of babel release date | 同名/系列混淆 |
 | tower battles tier list | 近音回退/无关 |
 | tower battles tower tier list | 近音回退/无关 |
+| tower of babble black ops 2 | 同名/系列混淆 |
 | tower of babble bo2 ps5 | 同名/系列混淆 |
 | tower of babble cod | 同名/系列混淆 |
 | tower of babble concept | 同名/系列混淆 |
@@ -99,11 +114,10 @@
 | tower of babble entertainment | 同名/系列混淆 |
 | tower of babble game builder garage | 同名/系列混淆 |
 | tower of babble guide | 同名/系列混淆 |
-| tower of babble podcast | 同名/系列混淆 |
+| tower of babble lyrics | 同名/系列混淆 |
 | tower of babble production | 同名/系列混淆 |
 | tower of babble trophy guide | 同名/系列混淆 |
 | tower of babble w101 | 同名/系列混淆 |
-| tower of babble wiki | 同名/系列混淆 |
 | tower of babble wizard101 | 同名/系列混淆 |
 | tower of babbling | 同名/系列混淆 |
 | tower of babel 1 8 1 | 同名/系列混淆 |
@@ -154,12 +168,9 @@
 | tower of babel game wiki | 同名/系列混淆 |
 | tower of babel gaming discord | 同名/系列混淆 |
 | tower of babel guide | 同名/系列混淆 |
-| tower of babel indiana jones | 同名/系列混淆 |
-| tower of babel indie game | 同名/系列混淆 |
 | tower of babel knowledge | 同名/系列混淆 |
 | tower of babel language reddit | 同名/系列混淆 |
 | tower of babel located | 同名/系列混淆 |
-| tower of babel mobile | 同名/系列混淆 |
 | tower of babel mobile game | 同名/系列混淆 |
 | tower of babel multiplayer | 同名/系列混淆 |
 | tower of babel news | 同名/系列混淆 |
@@ -175,7 +186,6 @@
 | tower of babel reddit minecraft | 同名/系列混淆 |
 | tower of babel reddit post | 同名/系列混淆 |
 | tower of babel reddit thread | 同名/系列混淆 |
-| tower of babel review questions | 同名/系列混淆 |
 | tower of babel revisited | 同名/系列混淆 |
 | tower of babel skill tier list | 同名/系列混淆 |
 | tower of babel skills | 同名/系列混淆 |
@@ -183,6 +193,7 @@
 | tower of babel steam deck | 同名/系列混淆 |
 | tower of babel steam game | 同名/系列混淆 |
 | tower of babel steam key | 同名/系列混淆 |
+| tower of babel strategy | 同名/系列混淆 |
 | tower of babel study questions | 同名/系列混淆 |
 | tower of babel summary | 同名/系列混淆 |
 | tower of babel tier list | 同名/系列混淆 |
@@ -190,8 +201,12 @@
 | tower of babel type | 同名/系列混淆 |
 | tower of babel update | 同名/系列混淆 |
 | tower of babel walkthrough | 同名/系列混淆 |
+| tower of babel wiki | 同名/系列混淆 |
 | tower of babel wiki commons | 同名/系列混淆 |
 | tower of babel wiki game | 同名/系列混淆 |
+| tower of babel word find | 同名/系列混淆 |
+| tower of babel word scramble | 同名/系列混淆 |
+| tower of babel words | 同名/系列混淆 |
 | tower of babil boss guide | 同名/系列混淆 |
 | tower of babylon location | 同名/系列混淆 |
 | tower of god tower explained | 同名/系列混淆 |
@@ -204,21 +219,26 @@
 | towers of bab | 同名/系列混淆 |
 | towers of babel | 同名/系列混淆 |
 | towers of babel book | 同名/系列混淆 |
+| towers of babel curse | 同名/系列混淆 |
 | towers of babel game | 同名/系列混淆 |
+| towers of babel game cursed words | 同名/系列混淆 |
 | towers of babel guide | 同名/系列混淆 |
 | towers of babel meaning | 同名/系列混淆 |
 | towers of babel steam | 同名/系列混淆 |
 | towers of babel tips | 同名/系列混淆 |
-| towers of babel wiki | 同名/系列混淆 |
 | towers of babylon | 同名/系列混淆 |
 | towers of babylon game | 同名/系列混淆 |
+| towers of hanoi strategy | 同名/系列混淆 |
+| towers of hanoi time complexity | 同名/系列混淆 |
 | towers steam | 同名/系列混淆 |
 | tranzit tower of babble guide | 同名/系列混淆 |
 | tricky towers tips | 同名/系列混淆 |
 | types of mobile towers | 同名/系列混淆 |
 | was there a real tower of babel | 同名/系列混淆 |
+| what does tower of babel symbolize | 同名/系列混淆 |
+| what is the curse of babel | 同名/系列混淆 |
+| what is the date of the tower of babel | 同名/系列混淆 |
 | what is the importance of the tower of babel | 同名/系列混淆 |
-| what is tower babel | 近音回退/无关 |
 
 ## 历史采集
 

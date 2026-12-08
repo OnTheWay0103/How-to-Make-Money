@@ -31,6 +31,21 @@
       "noiseRate": 0.418,
       "anchorRate": 0.582,
       "newKeywords": 1
+    },
+    {
+      "at": "2026-12-08T13:34:50.383Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 204,
+      "dedup": 123,
+      "valid": 71,
+      "independent": 71,
+      "variants": 0,
+      "noise": 52,
+      "noiseRate": 0.4228,
+      "anchorRate": 0.5772,
+      "newKeywords": 1
     }
   ],
   "keywords": {
@@ -41,7 +56,7 @@
         "google_suggest:二阶:games"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "free games where you are the monster": {
@@ -51,7 +66,7 @@
         "google_suggest:二阶:games"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "games like you are the monster": {
@@ -61,7 +76,7 @@
         "google_suggest:二阶:games"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "games where you are the monster mobile": {
@@ -71,7 +86,7 @@
         "google_suggest:二阶:games"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "games where you are the monster ps5": {
@@ -81,7 +96,7 @@
         "google_suggest:二阶:games"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "games where you are the monster xbox": {
@@ -91,7 +106,7 @@
         "google_suggest:二阶:games"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "horror game but you are the monster": {
@@ -101,7 +116,7 @@
         "google_suggest:二阶:horror"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "horror games where you are the monster": {
@@ -111,7 +126,7 @@
         "google_suggest:二阶:games"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "horror games where you are the monster roblox": {
@@ -123,7 +138,7 @@
         "google_suggest:二阶:roblox"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "minecraft horror mod where you are the monster": {
@@ -133,7 +148,7 @@
         "google_suggest:二阶:horror"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "minecraft horror mods where you are the monster": {
@@ -143,7 +158,7 @@
         "google_suggest:二阶:mods"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "multiplayer games where you are the monster": {
@@ -154,7 +169,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "multiplayer horror games where you are the monster": {
@@ -165,7 +180,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "multiplayer horror games where you are the monster roblox": {
@@ -177,7 +192,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "pc games where you are the monster": {
@@ -187,7 +202,7 @@
         "google_suggest:二阶:games"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "roblox games where you are the monster": {
@@ -198,7 +213,7 @@
         "google_suggest:二阶:roblox"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "steam games where you are the monster": {
@@ -208,7 +223,7 @@
         "google_suggest:二阶:games"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "the only horror mod where you are the monster": {
@@ -218,7 +233,7 @@
         "google_suggest:二阶:horror"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "video games where you are the monster": {
@@ -228,7 +243,7 @@
         "google_suggest:二阶:games"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "vr games where you are the monster": {
@@ -238,7 +253,7 @@
         "google_suggest:二阶:games"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "vr horror games where you are the monster": {
@@ -248,7 +263,7 @@
         "google_suggest:二阶:horror"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "you are the monster": {
@@ -257,8 +272,8 @@
       "sources": [
         "google_suggest:二阶:console",
         "google_suggest:二阶:date",
-        "google_suggest:二阶:gameplay",
         "google_suggest:二阶:horror",
+        "google_suggest:二阶:mobile",
         "google_suggest:二阶:mods",
         "google_suggest:二阶:release",
         "google_suggest:二阶:xbox",
@@ -274,7 +289,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "you are the monster achievement guide": {
@@ -285,7 +300,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "you are the monster achievements": {
@@ -295,7 +310,7 @@
         "google_suggest:二阶:achievement"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "you are the monster all collectibles": {
@@ -305,7 +320,7 @@
         "google_suggest:二阶:all"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "you are the monster all monsters": {
@@ -316,7 +331,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "you are the monster cheat engine": {
@@ -326,7 +341,7 @@
         "google_suggest:二阶:cheats"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "you are the monster cheat engine table": {
@@ -336,7 +351,7 @@
         "google_suggest:二阶:cheats"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "you are the monster cheat table": {
@@ -346,7 +361,7 @@
         "google_suggest:二阶:cheats"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "you are the monster cheats": {
@@ -356,7 +371,7 @@
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "you are the monster console release date": {
@@ -369,7 +384,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "you are the monster from hell meme": {
@@ -379,7 +394,7 @@
         "google_suggest:二阶:horror"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "you are the monster game": {
@@ -387,8 +402,8 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:console",
-        "google_suggest:二阶:gameplay",
         "google_suggest:二阶:horror",
+        "google_suggest:二阶:mobile",
         "google_suggest:二阶:mods",
         "google_suggest:二阶:release",
         "google_suggest:二阶:xbox",
@@ -400,7 +415,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "you are the monster game all monsters": {
@@ -412,7 +427,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "you are the monster game cheats": {
@@ -424,7 +439,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "you are the monster game console": {
@@ -435,7 +450,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "you are the monster game historical monuments": {
@@ -445,18 +460,19 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "you are the monster game mobile": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:mobile",
         "google_suggest:品牌+game",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "you are the monster game mods": {
@@ -466,7 +482,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "you are the monster game platforms": {
@@ -476,7 +492,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "you are the monster game price": {
@@ -487,7 +503,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "you are the monster game ps5": {
@@ -499,7 +515,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "you are the monster game ps5 release date": {
@@ -509,7 +525,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "you are the monster game reddit": {
@@ -519,7 +535,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "you are the monster game release date": {
@@ -533,7 +549,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "you are the monster game review": {
@@ -543,7 +559,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "you are the monster game wiki": {
@@ -554,7 +570,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "you are the monster game xbox": {
@@ -566,7 +582,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "you are the monster game xbox series x": {
@@ -576,7 +592,7 @@
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "you are the monster gameplay": {
@@ -587,7 +603,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "you are the monster games": {
@@ -600,7 +616,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "you are the monster i created": {
@@ -611,7 +627,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "you are the monster in this horror game": {
@@ -621,7 +637,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "you are the monster in this roblox game": {
@@ -632,7 +648,7 @@
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "you are the monster lyrics": {
@@ -644,7 +660,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "you are the monster meme": {
@@ -659,7 +675,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "you are the monster minecraft mod": {
@@ -669,7 +685,7 @@
         "google_suggest:二阶:mods"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "you are the monster mobile": {
@@ -679,7 +695,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "you are the monster mods": {
@@ -689,7 +705,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "you are the monster monster list": {
@@ -699,7 +715,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "you are the monster playlist": {
@@ -714,7 +730,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "you are the monster ps5": {
@@ -724,7 +740,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "you are the monster ps5 release date": {
@@ -737,7 +753,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "you are the monster release date": {
@@ -748,7 +764,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "you are the monster song": {
@@ -759,7 +775,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "you are the monster steam": {
@@ -769,7 +785,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "you are the monster steam game": {
@@ -779,7 +795,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "you are the monster steam key": {
@@ -789,7 +805,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "you are the monster steamdb": {
@@ -799,7 +815,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "you are the monster trainer": {
@@ -819,7 +835,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "you are the monster kraken": {
@@ -831,9 +847,19 @@
       "firstSeen": "2026-12-02",
       "lastSeen": "2026-12-02",
       "variantOf": null
+    },
+    "you are the monster victor": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-12-02T13:33:16.162Z"
+  "updatedAt": "2026-12-08T13:34:50.383Z"
 }

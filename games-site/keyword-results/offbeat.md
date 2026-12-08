@@ -1,8 +1,8 @@
 # OFFBEAT — Google Suggest 关键词
 
-> 采集日期: 2026-12-02 | 原始建议: 303 | 去重: 268 | 有效词条数: 223 | 独立词数: 219（近重复变体 4） | 噪声率: 16.8% | 品牌锚定率: 83.2%
+> 采集日期: 2026-12-08 | 原始建议: 308 | 去重: 267 | 有效词条数: 222 | 独立词数: 218（近重复变体 4） | 噪声率: 16.9% | 品牌锚定率: 83.2%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（33 次请求，失败 0；locale=en，锚定词 `OFFBEAT`，--resolve suggestqueries.google.com:443:172.253.144.138）
+> 采集方式: script `scripts/harvest-keywords.mjs`（33 次请求，失败 0；locale=en，锚定词 `OFFBEAT`，--resolve suggestqueries.google.com:443:142.251.10.139）
 > 别名: — | 品类: default
 
 ## 采集覆盖（证据链）
@@ -18,7 +18,7 @@
 | 后缀:wiki | `OFFBEAT wiki` | 200 | 10 |
 | 后缀:best build | `OFFBEAT best build` | 200 | 0 |
 | 后缀:boss | `OFFBEAT boss` | 200 | 0 |
-| 后缀:beginner guide | `OFFBEAT beginner guide` | 200 | 3 |
+| 后缀:beginner guide | `OFFBEAT beginner guide` | 200 | 0 |
 | 后缀:tips | `OFFBEAT tips` | 200 | 8 |
 | 后缀:multiplayer | `OFFBEAT multiplayer` | 200 | 0 |
 | 后缀:co op | `OFFBEAT co op` | 200 | 15 |
@@ -32,6 +32,7 @@
 | 探针:skills | `OFFBEAT skills` | 200 | 0 |
 | 二阶:meaning | `OFFBEAT meaning` | 200 | 15 |
 | 二阶:coffee | `OFFBEAT coffee` | 200 | 15 |
+| 二阶:music | `OFFBEAT music` | 200 | 15 |
 | 二阶:donuts | `OFFBEAT donuts` | 200 | 15 |
 | 二阶:garba | `OFFBEAT garba` | 200 | 15 |
 | 二阶:news | `OFFBEAT news` | 200 | 15 |
@@ -39,11 +40,10 @@
 | 二阶:travel | `OFFBEAT travel` | 200 | 13 |
 | 二阶:guides | `OFFBEAT guides` | 200 | 2 |
 | 二阶:location | `OFFBEAT location` | 200 | 15 |
-| 二阶:music | `OFFBEAT music` | 200 | 15 |
 | 二阶:prices | `OFFBEAT prices` | 200 | 13 |
-| 二阶:sound | `OFFBEAT sound` | 200 | 0 |
+| 二阶:wikipedia | `OFFBEAT wikipedia` | 200 | 8 |
 
-## 有效关键词（223 条，其中近重复变体 4 条）
+## 有效关键词（222 条，其中近重复变体 4 条）
 
 > 「来源」= 这个词由哪一轮锚定采到；同一词可能来自多轮，全部列出。
 
@@ -53,12 +53,11 @@
 |---|---|---|---|
 | offbeat characters meaning | google_suggest:后缀:characters | 4 核心机制/Boss |  |
 
-### Weapons/Gear（2）
+### Weapons/Gear（1）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
 | offbeat coffee wifi password | google_suggest:二阶:coffee | 待定 |  |
-| offbeat crossword clue | google_suggest:裸词 | 待定 |  |
 
 ### How-to（1）
 
@@ -74,11 +73,11 @@
 | offbeat explained | google_suggest:后缀:wiki | 待定 |  |
 | offbeat game guide | google_suggest:后缀:guide<br>google_suggest:品牌+game | 4 核心机制/Boss |  |
 | offbeat game tips | google_suggest:后缀:tips | 2 Beginner |  |
-| offbeat guides | google_suggest:后缀:beginner guide<br>google_suggest:后缀:tips | 4 核心机制/Boss |  |
+| offbeat guides | google_suggest:后缀:tips | 4 核心机制/Boss |  |
 | offbeat media guide | google_suggest:后缀:guide | 4 核心机制/Boss |  |
-| offbeat travel guides | google_suggest:二阶:guides<br>google_suggest:后缀:beginner guide<br>google_suggest:后缀:guide | 4 核心机制/Boss |  |
+| offbeat travel guides | google_suggest:二阶:guides<br>google_suggest:后缀:guide | 4 核心机制/Boss |  |
 
-### Info/发售平台（43）
+### Info/发售平台（44）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
@@ -88,10 +87,10 @@
 | offbeat digital reddit | google_suggest:后缀:reddit | 待定 |  |
 | offbeat donuts prices | google_suggest:二阶:donuts<br>google_suggest:二阶:prices<br>google_suggest:后缀:price | 5 FAQ |  |
 | offbeat donuts prices menu | google_suggest:二阶:prices | 5 FAQ |  |
-| offbeat donuts wikipedia | google_suggest:后缀:wiki | 待定 |  |
+| offbeat donuts wikipedia | google_suggest:二阶:wikipedia<br>google_suggest:后缀:wiki | 待定 |  |
 | offbeat game demo | google_suggest:后缀:demo | 5 FAQ |  |
 | offbeat game price | google_suggest:后缀:price | 5 FAQ |  |
-| offbeat game ps5 | google_suggest:探针:ps5 | 5 FAQ |  |
+| offbeat game ps5 | google_suggest:品牌+game<br>google_suggest:探针:ps5 | 5 FAQ |  |
 | offbeat game reddit | google_suggest:品牌+game | 待定 |  |
 | offbeat game release date | google_suggest:后缀:release date | 5 FAQ |  |
 | offbeat game review | google_suggest:品牌+game | 5 FAQ |  |
@@ -123,16 +122,16 @@
 | offbeat steamdb | google_suggest:探针:steam | 5 FAQ |  |
 | offbeat tracks prices | google_suggest:二阶:prices | 5 FAQ |  |
 | offbeat travel costa rica | google_suggest:二阶:travel | 待定 |  |
+| offbeat wiki | google_suggest:二阶:wikipedia | 待定 |  |
 | offbeat wikipedia | google_suggest:后缀:wiki | 待定 |  |
 | reddit offbeat news | google_suggest:后缀:reddit | 待定 | 近重复于「offbeat news reddit」 |
 
-### Other（169）
+### Other（168）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
 | latest offbeat news | google_suggest:二阶:news | 待定 |  |
-| meaning of offbeat | google_suggest:后缀:demo<br>google_suggest:后缀:reddit<br>google_suggest:后缀:release date<br>google_suggest:后缀:wiki | 待定 |  |
-| offbeat 1 | google_suggest:后缀:beginner guide | 待定 |  |
+| meaning of offbeat | google_suggest:二阶:wikipedia<br>google_suggest:后缀:demo<br>google_suggest:后缀:reddit<br>google_suggest:后缀:release date<br>google_suggest:后缀:wiki | 待定 |  |
 | offbeat 2024 | google_suggest:后缀:release date<br>google_suggest:后缀:update | 待定 |  |
 | offbeat 21 | google_suggest:后缀:release date<br>google_suggest:后缀:update | 待定 |  |
 | offbeat bar | google_suggest:裸词 | 待定 |  |
@@ -141,12 +140,12 @@
 | offbeat bride | google_suggest:裸词 | 待定 |  |
 | offbeat coffee | google_suggest:后缀:co op<br>google_suggest:裸词 | 待定 |  |
 | offbeat coffee co | google_suggest:后缀:co op | 待定 |  |
+| offbeat coffee food | google_suggest:二阶:coffee | 待定 |  |
 | offbeat coffee gift card | google_suggest:二阶:coffee | 待定 |  |
 | offbeat coffee hours | google_suggest:二阶:coffee | 待定 |  |
 | offbeat coffee menu | google_suggest:二阶:coffee<br>google_suggest:裸词 | 待定 |  |
 | offbeat coffee photos | google_suggest:二阶:coffee | 待定 |  |
 | offbeat coffee sacramento | google_suggest:二阶:coffee | 待定 |  |
-| offbeat coffee sai kung | google_suggest:二阶:coffee | 待定 |  |
 | offbeat coffee salem | google_suggest:二阶:coffee<br>google_suggest:裸词 | 待定 |  |
 | offbeat coffee salem menu | google_suggest:二阶:coffee | 待定 |  |
 | offbeat coffee salem oregon | google_suggest:二阶:coffee | 待定 |  |
@@ -158,7 +157,7 @@
 | offbeat deals | google_suggest:二阶:prices<br>google_suggest:后缀:price | 待定 |  |
 | offbeat def | google_suggest:后缀:demo | 待定 |  |
 | offbeat define | google_suggest:后缀:demo | 待定 |  |
-| offbeat definition | google_suggest:后缀:demo<br>google_suggest:后缀:reddit<br>google_suggest:后缀:wiki<br>google_suggest:裸词 | 待定 |  |
+| offbeat definition | google_suggest:二阶:wikipedia<br>google_suggest:后缀:demo<br>google_suggest:后缀:reddit<br>google_suggest:后缀:wiki<br>google_suggest:裸词 | 待定 |  |
 | offbeat denver | google_suggest:后缀:demo | 待定 |  |
 | offbeat derivation | google_suggest:后缀:demo | 待定 |  |
 | offbeat description | google_suggest:后缀:demo | 待定 |  |
@@ -171,15 +170,14 @@
 | offbeat donuts flavours | google_suggest:二阶:donuts | 待定 |  |
 | offbeat donuts halloween | google_suggest:二阶:donuts | 待定 |  |
 | offbeat donuts jobs | google_suggest:二阶:donuts | 待定 |  |
-| offbeat donuts locations | google_suggest:二阶:donuts | 4 核心机制/Boss |  |
 | offbeat donuts menu | google_suggest:二阶:donuts | 待定 |  |
 | offbeat donuts naas | google_suggest:二阶:donuts | 待定 |  |
 | offbeat donuts near me | google_suggest:二阶:donuts | 待定 |  |
+| offbeat donuts pearse | google_suggest:二阶:donuts | 待定 |  |
 | offbeat donuts the square | google_suggest:二阶:donuts | 待定 |  |
 | offbeat game | google_suggest:裸词 | 待定 |  |
 | offbeat game all instruments | google_suggest:品牌+game | 待定 |  |
 | offbeat game discord | google_suggest:品牌+game | 待定 |  |
-| offbeat game falling sound | google_suggest:品牌+game | 待定 |  |
 | offbeat game instruments | google_suggest:品牌+game | 待定 |  |
 | offbeat game mac | google_suggest:品牌+game | 待定 |  |
 | offbeat game music location | google_suggest:品牌+game | 4 核心机制/Boss |  |
@@ -203,22 +201,22 @@
 | offbeat location in himachal | google_suggest:二阶:location | 4 核心机制/Boss |  |
 | offbeat location in north bengal | google_suggest:二阶:location | 4 核心机制/Boss |  |
 | offbeat location in uttarakhand | google_suggest:二阶:location | 4 核心机制/Boss |  |
-| offbeat location meaning | google_suggest:二阶:location<br>google_suggest:后缀:wiki | 4 核心机制/Boss |  |
+| offbeat location meaning | google_suggest:二阶:location<br>google_suggest:二阶:wikipedia<br>google_suggest:后缀:wiki | 4 核心机制/Boss |  |
 | offbeat location near darjeeling | google_suggest:二阶:location | 4 核心机制/Boss |  |
 | offbeat location near delhi | google_suggest:二阶:location | 4 核心机制/Boss |  |
 | offbeat location near kolkata | google_suggest:二阶:location | 4 核心机制/Boss |  |
 | offbeat location near manali | google_suggest:二阶:location | 4 核心机制/Boss |  |
 | offbeat location near me | google_suggest:二阶:location | 4 核心机制/Boss |  |
-| offbeat location near rishikesh | google_suggest:二阶:location | 4 核心机制/Boss |  |
 | offbeat location near siliguri | google_suggest:二阶:location | 4 核心机制/Boss |  |
 | offbeat location of darjeeling | google_suggest:二阶:location | 4 核心机制/Boss |  |
 | offbeat locations in india | google_suggest:二阶:location | 4 核心机制/Boss |  |
+| offbeat locations in rajasthan | google_suggest:二阶:location | 4 核心机制/Boss |  |
 | offbeat locations near shimla | google_suggest:二阶:location | 4 核心机制/Boss |  |
 | offbeat magazine | google_suggest:裸词 | 待定 |  |
 | offbeat meaning | google_suggest:裸词 | 待定 | 近重复于「meaning of offbeat」 |
 | offbeat meaning in bengali | google_suggest:二阶:meaning | 待定 |  |
 | offbeat meaning in bengali with example | google_suggest:二阶:meaning | 待定 |  |
-| offbeat meaning in english | google_suggest:后缀:reddit<br>google_suggest:后缀:release date<br>google_suggest:后缀:wiki | 待定 |  |
+| offbeat meaning in english | google_suggest:二阶:wikipedia<br>google_suggest:后缀:reddit<br>google_suggest:后缀:release date<br>google_suggest:后缀:wiki | 待定 |  |
 | offbeat meaning in gujarati | google_suggest:二阶:meaning | 待定 |  |
 | offbeat meaning in hindi | google_suggest:二阶:meaning | 待定 |  |
 | offbeat meaning in hindi with example | google_suggest:二阶:meaning | 待定 |  |
@@ -232,6 +230,7 @@
 | offbeat meaning in travel | google_suggest:二阶:meaning | 待定 |  |
 | offbeat meaning in urdu | google_suggest:二阶:meaning | 待定 |  |
 | offbeat meaning tagalog | google_suggest:二阶:meaning | 待定 |  |
+| offbeat music | google_suggest:裸词 | 待定 |  |
 | offbeat music (pty) ltd | google_suggest:二阶:music | 待定 |  |
 | offbeat music bar | google_suggest:二阶:music | 待定 |  |
 | offbeat music calendar | google_suggest:二阶:music | 待定 |  |
@@ -257,7 +256,7 @@
 | offbeat news today | google_suggest:二阶:news | 待定 |  |
 | offbeat news uk | google_suggest:二阶:news | 待定 |  |
 | offbeat newsletter | google_suggest:二阶:news<br>google_suggest:后缀:update | 待定 |  |
-| offbeat origins | google_suggest:后缀:wiki | 待定 |  |
+| offbeat origins | google_suggest:二阶:wikipedia<br>google_suggest:后缀:wiki | 待定 |  |
 | offbeat places in germany 2026 | google_suggest:二阶:places | 待定 |  |
 | offbeat places in goa | google_suggest:二阶:places | 待定 |  |
 | offbeat places in himachal | google_suggest:二阶:places | 待定 |  |
@@ -265,7 +264,7 @@
 | offbeat places in north bengal | google_suggest:二阶:places | 待定 |  |
 | offbeat places in sikkim | google_suggest:二阶:places | 待定 |  |
 | offbeat places in uttarakhand | google_suggest:二阶:places | 待定 |  |
-| offbeat places meaning | google_suggest:二阶:places<br>google_suggest:后缀:demo<br>google_suggest:后缀:wiki | 待定 |  |
+| offbeat places meaning | google_suggest:二阶:places<br>google_suggest:二阶:wikipedia<br>google_suggest:后缀:demo<br>google_suggest:后缀:wiki | 待定 |  |
 | offbeat places near bangalore | google_suggest:二阶:places | 待定 |  |
 | offbeat places near darjeeling | google_suggest:二阶:places | 待定 |  |
 | offbeat places near delhi | google_suggest:二阶:places | 待定 |  |

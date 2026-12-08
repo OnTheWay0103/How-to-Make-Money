@@ -1,8 +1,8 @@
 # YOU ARE THE MONSTER — Google Suggest 关键词
 
-> 采集日期: 2026-12-02 | 原始建议: 202 | 去重: 122 | 有效词条数: 71 | 独立词数: 71（近重复变体 0） | 噪声率: 41.8% | 品牌锚定率: 58.2%
+> 采集日期: 2026-12-08 | 原始建议: 204 | 去重: 123 | 有效词条数: 71 | 独立词数: 71（近重复变体 0） | 噪声率: 42.3% | 品牌锚定率: 57.7%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（33 次请求，失败 0；locale=en，锚定词 `YOU ARE THE MONSTER`，--resolve suggestqueries.google.com:443:74.125.200.102）
+> 采集方式: script `scripts/harvest-keywords.mjs`（33 次请求，失败 0；locale=en，锚定词 `YOU ARE THE MONSTER`，--resolve suggestqueries.google.com:443:142.251.10.102）
 > 别名: — | 品类: default
 
 ## 采集覆盖（证据链）
@@ -24,7 +24,7 @@
 | 后缀:co op | `YOU ARE THE MONSTER co op` | 200 | 4 |
 | 后缀:demo | `YOU ARE THE MONSTER demo` | 200 | 0 |
 | 后缀:price | `YOU ARE THE MONSTER price` | 200 | 9 |
-| 后缀:characters | `YOU ARE THE MONSTER characters` | 200 | 3 |
+| 后缀:characters | `YOU ARE THE MONSTER characters` | 200 | 4 |
 | 后缀:update | `YOU ARE THE MONSTER update` | 200 | 0 |
 | 后缀:reddit | `YOU ARE THE MONSTER reddit` | 200 | 4 |
 | 探针:steam | `YOU ARE THE MONSTER steam` | 200 | 6 |
@@ -37,11 +37,11 @@
 | 二阶:cheats | `YOU ARE THE MONSTER cheats` | 200 | 7 |
 | 二阶:console | `YOU ARE THE MONSTER console` | 200 | 6 |
 | 二阶:horror | `YOU ARE THE MONSTER horror` | 200 | 15 |
+| 二阶:mobile | `YOU ARE THE MONSTER mobile` | 200 | 3 |
 | 二阶:mods | `YOU ARE THE MONSTER mods` | 200 | 6 |
 | 二阶:roblox | `YOU ARE THE MONSTER roblox` | 200 | 5 |
 | 二阶:xbox | `YOU ARE THE MONSTER xbox` | 200 | 6 |
 | 二阶:achievement | `YOU ARE THE MONSTER achievement` | 200 | 12 |
-| 二阶:gameplay | `YOU ARE THE MONSTER gameplay` | 200 | 2 |
 
 ## 有效关键词（71 条，其中近重复变体 0 条）
 
@@ -125,7 +125,7 @@
 | video games where you are the monster | google_suggest:二阶:games | 待定 |  |
 | vr games where you are the monster | google_suggest:二阶:games | 待定 |  |
 | vr horror games where you are the monster | google_suggest:二阶:horror | 待定 |  |
-| you are the monster | google_suggest:二阶:console<br>google_suggest:二阶:date<br>google_suggest:二阶:gameplay<br>google_suggest:二阶:horror<br>google_suggest:二阶:mods<br>google_suggest:二阶:release<br>google_suggest:二阶:xbox<br>google_suggest:后缀:boss<br>google_suggest:后缀:co op<br>google_suggest:后缀:codes<br>google_suggest:后缀:guide<br>google_suggest:后缀:multiplayer<br>google_suggest:后缀:reddit<br>google_suggest:后缀:release date<br>google_suggest:后缀:wiki<br>google_suggest:探针:ps5<br>google_suggest:探针:steam | 待定 |  |
+| you are the monster | google_suggest:二阶:console<br>google_suggest:二阶:date<br>google_suggest:二阶:horror<br>google_suggest:二阶:mobile<br>google_suggest:二阶:mods<br>google_suggest:二阶:release<br>google_suggest:二阶:xbox<br>google_suggest:后缀:boss<br>google_suggest:后缀:co op<br>google_suggest:后缀:codes<br>google_suggest:后缀:guide<br>google_suggest:后缀:multiplayer<br>google_suggest:后缀:reddit<br>google_suggest:后缀:release date<br>google_suggest:后缀:wiki<br>google_suggest:探针:ps5<br>google_suggest:探针:steam | 待定 |  |
 | you are the monster achievements | google_suggest:二阶:achievement | 待定 |  |
 | you are the monster all collectibles | google_suggest:二阶:all | 待定 |  |
 | you are the monster all monsters | google_suggest:二阶:all<br>google_suggest:裸词 | 待定 |  |
@@ -134,24 +134,24 @@
 | you are the monster cheat table | google_suggest:二阶:cheats | 待定 |  |
 | you are the monster cheats | google_suggest:后缀:codes | 待定 |  |
 | you are the monster from hell meme | google_suggest:二阶:horror | 待定 |  |
-| you are the monster game | google_suggest:二阶:console<br>google_suggest:二阶:gameplay<br>google_suggest:二阶:horror<br>google_suggest:二阶:mods<br>google_suggest:二阶:release<br>google_suggest:二阶:xbox<br>google_suggest:后缀:codes<br>google_suggest:后缀:multiplayer<br>google_suggest:后缀:wiki<br>google_suggest:探针:ps5<br>google_suggest:探针:steam<br>google_suggest:裸词 | 待定 |  |
+| you are the monster game | google_suggest:二阶:console<br>google_suggest:二阶:horror<br>google_suggest:二阶:mobile<br>google_suggest:二阶:mods<br>google_suggest:二阶:release<br>google_suggest:二阶:xbox<br>google_suggest:后缀:codes<br>google_suggest:后缀:multiplayer<br>google_suggest:后缀:wiki<br>google_suggest:探针:ps5<br>google_suggest:探针:steam<br>google_suggest:裸词 | 待定 |  |
 | you are the monster game all monsters | google_suggest:二阶:all<br>google_suggest:品牌+game<br>google_suggest:裸词 | 待定 |  |
 | you are the monster game cheats | google_suggest:二阶:cheats<br>google_suggest:后缀:codes<br>google_suggest:品牌+game | 待定 |  |
 | you are the monster game console | google_suggest:二阶:console<br>google_suggest:品牌+game | 待定 |  |
 | you are the monster game historical monuments | google_suggest:品牌+game | 待定 |  |
-| you are the monster game mobile | google_suggest:品牌+game<br>google_suggest:裸词 | 待定 |  |
+| you are the monster game mobile | google_suggest:二阶:mobile<br>google_suggest:品牌+game<br>google_suggest:裸词 | 待定 |  |
 | you are the monster gameplay | google_suggest:品牌+game<br>google_suggest:裸词 | 待定 |  |
 | you are the monster games | google_suggest:二阶:cheats<br>google_suggest:二阶:date<br>google_suggest:后缀:co op<br>google_suggest:后缀:guide | 待定 |  |
 | you are the monster i created | google_suggest:二阶:date<br>google_suggest:后缀:co op | 待定 |  |
 | you are the monster in this horror game | google_suggest:后缀:multiplayer | 待定 |  |
 | you are the monster in this roblox game | google_suggest:二阶:console<br>google_suggest:后缀:codes | 待定 |  |
-| you are the monster kraken | google_suggest:裸词 | 待定 |  |
 | you are the monster lyrics | google_suggest:二阶:all<br>google_suggest:后缀:boss<br>google_suggest:后缀:wiki | 待定 |  |
 | you are the monster meme | google_suggest:二阶:date<br>google_suggest:二阶:mods<br>google_suggest:二阶:xbox<br>google_suggest:后缀:characters<br>google_suggest:后缀:codes<br>google_suggest:后缀:reddit | 待定 |  |
+| you are the monster mobile | google_suggest:裸词 | 待定 |  |
 | you are the monster monster list | google_suggest:后缀:guide | 待定 |  |
 | you are the monster playlist | google_suggest:二阶:all<br>google_suggest:二阶:console<br>google_suggest:二阶:mods<br>google_suggest:二阶:release<br>google_suggest:后缀:guide<br>google_suggest:后缀:wiki | 待定 |  |
 | you are the monster song | google_suggest:二阶:all<br>google_suggest:裸词 | 待定 |  |
-| you are the monster trainer | google_suggest:裸词 | 待定 |  |
+| you are the monster victor | google_suggest:裸词 | 待定 |  |
 
 ## 噪声词（已剔除）
 
@@ -171,6 +171,7 @@
 | is monster finished | 同名/系列混淆 |
 | is monster free | 同名/系列混淆 |
 | what are the monsters names on monsters inc | 同名/系列混淆 |
+| what does the secret word do in monster seeking monster | 同名/系列混淆 |
 | what is a scary monster | 同名/系列混淆 |
 | what is the creepiest monster | 同名/系列混淆 |
 | what is the newest monster | 同名/系列混淆 |

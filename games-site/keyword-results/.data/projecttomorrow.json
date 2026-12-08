@@ -16,6 +16,21 @@
       "noiseRate": 0.5543,
       "anchorRate": 0.4457,
       "newKeywords": 41
+    },
+    {
+      "at": "2026-12-08T13:47:40.399Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 173,
+      "dedup": 107,
+      "valid": 45,
+      "independent": 44,
+      "variants": 1,
+      "noise": 62,
+      "noiseRate": 0.5794,
+      "anchorRate": 0.4206,
+      "newKeywords": 6
     }
   ],
   "keywords": {
@@ -26,7 +41,7 @@
         "google_suggest:二阶:epcot"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "epcot project tomorrow inventing the wonders of the future": {
@@ -36,7 +51,7 @@
         "google_suggest:二阶:epcot"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "jj project tomorrow today release date": {
@@ -46,13 +61,14 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "project tomorrow": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:engine",
         "google_suggest:二阶:gameplay",
         "google_suggest:后缀:beginner guide",
         "google_suggest:后缀:codes",
@@ -65,7 +81,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "project tomorrow at epcot": {
@@ -75,7 +91,7 @@
         "google_suggest:二阶:disney"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "project tomorrow bar": {
@@ -85,7 +101,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "project tomorrow bonei olam": {
@@ -95,7 +111,7 @@
         "google_suggest:二阶:bar"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "project tomorrow deliver the sample": {
@@ -108,7 +124,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "project tomorrow demo": {
@@ -132,7 +148,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "project tomorrow disney world": {
@@ -142,27 +158,29 @@
         "google_suggest:二阶:disney"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "project tomorrow engineer outpost": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:deliver"
+        "google_suggest:二阶:deliver",
+        "google_suggest:二阶:engine"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "project tomorrow epcot": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:engine",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "project tomorrow epcot center": {
@@ -172,7 +190,7 @@
         "google_suggest:二阶:epcot"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "project tomorrow epcot restaurant": {
@@ -182,7 +200,7 @@
         "google_suggest:二阶:epcot"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "project tomorrow epcot ride": {
@@ -193,7 +211,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "project tomorrow game": {
@@ -203,39 +221,40 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "project tomorrow game engine": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:engine",
         "google_suggest:品牌+game",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "project tomorrow game revenue": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:品牌+game",
-        "google_suggest:裸词"
+        "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "project tomorrow gameplay": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:品牌+game"
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "project tomorrow inventing the wonders of the future": {
@@ -246,7 +265,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "project tomorrow inventing the wonders of the future epcot": {
@@ -256,7 +275,7 @@
         "google_suggest:二阶:inventing"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-08",
       "variantOf": "epcot project tomorrow inventing the wonders of the future"
     },
     "project tomorrow inventing the wonders of the future photos": {
@@ -266,7 +285,7 @@
         "google_suggest:二阶:inventing"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "project tomorrow inventing the wonders of the future reviews": {
@@ -276,7 +295,7 @@
         "google_suggest:二阶:inventing"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "project tomorrow investigate the disease": {
@@ -286,7 +305,7 @@
         "google_suggest:二阶:deliver"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "project tomorrow iron man": {
@@ -297,7 +316,7 @@
         "google_suggest:二阶:marvel"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "project tomorrow keep gathering knowledge": {
@@ -308,7 +327,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "project tomorrow marvel": {
@@ -322,7 +341,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "project tomorrow missoula": {
@@ -332,7 +351,7 @@
         "google_suggest:二阶:montana"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "project tomorrow montana": {
@@ -344,13 +363,14 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "project tomorrow movie": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:engine",
         "google_suggest:二阶:gameplay",
         "google_suggest:二阶:marvel",
         "google_suggest:二阶:montana",
@@ -362,7 +382,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "project tomorrow mt": {
@@ -372,7 +392,7 @@
         "google_suggest:二阶:montana"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "project tomorrow questline": {
@@ -385,7 +405,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "project tomorrow report": {
@@ -395,7 +415,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "project tomorrow review": {
@@ -415,7 +435,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "project tomorrow steam deck": {
@@ -426,7 +446,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "project tomorrow steamdb": {
@@ -436,7 +456,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "project tomorrow surviving the aftermath": {
@@ -449,11 +469,12 @@
         "google_suggest:后缀:map",
         "google_suggest:后缀:reddit",
         "google_suggest:品牌+game",
+        "google_suggest:探针:ps5",
         "google_suggest:探针:steam",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "project tomorrow xbox": {
@@ -463,7 +484,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "surviving the aftermath project tomorrow deliver the sample": {
@@ -473,11 +494,73 @@
         "google_suggest:二阶:deliver"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "project tomorrow cheat engine": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cheat",
+        "google_suggest:二阶:engine",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "project tomorrow cheat table": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cheat"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "project tomorrow cheats": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cheat"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "project tomorrow steam revenue": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "project tomorrow trainer": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "surviving the aftermath project tomorrow engineer outpost": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:engine"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-27T20:51:28.228Z"
+  "updatedAt": "2026-12-08T13:47:40.399Z"
 }

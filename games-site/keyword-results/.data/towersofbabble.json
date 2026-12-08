@@ -16,6 +16,21 @@
       "noiseRate": 0.9506,
       "anchorRate": 0.0494,
       "newKeywords": 8
+    },
+    {
+      "at": "2026-12-08T13:46:31.111Z",
+      "locale": "en",
+      "requests": 28,
+      "failures": 0,
+      "raw": 252,
+      "dedup": 176,
+      "valid": 11,
+      "independent": 11,
+      "variants": 0,
+      "noise": 165,
+      "noiseRate": 0.9375,
+      "anchorRate": 0.0625,
+      "newKeywords": 5
     }
   ],
   "keywords": {
@@ -26,7 +41,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "towers of babble discord": {
@@ -36,7 +51,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "towers of babble indie game": {
@@ -58,7 +73,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "towers of babble price": {
@@ -68,7 +83,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "towers of babble reddit": {
@@ -78,7 +93,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     },
     "towers of babble review": {
@@ -95,15 +110,66 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:bonus",
         "google_suggest:二阶:semantic",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "towers of babble best words": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:words"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "towers of babble curse words": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "towers of babble game reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "towers of babble strategy": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "variantOf": null
+    },
+    "towers of babble wiki": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-27T20:52:38.489Z"
+  "updatedAt": "2026-12-08T13:46:31.111Z"
 }

@@ -1,8 +1,8 @@
 # FRUKT — Google Suggest 关键词
 
-> 采集日期: 2026-12-02 | 原始建议: 327 | 去重: 297 | 有效词条数: 76 | 独立词数: 71（近重复变体 5） | 噪声率: 74.4% | 品牌锚定率: 25.6%
+> 采集日期: 2026-12-08 | 原始建议: 321 | 去重: 294 | 有效词条数: 76 | 独立词数: 71（近重复变体 5） | 噪声率: 74.2% | 品牌锚定率: 25.9%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `FRUKT`，--resolve suggestqueries.google.com:443:172.253.144.138）
+> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `FRUKT`，--resolve suggestqueries.google.com:443:172.217.194.100）
 > 别名: — | 品类: sim
 
 ## 采集覆盖（证据链）
@@ -20,10 +20,10 @@
 | 后缀:unlock | `FRUKT unlock` | 200 | 0 |
 | 后缀:beginner guide | `FRUKT beginner guide` | 200 | 3 |
 | 后缀:update | `FRUKT update` | 200 | 4 |
-| 后缀:mods | `FRUKT mods` | 200 | 5 |
+| 后缀:mods | `FRUKT mods` | 200 | 0 |
 | 后缀:multiplayer | `FRUKT multiplayer` | 200 | 5 |
 | 后缀:demo | `FRUKT demo` | 200 | 11 |
-| 后缀:price | `FRUKT price` | 200 | 13 |
+| 后缀:price | `FRUKT price` | 200 | 12 |
 | 后缀:reddit | `FRUKT reddit` | 200 | 6 |
 | 后缀:tier list | `FRUKT tier list` | 200 | 15 |
 | 后缀:how to | `FRUKT how to` | 200 | 7 |
@@ -31,8 +31,8 @@
 | 探针:ps5 | `FRUKT ps5` | 200 | 5 |
 | 探针:characters | `FRUKT characters` | 200 | 15 |
 | 探针:skills | `FRUKT skills` | 200 | 4 |
-| 二阶:coffee | `FRUKT coffee` | 200 | 10 |
 | 二阶:wikipedia | `FRUKT wikipedia` | 200 | 15 |
+| 二阶:coffee | `FRUKT coffee` | 200 | 10 |
 | 二阶:download | `FRUKT download` | 200 | 12 |
 | 二阶:first | `FRUKT first` | 200 | 15 |
 | 二阶:mobile | `FRUKT mobile` | 200 | 12 |
@@ -52,8 +52,8 @@
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
-| frukt demo mods | google_suggest:后缀:demo<br>google_suggest:后缀:mods | 5 FAQ |  |
-| frukt game mods | google_suggest:后缀:mods<br>google_suggest:品牌+game | 4 核心机制/Boss |  |
+| frukt demo mods | google_suggest:后缀:demo | 5 FAQ |  |
+| frukt game mods | google_suggest:品牌+game | 4 核心机制/Boss |  |
 | frukt mods | google_suggest:裸词 | 4 核心机制/Boss |  |
 
 ### Settings/Controls（2）
@@ -77,7 +77,7 @@
 | coop frukt brus | google_suggest:二阶:brus | 待定 |  |
 | frukt musli coop | google_suggest:二阶:musli | 待定 |  |
 
-### Info/发售平台（37）
+### Info/发售平台（38）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
@@ -89,6 +89,7 @@
 | frukt android download | google_suggest:二阶:android | 待定 |  |
 | frukt coffee reddit | google_suggest:二阶:coffee<br>google_suggest:后缀:reddit | 待定 |  |
 | frukt coffee reviews | google_suggest:二阶:coffee | 5 FAQ |  |
+| frukt demo | google_suggest:裸词 | 5 FAQ |  |
 | frukt demo steam | google_suggest:后缀:demo<br>google_suggest:探针:steam | 5 FAQ |  |
 | frukt demo скачать | google_suggest:后缀:demo | 5 FAQ |  |
 | frukt demo скачать на андроид | google_suggest:后缀:demo | 5 FAQ |  |
@@ -119,7 +120,7 @@
 | lotus frukt wikipedia | google_suggest:二阶:wikipedia<br>google_suggest:后缀:wiki | 待定 |  |
 | sharon frukt wikipedia | google_suggest:二阶:wikipedia<br>google_suggest:后缀:wiki | 待定 |  |
 
-### Other（30）
+### Other（29）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
@@ -130,7 +131,7 @@
 | frukt coffee kahvila | google_suggest:二阶:coffee | 待定 |  |
 | frukt coffee menu | google_suggest:二阶:coffee | 待定 |  |
 | frukt coffee recipe | google_suggest:二阶:coffee | 待定 |  |
-| frukt coffee roasters | google_suggest:二阶:coffee<br>google_suggest:裸词 | 待定 |  |
+| frukt coffee roasters | google_suggest:二阶:coffee | 待定 |  |
 | frukt coffee shop | google_suggest:二阶:coffee | 待定 |  |
 | frukt coffee shop turku | google_suggest:二阶:coffee | 待定 |  |
 | frukt discord | google_suggest:裸词 | 待定 |  |
@@ -151,7 +152,6 @@
 | frukt musli urkraft | google_suggest:二阶:musli | 待定 |  |
 | frukt riot | google_suggest:后缀:release date | 待定 |  |
 | frukt sandbox mobile | google_suggest:二阶:mobile | 待定 |  |
-| proteinrik frukt | google_suggest:后缀:price | 待定 |  |
 | sunneste frukt | google_suggest:后缀:demo | 待定 |  |
 
 ## 噪声词（已剔除）
@@ -177,7 +177,6 @@
 | define discord app | 近音回退/无关 |
 | devil fruit characters | 近音回退/无关 |
 | devil fruit wikipedia | 近音回退/无关 |
-| difference between a mod and b mod | 近音回退/无关 |
 | discord launch date | 近音回退/无关 |
 | does steam work on linux | 近音回退/无关 |
 | dragon fruit release date | 近音回退/无关 |
@@ -239,12 +238,12 @@
 | fruit first letter c | 近音回退/无关 |
 | fruit first letter e | 近音回退/无关 |
 | fruit first letter i | 近音回退/无关 |
+| fruit first letter t | 近音回退/无关 |
 | fruit first or food first | 近音回退/无关 |
 | fruit first or meal first | 近音回退/无关 |
 | fruit first tart cherry juice | 近音回退/无关 |
 | fruit first thing in the morning | 近音回退/无关 |
 | fruit first thing in the morning benefits | 近音回退/无关 |
-| fruit first treat dole whip | 近音回退/无关 |
 | fruit first trimester | 近音回退/无关 |
 | fruit first waffles | 近音回退/无关 |
 | fruit free | 近音回退/无关 |
@@ -267,7 +266,6 @@
 | fruit guide tft | 近音回退/无关 |
 | fruit guidelines | 近音回退/无关 |
 | fruit mobile game | 近音回退/无关 |
-| fruit mods minecraft | 近音回退/无关 |
 | fruit money value | 近音回退/无关 |
 | fruit multiplayer | 近音回退/无关 |
 | fruit multiplayer game | 近音回退/无关 |
@@ -299,13 +297,13 @@
 | fruit tier list fruit battlegrounds | 近音回退/无关 |
 | fruit tier list gpo | 近音回退/无关 |
 | fruit tier list grand blue | 近音回退/无关 |
-| fruit tier list grand piece online | 近音回退/无关 |
 | fruit tier list haze seas | 近音回退/无关 |
 | fruit tier list king legacy | 近音回退/无关 |
 | fruit tier list legacy piece | 近音回退/无关 |
 | fruit tier list maker | 近音回退/无关 |
 | fruit tier list nutrition | 近音回退/无关 |
 | fruit tier list re aopg | 近音回退/无关 |
+| fruit tier list vox seas | 近音回退/无关 |
 | fruit tips | 近音回退/无关 |
 | fruit tips blackcurrant | 近音回退/无关 |
 | fruit tips blackcurrant candy | 近音回退/无关 |
@@ -339,12 +337,12 @@
 | fruity movil | 近音回退/无关 |
 | fruity skills | 近音回退/无关 |
 | fruity steam | 近音回退/无关 |
-| frukti ice cream | 近音回退/无关 |
 | fruktkombi | 近音回退/无关 |
 | fruktmusli bröd | 近音回退/无关 |
 | fruktorum | 近音回退/无关 |
 | fruktosa | 近音回退/无关 |
 | fruktskog | 近音回退/无关 |
+| fruktskog candle | 近音回退/无关 |
 | fruktsoppa | 近音回退/无关 |
 | fruktur | 近音回退/无关 |
 | fruktur font | 近音回退/无关 |
@@ -376,7 +374,6 @@
 | steam happy hour | 近音回退/无关 |
 | steam launch date | 近音回退/无关 |
 | strange fruit wikipedia | 近音回退/无关 |
-| what are the best mods | 近音回退/无关 |
 | what pairs with lil smokies | 近音回退/无关 |
 | when was that'll be the day released | 近音回退/无关 |
 

@@ -1,8 +1,8 @@
 # STARSEEKER: Astroneer Expeditions — Google Suggest 关键词
 
-> 采集日期: 2026-12-02 | 原始建议: 273 | 去重: 198 | 有效词条数: 55 | 独立词数: 53（近重复变体 2） | 噪声率: 72.2% | 品牌锚定率: 27.8%
+> 采集日期: 2026-12-08 | 原始建议: 274 | 去重: 200 | 有效词条数: 57 | 独立词数: 55（近重复变体 2） | 噪声率: 71.5% | 品牌锚定率: 28.5%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `STARSEEKER: Astroneer Expeditions`，--resolve suggestqueries.google.com:443:172.253.144.138）
+> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `STARSEEKER: Astroneer Expeditions`，--resolve suggestqueries.google.com:443:172.217.194.100）
 > 别名: — | 品类: coop
 
 ## 采集覆盖（证据链）
@@ -24,11 +24,11 @@
 | 后缀:demo | `STARSEEKER: Astroneer Expeditions demo` | 200 | 6 |
 | 后缀:price | `STARSEEKER: Astroneer Expeditions price` | 200 | 7 |
 | 后缀:update | `STARSEEKER: Astroneer Expeditions update` | 200 | 9 |
-| 后缀:reddit | `STARSEEKER: Astroneer Expeditions reddit` | 200 | 6 |
+| 后缀:reddit | `STARSEEKER: Astroneer Expeditions reddit` | 200 | 7 |
 | 后缀:mods | `STARSEEKER: Astroneer Expeditions mods` | 200 | 6 |
 | 后缀:best class | `STARSEEKER: Astroneer Expeditions best class` | 200 | 4 |
-| 探针:steam | `STARSEEKER: Astroneer Expeditions steam` | 200 | 10 |
-| 探针:ps5 | `STARSEEKER: Astroneer Expeditions ps5` | 200 | 8 |
+| 探针:steam | `STARSEEKER: Astroneer Expeditions steam` | 200 | 9 |
+| 探针:ps5 | `STARSEEKER: Astroneer Expeditions ps5` | 200 | 7 |
 | 探针:characters | `STARSEEKER: Astroneer Expeditions characters` | 200 | 5 |
 | 探针:skills | `STARSEEKER: Astroneer Expeditions skills` | 200 | 5 |
 | 二阶:release | `STARSEEKER: Astroneer Expeditions release` | 200 | 12 |
@@ -42,9 +42,9 @@
 | 二阶:beta | `STARSEEKER: Astroneer Expeditions beta` | 200 | 6 |
 | 二阶:cross | `STARSEEKER: Astroneer Expeditions cross` | 200 | 8 |
 | 二阶:exo | `STARSEEKER: Astroneer Expeditions exo` | 200 | 8 |
-| 二阶:metacritic | `STARSEEKER: Astroneer Expeditions metacritic` | 200 | 6 |
+| 二阶:playstation | `STARSEEKER: Astroneer Expeditions playstation` | 200 | 8 |
 
-## 有效关键词（55 条，其中近重复变体 2 条）
+## 有效关键词（57 条，其中近重复变体 2 条）
 
 > 「来源」= 这个词由哪一轮锚定采到；同一词可能来自多轮，全部列出。
 
@@ -83,7 +83,7 @@
 | starseeker astroneer expeditions multiplayer | google_suggest:后缀:multiplayer | 5 FAQ |  |
 | starseeker astroneer expeditions solo | google_suggest:后缀:solo | 待定 |  |
 
-### Info/发售平台（28）
+### Info/发售平台（29）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
@@ -96,6 +96,7 @@
 | starseeker astroneer expeditions price | google_suggest:后缀:price<br>google_suggest:裸词 | 5 FAQ |  |
 | starseeker astroneer expeditions ps5 | google_suggest:探针:ps5 | 5 FAQ |  |
 | starseeker astroneer expeditions ps5 release date | google_suggest:探针:ps5 | 5 FAQ |  |
+| starseeker astroneer expeditions reddit | google_suggest:后缀:reddit | 待定 |  |
 | starseeker astroneer expeditions release | google_suggest:二阶:release | 5 FAQ |  |
 | starseeker astroneer expeditions release date | google_suggest:二阶:date<br>google_suggest:二阶:release<br>google_suggest:后缀:release date<br>google_suggest:裸词 | 5 FAQ |  |
 | starseeker astroneer expeditions release date ps5 | google_suggest:二阶:date<br>google_suggest:二阶:release<br>google_suggest:后缀:release date | 5 FAQ | 近重复于「starseeker astroneer expeditions ps5 release date」 |
@@ -116,7 +117,7 @@
 | starseeker astroneer expeditions xbox gamepass | google_suggest:二阶:xbox<br>google_suggest:品牌+game<br>google_suggest:裸词 | 5 FAQ |  |
 | starseeker astroneer expeditions xbox release date | google_suggest:二阶:xbox | 5 FAQ | 近重复于「starseeker astroneer expeditions release date xbox」 |
 
-### Other（17）
+### Other（18）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
@@ -130,12 +131,13 @@
 | starseeker astroneer expeditions game engine | google_suggest:品牌+game | 待定 |  |
 | starseeker astroneer expeditions gameplay | google_suggest:二阶:gameplay<br>google_suggest:品牌+game<br>google_suggest:裸词 | 待定 |  |
 | starseeker astroneer expeditions gameplay reveal | google_suggest:二阶:gameplay<br>google_suggest:品牌+game | 待定 |  |
-| starseeker astroneer expeditions metacritic | google_suggest:二阶:metacritic<br>google_suggest:裸词 | 待定 |  |
 | starseeker astroneer expeditions open beta | google_suggest:二阶:beta | 待定 |  |
 | starseeker astroneer expeditions player count | google_suggest:二阶:player<br>google_suggest:裸词 | 待定 |  |
-| starseeker astroneer expeditions playstation 5 store | google_suggest:裸词 | 待定 |  |
+| starseeker astroneer expeditions playstation | google_suggest:二阶:playstation | 待定 |  |
+| starseeker astroneer expeditions playstation 5 store | google_suggest:二阶:playstation<br>google_suggest:裸词 | 待定 |  |
 | starseeker astroneer expeditions playtest | google_suggest:裸词 | 待定 |  |
 | starseeker astroneer expeditions single player | google_suggest:二阶:player<br>google_suggest:裸词 | 待定 |  |
+| starseeker astroneer expeditions trailer | google_suggest:裸词 | 待定 |  |
 | starseeker astroneer expeditions vs astroneer | google_suggest:裸词 | 待定 |  |
 
 ## 噪声词（已剔除）
@@ -202,9 +204,6 @@
 | astroneer how to play with friends ps4 | 同名/系列混淆 |
 | astroneer how to play with friends steam | 同名/系列混淆 |
 | astroneer how to travel to other planets with friends | 同名/系列混淆 |
-| astroneer meta | 同名/系列混淆 |
-| astroneer metacritic | 同名/系列混淆 |
-| astroneer metascore | 同名/系列混淆 |
 | astroneer mods 2023 | 同名/系列混淆 |
 | astroneer multiplayer achievements | 同名/系列混淆 |
 | astroneer multiplayer not working | 同名/系列混淆 |
@@ -215,6 +214,11 @@
 | astroneer planet stats | 同名/系列混淆 |
 | astroneer planner | 同名/系列混淆 |
 | astroneer player survey 001 | 同名/系列混淆 |
+| astroneer playstation 4 | 同名/系列混淆 |
+| astroneer playstation cost | 同名/系列混淆 |
+| astroneer playstation crossplay | 同名/系列混淆 |
+| astroneer playstation game | 同名/系列混淆 |
+| astroneer playstation store | 同名/系列混淆 |
 | astroneer ps5 cheats | 同名/系列混淆 |
 | astroneer ps5 disc | 同名/系列混淆 |
 | astroneer ps5 edition | 同名/系列混淆 |
@@ -222,7 +226,6 @@
 | astroneer ps5 version | 同名/系列混淆 |
 | astroneer reddit guide | 同名/系列混淆 |
 | astroneer review 2023 | 同名/系列混淆 |
-| astroneer review ign | 同名/系列混淆 |
 | astroneer secret stalk | 同名/系列混淆 |
 | astroneer secrets reddit | 同名/系列混淆 |
 | astroneer star | 同名/系列混淆 |
@@ -267,8 +270,7 @@
 | is astroneer good solo | 同名/系列混淆 |
 | is astroneer local multiplayer | 同名/系列混淆 |
 | is astroneer multiplayer | 同名/系列混淆 |
-| is astroneer on steam | 同名/系列混淆 |
-| is astroneer split screen ps4 | 同名/系列混淆 |
+| is astroneer on ps4 | 同名/系列混淆 |
 | is astroneer still being updated | 同名/系列混淆 |
 | is astroneer worth it | 同名/系列混淆 |
 | star seeker star explorer | 近音回退/无关 |
