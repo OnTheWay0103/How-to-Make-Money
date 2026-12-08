@@ -45,8 +45,9 @@ function getGuideEntries(): { slug: string; lastModified: Date }[] {
         let lastModified = new Date();
         try {
           const raw = fs.readFileSync(file, 'utf8');
-          const m = raw.match(/^updated:\s*"?([0-9]{4}-[0-9]{2}-[0-9]{2})/m) ||
-            raw.match(/^date:\s*"?([0-9]{4}-[0-9]{2}-[0-9]{2})/m);
+          const m =
+            raw.match(/^updated:\s*['"]?([0-9]{4}-[0-9]{2}-[0-9]{2})/m) ||
+            raw.match(/^date:\s*['"]?([0-9]{4}-[0-9]{2}-[0-9]{2})/m);
           if (m) lastModified = new Date(`${m[1]}T00:00:00Z`);
           else lastModified = fs.statSync(file).mtime;
         } catch {
