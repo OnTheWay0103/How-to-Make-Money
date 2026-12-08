@@ -9,14 +9,14 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/controls-guide | 2024 | 17 | 0.84% | 6.7 | 0.63% | 1.33 | big walk controls | — |
-| /guides/hidden-secrets-guide | 1852 | 19 | 1.03% | 8.2 | 0.63% | 1.63 | big walk how many gourds | — |
-| /guides/inventory-carrying-guide | 949 | 4 | 0.42% | 8.8 | 0.63% | 0.67 | is there an inventory in big walk | — |
-| /guides/puzzles-guide | 734 | 6 | 0.82% | 17.3 | 0.61% | 1.35 | big walk puzzles | — |
-| /guides/beginner-guide | 395 | 1 | 0.25% | 16.0 | 0.61% | 0.42 | big walk day night cycle | 改 title/description |
-| / | 353 | 4 | 1.13% | 14.9 | 0.61% | 1.87 | big walk wiki | — |
-| /faq | 288 | 1 | 0.35% | 18.6 | 0.61% | 0.57 | big walk faq | — |
-| /guides/island-exploration-guide | 218 | 1 | 0.46% | 11.8 | 0.61% | 0.76 | big walk island | — |
-| /guides/how-long-to-beat | 157 | 0 | 0.00% | 8.3 | 0.63% | 0.00 | give an estimation | 改 title/description |
-| /guides/walkthrough-guide | 133 | 1 | 0.75% | 17.3 | 0.61% | 1.24 | — | — |
+| /guides/controls-guide | 1946 | 17 | 0.87% | 6.8 | 0.65% | 1.34 | big walk controls | — |
+| /guides/hidden-secrets-guide | 1786 | 18 | 1.01% | 8.2 | 0.65% | 1.54 | big walk how many gourds | — |
+| /guides/inventory-carrying-guide | 921 | 4 | 0.43% | 8.9 | 0.65% | 0.66 | is there an inventory in big walk | — |
+| /guides/puzzles-guide | 714 | 6 | 0.84% | 17.4 | 0.62% | 1.37 | big walk puzzles | — |
+| /guides/beginner-guide | 392 | 1 | 0.26% | 16.1 | 0.62% | 0.41 | big walk day night cycle | 改 title/description |
+| / | 343 | 4 | 1.17% | 15.2 | 0.62% | 1.90 | big walk wiki | — |
+| /faq | 275 | 1 | 0.36% | 19.2 | 0.62% | 0.59 | big walk faq | — |
+| /guides/island-exploration-guide | 214 | 1 | 0.47% | 11.9 | 0.62% | 0.76 | big walk island | — |
+| /guides/how-long-to-beat | 152 | 0 | 0.00% | 8.4 | 0.65% | 0.00 | give an estimation | 改 title/description |
+| /guides/walkthrough-guide | 131 | 1 | 0.76% | 17.4 | 0.62% | 1.24 | — | — |
 

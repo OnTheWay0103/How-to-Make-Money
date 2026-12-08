@@ -1,61 +1,61 @@
 # 旧站维护队列 2026-12-09
 
-- 本批站点：12 个（zedzonewiki, voidbreakerwiki, relicfirstguardianwiki, tearsofmetalwiki, expeditionssamuraiwiki, zombieassaultresurgencewiki, restorywiki, witchspirewiki, queensdomainwiki, mistfallhunterwiki, aincradwiki, lunariumwiki）
-- 任务总数：126
+- 本批站点：12 个（warhammersurvivorswiki, mycopunkwiki, bigwalkwiki, neonabyss2wiki, phantomtowerwiki, shiftatmidnightwiki, ironnestwiki, dragonswordwiki, fallentearwiki, cpm2wiki, laceysflashgameswiki, dreadmoorwiki）
+- 任务总数：137
 - GSC 窗口：2026-11-10 → 2026-12-07
-- 生成时间：2026-12-08T19:12:43.818Z
+- 生成时间：2026-12-08T21:12:34.587Z
 
 ## 优先任务 Top 30
 
 | # | 站点 | 类型 | 关键词 | 曝光 | 排名 | 覆盖 | 动作 | 目标页 | 分数 |
 |---|---|---|---|---:|---:|---|---|---|---:|
-| 1 | queensdomainwiki | gsc-gap | queens domain top of tower of knowledge | 123 | 8.79 | heading | add-section | tower-of-knowledge-walkthrough | 105 |
-| 2 | aincradwiki | gsc-gap | echoes of aincrad max level | 100 | 7.07 | heading | add-section | beginner-guide | 88 |
-| 3 | voidbreakerwiki | gsc-gap | is voidbreaker multiplayer | 67 | 6.19 | body | add-section | faq | 84 |
-| 4 | aincradwiki | gsc-gap | will echoes of aincrad be multiplayer | 55 | 7.53 | body | add-section | multiplayer-coop-guide | 67 |
-| 5 | queensdomainwiki | gsc-gap | queens domain stuck in tower of knowledge | 55 | 8.95 | body | add-section | tower-of-knowledge-walkthrough | 66 |
-| 6 | aincradwiki | gsc-gap | can you dual wield in echoes of aincrad | 72 | 6.5 | heading | add-section | builds-guide | 64 |
-| 7 | zedzonewiki | gsc-gap | zed zone best traits | 44 | 5.41 | body | add-section | zed-zone-best-build | 56 |
-| 8 | restorywiki | gsc-gap | restory robot rerun | 32 | 7.38 | none | new-page | - | 56 |
-| 9 | aincradwiki | gsc-gap | echoes of aincrad can you dual wield | 62 | 6.05 | heading | add-section | builds-guide | 56 |
-| 10 | voidbreakerwiki | gsc-gap | voidbreaker mods | 44 | 6.5 | body | add-section | beginner-guide | 55 |
-| 11 | aincradwiki | gsc-gap | echos of aincrad mods | 28 | 7.18 | none | new-page | - | 49 |
-| 12 | voidbreakerwiki | gsc-gap | void breaker scream trigger | 26 | 4.88 | none | new-page | - | 48 |
-| 13 | queensdomainwiki | gsc-gap | queens domain platinum | 39 | 6.87 | body | add-section | endings-and-achievements | 48 |
-| 14 | zedzonewiki | autocomplete | zed zone how to boil water | - | - | body | add-section | zed-zone-survival-guide | 45 |
-| 15 | voidbreakerwiki | gsc-gap | voidbreaker greed test | 25 | 6.56 | none | new-page | - | 45 |
-| 16 | voidbreakerwiki | autocomplete | how many rooms can be on one breaker | - | - | none | new-page | - | 45 |
-| 17 | voidbreakerwiki | autocomplete | how many circuits can you have on one breaker | - | - | none | new-page | - | 45 |
-| 18 | relicfirstguardianwiki | autocomplete | how to start relic guardian wow forever | - | - | none | new-page | - | 45 |
-| 19 | tearsofmetalwiki | autocomplete | tears of metal character list | - | - | body | add-section | achievements-guide | 45 |
-| 20 | tearsofmetalwiki | autocomplete | tears of metal character builds | - | - | heading | add-section | patch-notes | 45 |
-| 21 | restorywiki | autocomplete | how long to complete gta 6 | - | - | none | new-page | - | 45 |
-| 22 | restorywiki | autocomplete | how long to complete gta 6 story mode | - | - | none | new-page | - | 45 |
-| 23 | restorywiki | autocomplete | how long to complete gta 5 story mode | - | - | none | new-page | - | 45 |
-| 24 | restorywiki | autocomplete | how long to complete gta 5 | - | - | none | new-page | - | 45 |
-| 25 | restorywiki | autocomplete | how long to complete ocarina of time | - | - | none | new-page | - | 45 |
-| 26 | restorywiki | autocomplete | how long to complete cyberpunk 2077 | - | - | none | new-page | - | 45 |
-| 27 | restorywiki | autocomplete | how long to complete rdr2 | - | - | none | new-page | - | 45 |
-| 28 | restorywiki | autocomplete | how long to complete an ironman | - | - | none | new-page | - | 45 |
-| 29 | restorywiki | autocomplete | how long to complete 1000 piece puzzle | - | - | none | new-page | - | 45 |
-| 30 | restorywiki | autocomplete | how to reshare stories | - | - | none | new-page | - | 45 |
+| 1 | warhammersurvivorswiki | gsc-gap | warhammer survivors tier list | 258 | 8.16 | body | add-section | warhammer-survivors-bosses | 312 |
+| 2 | warhammersurvivorswiki | gsc-gap | warhammer survivors walkthrough | 80 | 7.01 | body | add-section | warhammer-survivors-stages-guide | 99 |
+| 3 | shiftatmidnightwiki | gsc-gap | shift at midnight tv tropes | 49 | 7.61 | none | new-page | - | 86 |
+| 4 | warhammersurvivorswiki | gsc-gap | warhammer survivors gold farm | 62 | 8.52 | body | add-section | warhammer-survivors-unlock-guide | 74 |
+| 5 | warhammersurvivorswiki | gsc-gap | warhammer survivors character tier list | 46 | 8.96 | body | add-section | warhammer-survivors-bosses | 55 |
+| 6 | shiftatmidnightwiki | gsc-gap | tv tropes shift at midnight | 31 | 7.97 | none | new-page | - | 54 |
+| 7 | shiftatmidnightwiki | gsc-gap | shift at midnight deer man | 40 | 6.9 | body | add-section | antler-men-forest-folk-guide | 50 |
+| 8 | laceysflashgameswiki | autocomplete | how to play lacey games on mobile | - | - | none | new-page | - | 50 |
+| 9 | laceysflashgameswiki | autocomplete | how to play lacey games for free | - | - | body | add-section | beginner-guide | 50 |
+| 10 | laceysflashgameswiki | autocomplete | how to play lacey games on mac | - | - | body | add-section | faq | 50 |
+| 11 | warhammersurvivorswiki | gsc-gap | warhammer survivors 5 followers not working | 37 | 8.43 | body | add-section | warhammer-survivors-characters | 45 |
+| 12 | warhammersurvivorswiki | autocomplete | warhammer survivors tier list characters | - | - | body | add-section | warhammer-survivors-bosses | 45 |
+| 13 | warhammersurvivorswiki | autocomplete | warhammer survivors weapon tier list | - | - | body | add-section | warhammer-survivors-weapon-evolutions | 45 |
+| 14 | warhammersurvivorswiki | autocomplete | warhammer survivors evolutions tier list | - | - | body | add-section | warhammer-survivors-weapon-evolutions | 45 |
+| 15 | warhammersurvivorswiki | autocomplete | warhammer survivors 40k tier list | - | - | body | add-section | warhammer-survivors-weapon-evolutions | 45 |
+| 16 | warhammersurvivorswiki | autocomplete | warhammer survivors hero tier list | - | - | none | new-page | - | 45 |
+| 17 | warhammersurvivorswiki | autocomplete | warhammer survivors aos tier list | - | - | body | add-section | warhammer-survivors-stages-guide | 45 |
+| 18 | warhammersurvivorswiki | autocomplete | warhammer survivors 40k weapon tier list | - | - | body | add-section | warhammer-survivors-weapon-evolutions | 45 |
+| 19 | warhammersurvivorswiki | autocomplete | warhammer survivors best build tier list | - | - | body | add-section | warhammer-survivors-bosses | 45 |
+| 20 | warhammersurvivorswiki | autocomplete | warhammer survivors 40k gold farm | - | - | body | add-section | warhammer-survivors-unlock-guide | 45 |
+| 21 | warhammersurvivorswiki | autocomplete | warhammer survivors best gold farm | - | - | body | add-section | warhammer-survivors-unlock-guide | 45 |
+| 22 | mycopunkwiki | autocomplete | mycopunk computer code | - | - | none | new-page | - | 45 |
+| 23 | mycopunkwiki | autocomplete | mycopunk codes | - | - | none | new-page | - | 45 |
+| 24 | mycopunkwiki | autocomplete | mycopunk upgrades list | - | - | heading | add-section | beginner-guide | 45 |
+| 25 | mycopunkwiki | autocomplete | mycopunk secret upgrades | - | - | body | add-section | missions-guide | 45 |
+| 26 | bigwalkwiki | autocomplete | can you play big walk with 2 people | - | - | body | add-section | multiplayer-coop-guide | 45 |
+| 27 | bigwalkwiki | autocomplete | big walk guide 2nd key | - | - | none | new-page | - | 45 |
+| 28 | bigwalkwiki | autocomplete | big walk guide red tower | - | - | body | add-section | faq | 45 |
+| 29 | bigwalkwiki | autocomplete | can you play big walk with 2 players on the same console | - | - | body | add-section | join-code-guide | 45 |
+| 30 | bigwalkwiki | autocomplete | can you play big walk with 2 players split screen | - | - | body | add-section | multiplayer-coop-guide | 45 |
 
 ## 分站摘要
 
 | 站点 | 游戏名 | PV(30d) | 状态 | GSC | 曝光 | 页面数 | 缺口 | 下拉数 | 任务数 | 下拉错误 |
 |---|---|---:|---|---|---:|---:|---:|---:|---:|---|
-| zedzonewiki | ZED ZONE | 476 | 加码 | ok | 9940 | 9 | 5 | 25 | 8 | - |
-| voidbreakerwiki | VOID/BREAKER | 447 | 加码 | ok | 11447 | 7 | 14 | 26 | 19 | - |
-| relicfirstguardianwiki | The Relic: First Guardian | 408 | 加码 | ok | 5292 | 33 | 0 | 39 | 3 | - |
-| tearsofmetalwiki | Tears of Metal | 317 | 加码 | ok | 4693 | 42 | 0 | 51 | 3 | - |
-| expeditionssamuraiwiki | Expeditions: Samurai | 292 | 维持 | ok | 2579 | 35 | 0 | 37 | 1 | - |
-| zombieassaultresurgencewiki | Zombie Assault: Resurgence | 218 | 加码 | ok | 1622 | 7 | 0 | 25 | 1 | - |
-| restorywiki | ReStory: Chill Electronics Repairs | 216 | 维持 | ok | 6625 | 19 | 3 | 56 | 25 | - |
-| witchspirewiki | Witchspire | 210 | 维持 | ok | 3524 | 37 | 0 | 38 | 7 | - |
-| queensdomainwiki | Queen | 207 | 维持 | ok | 15406 | 13 | 23 | 60 | 35 | - |
-| mistfallhunterwiki | Mistfall Hunter | 201 | 加码 | ok | 1288 | 40 | 0 | 54 | 2 | - |
-| aincradwiki | Echoes of Aincrad | 200 | 维持 | ok | 15120 | 40 | 12 | 60 | 13 | - |
-| lunariumwiki | Lunarium | 147 | 维持 | ok | 3298 | 21 | 0 | 33 | 9 | - |
+| warhammersurvivorswiki | Warhammer Survivors | 140 | 维持 | ok | 5923 | 10 | 12 | 39 | 25 | - |
+| mycopunkwiki | Mycopunk | 136 | 维持 | ok | 6525 | 9 | 4 | 37 | 8 | - |
+| bigwalkwiki | Big Walk | 124 | 维持 | ok | 8180 | 18 | 5 | 56 | 15 | - |
+| neonabyss2wiki | Neon Abyss 2 | 107 | 加码 | ok | 1797 | 12 | 0 | 31 | 1 | - |
+| phantomtowerwiki | Phantom Tower | 101 | 维持 | ok | 899 | 22 | 0 | 45 | 6 | - |
+| shiftatmidnightwiki | Shift At Midnight | 1255 | 加码 | ok | 39673 | 77 | 40 | 60 | 41 | - |
+| ironnestwiki | IRON NEST: Heavy Turret Simulator | 445 | 加码 | ok | 12498 | 23 | 6 | 59 | 10 | - |
+| dragonswordwiki | DragonSword: Awakening | 367 | 加码 | ok | 6336 | 24 | 0 | 52 | 4 | - |
+| fallentearwiki | Fallen Tear: The Ascension | 352 | 加码 | ok | 2403 | 19 | 1 | 37 | 9 | - |
+| cpm2wiki | CPM 2 | 251 | 维持 | ok | 5212 | 9 | 1 | 42 | 10 | - |
+| laceysflashgameswiki | Lacey | 220 | 加码 | ok | 5808 | 7 | 0 | 28 | 5 | - |
+| dreadmoorwiki | DREADMOOR | 159 | 加码 | ok | 3308 | 10 | 1 | 26 | 3 | - |
 
 ## 规则
 
