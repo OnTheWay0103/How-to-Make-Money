@@ -1,6 +1,6 @@
 # Fallen Tear: The Ascension Wiki（fallentearwiki.vercel.app）弱页 — CTR 自参照
 
-- 数据窗口：2026-11-09 → 2026-12-06（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-11-10 → 2026-12-07（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算。
 - 筛选：曝光 ≥ 100；按平均排名分桶（1-3 / 4-10 / 11-20 / 21-50）；桶内少于 3 页一律「样本不足」不判定。
 - 判定：页面 CTR < 同桶中位数 × 0.5 → 改标题；倍数 = 本页 CTR ÷ 同桶中位数。
@@ -9,11 +9,12 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/fated-bonds-guide | 484 | 61 | 12.60% | 4.4 | 5.91% | 2.13 | fallen tear the ascension all bonds | — |
-| /guides/walkthrough-guide | 475 | 26 | 5.47% | 6.8 | 5.91% | 0.93 | fallen tear walkthrough | — |
-| /guides/map-regions-guide | 428 | 29 | 6.78% | 5.8 | 5.91% | 1.15 | fallen tear map | — |
-| /guides/progression-ascension-guide | 294 | 14 | 4.76% | 5.7 | 5.91% | 0.81 | fallen tear the ascension guide | — |
-| /guides/boss-guide | 203 | 12 | 5.91% | 5.2 | 5.91% | 1.00 | final boss | — |
-| /tier-list | 114 | 11 | 9.65% | 7.7 | 5.91% | 1.63 | fallen tear the ascension all bonds | — |
-| /guides/game-length-guide | 111 | 0 | 0.00% | 4.9 | 5.91% | 0.00 | fallen tear the ascension how long to beat | 改 title/description |
+| /guides/fated-bonds-guide | 509 | 59 | 11.59% | 4.4 | 6.10% | 1.90 | fallen tear the ascension all bonds | — |
+| /guides/walkthrough-guide | 493 | 21 | 4.26% | 7.8 | 6.10% | 0.70 | fallen tear the ascension walkthrough | — |
+| /guides/map-regions-guide | 423 | 25 | 5.91% | 5.8 | 6.10% | 0.97 | fallen tear the ascension map | — |
+| /guides/progression-ascension-guide | 309 | 12 | 3.88% | 6.0 | 6.10% | 0.64 | fallen tear the ascension guide | — |
+| /guides/endings-guide | 251 | 36 | 14.34% | 4.4 | 6.10% | 2.35 | fallen tear guide | — |
+| /guides/boss-guide | 207 | 13 | 6.28% | 6.1 | 6.10% | 1.03 | fallen tear the ascension guide | — |
+| /guides/game-length-guide | 127 | 0 | 0.00% | 7.4 | 6.10% | 0.00 | fallen tear the ascension how long to beat | 改 title/description |
+| /tier-list | 125 | 12 | 9.60% | 8.3 | 6.10% | 1.58 | fallen tear the ascension all bonds | — |
 

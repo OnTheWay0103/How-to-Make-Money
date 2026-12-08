@@ -1,8 +1,8 @@
 # Casualties: Unknown Wiki（casualtiesunknownwiki.vercel.app）GSC 缺口词
 
-- 数据窗口：2026-11-09 → 2026-12-06（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-11-10 → 2026-12-07（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
-- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 6 条、已有独立页 78 条、已有专门小节 0 条、只在正文提过 17 条。
+- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 6 条、已有独立页 80 条、已有专门小节 0 条、只在正文提过 15 条。
 
 > GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。
 
@@ -27,8 +27,6 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| casualties unknown should i play paradise to unlock characters | 75 | 9.4 | beginner-guide |
-| casualties unknown character select | 72 | 7.2 | characters-and-unlock-guide |
 | casualty unknown multiplayer | 69 | 7.6 | console-commands-and-cheats |
 | casualties unknown chest drain | 29 | 9.2 | beginner-guide |
 | casualties unknown new characters | 26 | 6.2 | beginner-guide |

@@ -1,6 +1,6 @@
 # DREADMOOR Wiki（dreadmoorwiki.vercel.app）弱页 — CTR 自参照
 
-- 数据窗口：2026-11-09 → 2026-12-06（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-11-10 → 2026-12-07（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算。
 - 筛选：曝光 ≥ 100；按平均排名分桶（1-3 / 4-10 / 11-20 / 21-50）；桶内少于 3 页一律「样本不足」不判定。
 - 判定：页面 CTR < 同桶中位数 × 0.5 → 改标题；倍数 = 本页 CTR ÷ 同桶中位数。
@@ -9,9 +9,9 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| / | 995 | 36 | 3.62% | 8.2 | 2.65% | 1.37 | dreadmoor wiki | — |
-| /guides/fish-species-guide | 739 | 16 | 2.17% | 6.3 | 2.65% | 0.82 | dreadmoor fish | — |
-| /guides/beginner-guide | 661 | 7 | 1.06% | 7.1 | 2.65% | 0.40 | dreadmoor trainer | 改 title/description |
-| /guides/boat-upgrades-guide | 604 | 16 | 2.65% | 5.4 | 2.65% | 1.00 | dreadmoor cosmetics | — |
-| /guides/early-access-roadmap | 323 | 33 | 10.22% | 6.9 | 2.65% | 3.86 | dreadmoor roadmap | — |
+| / | 992 | 33 | 3.33% | 8.4 | 2.58% | 1.29 | dreadmoor wiki | — |
+| /guides/fish-species-guide | 741 | 13 | 1.75% | 6.3 | 2.58% | 0.68 | dreadmoor fish | — |
+| /guides/beginner-guide | 676 | 9 | 1.33% | 7.1 | 2.58% | 0.52 | dreadmoor trainer | — |
+| /guides/boat-upgrades-guide | 619 | 16 | 2.58% | 5.8 | 2.58% | 1.00 | dreadmoor cosmetics | — |
+| /guides/early-access-roadmap | 297 | 30 | 10.10% | 6.6 | 2.58% | 3.91 | dreadmoor roadmap | — |
 

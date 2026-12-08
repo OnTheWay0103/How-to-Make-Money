@@ -46,8 +46,8 @@
       "lastGscStatus": "ok"
     },
     "shiftatmidnightwiki": {
-      "lastProcessed": "2026-12-04",
-      "lastTasks": 46,
+      "lastProcessed": "2026-12-08T17:12:35.896Z",
+      "lastTasks": 41,
       "lastGscStatus": "ok"
     },
     "bombananawiki": {
@@ -81,8 +81,8 @@
       "lastGscStatus": "ok"
     },
     "blinddescentwiki": {
-      "lastProcessed": "2026-12-04",
-      "lastTasks": 8,
+      "lastProcessed": "2026-12-08T17:12:35.896Z",
+      "lastTasks": 6,
       "lastGscStatus": "ok"
     },
     "backroomscodeyellowwiki": {
@@ -106,7 +106,7 @@
       "lastGscStatus": "no-data"
     },
     "cpm2wiki": {
-      "lastProcessed": "2026-12-05",
+      "lastProcessed": "2026-12-08T17:12:35.896Z",
       "lastTasks": 10,
       "lastGscStatus": "ok"
     },
@@ -116,12 +116,12 @@
       "lastGscStatus": "ok"
     },
     "delveriumwiki": {
-      "lastProcessed": "2026-12-05",
+      "lastProcessed": "2026-12-08T17:12:35.896Z",
       "lastTasks": 2,
       "lastGscStatus": "ok"
     },
     "dinobladewiki": {
-      "lastProcessed": "2026-12-05",
+      "lastProcessed": "2026-12-08T17:12:35.896Z",
       "lastTasks": 1,
       "lastGscStatus": "ok"
     },
@@ -131,7 +131,7 @@
       "lastGscStatus": "ok"
     },
     "deadlydaysroadtripwiki": {
-      "lastProcessed": "2026-12-05",
+      "lastProcessed": "2026-12-08T17:12:35.896Z",
       "lastTasks": 3,
       "lastGscStatus": "ok"
     },
@@ -166,18 +166,18 @@
       "lastGscStatus": "ok"
     },
     "dragonswordwiki": {
-      "lastProcessed": "2026-12-06",
-      "lastTasks": 3,
+      "lastProcessed": "2026-12-08T17:12:35.896Z",
+      "lastTasks": 4,
       "lastGscStatus": "ok"
     },
     "dreadmoorwiki": {
-      "lastProcessed": "2026-12-06",
+      "lastProcessed": "2026-12-08T17:12:35.896Z",
       "lastTasks": 3,
       "lastGscStatus": "ok"
     },
     "grainrotwiki": {
-      "lastProcessed": "2026-12-06",
-      "lastTasks": 1,
+      "lastProcessed": "2026-12-08T17:12:35.896Z",
+      "lastTasks": 2,
       "lastGscStatus": "ok"
     },
     "dressmakerwiki": {
@@ -186,7 +186,7 @@
       "lastGscStatus": "ok"
     },
     "fallentearwiki": {
-      "lastProcessed": "2026-12-06",
+      "lastProcessed": "2026-12-08T17:12:35.896Z",
       "lastTasks": 9,
       "lastGscStatus": "ok"
     },
@@ -226,13 +226,13 @@
       "lastGscStatus": "ok"
     },
     "ironnestwiki": {
-      "lastProcessed": "2026-12-07",
-      "lastTasks": 8,
+      "lastProcessed": "2026-12-08T17:12:35.896Z",
+      "lastTasks": 10,
       "lastGscStatus": "ok"
     },
     "laceysflashgameswiki": {
-      "lastProcessed": "2026-12-07",
-      "lastTasks": 4,
+      "lastProcessed": "2026-12-08T17:12:35.896Z",
+      "lastTasks": 5,
       "lastGscStatus": "ok"
     },
     "groundbranchwiki": {
@@ -431,5 +431,5 @@
       "lastGscStatus": "ok"
     }
   },
-  "lastRun": "2026-12-08"
+  "lastRun": "2026-12-09"
 }

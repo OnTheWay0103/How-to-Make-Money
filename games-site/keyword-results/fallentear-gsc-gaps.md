@@ -1,8 +1,8 @@
 # Fallen Tear: The Ascension Wiki（fallentearwiki.vercel.app）GSC 缺口词
 
-- 数据窗口：2026-11-09 → 2026-12-06（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-11-10 → 2026-12-07（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
-- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 0 条、已有独立页 7 条、已有专门小节 0 条、只在正文提过 3 条。
+- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 0 条、已有独立页 8 条、已有专门小节 0 条、只在正文提过 2 条。
 
 > GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。
 
@@ -10,7 +10,7 @@
 
 | query | 曝光 | 点击 | CTR | 平均排名 | 建议页型 | 现有最接近的页 | 判定 |
 |---|---|---|---|---|---|---|---|
-| fallen tear interactive map | 23 | 4 | 17.39% | 5.3 | 核心机制 | map-regions-guide | 观察 |
+| fallen tear interactive map | 24 | 4 | 16.67% | 4.7 | 核心机制 | map-regions-guide | 观察 |
 
 共 1 条候选，其中「该写」0 条。
 
@@ -20,7 +20,6 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| fallen tear the ascension full map | 13 | 5.2 | beginner-guide |
-| fallen tear full map | 12 | 3.5 | beginner-guide |
-| fallen tear: the ascension full map | 11 | 5.7 | beginner-guide |
+| fallen tear the ascension full map | 11 | 4.9 | beginner-guide |
+| fallen tear full map | 10 | 3.2 | beginner-guide |
 
