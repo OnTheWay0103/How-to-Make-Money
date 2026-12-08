@@ -1,10 +1,10 @@
 ---
 title: 'Casualties: Unknown Characters and Unlock Guide'
 description: 'The three playable characters in Casualties: Unknown, how the Experiment, Milky and Dune unlock, what randomised stats mean, and who to start with.'
-keywords: ['casualties unknown characters', 'casualties unknown playable characters', 'casualties unknown character creation', 'casualties unknown experiment', 'milky', 'dune', 'unlock characters']
+keywords: ['casualties unknown characters', 'casualties unknown playable characters', 'casualties unknown character creation', 'casualties unknown experiment', 'milky', 'dune', 'unlock characters', 'casualties unknown paradise', 'casualties unknown should i play paradise', 'casualties unknown character select']
 category: Characters
-version: 'pre-release'
-updated: '2026-11-01'
+version: '1.1'
+updated: '2026-12-08'
 related:
   - moodles-and-health-panel-guide
   - layers-and-endings-guide
@@ -19,13 +19,23 @@ sources:
     text: "Steam announcement 'Casualties: Unknown Launches November 9th' (2026-10-15) — full release ships three characters"
   - tier: "Community"
     text: "scavprototype.wiki.gg 'Experiment' and 'Characters' (checked 2026-11-01) — randomised start statistics, reputation thresholds per species"
+  - tier: "Community"
+    title: "AllThings.How — Casualties: Unknown Beginner's Guide: Run Presets, Characters, Training and Layer 1"
+    url: "https://allthings.how/casualties-unknown-beginners-guide/"
+    date: "2026-12-08 (accessed)"
+    text: "Lists six run presets — Tough (the starting preset, with a per-layer time limit), Relaxed (slower, more forgiving, more time to explore), Paradise (the easiest: mistakes matter less, loot is plentiful, hazard and time pressure are low), Desolate (scarce resources and frequent hazards), Unchipped (no artificial time limit, health panel disabled) and Endless (layers loop until death; the game cannot be completed on this preset). States that characters unlock by finishing a run with the required character, not by difficulty preset, and lists no preset-specific XP multiplier."
+  - tier: "Community"
+    title: "Tpose Gaming — Casualties Unknown Characters: All 3 & How to Unlock"
+    url: "https://tposegaming.com/casualties-unknown-characters/"
+    date: "2026-12-08 (accessed)"
+    text: "Post-release character guide: Experiment starts unlocked; Milky unlocks after finishing a run as the Experiment; Dune unlocks after finishing a run as Milky. Dying does not count, and difficulty is not tied to the unlock."
 ---
 
 # Casualties: Unknown Characters and Unlock Guide
 
 Casualties: Unknown has three playable characters, and you cannot pick any of them freely at the start. You begin as an Experiment, and the other two species unlock by finishing a run with the one before them. That makes the character system a progression chain rather than a class select, which changes how you should plan a first run.
 
-This page covers what is confirmed about all three, what is still unpublished, and how the randomised start works. It is written before the 9 November release, so anything about the Milky and Dune beyond their existence is flagged.
+This page covers what is confirmed about all three, what is still unpublished, and how the randomised start works. It was first written before the 9 November release; the unlock chain below has since been confirmed by post-release guides, while per-character stats for the Milky and Dune remain unpublished.
 
 ## How many playable characters are there?
 
@@ -56,6 +66,23 @@ The unlock condition is completing a run, so the real question is what counts as
 Until the release build is out, the safe assumption is that you need to complete the main descent, not merely survive. That is consistent with the September update's framing of characters as rewards for finishing the game rather than for playing it.
 
 There is no code, no store unlock and no pre-order bonus. If a page tells you to enter a code for a character, it is wrong — the game has no redeemable codes at all, as the [console commands page](/guides/console-commands-and-cheats) explains.
+
+## Does playing on Paradise unlock characters?
+
+**No.** Paradise is a difficulty preset, not an unlock condition. Characters unlock by **finishing a run with the previous character**, whatever preset you used. What Paradise changes is how hard that finish is: it is the easiest of the six presets, with mistakes mattering less, plentiful loot, and low hazard and time pressure.
+
+That makes Paradise a legitimate way to earn the win — just not a shortcut that bypasses it. The preset itself unlocks nothing, and no source ties a specific character to a specific difficulty.
+
+| Preset | What it changes | Effect on character unlocks |
+|---|---|---|
+| Tough | The starting preset; mistakes are punishing and each layer has a time limit | None directly |
+| Relaxed | Slower and more forgiving, with more time to explore | None directly |
+| Paradise | Easiest preset: fewer hazards, plentiful loot, friendly faces, low time pressure | None directly — but it makes the required win easier |
+| Desolate | Scarce resources, common hazards, few survivors | None directly |
+| Unchipped | No artificial time limit; health panel disabled and line of sight enabled | None directly |
+| Endless | Layers loop until death; the game cannot be completed on this preset | Do not rely on it — there is no completion to count |
+
+The shortest version: pick Relaxed or Paradise if you want the Milky, finish the run, then repeat as the Milky for Dune. If you want the fastest unlock, spend the effort on surviving to an ending rather than on rerolling the Experiment's cosmetic stats.
 
 ## How do the three characters differ?
 

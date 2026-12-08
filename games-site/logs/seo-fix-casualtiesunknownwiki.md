@@ -1,4 +1,4 @@
-# SEO 修复清单 — 2026-12-07
+# SEO 修复清单 — 2026-12-08
 
 站点：casualtiesunknownwiki　模式：本地 + 线上
 ERROR 0 / WARN 11
