@@ -1,61 +1,61 @@
 # 旧站维护队列 2026-12-09
 
-- 本批站点：12 个（warhammersurvivorswiki, mycopunkwiki, bigwalkwiki, neonabyss2wiki, phantomtowerwiki, shiftatmidnightwiki, ironnestwiki, dragonswordwiki, fallentearwiki, cpm2wiki, laceysflashgameswiki, dreadmoorwiki）
-- 任务总数：137
+- 本批站点：12 个（blinddescentwiki, deadlydaysroadtripwiki, delveriumwiki, grainrotwiki, dinobladewiki, godzillameleewiki, spiritvalewiki, themoundwiki, sephiriawiki, moonlightpeakswiki, waterparksimulatorwiki, nivalisnightswiki）
+- 任务总数：193
 - GSC 窗口：2026-11-10 → 2026-12-07
-- 生成时间：2026-12-08T21:12:34.587Z
+- 生成时间：2026-12-08T22:12:32.098Z
 
 ## 优先任务 Top 30
 
 | # | 站点 | 类型 | 关键词 | 曝光 | 排名 | 覆盖 | 动作 | 目标页 | 分数 |
 |---|---|---|---|---:|---:|---|---|---|---:|
-| 1 | warhammersurvivorswiki | gsc-gap | warhammer survivors tier list | 258 | 8.16 | body | add-section | warhammer-survivors-bosses | 312 |
-| 2 | warhammersurvivorswiki | gsc-gap | warhammer survivors walkthrough | 80 | 7.01 | body | add-section | warhammer-survivors-stages-guide | 99 |
-| 3 | shiftatmidnightwiki | gsc-gap | shift at midnight tv tropes | 49 | 7.61 | none | new-page | - | 86 |
-| 4 | warhammersurvivorswiki | gsc-gap | warhammer survivors gold farm | 62 | 8.52 | body | add-section | warhammer-survivors-unlock-guide | 74 |
-| 5 | warhammersurvivorswiki | gsc-gap | warhammer survivors character tier list | 46 | 8.96 | body | add-section | warhammer-survivors-bosses | 55 |
-| 6 | shiftatmidnightwiki | gsc-gap | tv tropes shift at midnight | 31 | 7.97 | none | new-page | - | 54 |
-| 7 | shiftatmidnightwiki | gsc-gap | shift at midnight deer man | 40 | 6.9 | body | add-section | antler-men-forest-folk-guide | 50 |
-| 8 | laceysflashgameswiki | autocomplete | how to play lacey games on mobile | - | - | none | new-page | - | 50 |
-| 9 | laceysflashgameswiki | autocomplete | how to play lacey games for free | - | - | body | add-section | beginner-guide | 50 |
-| 10 | laceysflashgameswiki | autocomplete | how to play lacey games on mac | - | - | body | add-section | faq | 50 |
-| 11 | warhammersurvivorswiki | gsc-gap | warhammer survivors 5 followers not working | 37 | 8.43 | body | add-section | warhammer-survivors-characters | 45 |
-| 12 | warhammersurvivorswiki | autocomplete | warhammer survivors tier list characters | - | - | body | add-section | warhammer-survivors-bosses | 45 |
-| 13 | warhammersurvivorswiki | autocomplete | warhammer survivors weapon tier list | - | - | body | add-section | warhammer-survivors-weapon-evolutions | 45 |
-| 14 | warhammersurvivorswiki | autocomplete | warhammer survivors evolutions tier list | - | - | body | add-section | warhammer-survivors-weapon-evolutions | 45 |
-| 15 | warhammersurvivorswiki | autocomplete | warhammer survivors 40k tier list | - | - | body | add-section | warhammer-survivors-weapon-evolutions | 45 |
-| 16 | warhammersurvivorswiki | autocomplete | warhammer survivors hero tier list | - | - | none | new-page | - | 45 |
-| 17 | warhammersurvivorswiki | autocomplete | warhammer survivors aos tier list | - | - | body | add-section | warhammer-survivors-stages-guide | 45 |
-| 18 | warhammersurvivorswiki | autocomplete | warhammer survivors 40k weapon tier list | - | - | body | add-section | warhammer-survivors-weapon-evolutions | 45 |
-| 19 | warhammersurvivorswiki | autocomplete | warhammer survivors best build tier list | - | - | body | add-section | warhammer-survivors-bosses | 45 |
-| 20 | warhammersurvivorswiki | autocomplete | warhammer survivors 40k gold farm | - | - | body | add-section | warhammer-survivors-unlock-guide | 45 |
-| 21 | warhammersurvivorswiki | autocomplete | warhammer survivors best gold farm | - | - | body | add-section | warhammer-survivors-unlock-guide | 45 |
-| 22 | mycopunkwiki | autocomplete | mycopunk computer code | - | - | none | new-page | - | 45 |
-| 23 | mycopunkwiki | autocomplete | mycopunk codes | - | - | none | new-page | - | 45 |
-| 24 | mycopunkwiki | autocomplete | mycopunk upgrades list | - | - | heading | add-section | beginner-guide | 45 |
-| 25 | mycopunkwiki | autocomplete | mycopunk secret upgrades | - | - | body | add-section | missions-guide | 45 |
-| 26 | bigwalkwiki | autocomplete | can you play big walk with 2 people | - | - | body | add-section | multiplayer-coop-guide | 45 |
-| 27 | bigwalkwiki | autocomplete | big walk guide 2nd key | - | - | none | new-page | - | 45 |
-| 28 | bigwalkwiki | autocomplete | big walk guide red tower | - | - | body | add-section | faq | 45 |
-| 29 | bigwalkwiki | autocomplete | can you play big walk with 2 players on the same console | - | - | body | add-section | join-code-guide | 45 |
-| 30 | bigwalkwiki | autocomplete | can you play big walk with 2 players split screen | - | - | body | add-section | multiplayer-coop-guide | 45 |
+| 1 | godzillameleewiki | gsc-gap | godzilla destroy all monsters melee remastered tier list | 184 | 6.3 | body | add-section | tier-list-guide | 231 |
+| 2 | godzillameleewiki | gsc-gap | what are the two largest cities in godzilla destroy all monsters melee remastered | 153 | 5.4 | body | add-section | stages-guide | 195 |
+| 3 | godzillameleewiki | gsc-gap | how to use rage in godzilla destroy all monsters | 128 | 7.73 | body | add-section | beginner-guide | 156 |
+| 4 | godzillameleewiki | gsc-gap | godzilla destroy all monsters melee remastered two largest cities | 105 | 7.14 | body | add-section | stages-guide | 130 |
+| 5 | godzillameleewiki | gsc-gap | godzilla destroy all monsters tier list | 99 | 5.64 | body | add-section | tier-list-guide | 126 |
+| 6 | moonlightpeakswiki | gsc-gap | moonlight peaks dating | 105 | 5.59 | heading | add-section | advanced-guide | 95 |
+| 7 | moonlightpeakswiki | gsc-gap | ludo gifts moonlight peaks | 78 | 8.74 | body | add-section | gift-guide | 93 |
+| 8 | waterparksimulatorwiki | gsc-gap | royal hammer waterpark simulator | 86 | 4.97 | heading | add-section | repair-breakdown-golden-hammer-guide | 79 |
+| 9 | moonlightpeakswiki | gsc-gap | noel moonlight peaks gifts | 61 | 6.13 | body | add-section | gift-guide | 77 |
+| 10 | godzillameleewiki | gsc-gap | godzilla destroy all monsters melee remastered largest cities | 56 | 4.21 | body | add-section | stages-guide | 73 |
+| 11 | moonlightpeakswiki | gsc-gap | moonlight peaks pumpkin head gifts | 51 | 8.43 | body | add-section | gift-guide | 61 |
+| 12 | sephiriawiki | gsc-gap | sephiria planet build | 58 | 7.79 | heading | add-section | combo-system-guide | 50 |
+| 13 | godzillameleewiki | gsc-gap | two largest cities in godzilla destroy all monsters melee remastered | 39 | 6.08 | body | add-section | stages-guide | 49 |
+| 14 | godzillameleewiki | gsc-gap | godzilla damm tier list | 27 | 6.85 | none | new-page | - | 48 |
+| 15 | moonlightpeakswiki | gsc-gap | noel loved gifts moonlight peaks | 38 | 7.45 | body | add-section | gift-guide | 47 |
+| 16 | moonlightpeakswiki | gsc-gap | moonlight peaks saga gifts | 39 | 8.41 | body | add-section | characters-guide | 47 |
+| 17 | blinddescentwiki | autocomplete | blind descent how to make arrows | - | - | none | new-page | - | 45 |
+| 18 | deadlydaysroadtripwiki | autocomplete | how long does it take loot to despawn in dayz | - | - | none | new-page | - | 45 |
+| 19 | deadlydaysroadtripwiki | autocomplete | is days gone the best zombie game | - | - | none | new-page | - | 45 |
+| 20 | delveriumwiki | autocomplete | delverium vs necesse | - | - | none | new-page | - | 45 |
+| 21 | grainrotwiki | autocomplete | how to fix wood that is rotting | - | - | none | new-page | - | 45 |
+| 22 | godzillameleewiki | gsc-gap | godzilla destroy all monsters melee tier list | 36 | 6.44 | body | add-section | tier-list-guide | 45 |
+| 23 | godzillameleewiki | autocomplete | how to do rage attack in godzilla destroy all monsters | - | - | body | add-section | beginner-guide | 45 |
+| 24 | godzillameleewiki | autocomplete | how to use rage in godzilla destroy all monsters melee remastered | - | - | body | add-section | beginner-guide | 45 |
+| 25 | godzillameleewiki | autocomplete | how to use rage in godzilla destroy all monsters remastered | - | - | body | add-section | beginner-guide | 45 |
+| 26 | godzillameleewiki | autocomplete | how to use rage attack godzilla destroy all monsters | - | - | body | add-section | beginner-guide | 45 |
+| 27 | spiritvalewiki | autocomplete | spiritvale builds scout | - | - | heading | add-section | class-leveling-guide | 45 |
+| 28 | spiritvalewiki | autocomplete | spiritvale build simulator | - | - | none | new-page | - | 45 |
+| 29 | spiritvalewiki | autocomplete | spiritvale build planner | - | - | none | new-page | - | 45 |
+| 30 | spiritvalewiki | autocomplete | how to reset stats in skyrim | - | - | none | new-page | - | 45 |
 
 ## 分站摘要
 
 | 站点 | 游戏名 | PV(30d) | 状态 | GSC | 曝光 | 页面数 | 缺口 | 下拉数 | 任务数 | 下拉错误 |
 |---|---|---:|---|---|---:|---:|---:|---:|---:|---|
-| warhammersurvivorswiki | Warhammer Survivors | 140 | 维持 | ok | 5923 | 10 | 12 | 39 | 25 | - |
-| mycopunkwiki | Mycopunk | 136 | 维持 | ok | 6525 | 9 | 4 | 37 | 8 | - |
-| bigwalkwiki | Big Walk | 124 | 维持 | ok | 8180 | 18 | 5 | 56 | 15 | - |
-| neonabyss2wiki | Neon Abyss 2 | 107 | 加码 | ok | 1797 | 12 | 0 | 31 | 1 | - |
-| phantomtowerwiki | Phantom Tower | 101 | 维持 | ok | 899 | 22 | 0 | 45 | 6 | - |
-| shiftatmidnightwiki | Shift At Midnight | 1255 | 加码 | ok | 39673 | 77 | 40 | 60 | 41 | - |
-| ironnestwiki | IRON NEST: Heavy Turret Simulator | 445 | 加码 | ok | 12498 | 23 | 6 | 59 | 10 | - |
-| dragonswordwiki | DragonSword: Awakening | 367 | 加码 | ok | 6336 | 24 | 0 | 52 | 4 | - |
-| fallentearwiki | Fallen Tear: The Ascension | 352 | 加码 | ok | 2403 | 19 | 1 | 37 | 9 | - |
-| cpm2wiki | CPM 2 | 251 | 维持 | ok | 5212 | 9 | 1 | 42 | 10 | - |
-| laceysflashgameswiki | Lacey | 220 | 加码 | ok | 5808 | 7 | 0 | 28 | 5 | - |
-| dreadmoorwiki | DREADMOOR | 159 | 加码 | ok | 3308 | 10 | 1 | 26 | 3 | - |
+| blinddescentwiki | Blind Descent | 156 | 加码 | ok | 1309 | 9 | 0 | 37 | 6 | - |
+| deadlydaysroadtripwiki | Deadly Days: Roadtrip | 155 | 加码 | ok | 1091 | 8 | 0 | 28 | 3 | - |
+| delveriumwiki | Delverium | 125 | 维持 | ok | 1428 | 19 | 1 | 14 | 2 | - |
+| grainrotwiki | Grain Rot | 108 | 维持 | ok | 2700 | 39 | 0 | 34 | 2 | - |
+| dinobladewiki | Dinoblade | 104 | 加码 | ok | 1210 | 17 | 1 | 28 | 1 | - |
+| godzillameleewiki | Godzilla: Destroy All Monsters Melee Remastered | 905 | 加码 | ok | 18741 | 9 | 37 | 38 | 41 | - |
+| spiritvalewiki | SpiritVale | 893 | 加码 | ok | 7145 | 51 | 2 | 46 | 8 | - |
+| themoundwiki | The Mound: Omen of Cthulhu | 893 | 加码 | ok | 22413 | 45 | 3 | 46 | 5 | - |
+| sephiriawiki | Sephiria | 813 | 加码 | ok | 15832 | 48 | 10 | 51 | 23 | - |
+| moonlightpeakswiki | Moonlight Peaks | 793 | 加码 | ok | 36105 | 19 | 55 | 59 | 67 | - |
+| waterparksimulatorwiki | Waterpark Simulator | 754 | 加码 | ok | 21390 | 31 | 9 | 34 | 11 | - |
+| nivalisnightswiki | Nivalis Nights | 574 | 加码 | ok | 22223 | 31 | 23 | 38 | 24 | - |
 
 ## 规则
 
