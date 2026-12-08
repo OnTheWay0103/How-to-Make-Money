@@ -9,13 +9,14 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/groundbranch-settings-controls | 893 | 19 | 2.13% | 6.6 | 1.96% | 1.09 | ground branch console commands | — |
-| /guides/groundbranch-weapons | 733 | 26 | 3.55% | 5.2 | 1.96% | 1.81 | ground branch weapons | — |
-| /guides/groundbranch-beginner-guide | 663 | 13 | 1.96% | 8.7 | 1.96% | 1.00 | ground branch wiki | — |
-| /guides/groundbranch-multiplayer-coop | 634 | 2 | 0.32% | 7.3 | 1.96% | 0.16 | is ground branch multiplayer | 改 title/description |
-| /guides/groundbranch-maps | 524 | 24 | 4.58% | 4.8 | 1.96% | 2.34 | ground branch maps | — |
-| /guides/groundbranch-mods | 330 | 3 | 0.91% | 8.3 | 1.96% | 0.46 | ground branch mods | 改 title/description |
-| /guides/groundbranch-game-modes | 287 | 3 | 1.05% | 6.5 | 1.96% | 0.53 | ground branch operations missions | — |
-| /guides/groundbranch-release-faq | 246 | 0 | 0.00% | 9.0 | 1.96% | 0.00 | is ground branch coming to console | 改 title/description |
-| / | 143 | 3 | 2.10% | 6.9 | 1.96% | 1.07 | ground branch wiki | — |
+| /guides/groundbranch-settings-controls | 991 | 20 | 2.02% | 6.6 | 1.93% | 1.05 | ground branch console commands | — |
+| /guides/groundbranch-weapons | 825 | 26 | 3.15% | 5.4 | 1.93% | 1.63 | ground branch weapons | — |
+| /guides/groundbranch-beginner-guide | 725 | 14 | 1.93% | 8.6 | 1.93% | 1.00 | ground branch wiki | — |
+| /guides/groundbranch-multiplayer-coop | 710 | 3 | 0.42% | 7.1 | 1.93% | 0.22 | ground branch multiplayer | 改 title/description |
+| /guides/groundbranch-maps | 599 | 26 | 4.34% | 4.7 | 1.93% | 2.25 | ground branch maps | — |
+| /guides/groundbranch-mods | 377 | 3 | 0.80% | 8.1 | 1.93% | 0.41 | ground branch mods | 改 title/description |
+| /guides/groundbranch-game-modes | 312 | 3 | 0.96% | 6.5 | 1.93% | 0.50 | ground branch operations missions | 改 title/description |
+| /guides/groundbranch-release-faq | 277 | 0 | 0.00% | 9.0 | 1.93% | 0.00 | is ground branch coming to console | 改 title/description |
+| / | 171 | 5 | 2.92% | 6.9 | 1.93% | 1.51 | ground branch wiki | — |
+| /guides | 114 | 3 | 2.63% | 11.3 | — | — | ground branch wiki | 样本不足 |
 

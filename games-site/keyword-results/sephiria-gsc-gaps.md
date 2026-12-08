@@ -21,6 +21,6 @@
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
 | sephira game | 23 | 9.6 | builds-guide |
-| sephiria chaos damage | 23 | 10.1 | artifact-evolution-guide |
+| sephiria chaos damage | 22 | 10.2 | artifact-evolution-guide |
 | sephiria poison build | 15 | 17.7 | stuck-soft-lock-recovery-guide |
 

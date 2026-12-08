@@ -9,15 +9,15 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/money-guide | 9964 | 117 | 1.17% | 6.0 | 0.68% | 1.74 | moonlight peaks money making | — |
-| /guides/gift-guide | 9690 | 131 | 1.35% | 7.1 | 0.68% | 2.00 | moonlight peaks gift guide | — |
-| /guides/romance-guide | 9463 | 87 | 0.92% | 7.9 | 0.68% | 1.36 | can you date multiple people in moonlight peaks | — |
-| /guides/quests-guide | 4435 | 30 | 0.68% | 9.4 | 0.68% | 1.00 | crest garden moonlight peaks | — |
-| /guides/potions-guide | 4018 | 16 | 0.40% | 7.6 | 0.68% | 0.59 | moonlight peaks alter ego elixir | — |
-| /guides/fishing-guide | 2030 | 10 | 0.49% | 7.7 | 0.68% | 0.73 | moonlight peaks fish | — |
-| /guides/advanced-guide | 1911 | 16 | 0.84% | 11.3 | — | — | moonlight peaks tips | 样本不足 |
-| / | 1752 | 6 | 0.34% | 8.3 | 0.68% | 0.51 | moonlight peaks wiki | — |
-| /guides | 250 | 4 | 1.60% | 12.3 | — | — | moonlight peaks guide | 样本不足 |
-| /guides/cooking-recipes-guide | 243 | 5 | 2.06% | 5.1 | 0.68% | 3.04 | moonlight peaks schnaps herstellen | — |
-| /guides/mining-guide | 155 | 1 | 0.65% | 6.4 | 0.68% | 0.95 | — | — |
+| /guides/money-guide | 9986 | 112 | 1.12% | 6.1 | 0.66% | 1.70 | moonlight peaks money making | — |
+| /guides/gift-guide | 9977 | 133 | 1.33% | 7.2 | 0.66% | 2.02 | moonlight peaks gift guide | — |
+| /guides/romance-guide | 9594 | 86 | 0.90% | 7.9 | 0.66% | 1.36 | can you date multiple people in moonlight peaks | — |
+| /guides/quests-guide | 4549 | 30 | 0.66% | 9.4 | 0.66% | 1.00 | moonlight peaks dracula crest | — |
+| /guides/potions-guide | 4175 | 14 | 0.34% | 7.6 | 0.66% | 0.51 | moonlight peaks alter ego elixir | — |
+| /guides/fishing-guide | 2077 | 10 | 0.48% | 7.8 | 0.66% | 0.73 | moonlight peaks fish | — |
+| /guides/advanced-guide | 1927 | 16 | 0.83% | 11.4 | — | — | moonlight peaks tips | 样本不足 |
+| / | 1756 | 6 | 0.34% | 8.5 | 0.66% | 0.52 | moonlight peaks wiki | — |
+| /guides | 279 | 5 | 1.79% | 13.1 | — | — | moonlight peaks guide | 样本不足 |
+| /guides/cooking-recipes-guide | 242 | 5 | 2.07% | 5.1 | 0.66% | 3.13 | moonlight peaks schnaps herstellen | — |
+| /guides/mining-guide | 160 | 1 | 0.63% | 6.5 | 0.66% | 0.95 | — | — |
 

@@ -9,14 +9,14 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/gone-fishing-beginner-guide | 3385 | 27 | 0.80% | 7.3 | 2.98% | 0.27 | gone fishing tips | 改 title/description |
-| /guides/gone-fishing-enemies-guide | 1548 | 43 | 2.78% | 5.7 | 2.98% | 0.93 | gone fishing shark man | — |
-| /guides/gone-fishing-legendary-fish | 1482 | 49 | 3.31% | 6.3 | 2.98% | 1.11 | gone fishing how to catch legendary fish | — |
-| /guides/gone-fishing-lake-entity-boss | 1236 | 125 | 10.11% | 4.1 | 2.98% | 3.39 | gone fishing boss fight | — |
-| /guides/gone-fishing-best-perks | 658 | 21 | 3.19% | 4.4 | 2.98% | 1.07 | gone fishing best perks | — |
-| /guides | 573 | 21 | 3.66% | 9.2 | 2.98% | 1.23 | gone fishing best perks | — |
-| / | 290 | 5 | 1.72% | 11.3 | — | — | gone fishing wiki | 样本不足 |
-| /guides/gone-fishing-sacrifice-quota | 251 | 5 | 1.99% | 4.1 | 2.98% | 0.67 | i want to know the exact number | — |
-| /tier-list | 159 | 4 | 2.52% | 6.6 | 2.98% | 0.84 | gone fishing best perks | — |
+| /guides/gone-fishing-beginner-guide | 3369 | 27 | 0.80% | 7.3 | 2.95% | 0.27 | gone fishing tips | 改 title/description |
+| /guides/gone-fishing-enemies-guide | 1529 | 43 | 2.81% | 5.7 | 2.95% | 0.95 | gone fishing shark man | — |
+| /guides/gone-fishing-legendary-fish | 1464 | 47 | 3.21% | 6.3 | 2.95% | 1.09 | gone fishing how to catch legendary fish | — |
+| /guides/gone-fishing-lake-entity-boss | 1217 | 123 | 10.11% | 4.0 | 2.95% | 3.43 | gone fishing boss fight | — |
+| /guides/gone-fishing-best-perks | 648 | 20 | 3.09% | 4.5 | 2.95% | 1.05 | gone fishing best perks | — |
+| /guides | 568 | 21 | 3.70% | 9.2 | 2.95% | 1.25 | gone fishing best perks | — |
+| / | 285 | 5 | 1.75% | 11.4 | — | — | gone fishing wiki | 样本不足 |
+| /guides/gone-fishing-sacrifice-quota | 250 | 5 | 2.00% | 4.1 | 2.95% | 0.68 | i want to know the exact number | — |
+| /tier-list | 159 | 4 | 2.52% | 6.6 | 2.95% | 0.85 | gone fishing best perks | — |
 | /faq | 100 | 0 | 0.00% | 12.0 | — | — | is gone fishing crossplay | 样本不足 |
 

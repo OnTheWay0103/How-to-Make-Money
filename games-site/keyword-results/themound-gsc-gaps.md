@@ -22,7 +22,7 @@
 |---|---|---|---|
 | the mound haunter of the dark | 15 | 8.0 | boss-weakness-drops-chart |
 | haunter of the dark the mound | 14 | 6.1 | boss-weakness-drops-chart |
-| the mound creature codex | 13 | 7.8 | enemy-bestiary |
+| the mound creature codex | 12 | 8.0 | enemy-bestiary |
 | the mound omen of cthulhu tips and tricks | 12 | 2.1 | extraction-guide |
 | the mound tips and tricks | 12 | 6.5 | extraction-guide |
 
