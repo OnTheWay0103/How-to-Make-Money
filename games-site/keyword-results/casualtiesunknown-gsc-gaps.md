@@ -2,7 +2,7 @@
 
 - 数据窗口：2026-11-09 → 2026-12-06（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
-- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 5 条、已有独立页 62 条、已有专门小节 0 条、只在正文提过 13 条。
+- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 6 条、已有独立页 78 条、已有专门小节 0 条、只在正文提过 17 条。
 
 > GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。
 
@@ -10,14 +10,16 @@
 
 | query | 曝光 | 点击 | CTR | 平均排名 | 建议页型 | 现有最接近的页 | 判定 |
 |---|---|---|---|---|---|---|---|
-| casualties unkown multiplayer | 27 | 0 | 0.00% | 9.3 | 核心机制 | multiplayer-and-coop-guide | 观察 |
-| casualties unknown personajes | 24 | 0 | 0.00% | 7.0 | 核心机制 | beginner-guide | 观察 |
-| casualities unknown multiplayer | 20 | 0 | 0.00% | 8.3 | 核心机制 | multiplayer-and-coop-guide | 观察 |
-| casualties unknown npcs | 16 | 0 | 0.00% | 8.0 | 核心机制 | beginner-guide | 观察 |
-| casulties unknown multiplayer | 15 | 0 | 0.00% | 8.9 | 核心机制 | multiplayer-and-coop-guide | 观察 |
-| casualties unkown wiki | 12 | 0 | 0.00% | 8.0 | wiki | console-commands-and-cheats | 观察 |
+| casualties unkown multiplayer | 35 | 0 | 0.00% | 9.3 | 核心机制 | multiplayer-and-coop-guide | 观察 |
+| casualties unknown personajes | 27 | 0 | 0.00% | 7.0 | 核心机制 | beginner-guide | 观察 |
+| casualities unknown multiplayer | 22 | 0 | 0.00% | 8.6 | 核心机制 | multiplayer-and-coop-guide | 观察 |
+| casualties unknown npcs | 21 | 0 | 0.00% | 7.8 | 核心机制 | beginner-guide | 观察 |
+| casualties unkown wiki | 20 | 0 | 0.00% | 8.2 | wiki | console-commands-and-cheats | 观察 |
+| casulties unknown multiplayer | 18 | 0 | 0.00% | 9.0 | 核心机制 | multiplayer-and-coop-guide | 观察 |
+| casualities unknown wiki | 11 | 0 | 0.00% | 8.7 | wiki | console-commands-and-cheats | 观察 |
+| casualties unknown lrd | 11 | 0 | 0.00% | 13.4 | 核心机制 | beginner-guide | 观察 |
 
-共 6 条候选，其中「该写」0 条。
+共 8 条候选，其中「该写」0 条。
 
 ## 只缺小节（已有页在排名，别新开页）
 
@@ -26,16 +28,20 @@
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
 | casualties unknown should i play paradise to unlock characters | 75 | 9.4 | beginner-guide |
-| casualties unknown character select | 61 | 7.0 | characters-and-unlock-guide |
-| casualty unknown multiplayer | 60 | 7.5 | console-commands-and-cheats |
-| casualties unknown chest drain | 25 | 8.9 | beginner-guide |
-| casualties unknown cpr | 23 | 5.6 | medical-and-injury-guide |
-| casualties unknown new characters | 22 | 6.4 | beginner-guide |
+| casualties unknown character select | 72 | 7.2 | characters-and-unlock-guide |
+| casualty unknown multiplayer | 69 | 7.6 | console-commands-and-cheats |
+| casualties unknown chest drain | 29 | 9.2 | beginner-guide |
+| casualties unknown new characters | 26 | 6.2 | beginner-guide |
+| casualties unknown cpr | 23 | 5.4 | medical-and-injury-guide |
+| casualty unknown wiki | 23 | 5.5 | console-commands-and-cheats |
 | casualties unknown cheat menu | 20 | 8.9 | beginner-guide |
-| casualty unknown wiki | 17 | 5.5 | console-commands-and-cheats |
+| casualties unknown tier list | 19 | 3.1 | beginner-guide |
 | casualties unknown sense of impending doom | 15 | 9.2 | beginner-guide |
-| chest drain casualties unknown | 14 | 10.1 | beginner-guide |
-| sense of impending doom casualties unknown | 13 | 9.2 | beginner-guide |
-| is casualty unknown multiplayer | 11 | 6.9 | console-commands-and-cheats |
-| cpr casualties unknown | 10 | 6.3 | medical-and-injury-guide |
+| chest drain casualties unknown | 15 | 10.3 | beginner-guide |
+| cpr casualties unknown | 12 | 7.2 | medical-and-injury-guide |
+| is casualty unknown multiplayer | 12 | 7.1 | console-commands-and-cheats |
+| casualties unknown lantern | 11 | 9.6 | beginner-guide |
+| casualties unknown ringer's solution | 11 | 9.2 | medical-and-injury-guide |
+| casualties unknown god mode | 10 | 6.4 | console-commands-and-cheats |
+| casualties unknown intelligence command | 10 | 6.6 | beginner-guide |
 

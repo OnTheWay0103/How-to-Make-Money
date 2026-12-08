@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-08",
+  "round": "r2",
+  "queue": "logs/maintenance/2026-12-08/queue.json",
+  "skipped": [
+    {
+      "site": "godzillameleewiki",
+      "query": "godzilla destroy all monsters melee remastered tier list",
+      "score": 231,
+      "reason": "meta：/guides/tier-list-guide 已有完整 S/A/B/C 排名、Quick Answer 表和 matchup 说明；再加一节属同一意图重复。"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "how to use rage in godzilla destroy all monsters",
+      "score": 156,
+      "reason": "meta：/guides/combat-mechanics-guide 已有 H3「How do you use Rage」完整回答；加到 beginner-guide 会让两页争同一意图。"
+    },
+    {
+      "site": "aincradwiki",
+      "query": "echoes of aincrad max level",
+      "score": 91,
+      "reason": "meta：beginner-guide 的 H2「Max Level in Echoes of Aincrad」与 progression-guide 的 H2「Level Cap and Cardinal Rank Cap」已覆盖。"
+    },
+    {
+      "site": "aincradwiki",
+      "query": "can you dual wield in echoes of aincrad",
+      "score": 70,
+      "reason": "meta：builds-guide 已有「Dual-Wield」小节和 FAQ「Can you dual wield」。"
+    },
+    {
+      "site": "casualtiesunknownwiki",
+      "query": "casualties unknown character select",
+      "score": 89,
+      "reason": "meta：characters-and-unlock-guide 已覆盖角色数量、差异和选择建议；本轮只补未覆盖的 Paradise 部分。"
+    },
+    {
+      "site": "witchspirewiki",
+      "query": "witchspire elements list",
+      "score": 45,
+      "reason": "meta：有独立的 elements-mechanics-guide，all-familiars-guide 也有六元素节。"
+    },
+    {
+      "site": "gonefishingwiki",
+      "query": "gone fishing best starting perks",
+      "score": 45,
+      "reason": "meta：gone-fishing-best-perks 已有九个 perk 的完整 tier list 和起手推荐。"
+    },
+    {
+      "site": "warhammersurvivorswiki",
+      "query": "can you play warhammer solo",
+      "score": 40,
+      "reason": "meta：beginner-guide 的 FAQ 已明确 Steam 只列 Single-player。"
+    },
+    {
+      "site": "phantomtowerwiki",
+      "query": "phantom troupe tier list / eternal sonata tier list / naruto blazing phantom castle tier list",
+      "score": 40,
+      "reason": "query 指向别的游戏（Hunter x Hunter / Eternal Sonata / Naruto），不是 Phantom Tower，属错配意图。"
+    }
+  ],
+  "leftInQueue": {
+    "rowsTotal": 170,
+    "workItemsProcessed": 5,
+    "rowsCoveredByDedupe": 32,
+    "rowsRemaining": 138,
+    "note": "队列未删行。剩余含武器/进化/faction tier list、neonabyss2、expeditionssamurai、bigwalk 等未处理意图。"
+  }
+}

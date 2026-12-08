@@ -2,7 +2,7 @@
 
 - 数据窗口：2026-11-09 → 2026-12-06（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
-- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 7 条、已有独立页 41 条、已有专门小节 13 条、只在正文提过 20 条。
+- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 7 条、已有独立页 43 条、已有专门小节 10 条、只在正文提过 21 条。
 
 > GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。
 
@@ -11,7 +11,7 @@
 | query | 曝光 | 点击 | CTR | 平均排名 | 建议页型 | 现有最接近的页 | 判定 |
 |---|---|---|---|---|---|---|---|
 | nivalis nights wikipedia | 20 | 0 | 0.00% | 17.9 | 核心机制 | apartment-customization-guide | 观察 |
-| cyberpunk cafe game | 18 | 0 | 0.00% | 7.4 | 核心机制 | chess-tournament-guide | 观察 |
+| cyberpunk cafe game | 18 | 0 | 0.00% | 7.4 | 核心机制 | beginner-guide | 观察 |
 | nivalis nights hltb | 17 | 0 | 0.00% | 10.0 | 核心机制 | apartment-customization-guide | 观察 |
 | nivalis nights movers and shakers | 16 | 0 | 0.00% | 17.6 | 核心机制 | apartment-customization-guide | 观察 |
 | nivalis nights exclusivity | 15 | 0 | 0.00% | 7.3 | 核心机制 | apartment-customization-guide | 观察 |
@@ -32,6 +32,7 @@
 | cyberpunk noodle shop game | 24 | 7.8 | fill-venue-inventory-stuck-guide |
 | nivalis nights take photo | 23 | 5.2 | apartment-customization-guide |
 | nivalis nights how to try a new restaurant | 21 | 6.4 | beginner-guide |
+| cyberpunk restaurant manager | 18 | 5.5 | beginner-guide |
 | cyberpunk ramen game | 17 | 6.6 | beginner-guide |
 | nivalis nights how to take photo | 16 | 4.7 | apartment-customization-guide |
 | nivalis nights buffet | 16 | 22.7 | cooking-recipes-rotten-food-guide |

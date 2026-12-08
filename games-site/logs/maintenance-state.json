@@ -1,38 +1,38 @@
 {
   "sites": {
     "casualtiesunknownwiki": {
-      "lastProcessed": "2026-12-03",
-      "lastTasks": 14,
+      "lastProcessed": "2026-12-08",
+      "lastTasks": 16,
       "lastGscStatus": "ok"
     },
     "aincradwiki": {
-      "lastProcessed": "2026-12-03",
-      "lastTasks": 12,
+      "lastProcessed": "2026-12-08",
+      "lastTasks": 13,
       "lastGscStatus": "ok"
     },
     "godzillameleewiki": {
-      "lastProcessed": "2026-12-03",
-      "lastTasks": 28,
+      "lastProcessed": "2026-12-08",
+      "lastTasks": 41,
       "lastGscStatus": "ok"
     },
     "gotownwiki": {
-      "lastProcessed": "2026-12-03",
+      "lastProcessed": "2026-12-08",
       "lastTasks": 5,
       "lastGscStatus": "ok"
     },
     "bigwalkwiki": {
-      "lastProcessed": "2026-12-03",
-      "lastTasks": 3,
+      "lastProcessed": "2026-12-08",
+      "lastTasks": 15,
       "lastGscStatus": "ok"
     },
     "gonefishingwiki": {
-      "lastProcessed": "2026-12-03",
-      "lastTasks": 1,
+      "lastProcessed": "2026-12-08",
+      "lastTasks": 6,
       "lastGscStatus": "ok"
     },
     "expeditionssamuraiwiki": {
-      "lastProcessed": "2026-12-03",
-      "lastTasks": 0,
+      "lastProcessed": "2026-12-08",
+      "lastTasks": 1,
       "lastGscStatus": "ok"
     },
     "9kingswiki": {
@@ -403,6 +403,31 @@
     "restorywiki": {
       "lastProcessed": "2026-12-08",
       "lastTasks": 25,
+      "lastGscStatus": "ok"
+    },
+    "witchspirewiki": {
+      "lastProcessed": "2026-12-08",
+      "lastTasks": 6,
+      "lastGscStatus": "ok"
+    },
+    "queensdomainwiki": {
+      "lastProcessed": "2026-12-08",
+      "lastTasks": 35,
+      "lastGscStatus": "ok"
+    },
+    "warhammersurvivorswiki": {
+      "lastProcessed": "2026-12-08",
+      "lastTasks": 25,
+      "lastGscStatus": "ok"
+    },
+    "neonabyss2wiki": {
+      "lastProcessed": "2026-12-08",
+      "lastTasks": 1,
+      "lastGscStatus": "ok"
+    },
+    "phantomtowerwiki": {
+      "lastProcessed": "2026-12-08",
+      "lastTasks": 6,
       "lastGscStatus": "ok"
     }
   },

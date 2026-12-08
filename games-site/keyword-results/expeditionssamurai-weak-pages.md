@@ -9,10 +9,14 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/classes-guide | 343 | 18 | 5.25% | 6.6 | 4.26% | 1.23 | expeditions rome classes | — |
-| / | 306 | 10 | 3.27% | 7.9 | 4.26% | 0.77 | expeditions samurai | — |
-| /guides/romance-guide | 294 | 31 | 10.54% | 5.3 | 4.26% | 2.48 | expeditions conquistador romance | — |
-| /guides/best-builds-guide | 291 | 16 | 5.50% | 6.2 | 4.26% | 1.29 | expeditions samurai wiki | — |
-| /guides | 106 | 2 | 1.89% | 7.9 | 4.26% | 0.44 | expeditions samurai wiki | 改 title/description |
-| /guides/coop-multiplayer-guide | 104 | 0 | 0.00% | 7.7 | 4.26% | 0.00 | samurai coop | 改 title/description |
+| /guides/best-builds-guide | 567 | 27 | 4.76% | 6.4 | 3.71% | 1.28 | best abilities | — |
+| /guides/classes-guide | 512 | 27 | 5.27% | 6.9 | 3.71% | 1.42 | expeditions rome classes | — |
+| / | 455 | 20 | 4.40% | 8.2 | 3.71% | 1.18 | expeditions samurai | — |
+| /guides/romance-guide | 415 | 42 | 10.12% | 5.1 | 3.71% | 2.73 | expeditions samurai romance | — |
+| /guides | 237 | 6 | 2.53% | 6.2 | 3.71% | 0.68 | expeditions samurai wiki | — |
+| /guides/beginner-guide | 142 | 4 | 2.82% | 6.3 | 3.71% | 0.76 | samurai how to start | — |
+| /guides/mistakes-to-avoid-guide | 132 | 4 | 3.03% | 6.5 | 3.71% | 0.82 | expeditions samurai reddit | — |
+| /tier-list | 123 | 7 | 5.69% | 6.0 | 3.71% | 1.53 | expeditions samurai companions | — |
+| /guides/coop-multiplayer-guide | 123 | 2 | 1.63% | 6.9 | 3.71% | 0.44 | how to start coop | 改 title/description |
+| /guides/stealth-guide | 117 | 0 | 0.00% | 7.3 | 3.71% | 0.00 | semurai staging obscure phrase 2026 | 改 title/description |
 

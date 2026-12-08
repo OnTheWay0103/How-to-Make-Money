@@ -9,13 +9,14 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/controls-guide | 2015 | 29 | 1.44% | 6.2 | 0.38% | 3.82 | big walk controls | — |
-| /guides/multiplayer-coop-guide | 1767 | 2 | 0.11% | 9.4 | 0.38% | 0.30 | can you play big walk with 2 players | 改 title/description |
-| /guides/hidden-secrets-guide | 1511 | 13 | 0.86% | 6.8 | 0.38% | 2.28 | big walk how many gourds | — |
-| /guides/inventory-carrying-guide | 796 | 3 | 0.38% | 6.9 | 0.38% | 1.00 | is there an inventory in big walk | — |
-| / | 318 | 4 | 1.26% | 14.7 | — | — | big walk wiki | 样本不足 |
-| /faq | 249 | 1 | 0.40% | 14.6 | — | — | big walk faq | 样本不足 |
-| /guides/island-exploration-guide | 193 | 1 | 0.52% | 8.4 | 0.38% | 1.37 | big walk island | — |
-| /guides/how-long-to-beat | 147 | 0 | 0.00% | 7.7 | 0.38% | 0.00 | — | 改 title/description |
-| /guides/tools-guide | 145 | 0 | 0.00% | 6.7 | 0.38% | 0.00 | walkie talkie vs laser pointer | 改 title/description |
+| /guides/controls-guide | 2024 | 17 | 0.84% | 6.7 | 0.63% | 1.33 | big walk controls | — |
+| /guides/hidden-secrets-guide | 1852 | 19 | 1.03% | 8.2 | 0.63% | 1.63 | big walk how many gourds | — |
+| /guides/inventory-carrying-guide | 949 | 4 | 0.42% | 8.8 | 0.63% | 0.67 | is there an inventory in big walk | — |
+| /guides/puzzles-guide | 734 | 6 | 0.82% | 17.3 | 0.61% | 1.35 | big walk puzzles | — |
+| /guides/beginner-guide | 395 | 1 | 0.25% | 16.0 | 0.61% | 0.42 | big walk day night cycle | 改 title/description |
+| / | 353 | 4 | 1.13% | 14.9 | 0.61% | 1.87 | big walk wiki | — |
+| /faq | 288 | 1 | 0.35% | 18.6 | 0.61% | 0.57 | big walk faq | — |
+| /guides/island-exploration-guide | 218 | 1 | 0.46% | 11.8 | 0.61% | 0.76 | big walk island | — |
+| /guides/how-long-to-beat | 157 | 0 | 0.00% | 8.3 | 0.63% | 0.00 | give an estimation | 改 title/description |
+| /guides/walkthrough-guide | 133 | 1 | 0.75% | 17.3 | 0.61% | 1.24 | — | — |
 

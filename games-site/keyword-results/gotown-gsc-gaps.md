@@ -2,7 +2,7 @@
 
 - 数据窗口：2026-11-09 → 2026-12-06（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
-- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 6 条、已有独立页 20 条、已有专门小节 2 条、只在正文提过 11 条。
+- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 6 条、已有独立页 20 条、已有专门小节 2 条、只在正文提过 10 条。
 
 > GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。
 
@@ -10,11 +10,12 @@
 
 | query | 曝光 | 点击 | CTR | 平均排名 | 建议页型 | 现有最接近的页 | 判定 |
 |---|---|---|---|---|---|---|---|
-| gogo town layout ideas | 28 | 5 | 17.86% | 3.6 | 核心机制 | best-layout-guide | 观察 |
-| industry refiners go go town | 16 | 0 | 0.00% | 5.5 | 核心机制 | achievement-guide | 观察 |
-| gogo town crossplay | 11 | 0 | 0.00% | 4.0 | 核心机制 | coop-multiplayer-guide | 观察 |
+| gogo town layout ideas | 25 | 4 | 16.00% | 3.3 | 核心机制 | best-layout-guide | 观察 |
+| gogo town courier | 13 | 0 | 0.00% | 6.1 | 核心机制 | automation-guide | 观察 |
+| industry refiners go go town | 13 | 0 | 0.00% | 6.0 | 核心机制 | achievement-guide | 观察 |
+| gogo town crossplay | 12 | 0 | 0.00% | 3.8 | 核心机制 | coop-multiplayer-guide | 观察 |
 
-共 3 条候选，其中「该写」0 条。
+共 4 条候选，其中「该写」0 条。
 
 ## 只缺小节（已有页在排名，别新开页）
 
@@ -22,15 +23,14 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| gogo town | 79 | 10.9 | photo-mode-guide |
-| gogotown | 41 | 10.3 | photo-mode-guide |
-| gogo town wiki | 36 | 2.7 | photo-mode-guide |
-| gogo town layout | 29 | 2.4 | photo-mode-guide |
-| gogo town local coop | 20 | 4.4 | photo-mode-guide |
-| gogo town multiplayer | 19 | 3.3 | photo-mode-guide |
-| gogo town map | 16 | 5.6 | photo-mode-guide |
-| gogotown wiki | 16 | 3.9 | photo-mode-guide |
-| gogo town tips | 14 | 6.2 | photo-mode-guide |
-| gogo town coop | 13 | 4.5 | photo-mode-guide |
-| gogo town updates | 11 | 9.5 | photo-mode-guide |
+| gogo town | 75 | 11.3 | photo-mode-guide |
+| gogotown | 32 | 10.4 | photo-mode-guide |
+| gogo town wiki | 31 | 2.7 | photo-mode-guide |
+| gogo town layout | 24 | 2.6 | photo-mode-guide |
+| gogo town multiplayer | 23 | 3.3 | photo-mode-guide |
+| gogotown wiki | 19 | 3.0 | photo-mode-guide |
+| gogo town coop | 18 | 4.2 | photo-mode-guide |
+| gogo town local coop | 18 | 3.8 | photo-mode-guide |
+| gogo town map | 17 | 5.5 | photo-mode-guide |
+| gogo town tips | 12 | 5.9 | photo-mode-guide |
 

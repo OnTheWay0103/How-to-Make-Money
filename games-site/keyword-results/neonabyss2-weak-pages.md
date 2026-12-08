@@ -1,6 +1,6 @@
 # Neon Abyss 2 Wiki（neonabyss2wiki.vercel.app）弱页 — CTR 自参照
 
-- 数据窗口：2026-10-06 → 2026-11-02（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-11-09 → 2026-12-06（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算。
 - 筛选：曝光 ≥ 100；按平均排名分桶（1-3 / 4-10 / 11-20 / 21-50）；桶内少于 3 页一律「样本不足」不判定。
 - 判定：页面 CTR < 同桶中位数 × 0.5 → 改标题；倍数 = 本页 CTR ÷ 同桶中位数。
@@ -9,5 +9,7 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/neon-abyss-2-wonder-room | 234 | 12 | 5.13% | 6.2 | — | — | neon abyss 2 wonder room | 样本不足 |
+| /guides/neon-abyss-2-wonder-room | 2378 | 48 | 2.02% | 4.9 | 2.02% | 1.00 | neon abyss 2 wonder room | — |
+| / | 327 | 18 | 5.50% | 8.0 | 2.02% | 2.73 | neon abyss 2 wiki | — |
+| /guides/neon-abyss-2-1-0-update | 312 | 3 | 0.96% | 8.9 | 2.02% | 0.48 | neon abyss 2 update | 改 title/description |
 

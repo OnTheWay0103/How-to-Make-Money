@@ -9,12 +9,14 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/gone-fishing-beginner-guide | 2373 | 15 | 0.63% | 7.5 | 2.40% | 0.26 | gone fishing tips | 改 title/description |
-| /guides/gone-fishing-enemies-guide | 1123 | 27 | 2.40% | 5.8 | 2.40% | 1.00 | gone fishing shark man | — |
-| /guides/gone-fishing-legendary-fish | 1047 | 43 | 4.11% | 6.2 | 2.40% | 1.71 | gone fishing how to catch legendary fish | — |
-| /guides/gone-fishing-lake-entity-boss | 948 | 108 | 11.39% | 4.4 | 2.40% | 4.74 | gone fishing boss fight | — |
-| /guides/gone-fishing-best-perks | 513 | 22 | 4.29% | 4.4 | 2.40% | 1.78 | gone fishing best perks | — |
-| /guides | 362 | 6 | 1.66% | 9.8 | 2.40% | 0.69 | gone fishing guide | — |
-| / | 176 | 4 | 2.27% | 11.4 | — | — | gone fishing wiki | 样本不足 |
-| /guides/gone-fishing-sacrifice-quota | 133 | 3 | 2.26% | 4.9 | 2.40% | 0.94 | what would the adress be | — |
+| /guides/gone-fishing-beginner-guide | 3385 | 27 | 0.80% | 7.3 | 2.98% | 0.27 | gone fishing tips | 改 title/description |
+| /guides/gone-fishing-enemies-guide | 1548 | 43 | 2.78% | 5.7 | 2.98% | 0.93 | gone fishing shark man | — |
+| /guides/gone-fishing-legendary-fish | 1482 | 49 | 3.31% | 6.3 | 2.98% | 1.11 | gone fishing how to catch legendary fish | — |
+| /guides/gone-fishing-lake-entity-boss | 1236 | 125 | 10.11% | 4.1 | 2.98% | 3.39 | gone fishing boss fight | — |
+| /guides/gone-fishing-best-perks | 658 | 21 | 3.19% | 4.4 | 2.98% | 1.07 | gone fishing best perks | — |
+| /guides | 573 | 21 | 3.66% | 9.2 | 2.98% | 1.23 | gone fishing best perks | — |
+| / | 290 | 5 | 1.72% | 11.3 | — | — | gone fishing wiki | 样本不足 |
+| /guides/gone-fishing-sacrifice-quota | 251 | 5 | 1.99% | 4.1 | 2.98% | 0.67 | i want to know the exact number | — |
+| /tier-list | 159 | 4 | 2.52% | 6.6 | 2.98% | 0.84 | gone fishing best perks | — |
+| /faq | 100 | 0 | 0.00% | 12.0 | — | — | is gone fishing crossplay | 样本不足 |
 

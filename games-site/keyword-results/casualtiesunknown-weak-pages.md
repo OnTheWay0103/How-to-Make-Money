@@ -9,13 +9,13 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/multiplayer-and-coop-guide | 9630 | 60 | 0.62% | 7.7 | 0.62% | 1.00 | casualties unknown multiplayer | — |
-| /guides/console-commands-and-cheats | 6003 | 38 | 0.63% | 7.8 | 0.62% | 1.02 | casualties unknown commands | — |
-| /guides/characters-and-unlock-guide | 5895 | 161 | 2.73% | 6.4 | 0.62% | 4.38 | casualties unknown characters | — |
-| /guides/layers-and-endings-guide | 1898 | 35 | 1.84% | 7.1 | 0.62% | 2.96 | casualties unknown endings | — |
-| /guides/medical-and-injury-guide | 1783 | 2 | 0.11% | 7.3 | 0.62% | 0.18 | casualties unknown chest drain | 改 title/description |
-| /guides/beginner-guide | 1634 | 6 | 0.37% | 8.5 | 0.62% | 0.59 | casualties unknown guide | — |
-| / | 1528 | 4 | 0.26% | 8.7 | 0.62% | 0.42 | casualties unknown wiki | 改 title/description |
-| /guides/moodles-and-health-panel-guide | 522 | 2 | 0.38% | 5.6 | 0.62% | 0.61 | casualties unknown health panel | — |
-| /tier-list | 379 | 35 | 9.23% | 5.8 | 0.62% | 14.82 | casualties unknown best character | — |
+| /guides/multiplayer-and-coop-guide | 11573 | 67 | 0.58% | 7.8 | 0.58% | 1.00 | casualties unknown multiplayer | — |
+| /guides/console-commands-and-cheats | 7193 | 44 | 0.61% | 7.9 | 0.58% | 1.06 | casualties unknown commands | — |
+| /guides/characters-and-unlock-guide | 6777 | 163 | 2.41% | 6.6 | 0.58% | 4.15 | casualties unknown characters | — |
+| /guides/medical-and-injury-guide | 2198 | 6 | 0.27% | 7.7 | 0.58% | 0.47 | casualties unknown medicine | 改 title/description |
+| /guides/layers-and-endings-guide | 1937 | 33 | 1.70% | 7.2 | 0.58% | 2.94 | casualties unknown endings | — |
+| /guides/beginner-guide | 1913 | 8 | 0.42% | 8.9 | 0.58% | 0.72 | casualties unknown guide | — |
+| / | 1794 | 4 | 0.22% | 8.7 | 0.58% | 0.39 | casualties unknown wiki | 改 title/description |
+| /tier-list | 582 | 42 | 7.22% | 5.8 | 0.58% | 12.47 | casualties unknown tier list | — |
+| /guides/moodles-and-health-panel-guide | 415 | 2 | 0.48% | 5.4 | 0.58% | 0.83 | casualties unknown health panel | — |
 

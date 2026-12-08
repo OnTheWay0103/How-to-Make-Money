@@ -1,61 +1,61 @@
 # 旧站维护队列 2026-12-08
 
-- 本批站点：12 个（spiritvalewiki, themoundwiki, sephiriawiki, waterparksimulatorwiki, nivalisnightswiki, tapetotapewiki, zedzonewiki, voidbreakerwiki, relicfirstguardianwiki, tearsofmetalwiki, zombieassaultresurgencewiki, restorywiki）
-- 任务总数：157
+- 本批站点：12 个（witchspirewiki, queensdomainwiki, warhammersurvivorswiki, neonabyss2wiki, phantomtowerwiki, godzillameleewiki, casualtiesunknownwiki, gonefishingwiki, gotownwiki, expeditionssamuraiwiki, aincradwiki, bigwalkwiki）
+- 任务总数：170
 - GSC 窗口：2026-11-09 → 2026-12-06
-- 生成时间：2026-12-08T14:02:34.024Z
+- 生成时间：2026-12-08T14:18:49.925Z
 
 ## 优先任务 Top 30
 
 | # | 站点 | 类型 | 关键词 | 曝光 | 排名 | 覆盖 | 动作 | 目标页 | 分数 |
 |---|---|---|---|---:|---:|---|---|---|---:|
-| 1 | tapetotapewiki | gsc-gap | tape to tape tips and tricks | 85 | 8.36 | body | add-section | talents-tier-list | 102 |
-| 2 | voidbreakerwiki | gsc-gap | is voidbreaker multiplayer | 73 | 6.38 | body | add-section | faq | 91 |
-| 3 | waterparksimulatorwiki | gsc-gap | royal hammer waterpark simulator | 90 | 4.97 | heading | add-section | repair-breakdown-golden-hammer-guide | 83 |
-| 4 | voidbreakerwiki | gsc-gap | void breaker trophy guide | 52 | 5.23 | body | add-section | achievements-guide | 66 |
-| 5 | nivalisnightswiki | gsc-gap | cyberpunk restaurant game | 69 | 7.83 | heading | add-section | beginner-guide | 60 |
-| 6 | tapetotapewiki | gsc-gap | tape to tape benchwarmers | 64 | 6.61 | heading | add-section | achievements-guide | 57 |
-| 7 | zedzonewiki | gsc-gap | zed zone best traits | 44 | 5.41 | body | add-section | zed-zone-best-build | 56 |
-| 8 | restorywiki | gsc-gap | restory robot rerun | 32 | 7.38 | none | new-page | - | 56 |
-| 9 | voidbreakerwiki | gsc-gap | voidbreaker mods | 44 | 6.5 | body | add-section | beginner-guide | 55 |
-| 10 | sephiriawiki | gsc-gap | sephiria planet build | 59 | 7.76 | heading | add-section | combo-system-guide | 51 |
-| 11 | voidbreakerwiki | gsc-gap | void breaker scream trigger | 26 | 4.88 | none | new-page | - | 48 |
-| 12 | voidbreakerwiki | gsc-gap | voidbreaker greed test | 26 | 6.54 | none | new-page | - | 46 |
-| 13 | spiritvalewiki | autocomplete | spiritvale builds scout | - | - | heading | add-section | class-leveling-guide | 45 |
-| 14 | spiritvalewiki | autocomplete | spiritvale build simulator | - | - | none | new-page | - | 45 |
-| 15 | spiritvalewiki | autocomplete | spiritvale build planner | - | - | none | new-page | - | 45 |
-| 16 | spiritvalewiki | autocomplete | how to reset stats in skyrim | - | - | none | new-page | - | 45 |
-| 17 | themoundwiki | autocomplete | is the elder guardian a boss in minecraft | - | - | none | new-page | - | 45 |
-| 18 | sephiriawiki | autocomplete | sephiria builds tier list | - | - | heading | add-section | crossbow-build-guide | 45 |
-| 19 | sephiriawiki | autocomplete | sephiria builds planet | - | - | heading | add-section | combo-system-guide | 45 |
-| 20 | sephiriawiki | autocomplete | sephiria builds korean | - | - | body | add-section | costume-stats-and-character-unlocks-guide | 45 |
-| 21 | sephiriawiki | autocomplete | sephiria build tier list | - | - | heading | add-section | crossbow-build-guide | 45 |
-| 22 | sephiriawiki | autocomplete | sephiria build code | - | - | body | add-section | coop-freeze-recovery-guide | 45 |
-| 23 | sephiriawiki | autocomplete | sephiria build preset | - | - | heading | add-section | inventory-side-bag-guide | 45 |
-| 24 | sephiriawiki | autocomplete | sephiria build planner | - | - | none | new-page | - | 45 |
-| 25 | sephiriawiki | autocomplete | sephiria best planet build | - | - | heading | add-section | combo-system-guide | 45 |
-| 26 | sephiriawiki | autocomplete | best companion build sephiria | - | - | body | add-section | costume-stats-and-character-unlocks-guide | 45 |
-| 27 | sephiriawiki | autocomplete | best guardian build sephiria | - | - | heading | add-section | chapter-guide | 45 |
-| 28 | sephiriawiki | autocomplete | sephiria planet build weapon | - | - | body | add-section | combo-system-guide | 45 |
-| 29 | sephiriawiki | autocomplete | sephiria best weapon for planet build | - | - | body | add-section | combo-system-guide | 45 |
-| 30 | sephiriawiki | autocomplete | sephiria build planete | - | - | none | new-page | - | 45 |
+| 1 | warhammersurvivorswiki | gsc-gap | warhammer survivors tier list | 258 | 8.16 | body | add-section | warhammer-survivors-bosses | 312 |
+| 2 | godzillameleewiki | gsc-gap | what are the two largest cities in godzilla destroy all monsters melee remastered | 153 | 5.4 | none | new-page | - | 278 |
+| 3 | godzillameleewiki | gsc-gap | godzilla destroy all monsters melee remastered tier list | 184 | 6.3 | body | add-section | tier-list-guide | 231 |
+| 4 | godzillameleewiki | gsc-gap | godzilla destroy all monsters melee remastered two largest cities | 105 | 7.14 | none | new-page | - | 185 |
+| 5 | godzillameleewiki | gsc-gap | how to use rage in godzilla destroy all monsters | 128 | 7.73 | body | add-section | beginner-guide | 156 |
+| 6 | queensdomainwiki | gsc-gap | queens domain top of tower of knowledge | 123 | 8.79 | body | add-section | tower-of-knowledge-walkthrough | 147 |
+| 7 | warhammersurvivorswiki | gsc-gap | warhammer survivors walkthrough | 80 | 7.01 | none | new-page | - | 141 |
+| 8 | godzillameleewiki | gsc-gap | godzilla destroy all monsters tier list | 99 | 5.64 | body | add-section | tier-list-guide | 126 |
+| 9 | godzillameleewiki | gsc-gap | godzilla destroy all monsters melee remastered largest cities | 56 | 4.21 | none | new-page | - | 104 |
+| 10 | aincradwiki | gsc-gap | echoes of aincrad max level | 103 | 7.06 | heading | add-section | beginner-guide | 91 |
+| 11 | casualtiesunknownwiki | gsc-gap | casualties unknown character select | 72 | 7.22 | body | add-section | characters-and-unlock-guide | 89 |
+| 12 | casualtiesunknownwiki | gsc-gap | casualties unknown should i play paradise to unlock characters | 75 | 9.43 | body | add-section | beginner-guide | 89 |
+| 13 | gotownwiki | gsc-gap | gogo town | 75 | 11.25 | body | add-section | photo-mode-guide | 85 |
+| 14 | casualtiesunknownwiki | gsc-gap | casualty unknown multiplayer | 69 | 7.64 | body | add-section | console-commands-and-cheats | 84 |
+| 15 | warhammersurvivorswiki | gsc-gap | warhammer survivors gold farm | 62 | 8.52 | body | add-section | warhammer-survivors-unlock-guide | 74 |
+| 16 | aincradwiki | gsc-gap | will echoes of aincrad be multiplayer | 60 | 7.6 | body | add-section | multiplayer-coop-guide | 73 |
+| 17 | godzillameleewiki | gsc-gap | two largest cities in godzilla destroy all monsters melee remastered | 39 | 6.08 | none | new-page | - | 70 |
+| 18 | aincradwiki | gsc-gap | can you dual wield in echoes of aincrad | 78 | 6.44 | heading | add-section | builds-guide | 70 |
+| 19 | queensdomainwiki | gsc-gap | queens domain stuck in tower of knowledge | 55 | 8.95 | body | add-section | tower-of-knowledge-walkthrough | 66 |
+| 20 | casualtiesunknownwiki | gsc-gap | can you play casualties unknown multiplayer | 50 | 7.44 | body | add-section | multiplayer-and-coop-guide | 61 |
+| 21 | casualtiesunknownwiki | gsc-gap | casualties unkown multiplayer | 35 | 9.34 | none | new-page | - | 59 |
+| 22 | aincradwiki | gsc-gap | echoes of aincrad can you dual wield | 63 | 6.08 | heading | add-section | builds-guide | 57 |
+| 23 | warhammersurvivorswiki | gsc-gap | warhammer survivors character tier list | 46 | 8.96 | body | add-section | warhammer-survivors-bosses | 55 |
+| 24 | godzillameleewiki | gsc-gap | what are the 2 largest cities in godzilla destroy all monsters | 31 | 8.39 | none | new-page | - | 53 |
+| 25 | aincradwiki | gsc-gap | echos of aincrad mods | 29 | 7.14 | none | new-page | - | 51 |
+| 26 | queensdomainwiki | gsc-gap | queens domain platinum | 39 | 6.87 | body | add-section | endings-and-achievements | 48 |
+| 27 | godzillameleewiki | gsc-gap | godzilla damm tier list | 27 | 6.85 | none | new-page | - | 48 |
+| 28 | casualtiesunknownwiki | gsc-gap | casualties unknown personajes | 27 | 7 | none | new-page | - | 48 |
+| 29 | witchspirewiki | autocomplete | witchspire elements explained | - | - | body | add-section | all-familiars-guide | 45 |
+| 30 | witchspirewiki | autocomplete | witchspire elements list | - | - | heading | add-section | all-familiars-guide | 45 |
 
 ## 分站摘要
 
 | 站点 | 游戏名 | PV(30d) | 状态 | GSC | 曝光 | 页面数 | 缺口 | 下拉数 | 任务数 | 下拉错误 |
 |---|---|---:|---|---|---:|---:|---:|---:|---:|---|
-| spiritvalewiki | SpiritVale | 893 | 加码 | ok | 7307 | 51 | 3 | 46 | 9 | - |
-| themoundwiki | The Mound: Omen of Cthulhu | 893 | 加码 | ok | 22995 | 45 | 4 | 46 | 6 | - |
-| sephiriawiki | Sephiria | 813 | 加码 | ok | 16283 | 48 | 10 | 51 | 23 | - |
-| waterparksimulatorwiki | Waterpark Simulator | 754 | 加码 | ok | 22028 | 31 | 9 | 34 | 11 | - |
-| nivalisnightswiki | Nivalis Nights | 574 | 加码 | ok | 23202 | 31 | 27 | 38 | 28 | - |
-| tapetotapewiki | Tape to Tape | 496 | 加码 | ok | 9087 | 8 | 12 | 40 | 20 | - |
-| zedzonewiki | ZED ZONE | 476 | 加码 | ok | 9940 | 9 | 5 | 25 | 8 | - |
-| voidbreakerwiki | VOID/BREAKER | 447 | 加码 | ok | 11789 | 7 | 15 | 26 | 20 | - |
-| relicfirstguardianwiki | The Relic: First Guardian | 408 | 加码 | ok | 5502 | 33 | 0 | 37 | 3 | - |
-| tearsofmetalwiki | Tears of Metal | 317 | 加码 | ok | 4836 | 42 | 0 | 51 | 3 | - |
-| zombieassaultresurgencewiki | Zombie Assault: Resurgence | 218 | 加码 | ok | 1720 | 7 | 0 | 24 | 1 | - |
-| restorywiki | ReStory: Chill Electronics Repairs | 216 | 维持 | ok | 6833 | 19 | 3 | 56 | 25 | - |
+| witchspirewiki | Witchspire | 210 | 维持 | ok | 3643 | 37 | 0 | 38 | 6 | - |
+| queensdomainwiki | Queen | 207 | 维持 | ok | 15406 | 13 | 23 | 60 | 35 | - |
+| warhammersurvivorswiki | Warhammer Survivors | 140 | 维持 | ok | 5923 | 9 | 12 | 39 | 25 | - |
+| neonabyss2wiki | Neon Abyss 2 | 107 | 加码 | ok | 1837 | 12 | 0 | 31 | 1 | - |
+| phantomtowerwiki | Phantom Tower | 101 | 维持 | ok | 935 | 22 | 0 | 45 | 6 | - |
+| godzillameleewiki | Godzilla: Destroy All Monsters Melee Remastered | 905 | 加码 | ok | 18741 | 9 | 37 | 38 | 41 | - |
+| casualtiesunknownwiki | Casualties: Unknown | 513 | 加码 | ok | 34252 | 8 | 15 | 48 | 16 | - |
+| gonefishingwiki | GONE Fishing | 485 | 加码 | ok | 7602 | 8 | 3 | 36 | 6 | - |
+| gotownwiki | Go-Go Town! | 481 | 加码 | ok | 12120 | 18 | 4 | 47 | 5 | - |
+| expeditionssamuraiwiki | Expeditions: Samurai | 292 | 维持 | ok | 2642 | 35 | 0 | 37 | 1 | - |
+| aincradwiki | Echoes of Aincrad | 200 | 维持 | ok | 15746 | 40 | 12 | 60 | 13 | - |
+| bigwalkwiki | Big Walk | 124 | 维持 | ok | 8406 | 18 | 5 | 56 | 15 | - |
 
 ## 规则
 

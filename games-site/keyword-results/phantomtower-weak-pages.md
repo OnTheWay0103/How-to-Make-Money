@@ -1,6 +1,6 @@
 # Phantom Tower Wiki（phantomtowerwiki.vercel.app）弱页 — CTR 自参照
 
-- 数据窗口：2026-10-06 → 2026-11-02（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-11-09 → 2026-12-06（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算。
 - 筛选：曝光 ≥ 100；按平均排名分桶（1-3 / 4-10 / 11-20 / 21-50）；桶内少于 3 页一律「样本不足」不判定。
 - 判定：页面 CTR < 同桶中位数 × 0.5 → 改标题；倍数 = 本页 CTR ÷ 同桶中位数。
@@ -9,6 +9,8 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| / | 245 | 3 | 1.22% | 6.6 | — | — | phantom tower | 样本不足 |
-| /tier-list | 174 | 6 | 3.45% | 5.7 | — | — | the sin phantom tier list | 样本不足 |
+| / | 235 | 2 | 0.85% | 7.8 | 3.36% | 0.25 | phantom tower | 改 title/description |
+| /guides/advanced-strategies | 178 | 12 | 6.74% | 6.6 | 3.36% | 2.01 | melhor biuld | — |
+| /tier-list | 157 | 9 | 5.73% | 7.6 | 3.36% | 1.71 | the sin phantom tier list | — |
+| /guides/beginner-guide | 101 | 1 | 0.99% | 9.9 | 3.36% | 0.29 | phantom tower guide | 改 title/description |
 
