@@ -1,4 +1,4 @@
-# SEO 修复清单 — 2026-11-10
+# SEO 修复清单 — 2026-12-08
 
 站点：godzillameleewiki　模式：本地 + 线上
 ERROR 0 / WARN 9

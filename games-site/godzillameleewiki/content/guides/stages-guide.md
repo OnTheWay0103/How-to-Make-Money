@@ -2,8 +2,8 @@
 title: "Godzilla Melee Remastered Stages: All 8 Maps Ranked by Use"
 description: "All eight destructible stages, day and night variants, weather, and which map suits beams, grabs, flyers and party play in the 2026 remaster."
 category: "Guides"
-version: "1.0"
-updated: "2026-11-11"
+version: "1.1"
+updated: "2026-12-08"
 date: "2026-11-11"
 keywords:
   - "godzilla destroy all monsters melee remastered stages"
@@ -12,6 +12,9 @@ keywords:
   - "godzilla destroy all monsters melee remastered monster island"
   - "godzilla melee remastered best stage"
   - "godzilla melee remastered mothership"
+  - "godzilla destroy all monsters melee remastered two largest cities"
+  - "godzilla destroy all monsters melee remastered largest cities"
+  - "godzilla melee remastered osaka stage"
 related:
   - combat-mechanics-guide
   - all-characters-guide
@@ -42,6 +45,32 @@ Each location supports day and night. The community reference describes that as 
 Weather is the remaster's addition. Rain, storm and clear conditions are the confirmed set, and rain matters mechanically because reflections make projectiles harder to read. Snow is not confirmed.
 
 Stages are unlocked with currency in any order, not through the old progression chain, so you are never locked into a bad practice map.
+
+## What Are the Two Largest Cities in Godzilla Melee Remastered?
+
+There is no in-game ranking of stages by size, population or importance. The remaster ships eight locations and unlocks them in any order, so "largest" is not a statistic the game exposes.
+
+Two useful answers follow from that:
+
+- **If you mean Japan's two largest cities in the roster:** Tokyo and Osaka. They are the only Japanese stages in the game, and the pair most players have in mind when they search for the "two largest cities".
+- **If you mean the two cities the remaster's launch material leads with:** Tokyo and San Francisco. Atari's release describes the game as set in "fully destructible cities" and names those two.
+
+Everything else is either a non-Japanese city or a fictional arena. The table below is the full stage list with what each map is built around.
+
+| Stage | Setting | Map built around |
+|---|---|---|
+| Tokyo | Japan | Dense high-rises; buildings are throwables and cover |
+| Osaka | Japan | Industrial east, castle west; Destruction routing |
+| San Francisco | United States | Open lanes, hills and bridges; flyer-friendly |
+| London | United Kingdom | Tight landmark corridors; corner pressure |
+| Los Angeles | United States | Downtown blocks plus an airport with long sightlines |
+| Seattle | United States | Open sky and low clutter; beam and flyer space |
+| Monster Island | Fictional | Sparse training island with few buildings |
+| Vortaak Mothership | Fictional | Endgame arena with almost no props |
+
+Day and night apply to all eight, and weather — rain, storm or clear — is the remaster's addition. If you are choosing a stage rather than answering a trivia question, the learning order and the mode-by-mode picks are below.
+
+One caveat on the word "largest": Osaka is Japan's second-largest metropolitan area, but by municipal population Yokohama is second and Yokohama is not in the game. The remaster does not settle the argument, because it publishes no stage sizes at all.
 
 ## What Each Stage Wants You to Do
 
