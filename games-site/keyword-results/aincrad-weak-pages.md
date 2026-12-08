@@ -9,23 +9,23 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/builds-guide | 7396 | 190 | 2.57% | 5.3 | 1.48% | 1.74 | echoes of aincrad best build | — |
-| /guides/multiplayer-coop-guide | 2412 | 10 | 0.41% | 6.6 | 1.48% | 0.28 | echoes of aincrad multiplayer | 改 title/description |
-| /guides/leveling-guide | 2220 | 43 | 1.94% | 5.9 | 1.48% | 1.31 | echoes of aincrad xp farm | — |
-| /guides/progression-guide | 2041 | 19 | 0.93% | 6.1 | 1.48% | 0.63 | echoes of aincrad max level | — |
-| /guides/ex-mod-guide | 1718 | 38 | 2.21% | 6.7 | 1.48% | 1.50 | echoes of aincrad mods | — |
-| /guides/dual-wield-build | 1162 | 26 | 2.24% | 7.3 | 1.48% | 1.51 | echoes of aincrad dual wield | — |
-| /guides/stats-attributes-guide | 580 | 8 | 1.38% | 8.3 | 1.48% | 0.93 | echoes of aincrad stats | — |
-| /guides/sword-skills | 541 | 6 | 1.11% | 9.1 | 1.48% | 0.75 | skillatt sword blade | — |
-| /guides/golden-gate-bosses-guide | 535 | 21 | 3.93% | 4.6 | 1.48% | 2.66 | echoes of aincrad golden gates | — |
-| /guides/rapier-build | 531 | 8 | 1.51% | 9.5 | 1.48% | 1.02 | echoes of aincrad rapier build | — |
-| /guides/gear-farming-guide | 488 | 6 | 1.23% | 9.1 | 1.48% | 0.83 | aincrad gear | — |
-| /guides/shield-build | 367 | 7 | 1.91% | 9.7 | 1.48% | 1.29 | shield build | — |
-| /guides/elemental-damage-guide | 267 | 2 | 0.75% | 13.7 | — | — | elemental damage | 样本不足 |
-| /guides | 183 | 4 | 2.19% | 9.6 | 1.48% | 1.48 | aincrad | — |
-| /guides/legendary-weapons | 173 | 8 | 4.62% | 5.7 | 1.48% | 3.13 | — | — |
-| /guides/status-effects-guide | 148 | 2 | 1.35% | 8.2 | 1.48% | 0.91 | — | — |
-| /guides/solo-play-guide | 138 | 2 | 1.45% | 5.7 | 1.48% | 0.98 | can you play solo | — |
-| /guides/beginner-guide | 119 | 0 | 0.00% | 9.9 | 1.48% | 0.00 | early game | 改 title/description |
-| /guides/consumables-items-chart | 109 | 1 | 0.92% | 9.1 | 1.48% | 0.62 | energy potion aac | — |
+| /guides/builds-guide | 7056 | 176 | 2.49% | 5.4 | 1.49% | 1.67 | echoes of aincrad best build | — |
+| /guides/multiplayer-coop-guide | 2325 | 9 | 0.39% | 6.6 | 1.49% | 0.26 | echoes of aincrad multiplayer | 改 title/description |
+| /guides/leveling-guide | 2128 | 39 | 1.83% | 5.9 | 1.49% | 1.23 | echoes of aincrad xp farm | — |
+| /guides/progression-guide | 1977 | 19 | 0.96% | 6.1 | 1.49% | 0.64 | echoes of aincrad max level | — |
+| /guides/ex-mod-guide | 1654 | 36 | 2.18% | 6.7 | 1.49% | 1.46 | echoes of aincrad mods | — |
+| /guides/dual-wield-build | 1102 | 24 | 2.18% | 7.4 | 1.49% | 1.46 | echoes of aincrad dual wield | — |
+| /guides/stats-attributes-guide | 551 | 8 | 1.45% | 8.4 | 1.49% | 0.97 | echoes of aincrad stats | — |
+| /guides/golden-gate-bosses-guide | 520 | 18 | 3.46% | 4.6 | 1.49% | 2.32 | echoes of aincrad golden gates | — |
+| /guides/sword-skills | 510 | 6 | 1.18% | 9.2 | 1.49% | 0.79 | skillatt sword blade | — |
+| /guides/rapier-build | 508 | 7 | 1.38% | 9.7 | 1.49% | 0.92 | echoes of aincrad rapier build | — |
+| /guides/gear-farming-guide | 469 | 6 | 1.28% | 9.2 | 1.49% | 0.86 | aincrad gear | — |
+| /guides/greatsword-build | 429 | 16 | 3.73% | 11.1 | — | — | echoes of aincrad greatsword build | 样本不足 |
+| /guides/shield-build | 354 | 6 | 1.69% | 9.8 | 1.49% | 1.14 | shield build | — |
+| /guides/elemental-damage-guide | 262 | 1 | 0.38% | 13.8 | — | — | elemental damage | 样本不足 |
+| /guides | 180 | 4 | 2.22% | 9.7 | 1.49% | 1.49 | aincrad | — |
+| /guides/legendary-weapons | 168 | 8 | 4.76% | 5.6 | 1.49% | 3.19 | — | — |
+| /guides/status-effects-guide | 144 | 1 | 0.69% | 8.3 | 1.49% | 0.47 | — | 改 title/description |
+| /guides/solo-play-guide | 134 | 2 | 1.49% | 5.7 | 1.49% | 1.00 | can you play solo | — |
+| /guides/consumables-items-chart | 106 | 1 | 0.94% | 9.1 | 1.49% | 0.63 | energy potion aac | — |
 

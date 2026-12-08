@@ -10,7 +10,7 @@
 
 | query | 曝光 | 点击 | CTR | 平均排名 | 建议页型 | 现有最接近的页 | 判定 |
 |---|---|---|---|---|---|---|---|
-| the relic first guardian character creation | 16 | 0 | 0.00% | 2.9 | 核心机制 | faq | 观察 |
+| the relic first guardian character creation | 14 | 0 | 0.00% | 2.4 | 核心机制 | faq | 观察 |
 
 共 1 条候选，其中「该写」0 条。
 

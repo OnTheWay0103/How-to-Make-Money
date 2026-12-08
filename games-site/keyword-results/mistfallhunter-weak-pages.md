@@ -9,8 +9,8 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/team-composition-guide | 386 | 4 | 1.04% | 8.4 | — | — | mistfall hunter duos | 样本不足 |
-| /guides/economy-guide | 144 | 0 | 0.00% | 12.3 | 0.00% | — | auction house | — |
-| /guides/weapons-guide | 143 | 0 | 0.00% | 16.6 | 0.00% | — | mistfall hunter wiki | — |
-| /guides/sorcerer-build-guide | 131 | 0 | 0.00% | 19.5 | 0.00% | — | mistfall sorcerer build | — |
+| /guides/team-composition-guide | 382 | 4 | 1.05% | 8.4 | — | — | mistfall hunter duos | 样本不足 |
+| /guides/weapons-guide | 150 | 0 | 0.00% | 16.7 | 0.00% | — | mistfall hunter wiki | — |
+| /guides/sorcerer-build-guide | 132 | 1 | 0.76% | 19.6 | 0.00% | — | mistfall sorcerer build | — |
+| /guides/economy-guide | 132 | 0 | 0.00% | 13.0 | 0.00% | — | auction house | — |
 

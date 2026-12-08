@@ -9,7 +9,7 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| / | 1029 | 46 | 4.47% | 7.1 | 4.47% | 1.00 | zombie assault resurgence wiki | — |
-| /guides/weapon-mods-and-upgrading | 572 | 23 | 4.02% | 5.1 | 4.47% | 0.90 | zombie assault resurgence mods | — |
-| /tier-list | 108 | 5 | 4.63% | 7.1 | 4.47% | 1.04 | zombie assault resurgence best class | — |
+| / | 931 | 43 | 4.62% | 7.0 | 4.62% | 1.00 | zombie assault resurgence wiki | — |
+| /guides/weapon-mods-and-upgrading | 572 | 23 | 4.02% | 5.1 | 4.62% | 0.87 | zombie assault resurgence mods | — |
+| /tier-list | 108 | 5 | 4.63% | 7.1 | 4.62% | 1.00 | zombie assault resurgence best class | — |
 
