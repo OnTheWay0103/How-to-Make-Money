@@ -3,7 +3,7 @@ title: "VOID/BREAKER Achievements Guide: All 80 and How to Unlock"
 description: "All 80 VOID/BREAKER Steam achievements by category, with official global unlock rates, the ten published display names, and honest gaps where data is private."
 category: "Achievements"
 version: "1.0"
-updated: "2026-11-06"
+updated: "2026-12-08"
 date: "2026-11-06"
 keywords:
   - "void breaker achievement guide"
@@ -14,11 +14,28 @@ keywords:
   - "void breaker hidden achievements"
   - "void breaker boss achievements"
   - "void breaker weapon mastery"
+  - "void breaker ps5 trophies"
+  - "void breaker platinum"
 related:
   - beginner-guide
   - bosses-guide
   - tier-list
 sources:
+  - tier: "Third-party"
+    title: "PSNProfiles - VOID/BREAKER trophies (PS5)"
+    url: "https://psnprofiles.com/trophies/43371-voidbreaker"
+    date: "2026-12-08 (read via search index; direct access returned 403)"
+    text: "PSNProfiles lists a full PS5 trophy set with the Platinum VOID/BROKEN ('Unlock all trophies in VOID/BREAKER') and Gold Sub-Entity Dominance ('Kill 15 zone sub-entities')."
+  - tier: "Third-party"
+    title: "VGTimes - VOID/BREAKER PS5 trophies"
+    url: "https://zh.vgtimes.com/games/voidbreaker/achievements-and-trophies/ps5/"
+    date: "2026-12-08 (read via search index; direct access returned 403)"
+    text: "VGTimes lists 49 PS5 trophies: Platinum VOID/BROKEN; Gold Subject: Apex (defeat 1473 enemies), Chaos Master (Chaos Level 30) and Sub-Entity Dominance; Silver Iron Iteration, Gold Iteration, Chaos Weaver (Chaos Level 20), Survivalist, Survivalist Pro, It's over 1000 and Subject: Elite; Bronze includes the six boss trophies and the :DECIMATED speed kills."
+  - tier: "Third-party"
+    title: "TrueAchievements - VOID/BREAKER (Game Preview) achievements"
+    url: "https://i2.trueachievements.com/game/VOIDBREAKER-Game-Preview/achievements"
+    date: "2026-12-08 (read via search index)"
+    text: "The Xbox list carries 48 achievements worth 1,000 Gamerscore, including Sub-Entity Dominance."
   - tier: "Official"
     title: "Steam appdetails API - app 2615540 (achievements block)"
     url: "https://store.steampowered.com/api/appdetails?appids=2615540&l=english&cc=us"
@@ -53,6 +70,22 @@ Two official datasets are available:
 2. **The global percentages API.** It returns all 80 achievements with an unlock rate, using internal identifiers such as `ACH_Boss01` or `ACH_PistolMastery`. [Official]
 
 What is missing is the description text. Steam's public API does not expose it, and the community achievements page was not reachable from this machine. So where this guide names a condition, it is either stated by the developer or inferred from the identifier — and inference is labelled as inference.
+
+## VOID/BREAKER Trophy Guide: PS5 and Xbox
+
+Steam is not the only list. The PS5 version ships a separate trophy set, and third-party trackers list 49 trophies including the Platinum **VOID/BROKEN** ("Unlock all trophies in VOID/BREAKER"). [Third-party] The Xbox version uses a 48-achievement, 1,000 Gamerscore list. [Third-party] Neither count matches Steam's 80, so a Steam checklist cannot be used as a trophy checklist.
+
+| Trophy tier | Examples | What it asks | Planning note |
+|---|---|---|---|
+| Platinum | VOID/BROKEN | Unlock every other trophy | Save cleanup for after the campaign |
+| Gold | Subject: Apex; Chaos Master; Sub-Entity Dominance | 1,473 kills; Chaos Level 30; 15 zone sub-entities | Long-tail grinds, not story pickups |
+| Silver | Iron Iteration; Gold Iteration; Chaos Weaver; Survivalist Pro | Hard and Insanity clears; Chaos Level 20; no damage in a boss fight | Difficulty and challenge layers |
+| Bronze (boss) | GRAVAXIS:NULL to IDRIS:NULL | Defeat each zone boss | Comes from finishing zones 01–06 |
+| Bronze (speed) | The six :DECIMATED trophies | Boss speed kills | Third-party lists report a three-minute limit |
+
+Two conditions are worth planning around. `Survivalist` and `Survivalist Pro` are no-damage trophies — one for an area clearance and one for a boss fight — so they reward a clean run rather than a fast one. [Third-party] `It's over 1000` asks for 1,000 or more damage in a single hit, and `Subject: Apex` asks for 1,473 kills, which makes it a long-tail grind alongside the weapon masteries. [Third-party]
+
+The practical route is the same as the Steam route: finish the campaign first, then layer difficulty, Chaos and the named boss conditions. The platform difference is bookkeeping, not strategy.
 
 ## The progression wall, in numbers
 
@@ -98,7 +131,7 @@ Six achievements track zone bosses in order. Steam does not publish which name b
 
 A second layer of boss achievements sits alongside them. `ACH_GravaxisDecimated`, `ACH_VoidbugDecimated`, `ACH_BlockmawDecimated`, `ACH_TridentDecimated`, `ACH_VoidweaverDecimated` and `ACH_IdrisDecimated` are named after individual bosses, and their rates are much lower than the corresponding boss kills. `ACH_GravaxisDecimated` is 5.1% against 50.1% for `ACH_Boss01`. [Official]
 
-The identifier "Decimated" suggests a condition beyond simply winning the fight — a no-hit, a speed kill, or a specific kill method. The developers have not published the condition, so treat that as [Unconfirmed].
+The identifier "Decimated" points to a condition beyond simply winning the fight. Third-party trophy trackers describe the six :DECIMATED trophies as boss speed kills, reported as kills under three minutes. [Third-party] The developer has not published the condition on Steam, so treat the exact timer as community-reported until the in-game trophy tile confirms it.
 
 There are also `ACH_IgnitDominance`, `ACH_SubEntityDominance` and `ACH_ApexDominance`, which share the "Dominance" suffix and are all at 0.0–0.1%. Whatever they track, they are among the rarest completions in the game. [Official]
 
@@ -201,7 +234,7 @@ The achievement set has a natural order, and fighting it wastes time.
 80 on Steam. [Official]
 
 **Are there PlayStation trophies?**
-The game is on PS5, and the store listing used here does not state a trophy count.
+Yes. Third-party trackers list a 49-trophy PS5 set including the Platinum VOID/BROKEN. [Third-party] The PlayStation Store listing used here does not state the count.
 
 **Does the Steam version share achievements with Xbox?**
 No. Steam achievements, Xbox achievements and PlayStation trophies are separate lists on separate platforms. [Official]

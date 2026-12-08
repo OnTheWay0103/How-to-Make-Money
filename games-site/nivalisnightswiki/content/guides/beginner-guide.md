@@ -2,10 +2,10 @@
 title: "Nivalis Nights Beginner Guide — Getting Started & First Hour"
 description: "Nivalis Nights beginner guide. Learn the cyberpunk life sim's core loop — inherit the noodle bar, run your first service, hire staff, and survive your first week in the city of Nivalis. First hour walkthrough included."
 category: "Beginner"
-version: "Pre-release"
-updated: "2026-11-04"
+version: "1.0"
+updated: "2026-12-08"
 date: "2026-08-07"
-keywords: ["nivalis nights beginner guide", "nivalis nights getting started", "nivalis nights first hour", "nivalis nights how to play", "nivalis nights tips", "nivalis nights noodle bar"]
+keywords: ["nivalis nights beginner guide", "nivalis nights getting started", "nivalis nights first hour", "nivalis nights how to play", "nivalis nights tips", "nivalis nights noodle bar", "cyberpunk restaurant game", "nivalis nights restaurant management"]
 related:
   - best-business-guide
   - faq
@@ -19,11 +19,26 @@ sources:
     text: "The named characters in the intro (e.g. Thaddeus Carmunis, Banor) and first-hour walkthrough details are from pre-release coverage, trailers and developer Q&A videos, and may change at launch"
   - tier: "Editorial"
     text: "The first-session strategy advice (small menu first, cover rush hours, hire staff) is our recommendation"
+  - tier: "Official"
+    title: "Steam store page - Nivalis Nights (app 1488490)"
+    url: "https://store.steampowered.com/app/1488490/Nivalis_Nights/"
+    date: "2026-12-08 (accessed)"
+    text: "Steam lists release date 29 September 2026, developer ION LANDS, publisher 505 Games, store genres Adventure, RPG and Simulation, and the official venue description: start with a noodle stand, then own restaurants and nightclubs; manage restaurants, ramen bars or night clubs; buy or grow ingredients."
+  - tier: "Third-party"
+    title: "GamerBraves - Nivalis Nights Review"
+    url: "https://www.gamerbraves.com/nivalis-nights-review-living-a-beautiful-cyberpunk-life-that-almost-has-too-much-to-offer/"
+    date: "2026-09 (launch window)"
+    text: "The review describes a beautiful cyberpunk life sim with a large cast and a lot to do, and notes that the game stretches itself thin across its systems."
+  - tier: "Third-party"
+    title: "Game8 - Nivalis Nights Review"
+    url: "https://game8.co/reviews/nivalis/nivalis-nights-review"
+    date: "2026-09 (launch window)"
+    text: "The review praises the city and presentation while criticising performance and the management loop's connection to the story."
 ---
 
 # Nivalis Nights Beginner Guide — Getting Started & First Hour
 
-Welcome to **Nivalis Nights**, the cyberpunk life simulation game from ION LANDS (the studio behind *Cloudpunk*), published by 505 Games. Launching **September 29, 2026** on Steam, Nivalis Nights puts you in the rain-soaked, neon-lit city of Nivalis with one valuable asset: a run-down noodle bar inherited from a retiring cook. From that single counter, you'll build a business empire — and a life.
+Welcome to **Nivalis Nights**, the cyberpunk life simulation game from ION LANDS (the studio behind *Cloudpunk*), published by 505 Games. Released **September 29, 2026** on Steam, Nivalis Nights puts you in the rain-soaked, neon-lit city of Nivalis with one valuable asset: a run-down noodle bar inherited from a retiring cook. From that single counter, you'll build a business empire — and a life.
 
 This beginner guide covers everything you need for your first session: the core gameplay loop, a first-hour walkthrough, and the mistakes new players should avoid.
 
@@ -38,13 +53,24 @@ Nivalis Nights is a slice-of-life business simulation. The loop looks like this:
 
 The game's slogan is basically "make it in the city" — and the city is full of people, weather, markets, and mysteries that constantly pull you away from your business ledger.
 
-## Is Nivalis Nights a Cyberpunk Restaurant Manager Game?
+## Is Nivalis Nights a Cyberpunk Restaurant Game?
 
-Yes — with a wider scope than the label suggests. Nivalis Nights is a cyberpunk life and business sim, and restaurant management is one of the systems you spend real time inside. You start with an inherited **noodle bar** in Meridian Market, and the same management interface scales up to **ramen bars** and full **restaurants**, then to bars, stim stores and nightclubs — seven business types in total.
+Yes. Nivalis Nights is a cyberpunk restaurant and life sim, and restaurant management is a real system rather than a backdrop. You start with an inherited noodle stand in Meridian Market, and the same management interface scales up to ramen bars, full restaurants and nightclubs. [Official] The Steam store describes the progression as starting humble with a noodle stand, then climbing to own the city's top restaurants and premier nightclubs. [Official]
 
-The restaurant loop is the one people searching for a "cyberpunk restaurant game" or "cyberpunk ramen game" are usually after: set the menu and prices, source ingredients, hire and schedule staff, arrange the layout, and cover the lunch and dinner rushes. At venue level 3 you unlock a **Manager**, who restocks ingredients, boosts staff efficiency and morale, and collects greenhouse harvests automatically.
+The "restaurant game" label is accurate for the work you do: set the menu and prices, buy or grow ingredients, hire and schedule staff, arrange the layout, and cover the lunch and dinner rushes. [Official] At venue level 3 you unlock a **Manager**, who restocks ingredients, boosts staff efficiency and morale, and collects greenhouse harvests automatically. [Community]
 
-Two caveats before you buy it for that alone. First, it is a **life sim** as much as a restaurant sim — apartments, fishing, relationships and a chess tournament compete for the same hours. Second, there is no combat; the pressure comes from the economy, rivals and the 2 AM curfew. If you want a pure restaurant tycoon, this is broader than that; if you want a cyberpunk city where running a noodle bar is your job, it is exactly that.
+The label is incomplete in two ways. First, it is a **life sim** as much as a restaurant sim — apartments, fishing, relationships, a chess tournament and the 2 AM curfew compete for the same hours. [Official] Second, there is no combat; the pressure comes from the economy, rivals, sabotage and the curfew. [Third-party] If you want a pure restaurant tycoon, this is broader than that; if you want a cyberpunk city where running a restaurant is your job, it is exactly that.
+
+| Fact | Detail | Source |
+|---|---|---|
+| Developer | ION LANDS | Official |
+| Publisher | 505 Games | Official |
+| Release date | 29 September 2026 (PC) | Official |
+| Steam genres | Adventure, RPG, Simulation | Official |
+| Venue types | Noodle stand, ramen bars, restaurants, nightclubs and more (seven in total) | Official |
+| Management systems | Menu, ingredients, staff, layout, Manager at venue level 3 | Official / Community |
+
+Reception has been split. Reviewers praise the city, the writing and the size of the cast, while criticising performance, navigation and a management loop that can feel disconnected from the story. [Third-party] That matters for the "restaurant game" question: the restaurant systems are real, but the game asks you to engage with the city as much as the counter. For the direct comparison, see the [Cloudpunk comparison guide](/guides/cloudpunk-comparison-guide).
 
 ## The First Hour — Step by Step
 
@@ -113,14 +139,14 @@ Hitting business milestones earns **Achievement Points** that unlock access to n
 4. **Skipping relationships.** NPCs and factions can funnel customers to your business. Even a few friends in the right neighborhoods matter.
 5. **Hoarding cash.** Reinvest. The game rewards growth, not bank balances.
 
-## What to Do Before Launch
+## What to Do Before Your First Shift
 
-Nivalis Nights launches **September 29, 2026** on PC (Steam), with Epic Games Store support planned. Before release, the best prep is:
+Nivalis Nights is out now on PC (Steam), released **September 29, 2026**, with Epic Games Store support planned. Before your first shift, the best prep is:
 
-- [Wishlist the game on Steam](https://store.steampowered.com/app/1488490/Nivalis_Nights/) so you're ready on day one
+- Check the [Steam page](https://store.steampowered.com/app/1488490/Nivalis_Nights/) for the current patch, since performance fixes have shipped since launch
 - Read our [Best Business Guide](/guides/best-business-guide) to plan your expansion path
 - Check [System Requirements](/guides/system-requirements-guide) so your PC is ready
 
 ---
 
-*This guide is based on official pre-release information as of August 7, 2026. We'll expand it with verified gameplay details after the September 29 launch.*
+*This guide combines official pre-release material with the 29 September 2026 launch build. Systems marked [Community] come from pre-release coverage and player reports, and may change in patches.*

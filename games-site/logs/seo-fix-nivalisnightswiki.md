@@ -1,7 +1,7 @@
-# SEO 修复清单 — 2026-11-03
+# SEO 修复清单 — 2026-12-08
 
 站点：nivalisnightswiki　模式：本地 + 线上
-ERROR 0 / WARN 68
+ERROR 0 / WARN 66
 
 ## ERROR（必须修）
 
@@ -14,11 +14,9 @@ ERROR 0 / WARN 68
 | S-CANONICAL-STATIC | nivalisnightswiki/lib/metadata.ts | canonical 只在攻略页生成，静态页（/, /faq, /guides …）没有 canonical（已知缺口，暂不处理） |
 | P-TITLE-LEN | nivalisnightswiki/content/guides/apartment-customization-guide.md | title 89 字符（口径 40–60） |
 | P-DESC-LEN | nivalisnightswiki/content/guides/apartment-customization-guide.md | description 192 字符（口径 140–160） |
-| P-WORDS | nivalisnightswiki/content/guides/apartment-customization-guide.md | 735 词，低于项目口径 1200 |
+| P-WORDS | nivalisnightswiki/content/guides/apartment-customization-guide.md | 930 词，低于项目口径 1200 |
 | P-INTERNAL | nivalisnightswiki/content/guides/apartment-customization-guide.md | 站内攻略链接 1 条（建议 ≥3） |
 | P-DESC-LEN | nivalisnightswiki/content/guides/beginner-guide.md | description 218 字符（口径 140–160） |
-| P-WORDS | nivalisnightswiki/content/guides/beginner-guide.md | 932 词，低于项目口径 1200 |
-| P-INTERNAL | nivalisnightswiki/content/guides/beginner-guide.md | 站内攻略链接 2 条（建议 ≥3） |
 | P-TITLE-LEN | nivalisnightswiki/content/guides/best-business-guide.md | title 81 字符（口径 40–60） |
 | P-DESC-LEN | nivalisnightswiki/content/guides/best-business-guide.md | description 279 字符（口径 140–160） |
 | P-TITLE-LEN | nivalisnightswiki/content/guides/character-customization-guide.md | title 78 字符（口径 40–60） |

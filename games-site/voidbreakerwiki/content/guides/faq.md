@@ -3,7 +3,7 @@ title: "VOID/BREAKER FAQ: Platforms, Price, Demo and Game Pass"
 description: "VOID/BREAKER answered from official sources: PS5 and Xbox versions, release date, price history, the removed demo, Steam Deck status and Game Pass."
 category: "FAQ"
 version: "1.0"
-updated: "2026-11-06"
+updated: "2026-12-08"
 date: "2026-11-06"
 keywords:
   - "void breaker ps5"
@@ -139,6 +139,22 @@ The Game Pass listing is live alongside the 4 November 2026 release. The store p
 **Do I need Game Pass Ultimate for cloud play?**
 The Xbox listing includes Xbox Cloud Gaming as a playable platform, and cloud gaming is an Ultimate feature. The listing itself does not spell out the tier requirement for cloud play.
 
+## Is VOID/BREAKER multiplayer?
+
+No. VOID/BREAKER is a single-player game on every platform it ships on. There is no co-op campaign, no online mode, no PvP and no crossplay, because there is no multiplayer component to connect. [Official]
+
+| Platform | What the store listing says | Multiplayer |
+|---|---|---|
+| Steam | Single-player | None |
+| PlayStation 5 | One player | None |
+| Xbox Series X\|S | Single player | None |
+| Epic Games Store | Single-player listing | None |
+| Crossplay | Not applicable | No multiplayer to connect |
+
+The confusion usually comes from the roguelite structure. Runs are built around weapon chassis, mods and permanent unlocks, which looks like the loadout screen of a co-op shooter, but every run is solo. [Official] There is no lobby to join and no second player slot.
+
+The same applies to the platform features. Steam Cloud, Xbox cloud saves and PlayStation trophies are single-account features, not shared progress. [Official] If you want to play with a friend, this is not the game for it.
+
 ## Steam Deck and PC requirements
 
 **Does VOID/BREAKER run on Steam Deck?**
@@ -160,9 +176,6 @@ Yes. Ultrawide support was added in the Chaos Terminal update and improved again
 No. No store listing mentions VR.
 
 ## Content and progression
-
-**Is VOID/BREAKER multiplayer?**
-No. Steam lists Single-player, the PlayStation Store lists one player, and the Xbox Store lists single player. [Official]
 
 **How long is the game?**
 The developers have not published a completion time or a run length. Any specific hour count you see elsewhere is unverified.

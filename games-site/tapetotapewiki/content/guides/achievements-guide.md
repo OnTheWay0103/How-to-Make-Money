@@ -7,9 +7,11 @@ keywords:
   - "tape to tape 100 percent"
   - "tape to tape completionist"
   - "tape to tape steam achievements"
+  - "tape to tape benchwarmers"
+  - "tape to tape benchwarmer quests"
 category: "Completion"
 version: "1.0"
-updated: "2026-11-07"
+updated: "2026-12-08"
 related:
   - unlock-guide
   - squads-guide
@@ -21,6 +23,10 @@ sources:
     text: "Tape To Tape 1.0 OUT NOW!, Excellent Rectangle, Steam announcement, 2026-10-23 — campaign structure, squads, unlocks and Nightmare difficulty."
   - tier: "Community"
     text: "DQ7 Reimagined, Tape to Tape Walkthrough: All 3 Acts and Final Boss, accessed 2026-11-07 — 108 achievements and eight Benchwarmer quests."
+  - tier: "Community"
+    text: "DQ7 Reimagined, Tape to Tape Benchwarmer Quests: Best Builds for All 8, updated 2026-11-11 — the eight single-run quest requirements and recommended builds; also notes that recruiting a Benchwarmer is not the same as finishing that player's quest."
+  - tier: "Community"
+    text: "Tape to Tape fan guide site (tapetotape.sbs), Tape to Tape Benchwarmer Quests: Eight Goals Explained, accessed 2026-12-08 — a second account of the eight Benchwarmer objectives; requires a squad with open bench space to bring Benchwarmers on a run."
 ---
 
 # Tape to Tape Achievements Guide — All 108 and How to Plan Them
@@ -70,9 +76,24 @@ The achievement set is best worked through in layers.
 
 ## Benchwarmer quests and achievements
 
-Community guides report eight Benchwarmer quests in addition to the 108 achievements. Quests are separate from achievements, but they interact: a quest completed during a run is progress on a Benchwarmer, and some achievements may require quest completion.
+Benchwarmers are the extra players who travel with your squad when it has bench space. In 1.0 they are recruited through the challenge-based unlock system, not bought with a currency: the Unlockables menu lists each Benchwarmer, its requirement and its progress. [Official][Community] Recruiting one is not the same as finishing that player's quest.
 
-The practical point is that a Benchwarmer you never use is a missed opportunity. If your squad has bench space, fill it. If your squad does not, that is a restriction worth knowing before you plan a completion run.
+Community guides document eight Benchwarmer quests. Each quest is a single-run objective; totals accumulated across separate runs do not count. [Community] Completing all eight is tied to the **Peak Performance** achievement. [Community]
+
+| Benchwarmer | Quest requirement (single run) | Practical approach |
+|---|---|---|
+| Buster Brewster | Use an ability 100 times | Take a low-cooldown ability such as Gas or Dash and start counting from match one |
+| Freddy Kovalski | Score 20 goals | Play him at center and feed him one-timers |
+| Mark Bench | Play every game, never bench him, and win the run | Check the lineup before every match and heal rather than bench him |
+| Maurice Cassoulet | Get 200 knockouts | Violence Squad plus chain-knockout and checking effects |
+| Stu Stumple | Have four injuries at the same time | Use the Infirmary exchange or let a teammate hit him with Prod until four overlap |
+| Boring Dude | Hold eight Talents at the same time | Start with Comfy Cushion, then add talent-generating relics and transfers |
+| Ricky Kirby | Shoot with at least 100% Critical Chance | Stack Stix, Glass Cannon and Game Seven Glasses, then shoot in the final 20 seconds |
+| Sally Poppins | Score 10 Enraged goals | Build reliable Enrage triggers and confirm the status before shooting |
+
+The table is community documentation, not a developer list, so treat the exact counters as the numbers players have tested. [Community] The structure is what matters: each quest asks for one run built around a single condition, so plan the squad, relics and talents before you start rather than hoping the condition happens.
+
+A Benchwarmer you never use is a missed opportunity. If your squad has bench space, fill it; if it does not, that restriction is worth knowing before you plan a completion run. The [squads guide](/guides/squads-guide) covers which squads open bench slots, and the [unlock guide](/guides/unlock-guide) covers the challenge system that recruits them.
 
 ## The completionist's run structure
 

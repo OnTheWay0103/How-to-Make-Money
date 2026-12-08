@@ -7,9 +7,11 @@ keywords:
   - "tape to tape talents"
   - "tape to tape abilities"
   - "tape to tape tier list"
+  - "tape to tape tips and tricks"
+  - "tape to tape tips"
 category: "Tier List"
 version: "1.0"
-updated: "2026-11-07"
+updated: "2026-12-08"
 related:
   - squads-guide
   - relics-and-powerups
@@ -23,6 +25,8 @@ sources:
     text: "GameTruth, Tape to Tape 1.0 Beginner Guide: Passing and Squads, published 2026-10-26, updated 2026-11-06 — talent, relic and ability examples."
   - tier: "Community"
     text: "Superstar Reviews, Tape to Tape Beginner Tips, 2026-11-04 — power-up stacking advice."
+  - tier: "Community"
+    text: "Tape to Tape fan guide site (tapetotape.sbs), Practice the one-timer in Tape to Tape 1.0, accessed 2026-12-08 — hold the shoot action to wind up the receiver and release as the puck arrives; move the puck side to side to cut the goalie's reaction time."
   - tier: "Community"
     text: "Speedrun.com Tape to Tape forum, Tip, Tricks thread — cited as a lead only; the page was not readable on 2026-11-07."
 ---
@@ -103,6 +107,31 @@ The No. 1 Fan gives one skater a new talent. The decision is about role, not raw
 A common mistake is giving Dash to a player who never carries the puck. The talent is strong, but not on that skater. Role fit beats tier.
 
 A second mistake is ignoring the squad's rules when assigning a talent. If your squad removes the wrist shot, a talent that only improves wrist shots does nothing. If your squad removes bodychecks, a checking talent does nothing. Read the squad description before you spend the stop, not after.
+
+## Tape to Tape Tips and Tricks
+
+These are the tips that change talent decisions, not a general beginner walkthrough. All of them assume the 1.0 build. The 1.0 announcement says relics and power-ups were reworked and rebalanced, and community guides report the old rubber currency is gone, so Early Access advice about farming currency no longer applies. [Official][Community]
+
+1. **Do the tutorial once.** It teaches aiming at specific spots on the net and how to wind up a power shot, which are the two inputs most scoring talents multiply. [Community]
+2. **Choose the squad before the talent.** Squads rewrite the rules: the Slapshot Squad removes the wrist shot entirely, and Modern adds offsides and manual pokechecks. [Community] A talent that improves a removed action is dead weight, however high it ranks.
+3. **Build the one-timer, then talent it.** Carry the puck down one side, wait for the goalie to square up, pass across and shoot immediately. [Community] That pattern is why passing talents such as Power Transfer rank above raw shooting talents.
+4. **Route the map for talent pieces.** The No. 1 Fan grants a talent, the Blademaster handles upgrades, the Coach's Corner gives a relic and the Training Center raises attributes. [Community] Plan the route around the piece your team is missing.
+5. **Stack power-ups around one theme.** Five power-ups that reinforce the same plan beat ten scattered picks. [Community] A talent that supports that theme is worth more than a higher-tier talent that fights it.
+6. **Use bodychecks to remove the opponent's best player.** Bodychecks knock players off the puck and out of the play. [Community] A checking talent is a defensive tool, not a scoring one.
+7. **Fill the bench.** Benchwarmers travel only when the squad has bench space, and injuries make the extra body valuable. [Community] A full bench is insurance, not a luxury.
+8. **Do not copy a pre-1.0 tier list.** The 1.0 announcement says relics and power-ups were reworked and rebalanced. [Official] Rankings written before October 2026 describe a different build.
+
+### Which tip applies to your current run
+
+| If you are... | Do this first | Why it matters for talents |
+|---|---|---|
+| Starting a fresh save | Tutorial, then Rookie or Pro | You learn the inputs the talents modify |
+| On a squad that removes an action | Check the squad rules | A talent for a removed action does nothing |
+| Facing a goalie who squares up | Set up the one-timer | Passing talents gain value |
+| Carrying injuries or down a player | Fill the bench | Benchwarmers are insurance, not decoration |
+| About to enter a boss | Check talent-to-role fit | Move the role, not the tier |
+
+The [beginner guide](/guides/beginner-guide) covers the run structure these tips assume, and the [relics and power-ups guide](/guides/relics-and-powerups) covers the team-wide layer.
 
 ## Talents before the first boss
 
