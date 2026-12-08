@@ -497,7 +497,9 @@ function main() {
     state.sites = state.sites || {};
     for (const s of analyzed) {
       state.sites[s.site] = {
-        lastProcessed: DATE,
+        /* 2026-12-08 起存完整时间：一天多轮时同一天内也能区分先后，
+           否则同一天处理过的站 lastProcessed 相同，排序退化成按 PV，低 PV 站会饿死。 */
+        lastProcessed: new Date().toISOString(),
         lastTasks: s.tasks.length,
         lastGscStatus: s.gscStatus,
       };
