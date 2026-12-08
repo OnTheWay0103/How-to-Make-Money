@@ -6,12 +6,12 @@
 #   1. 拉全部站 GSC（logs/gsc-raw.json）
 #   2. 生成缺口词 / 弱页报告
 #   3. 按天轮转一批站点，跑谷歌下拉，生成补页队列
-#   4. 可选：调用 Claude 按队列补页/补节并部署（MAINTENANCE_WRITE=1）
+#   4. 调用 Claude 按队列补页/补节并部署（默认开启；MAINTENANCE_WRITE=0 可关）
 #   5. 提交并推送报告与队列
 #
 # 用法：
-#   ./daily-maintenance.sh                 # 只产出队列/报告（默认）
-#   MAINTENANCE_WRITE=1 ./daily-maintenance.sh   # 同时补页（最多 3 条）
+#   ./daily-maintenance.sh                       # 生成队列并直接补页（默认）
+#   MAINTENANCE_WRITE=0 ./daily-maintenance.sh   # 只产出队列/报告，不写页
 #   MAINTENANCE_BATCH=20 ./daily-maintenance.sh  # 本批站点数
 #
 # 定时：launchd com.games-site.maintenance，每天 07:30
@@ -28,7 +28,7 @@ LOG_FILE="$LOG_DIR/$(date +%Y-%m-%d_%H%M%S).log"
 LOCK_DIR="$LOG_DIR/.maintenance.lock"
 
 MAINTENANCE_BATCH="${MAINTENANCE_BATCH:-12}"
-MAINTENANCE_WRITE="${MAINTENANCE_WRITE:-0}"
+MAINTENANCE_WRITE="${MAINTENANCE_WRITE:-1}"
 
 mkdir -p "$LOG_DIR"
 find "$LOG_DIR" -name "*.log" -mtime +30 -delete 2>/dev/null || true
@@ -163,7 +163,7 @@ if [[ "$MAINTENANCE_WRITE" == "1" ]]; then
     elif ! command -v claude >/dev/null 2>&1; then
         log "claude 命令不可用，跳过补页阶段"
     else
-        log "运行补页 Agent（最多 3 条）..."
+        log "运行补页 Agent（最多 5 条，需非文字元素）..."
         export CLAUDE_CODE_PRINT_BG_WAIT_CEILING_MS=0
         set +e
         claude -p "$(cat docs/维护补页-Prompt.md)" \

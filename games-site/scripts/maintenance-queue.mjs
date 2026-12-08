@@ -28,7 +28,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { coversTokens, gameNameOf, indexSitePages, siteNameOf, tokensOf } from './lib/site-pages.mjs';
-import { ledgerHostOfDir } from './lib/month-ledger.mjs';
+import { ledgerHostOfDir, resolveLedgerTable, lark, cellScalar } from './lib/month-ledger.mjs';
 
 const REPO = path.resolve(import.meta.dirname, '..');
 const RAW_FILE = path.join(REPO, 'logs', 'gsc-raw.json');
@@ -51,6 +51,13 @@ const PRINT_BATCH = args.includes('--print-batch');
 const DRY_RUN = args.includes('--dry-run');
 const DATE = opt('--date') || localDate();
 const MIN_IMPRESSIONS = Math.max(1, Number(opt('--min-impressions')) || 15);
+/* 2026-12-08 起：只维护「有量且还在维护」的老站。
+   PV 取台账(自动化)的 PV(30d)，状态取生命周期状态；加码/维持都算在维护。
+   观察中/不再维护不投入；PV≤100 的低量站也不投入（避免把产能花在没量的站）。 */
+const MIN_PV = Math.max(0, Number(opt('--min-pv')) || 100);
+const MAINTAIN_STATUSES = new Set(
+  String(opt('--status') || '加码,维持').split(',').map((x) => x.trim()).filter(Boolean),
+);
 const MAX_AUTOCOMPLETE_SEEDS = Math.max(1, Number(opt('--max-seeds')) || 6);
 
 /* ─── 基础工具 ─────────────────────────────────────────────────── */
@@ -99,19 +106,58 @@ function listSites() {
     .sort();
 }
 
-function pickBatch(sites, state, gscByHost) {
-  if (ONLY_SITE) return sites.includes(ONLY_SITE) ? [ONLY_SITE] : [];
-  const scoreOf = (site) => {
-    const host = ledgerHostOfDir(site);
-    const g = gscByHost.get(host);
-    return Number(g?.totals?.impressions) || 0;
-  };
-  return [...sites]
+/* 台账(自动化) 提供 PV(30d) 与生命周期状态；读不到就报不可判定，不猜。 */
+function readLedger() {
+  const table = resolveLedgerTable({ cwd: REPO });
+  const data = lark(
+    ['base', '+record-list', '--base-token', 'Zl7cb6Bz9ajsPdsQRbRci1QZnkg',
+      '--table-id', table.id, '--format', 'json', '--limit', '200', '--offset', '0'],
+    { cwd: REPO },
+  );
+  const fields = data.fields ?? [];
+  const byHost = new Map();
+  for (const cells of data.data ?? []) {
+    const row = {};
+    fields.forEach((name, c) => {
+      const v = cellScalar(cells[c]);
+      row[name] = v == null ? '' : String(v);
+    });
+    const host = String(row['站点'] ?? '').trim().toLowerCase();
+    if (host) byHost.set(host, row);
+  }
+  return { table, byHost };
+}
+
+function pvOf(row) {
+  const raw = String(row?.['PV(30d)'] ?? '').replace(/,/g, '').trim();
+  const n = Number(raw);
+  return Number.isFinite(n) ? n : null;
+}
+
+function maintainEligible(sites, ledger) {
+  const eligible = [];
+  const excluded = { noRow: 0, lowPv: 0, status: 0, noPv: 0 };
+  for (const site of sites) {
+    const row = ledger.byHost.get(ledgerHostOfDir(site));
+    if (!row) { excluded.noRow++; continue; }
+    const pv = pvOf(row);
+    if (pv == null) { excluded.noPv++; continue; }
+    if (pv <= MIN_PV) { excluded.lowPv++; continue; }
+    const status = String(row['生命周期状态'] ?? '').trim();
+    if (!MAINTAIN_STATUSES.has(status)) { excluded.status++; continue; }
+    eligible.push({ site, pv, status });
+  }
+  return { eligible, excluded };
+}
+
+function pickBatch(eligible, state) {
+  if (ONLY_SITE) return eligible.filter((e) => e.site === ONLY_SITE);
+  return [...eligible]
     .sort((a, b) => {
-      const la = state.sites?.[a]?.lastProcessed || '';
-      const lb = state.sites?.[b]?.lastProcessed || '';
+      const la = state.sites?.[a.site]?.lastProcessed || '';
+      const lb = state.sites?.[b.site]?.lastProcessed || '';
       if (la !== lb) return la < lb ? -1 : 1; // 最久没处理的优先
-      return scoreOf(b) - scoreOf(a); // 同一天没处理过，曝光高的优先
+      return b.pv - a.pv; // 同一天没处理过，PV 高的优先
     })
     .slice(0, BATCH);
 }
@@ -335,7 +381,7 @@ function renderReport(result) {
   const lines = [];
   lines.push(`# 旧站维护队列 ${date}`);
   lines.push('');
-  lines.push(`- 本批站点：${batch.length} 个（${batch.join(', ')}）`);
+  lines.push(`- 本批站点：${batch.length} 个（${(Array.isArray(batch) ? batch : batch.map((b) => b.site)).join(', ')}）`);
   lines.push(`- 任务总数：${tasks.length}`);
   lines.push(`- GSC 窗口：${result.window?.start || '?'} → ${result.window?.end || '?'}`);
   lines.push(`- 生成时间：${new Date().toISOString()}`);
@@ -352,11 +398,11 @@ function renderReport(result) {
   lines.push('');
   lines.push('## 分站摘要');
   lines.push('');
-  lines.push('| 站点 | 游戏名 | GSC | 曝光 | 页面数 | 缺口 | 下拉数 | 任务数 | 下拉错误 |');
-  lines.push('|---|---|---|---:|---:|---:|---:|---:|---|');
+  lines.push('| 站点 | 游戏名 | PV(30d) | 状态 | GSC | 曝光 | 页面数 | 缺口 | 下拉数 | 任务数 | 下拉错误 |');
+  lines.push('|---|---|---:|---|---|---:|---:|---:|---:|---:|---|');
   for (const s of sites) {
     lines.push(
-      `| ${esc(s.site)} | ${esc(s.gameName || '-')} | ${s.gscStatus} | ${s.gscImpressions} | ${s.pages} | ${s.gaps} | ${s.suggestions} | ${s.tasks.length} | ${s.autocompleteError ? esc(s.autocompleteError) : '-'} |`,
+      `| ${esc(s.site)} | ${esc(s.gameName || '-')} | ${s.pv ?? '-'} | ${s.lifeStatus ?? '-'} | ${s.gscStatus} | ${s.gscImpressions} | ${s.pages} | ${s.gaps} | ${s.suggestions} | ${s.tasks.length} | ${s.autocompleteError ? esc(s.autocompleteError) : '-'} |`,
     );
   }
   lines.push('');
@@ -380,23 +426,51 @@ function main() {
   );
 
   const allSites = listSites();
-  const batch = pickBatch(allSites, state, gscByHost);
-  if (!batch.length) {
-    console.error(`没有可处理的站点（--site ${ONLY_SITE || ''}）`);
+  let ledger;
+  try {
+    ledger = readLedger();
+  } catch (e) {
+    console.error(`✗ 读台账失败，本轮维护不可判定：${e.message}`);
     process.exit(2);
   }
+  const { eligible, excluded } = maintainEligible(allSites, ledger);
+  const batch = pickBatch(eligible, state);
 
   // 供 daily-maintenance.sh 先拉「今天这一批」的 GSC；不分析、不写文件。
   if (PRINT_BATCH) {
-    console.log(batch.join('\n'));
+    console.log(batch.map((b) => b.site).join('\n'));
+    return;
+  }
+
+  if (!batch.length) {
+    const result = {
+      date: DATE,
+      generatedAt: new Date().toISOString(),
+      window: raw.window || null,
+      batch: [],
+      sites: [],
+      tasks: [],
+      filter: { minPv: MIN_PV, statuses: [...MAINTAIN_STATUSES], excluded },
+    };
+    const outDir = path.join(OUT_ROOT, DATE);
+    fs.mkdirSync(outDir, { recursive: true });
+    writeJson(path.join(outDir, 'queue.json'), result);
+    fs.writeFileSync(path.join(outDir, 'report.md'), renderReport(result));
+    console.log(
+      `今日无符合条件的站点（PV>${MIN_PV} 且 生命周期状态 ∈ ${[...MAINTAIN_STATUSES].join('/')}）` +
+        ` ｜ 台账缺行 ${excluded.noRow} / PV 不可判定 ${excluded.noPv} / PV 不足 ${excluded.lowPv} / 状态不符 ${excluded.status}`,
+    );
     return;
   }
 
   const analyzed = [];
-  for (const site of batch) {
-    const host = ledgerHostOfDir(site);
+  for (const b of batch) {
+    const host = ledgerHostOfDir(b.site);
     const gsc = gscByHost.get(host) || null;
-    analyzed.push(analyzeSite(site, gsc, state));
+    const row = analyzeSite(b.site, gsc, state);
+    row.pv = b.pv;
+    row.lifeStatus = b.status;
+    analyzed.push(row);
   }
 
   const tasks = analyzed
@@ -407,9 +481,10 @@ function main() {
     date: DATE,
     generatedAt: new Date().toISOString(),
     window: raw.window || null,
-    batch,
+    batch: batch.map((b) => b.site),
     sites: analyzed,
     tasks,
+    filter: { minPv: MIN_PV, statuses: [...MAINTAIN_STATUSES], excluded },
   };
 
   const outDir = path.join(OUT_ROOT, DATE);
