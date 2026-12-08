@@ -1,6 +1,6 @@
 # Tears of Metal Wiki（tearsofmetalwiki.vercel.app）弱页 — CTR 自参照
 
-- 数据窗口：2026-10-06 → 2026-11-02（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-11-09 → 2026-12-06（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算。
 - 筛选：曝光 ≥ 100；按平均排名分桶（1-3 / 4-10 / 11-20 / 21-50）；桶内少于 3 页一律「样本不足」不判定。
 - 判定：页面 CTR < 同桶中位数 × 0.5 → 改标题；倍数 = 本页 CTR ÷ 同桶中位数。
@@ -9,15 +9,17 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| / | 2540 | 68 | 2.68% | 8.0 | 1.69% | 1.58 | tears of metal | — |
-| /guides/best-builds | 1100 | 29 | 2.64% | 7.6 | 1.69% | 1.56 | tears of metal best build | — |
-| /guides/brienne-build-guide | 733 | 24 | 3.27% | 6.2 | 1.69% | 1.93 | tears of metal brienne build | — |
-| /guides/boss-guide | 564 | 4 | 0.71% | 6.2 | 1.69% | 0.42 | tears of metal banshee | 改 title/description |
-| /guides/heroes-tier-list | 503 | 35 | 6.96% | 6.1 | 1.69% | 4.11 | tears of metal best character | — |
-| /guides/ruadh-build-guide | 458 | 12 | 2.62% | 4.9 | 1.69% | 1.55 | tears of metal ruadh build | — |
-| /tier-list | 354 | 4 | 1.13% | 7.1 | 1.69% | 0.67 | tears of metal wiki | — |
-| /guides/beginner-guide | 271 | 2 | 0.74% | 7.7 | 1.69% | 0.44 | tears of metal guide | 改 title/description |
-| /guides/village-upgrade-guide | 177 | 3 | 1.69% | 5.8 | 1.69% | 1.00 | tears of metal dragonstone | — |
-| /faq | 129 | 0 | 0.00% | 6.2 | 1.69% | 0.00 | tears of metal wiki | 改 title/description |
-| /guides | 129 | 0 | 0.00% | 6.2 | 1.69% | 0.00 | tears of metal wiki | 改 title/description |
+| / | 2102 | 50 | 2.38% | 9.4 | 2.56% | 0.93 | tears of metal | — |
+| /guides/best-builds | 629 | 15 | 2.38% | 9.5 | 2.56% | 0.93 | tears of metal builds | — |
+| /guides/character-unlock-guide | 454 | 15 | 3.30% | 9.3 | 2.56% | 1.29 | tears of metal how to unlock characters | — |
+| /guides/brienne-build-guide | 386 | 14 | 3.63% | 6.3 | 2.56% | 1.41 | tears of metal brienne build | — |
+| /guides/boss-guide | 379 | 7 | 1.85% | 7.2 | 2.56% | 0.72 | tears of metal banshee | — |
+| /guides/ruadh-build-guide | 340 | 13 | 3.82% | 5.4 | 2.56% | 1.49 | tears of metal ruadh | — |
+| /guides/heroes-tier-list | 334 | 20 | 5.99% | 9.6 | 2.56% | 2.34 | tears of metal best character | — |
+| /tier-list | 270 | 4 | 1.48% | 12.0 | — | — | tears of metal wiki | 样本不足 |
+| /guides/beginner-guide | 260 | 1 | 0.38% | 14.0 | — | — | tears of metal wiki | 样本不足 |
+| /guides/multiplayer-connection-fix-guide | 195 | 5 | 2.56% | 5.8 | 2.56% | 1.00 | tears of metal crossplay | — |
+| /guides/equipment-guide | 193 | 13 | 6.74% | 8.6 | 2.56% | 2.63 | tiers of metal | — |
+| /guides/save-system-guide | 160 | 3 | 1.88% | 5.9 | 2.56% | 0.73 | — | — |
+| /guides/village-upgrade-guide | 141 | 3 | 2.13% | 8.0 | 2.56% | 0.83 | — | — |
 

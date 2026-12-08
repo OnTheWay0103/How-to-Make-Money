@@ -1,61 +1,61 @@
 # 旧站维护队列 2026-12-08
 
-- 本批站点：12 个（moonlightpeakswiki, mycopunkwiki, lunariumwiki, mystraliawiki, mistfallhunterwiki, monomoonwiki, mainsequencewiki, minegeonwiki, nekoparasekaiconnectwiki, aminimawiki, groundworksimulatorwiki, lyssawiki）
-- 任务总数：90
+- 本批站点：12 个（spiritvalewiki, themoundwiki, sephiriawiki, waterparksimulatorwiki, nivalisnightswiki, tapetotapewiki, zedzonewiki, voidbreakerwiki, relicfirstguardianwiki, tearsofmetalwiki, zombieassaultresurgencewiki, restorywiki）
+- 任务总数：157
 - GSC 窗口：2026-11-09 → 2026-12-06
-- 生成时间：2026-12-07T23:31:54.323Z
+- 生成时间：2026-12-08T14:02:34.024Z
 
 ## 优先任务 Top 30
 
 | # | 站点 | 类型 | 关键词 | 曝光 | 排名 | 覆盖 | 动作 | 目标页 | 分数 |
 |---|---|---|---|---:|---:|---|---|---|---:|
-| 1 | moonlightpeakswiki | gsc-gap | moonlight peaks dating | 106 | 5.63 | heading | add-section | advanced-guide | 96 |
-| 2 | moonlightpeakswiki | gsc-gap | ludo gifts moonlight peaks | 75 | 8.81 | body | add-section | gift-guide | 90 |
-| 3 | moonlightpeakswiki | gsc-gap | noel moonlight peaks gifts | 60 | 6.07 | body | add-section | gift-guide | 76 |
-| 4 | moonlightpeakswiki | gsc-gap | moonlight peaks pumpkin head gifts | 50 | 8.22 | body | add-section | gift-guide | 60 |
-| 5 | moonlightpeakswiki | autocomplete | moonlight peaks farm layout | - | - | body | add-section | beginner-guide | 45 |
-| 6 | moonlightpeakswiki | autocomplete | moonlight peaks gift guide death | - | - | body | add-section | characters-guide | 45 |
-| 7 | moonlightpeakswiki | autocomplete | moonlight peaks gift guide evan | - | - | body | add-section | gift-guide | 45 |
-| 8 | moonlightpeakswiki | autocomplete | moonlight peaks gift guide ridge | - | - | body | add-section | gift-guide | 45 |
-| 9 | moonlightpeakswiki | autocomplete | moonlight peaks gift guide brook | - | - | body | add-section | gift-guide | 45 |
-| 10 | moonlightpeakswiki | autocomplete | moonlight peaks gift guide rei | - | - | none | new-page | - | 45 |
-| 11 | moonlightpeakswiki | autocomplete | moonlight peaks gift guide pumpkin head | - | - | body | add-section | gift-guide | 45 |
-| 12 | moonlightpeakswiki | autocomplete | moonlight peaks gift guide viktor | - | - | body | add-section | gift-guide | 45 |
-| 13 | moonlightpeakswiki | autocomplete | moonlight peaks gifts list | - | - | heading | add-section | gift-guide | 45 |
-| 14 | moonlightpeakswiki | autocomplete | moonlight peaks romance tier list | - | - | body | add-section | romance-guide | 45 |
-| 15 | moonlightpeakswiki | autocomplete | moonlight peaks fishy soup recipe | - | - | body | add-section | cooking-recipes-guide | 45 |
-| 16 | mycopunkwiki | autocomplete | mycopunk computer code | - | - | none | new-page | - | 45 |
-| 17 | mycopunkwiki | autocomplete | mycopunk codes | - | - | none | new-page | - | 45 |
-| 18 | mycopunkwiki | autocomplete | mycopunk upgrades list | - | - | heading | add-section | beginner-guide | 45 |
-| 19 | mycopunkwiki | autocomplete | mycopunk secret upgrades | - | - | body | add-section | missions-guide | 45 |
-| 20 | lunariumwiki | autocomplete | lunarium moon sign calculator | - | - | none | new-page | - | 45 |
-| 21 | lunariumwiki | autocomplete | lunarium game map | - | - | body | add-section | exploration-guide | 45 |
-| 22 | lunariumwiki | autocomplete | lunarium interactive map | - | - | none | new-page | - | 45 |
-| 23 | lunariumwiki | autocomplete | how long to beat golden sun | - | - | none | new-page | - | 45 |
-| 24 | lunariumwiki | autocomplete | how long to beat dusk | - | - | none | new-page | - | 45 |
-| 25 | lunariumwiki | autocomplete | how long to beat for the king | - | - | body | add-section | boss-guide | 45 |
-| 26 | lunariumwiki | autocomplete | lunarium how to get true ending | - | - | heading | add-section | endings-guide | 45 |
-| 27 | mistfallhunterwiki | autocomplete | mistfall hunter duo tier list | - | - | heading | add-section | boss-guide | 45 |
-| 28 | nekoparasekaiconnectwiki | autocomplete | how much is nekopara | - | - | none | new-page | - | 45 |
-| 29 | nekoparasekaiconnectwiki | autocomplete | nekopara sekai connect tier list jp | - | - | none | new-page | - | 45 |
-| 30 | nekoparasekaiconnectwiki | autocomplete | nekopara sekai connect tier list maker | - | - | none | new-page | - | 45 |
+| 1 | tapetotapewiki | gsc-gap | tape to tape tips and tricks | 85 | 8.36 | body | add-section | talents-tier-list | 102 |
+| 2 | voidbreakerwiki | gsc-gap | is voidbreaker multiplayer | 73 | 6.38 | body | add-section | faq | 91 |
+| 3 | waterparksimulatorwiki | gsc-gap | royal hammer waterpark simulator | 90 | 4.97 | heading | add-section | repair-breakdown-golden-hammer-guide | 83 |
+| 4 | voidbreakerwiki | gsc-gap | void breaker trophy guide | 52 | 5.23 | body | add-section | achievements-guide | 66 |
+| 5 | nivalisnightswiki | gsc-gap | cyberpunk restaurant game | 69 | 7.83 | heading | add-section | beginner-guide | 60 |
+| 6 | tapetotapewiki | gsc-gap | tape to tape benchwarmers | 64 | 6.61 | heading | add-section | achievements-guide | 57 |
+| 7 | zedzonewiki | gsc-gap | zed zone best traits | 44 | 5.41 | body | add-section | zed-zone-best-build | 56 |
+| 8 | restorywiki | gsc-gap | restory robot rerun | 32 | 7.38 | none | new-page | - | 56 |
+| 9 | voidbreakerwiki | gsc-gap | voidbreaker mods | 44 | 6.5 | body | add-section | beginner-guide | 55 |
+| 10 | sephiriawiki | gsc-gap | sephiria planet build | 59 | 7.76 | heading | add-section | combo-system-guide | 51 |
+| 11 | voidbreakerwiki | gsc-gap | void breaker scream trigger | 26 | 4.88 | none | new-page | - | 48 |
+| 12 | voidbreakerwiki | gsc-gap | voidbreaker greed test | 26 | 6.54 | none | new-page | - | 46 |
+| 13 | spiritvalewiki | autocomplete | spiritvale builds scout | - | - | heading | add-section | class-leveling-guide | 45 |
+| 14 | spiritvalewiki | autocomplete | spiritvale build simulator | - | - | none | new-page | - | 45 |
+| 15 | spiritvalewiki | autocomplete | spiritvale build planner | - | - | none | new-page | - | 45 |
+| 16 | spiritvalewiki | autocomplete | how to reset stats in skyrim | - | - | none | new-page | - | 45 |
+| 17 | themoundwiki | autocomplete | is the elder guardian a boss in minecraft | - | - | none | new-page | - | 45 |
+| 18 | sephiriawiki | autocomplete | sephiria builds tier list | - | - | heading | add-section | crossbow-build-guide | 45 |
+| 19 | sephiriawiki | autocomplete | sephiria builds planet | - | - | heading | add-section | combo-system-guide | 45 |
+| 20 | sephiriawiki | autocomplete | sephiria builds korean | - | - | body | add-section | costume-stats-and-character-unlocks-guide | 45 |
+| 21 | sephiriawiki | autocomplete | sephiria build tier list | - | - | heading | add-section | crossbow-build-guide | 45 |
+| 22 | sephiriawiki | autocomplete | sephiria build code | - | - | body | add-section | coop-freeze-recovery-guide | 45 |
+| 23 | sephiriawiki | autocomplete | sephiria build preset | - | - | heading | add-section | inventory-side-bag-guide | 45 |
+| 24 | sephiriawiki | autocomplete | sephiria build planner | - | - | none | new-page | - | 45 |
+| 25 | sephiriawiki | autocomplete | sephiria best planet build | - | - | heading | add-section | combo-system-guide | 45 |
+| 26 | sephiriawiki | autocomplete | best companion build sephiria | - | - | body | add-section | costume-stats-and-character-unlocks-guide | 45 |
+| 27 | sephiriawiki | autocomplete | best guardian build sephiria | - | - | heading | add-section | chapter-guide | 45 |
+| 28 | sephiriawiki | autocomplete | sephiria planet build weapon | - | - | body | add-section | combo-system-guide | 45 |
+| 29 | sephiriawiki | autocomplete | sephiria best weapon for planet build | - | - | body | add-section | combo-system-guide | 45 |
+| 30 | sephiriawiki | autocomplete | sephiria build planete | - | - | none | new-page | - | 45 |
 
 ## 分站摘要
 
-| 站点 | 游戏名 | GSC | 曝光 | 页面数 | 缺口 | 下拉数 | 任务数 | 下拉错误 |
-|---|---|---|---:|---:|---:|---:|---:|---|
-| moonlightpeakswiki | Moonlight Peaks | ok | 35663 | 19 | 53 | 59 | 65 | - |
-| mycopunkwiki | Mycopunk | ok | 6083 | 9 | 2 | 37 | 6 | - |
-| lunariumwiki | Lunarium | ok | 3444 | 21 | 0 | 33 | 9 | - |
-| mystraliawiki | Echoes of Mystralia | ok | 1603 | 31 | 0 | 33 | 0 | - |
-| mistfallhunterwiki | Mistfall Hunter | ok | 1253 | 40 | 0 | 57 | 2 | - |
-| monomoonwiki | MONOMOON | ok | 606 | 8 | 0 | 46 | 2 | - |
-| mainsequencewiki | Main Sequence | ok | 145 | 8 | 0 | 21 | 0 | - |
-| minegeonwiki | MineGeon: Renegades | ok | 111 | 29 | 0 | 12 | 0 | - |
-| nekoparasekaiconnectwiki | Nekopara Sekai Connect | ok | 77 | 7 | 0 | 46 | 6 | - |
-| aminimawiki | Am I Nima | forbidden | 0 | 9 | 0 | 10 | 0 | - |
-| groundworksimulatorwiki | Groundwork Simulator | forbidden | 0 | 9 | 0 | 10 | 0 | - |
-| lyssawiki | LYSSA: Goddess of Rage | no-data | 0 | 9 | 0 | 10 | 0 | - |
+| 站点 | 游戏名 | PV(30d) | 状态 | GSC | 曝光 | 页面数 | 缺口 | 下拉数 | 任务数 | 下拉错误 |
+|---|---|---:|---|---|---:|---:|---:|---:|---:|---|
+| spiritvalewiki | SpiritVale | 893 | 加码 | ok | 7307 | 51 | 3 | 46 | 9 | - |
+| themoundwiki | The Mound: Omen of Cthulhu | 893 | 加码 | ok | 22995 | 45 | 4 | 46 | 6 | - |
+| sephiriawiki | Sephiria | 813 | 加码 | ok | 16283 | 48 | 10 | 51 | 23 | - |
+| waterparksimulatorwiki | Waterpark Simulator | 754 | 加码 | ok | 22028 | 31 | 9 | 34 | 11 | - |
+| nivalisnightswiki | Nivalis Nights | 574 | 加码 | ok | 23202 | 31 | 27 | 38 | 28 | - |
+| tapetotapewiki | Tape to Tape | 496 | 加码 | ok | 9087 | 8 | 12 | 40 | 20 | - |
+| zedzonewiki | ZED ZONE | 476 | 加码 | ok | 9940 | 9 | 5 | 25 | 8 | - |
+| voidbreakerwiki | VOID/BREAKER | 447 | 加码 | ok | 11789 | 7 | 15 | 26 | 20 | - |
+| relicfirstguardianwiki | The Relic: First Guardian | 408 | 加码 | ok | 5502 | 33 | 0 | 37 | 3 | - |
+| tearsofmetalwiki | Tears of Metal | 317 | 加码 | ok | 4836 | 42 | 0 | 51 | 3 | - |
+| zombieassaultresurgencewiki | Zombie Assault: Resurgence | 218 | 加码 | ok | 1720 | 7 | 0 | 24 | 1 | - |
+| restorywiki | ReStory: Chill Electronics Repairs | 216 | 维持 | ok | 6833 | 19 | 3 | 56 | 25 | - |
 
 ## 规则
 

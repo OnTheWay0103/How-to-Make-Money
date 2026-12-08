@@ -1,6 +1,6 @@
 # Nivalis Nights Wiki（nivalisnightswiki.vercel.app）弱页 — CTR 自参照
 
-- 数据窗口：2026-10-06 → 2026-11-02（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-11-09 → 2026-12-06（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算。
 - 筛选：曝光 ≥ 100；按平均排名分桶（1-3 / 4-10 / 11-20 / 21-50）；桶内少于 3 页一律「样本不足」不判定。
 - 判定：页面 CTR < 同桶中位数 × 0.5 → 改标题；倍数 = 本页 CTR ÷ 同桶中位数。
@@ -9,18 +9,24 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/beginner-guide | 5787 | 29 | 0.50% | 7.3 | 1.35% | 0.37 | nivalis nights thaddeus retirement | 改 title/description |
-| /guides | 4062 | 35 | 0.86% | 7.3 | 1.35% | 0.64 | how long to beat nivalis nights | — |
-| /guides/day-night-cycle-guide | 4016 | 71 | 1.77% | 5.1 | 1.35% | 1.31 | nivalis nights rush hours | — |
-| / | 3263 | 32 | 0.98% | 8.3 | 1.35% | 0.72 | nivalis nights | — |
-| /guides/cloudpunk-comparison-guide | 2513 | 12 | 0.48% | 6.2 | 1.35% | 0.35 | how long to beat cloudpunk | 改 title/description |
-| /guides/best-business-guide | 1819 | 28 | 1.54% | 6.3 | 1.35% | 1.14 | nivalis nights how to get more customers | — |
-| /guides/how-long-to-beat-guide | 857 | 16 | 1.87% | 5.3 | 1.35% | 1.38 | nivalis nights how long to beat | — |
-| /guides/hidden-locations-guide | 714 | 15 | 2.10% | 7.0 | 1.35% | 1.55 | nivalis nights hide and seek | — |
-| /guides/greenhouse-guide | 600 | 7 | 1.17% | 7.0 | 1.35% | 0.86 | nivalis nights greenhouse | — |
-| /guides/npc-relationships-guide | 557 | 13 | 2.33% | 7.6 | 1.35% | 1.73 | nivalis nights romance | — |
-| /guides/chess-tournament-guide | 486 | 31 | 6.38% | 4.9 | 1.35% | 4.71 | nivalis nights chess | — |
-| /tier-list | 471 | 19 | 4.03% | 5.9 | 1.35% | 2.98 | nivalis nights money | — |
-| /guides/character-customization-guide | 283 | 0 | 0.00% | 6.4 | 1.35% | 0.00 | play nivalis nights character creator? | 改 title/description |
-| /guides/apartment-customization-guide | 149 | 1 | 0.67% | 7.3 | 1.35% | 0.50 | nivalis nights apartments | 改 title/description |
+| / | 3944 | 27 | 0.68% | 11.1 | 0.68% | 1.00 | nivalis nights | — |
+| /guides | 3495 | 20 | 0.57% | 13.4 | 0.68% | 0.84 | nivalis nights character creation | — |
+| /guides/beginner-guide | 3375 | 14 | 0.41% | 12.9 | 0.68% | 0.61 | nivalis | — |
+| /guides/day-night-cycle-guide | 2858 | 30 | 1.05% | 6.6 | 1.38% | 0.76 | nivalis nights rush hours | — |
+| /guides/cloudpunk-comparison-guide | 2246 | 13 | 0.58% | 6.0 | 1.38% | 0.42 | cloudpunk sequel | 改 title/description |
+| /guides/photo-mode-snapshot-quest-guide | 1661 | 36 | 2.17% | 4.8 | 1.38% | 1.57 | nivalis nights snapshot quest | — |
+| /guides/best-business-guide | 1380 | 20 | 1.45% | 7.7 | 1.38% | 1.05 | nivalis nights best second business | — |
+| /guides/no-customers-venue-empty-guide | 1079 | 35 | 3.24% | 5.9 | 1.38% | 2.34 | nivalis nights honeycomb no customers | — |
+| /guides/cooking-recipes-rotten-food-guide | 1008 | 8 | 0.79% | 7.8 | 1.38% | 0.57 | nivalis nights rotten food | — |
+| /guides/how-long-to-beat-guide | 968 | 8 | 0.83% | 5.9 | 1.38% | 0.60 | nivalis nights how long to beat | — |
+| /guides/apartment-customization-guide | 622 | 8 | 1.29% | 8.3 | 1.38% | 0.93 | nivalis nights apartments | — |
+| /guides/chess-tournament-guide | 602 | 18 | 2.99% | 5.7 | 1.38% | 2.16 | nivalis nights chess tournament | — |
+| /tier-list | 591 | 14 | 2.37% | 8.7 | 1.38% | 1.71 | nivalis nights making money | — |
+| /guides/hidden-locations-guide | 551 | 11 | 2.00% | 11.9 | 0.68% | 2.92 | nivalis nights secrets | — |
+| /guides/save-guide | 515 | 2 | 0.39% | 5.8 | 1.38% | 0.28 | nivalis nights save location | 改 title/description |
+| /guides/npc-relationships-guide | 443 | 7 | 1.58% | 11.2 | 0.68% | 2.31 | nivalis nights romance | — |
+| /guides/fill-venue-inventory-stuck-guide | 303 | 4 | 1.32% | 8.4 | 1.38% | 0.95 | nivalis nights fill venue inventory | — |
+| /guides/thaddeus-retirement-quest-guide | 298 | 17 | 5.70% | 9.1 | 1.38% | 4.12 | nivalis nights retirement party | — |
+| /guides/hide-and-seek-quest-guide | 101 | 8 | 7.92% | 5.6 | 1.38% | 5.72 | nivalis nights hide and seek | — |
+| /faq | 100 | 0 | 0.00% | 30.7 | — | — | is nivalis nights multiplayer | 样本不足 |
 

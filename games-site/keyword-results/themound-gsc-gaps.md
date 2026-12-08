@@ -1,8 +1,8 @@
 # The Mound Wiki（themoundwiki.vercel.app）GSC 缺口词
 
-- 数据窗口：2026-10-06 → 2026-11-02（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-11-09 → 2026-12-06（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
-- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 3 条、已有独立页 27 条、已有专门小节 2 条、只在正文提过 0 条。
+- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 4 条、已有独立页 33 条、已有专门小节 2 条、只在正文提过 5 条。
 
 > GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。
 
@@ -10,11 +10,9 @@
 
 | query | 曝光 | 点击 | CTR | 平均排名 | 建议页型 | 现有最接近的页 | 判定 |
 |---|---|---|---|---|---|---|---|
-| basedmoondog tips | 59 | 0 | 0.00% | 8.0 | guide | beginner-guide | 该写 |
-| the horizon of the mound | 19 | 0 | 0.00% | 7.2 | 核心机制 | beginner-guide | 观察 |
-| the mound interactive map | 19 | 0 | 0.00% | 8.9 | 核心机制 | maps-locations-guide | 观察 |
+| the mound interactive map | 17 | 0 | 0.00% | 8.9 | 核心机制 | maps-locations-guide | 观察 |
 
-共 3 条候选，其中「该写」1 条。
+共 1 条候选，其中「该写」0 条。
 
 ## 只缺小节（已有页在排名，别新开页）
 
@@ -22,5 +20,9 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| （无） | — | — | — |
+| the mound haunter of the dark | 15 | 8.0 | boss-weakness-drops-chart |
+| haunter of the dark the mound | 14 | 6.1 | boss-weakness-drops-chart |
+| the mound creature codex | 13 | 7.8 | enemy-bestiary |
+| the mound omen of cthulhu tips and tricks | 12 | 2.1 | extraction-guide |
+| the mound tips and tricks | 12 | 6.5 | extraction-guide |
 

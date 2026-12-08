@@ -1,8 +1,8 @@
 # Waterpark Simulator Wiki（waterparksimulatorwiki.vercel.app）GSC 缺口词
 
-- 数据窗口：2026-10-28 → 2026-11-24（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-11-09 → 2026-12-06（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
-- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 3 条、已有独立页 34 条、已有专门小节 8 条、只在正文提过 6 条。
+- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 2 条、已有独立页 39 条、已有专门小节 9 条、只在正文提过 8 条。
 
 > GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。
 
@@ -10,10 +10,9 @@
 
 | query | 曝光 | 点击 | CTR | 平均排名 | 建议页型 | 现有最接近的页 | 判定 |
 |---|---|---|---|---|---|---|---|
-| water park layout designer | 80 | 0 | 0.00% | 18.4 | 核心机制 | park-design-layout-guide | 该写 |
-| water park planner | 49 | 0 | 0.00% | 23.2 | 核心机制 | achievements-guide | 观察 |
+| waterpark simulator inspo | 13 | 0 | 0.00% | 6.9 | 核心机制 | achievements-guide | 观察 |
 
-共 2 条候选，其中「该写」1 条。
+共 1 条候选，其中「该写」0 条。
 
 ## 只缺小节（已有页在排名，别新开页）
 
@@ -21,10 +20,12 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| waterpark simulator best number of staff to assign | 23 | 4.0 | chlorine-dirty-pool-water-guide |
-| save panicking guests waterpark sim | 15 | 9.6 | achievements-guide |
-| who created waterpark simulator | 15 | 8.3 | stuck-guests-fix-guide |
-| who made waterpark simulator | 14 | 10.6 | lifeguard-drowning-rescue-guide |
-| how to get candy corn waterpark simulator | 11 | 6.4 | halloween-event-candy-guide |
-| waterpark simulator sell items | 10 | 7.1 | achievements-guide |
+| waterpark simulator cool down people on fire | 19 | 9.8 | sauna-hot-tub-temperature-guide |
+| who created waterpark simulator | 17 | 8.5 | stuck-guests-fix-guide |
+| waterpark simulator how to hire more staff | 16 | 5.9 | beginner-guide |
+| who made waterpark simulator | 16 | 10.3 | lifeguard-drowning-rescue-guide |
+| how long is a day in waterpark simulator | 14 | 8.1 | achievements-guide |
+| save panicking guests waterpark sim | 11 | 9.8 | achievements-guide |
+| waterpark simulator tips and tricks | 11 | 7.6 | beginner-guide |
+| waterpark simulator golden sledgehammer beach | 10 | 3.8 | repair-breakdown-golden-hammer-guide |
 
