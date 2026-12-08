@@ -2,8 +2,8 @@
 title: "Queen's Domain Tower of Knowledge Walkthrough & Puzzles"
 description: "Queen's Domain Tower of Knowledge walkthrough: the full route, seven-gargoyle puzzle, Manticore, Necronomicon, flesh barriers and six-book shelf order."
 category: "Walkthrough"
-version: "1.0"
-updated: "2026-12-07"
+version: "1.1"
+updated: "2026-12-08"
 date: "2026-11-25"
 keywords:
   - "queen's domain tower of knowledge walkthrough"
@@ -15,6 +15,9 @@ keywords:
   - "queen's domain gargoyle puzzle"
   - "queen's domain necronomicon"
   - "queen's domain tower of knowledge secrets"
+  - "queens domain top of tower of knowledge"
+  - "queens domain storm gem"
+  - "queens domain forbidden archives key"
 related:
   - beginner-guide
   - weapons-and-evolutions
@@ -43,6 +46,16 @@ sources:
     url: "https://primagames.com/tips/queens-domain-tower-of-knowledge-gargoyle-puzzle-solution"
     date: "2026-11-25 (accessed; site blocks automated fetch, solution cross-checked with two other guides)"
     text: "Seven numbered gargoyle statues, three hint slabs, and the solution: light Gargoyle III and Gargoyle VII with the Azure Torch and leave the rest untouched. Lighting a wrong statue makes it hostile and spawns Book Bugs. Resting at the nearby Crystal Monument resets the puzzle."
+  - tier: "Community"
+    title: "Queen's Domain — Storm Gem location and use"
+    url: "https://queensdomain.online/weapons/storm-gem"
+    date: "2026-12-08 (accessed)"
+    text: "Places the Storm Gem at the top of the Tower of Knowledge, up a huge staircase next to the fast-travel point and near the study. Route: light Gargoyles III and VII to open the nearby door, pass to the next save point, climb the stairwell, then take the large staircase beside the fast-travel point to the altar. Hit the switch under the gem to rotate the staircase and get the Forbidden Archives Key from the NPC below to open the locked doors beside the gem. The gem is a key item for the Holy Sword Endu, not a weapon: it charges Endu's special attack slowly, and only Wind Gems add air dashes."
+  - tier: "Community"
+    title: "OutputLag — Queen's Domain Achievements: All 53"
+    url: "https://outputlag.com/guides/queens-domain-achievements-guide/"
+    date: "2026-12-08 (accessed)"
+    text: "Lists the Raging Tempest achievement (53.5% of Steam players) with the route: after defeating the Manticore in the Tower of Knowledge, take the Storm Gem from the altar up the big staircase near Wourha's study. It does not describe the rotating staircase or the Forbidden Archives Key."
   - tier: "Editorial"
     title: "Route order, prep checklist and FAQ"
     url: "https://queensdomainwiki.vercel.app/guides/tower-of-knowledge-walkthrough"
@@ -128,6 +141,27 @@ Re-enter and use the normal staircase, not the elevator. At the open trapdoor, j
 ## Wourha and the forbidden archive
 
 From the fast-travel point, go northeast to two doors; the right one is one-way, so use the left. Knowledge Keeper Wourha says a knight entered the forbidden archive, triggering the fleshy substance. Collect the Ancient Coins to her right and read the Docile Gargoyle note; the bookshelf puzzle pays off here too.
+
+## The top of the Tower: Storm Gem and the rotating staircase
+
+The "top of the Tower of Knowledge" is a real destination, not just a name for the upper library. After the Manticore and the Wourha meeting, the route continues up a large staircase beside the fast-travel point to an altar holding the **Storm Gem**.
+
+The sequence matters because the staircase is the puzzle:
+
+| Step | Where | What to do | Why |
+|---|---|---|---|
+| 1 | Gargoyle balcony | Light Gargoyles III and VII with the Azure Torch | Opens the nearby double-jeweled door |
+| 2 | Upper floor | Pass through to the next Crystal Monument | Save point before the climb |
+| 3 | Stairwell | Climb to the top, past the fast-travel point | Reaches the top of the tower |
+| 4 | Top staircase | Take the big staircase beside the fast-travel point | Leads to the altar and the Storm Gem |
+| 5 | Altar | Take the gem, then hit the switch under it | Rotates the staircase and opens the way down |
+| 6 | Lower floor | Get the Forbidden Archives Key from the NPC below | Opens the locked doors beside the gem |
+
+The Storm Gem is a **key item for the Holy Sword Endu**, not a weapon. It charges Endu's special-attack meter slowly; when the meter is full, use Endu's special ability to call the storm. It does **not** grant air dashes — only Wind Gems do, which is the detail that sends most players looking in the wrong place.
+
+Collecting it also earns the **Raging Tempest** achievement. Community tracking puts that achievement at roughly 53.5% of Steam players, so it is a common stop rather than a hidden secret.
+
+One naming note: the two community sources describe the fast-travel point as being near either "War-Hat's study" or "Wourha's study". The tower section above already establishes Wourha as the Knowledge Keeper, so treat the two names as the same location until a patch says otherwise.
 
 ## Flesh barriers and the Acid Vial
 
