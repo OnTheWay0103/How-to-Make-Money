@@ -1,6 +1,6 @@
 'use client';
 
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import type { DashboardData, SiteData } from '@/lib/analytics';
 import SiteTable from './SiteTable';
 import StatCard from './StatCard';
@@ -10,9 +10,21 @@ import TopPagesTable from './TopPagesTable';
 export default function DashboardContent({ data }: { data: DashboardData }) {
   const { sites, totals } = data;
   const [selected, setSelected] = useState<string>('__all__');
+  /* 2026-12-09：默认隐藏 30 天 0 流量的站（它们对决策没有信息量）。
+     勾选「显示 0 流量站」可看全量。 */
+  const [showZero, setShowZero] = useState(false);
+  const visibleSites = showZero
+    ? sites
+    : sites.filter((s) => (s.totals?.pageViews ?? 0) > 0 || (s.totals?.users ?? 0) > 0);
+
+  useEffect(() => {
+    if (selected !== '__all__' && !visibleSites.some((s) => s.site.propertyId === selected)) {
+      setSelected('__all__');
+    }
+  }, [selected, visibleSites]);
 
   const active: SiteData | undefined =
-    selected === '__all__' ? undefined : sites.find((s) => s.site.propertyId === selected);
+    selected === '__all__' ? undefined : visibleSites.find((s) => s.site.propertyId === selected);
 
   // Resolve what to display
   const displayTotals = active
@@ -30,11 +42,11 @@ export default function DashboardContent({ data }: { data: DashboardData }) {
 
   const displayTrend = active
     ? active.dailyTrend
-    : aggregateTrends(sites);
+    : aggregateTrends(visibleSites);
 
   const displayTopPages = active
     ? active.topPages
-    : aggregateTopPages(sites);
+    : aggregateTopPages(visibleSites);
 
   return (
     <>
@@ -73,13 +85,24 @@ export default function DashboardContent({ data }: { data: DashboardData }) {
           <h2 className="text-lg font-semibold">
             {active ? active.site.name : 'All Sites'}
           </h2>
-          <span className="text-xs text-text-secondary whitespace-nowrap">
-            {sites.length} sites · 30 days
-            <span className="hidden sm:inline"> · click a row to switch</span>
+          <span className="flex items-center gap-3 text-xs text-text-secondary whitespace-nowrap">
+            <span>
+              {visibleSites.length} active / {sites.length} total · 30 days
+              <span className="hidden sm:inline"> · click a row to switch</span>
+            </span>
+            <label className="flex items-center gap-1 cursor-pointer select-none">
+              <input
+                type="checkbox"
+                checked={showZero}
+                onChange={(e) => setShowZero(e.target.checked)}
+                className="accent-amber-400"
+              />
+              显示 0 流量站
+            </label>
           </span>
         </div>
         <SiteTable
-          sites={sites}
+          sites={visibleSites}
           totals={totals}
           selected={selected}
           onSelect={setSelected}
