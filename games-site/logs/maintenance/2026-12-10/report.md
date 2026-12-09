@@ -1,61 +1,61 @@
 # 旧站维护队列 2026-12-10
 
-- 本批站点：12 个（blinddescentwiki, deadlydaysroadtripwiki, delveriumwiki, dinobladewiki, casualtiesunknownwiki, gonefishingwiki, tapetotapewiki, zedzonewiki, gotownwiki, voidbreakerwiki, relicfirstguardianwiki, tearsofmetalwiki）
-- 任务总数：87
+- 本批站点：12 个（expeditionssamuraiwiki, restorywiki, zombieassaultresurgencewiki, groundbranchwiki, shiftatmidnightwiki, ironnestwiki, dragonswordwiki, fallentearwiki, cpm2wiki, queensdomainwiki, laceysflashgameswiki, witchspirewiki）
+- 任务总数：165
 - GSC 窗口：2026-11-11 → 2026-12-08
-- 生成时间：2026-12-09T19:12:35.404Z
+- 生成时间：2026-12-09T21:12:29.464Z
 
 ## 优先任务 Top 30
 
 | # | 站点 | 类型 | 关键词 | 曝光 | 排名 | 覆盖 | 动作 | 目标页 | 分数 |
 |---|---|---|---|---:|---:|---|---|---|---:|
-| 1 | gotownwiki | gsc-gap | gogo town | 77 | 11.34 | body | add-section | photo-mode-guide | 87 |
-| 2 | voidbreakerwiki | gsc-gap | is voidbreaker multiplayer | 69 | 6.2 | body | add-section | faq | 87 |
-| 3 | tapetotapewiki | gsc-gap | tape to tape tips and tricks | 87 | 8.23 | heading | add-section | talents-tier-list | 75 |
-| 4 | casualtiesunknownwiki | gsc-gap | casualty unknown multiplayer | 60 | 7.63 | body | add-section | console-commands-and-cheats | 73 |
-| 5 | casualtiesunknownwiki | gsc-gap | can you play casualties unknown multiplayer | 51 | 7.49 | body | add-section | multiplayer-and-coop-guide | 62 |
-| 6 | tapetotapewiki | gsc-gap | tape to tape benchwarmers | 64 | 6.58 | heading | add-section | achievements-guide | 57 |
-| 7 | zedzonewiki | gsc-gap | zed zone best traits | 45 | 5.4 | body | add-section | zed-zone-best-build | 57 |
-| 8 | voidbreakerwiki | gsc-gap | voidbreaker mods | 44 | 6.5 | body | add-section | beginner-guide | 55 |
-| 9 | casualtiesunknownwiki | gsc-gap | casualties unkown multiplayer | 31 | 9.19 | none | new-page | - | 52 |
-| 10 | voidbreakerwiki | gsc-gap | void breaker greed test | 29 | 7.38 | none | new-page | - | 51 |
-| 11 | casualtiesunknownwiki | gsc-gap | casualties unknown personajes | 27 | 7 | none | new-page | - | 48 |
-| 12 | voidbreakerwiki | gsc-gap | void breaker scream trigger | 26 | 4.88 | none | new-page | - | 48 |
-| 13 | blinddescentwiki | autocomplete | blind descent map | - | - | body | add-section | blind-descent-scanning-crafting-guide | 45 |
-| 14 | deadlydaysroadtripwiki | autocomplete | how long does it take loot to despawn in dayz | - | - | none | new-page | - | 45 |
-| 15 | deadlydaysroadtripwiki | autocomplete | is days gone the best zombie game | - | - | none | new-page | - | 45 |
-| 16 | delveriumwiki | autocomplete | delverium vs necesse | - | - | none | new-page | - | 45 |
-| 17 | gonefishingwiki | autocomplete | gone fishing best starting perks | - | - | none | new-page | - | 45 |
-| 18 | gonefishingwiki | autocomplete | gone fishing guide service | - | - | body | add-section | gone-fishing-co-op-guide | 45 |
-| 19 | gonefishingwiki | autocomplete | gone fishing guide service richland chambers | - | - | none | new-page | - | 45 |
-| 20 | gonefishingwiki | autocomplete | gone fishing guide service texoma | - | - | none | new-page | - | 45 |
-| 21 | tapetotapewiki | autocomplete | how to make tape without tape | - | - | body | add-section | achievements-guide | 45 |
-| 22 | tapetotapewiki | autocomplete | how to tape kinesiology tape | - | - | none | new-page | - | 45 |
-| 23 | tapetotapewiki | autocomplete | how to do tape binding | - | - | none | new-page | - | 45 |
-| 24 | tapetotapewiki | autocomplete | tape to tape how to score goals | - | - | body | add-section | beginner-guide | 45 |
-| 25 | tapetotapewiki | autocomplete | tape to tape can't score | - | - | body | add-section | beginner-guide | 45 |
-| 26 | tapetotapewiki | autocomplete | how to put tape in tape cutter | - | - | none | new-page | - | 45 |
-| 27 | tapetotapewiki | autocomplete | how to do tape transfer | - | - | heading | add-section | talents-tier-list | 45 |
-| 28 | zedzonewiki | autocomplete | zed zone how to boil water | - | - | body | add-section | zed-zone-survival-guide | 45 |
-| 29 | voidbreakerwiki | gsc-gap | voidbreaker greed test | 25 | 6.56 | none | new-page | - | 45 |
-| 30 | voidbreakerwiki | autocomplete | how many rooms can be on one breaker | - | - | none | new-page | - | 45 |
+| 1 | queensdomainwiki | gsc-gap | queens domain top of tower of knowledge | 137 | 8.83 | heading | add-section | tower-of-knowledge-walkthrough | 117 |
+| 2 | shiftatmidnightwiki | gsc-gap | shift at midnight tv tropes | 49 | 7.53 | none | new-page | - | 86 |
+| 3 | queensdomainwiki | gsc-gap | queens domain stuck in tower of knowledge | 64 | 8.92 | body | add-section | tower-of-knowledge-walkthrough | 76 |
+| 4 | groundbranchwiki | gsc-gap | ground branch console commands | 53 | 7.38 | body | add-section | groundbranch-game-modes | 65 |
+| 5 | restorywiki | gsc-gap | restory robot rerun | 32 | 7.38 | none | new-page | - | 56 |
+| 6 | queensdomainwiki | gsc-gap | queens domain platinum | 43 | 6.95 | body | add-section | endings-and-achievements | 53 |
+| 7 | shiftatmidnightwiki | gsc-gap | tv tropes shift at midnight | 30 | 8 | none | new-page | - | 52 |
+| 8 | laceysflashgameswiki | autocomplete | how to play lacey games on mobile | - | - | none | new-page | - | 50 |
+| 9 | laceysflashgameswiki | autocomplete | how to play lacey games for free | - | - | body | add-section | beginner-guide | 50 |
+| 10 | laceysflashgameswiki | autocomplete | how to play lacey games on mac | - | - | body | add-section | faq | 50 |
+| 11 | queensdomainwiki | gsc-gap | strange silver etched skull queens domain | 40 | 7.58 | body | add-section | silver-skulls-and-mementos | 49 |
+| 12 | shiftatmidnightwiki | gsc-gap | shift at midnight deer man | 39 | 6.9 | body | add-section | antler-men-forest-folk-guide | 48 |
+| 13 | restorywiki | autocomplete | how long to complete gta 6 | - | - | none | new-page | - | 45 |
+| 14 | restorywiki | autocomplete | how long to complete gta 6 story mode | - | - | none | new-page | - | 45 |
+| 15 | restorywiki | autocomplete | how long to complete gta 5 story mode | - | - | none | new-page | - | 45 |
+| 16 | restorywiki | autocomplete | how long to complete gta 5 | - | - | none | new-page | - | 45 |
+| 17 | restorywiki | autocomplete | how long to complete ocarina of time | - | - | none | new-page | - | 45 |
+| 18 | restorywiki | autocomplete | how long to complete cyberpunk 2077 | - | - | none | new-page | - | 45 |
+| 19 | restorywiki | autocomplete | how long to complete rdr2 | - | - | none | new-page | - | 45 |
+| 20 | restorywiki | autocomplete | how long to complete an ironman | - | - | none | new-page | - | 45 |
+| 21 | restorywiki | autocomplete | how long to complete 1000 piece puzzle | - | - | none | new-page | - | 45 |
+| 22 | restorywiki | autocomplete | how to reshare stories | - | - | none | new-page | - | 45 |
+| 23 | restorywiki | autocomplete | how to beat the reacher days gone | - | - | none | new-page | - | 45 |
+| 24 | restorywiki | autocomplete | how long to beat days gone | - | - | none | new-page | - | 45 |
+| 25 | restorywiki | autocomplete | how long to 100 gta 6 | - | - | none | new-page | - | 45 |
+| 26 | restorywiki | autocomplete | how long to 100 skyrim | - | - | none | new-page | - | 45 |
+| 27 | restorywiki | autocomplete | how long to 100 ocarina of time | - | - | none | new-page | - | 45 |
+| 28 | restorywiki | autocomplete | how long to 100 rdr2 | - | - | none | new-page | - | 45 |
+| 29 | restorywiki | autocomplete | how long to 100 gta 5 | - | - | none | new-page | - | 45 |
+| 30 | restorywiki | autocomplete | how long to 100 breath of the wild | - | - | none | new-page | - | 45 |
 
 ## 分站摘要
 
 | 站点 | 游戏名 | PV(30d) | 状态 | GSC | 曝光 | 页面数 | 缺口 | 下拉数 | 任务数 | 下拉错误 |
 |---|---|---:|---|---|---:|---:|---:|---:|---:|---|
-| blinddescentwiki | Blind Descent | 161 | 加码 | ok | 1407 | 9 | 0 | 37 | 6 | - |
-| deadlydaysroadtripwiki | Deadly Days: Roadtrip | 137 | 加码 | ok | 1096 | 8 | 0 | 28 | 3 | - |
-| delveriumwiki | Delverium | 114 | 维持 | ok | 1391 | 19 | 1 | 14 | 2 | - |
-| dinobladewiki | Dinoblade | 106 | 加码 | ok | 1305 | 17 | 1 | 28 | 1 | - |
-| casualtiesunknownwiki | Casualties: Unknown | 520 | 加码 | ok | 29512 | 8 | 10 | 51 | 10 | - |
-| gonefishingwiki | GONE Fishing | 505 | 加码 | ok | 7916 | 8 | 4 | 39 | 8 | - |
-| tapetotapewiki | Tape to Tape | 496 | 加码 | ok | 8385 | 8 | 10 | 40 | 17 | - |
-| zedzonewiki | ZED ZONE | 485 | 加码 | ok | 10151 | 9 | 5 | 30 | 9 | - |
-| gotownwiki | Go-Go Town! | 465 | 加码 | ok | 11754 | 18 | 3 | 49 | 4 | - |
-| voidbreakerwiki | VOID/BREAKER | 439 | 加码 | ok | 11487 | 7 | 15 | 26 | 20 | - |
-| relicfirstguardianwiki | The Relic: First Guardian | 413 | 加码 | ok | 5367 | 33 | 0 | 38 | 4 | - |
-| tearsofmetalwiki | Tears of Metal | 317 | 加码 | ok | 5063 | 42 | 0 | 49 | 3 | - |
+| expeditionssamuraiwiki | Expeditions: Samurai | 291 | 维持 | ok | 2754 | 35 | 0 | 37 | 1 | - |
+| restorywiki | ReStory: Chill Electronics Repairs | 221 | 维持 | ok | 6954 | 19 | 3 | 56 | 26 | - |
+| zombieassaultresurgencewiki | Zombie Assault: Resurgence | 215 | 加码 | ok | 1588 | 7 | 0 | 25 | 1 | - |
+| groundbranchwiki | GROUND BRANCH | 146 | 维持 | ok | 5121 | 9 | 1 | 53 | 7 | - |
+| shiftatmidnightwiki | Shift At Midnight | 1236 | 加码 | ok | 40491 | 77 | 40 | 60 | 41 | - |
+| ironnestwiki | IRON NEST: Heavy Turret Simulator | 429 | 加码 | ok | 13772 | 23 | 7 | 59 | 11 | - |
+| dragonswordwiki | DragonSword: Awakening | 376 | 加码 | ok | 7186 | 24 | 0 | 52 | 4 | - |
+| fallentearwiki | Fallen Tear: The Ascension | 350 | 加码 | ok | 2393 | 19 | 1 | 32 | 8 | - |
+| cpm2wiki | CPM 2 | 283 | 维持 | ok | 5558 | 9 | 1 | 42 | 11 | - |
+| queensdomainwiki | Queen | 259 | 维持 | ok | 18732 | 13 | 32 | 60 | 43 | - |
+| laceysflashgameswiki | Lacey | 221 | 加码 | ok | 5970 | 7 | 0 | 28 | 5 | - |
+| witchspirewiki | Witchspire | 206 | 维持 | ok | 3592 | 37 | 0 | 38 | 7 | - |
 
 ## 规则
 
