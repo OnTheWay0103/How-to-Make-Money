@@ -9,13 +9,13 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/multiplayer-and-coop-guide | 10098 | 52 | 0.51% | 7.8 | 0.51% | 1.00 | casualties unknown multiplayer | — |
-| /guides/console-commands-and-cheats | 6739 | 36 | 0.53% | 8.0 | 0.51% | 1.04 | casualties unknown commands | — |
-| /guides/characters-and-unlock-guide | 6197 | 102 | 1.65% | 6.7 | 0.51% | 3.20 | casualties unknown characters | — |
-| /guides/medical-and-injury-guide | 2133 | 6 | 0.28% | 7.6 | 0.51% | 0.55 | casualties unknown medicine | — |
-| /guides/beginner-guide | 1810 | 8 | 0.44% | 9.0 | 0.51% | 0.86 | casualties unknown guide | — |
-| / | 1766 | 4 | 0.23% | 8.7 | 0.51% | 0.44 | casualties unknown wiki | 改 title/description |
-| /guides/layers-and-endings-guide | 1348 | 3 | 0.22% | 7.9 | 0.51% | 0.43 | casualties unknown endings | 改 title/description |
-| /tier-list | 578 | 42 | 7.27% | 5.8 | 0.51% | 14.11 | casualties unknown tier list | — |
-| /guides/moodles-and-health-panel-guide | 351 | 2 | 0.57% | 5.3 | 0.51% | 1.11 | casualties unknown health panel | — |
+| /guides/multiplayer-and-coop-guide | 9675 | 51 | 0.53% | 7.8 | 0.53% | 1.00 | casualties unknown multiplayer | — |
+| /guides/console-commands-and-cheats | 6361 | 34 | 0.53% | 8.1 | 0.53% | 1.01 | casualties unknown commands | — |
+| /guides/characters-and-unlock-guide | 6027 | 85 | 1.41% | 6.9 | 0.53% | 2.68 | casualties unknown characters | — |
+| /guides/medical-and-injury-guide | 2174 | 6 | 0.28% | 7.8 | 0.53% | 0.52 | casualties unknown medicine | — |
+| / | 1799 | 4 | 0.22% | 8.8 | 0.53% | 0.42 | casualties unknown wiki | 改 title/description |
+| /guides/beginner-guide | 1777 | 7 | 0.39% | 9.1 | 0.53% | 0.75 | casualties unknown guide | — |
+| /guides/layers-and-endings-guide | 918 | 2 | 0.22% | 7.8 | 0.53% | 0.41 | casualties unknown endings | 改 title/description |
+| /tier-list | 592 | 42 | 7.09% | 5.8 | 0.53% | 13.46 | casualties unknown tier list | — |
+| /guides/moodles-and-health-panel-guide | 271 | 2 | 0.74% | 5.1 | 0.53% | 1.40 | casualties unknown health panel | — |
 

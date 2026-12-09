@@ -9,9 +9,9 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/beginner-guide | 7649 | 146 | 1.91% | 5.9 | 2.96% | 0.65 | void breaker guide | — |
-| / | 1972 | 65 | 3.30% | 8.5 | 2.96% | 1.11 | void breaker wiki | — |
-| /guides/bosses-guide | 1018 | 38 | 3.73% | 5.3 | 2.96% | 1.26 | how do you kill it | — |
-| /guides/achievements-guide | 845 | 25 | 2.96% | 6.8 | 2.96% | 1.00 | void breaker trophy guide | — |
-| /guides/faq | 790 | 4 | 0.51% | 7.5 | 2.96% | 0.17 | is void breaker multiplayer | 改 title/description |
+| /guides/beginner-guide | 7762 | 146 | 1.88% | 5.9 | 2.72% | 0.69 | void breaker guide | — |
+| / | 1983 | 64 | 3.23% | 8.5 | 2.72% | 1.19 | void breaker wiki | — |
+| /guides/bosses-guide | 1021 | 38 | 3.72% | 5.3 | 2.72% | 1.37 | how do you kill it | — |
+| /guides/achievements-guide | 846 | 23 | 2.72% | 6.9 | 2.72% | 1.00 | void breaker trophy guide | — |
+| /guides/faq | 770 | 3 | 0.39% | 7.5 | 2.72% | 0.14 | is void breaker multiplayer | 改 title/description |
 

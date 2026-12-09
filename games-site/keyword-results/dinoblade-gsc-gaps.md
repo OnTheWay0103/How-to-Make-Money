@@ -11,7 +11,7 @@
 | query | 曝光 | 点击 | CTR | 平均排名 | 建议页型 | 现有最接近的页 | 判定 |
 |---|---|---|---|---|---|---|---|
 | dinoblade cheat | 20 | 0 | 0.00% | 26.4 | 核心机制 | achievements-guide | 观察 |
-| dinoblade trainer | 17 | 0 | 0.00% | 33.4 | 核心机制 | achievements-guide | 观察 |
+| dinoblade trainer | 19 | 0 | 0.00% | 35.6 | 核心机制 | achievements-guide | 观察 |
 
 共 2 条候选，其中「该写」0 条。
 

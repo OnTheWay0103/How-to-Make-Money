@@ -20,5 +20,5 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| delverium android | 34 | 10.3 | release-date-ea-guide |
+| delverium android | 31 | 10.5 | release-date-ea-guide |
 

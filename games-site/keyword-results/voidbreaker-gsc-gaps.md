@@ -10,18 +10,19 @@
 
 | query | 曝光 | 点击 | CTR | 平均排名 | 建议页型 | 现有最接近的页 | 判定 |
 |---|---|---|---|---|---|---|---|
+| void breaker greed test | 29 | 1 | 3.45% | 7.4 | 核心机制 | achievements-guide | 观察 |
 | void breaker scream trigger | 26 | 0 | 0.00% | 4.9 | 核心机制 | faq | 观察 |
 | voidbreaker greed test | 25 | 1 | 4.00% | 6.6 | 核心机制 | — | 观察 |
-| void breaker greed test | 24 | 1 | 4.17% | 7.0 | 核心机制 | achievements-guide | 观察 |
 | void breaker greed test in progress | 19 | 0 | 0.00% | 7.2 | 核心机制 | achievements-guide | 观察 |
-| void breaker tips and tricks | 14 | 1 | 7.14% | 6.2 | guide | achievements-guide | 观察 |
+| void breaker tips and tricks | 17 | 1 | 5.88% | 6.3 | guide | achievements-guide | 观察 |
 | voidbreaker scream trigger | 12 | 0 | 0.00% | 4.2 | 核心机制 | faq | 观察 |
 | greed test in progress void breaker | 11 | 0 | 0.00% | 6.4 | 核心机制 | achievements-guide | 观察 |
+| void breaker additional execution | 11 | 0 | 0.00% | 5.9 | 核心机制 | achievements-guide | 观察 |
+| void breaker greed test room | 11 | 0 | 0.00% | 7.9 | 核心机制 | achievements-guide | 观察 |
 | void breaker repeater effects | 11 | 0 | 0.00% | 11.2 | 核心机制 | faq | 观察 |
-| void breaker additional execution | 10 | 0 | 0.00% | 5.9 | 核心机制 | achievements-guide | 观察 |
-| void breaker greed test room | 10 | 0 | 0.00% | 7.8 | 核心机制 | achievements-guide | 观察 |
+| scream trigger void breaker | 10 | 0 | 0.00% | 5.3 | 核心机制 | faq | 观察 |
 
-共 10 条候选，其中「该写」0 条。
+共 11 条候选，其中「该写」0 条。
 
 ## 只缺小节（已有页在排名，别新开页）
 
@@ -29,10 +30,10 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| how to get chaos fragments in void breaker | 28 | 6.4 | achievements-guide |
+| how to get chaos fragments in void breaker | 30 | 6.6 | achievements-guide |
 | void breaker chaos fragments | 24 | 6.4 | achievements-guide |
 | void breaker corrupted mods | 24 | 5.1 | beginner-guide |
-| void breaker entity rifle | 16 | 5.4 | achievements-guide |
+| void breaker entity rifle | 17 | 5.2 | achievements-guide |
 | void breaker tips | 15 | 12.1 | beginner-guide |
-| voidbreaker tips | 14 | 6.6 | beginner-guide |
+| voidbreaker tips | 13 | 6.5 | beginner-guide |
 

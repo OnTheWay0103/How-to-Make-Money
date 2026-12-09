@@ -9,9 +9,9 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| / | 515 | 17 | 3.30% | 8.8 | 3.30% | 1.00 | delverium | — |
-| /guides/release-date-ea-guide | 340 | 0 | 0.00% | 7.0 | 3.30% | 0.00 | delverium switch | 改 title/description |
-| /guides | 312 | 10 | 3.21% | 8.5 | 3.30% | 0.97 | delverium wiki | — |
-| /guides/boss-guide | 231 | 9 | 3.90% | 4.7 | 3.30% | 1.18 | delverium bosses | — |
-| /guides/progression-guide | 176 | 6 | 3.41% | 9.5 | 3.30% | 1.03 | delverium wiki | — |
+| / | 508 | 17 | 3.35% | 9.2 | 3.35% | 1.00 | delverium | — |
+| /guides/release-date-ea-guide | 323 | 0 | 0.00% | 7.0 | 3.35% | 0.00 | delverium switch | 改 title/description |
+| /guides | 311 | 10 | 3.22% | 8.7 | 3.35% | 0.96 | delverium wiki | — |
+| /guides/boss-guide | 226 | 9 | 3.98% | 4.8 | 3.35% | 1.19 | delverium bosses | — |
+| /guides/progression-guide | 168 | 7 | 4.17% | 9.9 | 3.35% | 1.25 | delverium wiki | — |
 
