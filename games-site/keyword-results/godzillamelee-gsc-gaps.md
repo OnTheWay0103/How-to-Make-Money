@@ -2,7 +2,7 @@
 
 - 数据窗口：2026-11-11 → 2026-12-08（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
-- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 2 条、已有独立页 40 条、已有专门小节 15 条、只在正文提过 13 条。
+- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 2 条、已有独立页 41 条、已有专门小节 15 条、只在正文提过 13 条。
 
 > GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。
 
@@ -10,12 +10,12 @@
 
 | query | 曝光 | 点击 | CTR | 平均排名 | 建议页型 | 现有最接近的页 | 判定 |
 |---|---|---|---|---|---|---|---|
-| godzilla damm tier list | 27 | 2 | 7.41% | 6.9 | tier-list | tier-list-guide | 观察 |
+| godzilla damm tier list | 29 | 2 | 6.90% | 7.0 | tier-list | tier-list-guide | 观察 |
 | godzilla dammr tier list | 23 | 3 | 13.04% | 6.5 | tier-list | tier-list-guide | 观察 |
 | godzilla destroy all monsters melee remastered biggest cities | 21 | 0 | 0.00% | 2.9 | 核心机制 | faq | 观察 |
-| godzilla damm remastered tier list | 17 | 3 | 17.65% | 5.2 | tier-list | tier-list-guide | 观察 |
-| godzilla destroy all monsters melee remastered sightings | 14 | 2 | 14.29% | 4.8 | 核心机制 | faq | 观察 |
-| godzilla damm remastered two largest cities | 12 | 0 | 0.00% | 4.8 | 核心机制 | all-characters-guide | 观察 |
+| godzilla damm remastered tier list | 18 | 3 | 16.67% | 5.1 | tier-list | tier-list-guide | 观察 |
+| godzilla destroy all monsters melee remastered sightings | 15 | 2 | 13.33% | 4.8 | 核心机制 | faq | 观察 |
+| godzilla damm remastered two largest cities | 13 | 0 | 0.00% | 5.1 | 核心机制 | all-characters-guide | 观察 |
 
 共 6 条候选，其中「该写」0 条。
 
@@ -27,13 +27,13 @@
 |---|---|---|---|
 | how to use rage in godzilla destroy all monsters ps5 | 43 | 5.7 | beginner-guide |
 | beyond the boundary godzilla destroy all monsters | 25 | 6.8 | tier-list-guide |
+| kiryu rage attack | 22 | 7.2 | all-characters-guide |
+| godzilla destroy all monsters melee remastered beyond the boundary | 22 | 7.6 | tier-list-guide |
+| godzilla destroy all monsters melee remastered super knock down | 22 | 8.3 | combat-mechanics-guide |
 | win melee matches in the two largest cities | 22 | 9.0 | stages-guide |
-| kiryu rage attack | 21 | 7.2 | all-characters-guide |
-| godzilla destroy all monsters melee remastered beyond the boundary | 21 | 7.4 | tier-list-guide |
-| godzilla destroy all monsters melee remastered super knock down | 21 | 8.6 | combat-mechanics-guide |
 | godzilla destroy all monsters melee remastered rage attack not working | 20 | 7.8 | combat-mechanics-guide |
+| godzilla destroy all monsters beyond the boundary | 18 | 8.4 | tier-list-guide |
 | how to do rage attack in godzilla destroy all monsters | 18 | 6.4 | all-characters-guide |
-| godzilla destroy all monsters beyond the boundary | 16 | 8.4 | tier-list-guide |
 | how to use rage attack godzilla destroy all monsters | 14 | 6.1 | all-characters-guide |
 | godzilla destroy all monsters melee remastered rage attack | 13 | 8.4 | all-characters-guide |
 | godzilla destroy all monsters melee remastered move list | 12 | 8.3 | all-characters-guide |

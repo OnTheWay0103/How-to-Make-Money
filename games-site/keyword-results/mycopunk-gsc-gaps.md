@@ -22,16 +22,16 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
+| mycopunk character tier list | 20 | 6.5 | beginner-guide |
 | mycopunk golden bruce | 20 | 17.4 | missions-guide |
-| mycopunk character tier list | 18 | 6.5 | beginner-guide |
 | mycopunk boundary incursion | 15 | 5.5 | progression-guide |
+| unstable recursion mycopunk | 15 | 5.7 | missions-guide |
 | how to leave ouroboros mycopunk | 14 | 6.3 | beginner-guide |
+| mycopunk enemies | 14 | 5.1 | beginner-guide |
 | mycopunk mycologist build | 14 | 9.0 | beginner-guide |
-| unstable recursion mycopunk | 14 | 5.7 | missions-guide |
-| mycopunk enemies | 11 | 5.2 | beginner-guide |
-| mycopunk ouroboros how many rooms | 11 | 5.0 | coop-guide |
-| boundary incursion mycopunk | 10 | 6.9 | progression-guide |
+| mycopunk ouroboros how many rooms | 13 | 4.9 | coop-guide |
+| boundary incursion mycopunk | 11 | 6.5 | progression-guide |
+| mycopunk upgrade crafting | 11 | 11.4 | beginner-guide |
 | mycopunk how to use heavy weapons | 10 | 7.7 | builds-guide |
 | mycopunk unstable recursion | 10 | 5.6 | missions-guide |
-| mycopunk upgrade crafting | 10 | 12.4 | beginner-guide |
 

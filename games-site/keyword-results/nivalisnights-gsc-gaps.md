@@ -10,15 +10,14 @@
 
 | query | 曝光 | 点击 | CTR | 平均排名 | 建议页型 | 现有最接近的页 | 判定 |
 |---|---|---|---|---|---|---|---|
-| cyberpunk cafe game | 18 | 0 | 0.00% | 7.4 | 核心机制 | beginner-guide | 观察 |
+| cyberpunk cafe game | 18 | 0 | 0.00% | 7.6 | 核心机制 | beginner-guide | 观察 |
 | nivalis nights hltb | 17 | 0 | 0.00% | 10.0 | 核心机制 | apartment-customization-guide | 观察 |
 | nivalis nights wikipedia | 17 | 0 | 0.00% | 19.7 | 核心机制 | apartment-customization-guide | 观察 |
 | nivalis nights exclusivity | 15 | 0 | 0.00% | 7.3 | 核心机制 | apartment-customization-guide | 观察 |
-| nivalis nights movers and shakers | 12 | 0 | 0.00% | 21.7 | 核心机制 | apartment-customization-guide | 观察 |
-| nivalis nights sunset hour | 12 | 0 | 0.00% | 4.5 | 核心机制 | beginner-guide | 观察 |
+| nivalis nights sunset hour | 12 | 0 | 0.00% | 4.8 | 核心机制 | beginner-guide | 观察 |
 | nivalis nights cheat | 11 | 0 | 0.00% | 44.5 | 核心机制 | apartment-customization-guide | 观察 |
 
-共 7 条候选，其中「该写」0 条。
+共 6 条候选，其中「该写」0 条。
 
 ## 只缺小节（已有页在排名，别新开页）
 
@@ -26,23 +25,23 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| nivalis nights how to take a photo | 32 | 4.9 | apartment-customization-guide |
-| nivalis nights try a new restaurant | 29 | 7.6 | beginner-guide |
-| cyberpunk noodle shop game | 24 | 7.8 | fill-venue-inventory-stuck-guide |
-| cyberpunk ramen shop game | 24 | 8.8 | fill-venue-inventory-stuck-guide |
-| nivalis nights take photo | 22 | 5.2 | apartment-customization-guide |
-| nivalis nights how to try a new restaurant | 21 | 6.4 | beginner-guide |
+| nivalis nights how to take a photo | 30 | 4.9 | apartment-customization-guide |
+| nivalis nights try a new restaurant | 27 | 7.8 | beginner-guide |
+| cyberpunk noodle shop game | 26 | 7.8 | fill-venue-inventory-stuck-guide |
+| cyberpunk ramen shop game | 23 | 8.9 | fill-venue-inventory-stuck-guide |
+| nivalis nights take photo | 21 | 5.2 | apartment-customization-guide |
+| nivalis nights how to try a new restaurant | 20 | 6.3 | beginner-guide |
 | cyberpunk restaurant manager | 18 | 5.5 | beginner-guide |
+| nivalis nights how to take photo | 16 | 4.8 | apartment-customization-guide |
 | cyberpunk ramen game | 16 | 6.6 | beginner-guide |
-| nivalis nights buffet | 16 | 22.7 | cooking-recipes-rotten-food-guide |
 | nivalis nights the network | 16 | 11.7 | hidden-locations-guide |
-| nivalis nights how to take photo | 15 | 4.7 | apartment-customization-guide |
+| nivalis nights buffet | 14 | 24.9 | cooking-recipes-rotten-food-guide |
 | nivalis nights how to take pictures | 14 | 5.4 | chess-tournament-guide |
 | how to take photos in nivalis nights | 13 | 5.5 | chess-tournament-guide |
-| nivalis nights composter | 13 | 5.2 | cooking-recipes-rotten-food-guide |
+| how to take a photo in nivalis nights | 12 | 4.6 | apartment-customization-guide |
 | nivalis nights time limit | 12 | 5.5 | character-customization-guide |
-| how to take a photo in nivalis nights | 11 | 4.5 | apartment-customization-guide |
-| nivalis nights venue supply target | 11 | 7.2 | best-business-guide |
+| nivalis nights composter | 12 | 5.5 | cooking-recipes-rotten-food-guide |
+| nivalis nights venue supply target | 12 | 7.4 | best-business-guide |
 | nivalis nights take a photo | 10 | 5.4 | apartment-customization-guide |
 | nivalis nights how to take snapshot | 10 | 4.2 | photo-mode-snapshot-quest-guide |
 | nivalis nights manager not restocking | 10 | 7.7 | best-business-guide |

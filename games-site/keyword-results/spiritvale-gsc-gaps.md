@@ -10,9 +10,9 @@
 
 | query | 曝光 | 点击 | CTR | 平均排名 | 建议页型 | 现有最接近的页 | 判定 |
 |---|---|---|---|---|---|---|---|
-| white-collar-aura-farmers.vercel.app | 17 | 0 | 0.00% | 6.3 | 核心机制 | account-ban-appeal-guide | 观察 |
+| spiritvale dragon knight build | 16 | 0 | 0.00% | 4.6 | 核心机制 | knight-guide | 观察 |
+| white-collar-aura-farmers.vercel.app | 16 | 0 | 0.00% | 6.4 | 核心机制 | account-ban-appeal-guide | 观察 |
 | spirit valley guide | 14 | 0 | 0.00% | 6.3 | 核心机制 | account-ban-appeal-guide | 观察 |
-| spiritvale dragon knight build | 14 | 0 | 0.00% | 4.1 | 核心机制 | knight-guide | 观察 |
 
 共 3 条候选，其中「该写」0 条。
 
