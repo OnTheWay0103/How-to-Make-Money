@@ -6,7 +6,7 @@
       "lastGscStatus": "ok"
     },
     "aincradwiki": {
-      "lastProcessed": "2026-12-08T19:12:43.819Z",
+      "lastProcessed": "2026-12-09T17:12:29.480Z",
       "lastTasks": 13,
       "lastGscStatus": "ok"
     },
@@ -46,7 +46,7 @@
       "lastGscStatus": "ok"
     },
     "shiftatmidnightwiki": {
-      "lastProcessed": "2026-12-08T21:12:34.588Z",
+      "lastProcessed": "2026-12-09T17:12:29.480Z",
       "lastTasks": 41,
       "lastGscStatus": "ok"
     },
@@ -106,8 +106,8 @@
       "lastGscStatus": "no-data"
     },
     "cpm2wiki": {
-      "lastProcessed": "2026-12-08T21:12:34.588Z",
-      "lastTasks": 10,
+      "lastProcessed": "2026-12-09T17:12:29.480Z",
+      "lastTasks": 11,
       "lastGscStatus": "ok"
     },
     "deeprockgalacticroguecorewiki": {
@@ -166,13 +166,13 @@
       "lastGscStatus": "ok"
     },
     "dragonswordwiki": {
-      "lastProcessed": "2026-12-08T21:12:34.588Z",
+      "lastProcessed": "2026-12-09T17:12:29.480Z",
       "lastTasks": 4,
       "lastGscStatus": "ok"
     },
     "dreadmoorwiki": {
-      "lastProcessed": "2026-12-08T21:12:34.588Z",
-      "lastTasks": 3,
+      "lastProcessed": "2026-12-09T17:12:29.480Z",
+      "lastTasks": 2,
       "lastGscStatus": "ok"
     },
     "grainrotwiki": {
@@ -186,8 +186,8 @@
       "lastGscStatus": "ok"
     },
     "fallentearwiki": {
-      "lastProcessed": "2026-12-08T21:12:34.588Z",
-      "lastTasks": 9,
+      "lastProcessed": "2026-12-09T17:12:29.480Z",
+      "lastTasks": 8,
       "lastGscStatus": "ok"
     },
     "enshroudedwiki": {
@@ -226,12 +226,12 @@
       "lastGscStatus": "ok"
     },
     "ironnestwiki": {
-      "lastProcessed": "2026-12-08T21:12:34.588Z",
-      "lastTasks": 10,
+      "lastProcessed": "2026-12-09T17:12:29.480Z",
+      "lastTasks": 11,
       "lastGscStatus": "ok"
     },
     "laceysflashgameswiki": {
-      "lastProcessed": "2026-12-08T21:12:34.588Z",
+      "lastProcessed": "2026-12-09T17:12:29.480Z",
       "lastTasks": 5,
       "lastGscStatus": "ok"
     },
@@ -296,7 +296,7 @@
       "lastGscStatus": "ok"
     },
     "lunariumwiki": {
-      "lastProcessed": "2026-12-08T19:12:43.819Z",
+      "lastProcessed": "2026-12-09T17:12:29.480Z",
       "lastTasks": 9,
       "lastGscStatus": "ok"
     },
@@ -306,7 +306,7 @@
       "lastGscStatus": "ok"
     },
     "mistfallhunterwiki": {
-      "lastProcessed": "2026-12-08T19:12:43.819Z",
+      "lastProcessed": "2026-12-09T17:12:29.480Z",
       "lastTasks": 2,
       "lastGscStatus": "ok"
     },
@@ -406,13 +406,13 @@
       "lastGscStatus": "ok"
     },
     "witchspirewiki": {
-      "lastProcessed": "2026-12-08T19:12:43.819Z",
+      "lastProcessed": "2026-12-09T17:12:29.480Z",
       "lastTasks": 7,
       "lastGscStatus": "ok"
     },
     "queensdomainwiki": {
-      "lastProcessed": "2026-12-08T19:12:43.819Z",
-      "lastTasks": 35,
+      "lastProcessed": "2026-12-09T17:12:29.480Z",
+      "lastTasks": 43,
       "lastGscStatus": "ok"
     },
     "warhammersurvivorswiki": {
@@ -431,5 +431,5 @@
       "lastGscStatus": "ok"
     }
   },
-  "lastRun": "2026-12-09"
+  "lastRun": "2026-12-10"
 }

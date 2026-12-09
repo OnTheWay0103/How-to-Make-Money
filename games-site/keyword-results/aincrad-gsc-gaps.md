@@ -1,6 +1,6 @@
 # Aincrad Wiki（aincradwiki.vercel.app）GSC 缺口词
 
-- 数据窗口：2026-11-10 → 2026-12-07（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-11-11 → 2026-12-08（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
 - 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 3 条、已有独立页 44 条、已有专门小节 7 条、只在正文提过 0 条。
 
@@ -10,9 +10,9 @@
 
 | query | 曝光 | 点击 | CTR | 平均排名 | 建议页型 | 现有最接近的页 | 判定 |
 |---|---|---|---|---|---|---|---|
-| echos of aincrad mods | 28 | 0 | 0.00% | 7.2 | 核心机制 | builds-guide | 观察 |
+| echos of aincrad mods | 29 | 0 | 0.00% | 7.3 | 核心机制 | builds-guide | 观察 |
 | skillatt sword blade | 24 | 0 | 0.00% | 10.3 | 核心机制 | dual-wield-build | 观察 |
-| echoes of aincrad multijoueur | 21 | 0 | 0.00% | 10.0 | 核心机制 | beginner-guide | 观察 |
+| echoes of aincrad multijoueur | 22 | 0 | 0.00% | 9.9 | 核心机制 | beginner-guide | 观察 |
 
 共 3 条候选，其中「该写」0 条。
 

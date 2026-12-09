@@ -1,8 +1,8 @@
 # CPM 2 Wiki（cpm2wiki.vercel.app）GSC 缺口词
 
-- 数据窗口：2026-11-10 → 2026-12-07（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-11-11 → 2026-12-08（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
-- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 3 条、已有独立页 12 条、已有专门小节 3 条、只在正文提过 6 条。
+- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 3 条、已有独立页 13 条、已有专门小节 3 条、只在正文提过 6 条。
 
 > GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。
 
@@ -20,10 +20,10 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
+| is cpm 2 on ps5 | 31 | 8.8 | cpm2-faq |
 | cpm2 drag race rewards | 30 | 6.0 | cpm2-beginner-guide |
-| is cpm 2 on ps5 | 30 | 8.9 | cpm2-faq |
 | is cpm2 on ps5 | 29 | 9.6 | cpm2-faq |
 | cpm 2 size | 14 | 9.0 | cpm2-beginner-guide |
-| how to make money in cpm2 | 12 | 9.4 | cpm2-cars-buy-sell-guide |
-| cpm 2 ps5 | 11 | 8.0 | cpm2-faq |
+| cpm 2 ps5 | 13 | 8.2 | cpm2-faq |
+| how to make money in cpm2 | 13 | 9.4 | cpm2-cars-buy-sell-guide |
 

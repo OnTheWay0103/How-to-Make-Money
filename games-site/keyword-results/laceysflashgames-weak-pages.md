@@ -1,6 +1,6 @@
 # Lacey（laceysflashgameswiki.vercel.app）弱页 — CTR 自参照
 
-- 数据窗口：2026-11-10 → 2026-12-07（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-11-11 → 2026-12-08（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算。
 - 筛选：曝光 ≥ 100；按平均排名分桶（1-3 / 4-10 / 11-20 / 21-50）；桶内少于 3 页一律「样本不足」不判定。
 - 判定：页面 CTR < 同桶中位数 × 0.5 → 改标题；倍数 = 本页 CTR ÷ 同桶中位数。
@@ -9,9 +9,9 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/beginner-guide | 3267 | 96 | 2.94% | 6.8 | 1.68% | 1.75 | lacey games wiki | — |
-| / | 1528 | 46 | 3.01% | 6.9 | 1.68% | 1.80 | lacey games wiki | — |
-| /guides/faq | 723 | 3 | 0.41% | 7.7 | 1.68% | 0.25 | how long is lacey's flash games | 改 title/description |
-| /guides/codes-and-arg-secrets | 656 | 11 | 1.68% | 5.6 | 1.68% | 1.00 | lacey love meter codes | — |
-| /about | 339 | 5 | 1.47% | 8.3 | 1.68% | 0.88 | lacey flash games wiki | — |
+| /guides/beginner-guide | 3359 | 98 | 2.92% | 6.9 | 1.76% | 1.66 | lacey games wiki | — |
+| / | 1568 | 48 | 3.06% | 6.9 | 1.76% | 1.74 | lacey games wiki | — |
+| /guides/faq | 736 | 3 | 0.41% | 7.7 | 1.76% | 0.23 | how long is lacey's flash games | 改 title/description |
+| /guides/codes-and-arg-secrets | 683 | 12 | 1.76% | 5.5 | 1.76% | 1.00 | lacey love meter codes | — |
+| /about | 351 | 6 | 1.71% | 8.3 | 1.76% | 0.97 | lacey flash games wiki | — |
 
