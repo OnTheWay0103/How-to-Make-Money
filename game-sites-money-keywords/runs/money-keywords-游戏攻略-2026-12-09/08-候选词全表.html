@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Money Keywords 候选词全表 — money-keywords-游戏攻略-2026-12-09</title>
+<style>
+  :root { --bg:#f8fafc; --card:#ffffff; --line:#e2e8f0; --text:#0f172a; --muted:#64748b; --acc:#2563eb; }
+  * { box-sizing:border-box; }
+  body { margin:0; padding:20px 24px; font:14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); }
+  h1 { margin:0 0 6px; font-size:20px; }
+  .sub { color:var(--muted); margin-bottom:14px; font-size:13px; }
+  .bar { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin-bottom:14px; background:var(--card); padding:10px 12px; border:1px solid var(--line); border-radius:8px; }
+  .bar input { flex:1; min-width:220px; padding:6px 10px; border:1px solid #cbd5e1; border-radius:6px; font-size:13px; }
+  .pill { padding:5px 10px; border:1px solid #cbd5e1; border-radius:999px; background:#fff; cursor:pointer; font-size:12px; color:#334155; }
+  .pill.active { background:var(--acc); color:#fff; border-color:var(--acc); }
+  .count { margin-left:auto; font-size:12px; color:var(--muted); }
+  .wrap { overflow-x:auto; background:var(--card); border:1px solid var(--line); border-radius:8px; }
+  table { width:100%; border-collapse:collapse; font-size:13px; }
+  th, td { padding:8px 10px; border-bottom:1px solid var(--line); text-align:left; vertical-align:top; }
+  th { position:sticky; top:0; background:#f1f5f9; cursor:pointer; user-select:none; white-space:nowrap; font-weight:600; }
+  th:hover { background:#e2e8f0; }
+  tr:hover td { background:#f8fafc; }
+  .tag-good { color:#15803d; font-weight:600; }
+  .tag-mid { color:#b45309; font-weight:600; }
+  .tag-warn { color:#b91c1c; font-weight:600; }
+</style>
+</head>
+<body>
+<h1>Money Keywords 候选词全表（money-keywords-游戏攻略-2026-12-09）</h1>
+<div class="sub">点击任意表头可按数字或字母升降序排列；输入英文词、中文释义或状态可实时筛选。月搜索量为估算搜索次数，出价单位为美元。</div>
+<div class="bar">
+  <input id="q" type="search" placeholder="输入关键词、对标站、新词、极新待验等筛选…">
+  <button class="pill active" data-f="">全部</button>
+  <button class="pill" data-f="值得做">值得做</button>
+  <button class="pill" data-f="可以备选">可以备选</button>
+  <button class="pill" data-f="极新">极新待验</button>
+  <button class="pill" data-f="新词">新词</button>
+  <button class="pill" data-f="合规风险">有合规风险</button>
+  <span class="count" id="cnt"></span>
+</div>
+<div class="wrap">
+  <table id="tbl">
+    <thead><tr id="thead"></tr></thead>
+    <tbody id="tbody"></tbody>
+  </table>
+</div>
+<script>
+const HEADERS = ["关键词", "月搜索量", "流量分", "竞争分", "付钱分", "差别分", "能做分", "总分", "AI摘要", "前20专门页数", "前20新站数", "差别缺口", "挑刺后建议", "短板"];
+const ROWS = [["astral party codes", "1,000–9,999", "2", "1", "1", "0", "2", "6", "AI 概览；codes 可能是直答，未核", "2–3", "0", "没有独立「当前有效 codes」站，但 codes 可能是邀请码不是兑换码；无法确认可维护的真实码源", "可以备选（不押）", "竞争 1；码源真实性未验证"], ["astral party tier list pve", "100–999", "1", "1", "1", "0", "2", "5", "AI 概览", "6+", "0", "tiermaker/Reddit/note 已覆盖", "可以备选（不押）", "竞争 1；无差异"], ["astral party characters", "1,000–9,999", "2", "1", "1", "0", "2", "6", "AI 概览", "6+", "0", "Miraheze/namu/ACDB 已覆盖", "可以备选（不押）", "竞争 1；无差异"], ["darktide sisters novitiate build", "100–999", "1", "1", "1", "0", "2", "5", "AI 概览；新职业直答可能截流", "7+", "0", "GamesLantern ×4 + Steam + 官方已覆盖", "可以备选（不押）", "竞争 1；供给已满"], ["darktide sisters novitiate weapons", "100–999", "1", "1", "1", "0", "2", "5", "AI 概览", "7+", "0", "官方/Steam/GamesLantern 已覆盖", "可以备选（不押）", "竞争 1"], ["darktide sisters novitiate skill tree", "100–999", "1", "1", "1", "0", "2", "5", "AI 概览", "6+", "0", "官方/Steam/GamesLantern 已覆盖；cixgaming 新站只到第 13", "可以备选（不押）", "竞争 1；新站只到 13"], ["gunfire reborn builds 2026", "1,000–9,999", "2", "2", "1", "1", "2", "8", "AI 概览；build 类可能直答，未核", "7+", "1（gunfirereborn.wiki，1 天，第 4）", "没有交互式 build planner / build 分享；现有全是文章/wiki", "值得做一步小验证（弱押注）", "对手 1 天 15 页 + exact-match；我们只能靠 planner 切"], ["gunfire reborn tier list 2026", "1,000–9,999", "2", "1", "1", "0", "2", "6", "AI 概览", "7+", "0", "tiermaker/媒体已覆盖", "可以备选（不押）", "竞争 1；无差异"], ["foxhole stats", "1,000–9,999", "2", "1", "1", "0", "2", "6", "AI 概览；工具型不扣", "7+", "0", "foxholestats/foxholehub/foxholeplanner 已占；实时数据护城河", "可以备选（不押）", "竞争 1；数据难复制"], ["gachi heroes codes", "不到 100 / 未知", "", "", "", "", "", "", "", "", "", "", "", ""]];
+let sortCol = -1, sortAsc = false, quickFilter = "";
+
+function numVal(s) {
+  if (s === null || s === undefined) return -Infinity;
+  const str = String(s).replace(/,/g, "").trim();
+  if (!str || str.includes("未知") || str.includes("没查") || str.includes("没收录")) return -Infinity;
+  const mRange = str.match(/(\d+(?:\.\d+)?)\s*(?:到|-|–|~)\s*(\d+(?:\.\d+)?)/);
+  if (mRange) return (parseFloat(mRange[1]) + parseFloat(mRange[2])) / 2;
+  const m = str.match(/-?\d+(?:\.\d+)?/);
+  return m ? parseFloat(m[0]) : -Infinity;
+}
+
+function render() {
+  const kw = document.getElementById("q").value.trim().toLowerCase();
+  let list = ROWS.filter(r => {
+    const joined = r.join(" ").toLowerCase();
+    if (kw && !joined.includes(kw)) return false;
+    if (quickFilter && !joined.includes(quickFilter.toLowerCase())) return false;
+    return true;
+  });
+  if (sortCol >= 0) {
+    const numericHits = list.filter(r => numVal(r[sortCol]) !== -Infinity).length;
+    const useNum = numericHits >= Math.max(1, list.length * 0.4);
+    list.sort((a, b) => {
+      if (useNum) {
+        const na = numVal(a[sortCol]), nb = numVal(b[sortCol]);
+        if (na !== nb) return sortAsc ? (na - nb) : (nb - na);
+      }
+      const sa = String(a[sortCol] || ""), sb = String(b[sortCol] || "");
+      return sortAsc ? sa.localeCompare(sb) : sb.localeCompare(sa);
+    });
+  }
+  const thead = document.getElementById("thead");
+  thead.innerHTML = "";
+  HEADERS.forEach((h, i) => {
+    const th = document.createElement("th");
+    const arrow = sortCol === i ? (sortAsc ? " ▲" : " ▼") : "";
+    th.textContent = h + arrow;
+    th.onclick = () => {
+      if (sortCol === i) sortAsc = !sortAsc;
+      else { sortCol = i; sortAsc = false; }
+      render();
+    };
+    thead.appendChild(th);
+  });
+  const tbody = document.getElementById("tbody");
+  tbody.innerHTML = "";
+  list.forEach(r => {
+    const tr = document.createElement("tr");
+    r.forEach(cell => {
+      const td = document.createElement("td");
+      const txt = String(cell || "");
+      td.textContent = txt;
+      if (txt.includes("值得做")) td.className = "tag-good";
+      else if (txt.includes("可以备选") || txt.includes("极新")) td.className = "tag-mid";
+      else if (txt.includes("合规风险") || txt.includes("做烂") || txt.includes("扎堆")) td.className = "tag-warn";
+      tr.appendChild(td);
+    });
+    tbody.appendChild(tr);
+  });
+  document.getElementById("cnt").textContent = `显示 ${list.length} / 共 ${ROWS.length} 个候选词`;
+}
+
+document.getElementById("q").addEventListener("input", render);
+document.querySelectorAll(".pill").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll(".pill").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    quickFilter = btn.getAttribute("data-f") || "";
+    render();
+  });
+});
+render();
+</script>
+</body>
+</html>

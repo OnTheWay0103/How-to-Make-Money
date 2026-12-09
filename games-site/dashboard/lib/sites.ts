@@ -632,4 +632,9 @@ export const SITES: SiteConfig[] = [
     propertyId: '567909267',
     gaId: 'G-815F21N072',
   },
+  {
+    name: 'Gunfire Reborn Builds 2026',
+    propertyId: '568581785',
+    gaId: 'G-0Y4SZM1D5K',
+  },
 ];

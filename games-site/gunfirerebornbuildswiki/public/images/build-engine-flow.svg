@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-labelledby="title desc">
+  <title id="title">Gunfire Reborn build engine flow</title>
+  <desc id="desc">Four inputs — hero, weapon, spiritual blessing and Gemini link — combine into one run checklist.</desc>
+  <rect width="900" height="300" fill="#071013"/>
+  <text x="450" y="38" fill="#f1f5f9" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle">One build engine, four inputs</text>
+  <g font-family="Arial, sans-serif" font-size="15" text-anchor="middle">
+    <rect x="30" y="80" width="180" height="70" rx="10" fill="#0e1b20" stroke="#22d3ee" stroke-width="2"/>
+    <text x="120" y="110" fill="#f1f5f9" font-weight="700">Hero</text>
+    <text x="120" y="132" fill="#94a3b8">skill + ascension</text>
+    <rect x="240" y="80" width="180" height="70" rx="10" fill="#0e1b20" stroke="#22d3ee" stroke-width="2"/>
+    <text x="330" y="110" fill="#f1f5f9" font-weight="700">Weapon</text>
+    <text x="330" y="132" fill="#94a3b8">one category</text>
+    <rect x="450" y="80" width="180" height="70" rx="10" fill="#0e1b20" stroke="#fbbf24" stroke-width="2"/>
+    <text x="540" y="110" fill="#f1f5f9" font-weight="700">Blessing</text>
+    <text x="540" y="132" fill="#94a3b8">one engine</text>
+    <rect x="660" y="80" width="180" height="70" rx="10" fill="#0e1b20" stroke="#fbbf24" stroke-width="2"/>
+    <text x="750" y="110" fill="#f1f5f9" font-weight="700">Gemini link</text>
+    <text x="750" y="132" fill="#94a3b8">share the stat</text>
+    <path d="M210 115 H240 M420 115 H450 M630 115 H660" stroke="#64748b" stroke-width="2"/>
+    <rect x="250" y="205" width="400" height="56" rx="28" fill="#13252c" stroke="#22d3ee" stroke-width="2"/>
+    <text x="450" y="239" fill="#22d3ee" font-weight="700">Run checklist: weapon, blessing, scrolls, defensive layer</text>
+    <path d="M450 150 V205" stroke="#64748b" stroke-width="2"/>
+  </g>
+</svg>

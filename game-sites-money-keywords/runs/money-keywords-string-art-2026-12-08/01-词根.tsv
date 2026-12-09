@@ -1,0 +1,4 @@
+# 原因：本案例以单个工具类词为对象，词根只有 1 个；不套用「5–8 个词根」的多方向门槛。
+# 不用的写法：string art（工艺大类，非工具）、string art generator apk/mod（风险/盗版）。
+词根	搜的人是谁	办什么事	备注
+string art generator	手工/教师/家长/礼品制作者	把照片或图案转成钉板 string art 图案，拿到步骤、编号、PDF/SVG	工具型词根；不是「string art」工艺大类

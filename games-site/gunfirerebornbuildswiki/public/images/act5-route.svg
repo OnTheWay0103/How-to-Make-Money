@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="280" viewBox="0 0 900 280" role="img" aria-labelledby="title desc">
+  <title id="title">Gunfire Reborn Act V route</title>
+  <desc id="desc">Act V progression from the lava wasteland through rock-armored enemies to the floating isle and the Zhulong boss.</desc>
+  <rect width="900" height="280" fill="#071013"/>
+  <text x="450" y="36" fill="#f1f5f9" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle">Act V: Ancient Emberreach</text>
+  <g font-family="Arial, sans-serif" font-size="14" text-anchor="middle">
+    <circle cx="100" cy="150" r="52" fill="#0e1b20" stroke="#22d3ee" stroke-width="2"/>
+    <text x="100" y="145" fill="#f1f5f9" font-weight="700">Lava</text>
+    <text x="100" y="165" fill="#94a3b8">wasteland</text>
+    <path d="M152 150 H205" stroke="#64748b" stroke-width="2"/>
+    <circle cx="260" cy="150" r="52" fill="#0e1b20" stroke="#22d3ee" stroke-width="2"/>
+    <text x="260" y="145" fill="#f1f5f9" font-weight="700">Rock</text>
+    <text x="260" y="165" fill="#94a3b8">armor</text>
+    <path d="M312 150 H365" stroke="#64748b" stroke-width="2"/>
+    <circle cx="420" cy="150" r="52" fill="#0e1b20" stroke="#22d3ee" stroke-width="2"/>
+    <text x="420" y="145" fill="#f1f5f9" font-weight="700">Floating</text>
+    <text x="420" y="165" fill="#94a3b8">isle</text>
+    <path d="M472 150 H525" stroke="#64748b" stroke-width="2"/>
+    <circle cx="580" cy="150" r="52" fill="#0e1b20" stroke="#fbbf24" stroke-width="2"/>
+    <text x="580" y="145" fill="#f1f5f9" font-weight="700">Zhulong</text>
+    <text x="580" y="165" fill="#94a3b8">boss</text>
+    <path d="M632 150 H685" stroke="#64748b" stroke-width="2"/>
+    <circle cx="740" cy="150" r="52" fill="#0e1b20" stroke="#22d3ee" stroke-width="2"/>
+    <text x="740" y="145" fill="#f1f5f9" font-weight="700">Season 9</text>
+    <text x="740" y="165" fill="#94a3b8">sigils</text>
+  </g>
+</svg>

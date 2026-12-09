@@ -1,0 +1,35 @@
+候选词	决定	理由	并组到/备注
+string art generator	保留	工具主词	-
+string art generator free	保留	免费意图，可能对应不同 SERP	-
+string art generator with steps	保留	要步骤/编号，核心工具需求	并 with numbers / step by step
+string art generator ai	保留	AI 图片转图案，新意图	并 ai online
+string art generator from photo	保留	上传照片生成，核心动作	并 photo / portrait / face / image
+string art generator pdf	保留	导出 PDF，手工制作刚需	并 pdf free / template pdf
+string art generator svg	保留	导出 SVG，切割/绘图机需求	-
+string art generator square	保留	方形钉板，常见形状	并 circle / rectangle / frame / heart shape
+string art generator 3d print	保留	3D 打印/STL 需求	并 stl
+nail string art generator	保留	钉子/钉板变体	-
+string art generator color	划掉	并入主词，颜色是功能不是独立意图	head
+string art generator app	划掉	App 意图，先做网页工具	head
+string art generator stl	划掉	并入 3d print	3d print
+string art generator online free	划掉	并入 free	free
+string art generator template	划掉	并入 with steps	template
+string art generator tutorial	划掉	教程词，先做工具	-
+string art generator with numbers	划掉	并入 with steps	with steps
+string art generator algorithm	划掉	开发者词，非终端用户	head
+string art generator code	划掉	开发者词	head
+string art generator github	划掉	开源项目词，非工具需求	head
+string art generator open source	划掉	同上	head
+string art generator software	划掉	并入 head	head
+string art generator windows	划掉	平台词	head
+string art generator portrait	划掉	并入 from photo	from photo
+string art generator face	划掉	并入 from photo	from photo
+string art generator name	划掉	并入 with steps	template
+string art generator letter	划掉	并入 with steps	template
+string art generator number	划掉	并入 with steps	with steps
+ring string art generator	划掉	并入 square/shape	square
+string art generator apk	保留（风险）	APK/盗版风险，不进默认池	-
+string art generator mod apk	保留（风险）	同上	-
+string art generator pro apk	保留（风险）	同上	-
+what is string art	划掉	资讯/工艺大类，不做	-
+string art supplies list	划掉	购物/资讯，不做	-
