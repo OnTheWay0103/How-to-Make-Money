@@ -1,61 +1,61 @@
 # 旧站维护队列 2026-12-11
 
-- 本批站点：12 个（blinddescentwiki, deadlydaysroadtripwiki, delveriumwiki, dinobladewiki, restorywiki, godzillameleewiki, spiritvalewiki, themoundwiki, sephiriawiki, waterparksimulatorwiki, moonlightpeakswiki, nivalisnightswiki）
-- 任务总数：219
+- 本批站点：12 个（zombieassaultresurgencewiki, mistfallhunterwiki, witchspirewiki, groundbranchwiki, casualtiesunknownwiki, gonefishingwiki, zedzonewiki, gotownwiki, tapetotapewiki, aincradwiki, dreadmoorwiki, mycopunkwiki）
+- 任务总数：94
 - GSC 窗口：2026-11-12 → 2026-12-09
-- 生成时间：2026-12-10T22:12:28.279Z
+- 生成时间：2026-12-10T23:12:27.666Z
 
 ## 优先任务 Top 30
 
 | # | 站点 | 类型 | 关键词 | 曝光 | 排名 | 覆盖 | 动作 | 目标页 | 分数 |
 |---|---|---|---|---:|---:|---|---|---|---:|
-| 1 | godzillameleewiki | gsc-gap | godzilla destroy all monsters melee remastered tier list | 187 | 6.08 | body | add-section | tier-list-guide | 235 |
-| 2 | godzillameleewiki | gsc-gap | what are the two largest cities in godzilla destroy all monsters melee remastered | 164 | 5.39 | body | add-section | stages-guide | 209 |
-| 3 | godzillameleewiki | gsc-gap | how to use rage in godzilla destroy all monsters | 128 | 7.73 | body | add-section | beginner-guide | 156 |
-| 4 | godzillameleewiki | gsc-gap | godzilla destroy all monsters melee remastered two largest cities | 114 | 7.12 | body | add-section | stages-guide | 141 |
-| 5 | godzillameleewiki | gsc-gap | godzilla destroy all monsters tier list | 104 | 5.62 | body | add-section | tier-list-guide | 132 |
-| 6 | moonlightpeakswiki | gsc-gap | moonlight peaks dating | 102 | 5.62 | heading | add-section | advanced-guide | 92 |
-| 7 | godzillameleewiki | gsc-gap | godzilla destroy all monsters melee remastered largest cities | 67 | 4.22 | body | add-section | stages-guide | 87 |
-| 8 | moonlightpeakswiki | gsc-gap | ludo gifts moonlight peaks | 70 | 8.67 | body | add-section | gift-guide | 84 |
-| 9 | waterparksimulatorwiki | gsc-gap | royal hammer waterpark simulator | 84 | 5.04 | heading | add-section | repair-breakdown-golden-hammer-guide | 77 |
-| 10 | moonlightpeakswiki | gsc-gap | noel moonlight peaks gifts | 60 | 6.3 | body | add-section | gift-guide | 75 |
-| 11 | moonlightpeakswiki | gsc-gap | moonlight peaks pumpkin head gifts | 53 | 8.32 | body | add-section | gift-guide | 64 |
-| 12 | godzillameleewiki | gsc-gap | two largest cities in godzilla destroy all monsters melee remastered | 49 | 5.94 | body | add-section | stages-guide | 62 |
-| 13 | restorywiki | gsc-gap | restory robot rerun | 33 | 7.42 | none | new-page | - | 58 |
-| 14 | sephiriawiki | gsc-gap | sephiria planet build | 64 | 7.69 | heading | add-section | combo-system-guide | 56 |
-| 15 | godzillameleewiki | gsc-gap | godzilla damm tier list | 31 | 6.84 | none | new-page | - | 55 |
-| 16 | godzillameleewiki | gsc-gap | godzilla destroy all monsters melee tier list | 39 | 6.44 | body | add-section | tier-list-guide | 49 |
-| 17 | moonlightpeakswiki | gsc-gap | moonlight peaks saga gifts | 39 | 8.41 | body | add-section | characters-guide | 47 |
-| 18 | deadlydaysroadtripwiki | autocomplete | how long does it take loot to despawn in dayz | - | - | none | new-page | - | 45 |
-| 19 | deadlydaysroadtripwiki | autocomplete | is days gone the best zombie game | - | - | none | new-page | - | 45 |
-| 20 | delveriumwiki | autocomplete | delverium vs necesse | - | - | none | new-page | - | 45 |
-| 21 | restorywiki | autocomplete | how long to complete gta 6 | - | - | none | new-page | - | 45 |
-| 22 | restorywiki | autocomplete | how long to complete gta 6 story mode | - | - | none | new-page | - | 45 |
-| 23 | restorywiki | autocomplete | how long to complete gta 5 story mode | - | - | none | new-page | - | 45 |
-| 24 | restorywiki | autocomplete | how long to complete gta 5 | - | - | none | new-page | - | 45 |
-| 25 | restorywiki | autocomplete | how long to complete ocarina of time | - | - | none | new-page | - | 45 |
-| 26 | restorywiki | autocomplete | how long to complete cyberpunk 2077 | - | - | none | new-page | - | 45 |
-| 27 | restorywiki | autocomplete | how long to complete rdr2 | - | - | none | new-page | - | 45 |
-| 28 | restorywiki | autocomplete | how long to complete an ironman | - | - | none | new-page | - | 45 |
-| 29 | restorywiki | autocomplete | how long to complete 1000 piece puzzle | - | - | none | new-page | - | 45 |
-| 30 | restorywiki | autocomplete | how to reshare stories | - | - | none | new-page | - | 45 |
+| 1 | gotownwiki | gsc-gap | gogo town | 78 | 11.13 | body | add-section | photo-mode-guide | 89 |
+| 2 | aincradwiki | gsc-gap | echoes of aincrad max level | 101 | 7.14 | heading | add-section | beginner-guide | 89 |
+| 3 | tapetotapewiki | gsc-gap | tape to tape tips and tricks | 85 | 8.15 | heading | add-section | talents-tier-list | 73 |
+| 4 | casualtiesunknownwiki | gsc-gap | casualty unknown multiplayer | 59 | 7.69 | body | add-section | console-commands-and-cheats | 72 |
+| 5 | groundbranchwiki | gsc-gap | ground branch console commands | 54 | 7.37 | body | add-section | groundbranch-game-modes | 66 |
+| 6 | aincradwiki | gsc-gap | will echoes of aincrad be multiplayer | 52 | 7.69 | body | add-section | multiplayer-coop-guide | 63 |
+| 7 | tapetotapewiki | gsc-gap | tape to tape benchwarmers | 70 | 6.7 | heading | add-section | achievements-guide | 62 |
+| 8 | aincradwiki | gsc-gap | can you dual wield in echoes of aincrad | 66 | 6.59 | heading | add-section | builds-guide | 59 |
+| 9 | casualtiesunknownwiki | gsc-gap | can you play casualties unknown multiplayer | 47 | 7.34 | body | add-section | multiplayer-and-coop-guide | 58 |
+| 10 | zedzonewiki | gsc-gap | zed zone best traits | 45 | 5.4 | body | add-section | zed-zone-best-build | 57 |
+| 11 | casualtiesunknownwiki | gsc-gap | casualties unkown multiplayer | 30 | 9.17 | none | new-page | - | 51 |
+| 12 | aincradwiki | gsc-gap | echoes of aincrad can you dual wield | 55 | 6.07 | heading | add-section | builds-guide | 49 |
+| 13 | casualtiesunknownwiki | gsc-gap | casualties unknown personajes | 27 | 7 | none | new-page | - | 48 |
+| 14 | mistfallhunterwiki | autocomplete | mistfall hunter duo tier list | - | - | heading | add-section | boss-guide | 45 |
+| 15 | witchspirewiki | autocomplete | witchspire elements explained | - | - | body | add-section | all-familiars-guide | 45 |
+| 16 | witchspirewiki | autocomplete | witchspire elements list | - | - | heading | add-section | all-familiars-guide | 45 |
+| 17 | witchspirewiki | autocomplete | how does luck work | - | - | body | add-section | spell-gems-guide | 45 |
+| 18 | witchspirewiki | autocomplete | witchspire good base locations | - | - | body | add-section | all-familiars-guide | 45 |
+| 19 | groundbranchwiki | autocomplete | ground branch vs operator | - | - | none | new-page | - | 45 |
+| 20 | groundbranchwiki | autocomplete | ground branch maps list | - | - | body | add-section | groundbranch-maps | 45 |
+| 21 | groundbranchwiki | autocomplete | ground branch map editor | - | - | body | add-section | groundbranch-mods | 45 |
+| 22 | groundbranchwiki | autocomplete | ground branch map size | - | - | body | add-section | groundbranch-game-modes | 45 |
+| 23 | groundbranchwiki | autocomplete | what are the best weapons in grounded | - | - | none | new-page | - | 45 |
+| 24 | gonefishingwiki | autocomplete | gone fishing best starting perks | - | - | none | new-page | - | 45 |
+| 25 | gonefishingwiki | autocomplete | gone fishing guide service | - | - | body | add-section | gone-fishing-co-op-guide | 45 |
+| 26 | gonefishingwiki | autocomplete | gone fishing guide service richland chambers | - | - | none | new-page | - | 45 |
+| 27 | gonefishingwiki | autocomplete | gone fishing guide service texoma | - | - | none | new-page | - | 45 |
+| 28 | gonefishingwiki | autocomplete | gone fishing boss baby | - | - | none | new-page | - | 45 |
+| 29 | gonefishingwiki | autocomplete | gone fishing boss baby bait | - | - | none | new-page | - | 45 |
+| 30 | zedzonewiki | autocomplete | zed zone how to boil water | - | - | body | add-section | zed-zone-survival-guide | 45 |
 
 ## 分站摘要
 
 | 站点 | 游戏名 | PV(30d) | 状态 | GSC | 曝光 | 页面数 | 缺口 | 下拉数 | 任务数 | 下拉错误 |
 |---|---|---:|---|---|---:|---:|---:|---:|---:|---|
-| blinddescentwiki | Blind Descent | 161 | 加码 | ok | 1463 | 9 | 0 | 37 | 5 | - |
-| deadlydaysroadtripwiki | Deadly Days: Roadtrip | 140 | 加码 | ok | 1106 | 8 | 0 | 28 | 3 | - |
-| delveriumwiki | Delverium | 102 | 维持 | ok | 1386 | 19 | 1 | 14 | 2 | - |
-| dinobladewiki | Dinoblade | 102 | 加码 | ok | 1329 | 17 | 1 | 28 | 1 | - |
-| restorywiki | ReStory: Chill Electronics Repairs | 218 | 维持 | ok | 7094 | 19 | 3 | 56 | 25 | - |
-| godzillameleewiki | Godzilla: Destroy All Monsters Melee Remastered | 993 | 加码 | ok | 19817 | 9 | 43 | 40 | 48 | - |
-| spiritvalewiki | SpiritVale | 910 | 加码 | ok | 8550 | 51 | 3 | 46 | 9 | - |
-| themoundwiki | The Mound: Omen of Cthulhu | 910 | 加码 | ok | 23357 | 45 | 3 | 46 | 5 | - |
-| sephiriawiki | Sephiria | 829 | 加码 | ok | 18567 | 48 | 9 | 51 | 22 | - |
-| waterparksimulatorwiki | Waterpark Simulator | 760 | 加码 | ok | 22935 | 31 | 9 | 34 | 11 | - |
-| moonlightpeakswiki | Moonlight Peaks | 753 | 加码 | ok | 36303 | 19 | 55 | 59 | 67 | - |
-| nivalisnightswiki | Nivalis Nights | 542 | 加码 | ok | 21681 | 31 | 20 | 38 | 21 | - |
+| zombieassaultresurgencewiki | Zombie Assault: Resurgence | 207 | 加码 | ok | 1551 | 7 | 0 | 25 | 1 | - |
+| mistfallhunterwiki | Mistfall Hunter | 199 | 加码 | ok | 2226 | 40 | 0 | 54 | 2 | - |
+| witchspirewiki | Witchspire | 199 | 维持 | ok | 3569 | 37 | 0 | 38 | 6 | - |
+| groundbranchwiki | GROUND BRANCH | 157 | 维持 | ok | 5323 | 9 | 1 | 53 | 7 | - |
+| casualtiesunknownwiki | Casualties: Unknown | 515 | 加码 | ok | 28403 | 8 | 11 | 51 | 11 | - |
+| gonefishingwiki | GONE Fishing | 506 | 加码 | ok | 8278 | 8 | 4 | 45 | 10 | - |
+| zedzonewiki | ZED ZONE | 488 | 加码 | ok | 10346 | 9 | 5 | 30 | 9 | - |
+| gotownwiki | Go-Go Town! | 465 | 加码 | ok | 11706 | 18 | 3 | 54 | 8 | - |
+| tapetotapewiki | Tape to Tape | 461 | 加码 | ok | 8177 | 8 | 9 | 40 | 16 | - |
+| aincradwiki | Echoes of Aincrad | 195 | 维持 | ok | 14985 | 40 | 12 | 60 | 13 | - |
+| dreadmoorwiki | DREADMOOR | 160 | 加码 | ok | 2866 | 10 | 1 | 28 | 2 | - |
+| mycopunkwiki | Mycopunk | 151 | 维持 | ok | 7178 | 9 | 5 | 37 | 9 | - |
 
 ## 规则
 
