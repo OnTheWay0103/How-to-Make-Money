@@ -1,6 +1,6 @@
 # Delverium Wiki（delveriumwiki.vercel.app）弱页 — CTR 自参照
 
-- 数据窗口：2026-11-11 → 2026-12-08（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-11-12 → 2026-12-09（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算。
 - 筛选：曝光 ≥ 100；按平均排名分桶（1-3 / 4-10 / 11-20 / 21-50）；桶内少于 3 页一律「样本不足」不判定。
 - 判定：页面 CTR < 同桶中位数 × 0.5 → 改标题；倍数 = 本页 CTR ÷ 同桶中位数。
@@ -9,9 +9,9 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| / | 508 | 17 | 3.35% | 9.2 | 3.35% | 1.00 | delverium | — |
-| /guides/release-date-ea-guide | 323 | 0 | 0.00% | 7.0 | 3.35% | 0.00 | delverium switch | 改 title/description |
-| /guides | 311 | 10 | 3.22% | 8.7 | 3.35% | 0.96 | delverium wiki | — |
-| /guides/boss-guide | 226 | 9 | 3.98% | 4.8 | 3.35% | 1.19 | delverium bosses | — |
-| /guides/progression-guide | 168 | 7 | 4.17% | 9.9 | 3.35% | 1.25 | delverium wiki | — |
+| / | 511 | 17 | 3.33% | 9.4 | 3.33% | 1.00 | delverium | — |
+| /guides/release-date-ea-guide | 321 | 0 | 0.00% | 7.0 | 3.33% | 0.00 | delverium switch | 改 title/description |
+| /guides | 312 | 10 | 3.21% | 8.8 | 3.33% | 0.96 | delverium wiki | — |
+| /guides/boss-guide | 215 | 9 | 4.19% | 4.8 | 3.33% | 1.26 | delverium bosses | — |
+| /guides/progression-guide | 170 | 7 | 4.12% | 9.9 | 3.33% | 1.24 | delverium wiki | — |
 
