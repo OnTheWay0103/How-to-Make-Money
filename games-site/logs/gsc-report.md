@@ -2,7 +2,7 @@
 
 - 数据窗口：2026-11-12 → 2026-12-09（28 天）
 - 对照窗口：2026-10-15 → 2026-11-11（28 天）
-- 拉取时间：2026-12-10T21:11:06.933Z
+- 拉取时间：2026-12-10T22:11:06.530Z
 - 数据来自 GSC API，未估算；`—` = 该窗口没有数据或没有权限，不是 0。
 - 分批拉取时各站窗口可能不同；`logs/gsc-raw.json` 里每个站有自己的 `window` 字段。
 
@@ -28,6 +28,7 @@
 | tapetotapewiki.vercel.app | ok | 8,177 | 269 | 3.29% | 6.7 | +419.2% |
 | dragonswordwiki.vercel.app | ok | 7,716 | 264 | 3.42% | 10.2 | +65.5% |
 | mycopunkwiki.vercel.app | ok | 7,178 | 117 | 1.63% | 7.5 | — |
+| restorywiki.vercel.app | ok | 7,094 | 153 | 2.16% | 8.9 | +25.2% |
 | warhammersurvivorswiki.vercel.app | ok | 6,211 | 106 | 1.71% | 8.3 | — |
 | laceysflashgameswiki.vercel.app | ok | 6,128 | 169 | 2.76% | 6.7 | +492.6% |
 | cpm2wiki.vercel.app | ok | 6,000 | 112 | 1.87% | 7.0 | — |
@@ -93,9 +94,8 @@
 | dirttownwiki.vercel.app | forbidden | — | — | — | — | — |
 | groundworksimulatorwiki.vercel.app | forbidden | — | — | — | — | — |
 | lyssawiki.vercel.app | no-data | — | — | — | — | — |
-| restorywiki.vercel.app | error | — | — | — | — | — |
 
-合计：ok 78 / no-data 4 / forbidden 3 / error 1
+合计：ok 79 / no-data 4 / forbidden 3 / error 0
 
 ## 无权限的站
 
@@ -108,5 +108,5 @@ GSC 返回 403：这个 Google 账号不是该属性的用户 —— 后台没�
 
 ## 出错的站
 
-- restorywiki.vercel.app：fetch failed
+无。
 

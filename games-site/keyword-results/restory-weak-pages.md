@@ -9,16 +9,15 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/walkthrough-guide | 2062 | 81 | 3.93% | 7.1 | 1.83% | 2.14 | restory or re-story | — |
-| /guides/game-length-guide | 1554 | 8 | 0.51% | 6.8 | 1.83% | 0.28 | how long to complete | 改 title/description |
-| /guides/repair-process-guide | 1043 | 19 | 1.82% | 7.8 | 1.83% | 0.99 | restory soldering iron | — |
-| /guides/characters-guide | 560 | 24 | 4.29% | 7.8 | 1.83% | 2.34 | restory characters | — |
-| / | 414 | 1 | 0.24% | 13.1 | 1.04% | 0.23 | restory wiki | 改 title/description |
-| /guides/reprogramming-guide | 386 | 4 | 1.04% | 11.2 | 1.04% | 1.00 | restory hacking program | — |
-| /guides/cleaning-guide | 353 | 7 | 1.98% | 9.4 | 1.83% | 1.08 | restory how to clean shop | — |
-| /guides/license-guide | 166 | 1 | 0.60% | 8.5 | 1.83% | 0.33 | restory buy a hacking program | 改 title/description |
-| /guides/faq-content | 137 | 0 | 0.00% | 11.4 | 1.04% | 0.00 | — | 改 title/description |
-| /guides/achievement-guide | 126 | 2 | 1.59% | 15.0 | 1.04% | 1.53 | restory chill electronics repairs ronin achievement | — |
-| /tier-list | 125 | 2 | 1.60% | 13.9 | 1.04% | 1.54 | spend your yen sonic | — |
-| /guides/save-file-backup-guide | 109 | 2 | 1.83% | 7.3 | 1.83% | 1.00 | — | — |
+| /guides/walkthrough-guide | 2115 | 81 | 3.83% | 7.4 | 1.87% | 2.04 | restory or re-story | — |
+| /guides/game-length-guide | 1552 | 8 | 0.52% | 6.9 | 1.87% | 0.28 | how long to complete | 改 title/description |
+| /guides/repair-process-guide | 1052 | 19 | 1.81% | 8.6 | 1.87% | 0.96 | restory soldering iron | — |
+| /guides/characters-guide | 588 | 26 | 4.42% | 8.3 | 1.87% | 2.36 | restory characters | — |
+| / | 414 | 1 | 0.24% | 13.9 | 0.74% | 0.33 | restory wiki | 改 title/description |
+| /guides/reprogramming-guide | 407 | 3 | 0.74% | 12.1 | 0.74% | 1.00 | restory hacking program | — |
+| /guides/license-guide | 169 | 1 | 0.59% | 8.3 | 1.87% | 0.32 | restory buy a hacking program | 改 title/description |
+| /tier-list | 137 | 2 | 1.46% | 18.9 | 0.74% | 1.98 | restory best upgrades | — |
+| /guides/achievement-guide | 135 | 2 | 1.48% | 16.5 | 0.74% | 2.01 | restory chill electronics repairs ronin achievement | — |
+| /guides/faq-content | 135 | 0 | 0.00% | 11.5 | 0.74% | 0.00 | — | 改 title/description |
+| /guides/save-file-backup-guide | 103 | 2 | 1.94% | 7.9 | 1.87% | 1.04 | — | — |
 

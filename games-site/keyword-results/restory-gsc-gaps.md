@@ -2,7 +2,7 @@
 
 - 数据窗口：2026-11-12 → 2026-12-09（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
-- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 2 条、已有独立页 24 条、已有专门小节 1 条、只在正文提过 4 条。
+- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 2 条、已有独立页 25 条、已有专门小节 1 条、只在正文提过 4 条。
 
 > GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。
 
@@ -10,8 +10,8 @@
 
 | query | 曝光 | 点击 | CTR | 平均排名 | 建议页型 | 现有最接近的页 | 判定 |
 |---|---|---|---|---|---|---|---|
-| restory robot rerun | 32 | 0 | 0.00% | 7.4 | 核心机制 | faq | 观察 |
-| restory hltb | 16 | 0 | 0.00% | 5.6 | 核心机制 | achievement-guide | 观察 |
+| restory robot rerun | 33 | 0 | 0.00% | 7.4 | 核心机制 | faq | 观察 |
+| restory hltb | 15 | 0 | 0.00% | 5.7 | 核心机制 | achievement-guide | 观察 |
 | hltb restory | 13 | 0 | 0.00% | 5.1 | 核心机制 | achievement-guide | 观察 |
 
 共 3 条候选，其中「该写」0 条。
@@ -22,8 +22,8 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| restory playtime | 24 | 5.4 | faq-content |
+| restory playtime | 21 | 5.5 | faq-content |
 | restory game characters | 13 | 5.9 | achievement-guide |
-| restory what happens if you stay open past midnight | 13 | 9.3 | game-length-guide |
+| restory what happens if you stay open past midnight | 12 | 9.3 | game-length-guide |
 | how long to complete level | 11 | 12.4 | faq-content |
 
