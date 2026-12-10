@@ -9,14 +9,14 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/boss-guide | 412 | 5 | 1.21% | 7.7 | 2.39% | 0.51 | tears of metal bosses | — |
-| /guides/brienne-build-guide | 402 | 13 | 3.23% | 7.7 | 2.39% | 1.35 | tears of metal brienne build | — |
-| /guides/heroes-tier-list | 362 | 20 | 5.52% | 12.5 | 1.03% | 5.36 | tears of metal best character | — |
-| /guides/ruadh-build-guide | 359 | 14 | 3.90% | 6.0 | 2.39% | 1.63 | tears of metal ruadh build | — |
-| /guides/beginner-guide | 312 | 1 | 0.32% | 18.1 | 1.03% | 0.31 | tears of metal wiki | 改 title/description |
-| /tier-list | 291 | 3 | 1.03% | 14.0 | 1.03% | 1.00 | tears of metal wiki | — |
-| /guides/equipment-guide | 217 | 13 | 5.99% | 9.5 | 2.39% | 2.50 | tiers of metal | — |
-| /guides/multiplayer-connection-fix-guide | 209 | 5 | 2.39% | 6.5 | 2.39% | 1.00 | tears of metal crossplay | — |
-| /guides/save-system-guide | 168 | 3 | 1.79% | 6.6 | 2.39% | 0.75 | how long is a run | — |
-| /guides/village-upgrade-guide | 144 | 3 | 2.08% | 8.6 | 2.39% | 0.87 | — | — |
+| /guides/character-unlock-guide | 595 | 16 | 2.69% | 11.4 | 1.85% | 1.46 | tears of metal how to unlock characters | — |
+| /guides/boss-guide | 431 | 5 | 1.16% | 7.7 | 2.42% | 0.48 | tears of metal bosses | 改 title/description |
+| /guides/brienne-build-guide | 398 | 13 | 3.27% | 7.8 | 2.42% | 1.35 | tears of metal brienne build | — |
+| /guides/ruadh-build-guide | 391 | 14 | 3.58% | 6.9 | 2.42% | 1.48 | tears of metal ruadh | — |
+| /guides/heroes-tier-list | 368 | 18 | 4.89% | 12.8 | 1.85% | 2.65 | tears of metal best character | — |
+| /guides/beginner-guide | 342 | 1 | 0.29% | 19.3 | 1.85% | 0.16 | tears of metal wiki | 改 title/description |
+| /tier-list | 299 | 3 | 1.00% | 14.3 | 1.85% | 0.54 | tears of metal wiki | — |
+| /guides/multiplayer-connection-fix-guide | 210 | 5 | 2.38% | 6.5 | 2.42% | 0.99 | tears of metal crossplay | — |
+| /guides/save-system-guide | 167 | 4 | 2.40% | 6.6 | 2.42% | 0.99 | how long is a run | — |
+| /guides/village-upgrade-guide | 164 | 4 | 2.44% | 9.3 | 2.42% | 1.01 | — | — |
 
