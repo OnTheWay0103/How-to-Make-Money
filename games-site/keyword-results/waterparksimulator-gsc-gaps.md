@@ -2,7 +2,7 @@
 
 - 数据窗口：2026-11-12 → 2026-12-09（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
-- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 2 条、已有独立页 42 条、已有专门小节 8 条、只在正文提过 7 条。
+- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 2 条、已有独立页 41 条、已有专门小节 8 条、只在正文提过 10 条。
 
 > GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。
 
@@ -22,10 +22,13 @@
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
 | waterpark simulator cool down people on fire | 19 | 9.8 | sauna-hot-tub-temperature-guide |
-| who created waterpark simulator | 17 | 8.6 | stuck-guests-fix-guide |
+| who created waterpark simulator | 18 | 8.7 | stuck-guests-fix-guide |
 | who made waterpark simulator | 17 | 10.2 | lifeguard-drowning-rescue-guide |
 | waterpark simulator how to hire more staff | 15 | 5.7 | beginner-guide |
 | how long is a day in waterpark simulator | 13 | 8.1 | achievements-guide |
+| waterpark simulator tips and tricks | 11 | 7.5 | beginner-guide |
+| waterpark simulator coop | 10 | 4.7 | chlorine-dirty-pool-water-guide |
+| golden sledgehammer waterpark simulator | 10 | 8.9 | controls-guide |
 | save panicking guests waterpark sim | 10 | 9.7 | achievements-guide |
-| waterpark simulator tips and tricks | 10 | 7.3 | beginner-guide |
+| waterpark simulator golden sledgehammer beach | 10 | 3.0 | repair-breakdown-golden-hammer-guide |
 

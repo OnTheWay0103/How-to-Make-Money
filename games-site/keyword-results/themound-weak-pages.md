@@ -9,28 +9,28 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/beginner-guide | 3682 | 23 | 0.62% | 6.1 | 1.53% | 0.41 | the mound tips and tricks | 改 title/description |
-| /guides/enemy-bestiary | 3366 | 164 | 4.87% | 5.7 | 1.53% | 3.19 | the mound omen of cthulhu creatures | — |
-| /guides/maps-locations-guide | 2633 | 65 | 2.47% | 6.7 | 1.53% | 1.62 | the mound omen of cthulhu map | — |
-| /guides/ending-guide | 2002 | 23 | 1.15% | 4.5 | 1.53% | 0.75 | the mound ending | — |
-| /guides/coop-strategy-guide | 1855 | 6 | 0.32% | 6.3 | 1.53% | 0.21 | is the mound split screen | 改 title/description |
-| /guides/solo-guide | 1824 | 13 | 0.71% | 5.7 | 1.53% | 0.47 | can you play the mound omen of cthulhu solo | 改 title/description |
-| /guides/weapons-guide | 1592 | 27 | 1.70% | 5.8 | 1.53% | 1.11 | the mound weapons | — |
-| / | 1525 | 22 | 1.44% | 9.3 | 1.53% | 0.94 | the mound | — |
-| /guides | 1391 | 26 | 1.87% | 7.6 | 1.53% | 1.22 | the mound wiki | — |
-| /guides/money-guide | 1318 | 8 | 0.61% | 6.1 | 1.53% | 0.40 | basic tier | 改 title/description |
-| /guides/contracts-guide | 1053 | 19 | 1.80% | 5.9 | 1.53% | 1.18 | the mound portal mission | — |
-| /guides/progression-system-guide | 1032 | 17 | 1.65% | 5.0 | 1.53% | 1.08 | the mound roadmap | — |
-| /guides/characters-classes | 925 | 29 | 3.14% | 5.2 | 1.53% | 2.05 | the mound characters | — |
-| /guides/controls-settings-guide | 740 | 11 | 1.49% | 4.6 | 1.53% | 0.97 | pc | — |
-| /guides/combat-survival-guide | 593 | 8 | 1.35% | 6.2 | 1.53% | 0.88 | backstabbing | — |
-| /guides/sanity-guide | 542 | 4 | 0.74% | 8.4 | 1.53% | 0.48 | ammonia salts the mound game | 改 title/description |
-| /guides/patron-saints-guide | 538 | 12 | 2.23% | 4.8 | 1.53% | 1.46 | the mound patron saint | — |
-| /guides/motion-sickness-camera-fix-guide | 523 | 3 | 0.57% | 6.3 | 1.53% | 0.38 | camera bob meaning | 改 title/description |
-| /guides/trophy-achievement-guide | 357 | 26 | 7.28% | 6.0 | 1.53% | 4.77 | the mound omen of cthulhu trophy guide | — |
-| /guides/extraction-guide | 357 | 2 | 0.56% | 6.0 | 1.53% | 0.37 | mehr tipps bitte | 改 title/description |
-| /guides/boss-weakness-drops-chart | 255 | 4 | 1.57% | 6.9 | 1.53% | 1.03 | are there bosses | — |
-| /guides/stealth-guide | 214 | 6 | 2.80% | 5.9 | 1.53% | 1.84 | backstabbing | — |
-| /tier-list | 205 | 4 | 1.95% | 7.5 | 1.53% | 1.28 | the mound wiki | — |
-| /guides/nightmare-mode | 143 | 1 | 0.70% | 7.5 | 1.53% | 0.46 | mound prairie | 改 title/description |
+| /guides/beginner-guide | 3779 | 22 | 0.58% | 6.1 | 1.48% | 0.39 | the mound tips and tricks | 改 title/description |
+| /guides/enemy-bestiary | 3490 | 159 | 4.56% | 5.8 | 1.48% | 3.07 | the mound omen of cthulhu creatures | — |
+| /guides/maps-locations-guide | 2613 | 64 | 2.45% | 6.9 | 1.48% | 1.65 | the mound map | — |
+| /guides/ending-guide | 2023 | 23 | 1.14% | 4.5 | 1.48% | 0.77 | the mound ending | — |
+| /guides/coop-strategy-guide | 1890 | 6 | 0.32% | 6.4 | 1.48% | 0.21 | is the mound split screen | 改 title/description |
+| /guides/solo-guide | 1756 | 12 | 0.68% | 5.7 | 1.48% | 0.46 | can you play the mound omen of cthulhu solo | 改 title/description |
+| /guides/weapons-guide | 1601 | 27 | 1.69% | 5.7 | 1.48% | 1.14 | the mound weapons | — |
+| / | 1520 | 22 | 1.45% | 9.5 | 1.48% | 0.98 | the mound | — |
+| /guides | 1405 | 25 | 1.78% | 7.7 | 1.48% | 1.20 | the mound wiki | — |
+| /guides/money-guide | 1348 | 7 | 0.52% | 6.1 | 1.48% | 0.35 | basic tier | 改 title/description |
+| /guides/contracts-guide | 1050 | 18 | 1.71% | 5.9 | 1.48% | 1.16 | the mound portal mission | — |
+| /guides/progression-system-guide | 1041 | 16 | 1.54% | 5.1 | 1.48% | 1.04 | the mound roadmap | — |
+| /guides/characters-classes | 937 | 30 | 3.20% | 5.2 | 1.48% | 2.16 | the mound characters | — |
+| /guides/controls-settings-guide | 731 | 10 | 1.37% | 4.7 | 1.48% | 0.92 | pc | — |
+| /guides/combat-survival-guide | 609 | 10 | 1.64% | 6.4 | 1.48% | 1.11 | backstabbing | — |
+| /guides/patron-saints-guide | 563 | 12 | 2.13% | 4.9 | 1.48% | 1.44 | the mound patron saint | — |
+| /guides/sanity-guide | 562 | 4 | 0.71% | 8.3 | 1.48% | 0.48 | ammonia salts the mound game | 改 title/description |
+| /guides/motion-sickness-camera-fix-guide | 536 | 3 | 0.56% | 6.4 | 1.48% | 0.38 | camera bob meaning | 改 title/description |
+| /guides/trophy-achievement-guide | 380 | 25 | 6.58% | 5.8 | 1.48% | 4.43 | the mound trophy guide | — |
+| /guides/extraction-guide | 358 | 2 | 0.56% | 6.0 | 1.48% | 0.38 | mehr tipps bitte | 改 title/description |
+| /guides/boss-weakness-drops-chart | 263 | 4 | 1.52% | 8.5 | 1.48% | 1.02 | are there bosses | — |
+| /guides/stealth-guide | 215 | 6 | 2.79% | 5.9 | 1.48% | 1.88 | backstabbing | — |
+| /tier-list | 212 | 3 | 1.42% | 7.6 | 1.48% | 0.95 | the mound wiki | — |
+| /guides/nightmare-mode | 157 | 1 | 0.64% | 7.5 | 1.48% | 0.43 | mound prairie | 改 title/description |
 

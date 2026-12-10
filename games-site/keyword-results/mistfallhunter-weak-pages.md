@@ -9,12 +9,11 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/team-composition-guide | 407 | 4 | 0.98% | 9.5 | — | — | mistfall hunter duos | 样本不足 |
-| /guides/economy-guide | 210 | 0 | 0.00% | 23.0 | 0.00% | — | what can i sell | — |
-| /guides/sorcerer-build-guide | 197 | 1 | 0.51% | 24.4 | 0.00% | — | mistfall sorcerer build | — |
-| /guides/weapons-guide | 194 | 0 | 0.00% | 22.7 | 0.00% | — | mistfall hunter wiki | — |
-| /guides/shadowstrix-build-guide | 152 | 0 | 0.00% | 29.7 | 0.00% | — | shadowstrix build | — |
-| /guides/blackarrow-build-guide | 136 | 0 | 0.00% | 35.9 | 0.00% | — | best blackarrow build mistfall hunter | — |
-| /guides/seer-guide | 135 | 0 | 0.00% | 24.8 | 0.00% | — | best seer | — |
-| /guides/tier-list-guide | 134 | 0 | 0.00% | 36.5 | 0.00% | — | mistfall tier list | — |
+| /guides/economy-guide | 237 | 0 | 0.00% | 26.1 | 0.00% | — | what can i sell | — |
+| /guides/sorcerer-build-guide | 219 | 1 | 0.46% | 25.9 | 0.00% | — | mistfall sorcerer build | — |
+| /guides/weapons-guide | 212 | 0 | 0.00% | 25.7 | 0.00% | — | mistfall hunter weapons | — |
+| /guides/shadowstrix-build-guide | 178 | 0 | 0.00% | 29.4 | 0.00% | — | shadowstrix build mistfall hunter | — |
+| /guides/tier-list-guide | 170 | 0 | 0.00% | 36.5 | 0.00% | — | mistfall tier list | — |
+| /guides/blackarrow-build-guide | 157 | 0 | 0.00% | 37.5 | 0.00% | — | best blackarrow build mistfall hunter | — |
+| /guides/seer-guide | 149 | 0 | 0.00% | 26.8 | 0.00% | — | best seer | — |
 

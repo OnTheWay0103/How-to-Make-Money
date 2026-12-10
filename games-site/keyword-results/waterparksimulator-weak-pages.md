@@ -9,19 +9,19 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/staff-management-guide | 5267 | 67 | 1.27% | 5.9 | 0.91% | 1.39 | waterpark simulator star employees | — |
-| /guides | 5261 | 48 | 0.91% | 8.1 | 0.91% | 1.00 | waterpark simulator ticket machine | — |
-| /guides/park-design-layout-guide | 2093 | 63 | 3.01% | 8.3 | 0.91% | 3.30 | water park layout designer | — |
-| /guides/controls-guide | 1991 | 17 | 0.85% | 6.4 | 0.91% | 0.94 | plunger gun waterpark simulator | — |
-| /guides/museum-questline-guide | 1736 | 27 | 1.56% | 8.5 | 0.91% | 1.70 | waterpark simulator museum quests | — |
-| /guides/repair-breakdown-golden-hammer-guide | 1613 | 9 | 0.56% | 6.3 | 0.91% | 0.61 | royal hammer waterpark simulator | — |
-| /guides/beginner-guide | 1429 | 13 | 0.91% | 6.9 | 0.91% | 1.00 | waterpark simulator push cheaters from your park | — |
-| /guides/research-tree-guide | 1173 | 28 | 2.39% | 7.0 | 0.91% | 2.62 | waterpark simulator research points farm | — |
-| /guides/visitor-problems-guide | 917 | 4 | 0.44% | 6.8 | 0.91% | 0.48 | waterpark simulator panicking guests | 改 title/description |
-| /guides/toilets-bathrooms-mess-guide | 625 | 5 | 0.80% | 6.0 | 0.91% | 0.88 | waterpark bathroom | — |
-| /guides/endgame-guide | 612 | 3 | 0.49% | 11.1 | — | — | waterpark simulator roadmap | 样本不足 |
-| /guides/co-op-multiplayer-guide | 448 | 3 | 0.67% | 6.7 | 0.91% | 0.73 | waterpark simulator multiplayer | — |
-| /tier-list | 432 | 11 | 2.55% | 6.1 | 0.91% | 2.79 | water park simulator wiki | — |
-| /guides/halloween-event-candy-guide | 415 | 17 | 4.10% | 4.4 | 0.91% | 4.49 | waterpark simulator halloween event | — |
-| /guides/layout-designer-planner-guide | 393 | 18 | 4.58% | 11.5 | — | — | water park layout designer | 样本不足 |
+| /guides | 5334 | 48 | 0.90% | 8.3 | 1.08% | 0.84 | waterpark simulator ticket machine | — |
+| /guides/staff-management-guide | 5309 | 64 | 1.21% | 6.0 | 1.08% | 1.12 | waterpark simulator star employees | — |
+| /guides/park-design-layout-guide | 2133 | 67 | 3.14% | 8.4 | 1.08% | 2.92 | water park layout designer | — |
+| /guides/controls-guide | 2022 | 18 | 0.89% | 6.7 | 1.08% | 0.83 | plunger gun waterpark simulator | — |
+| /guides/museum-questline-guide | 1786 | 29 | 1.62% | 8.7 | 1.08% | 1.51 | waterpark simulator museum quests | — |
+| /guides/repair-breakdown-golden-hammer-guide | 1692 | 8 | 0.47% | 6.4 | 1.08% | 0.44 | royal hammer waterpark simulator | 改 title/description |
+| /guides/beginner-guide | 1450 | 13 | 0.90% | 7.1 | 1.08% | 0.83 | waterpark simulator push cheaters from your park | — |
+| /guides/research-tree-guide | 1211 | 27 | 2.23% | 7.0 | 1.08% | 2.07 | waterpark simulator research points farm | — |
+| /guides/visitor-problems-guide | 964 | 4 | 0.41% | 6.9 | 1.08% | 0.39 | waterpark simulator panicking guests | 改 title/description |
+| /guides/toilets-bathrooms-mess-guide | 650 | 7 | 1.08% | 6.1 | 1.08% | 1.00 | waterpark bathroom | — |
+| /guides/endgame-guide | 629 | 4 | 0.64% | 11.9 | — | — | waterpark simulator roadmap | 样本不足 |
+| /guides/co-op-multiplayer-guide | 476 | 3 | 0.63% | 6.7 | 1.08% | 0.59 | waterpark simulator multiplayer | — |
+| /guides/layout-designer-planner-guide | 463 | 21 | 4.54% | 12.1 | — | — | water park layout designer | 样本不足 |
+| /tier-list | 451 | 12 | 2.66% | 6.8 | 1.08% | 2.47 | water park simulator wiki | — |
+| /guides/halloween-event-candy-guide | 388 | 16 | 4.12% | 4.6 | 1.08% | 3.83 | waterpark simulator halloween event | — |
 

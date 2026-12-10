@@ -2,7 +2,7 @@
 
 - 数据窗口：2026-11-12 → 2026-12-09（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
-- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 3 条、已有独立页 40 条、已有专门小节 10 条、只在正文提过 4 条。
+- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 3 条、已有独立页 38 条、已有专门小节 10 条、只在正文提过 4 条。
 
 > GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。
 
@@ -10,7 +10,7 @@
 
 | query | 曝光 | 点击 | CTR | 平均排名 | 建议页型 | 现有最接近的页 | 判定 |
 |---|---|---|---|---|---|---|---|
-| sephiria enjoy the peace | 26 | 0 | 0.00% | 8.2 | 核心机制 | artifact-evolution-guide | 观察 |
+| sephiria enjoy the peace | 25 | 0 | 0.00% | 8.1 | 核心机制 | artifact-evolution-guide | 观察 |
 
 共 1 条候选，其中「该写」0 条。
 
@@ -20,8 +20,8 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| sephira game | 26 | 9.0 | builds-guide |
-| sephiria chaos damage | 24 | 10.2 | artifact-evolution-guide |
+| sephira game | 25 | 9.0 | builds-guide |
+| sephiria chaos damage | 23 | 10.3 | artifact-evolution-guide |
 | sephiria poison build | 15 | 17.7 | stuck-soft-lock-recovery-guide |
 | sephiria crocodile | 12 | 9.6 | costume-stats-and-character-unlocks-guide |
 
