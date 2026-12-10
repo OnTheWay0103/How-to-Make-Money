@@ -9,16 +9,15 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/multiplayer-coop-guide | 2333 | 2 | 0.09% | 11.8 | 0.39% | 0.22 | can you play big walk with 2 players | 改 title/description |
-| /guides/controls-guide | 2007 | 20 | 1.00% | 7.1 | 1.00% | 1.00 | big walk controls | — |
-| /guides/hidden-secrets-guide | 1863 | 19 | 1.02% | 9.7 | 1.00% | 1.02 | big walk how many gourds | — |
-| /guides/inventory-carrying-guide | 1022 | 4 | 0.39% | 11.8 | 0.39% | 1.00 | is there an inventory in big walk | — |
-| /guides/puzzles-guide | 820 | 5 | 0.61% | 23.5 | 0.57% | 1.08 | big walk puzzles | — |
-| /guides/beginner-guide | 498 | 1 | 0.20% | 22.7 | 0.57% | 0.36 | big walk day night cycle | 改 title/description |
-| / | 347 | 4 | 1.15% | 15.8 | 0.39% | 2.95 | big walk wiki | — |
-| /guides/tools-guide | 246 | 0 | 0.00% | 14.2 | 0.39% | 0.00 | walkie talkie vs laser pointer | 改 title/description |
-| /guides/island-exploration-guide | 238 | 1 | 0.42% | 16.2 | 0.39% | 1.07 | big walk island | — |
-| /faq | 192 | 1 | 0.52% | 28.6 | 0.57% | 0.92 | big walk faq | — |
-| /guides/how-long-to-beat | 152 | 0 | 0.00% | 8.6 | 1.00% | 0.00 | give an estimation | 改 title/description |
-| /guides/walkthrough-guide | 144 | 1 | 0.69% | 22.3 | 0.57% | 1.23 | — | — |
+| /guides/multiplayer-coop-guide | 2436 | 2 | 0.08% | 12.5 | 0.38% | 0.22 | can you play big walk with 2 players | 改 title/description |
+| /guides/controls-guide | 1989 | 18 | 0.90% | 7.3 | — | — | big walk controls | 样本不足 |
+| /guides/inventory-carrying-guide | 1057 | 4 | 0.38% | 12.4 | 0.38% | 1.00 | is there an inventory in big walk | — |
+| /guides/puzzles-guide | 847 | 5 | 0.59% | 25.2 | 0.58% | 1.02 | big walk puzzles | — |
+| /guides/beginner-guide | 531 | 1 | 0.19% | 23.9 | 0.58% | 0.32 | big walk day night cycle | 改 title/description |
+| / | 338 | 3 | 0.89% | 16.4 | 0.38% | 2.35 | big walk wiki | — |
+| /guides/tools-guide | 251 | 0 | 0.00% | 15.1 | 0.38% | 0.00 | walkie talkie vs laser pointer | 改 title/description |
+| /guides/island-exploration-guide | 233 | 1 | 0.43% | 17.6 | 0.38% | 1.13 | big walk island | — |
+| /faq | 175 | 1 | 0.57% | 32.7 | 0.58% | 0.98 | big walk faq | — |
+| /guides/how-long-to-beat | 153 | 0 | 0.00% | 8.8 | — | — | give an estimation | 样本不足 |
+| /guides/walkthrough-guide | 146 | 1 | 0.68% | 23.7 | 0.58% | 1.18 | — | — |
 

@@ -2,7 +2,7 @@
 
 - 数据窗口：2026-11-12 → 2026-12-09（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
-- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 9 条、已有独立页 14 条、已有专门小节 1 条、只在正文提过 5 条。
+- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 9 条、已有独立页 14 条、已有专门小节 1 条、只在正文提过 7 条。
 
 > GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。
 
@@ -11,8 +11,8 @@
 | query | 曝光 | 点击 | CTR | 平均排名 | 建议页型 | 现有最接近的页 | 判定 |
 |---|---|---|---|---|---|---|---|
 | zed zone character creation | 15 | 2 | 13.33% | 5.4 | 核心机制 | zed-zone-base-building | 观察 |
+| zed zone does loot respawn | 14 | 1 | 7.14% | 10.8 | 核心机制 | zed-zone-beginner-guide | 观察 |
 | zed zone loot respawn | 14 | 0 | 0.00% | 7.0 | 核心机制 | zed-zone-beginner-guide | 观察 |
-| zed zone does loot respawn | 13 | 1 | 7.69% | 11.5 | 核心机制 | zed-zone-beginner-guide | 观察 |
 | zed zone electricity | 10 | 0 | 0.00% | 4.9 | 核心机制 | zed-zone-base-building | 观察 |
 | zed zone split stack | 10 | 0 | 0.00% | 7.0 | 核心机制 | zed-zone-base-building | 观察 |
 
@@ -28,5 +28,7 @@
 | zed zone workshop | 38 | 11.3 | zed-zone-base-building |
 | zed zone dedicated server | 27 | 3.6 | zed-zone-multiplayer |
 | zed zone tips | 25 | 6.6 | zed-zone-beginner-guide |
-| zed zone armor | 11 | 9.5 | zed-zone-beginner-guide |
+| zed zone armor | 12 | 9.5 | zed-zone-beginner-guide |
+| zed zone traits | 11 | 6.1 | zed-zone-best-build |
+| zed zone roof | 10 | 4.3 | zed-zone-base-building |
 

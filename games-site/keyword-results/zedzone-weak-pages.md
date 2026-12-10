@@ -9,11 +9,11 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/zed-zone-base-building | 3672 | 139 | 3.79% | 6.1 | 2.72% | 1.39 | zed zone base building | — |
-| /guides/zed-zone-best-build | 2866 | 120 | 4.19% | 6.8 | 2.72% | 1.54 | zed zone best traits | — |
-| / | 1987 | 57 | 2.87% | 9.1 | 2.72% | 1.06 | zed zone wiki | — |
-| /guides/zed-zone-beginner-guide | 1171 | 22 | 1.88% | 7.8 | 2.72% | 0.69 | zed zone does loot respawn | — |
-| /guides/zed-zone-multiplayer | 1058 | 22 | 2.08% | 6.8 | 2.72% | 0.77 | zed zone dedicated server | — |
-| /guides/zed-zone-survival-guide | 273 | 7 | 2.56% | 4.3 | 2.72% | 0.94 | zed zone radiation | — |
-| /about | 135 | 3 | 2.22% | 11.6 | — | — | zed zone wiki | 样本不足 |
+| /guides/zed-zone-base-building | 3772 | 141 | 3.74% | 6.1 | 2.89% | 1.29 | zed zone base building | — |
+| /guides/zed-zone-best-build | 2937 | 123 | 4.19% | 6.8 | 2.89% | 1.45 | zed zone best traits | — |
+| / | 1998 | 58 | 2.90% | 9.1 | 2.89% | 1.00 | zed zone wiki | — |
+| /guides/zed-zone-beginner-guide | 1201 | 22 | 1.83% | 7.7 | 2.89% | 0.63 | zed zone does loot respawn | — |
+| /guides/zed-zone-multiplayer | 1075 | 23 | 2.14% | 6.9 | 2.89% | 0.74 | zed zone dedicated server | — |
+| /guides/zed-zone-survival-guide | 278 | 8 | 2.88% | 4.3 | 2.89% | 1.00 | zed zone radiation | — |
+| /about | 140 | 3 | 2.14% | 11.6 | — | — | zed zone wiki | 样本不足 |
 

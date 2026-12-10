@@ -9,13 +9,13 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/multiplayer-and-coop-guide | 9675 | 51 | 0.53% | 7.8 | 0.53% | 1.00 | casualties unknown multiplayer | — |
-| /guides/console-commands-and-cheats | 6361 | 34 | 0.53% | 8.1 | 0.53% | 1.01 | casualties unknown commands | — |
-| /guides/characters-and-unlock-guide | 6027 | 85 | 1.41% | 6.9 | 0.53% | 2.68 | casualties unknown characters | — |
-| /guides/medical-and-injury-guide | 2174 | 6 | 0.28% | 7.8 | 0.53% | 0.52 | casualties unknown medicine | — |
-| / | 1799 | 4 | 0.22% | 8.8 | 0.53% | 0.42 | casualties unknown wiki | 改 title/description |
-| /guides/beginner-guide | 1777 | 7 | 0.39% | 9.1 | 0.53% | 0.75 | casualties unknown guide | — |
-| /guides/layers-and-endings-guide | 918 | 2 | 0.22% | 7.8 | 0.53% | 0.41 | casualties unknown endings | 改 title/description |
-| /tier-list | 592 | 42 | 7.09% | 5.8 | 0.53% | 13.46 | casualties unknown tier list | — |
-| /guides/moodles-and-health-panel-guide | 271 | 2 | 0.74% | 5.1 | 0.53% | 1.40 | casualties unknown health panel | — |
+| /guides/multiplayer-and-coop-guide | 9481 | 47 | 0.50% | 7.7 | 0.50% | 1.00 | casualties unknown multiplayer | — |
+| /guides/console-commands-and-cheats | 5936 | 31 | 0.52% | 8.2 | 0.50% | 1.05 | casualties unknown commands | — |
+| /guides/characters-and-unlock-guide | 5825 | 67 | 1.15% | 7.0 | 0.50% | 2.32 | casualties unknown characters | — |
+| /guides/medical-and-injury-guide | 2196 | 6 | 0.27% | 7.8 | 0.50% | 0.55 | casualties unknown medicine | — |
+| / | 1847 | 4 | 0.22% | 8.8 | 0.50% | 0.44 | casualties unknown wiki | 改 title/description |
+| /guides/beginner-guide | 1736 | 6 | 0.35% | 9.1 | 0.50% | 0.70 | casualties unknown guide | — |
+| /guides/layers-and-endings-guide | 673 | 2 | 0.30% | 7.5 | 0.50% | 0.60 | layer 11 casualties unknown | — |
+| /tier-list | 593 | 40 | 6.75% | 5.8 | 0.50% | 13.61 | casualties unknown tier list | — |
+| /guides/moodles-and-health-panel-guide | 183 | 2 | 1.09% | 4.3 | 0.50% | 2.20 | casualties unknown all status effects | — |
 

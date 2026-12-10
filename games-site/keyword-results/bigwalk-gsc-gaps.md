@@ -2,7 +2,7 @@
 
 - 数据窗口：2026-11-12 → 2026-12-09（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
-- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 3 条、已有独立页 17 条、已有专门小节 7 条、只在正文提过 8 条。
+- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 3 条、已有独立页 16 条、已有专门小节 7 条、只在正文提过 8 条。
 
 > GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。
 
@@ -10,9 +10,9 @@
 
 | query | 曝光 | 点击 | CTR | 平均排名 | 建议页型 | 现有最接近的页 | 判定 |
 |---|---|---|---|---|---|---|---|
-| big walk wikipedia | 12 | 0 | 0.00% | 8.3 | 核心机制 | beginner-guide | 观察 |
+| （无） | — | — | — | — | — | — | — |
 
-共 1 条候选，其中「该写」0 条。
+共 0 条候选，其中「该写」0 条。
 
 ## 只缺小节（已有页在排名，别新开页）
 
@@ -20,12 +20,12 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| can you play big walk with 2 people | 28 | 9.1 | beginner-guide |
+| can you play big walk with 2 people | 30 | 10.1 | beginner-guide |
 | can you play the big walk with 2 people | 19 | 9.2 | beginner-guide |
 | big walk couch coop | 18 | 12.3 | faq |
-| is big walk good with 2 people | 15 | 8.5 | beginner-guide |
+| is big walk good with 2 people | 17 | 8.8 | beginner-guide |
+| how many people do you need to play big walk | 12 | 19.8 | beginner-guide |
 | big walk day night cycle | 11 | 7.8 | beginner-guide |
-| how many people do you need to play big walk | 11 | 20.8 | beginner-guide |
-| big walk what happens if you lose a gourd | 10 | 4.5 | hidden-secrets-guide |
-| what are the red things called in big walk | 10 | 9.6 | beginner-guide |
+| big walk what happens if you lose a gourd | 11 | 4.2 | hidden-secrets-guide |
+| what are the red things called in big walk | 11 | 9.7 | beginner-guide |
 
