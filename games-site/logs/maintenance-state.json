@@ -1,12 +1,12 @@
 {
   "sites": {
     "casualtiesunknownwiki": {
-      "lastProcessed": "2026-12-11T19:12:31.578Z",
+      "lastProcessed": "2026-12-11T23:12:29.776Z",
       "lastTasks": 11,
       "lastGscStatus": "ok"
     },
     "aincradwiki": {
-      "lastProcessed": "2026-12-11T19:12:31.578Z",
+      "lastProcessed": "2026-12-11T23:12:29.776Z",
       "lastTasks": 14,
       "lastGscStatus": "ok"
     },
@@ -16,7 +16,7 @@
       "lastGscStatus": "ok"
     },
     "gotownwiki": {
-      "lastProcessed": "2026-12-11T19:12:31.578Z",
+      "lastProcessed": "2026-12-11T23:12:29.776Z",
       "lastTasks": 8,
       "lastGscStatus": "ok"
     },
@@ -26,7 +26,7 @@
       "lastGscStatus": "ok"
     },
     "gonefishingwiki": {
-      "lastProcessed": "2026-12-11T19:12:31.578Z",
+      "lastProcessed": "2026-12-11T23:12:29.776Z",
       "lastTasks": 10,
       "lastGscStatus": "ok"
     },
@@ -236,7 +236,7 @@
       "lastGscStatus": "ok"
     },
     "groundbranchwiki": {
-      "lastProcessed": "2026-12-11T19:12:31.578Z",
+      "lastProcessed": "2026-12-11T23:12:29.776Z",
       "lastTasks": 7,
       "lastGscStatus": "ok"
     },
@@ -306,7 +306,7 @@
       "lastGscStatus": "ok"
     },
     "mistfallhunterwiki": {
-      "lastProcessed": "2026-12-11T19:12:31.578Z",
+      "lastProcessed": "2026-12-11T23:12:29.776Z",
       "lastTasks": 2,
       "lastGscStatus": "ok"
     },
@@ -371,12 +371,12 @@
       "lastGscStatus": "ok"
     },
     "tapetotapewiki": {
-      "lastProcessed": "2026-12-11T19:12:31.578Z",
+      "lastProcessed": "2026-12-11T23:12:29.776Z",
       "lastTasks": 18,
       "lastGscStatus": "ok"
     },
     "zedzonewiki": {
-      "lastProcessed": "2026-12-11T19:12:31.578Z",
+      "lastProcessed": "2026-12-11T23:12:29.776Z",
       "lastTasks": 9,
       "lastGscStatus": "ok"
     },
@@ -396,17 +396,17 @@
       "lastGscStatus": "ok"
     },
     "zombieassaultresurgencewiki": {
-      "lastProcessed": "2026-12-11T19:12:31.578Z",
+      "lastProcessed": "2026-12-11T23:12:29.776Z",
       "lastTasks": 1,
       "lastGscStatus": "ok"
     },
     "restorywiki": {
-      "lastProcessed": "2026-12-11T18:12:37.274Z",
+      "lastProcessed": "2026-12-11T23:12:29.776Z",
       "lastTasks": 25,
       "lastGscStatus": "ok"
     },
     "witchspirewiki": {
-      "lastProcessed": "2026-12-11T19:12:31.578Z",
+      "lastProcessed": "2026-12-11T23:12:29.776Z",
       "lastTasks": 6,
       "lastGscStatus": "ok"
     },
@@ -426,7 +426,7 @@
       "lastGscStatus": "ok"
     },
     "phantomtowerwiki": {
-      "lastProcessed": "2026-12-11T18:12:37.274Z",
+      "lastProcessed": "2026-12-11T23:12:29.776Z",
       "lastTasks": 6,
       "lastGscStatus": "ok"
     }
