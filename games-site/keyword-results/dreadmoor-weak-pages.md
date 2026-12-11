@@ -9,9 +9,9 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| / | 870 | 28 | 3.22% | 8.5 | 2.27% | 1.42 | dreadmoor wiki | — |
-| /guides/fish-species-guide | 634 | 11 | 1.74% | 6.4 | 2.27% | 0.76 | dreadmoor fish | — |
-| /guides/beginner-guide | 576 | 8 | 1.39% | 6.9 | 2.27% | 0.61 | dreadmoor wiki | — |
-| /guides/boat-upgrades-guide | 572 | 13 | 2.27% | 6.0 | 2.27% | 1.00 | dreadmoor upgrade tree | — |
-| /guides/early-access-roadmap | 232 | 21 | 9.05% | 6.7 | 2.27% | 3.98 | dreadmoor roadmap | — |
+| / | 879 | 28 | 3.19% | 8.5 | 2.06% | 1.54 | dreadmoor wiki | — |
+| /guides/fish-species-guide | 608 | 11 | 1.81% | 6.4 | 2.06% | 0.88 | dreadmoor fish | — |
+| /guides/boat-upgrades-guide | 582 | 12 | 2.06% | 6.1 | 2.06% | 1.00 | dreadmoor upgrade tree | — |
+| /guides/beginner-guide | 574 | 8 | 1.39% | 6.9 | 2.06% | 0.68 | dreadmoor wiki | — |
+| /guides/early-access-roadmap | 226 | 20 | 8.85% | 6.7 | 2.06% | 4.29 | dreadmoor roadmap | — |
 

@@ -2,7 +2,7 @@
 
 - 数据窗口：2026-11-13 → 2026-12-10（28 天）
 - 对照窗口：2026-10-16 → 2026-11-12（28 天）
-- 拉取时间：2026-12-11T19:11:08.118Z
+- 拉取时间：2026-12-11T21:11:07.391Z
 - 数据来自 GSC API，未估算；`—` = 该窗口没有数据或没有权限，不是 0。
 - 分批拉取时各站窗口可能不同；`logs/gsc-raw.json` 里每个站有自己的 `window` 字段。
 
@@ -27,7 +27,7 @@
 | gonefishingwiki.vercel.app | ok | 8,567 | 305 | 3.56% | 6.1 | +244.5% |
 | tapetotapewiki.vercel.app | ok | 8,000 | 248 | 3.10% | 6.7 | +315.8% |
 | dragonswordwiki.vercel.app | ok | 7,935 | 271 | 3.42% | 10.1 | +75.4% |
-| mycopunkwiki.vercel.app | ok | 7,178 | 117 | 1.63% | 7.5 | — |
+| mycopunkwiki.vercel.app | ok | 7,455 | 122 | 1.64% | 7.4 | — |
 | restorywiki.vercel.app | ok | 7,107 | 154 | 2.17% | 8.9 | +23.0% |
 | cpm2wiki.vercel.app | ok | 6,714 | 120 | 1.79% | 6.8 | — |
 | warhammersurvivorswiki.vercel.app | ok | 6,348 | 109 | 1.72% | 8.3 | +90585.7% |
@@ -38,7 +38,7 @@
 | lowbudgetrepairswiki.vercel.app | ok | 3,951 | 56 | 1.42% | 8.6 | +30.2% |
 | witchspirewiki.vercel.app | ok | 3,565 | 127 | 3.56% | 11.3 | -20.3% |
 | lunariumwiki.vercel.app | ok | 3,137 | 69 | 2.20% | 8.9 | -24.6% |
-| dreadmoorwiki.vercel.app | ok | 2,866 | 81 | 2.83% | 7.0 | +119.6% |
+| dreadmoorwiki.vercel.app | ok | 2,852 | 79 | 2.77% | 7.0 | +99.3% |
 | expeditionssamuraiwiki.vercel.app | ok | 2,825 | 165 | 5.84% | 8.0 | +46.1% |
 | grainrotwiki.vercel.app | ok | 2,700 | 42 | 1.56% | 11.4 | -37.7% |
 | bombananawiki.vercel.app | ok | 2,682 | 27 | 1.01% | 10.9 | — |
