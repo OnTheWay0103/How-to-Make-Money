@@ -2,7 +2,7 @@
 
 - 数据窗口：2026-11-13 → 2026-12-10（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
-- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 6 条、已有独立页 19 条、已有专门小节 2 条、只在正文提过 10 条。
+- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 5 条、已有独立页 20 条、已有专门小节 2 条、只在正文提过 10 条。
 
 > GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。
 
@@ -10,13 +10,12 @@
 
 | query | 曝光 | 点击 | CTR | 平均排名 | 建议页型 | 现有最接近的页 | 判定 |
 |---|---|---|---|---|---|---|---|
-| gogo town layout ideas | 23 | 3 | 13.04% | 3.3 | 核心机制 | best-layout-guide | 观察 |
-| industry refiners go go town | 12 | 0 | 0.00% | 5.7 | 核心机制 | achievement-guide | 观察 |
-| gogo town ideas | 11 | 1 | 9.09% | 6.1 | 核心机制 | best-layout-guide | 观察 |
+| gogo town layout ideas | 23 | 2 | 8.70% | 3.3 | 核心机制 | best-layout-guide | 观察 |
 | gogo town crossplay | 11 | 0 | 0.00% | 3.9 | 核心机制 | coop-multiplayer-guide | 观察 |
+| industry refiners go go town | 11 | 0 | 0.00% | 5.9 | 核心机制 | achievement-guide | 观察 |
 | gogo town courier | 10 | 0 | 0.00% | 6.1 | 核心机制 | automation-guide | 观察 |
 
-共 5 条候选，其中「该写」0 条。
+共 4 条候选，其中「该写」0 条。
 
 ## 只缺小节（已有页在排名，别新开页）
 
@@ -24,14 +23,14 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| gogo town | 78 | 11.1 | photo-mode-guide |
-| gogotown | 28 | 10.3 | photo-mode-guide |
-| gogo town layout | 27 | 2.7 | photo-mode-guide |
-| gogo town wiki | 24 | 2.6 | photo-mode-guide |
-| gogo town multiplayer | 21 | 3.4 | photo-mode-guide |
-| gogotown wiki | 19 | 3.0 | photo-mode-guide |
+| gogo town | 77 | 11.2 | photo-mode-guide |
+| gogotown | 30 | 11.7 | photo-mode-guide |
+| gogo town layout | 26 | 2.8 | photo-mode-guide |
+| gogo town wiki | 23 | 2.6 | photo-mode-guide |
+| gogo town multiplayer | 23 | 3.4 | photo-mode-guide |
+| gogotown wiki | 21 | 3.1 | photo-mode-guide |
 | gogo town coop | 17 | 4.4 | photo-mode-guide |
-| gogo town local coop | 17 | 3.9 | photo-mode-guide |
-| gogo town map | 14 | 5.6 | photo-mode-guide |
+| gogo town local coop | 16 | 3.8 | photo-mode-guide |
+| gogo town map | 13 | 5.5 | photo-mode-guide |
 | gogo town tips | 12 | 5.2 | photo-mode-guide |
 

@@ -9,6 +9,6 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| / | 713 | 45 | 6.31% | 8.5 | — | — | deadly days roadtrip wiki | 样本不足 |
-| /guides/backpack-and-loot-guide | 414 | 20 | 4.83% | 7.5 | — | — | deadly days roadtrip items | 样本不足 |
+| / | 721 | 46 | 6.38% | 8.4 | — | — | deadly days roadtrip wiki | 样本不足 |
+| /guides/backpack-and-loot-guide | 401 | 19 | 4.74% | 7.3 | — | — | deadly days roadtrip items | 样本不足 |
 

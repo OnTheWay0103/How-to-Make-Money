@@ -9,14 +9,14 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/groundbranch-settings-controls | 1049 | 21 | 2.00% | 6.5 | 1.85% | 1.08 | ground branch console commands | — |
-| /guides/groundbranch-weapons | 988 | 27 | 2.73% | 6.1 | 1.85% | 1.48 | ground branch weapons | — |
-| /guides/groundbranch-beginner-guide | 756 | 14 | 1.85% | 8.7 | 1.85% | 1.00 | ground branch wiki | — |
-| /guides/groundbranch-multiplayer-coop | 751 | 3 | 0.40% | 7.3 | 1.85% | 0.22 | ground branch multiplayer | 改 title/description |
-| /guides/groundbranch-maps | 649 | 30 | 4.62% | 4.7 | 1.85% | 2.50 | ground branch maps | — |
-| /guides/groundbranch-mods | 426 | 3 | 0.70% | 8.1 | 1.85% | 0.38 | ground branch mods | 改 title/description |
-| /guides/groundbranch-game-modes | 330 | 4 | 1.21% | 6.9 | 1.85% | 0.65 | ground branch operations missions | — |
-| /guides/groundbranch-release-faq | 298 | 0 | 0.00% | 9.0 | 1.85% | 0.00 | is ground branch coming to console | 改 title/description |
-| / | 183 | 5 | 2.73% | 6.8 | 1.85% | 1.48 | ground branch wiki | — |
-| /guides | 117 | 3 | 2.56% | 11.3 | — | — | ground branch wiki | 样本不足 |
+| /guides/groundbranch-settings-controls | 1086 | 23 | 2.12% | 6.6 | 1.80% | 1.18 | ground branch console commands | — |
+| /guides/groundbranch-weapons | 1021 | 29 | 2.84% | 6.1 | 1.80% | 1.58 | ground branch weapons | — |
+| /guides/groundbranch-beginner-guide | 777 | 14 | 1.80% | 8.7 | 1.80% | 1.00 | ground branch wiki | — |
+| /guides/groundbranch-multiplayer-coop | 770 | 3 | 0.39% | 7.3 | 1.80% | 0.22 | ground branch multiplayer | 改 title/description |
+| /guides/groundbranch-maps | 671 | 31 | 4.62% | 4.7 | 1.80% | 2.56 | ground branch maps | — |
+| /guides/groundbranch-mods | 440 | 3 | 0.68% | 8.1 | 1.80% | 0.38 | ground branch mods | 改 title/description |
+| /guides/groundbranch-game-modes | 342 | 4 | 1.17% | 7.2 | 1.80% | 0.65 | ground branch operations missions | — |
+| /guides/groundbranch-release-faq | 317 | 0 | 0.00% | 9.1 | 1.80% | 0.00 | is ground branch coming to console | 改 title/description |
+| / | 188 | 5 | 2.66% | 7.2 | 1.80% | 1.48 | ground branch wiki | — |
+| /guides | 126 | 3 | 2.38% | 13.0 | — | — | ground branch wiki | 样本不足 |
 

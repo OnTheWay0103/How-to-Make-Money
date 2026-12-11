@@ -9,15 +9,15 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/hearth-upgrade-guide | 730 | 23 | 3.15% | 5.9 | 3.94% | 0.80 | witchspire best base location | — |
-| /guides/crafting-guide | 485 | 9 | 1.86% | 13.3 | 1.30% | 1.43 | witchspire metal scrap | — |
-| /guides/spell-gems-guide | 460 | 27 | 5.87% | 4.3 | 3.94% | 1.49 | witchspire spell gems | — |
-| /guides | 424 | 5 | 1.18% | 23.8 | — | — | witchspire wiki | 样本不足 |
-| / | 336 | 37 | 11.01% | 12.0 | 1.30% | 8.48 | witchspire wiki | — |
-| /guides/beginner-guide | 284 | 1 | 0.35% | 19.3 | 1.30% | 0.27 | what does luck do witchspire | 改 title/description |
-| /guides/elements-mechanics-guide | 237 | 13 | 5.49% | 7.0 | 3.94% | 1.39 | witchspire elements | — |
-| /guides/timberline-basin-guide | 203 | 8 | 3.94% | 7.1 | 3.94% | 1.00 | investigate the tower witchspire | — |
-| /guides/best-coven-guide | 175 | 1 | 0.57% | 12.0 | 1.30% | 0.44 | witchspire best class | 改 title/description |
-| /guides/main-quest-walkthrough | 154 | 2 | 1.30% | 16.5 | 1.30% | 1.00 | activate the bridge witchspire | — |
-| /guides/coop-troubleshooting-guide | 117 | 1 | 0.85% | 7.2 | 3.94% | 0.22 | witchspire servers | 改 title/description |
+| /guides/hearth-upgrade-guide | 708 | 23 | 3.25% | 6.0 | 3.96% | 0.82 | witchspire best base location | — |
+| /guides/crafting-guide | 499 | 9 | 1.80% | 13.7 | 1.27% | 1.42 | witchspire metal scrap | — |
+| /guides/spell-gems-guide | 463 | 27 | 5.83% | 4.3 | 3.96% | 1.47 | witchspire spell gems | — |
+| /guides | 432 | 5 | 1.16% | 24.2 | — | — | witchspire wiki | 样本不足 |
+| / | 330 | 36 | 10.91% | 12.3 | 1.27% | 8.62 | witchspire wiki | — |
+| /guides/beginner-guide | 277 | 1 | 0.36% | 19.7 | 1.27% | 0.29 | what does luck do witchspire | 改 title/description |
+| /guides/elements-mechanics-guide | 246 | 13 | 5.28% | 6.9 | 3.96% | 1.33 | witchspire elements | — |
+| /guides/timberline-basin-guide | 202 | 8 | 3.96% | 7.2 | 3.96% | 1.00 | investigate the tower witchspire | — |
+| /guides/best-coven-guide | 181 | 1 | 0.55% | 11.9 | 1.27% | 0.44 | witchspire best class | 改 title/description |
+| /guides/main-quest-walkthrough | 158 | 2 | 1.27% | 16.9 | 1.27% | 1.00 | activate the bridge witchspire | — |
+| /guides/coop-troubleshooting-guide | 117 | 1 | 0.85% | 7.3 | 3.96% | 0.22 | witchspire servers | 改 title/description |
 
