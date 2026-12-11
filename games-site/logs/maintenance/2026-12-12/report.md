@@ -1,61 +1,61 @@
 # 旧站维护队列 2026-12-12
 
-- 本批站点：12 个（warhammersurvivorswiki, lunariumwiki, bigwalkwiki, neonabyss2wiki, shiftatmidnightwiki, voidbreakerwiki, ironnestwiki, relicfirstguardianwiki, dragonswordwiki, fallentearwiki, cpm2wiki, tearsofmetalwiki）
-- 任务总数：157
+- 本批站点：12 个（expeditionssamuraiwiki, queensdomainwiki, laceysflashgameswiki, phantomtowerwiki, godzillameleewiki, spiritvalewiki, themoundwiki, sephiriawiki, waterparksimulatorwiki, moonlightpeakswiki, nivalisnightswiki, restorywiki）
+- 任务总数：267
 - GSC 窗口：2026-11-13 → 2026-12-10
-- 生成时间：2026-12-11T17:12:33.519Z
+- 生成时间：2026-12-11T18:12:37.273Z
 
 ## 优先任务 Top 30
 
 | # | 站点 | 类型 | 关键词 | 曝光 | 排名 | 覆盖 | 动作 | 目标页 | 分数 |
 |---|---|---|---|---:|---:|---|---|---|---:|
-| 1 | warhammersurvivorswiki | gsc-gap | warhammer survivors tier list | 270 | 8.2 | body | add-section | warhammer-survivors-bosses | 326 |
-| 2 | warhammersurvivorswiki | gsc-gap | warhammer survivors walkthrough | 80 | 7.01 | body | add-section | warhammer-survivors-stages-guide | 99 |
-| 3 | shiftatmidnightwiki | gsc-gap | shift at midnight tv tropes | 49 | 7.65 | none | new-page | - | 85 |
-| 4 | voidbreakerwiki | gsc-gap | is voidbreaker multiplayer | 67 | 5.88 | body | add-section | faq | 85 |
-| 5 | warhammersurvivorswiki | gsc-gap | warhammer survivors gold farm | 62 | 8.52 | body | add-section | warhammer-survivors-unlock-guide | 74 |
-| 6 | voidbreakerwiki | gsc-gap | voidbreaker mods | 54 | 6.39 | body | add-section | beginner-guide | 68 |
-| 7 | voidbreakerwiki | gsc-gap | void breaker greed test | 37 | 7.59 | none | new-page | - | 65 |
-| 8 | warhammersurvivorswiki | gsc-gap | warhammer survivors character tier list | 47 | 8.98 | body | add-section | warhammer-survivors-bosses | 56 |
-| 9 | warhammersurvivorswiki | gsc-gap | warhammer survivors 5 followers not working | 43 | 8.47 | body | add-section | warhammer-survivors-characters | 52 |
-| 10 | voidbreakerwiki | gsc-gap | void breaker scream trigger | 28 | 4.82 | none | new-page | - | 52 |
-| 11 | shiftatmidnightwiki | gsc-gap | tv tropes shift at midnight | 27 | 7.93 | none | new-page | - | 47 |
-| 12 | shiftatmidnightwiki | gsc-gap | shift at midnight deer man | 37 | 6.73 | body | add-section | antler-men-forest-folk-guide | 46 |
-| 13 | warhammersurvivorswiki | autocomplete | warhammer survivors tier list characters | - | - | body | add-section | warhammer-survivors-bosses | 45 |
-| 14 | warhammersurvivorswiki | autocomplete | warhammer survivors weapon tier list | - | - | body | add-section | warhammer-survivors-weapon-evolutions | 45 |
-| 15 | warhammersurvivorswiki | autocomplete | warhammer survivors evolutions tier list | - | - | body | add-section | warhammer-survivors-weapon-evolutions | 45 |
-| 16 | warhammersurvivorswiki | autocomplete | warhammer survivors 40k tier list | - | - | body | add-section | warhammer-survivors-weapon-evolutions | 45 |
-| 17 | warhammersurvivorswiki | autocomplete | warhammer survivors hero tier list | - | - | none | new-page | - | 45 |
-| 18 | warhammersurvivorswiki | autocomplete | warhammer survivors aos tier list | - | - | body | add-section | warhammer-survivors-stages-guide | 45 |
-| 19 | warhammersurvivorswiki | autocomplete | warhammer survivors 40k weapon tier list | - | - | body | add-section | warhammer-survivors-weapon-evolutions | 45 |
-| 20 | warhammersurvivorswiki | autocomplete | warhammer survivors 40k gold farm | - | - | body | add-section | warhammer-survivors-unlock-guide | 45 |
-| 21 | warhammersurvivorswiki | autocomplete | warhammer survivors best gold farm | - | - | body | add-section | warhammer-survivors-unlock-guide | 45 |
-| 22 | warhammersurvivorswiki | autocomplete | warhammer survivors aos gold farm | - | - | none | new-page | - | 45 |
-| 23 | warhammersurvivorswiki | autocomplete | warhammer survivors best way to farm gold | - | - | none | new-page | - | 45 |
-| 24 | lunariumwiki | autocomplete | lunarium moon sign calculator | - | - | none | new-page | - | 45 |
-| 25 | lunariumwiki | autocomplete | lunarium game map | - | - | body | add-section | exploration-guide | 45 |
-| 26 | lunariumwiki | autocomplete | lunarium interactive map | - | - | none | new-page | - | 45 |
-| 27 | lunariumwiki | autocomplete | how long to beat golden sun | - | - | none | new-page | - | 45 |
-| 28 | lunariumwiki | autocomplete | how long to beat dusk | - | - | none | new-page | - | 45 |
-| 29 | lunariumwiki | autocomplete | how long to beat for the king | - | - | body | add-section | boss-guide | 45 |
-| 30 | bigwalkwiki | autocomplete | can you play big walk with 2 people | - | - | body | add-section | multiplayer-coop-guide | 45 |
+| 1 | godzillameleewiki | gsc-gap | what are the two largest cities in godzilla destroy all monsters melee remastered | 174 | 5.25 | body | add-section | stages-guide | 222 |
+| 2 | godzillameleewiki | gsc-gap | godzilla destroy all monsters melee remastered tier list | 160 | 5.93 | body | add-section | tier-list-guide | 202 |
+| 3 | godzillameleewiki | gsc-gap | how to use rage in godzilla destroy all monsters | 128 | 7.73 | body | add-section | beginner-guide | 156 |
+| 4 | godzillameleewiki | gsc-gap | godzilla destroy all monsters melee remastered two largest cities | 117 | 7.07 | body | add-section | stages-guide | 145 |
+| 5 | godzillameleewiki | gsc-gap | godzilla destroy all monsters tier list | 108 | 5.62 | body | add-section | tier-list-guide | 137 |
+| 6 | queensdomainwiki | gsc-gap | queens domain top of tower of knowledge | 149 | 8.85 | heading | add-section | tower-of-knowledge-walkthrough | 127 |
+| 7 | godzillameleewiki | gsc-gap | godzilla destroy all monsters melee remastered largest cities | 73 | 4.25 | body | add-section | stages-guide | 95 |
+| 8 | moonlightpeakswiki | gsc-gap | moonlight peaks dating | 100 | 5.61 | heading | add-section | advanced-guide | 91 |
+| 9 | moonlightpeakswiki | gsc-gap | ludo gifts moonlight peaks | 68 | 8.63 | body | add-section | gift-guide | 82 |
+| 10 | queensdomainwiki | gsc-gap | queens domain stuck in tower of knowledge | 66 | 8.89 | body | add-section | tower-of-knowledge-walkthrough | 79 |
+| 11 | waterparksimulatorwiki | gsc-gap | royal hammer waterpark simulator | 83 | 5.08 | heading | add-section | repair-breakdown-golden-hammer-guide | 76 |
+| 12 | moonlightpeakswiki | gsc-gap | noel moonlight peaks gifts | 59 | 6.54 | body | add-section | gift-guide | 74 |
+| 13 | queensdomainwiki | gsc-gap | strange silver etched skull queens domain | 57 | 7.67 | body | add-section | silver-skulls-and-mementos | 70 |
+| 14 | godzillameleewiki | gsc-gap | two largest cities in godzilla destroy all monsters melee remastered | 55 | 5.69 | body | add-section | stages-guide | 70 |
+| 15 | moonlightpeakswiki | gsc-gap | moonlight peaks pumpkin head gifts | 55 | 8.35 | body | add-section | gift-guide | 66 |
+| 16 | queensdomainwiki | gsc-gap | queens domain platinum | 52 | 7.17 | body | add-section | endings-and-achievements | 64 |
+| 17 | queensdomainwiki | gsc-gap | silver etched skulls queens domain | 50 | 7.42 | body | add-section | silver-skulls-and-mementos | 61 |
+| 18 | restorywiki | gsc-gap | restory robot rerun | 33 | 7.42 | none | new-page | - | 58 |
+| 19 | moonlightpeakswiki | gsc-gap | moonlight peaks glückspulver | 30 | 4.03 | none | new-page | - | 56 |
+| 20 | godzillameleewiki | gsc-gap | godzilla damm tier list | 31 | 6.84 | none | new-page | - | 55 |
+| 21 | sephiriawiki | gsc-gap | sephiria planet build | 63 | 7.68 | heading | add-section | combo-system-guide | 55 |
+| 22 | godzillameleewiki | gsc-gap | godzilla destroy all monsters melee tier list | 41 | 6.39 | body | add-section | tier-list-guide | 51 |
+| 23 | laceysflashgameswiki | autocomplete | how to play lacey games on mobile | - | - | none | new-page | - | 50 |
+| 24 | laceysflashgameswiki | autocomplete | how to play lacey games for free | - | - | body | add-section | beginner-guide | 50 |
+| 25 | laceysflashgameswiki | autocomplete | how to play lacey games on mac | - | - | body | add-section | faq | 50 |
+| 26 | queensdomainwiki | gsc-gap | queens domain final boss | 39 | 8.13 | body | add-section | all-bosses | 47 |
+| 27 | godzillameleewiki | gsc-gap | best character in godzilla destroy all monsters | 37 | 6.08 | body | add-section | all-characters-guide | 47 |
+| 28 | godzillameleewiki | gsc-gap | what are the 2 largest cities in godzilla destroy all monsters | 39 | 8.03 | body | add-section | stages-guide | 47 |
+| 29 | moonlightpeakswiki | gsc-gap | moonlight peaks saga gifts | 39 | 8.41 | body | add-section | characters-guide | 47 |
+| 30 | queensdomainwiki | gsc-gap | queens domain strange silver etched skull | 38 | 7.97 | body | add-section | silver-skulls-and-mementos | 46 |
 
 ## 分站摘要
 
 | 站点 | 游戏名 | PV(30d) | 状态 | GSC | 曝光 | 页面数 | 缺口 | 下拉数 | 任务数 | 下拉错误 |
 |---|---|---:|---|---|---:|---:|---:|---:|---:|---|
-| warhammersurvivorswiki | Warhammer Survivors | 145 | 维持 | ok | 6348 | 10 | 12 | 41 | 26 | - |
-| lunariumwiki | Lunarium | 129 | 维持 | ok | 3137 | 21 | 0 | 39 | 6 | - |
-| bigwalkwiki | Big Walk | 117 | 维持 | ok | 9038 | 18 | 5 | 56 | 19 | - |
-| neonabyss2wiki | Neon Abyss 2 | 110 | 加码 | ok | 1872 | 12 | 1 | 31 | 3 | - |
-| shiftatmidnightwiki | Shift At Midnight | 1190 | 加码 | ok | 40542 | 77 | 43 | 60 | 44 | - |
-| voidbreakerwiki | VOID/BREAKER | 443 | 加码 | ok | 11733 | 7 | 17 | 25 | 19 | - |
-| ironnestwiki | IRON NEST: Heavy Turret Simulator | 415 | 加码 | ok | 14007 | 23 | 5 | 59 | 9 | - |
-| relicfirstguardianwiki | The Relic: First Guardian | 412 | 加码 | ok | 5303 | 33 | 0 | 38 | 3 | - |
-| dragonswordwiki | DragonSword: Awakening | 392 | 加码 | ok | 7935 | 24 | 0 | 52 | 5 | - |
-| fallentearwiki | Fallen Tear: The Ascension | 343 | 加码 | ok | 2389 | 19 | 1 | 32 | 8 | - |
-| cpm2wiki | CPM 2 | 340 | 维持 | ok | 6714 | 9 | 2 | 42 | 11 | - |
-| tearsofmetalwiki | Tears of Metal | 320 | 加码 | ok | 5402 | 42 | 0 | 51 | 4 | - |
+| expeditionssamuraiwiki | Expeditions: Samurai | 308 | 维持 | ok | 2825 | 35 | 0 | 37 | 1 | - |
+| queensdomainwiki | Queen | 287 | 维持 | ok | 23655 | 13 | 38 | 60 | 47 | - |
+| laceysflashgameswiki | Lacey | 234 | 加码 | ok | 6257 | 7 | 1 | 28 | 6 | - |
+| phantomtowerwiki | Phantom Tower | 107 | 维持 | ok | 931 | 22 | 0 | 44 | 6 | - |
+| godzillameleewiki | Godzilla: Destroy All Monsters Melee Remastered | 1031 | 加码 | ok | 19995 | 9 | 44 | 39 | 49 | - |
+| spiritvalewiki | SpiritVale | 899 | 加码 | ok | 8776 | 51 | 3 | 37 | 8 | - |
+| themoundwiki | The Mound: Omen of Cthulhu | 899 | 加码 | ok | 23755 | 45 | 3 | 46 | 5 | - |
+| sephiriawiki | Sephiria | 833 | 加码 | ok | 18744 | 48 | 8 | 51 | 21 | - |
+| waterparksimulatorwiki | Waterpark Simulator | 752 | 加码 | ok | 23302 | 31 | 9 | 34 | 11 | - |
+| moonlightpeakswiki | Moonlight Peaks | 745 | 加码 | ok | 36171 | 19 | 56 | 57 | 68 | - |
+| nivalisnightswiki | Nivalis Nights | 525 | 加码 | ok | 21472 | 31 | 19 | 38 | 20 | - |
+| restorywiki | ReStory: Chill Electronics Repairs | 204 | 维持 | ok | 7107 | 19 | 3 | 56 | 25 | - |
 
 ## 规则
 
