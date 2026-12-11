@@ -21,8 +21,8 @@
       "lastGscStatus": "ok"
     },
     "bigwalkwiki": {
-      "lastProcessed": "2026-12-10T19:12:28.339Z",
-      "lastTasks": 15,
+      "lastProcessed": "2026-12-11T17:12:33.519Z",
+      "lastTasks": 19,
       "lastGscStatus": "ok"
     },
     "gonefishingwiki": {
@@ -46,8 +46,8 @@
       "lastGscStatus": "ok"
     },
     "shiftatmidnightwiki": {
-      "lastProcessed": "2026-12-10T21:12:28.737Z",
-      "lastTasks": 41,
+      "lastProcessed": "2026-12-11T17:12:33.519Z",
+      "lastTasks": 44,
       "lastGscStatus": "ok"
     },
     "bombananawiki": {
@@ -106,8 +106,8 @@
       "lastGscStatus": "no-data"
     },
     "cpm2wiki": {
-      "lastProcessed": "2026-12-10T21:12:28.737Z",
-      "lastTasks": 10,
+      "lastProcessed": "2026-12-11T17:12:33.519Z",
+      "lastTasks": 11,
       "lastGscStatus": "ok"
     },
     "deeprockgalacticroguecorewiki": {
@@ -166,7 +166,7 @@
       "lastGscStatus": "ok"
     },
     "dragonswordwiki": {
-      "lastProcessed": "2026-12-10T21:12:28.737Z",
+      "lastProcessed": "2026-12-11T17:12:33.519Z",
       "lastTasks": 5,
       "lastGscStatus": "ok"
     },
@@ -186,7 +186,7 @@
       "lastGscStatus": "ok"
     },
     "fallentearwiki": {
-      "lastProcessed": "2026-12-10T21:12:28.737Z",
+      "lastProcessed": "2026-12-11T17:12:33.519Z",
       "lastTasks": 8,
       "lastGscStatus": "ok"
     },
@@ -226,8 +226,8 @@
       "lastGscStatus": "ok"
     },
     "ironnestwiki": {
-      "lastProcessed": "2026-12-10T21:12:28.737Z",
-      "lastTasks": 10,
+      "lastProcessed": "2026-12-11T17:12:33.519Z",
+      "lastTasks": 9,
       "lastGscStatus": "ok"
     },
     "laceysflashgameswiki": {
@@ -296,7 +296,7 @@
       "lastGscStatus": "ok"
     },
     "lunariumwiki": {
-      "lastProcessed": "2026-12-10T19:12:28.339Z",
+      "lastProcessed": "2026-12-11T17:12:33.519Z",
       "lastTasks": 6,
       "lastGscStatus": "ok"
     },
@@ -381,17 +381,17 @@
       "lastGscStatus": "ok"
     },
     "voidbreakerwiki": {
-      "lastProcessed": "2026-12-10T21:12:28.737Z",
+      "lastProcessed": "2026-12-11T17:12:33.519Z",
       "lastTasks": 19,
       "lastGscStatus": "ok"
     },
     "relicfirstguardianwiki": {
-      "lastProcessed": "2026-12-10T21:12:28.737Z",
+      "lastProcessed": "2026-12-11T17:12:33.519Z",
       "lastTasks": 3,
       "lastGscStatus": "ok"
     },
     "tearsofmetalwiki": {
-      "lastProcessed": "2026-12-10T21:12:28.737Z",
+      "lastProcessed": "2026-12-11T17:12:33.519Z",
       "lastTasks": 4,
       "lastGscStatus": "ok"
     },
@@ -416,12 +416,12 @@
       "lastGscStatus": "ok"
     },
     "warhammersurvivorswiki": {
-      "lastProcessed": "2026-12-10T19:12:28.339Z",
-      "lastTasks": 24,
+      "lastProcessed": "2026-12-11T17:12:33.519Z",
+      "lastTasks": 26,
       "lastGscStatus": "ok"
     },
     "neonabyss2wiki": {
-      "lastProcessed": "2026-12-10T19:12:28.339Z",
+      "lastProcessed": "2026-12-11T17:12:33.519Z",
       "lastTasks": 3,
       "lastGscStatus": "ok"
     },
@@ -431,5 +431,5 @@
       "lastGscStatus": "ok"
     }
   },
-  "lastRun": "2026-12-11"
+  "lastRun": "2026-12-12"
 }

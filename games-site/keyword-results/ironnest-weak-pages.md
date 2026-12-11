@@ -1,6 +1,6 @@
 # Iron Nest Wiki（ironnestwiki.vercel.app）弱页 — CTR 自参照
 
-- 数据窗口：2026-11-12 → 2026-12-09（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-11-13 → 2026-12-10（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算。
 - 筛选：曝光 ≥ 100；按平均排名分桶（1-3 / 4-10 / 11-20 / 21-50）；桶内少于 3 页一律「样本不足」不判定。
 - 判定：页面 CTR < 同桶中位数 × 0.5 → 改标题；倍数 = 本页 CTR ÷ 同桶中位数。
@@ -9,18 +9,18 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/story-walkthrough-guide | 2273 | 16 | 0.70% | 9.5 | 1.02% | 0.69 | iron nest missions | — |
-| /guides/beginner-guide | 2163 | 11 | 0.51% | 15.0 | 0.55% | 0.93 | how to play iron nest | — |
-| /guides | 1382 | 7 | 0.51% | 26.1 | 0.48% | 1.06 | iron nest wiki | — |
-| /guides/controls-guide | 1306 | 7 | 0.54% | 9.8 | 1.02% | 0.52 | iron nest controller | — |
-| /guides/loading-aiming-guide | 1098 | 6 | 0.55% | 12.3 | 0.55% | 1.00 | iron nest unload shell | — |
-| /guides/target-spotting-guide | 1024 | 10 | 0.98% | 8.7 | 1.02% | 0.96 | iron nest bearing from spotter | — |
-| /guides/requisition-upgrade-guide | 638 | 14 | 2.19% | 8.6 | 1.02% | 2.15 | iron nest do requisition points carry over | — |
-| / | 625 | 3 | 0.48% | 21.5 | 0.48% | 1.00 | iron nest wiki | — |
-| /tier-list | 542 | 4 | 0.74% | 11.0 | 0.55% | 1.35 | iron nest artillery ap or he | — |
-| /guides/reconnaissance-guide | 469 | 5 | 1.07% | 7.6 | 1.02% | 1.04 | iron nest recon flight | — |
-| /faq | 432 | 0 | 0.00% | 23.3 | 0.48% | 0.00 | iron nest | 改 title/description |
-| /guides/achievements-medals-guide | 365 | 6 | 1.64% | 11.3 | 0.55% | 3.01 | iron nest medals | — |
-| /guides/shell-types-ammo-guide | 359 | 1 | 0.28% | 19.7 | 0.55% | 0.51 | iron nest wiki | — |
-| /guides/cat-companion-guide | 148 | 4 | 2.70% | 4.4 | 1.02% | 2.65 | iron nest cat | — |
+| /guides/story-walkthrough-guide | 2254 | 15 | 0.67% | 9.6 | 1.03% | 0.64 | iron nest missions | — |
+| /guides/beginner-guide | 2122 | 10 | 0.47% | 15.4 | 0.65% | 0.72 | how to play iron nest | — |
+| /guides | 1371 | 7 | 0.51% | 26.4 | 0.49% | 1.05 | iron nest wiki | — |
+| /guides/controls-guide | 1294 | 7 | 0.54% | 9.8 | 1.03% | 0.52 | iron nest controller | — |
+| /guides/loading-aiming-guide | 1072 | 7 | 0.65% | 12.5 | 0.65% | 1.00 | iron nest unload shell | — |
+| /guides/target-spotting-guide | 1016 | 10 | 0.98% | 8.8 | 1.03% | 0.95 | iron nest bearing from spotter | — |
+| /guides/requisition-upgrade-guide | 632 | 13 | 2.06% | 8.6 | 1.03% | 1.99 | iron nest do requisition points carry over | — |
+| / | 615 | 3 | 0.49% | 21.9 | 0.49% | 1.00 | iron nest wiki | — |
+| /tier-list | 525 | 4 | 0.76% | 11.2 | 0.65% | 1.17 | iron nest artillery ap or he | — |
+| /guides/reconnaissance-guide | 463 | 5 | 1.08% | 7.6 | 1.03% | 1.05 | iron nest recon flight | — |
+| /faq | 434 | 0 | 0.00% | 23.5 | 0.49% | 0.00 | iron nest | 改 title/description |
+| /guides/achievements-medals-guide | 375 | 6 | 1.60% | 11.2 | 0.65% | 2.45 | iron nest medals | — |
+| /guides/shell-types-ammo-guide | 366 | 1 | 0.27% | 19.6 | 0.65% | 0.42 | iron nest wiki | 改 title/description |
+| /guides/cat-companion-guide | 143 | 4 | 2.80% | 4.4 | 1.03% | 2.71 | iron nest cat | — |
 

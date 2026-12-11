@@ -1,6 +1,6 @@
 # Warhammer Survivors Wiki（warhammersurvivorswiki.vercel.app）GSC 缺口词
 
-- 数据窗口：2026-11-12 → 2026-12-09（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-11-13 → 2026-12-10（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
 - 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 4 条、已有独立页 6 条、已有专门小节 0 条、只在正文提过 12 条。
 
@@ -21,7 +21,7 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| warhammer survivors tier list | 268 | 8.2 | warhammer-survivors-beginner-guide |
+| warhammer survivors tier list | 270 | 8.2 | warhammer-survivors-beginner-guide |
 | warhammer survivors walkthrough | 80 | 7.0 | warhammer-survivors-stages-guide |
 | warhammer survivors gold farm | 62 | 8.5 | warhammer-survivors-unlock-guide |
 | warhammer survivors character tier list | 47 | 9.0 | warhammer-survivors-beginner-guide |
@@ -31,6 +31,6 @@
 | warhammer survivors survive 25 minutes with a single weapon | 21 | 5.7 | warhammer-survivors-beginner-guide |
 | warhammer survivors characters tier list | 20 | 9.1 | warhammer-survivors-beginner-guide |
 | warhammer survivors survive 5 minutes with a single weapon | 19 | 6.2 | warhammer-survivors-beginner-guide |
-| survive 25 minutes with a single weapon | 17 | 6.8 | warhammer-survivors-beginner-guide |
+| survive 25 minutes with a single weapon | 18 | 6.8 | warhammer-survivors-beginner-guide |
 | when did warhammer survivors come out | 11 | 6.6 | warhammer-survivors-bosses |
 
