@@ -9,11 +9,13 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/gone-fishing-beginner-guide | 3911 | 30 | 0.77% | 7.3 | 2.88% | 0.27 | gone fishing tips | 改 title/description |
-| /guides/gone-fishing-legendary-fish | 1762 | 53 | 3.01% | 6.3 | 2.88% | 1.05 | gone fishing how to catch legendary fish | — |
-| /guides/gone-fishing-enemies-guide | 1749 | 48 | 2.74% | 5.9 | 2.88% | 0.95 | gone fishing monsters | — |
-| /guides/gone-fishing-best-perks | 751 | 28 | 3.73% | 4.3 | 2.88% | 1.30 | gone fishing best perks | — |
-| /guides | 658 | 21 | 3.19% | 8.8 | 2.88% | 1.11 | gone fishing best perks | — |
-| / | 308 | 6 | 1.95% | 11.3 | — | — | gone fishing wiki | 样本不足 |
-| /tier-list | 188 | 4 | 2.13% | 6.4 | 2.88% | 0.74 | gone fishing best perks | — |
+| /guides/gone-fishing-beginner-guide | 4026 | 29 | 0.72% | 7.3 | 2.68% | 0.27 | gone fishing tips | 改 title/description |
+| /guides/gone-fishing-legendary-fish | 1845 | 54 | 2.93% | 6.3 | 2.68% | 1.09 | gone fishing how to catch legendary fish | — |
+| /guides/gone-fishing-enemies-guide | 1790 | 48 | 2.68% | 5.9 | 2.68% | 1.00 | gone fishing monsters | — |
+| /guides/gone-fishing-best-perks | 763 | 28 | 3.67% | 4.2 | 2.68% | 1.37 | gone fishing best perks | — |
+| /guides | 675 | 19 | 2.81% | 8.7 | 2.68% | 1.05 | gone fishing best perks | — |
+| / | 328 | 6 | 1.83% | 11.4 | — | — | gone fishing wiki | 样本不足 |
+| /guides/gone-fishing-sacrifice-quota | 305 | 6 | 1.97% | 4.0 | 2.68% | 0.73 | i want to know the exact number | — |
+| /tier-list | 198 | 4 | 2.02% | 6.4 | 2.68% | 0.75 | gone fishing totems | — |
+| /faq | 107 | 0 | 0.00% | 11.5 | — | — | is gone fishing crossplay | 样本不足 |
 

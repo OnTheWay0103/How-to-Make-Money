@@ -1,61 +1,61 @@
 # 旧站维护队列 2026-12-13
 
-- 本批站点：12 个（warhammersurvivorswiki, lunariumwiki, dreadmoorwiki, godzillameleewiki, spiritvalewiki, themoundwiki, sephiriawiki, waterparksimulatorwiki, moonlightpeakswiki, nivalisnightswiki, expeditionssamuraiwiki, queensdomainwiki）
-- 任务总数：262
+- 本批站点：12 个（laceysflashgameswiki, bigwalkwiki, neonabyss2wiki, gonefishingwiki, zedzonewiki, gotownwiki, tapetotapewiki, casualtiesunknownwiki, restorywiki, mistfallhunterwiki, witchspirewiki, aincradwiki）
+- 任务总数：128
 - GSC 窗口：2026-11-14 → 2026-12-11
-- 生成时间：2026-12-12T18:12:36.573Z
+- 生成时间：2026-12-12T19:12:35.047Z
 
 ## 优先任务 Top 30
 
 | # | 站点 | 类型 | 关键词 | 曝光 | 排名 | 覆盖 | 动作 | 目标页 | 分数 |
 |---|---|---|---|---:|---:|---|---|---|---:|
-| 1 | warhammersurvivorswiki | gsc-gap | warhammer survivors tier list | 270 | 8.2 | body | add-section | warhammer-survivors-bosses | 326 |
-| 2 | godzillameleewiki | gsc-gap | what are the two largest cities in godzilla destroy all monsters melee remastered | 183 | 5.17 | body | add-section | stages-guide | 234 |
-| 3 | godzillameleewiki | gsc-gap | godzilla destroy all monsters melee remastered tier list | 167 | 5.86 | body | add-section | tier-list-guide | 211 |
-| 4 | godzillameleewiki | gsc-gap | how to use rage in godzilla destroy all monsters | 125 | 7.7 | body | add-section | beginner-guide | 153 |
-| 5 | godzillameleewiki | gsc-gap | godzilla destroy all monsters melee remastered two largest cities | 123 | 6.92 | body | add-section | stages-guide | 152 |
-| 6 | godzillameleewiki | gsc-gap | godzilla destroy all monsters tier list | 109 | 5.63 | body | add-section | tier-list-guide | 138 |
-| 7 | queensdomainwiki | gsc-gap | queens domain top of tower of knowledge | 156 | 8.91 | heading | add-section | tower-of-knowledge-walkthrough | 133 |
-| 8 | warhammersurvivorswiki | gsc-gap | warhammer survivors walkthrough | 80 | 7.01 | body | add-section | warhammer-survivors-stages-guide | 99 |
-| 9 | godzillameleewiki | gsc-gap | godzilla destroy all monsters melee remastered largest cities | 75 | 4.27 | body | add-section | stages-guide | 98 |
-| 10 | queensdomainwiki | gsc-gap | queens domain stuck in tower of knowledge | 72 | 8.88 | body | add-section | tower-of-knowledge-walkthrough | 86 |
-| 11 | moonlightpeakswiki | gsc-gap | moonlight peaks dating | 94 | 5.83 | heading | add-section | advanced-guide | 85 |
-| 12 | waterparksimulatorwiki | gsc-gap | royal hammer waterpark simulator | 85 | 5.05 | heading | add-section | repair-breakdown-golden-hammer-guide | 78 |
-| 13 | moonlightpeakswiki | gsc-gap | ludo gifts moonlight peaks | 65 | 8.52 | body | add-section | gift-guide | 78 |
-| 14 | godzillameleewiki | gsc-gap | two largest cities in godzilla destroy all monsters melee remastered | 60 | 5.58 | body | add-section | stages-guide | 76 |
-| 15 | warhammersurvivorswiki | gsc-gap | warhammer survivors gold farm | 62 | 8.52 | body | add-section | warhammer-survivors-unlock-guide | 74 |
-| 16 | moonlightpeakswiki | gsc-gap | noel moonlight peaks gifts | 58 | 6.55 | body | add-section | gift-guide | 72 |
-| 17 | queensdomainwiki | gsc-gap | strange silver etched skull queens domain | 57 | 7.67 | body | add-section | silver-skulls-and-mementos | 70 |
-| 18 | queensdomainwiki | gsc-gap | queens domain platinum | 53 | 7.17 | body | add-section | endings-and-achievements | 65 |
-| 19 | moonlightpeakswiki | gsc-gap | moonlight peaks pumpkin head gifts | 53 | 8.25 | body | add-section | gift-guide | 64 |
-| 20 | queensdomainwiki | gsc-gap | silver etched skulls queens domain | 50 | 7.42 | body | add-section | silver-skulls-and-mementos | 61 |
-| 21 | sephiriawiki | gsc-gap | sephiria planet build | 69 | 7.59 | heading | add-section | combo-system-guide | 60 |
-| 22 | warhammersurvivorswiki | gsc-gap | warhammer survivors character tier list | 47 | 8.98 | body | add-section | warhammer-survivors-bosses | 56 |
-| 23 | godzillameleewiki | gsc-gap | godzilla damm tier list | 31 | 6.84 | none | new-page | - | 55 |
-| 24 | godzillameleewiki | gsc-gap | godzilla destroy all monsters melee tier list | 42 | 6.36 | body | add-section | tier-list-guide | 53 |
-| 25 | warhammersurvivorswiki | gsc-gap | warhammer survivors 5 followers not working | 43 | 8.47 | body | add-section | warhammer-survivors-characters | 52 |
-| 26 | godzillameleewiki | gsc-gap | best character in godzilla destroy all monsters | 40 | 5.8 | body | add-section | all-characters-guide | 51 |
-| 27 | godzillameleewiki | gsc-gap | what are the 2 largest cities in godzilla destroy all monsters | 42 | 7.74 | body | add-section | stages-guide | 51 |
-| 28 | sephiriawiki | gsc-gap | sephiria enjoy the peace | 27 | 8.11 | none | new-page | - | 47 |
-| 29 | moonlightpeakswiki | gsc-gap | moonlight peaks saga gifts | 39 | 8.41 | body | add-section | characters-guide | 47 |
-| 30 | queensdomainwiki | gsc-gap | queens domain final boss | 39 | 8.13 | body | add-section | all-bosses | 47 |
+| 1 | aincradwiki | gsc-gap | echoes of aincrad max level | 103 | 7.36 | heading | add-section | beginner-guide | 90 |
+| 2 | gotownwiki | gsc-gap | gogo town | 75 | 11.2 | body | add-section | photo-mode-guide | 85 |
+| 3 | tapetotapewiki | gsc-gap | tape to tape tips and tricks | 87 | 7.98 | heading | add-section | talents-tier-list | 75 |
+| 4 | casualtiesunknownwiki | gsc-gap | casualty unknown multiplayer | 58 | 7.69 | body | add-section | console-commands-and-cheats | 71 |
+| 5 | tapetotapewiki | gsc-gap | tape to tape benchwarmers | 72 | 6.64 | heading | add-section | achievements-guide | 64 |
+| 6 | aincradwiki | gsc-gap | will echoes of aincrad be multiplayer | 49 | 7.8 | body | add-section | multiplayer-coop-guide | 60 |
+| 7 | casualtiesunknownwiki | gsc-gap | can you play casualties unknown multiplayer | 48 | 7.35 | body | add-section | multiplayer-and-coop-guide | 59 |
+| 8 | restorywiki | gsc-gap | restory robot rerun | 33 | 7.42 | none | new-page | - | 58 |
+| 9 | aincradwiki | gsc-gap | can you dual wield in echoes of aincrad | 64 | 6.61 | heading | add-section | builds-guide | 57 |
+| 10 | casualtiesunknownwiki | gsc-gap | casualties unkown multiplayer | 33 | 9.33 | none | new-page | - | 56 |
+| 11 | zedzonewiki | gsc-gap | zed zone best traits | 43 | 5.28 | body | add-section | zed-zone-best-build | 55 |
+| 12 | laceysflashgameswiki | autocomplete | how to play lacey games on mobile | - | - | none | new-page | - | 50 |
+| 13 | laceysflashgameswiki | autocomplete | how to play lacey games for free | - | - | body | add-section | beginner-guide | 50 |
+| 14 | laceysflashgameswiki | autocomplete | how to play lacey games on mac | - | - | body | add-section | faq | 50 |
+| 15 | casualtiesunknownwiki | gsc-gap | casualties unknown personajes | 27 | 7 | none | new-page | - | 48 |
+| 16 | aincradwiki | gsc-gap | echos of aincrad mods | 27 | 7.48 | none | new-page | - | 47 |
+| 17 | laceysflashgameswiki | autocomplete | lacey chabert net worth | - | - | none | new-page | - | 45 |
+| 18 | laceysflashgameswiki | autocomplete | how to play tv game | - | - | none | new-page | - | 45 |
+| 19 | bigwalkwiki | autocomplete | can you play big walk with 2 people | - | - | body | add-section | multiplayer-coop-guide | 45 |
+| 20 | bigwalkwiki | autocomplete | can you play big walk with 2 players on the same console | - | - | body | add-section | join-code-guide | 45 |
+| 21 | bigwalkwiki | autocomplete | can you play big walk with 2 players split screen | - | - | body | add-section | multiplayer-coop-guide | 45 |
+| 22 | bigwalkwiki | autocomplete | can you play big walk with 2 players local | - | - | body | add-section | multiplayer-coop-guide | 45 |
+| 23 | bigwalkwiki | autocomplete | can you complete big walk with 2 players | - | - | body | add-section | endings-guide | 45 |
+| 24 | bigwalkwiki | autocomplete | big walk puzzles map | - | - | body | add-section | beginner-guide | 45 |
+| 25 | bigwalkwiki | autocomplete | big walk puzzles walkthrough | - | - | body | add-section | puzzles-guide | 45 |
+| 26 | bigwalkwiki | autocomplete | big walk 2 players walkthrough | - | - | body | add-section | how-long-to-beat | 45 |
+| 27 | bigwalkwiki | autocomplete | big walk 2 players worth it | - | - | body | add-section | inventory-carrying-guide | 45 |
+| 28 | neonabyss2wiki | autocomplete | neon abyss 2 wonder room walkthrough | - | - | body | add-section | neon-abyss-2-beginner-guide | 45 |
+| 29 | neonabyss2wiki | autocomplete | neon abyss 2 teddy bear room walkthrough | - | - | none | new-page | - | 45 |
+| 30 | gonefishingwiki | autocomplete | gone fishing best starting perks | - | - | none | new-page | - | 45 |
 
 ## 分站摘要
 
 | 站点 | 游戏名 | PV(30d) | 状态 | GSC | 曝光 | 页面数 | 缺口 | 下拉数 | 任务数 | 下拉错误 |
 |---|---|---:|---|---|---:|---:|---:|---:|---:|---|
-| warhammersurvivorswiki | Warhammer Survivors | 148 | 维持 | ok | 6443 | 10 | 12 | 41 | 26 | - |
-| lunariumwiki | Lunarium | 125 | 维持 | ok | 3124 | 21 | 0 | 35 | 6 | - |
-| dreadmoorwiki | DREADMOOR | 124 | 加码 | ok | 2816 | 10 | 1 | 28 | 2 | - |
-| godzillameleewiki | Godzilla: Destroy All Monsters Melee Remastered | 1066 | 加码 | ok | 20108 | 9 | 44 | 40 | 49 | - |
-| spiritvalewiki | SpiritVale | 870 | 加码 | ok | 8902 | 51 | 4 | 38 | 8 | - |
-| themoundwiki | The Mound: Omen of Cthulhu | 870 | 加码 | ok | 24146 | 45 | 2 | 46 | 4 | - |
-| sephiriawiki | Sephiria | 833 | 加码 | ok | 18830 | 48 | 8 | 49 | 19 | - |
-| waterparksimulatorwiki | Waterpark Simulator | 740 | 加码 | ok | 23508 | 31 | 8 | 34 | 10 | - |
-| moonlightpeakswiki | Moonlight Peaks | 727 | 加码 | ok | 35822 | 19 | 57 | 58 | 69 | - |
-| nivalisnightswiki | Nivalis Nights | 503 | 加码 | ok | 21247 | 31 | 19 | 38 | 20 | - |
-| expeditionssamuraiwiki | Expeditions: Samurai | 309 | 维持 | ok | 2884 | 35 | 0 | 37 | 1 | - |
-| queensdomainwiki | Queen | 308 | 维持 | ok | 25128 | 13 | 40 | 60 | 48 | - |
+| laceysflashgameswiki | Lacey | 236 | 加码 | ok | 6330 | 7 | 1 | 27 | 6 | - |
+| bigwalkwiki | Big Walk | 132 | 维持 | ok | 9443 | 18 | 7 | 56 | 17 | - |
+| neonabyss2wiki | Neon Abyss 2 | 120 | 加码 | ok | 1898 | 12 | 1 | 31 | 3 | - |
+| gonefishingwiki | GONE Fishing | 498 | 加码 | ok | 8786 | 8 | 5 | 44 | 11 | - |
+| zedzonewiki | ZED ZONE | 498 | 加码 | ok | 10440 | 9 | 5 | 29 | 9 | - |
+| gotownwiki | Go-Go Town! | 466 | 加码 | ok | 11591 | 18 | 3 | 54 | 8 | - |
+| tapetotapewiki | Tape to Tape | 402 | 加码 | ok | 7721 | 8 | 10 | 39 | 17 | - |
+| casualtiesunknownwiki | Casualties: Unknown | 368 | 加码 | ok | 28385 | 8 | 11 | 51 | 11 | - |
+| restorywiki | ReStory: Chill Electronics Repairs | 204 | 维持 | ok | 7130 | 19 | 3 | 55 | 24 | - |
+| mistfallhunterwiki | Mistfall Hunter | 200 | 加码 | ok | 2243 | 40 | 0 | 57 | 2 | - |
+| witchspirewiki | Witchspire | 199 | 维持 | ok | 3555 | 37 | 0 | 38 | 6 | - |
+| aincradwiki | Echoes of Aincrad | 189 | 维持 | ok | 15067 | 40 | 13 | 60 | 14 | - |
 
 ## 规则
 

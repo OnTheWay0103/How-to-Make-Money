@@ -2,7 +2,7 @@
 
 - 数据窗口：2026-11-14 → 2026-12-11（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
-- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 1 条、已有独立页 14 条、已有专门小节 6 条、只在正文提过 9 条。
+- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 1 条、已有独立页 13 条、已有专门小节 5 条、只在正文提过 9 条。
 
 > GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。
 
@@ -10,7 +10,7 @@
 
 | query | 曝光 | 点击 | CTR | 平均排名 | 建议页型 | 现有最接近的页 | 判定 |
 |---|---|---|---|---|---|---|---|
-| tape to tape evil skater | 13 | 0 | 0.00% | 5.6 | 核心机制 | achievements-guide | 观察 |
+| tape to tape evil skater | 11 | 0 | 0.00% | 5.5 | 核心机制 | achievements-guide | 观察 |
 
 共 1 条候选，其中「该写」0 条。
 
@@ -20,11 +20,11 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| tape to tape benchwarmer boost | 25 | 4.8 | relics-and-powerups |
 | tape to tape controls | 25 | 9.2 | beginner-guide |
 | tape to tape crit chance | 25 | 7.1 | achievements-guide |
-| benchwarmer boost tape to tape | 24 | 4.1 | relics-and-powerups |
-| tape to tape unlockables | 19 | 6.8 | achievements-guide |
+| tape to tape benchwarmer boost | 24 | 4.8 | relics-and-powerups |
+| benchwarmer boost tape to tape | 23 | 4.1 | relics-and-powerups |
+| tape to tape unlockables | 17 | 7.0 | achievements-guide |
 | bench bonus tape to tape | 11 | 5.6 | boss-guide |
 | tape to tape attributes | 10 | 8.1 | beginner-guide |
 | tape to tape player size | 10 | 7.6 | beginner-guide |

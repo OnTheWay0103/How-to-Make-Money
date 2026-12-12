@@ -9,13 +9,13 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/multiplayer-and-coop-guide | 9900 | 47 | 0.47% | 7.8 | 0.44% | 1.07 | casualties unknown multiplayer | — |
-| /guides/console-commands-and-cheats | 5640 | 25 | 0.44% | 8.3 | 0.44% | 1.00 | casualties unknown commands | — |
-| /guides/characters-and-unlock-guide | 5598 | 48 | 0.86% | 7.2 | 0.44% | 1.93 | casualties unknown characters | — |
-| /guides/medical-and-injury-guide | 2216 | 6 | 0.27% | 7.7 | 0.44% | 0.61 | casualties unknown medicine | — |
-| / | 1876 | 4 | 0.21% | 8.8 | 0.44% | 0.48 | casualties unknown wiki | 改 title/description |
-| /guides/beginner-guide | 1720 | 6 | 0.35% | 9.1 | 0.44% | 0.79 | casualties unknown guide | — |
-| /guides/layers-and-endings-guide | 673 | 2 | 0.30% | 7.5 | 0.44% | 0.67 | layer 11 casualties unknown | — |
-| /tier-list | 603 | 39 | 6.47% | 5.8 | 0.44% | 14.59 | casualties unknown tier list | — |
-| /guides/moodles-and-health-panel-guide | 163 | 1 | 0.61% | 4.0 | 0.44% | 1.38 | casualties unknown all status effects | — |
+| /guides/multiplayer-and-coop-guide | 10301 | 47 | 0.46% | 7.8 | 0.44% | 1.04 | casualties unknown multiplayer | — |
+| /guides/console-commands-and-cheats | 5469 | 24 | 0.44% | 8.3 | 0.44% | 1.00 | casualties unknown commands | — |
+| /guides/characters-and-unlock-guide | 5439 | 43 | 0.79% | 7.3 | 0.44% | 1.80 | casualties unknown characters | — |
+| /guides/medical-and-injury-guide | 2244 | 6 | 0.27% | 7.7 | 0.44% | 0.61 | casualties unknown medicine | — |
+| / | 1899 | 4 | 0.21% | 8.8 | 0.44% | 0.48 | casualties unknown wiki | 改 title/description |
+| /guides/beginner-guide | 1619 | 6 | 0.37% | 9.2 | 0.44% | 0.84 | casualties unknown guide | — |
+| /guides/layers-and-endings-guide | 693 | 2 | 0.29% | 7.5 | 0.44% | 0.66 | layer 11 casualties unknown | — |
+| /tier-list | 603 | 39 | 6.47% | 5.8 | 0.44% | 14.74 | casualties unknown tier list | — |
+| /guides/moodles-and-health-panel-guide | 166 | 1 | 0.60% | 4.0 | 0.44% | 1.37 | casualties unknown all status effects | — |
 

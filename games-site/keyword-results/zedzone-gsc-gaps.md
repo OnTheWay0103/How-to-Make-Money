@@ -14,9 +14,8 @@
 | zed zone does loot respawn | 14 | 1 | 7.14% | 10.8 | 核心机制 | zed-zone-beginner-guide | 观察 |
 | zed zone loot respawn | 14 | 0 | 0.00% | 7.0 | 核心机制 | zed-zone-beginner-guide | 观察 |
 | zed zone electricity | 10 | 0 | 0.00% | 4.9 | 核心机制 | zed-zone-base-building | 观察 |
-| zed zone split stack | 10 | 0 | 0.00% | 7.0 | 核心机制 | zed-zone-base-building | 观察 |
 
-共 5 条候选，其中「该写」0 条。
+共 4 条候选，其中「该写」0 条。
 
 ## 只缺小节（已有页在排名，别新开页）
 
@@ -24,10 +23,10 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| zed zone best traits | 44 | 5.4 | zed-zone-best-build |
+| zed zone best traits | 43 | 5.3 | zed-zone-best-build |
 | zed zone workshop | 38 | 11.3 | zed-zone-base-building |
 | zed zone dedicated server | 27 | 3.6 | zed-zone-multiplayer |
-| zed zone tips | 25 | 6.6 | zed-zone-beginner-guide |
+| zed zone tips | 26 | 6.7 | zed-zone-beginner-guide |
 | zed zone armor | 12 | 9.5 | zed-zone-beginner-guide |
 | zed zone traits | 12 | 6.2 | zed-zone-best-build |
 | zed zone roof | 11 | 4.1 | zed-zone-base-building |
