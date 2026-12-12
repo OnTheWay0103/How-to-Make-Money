@@ -1,6 +1,6 @@
 # Blind Descent Wiki（blinddescentwiki.vercel.app）弱页 — CTR 自参照
 
-- 数据窗口：2026-11-13 → 2026-12-10（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-11-14 → 2026-12-11（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算。
 - 筛选：曝光 ≥ 100；按平均排名分桶（1-3 / 4-10 / 11-20 / 21-50）；桶内少于 3 页一律「样本不足」不判定。
 - 判定：页面 CTR < 同桶中位数 × 0.5 → 改标题；倍数 = 本页 CTR ÷ 同桶中位数。
@@ -9,8 +9,8 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| / | 703 | 38 | 5.41% | 7.9 | 3.44% | 1.57 | blind descent wiki | — |
-| /guides/blind-descent-base-building-guide | 393 | 45 | 11.45% | 4.8 | 3.44% | 3.33 | blind descent base building | — |
-| /guides/blind-descent-platforms-system-requirements | 215 | 1 | 0.47% | 7.7 | 3.44% | 0.14 | blind descent steam deck | 改 title/description |
-| /guides/blind-descent-coop-multiplayer-guide | 204 | 3 | 1.47% | 7.5 | 3.44% | 0.43 | blind descent crossplay | 改 title/description |
+| / | 728 | 40 | 5.49% | 7.7 | 3.48% | 1.58 | blind descent wiki | — |
+| /guides/blind-descent-base-building-guide | 410 | 45 | 10.98% | 4.8 | 3.48% | 3.16 | blind descent base building | — |
+| /guides/blind-descent-platforms-system-requirements | 220 | 1 | 0.45% | 7.8 | 3.48% | 0.13 | blind descent steam deck | 改 title/description |
+| /guides/blind-descent-coop-multiplayer-guide | 206 | 3 | 1.46% | 7.5 | 3.48% | 0.42 | blind descent crossplay | 改 title/description |
 
