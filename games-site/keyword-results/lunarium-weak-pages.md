@@ -9,13 +9,13 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| / | 1354 | 15 | 1.11% | 9.1 | 2.19% | 0.51 | lunarium | — |
-| /guides/archipelago-walkthrough | 522 | 24 | 4.60% | 5.4 | 2.19% | 2.10 | lunarium walkthrough | — |
-| /guides/skill-tree-guide | 411 | 9 | 2.19% | 7.7 | 2.19% | 1.00 | lunarium map | — |
-| /guides/beginner-guide | 321 | 4 | 1.25% | 9.7 | 2.19% | 0.57 | lunarium | — |
-| /guides/equipment-guide | 251 | 10 | 3.98% | 8.1 | 2.19% | 1.82 | cái này để làm gì | — |
-| /guides/faq | 249 | 0 | 0.00% | 12.2 | — | — | lunarium | 样本不足 |
-| /guides/tier-list | 192 | 4 | 2.08% | 7.7 | 2.19% | 0.95 | lunarium mods | — |
-| /guides/lune-guide | 150 | 4 | 2.67% | 7.9 | 2.19% | 1.22 | lunarium walkthrough | — |
-| /about | 113 | 1 | 0.88% | 11.2 | — | — | lunarium | 样本不足 |
+| / | 1361 | 15 | 1.10% | 9.2 | 2.44% | 0.45 | lunarium | 改 title/description |
+| /guides/archipelago-walkthrough | 520 | 24 | 4.62% | 5.5 | 2.44% | 1.89 | lunarium walkthrough | — |
+| /guides/skill-tree-guide | 409 | 10 | 2.44% | 7.7 | 2.44% | 1.00 | lunarium map | — |
+| /guides/beginner-guide | 307 | 3 | 0.98% | 9.8 | 2.44% | 0.40 | lunarium | 改 title/description |
+| /guides/equipment-guide | 251 | 10 | 3.98% | 8.2 | 2.44% | 1.63 | cái này để làm gì | — |
+| /guides/faq | 244 | 0 | 0.00% | 12.8 | — | — | lunarium | 样本不足 |
+| /guides/tier-list | 190 | 4 | 2.11% | 7.7 | 2.44% | 0.86 | lunarium mods | — |
+| /guides/lune-guide | 146 | 4 | 2.74% | 8.0 | 2.44% | 1.12 | lunarium walkthrough | — |
+| /about | 103 | 1 | 0.97% | 12.2 | — | — | lunarium | 样本不足 |
 
