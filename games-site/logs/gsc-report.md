@@ -2,7 +2,7 @@
 
 - 数据窗口：2026-11-14 → 2026-12-11（28 天）
 - 对照窗口：2026-10-17 → 2026-11-13（28 天）
-- 拉取时间：2026-12-12T19:11:08.723Z
+- 拉取时间：2026-12-12T21:11:06.459Z
 - 数据来自 GSC API，未估算；`—` = 该窗口没有数据或没有权限，不是 0。
 - 分批拉取时各站窗口可能不同；`logs/gsc-raw.json` 里每个站有自己的 `window` 字段。
 
@@ -32,8 +32,8 @@
 | restorywiki.vercel.app | ok | 7,130 | 154 | 2.16% | 8.9 | +22.3% |
 | warhammersurvivorswiki.vercel.app | ok | 6,443 | 109 | 1.69% | 8.3 | +11405.4% |
 | laceysflashgameswiki.vercel.app | ok | 6,330 | 169 | 2.67% | 6.7 | +404.4% |
+| groundbranchwiki.vercel.app | ok | 5,633 | 120 | 2.13% | 7.0 | +11635.4% |
 | tearsofmetalwiki.vercel.app | ok | 5,515 | 152 | 2.76% | 11.2 | +19.2% |
-| groundbranchwiki.vercel.app | ok | 5,503 | 116 | 2.11% | 7.0 | — |
 | relicfirstguardianwiki.vercel.app | ok | 5,226 | 162 | 3.10% | 9.6 | +0.1% |
 | lowbudgetrepairswiki.vercel.app | ok | 3,951 | 56 | 1.42% | 8.6 | +30.2% |
 | witchspirewiki.vercel.app | ok | 3,555 | 126 | 3.54% | 11.4 | -20.9% |
@@ -53,14 +53,14 @@
 | airframeultrawiki.vercel.app | ok | 1,950 | 48 | 2.46% | 7.1 | +64900.0% |
 | neonabyss2wiki.vercel.app | ok | 1,898 | 73 | 3.85% | 6.2 | +89.8% |
 | blinddescentwiki.vercel.app | ok | 1,552 | 89 | 5.73% | 6.9 | +1112.5% |
-| zombieassaultresurgencewiki.vercel.app | ok | 1,524 | 64 | 4.20% | 6.2 | +6.9% |
+| zombieassaultresurgencewiki.vercel.app | ok | 1,448 | 59 | 4.07% | 6.2 | -6.9% |
 | delveriumwiki.vercel.app | ok | 1,386 | 55 | 3.97% | 8.4 | -29.2% |
 | dinobladewiki.vercel.app | ok | 1,329 | 35 | 2.63% | 14.1 | -16.6% |
 | cozygamerestorationwiki.vercel.app | ok | 1,120 | 36 | 3.21% | 8.0 | +700.0% |
 | deadlydaysroadtripwiki.vercel.app | ok | 1,103 | 64 | 5.80% | 7.7 | +51.7% |
 | killerbeanwiki.vercel.app | ok | 957 | 10 | 1.04% | 8.8 | — |
 | demonbluffwiki.vercel.app | ok | 953 | 20 | 2.10% | 9.4 | +429.4% |
-| phantomtowerwiki.vercel.app | ok | 931 | 34 | 3.65% | 8.9 | +24.0% |
+| phantomtowerwiki.vercel.app | ok | 934 | 33 | 3.53% | 8.6 | +24.4% |
 | aviassemblywiki.vercel.app | ok | 858 | 14 | 1.63% | 6.9 | — |
 | lightyearfrontierwiki.vercel.app | ok | 786 | 7 | 0.89% | 10.3 | +7045.5% |
 | electoralcarnagewiki.vercel.app | ok | 781 | 10 | 1.28% | 8.4 | — |

@@ -10,7 +10,7 @@
 
 | query | 曝光 | 点击 | CTR | 平均排名 | 建议页型 | 现有最接近的页 | 判定 |
 |---|---|---|---|---|---|---|---|
-| ground branch walkthrough | 10 | 2 | 20.00% | 5.6 | 核心机制 | groundbranch-beginner-guide | 观察 |
+| ground branch walkthrough | 11 | 2 | 18.18% | 5.8 | 核心机制 | groundbranch-beginner-guide | 观察 |
 
 共 1 条候选，其中「该写」0 条。
 
@@ -20,7 +20,7 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| ground branch console commands | 54 | 7.4 | groundbranch-game-modes |
+| ground branch console commands | 56 | 7.5 | groundbranch-game-modes |
 | ground branch campaign how many missions | 10 | 6.4 | groundbranch-beginner-guide |
 | ground branch controller support | 10 | 6.7 | groundbranch-release-faq |
 
