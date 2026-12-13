@@ -1,6 +1,6 @@
 # Fallen Tear: The Ascension Wiki（fallentearwiki.vercel.app）弱页 — CTR 自参照
 
-- 数据窗口：2026-11-14 → 2026-12-11（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-11-15 → 2026-12-12（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算。
 - 筛选：曝光 ≥ 100；按平均排名分桶（1-3 / 4-10 / 11-20 / 21-50）；桶内少于 3 页一律「样本不足」不判定。
 - 判定：页面 CTR < 同桶中位数 × 0.5 → 改标题；倍数 = 本页 CTR ÷ 同桶中位数。
@@ -9,13 +9,12 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/fated-bonds-guide | 528 | 59 | 11.17% | 4.4 | 5.21% | 2.14 | fallen tear the ascension all bonds | — |
-| /guides/walkthrough-guide | 494 | 21 | 4.25% | 7.7 | 5.21% | 0.82 | fallen tear the ascension walkthrough | — |
-| /guides/map-regions-guide | 403 | 21 | 5.21% | 5.9 | 5.21% | 1.00 | fallen tear the ascension map | — |
-| /guides/progression-ascension-guide | 314 | 12 | 3.82% | 6.1 | 5.21% | 0.73 | fallen tear the ascension guide | — |
-| /guides/endings-guide | 242 | 30 | 12.40% | 4.6 | 5.21% | 2.38 | fallen tear guide | — |
-| /guides/boss-guide | 173 | 13 | 7.51% | 6.6 | 5.21% | 1.44 | fallen tear the ascension guide | — |
-| /guides/game-length-guide | 139 | 0 | 0.00% | 7.3 | 5.21% | 0.00 | fallen tear the ascension how long to beat | 改 title/description |
-| / | 133 | 2 | 1.50% | 9.8 | 5.21% | 0.29 | fallen tear | 改 title/description |
-| /tier-list | 123 | 11 | 8.94% | 9.0 | 5.21% | 1.72 | fallen tear the ascension all bonds | — |
+| /guides/fated-bonds-guide | 525 | 59 | 11.24% | 4.3 | 6.08% | 1.85 | fallen tear the ascension all bonds | — |
+| /guides/walkthrough-guide | 496 | 20 | 4.03% | 7.7 | 6.08% | 0.66 | fallen tear the ascension walkthrough | — |
+| /guides/map-regions-guide | 395 | 20 | 5.06% | 5.9 | 6.08% | 0.83 | fallen tear the ascension map | — |
+| /guides/progression-ascension-guide | 315 | 12 | 3.81% | 6.1 | 6.08% | 0.63 | fallen tear the ascension guide | — |
+| /guides/endings-guide | 229 | 27 | 11.79% | 4.7 | 6.08% | 1.94 | fallen tear guide | — |
+| /guides/boss-guide | 169 | 12 | 7.10% | 6.6 | 6.08% | 1.17 | fallen tear the ascension guide | — |
+| /guides/game-length-guide | 142 | 0 | 0.00% | 7.2 | 6.08% | 0.00 | fallen tear the ascension how long to beat | 改 title/description |
+| /tier-list | 121 | 9 | 7.44% | 9.0 | 6.08% | 1.22 | fallen tear the ascension all bonds | — |
 

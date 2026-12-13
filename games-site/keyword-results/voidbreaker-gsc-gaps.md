@@ -1,8 +1,8 @@
 # VOID/BREAKER Wiki（voidbreakerwiki.vercel.app）GSC 缺口词
 
-- 数据窗口：2026-11-14 → 2026-12-11（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-11-15 → 2026-12-12（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
-- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 7 条、已有独立页 14 条、已有专门小节 1 条、只在正文提过 8 条。
+- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 7 条、已有独立页 13 条、已有专门小节 1 条、只在正文提过 8 条。
 
 > GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。
 
@@ -12,10 +12,10 @@
 |---|---|---|---|---|---|---|---|
 | void breaker greed test | 38 | 1 | 2.63% | 7.6 | 核心机制 | achievements-guide | 观察 |
 | void breaker scream trigger | 31 | 0 | 0.00% | 4.9 | 核心机制 | faq | 观察 |
-| voidbreaker greed test | 25 | 1 | 4.00% | 6.6 | 核心机制 | — | 观察 |
+| voidbreaker greed test | 26 | 1 | 3.85% | 6.6 | 核心机制 | — | 观察 |
 | void breaker greed test in progress | 19 | 0 | 0.00% | 7.2 | 核心机制 | achievements-guide | 观察 |
-| void breaker tips and tricks | 17 | 1 | 5.88% | 6.3 | guide | achievements-guide | 观察 |
 | void breaker additional execution | 16 | 0 | 0.00% | 5.6 | 核心机制 | achievements-guide | 观察 |
+| void breaker tips and tricks | 15 | 1 | 6.67% | 6.5 | guide | achievements-guide | 观察 |
 | scream trigger void breaker | 12 | 0 | 0.00% | 5.2 | 核心机制 | faq | 观察 |
 | void breaker greed test room | 12 | 0 | 0.00% | 8.0 | 核心机制 | achievements-guide | 观察 |
 | void breaker repeater effects | 12 | 0 | 0.00% | 11.1 | 核心机制 | faq | 观察 |
@@ -31,11 +31,11 @@
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
 | how to get chaos fragments in void breaker | 34 | 6.9 | achievements-guide |
-| void breaker corrupted mods | 27 | 4.7 | beginner-guide |
+| void breaker corrupted mods | 27 | 4.6 | beginner-guide |
 | void breaker chaos fragments | 24 | 6.4 | achievements-guide |
-| void breaker entity rifle | 21 | 5.1 | achievements-guide |
-| voidbreaker tips | 17 | 6.7 | beginner-guide |
-| void breaker tips | 17 | 11.4 | beginner-guide |
-| void/breaker corrupted mods | 14 | 4.0 | beginner-guide |
-| void breaker secrets | 11 | 5.9 | achievements-guide |
+| void breaker entity rifle | 22 | 4.9 | achievements-guide |
+| void breaker tips | 19 | 11.6 | beginner-guide |
+| voidbreaker tips | 18 | 5.9 | beginner-guide |
+| void/breaker corrupted mods | 15 | 4.1 | beginner-guide |
+| void breaker secrets | 12 | 5.8 | achievements-guide |
 
