@@ -2,7 +2,7 @@
 
 - 数据窗口：2026-11-15 → 2026-12-12（28 天）
 - 对照窗口：2026-10-18 → 2026-11-14（28 天）
-- 拉取时间：2026-12-13T19:11:08.777Z
+- 拉取时间：2026-12-13T21:11:10.538Z
 - 数据来自 GSC API，未估算；`—` = 该窗口没有数据或没有权限，不是 0。
 - 分批拉取时各站窗口可能不同；`logs/gsc-raw.json` 里每个站有自己的 `window` 字段。
 
@@ -31,16 +31,16 @@
 | tapetotapewiki.vercel.app | ok | 7,504 | 223 | 2.97% | 6.6 | +172.1% |
 | restorywiki.vercel.app | ok | 7,058 | 155 | 2.20% | 9.0 | +19.7% |
 | laceysflashgameswiki.vercel.app | ok | 6,453 | 168 | 2.60% | 6.7 | +357.0% |
-| warhammersurvivorswiki.vercel.app | ok | 6,443 | 109 | 1.69% | 8.3 | +11405.4% |
+| warhammersurvivorswiki.vercel.app | ok | 6,422 | 112 | 1.74% | 8.3 | +3590.8% |
 | groundbranchwiki.vercel.app | ok | 5,617 | 119 | 2.12% | 7.0 | +2300.4% |
 | tearsofmetalwiki.vercel.app | ok | 5,601 | 154 | 2.75% | 11.1 | +22.7% |
 | relicfirstguardianwiki.vercel.app | ok | 5,147 | 159 | 3.09% | 9.8 | -2.4% |
 | lowbudgetrepairswiki.vercel.app | ok | 3,951 | 56 | 1.42% | 8.6 | +30.2% |
-| witchspirewiki.vercel.app | ok | 3,555 | 126 | 3.54% | 11.4 | -20.9% |
+| witchspirewiki.vercel.app | ok | 3,534 | 122 | 3.45% | 11.6 | -22.0% |
 | grainrotwiki.vercel.app | ok | 3,348 | 41 | 1.22% | 16.3 | -8.6% |
-| lunariumwiki.vercel.app | ok | 3,124 | 69 | 2.21% | 9.0 | -24.7% |
+| lunariumwiki.vercel.app | ok | 3,152 | 67 | 2.13% | 9.4 | -23.8% |
 | expeditionssamuraiwiki.vercel.app | ok | 2,963 | 176 | 5.94% | 7.9 | +58.4% |
-| dreadmoorwiki.vercel.app | ok | 2,816 | 76 | 2.70% | 7.1 | +82.6% |
+| dreadmoorwiki.vercel.app | ok | 2,745 | 75 | 2.73% | 7.1 | +65.6% |
 | bombananawiki.vercel.app | ok | 2,682 | 27 | 1.01% | 10.9 | — |
 | dressmakerwiki.vercel.app | ok | 2,512 | 19 | 0.76% | 10.5 | +1531.2% |
 | 9kingswiki.vercel.app | ok | 2,503 | 23 | 0.92% | 9.0 | — |

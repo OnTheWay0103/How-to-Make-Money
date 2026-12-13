@@ -1,61 +1,61 @@
 # 旧站维护队列 2026-12-14
 
-- 本批站点：12 个（expeditionssamuraiwiki, mycopunkwiki, deadlydaysroadtripwiki, mystraliawiki, gonefishingwiki, zedzonewiki, gotownwiki, tapetotapewiki, casualtiesunknownwiki, laceysflashgameswiki, restorywiki, mistfallhunterwiki）
-- 任务总数：104
+- 本批站点：12 个（witchspirewiki, warhammersurvivorswiki, lunariumwiki, dreadmoorwiki, aincradwiki, grainrotwiki, shiftatmidnightwiki, voidbreakerwiki, cpm2wiki, ironnestwiki, dragonswordwiki, relicfirstguardianwiki）
+- 任务总数：147
 - GSC 窗口：2026-11-15 → 2026-12-12
-- 生成时间：2026-12-13T19:12:32.747Z
+- 生成时间：2026-12-13T21:12:35.833Z
 
 ## 优先任务 Top 30
 
 | # | 站点 | 类型 | 关键词 | 曝光 | 排名 | 覆盖 | 动作 | 目标页 | 分数 |
 |---|---|---|---|---:|---:|---|---|---|---:|
-| 1 | gotownwiki | gsc-gap | gogo town | 74 | 10.57 | body | add-section | photo-mode-guide | 85 |
-| 2 | tapetotapewiki | gsc-gap | tape to tape tips and tricks | 86 | 7.9 | heading | add-section | talents-tier-list | 75 |
-| 3 | casualtiesunknownwiki | gsc-gap | casualty unknown multiplayer | 60 | 7.7 | body | add-section | console-commands-and-cheats | 73 |
-| 4 | tapetotapewiki | gsc-gap | tape to tape benchwarmers | 73 | 6.66 | heading | add-section | achievements-guide | 65 |
-| 5 | casualtiesunknownwiki | gsc-gap | can you play casualties unknown multiplayer | 49 | 7.39 | body | add-section | multiplayer-and-coop-guide | 60 |
-| 6 | restorywiki | gsc-gap | restory robot rerun | 33 | 7.42 | none | new-page | - | 58 |
-| 7 | casualtiesunknownwiki | gsc-gap | casualties unkown multiplayer | 34 | 9.38 | none | new-page | - | 57 |
-| 8 | zedzonewiki | gsc-gap | zed zone best traits | 41 | 5.27 | body | add-section | zed-zone-best-build | 52 |
-| 9 | laceysflashgameswiki | autocomplete | how to play lacey games on mobile | - | - | none | new-page | - | 50 |
-| 10 | laceysflashgameswiki | autocomplete | how to play lacey games for free | - | - | body | add-section | beginner-guide | 50 |
-| 11 | laceysflashgameswiki | autocomplete | how to play lacey games on mac | - | - | body | add-section | faq | 50 |
-| 12 | casualtiesunknownwiki | gsc-gap | casualties unknown personajes | 27 | 7 | none | new-page | - | 48 |
-| 13 | mycopunkwiki | autocomplete | mycopunk computer code | - | - | none | new-page | - | 45 |
-| 14 | mycopunkwiki | autocomplete | mycopunk codes | - | - | none | new-page | - | 45 |
-| 15 | mycopunkwiki | autocomplete | mycopunk upgrades list | - | - | heading | add-section | beginner-guide | 45 |
-| 16 | mycopunkwiki | autocomplete | mycopunk secret upgrades | - | - | body | add-section | missions-guide | 45 |
-| 17 | deadlydaysroadtripwiki | autocomplete | how long does it take loot to despawn in dayz | - | - | none | new-page | - | 45 |
-| 18 | deadlydaysroadtripwiki | autocomplete | is days gone the best zombie game | - | - | none | new-page | - | 45 |
-| 19 | gonefishingwiki | autocomplete | gone fishing guide service | - | - | body | add-section | gone-fishing-co-op-guide | 45 |
-| 20 | gonefishingwiki | autocomplete | gone fishing guide service richland chambers | - | - | none | new-page | - | 45 |
-| 21 | gonefishingwiki | autocomplete | gone fishing guide service texoma | - | - | none | new-page | - | 45 |
-| 22 | gonefishingwiki | autocomplete | gone fishing best starting perks | - | - | none | new-page | - | 45 |
-| 23 | zedzonewiki | autocomplete | zed zone how to boil water | - | - | body | add-section | zed-zone-survival-guide | 45 |
-| 24 | tapetotapewiki | autocomplete | how to make tape without tape | - | - | body | add-section | achievements-guide | 45 |
-| 25 | tapetotapewiki | autocomplete | how to tape kinesiology tape | - | - | none | new-page | - | 45 |
-| 26 | tapetotapewiki | autocomplete | how to do tape binding | - | - | none | new-page | - | 45 |
-| 27 | tapetotapewiki | autocomplete | what is the best tape for tape in extensions | - | - | none | new-page | - | 45 |
-| 28 | tapetotapewiki | autocomplete | tape to tape how to score goals | - | - | body | add-section | beginner-guide | 45 |
-| 29 | tapetotapewiki | autocomplete | tape to tape can't score | - | - | body | add-section | beginner-guide | 45 |
-| 30 | tapetotapewiki | autocomplete | how to put tape in tape cutter | - | - | none | new-page | - | 45 |
+| 1 | warhammersurvivorswiki | gsc-gap | warhammer survivors tier list | 271 | 8.2 | body | add-section | warhammer-survivors-bosses | 328 |
+| 2 | warhammersurvivorswiki | gsc-gap | warhammer survivors walkthrough | 80 | 7.01 | body | add-section | warhammer-survivors-stages-guide | 99 |
+| 3 | aincradwiki | gsc-gap | echoes of aincrad max level | 105 | 7.37 | heading | add-section | beginner-guide | 92 |
+| 4 | shiftatmidnightwiki | gsc-gap | shift at midnight tv tropes | 45 | 7.44 | none | new-page | - | 79 |
+| 5 | voidbreakerwiki | gsc-gap | is voidbreaker multiplayer | 60 | 5.48 | body | add-section | faq | 76 |
+| 6 | warhammersurvivorswiki | gsc-gap | warhammer survivors gold farm | 62 | 8.52 | body | add-section | warhammer-survivors-unlock-guide | 74 |
+| 7 | voidbreakerwiki | gsc-gap | void breaker greed test | 38 | 7.61 | none | new-page | - | 66 |
+| 8 | voidbreakerwiki | gsc-gap | voidbreaker mods | 53 | 6.28 | body | add-section | beginner-guide | 66 |
+| 9 | aincradwiki | gsc-gap | can you dual wield in echoes of aincrad | 66 | 6.62 | heading | add-section | builds-guide | 59 |
+| 10 | voidbreakerwiki | gsc-gap | void breaker scream trigger | 31 | 4.94 | none | new-page | - | 57 |
+| 11 | warhammersurvivorswiki | gsc-gap | warhammer survivors character tier list | 47 | 8.98 | body | add-section | warhammer-survivors-bosses | 56 |
+| 12 | aincradwiki | gsc-gap | will echoes of aincrad be multiplayer | 46 | 7.78 | body | add-section | multiplayer-coop-guide | 56 |
+| 13 | warhammersurvivorswiki | gsc-gap | warhammer survivors 5 followers not working | 43 | 8.47 | body | add-section | warhammer-survivors-characters | 52 |
+| 14 | aincradwiki | gsc-gap | echos of aincrad mods | 29 | 7.62 | none | new-page | - | 51 |
+| 15 | shiftatmidnightwiki | gsc-gap | shift at midnight deer man | 37 | 7.14 | body | add-section | antler-men-forest-folk-guide | 46 |
+| 16 | voidbreakerwiki | gsc-gap | voidbreaker greed test | 26 | 6.58 | none | new-page | - | 46 |
+| 17 | cpm2wiki | gsc-gap | cpm2 drag race rewards | 36 | 5.78 | body | add-section | cpm2-coins-money-guide | 46 |
+| 18 | ironnestwiki | gsc-gap | iron nest why should i use scout plane instead of the cheaper star shell | 28 | 10.25 | none | new-page | - | 46 |
+| 19 | witchspirewiki | autocomplete | witchspire elements explained | - | - | body | add-section | all-familiars-guide | 45 |
+| 20 | witchspirewiki | autocomplete | witchspire elements list | - | - | heading | add-section | all-familiars-guide | 45 |
+| 21 | witchspirewiki | autocomplete | how does luck work | - | - | body | add-section | spell-gems-guide | 45 |
+| 22 | witchspirewiki | autocomplete | witchspire good base locations | - | - | body | add-section | all-familiars-guide | 45 |
+| 23 | warhammersurvivorswiki | autocomplete | warhammer survivors tier list characters | - | - | body | add-section | warhammer-survivors-bosses | 45 |
+| 24 | warhammersurvivorswiki | autocomplete | warhammer survivors weapon tier list | - | - | body | add-section | warhammer-survivors-weapon-evolutions | 45 |
+| 25 | warhammersurvivorswiki | autocomplete | warhammer survivors evolutions tier list | - | - | body | add-section | warhammer-survivors-weapon-evolutions | 45 |
+| 26 | warhammersurvivorswiki | autocomplete | warhammer survivors 40k tier list | - | - | body | add-section | warhammer-survivors-weapon-evolutions | 45 |
+| 27 | warhammersurvivorswiki | autocomplete | warhammer survivors aos tier list | - | - | body | add-section | warhammer-survivors-stages-guide | 45 |
+| 28 | warhammersurvivorswiki | autocomplete | warhammer survivors hero tier list | - | - | none | new-page | - | 45 |
+| 29 | warhammersurvivorswiki | autocomplete | warhammer survivors 40k weapon tier list | - | - | body | add-section | warhammer-survivors-weapon-evolutions | 45 |
+| 30 | warhammersurvivorswiki | autocomplete | warhammer survivors 40k gold farm | - | - | body | add-section | warhammer-survivors-unlock-guide | 45 |
 
 ## 分站摘要
 
 | 站点 | 游戏名 | PV(30d) | 状态 | GSC | 曝光 | 页面数 | 缺口 | 下拉数 | 任务数 | 下拉错误 |
 |---|---|---:|---|---|---:|---:|---:|---:|---:|---|
-| expeditionssamuraiwiki | Expeditions: Samurai | 329 | 维持 | ok | 2963 | 35 | 0 | 37 | 1 | - |
-| mycopunkwiki | Mycopunk | 163 | 维持 | ok | 7943 | 9 | 8 | 37 | 12 | - |
-| deadlydaysroadtripwiki | Deadly Days: Roadtrip | 141 | 加码 | ok | 1080 | 8 | 0 | 28 | 3 | - |
-| mystraliawiki | Echoes of Mystralia | 109 | 维持 | ok | 2156 | 31 | 0 | 33 | 0 | - |
-| gonefishingwiki | GONE Fishing | 518 | 加码 | ok | 9043 | 8 | 5 | 39 | 9 | - |
-| zedzonewiki | ZED ZONE | 501 | 加码 | ok | 10416 | 9 | 6 | 29 | 10 | - |
-| gotownwiki | Go-Go Town! | 456 | 加码 | ok | 11390 | 18 | 3 | 54 | 8 | - |
-| tapetotapewiki | Tape to Tape | 390 | 加码 | ok | 7504 | 8 | 8 | 40 | 16 | - |
-| casualtiesunknownwiki | Casualties: Unknown | 315 | 加码 | ok | 28607 | 8 | 12 | 51 | 12 | - |
-| laceysflashgameswiki | Lacey | 239 | 加码 | ok | 6453 | 7 | 2 | 27 | 6 | - |
-| restorywiki | ReStory: Chill Electronics Repairs | 209 | 维持 | ok | 7058 | 19 | 3 | 55 | 25 | - |
-| mistfallhunterwiki | Mistfall Hunter | 194 | 加码 | ok | 2222 | 40 | 0 | 57 | 2 | - |
+| witchspirewiki | Witchspire | 185 | 维持 | ok | 3534 | 37 | 0 | 38 | 6 | - |
+| warhammersurvivorswiki | Warhammer Survivors | 157 | 维持 | ok | 6422 | 10 | 12 | 37 | 25 | - |
+| lunariumwiki | Lunarium | 119 | 维持 | ok | 3152 | 21 | 0 | 35 | 6 | - |
+| dreadmoorwiki | DREADMOOR | 108 | 加码 | ok | 2745 | 10 | 1 | 28 | 2 | - |
+| aincradwiki | Echoes of Aincrad | 184 | 维持 | ok | 15088 | 40 | 13 | 60 | 14 | - |
+| grainrotwiki | Grain Rot | 104 | 维持 | ok | 3348 | 39 | 0 | 36 | 1 | - |
+| shiftatmidnightwiki | Shift At Midnight | 1188 | 加码 | ok | 39555 | 77 | 43 | 60 | 44 | - |
+| voidbreakerwiki | VOID/BREAKER | 467 | 加码 | ok | 11713 | 7 | 18 | 25 | 20 | - |
+| cpm2wiki | CPM 2 | 414 | 维持 | ok | 8198 | 9 | 2 | 43 | 11 | - |
+| ironnestwiki | IRON NEST: Heavy Turret Simulator | 407 | 加码 | ok | 13674 | 23 | 5 | 55 | 11 | - |
+| dragonswordwiki | DragonSword: Awakening | 402 | 加码 | ok | 8228 | 24 | 0 | 52 | 4 | - |
+| relicfirstguardianwiki | The Relic: First Guardian | 382 | 加码 | ok | 5147 | 33 | 0 | 38 | 3 | - |
 
 ## 规则
 

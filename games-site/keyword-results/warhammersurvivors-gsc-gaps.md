@@ -21,13 +21,13 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| warhammer survivors tier list | 270 | 8.2 | warhammer-survivors-beginner-guide |
+| warhammer survivors tier list | 271 | 8.2 | warhammer-survivors-beginner-guide |
 | warhammer survivors walkthrough | 80 | 7.0 | warhammer-survivors-stages-guide |
 | warhammer survivors gold farm | 62 | 8.5 | warhammer-survivors-unlock-guide |
 | warhammer survivors character tier list | 47 | 9.0 | warhammer-survivors-beginner-guide |
 | warhammer survivors 5 followers not working | 43 | 8.5 | warhammer-survivors-characters |
 | warhammer survivor tier list | 26 | 7.7 | warhammer-survivors-beginner-guide |
-| warhammer survivors mephiston not unlocking | 25 | 8.6 | warhammer-survivors-characters |
+| warhammer survivors mephiston not unlocking | 26 | 8.6 | warhammer-survivors-characters |
 | warhammer survivors survive 25 minutes with a single weapon | 21 | 5.7 | warhammer-survivors-beginner-guide |
 | warhammer survivors characters tier list | 20 | 9.1 | warhammer-survivors-beginner-guide |
 | warhammer survivors survive 5 minutes with a single weapon | 19 | 6.2 | warhammer-survivors-beginner-guide |

@@ -9,14 +9,15 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/hearth-upgrade-guide | 710 | 24 | 3.38% | 6.1 | 3.50% | 0.97 | witchspire best base location | — |
-| /guides/crafting-guide | 504 | 8 | 1.59% | 13.9 | 1.46% | 1.08 | witchspire metal scrap | — |
-| /guides/spell-gems-guide | 468 | 28 | 5.98% | 4.3 | 3.50% | 1.71 | witchspire spell gems | — |
-| /guides | 436 | 5 | 1.15% | 24.5 | — | — | witchspire wiki | 样本不足 |
-| / | 333 | 37 | 11.11% | 12.4 | 1.46% | 7.59 | witchspire wiki | — |
-| /guides/elements-mechanics-guide | 243 | 12 | 4.94% | 7.4 | 3.50% | 1.41 | witchspire elements | — |
-| /guides/timberline-basin-guide | 200 | 7 | 3.50% | 6.9 | 3.50% | 1.00 | investigate the tower witchspire | — |
-| /guides/best-coven-guide | 172 | 1 | 0.58% | 12.4 | 1.46% | 0.40 | witchspire best class | 改 title/description |
-| /guides/main-quest-walkthrough | 149 | 2 | 1.34% | 16.9 | 1.46% | 0.92 | activate the bridge witchspire | — |
-| /guides/coop-troubleshooting-guide | 112 | 1 | 0.89% | 7.4 | 3.50% | 0.26 | witchspire servers | 改 title/description |
+| /guides/hearth-upgrade-guide | 707 | 23 | 3.25% | 6.2 | 3.55% | 0.92 | witchspire base builds | — |
+| /guides/crafting-guide | 500 | 8 | 1.60% | 14.0 | 0.70% | 2.29 | witchspire metal scrap | — |
+| /guides/spell-gems-guide | 474 | 28 | 5.91% | 4.3 | 3.55% | 1.66 | witchspire spell gems | — |
+| /guides | 440 | 5 | 1.14% | 25.2 | — | — | witchspire wiki | 样本不足 |
+| / | 335 | 35 | 10.45% | 12.5 | 0.70% | 14.94 | witchspire wiki | — |
+| /guides/elements-mechanics-guide | 239 | 12 | 5.02% | 7.5 | 3.55% | 1.41 | witchspire elements | — |
+| /guides/timberline-basin-guide | 197 | 7 | 3.55% | 6.9 | 3.55% | 1.00 | investigate the tower witchspire | — |
+| /guides/best-coven-guide | 162 | 1 | 0.62% | 12.1 | 0.70% | 0.88 | witchspire best class | — |
+| /guides/main-quest-walkthrough | 143 | 1 | 0.70% | 17.8 | 0.70% | 1.00 | activate the bridge witchspire | — |
+| /faq | 142 | 0 | 0.00% | 11.1 | 0.70% | 0.00 | witchspire wiki | 改 title/description |
+| /guides/coop-troubleshooting-guide | 109 | 1 | 0.92% | 7.3 | 3.55% | 0.26 | witchspire servers | 改 title/description |
 

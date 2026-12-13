@@ -9,9 +9,9 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/warhammer-survivors-beginner-guide | 2179 | 29 | 1.33% | 7.6 | 1.67% | 0.80 | warhammer survivors walkthrough | — |
-| /guides/warhammer-survivors-unlock-guide | 1790 | 13 | 0.73% | 8.7 | 1.67% | 0.43 | warhammer survivors gold farm | 改 title/description |
-| /guides/warhammer-survivors-followers-squad | 1017 | 17 | 1.67% | 7.8 | 1.67% | 1.00 | warhammer survivors 5 followers not working | — |
-| /tier-list | 664 | 24 | 3.61% | 8.2 | 1.67% | 2.16 | warhammer survivors tier list | — |
-| /guides/warhammer-survivors-demo | 162 | 5 | 3.09% | 7.2 | 1.67% | 1.85 | warhammer survivors demo | — |
+| /guides/warhammer-survivors-beginner-guide | 2131 | 29 | 1.36% | 7.6 | 1.80% | 0.76 | warhammer survivors walkthrough | — |
+| /guides/warhammer-survivors-unlock-guide | 1807 | 14 | 0.77% | 8.6 | 1.80% | 0.43 | warhammer survivors gold farm | 改 title/description |
+| /guides/warhammer-survivors-followers-squad | 1002 | 18 | 1.80% | 7.8 | 1.80% | 1.00 | warhammer survivors 5 followers not working | — |
+| /tier-list | 672 | 24 | 3.57% | 8.3 | 1.80% | 1.99 | warhammer survivors tier list | — |
+| /guides/warhammer-survivors-demo | 161 | 5 | 3.11% | 7.1 | 1.80% | 1.73 | warhammer survivors demo | — |
 
