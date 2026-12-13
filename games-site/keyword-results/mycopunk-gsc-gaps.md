@@ -2,7 +2,7 @@
 
 - 数据窗口：2026-11-15 → 2026-12-12（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
-- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 1 条、已有独立页 22 条、已有专门小节 2 条、只在正文提过 14 条。
+- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 1 条、已有独立页 24 条、已有专门小节 2 条、只在正文提过 14 条。
 
 > GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。
 
@@ -25,16 +25,16 @@
 |---|---|---|---|
 | mycopunk golden bruce | 22 | 16.7 | missions-guide |
 | mycopunk character tier list | 21 | 6.7 | beginner-guide |
+| unstable recursion mycopunk | 19 | 5.8 | missions-guide |
 | mycopunk boundary incursion | 17 | 5.5 | progression-guide |
-| unstable recursion mycopunk | 17 | 5.8 | missions-guide |
 | how to leave ouroboros mycopunk | 16 | 5.9 | beginner-guide |
 | mycopunk mycologist build | 16 | 9.1 | beginner-guide |
 | mycopunk enemies | 14 | 5.1 | beginner-guide |
 | mycopunk ouroboros how many rooms | 14 | 4.9 | coop-guide |
-| mycopunk tier list | 11 | 7.0 | beginner-guide |
+| mycopunk tier list | 12 | 7.1 | beginner-guide |
 | boundary incursion mycopunk | 11 | 6.5 | progression-guide |
+| mycopunk abomination assault | 11 | 5.7 | beginner-guide |
 | mycopunk unstable recursion | 11 | 5.5 | missions-guide |
 | mycopunk upgrade crafting | 11 | 11.4 | beginner-guide |
-| mycopunk abomination assault | 10 | 5.7 | beginner-guide |
 | mycopunk how to use heavy weapons | 10 | 7.7 | builds-guide |
 

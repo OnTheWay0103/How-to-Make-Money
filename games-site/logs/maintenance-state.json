@@ -1,8 +1,8 @@
 {
   "sites": {
     "casualtiesunknownwiki": {
-      "lastProcessed": "2026-12-12T23:12:31.634Z",
-      "lastTasks": 11,
+      "lastProcessed": "2026-12-13T19:12:32.748Z",
+      "lastTasks": 12,
       "lastGscStatus": "ok"
     },
     "aincradwiki": {
@@ -16,7 +16,7 @@
       "lastGscStatus": "ok"
     },
     "gotownwiki": {
-      "lastProcessed": "2026-12-12T23:12:31.634Z",
+      "lastProcessed": "2026-12-13T19:12:32.748Z",
       "lastTasks": 8,
       "lastGscStatus": "ok"
     },
@@ -26,12 +26,12 @@
       "lastGscStatus": "ok"
     },
     "gonefishingwiki": {
-      "lastProcessed": "2026-12-12T23:12:31.634Z",
-      "lastTasks": 11,
+      "lastProcessed": "2026-12-13T19:12:32.748Z",
+      "lastTasks": 9,
       "lastGscStatus": "ok"
     },
     "expeditionssamuraiwiki": {
-      "lastProcessed": "2026-12-12T22:12:36.948Z",
+      "lastProcessed": "2026-12-13T19:12:32.748Z",
       "lastTasks": 1,
       "lastGscStatus": "ok"
     },
@@ -131,7 +131,7 @@
       "lastGscStatus": "ok"
     },
     "deadlydaysroadtripwiki": {
-      "lastProcessed": "2026-12-12T22:12:36.948Z",
+      "lastProcessed": "2026-12-13T19:12:32.748Z",
       "lastTasks": 3,
       "lastGscStatus": "ok"
     },
@@ -231,7 +231,7 @@
       "lastGscStatus": "ok"
     },
     "laceysflashgameswiki": {
-      "lastProcessed": "2026-12-12T23:12:31.634Z",
+      "lastProcessed": "2026-12-13T19:12:32.748Z",
       "lastTasks": 6,
       "lastGscStatus": "ok"
     },
@@ -291,7 +291,7 @@
       "lastGscStatus": "ok"
     },
     "mycopunkwiki": {
-      "lastProcessed": "2026-12-12T22:12:36.948Z",
+      "lastProcessed": "2026-12-13T19:12:32.748Z",
       "lastTasks": 12,
       "lastGscStatus": "ok"
     },
@@ -301,12 +301,12 @@
       "lastGscStatus": "ok"
     },
     "mystraliawiki": {
-      "lastProcessed": "2026-12-12T22:12:36.948Z",
+      "lastProcessed": "2026-12-13T19:12:32.748Z",
       "lastTasks": 0,
       "lastGscStatus": "ok"
     },
     "mistfallhunterwiki": {
-      "lastProcessed": "2026-12-12T23:12:31.634Z",
+      "lastProcessed": "2026-12-13T19:12:32.748Z",
       "lastTasks": 2,
       "lastGscStatus": "ok"
     },
@@ -371,13 +371,13 @@
       "lastGscStatus": "ok"
     },
     "tapetotapewiki": {
-      "lastProcessed": "2026-12-12T23:12:31.634Z",
-      "lastTasks": 17,
+      "lastProcessed": "2026-12-13T19:12:32.748Z",
+      "lastTasks": 16,
       "lastGscStatus": "ok"
     },
     "zedzonewiki": {
-      "lastProcessed": "2026-12-12T23:12:31.634Z",
-      "lastTasks": 9,
+      "lastProcessed": "2026-12-13T19:12:32.748Z",
+      "lastTasks": 10,
       "lastGscStatus": "ok"
     },
     "voidbreakerwiki": {
@@ -401,8 +401,8 @@
       "lastGscStatus": "ok"
     },
     "restorywiki": {
-      "lastProcessed": "2026-12-12T23:12:31.634Z",
-      "lastTasks": 24,
+      "lastProcessed": "2026-12-13T19:12:32.748Z",
+      "lastTasks": 25,
       "lastGscStatus": "ok"
     },
     "witchspirewiki": {

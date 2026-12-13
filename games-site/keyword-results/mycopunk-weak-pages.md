@@ -9,11 +9,11 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/missions-guide | 1726 | 16 | 0.93% | 6.4 | 1.63% | 0.57 | mycopunk ouroboros extract | — |
-| /guides/builds-guide | 1602 | 39 | 2.43% | 7.7 | 1.63% | 1.50 | mycopunk builds | — |
-| /guides/progression-guide | 1221 | 28 | 2.29% | 6.7 | 1.63% | 1.41 | mycopunk boundary incursion | — |
-| /guides/coop-guide | 1200 | 11 | 0.92% | 7.1 | 1.63% | 0.56 | mycopunk crossplay | — |
-| / | 897 | 6 | 0.67% | 9.5 | 1.63% | 0.41 | mycopunk wiki | 改 title/description |
-| /guides/characters-guide | 793 | 22 | 2.77% | 6.5 | 1.63% | 1.71 | mycopunk characters | — |
-| /tier-list | 123 | 2 | 1.63% | 8.7 | 1.63% | 1.00 | mycopunk tier list | — |
+| /guides/missions-guide | 1795 | 16 | 0.89% | 6.4 | 1.53% | 0.58 | mycopunk ouroboros extract | — |
+| /guides/builds-guide | 1635 | 39 | 2.39% | 7.8 | 1.53% | 1.56 | mycopunk builds | — |
+| /guides/coop-guide | 1274 | 11 | 0.86% | 7.1 | 1.53% | 0.57 | mycopunk crossplay | — |
+| /guides/progression-guide | 1256 | 28 | 2.23% | 6.7 | 1.53% | 1.46 | mycopunk boundary incursion | — |
+| / | 908 | 6 | 0.66% | 9.6 | 1.53% | 0.43 | mycopunk wiki | 改 title/description |
+| /guides/characters-guide | 816 | 22 | 2.70% | 6.6 | 1.53% | 1.77 | mycopunk characters | — |
+| /tier-list | 131 | 2 | 1.53% | 9.1 | 1.53% | 1.00 | mycopunk tier list | — |
 

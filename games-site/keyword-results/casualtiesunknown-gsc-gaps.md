@@ -10,13 +10,13 @@
 
 | query | 曝光 | 点击 | CTR | 平均排名 | 建议页型 | 现有最接近的页 | 判定 |
 |---|---|---|---|---|---|---|---|
-| casualties unkown multiplayer | 33 | 0 | 0.00% | 9.3 | 核心机制 | multiplayer-and-coop-guide | 观察 |
+| casualties unkown multiplayer | 34 | 0 | 0.00% | 9.4 | 核心机制 | multiplayer-and-coop-guide | 观察 |
 | casualties unknown personajes | 27 | 0 | 0.00% | 7.0 | 核心机制 | beginner-guide | 观察 |
 | casualties unknown npcs | 24 | 0 | 0.00% | 7.8 | 核心机制 | beginner-guide | 观察 |
-| casualties unkown wiki | 21 | 0 | 0.00% | 8.2 | wiki | console-commands-and-cheats | 观察 |
+| casualties unkown wiki | 22 | 0 | 0.00% | 8.2 | wiki | console-commands-and-cheats | 观察 |
 | casulties unknown multiplayer | 18 | 0 | 0.00% | 8.9 | 核心机制 | multiplayer-and-coop-guide | 观察 |
-| casualities unknown multiplayer | 15 | 0 | 0.00% | 8.7 | 核心机制 | multiplayer-and-coop-guide | 观察 |
-| casualities unknown wiki | 12 | 0 | 0.00% | 8.7 | wiki | console-commands-and-cheats | 观察 |
+| casualities unknown multiplayer | 16 | 0 | 0.00% | 8.6 | 核心机制 | multiplayer-and-coop-guide | 观察 |
+| casualities unknown wiki | 14 | 0 | 0.00% | 8.7 | wiki | console-commands-and-cheats | 观察 |
 | casualties unknown lrd | 11 | 0 | 0.00% | 13.4 | 核心机制 | beginner-guide | 观察 |
 
 共 8 条候选，其中「该写」0 条。
@@ -27,14 +27,14 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| casualty unknown multiplayer | 58 | 7.7 | console-commands-and-cheats |
-| casualty unknown wiki | 27 | 5.6 | console-commands-and-cheats |
+| casualty unknown multiplayer | 60 | 7.7 | console-commands-and-cheats |
+| casualties unknown tier list | 29 | 3.3 | beginner-guide |
+| casualty unknown wiki | 29 | 5.6 | console-commands-and-cheats |
 | casualties unknown chest drain | 27 | 9.3 | beginner-guide |
-| casualties unknown tier list | 26 | 3.2 | beginner-guide |
-| casualties unknown cpr | 24 | 5.6 | medical-and-injury-guide |
-| casualties unknown new characters | 18 | 7.7 | beginner-guide |
+| casualties unknown cpr | 23 | 5.4 | medical-and-injury-guide |
+| casualties unknown new characters | 17 | 7.8 | beginner-guide |
 | chest drain casualties unknown | 16 | 10.4 | beginner-guide |
-| casualties unknown ringer's solution | 14 | 9.3 | medical-and-injury-guide |
+| casualties unknown ringer's solution | 15 | 9.3 | medical-and-injury-guide |
 | is casualty unknown multiplayer | 13 | 7.2 | console-commands-and-cheats |
 | casualties unknown intelligence command | 12 | 6.7 | beginner-guide |
 
