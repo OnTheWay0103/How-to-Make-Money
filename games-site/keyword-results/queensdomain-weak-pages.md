@@ -9,17 +9,16 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/tower-of-knowledge-walkthrough | 6007 | 30 | 0.50% | 8.5 | 0.56% | 0.90 | queens domain tower of knowledge | — |
-| /guides/endings-and-achievements | 3904 | 10 | 0.26% | 8.4 | 0.56% | 0.46 | queens domain endings | 改 title/description |
-| /guides/silver-skulls-and-mementos | 3096 | 49 | 1.58% | 7.8 | 0.56% | 2.85 | queens domain silver skulls | — |
-| /guides/all-bosses | 3093 | 24 | 0.78% | 7.8 | 0.56% | 1.40 | queens domain whale boss | — |
-| /guides/map-and-treasure-rooms | 2566 | 47 | 1.83% | 8.7 | 0.56% | 3.30 | queens domain all chests | — |
-| /guides/beginner-guide | 1424 | 8 | 0.56% | 8.7 | 0.56% | 1.01 | queens domain initiate emergency shutdown | — |
-| /guides/ancient-world-walkthrough | 1201 | 3 | 0.25% | 8.6 | 0.56% | 0.45 | queens domain ancient world | 改 title/description |
-| /tier-list | 922 | 19 | 2.06% | 8.7 | 0.56% | 3.71 | queens domain tier list | — |
-| /guides/deimpo-mausoleum-walkthrough | 900 | 5 | 0.56% | 8.2 | 0.56% | 1.00 | queens domain mausoleum | — |
-| / | 800 | 9 | 1.13% | 10.0 | 0.56% | 2.02 | queen's domain wiki | — |
-| /guides/shop-and-ancient-coins | 596 | 2 | 0.34% | 7.6 | 0.56% | 0.60 | queens domain shop | — |
-| /guides/key-items-and-lenses | 354 | 0 | 0.00% | 10.0 | 0.56% | 0.00 | queen's domain green key | 改 title/description |
-| /guides/siraatsu-castle-walkthrough | 322 | 0 | 0.00% | 7.8 | 0.56% | 0.00 | queen's domain castle | 改 title/description |
+| /guides/tower-of-knowledge-walkthrough | 6353 | 33 | 0.52% | 8.4 | 0.48% | 1.08 | queens domain tower of knowledge | — |
+| /guides/endings-and-achievements | 4041 | 10 | 0.25% | 8.4 | 0.48% | 0.52 | queens domain endings | — |
+| /guides/all-bosses | 3289 | 26 | 0.79% | 7.7 | 0.48% | 1.65 | queens domain whale boss | — |
+| /guides/silver-skulls-and-mementos | 3099 | 49 | 1.58% | 7.8 | 0.48% | 3.29 | queens domain silver skulls | — |
+| /guides/map-and-treasure-rooms | 2730 | 53 | 1.94% | 8.6 | 0.48% | 4.04 | queens domain all chests | — |
+| /guides/beginner-guide | 1481 | 8 | 0.54% | 8.7 | 0.48% | 1.12 | queens domain initiate emergency shutdown | — |
+| /guides/ancient-world-walkthrough | 1407 | 3 | 0.21% | 8.5 | 0.48% | 0.44 | queens domain ancient world | 改 title/description |
+| /guides/deimpo-mausoleum-walkthrough | 1134 | 5 | 0.44% | 8.2 | 0.48% | 0.92 | queens domain mausoleum | — |
+| /tier-list | 964 | 20 | 2.07% | 8.7 | 0.48% | 4.32 | queens domain what to buy first | — |
+| /guides/shop-and-ancient-coins | 763 | 2 | 0.26% | 7.3 | 0.48% | 0.55 | queens domain shop | — |
+| /guides/key-items-and-lenses | 404 | 0 | 0.00% | 9.9 | 0.48% | 0.00 | queens domain first key | 改 title/description |
+| /guides/siraatsu-castle-walkthrough | 325 | 0 | 0.00% | 7.7 | 0.48% | 0.00 | queen's domain castle | 改 title/description |
 
