@@ -1,0 +1,636 @@
+{
+  "slug": "drunkengoddessreflux",
+  "game": "Drunken Goddess Reflux",
+  "runs": [
+    {
+      "at": "2026-12-14T05:11:22.487Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 233,
+      "dedup": 123,
+      "valid": 58,
+      "independent": 58,
+      "variants": 0,
+      "noise": 65,
+      "noiseRate": 0.5285,
+      "anchorRate": 0.4715,
+      "newKeywords": 58
+    }
+  ],
+  "keywords": {
+    "drunken goddess reflux achievement guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:achievement",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    },
+    "drunken goddess reflux achievements": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:achievement"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    },
+    "drunken goddess reflux cards": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    },
+    "drunken goddess reflux character name": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:character",
+        "google_suggest:二阶:name",
+        "google_suggest:后缀:characters",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    },
+    "drunken goddess reflux character sheet": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:character",
+        "google_suggest:后缀:characters"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    },
+    "drunken goddess reflux cracking ending": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cracking"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    },
+    "drunken goddess reflux cracking scene": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cracking",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    },
+    "drunken goddess reflux date": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    },
+    "drunken goddess reflux demo canceled": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    },
+    "drunken goddess reflux demo date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    },
+    "drunken goddess reflux demo release": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    },
+    "drunken goddess reflux demo release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:demo",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    },
+    "drunken goddess reflux demoman": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    },
+    "drunken goddess reflux demon": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    },
+    "drunken goddess reflux demon girl": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:demon",
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    },
+    "drunken goddess reflux demon girl name": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:demon",
+        "google_suggest:二阶:name",
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    },
+    "drunken goddess reflux demon liver": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:demon",
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    },
+    "drunken goddess reflux demon name": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:demon",
+        "google_suggest:二阶:name",
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    },
+    "drunken goddess reflux demon's shot": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:demon",
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    },
+    "drunken goddess reflux demon's shot lyrics": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:demon",
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    },
+    "drunken goddess reflux demondice": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:demon",
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    },
+    "drunken goddess reflux discord": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    },
+    "drunken goddess reflux drinking game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    },
+    "drunken goddess reflux endings": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    },
+    "drunken goddess reflux game trailer": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    },
+    "drunken goddess reflux gameplay": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    },
+    "drunken goddess reflux girl name": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:name"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    },
+    "drunken goddess reflux how to use keys": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    },
+    "drunken goddess reflux japanese name": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:name"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    },
+    "drunken goddess reflux keys": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    },
+    "drunken goddess reflux là game gì": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    },
+    "drunken goddess reflux lussuria ending": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    },
+    "drunken goddess reflux main character": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:character",
+        "google_suggest:二阶:main",
+        "google_suggest:后缀:characters"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    },
+    "drunken goddess reflux main character name": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:character",
+        "google_suggest:二阶:main",
+        "google_suggest:二阶:name",
+        "google_suggest:后缀:characters"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    },
+    "drunken goddess reflux main theme": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:main"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    },
+    "drunken goddess reflux merch": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    },
+    "drunken goddess reflux metacritic": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:meta"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    },
+    "drunken goddess reflux mobile": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    },
+    "drunken goddess reflux mods": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    },
+    "drunken goddess reflux old name": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:name"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    },
+    "drunken goddess reflux original name": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:name"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    },
+    "drunken goddess reflux other name": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:name"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    },
+    "drunken goddess reflux release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    },
+    "drunken goddess reflux release date reddit": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:reddit",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    },
+    "drunken goddess reflux song": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    },
+    "drunken goddess reflux song name": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:name"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    },
+    "drunken goddess reflux steam achievements": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    },
+    "drunken goddess reflux steam charts": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    },
+    "drunken goddess reflux steam deck": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    },
+    "drunken goddess reflux steam key": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    },
+    "drunken goddess reflux steam page": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    },
+    "drunken goddess reflux steam players": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    },
+    "drunken goddess reflux steam release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    },
+    "drunken goddess reflux trailer song name": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:name"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    },
+    "drunken goddess reflux true ending": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    },
+    "games like drunken goddess reflux": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    },
+    "when will drunken goddess reflux release": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    },
+    "will drunken goddess reflux be on ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-14T05:11:22.487Z"
+}

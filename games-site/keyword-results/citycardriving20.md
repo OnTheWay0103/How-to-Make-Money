@@ -1,8 +1,8 @@
 # City Car Driving 2.0 — Google Suggest 关键词
 
-> 采集日期: 2026-12-08 | 原始建议: 277 | 去重: 125 | 有效词条数: 58 | 独立词数: 58（近重复变体 0） | 噪声率: 53.6% | 品牌锚定率: 46.4%
+> 采集日期: 2026-12-14 | 原始建议: 278 | 去重: 126 | 有效词条数: 59 | 独立词数: 58（近重复变体 1） | 噪声率: 53.2% | 品牌锚定率: 46.8%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `City Car Driving 2.0`，--resolve suggestqueries.google.com:443:142.251.10.139）
+> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `City Car Driving 2.0`，--resolve suggestqueries.google.com:443:74.125.68.100）
 > 别名: — | 品类: sim
 
 ## 采集覆盖（证据链）
@@ -34,7 +34,7 @@
 | 二阶:date | `City Car Driving 2.0 date` | 200 | 10 |
 | 二阶:release | `City Car Driving 2.0 release` | 200 | 15 |
 | 二阶:review | `City Car Driving 2.0 review` | 200 | 12 |
-| 二阶:android | `City Car Driving 2.0 android` | 200 | 7 |
+| 二阶:android | `City Car Driving 2.0 android` | 200 | 8 |
 | 二阶:car | `City Car Driving 2.0 car` | 200 | 15 |
 | 二阶:gameplay | `City Car Driving 2.0 gameplay` | 200 | 13 |
 | 二阶:beta | `City Car Driving 2.0 beta` | 200 | 8 |
@@ -44,7 +44,7 @@
 | 二阶:games | `City Car Driving 2.0 games` | 200 | 14 |
 | 二阶:mac | `City Car Driving 2.0 mac` | 200 | 11 |
 
-## 有效关键词（58 条，其中近重复变体 0 条）
+## 有效关键词（59 条，其中近重复变体 1 条）
 
 > 「来源」= 这个词由哪一轮锚定采到；同一词可能来自多轮，全部列出。
 
@@ -76,12 +76,13 @@
 |---|---|---|---|
 | city car driving 2.0 multiplayer | google_suggest:二阶:android<br>google_suggest:二阶:beta<br>google_suggest:二阶:gameplay<br>google_suggest:二阶:mac<br>google_suggest:后缀:best layout<br>google_suggest:后缀:demo<br>google_suggest:后缀:guide<br>google_suggest:后缀:money<br>google_suggest:后缀:reddit<br>google_suggest:后缀:tier list<br>google_suggest:后缀:wiki<br>google_suggest:探针:characters<br>google_suggest:探针:skills | 5 FAQ |  |
 
-### Info/发售平台（21）
+### Info/发售平台（22）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
 | city car driving 2.0 closed beta download | google_suggest:二阶:beta | 待定 |  |
-| city car driving 2.0 download for android | google_suggest:二阶:download<br>google_suggest:裸词 | 待定 |  |
+| city car driving 2.0 download android | google_suggest:二阶:android | 待定 |  |
+| city car driving 2.0 download for android | google_suggest:二阶:download<br>google_suggest:裸词 | 待定 | 近重复于「city car driving 2.0 download android」 |
 | city car driving 2.0 early access | google_suggest:二阶:early<br>google_suggest:二阶:epic<br>google_suggest:二阶:release<br>google_suggest:后缀:money<br>google_suggest:后缀:release date<br>google_suggest:后缀:unlock<br>google_suggest:后缀:update<br>google_suggest:探针:skills | 5 FAQ |  |
 | city car driving 2.0 game size | google_suggest:二阶:games<br>google_suggest:品牌+game | 5 FAQ |  |
 | city car driving 2.0 pc steam | google_suggest:探针:steam | 5 FAQ |  |

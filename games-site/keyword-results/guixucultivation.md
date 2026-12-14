@@ -1,43 +1,44 @@
 # Guixu Cultivation — Google Suggest 关键词
 
-> 采集日期: 2026-12-07 | 原始建议: 128 | 去重: 70 | 有效词条数: 8 | 独立词数: 8（近重复变体 0） | 噪声率: 88.6% | 品牌锚定率: 11.4%
+> 采集日期: 2026-12-14 | 原始建议: 134 | 去重: 74 | 有效词条数: 11 | 独立词数: 11（近重复变体 0） | 噪声率: 85.1% | 品牌锚定率: 14.9%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（25 次请求，失败 0；locale=en，锚定词 `Guixu Cultivation`，--resolve suggestqueries.google.com:443:172.217.194.139）
+> 采集方式: script `scripts/harvest-keywords.mjs`（26 次请求，失败 0；locale=en，锚定词 `Guixu Cultivation`，--resolve suggestqueries.google.com:443:142.251.12.139）
 > 别名: — | 品类: sim
 
-> ⚠️ 独立词数 8 < 20（有效词条数 8）→ 可归因数只会更低，门槛 1 必然不过：按规则判「**搜索需求低**」，不进入建站评分。先确认锚定词写法是否正确，再判断是否真的没需求。
+> ⚠️ 独立词数 11 < 20（有效词条数 11）→ 可归因数只会更低，门槛 1 必然不过：按规则判「**搜索需求低**」，不进入建站评分。先确认锚定词写法是否正确，再判断是否真的没需求。
 
 ## 采集覆盖（证据链）
 
 | 锚定批次 | 查询 | HTTP | 返回条数 |
 |---|---|---:|---:|
-| 裸词 | `Guixu Cultivation` | 200 | 7 |
+| 裸词 | `Guixu Cultivation` | 200 | 9 |
 | 品牌+game | `Guixu Cultivation game` | 200 | 4 |
 | 后缀:release date | `Guixu Cultivation release date` | 200 | 5 |
-| 后缀:guide | `Guixu Cultivation guide` | 200 | 7 |
-| 后缀:tips | `Guixu Cultivation tips` | 200 | 5 |
+| 后缀:guide | `Guixu Cultivation guide` | 200 | 8 |
+| 后缀:tips | `Guixu Cultivation tips` | 200 | 0 |
 | 后缀:money | `Guixu Cultivation money` | 200 | 5 |
 | 后缀:wiki | `Guixu Cultivation wiki` | 200 | 5 |
 | 后缀:best layout | `Guixu Cultivation best layout` | 200 | 5 |
 | 后缀:unlock | `Guixu Cultivation unlock` | 200 | 5 |
 | 后缀:beginner guide | `Guixu Cultivation beginner guide` | 200 | 5 |
 | 后缀:update | `Guixu Cultivation update` | 200 | 5 |
-| 后缀:mods | `Guixu Cultivation mods` | 200 | 3 |
+| 后缀:mods | `Guixu Cultivation mods` | 200 | 4 |
 | 后缀:multiplayer | `Guixu Cultivation multiplayer` | 200 | 4 |
 | 后缀:demo | `Guixu Cultivation demo` | 200 | 5 |
 | 后缀:price | `Guixu Cultivation price` | 200 | 5 |
 | 后缀:reddit | `Guixu Cultivation reddit` | 200 | 4 |
 | 后缀:tier list | `Guixu Cultivation tier list` | 200 | 5 |
 | 后缀:how to | `Guixu Cultivation how to` | 200 | 5 |
-| 探针:steam | `Guixu Cultivation steam` | 200 | 7 |
+| 探针:steam | `Guixu Cultivation steam` | 200 | 5 |
 | 探针:ps5 | `Guixu Cultivation ps5` | 200 | 3 |
 | 探针:characters | `Guixu Cultivation characters` | 200 | 4 |
 | 探针:skills | `Guixu Cultivation skills` | 200 | 4 |
 | 二阶:mortal | `Guixu Cultivation mortal` | 200 | 11 |
-| 二阶:realm | `Guixu Cultivation realm` | 200 | 8 |
+| 二阶:realm | `Guixu Cultivation realm` | 200 | 11 |
+| 二阶:trainer | `Guixu Cultivation trainer` | 200 | 6 |
 | 二阶:gameplay | `Guixu Cultivation gameplay` | 200 | 2 |
 
-## 有效关键词（8 条，其中近重复变体 0 条）
+## 有效关键词（11 条，其中近重复变体 0 条）
 
 > 「来源」= 这个词由哪一轮锚定采到；同一词可能来自多轮，全部列出。
 
@@ -46,28 +47,31 @@
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
 | guixu cultivation mods | google_suggest:裸词 | 4 核心机制/Boss |  |
-| guixu cultivation mortal realm mods | google_suggest:二阶:mortal<br>google_suggest:裸词 | 4 核心机制/Boss |  |
+| guixu cultivation mortal realm mods | google_suggest:二阶:mortal<br>google_suggest:二阶:realm<br>google_suggest:后缀:mods<br>google_suggest:裸词 | 4 核心机制/Boss |  |
 
 ### Guide/Beginner（2）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
 | guixu cultivation guide | google_suggest:裸词 | 4 核心机制/Boss |  |
-| guixu cultivation mortal realm guide | google_suggest:二阶:mortal<br>google_suggest:裸词 | 4 核心机制/Boss |  |
+| guixu cultivation mortal realm guide | google_suggest:二阶:mortal<br>google_suggest:二阶:realm<br>google_suggest:后缀:guide<br>google_suggest:裸词 | 4 核心机制/Boss |  |
 
 ### Info/发售平台（1）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
-| guixu cultivation mortal realm steam | google_suggest:二阶:mortal<br>google_suggest:二阶:realm<br>google_suggest:探针:steam | 5 FAQ |  |
+| guixu cultivation steam | google_suggest:裸词 | 5 FAQ |  |
 
-### Other（3）
+### Other（6）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
 | guixu cultivation game | google_suggest:裸词 | 待定 |  |
 | guixu cultivation mortal realm | google_suggest:二阶:mortal<br>google_suggest:二阶:realm<br>google_suggest:裸词 | 待定 |  |
 | guixu cultivation mortal realm gameplay | google_suggest:二阶:mortal<br>google_suggest:裸词 | 待定 |  |
+| guixu cultivation mortal realm key | google_suggest:二阶:realm | 待定 |  |
+| guixu cultivation mortal realm save location | google_suggest:二阶:mortal<br>google_suggest:二阶:realm | 4 核心机制/Boss |  |
+| guixu cultivation trainer | google_suggest:裸词 | 待定 |  |
 
 ## 噪声词（已剔除）
 
@@ -78,6 +82,7 @@
 | chinese cultivation characters | 同名/系列混淆 |
 | cultivation character | 同名/系列混淆 |
 | cultivation character names | 同名/系列混淆 |
+| cultivation classes near me | 同名/系列混淆 |
 | cultivation explained reddit | 同名/系列混淆 |
 | cultivation game chinese | 同名/系列混淆 |
 | cultivation game xianxia | 同名/系列混淆 |
@@ -116,9 +121,9 @@
 | how does cultivation work | 同名/系列混淆 |
 | how does cultivation work in wuxia | 同名/系列混淆 |
 | how much money do you start with in the farming game | 近音回退/无关 |
+| how to become a gwo trainer | 近音回退/无关 |
 | how to farm steam points | 近音回退/无关 |
 | how to grow steam level | 近音回退/无关 |
-| how to use archi steam farm | 近音回退/无关 |
 | immortal mortal cultivation levels | 同名/系列混淆 |
 | mortal cultivator | 近音回退/无关 |
 | multiplayer cultivation games | 同名/系列混淆 |

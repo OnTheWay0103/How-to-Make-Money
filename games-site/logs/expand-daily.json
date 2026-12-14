@@ -2,14 +2,21 @@
   "description": "每日内容扩充跟踪（docs/每日内容扩充计划.md）—— 名单由 scripts/expansion-targets.mjs --apply 生成，MUST NOT 手改 sites 数组",
   "mechanism": "daily-per-site",
   "ruleUpdated": "2026-09-02",
-  "pvSnapshotDate": "2026-12-01",
+  "pvSnapshotDate": "2026-12-14",
   "sites": [
     {
       "site": "shiftatmidnightwiki",
-      "pv": 1367,
+      "pv": 1164,
       "lifeStatus": "加码",
-      "lastExpanded": "2026-12-02",
-      "lastProduced": "camouflage-entity-guide (2,089w)"
+      "lastExpanded": "2026-12-14",
+      "lastProduced": "anomaly-lens-guide (1,402w)"
+    },
+    {
+      "site": "godzillameleewiki",
+      "pv": 1091,
+      "lifeStatus": "加码",
+      "lastExpanded": "2026-12-14",
+      "lastProduced": "sightings-guide (1,500w)"
     }
   ],
   "skips": [
@@ -214,7 +221,7 @@
       "caughtUpResult": "全站 43 个站点各 +1 篇；名单内 5 站 lastExpanded 已更新为 2026-10-23；无 SKIP。"
     }
   ],
-  "lastRun": "2026-11-20",
+  "lastRun": "2026-12-14",
   "catchUps": [
     {
       "date": "2026-10-23",
@@ -227,55 +234,66 @@
   "pvSource": "dashboard /api/traffic，窗口 最近 30 天（GA4 30daysAgo → today）",
   "watchlist": [
     {
-      "site": "themoundwiki",
-      "pv": 885,
-      "lastExpanded": "2026-10-24",
-      "note": "2026-10-26 复核跌破 1000 移出每日名单；当日新页 SKIP（无 ≥3 独立玩家来源选题），改做 1.06 补丁校准"
-    },
-    {
       "site": "spiritvalewiki",
-      "pv": 882,
+      "pv": 908,
       "lastExpanded": "2026-10-27",
       "lastProduced": "party-exp-and-loot-sharing-guide (1,335w)",
       "note": "已产出后跌破 1000，下次复核过线自动回归"
     },
     {
+      "site": "themoundwiki",
+      "pv": 907,
+      "lastExpanded": "2026-10-24",
+      "note": "2026-10-26 复核跌破 1000 移出每日名单；当日新页 SKIP（无 ≥3 独立玩家来源选题），改做 1.06 补丁校准"
+    },
+    {
       "site": "sephiriawiki",
-      "pv": 768,
+      "pv": 871,
       "lastExpanded": "2026-10-30",
       "lastProduced": "mods-workshop-guide (1,287w)",
       "note": "PV30=937 已跌破 1000，移出每日名单；复核过线自动回归"
     },
     {
       "site": "waterparksimulatorwiki",
-      "pv": 684,
+      "pv": 729,
       "lastExpanded": "2026-11-06",
       "lastProduced": "ticket-machine-entrance-queue-guide (1,494w)",
       "note": "PV30=922 已跌破 1000，移出每日名单；复核过线自动回归"
     },
     {
       "site": "nivalisnightswiki",
-      "pv": 582,
+      "pv": 481,
       "lastExpanded": "2026-11-04",
       "lastProduced": "save-guide (1,337w)",
       "note": "PV30=959 已跌破 1000，移出每日名单；复核过线自动回归"
     },
     {
       "site": "tearsofmetalwiki",
-      "pv": 257,
+      "pv": 313,
       "lastExpanded": "2026-10-27",
       "lastProduced": "armor-sets-gear-unlock-guide (1,396w)",
       "note": "已产出后跌破 1000，下次复核过线自动回归"
     },
     {
       "site": "grainrotwiki",
-      "pv": 111,
+      "pv": 109,
       "lastExpanded": "2026-10-26",
       "lastProduced": "save-files-and-coop-progress-guide (1,500w)",
       "note": "已产出后跌破 1000，下次复核过线自动回归"
     }
   ],
   "runLog": [
+    {
+      "date": "2026-12-14",
+      "round": "12:23 CST 手动轮（非 21:00 复盘轮）",
+      "produced": 2,
+      "skipped": 0,
+      "eligible": [
+        "shiftatmidnightwiki",
+        "godzillameleewiki"
+      ],
+      "note": "eligible[] 2 站（shiftatmidnight 1164 / godzillamelee 1088，均加码），各 1 篇：shiftatmidnight 产 anomaly-lens-guide（1,402w，2 官方+4 社区+1 编辑来源，Anomaly Lens 专属页，现有 76 篇只零散引用）；godzillamelee 产 sightings-guide（1,500w，1 官方+3 社区，补 GSC 缺口词 sightings，两张数据表）。两站 seo-check --live / check-ad-slots --live 均 exit 0，QA quick PASS 0🔴，线上 200、H1=1，commit edc83407。本轮同轮 daily-scan 队列 3 个：Path of Exile 2 SERP 复核 P=3 已回写跳过；Hoop Land P=1、STAGE TOUR P=1 可建，但产能约 2 天 1 站，本轮只建 Hoop Land（关键词噪声 5.4% vs STAGE TOUR 17.8%，且 STAGE TOUR 已有 115 页 stagetour.wiki），STAGE TOUR 顺延下轮。"
+    },
     {
       "date": "2026-11-06",
       "round": "21:00 CST 第二轮（04:00 轮已完成当日扩充与建站）",
@@ -412,6 +430,6 @@
       ]
     }
   ],
-  "pvCheckedAt": "2026-12-01T20:21:54.384Z",
-  "roundNote": "2026-11-25 04:00 轮：① check-new-sites 最近 3 天 0 新站；② daily-scan 有效完成（A 1749 / B 73 / C 1518，采词 20，过闸1 2，可建 2，队列 2）；③ 队列 Queen's Domain（C，D+25）+ Shroom and Gloom（B EA，D+75），均跑 WebSearch「{Game} wiki」复核，P=max(探测,SERP)=1，已回写 logs/serp-verdicts.json；④ eligible[] 只有 shiftatmidnightwiki（PV30=1369，加码），已产出 music-box-location-guide（1,900 词，commit 19e9d6ca，QA PASS，线上 200）；⑤ 同轮按队列建 2 站：queensdomainwiki / shroomandgloomwiki（new-site.mjs 自动建 GA4 + 看板注册；内容 6 篇/站，建站与 QA 见 logs/qa-report-*-2026-11-25.md）。"
+  "pvCheckedAt": "2026-12-14T05:23:49.024Z",
+  "roundNote": "2026-12-14 12:23 手动轮：check-new-sites 近 3 天 0 新站；GSC sitemap 提交 5（2 站无属性：gunfirerebornbuildswiki / steclassbuildswiki，待人工建属性）；扩充 eligible 2 站各 1 篇已完成并部署（见 runLog）；daily-scan 三池完成（C 1317 / B 43 / A 1047，采词 20，过闸1 3，可建 3），队列 POE2(P=3 跳过)/Hoop Land/STAGE TOUR，SERP 结论已回写 serp-verdicts.json；本轮建 Hoop Land 新站。"
 }

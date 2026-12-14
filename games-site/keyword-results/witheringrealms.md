@@ -1,8 +1,8 @@
 # Withering Realms — Google Suggest 关键词
 
-> 采集日期: 2026-12-03 | 原始建议: 201 | 去重: 144 | 有效词条数: 45 | 独立词数: 45（近重复变体 0） | 噪声率: 68.8% | 品牌锚定率: 31.3%
+> 采集日期: 2026-12-14 | 原始建议: 205 | 去重: 147 | 有效词条数: 47 | 独立词数: 47（近重复变体 0） | 噪声率: 68.0% | 品牌锚定率: 32.0%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（33 次请求，失败 0；locale=en，锚定词 `Withering Realms`，--resolve suggestqueries.google.com:443:172.253.158.101）
+> 采集方式: script `scripts/harvest-keywords.mjs`（33 次请求，失败 0；locale=en，锚定词 `Withering Realms`，--resolve suggestqueries.google.com:443:142.251.12.139）
 > 别名: — | 品类: rpg
 
 ## 采集覆盖（证据链）
@@ -19,31 +19,31 @@
 | 后缀:boss | `Withering Realms boss` | 200 | 10 |
 | 后缀:wiki | `Withering Realms wiki` | 200 | 5 |
 | 后缀:beginner guide | `Withering Realms beginner guide` | 200 | 0 |
-| 后缀:map | `Withering Realms map` | 200 | 5 |
+| 后缀:map | `Withering Realms map` | 200 | 6 |
 | 后缀:items | `Withering Realms items` | 200 | 0 |
-| 后缀:characters | `Withering Realms characters` | 200 | 6 |
+| 后缀:characters | `Withering Realms characters` | 200 | 5 |
 | 后缀:multiplayer | `Withering Realms multiplayer` | 200 | 0 |
 | 后缀:demo | `Withering Realms demo` | 200 | 6 |
-| 后缀:price | `Withering Realms price` | 200 | 8 |
-| 后缀:update | `Withering Realms update` | 200 | 6 |
+| 后缀:price | `Withering Realms price` | 200 | 9 |
+| 后缀:update | `Withering Realms update` | 200 | 5 |
 | 后缀:reddit | `Withering Realms reddit` | 200 | 3 |
-| 探针:steam | `Withering Realms steam` | 200 | 12 |
-| 探针:ps5 | `Withering Realms ps5` | 200 | 7 |
+| 探针:steam | `Withering Realms steam` | 200 | 11 |
+| 探针:ps5 | `Withering Realms ps5` | 200 | 8 |
 | 探针:skills | `Withering Realms skills` | 200 | 0 |
 | 二阶:book | `Withering Realms book` | 200 | 10 |
 | 二阶:gameplay | `Withering Realms gameplay` | 200 | 8 |
 | 二阶:release | `Withering Realms release` | 200 | 9 |
-| 二阶:bosses | `Withering Realms bosses` | 200 | 5 |
+| 二阶:bosses | `Withering Realms bosses` | 200 | 4 |
 | 二阶:card | `Withering Realms card` | 200 | 6 |
+| 二阶:clock | `Withering Realms clock` | 200 | 6 |
 | 二阶:date | `Withering Realms date` | 200 | 9 |
-| 二阶:discord | `Withering Realms discord` | 200 | 6 |
 | 二阶:endings | `Withering Realms endings` | 200 | 7 |
-| 二阶:final | `Withering Realms final` | 200 | 6 |
+| 二阶:final | `Withering Realms final` | 200 | 7 |
 | 二阶:first | `Withering Realms first` | 200 | 8 |
-| 二阶:guide | `Withering Realms guide` | 200 | 5 |
-| 二阶:hidden | `Withering Realms hidden` | 200 | 8 |
+| 二阶:hidden | `Withering Realms hidden` | 200 | 9 |
+| 二阶:illusory | `Withering Realms illusory` | 200 | 8 |
 
-## 有效关键词（45 条，其中近重复变体 0 条）
+## 有效关键词（47 条，其中近重复变体 0 条）
 
 > 「来源」= 这个词由哪一轮锚定采到；同一词可能来自多轮，全部列出。
 
@@ -73,14 +73,13 @@
 |---|---|---|---|
 | withering realms x on map | google_suggest:后缀:map | 4 核心机制/Boss |  |
 
-### Guide/Beginner（2）
+### Guide/Beginner（1）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
-| withering realms guide | google_suggest:裸词 | 4 核心机制/Boss |  |
-| withering realms walkthrough | google_suggest:二阶:gameplay<br>google_suggest:二阶:guide<br>google_suggest:裸词 | 4 核心机制/Boss |  |
+| withering realms walkthrough | google_suggest:二阶:gameplay<br>google_suggest:裸词 | 4 核心机制/Boss |  |
 
-### Info/发售平台（17）
+### Info/发售平台（18）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
@@ -101,19 +100,20 @@
 | withering realms steam early access | google_suggest:探针:steam | 5 FAQ |  |
 | withering realms wiki | google_suggest:裸词 | 待定 |  |
 | withering realms wikipedia | google_suggest:后缀:wiki | 待定 |  |
+| withering.realms price | google_suggest:后缀:price | 5 FAQ |  |
 
-### Other（20）
+### Other（22）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
-| withering realms | google_suggest:二阶:book<br>google_suggest:二阶:bosses<br>google_suggest:二阶:card<br>google_suggest:二阶:date<br>google_suggest:二阶:discord<br>google_suggest:二阶:endings<br>google_suggest:二阶:final<br>google_suggest:二阶:first<br>google_suggest:二阶:gameplay<br>google_suggest:二阶:guide<br>google_suggest:二阶:hidden<br>google_suggest:二阶:release<br>google_suggest:后缀:best build<br>google_suggest:后缀:boss<br>google_suggest:后缀:characters<br>google_suggest:后缀:codes<br>google_suggest:后缀:demo<br>google_suggest:后缀:map<br>google_suggest:后缀:price<br>google_suggest:后缀:reddit<br>google_suggest:后缀:release date<br>google_suggest:后缀:update<br>google_suggest:后缀:wiki<br>google_suggest:品牌+game<br>google_suggest:探针:steam | 待定 |  |
+| withering realms | google_suggest:二阶:book<br>google_suggest:二阶:bosses<br>google_suggest:二阶:card<br>google_suggest:二阶:clock<br>google_suggest:二阶:date<br>google_suggest:二阶:endings<br>google_suggest:二阶:final<br>google_suggest:二阶:first<br>google_suggest:二阶:gameplay<br>google_suggest:二阶:hidden<br>google_suggest:二阶:illusory<br>google_suggest:二阶:release<br>google_suggest:后缀:best build<br>google_suggest:后缀:boss<br>google_suggest:后缀:characters<br>google_suggest:后缀:codes<br>google_suggest:后缀:demo<br>google_suggest:后缀:map<br>google_suggest:后缀:price<br>google_suggest:后缀:reddit<br>google_suggest:后缀:release date<br>google_suggest:后缀:update<br>google_suggest:后缀:wiki<br>google_suggest:品牌+game<br>google_suggest:探针:steam | 待定 |  |
 | withering realms b2 | google_suggest:裸词 | 待定 |  |
 | withering realms book of burdens | google_suggest:二阶:book<br>google_suggest:裸词 | 待定 |  |
 | withering realms book of burdens location | google_suggest:二阶:book | 4 核心机制/Boss |  |
 | withering realms book of raum | google_suggest:二阶:book | 待定 |  |
 | withering realms book puzzle | google_suggest:二阶:book | 待定 |  |
 | withering realms card game | google_suggest:二阶:card<br>google_suggest:品牌+game | 待定 |  |
-| withering realms discord | google_suggest:裸词 | 待定 |  |
+| withering realms clock puzzle | google_suggest:二阶:clock<br>google_suggest:裸词 | 待定 |  |
 | withering realms ending | google_suggest:二阶:final | 待定 |  |
 | withering realms endings | google_suggest:裸词 | 待定 |  |
 | withering realms first game | google_suggest:二阶:first<br>google_suggest:品牌+game | 待定 |  |
@@ -122,7 +122,9 @@
 | withering realms game engine | google_suggest:品牌+game | 待定 |  |
 | withering realms game length | google_suggest:品牌+game | 待定 |  |
 | withering realms gameplay | google_suggest:品牌+game | 待定 |  |
+| withering realms hidden blood | google_suggest:二阶:hidden | 待定 |  |
 | withering realms hidden for | google_suggest:二阶:hidden | 待定 |  |
+| withering realms illusory house | google_suggest:二阶:illusory<br>google_suggest:裸词 | 待定 |  |
 | withering realms new game plus | google_suggest:品牌+game | 待定 |  |
 | withering realms ost | google_suggest:裸词 | 待定 |  |
 | withering realms pc gameplay | google_suggest:二阶:gameplay<br>google_suggest:品牌+game | 待定 |  |
@@ -132,8 +134,6 @@
 | 关键词 | 原因 |
 |---|---|
 | battle realms games for android | 同名/系列混淆 |
-| battle realms remove fog of war | 同名/系列混淆 |
-| can you do demon of hatred after final boss | 近音回退/无关 |
 | can you fight the wither in the end | 近音回退/无关 |
 | can you play realms for free | 同名/系列混淆 |
 | can you play realms offline | 同名/系列混淆 |
@@ -141,25 +141,29 @@
 | dark realm meaning | 近音回退/无关 |
 | dead realm steam charts | 近音回退/无关 |
 | demonic realm meaning | 近音回退/无关 |
-| do realms update | 同名/系列混淆 |
+| different afterlife realms | 同名/系列混淆 |
 | do realms update automatically | 同名/系列混淆 |
 | first realms | 同名/系列混淆 |
 | hidden realms 3 | 同名/系列混淆 |
+| how do you reset an atomic wall clock | 近音回退/无关 |
 | how much does realms cost | 同名/系列混淆 |
 | how much does realms cost per month | 同名/系列混淆 |
 | how much realms cost | 同名/系列混淆 |
 | how to cancel realms on ps5 | 同名/系列混淆 |
 | how to defeat wither boss | 近音回退/无关 |
+| how to wind a seth thomas mantle clock | 近音回退/无关 |
+| illusion of withering | 同名/系列混淆 |
+| illusionary vs illusory | 近音回退/无关 |
+| illusory examples | 近音回退/无关 |
+| illusory realm wuthering | 近音回退/无关 |
+| illusory realms | 同名/系列混淆 |
 | is free realms coming back | 同名/系列混淆 |
 | magic realm rules | 近音回退/无关 |
 | minecraft ps5 realms not working | 同名/系列混淆 |
 | realm of lorkhan not working | 近音回退/无关 |
 | realms not working | 同名/系列混淆 |
 | resident evil afterlife ending explained | 近音回退/无关 |
-| smash bros dark realm character locations | 近音回退/无关 |
 | watcher of realms demon with whip | 同名/系列混淆 |
-| web realms discord | 同名/系列混淆 |
-| web realms discord link | 同名/系列混淆 |
 | what are the 7 realms of hell | 同名/系列混淆 |
 | what is the realm between life and death | 近音回退/无关 |
 | where is the ghost hiding in morthal | 近音回退/无关 |
@@ -176,7 +180,6 @@
 | withering call of cthulhu | 同名/系列混淆 |
 | withering code | 同名/系列混淆 |
 | withering destruction 5e | 同名/系列混淆 |
-| withering discord | 同名/系列混淆 |
 | withering game | 同名/系列混淆 |
 | withering garden boss | 同名/系列混淆 |
 | withering garden boss guide | 同名/系列混淆 |
@@ -193,9 +196,10 @@
 | withering rooms character creation | 同名/系列混淆 |
 | withering rooms characters wiki | 同名/系列混淆 |
 | withering rooms cheat codes | 同名/系列混淆 |
+| withering rooms clock key | 同名/系列混淆 |
+| withering rooms clocks | 同名/系列混淆 |
 | withering rooms codes | 同名/系列混淆 |
 | withering rooms demo | 同名/系列混淆 |
-| withering rooms discord | 同名/系列混淆 |
 | withering rooms endings explained | 同名/系列混淆 |
 | withering rooms endings guide | 同名/系列混淆 |
 | withering rooms endings reddit | 同名/系列混淆 |
@@ -206,8 +210,6 @@
 | withering rooms gameplay | 同名/系列混淆 |
 | withering rooms gameplay trailer | 同名/系列混淆 |
 | withering rooms games | 同名/系列混淆 |
-| withering rooms god | 同名/系列混淆 |
-| withering rooms guide | 同名/系列混淆 |
 | withering rooms hidden chamber | 同名/系列混淆 |
 | withering rooms hidden chamber puzzle | 同名/系列混淆 |
 | withering rooms maps | 同名/系列混淆 |
@@ -215,6 +217,7 @@
 | withering rooms price ps5 | 同名/系列混淆 |
 | withering rooms ps5 amazon | 同名/系列混淆 |
 | withering rooms ps5 physical | 同名/系列混淆 |
+| withering rooms ps5 price | 同名/系列混淆 |
 | withering rooms ps5 release date | 同名/系列混淆 |
 | withering rooms reddit | 同名/系列混淆 |
 | withering rooms release | 同名/系列混淆 |
@@ -226,10 +229,10 @@
 | withering rooms upgrade | 同名/系列混淆 |
 | withering rooms wikipedia | 同名/系列混淆 |
 | withering steam | 同名/系列混淆 |
-| withering village remnant | 同名/系列混淆 |
 | withering wiki | 同名/系列混淆 |
 | withers forgotten realms wiki | 同名/系列混淆 |
 | within realms | 同名/系列混淆 |
+| wuthering illusive realm | 近音回退/无关 |
 
 ## 历史采集
 

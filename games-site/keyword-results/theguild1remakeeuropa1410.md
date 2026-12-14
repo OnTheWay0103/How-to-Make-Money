@@ -1,8 +1,8 @@
 # The Guild 1 Remake: Europa 1410 — Google Suggest 关键词
 
-> 采集日期: 2026-12-08 | 原始建议: 218 | 去重: 49 | 有效词条数: 22 | 独立词数: 22（近重复变体 0） | 噪声率: 55.1% | 品牌锚定率: 44.9%
+> 采集日期: 2026-12-14 | 原始建议: 216 | 去重: 47 | 有效词条数: 22 | 独立词数: 22（近重复变体 0） | 噪声率: 53.2% | 品牌锚定率: 46.8%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `The Guild 1 Remake: Europa 1410`，--resolve suggestqueries.google.com:443:142.251.10.102）
+> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `The Guild 1 Remake: Europa 1410`，--resolve suggestqueries.google.com:443:74.125.68.100）
 > 别名: — | 品类: sim
 
 ## 采集覆盖（证据链）
@@ -27,11 +27,11 @@
 | 后缀:reddit | `The Guild 1 Remake: Europa 1410 reddit` | 200 | 6 |
 | 后缀:tier list | `The Guild 1 Remake: Europa 1410 tier list` | 200 | 4 |
 | 后缀:how to | `The Guild 1 Remake: Europa 1410 how to` | 200 | 0 |
-| 探针:steam | `The Guild 1 Remake: Europa 1410 steam` | 200 | 12 |
+| 探针:steam | `The Guild 1 Remake: Europa 1410 steam` | 200 | 11 |
 | 探针:ps5 | `The Guild 1 Remake: Europa 1410 ps5` | 200 | 7 |
 | 探针:characters | `The Guild 1 Remake: Europa 1410 characters` | 200 | 5 |
 | 探针:skills | `The Guild 1 Remake: Europa 1410 skills` | 200 | 4 |
-| 二阶:key | `The Guild 1 Remake: Europa 1410 key` | 200 | 8 |
+| 二阶:key | `The Guild 1 Remake: Europa 1410 key` | 200 | 7 |
 | 二阶:gameplay | `The Guild 1 Remake: Europa 1410 gameplay` | 200 | 7 |
 | 二阶:instant | `The Guild 1 Remake: Europa 1410 instant` | 200 | 6 |
 | 二阶:mod | `The Guild 1 Remake: Europa 1410 mod` | 200 | 7 |
@@ -101,14 +101,12 @@
 |---|---|
 | can i gift r6 credits on xbox | 近音回退/无关 |
 | can u gift r6 credits on xbox | 近音回退/无关 |
-| can you buy r6 credits with a steam gift card | 近音回退/无关 |
 | can you gift r6 credits on steam | 近音回退/无关 |
 | can you play modern warfare remastered on ps5 | 近音回退/无关 |
 | europa 1400 the guild cheats | 同名/系列混淆 |
 | europa 1400 the guild gameplay | 同名/系列混淆 |
 | europa 1400 the guild gold | 同名/系列混淆 |
 | europa barbarorum 2 steam install | 同名/系列混淆 |
-| europa key price | 同名/系列混淆 |
 | europa universalis 5 release date | 同名/系列混淆 |
 | how much is 1600 r6 credits | 近音回退/无关 |
 | how much is 1680 r6 credits | 近音回退/无关 |

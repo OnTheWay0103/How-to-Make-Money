@@ -1,0 +1,442 @@
+{
+  "scannedAt": "2026-12-14T05:22:51.056Z",
+  "unavailable": false,
+  "unavailableReason": null,
+  "window": {
+    "A": {
+      "min": 0,
+      "max": 21,
+      "since": "2026-12-13",
+      "until": "2027-01-03"
+    },
+    "B": {
+      "minAge": 30,
+      "maxAge": 180,
+      "since": "2026-06-16"
+    },
+    "C": {
+      "days": 30,
+      "since": "2026-11-13"
+    }
+  },
+  "filters": {
+    "minReviews": 10,
+    "eaMinReviews": 300,
+    "minWords": 20,
+    "minGuideWords": 15,
+    "preMinWords": 12,
+    "preMinGuideWords": 8,
+    "pLimit": 3
+  },
+  "counts": {
+    "fetched": 9741,
+    "pools": {
+      "A": 1047,
+      "B": 43,
+      "C": 1317
+    },
+    "typeRejected": {
+      "A": 1,
+      "B": 0,
+      "C": 16
+    },
+    "gate3Rejected": {
+      "A": 0,
+      "B": 4,
+      "C": 4,
+      "ttlDays": 30,
+      "slugs": [
+        "dirtybusiness",
+        "nazizombies",
+        "fish",
+        "stormforge",
+        "applecrumble",
+        "cecilia",
+        "hood",
+        "luckyme"
+      ]
+    },
+    "skipped": {
+      "built": 32,
+      "noDate": 1625,
+      "tooFewReviews": 5329,
+      "outOfWindow": 110
+    },
+    "harvested": 20,
+    "rotation": {
+      "days": 5,
+      "first": 9,
+      "stale": 11,
+      "skipped": 0
+    },
+    "historical": 0,
+    "gate1Pass": 3,
+    "buildable": 3,
+    "serp": {
+      "applied": 0,
+      "blocked": 0,
+      "ttlDays": 30
+    },
+    "serpPreRejected": {
+      "A": 0,
+      "B": 7,
+      "C": 3,
+      "ttlDays": 30,
+      "slugs": [
+        "tyr",
+        "sandustry",
+        "openfront",
+        "funnelrunners",
+        "thelanternofthelaughlesssaint",
+        "riftwizard3",
+        "frontwars",
+        "bitcraftonline",
+        "blacksmithmaster",
+        "kaetram"
+      ]
+    },
+    "eaState": {
+      "inEa": 43,
+      "exited": 34,
+      "unknown": 0
+    }
+  },
+  "buildQueue": [
+    {
+      "name": "Path of Exile 2",
+      "appid": 2694490,
+      "slug": "pathofexile2",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-12-11",
+      "ageDays": 2,
+      "daysToRelease": -2,
+      "reviews": 140323,
+      "words": 395,
+      "guideWords": 259,
+      "guideShare": 63.3,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "pathofexile2.wiki",
+          "status": "000",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "pathofexile2.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "pathofexile2wiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "lifecycle": {
+        "verdict": "长期候选",
+        "green": [
+          "多人/合作/在线PvP",
+          "有 DLC（8 个）",
+          "系列/续作（标题推断）"
+        ],
+        "red": [],
+        "unchecked": [
+          "Build/职业/卡组深度（商店页无此字段，需人工判）",
+          "评测是否集中首月（无历史评测曲线）"
+        ],
+        "newsDays": 0,
+        "dlc": 8,
+        "multiplayer": true,
+        "workshop": false
+      },
+      "detail": {
+        "genres": [
+          "Action",
+          "Adventure",
+          "Massively Multiplayer",
+          "RPG",
+          "Free To Play"
+        ],
+        "movies": 6,
+        "shots": 23,
+        "developers": [
+          "Grinding Gear Games"
+        ],
+        "publishers": [
+          "Grinding Gear Games"
+        ]
+      }
+    },
+    {
+      "name": "Hoop Land",
+      "appid": 2453660,
+      "slug": "hoopland",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-12-10",
+      "ageDays": 3,
+      "daysToRelease": -3,
+      "reviews": 836,
+      "words": 271,
+      "guideWords": 93,
+      "guideShare": 33.3,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "hoopland.wiki",
+          "status": "200",
+          "urls": 30,
+          "verdict": "厚",
+          "ageDays": null
+        },
+        {
+          "domain": "hoopland.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "hooplandwiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "lifecycle": {
+        "verdict": "长期候选",
+        "green": [
+          "多人/合作/在线PvP",
+          "模拟/经营/沙盒",
+          "创意工坊"
+        ],
+        "red": [],
+        "unchecked": [
+          "更新频率（上线不足 90 天，无法判定）",
+          "Build/职业/卡组深度（商店页无此字段，需人工判）",
+          "评测是否集中首月（无历史评测曲线）"
+        ],
+        "newsDays": 0,
+        "dlc": 0,
+        "multiplayer": true,
+        "workshop": true
+      },
+      "detail": {
+        "genres": [
+          "Simulation",
+          "Sports"
+        ],
+        "movies": 1,
+        "shots": 14,
+        "developers": [
+          "Koality Game"
+        ],
+        "publishers": [
+          "Koality Game"
+        ]
+      }
+    },
+    {
+      "name": "STAGE TOUR",
+      "appid": 4452700,
+      "slug": "stagetour",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-12-09",
+      "ageDays": 4,
+      "daysToRelease": -4,
+      "reviews": 1540,
+      "words": 249,
+      "guideWords": 46,
+      "guideShare": 16.9,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "stagetour.wiki",
+          "status": "200",
+          "urls": 115,
+          "verdict": "厚",
+          "ageDays": 109
+        },
+        {
+          "domain": "stagetour.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "stagetourwiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "lifecycle": {
+        "verdict": "未定",
+        "green": [
+          "多人/合作/在线PvP"
+        ],
+        "red": [],
+        "unchecked": [
+          "更新频率（上线不足 90 天，无法判定）",
+          "Build/职业/卡组深度（商店页无此字段，需人工判）",
+          "评测是否集中首月（无历史评测曲线）"
+        ],
+        "newsDays": 2,
+        "dlc": 0,
+        "multiplayer": true,
+        "workshop": false
+      },
+      "detail": {
+        "genres": [
+          "Action"
+        ],
+        "movies": 1,
+        "shots": 8,
+        "developers": [
+          "RedOctane Games"
+        ],
+        "publishers": [
+          "RedOctane Games"
+        ]
+      }
+    }
+  ],
+  "nearMiss": [
+    {
+      "name": "Rejected Draft",
+      "slug": "rejecteddraft",
+      "eaState": "in-ea",
+      "reviews": 354,
+      "words": 41,
+      "guideWords": 14,
+      "guideShare": 34.1,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 14<15"
+    },
+    {
+      "name": "Epic Auto Towers",
+      "slug": "epicautotowers",
+      "eaState": null,
+      "reviews": 784,
+      "words": 33,
+      "guideWords": 11,
+      "guideShare": 33.3,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 11<15"
+    },
+    {
+      "name": "City Car Driving 2.0",
+      "slug": "citycardriving20",
+      "eaState": "in-ea",
+      "reviews": 1467,
+      "words": 58,
+      "guideWords": 8,
+      "guideShare": 13.6,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 8<15"
+    },
+    {
+      "name": "Drunken Goddess Reflux",
+      "slug": "drunkengoddessreflux",
+      "eaState": null,
+      "reviews": 10532,
+      "words": 58,
+      "guideWords": 7,
+      "guideShare": 12.1,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 7<15"
+    },
+    {
+      "name": "Withering Realms",
+      "slug": "witheringrealms",
+      "eaState": "in-ea",
+      "reviews": 454,
+      "words": 47,
+      "guideWords": 7,
+      "guideShare": 14.9,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 7<15"
+    },
+    {
+      "name": "10 Million Pixels",
+      "slug": "10millionpixels",
+      "eaState": null,
+      "reviews": 1177,
+      "words": 29,
+      "guideWords": 5,
+      "guideShare": 17.2,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 5<15"
+    },
+    {
+      "name": "Geoplanetical",
+      "slug": "geoplanetical",
+      "eaState": "in-ea",
+      "reviews": 848,
+      "words": 19,
+      "guideWords": 5,
+      "guideShare": 26.3,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 19<20"
+    },
+    {
+      "name": "The Guild 1 Remake: Europa 1410",
+      "slug": "theguild1remakeeuropa1410",
+      "eaState": "in-ea",
+      "reviews": 919,
+      "words": 22,
+      "guideWords": 4,
+      "guideShare": 18.2,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 4<15"
+    },
+    {
+      "name": "Guixu Cultivation",
+      "slug": "guixucultivation",
+      "eaState": "in-ea",
+      "reviews": 478,
+      "words": 11,
+      "guideWords": 4,
+      "guideShare": 36.4,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 11<20"
+    },
+    {
+      "name": "Dungeons & Dynasties",
+      "slug": "dungeonsdynasties",
+      "eaState": "in-ea",
+      "reviews": 529,
+      "words": 12,
+      "guideWords": 3,
+      "guideShare": 25,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 12<20"
+    }
+  ]
+}

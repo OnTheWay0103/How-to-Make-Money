@@ -16,6 +16,21 @@
       "noiseRate": 0.6606,
       "anchorRate": 0.3394,
       "newKeywords": 37
+    },
+    {
+      "at": "2026-12-14T05:06:05.071Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 184,
+      "dedup": 115,
+      "valid": 41,
+      "independent": 41,
+      "variants": 0,
+      "noise": 74,
+      "noiseRate": 0.6435,
+      "anchorRate": 0.3565,
+      "newKeywords": 6
     }
   ],
   "keywords": {
@@ -27,7 +42,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "rejected draft discord": {
@@ -37,7 +52,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "rejected draft feat medals": {
@@ -45,12 +60,11 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:feat",
-        "google_suggest:二阶:feats",
         "google_suggest:二阶:medals",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "rejected draft feat medals guide": {
@@ -58,13 +72,11 @@
       "pageType": "4 核心机制/Boss",
       "sources": [
         "google_suggest:二阶:feat",
-        "google_suggest:二阶:feats",
         "google_suggest:二阶:medals",
-        "google_suggest:后缀:guide",
-        "google_suggest:裸词"
+        "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "rejected draft feat medals list": {
@@ -72,22 +84,20 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:feat",
-        "google_suggest:二阶:feats",
         "google_suggest:二阶:medals"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "rejected draft feats": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:feat",
-        "google_suggest:裸词"
+        "google_suggest:二阶:feat"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "rejected draft feng shui": {
@@ -98,7 +108,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "rejected draft feng shui feats": {
@@ -106,11 +116,10 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:feat",
-        "google_suggest:二阶:feats",
         "google_suggest:二阶:feng"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "rejected draft game": {
@@ -120,7 +129,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "rejected draft game achievements": {
@@ -131,7 +140,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "rejected draft game cheat": {
@@ -141,7 +150,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "rejected draft game dev password": {
@@ -151,7 +160,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "rejected draft game feats": {
@@ -159,11 +168,10 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:feat",
-        "google_suggest:二阶:feats",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "rejected draft game fest medals": {
@@ -173,7 +181,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "rejected draft game guide": {
@@ -181,11 +189,10 @@
       "pageType": "4 核心机制/Boss",
       "sources": [
         "google_suggest:后缀:guide",
-        "google_suggest:品牌+game",
-        "google_suggest:裸词"
+        "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "rejected draft game reddit": {
@@ -196,7 +203,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "rejected draft game tips": {
@@ -207,7 +214,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "rejected draft game unscramble": {
@@ -217,7 +224,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "rejected draft game wiki": {
@@ -225,11 +232,10 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:后缀:wiki",
-        "google_suggest:品牌+game",
-        "google_suggest:裸词"
+        "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "rejected draft glossary": {
@@ -250,7 +256,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "rejected draft guide reddit": {
@@ -262,7 +268,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "rejected draft idle": {
@@ -272,7 +278,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "rejected draft idle game": {
@@ -282,7 +288,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "rejected draft idle game guide": {
@@ -292,7 +298,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "rejected draft idle guide": {
@@ -303,7 +309,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "rejected draft incremental game": {
@@ -314,7 +320,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "rejected draft reddit": {
@@ -324,7 +330,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "rejected draft release date": {
@@ -345,7 +351,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "rejected draft steamdb": {
@@ -355,7 +361,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "rejected draft strategy": {
@@ -367,7 +373,7 @@
         "google_suggest:后缀:meta"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "rejected draft tips": {
@@ -375,21 +381,21 @@
       "pageType": "2 Beginner",
       "sources": [
         "google_suggest:后缀:guide",
-        "google_suggest:后缀:secrets"
+        "google_suggest:后缀:secrets",
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "rejected draft true feats": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:feat",
-        "google_suggest:二阶:feats"
+        "google_suggest:二阶:feat"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "rejected draft updates": {
@@ -399,7 +405,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "rejected draft walkthrough": {
@@ -409,7 +415,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "rejected draft wiki": {
@@ -419,11 +425,77 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    },
+    "rejected draft cheat engine": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cheat",
+        "google_suggest:二阶:cheats",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    },
+    "rejected draft cheats": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cheat",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    },
+    "rejected draft codes": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    },
+    "rejected draft game secret codes": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    },
+    "rejected draft nascent paragon": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    },
+    "rejected draft secret codes": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:codes",
+        "google_suggest:二阶:secret",
+        "google_suggest:后缀:secrets",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-29T20:46:58.399Z"
+  "updatedAt": "2026-12-14T05:06:05.071Z"
 }

@@ -166,6 +166,21 @@
       "noiseRate": 0.551,
       "anchorRate": 0.449,
       "newKeywords": 0
+    },
+    {
+      "at": "2026-12-14T05:20:12.023Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 216,
+      "dedup": 47,
+      "valid": 22,
+      "independent": 22,
+      "variants": 0,
+      "noise": 25,
+      "noiseRate": 0.5319,
+      "anchorRate": 0.4681,
+      "newKeywords": 0
     }
   ],
   "keywords": {
@@ -176,7 +191,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "the guild 1 remake europa 1410 čeština": {
@@ -198,7 +213,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "the guild 1 remake europa 1410 gameplay": {
@@ -210,7 +225,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "the guild 1 remake europa 1410 guide": {
@@ -220,7 +235,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "the guild 1 remake europa 1410 instant gaming": {
@@ -233,7 +248,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "the guild 1 remake europa 1410 key": {
@@ -244,7 +259,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "the guild 1 remake europa 1410 mod ไทย": {
@@ -255,7 +270,7 @@
         "google_suggest:后缀:mods"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "the guild 1 remake europa 1410 mods": {
@@ -267,7 +282,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "the guild 1 remake europa 1410 multiplayer": {
@@ -278,7 +293,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "the guild 1 remake europa 1410 price": {
@@ -289,7 +304,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "the guild 1 remake europa 1410 professions": {
@@ -300,7 +315,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "the guild 1 remake europa 1410 ps5": {
@@ -310,7 +325,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "the guild 1 remake europa 1410 reddit": {
@@ -321,7 +336,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "the guild 1 remake europa 1410 release date": {
@@ -333,7 +348,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "the guild 1 remake europa 1410 review": {
@@ -344,7 +359,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "the guild 1 remake europa 1410 roadmap": {
@@ -355,7 +370,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "the guild 1 remake europa 1410 steam": {
@@ -365,7 +380,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "the guild 1 remake europa 1410 steam deck": {
@@ -376,7 +391,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "the guild 1 remake europa 1410 steam key": {
@@ -388,7 +403,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "the guild 1 remake europa 1410 wiki": {
@@ -399,7 +414,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "the guild 1 remake europa 1410 trainer": {
@@ -410,7 +425,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-22",
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "the guild 1 remake europa 1410 jobs": {
@@ -420,11 +435,11 @@
         "google_suggest:二阶:professions"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-12-07T20:38:14.960Z"
+  "updatedAt": "2026-12-14T05:20:12.023Z"
 }
