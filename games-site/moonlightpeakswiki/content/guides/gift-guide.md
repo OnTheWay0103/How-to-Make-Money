@@ -3,8 +3,8 @@ title: "Moonlight Peaks Gift Guide — Birthdays, Mom & Loved Gifts"
 description: "Moonlight Peaks gift guide: loved gifts for every documented character, all birthdays including Mom on Spring 22, and where to farm the best presents."
 category: "Guides"
 version: "1.1"
-updated: "2026-11-26"
-keywords: ["moonlight peaks gift guide", "moonlight peaks loved gifts", "moonlight peaks birthdays", "moonlight peaks moms birthday", "moonlight peaks mom birthday", "moonlight peaks yabbis gifts", "moonlight peaks yabbis loved gifts", "moonlight peaks yabbis", "moonlight peaks friendship"]
+updated: "2026-12-15"
+keywords: ["moonlight peaks gift guide", "moonlight peaks loved gifts", "moonlight peaks gifts list", "moonlight peaks birthdays", "moonlight peaks moms birthday", "moonlight peaks mom birthday", "moonlight peaks yabbis gifts", "moonlight peaks yabbis loved gifts", "moonlight peaks yabbis", "moonlight peaks friendship", "moonlight peaks pumpkin head gifts", "moonlight peaks saga gifts", "moonlight peaks brook gifts", "moonlight peaks luna gifts", "moonlight peaks llemi gifts", "moonlight peaks mina gifts", "moonlight peaks jada loved gifts", "moonlight peaks evan gifts", "moonlight peaks rei gifts", "ludo gifts moonlight peaks", "noel moonlight peaks gifts"]
 related:
   - romance-guide
   - characters-guide
@@ -14,6 +14,16 @@ sources:
     text: "Gifting and friendship are core systems in Moonlight Peaks; the Steam store page and the in-game relationship page are the baseline for the gift mechanics"
   - tier: "Community"
     text: "The birthday calendar (including Mom on Spring 22 and Dad on Winter 11) is from Eurogamer's birthday list; the character gift tables are community-compiled from launch-window guides; community reports on Yabbis say he does not accept standard gifts and that gift lists often reflect shop inventory or job requests"
+  - tier: "Community"
+    title: "GamingRoute — Moonlight Peaks Gift Guide: Loved Gifts for All 23 Romances"
+    url: "https://gamingroute.com/moonlight-peaks-gift-guide/"
+    date: "2026-12-15 (accessed; cites wiki edits Sep–Oct 2026 and a Pocket Tactics chart updated 2026-07-31)"
+    text: "Lists loved gifts and dislikes for the romanceable cast and the non-romanceable villagers, including Saga, Brook, Pumpkin Head, Luna, Llemi, Mina, Rei, Jada, Alina, Dragan, Elvira, Persephone and Kim, with reported birthdays. Notes that Diamond is neutral for Brook, Death and Pumpkin Head, Golden Egg is neutral for several vampires plus Brook, Death and Pumpkin Head, and flags conflicts such as Ridge's Honey listing and Pumpkin Head's avoid list. Says the mermaid is spelled Rei and that Vlad and Ray do not appear in the checked source."
+  - tier: "Community"
+    title: "TheGamesEdge — Moonlight Peaks Loved Gifts Guide"
+    url: "https://thegamesedge.com/moonlight-peaks-loved-gifts-guide-romance-tips"
+    date: "2026-12-15 (accessed; published 2026-07-09)"
+    text: "A second loved-gift list naming specific items for Saga, Luna, Mina, Jada, Alina, Dragan and Elvira, with no data for Llemi, Rei, Kim, Brook, Pumpkin Head or Persephone. Where the two lists differ (for example Luna's flowers versus flowerpots), this guide records the conflict instead of picking one as definitive."
   - tier: "Editorial"
     text: "The two-tier gift economy, the 'check the star icon' rule and the Mom's-birthday workaround are our recommendations"
 ---
@@ -145,7 +155,7 @@ Treat it as **unverified** unless the in-game relationship menu confirms it. The
 |-----------|-------------|----------|
 | **Noel Webb** (Webb coven, town blacksmith) | Any **Mana item**: Mana Coffee, Mana Wine, Mana Potion, Mana Chocolate, Mana Moon Cupcake, Bloody Mana Mary, Fishy Mana Quiche, Icy Mana Wicca, Mana Mandrake Soup, Mana Milkshake, Mana Moon Jam, Mana Stew, Red Velvet Mana Cake, Twilight Mana Maki — plus Golden Egg, Diamond, Common Mushroom. **Likes** any fish and Luck Dust; **hates** flowers, seeds, conches, trash, ore, insects | Spring 23 (reported) |
 | **Fiona Webb** (coven leader, florist) | **White Tulip**, Bloody Mana Mary, Mana Wine, Mana Stew, Mana Moon Cupcake, Nightshade, Mana Milkshake, Mana Chocolate, Mana Potion, Mana Coffee, **Witch Hat**. **Hates** Seaweed, Onion Seeds, Seeds, Copper, Ore, Conches, Insects, Rusty Soda Can, Plastic Rings | Winter 26 |
-| **Sabrina** (Web of Wonders) | **Luck Dust** and **Love Potions** (both raise her affinity at "immense speeds"), Mana Coffee, Mana Chocolate, Bloody Mana Mary, purple flowers (community-reported) | — (reported none) |
+| **Sabrina** (Web of Wonders) | **Luck Dust** and **Love Potions** (both raise her affinity at "immense speeds"), Mana Coffee, Mana Chocolate, Bloody Mana Mary, purple flowers (community-reported) | Winter 23 (reported) |
 
 **Pro tip:** Noel's loves are almost all Mana-prefixed — cook a Mana kitchen rotation and you'll never run out of gifts for him, and **Luck Dust** (Rabbicula mounds) fast-tracks both Noel and Sabrina. Give **Fiona white tulips** — she's a florist and it shows in her gift list.
 
@@ -159,6 +169,28 @@ Treat it as **unverified** unless the in-game relationship menu confirms it. The
 | **Death the Reaper** | **Trash items** (Old Shoe, Old Canister, Rusty Bean Can, Rusty Soda Can, Rusty Fish Can, Trash Bottle, Plastic Rings), **Black Azalea**, hats and clothing (Beret, Witch Hat, Top Hat, and more), Eggnog, Charred Pie, Glühwein, Bloody Mana Mary, Gilet. **Hates** Cloth, Charcoal, Fertilizer, Coin, Rice, Dried Coffee, Fibre, Heart Stone | Summer 27 (reported) |
 
 **Pro tip:** Death has the most personality-driven gift list in the game — junk items like **Old Shoe, Old Canister, and Rusty Bean Can** are genuinely loved gifts. Don't sell your trash: keep it in a chest and you're pre-stocking Death's favorite presents. (Death, Jada, and Llemi are the only residents who love trash.)
+
+## More Residents: Saga, Brook, Pumpkin Head, Luna, Llemi and the Rest
+
+The launch-window tables above only covered part of the town. This second table fills in the residents players search for by name — including the non-romanceable **Brook** and **Pumpkin Head** — using two community gift lists checked on 15 December 2026. Treat them as [Community] data: the in-game **star icon** on the relationship page is still the final word, and where the two lists disagree the conflict is written in the notes.
+
+| Character | Loved gifts | Avoid / conflicts | Birthday |
+|---|---|---|---|
+| **Saga Logan** (werewolf) | Blue and Purple Moonlight Flowers, Blue and Purple Kthonia, Ginger / Black Rose / Lavender / Blood Orange tea, Diamond, Golden Egg | Avoid Honey | Summer 27 |
+| **Brook Logan** (mayor, non-romanceable) | White Rose, Top Hat | Avoid sweets including Strawberry Milkshake; neutral on other flowers, Diamond and Golden Egg | Summer 21 |
+| **Pumpkin Head** (event host, non-romanceable) | Honey; Pocket Tactics also lists Bamboo Hat, Pumpkin Beanie and Brickle | One list lists Pumpkin as a disliked item while other launch lists call it a love — Honey is the safe pick; Diamond and Golden Egg are neutral | Autumn 10 |
+| **Luna Webb** (sea witch) | Flower bouquets (TheGamesEdge names Red and Purple Azalea, Purple Lavender, Purple Kthonia, White Rose), Basic or Premium Fertilizer, Mana Moon Jam, Diamond, Golden Egg | Avoid seeds and shells; sources disagree on whether flowerpots or bouquets are the loved category | Summer 19 |
+| **Llemi** (love demon) | Pink Plumeria, Heart Stone, Gold Bar, Moon Crystal, Rose Quartz, Diamond, Golden Egg | Avoid Honey and black flowers; TheGamesEdge has no list for Llemi | Summer 8 |
+| **Mina Ambrosia** (vampire) | Red Rose, pink flowers (Pink Azalea, Pink Tulip, Pink Plumeria), Stylish Hat, Heart and Star Balloons, festival decorations, Diamond | Avoid alcohol; Golden Egg is neutral | Summer 16 |
+| **Rei** (mermaid) | Yellow flowers, Lollipop, Lemon Cupcake, Diamond, Golden Egg | Avoid critters such as Bluey | Autumn 22 |
+| **Jada Henderson** (human) | Yellow or pink Plumeria, yellow or pink Azalea, cappuccino and other coffees, Love Potion, Diamond, Golden Egg | Avoid Mana Essence and Fairy Cupcake | Winter 1 |
+| **Alina Khazan** (seer) | Black flowers including Black Rose, Black Tulip, Black Azalea and Black Plumeria, blue or purple Moonlight Flower, Paint Supplies, Custom Embroidery, Jacques' paintings, Diamond, Golden Egg | Avoid coffees | Spring 10 |
+| **Dragan Khazan** (seer) | Blue or Purple Moonlight Flower, Moon Crystal, Rose Quartz, Void Cupcake, Void Maki, Void Milkshake, Diamond, Golden Egg | Avoid Honey and Mana Essence | Spring 28 |
+| **Elvira Ambrosia** (vampire) | Red Rose, milkshakes (Blueberry, Chocolate, Fairy, Fishy, Mana, Moon, Raspberry, Void), Gold Bar, Serious Hat, Diamond | Avoid chocolate; Golden Egg is neutral | Spring 24 |
+| **Persephone Henderson** (human) | Rose Quartz, lavender, Lavender Tea, flower bouquets, Diamond, Golden Egg | Avoid fish; Pocket Tactics also lists Honey as a dislike and Cappuccino and Ginger Tea as loves | Spring 7 |
+| **Kim** (mermaid) | Pink flowers, white flowers, Chocolate Cupcake, Diamond, Golden Egg | Avoid critters and clams | Spring 19 |
+
+Notes on names and gaps: **Sabrina's** reported birthday is Winter 23 (the earlier table showed a dash). **Viktor** has a calendar birthday (Winter 3) but neither source checked gives him a loved-gift table — he is the bat-transformed relative, not a romance candidate. **Vlad** and **Ray** do not appear in these sources; GamingRoute spells the mermaid **Rei**, which may be the same character players call Ray. If you are looking for a gift for a name not in either table, test a Diamond or Golden Egg first and check the relationship star icon before spending a rare item.
 
 ## Gifts Fiona Hates (and Why It Matters)
 

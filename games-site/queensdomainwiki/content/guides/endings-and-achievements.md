@@ -3,7 +3,7 @@ title: "Queen's Domain All Endings (1-4): How to Get Each"
 description: "How to get every Queen's Domain ending: ending 2 with Akunra, ending 3 with Okbujo's Judgement and Banish, ending 4 with all 69 skulls, plus 53 achievements."
 category: "Endings"
 version: "1.0"
-updated: "2026-12-05"
+updated: "2026-12-15"
 date: "2026-11-25"
 keywords:
   - "queen's domain all endings"
@@ -12,9 +12,11 @@ keywords:
   - "queen's domain ending 3"
   - "queen's domain ending 4"
   - "queen's domain true ending"
+  - "queens domain platinum"
   - "queen's domain platinum guide"
   - "queen's domain trophy guide"
   - "queen's domain achievements"
+  - "queens domain 100 percent completion"
   - "queen's domain okbujo's judgement"
   - "queen's domain memento mirror"
 related:
@@ -46,6 +48,11 @@ sources:
     url: "https://www.trueachievements.com/game/Queens-Domain/achievements"
     date: "2026-11-25 (accessed)"
     text: "Lists 53 achievements in total. Cross-checked against 100pguides' trophy list, which reports the same 53 total with a PlayStation split of 1 Platinum, 1 Gold, 13 Silver and 38 Bronze."
+  - tier: "Community"
+    title: "OutputLag — Queen's Domain Achievements: All 53"
+    url: "https://outputlag.com/guides/queens-domain-achievements-guide/"
+    date: "2026-12-15 (accessed; page updated 2026-12-13, verified on patch 1.01.07)"
+    text: "Groups the 53 achievements into story and areas (11), bosses (8), endings and swords (6), character quests and challenges (14), collections (10), 100% counters (3) and completion (1). Reports no missable achievements and one save needed; the completion reward is the Nyx Thorn Blade (999 Power), claimed from Challenges after the other 52. Recommends four passes: opening pass to Ending 1, early unlock pass (10 and 30 skulls) plus Akunra and Ending 2, cleanup pass for quests, Banish for Ending 3, all 69 skulls and the ritual for Ending 4, then a final grind leaving Perfected Weaponry until last once all Data Modules and the Extravagant Hourglass are available. Lists collectible counts (77 main weapons, 63 upgrades, 33 accessories, 22 throwing types, 93 treasures, 42 travel points, 108 chests, 89 secret doors), pitfalls (Jar Club and Trident break into Symbol of Jigeki and Ruby Trident Key at weapon level 5; rusted weapons evolve at level 10; talk to the Herald before leaving; take Banish before Eat; Grimoire rewards never count) and rarest Steam rates (Queen's Domain 5.2%, Perfected Weaponry 5.7%, Concealed Passages 6.2%, checked 2026-12-07)."
   - tier: "Editorial"
     title: "Order advice, achievement priorities and FAQ"
     url: "https://queensdomainwiki.vercel.app/guides/endings-and-achievements"
@@ -126,17 +133,17 @@ Save at the last Crystal Monument before each attempt. The run back to the castl
 
 ## The 53 achievements
 
-Queen's Domain has 53 achievements and trophies. The PlayStation split reported by community trackers is 1 Platinum, 1 Gold, 13 Silver, and 38 Bronze. The categories break down roughly as area discovery, boss kills, quest completion, collectibles, exploration, the four endings, and one completion trophy for finishing everything on the Isle of Neasied.
+Queen's Domain has 53 achievements and trophies. The PlayStation split reported by community trackers is 1 Platinum, 1 Gold, 13 Silver, and 38 Bronze. A December 2026 community checklist groups all 53 into seven sets that add up to 53, with a completion reward called the Nyx Thorn Blade (999 Power) claimed from Challenges after the other 52.
 
-| Category | Approx. count | Notes |
+| Category | Count | Notes |
 |---|---|---|
-| Area discovery | 10 | Rewards reaching regions, not clearing them |
-| Bosses | 8 | Main-path and notable optional fights |
-| Quests | 14 | Several require delivering an item, not just finding it |
-| Collectibles | 13 | Skulls, Mementos, books, duck figurines |
-| Exploration | 3 | Hidden passages, forgotten rooms, full travel |
-| Endings | 4 | One per ending |
-| Completion | 1 | Platinum / full completion |
+| Story and areas | 11 | Flying Sword plus 10 area entries |
+| Bosses | 8 | Only eight bosses count |
+| Endings and swords | 6 | Four endings plus two sword achievements |
+| Character quests and challenges | 14 | Side quests, hand-ins and puzzles |
+| Collections | 10 | Weapons, gear, energies and upgrades |
+| 100% counters | 3 | Travel points, chests, secret doors |
+| Completion | 1 | Queen's Domain |
 
 Because the game has no map, the exploration achievements are the ones most often left for last. Start tracking hidden passages and forgotten rooms from the beginning; the [Beginner Guide](/guides/beginner-guide) covers the saving habits that make backtracking cheap.
 
@@ -147,6 +154,27 @@ Because the game has no map, the exploration achievements are the ones most ofte
 - **Bestiary-gated books.** The History of Dragons comes from Wourha after enough Bestiary entries, so a book puzzle can stall behind combat progress.
 - **Ending achievements.** Each ending has its own achievement. Missing one means repeating the final fight, not replaying the game.
 - **Skull milestones.** The door rewards milestones as you hand in batches, but there is no in-game counter. Keep your own tally or you will lose track somewhere in the sixties.
+
+## Queen's Domain Platinum Roadmap: The Four-Pass Route
+
+The platinum is a completion checklist rather than a difficulty challenge: December 2026 community trackers report **no missable achievements, no new-game-plus requirement and only one save needed**. After an ending you carry progress, items and counters onward, and Siraatsu can be refought for the other endings. The efficient route is four passes on that save:
+
+| Pass | What to do | Achievements it covers |
+|---|---|---|
+| 1. Opening pass | Take the Witch's Grimoire from the beach tree and inscribe a code; reach Siraatsu and take Ending 1 (Most Unfortunate) immediately | Story and area entries, ending 1, early weapon achievements |
+| 2. Early unlock pass | Hand in 10 skulls for Umbada's charms and 30 for the Flying Mushroom Fossil; build True Holy Sword Akunra; take Ending 2 | First skull milestones, sword achievement, ending 2 |
+| 3. Cleanup pass | Run character quests alongside the skull hunt; beat Siraatsu with Okbujo's Judgement and choose Banish for Ending 3; then finish all 69 skulls, complete the ritual and repeat the fight for Eat | Character challenges, ending 3, all 69 skulls, ending 4 |
+| 4. Final grind | Leave Perfected Weaponry until last, once all Data Modules and the Extravagant Hourglass are available; finish remaining counters, then claim the Nyx Thorn Blade from Challenges | Collection upgrades, 100% counters, completion |
+
+Tracker counts worth knowing before you start a collection sweep: 77 main weapons, 63 weapon upgrades, 33 accessories, 22 throwing-weapon types, 93 treasures, 42 travel points (32 Crystal Monuments plus 10 Wing Altars), 108 chests and 89 secret doors. The rarest Steam unlocks reported on 7 December 2026 were the completion achievement (5.2%), Perfected Weaponry (5.7%) and Concealed Passages (6.2%).
+
+### Platinum pitfalls
+
+- **Weapon-level transitions.** The Jar Club and Trident break at weapon level 5 into the Symbol of Jigeki and Ruby Trident Key; Umbada sells replacements (Reinforced Jar Club, Sturdy Trident) for 10 Ancient Coins each. Rusted weapons also evolve at level 10 and remove the old version, so buy Umbada's replacements if you need both forms for the 77-weapon count.
+- **Herald of Okbujo.** Talk to it after the fight and before leaving the arena; the Memento Mirror it hands over is required for endings 3 and 4.
+- **Banish before Eat.** Clear Ending 3 first, then finish the skull ritual and return for Ending 4.
+- **Grimoire rewards do not count.** Grimoire weapons and gear are excluded from the weapon, accessory and throwing-weapon collections.
+- **Old bugs.** Patch 1.01.04 fixed Concealed Passages and Versatile Volley, and 1.01.06 fixed the stuck Flying Sword and retroactively granted Sparkling Clean where applicable. Update before chasing 100%.
 
 ## FAQ
 
@@ -163,7 +191,13 @@ Yes. After the credits you keep playing on the same save. The recommended order 
 The fourth ending, Eat. It requires all 69 Strange Silver Etched Skulls, the Petrified Garden ritual, and choosing Eat after the Soul of Sipeha instead of Banish.
 
 **How many achievements are there?**
-53, including one completion trophy. The categories are area discovery, bosses, quests, collectibles, exploration, endings, and full completion.
+53, including one completion trophy. A December 2026 tracker splits them into 11 story and area entries, 8 bosses, 6 endings and swords, 14 character quests and challenges, 10 collections, 3 100% counters and 1 completion achievement.
+
+**Is there a Queen's Domain platinum?**
+Yes. The PlayStation trophy split is 1 Platinum, 1 Gold, 13 Silver and 38 Bronze. Community trackers report no missable achievements, so everything can be cleaned up on one save; the completion reward on the achievement side is the Nyx Thorn Blade (999 Power).
+
+**How hard is the Queen's Domain platinum?**
+It is long rather than mechanically hard. The rarest Steam unlocks are the completion achievement (5.2%), Perfected Weaponry (5.7%) and Concealed Passages (6.2%), all collection or full-clear counters. Leaving Perfected Weaponry until last avoids re-grinding upgrades.
 
 ## Bottom line
 

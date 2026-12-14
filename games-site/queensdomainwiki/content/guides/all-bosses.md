@@ -3,13 +3,16 @@ title: "Queen's Domain All Bosses in Order: Weaknesses & Rewards"
 description: "Queen's Domain bosses in order, from Shrine Guardian and the whale boss Dagoom to Queen Siraatsu: weaknesses, rewards and the fights that gate each ending."
 category: "Bosses"
 version: "1.0"
-updated: "2026-12-05"
+updated: "2026-12-15"
 date: "2026-11-25"
 keywords:
   - "queen's domain all bosses"
   - "queen's domain bosses"
   - "queen's domain first boss"
   - "queen's domain final boss"
+  - "queen's domain skeleton boss"
+  - "queen's domain witch boss"
+  - "queen's domain hardest boss"
   - "queen's domain whale boss"
   - "queen's domain boss order"
   - "queen's domain queen siraatsu"
@@ -44,6 +47,11 @@ sources:
     url: "https://showgamer.com/en/guides/7281-prohozhdenie-queen-s-domain-bashnya-znaniy"
     date: "2026-11-25 (accessed)"
     text: "Tower entrance boss 'Skeletal Executioner' uses paired axes, a forward spin and a leaping double-axe strike. The upper-floor 'Manticore' is fast, hard-hitting and surrounded by other enemies. Both names and behaviours are community-documented."
+  - tier: "Community"
+    title: "OutputLag — Queen's Domain Bosses in Order and How to Beat Them"
+    url: "https://outputlag.com/guides/queens-domain-bosses-in-order/"
+    date: "2026-12-15 (accessed; page updated 2026-12-13, verified on patch 1.01.02)"
+    text: "Lists 11 main bosses in order (Shrine Guardian, Royal Orbewa Guards, Dagoom, Necronomicon, Poenir and Duenir, Josami Lord Saijha, Gigantic Serf, Herald of Okbujo, Yuumed and Woyeki, Usunha and Wujomiod, Queen Siraatsu). Describes the Shrine Guardian as a heavily armored skeleton, places the optional Black Skeletal Witch Husipo in the main Forgotten Dungeon near the prison cells and the optional Black Skeletal Butcher in the underground dungeons. Names Queen Siraatsu as the final boss and notes that True Holy Sword Akunra triggers Enraged Queen Siraatsu while Okbujo's Judgement leads to the Soul of Sipeha."
   - tier: "Editorial"
     title: "Order, preparation rules and FAQ"
     url: "https://queensdomainwiki.vercel.app/guides/all-bosses"
@@ -129,6 +137,21 @@ That means the final fight is not just a damage check. Save at the last Crystal 
 
 If you are on the Akunra route, expect an Enraged Queen phase reported at 5,000 HP. If you are on the Okbujo's Judgement route, the fight continues into the Soul of Sipeha at a reported 9,999 HP. Both numbers are community-reported and should be read as "much longer," not precise.
 
+## Final Boss and Skeleton Bosses: Which Fight Are You Looking For?
+
+Players search for the "final boss," the "skeleton boss" and the "witch boss" as if they were one enemy, but these names point to different fights. Use this table to match the name you saw.
+
+| Search name | Boss | Where | Key facts |
+|---|---|---|---|
+| Final boss | Queen Siraatsu | Siraatsu Castle | Reported 2,600 HP; the finishing weapon decides the ending. Akunra triggers the Enraged Queen phase (5,000 HP); Okbujo's Judgement leads on to the Soul of Sipeha (9,999 HP) |
+| First boss / skeleton boss | Shrine Guardian | Shrine of Endu | Heavily armored skeleton; weak to Impact; drops Stone Duck Figurine and grants Endu plus Wind Dash |
+| Skeleton boss (Tower) | Skeletal Executioner | Tower of Knowledge entrance | Paired axes, forward spin, leaping double-axe strike; unlocks the nearby Crystal Monument |
+| Witch boss | Black Skeletal Witch Husipo | Forgotten Dungeon, near the prison cells | Optional; summons Cursed Skulls; has its own achievement |
+| Skeleton boss (underground) | Black Skeletal Butcher | Underground dungeons | Optional; December 2026 guides place it in the underground dungeons, but earlier sources left the room unconfirmed — treat exact location as [Unconfirmed] |
+| Hardest fight | Soul of Sipeha / Enraged Queen | Endgame | The route-specific endgame bosses sit far above the main path in reported HP; both figures are community-reported |
+
+If you searched "skeleton boss" after seeing the first boss, the answer is probably the Shrine Guardian. If it was inside the Tower of Knowledge, it is the Skeletal Executioner. If it was an optional witch in a dungeon, it is Husipo.
+
 ## Optional bosses worth doing
 
 | Boss | Area | Why bother |
@@ -155,6 +178,15 @@ Two entries stay uncertain: the Black Skeletal Butcher in Verdant Hollow and the
 
 **Who is the first boss in Queen's Domain?**
 The Shrine Guardian, in the Shrine of Endu. It is weak to Impact, drops the Stone Duck Figurine, and grants the Holy Sword Endu plus your first Wind Dash. Community sources agree on this; the store page does not name it.
+
+**Who is the final boss in Queen's Domain?**
+Queen Siraatsu in Siraatsu Castle. Her fight has route-specific endgame extensions: True Holy Sword Akunra leads to Enraged Queen Siraatsu, while Okbujo's Judgement leads to the Soul of Sipeha. The weapon that lands the finishing blow on Siraatsu decides which ending you get.
+
+**What is the skeleton boss in Queen's Domain?**
+There is more than one. The Shrine Guardian is the first boss and is described as a heavily armored skeleton; the Skeletal Executioner guards the entrance to the Tower of Knowledge; and the optional Black Skeletal Witch Husipo and Black Skeletal Butcher are skeleton fights in dungeons. Match the area you saw to pick the right one.
+
+**Who is the witch boss in Queen's Domain?**
+Black Skeletal Witch Husipo, an optional boss in the Forgotten Dungeon near the prison cells. It summons Cursed Skulls and has its own achievement.
 
 **Who is the whale boss?**
 Dagoom the Sea King, at the end of Obmuer Temple. The fight is in flooded, poisonous water with currents and summoned fish, which is why players describe it as the whale boss.
