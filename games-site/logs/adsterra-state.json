@@ -1088,5 +1088,15 @@
       "hash": "6c1b1ab7da55",
       "deployedAt": "2026-12-07T23:37:01.963Z"
     }
+  },
+  "hooplandwiki": {
+    "global": {
+      "hash": "df2e95582bc1",
+      "deployedAt": "2026-12-14T11:01:00.561Z"
+    },
+    "guide": {
+      "hash": "fdb6f38cfd1c",
+      "deployedAt": "2026-12-14T11:01:00.561Z"
+    }
   }
 }
