@@ -88,3 +88,51 @@
 - 本日 02:10 轮重新生成了 queue.json/report.md（批次站点与 01:35 轮不同），上节为 01:35 轮记录，两轮分开保留。
 - 队列覆盖率判断仍按 token 匹配，会把已写进正文/小标题的查询判成 body/heading 缺口（Godzilla 的 4 组高分行都是这种情况）；本轮逐一读页确认后按「已覆盖」跳过，没有为消分重复写节。
 - 未改 `lib/seo-config.ts` / `lib/adsterra-zones.ts`，未新建站点。
+
+---
+
+# 第 3 轮（03:10 队列：226 条，12 站）
+
+队列：`logs/maintenance/2026-12-15/queue.json`（生成时间 2026-12-14T19:12:25.608Z，批次：moonlightpeakswiki / nivalisnightswiki / queensdomainwiki / fallentearwiki / tearsofmetalwiki / bigwalkwiki / neonabyss2wiki / gonefishingwiki / zedzonewiki / gotownwiki / tapetotapewiki / expeditionssamuraiwiki）
+
+## 已处理（5 个页面级事项，去重后覆盖 68 条同义/同意图行）
+
+| 站点 | 关键词（代表） | 动作 | 目标页 / 线上 URL | 补充内容 | 非文字元素 |
+|---|---|---|---|---|---|
+| queensdomainwiki | queens domain top of tower of knowledge（182 曝光，pos 8.63）+ stuck in tower of knowledge 系列（82 曝光等，共 13 行） | add-section | `/guides/tower-of-knowledge-walkthrough` | H2 改为精确匹配「Top of the Tower of Knowledge: Storm Gem and the Rotating Staircase」；新增 H2「Stuck in the Tower of Knowledge? Fixes for the Common Blockers」：6 类卡关排查（错点石像/跳出窗回不来/风暴宝石旁金门不开需冲刺开关+Forbidden Archives Key 在 Budaen/书架谜题真假书/肉墙要酸匕首打脸/入口信标与蓝火球），新增 3 条 FAQ（为什么卡住、钥匙怎么拿、top 路线）；新增 OutputLag 12-07 来源 | 新增 6 行排查表 |
+| moonlightpeakswiki | ludo / pumpkin head / noel / saga / evan / rei / ridge / viktor / brook / luna / llemi / mina / jada / samael / sabrina / death 礼物系列（共 31 行；ludo 63 曝光、pumpkin head 57、noel 50、saga 41） | add-section | `/guides/gift-guide` | 新增 H2「More Residents: Saga, Brook, Pumpkin Head, Luna, Llemi and the Rest」：用 GamingRoute（引用 wiki + Pocket Tactics）与 TheGamesEdge 两份社区来源补齐 13 名角色（Saga / Brook / Pumpkin Head / Luna / Llemi / Mina / Rei / Jada / Alina / Dragan / Elvira / Persephone / Kim）的喜爱礼物、避雷与生日；标注冲突（Pumpkin Head 别喂南瓜 vs 另一份；Luna 花束 vs 花盆）与来源缺口（Vlad/Ray 未收录、Rei 可能是 Ray、Viktor 无礼物表）；Sabrina 生日补 Winter 23；frontmatter 加 11 个关键词 + 2 条带 URL 来源 | 新增 13 行角色表（含 Avoid/Birthday 列） |
+| queensdomainwiki | queens domain platinum（60 曝光，pos 7.07）+ ending 2 要求/结局解释/结局 4/真结局等（共 14 行） | add-section | `/guides/endings-and-achievements` | 新增 H2「Queen's Domain Platinum Roadmap: The Four-Pass Route」：4 阶段白金路线表、追踪计数（77 武器/63 升级/108 宝箱/89 密门等）、稀有率（Queen's Domain 5.2% 等）、5 条避坑（Jar Club/Trident 5 级变形、锈武器 10 级进化、Herald 先谈话、先 Banish 再 Eat、Grimoire 不计数、1.01.04/1.01.06 修复）；53 成就分类表改为 OutputLag 七组精确计数；新增 OutputLag 12-13 来源 | 4 行路线表 + 5 条避坑列表（另有七组分类表） |
+| queensdomainwiki | queens domain final boss / skeleton boss / witch boss / hardest boss / first boss（共 8 行；final boss 51 曝光，skeleton boss 42） | add-section | `/guides/all-bosses` | 新增 H2「Final Boss and Skeleton Bosses: Which Fight Are You Looking For?」：6 行对照表（Queen Siraatsu / Shrine Guardian / Skeletal Executioner / Black Skeletal Witch Husipo / Black Skeletal Butcher / 最强 endgame 分支）+ 4 条 FAQ（final boss、skeleton boss、witch boss）；新增 OutputLag 12-13 来源 | 新增 6 行对照表 |
+| zedzonewiki | zed zone best traits（40 曝光，pos 5.28）+ zed zone character creation（2 行） | add-section | `/guides/zed-zone-best-build` | 新增 H2「ZED ZONE Best Traits: Character Creation Picks」：区分角色创建 traits 与技能树；12 行正向 trait 表（Sturdy / Nimble Stride / Pack Mule / Backpacker / Adrenaline / Good Looking / Chatty / Animal Affinity / Toxin Resistant / Fast reader / Deep reading / Military Background / 武器精通，含点数与效果）+ 8 行负向 trait 表（Vegetarian / Bad Back / Panic attack / Fragile bones / Ugly / Clumsy / Taciturn / Slow reader）；新增官方 1.0.21 补丁来源 + 2 条社区 trait 数据来源（wikily.gg 1.0.23 / zed-zone.wiki 1.0.20） | 两张 ≥5 行数据表（12 行 + 8 行） |
+
+## 跳过（本轮复核后新增 14 组，已写进 `skips.json`）
+
+- queensdomainwiki：silver etched skull / silver skull rewards 系列 14 行（`silver-skulls-and-mementos` 专页已覆盖 69 个银骷髅，targetPage 误匹配）、good ending（`endings-and-achievements` 已覆盖四个结局）
+- gotownwiki：gogo town / map / layout / coop 7 行（品牌词或已有专页 `best-layout-guide` / `coop-multiplayer-guide`，target 误判 photo-mode-guide）
+- moonlightpeakswiki：dating / romance / marriage candidates（`romance-guide` 专页）、romance tier list / quests list / main quests（`romance-guide` / `quests-guide` 专页）、glückspulver / glücksstaub（德语 Luck Dust，已在 farm-animals-guide / advanced-guide / potions-guide / gift-guide 覆盖，不新开英文页）
+- tapetotapewiki：tips and tricks（`talents-tier-list` 已有精确 H2）、benchwarmers / crit chance / benchwarmer boost（`achievements-guide` 已有 H2 + 8 行 Benchwarmer 任务表，含 Ricky Kirby 100% Crit 解法；未查到独立「benchwarmer boost」机制）、6 条现实胶带词义碰撞噪音
+- bigwalkwiki：wikipedia（导航意图）、2 人/多人系列 12 行 + ticket to ride 噪音（`multiplayer-coop-guide` / `faq` / `join-code-guide` 已覆盖）、push to talk（`controls-guide` 已有精确 H3）
+- zedzonewiki：zone by zip code（现实邮编查询噪音）
+
+## 验证证据
+
+- `node scripts/lint-guides.mjs <site> --changed`：3 站 0 ERROR（queensdomain 3 篇 length WARN；moonlightpeak gift-guide 1 篇 length WARN；zedzone best-build 1 篇 h1+length WARN，均为既有 site 风格/长度提示）
+- `node scripts/seo-check.mjs --site <site> --live --report logs/seo-fix-<site>.md`：3 站 exit 0，ERROR 0（queensdomain WARN 13 / moonlightpeaks WARN 58 / zedzone WARN 12，均为既有 canonical/长度/内链/词数 WARN）
+- `node scripts/check-ad-slots.mjs <site> --live`：3 站 exit 0
+- 构建：3 站 `pnpm build` 成功（moonlightpeakswiki / zedzonewiki 本轮先 `pnpm install`，store 秒级链接；queensdomainwiki 已有 node_modules 直接 build）
+- 部署：3 站 `NODE_OPTIONS="--require=/tmp/vercel-dns-patch.cjs" ./deploy-wiki-site.sh <site>` exit 0，写入 `logs/deploy-log.jsonl`（commit 21c0bcc5）
+- 线上复验（`dig @1.1.1.1` → 216.198.79.3，`curl --resolve`）：
+  - queensdomain `/guides/tower-of-knowledge-walkthrough` HTTP 200、H1=1、命中「Stuck in the Tower of Knowledge」×4；`/guides/endings-and-achievements` 200、H1=1、命中「Queen's Domain Platinum Roadmap」×3；`/guides/all-bosses` 200、H1=1、命中「Final Boss and Skeleton Bosses」×4
+  - moonlightpeaks `/guides/gift-guide` HTTP 200、H1=1、命中「More Residents: Saga, Brook, Pumpkin Head」×4
+  - zedzone `/guides/zed-zone-best-build` HTTP 200、H1=1、命中「ZED ZONE Best Traits」×4
+  - 3 站 sitemap 均含对应 slug（本轮无新增 URL、无新图，无 301 需求）
+
+## 剩余队列
+
+队列共 226 条（未删行）；5 个页面级事项覆盖 68 条，14 组跳过（约 50 余行）已记入 `skips.json`，其余中低分条目保留在队列，留待下轮继续。
+
+## 备注
+
+- 本轮只处理高分行（≥score 30 且能核实或明确跳过的），未为低分 autocomplete 硬写；nivalisnights / fallentear / tearsofmetal / neonabyss2 / gonefishing / expeditionssamurai 本轮未产出（最高分 ≤45 且多为新页或未核实词），留队列。
+- 新来源均写进各页 frontmatter `sources`（含 URL + 访问日期 + 关键事实），社区冲突按站内惯例显式标注而非择一当定论。
+- 未改 `lib/seo-config.ts` / `lib/adsterra-zones.ts`，未新建站点；仓库里既有 untracked 的 `logs/deploy-batch-2026-11-28/aviassemblywiki.log` 未触碰。

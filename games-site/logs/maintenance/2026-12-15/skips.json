@@ -211,6 +211,104 @@
       "query": "best character 系列 (2 行：23,120)",
       "score": 52,
       "reason": "meta：tier-list-guide 与 all-characters-guide 已覆盖。"
+    },
+    {
+      "site": "queensdomainwiki",
+      "query": "strange silver etched skull 系列（strange silver etched skull queens domain 70 / silver etched skulls queens domain 61 / queens domain strange silver etched skull 46 / queen's domain strange silver etched skull 23 / queens domain silver etched skulls 21 / queen's domain silver etched skulls 14 / queens domain silver skull rewards 23 / silver skull rewards queens domain 18 / queens domain silver skull rewards 15 / queens domain under tower of knowledge 28 / queens domain temple of knowledge 26 / queen's domain areas 16 / temple of knowledge queens domain 15 / queens domain tower of knowledge dungeon 13）",
+      "score": 70,
+      "reason": "meta：/guides/silver-skulls-and-mementos 是 69 个 Strange Silver Etched Skulls 的专页（含 Tower of Knowledge 区域表与奖励表），队列 targetPage 判到 endings-and-achievements / all-bosses 是误匹配；已有专页不重复写。",
+      "round": 3
+    },
+    {
+      "site": "queensdomainwiki",
+      "query": "queens domain good ending",
+      "score": 47,
+      "reason": "meta：/guides/endings-and-achievements 已覆盖四个结局条件（含 Ending 2 A Kingdom Free From Darkness 与真结局 Ending 4）；deimpo-mausoleum-walkthrough 是误匹配。",
+      "round": 3
+    },
+    {
+      "site": "gotownwiki",
+      "query": "gogo town / gogotown / gogo town map / gogo town map size / gogo town map ideas / gogo town best layout / gogo town farm layout / gogo town coop（7 行，score 87–20）",
+      "score": 87,
+      "reason": "品牌/导航词与误匹配：gogo town 是游戏名本身，首页与各攻略页均出现；地图/布局有 /guides/best-layout-guide，co-op 有 /guides/coop-multiplayer-guide；队列 targetPage 判到 photo-mode-guide 是 token 匹配错误，不往截图页硬塞。",
+      "round": 3
+    },
+    {
+      "site": "moonlightpeakswiki",
+      "query": "moonlight peaks dating / dating moonlight peaks / moonlight peaks dating multiple characters / can you date multiple people in moonlight peaks / moonlight peaks romance options / moonlight peaks marriage candidates",
+      "score": 81,
+      "reason": "meta：/guides/romance-guide 是完整恋爱专页（24 名可攻略角色、2/4/8 心阈值、Dates、同时约会无嫉妒、求婚与婚姻）；advanced-guide 也已有 Dating Without Jealousy 节；队列 targetPage 判到 advanced-guide 是误匹配。",
+      "round": 3
+    },
+    {
+      "site": "moonlightpeakswiki",
+      "query": "moonlight peaks glückspulver / moonlight peaks glücksstaub",
+      "score": 50,
+      "reason": "德语别名 = Luck Dust（Glücksstaub/Glückspulver）：/guides/farm-animals-guide、advanced-guide、potions-guide、gift-guide 已多处覆盖该物品（Rabbicula 产出、Love Potion 配方、礼物用途）；不为翻译别名新开英文页。",
+      "round": 3
+    },
+    {
+      "site": "moonlightpeakswiki",
+      "query": "moonlight peaks romance tier list / moonlight peaks quests list / moonlight peaks main story quests / moonlight peaks main quests",
+      "score": 45,
+      "reason": "meta：romance-guide 已列全部 24 名可攻略角色与家庭；quests-guide 为任务专页；队列 targetPage 判到 advanced-guide / characters-guide 是误匹配。",
+      "round": 3
+    },
+    {
+      "site": "tapetotapewiki",
+      "query": "tape to tape tips and tricks",
+      "score": 70,
+      "reason": "meta：/guides/talents-tier-list 已有精确 H2「Tape to Tape Tips and Tricks」+ 7 条动作化建议与情境表；队列 coverage=heading 只因规则要求 exact token 复查，不重复补节。",
+      "round": 3
+    },
+    {
+      "site": "tapetotapewiki",
+      "query": "tape to tape benchwarmers / tape to tape crit chance / tape to tape benchwarmer boost",
+      "score": 64,
+      "reason": "meta：/guides/achievements-guide 已有 H2「Benchwarmer quests and achievements」+ 8 行 Benchwarmer 任务表（含 Ricky Kirby 100% Crit Chance 的 Stix + Glass Cannon + Game Seven Glasses 解法）；unlock-guide / squads-guide 也覆盖 Benchwarmer 机制；检索未见独立叫「benchwarmer boost / bench bonus」的机制。",
+      "round": 3
+    },
+    {
+      "site": "tapetotapewiki",
+      "query": "how to make tape without tape / how to tape kinesiology tape / how to do tape binding / what is the best tape for tape in extensions / how to put tape in tape cutter / how to do tape transfer",
+      "score": 45,
+      "reason": "词义碰撞噪音：都是现实世界胶带/美发/运动贴布查询，与 Tape to Tape 游戏无关，不写。",
+      "round": 3
+    },
+    {
+      "site": "bigwalkwiki",
+      "query": "big walk wikipedia",
+      "score": 53,
+      "reason": "导航/站外意图：玩家在找 Wikipedia 词条，不是游戏机制；站内无对应内容可写，也不建聚合页。",
+      "round": 3
+    },
+    {
+      "site": "bigwalkwiki",
+      "query": "can you play big walk with 2 people / is big walk good with 2 people / can you play big walk with 2 players split screen / local / on the same console / can you complete big walk with 2 players / big walk 2 players walkthrough / big walk 2 players worth it / can you play the big walk with 2 people / big walk couch coop / how many people do you need to play big walk / big walk with 2 people / can you play long walk with two people",
+      "score": 47,
+      "reason": "meta：/guides/multiplayer-coop-guide 为多人专页（Player Count: 2–12 Players、2 人专属段落、crossplay、邀请）；/guides/faq 与 join-code-guide 也回答；队列 targetPage 判到 beginner-guide 是误匹配。",
+      "round": 3
+    },
+    {
+      "site": "bigwalkwiki",
+      "query": "can you play ticket to ride with 2 players",
+      "score": 40,
+      "reason": "不同游戏词（Ticket to Ride）的噪音查询，与 Big Walk 无关。",
+      "round": 3
+    },
+    {
+      "site": "bigwalkwiki",
+      "query": "big walk push to talk button",
+      "score": 39,
+      "reason": "meta：/guides/controls-guide 已有 H3「What Is the Push-to-Talk Button in Big Walk?」+ 各平台按键表，keywords 已含该词。",
+      "round": 3
+    },
+    {
+      "site": "zedzonewiki",
+      "query": "zone by zip code",
+      "score": 40,
+      "reason": "噪音：现实世界邮编查询，与 ZED ZONE 无关。",
+      "round": 3
     }
   ],
   "leftInQueue": {
@@ -223,5 +321,17 @@
   "round2": {
     "processedAt": "2026-12-15T02:20:00+0800",
     "note": "02:10 轮队列（150 条）复核后新增的已覆盖跳过组；未列出的低分条目保留在队列，未判跳过。"
+  },
+  "round3": {
+    "processedAt": "2026-12-15T03:30:00+0800",
+    "queueGeneratedAt": "2026-12-14T19:12:25.608Z",
+    "note": "03:10 轮队列（226 条，12 站）复核后新增的跳过组；未列出的中低分条目保留在队列，未判跳过。",
+    "coveredRows": 68,
+    "workItems": 5,
+    "leftInQueue": {
+      "rowsTotal": 226,
+      "rowsCoveredByWorkItems": 68,
+      "rowsRemaining": 158
+    }
   }
 }
