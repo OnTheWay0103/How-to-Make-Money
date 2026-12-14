@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-14",
+  "rows": [
+    {
+      "site": "hooplandwiki",
+      "types": ["新建站"],
+      "guides": [
+        "beginner-guide",
+        "custom-league-guide",
+        "career-mode-guide",
+        "franchise-mode-guide",
+        "campus-mode-guide",
+        "commissioner-mode-guide",
+        "best-builds-guide",
+        "shooting-defense-guide"
+      ],
+      "qa": "PASS",
+      "url": "https://hooplandwiki.vercel.app/guides/beginner-guide",
+      "verify": "200",
+      "commit": "1afe1a35",
+      "words": 10391
+    },
+    {
+      "site": "shiftatmidnightwiki",
+      "types": ["扩充"],
+      "guides": ["anomaly-lens-guide"],
+      "qa": "PASS",
+      "url": "https://shiftatmidnightwiki.vercel.app/guides/anomaly-lens-guide",
+      "verify": "200",
+      "commit": "edc83407",
+      "words": 1402
+    },
+    {
+      "site": "godzillameleewiki",
+      "types": ["扩充"],
+      "guides": ["sightings-guide"],
+      "qa": "PASS",
+      "url": "https://godzillameleewiki.vercel.app/guides/sightings-guide",
+      "verify": "200",
+      "commit": "edc83407",
+      "words": 1500
+    }
+  ]
+}
