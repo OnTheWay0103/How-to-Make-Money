@@ -216,31 +216,46 @@ set +e  # 暂时关闭 errexit，手动捕获退出码
 # 硬上限（2026-11-23 加）：默认 4 小时。典型一轮 2-3 小时，超时多半是卡在网络或死循环上；
 # 继续挂着只会把锁占住、把下一轮拖掉 —— 11-22 那轮就是这样占了 28 小时，吃掉 11-22 21:00 和 11-23 04:00。
 ROUND_TIMEOUT_SEC="${ROUND_TIMEOUT_SEC:-14400}"
-TIMEOUT_FLAG="$(mktemp)"
-claude -p "$CLAUDE_PROMPT" \
-    --permission-mode bypassPermissions \
-    --output-format text \
-    > "$TMP_OUT" 2>&1 &
-CLAUDE_PID=$!
-(
-    sleep "$ROUND_TIMEOUT_SEC"
-    if kill -0 "$CLAUDE_PID" 2>/dev/null; then
-        : > "$TIMEOUT_FLAG"
-        kill -TERM "$CLAUDE_PID" 2>/dev/null
-        sleep 30
-        kill -KILL "$CLAUDE_PID" 2>/dev/null
+# 2026-12-14：DeepSeek 兼容层会拒绝客户端发的 `tool_definition` 内容块（422），
+# 关掉 deferred tool resume 可减少该块出现；仍失败时自动重试最多 3 次。
+export CLAUDE_CODE_DISABLE_DEFERRED_TOOL_RESUME=1
+CLAUDE_ATTEMPTS="${CLAUDE_ATTEMPTS:-3}"
+EXIT_CODE=1
+for CLAUDE_ATTEMPT in $(seq 1 "$CLAUDE_ATTEMPTS"); do
+    TIMEOUT_FLAG="$(mktemp)"
+    claude -p "$CLAUDE_PROMPT" \
+        --permission-mode bypassPermissions \
+        --output-format text \
+        > "$TMP_OUT" 2>&1 &
+    CLAUDE_PID=$!
+    (
+        sleep "$ROUND_TIMEOUT_SEC"
+        if kill -0 "$CLAUDE_PID" 2>/dev/null; then
+            : > "$TIMEOUT_FLAG"
+            kill -TERM "$CLAUDE_PID" 2>/dev/null
+            sleep 30
+            kill -KILL "$CLAUDE_PID" 2>/dev/null
+        fi
+    ) &
+    WATCHDOG_PID=$!
+    wait "$CLAUDE_PID"
+    EXIT_CODE=$?
+    kill "$WATCHDOG_PID" 2>/dev/null
+    if [ -s "$TIMEOUT_FLAG" ]; then
+        log "⏱ 本轮超过 ${ROUND_TIMEOUT_SEC}s 硬上限，已终止 Agent，退出码改判 124"
+        EXIT_CODE=124
     fi
-) &
-WATCHDOG_PID=$!
-wait "$CLAUDE_PID"
-EXIT_CODE=$?
-kill "$WATCHDOG_PID" 2>/dev/null
-if [ -s "$TIMEOUT_FLAG" ]; then
-    log "⏱ 本轮超过 ${ROUND_TIMEOUT_SEC}s 硬上限，已终止 Agent，退出码改判 124"
-    EXIT_CODE=124
-fi
-rm -f "$TIMEOUT_FLAG"
-set -e  # 恢复 errexit
+    rm -f "$TIMEOUT_FLAG"
+    set -e  # 恢复 errexit
+    if [ "$EXIT_CODE" -ne 0 ] && grep -q "unknown variant \`tool_definition\`" "$TMP_OUT" 2>/dev/null; then
+        log "⚠️ 第 $CLAUDE_ATTEMPT/$CLAUDE_ATTEMPTS 次尝试命中 tool_definition 422"
+        if [ "$CLAUDE_ATTEMPT" -lt "$CLAUDE_ATTEMPTS" ]; then
+            sleep 20
+            continue
+        fi
+    fi
+    break
+done
 
 # 输出到日志
 cat "$TMP_OUT" | tee -a "$LOG_FILE"

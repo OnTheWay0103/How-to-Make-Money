@@ -166,12 +166,27 @@ if [[ "$MAINTENANCE_WRITE" == "1" ]]; then
     else
         log "运行补页 Agent（最多 5 条，需非文字元素）..."
         export CLAUDE_CODE_PRINT_BG_WAIT_CEILING_MS=0
-        set +e
-        claude -p "$(cat docs/维护补页-Prompt.md)" \
-            --permission-mode bypassPermissions \
-            --output-format text >>"$LOG_FILE" 2>&1
-        WRITE_RC=$?
-        set -e
+        # 2026-12-14：DeepSeek 兼容层会拒绝 `tool_definition` 内容块（422）；
+        # 关掉 deferred tool resume + 自动重试最多 3 次。
+        export CLAUDE_CODE_DISABLE_DEFERRED_TOOL_RESUME=1
+        WRITE_RC=1
+        for ATTEMPT in 1 2 3; do
+            OUT_TMP="$(mktemp)"
+            set +e
+            claude -p "$(cat docs/维护补页-Prompt.md)" \
+                --permission-mode bypassPermissions \
+                --output-format text >"$OUT_TMP" 2>&1
+            WRITE_RC=$?
+            set -e
+            cat "$OUT_TMP" >>"$LOG_FILE"
+            if [ "$WRITE_RC" -ne 0 ] && grep -q "unknown variant \`tool_definition\`" "$OUT_TMP" 2>/dev/null; then
+                log "⚠️ 第 $ATTEMPT/3 次补页尝试命中 tool_definition 422"
+                rm -f "$OUT_TMP"
+                if [ "$ATTEMPT" -lt 3 ]; then sleep 20; continue; fi
+            fi
+            rm -f "$OUT_TMP"
+            break
+        done
         log "补页 Agent 退出码：$WRITE_RC"
     fi
 fi
