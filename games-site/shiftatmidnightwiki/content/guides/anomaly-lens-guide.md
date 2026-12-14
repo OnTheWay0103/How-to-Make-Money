@@ -87,7 +87,7 @@ Two comparisons cause most of the confusion:
 5. **Look through the Lens on anyone who passed everything else.** Do it before the final call, while the customer is still at the counter.
 6. **Confirm before you execute.** Community guides disagree on whether checkout-then-execute counts as a miss. This site's [Serve Doppelgangers guide](/guides/serve-doppelgangers-money-guide) covers the money trade-off; on a normal night, confirm first and decide second.
 
-In co-op, the person who scanned should say the result out loud before anyone shoots. "Nothing on the lens" is information, not a green light.
+In co-op, the person who scanned should say the result out loud before anyone shoots. "Nothing on the lens" is information, not a green light. For how the lens fits into each night's full order of checks, see the [Story Walkthrough](/guides/story-walkthrough).
 
 ## Which Customers the Lens Exposes
 

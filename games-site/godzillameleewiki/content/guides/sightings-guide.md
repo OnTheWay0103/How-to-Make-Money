@@ -87,7 +87,7 @@ Most players lose coins because they play Adventure like a fighting game and rus
 4. **Pick up at least one coin per stage.** The community wiki's own farming advice is to bank a minimum of one coin before finishing each stage, so a full playthrough is never a zero.
 5. **Do not farm coins in Gauntlet or Challenge.** Those modes will not pay you for the time.
 
-If you also want the monster-unlock side of Adventure to keep moving, play it with a starter you are leveling anyway, so the same runs feed Character XP, Research Points and coins at once. The [beginner guide](/guides/beginner-guide) explains which starter makes Adventure smoothest.
+If you also want the monster-unlock side of Adventure to keep moving, play it with a starter you are leveling anyway, so the same runs feed Character XP, Research Points and coins at once. The [beginner guide](/guides/beginner-guide) explains which starter makes Adventure smoothest, and the [Controls guide](/guides/controls-guide) lists every smash and throw input.
 
 ## Which Sightings Come From Stages and Challenges?
 
