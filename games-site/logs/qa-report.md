@@ -146,3 +146,53 @@
 1. **Adsterra 两 zone 空**：`check-ad-slots lyssawiki --live` 仅报 `zone global/SocialBar 无广告 ID` / `zone guide/NativeBanner 无广告 ID`；渲染接线正确（layout global + PageAdBanner + GuideLayout inline 均无结构问题）。唯一入口是飞书「站点台账(人工)2026-12」两列，20:00 回填脚本注入后重跑即可；本轮未手改 `adsterra-zones.ts`。
 2. **静态页 title/description 长度与 canonical**：属 2026-10-29 已决定不处理的 WARN；首页 description 169 字符来自 `new-site.mjs` 自动生成，`lib/seo-config.ts` 不手改。
 3. **GSC 属性**：验证文件已在位，属性需按其流程建立后由 `gsc-submit-sitemaps.mjs` 自动提交。
+
+---
+
+## QA Report — 2026-12-14 — godzillameleewiki（扩充，EXPAND-GODZILLA-2026-12-14）
+
+**结论：PASS（无 🔴 阻断；仅 🟡 已知延迟 WARN）**
+
+- **范围**：`godzillameleewiki/content/guides/sightings-guide.md` 共 1 篇（新增，补 GSC 缺口词 `godzilla destroy all monsters melee remastered sightings`）。现有 8 篇均未覆盖 Sightings/Gallery Coins，新页不与其它页抢同意图（unlock-guide 只在「Stages and Gallery Share the Same Currency」一节顺带提过，FAQ 只一句带过）。
+- **选题依据**：`keyword-results/godzillamelee-gsc-gaps.md` 里 `sightings` 曝光 22 / CTR 9.09% / 平均排名 5.0，站内三级都没专门页；玩家反馈（Steam 讨论区 "Need help finding a specific sighting"）确认这是真实高频困惑点，非臆造需求。
+- **虚构检测（逐一可追溯，未编造）**：
+  - Gallery Coins / G-Force Coins = Adventure/Classic 中藏在可破坏建筑里的蓝色盾形拾取物，每关 1–3 枚，打碎建筑出现；Gauntlet/Challenge 不掉币；研究树末端是 Toho 标志的 Gallery 收藏条目 —— 来自 godzillamelee.wiki（社区 wiki）。
+  - "Gallery Coins unlock Gallery items, not monsters" + "Smash a few buildings before finishing a stage" —— tposegaming（2026-11-08）。
+  - Mechagodzilla sighting 绑定 Challenge Mode 通关、OP 通关 6 次仍不出现、疑为 bug、游戏无追踪器、"改成 3 或 4 怪兽" 试试、检每栋建筑 —— 来自 Steam 官方讨论区原帖（第一手玩家）。
+  - 官方 Atari 新闻稿**不描述** Gallery/Coin/Sighting 系统 —— 页面已显式写明「collection mechanics 来自社区文档，非官方」，未把社区描述冒充官方。
+  - 来源分歧（部分画廊条目用 Research Points vs 蓝盾拾取）已作为「诚实的 caveat」写进正文，未二选一当唯一事实；无 `[Unconfirmed]` 之外的无依据精确数值。
+- **格式**：正文 1,500 词（区间 800–1500 内，≥1200 达标）；title 56 字符、description 157 字符；渲染 H1 = 1（正文以 H2 起，GuideLayout 用 frontmatter.title 出唯一 H1）；首段约 50 词直答；`related` 块状数组（5 项均存在）；`sources` 4 条 = 1 Official（Atari 新闻稿）+ 3 Community（Steam 讨论区 / godzillamelee.wiki / tposegaming）；非文字元素 = 两张数据表，其中「模式 × 是否掉币」表 7 数据行（含表头 8 行），满足 ≥5 行。
+- **模板残留**：其他游戏名 / placeholder / TODO / TBD / ca-pub 均 none。
+- **基建**：Vercel CLI 本轮遇 `fetch failed`（本机到 api.vercel.com 创建部署后轮询失败，已知问题）→ 按 runbook 用 `--no-wait` 创建 + `vercel inspect` 轮询至 `● Ready`；生产 alias `godzillameleewiki.vercel.app` 已指向本次部署 `dpl_EjyYEcvGJPanh1rb5yBAGAAR6JbS`。
+  - 线上 `GET /guides/sightings-guide` = **HTTP 200**，线上 H1 = 1，title 正确，正文小节命中，sitemap 含该 URL。
+  - `seo-check --site godzillameleewiki --live` = **exit 0**（ERROR 0 / WARN 9，均为既有 canonical / 静态页 title·description 长度项，按 2026-10-29 不处理）。
+  - `check-ad-slots godzillameleewiki --live` = **exit 0**（1 站通过 1，失败 0）。
+
+**🟡 警告（不阻断，均为既有项）**
+
+1. canonical 仅攻略页生成、静态页无 canonical（`S-CANONICAL-STATIC` / `L-CANONICAL`），2026-10-29 决定暂不处理。
+2. 静态页与存量页 title/description 长度（`/guides`、`/tier-list`、`all-characters-guide`）属既有 WARN，本页 title 56 / desc 157 不触发。
+3. 手工 `--no-wait` 部署已补写 `logs/deploy-log.jsonl` 一行 `status:"ok"`，与两次脚本失败留下的 `fail` 行并存（真实记录了本轮 CLI 故障与绕行）。
+
+---
+
+# QA Report — 2026-12-14 — EXPAND-SHIFT（shiftatmidnightwiki 扩充 `anomaly-lens-guide`）
+
+**结论：PASS（无 🔴 阻断，附 🟡 警告）**
+
+- **模式/范围**：quick；1 站 1 篇新增 guide（`shiftatmidnightwiki/content/guides/anomaly-lens-guide.md`）。
+- **选题依据**：Shift At Midnight 的核心循环是筛查 doppelganger，玩家评测/讨论反复围绕「怎么识破」；站内 76 篇中 `Anomaly Lens` 仅以零散引用出现在 6 篇（`new-customers-guide`、`speedrun-guide` 等），无专属页面。`ls content/guides` 与新增 slug 比对确认 `anomaly-lens-guide` 未被占用；主题为「工具机制深挖」，与 `doppelganger-guide`（识别流程）、`all-doppelgangers-list`（名单）、`emotion-scanner-missing-guide`（EmotiScope 缺失 Bug）意图不同，不构成自噬。
+- **来源面**：`sources` 7 条 = Official 2（Steam 商店页、Steam News API 公告流）+ Community 4（ShiftAtMidnightDB Anomaly Lens 条目、shiftatmidnight.wiki emotion detector / tips、TPose Gaming 名单）+ Editorial 1。满足「≥2 独立来源且 ≥1 官方」。
+- **事实核验**：Lens 描述逐字来自 ShiftAtMidnightDB（“Look through the Anomaly Lens for abnormalities in a customer's appearance…”）；Lens-only 客户（Ren Takahashi、Wade Callahan、Aria Romero、Evan Walker、Vivien Marrow、Yasmin Carvalho、Kevin Larson、Diana Volkov）均来自 TPose/shiftatmidnight.wiki，与站内 `new-customers-guide` 的 Ren/Wade 条目不冲突；Amelia Kramer「不可见」、Diana Volkov「Norbert 伪装」两处反例保留并标注 [Community]。
+- **诚实标注**：解锁班次、价格、解锁条件、射程/电量/冷却、是否对司机生效均无官方或社区定论 → 页面写 `[Unconfirmed]` 或「not documented」，未编造具体数值。官方公告「未提及 Lens」限定为「本轮检查的最新 feed」，未扩大成全量断言。
+- **格式**：title 53 字符、description 157 字符、首段 53 词、H1=1、H2=9、正文 1,399 词；`related` 块状数组 5 条（slug 全部存在）、`sources` 块状数组 7 条；非文字元素 = 2 张表（工具对比 6 行、客户 Lens 表现 9 行）。
+- **Residue**：`check-site-residue` exit 0；新文件 grep 他站游戏名 / TODO / FIXME / lorem / TBD / 中文标记均为 none。
+- **基建**：`deploy-wiki-site.sh` 首次 `vercel deploy` 报 `fetch failed`，重试一次成功（build 与本地 SEO 均 exit 0）；线上 `GET /guides/anomaly-lens-guide` **HTTP 200**，`<title>` 与本页一致、H1=1、含「Which Customers the Lens Exposes」「Diana Volkov」与修订后的来源句，canonical 指向自身，sitemap 含该 URL；`seo-check --site --live` **exit 0（ERROR 0 / WARN 83）**；`check-ad-slots --live` **exit 0（1 站通过 1，失败 0）**；攻略页实际广告容器 1 个（RSC payload 中的转义副本不计）。
+
+**🟡 警告（不阻断）**
+
+1. Lens 的精确解锁夜、价格与获取方式无任何来源可证；页面只写「later nights」并明确 not documented，后续若有官方/实测数据应回填。
+2. 「Lens 对司机无效」只能证明社区司机清单不使用 Lens，不能证明工具在车窗外失效；页面将该点标为 `[Unconfirmed]`，未写成确定事实。
+3. `vercel inspect` 3 次取不到生产 alias，按内容级验证判定部署成功（title/正文/H1/sitemap 均命中），未把「未知」写成「已验证」。
+4. 站内既有 WARN（存量页 title/description 长度、canonical 静态页缺口）未新增、未处理，按 2026-10-29 口径保留。
+5. 本页未提交 git（按派单要求由主 Agent 统一提交）。
