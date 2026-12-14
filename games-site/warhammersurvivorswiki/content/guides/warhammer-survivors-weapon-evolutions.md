@@ -2,8 +2,8 @@
 title: "Warhammer Survivors Weapon Evolutions: Formula List"
 description: "Warhammer Survivors weapon evolutions explained: the three-step trigger, verified 40K and Age of Sigmar formulas, universal recipes, and follower evolutions."
 category: "boss-or-mechanic"
-version: "1.0"
-updated: "2026-11-11"
+version: "1.1"
+updated: "2026-12-15"
 date: "2026-11-11"
 keywords:
   - "warhammer survivors weapon evolutions"
@@ -11,6 +11,10 @@ keywords:
   - "warhammer survivors evolution guide"
   - "warhammer survivors weapon evolution"
   - "warhammer survivors how to evolve weapons"
+  - "warhammer survivors weapon tier list"
+  - "warhammer survivors evolutions tier list"
+  - "warhammer survivors 40k weapon tier list"
+  - "warhammer survivors best weapons"
 related:
   - warhammer-survivors-beginner-guide
   - warhammer-survivors-followers-squad
@@ -47,6 +51,21 @@ sources:
     url: "https://gamingally.net/warhammer-survivors-how-to-get-5-followers/"
     date: "2026-11-11 (accessed)"
     text: "Community guide (https://gamingally.net/warhammer-survivors-how-to-get-5-followers/, accessed 2026-11-11): the Figure Case unlock, earned by assembling five followers, is a prerequisite for the Battle Cannon evolution; Battle Cannon, Ardent Blade, Power Klaw and Mechanical Bite always bring an operator."
+  - tier: "Community"
+    title: "isgame.org — Warhammer Survivors Tier List: Best Weapons & Mechanics"
+    url: "https://warhammersurvivors.isgame.org/tier-list/"
+    date: "2026-11-17 (updated); 2026-12-15 (accessed)"
+    text: "Unofficial fan wiki weapon tier list (https://warhammersurvivors.isgame.org/tier-list/, updated 17 November 2026 for Hotfix v2.1.6, accessed 2026-12-15): S-tier Astartes Chainsword, Tempest Axes, Lasgun (S/A); A/S Boltgun to Heavy Bolter, Whirlwind Battery to Orbital Bombardment, Fidelis to Purgator Mirabilis; A Power Fist to Gauntlets of Ultramar; A/S Stormcharged Warhammer to Ghal Maraz (two-stage evolution). Also flags gift weapons occupying free slots, Bane evolutions being mandatory for Extremis bosses, and shared passives finishing two recipes. Rankings are launch-week drafts."
+  - tier: "Community"
+    title: "Critical Hits — Best coin-farming builds"
+    url: "https://criticalhits.com.br/dicas/warhammer-survivors-melhores-builds-para-farmar-moedas/"
+    date: "2026-11-16 (published); 2026-12-15 (accessed)"
+    text: "Community coin-farming build guide (https://criticalhits.com.br/dicas/warhammer-survivors-melhores-builds-para-farmar-moedas/, published 16 November 2026, accessed 2026-12-15): names strong weapon bases by phase — Boltgun, Flamer, Lasgun, Nuln Oil and D6 Dice for an early 40K build; Nebulous Sea-Fog, Boltstorm Pistol and Brace of Pistols for early Age of Sigmar; Storm Eagle Rocket is strong but destroys chests and skulls below level 5; Bandolier reaches 35% fire rate at max level; Golden Demon directly raises gold from chests and collected items."
+  - tier: "Community"
+    title: "LagoFast — Warhammer Survivors Best Builds, Weapons, and Characters Guide"
+    url: "https://www.lagofast.com/en/blog/warhammer-survivors-best-builds-weapons/"
+    date: "2026-11-12 (updated); 2026-12-15 (accessed)"
+    text: "Community role guide (https://www.lagofast.com/en/blog/warhammer-survivors-best-builds-weapons/, last updated 12 November 2026, accessed 2026-12-15): names Chainsword, Boltgun, Lasgun, Tempest Axes, Nebulous Sea-Fog, Fusil-Cannon and Boltstorm Pistol as strong weapon foundations, and advises covering close defence, screen coverage, crowd control and boss damage rather than taking the highest listed damage weapon."
   - tier: "Editorial"
     text: "Every recipe below is a community table, not an Auroch Digital publication. We list only formulas that were readable in the cited sources and mark the rest as unconfirmed instead of filling in plausible pairs."
 ---
@@ -150,6 +169,29 @@ Community reporting names three weapons that could not evolve in the demo: **Pow
 The Power Fist case resolved after the demo — its live evolution is reported to exist. D6 Dice and Greatblade are `[Unconfirmed]` in the released game. They may have gained evolutions, or they may be intentionally terminal weapons. No source we checked says either way.
 
 If you are playing the demo specifically to test evolutions, do not conclude that a weapon is evolution-less just because the demo refused it. The demo predates the release build.
+
+## Warhammer Survivors Weapon Tier List (Community)
+
+Weapons are ranked separately from characters. The community ranking below follows isgame.org's launch-week list (updated 17 November 2026 for Hotfix v2.1.6), cross-checked against Critical Hits' 16 November build guide and LagoFast's 12 November role guide. Auroch has not published weapon damage values, so the tiers reflect clear speed, evolution payoff and synergy in the launch build rather than datamined numbers — treat them as a draft until patches settle.
+
+| Weapon | Community tier | Evolution + paired passive | Why it ranks here |
+|---|---|---|---|
+| Astartes Chainsword | S | Eviscerator Chainsword + Tape Measure | Most forgiving crowd clear; free starting weapon on Malum Caedo |
+| Tempest Axes | S | Whirlwind Axes + Sabaton | Persistent arc coverage while moving; free on Neave Blacktalon |
+| Lasgun | S/A | Meltagun + Gauntlet | Squad growth scales across the run; strong ranged base that auto-targets the nearest enemy |
+| Boltgun | A/S | Heavy Bolter + Dice Cube | Simple ranged base with reliable sustained fire |
+| Whirlwind Battery | A/S | Orbital Bombardment + Liquid Green Stuff | Screen-wide artillery evolution |
+| Fidelis | A/S | Purgator Mirabilis + Golden Demon | Fast-ramping missile path for Morvenn Vahl |
+| Power Fist | A | Gauntlets of Ultramar + Codex Astartes | Melee burst and champion support; needs Codex Astartes maxed |
+| Stormcharged Warhammer | A/S | Ghal Maraz (two-stage evolution) | Strongest single payoff on the Age of Sigmar side |
+| Nebulous Sea-Fog | A | Aquatic Illusions + Bugman's Tankard | Best crowd control on the Age of Sigmar side |
+| Nuln Oil | A/B | Mordant Earth + Hourglass | Wide area damage and slow; the Oiled debuff pays off with a Burning weapon |
+
+Community lists disagree at the edges. Shield of Faith is rated S as a defensive anchor by some writers and left off others; Rope and Grapnel is A for restraint or mid-tier for low damage; D6 Dice is swingy on its own but rated well for its cross-universe Sustained Fire Dice evolution. Three mechanics matter more than the order:
+
+- **Gift weapons occupy free slots.** Ripper Pistol, Bale Eye, Side Sponsons, Voice of the God-King, Thengavar, Ghost of Rhea and both Ghal Maraz stages do not cost a weapon slot, so a base weapon that evolves into a gift is worth more than its raw damage suggests.
+- **Bane evolutions gate Extremis fights.** If a stage's Extremis boss needs a specific Bane evolution, that recipe is S-tier for that stage regardless of the global list.
+- **Shared passives double up.** Ardcoat, Figure Case and Lightning Bolt each finish two recipes, so the passive behind your chosen evolution is rarely wasted.
 
 ## How to plan a run around evolutions
 

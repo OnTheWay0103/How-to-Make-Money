@@ -2,8 +2,8 @@
 title: "Warhammer Survivors Unlock Guide: Every Character Route"
 description: "How every Warhammer Survivors character unlock works: starters, gold costs, challenge conditions, paint-pot recipes, battlefield rescues, and demo carry-over."
 category: "boss-or-mechanic"
-version: "1.0"
-updated: "2026-11-11"
+version: "1.1"
+updated: "2026-12-15"
 date: "2026-11-11"
 keywords:
   - "warhammer survivors unlocks"
@@ -12,6 +12,9 @@ keywords:
   - "warhammer survivors upgrade guide"
   - "warhammer survivors paint pots"
   - "warhammer survivors rescue characters"
+  - "warhammer survivors gold farm"
+  - "warhammer survivors best way to farm gold"
+  - "warhammer survivors 40k gold farm"
 related:
   - warhammer-survivors-characters
   - warhammer-survivors-beginner-guide
@@ -38,6 +41,11 @@ sources:
     url: "https://gamingally.net/warhammer-survivors-how-to-get-5-followers/"
     date: "2026-11-11 (accessed)"
     text: "Community guide (https://gamingally.net/warhammer-survivors-how-to-get-5-followers/, accessed 2026-11-11): followers enter the upgrade pool after at least five characters are unlocked and each has survived five minutes; assembling a five-follower squad unlocks the Figure Case, which redeploys you on death, adds one revive per upgrade tier, and is a prerequisite for the Battle Cannon evolution."
+  - tier: "Community"
+    title: "Critical Hits — Best coin-farming builds"
+    url: "https://criticalhits.com.br/dicas/warhammer-survivors-melhores-builds-para-farmar-moedas/"
+    date: "2026-11-16 (published); 2026-12-15 (accessed)"
+    text: "Community coin-farming guide (https://criticalhits.com.br/dicas/warhammer-survivors-melhores-builds-para-farmar-moedas/, published 16 November 2026, accessed 2026-12-15): coins are kept even if the run is lost and fund upgrades; farm mini-bosses and chests across both universes; Golden Demon directly raises gold from chests and collected items; Endless War prevents the final boss from appearing and extends runs; unlock Seals and Rerolls through Objectives; gives early/mid/late builds by universe (Amalia Novena early 40K, Neave Blacktalon early AoS, Pask mid 40K, Lorai mid AoS, Balphamus Vaulk late 40K, Celestant-Prime late AoS); Storm Eagle Rocket should reach level 5+ so it stops destroying chests and skulls; Bandolier reaches 35% fire rate at max level. No coins-per-run figures given."
   - tier: "Editorial"
     text: "Unlock order recommendations are ours, based on the sources above. No official unlock table exists, so every cost, condition and map location attributed to the community table should be re-checked after patches."
 ---
@@ -149,6 +157,29 @@ Getting there requires five followers on the field at once. That depends on the 
 No. Auroch Digital's October 2026 blog post states plainly that progress from the previous demo does not carry into the new demo, and that demo progress does not carry into the full game.
 
 That has two consequences. First, anything you unlock in the demo is practice, not progress — do not grind demo challenges expecting them to count later. Second, if you are planning a purchase, use the demo to test characters and weapons, not to pre-build an account. The [demo page](/guides/warhammer-survivors-demo) covers what the current demo contains and how long it has been available.
+
+## Warhammer Survivors Gold Farm: Fastest Coin Builds
+
+Gold is the between-run currency, and it is kept even when a run is lost — so farming is about how much you collect per minute before the run ends. Critical Hits' 16 November 2026 coin-farming guide gives the most concrete route: farm mini-bosses and chests across both universes, take the **Golden Demon** passive (it directly raises gold from chests and collected items), turn on **Endless War** so the final boss never appears, and unlock **Seals** and **Rerolls** through Objectives so you can force the build you want. No source publishes a coins-per-run figure, so treat the builds below as prioritisation, not yield claims.
+
+| Phase | Universe | Character | Weapons | Passives to target | Why it farms |
+|---|---|---|---|---|---|
+| Early | 40K | Sister Superior Amalia Novena (Shield of Faith) | Boltgun, Flamer, Lasgun, Nuln Oil, D6 Dice | Hourglass, Gauntlet, Dice Cube, Bandolier, Glue, Golden Demon | Cheap screen clear and mini-boss burst on Imperial Bastion / Gallowdark |
+| Early | Age of Sigmar | Neave Blacktalon (Tempest Axes) | Nebulous Sea-Fog, Boltstorm Pistol, Brace of Pistols, Nuln Oil, D6 Dice | Sabaton, Gauntlet, Bugman's Tankard, Hourglass, Dice Cube, Golden Demon | Tempest Axes evolution; Sea-Fog keeps enemies off you while you collect |
+| Mid | 40K | Knight-Commander Pask (Battle Cannon) | Boltgun, Storm Eagle Rocket, Power Klaw, Nuln Oil, Lasgun | Hourglass, Gauntlet, Dice Cube, White Dwarf, Figure Case, Golden Demon | Pask's tank runs over mini-bosses in the opening minutes |
+| Mid | Age of Sigmar | Lorai, Child of the Abyss (Nebulous Sea-Fog) | Flintlock Pistols, Boltstorm Pistol, Cyclon Sword, Fyrestorm Greataxe, Fusil-Cannon | Bugman's Tankard, Ardcoat, Dice Cube, Kragg Blackhammer's Master Rune, Magnet, Golden Demon | Flintlock crowd control plus the Fyrestorm Greataxe → Zangrom-Thaz evolution |
+| Late | 40K | Balphamus Vaulk (Emperor's Wrath) | Frag Grenade, Storm Eagle Rocket, Nuln Oil, Boltgun, Power Klaw | Magnet, White Dwarf, Hourglass, Bandolier, Dice Cube, Golden Demon | Starts with evolved Emperor's Wrath; pick the Galaxy tarot and scale with Magnet |
+| Late | Age of Sigmar | Celestant-Prime, Hammer of Sigmar (Ghal Maraz) | Blade of the High Heavens, Flintlock Pistols, Fyrestorm Greataxe, Twin-Tailed Cat, Cyclone Sword | Ardcoat, Gauntlet, Kragg Blackhammer's Master Rune, Figure Case, Magnet, Golden Demon | Ghal Maraz clears mini-bosses and hordes; Cursed Skies ignores terrain |
+
+Five build notes that change the gold rate more than the character choice:
+
+1. **Protect your chests.** Storm Eagle Rocket wipes the screen at low levels but can also destroy chests and skulls — get it to level 5 or higher quickly, and reroll if it does not appear.
+2. **Golden Demon costs a passive slot.** It can block an evolution unless the weapon needs no passive or evolves with Golden Demon itself. Plan around that before you commit.
+3. **Push Bandolier if you take it.** It raises all weapon fire rate and reaches 35% at max level.
+4. **Use Seals and Rerolls.** They are unlocked through Objectives and make target builds much easier to assemble, which means more time with an upgraded weapon and earlier mini-boss kills.
+5. **Endless War is the farm toggle.** It removes the final boss from the run, so you trade finale clears and their one-off rewards for a longer coin stream.
+
+For the permanent-upgrade side of the same currency — Figure Case, the two gold characters and the unlock order — see the sections above. If you do not yet have the characters a build needs, the [characters page](/guides/warhammer-survivors-characters) lists the verifiable roster and the [beginner guide](/guides/warhammer-survivors-beginner-guide) covers the first runs that earn the starting gold.
 
 ## What order should you unlock in?
 

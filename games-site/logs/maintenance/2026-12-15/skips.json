@@ -157,6 +157,60 @@
       "query": "cpm2 coin car list",
       "score": 40,
       "reason": "低置信/口径冲突：官方不发布车价表，现有 cars guide 已明确价格随更新变化；第三方 coin car 列表无法双源核实。"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "two largest cities 系列 (17 行：2,4,7,9,13,24,73,100,107,108,115,117,124,133,135,140,144)",
+      "score": 258,
+      "reason": "meta：/guides/stages-guide 已有 H2「What Are the Two Largest Cities in Godzilla Melee Remastered?」+ 8 行 stage 表（2026-12-08 commit df09526f 已补，keywords 已含该词）；本轮不重复写。"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "tier list 系列 (11 行：3,5,18,19,75,83,85,86,88,94,110)",
+      "score": 216,
+      "reason": "meta：/guides/tier-list-guide 已有 H2「Godzilla Melee Remastered Tier List」+「Quick Answer: Tier List at a Glance」12 行排名表（2026-12-03 commit adb9f8a6 已补）；damm/dammr 为缩写噪音，指向同一页。"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "rage 系列 (10 行：6,25,52,53,54,55,98,121,123,132)",
+      "score": 137,
+      "reason": "meta：combat-mechanics-guide 已有 H3「How do you use Rage in Godzilla Melee Remastered?」；controls-guide 有「Rage Inputs and Kaiju-Specific Supers」；faq-content 有 Rage 问答（2026-12-03 已补）。队列 targetPage 判到 beginner-guide 是误匹配。"
+    },
+    {
+      "site": "aincradwiki",
+      "query": "echoes of aincrad max level / echoes of aincrad level cap (2 行：10,99)",
+      "score": 90,
+      "reason": "meta：beginner-guide 有 H2「Max Level in Echoes of Aincrad — What Is Actually Confirmed」，progression-guide 有「Level Cap and Cardinal Rank Cap」；已覆盖。"
+    },
+    {
+      "site": "waterparksimulatorwiki",
+      "query": "royal hammer 系列 (4 行：11,21,113,147)",
+      "score": 86,
+      "reason": "meta：repair-breakdown-golden-hammer-guide 已有「Golden Hammer vs Royal Hammer」+ H3「Where to get the Royal Hammer, and whether it is worth it」；已覆盖。"
+    },
+    {
+      "site": "sephiriawiki",
+      "query": "sephiria planet build 系列 (7 行：14,62,66,67,68,69,149)",
+      "score": 60,
+      "reason": "meta：combo-system-guide 已有 H2「Planet builds: the #Planet combo and the planet damage layer」；已覆盖。"
+    },
+    {
+      "site": "aincradwiki",
+      "query": "can you dual wield / dual wield daggers (3 行：15,102,114)",
+      "score": 59,
+      "reason": "meta：/guides/dual-wield-build 独立页 + builds-guide/sword-skills 已覆盖；已覆盖。"
+    },
+    {
+      "site": "aincradwiki",
+      "query": "multiplayer 系列 (3 行：16,80,109)",
+      "score": 57,
+      "reason": "meta：/guides/multiplayer-coop-guide 独立页「Is It Co-op? (Single-Player Only)」+ update-patch-notes；已覆盖。"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "best character 系列 (2 行：23,120)",
+      "score": 52,
+      "reason": "meta：tier-list-guide 与 all-characters-guide 已覆盖。"
     }
   ],
   "leftInQueue": {
@@ -165,5 +219,9 @@
     "rowsCoveredByWorkItems": 13,
     "rowsRemaining": 119,
     "note": "队列未删行。本轮 5 个页面级事项覆盖 13 条同义/同一意图行（ironnest 1 + monomoon 2 + mycopunk codes 3 + mycopunk ouroboros 2 + sovereign romance 5）。"
+  },
+  "round2": {
+    "processedAt": "2026-12-15T02:20:00+0800",
+    "note": "02:10 轮队列（150 条）复核后新增的已覆盖跳过组；未列出的低分条目保留在队列，未判跳过。"
   }
 }

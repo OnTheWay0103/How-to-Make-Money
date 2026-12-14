@@ -2,13 +2,15 @@
 title: "Warhammer Survivors Followers and Squad System Guide"
 description: "How Warhammer Survivors' keyword and follower system works: which weapons summon squadmates, what followers can't do, and how to field a five-strong squad."
 category: "boss-or-mechanic"
-version: "1.0"
-updated: "2026-11-11"
+version: "1.1"
+updated: "2026-12-15"
 date: "2026-11-11"
 keywords:
   - "warhammer survivors followers"
   - "warhammer survivors squad system"
   - "how to get 5 followers warhammer survivors"
+  - "warhammer survivors 5 followers not working"
+  - "warhammer survivors have 5 followers objective"
   - "warhammer survivors keyword system"
   - "warhammer survivors figure case"
   - "warhammer survivors follower weapons"
@@ -39,6 +41,16 @@ sources:
     url: "https://howtovideogame.com/warhammer-survivors-evolve-weapons/"
     date: "2026-11-11 (accessed)"
     text: "Community evolution guide (https://howtovideogame.com/warhammer-survivors-evolve-weapons/, accessed 2026-11-11): most evolutions replace the base weapon, but a few add a new weapon or a follower instead; recipes were compiled during the demo period and may change in the release build."
+  - tier: "Community"
+    title: "Steam Community discussion — Why I can not complete 'Have 5 followers' objective?"
+    url: "https://steamcommunity.com/app/3669620/discussions/0/569303380162266003/"
+    date: "2026-11-17 to 2026-11-20 (posted); 2026-12-15 (accessed)"
+    text: "Steam discussion thread (https://steamcommunity.com/app/3669620/discussions/0/569303380162266003/, posted 17–20 November 2026, accessed 2026-12-15): players report the objective needs five additional unique squad members and that multiple guardsmen from the Lasgun count as one; a marked answer says it requires 5 DIFFERENT followers and suggests having 4 allies then rescuing one more on the map; one user reports the tracker glitches after the first run of a session and says closing and restarting the game lets tracking work again on the next run."
+  - tier: "Community"
+    title: "isgame.org — Warhammer Survivors Unlocks (How to Get 5 Followers)"
+    url: "https://warhammersurvivors.isgame.org/unlocks/"
+    date: "2026-11-17 (updated); 2026-12-15 (accessed)"
+    text: "Unofficial fan wiki unlocks page (https://warhammersurvivors.isgame.org/unlocks/, updated 17 November 2026, accessed 2026-12-15): Have 5 Followers requires five followers simultaneously and follows the Have 2 Followers objective (Bugman's Tankard); the two universes track the objective separately; Figure Case is a two-level passive granting one redeployment at 50% Wounds per level; a suggested route uses Lasgun + Shield of Faith, but acknowledges whether Lasgun troopers count individually is inconsistent; advises counting distinct portraits, finishing the run normally and re-checking Objectives."
 ---
 
 # How Followers and the Squad System Work in Warhammer Survivors
@@ -134,6 +146,21 @@ Skip it when the card would delay your first evolution. The community evolution 
 **Confusing followers with co-op.** The launch build lists Single-player only. A follower is an AI squadmate inside your run, not a second player.
 
 **Grinding the squad challenge before unlocking characters.** Follower cards do not appear until the account condition is met, so character unlocks come first.
+
+## 5 Followers Not Working? Why the Objective Does Not Complete
+
+The "Have 5 Followers" objective is the most-reported snag in the squad system. The in-game text does not define what counts as a follower, so players count the Lasgun's extra Cadian troopers and expect the challenge to pop when it does not. A Steam discussion thread marked as solved and the isgame.org unlocks page agree on the core rule: **the five must be five distinct followers**, not copies of one.
+
+| Symptom | What is actually happening | Fix |
+|---|---|---|
+| A level-6 Lasgun's guardsmen plus one other follower still shows 4 | Extra Lasgun guardsmen count as **one** follower | Count distinct portraits; treat the Lasgun as one slot |
+| Objective sits at 4/5 at the end of a strong run | The fifth follower never physically spawned before the run ended | Finish the run normally and re-check Objectives; the post-action report confirms progress |
+| The follower counter stops moving after the first run of a session | Reported tracker glitch per session | Close and restart the game, then attempt the challenge on the first run of the new session |
+| Challenge is missing or greyed out | "Have 2 Followers" has not been completed first (it awards Bugman's Tankard) | Complete Have 2 Followers, then check Objectives for Have 5 Followers |
+| Followers are out but only one universe's objective moves | 40K and Age of Sigmar objectives are tracked separately | Do the challenge once in each universe |
+| A follower weapon never appears in level-up offers | The character or weapon is not in the pool yet | Unlock five characters and play each for five minutes; see "How do followers enter the upgrade pool?" above |
+
+The most reliable route reported in the Steam thread is not a Lasgun stack: **take four distinct follower weapons and rescue one more character on the map in the same run.** If you already field five distinct weapons, confirm the fifth follower's portrait actually appears before ending the run. Some players still report the objective failing to register after following every step, and no official fix has been published — treat that as a launch-build bug rather than a mistake in your squad. The objective is also worth finishing once per universe, because Figure Case is a prerequisite for the Battle Cannon and Blade of the High Heavens evolutions covered in the [weapon evolutions guide](/guides/warhammer-survivors-weapon-evolutions).
 
 ## What is still unconfirmed
 

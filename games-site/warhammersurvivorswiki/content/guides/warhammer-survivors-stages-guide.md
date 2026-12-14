@@ -2,12 +2,14 @@
 title: "Warhammer Survivors Stages: All 16 Maps and Unlock Order"
 description: "All 16 Warhammer Survivors stages, the 40K and Age of Sigmar unlock chains, 'Eavy Metal requirements, finale maps and community-reported secret codes."
 category: "boss-or-mechanic"
-version: "1.0"
-updated: "2026-12-08"
+version: "1.1"
+updated: "2026-12-15"
 date: "2026-12-08"
 keywords:
   - "warhammer survivors stages"
   - "warhammer survivors walkthrough"
+  - "warhammer survivors full walkthrough"
+  - "warhammer survivors how to progress"
   - "warhammer survivors all stages"
   - "warhammer survivors unlock stages"
   - "warhammer survivors eavy metal"
@@ -126,6 +128,27 @@ Community sources list a Secrets-menu code for every stage. They are shortcuts, 
 | Age of Sigmar | `ashlands`, `badmoonrising`, `crossroads`, `councilofthirteen`, `realmgate`, `thondia`, `spearhead`, `theundyingking` |
 
 The order above follows the stage table: Imperial Bastion through Perils of the Warp, then The Great Parch through Necropolis. The first code in each row is the optional starter shortcut reported by isgame; the rest map to the following stages.
+
+## Warhammer Survivors Walkthrough: First Run to Both Finales
+
+This walkthrough turns the stage table into an ordered route. It follows the community-reported unlock conditions above; Auroch has not published a stage order, so treat the route as the fastest reliable plan rather than a scripted story campaign.
+
+![Warhammer Survivors walkthrough roadmap showing the separate 40K and Age of Sigmar stage chains](/images/warhammer-survivors-walkthrough-roadmap.svg)
+
+*Figure: The two separate stage chains and their gates. Progress does not carry between Warhammer 40,000 and Age of Sigmar.*
+
+| Phase | What to do | Where | What unlocks next |
+|---|---|---|---|
+| 1. Learn the loop | Pick a starter, learn the 25-minute timer and commit to two or three weapons instead of spreading across six | Imperial Bastion (40K) or The Great Parch (AoS) | Gallowdark / Skrappa Spill at level 20 |
+| 2. Climb the level chain | Push each stage to its gate (20 → 40 → 50 → 60); community guides report that dying still counts toward the gate | Gallowdark → Ork Stronghold → Imperial Shipyard; Skrappa Spill → Bloodwind Spoil → Under-Empire | Death World Invasion / The Twin-Tailed City |
+| 3. Open the side stage | Unlock 'Eavy Metal on any stage in the universe; each stage has its own reported objective | Any cleared stage in the same universe | Desert Wasteland (40K) / Gnarlwood (AoS) |
+| 4. Build before minute 25 | Max one base weapon with its paired passive, hold a boss chest for the evolution, and aim for a weapon that counters the stage's Extremis boss | Any standard stage | A boss-killing build |
+| 5. Meet three Extremis bosses | Survive to minute 25 on enough stages to meet three different Extremis bosses in one universe | Stages whose Extremis boss you have not met yet | Hobby Table (one per universe) |
+| 6. Defeat three Extremis bosses | Kill all three Extremis bosses in that universe; use the boss counter table above if a fight stalls | The Extremis bosses for that universe | Perils of the Warp (40K) / Necropolis (AoS) |
+| 7. Repeat in the other universe | Switch universes and repeat phases 1–6; account-level unlocks carry over but stage progress does not | The other universe's starter stage | The second finale |
+| 8. Finish optional systems | Chase the Figure Case (five followers), character rescues, remaining 'Eavy Metal objectives and gold upgrades after both finales | All unlocked stages | Account completion |
+
+Three practical reminders from the rest of this guide: use the [beginner guide](/guides/warhammer-survivors-beginner-guide) for the first run, the [boss guide](/guides/warhammer-survivors-bosses) for Extremis counters, and the [weapon evolutions guide](/guides/warhammer-survivors-weapon-evolutions) when a run stalls at the 25-minute mark. The route assumes the community-reported 16-stage count; if the final unlock is gated by a hidden entry, phases 5–6 still apply — meet and defeat three Extremis bosses per universe.
 
 ## The fastest route through the unlock chain
 

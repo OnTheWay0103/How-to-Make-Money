@@ -43,3 +43,48 @@
 - 队列对新站/大站覆盖判定仍偏宽松：多个 `new-page` 实际站内已有专页（ironnest 侦察指南、sovereign 角色页、mycopunk 角色/升级页），本轮按「站内已有可承接页 → add-section」处理，避免重复页。
 - ironnest 旧 `tips-tricks-guide` 的「star shell 不触发 counter-battery」与开发者回复冲突，已修正并写进 sources，避免错误建议继续传播。
 - SEO 报告按仓库规则写到 `logs/seo-fix-<site>.md`，未写 `.agent/`。
+
+---
+
+# 第 2 轮（02:10 队列：150 条，12 站）
+
+队列：`logs/maintenance/2026-12-15/queue.json`（生成时间 2026-12-14T18:12:26.506Z，站点批次含 godzillameleewiki / warhammersurvivorswiki / aincradwiki 等 12 站）
+
+## 已处理（5 个页面级事项，去重后覆盖 21 条同义/同意图行）
+
+| 站点 | 关键词（代表） | 动作 | 目标页 / 线上 URL | 补充内容 | 非文字元素 |
+|---|---|---|---|---|---|
+| warhammersurvivorswiki | warhammer survivors tier list（275 曝光，pos 8.19）+ character tier list / weapon tier list / hero tier list 等 12 行 | add-section | `/guides/warhammer-survivors-characters` + `/guides/warhammer-survivors-weapon-evolutions` | 角色页新增 H2「Warhammer Survivors Character Tier List (Community)」：PowerUp Gaming 43 人 S/A/B/C 表（16 行明细），LagoFast 角色定位交叉核；武器演化页新增 H2「Warhammer Survivors Weapon Tier List (Community)」：isgame.org 10 行武器表 + 社区分歧（Shield of Faith / Rope & Grapnel / D6 Dice）+ 3 条机制说明。两页 frontmatter 加 keywords + 3 条 Community 来源 | 16 行角色表、10 行武器表（均 ≥5 行） |
+| warhammersurvivorswiki | warhammer survivors walkthrough（80 曝光，pos 7.01） | add-section | `/guides/warhammer-survivors-stages-guide` | 新增 H2「Warhammer Survivors Walkthrough: First Run to Both Finales」：8 阶段路线表（learn loop → level chain → side stage → build before 25 min → meet 3 Extremis → defeat 3 Extremis → 另一宇宙 → 可选系统）+ 三条内链指引 | 新增原创 SVG 路线图 `/images/warhammer-survivors-walkthrough-roadmap.svg`（两条宇宙 16 阶段并行链）+ 8 行阶段表 |
+| warhammersurvivorswiki | warhammer survivors gold farm（58 曝光，pos 8.53）+ 40k/aos/best gold farm 4 行 | add-section | `/guides/warhammer-survivors-unlock-guide` | 新增 H2「Warhammer Survivors Gold Farm: Fastest Coin Builds」：Critical Hits 11-16 刷金币指南的 Golden Demon / Endless War / Seals & Rerolls 要点 + 6 行前期/中期/后期分宇宙配装表 + 5 条 build 说明；frontmatter 加 keywords + 来源 | 6 行配装表 |
+| warhammersurvivorswiki | warhammer survivors 5 followers not working（44 曝光，pos 8.43） | add-section（目标页由 characters 改到 followers-squad，那里才是承接页） | `/guides/warhammer-survivors-followers-squad` | 新增 H2「5 Followers Not Working? Why the Objective Does Not Complete」：核心规则「5 个不同 follower，Lasgun 民兵只算 1 个」、Steam 讨论区解法（4 个不同 follower 武器 + 地图救 1 人）、重启游戏修 tracker、Have 2 Followers 前置、两宇宙分开统计；frontmatter 加 keywords + 2 条 Community 来源（Steam 讨论 + isgame.org） | 6 行排查表（症状 / 实际原因 / 修法） |
+| aincradwiki | echos of aincrad mods（31 曝光，pos 7.71） | new-page | `/guides/pc-mods-guide` | 新页 1191 词（lint 计数）：无官方 mod 支持 / 无 Steam Workshop / 仅 Steam PC 可装 / Nexus Mods + UE4SS 安装步骤 / 6 个热门 mod / 版本兼容（1.0.5、1.0.6 破坏旧 mod）/ 存档安全 / FAQ；与站内 EX-Mod 系统区分开 | 5 行术语对照表（Unique MOD / EX-Mod / PC Mod / UE4SS / Vortex）+ 6 行热门 mod 表 |
+
+## 跳过（本轮复核后新增 9 组 59 行，已写进 `skips.json`）
+
+- godzillameleewiki：two largest cities 系列 17 行（stages-guide 2026-12-08 已补 H2+8 行表）、tier list 系列 11 行（tier-list-guide 2026-12-03 已补）、rage 系列 10 行（combat-mechanics-guide H3 + controls-guide + FAQ 已补）、best character 2 行 — 均为 meta 已覆盖
+- aincradwiki：max level 2 行、dual wield 3 行、multiplayer 3 行 — 均已有独立页/章节
+- waterparksimulatorwiki：royal hammer 4 行 — repair 页已有「Golden Hammer vs Royal Hammer」
+- sephiriawiki：planet build 7 行 — combo-system-guide 已有 H2
+
+## 验证证据
+
+- `node scripts/lint-guides.mjs <site> --changed`：warhammersurvivorswiki 0 ERROR / 5 条既有长度 WARN；aincradwiki 0 ERROR / 0 WARN（新页 1191 词，800–1600 内）
+- `node scripts/seo-check.mjs --site <site> --live --report logs/seo-fix-<site>.md`：两站 exit 0，ERROR 0（warhammer WARN 11、aincrad WARN 112，均为既有 canonical/长度/词数 WARN）
+- `node scripts/check-ad-slots.mjs <site> --live`：两站 exit 0
+- `pnpm build`：两站 exit 0（aincrad 新增 `/guides/pc-mods-guide` 路由，warhammer 5 篇正常生成）
+- 部署：两站 `NODE_OPTIONS="--require /tmp/vercel-dns-patch.cjs" ./deploy-wiki-site.sh <site>` exit 0（部署脚本写入 `logs/deploy-log.jsonl`）
+- 线上复验（`dig @1.1.1.1` + `curl --resolve`）：
+  - warhammer 5 个目标页均 HTTP 200、H1=1，页面命中新增 H2 文本（Character Tier List / Weapon Tier List / First Run to Both Finales / Gold Farm / 5 Followers Not Working）；`/images/warhammer-survivors-walkthrough-roadmap.svg` HTTP 200；sitemap 含 `warhammer-survivors-characters`
+  - aincrad `/guides/pc-mods-guide` HTTP 200、H1=1、命中「Aincrad Open World」表内容；sitemap 含 `pc-mods-guide`
+- 未删除/改既有 URL，无 301 需求（唯一新 URL 为 `/guides/pc-mods-guide`）。
+
+## 剩余队列
+
+本轮队列共 150 条；5 个页面级事项覆盖 21 条，59 条已覆盖行记入 skips，剩余 70 条（多为低分 autocomplete / 未核实词）留队列，下轮继续。
+
+## 备注
+
+- 本日 02:10 轮重新生成了 queue.json/report.md（批次站点与 01:35 轮不同），上节为 01:35 轮记录，两轮分开保留。
+- 队列覆盖率判断仍按 token 匹配，会把已写进正文/小标题的查询判成 body/heading 缺口（Godzilla 的 4 组高分行都是这种情况）；本轮逐一读页确认后按「已覆盖」跳过，没有为消分重复写节。
+- 未改 `lib/seo-config.ts` / `lib/adsterra-zones.ts`，未新建站点。

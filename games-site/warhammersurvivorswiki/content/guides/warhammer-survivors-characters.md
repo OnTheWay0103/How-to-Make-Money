@@ -2,8 +2,8 @@
 title: "Warhammer Survivors Characters: 26 Verified of 40+ Roster"
 description: "Warhammer Survivors has 40+ playable characters across 40K and Age of Sigmar. Here are the 26 names we could verify, their roles, and how each one is unlocked."
 category: "boss-or-mechanic"
-version: "1.0"
-updated: "2026-11-11"
+version: "1.1"
+updated: "2026-12-15"
 date: "2026-11-11"
 keywords:
   - "warhammer survivors characters"
@@ -11,6 +11,9 @@ keywords:
   - "warhammer survivors how many characters"
   - "warhammer survivors playable characters"
   - "warhammer survivors roster"
+  - "warhammer survivors tier list"
+  - "warhammer survivors character tier list"
+  - "warhammer survivors hero tier list"
 related:
   - warhammer-survivors-unlock-guide
   - warhammer-survivors-beginner-guide
@@ -42,6 +45,21 @@ sources:
     url: "https://smartcdkeys.com/en/blog/warhammer-survivors-how-to-unlock-all-characters"
     date: "2026-11-11 (accessed)"
     text: "Community unlock table (https://smartcdkeys.com/en/blog/warhammer-survivors-how-to-unlock-all-characters, accessed 2026-11-11): lists 32 named characters with unlock routes — four starters, two gold unlocks, ten challenge unlocks, six paint-pot unlocks and ten battlefield rescues. This is fewer than the official 40+ and is not a complete roster."
+  - tier: "Community"
+    title: "PowerUp Gaming — Warhammer Survivors Tier List: Best Characters Ranked (November 2026)"
+    url: "https://powerupgaming.co.uk/2026/11/11/warhammer-survivors-tier-list-best-characters-ranked/"
+    date: "2026-11-11 (published); 2026-12-15 (accessed)"
+    text: "Community character tier list (https://powerupgaming.co.uk/2026/11/11/warhammer-survivors-tier-list-best-characters-ranked/, published 11 November 2026, accessed 2026-12-15): covers 43 characters at global launch, split 8 S-tier, 18 A-tier, 14 B-tier and 3 C-tier, with a one-line reason per pick. Named S-tier: Celestant-Prime, High Abbess Morvenn Vahl, Saint Celestine, Knight-Commander Pask, Yndrasta, Lieutenant Titus, Trooper Bartosz Kozlowski and Chief Librarian Mephiston. No weapon ranking on that page."
+  - tier: "Community"
+    title: "LagoFast — Warhammer Survivors Best Builds, Weapons, and Characters Guide"
+    url: "https://www.lagofast.com/en/blog/warhammer-survivors-best-builds-weapons/"
+    date: "2026-11-12 (updated); 2026-12-15 (accessed)"
+    text: "Community builds guide (https://www.lagofast.com/en/blog/warhammer-survivors-best-builds-weapons/, last updated 12 November 2026, accessed 2026-12-15): gives role-based character picks rather than tiers — Malum Caedo as the best beginner pick, Neave Blacktalon as a strong Age of Sigmar starter, Lorai for crowd control, Trooper Kozlowski for ranged lanes and follower progression, Brother Luca Amasius, Sister Superior Amalia Novena and Black Templars Castellan for follower-oriented squads."
+  - tier: "Community"
+    title: "isgame.org — Warhammer Survivors Tier List"
+    url: "https://warhammersurvivors.isgame.org/tier-list/"
+    date: "2026-11-17 (updated); 2026-12-15 (accessed)"
+    text: "Unofficial fan wiki tier list (https://warhammersurvivors.isgame.org/tier-list/, updated 17 November 2026 for Hotfix v2.1.6, accessed 2026-12-15): ranks weapons rather than characters, calls every launch-week list a draft pending patches, and notes it is unaffiliated with Games Workshop or Auroch Digital."
   - tier: "Editorial"
     text: "Character counts and groupings below are our reconciliation of the sources above. We list only names that appear in a cited source and do not fill the 40+ roster by inference; entries marked community-only should be re-checked after patches."
 ---
@@ -133,9 +151,36 @@ Every character has a unique starting weapon and unique starting stats. That is 
 - **Your upgrade offers**, because the weapon pool you can use shifts with the character's keyword tags.
 - **Your follower options**, because weapons you cannot use become followers instead.
 
-What does not change is the run structure. Experience, levels, chests, and evolutions work the same way regardless of who you pick. That is why the [beginner guide](/guides/warhammer-survivors-beginner-guide) applies to the whole roster. Choosing a main is therefore less about raw power and more about which opening weapon you enjoy using for 25 minutes. There is no official tier list, and the community sample is still small; anyone ranking 40+ characters this early is working from partial data.
+What does not change is the run structure. Experience, levels, chests, and evolutions work the same way regardless of who you pick. That is why the [beginner guide](/guides/warhammer-survivors-beginner-guide) applies to the whole roster. Choosing a main is therefore less about raw power and more about which opening weapon you enjoy using for 25 minutes. There is no official tier list; community rankings exist (below), but every launch-week list is a working draft that can shift after a balance patch.
 
 Community reporting adds one more link that we could not trace to a primary source: weapons are tied to characters, so unlocking a character also opens their weapon line. If that is accurate, roster width is directly a build-width stat — more characters means more evolution recipes you can actually assemble. The [weapon evolutions guide](/guides/warhammer-survivors-weapon-evolutions) lists the recipes we could verify.
+
+## Warhammer Survivors Character Tier List (Community)
+
+Auroch Digital has published neither a tier list nor damage values, so any ranking is community work. The table below follows PowerUp Gaming's 11 November 2026 list, which covers all 43 launch characters (8 S, 18 A, 14 B, 3 C), cross-checked against LagoFast's 12 November role guide and the official character material. The two community sources agree on the headline picks — Celestant-Prime at the top, Malum Caedo and Neave Blacktalon as the friendly starters — while ladders and exact placements differ at the margins. Treat S tier as "safe pick for a first main", not as a damage chart.
+
+| Character | Community tier | Starting weapon | Why the list puts them here |
+|---|---|---|---|
+| Celestant-Prime, Hammer of Sigmar | S | Ghal Maraz | Strong base stats that scale every 1,000 kills; near the top of every list |
+| High Abbess Morvenn Vahl | S | Fidelis | Strong attributes and damage reduction; Sororitas follower synergy and a solid evolution path |
+| Saint Celestine | S | Ardent Blade | High mobility and extra redeployments that improve after redeploying |
+| Knight-Commander Pask | S | Battle Cannon | Huge starting Wounds and damage reduction; the tank crushes early mini-bosses |
+| Yndrasta, the Celestial Spear | S | Blade of the High Heavens | Large boss-damage bonus with strong mobility and reload |
+| Lieutenant Titus | S | Chainsword | Extra attack and weapon scaling; unlocks Archeotech at level 13 |
+| Trooper Bartosz Kozlowski | S | Lasgun | Follower synergy, good movement and extra redeployments |
+| Chief Librarian Mephiston | S | Smite | Steady progression and Red Thirst kill milestones |
+| Valius, the Keeper Aqshian | A | Mystical Ward | Offensive scaling every 10 levels and natural health recovery; weaker against bosses |
+| Malum Caedo | A | Chainsword | Beginner-friendly melee with extra Strength from equipped weapons and passives |
+| Neave Blacktalon | A | Tempest Axes | Strong mobility and growing range; the recommended Age of Sigmar starter |
+| Brother Luca Amasius | A | Boltgun | Cooldown reduction and damage reduction; clean, consistent ranged play |
+| Black Templars Castellan | A | Boltgun | Stats grow per follower; strong in squads, weaker solo |
+| Sister Superior Amalia Novena | A | Shield of Faith | Protective aura and increasing range; a support pick |
+| Lord-Commander Carthalos | A | Uskavar the Sunderer | High starting Strength and Toughness that grow with kills |
+| Chapter Master Marneus Calgar | A | Power Fist | Durable tank whose Chance scaling rewards Corruption |
+
+B tier (14 names) includes Lorai, Child of the Abyss, Commissar Sebastian Yarrick, Ulgromthier and The Legend of Catachan — picks that usually need a specific weapon, follower count or redeployment count before they come online. C tier is Balphamus Vaulk, Lord-Magnate Brokk Grungsson and Drekki Flynt; the source frames them as economy and collection characters rather than combat carries.
+
+Two caveats matter more than the order. First, the list is a launch-week draft: the game launched on 10 November 2026 and balance patches can move placements. Second, ranking a character without its weapon misses half the picture — a champion's starting weapon determines the opening five minutes, and several S-tier placements above are really about the weapon line (Ghal Maraz, Fidelis, Lasgun). The [weapon tier list](/guides/warhammer-survivors-weapon-evolutions) covers that side.
 
 ## Which characters are playable in the demo?
 
