@@ -2369,6 +2369,20 @@
       "pipeline": "daily-scan 21:00 C #3 Sailwind appid 1764530 (D+0, 1871 reviews, 211 indep / 64 guide) -> SERP P=1 (sailwind.fandom.com thick; PCGamingWiki technical not counted) -> 8 pages -> build 21 pages -> seo local exit 0 -> deploy HTTP 200 -> 6 routes 200 -> sitemap 16 URL -> seo live exit 0",
       "qa": "QA quick PASS: no residue, no ca-pub, every guide has Official Steam source + community cross-check; ship stats/prices/latitudes labelled community; save paths from PCGamingWiki; mods version-matching warning explicit; ad zones + GSC property pending human ledger",
       "ga4": "G-6PYYR6FXX0"
+    },
+    {
+      "game": "STAGE TOUR",
+      "date": "2026-12-14",
+      "genre": "Music rhythm game (RedOctane Games; released 2026-12-10 per official FAQ, Steam API lists 2026-12-09)",
+      "template": "wiki-base via new-site.mjs",
+      "mode": "new (daily-scan 12-14 C pool; appid 4452700; D+4; 249 indep / 46 guide; P=1; --no-codes)",
+      "guidesAdded": 8,
+      "guides": 8,
+      "words": 12342,
+      "deployed": true,
+      "pipeline": "daily-scan 12-14 C STAGE TOUR appid 4452700 (D+4, 249 indep / 46 guide) -> P=1 (stagetour.wiki 115 URL thick; SERP no dedicated hub) -> 8 guides + /faq + /tier-list + home-content -> pnpm build exit 0 (21 pages) -> seo local exit 0 -> deploy HTTP 200 -> seo live exit 0 -> dashboard registry exit 0",
+      "qa": "QA quick PASS: 0 blocker; no template residue, no ca-pub; every guide >=2 sources incl Official; 8 guides 12,342 words; release date conflict declared (official FAQ Dec 10 vs Steam API Dec 9); region prices, band kit bundle contents, Steam Deck/Steam OS, demo, Workshop, Metallica track, character creator, Switch 2 drums timing, Judgements player count marked Unconfirmed; ad zones + GSC property pending human ledger",
+      "ga4": "G-JMFJPJ9Q75"
     }
   ],
   "knownIssues": [

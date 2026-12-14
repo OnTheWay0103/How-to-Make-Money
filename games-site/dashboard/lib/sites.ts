@@ -706,4 +706,9 @@ export const SITES: SiteConfig[] = [
     propertyId: '569517118',
     gaId: 'G-0PNPE10MX8',
   },
+  {
+    name: 'STAGE TOUR Wiki',
+    propertyId: '569646484',
+    gaId: 'G-JMFJPJ9Q75',
+  },
 ];
