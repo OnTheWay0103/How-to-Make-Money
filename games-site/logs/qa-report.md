@@ -196,3 +196,28 @@
 3. `vercel inspect` 3 次取不到生产 alias，按内容级验证判定部署成功（title/正文/H1/sitemap 均命中），未把「未知」写成「已验证」。
 4. 站内既有 WARN（存量页 title/description 长度、canonical 静态页缺口）未新增、未处理，按 2026-10-29 口径保留。
 5. 本页未提交 git（按派单要求由主 Agent 统一提交）。
+
+---
+
+## QA Report — 2026-12-14 — hooplandwiki（新建，BUILD-HOOPLAND-2026-12-14）
+
+**结论：PASS（无 🔴 阻断；🟡 = Adsterra 两 zone 待人工注入 + 既有长度/canonical WARN）**
+
+- **范围/模式**：quick；新站 `hooplandwiki`（Hoop Land，Koality Game，2026-12-10 正式版 1.20，Steam appid 2453660），`--no-codes` 建站，无 codes 页/文案。
+- **页型与词数**：8 篇内容页 + `/tier-list`、`/faq` 两路由页。8 篇正文词数（去表行 prose 口径）：beginner 1474、custom-league 1253、career 1308、franchise 1278、campus 1286、commissioner 1265、best-builds 1249、shooting-defense 1278；空白切分合计 11,858（均 ≥1,200，全站 ≥8,000）。页型覆盖 beginner / boss-or-mechanic（模式与实战）/ tier-list（建案）+ 路由 tier-list、faq。
+- **格式**：8 篇 title 52–59、description 154–160、H1=1（正文首行 `#`，渲染器剥离，线上实测 H1=1）、首段 40–60 词；`related` 块状数组每篇 7 条（slug 均存在）；`sources` 块状数组每篇 3 条且 ≥1 Official。
+- **非文字元素**：每篇均含 ≥1 张 ≥5 行数据表（表行总数 17–35），无竞品截图 / AI 假画面。
+- **素材/事实**：来源见 `keyword-results/hoopland-sources.md`（官方站 3 篇 + Steam 商店页 + OperationsSports + Slopranks + 社区建案）。价格 $14.99（区域 10% 折 $13.49）、2026-12-10 正式版 v1.20、仅本地多人无在线联机、Steam Workshop、五模式、六属性 INS/3PT/DRB/PAS/DNK/BLK 均来自官方/媒体；球队/球员评分、属性阈值等未公布项一律写 `[Unconfirmed]` 或标 Community，未编造。
+- **模板残留**：`check-site-residue` exit 0；他站游戏名 / ca-pub / 中文标记 = none；仅 `app/page.tsx` 一条源码 TODO 注释（不渲染）。
+- **基建**：`pnpm install` + `pnpm build` exit 0（8 攻略 SSG）；`seo-check --site` exit 0（ERROR 0 / WARN 9）。部署：`deploy-wiki-site.sh` 首次 `vercel deploy` 报 `fetch failed`（本机到 api.vercel.com 已知问题）→ 按 runbook `vercel --prod --yes --no-wait` + `vercel inspect` 至 ● Ready，生产 alias `hooplandwiki.vercel.app` 指向 `dpl_2d2H8npH8W99aWiRRHzHBttUfdT7`；已补写 `logs/deploy-log.jsonl` 一行 `status:"ok"`。
+  - 线上：8 篇攻略 + `/`、`/tier-list`、`/faq` 抽查全部 HTTP 200 且 H1=1；sitemap 16 URL 含全部 8 攻略与路由。
+  - `seo-check --site hooplandwiki --live` = **exit 0**（ERROR 0 / WARN 20：静态页 title/description 长度、canonical，均为 2026-10-29 既定不处理项）。
+  - `check-dashboard-registry --site hooplandwiki` = **exit 0**；GA4 `G-0PNPE10MX8` / property `569517118`；飞书人工表已补 GA4 两列。
+  - `check-ad-slots hooplandwiki --live` = **FAIL**（`zone global/SocialBar 无广告 ID` / `zone guide/NativeBanner 无广告 ID`）：新站两 zone 空，唯一入口为飞书「站点台账(人工)2026-12」两列，20:00 回填脚本注入后重部署即可；渲染接线正确（layout global + PageAdBanner + GuideLayout inline），未手改 `adsterra-zones.ts`。→ **需人工/主 Agent 处理**。
+
+**🟡 警告**
+
+1. Adsterra 两 zone 未注入（人工飞书填写后自动回填并重部署；本轮未手改 zones 文件）。
+2. 静态页 title/description 长度与 canonical（2026-10-29 既定不处理）；`/faq` 路由 title 因模板追加站名达 70 字符，属同类 WARN，未追改。
+3. GSC 属性需按其流程建立后由 `gsc-submit-sitemaps.mjs` 自动提交；验证文件已在位、线上可访问。
+4. 本批未 git commit（按派单由主 Agent 统一提交）。

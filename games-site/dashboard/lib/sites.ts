@@ -701,4 +701,9 @@ export const SITES: SiteConfig[] = [
     gaId: 'G-0Y4SZM1D5K',
     createdAt: '2026-12-09',
   },
+  {
+    name: 'Hoop Land Wiki',
+    propertyId: '569517118',
+    gaId: 'G-0PNPE10MX8',
+  },
 ];

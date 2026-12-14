@@ -1005,3 +1005,5 @@
 {"ts":"2026-12-14T12:46:39+0800","site":"shiftatmidnightwiki","commit":"0bea7cc2","status":"ok","url":"https://shiftatmidnightwiki.vercel.app"}
 {"ts":"2026-12-14T12:50:15+0800","site":"shiftatmidnightwiki","commit":"0bea7cc2","status":"fail","url":"https://shiftatmidnightwiki.vercel.app"}
 {"ts":"2026-12-14T12:51:22+0800","site":"shiftatmidnightwiki","commit":"0bea7cc2","status":"ok","url":"https://shiftatmidnightwiki.vercel.app"}
+{"ts":"2026-12-14T13:31:24+0800","site":"hooplandwiki","commit":"c5c9d981","status":"fail","url":"https://hooplandwiki.vercel.app"}
+{"ts":"2026-12-14T13:32:45+0800","site":"hooplandwiki","commit":"c5c9d981","status":"ok","url":"https://hooplandwiki.vercel.app","note":"manual vercel --prod --no-wait after CLI fetch failed; dpl_2d2H8npH8W99aWiRRHzHBttUfdT7 Ready"}
