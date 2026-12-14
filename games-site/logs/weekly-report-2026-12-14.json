@@ -1,0 +1,6778 @@
+{
+  "generatedAt": "2026-12-14T13:04:33.481Z",
+  "window": {
+    "days": 30,
+    "gsc": [
+      "2026-11-15",
+      "2026-12-12"
+    ],
+    "gscPrev": [
+      "2026-10-18",
+      "2026-11-14"
+    ]
+  },
+  "totals": {
+    "pv": 17907,
+    "users": 12350,
+    "revenue": 21.028000000000002,
+    "adImpr": 5681,
+    "adClicks": 508,
+    "gscClicks": 9900,
+    "gscImpr": 527821
+  },
+  "placement": {
+    "SocialBar": {
+      "impr": 3167,
+      "clicks": 507,
+      "rev": 1.3869999999999991
+    },
+    "NativeBanner": {
+      "impr": 2545,
+      "clicks": 6,
+      "rev": 19.668
+    }
+  },
+  "dTier": [
+    "taivalwiki",
+    "beastreincarnationwiki",
+    "graphitewiki",
+    "anomalypresidentwiki",
+    "dwarfdelvewiki",
+    "crimsonmoonwiki",
+    "doloctownwiki",
+    "welcomeelderfieldwiki"
+  ],
+  "rows": [
+    {
+      "dir": "1666amsterdamwiki",
+      "host": "1666amsterdamwiki.vercel.app",
+      "pv30": 6,
+      "users30": 5,
+      "sessions30": 5,
+      "pvChange": 0,
+      "revenue30": 0,
+      "adImpr": 0,
+      "adClicks": 0,
+      "gsc": {
+        "clicks": 5,
+        "impressions": 109,
+        "ctr": 0.045871559633027525,
+        "position": 6.7889908256880735
+      },
+      "gscPrev": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": null
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-08T11:23:14.636Z",
+        "submitted": "16"
+      },
+      "guides": 8,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "9kingswiki",
+      "host": "9kingswiki.vercel.app",
+      "pv30": 72,
+      "users30": 54,
+      "sessions30": 61,
+      "pvChange": 0,
+      "revenue30": 0.035,
+      "adImpr": 46,
+      "adClicks": 5,
+      "gsc": {
+        "clicks": 45,
+        "impressions": 4309,
+        "ctr": 0.010443258296588535,
+        "position": 9.20631236945927
+      },
+      "gscPrev": {
+        "clicks": 0,
+        "impressions": 17,
+        "ctr": 0,
+        "position": 12.176470588235293
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-14T04:17:42.652Z",
+        "submitted": "16"
+      },
+      "guides": 8,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "airframeultrawiki",
+      "host": "airframeultrawiki.vercel.app",
+      "pv30": 30,
+      "users30": 25,
+      "sessions30": 29,
+      "pvChange": -23,
+      "revenue30": 0.036,
+      "adImpr": 6,
+      "adClicks": 0,
+      "gsc": {
+        "clicks": 20,
+        "impressions": 1297,
+        "ctr": 0.015420200462606014,
+        "position": 7.787201233616037
+      },
+      "gscPrev": {
+        "clicks": 32,
+        "impressions": 1068,
+        "ctr": 0.0299625468164794,
+        "position": 6.947565543071161
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-13T01:02:52.696Z",
+        "submitted": "15"
+      },
+      "guides": 7,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "aincradwiki",
+      "host": "aincradwiki.vercel.app",
+      "pv30": 173,
+      "users30": 116,
+      "sessions30": 124,
+      "pvChange": -59,
+      "revenue30": 0.921,
+      "adImpr": 180,
+      "adClicks": 14,
+      "gsc": {
+        "clicks": 398,
+        "impressions": 15846,
+        "ctr": 0.02511674870629812,
+        "position": 7.7045311119525435
+      },
+      "gscPrev": {
+        "clicks": 428,
+        "impressions": 15553,
+        "ctr": 0.02751880666109432,
+        "position": 6.38757795923616
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-10T09:47:05.531Z",
+        "submitted": "47"
+      },
+      "guides": 39,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "aminimawiki",
+      "host": "aminimawiki.vercel.app",
+      "pv30": 7,
+      "users30": 6,
+      "sessions30": 7,
+      "pvChange": 0,
+      "revenue30": 0.006,
+      "adImpr": 2,
+      "adClicks": 0,
+      "gsc": {
+        "clicks": 4,
+        "impressions": 309,
+        "ctr": 0.012944983818770227,
+        "position": 11.553398058252426
+      },
+      "gscPrev": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": null
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-11T01:42:41.365Z",
+        "submitted": "16"
+      },
+      "guides": 8,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "ardentwildswiki",
+      "host": "ardentwildswiki.vercel.app",
+      "pv30": 77,
+      "users30": 29,
+      "sessions30": 31,
+      "pvChange": 83,
+      "revenue30": 0.01,
+      "adImpr": 24,
+      "adClicks": 0,
+      "gsc": {
+        "clicks": 9,
+        "impressions": 522,
+        "ctr": 0.017241379310344827,
+        "position": 13.71647509578544
+      },
+      "gscPrev": {
+        "clicks": 12,
+        "impressions": 569,
+        "ctr": 0.0210896309314587,
+        "position": 6.755711775043936
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-11T03:30:10.637Z",
+        "submitted": "34"
+      },
+      "guides": 26,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "anomalypresidentwiki",
+      "host": "anomalypresidentwiki.vercel.app",
+      "pv30": 6,
+      "users30": 4,
+      "sessions30": 4,
+      "pvChange": 0,
+      "revenue30": 0,
+      "adImpr": 0,
+      "adClicks": 0,
+      "gsc": {
+        "clicks": 3,
+        "impressions": 99,
+        "ctr": 0.030303030303030304,
+        "position": 11.01010101010101
+      },
+      "gscPrev": {
+        "clicks": 0,
+        "impressions": 12,
+        "ctr": 0,
+        "position": 9
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-14T03:53:19.754Z",
+        "submitted": "25"
+      },
+      "guides": 17,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "arestheironvanguardwiki",
+      "host": "arestheironvanguardwiki.vercel.app",
+      "pv30": 44,
+      "users30": 39,
+      "sessions30": 41,
+      "pvChange": 0,
+      "revenue30": 0.017,
+      "adImpr": 39,
+      "adClicks": 4,
+      "gsc": {
+        "clicks": 17,
+        "impressions": 197,
+        "ctr": 0.08629441624365482,
+        "position": 8.101522842639593
+      },
+      "gscPrev": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": null
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-13T23:44:13.071Z",
+        "submitted": "16"
+      },
+      "guides": 8,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "arkheronwiki",
+      "host": "arkheronwiki.vercel.app",
+      "pv30": 13,
+      "users30": 10,
+      "sessions30": 10,
+      "pvChange": 0,
+      "revenue30": 0.014,
+      "adImpr": 4,
+      "adClicks": 0,
+      "gsc": {
+        "clicks": 9,
+        "impressions": 127,
+        "ctr": 0.07086614173228346,
+        "position": 11.188976377952756
+      },
+      "gscPrev": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": null
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-09T04:25:11.520Z",
+        "submitted": "16"
+      },
+      "guides": 8,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "aviassemblywiki",
+      "host": "aviassemblywiki.vercel.app",
+      "pv30": 36,
+      "users30": 32,
+      "sessions30": 32,
+      "pvChange": 0,
+      "revenue30": 0.033,
+      "adImpr": 17,
+      "adClicks": 1,
+      "gsc": {
+        "clicks": 30,
+        "impressions": 1855,
+        "ctr": 0.016172506738544475,
+        "position": 6.561185983827493
+      },
+      "gscPrev": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-14T04:17:51.273Z",
+        "submitted": "16"
+      },
+      "guides": 8,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "backroomscodeyellowwiki",
+      "host": "backroomscodeyellowwiki.vercel.app",
+      "pv30": 6,
+      "users30": 6,
+      "sessions30": 6,
+      "pvChange": 0,
+      "revenue30": 0,
+      "adImpr": 5,
+      "adClicks": 0,
+      "gsc": {
+        "clicks": 4,
+        "impressions": 226,
+        "ctr": 0.017699115044247787,
+        "position": 22.76991150442478
+      },
+      "gscPrev": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": null
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-12T20:53:20.284Z",
+        "submitted": "16"
+      },
+      "guides": 8,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "beastreincarnationwiki",
+      "host": "beastreincarnationwiki.vercel.app",
+      "pv30": 31,
+      "users30": 24,
+      "sessions30": 26,
+      "pvChange": -30,
+      "revenue30": 0.019,
+      "adImpr": 12,
+      "adClicks": 2,
+      "gsc": {
+        "clicks": 17,
+        "impressions": 3017,
+        "ctr": 0.005634736493205171,
+        "position": 14.458402386476632
+      },
+      "gscPrev": {
+        "clicks": 29,
+        "impressions": 1936,
+        "ctr": 0.014979338842975207,
+        "position": 7.782541322314049
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-09T19:44:18.055Z",
+        "submitted": "33"
+      },
+      "guides": 25,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "bigwalkwiki",
+      "host": "bigwalkwiki.vercel.app",
+      "pv30": 137,
+      "users30": 116,
+      "sessions30": 125,
+      "pvChange": -4,
+      "revenue30": 0.147,
+      "adImpr": 24,
+      "adClicks": 2,
+      "gsc": {
+        "clicks": 72,
+        "impressions": 11075,
+        "ctr": 0.006501128668171557,
+        "position": 13.08117381489842
+      },
+      "gscPrev": {
+        "clicks": 77,
+        "impressions": 5776,
+        "ctr": 0.013331024930747922,
+        "position": 8.222472299168974
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-11T06:49:58.860Z",
+        "submitted": "25"
+      },
+      "guides": 17,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "bombananawiki",
+      "host": "bombananawiki.vercel.app",
+      "pv30": 51,
+      "users30": 46,
+      "sessions30": 47,
+      "pvChange": 5000,
+      "revenue30": 0.04,
+      "adImpr": 16,
+      "adClicks": 0,
+      "gsc": {
+        "clicks": 35,
+        "impressions": 4174,
+        "ctr": 0.008385241974125539,
+        "position": 18.296597987541926
+      },
+      "gscPrev": {
+        "clicks": 2,
+        "impressions": 217,
+        "ctr": 0.009216589861751152,
+        "position": 11.608294930875577
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-11T17:08:59.759Z",
+        "submitted": "19"
+      },
+      "guides": 11,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "boneholdwiki",
+      "host": "boneholdwiki.vercel.app",
+      "pv30": 81,
+      "users30": 37,
+      "sessions30": 41,
+      "pvChange": -18,
+      "revenue30": 0.155,
+      "adImpr": 23,
+      "adClicks": 6,
+      "gsc": {
+        "clicks": 35,
+        "impressions": 2810,
+        "ctr": 0.012455516014234875,
+        "position": 5.374733096085409
+      },
+      "gscPrev": {
+        "clicks": 36,
+        "impressions": 809,
+        "ctr": 0.04449938195302843,
+        "position": 4.6798516687268235
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-08T17:05:04.631Z",
+        "submitted": "32"
+      },
+      "guides": 24,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "blinddescentwiki",
+      "host": "blinddescentwiki.vercel.app",
+      "pv30": 169,
+      "users30": 102,
+      "sessions30": 108,
+      "pvChange": 428,
+      "revenue30": 0.209,
+      "adImpr": 58,
+      "adClicks": 4,
+      "gsc": {
+        "clicks": 92,
+        "impressions": 1629,
+        "ctr": 0.056476365868631064,
+        "position": 6.918354818907305
+      },
+      "gscPrev": {
+        "clicks": 10,
+        "impressions": 132,
+        "ctr": 0.07575757575757576,
+        "position": 9.992424242424242
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-08T05:38:46.317Z",
+        "submitted": "16"
+      },
+      "guides": 8,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "castlevaniabelmontscursewiki",
+      "host": "castlevaniabelmontscursewiki.vercel.app",
+      "pv30": 10,
+      "users30": 10,
+      "sessions30": 10,
+      "pvChange": 0,
+      "revenue30": 0.006,
+      "adImpr": 20,
+      "adClicks": 2,
+      "gsc": {
+        "clicks": 11,
+        "impressions": 824,
+        "ctr": 0.013349514563106795,
+        "position": 12.83373786407767
+      },
+      "gscPrev": {
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 56.5
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-14T04:17:58.588Z",
+        "submitted": "16"
+      },
+      "guides": 8,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "boosterpackheroeswiki",
+      "host": "boosterpackheroeswiki.vercel.app",
+      "pv30": 41,
+      "users30": 26,
+      "sessions30": 31,
+      "pvChange": 0,
+      "revenue30": 0.029,
+      "adImpr": 1,
+      "adClicks": 0,
+      "gsc": {
+        "clicks": 15,
+        "impressions": 359,
+        "ctr": 0.04178272980501393,
+        "position": 7.598885793871866
+      },
+      "gscPrev": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": null
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-11T13:59:53.113Z",
+        "submitted": "16"
+      },
+      "guides": 8,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "breathedge2wiki",
+      "host": "breathedge2wiki.vercel.app",
+      "pv30": 4,
+      "users30": 3,
+      "sessions30": 4,
+      "pvChange": 0,
+      "revenue30": 0.001,
+      "adImpr": 3,
+      "adClicks": 1,
+      "gsc": {
+        "clicks": 2,
+        "impressions": 507,
+        "ctr": 0.0039447731755424065,
+        "position": 37.13214990138067
+      },
+      "gscPrev": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": null
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-10T09:08:11.766Z",
+        "submitted": "16"
+      },
+      "guides": 8,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "carnivalhuntwiki",
+      "host": "carnivalhuntwiki.vercel.app",
+      "pv30": 79,
+      "users30": 62,
+      "sessions30": 62,
+      "pvChange": 0,
+      "revenue30": 0.126,
+      "adImpr": 28,
+      "adClicks": 1,
+      "gsc": {
+        "clicks": 63,
+        "impressions": 1062,
+        "ctr": 0.059322033898305086,
+        "position": 10.177024482109228
+      },
+      "gscPrev": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": null
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-10T16:38:27.352Z",
+        "submitted": "16"
+      },
+      "guides": 8,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "cpm2wiki",
+      "host": "cpm2wiki.vercel.app",
+      "pv30": 454,
+      "users30": 322,
+      "sessions30": 332,
+      "pvChange": 0,
+      "revenue30": 0.272,
+      "adImpr": 527,
+      "adClicks": 65,
+      "gsc": {
+        "clicks": 165,
+        "impressions": 9034,
+        "ctr": 0.01826433473544388,
+        "position": 6.408456940447199
+      },
+      "gscPrev": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": null
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-07T18:17:36.720Z",
+        "submitted": "16"
+      },
+      "guides": 8,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "casualtiesunknownwiki",
+      "host": "casualtiesunknownwiki.vercel.app",
+      "pv30": 295,
+      "users30": 219,
+      "sessions30": 242,
+      "pvChange": 21,
+      "revenue30": 0.573,
+      "adImpr": 177,
+      "adClicks": 6,
+      "gsc": {
+        "clicks": 173,
+        "impressions": 29031,
+        "ctr": 0.005959147118597362,
+        "position": 7.8700699252523165
+      },
+      "gscPrev": {
+        "clicks": 223,
+        "impressions": 12859,
+        "ctr": 0.01734193949762812,
+        "position": 7.19884905513648
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-07T16:32:38.822Z",
+        "submitted": "15"
+      },
+      "guides": 7,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "cozygamerestorationwiki",
+      "host": "cozygamerestorationwiki.vercel.app",
+      "pv30": 86,
+      "users30": 48,
+      "sessions30": 52,
+      "pvChange": 197,
+      "revenue30": 0.106,
+      "adImpr": 21,
+      "adClicks": 4,
+      "gsc": {
+        "clicks": 43,
+        "impressions": 1314,
+        "ctr": 0.03272450532724505,
+        "position": 7.296803652968037
+      },
+      "gscPrev": {
+        "clicks": 16,
+        "impressions": 365,
+        "ctr": 0.043835616438356165,
+        "position": 8.736986301369864
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-08T15:02:52.662Z",
+        "submitted": "17"
+      },
+      "guides": 9,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "chronoccgwiki",
+      "host": "chronoccgwiki.vercel.app",
+      "pv30": 9,
+      "users30": 4,
+      "sessions30": 5,
+      "pvChange": 0,
+      "revenue30": 0.001,
+      "adImpr": 9,
+      "adClicks": 3,
+      "gsc": {
+        "clicks": 5,
+        "impressions": 415,
+        "ctr": 0.012048192771084338,
+        "position": 12.337349397590362
+      },
+      "gscPrev": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": null
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-12T18:33:52.391Z",
+        "submitted": "14"
+      },
+      "guides": 6,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "deadlydaysroadtripwiki",
+      "host": "deadlydaysroadtripwiki.vercel.app",
+      "pv30": 137,
+      "users30": 75,
+      "sessions30": 88,
+      "pvChange": 34,
+      "revenue30": 0.146,
+      "adImpr": 23,
+      "adClicks": 2,
+      "gsc": {
+        "clicks": 62,
+        "impressions": 1109,
+        "ctr": 0.05590622182146077,
+        "position": 7.5788999098286745
+      },
+      "gscPrev": {
+        "clicks": 22,
+        "impressions": 771,
+        "ctr": 0.028534370946822308,
+        "position": 8.293125810635537
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-11T01:00:09.385Z",
+        "submitted": "15"
+      },
+      "guides": 7,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "crimsonmoonwiki",
+      "host": "crimsonmoonwiki.vercel.app",
+      "pv30": 0,
+      "users30": 0,
+      "sessions30": 0,
+      "pvChange": 0,
+      "revenue30": 0,
+      "adImpr": 0,
+      "adClicks": 0,
+      "gsc": {
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 8
+      },
+      "gscPrev": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-04T13:01:54.697Z",
+        "submitted": "25"
+      },
+      "guides": 17,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "deeprockgalacticroguecorewiki",
+      "host": "deeprockgalacticroguecorewiki.vercel.app",
+      "pv30": 48,
+      "users30": 37,
+      "sessions30": 40,
+      "pvChange": 0,
+      "revenue30": 0.079,
+      "adImpr": 15,
+      "adClicks": 1,
+      "gsc": {
+        "clicks": 35,
+        "impressions": 3620,
+        "ctr": 0.009668508287292817,
+        "position": 9.01767955801105
+      },
+      "gscPrev": {
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 9.25
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-14T04:18:05.599Z",
+        "submitted": "16"
+      },
+      "guides": 8,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "delveriumwiki",
+      "host": "delveriumwiki.vercel.app",
+      "pv30": 94,
+      "users30": 54,
+      "sessions30": 55,
+      "pvChange": -34,
+      "revenue30": 0.161,
+      "adImpr": 13,
+      "adClicks": 0,
+      "gsc": {
+        "clicks": 50,
+        "impressions": 1365,
+        "ctr": 0.03663003663003663,
+        "position": 8.424175824175824
+      },
+      "gscPrev": {
+        "clicks": 73,
+        "impressions": 1895,
+        "ctr": 0.03852242744063324,
+        "position": 6.849076517150396
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-09T23:46:45.182Z",
+        "submitted": "26"
+      },
+      "guides": 18,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "demonbluffwiki",
+      "host": "demonbluffwiki.vercel.app",
+      "pv30": 28,
+      "users30": 23,
+      "sessions30": 23,
+      "pvChange": 33,
+      "revenue30": 0.074,
+      "adImpr": 0,
+      "adClicks": 0,
+      "gsc": {
+        "clicks": 22,
+        "impressions": 1096,
+        "ctr": 0.020072992700729927,
+        "position": 9.099452554744525
+      },
+      "gscPrev": {
+        "clicks": 15,
+        "impressions": 407,
+        "ctr": 0.036855036855036855,
+        "position": 10.781326781326781
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-09T01:13:17.065Z",
+        "submitted": "14"
+      },
+      "guides": 6,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "dinobladewiki",
+      "host": "dinobladewiki.vercel.app",
+      "pv30": 91,
+      "users30": 56,
+      "sessions30": 62,
+      "pvChange": 14,
+      "revenue30": 0.088,
+      "adImpr": 11,
+      "adClicks": 0,
+      "gsc": {
+        "clicks": 32,
+        "impressions": 1425,
+        "ctr": 0.02245614035087719,
+        "position": 14.148070175438596
+      },
+      "gscPrev": {
+        "clicks": 35,
+        "impressions": 1574,
+        "ctr": 0.022236340533672173,
+        "position": 8.736340533672173
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-10T00:32:25.233Z",
+        "submitted": "24"
+      },
+      "guides": 16,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "doloctownwiki",
+      "host": "doloctownwiki.vercel.app",
+      "pv30": 0,
+      "users30": 0,
+      "sessions30": 0,
+      "pvChange": 0,
+      "revenue30": 0,
+      "adImpr": 0,
+      "adClicks": 0,
+      "gsc": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      "gscPrev": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-04T13:01:58.518Z",
+        "submitted": "29"
+      },
+      "guides": 21,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "dirttownwiki",
+      "host": "dirttownwiki.vercel.app",
+      "pv30": 153,
+      "users30": 121,
+      "sessions30": 135,
+      "pvChange": 0,
+      "revenue30": 0.137,
+      "adImpr": 78,
+      "adClicks": 6,
+      "gsc": {
+        "clicks": 76,
+        "impressions": 3818,
+        "ctr": 0.01990570979570456,
+        "position": 7.766893661602934
+      },
+      "gscPrev": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": null
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-11T04:21:30.313Z",
+        "submitted": "16"
+      },
+      "guides": 8,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "dragonswordwiki",
+      "host": "dragonswordwiki.vercel.app",
+      "pv30": 415,
+      "users30": 266,
+      "sessions30": 315,
+      "pvChange": 37,
+      "revenue30": 0.345,
+      "adImpr": 103,
+      "adClicks": 10,
+      "gsc": {
+        "clicks": 300,
+        "impressions": 8698,
+        "ctr": 0.03449068751437112,
+        "position": 9.838123706599218
+      },
+      "gscPrev": {
+        "clicks": 184,
+        "impressions": 4375,
+        "ctr": 0.042057142857142855,
+        "position": 6.091657142857143
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-08T13:24:25.794Z",
+        "submitted": "31"
+      },
+      "guides": 23,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "dreadmoorwiki",
+      "host": "dreadmoorwiki.vercel.app",
+      "pv30": 106,
+      "users30": 82,
+      "sessions30": 84,
+      "pvChange": 29,
+      "revenue30": 0.142,
+      "adImpr": 27,
+      "adClicks": 3,
+      "gsc": {
+        "clicks": 76,
+        "impressions": 2810,
+        "ctr": 0.02704626334519573,
+        "position": 7.141637010676156
+      },
+      "gscPrev": {
+        "clicks": 60,
+        "impressions": 1658,
+        "ctr": 0.03618817852834741,
+        "position": 6.722557297949336
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-10T11:58:28.593Z",
+        "submitted": "17"
+      },
+      "guides": 9,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "dwarfdelvewiki",
+      "host": "dwarfdelvewiki.vercel.app",
+      "pv30": 1,
+      "users30": 1,
+      "sessions30": 1,
+      "pvChange": -93,
+      "revenue30": 0,
+      "adImpr": 0,
+      "adClicks": 0,
+      "gsc": {
+        "clicks": 1,
+        "impressions": 672,
+        "ctr": 0.001488095238095238,
+        "position": 9.279761904761905
+      },
+      "gscPrev": {
+        "clicks": 1,
+        "impressions": 603,
+        "ctr": 0.001658374792703151,
+        "position": 8.159203980099502
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-12T07:38:19.933Z",
+        "submitted": "26"
+      },
+      "guides": 18,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "dressmakerwiki",
+      "host": "dressmakerwiki.vercel.app",
+      "pv30": 44,
+      "users30": 32,
+      "sessions30": 35,
+      "pvChange": 780,
+      "revenue30": 0,
+      "adImpr": 0,
+      "adClicks": 0,
+      "gsc": {
+        "clicks": 20,
+        "impressions": 3670,
+        "ctr": 0.005449591280653951,
+        "position": 13.023433242506812
+      },
+      "gscPrev": {
+        "clicks": 3,
+        "impressions": 570,
+        "ctr": 0.005263157894736842,
+        "position": 10.261403508771929
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-11T02:01:17.114Z",
+        "submitted": "21"
+      },
+      "guides": 13,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "electoralcarnagewiki",
+      "host": "electoralcarnagewiki.vercel.app",
+      "pv30": 16,
+      "users30": 15,
+      "sessions30": 15,
+      "pvChange": 0,
+      "revenue30": 0.009,
+      "adImpr": 11,
+      "adClicks": 1,
+      "gsc": {
+        "clicks": 15,
+        "impressions": 1143,
+        "ctr": 0.013123359580052493,
+        "position": 8.220472440944881
+      },
+      "gscPrev": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": null
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-05T02:54:32.946Z",
+        "submitted": "16"
+      },
+      "guides": 8,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "enshroudedwiki",
+      "host": "enshroudedwiki.vercel.app",
+      "pv30": 35,
+      "users30": 31,
+      "sessions30": 33,
+      "pvChange": 0,
+      "revenue30": 0.043,
+      "adImpr": 20,
+      "adClicks": 1,
+      "gsc": {
+        "clicks": 25,
+        "impressions": 3529,
+        "ctr": 0.007084159818645509,
+        "position": 13.633323887786908
+      },
+      "gscPrev": {
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 51.75
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-14T04:18:17.820Z",
+        "submitted": "16"
+      },
+      "guides": 8,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "expeditionssamuraiwiki",
+      "host": "expeditionssamuraiwiki.vercel.app",
+      "pv30": 345,
+      "users30": 168,
+      "sessions30": 193,
+      "pvChange": 17,
+      "revenue30": 0.435,
+      "adImpr": 90,
+      "adClicks": 11,
+      "gsc": {
+        "clicks": 187,
+        "impressions": 3106,
+        "ctr": 0.060206052801030266,
+        "position": 7.811332904056664
+      },
+      "gscPrev": {
+        "clicks": 108,
+        "impressions": 1871,
+        "ctr": 0.05772314270443613,
+        "position": 7.09246392303581
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-09T19:11:48.137Z",
+        "submitted": "42"
+      },
+      "guides": 34,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "fallentearwiki",
+      "host": "fallentearwiki.vercel.app",
+      "pv30": 355,
+      "users30": 223,
+      "sessions30": 258,
+      "pvChange": 512,
+      "revenue30": 0.278,
+      "adImpr": 157,
+      "adClicks": 12,
+      "gsc": {
+        "clicks": 161,
+        "impressions": 2394,
+        "ctr": 0.06725146198830409,
+        "position": 6.31453634085213
+      },
+      "gscPrev": {
+        "clicks": 62,
+        "impressions": 712,
+        "ctr": 0.08707865168539326,
+        "position": 5.491573033707865
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-14T03:19:33.414Z",
+        "submitted": "26"
+      },
+      "guides": 18,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "footballlifesimulatorwiki",
+      "host": "footballlifesimulatorwiki.vercel.app",
+      "pv30": 86,
+      "users30": 44,
+      "sessions30": 52,
+      "pvChange": 0,
+      "revenue30": 0.033,
+      "adImpr": 57,
+      "adClicks": 6,
+      "gsc": {
+        "clicks": 50,
+        "impressions": 730,
+        "ctr": 0.0684931506849315,
+        "position": 6.421917808219178
+      },
+      "gscPrev": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": null
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-10T14:08:20.587Z",
+        "submitted": "15"
+      },
+      "guides": 7,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "foundationgalacticfrontierwiki",
+      "host": "foundationgalacticfrontierwiki.vercel.app",
+      "pv30": 0,
+      "users30": 0,
+      "sessions30": 0,
+      "pvChange": 0,
+      "revenue30": 0,
+      "adImpr": 0,
+      "adClicks": 0,
+      "gsc": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      "gscPrev": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": null
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-12T01:21:47.951Z",
+        "submitted": "16"
+      },
+      "guides": 8,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "godzillameleewiki",
+      "host": "godzillameleewiki.vercel.app",
+      "pv30": 1098,
+      "users30": 721,
+      "sessions30": 812,
+      "pvChange": 2395,
+      "revenue30": 1.512,
+      "adImpr": 282,
+      "adClicks": 26,
+      "gsc": {
+        "clicks": 840,
+        "impressions": 21052,
+        "ctr": 0.03990119703591108,
+        "position": 5.600418012540376
+      },
+      "gscPrev": {
+        "clicks": 67,
+        "impressions": 1345,
+        "ctr": 0.04981412639405204,
+        "position": 6.621561338289963
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-14T04:18:26.194Z",
+        "submitted": "16"
+      },
+      "guides": 9,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "gonefishingwiki",
+      "host": "gonefishingwiki.vercel.app",
+      "pv30": 528,
+      "users30": 302,
+      "sessions30": 349,
+      "pvChange": 141,
+      "revenue30": 1.002,
+      "adImpr": 133,
+      "adClicks": 10,
+      "gsc": {
+        "clicks": 320,
+        "impressions": 9512,
+        "ctr": 0.0336417157275021,
+        "position": 6.1189024390243905
+      },
+      "gscPrev": {
+        "clicks": 201,
+        "impressions": 2820,
+        "ctr": 0.07127659574468086,
+        "position": 6.35
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-08T18:42:35.055Z",
+        "submitted": "15"
+      },
+      "guides": 7,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "gotownwiki",
+      "host": "gotownwiki.vercel.app",
+      "pv30": 478,
+      "users30": 315,
+      "sessions30": 347,
+      "pvChange": -31,
+      "revenue30": 0.396,
+      "adImpr": 193,
+      "adClicks": 16,
+      "gsc": {
+        "clicks": 291,
+        "impressions": 11967,
+        "ctr": 0.024316871396339933,
+        "position": 6.355644689562965
+      },
+      "gscPrev": {
+        "clicks": 367,
+        "impressions": 13929,
+        "ctr": 0.026347907243879677,
+        "position": 5.42910474549501
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-08T13:27:42.182Z",
+        "submitted": "25"
+      },
+      "guides": 17,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "grainrotwiki",
+      "host": "grainrotwiki.vercel.app",
+      "pv30": 112,
+      "users30": 89,
+      "sessions30": 95,
+      "pvChange": -17,
+      "revenue30": 0.107,
+      "adImpr": 21,
+      "adClicks": 0,
+      "gsc": {
+        "clicks": 45,
+        "impressions": 3577,
+        "ctr": 0.012580374615599665,
+        "position": 15.634050880626223
+      },
+      "gscPrev": {
+        "clicks": 70,
+        "impressions": 3663,
+        "ctr": 0.01911001911001911,
+        "position": 8.106470106470105
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-10T08:08:34.448Z",
+        "submitted": "46"
+      },
+      "guides": 38,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "gunfirerebornbuildswiki",
+      "host": "gunfirerebornbuildswiki.vercel.app",
+      "pv30": 0,
+      "users30": 0,
+      "sessions30": 0,
+      "pvChange": 0,
+      "revenue30": 0,
+      "adImpr": 0,
+      "adClicks": 0,
+      "gsc": null,
+      "gscPrev": null,
+      "gscState": "missing",
+      "sitemap": null,
+      "guides": 0,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "graphitewiki",
+      "host": "graphitewiki.vercel.app",
+      "pv30": 12,
+      "users30": 6,
+      "sessions30": 6,
+      "pvChange": -56,
+      "revenue30": 0.038,
+      "adImpr": 0,
+      "adClicks": 0,
+      "gsc": {
+        "clicks": 5,
+        "impressions": 826,
+        "ctr": 0.006053268765133172,
+        "position": 14.184019370460048
+      },
+      "gscPrev": {
+        "clicks": 9,
+        "impressions": 556,
+        "ctr": 0.01618705035971223,
+        "position": 10.008992805755396
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-09T01:10:55.062Z",
+        "submitted": "25"
+      },
+      "guides": 17,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "groundbranchwiki",
+      "host": "groundbranchwiki.vercel.app",
+      "pv30": 187,
+      "users30": 131,
+      "sessions30": 138,
+      "pvChange": 18600,
+      "revenue30": 0.348,
+      "adImpr": 95,
+      "adClicks": 6,
+      "gsc": {
+        "clicks": 126,
+        "impressions": 5805,
+        "ctr": 0.021705426356589147,
+        "position": 6.978811369509044
+      },
+      "gscPrev": {
+        "clicks": 7,
+        "impressions": 234,
+        "ctr": 0.029914529914529916,
+        "position": 7.115384615384615
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-14T04:18:35.688Z",
+        "submitted": "16"
+      },
+      "guides": 8,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "groundworksimulatorwiki",
+      "host": "groundworksimulatorwiki.vercel.app",
+      "pv30": 7,
+      "users30": 6,
+      "sessions30": 6,
+      "pvChange": 0,
+      "revenue30": 0.031,
+      "adImpr": 3,
+      "adClicks": 0,
+      "gsc": {
+        "clicks": 3,
+        "impressions": 142,
+        "ctr": 0.02112676056338028,
+        "position": 7.309859154929577
+      },
+      "gscPrev": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": null
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-10T17:21:49.587Z",
+        "submitted": "16"
+      },
+      "guides": 8,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "horsesofhoofprintbaywiki",
+      "host": "horsesofhoofprintbaywiki.vercel.app",
+      "pv30": 0,
+      "users30": 0,
+      "sessions30": 0,
+      "pvChange": 0,
+      "revenue30": 0,
+      "adImpr": 0,
+      "adClicks": 0,
+      "gsc": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      "gscPrev": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": null
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-07T23:36:57.973Z",
+        "submitted": "16"
+      },
+      "guides": 8,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "hooplandwiki",
+      "host": "hooplandwiki.vercel.app",
+      "pv30": 2,
+      "users30": 2,
+      "sessions30": 2,
+      "pvChange": 0,
+      "revenue30": 0,
+      "adImpr": 0,
+      "adClicks": 0,
+      "gsc": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": null
+      },
+      "gscPrev": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": null
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-14T11:01:15.965Z",
+        "submitted": "16"
+      },
+      "guides": 8,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "huntingsimulator3wiki",
+      "host": "huntingsimulator3wiki.vercel.app",
+      "pv30": 0,
+      "users30": 0,
+      "sessions30": 0,
+      "pvChange": 0,
+      "revenue30": 0,
+      "adImpr": 0,
+      "adClicks": 0,
+      "gsc": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      "gscPrev": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": null
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-13T17:15:55.770Z",
+        "submitted": "16"
+      },
+      "guides": 8,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "ironnestwiki",
+      "host": "ironnestwiki.vercel.app",
+      "pv30": 404,
+      "users30": 346,
+      "sessions30": 356,
+      "pvChange": 7,
+      "revenue30": 0.26,
+      "adImpr": 67,
+      "adClicks": 7,
+      "gsc": {
+        "clicks": 112,
+        "impressions": 14127,
+        "ctr": 0.007928080979684293,
+        "position": 13.382600693707086
+      },
+      "gscPrev": {
+        "clicks": 130,
+        "impressions": 10730,
+        "ctr": 0.012115563839701771,
+        "position": 6.873066169617894
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-09T15:28:33.549Z",
+        "submitted": "30"
+      },
+      "guides": 22,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "justvolleyballwiki",
+      "host": "justvolleyballwiki.vercel.app",
+      "pv30": 25,
+      "users30": 20,
+      "sessions30": 22,
+      "pvChange": 0,
+      "revenue30": 0.02,
+      "adImpr": 27,
+      "adClicks": 0,
+      "gsc": {
+        "clicks": 18,
+        "impressions": 236,
+        "ctr": 0.07627118644067797,
+        "position": 11.216101694915254
+      },
+      "gscPrev": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": null
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-13T11:08:44.996Z",
+        "submitted": "10"
+      },
+      "guides": 3,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "laceysflashgameswiki",
+      "host": "laceysflashgameswiki.vercel.app",
+      "pv30": 239,
+      "users30": 183,
+      "sessions30": 194,
+      "pvChange": 398,
+      "revenue30": 0.283,
+      "adImpr": 84,
+      "adClicks": 10,
+      "gsc": {
+        "clicks": 171,
+        "impressions": 6772,
+        "ctr": 0.02525103366804489,
+        "position": 6.670259893679858
+      },
+      "gscPrev": {
+        "clicks": 49,
+        "impressions": 1412,
+        "ctr": 0.034702549575070823,
+        "position": 7.219546742209632
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-13T13:08:42.126Z",
+        "submitted": "14"
+      },
+      "guides": 6,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "legendofdefenderswiki",
+      "host": "legendofdefenderswiki.vercel.app",
+      "pv30": 0,
+      "users30": 0,
+      "sessions30": 0,
+      "pvChange": 0,
+      "revenue30": 0,
+      "adImpr": 0,
+      "adClicks": 0,
+      "gsc": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      "gscPrev": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": null
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-13T16:49:40.545Z",
+        "submitted": "16"
+      },
+      "guides": 8,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "killerbeanwiki",
+      "host": "killerbeanwiki.vercel.app",
+      "pv30": 20,
+      "users30": 15,
+      "sessions30": 15,
+      "pvChange": 0,
+      "revenue30": 0.069,
+      "adImpr": 3,
+      "adClicks": 1,
+      "gsc": {
+        "clicks": 14,
+        "impressions": 1691,
+        "ctr": 0.00827912477823773,
+        "position": 9.405677114133649
+      },
+      "gscPrev": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": null
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-12T13:46:57.377Z",
+        "submitted": "16"
+      },
+      "guides": 8,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "lowbudgetrepairswiki",
+      "host": "lowbudgetrepairswiki.vercel.app",
+      "pv30": 78,
+      "users30": 60,
+      "sessions30": 62,
+      "pvChange": 0,
+      "revenue30": 0.082,
+      "adImpr": 26,
+      "adClicks": 2,
+      "gsc": {
+        "clicks": 49,
+        "impressions": 3548,
+        "ctr": 0.013810597519729425,
+        "position": 10.653325817361894
+      },
+      "gscPrev": {
+        "clicks": 53,
+        "impressions": 3696,
+        "ctr": 0.01433982683982684,
+        "position": 7.2188852813852815
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-11T04:29:58.135Z",
+        "submitted": "45"
+      },
+      "guides": 37,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "lunariumwiki",
+      "host": "lunariumwiki.vercel.app",
+      "pv30": 120,
+      "users30": 70,
+      "sessions30": 78,
+      "pvChange": -10,
+      "revenue30": 0.18,
+      "adImpr": 42,
+      "adClicks": 3,
+      "gsc": {
+        "clicks": 69,
+        "impressions": 3248,
+        "ctr": 0.021243842364532018,
+        "position": 9.42518472906404
+      },
+      "gscPrev": {
+        "clicks": 77,
+        "impressions": 4137,
+        "ctr": 0.018612521150592216,
+        "position": 6.370800096688422
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-11T03:55:59.524Z",
+        "submitted": "28"
+      },
+      "guides": 20,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "lyssawiki",
+      "host": "lyssawiki.vercel.app",
+      "pv30": 1,
+      "users30": 1,
+      "sessions30": 1,
+      "pvChange": 0,
+      "revenue30": 0.03,
+      "adImpr": 0,
+      "adClicks": 0,
+      "gsc": {
+        "clicks": 1,
+        "impressions": 81,
+        "ctr": 0.012345679012345678,
+        "position": 24.432098765432098
+      },
+      "gscPrev": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": null
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-12T05:07:40.019Z",
+        "submitted": "16"
+      },
+      "guides": 8,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "lightyearfrontierwiki",
+      "host": "lightyearfrontierwiki.vercel.app",
+      "pv30": 10,
+      "users30": 7,
+      "sessions30": 7,
+      "pvChange": 233,
+      "revenue30": 0.011,
+      "adImpr": 1,
+      "adClicks": 0,
+      "gsc": {
+        "clicks": 9,
+        "impressions": 839,
+        "ctr": 0.010727056019070322,
+        "position": 10.410011918951133
+      },
+      "gscPrev": {
+        "clicks": 0,
+        "impressions": 99,
+        "ctr": 0,
+        "position": 13.454545454545455
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-07T13:02:20.551Z",
+        "submitted": "14"
+      },
+      "guides": 6,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "mainsequencewiki",
+      "host": "mainsequencewiki.vercel.app",
+      "pv30": 35,
+      "users30": 29,
+      "sessions30": 31,
+      "pvChange": 0,
+      "revenue30": 0.027,
+      "adImpr": 17,
+      "adClicks": 1,
+      "gsc": {
+        "clicks": 17,
+        "impressions": 237,
+        "ctr": 0.07172995780590717,
+        "position": 8.831223628691983
+      },
+      "gscPrev": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": null
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-04T04:26:02.766Z",
+        "submitted": "15"
+      },
+      "guides": 7,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "minegeonwiki",
+      "host": "minegeonwiki.vercel.app",
+      "pv30": 25,
+      "users30": 8,
+      "sessions30": 11,
+      "pvChange": 150,
+      "revenue30": 0,
+      "adImpr": 11,
+      "adClicks": 1,
+      "gsc": {
+        "clicks": 7,
+        "impressions": 140,
+        "ctr": 0.05,
+        "position": 15.535714285714286
+      },
+      "gscPrev": {
+        "clicks": 1,
+        "impressions": 109,
+        "ctr": 0.009174311926605505,
+        "position": 7.6880733944954125
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-10T05:29:15.555Z",
+        "submitted": "36"
+      },
+      "guides": 28,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "mistfallhunterwiki",
+      "host": "mistfallhunterwiki.vercel.app",
+      "pv30": 208,
+      "users30": 207,
+      "sessions30": 207,
+      "pvChange": 72,
+      "revenue30": 0.005,
+      "adImpr": 13,
+      "adClicks": 2,
+      "gsc": {
+        "clicks": 6,
+        "impressions": 2271,
+        "ctr": 0.002642007926023778,
+        "position": 24.282254513430207
+      },
+      "gscPrev": {
+        "clicks": 11,
+        "impressions": 1041,
+        "ctr": 0.010566762728146013,
+        "position": 10.148895292987511
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-09T22:14:38.832Z",
+        "submitted": "47"
+      },
+      "guides": 39,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "monomoonwiki",
+      "host": "monomoonwiki.vercel.app",
+      "pv30": 193,
+      "users30": 143,
+      "sessions30": 161,
+      "pvChange": 0,
+      "revenue30": 0.232,
+      "adImpr": 57,
+      "adClicks": 4,
+      "gsc": {
+        "clicks": 120,
+        "impressions": 6013,
+        "ctr": 0.019956760352569432,
+        "position": 8.014801263928156
+      },
+      "gscPrev": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": null
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-13T10:20:30.531Z",
+        "submitted": "15"
+      },
+      "guides": 7,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "moonlightpeakswiki",
+      "host": "moonlightpeakswiki.vercel.app",
+      "pv30": 727,
+      "users30": 502,
+      "sessions30": 584,
+      "pvChange": -2,
+      "revenue30": 0.814,
+      "adImpr": 181,
+      "adClicks": 18,
+      "gsc": {
+        "clicks": 428,
+        "impressions": 36605,
+        "ctr": 0.011692391749760962,
+        "position": 8.523070618767928
+      },
+      "gscPrev": {
+        "clicks": 414,
+        "impressions": 35862,
+        "ctr": 0.011544252969717249,
+        "position": 8.157604149238749
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-09T17:38:56.464Z",
+        "submitted": "26"
+      },
+      "guides": 18,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "mystraliawiki",
+      "host": "mystraliawiki.vercel.app",
+      "pv30": 113,
+      "users30": 87,
+      "sessions30": 90,
+      "pvChange": 88,
+      "revenue30": 0.016,
+      "adImpr": 115,
+      "adClicks": 11,
+      "gsc": {
+        "clicks": 44,
+        "impressions": 2221,
+        "ctr": 0.01981089599279604,
+        "position": 11.463304817649707
+      },
+      "gscPrev": {
+        "clicks": 21,
+        "impressions": 1028,
+        "ctr": 0.020428015564202335,
+        "position": 8.016536964980546
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-08T17:27:52.159Z",
+        "submitted": "38"
+      },
+      "guides": 30,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "mycopunkwiki",
+      "host": "mycopunkwiki.vercel.app",
+      "pv30": 165,
+      "users30": 119,
+      "sessions30": 125,
+      "pvChange": 0,
+      "revenue30": 0.386,
+      "adImpr": 34,
+      "adClicks": 3,
+      "gsc": {
+        "clicks": 133,
+        "impressions": 8231,
+        "ctr": 0.016158425464706597,
+        "position": 7.336411128659944
+      },
+      "gscPrev": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": null
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-10T13:27:07.854Z",
+        "submitted": "16"
+      },
+      "guides": 8,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "nekoparasekaiconnectwiki",
+      "host": "nekoparasekaiconnectwiki.vercel.app",
+      "pv30": 4,
+      "users30": 4,
+      "sessions30": 4,
+      "pvChange": 0,
+      "revenue30": 0.012,
+      "adImpr": 3,
+      "adClicks": 1,
+      "gsc": {
+        "clicks": 1,
+        "impressions": 194,
+        "ctr": 0.005154639175257732,
+        "position": 14.381443298969073
+      },
+      "gscPrev": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": null
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-11T00:53:38.674Z",
+        "submitted": "14"
+      },
+      "guides": 6,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "paraliveswiki",
+      "host": "paraliveswiki.vercel.app",
+      "pv30": 9,
+      "users30": 9,
+      "sessions30": 9,
+      "pvChange": 0,
+      "revenue30": 0,
+      "adImpr": 0,
+      "adClicks": 0,
+      "gsc": {
+        "clicks": 2,
+        "impressions": 523,
+        "ctr": 0.0038240917782026767,
+        "position": 13.063097514340344
+      },
+      "gscPrev": {
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 59
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-14T04:25:09.182Z",
+        "submitted": "16"
+      },
+      "guides": 8,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "nivalisnightswiki",
+      "host": "nivalisnightswiki.vercel.app",
+      "pv30": 487,
+      "users30": 303,
+      "sessions30": 366,
+      "pvChange": -25,
+      "revenue30": 0.747,
+      "adImpr": 159,
+      "adClicks": 9,
+      "gsc": {
+        "clicks": 279,
+        "impressions": 21699,
+        "ctr": 0.012857735379510576,
+        "position": 10.250794967510023
+      },
+      "gscPrev": {
+        "clicks": 307,
+        "impressions": 24849,
+        "ctr": 0.012354621916374904,
+        "position": 6.6013924101573505
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-10T20:03:56.095Z",
+        "submitted": "38"
+      },
+      "guides": 30,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "paydayaceshighwiki",
+      "host": "paydayaceshighwiki.vercel.app",
+      "pv30": 0,
+      "users30": 0,
+      "sessions30": 0,
+      "pvChange": 0,
+      "revenue30": 0,
+      "adImpr": 0,
+      "adClicks": 0,
+      "gsc": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      "gscPrev": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": null
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-13T01:14:06.924Z",
+        "submitted": "16"
+      },
+      "guides": 8,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "neonabyss2wiki",
+      "host": "neonabyss2wiki.vercel.app",
+      "pv30": 120,
+      "users30": 82,
+      "sessions30": 84,
+      "pvChange": 140,
+      "revenue30": 0.081,
+      "adImpr": 26,
+      "adClicks": 0,
+      "gsc": {
+        "clicks": 78,
+        "impressions": 1987,
+        "ctr": 0.03925515853044791,
+        "position": 6.228988424760946
+      },
+      "gscPrev": {
+        "clicks": 42,
+        "impressions": 1064,
+        "ctr": 0.039473684210526314,
+        "position": 7.106203007518797
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-09T10:58:42.033Z",
+        "submitted": "19"
+      },
+      "guides": 11,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "pixelgun2wiki",
+      "host": "pixelgun2wiki.vercel.app",
+      "pv30": 2,
+      "users30": 1,
+      "sessions30": 1,
+      "pvChange": 0,
+      "revenue30": 0,
+      "adImpr": 0,
+      "adClicks": 0,
+      "gsc": {
+        "clicks": 0,
+        "impressions": 56,
+        "ctr": 0,
+        "position": 8.178571428571429
+      },
+      "gscPrev": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": null
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-09T04:38:15.605Z",
+        "submitted": "15"
+      },
+      "guides": 7,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "pitofgoblinwiki",
+      "host": "pitofgoblinwiki.vercel.app",
+      "pv30": 22,
+      "users30": 16,
+      "sessions30": 19,
+      "pvChange": 0,
+      "revenue30": 0.018,
+      "adImpr": 1,
+      "adClicks": 0,
+      "gsc": {
+        "clicks": 16,
+        "impressions": 1279,
+        "ctr": 0.012509773260359656,
+        "position": 8.275215011727912
+      },
+      "gscPrev": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": null
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-11T09:57:12.697Z",
+        "submitted": "16"
+      },
+      "guides": 8,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "phantomtowerwiki",
+      "host": "phantomtowerwiki.vercel.app",
+      "pv30": 113,
+      "users30": 63,
+      "sessions30": 69,
+      "pvChange": 77,
+      "revenue30": 0.031,
+      "adImpr": 53,
+      "adClicks": 5,
+      "gsc": {
+        "clicks": 38,
+        "impressions": 999,
+        "ctr": 0.03803803803803804,
+        "position": 8.785785785785786
+      },
+      "gscPrev": {
+        "clicks": 28,
+        "impressions": 741,
+        "ctr": 0.037786774628879895,
+        "position": 6.765182186234818
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-10T06:08:59.541Z",
+        "submitted": "29"
+      },
+      "guides": 21,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "probablystolenwiki",
+      "host": "probablystolenwiki.vercel.app",
+      "pv30": 4,
+      "users30": 4,
+      "sessions30": 4,
+      "pvChange": -85,
+      "revenue30": 0,
+      "adImpr": 0,
+      "adClicks": 0,
+      "gsc": {
+        "clicks": 5,
+        "impressions": 151,
+        "ctr": 0.033112582781456956,
+        "position": 16.437086092715234
+      },
+      "gscPrev": {
+        "clicks": 10,
+        "impressions": 439,
+        "ctr": 0.022779043280182234,
+        "position": 11.523917995444192
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-08T10:01:57.044Z",
+        "submitted": "14"
+      },
+      "guides": 6,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "raymanlegendsretoldwiki",
+      "host": "raymanlegendsretoldwiki.vercel.app",
+      "pv30": 15,
+      "users30": 13,
+      "sessions30": 13,
+      "pvChange": 0,
+      "revenue30": 0.006,
+      "adImpr": 10,
+      "adClicks": 2,
+      "gsc": {
+        "clicks": 5,
+        "impressions": 690,
+        "ctr": 0.007246376811594203,
+        "position": 8.389855072463767
+      },
+      "gscPrev": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": null
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-09T09:57:10.989Z",
+        "submitted": "16"
+      },
+      "guides": 8,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "psychosleuthwiki",
+      "host": "psychosleuthwiki.vercel.app",
+      "pv30": 83,
+      "users30": 65,
+      "sessions30": 66,
+      "pvChange": 0,
+      "revenue30": 0.1,
+      "adImpr": 35,
+      "adClicks": 3,
+      "gsc": {
+        "clicks": 62,
+        "impressions": 718,
+        "ctr": 0.08635097493036212,
+        "position": 6.346796657381615
+      },
+      "gscPrev": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": null
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-11T03:22:49.551Z",
+        "submitted": "16"
+      },
+      "guides": 8,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "queensdomainwiki",
+      "host": "queensdomainwiki.vercel.app",
+      "pv30": 440,
+      "users30": 361,
+      "sessions30": 385,
+      "pvChange": 0,
+      "revenue30": 0.359,
+      "adImpr": 135,
+      "adClicks": 10,
+      "gsc": {
+        "clicks": 248,
+        "impressions": 29237,
+        "ctr": 0.008482402435270377,
+        "position": 8.217703594760064
+      },
+      "gscPrev": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": null
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-13T12:20:29.570Z",
+        "submitted": "20"
+      },
+      "guides": 12,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "rekawiki",
+      "host": "rekawiki.vercel.app",
+      "pv30": 56,
+      "users30": 44,
+      "sessions30": 45,
+      "pvChange": -42,
+      "revenue30": 0.163,
+      "adImpr": 14,
+      "adClicks": 0,
+      "gsc": {
+        "clicks": 39,
+        "impressions": 4285,
+        "ctr": 0.009101516919486581,
+        "position": 9.410035005834306
+      },
+      "gscPrev": {
+        "clicks": 46,
+        "impressions": 4253,
+        "ctr": 0.010815894662591112,
+        "position": 8.859628497531155
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-09T02:13:03.774Z",
+        "submitted": "14"
+      },
+      "guides": 7,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "relicfirstguardianwiki",
+      "host": "relicfirstguardianwiki.vercel.app",
+      "pv30": 379,
+      "users30": 211,
+      "sessions30": 242,
+      "pvChange": 7,
+      "revenue30": 0.346,
+      "adImpr": 139,
+      "adClicks": 15,
+      "gsc": {
+        "clicks": 163,
+        "impressions": 5299,
+        "ctr": 0.030760520852991132,
+        "position": 9.797320249103604
+      },
+      "gscPrev": {
+        "clicks": 148,
+        "impressions": 5275,
+        "ctr": 0.028056872037914692,
+        "position": 6.223127962085308
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-10T09:34:51.886Z",
+        "submitted": "40"
+      },
+      "guides": 32,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "restorywiki",
+      "host": "restorywiki.vercel.app",
+      "pv30": 212,
+      "users30": 157,
+      "sessions30": 172,
+      "pvChange": -12,
+      "revenue30": 0.317,
+      "adImpr": 82,
+      "adClicks": 9,
+      "gsc": {
+        "clicks": 160,
+        "impressions": 7314,
+        "ctr": 0.021875854525567406,
+        "position": 8.858490566037736
+      },
+      "gscPrev": {
+        "clicks": 146,
+        "impressions": 5896,
+        "ctr": 0.024762550881953865,
+        "position": 5.8638059701492535
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-09T21:19:17.304Z",
+        "submitted": "26"
+      },
+      "guides": 18,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "sailwindwiki",
+      "host": "sailwindwiki.vercel.app",
+      "pv30": 74,
+      "users30": 59,
+      "sessions30": 65,
+      "pvChange": 0,
+      "revenue30": 0.041,
+      "adImpr": 21,
+      "adClicks": 2,
+      "gsc": {
+        "clicks": 24,
+        "impressions": 2587,
+        "ctr": 0.009277155005798222,
+        "position": 8.140316969462699
+      },
+      "gscPrev": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": null
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-11T06:57:51.732Z",
+        "submitted": "16"
+      },
+      "guides": 8,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "saloonsimulatorwiki",
+      "host": "saloonsimulatorwiki.vercel.app",
+      "pv30": 53,
+      "users30": 39,
+      "sessions30": 44,
+      "pvChange": 1225,
+      "revenue30": 0.154,
+      "adImpr": 13,
+      "adClicks": 1,
+      "gsc": {
+        "clicks": 46,
+        "impressions": 1702,
+        "ctr": 0.02702702702702703,
+        "position": 6.192126909518214
+      },
+      "gscPrev": {
+        "clicks": 5,
+        "impressions": 114,
+        "ctr": 0.043859649122807015,
+        "position": 8.456140350877192
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-14T04:25:24.565Z",
+        "submitted": "16"
+      },
+      "guides": 8,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "shroomandgloomwiki",
+      "host": "shroomandgloomwiki.vercel.app",
+      "pv30": 0,
+      "users30": 0,
+      "sessions30": 0,
+      "pvChange": 0,
+      "revenue30": 0,
+      "adImpr": 0,
+      "adClicks": 0,
+      "gsc": {
+        "clicks": 0,
+        "impressions": 213,
+        "ctr": 0,
+        "position": 13.347417840375586
+      },
+      "gscPrev": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": null
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-13T15:09:14.292Z",
+        "submitted": "14"
+      },
+      "guides": 6,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "shiftatmidnightwiki",
+      "host": "shiftatmidnightwiki.vercel.app",
+      "pv30": 1173,
+      "users30": 860,
+      "sessions30": 922,
+      "pvChange": -7,
+      "revenue30": 0.88,
+      "adImpr": 230,
+      "adClicks": 24,
+      "gsc": {
+        "clicks": 578,
+        "impressions": 41183,
+        "ctr": 0.014034917320253503,
+        "position": 7.002088240293325
+      },
+      "gscPrev": {
+        "clicks": 765,
+        "impressions": 38789,
+        "ctr": 0.01972208615844698,
+        "position": 5.458532058057696
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-11T00:22:14.002Z",
+        "submitted": "84"
+      },
+      "guides": 77,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "sephiriawiki",
+      "host": "sephiriawiki.vercel.app",
+      "pv30": 854,
+      "users30": 632,
+      "sessions30": 690,
+      "pvChange": 28,
+      "revenue30": 0.949,
+      "adImpr": 133,
+      "adClicks": 11,
+      "gsc": {
+        "clicks": 368,
+        "impressions": 19242,
+        "ctr": 0.019124831098638394,
+        "position": 15.669992724249038
+      },
+      "gscPrev": {
+        "clicks": 332,
+        "impressions": 12119,
+        "ctr": 0.027394999587424706,
+        "position": 7.052149517286905
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-13T03:00:24.389Z",
+        "submitted": "55"
+      },
+      "guides": 47,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "silicagamewiki",
+      "host": "silicagamewiki.vercel.app",
+      "pv30": 30,
+      "users30": 23,
+      "sessions30": 24,
+      "pvChange": 0,
+      "revenue30": 0.095,
+      "adImpr": 0,
+      "adClicks": 0,
+      "gsc": {
+        "clicks": 16,
+        "impressions": 1556,
+        "ctr": 0.010282776349614395,
+        "position": 6.627249357326479
+      },
+      "gscPrev": {
+        "clicks": 18,
+        "impressions": 729,
+        "ctr": 0.024691358024691357,
+        "position": 7.186556927297668
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-13T06:04:53.624Z",
+        "submitted": "16"
+      },
+      "guides": 8,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "silverpineswiki",
+      "host": "silverpineswiki.vercel.app",
+      "pv30": 1,
+      "users30": 1,
+      "sessions30": 1,
+      "pvChange": 0,
+      "revenue30": 0,
+      "adImpr": 0,
+      "adClicks": 0,
+      "gsc": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      "gscPrev": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-13T17:04:43.671Z",
+        "submitted": "19"
+      },
+      "guides": 11,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "skillsandraidswiki",
+      "host": "skillsandraidswiki.vercel.app",
+      "pv30": 78,
+      "users30": 78,
+      "sessions30": 78,
+      "pvChange": 359,
+      "revenue30": 0,
+      "adImpr": 1,
+      "adClicks": 0,
+      "gsc": {
+        "clicks": 1,
+        "impressions": 272,
+        "ctr": 0.003676470588235294,
+        "position": 17.459558823529413
+      },
+      "gscPrev": {
+        "clicks": 2,
+        "impressions": 261,
+        "ctr": 0.007662835249042145,
+        "position": 10
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-09T08:40:02.206Z",
+        "submitted": "27"
+      },
+      "guides": 19,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "steclassbuildswiki",
+      "host": "steclassbuildswiki.vercel.app",
+      "pv30": 9,
+      "users30": 4,
+      "sessions30": 5,
+      "pvChange": 0,
+      "revenue30": 0,
+      "adImpr": 0,
+      "adClicks": 0,
+      "gsc": null,
+      "gscPrev": null,
+      "gscState": "missing",
+      "sitemap": null,
+      "guides": 4,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "sovereigntowerwiki",
+      "host": "sovereigntowerwiki.vercel.app",
+      "pv30": 106,
+      "users30": 61,
+      "sessions30": 68,
+      "pvChange": 563,
+      "revenue30": 0.056,
+      "adImpr": 49,
+      "adClicks": 2,
+      "gsc": {
+        "clicks": 49,
+        "impressions": 3552,
+        "ctr": 0.013795045045045045,
+        "position": 19.212556306306308
+      },
+      "gscPrev": {
+        "clicks": 9,
+        "impressions": 210,
+        "ctr": 0.04285714285714286,
+        "position": 10.223809523809523
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-04T13:02:41.771Z",
+        "submitted": "27"
+      },
+      "guides": 19,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "spiritcrossingwiki",
+      "host": "spiritcrossingwiki.vercel.app",
+      "pv30": 0,
+      "users30": 0,
+      "sessions30": 0,
+      "pvChange": 0,
+      "revenue30": 0,
+      "adImpr": 0,
+      "adClicks": 0,
+      "gsc": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      "gscPrev": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": null
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-04T02:01:06.325Z",
+        "submitted": "14"
+      },
+      "guides": 6,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "spiritvalewiki",
+      "host": "spiritvalewiki.vercel.app",
+      "pv30": 892,
+      "users30": 610,
+      "sessions30": 660,
+      "pvChange": 2,
+      "revenue30": 0.321,
+      "adImpr": 128,
+      "adClicks": 5,
+      "gsc": {
+        "clicks": 179,
+        "impressions": 9276,
+        "ctr": 0.019297110823630875,
+        "position": 16.299482535575677
+      },
+      "gscPrev": {
+        "clicks": 200,
+        "impressions": 6771,
+        "ctr": 0.029537734455767243,
+        "position": 7.3943287549844925
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-09T20:50:38.219Z",
+        "submitted": "58"
+      },
+      "guides": 50,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "sulfurwiki",
+      "host": "sulfurwiki.vercel.app",
+      "pv30": 49,
+      "users30": 32,
+      "sessions30": 41,
+      "pvChange": 9,
+      "revenue30": 0.101,
+      "adImpr": 29,
+      "adClicks": 1,
+      "gsc": {
+        "clicks": 20,
+        "impressions": 4238,
+        "ctr": 0.004719207173194903,
+        "position": 8.577630957999055
+      },
+      "gscPrev": {
+        "clicks": 24,
+        "impressions": 3201,
+        "ctr": 0.007497656982193065,
+        "position": 8.660106216807247
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-12T14:56:57.733Z",
+        "submitted": "16"
+      },
+      "guides": 8,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "taivalwiki",
+      "host": "taivalwiki.vercel.app",
+      "pv30": 44,
+      "users30": 26,
+      "sessions30": 28,
+      "pvChange": -55,
+      "revenue30": 0.048,
+      "adImpr": 7,
+      "adClicks": 2,
+      "gsc": {
+        "clicks": 24,
+        "impressions": 1352,
+        "ctr": 0.01775147928994083,
+        "position": 8.359467455621303
+      },
+      "gscPrev": {
+        "clicks": 35,
+        "impressions": 1486,
+        "ctr": 0.023553162853297442,
+        "position": 5.718707940780619
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-09T08:34:20.268Z",
+        "submitted": "28"
+      },
+      "guides": 20,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "tapetotapewiki",
+      "host": "tapetotapewiki.vercel.app",
+      "pv30": 371,
+      "users30": 265,
+      "sessions30": 279,
+      "pvChange": 94,
+      "revenue30": 0.457,
+      "adImpr": 118,
+      "adClicks": 11,
+      "gsc": {
+        "clicks": 231,
+        "impressions": 7717,
+        "ctr": 0.029933912142024104,
+        "position": 6.623040041466891
+      },
+      "gscPrev": {
+        "clicks": 165,
+        "impressions": 2758,
+        "ctr": 0.05982596084118927,
+        "position": 6.982233502538071
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-07T13:02:44.090Z",
+        "submitted": "15"
+      },
+      "guides": 7,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "tearsofmetalwiki",
+      "host": "tearsofmetalwiki.vercel.app",
+      "pv30": 318,
+      "users30": 210,
+      "sessions30": 223,
+      "pvChange": -24,
+      "revenue30": 0.321,
+      "adImpr": 82,
+      "adClicks": 14,
+      "gsc": {
+        "clicks": 158,
+        "impressions": 5772,
+        "ctr": 0.027373527373527374,
+        "position": 11.042792792792794
+      },
+      "gscPrev": {
+        "clicks": 139,
+        "impressions": 4566,
+        "ctr": 0.030442400350416118,
+        "position": 7.815155497152869
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-11T21:28:09.565Z",
+        "submitted": "49"
+      },
+      "guides": 41,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "themoundwiki",
+      "host": "themoundwiki.vercel.app",
+      "pv30": 889,
+      "users30": 609,
+      "sessions30": 662,
+      "pvChange": 1,
+      "revenue30": 0.854,
+      "adImpr": 227,
+      "adClicks": 28,
+      "gsc": {
+        "clicks": 517,
+        "impressions": 25633,
+        "ctr": 0.020169312994967426,
+        "position": 6.2712909140561
+      },
+      "gscPrev": {
+        "clicks": 476,
+        "impressions": 15484,
+        "ctr": 0.03074141048824593,
+        "position": 5.586734693877551
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-07T06:35:59.288Z",
+        "submitted": "52"
+      },
+      "guides": 44,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "tcgcardshopsimulatorwiki",
+      "host": "tcgcardshopsimulatorwiki.vercel.app",
+      "pv30": 6,
+      "users30": 6,
+      "sessions30": 6,
+      "pvChange": 0,
+      "revenue30": 0.032,
+      "adImpr": 0,
+      "adClicks": 0,
+      "gsc": {
+        "clicks": 4,
+        "impressions": 220,
+        "ctr": 0.01818181818181818,
+        "position": 13.054545454545455
+      },
+      "gscPrev": {
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 30.875
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-14T04:25:34.762Z",
+        "submitted": "16"
+      },
+      "guides": 8,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "underkeepwiki",
+      "host": "underkeepwiki.vercel.app",
+      "pv30": 12,
+      "users30": 12,
+      "sessions30": 12,
+      "pvChange": 0,
+      "revenue30": 0.013,
+      "adImpr": 9,
+      "adClicks": 3,
+      "gsc": {
+        "clicks": 5,
+        "impressions": 255,
+        "ctr": 0.0196078431372549,
+        "position": 9.188235294117646
+      },
+      "gscPrev": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": null
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-10T19:11:22.326Z",
+        "submitted": "16"
+      },
+      "guides": 8,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "vahrinscallwiki",
+      "host": "vahrinscallwiki.vercel.app",
+      "pv30": 82,
+      "users30": 48,
+      "sessions30": 52,
+      "pvChange": -64,
+      "revenue30": 0.113,
+      "adImpr": 11,
+      "adClicks": 0,
+      "gsc": {
+        "clicks": 36,
+        "impressions": 1125,
+        "ctr": 0.032,
+        "position": 6.894222222222222
+      },
+      "gscPrev": {
+        "clicks": 67,
+        "impressions": 1103,
+        "ctr": 0.06074342701722575,
+        "position": 5.168631006346328
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-11T12:54:56.640Z",
+        "submitted": "33"
+      },
+      "guides": 25,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "voidbreakerwiki",
+      "host": "voidbreakerwiki.vercel.app",
+      "pv30": 496,
+      "users30": 335,
+      "sessions30": 386,
+      "pvChange": 912,
+      "revenue30": 0.605,
+      "adImpr": 141,
+      "adClicks": 11,
+      "gsc": {
+        "clicks": 286,
+        "impressions": 12037,
+        "ctr": 0.023760073107917255,
+        "position": 6.149788153194318
+      },
+      "gscPrev": {
+        "clicks": 46,
+        "impressions": 2025,
+        "ctr": 0.02271604938271605,
+        "position": 7.449382716049382
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-07T13:02:49.459Z",
+        "submitted": "14"
+      },
+      "guides": 6,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "warhammersurvivorswiki",
+      "host": "warhammersurvivorswiki.vercel.app",
+      "pv30": 166,
+      "users30": 131,
+      "sessions30": 142,
+      "pvChange": 0,
+      "revenue30": 0.208,
+      "adImpr": 47,
+      "adClicks": 5,
+      "gsc": {
+        "clicks": 113,
+        "impressions": 6564,
+        "ctr": 0.017215112736136504,
+        "position": 8.23232784887264
+      },
+      "gscPrev": {
+        "clicks": 1,
+        "impressions": 174,
+        "ctr": 0.005747126436781609,
+        "position": 9.408045977011493
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-14T04:25:41.313Z",
+        "submitted": "17"
+      },
+      "guides": 9,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "waterparksimulatorwiki",
+      "host": "waterparksimulatorwiki.vercel.app",
+      "pv30": 737,
+      "users30": 504,
+      "sessions30": 553,
+      "pvChange": -18,
+      "revenue30": 1.885,
+      "adImpr": 221,
+      "adClicks": 23,
+      "gsc": {
+        "clicks": 383,
+        "impressions": 24766,
+        "ctr": 0.015464750060566907,
+        "position": 7.439029314382621
+      },
+      "gscPrev": {
+        "clicks": 394,
+        "impressions": 17689,
+        "ctr": 0.02227372943637289,
+        "position": 5.552829442026118
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-12T15:37:59.732Z",
+        "submitted": "38"
+      },
+      "guides": 30,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "welcomeelderfieldwiki",
+      "host": "welcomeelderfieldwiki.vercel.app",
+      "pv30": 0,
+      "users30": 0,
+      "sessions30": 0,
+      "pvChange": 0,
+      "revenue30": 0,
+      "adImpr": 0,
+      "adClicks": 0,
+      "gsc": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      "gscPrev": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-13T13:08:57.906Z",
+        "submitted": "26"
+      },
+      "guides": 18,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "witchspirewiki",
+      "host": "witchspirewiki.vercel.app",
+      "pv30": 179,
+      "users30": 121,
+      "sessions30": 129,
+      "pvChange": -57,
+      "revenue30": 0.366,
+      "adImpr": 27,
+      "adClicks": 3,
+      "gsc": {
+        "clicks": 125,
+        "impressions": 3651,
+        "ctr": 0.03423719528896193,
+        "position": 11.569159134483703
+      },
+      "gscPrev": {
+        "clicks": 263,
+        "impressions": 4530,
+        "ctr": 0.05805739514348786,
+        "position": 7.088079470198675
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-12T10:33:36.825Z",
+        "submitted": "44"
+      },
+      "guides": 36,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "zombieassaultresurgencewiki",
+      "host": "zombieassaultresurgencewiki.vercel.app",
+      "pv30": 178,
+      "users30": 70,
+      "sessions30": 76,
+      "pvChange": 47,
+      "revenue30": 0.175,
+      "adImpr": 83,
+      "adClicks": 9,
+      "gsc": {
+        "clicks": 54,
+        "impressions": 1383,
+        "ctr": 0.039045553145336226,
+        "position": 6.236442516268981
+      },
+      "gscPrev": {
+        "clicks": 62,
+        "impressions": 1687,
+        "ctr": 0.036751630112625965,
+        "position": 7.668049792531121
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-09T14:02:37.858Z",
+        "submitted": "14"
+      },
+      "guides": 6,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    },
+    {
+      "dir": "zedzonewiki",
+      "host": "zedzonewiki.vercel.app",
+      "pv30": 506,
+      "users30": 339,
+      "sessions30": 394,
+      "pvChange": 25200,
+      "revenue30": 0.599,
+      "adImpr": 195,
+      "adClicks": 5,
+      "gsc": {
+        "clicks": 375,
+        "impressions": 10620,
+        "ctr": 0.03531073446327684,
+        "position": 6.90527306967985
+      },
+      "gscPrev": {
+        "clicks": 13,
+        "impressions": 402,
+        "ctr": 0.03233830845771144,
+        "position": 8.666666666666668
+      },
+      "gscState": "siteOwner",
+      "sitemap": {
+        "lastDownloaded": "2026-12-14T04:25:46.457Z",
+        "submitted": "16"
+      },
+      "guides": 8,
+      "zones": {
+        "global": true,
+        "guide": true
+      }
+    }
+  ],
+  "queryRows": [
+    {
+      "site": "shiftatmidnightwiki.vercel.app",
+      "query": "shift at midnight norbert",
+      "clicks": 14,
+      "impressions": 351,
+      "ctr": 0.039886039886039885,
+      "position": 4.589743589743589
+    },
+    {
+      "site": "shiftatmidnightwiki.vercel.app",
+      "query": "norbert shift at midnight",
+      "clicks": 9,
+      "impressions": 452,
+      "ctr": 0.01991150442477876,
+      "position": 4.913716814159292
+    },
+    {
+      "site": "shiftatmidnightwiki.vercel.app",
+      "query": "shift at midnight antler guy",
+      "clicks": 6,
+      "impressions": 21,
+      "ctr": 0.2857142857142857,
+      "position": 4.380952380952381
+    },
+    {
+      "site": "shiftatmidnightwiki.vercel.app",
+      "query": "shift at midnight night 13",
+      "clicks": 5,
+      "impressions": 25,
+      "ctr": 0.2,
+      "position": 2.92
+    },
+    {
+      "site": "shiftatmidnightwiki.vercel.app",
+      "query": "night 10 shift at midnight",
+      "clicks": 4,
+      "impressions": 11,
+      "ctr": 0.36363636363636365,
+      "position": 2.7272727272727275
+    },
+    {
+      "site": "shiftatmidnightwiki.vercel.app",
+      "query": "shift at midnight bear",
+      "clicks": 4,
+      "impressions": 60,
+      "ctr": 0.06666666666666667,
+      "position": 3.066666666666667
+    },
+    {
+      "site": "shiftatmidnightwiki.vercel.app",
+      "query": "shift at midnight dentist",
+      "clicks": 4,
+      "impressions": 280,
+      "ctr": 0.014285714285714285,
+      "position": 5.578571428571428
+    },
+    {
+      "site": "shiftatmidnightwiki.vercel.app",
+      "query": "shift at midnight night 2",
+      "clicks": 4,
+      "impressions": 16,
+      "ctr": 0.25,
+      "position": 2.3125
+    },
+    {
+      "site": "shiftatmidnightwiki.vercel.app",
+      "query": "shift at midnight all doppelgangers",
+      "clicks": 3,
+      "impressions": 51,
+      "ctr": 0.058823529411764705,
+      "position": 9.333333333333334
+    },
+    {
+      "site": "shiftatmidnightwiki.vercel.app",
+      "query": "shift at midnight day 2",
+      "clicks": 3,
+      "impressions": 7,
+      "ctr": 0.42857142857142855,
+      "position": 18.285714285714285
+    },
+    {
+      "site": "shiftatmidnightwiki.vercel.app",
+      "query": "shift at midnight night 11",
+      "clicks": 3,
+      "impressions": 23,
+      "ctr": 0.13043478260869565,
+      "position": 2.5217391304347827
+    },
+    {
+      "site": "shiftatmidnightwiki.vercel.app",
+      "query": "shift at midnight thieves",
+      "clicks": 3,
+      "impressions": 15,
+      "ctr": 0.2,
+      "position": 3.533333333333333
+    },
+    {
+      "site": "shiftatmidnightwiki.vercel.app",
+      "query": "shift at midnight wiki",
+      "clicks": 3,
+      "impressions": 241,
+      "ctr": 0.012448132780082987,
+      "position": 8.377593360995851
+    },
+    {
+      "site": "shiftatmidnightwiki.vercel.app",
+      "query": "how to play shift at midnight",
+      "clicks": 2,
+      "impressions": 42,
+      "ctr": 0.047619047619047616,
+      "position": 10.452380952380953
+    },
+    {
+      "site": "shiftatmidnightwiki.vercel.app",
+      "query": "shift at midnight",
+      "clicks": 2,
+      "impressions": 316,
+      "ctr": 0.006329113924050633,
+      "position": 12.16139240506329
+    },
+    {
+      "site": "shiftatmidnightwiki.vercel.app",
+      "query": "shift at midnight forest people",
+      "clicks": 2,
+      "impressions": 14,
+      "ctr": 0.14285714285714285,
+      "position": 6.357142857142857
+    },
+    {
+      "site": "shiftatmidnightwiki.vercel.app",
+      "query": "shift at midnight gnome",
+      "clicks": 2,
+      "impressions": 93,
+      "ctr": 0.021505376344086023,
+      "position": 4.64516129032258
+    },
+    {
+      "site": "shiftatmidnightwiki.vercel.app",
+      "query": "shift at midnight night 5",
+      "clicks": 2,
+      "impressions": 9,
+      "ctr": 0.2222222222222222,
+      "position": 1
+    },
+    {
+      "site": "shiftatmidnightwiki.vercel.app",
+      "query": "shift at midnight night 6",
+      "clicks": 2,
+      "impressions": 20,
+      "ctr": 0.1,
+      "position": 2.3
+    },
+    {
+      "site": "shiftatmidnightwiki.vercel.app",
+      "query": "shift at midnight night 7",
+      "clicks": 2,
+      "impressions": 12,
+      "ctr": 0.16666666666666666,
+      "position": 3.1666666666666665
+    },
+    {
+      "site": "shiftatmidnightwiki.vercel.app",
+      "query": "shift at midnight night 8",
+      "clicks": 2,
+      "impressions": 14,
+      "ctr": 0.14285714285714285,
+      "position": 3
+    },
+    {
+      "site": "shiftatmidnightwiki.vercel.app",
+      "query": "shift at midnight nights",
+      "clicks": 2,
+      "impressions": 5,
+      "ctr": 0.4,
+      "position": 1.4
+    },
+    {
+      "site": "shiftatmidnightwiki.vercel.app",
+      "query": "shift at midnight norbert blocking door",
+      "clicks": 2,
+      "impressions": 15,
+      "ctr": 0.13333333333333333,
+      "position": 4
+    },
+    {
+      "site": "shiftatmidnightwiki.vercel.app",
+      "query": "shift at midnight pets",
+      "clicks": 2,
+      "impressions": 32,
+      "ctr": 0.0625,
+      "position": 7.46875
+    },
+    {
+      "site": "shiftatmidnightwiki.vercel.app",
+      "query": "shift at midnight you owe us life",
+      "clicks": 2,
+      "impressions": 19,
+      "ctr": 0.10526315789473684,
+      "position": 2.526315789473684
+    },
+    {
+      "site": "moonlightpeakswiki.vercel.app",
+      "query": "moonlight peaks gift guide",
+      "clicks": 7,
+      "impressions": 213,
+      "ctr": 0.03286384976525822,
+      "position": 5.610328638497653
+    },
+    {
+      "site": "moonlightpeakswiki.vercel.app",
+      "query": "moonlight peaks money making",
+      "clicks": 6,
+      "impressions": 66,
+      "ctr": 0.09090909090909091,
+      "position": 4.742424242424242
+    },
+    {
+      "site": "moonlightpeakswiki.vercel.app",
+      "query": "moonlight peaks best way to make money",
+      "clicks": 5,
+      "impressions": 99,
+      "ctr": 0.050505050505050504,
+      "position": 3.6565656565656566
+    },
+    {
+      "site": "moonlightpeakswiki.vercel.app",
+      "query": "moonlight peaks heart events",
+      "clicks": 5,
+      "impressions": 32,
+      "ctr": 0.15625,
+      "position": 5.40625
+    },
+    {
+      "site": "moonlightpeakswiki.vercel.app",
+      "query": "moonlight peaks wiki",
+      "clicks": 5,
+      "impressions": 544,
+      "ctr": 0.009191176470588236,
+      "position": 7.7775735294117645
+    },
+    {
+      "site": "moonlightpeakswiki.vercel.app",
+      "query": "moonlight peaks gifts",
+      "clicks": 4,
+      "impressions": 149,
+      "ctr": 0.026845637583892617,
+      "position": 5.100671140939597
+    },
+    {
+      "site": "moonlightpeakswiki.vercel.app",
+      "query": "moonlight peaks most profitable items",
+      "clicks": 4,
+      "impressions": 18,
+      "ctr": 0.2222222222222222,
+      "position": 3.4444444444444446
+    },
+    {
+      "site": "moonlightpeakswiki.vercel.app",
+      "query": "moonlight peaks dating",
+      "clicks": 3,
+      "impressions": 91,
+      "ctr": 0.03296703296703297,
+      "position": 5.923076923076923
+    },
+    {
+      "site": "moonlightpeakswiki.vercel.app",
+      "query": "moonlight peaks make money",
+      "clicks": 3,
+      "impressions": 18,
+      "ctr": 0.16666666666666666,
+      "position": 4.5
+    },
+    {
+      "site": "moonlightpeakswiki.vercel.app",
+      "query": "moonlight peaks making money",
+      "clicks": 3,
+      "impressions": 14,
+      "ctr": 0.21428571428571427,
+      "position": 4.428571428571429
+    },
+    {
+      "site": "moonlightpeakswiki.vercel.app",
+      "query": "moonlight peaks walkthrough",
+      "clicks": 3,
+      "impressions": 94,
+      "ctr": 0.031914893617021274,
+      "position": 8.361702127659575
+    },
+    {
+      "site": "moonlightpeakswiki.vercel.app",
+      "query": "best way to make money in moonlight peaks",
+      "clicks": 2,
+      "impressions": 35,
+      "ctr": 0.05714285714285714,
+      "position": 3.5428571428571427
+    },
+    {
+      "site": "moonlightpeakswiki.vercel.app",
+      "query": "gifts moonlight peaks",
+      "clicks": 2,
+      "impressions": 43,
+      "ctr": 0.046511627906976744,
+      "position": 5.534883720930233
+    },
+    {
+      "site": "moonlightpeakswiki.vercel.app",
+      "query": "moonlight peaks favorite gifts",
+      "clicks": 2,
+      "impressions": 33,
+      "ctr": 0.06060606060606061,
+      "position": 5.303030303030303
+    },
+    {
+      "site": "moonlightpeakswiki.vercel.app",
+      "query": "moonlight peaks gift",
+      "clicks": 2,
+      "impressions": 15,
+      "ctr": 0.13333333333333333,
+      "position": 5.4
+    },
+    {
+      "site": "moonlightpeakswiki.vercel.app",
+      "query": "moonlight peaks gifting",
+      "clicks": 2,
+      "impressions": 5,
+      "ctr": 0.4,
+      "position": 3.8
+    },
+    {
+      "site": "moonlightpeakswiki.vercel.app",
+      "query": "moonlight peaks guide",
+      "clicks": 2,
+      "impressions": 38,
+      "ctr": 0.05263157894736842,
+      "position": 8.447368421052632
+    },
+    {
+      "site": "moonlightpeakswiki.vercel.app",
+      "query": "moonlight peaks money",
+      "clicks": 2,
+      "impressions": 31,
+      "ctr": 0.06451612903225806,
+      "position": 3.064516129032258
+    },
+    {
+      "site": "moonlightpeakswiki.vercel.app",
+      "query": "moonlight peaks romance",
+      "clicks": 2,
+      "impressions": 139,
+      "ctr": 0.014388489208633094,
+      "position": 7.532374100719425
+    },
+    {
+      "site": "moonlightpeakswiki.vercel.app",
+      "query": "moonlight peaks story quests",
+      "clicks": 2,
+      "impressions": 30,
+      "ctr": 0.06666666666666667,
+      "position": 5.2
+    },
+    {
+      "site": "moonlightpeakswiki.vercel.app",
+      "query": "moonlight peaks tips and tricks",
+      "clicks": 2,
+      "impressions": 19,
+      "ctr": 0.10526315789473684,
+      "position": 12.210526315789474
+    },
+    {
+      "site": "moonlightpeakswiki.vercel.app",
+      "query": "a croak and a crest moonlight peaks",
+      "clicks": 1,
+      "impressions": 17,
+      "ctr": 0.058823529411764705,
+      "position": 8.294117647058822
+    },
+    {
+      "site": "moonlightpeakswiki.vercel.app",
+      "query": "aras loved gifts moonlight peaks",
+      "clicks": 1,
+      "impressions": 9,
+      "ctr": 0.1111111111111111,
+      "position": 7.777777777777778
+    },
+    {
+      "site": "moonlightpeakswiki.vercel.app",
+      "query": "best gifts moonlight peaks",
+      "clicks": 1,
+      "impressions": 5,
+      "ctr": 0.2,
+      "position": 5.4
+    },
+    {
+      "site": "moonlightpeakswiki.vercel.app",
+      "query": "best way to make money moonlight peaks",
+      "clicks": 1,
+      "impressions": 52,
+      "ctr": 0.019230769230769232,
+      "position": 3.769230769230769
+    },
+    {
+      "site": "queensdomainwiki.vercel.app",
+      "query": "queens domain all chests",
+      "clicks": 14,
+      "impressions": 174,
+      "ctr": 0.08045977011494253,
+      "position": 7.367816091954023
+    },
+    {
+      "site": "queensdomainwiki.vercel.app",
+      "query": "queens domain silver skulls",
+      "clicks": 10,
+      "impressions": 293,
+      "ctr": 0.034129692832764506,
+      "position": 7.184300341296928
+    },
+    {
+      "site": "queensdomainwiki.vercel.app",
+      "query": "queen's domain silver skulls",
+      "clicks": 5,
+      "impressions": 92,
+      "ctr": 0.05434782608695652,
+      "position": 7.054347826086956
+    },
+    {
+      "site": "queensdomainwiki.vercel.app",
+      "query": "queen's domain tower of knowledge",
+      "clicks": 5,
+      "impressions": 330,
+      "ctr": 0.015151515151515152,
+      "position": 7.709090909090909
+    },
+    {
+      "site": "queensdomainwiki.vercel.app",
+      "query": "queens domain tier list",
+      "clicks": 5,
+      "impressions": 76,
+      "ctr": 0.06578947368421052,
+      "position": 7.144736842105263
+    },
+    {
+      "site": "queensdomainwiki.vercel.app",
+      "query": "silver skulls queens domain",
+      "clicks": 5,
+      "impressions": 130,
+      "ctr": 0.038461538461538464,
+      "position": 7.6692307692307695
+    },
+    {
+      "site": "queensdomainwiki.vercel.app",
+      "query": "queens domain tower of knowledge",
+      "clicks": 4,
+      "impressions": 969,
+      "ctr": 0.0041279669762641896,
+      "position": 8.403508771929825
+    },
+    {
+      "site": "queensdomainwiki.vercel.app",
+      "query": "tower of knowledge queens domain",
+      "clicks": 4,
+      "impressions": 613,
+      "ctr": 0.0065252854812398045,
+      "position": 8.34584013050571
+    },
+    {
+      "site": "queensdomainwiki.vercel.app",
+      "query": "queen's domain wiki",
+      "clicks": 3,
+      "impressions": 277,
+      "ctr": 0.010830324909747292,
+      "position": 9.490974729241877
+    },
+    {
+      "site": "queensdomainwiki.vercel.app",
+      "query": "queens domain all chest locations",
+      "clicks": 3,
+      "impressions": 29,
+      "ctr": 0.10344827586206896,
+      "position": 7.689655172413793
+    },
+    {
+      "site": "queensdomainwiki.vercel.app",
+      "query": "queens domain all treasure chests",
+      "clicks": 3,
+      "impressions": 10,
+      "ctr": 0.3,
+      "position": 7.6
+    },
+    {
+      "site": "queensdomainwiki.vercel.app",
+      "query": "queens domain every chest",
+      "clicks": 3,
+      "impressions": 15,
+      "ctr": 0.2,
+      "position": 7.933333333333334
+    },
+    {
+      "site": "queensdomainwiki.vercel.app",
+      "query": "queens domain whale boss",
+      "clicks": 3,
+      "impressions": 166,
+      "ctr": 0.018072289156626505,
+      "position": 6.457831325301205
+    },
+    {
+      "site": "queensdomainwiki.vercel.app",
+      "query": "queens domain wiki",
+      "clicks": 3,
+      "impressions": 246,
+      "ctr": 0.012195121951219513,
+      "position": 10.28048780487805
+    },
+    {
+      "site": "queensdomainwiki.vercel.app",
+      "query": "whale boss queens domain",
+      "clicks": 3,
+      "impressions": 90,
+      "ctr": 0.03333333333333333,
+      "position": 6.411111111111111
+    },
+    {
+      "site": "queensdomainwiki.vercel.app",
+      "query": "all chests queens domain",
+      "clicks": 2,
+      "impressions": 42,
+      "ctr": 0.047619047619047616,
+      "position": 8.071428571428571
+    },
+    {
+      "site": "queensdomainwiki.vercel.app",
+      "query": "mausoleum boss queens domain",
+      "clicks": 2,
+      "impressions": 10,
+      "ctr": 0.2,
+      "position": 7.5
+    },
+    {
+      "site": "queensdomainwiki.vercel.app",
+      "query": "queen domain tower of knowledge",
+      "clicks": 2,
+      "impressions": 69,
+      "ctr": 0.028985507246376812,
+      "position": 7.9855072463768115
+    },
+    {
+      "site": "queensdomainwiki.vercel.app",
+      "query": "queen's domain all chest",
+      "clicks": 2,
+      "impressions": 5,
+      "ctr": 0.4,
+      "position": 4.8
+    },
+    {
+      "site": "queensdomainwiki.vercel.app",
+      "query": "queen's domain all chests",
+      "clicks": 2,
+      "impressions": 57,
+      "ctr": 0.03508771929824561,
+      "position": 8.035087719298247
+    },
+    {
+      "site": "queensdomainwiki.vercel.app",
+      "query": "queen's domain platinum",
+      "clicks": 2,
+      "impressions": 8,
+      "ctr": 0.25,
+      "position": 7.25
+    },
+    {
+      "site": "queensdomainwiki.vercel.app",
+      "query": "queen's domain weapon tier list",
+      "clicks": 2,
+      "impressions": 14,
+      "ctr": 0.14285714285714285,
+      "position": 13.5
+    },
+    {
+      "site": "queensdomainwiki.vercel.app",
+      "query": "queens domain money farm",
+      "clicks": 2,
+      "impressions": 18,
+      "ctr": 0.1111111111111111,
+      "position": 9.277777777777779
+    },
+    {
+      "site": "queensdomainwiki.vercel.app",
+      "query": "queens domain skulls",
+      "clicks": 2,
+      "impressions": 184,
+      "ctr": 0.010869565217391304,
+      "position": 7.728260869565218
+    },
+    {
+      "site": "queensdomainwiki.vercel.app",
+      "query": "strange silver etched skull queens domain",
+      "clicks": 2,
+      "impressions": 57,
+      "ctr": 0.03508771929824561,
+      "position": 7.666666666666667
+    },
+    {
+      "site": "casualtiesunknownwiki.vercel.app",
+      "query": "is casualties unknown multiplayer",
+      "clicks": 5,
+      "impressions": 719,
+      "ctr": 0.006954102920723227,
+      "position": 7.0917941585535464
+    },
+    {
+      "site": "casualtiesunknownwiki.vercel.app",
+      "query": "casualties unknown tier list",
+      "clicks": 3,
+      "impressions": 29,
+      "ctr": 0.10344827586206896,
+      "position": 3.310344827586207
+    },
+    {
+      "site": "casualtiesunknownwiki.vercel.app",
+      "query": "does casualties unknown have multiplayer",
+      "clicks": 3,
+      "impressions": 296,
+      "ctr": 0.010135135135135136,
+      "position": 7.547297297297297
+    },
+    {
+      "site": "casualtiesunknownwiki.vercel.app",
+      "query": "casualties unknown command",
+      "clicks": 2,
+      "impressions": 25,
+      "ctr": 0.08,
+      "position": 7.64
+    },
+    {
+      "site": "casualtiesunknownwiki.vercel.app",
+      "query": "casualties unknown multiplayer",
+      "clicks": 2,
+      "impressions": 2225,
+      "ctr": 0.0008988764044943821,
+      "position": 9.079101123595505
+    },
+    {
+      "site": "casualtiesunknownwiki.vercel.app",
+      "query": "casualty unknown wiki",
+      "clicks": 2,
+      "impressions": 30,
+      "ctr": 0.06666666666666667,
+      "position": 5.533333333333333
+    },
+    {
+      "site": "casualtiesunknownwiki.vercel.app",
+      "query": "casualties unknown blood in lungs",
+      "clicks": 1,
+      "impressions": 2,
+      "ctr": 0.5,
+      "position": 5.5
+    },
+    {
+      "site": "casualtiesunknownwiki.vercel.app",
+      "query": "casualties unknown character",
+      "clicks": 1,
+      "impressions": 20,
+      "ctr": 0.05,
+      "position": 8.5
+    },
+    {
+      "site": "casualtiesunknownwiki.vercel.app",
+      "query": "casualties unknown characters",
+      "clicks": 1,
+      "impressions": 90,
+      "ctr": 0.011111111111111112,
+      "position": 9.455555555555556
+    },
+    {
+      "site": "casualtiesunknownwiki.vercel.app",
+      "query": "casualties unknown commands",
+      "clicks": 1,
+      "impressions": 65,
+      "ctr": 0.015384615384615385,
+      "position": 7.7846153846153845
+    },
+    {
+      "site": "casualtiesunknownwiki.vercel.app",
+      "query": "casualties unknown cpr",
+      "clicks": 1,
+      "impressions": 23,
+      "ctr": 0.043478260869565216,
+      "position": 5.434782608695652
+    },
+    {
+      "site": "casualtiesunknownwiki.vercel.app",
+      "query": "casualties unknown multiplayer mod",
+      "clicks": 1,
+      "impressions": 476,
+      "ctr": 0.0021008403361344537,
+      "position": 8.26890756302521
+    },
+    {
+      "site": "casualtiesunknownwiki.vercel.app",
+      "query": "casualties unknown spawn character command",
+      "clicks": 1,
+      "impressions": 8,
+      "ctr": 0.125,
+      "position": 6.875
+    },
+    {
+      "site": "casualtiesunknownwiki.vercel.app",
+      "query": "casualties unknown spawn command",
+      "clicks": 1,
+      "impressions": 19,
+      "ctr": 0.05263157894736842,
+      "position": 8.368421052631579
+    },
+    {
+      "site": "casualtiesunknownwiki.vercel.app",
+      "query": "casualties unknown unlock characters",
+      "clicks": 1,
+      "impressions": 76,
+      "ctr": 0.013157894736842105,
+      "position": 5.697368421052632
+    },
+    {
+      "site": "casualtiesunknownwiki.vercel.app",
+      "query": "casualties unknown wiki",
+      "clicks": 1,
+      "impressions": 768,
+      "ctr": 0.0013020833333333333,
+      "position": 8.541666666666668
+    },
+    {
+      "site": "casualtiesunknownwiki.vercel.app",
+      "query": "casualties: unknown commands",
+      "clicks": 1,
+      "impressions": 4,
+      "ctr": 0.25,
+      "position": 7
+    },
+    {
+      "site": "casualtiesunknownwiki.vercel.app",
+      "query": "casualties: unknown item ids",
+      "clicks": 1,
+      "impressions": 1,
+      "ctr": 1,
+      "position": 10
+    },
+    {
+      "site": "casualtiesunknownwiki.vercel.app",
+      "query": "coop casualties unknown",
+      "clicks": 1,
+      "impressions": 22,
+      "ctr": 0.045454545454545456,
+      "position": 8.59090909090909
+    },
+    {
+      "site": "casualtiesunknownwiki.vercel.app",
+      "query": "is there multiplayer in casualties unknown",
+      "clicks": 1,
+      "impressions": 37,
+      "ctr": 0.02702702702702703,
+      "position": 7.702702702702703
+    },
+    {
+      "site": "casualtiesunknownwiki.vercel.app",
+      "query": "multiplayer casualties unknown",
+      "clicks": 1,
+      "impressions": 51,
+      "ctr": 0.0196078431372549,
+      "position": 7.96078431372549
+    },
+    {
+      "site": "casualtiesunknownwiki.vercel.app",
+      "query": "the character",
+      "clicks": 1,
+      "impressions": 1,
+      "ctr": 1,
+      "position": 1
+    },
+    {
+      "site": "casualtiesunknownwiki.vercel.app",
+      "query": "...",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 4.5
+    },
+    {
+      "site": "casualtiesunknownwiki.vercel.app",
+      "query": "??",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 7
+    },
+    {
+      "site": "casualtiesunknownwiki.vercel.app",
+      "query": "all casualties unknown characters",
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": 0,
+      "position": 8.875
+    },
+    {
+      "site": "themoundwiki.vercel.app",
+      "query": "the mound trophy guide",
+      "clicks": 9,
+      "impressions": 24,
+      "ctr": 0.375,
+      "position": 3.0833333333333335
+    },
+    {
+      "site": "themoundwiki.vercel.app",
+      "query": "the mound monsters",
+      "clicks": 7,
+      "impressions": 35,
+      "ctr": 0.2,
+      "position": 4.228571428571429
+    },
+    {
+      "site": "themoundwiki.vercel.app",
+      "query": "the mound omen of cthulhu trophy guide",
+      "clicks": 7,
+      "impressions": 32,
+      "ctr": 0.21875,
+      "position": 4.0625
+    },
+    {
+      "site": "themoundwiki.vercel.app",
+      "query": "the mound enemies",
+      "clicks": 6,
+      "impressions": 23,
+      "ctr": 0.2608695652173913,
+      "position": 4.521739130434783
+    },
+    {
+      "site": "themoundwiki.vercel.app",
+      "query": "the mound creatures",
+      "clicks": 3,
+      "impressions": 21,
+      "ctr": 0.14285714285714285,
+      "position": 4.190476190476191
+    },
+    {
+      "site": "themoundwiki.vercel.app",
+      "query": "the mound omen of cthulhu monsters",
+      "clicks": 3,
+      "impressions": 24,
+      "ctr": 0.125,
+      "position": 5.416666666666667
+    },
+    {
+      "site": "themoundwiki.vercel.app",
+      "query": "the mound wiki",
+      "clicks": 3,
+      "impressions": 45,
+      "ctr": 0.06666666666666667,
+      "position": 13.4
+    },
+    {
+      "site": "themoundwiki.vercel.app",
+      "query": "the mound characters",
+      "clicks": 2,
+      "impressions": 23,
+      "ctr": 0.08695652173913043,
+      "position": 5.130434782608695
+    },
+    {
+      "site": "themoundwiki.vercel.app",
+      "query": "the mound final mission",
+      "clicks": 2,
+      "impressions": 6,
+      "ctr": 0.3333333333333333,
+      "position": 3.1666666666666665
+    },
+    {
+      "site": "themoundwiki.vercel.app",
+      "query": "the mound omen of cthulhu enemies",
+      "clicks": 2,
+      "impressions": 35,
+      "ctr": 0.05714285714285714,
+      "position": 5.4
+    },
+    {
+      "site": "themoundwiki.vercel.app",
+      "query": "the mound omen of cthulhu tips and tricks",
+      "clicks": 2,
+      "impressions": 15,
+      "ctr": 0.13333333333333333,
+      "position": 2.6
+    },
+    {
+      "site": "themoundwiki.vercel.app",
+      "query": "the mound temple of yig",
+      "clicks": 2,
+      "impressions": 5,
+      "ctr": 0.4,
+      "position": 8.6
+    },
+    {
+      "site": "themoundwiki.vercel.app",
+      "query": "are you sure?",
+      "clicks": 1,
+      "impressions": 2,
+      "ctr": 0.5,
+      "position": 3.5
+    },
+    {
+      "site": "themoundwiki.vercel.app",
+      "query": "the mound all enemies",
+      "clicks": 1,
+      "impressions": 2,
+      "ctr": 0.5,
+      "position": 10.5
+    },
+    {
+      "site": "themoundwiki.vercel.app",
+      "query": "the mound all playable characters",
+      "clicks": 1,
+      "impressions": 4,
+      "ctr": 0.25,
+      "position": 5.75
+    },
+    {
+      "site": "themoundwiki.vercel.app",
+      "query": "the mound creature codex",
+      "clicks": 1,
+      "impressions": 10,
+      "ctr": 0.1,
+      "position": 8.1
+    },
+    {
+      "site": "themoundwiki.vercel.app",
+      "query": "the mound ending",
+      "clicks": 1,
+      "impressions": 15,
+      "ctr": 0.06666666666666667,
+      "position": 2.0666666666666664
+    },
+    {
+      "site": "themoundwiki.vercel.app",
+      "query": "the mound map",
+      "clicks": 1,
+      "impressions": 24,
+      "ctr": 0.041666666666666664,
+      "position": 5.833333333333333
+    },
+    {
+      "site": "themoundwiki.vercel.app",
+      "query": "the mound maps",
+      "clicks": 1,
+      "impressions": 20,
+      "ctr": 0.05,
+      "position": 4.95
+    },
+    {
+      "site": "themoundwiki.vercel.app",
+      "query": "the mound omen of cthulhu all monsters",
+      "clicks": 1,
+      "impressions": 9,
+      "ctr": 0.1111111111111111,
+      "position": 6
+    },
+    {
+      "site": "themoundwiki.vercel.app",
+      "query": "the mound omen of cthulhu characters",
+      "clicks": 1,
+      "impressions": 15,
+      "ctr": 0.06666666666666667,
+      "position": 6.266666666666667
+    },
+    {
+      "site": "themoundwiki.vercel.app",
+      "query": "the mound omen of cthulhu creatures",
+      "clicks": 1,
+      "impressions": 21,
+      "ctr": 0.047619047619047616,
+      "position": 5.285714285714286
+    },
+    {
+      "site": "themoundwiki.vercel.app",
+      "query": "the mound omen of cthulhu maps",
+      "clicks": 1,
+      "impressions": 14,
+      "ctr": 0.07142857142857142,
+      "position": 5.357142857142857
+    },
+    {
+      "site": "themoundwiki.vercel.app",
+      "query": "the mound patron saint",
+      "clicks": 1,
+      "impressions": 15,
+      "ctr": 0.06666666666666667,
+      "position": 3.2
+    },
+    {
+      "site": "themoundwiki.vercel.app",
+      "query": "the mound saint locations",
+      "clicks": 1,
+      "impressions": 8,
+      "ctr": 0.125,
+      "position": 4.375
+    },
+    {
+      "site": "waterparksimulatorwiki.vercel.app",
+      "query": "waterpark simulator staff",
+      "clicks": 7,
+      "impressions": 34,
+      "ctr": 0.20588235294117646,
+      "position": 2.2058823529411766
+    },
+    {
+      "site": "waterparksimulatorwiki.vercel.app",
+      "query": "waterpark simulator wiki",
+      "clicks": 7,
+      "impressions": 101,
+      "ctr": 0.06930693069306931,
+      "position": 6
+    },
+    {
+      "site": "waterparksimulatorwiki.vercel.app",
+      "query": "water park simulator wiki",
+      "clicks": 3,
+      "impressions": 41,
+      "ctr": 0.07317073170731707,
+      "position": 20.70731707317073
+    },
+    {
+      "site": "waterparksimulatorwiki.vercel.app",
+      "query": "waterpark simulator design",
+      "clicks": 3,
+      "impressions": 21,
+      "ctr": 0.14285714285714285,
+      "position": 2.7142857142857144
+    },
+    {
+      "site": "waterparksimulatorwiki.vercel.app",
+      "query": "waterpark simulator ideas",
+      "clicks": 3,
+      "impressions": 31,
+      "ctr": 0.0967741935483871,
+      "position": 4.838709677419355
+    },
+    {
+      "site": "waterparksimulatorwiki.vercel.app",
+      "query": "royal hammer waterpark simulator",
+      "clicks": 2,
+      "impressions": 97,
+      "ctr": 0.020618556701030927,
+      "position": 5.144329896907217
+    },
+    {
+      "site": "waterparksimulatorwiki.vercel.app",
+      "query": "waterpark simulator guide",
+      "clicks": 2,
+      "impressions": 9,
+      "ctr": 0.2222222222222222,
+      "position": 18.22222222222222
+    },
+    {
+      "site": "waterparksimulatorwiki.vercel.app",
+      "query": "waterpark simulator layout planner",
+      "clicks": 2,
+      "impressions": 6,
+      "ctr": 0.3333333333333333,
+      "position": 7.833333333333333
+    },
+    {
+      "site": "waterparksimulatorwiki.vercel.app",
+      "query": "how to get coins",
+      "clicks": 1,
+      "impressions": 1,
+      "ctr": 1,
+      "position": 3
+    },
+    {
+      "site": "waterparksimulatorwiki.vercel.app",
+      "query": "secrets in waterpark simulator",
+      "clicks": 1,
+      "impressions": 1,
+      "ctr": 1,
+      "position": 5
+    },
+    {
+      "site": "waterparksimulatorwiki.vercel.app",
+      "query": "waterpark sim halloween",
+      "clicks": 1,
+      "impressions": 3,
+      "ctr": 0.3333333333333333,
+      "position": 2.666666666666667
+    },
+    {
+      "site": "waterparksimulatorwiki.vercel.app",
+      "query": "waterpark sim layouts",
+      "clicks": 1,
+      "impressions": 3,
+      "ctr": 0.3333333333333333,
+      "position": 16.666666666666664
+    },
+    {
+      "site": "waterparksimulatorwiki.vercel.app",
+      "query": "waterpark sim wiki",
+      "clicks": 1,
+      "impressions": 11,
+      "ctr": 0.09090909090909091,
+      "position": 4.909090909090909
+    },
+    {
+      "site": "waterparksimulatorwiki.vercel.app",
+      "query": "waterpark simulator 5 star layout",
+      "clicks": 1,
+      "impressions": 4,
+      "ctr": 0.25,
+      "position": 2.75
+    },
+    {
+      "site": "waterparksimulatorwiki.vercel.app",
+      "query": "waterpark simulator best number of staff to assign",
+      "clicks": 1,
+      "impressions": 3,
+      "ctr": 0.3333333333333333,
+      "position": 6.666666666666667
+    },
+    {
+      "site": "waterparksimulatorwiki.vercel.app",
+      "query": "waterpark simulator builds",
+      "clicks": 1,
+      "impressions": 12,
+      "ctr": 0.08333333333333333,
+      "position": 5.75
+    },
+    {
+      "site": "waterparksimulatorwiki.vercel.app",
+      "query": "waterpark simulator coop",
+      "clicks": 1,
+      "impressions": 12,
+      "ctr": 0.08333333333333333,
+      "position": 4.583333333333334
+    },
+    {
+      "site": "waterparksimulatorwiki.vercel.app",
+      "query": "waterpark simulator decorations",
+      "clicks": 1,
+      "impressions": 5,
+      "ctr": 0.2,
+      "position": 6.6
+    },
+    {
+      "site": "waterparksimulatorwiki.vercel.app",
+      "query": "waterpark simulator designs",
+      "clicks": 1,
+      "impressions": 22,
+      "ctr": 0.045454545454545456,
+      "position": 3.6363636363636362
+    },
+    {
+      "site": "waterparksimulatorwiki.vercel.app",
+      "query": "waterpark simulator lazy river",
+      "clicks": 1,
+      "impressions": 6,
+      "ctr": 0.16666666666666666,
+      "position": 4.333333333333334
+    },
+    {
+      "site": "waterparksimulatorwiki.vercel.app",
+      "query": "waterpark simulator map",
+      "clicks": 1,
+      "impressions": 9,
+      "ctr": 0.1111111111111111,
+      "position": 5.333333333333333
+    },
+    {
+      "site": "waterparksimulatorwiki.vercel.app",
+      "query": "waterpark simulator maps",
+      "clicks": 1,
+      "impressions": 14,
+      "ctr": 0.07142857142857142,
+      "position": 2.928571428571429
+    },
+    {
+      "site": "waterparksimulatorwiki.vercel.app",
+      "query": "waterpark simulator max guests",
+      "clicks": 1,
+      "impressions": 7,
+      "ctr": 0.14285714285714285,
+      "position": 1
+    },
+    {
+      "site": "waterparksimulatorwiki.vercel.app",
+      "query": "waterpark simulator more staff",
+      "clicks": 1,
+      "impressions": 14,
+      "ctr": 0.07142857142857142,
+      "position": 4.5
+    },
+    {
+      "site": "waterparksimulatorwiki.vercel.app",
+      "query": "waterpark simulator multiplayer",
+      "clicks": 1,
+      "impressions": 50,
+      "ctr": 0.02,
+      "position": 4.42
+    },
+    {
+      "site": "nivalisnightswiki.vercel.app",
+      "query": "nivalis nights",
+      "clicks": 10,
+      "impressions": 1560,
+      "ctr": 0.00641025641025641,
+      "position": 10.280128205128205
+    },
+    {
+      "site": "nivalisnightswiki.vercel.app",
+      "query": "nivalis nights chess tournament",
+      "clicks": 4,
+      "impressions": 30,
+      "ctr": 0.13333333333333333,
+      "position": 3.7666666666666666
+    },
+    {
+      "site": "nivalisnightswiki.vercel.app",
+      "query": "nivalis nights honeycomb no customers",
+      "clicks": 3,
+      "impressions": 34,
+      "ctr": 0.08823529411764706,
+      "position": 2.5294117647058822
+    },
+    {
+      "site": "nivalisnightswiki.vercel.app",
+      "query": "nivalis nights wiki",
+      "clicks": 3,
+      "impressions": 309,
+      "ctr": 0.009708737864077669,
+      "position": 9.25242718446602
+    },
+    {
+      "site": "nivalisnightswiki.vercel.app",
+      "query": "nivalis chess",
+      "clicks": 2,
+      "impressions": 7,
+      "ctr": 0.2857142857142857,
+      "position": 3.2857142857142856
+    },
+    {
+      "site": "nivalisnightswiki.vercel.app",
+      "query": "nivalis night snapshot",
+      "clicks": 2,
+      "impressions": 8,
+      "ctr": 0.25,
+      "position": 4.25
+    },
+    {
+      "site": "nivalisnightswiki.vercel.app",
+      "query": "nivalis nights chess",
+      "clicks": 2,
+      "impressions": 33,
+      "ctr": 0.06060606060606061,
+      "position": 5.7272727272727275
+    },
+    {
+      "site": "nivalisnightswiki.vercel.app",
+      "query": "nivalis nights no customers",
+      "clicks": 2,
+      "impressions": 17,
+      "ctr": 0.11764705882352941,
+      "position": 4.705882352941177
+    },
+    {
+      "site": "nivalisnightswiki.vercel.app",
+      "query": "nivalis nights secrets",
+      "clicks": 2,
+      "impressions": 5,
+      "ctr": 0.4,
+      "position": 1.2
+    },
+    {
+      "site": "nivalisnightswiki.vercel.app",
+      "query": "nivalis nights snapshot quest",
+      "clicks": 2,
+      "impressions": 84,
+      "ctr": 0.023809523809523808,
+      "position": 6.678571428571429
+    },
+    {
+      "site": "nivalisnightswiki.vercel.app",
+      "query": "nivalis nights snow",
+      "clicks": 2,
+      "impressions": 5,
+      "ctr": 0.4,
+      "position": 1.8
+    },
+    {
+      "site": "nivalisnightswiki.vercel.app",
+      "query": "thaddeus retirement",
+      "clicks": 2,
+      "impressions": 10,
+      "ctr": 0.2,
+      "position": 6.1
+    },
+    {
+      "site": "nivalisnightswiki.vercel.app",
+      "query": "cloudpunk sequel",
+      "clicks": 1,
+      "impressions": 58,
+      "ctr": 0.017241379310344827,
+      "position": 4.431034482758621
+    },
+    {
+      "site": "nivalisnightswiki.vercel.app",
+      "query": "fill venue inventory nivalis nights",
+      "clicks": 1,
+      "impressions": 8,
+      "ctr": 0.125,
+      "position": 36.875
+    },
+    {
+      "site": "nivalisnightswiki.vercel.app",
+      "query": "how to take a photo in nivalis nights",
+      "clicks": 1,
+      "impressions": 10,
+      "ctr": 0.1,
+      "position": 4.9
+    },
+    {
+      "site": "nivalisnightswiki.vercel.app",
+      "query": "nivalis night",
+      "clicks": 1,
+      "impressions": 291,
+      "ctr": 0.003436426116838488,
+      "position": 9.144329896907216
+    },
+    {
+      "site": "nivalisnightswiki.vercel.app",
+      "query": "nivalis night snapshot quest",
+      "clicks": 1,
+      "impressions": 5,
+      "ctr": 0.2,
+      "position": 5.2
+    },
+    {
+      "site": "nivalisnightswiki.vercel.app",
+      "query": "nivalis night wiki",
+      "clicks": 1,
+      "impressions": 26,
+      "ctr": 0.038461538461538464,
+      "position": 8.615384615384615
+    },
+    {
+      "site": "nivalisnightswiki.vercel.app",
+      "query": "nivalis nights best restaurants",
+      "clicks": 1,
+      "impressions": 1,
+      "ctr": 1,
+      "position": 1
+    },
+    {
+      "site": "nivalisnightswiki.vercel.app",
+      "query": "nivalis nights fill venue inventory",
+      "clicks": 1,
+      "impressions": 5,
+      "ctr": 0.2,
+      "position": 2.8
+    },
+    {
+      "site": "nivalisnightswiki.vercel.app",
+      "query": "nivalis nights heater",
+      "clicks": 1,
+      "impressions": 5,
+      "ctr": 0.2,
+      "position": 1.4
+    },
+    {
+      "site": "nivalisnightswiki.vercel.app",
+      "query": "nivalis nights how to open photo mode",
+      "clicks": 1,
+      "impressions": 13,
+      "ctr": 0.07692307692307693,
+      "position": 1.3846153846153846
+    },
+    {
+      "site": "nivalisnightswiki.vercel.app",
+      "query": "nivalis nights how to take a photo",
+      "clicks": 1,
+      "impressions": 26,
+      "ctr": 0.038461538461538464,
+      "position": 4.769230769230769
+    },
+    {
+      "site": "nivalisnightswiki.vercel.app",
+      "query": "nivalis nights how to take photo",
+      "clicks": 1,
+      "impressions": 16,
+      "ctr": 0.0625,
+      "position": 4.625
+    },
+    {
+      "site": "nivalisnightswiki.vercel.app",
+      "query": "nivalis nights photo mode",
+      "clicks": 1,
+      "impressions": 25,
+      "ctr": 0.04,
+      "position": 5.68
+    },
+    {
+      "site": "godzillameleewiki.vercel.app",
+      "query": "godzilla destroy all monsters melee remastered tier list",
+      "clicks": 23,
+      "impressions": 171,
+      "ctr": 0.13450292397660818,
+      "position": 5.853801169590644
+    },
+    {
+      "site": "godzillameleewiki.vercel.app",
+      "query": "godzilla destroy all monsters melee remastered controls",
+      "clicks": 18,
+      "impressions": 88,
+      "ctr": 0.20454545454545456,
+      "position": 3.772727272727273
+    },
+    {
+      "site": "godzillameleewiki.vercel.app",
+      "query": "godzilla destroy all monsters tier list",
+      "clicks": 14,
+      "impressions": 110,
+      "ctr": 0.12727272727272726,
+      "position": 5.627272727272727
+    },
+    {
+      "site": "godzillameleewiki.vercel.app",
+      "query": "godzilla destroy all monsters melee remastered best character",
+      "clicks": 8,
+      "impressions": 69,
+      "ctr": 0.11594202898550725,
+      "position": 3.710144927536232
+    },
+    {
+      "site": "godzillameleewiki.vercel.app",
+      "query": "godzilla destroy all monsters remastered controls",
+      "clicks": 5,
+      "impressions": 16,
+      "ctr": 0.3125,
+      "position": 2.9375
+    },
+    {
+      "site": "godzillameleewiki.vercel.app",
+      "query": "godzilla destroy all monsters remastered tier list",
+      "clicks": 5,
+      "impressions": 31,
+      "ctr": 0.16129032258064516,
+      "position": 6.709677419354839
+    },
+    {
+      "site": "godzillameleewiki.vercel.app",
+      "query": "godzilla destroy all monsters melee remastered controls ps5",
+      "clicks": 4,
+      "impressions": 20,
+      "ctr": 0.2,
+      "position": 2.6
+    },
+    {
+      "site": "godzillameleewiki.vercel.app",
+      "query": "godzilla destroy all monsters melee remastered maps",
+      "clicks": 4,
+      "impressions": 27,
+      "ctr": 0.14814814814814814,
+      "position": 3.2962962962962963
+    },
+    {
+      "site": "godzillameleewiki.vercel.app",
+      "query": "godzilla melee tier list",
+      "clicks": 4,
+      "impressions": 13,
+      "ctr": 0.3076923076923077,
+      "position": 4.076923076923077
+    },
+    {
+      "site": "godzillameleewiki.vercel.app",
+      "query": "godzilla remastered tier list",
+      "clicks": 4,
+      "impressions": 14,
+      "ctr": 0.2857142857142857,
+      "position": 2.571428571428571
+    },
+    {
+      "site": "godzillameleewiki.vercel.app",
+      "query": "godzilla damm remastered tier list",
+      "clicks": 3,
+      "impressions": 22,
+      "ctr": 0.13636363636363635,
+      "position": 5.5
+    },
+    {
+      "site": "godzillameleewiki.vercel.app",
+      "query": "godzilla dammr tier list",
+      "clicks": 3,
+      "impressions": 23,
+      "ctr": 0.13043478260869565,
+      "position": 6.521739130434782
+    },
+    {
+      "site": "godzillameleewiki.vercel.app",
+      "query": "godzilla destroy all monsters best character",
+      "clicks": 3,
+      "impressions": 21,
+      "ctr": 0.14285714285714285,
+      "position": 5.190476190476191
+    },
+    {
+      "site": "godzillameleewiki.vercel.app",
+      "query": "godzilla destroy all monsters controls ps5",
+      "clicks": 3,
+      "impressions": 7,
+      "ctr": 0.42857142857142855,
+      "position": 1.1428571428571428
+    },
+    {
+      "site": "godzillameleewiki.vercel.app",
+      "query": "godzilla destroy all monsters melee remastered all maps",
+      "clicks": 3,
+      "impressions": 16,
+      "ctr": 0.1875,
+      "position": 2.4375
+    },
+    {
+      "site": "godzillameleewiki.vercel.app",
+      "query": "godzilla destroy all monsters melee remastered moves",
+      "clicks": 3,
+      "impressions": 12,
+      "ctr": 0.25,
+      "position": 5.416666666666667
+    },
+    {
+      "site": "godzillameleewiki.vercel.app",
+      "query": "godzilla destroy all monsters melee remastered ps5 controls",
+      "clicks": 3,
+      "impressions": 14,
+      "ctr": 0.21428571428571427,
+      "position": 4.642857142857142
+    },
+    {
+      "site": "godzillameleewiki.vercel.app",
+      "query": "destroy all monsters melee remastered tier list",
+      "clicks": 2,
+      "impressions": 24,
+      "ctr": 0.08333333333333333,
+      "position": 7.291666666666667
+    },
+    {
+      "site": "godzillameleewiki.vercel.app",
+      "query": "destroy all monsters melee tier list",
+      "clicks": 2,
+      "impressions": 11,
+      "ctr": 0.18181818181818182,
+      "position": 6
+    },
+    {
+      "site": "godzillameleewiki.vercel.app",
+      "query": "godzilla damm tier list",
+      "clicks": 2,
+      "impressions": 31,
+      "ctr": 0.06451612903225806,
+      "position": 6.838709677419355
+    },
+    {
+      "site": "godzillameleewiki.vercel.app",
+      "query": "godzilla destroy all monsters controls",
+      "clicks": 2,
+      "impressions": 38,
+      "ctr": 0.05263157894736842,
+      "position": 6.157894736842105
+    },
+    {
+      "site": "godzillameleewiki.vercel.app",
+      "query": "godzilla destroy all monsters melee remastered guide",
+      "clicks": 2,
+      "impressions": 7,
+      "ctr": 0.2857142857142857,
+      "position": 11
+    },
+    {
+      "site": "godzillameleewiki.vercel.app",
+      "query": "godzilla destroy all monsters melee remastered moveset",
+      "clicks": 2,
+      "impressions": 2,
+      "ctr": 1,
+      "position": 2
+    },
+    {
+      "site": "godzillameleewiki.vercel.app",
+      "query": "godzilla destroy all monsters melee remastered roster",
+      "clicks": 2,
+      "impressions": 131,
+      "ctr": 0.015267175572519083,
+      "position": 8.274809160305344
+    },
+    {
+      "site": "godzillameleewiki.vercel.app",
+      "query": "godzilla destroy all monsters melee remastered sightings",
+      "clicks": 2,
+      "impressions": 25,
+      "ctr": 0.08,
+      "position": 5.2
+    },
+    {
+      "site": "sephiriawiki.vercel.app",
+      "query": "sephiria builds",
+      "clicks": 30,
+      "impressions": 456,
+      "ctr": 0.06578947368421052,
+      "position": 7.0131578947368425
+    },
+    {
+      "site": "sephiriawiki.vercel.app",
+      "query": "sephiria hard mode",
+      "clicks": 9,
+      "impressions": 43,
+      "ctr": 0.20930232558139536,
+      "position": 1.6511627906976745
+    },
+    {
+      "site": "sephiriawiki.vercel.app",
+      "query": "sephiria build",
+      "clicks": 6,
+      "impressions": 107,
+      "ctr": 0.056074766355140186,
+      "position": 7.018691588785047
+    },
+    {
+      "site": "sephiriawiki.vercel.app",
+      "query": "sephiria best build",
+      "clicks": 5,
+      "impressions": 58,
+      "ctr": 0.08620689655172414,
+      "position": 5.793103448275862
+    },
+    {
+      "site": "sephiriawiki.vercel.app",
+      "query": "sephiria wiki",
+      "clicks": 5,
+      "impressions": 148,
+      "ctr": 0.033783783783783786,
+      "position": 12
+    },
+    {
+      "site": "sephiriawiki.vercel.app",
+      "query": "sephiria",
+      "clicks": 4,
+      "impressions": 394,
+      "ctr": 0.01015228426395939,
+      "position": 9.583756345177665
+    },
+    {
+      "site": "sephiriawiki.vercel.app",
+      "query": "sephira builds",
+      "clicks": 3,
+      "impressions": 31,
+      "ctr": 0.0967741935483871,
+      "position": 5.935483870967742
+    },
+    {
+      "site": "sephiriawiki.vercel.app",
+      "query": "sephiria best builds",
+      "clicks": 3,
+      "impressions": 103,
+      "ctr": 0.02912621359223301,
+      "position": 6.067961165048544
+    },
+    {
+      "site": "sephiriawiki.vercel.app",
+      "query": "build sephiria",
+      "clicks": 2,
+      "impressions": 10,
+      "ctr": 0.2,
+      "position": 5.2
+    },
+    {
+      "site": "sephiriawiki.vercel.app",
+      "query": "climbing the tower alone",
+      "clicks": 2,
+      "impressions": 3,
+      "ctr": 0.6666666666666666,
+      "position": 3.6666666666666665
+    },
+    {
+      "site": "sephiriawiki.vercel.app",
+      "query": "hard mode sephiria",
+      "clicks": 2,
+      "impressions": 5,
+      "ctr": 0.4,
+      "position": 1
+    },
+    {
+      "site": "sephiriawiki.vercel.app",
+      "query": "sephiria boss",
+      "clicks": 2,
+      "impressions": 6,
+      "ctr": 0.3333333333333333,
+      "position": 1
+    },
+    {
+      "site": "sephiriawiki.vercel.app",
+      "query": "best build sephiria",
+      "clicks": 1,
+      "impressions": 26,
+      "ctr": 0.038461538461538464,
+      "position": 7.115384615384615
+    },
+    {
+      "site": "sephiriawiki.vercel.app",
+      "query": "best sephiria builds",
+      "clicks": 1,
+      "impressions": 35,
+      "ctr": 0.02857142857142857,
+      "position": 7.114285714285714
+    },
+    {
+      "site": "sephiriawiki.vercel.app",
+      "query": "inscription wiki",
+      "clicks": 1,
+      "impressions": 24,
+      "ctr": 0.041666666666666664,
+      "position": 8.583333333333332
+    },
+    {
+      "site": "sephiriawiki.vercel.app",
+      "query": "sephira wiki",
+      "clicks": 1,
+      "impressions": 15,
+      "ctr": 0.06666666666666667,
+      "position": 4.866666666666667
+    },
+    {
+      "site": "sephiriawiki.vercel.app",
+      "query": "sephiria build guide",
+      "clicks": 1,
+      "impressions": 2,
+      "ctr": 0.5,
+      "position": 9
+    },
+    {
+      "site": "sephiriawiki.vercel.app",
+      "query": "sephiria chapter 2",
+      "clicks": 1,
+      "impressions": 6,
+      "ctr": 0.16666666666666666,
+      "position": 3.8333333333333335
+    },
+    {
+      "site": "sephiriawiki.vercel.app",
+      "query": "sephiria character unlocks",
+      "clicks": 1,
+      "impressions": 9,
+      "ctr": 0.1111111111111111,
+      "position": 7.777777777777778
+    },
+    {
+      "site": "sephiriawiki.vercel.app",
+      "query": "sephiria fight",
+      "clicks": 1,
+      "impressions": 13,
+      "ctr": 0.07692307692307693,
+      "position": 1.5384615384615383
+    },
+    {
+      "site": "sephiriawiki.vercel.app",
+      "query": "sephiria final boss",
+      "clicks": 1,
+      "impressions": 13,
+      "ctr": 0.07692307692307693,
+      "position": 3.6153846153846154
+    },
+    {
+      "site": "sephiriawiki.vercel.app",
+      "query": "sephiria fruit skewer",
+      "clicks": 1,
+      "impressions": 10,
+      "ctr": 0.1,
+      "position": 15.1
+    },
+    {
+      "site": "sephiriawiki.vercel.app",
+      "query": "sephiria fun builds",
+      "clicks": 1,
+      "impressions": 14,
+      "ctr": 0.07142857142857142,
+      "position": 5.428571428571429
+    },
+    {
+      "site": "sephiriawiki.vercel.app",
+      "query": "sephiria greatsword",
+      "clicks": 1,
+      "impressions": 13,
+      "ctr": 0.07692307692307693,
+      "position": 6.923076923076923
+    },
+    {
+      "site": "sephiriawiki.vercel.app",
+      "query": "sephiria hard mode rewards",
+      "clicks": 1,
+      "impressions": 25,
+      "ctr": 0.04,
+      "position": 11.2
+    },
+    {
+      "site": "aincradwiki.vercel.app",
+      "query": "echoes of aincrad builds",
+      "clicks": 17,
+      "impressions": 50,
+      "ctr": 0.34,
+      "position": 4.4
+    },
+    {
+      "site": "aincradwiki.vercel.app",
+      "query": "echoes of aincrad build",
+      "clicks": 11,
+      "impressions": 24,
+      "ctr": 0.4583333333333333,
+      "position": 3.4166666666666665
+    },
+    {
+      "site": "aincradwiki.vercel.app",
+      "query": "echoes of aincrad best build",
+      "clicks": 10,
+      "impressions": 80,
+      "ctr": 0.125,
+      "position": 4.65
+    },
+    {
+      "site": "aincradwiki.vercel.app",
+      "query": "echoes of aincrad dagger build",
+      "clicks": 6,
+      "impressions": 29,
+      "ctr": 0.20689655172413793,
+      "position": 8.03448275862069
+    },
+    {
+      "site": "aincradwiki.vercel.app",
+      "query": "echoes of aincrad golden gates",
+      "clicks": 6,
+      "impressions": 50,
+      "ctr": 0.12,
+      "position": 4.359999999999999
+    },
+    {
+      "site": "aincradwiki.vercel.app",
+      "query": "echoes of aincrad coop",
+      "clicks": 3,
+      "impressions": 89,
+      "ctr": 0.033707865168539325,
+      "position": 4.47191011235955
+    },
+    {
+      "site": "aincradwiki.vercel.app",
+      "query": "echoes of aincrad best dagger",
+      "clicks": 2,
+      "impressions": 20,
+      "ctr": 0.1,
+      "position": 8.4
+    },
+    {
+      "site": "aincradwiki.vercel.app",
+      "query": "echoes of aincrad best weapon",
+      "clicks": 2,
+      "impressions": 22,
+      "ctr": 0.09090909090909091,
+      "position": 7.318181818181818
+    },
+    {
+      "site": "aincradwiki.vercel.app",
+      "query": "echoes of aincrad dual wield",
+      "clicks": 2,
+      "impressions": 70,
+      "ctr": 0.02857142857142857,
+      "position": 5.757142857142857
+    },
+    {
+      "site": "aincradwiki.vercel.app",
+      "query": "echoes of aincrad dual wield daggers",
+      "clicks": 2,
+      "impressions": 31,
+      "ctr": 0.06451612903225806,
+      "position": 5.129032258064516
+    },
+    {
+      "site": "aincradwiki.vercel.app",
+      "query": "echoes of aincrad greatsword build",
+      "clicks": 2,
+      "impressions": 13,
+      "ctr": 0.15384615384615385,
+      "position": 5.769230769230769
+    },
+    {
+      "site": "aincradwiki.vercel.app",
+      "query": "echoes of aincrad mods",
+      "clicks": 2,
+      "impressions": 454,
+      "ctr": 0.004405286343612335,
+      "position": 7.795154185022026
+    },
+    {
+      "site": "aincradwiki.vercel.app",
+      "query": "echoes of aincrad multiplayer mod",
+      "clicks": 2,
+      "impressions": 102,
+      "ctr": 0.0196078431372549,
+      "position": 7.421568627450981
+    },
+    {
+      "site": "aincradwiki.vercel.app",
+      "query": "best build echoes of aincrad",
+      "clicks": 1,
+      "impressions": 3,
+      "ctr": 0.3333333333333333,
+      "position": 3.6666666666666665
+    },
+    {
+      "site": "aincradwiki.vercel.app",
+      "query": "echoes of aincrad best dagger build",
+      "clicks": 1,
+      "impressions": 9,
+      "ctr": 0.1111111111111111,
+      "position": 8.222222222222221
+    },
+    {
+      "site": "aincradwiki.vercel.app",
+      "query": "echoes of aincrad best sword",
+      "clicks": 1,
+      "impressions": 9,
+      "ctr": 0.1111111111111111,
+      "position": 12.444444444444445
+    },
+    {
+      "site": "aincradwiki.vercel.app",
+      "query": "echoes of aincrad cardinal rank",
+      "clicks": 1,
+      "impressions": 4,
+      "ctr": 0.25,
+      "position": 5
+    },
+    {
+      "site": "aincradwiki.vercel.app",
+      "query": "echoes of aincrad coop mod",
+      "clicks": 1,
+      "impressions": 48,
+      "ctr": 0.020833333333333332,
+      "position": 7.791666666666667
+    },
+    {
+      "site": "aincradwiki.vercel.app",
+      "query": "echoes of aincrad ex mods list",
+      "clicks": 1,
+      "impressions": 15,
+      "ctr": 0.06666666666666667,
+      "position": 6.133333333333334
+    },
+    {
+      "site": "aincradwiki.vercel.app",
+      "query": "echoes of aincrad multiplayer",
+      "clicks": 1,
+      "impressions": 361,
+      "ctr": 0.002770083102493075,
+      "position": 7.066481994459834
+    },
+    {
+      "site": "aincradwiki.vercel.app",
+      "query": "echoes of aincrad one handed sword build",
+      "clicks": 1,
+      "impressions": 4,
+      "ctr": 0.25,
+      "position": 3.25
+    },
+    {
+      "site": "aincradwiki.vercel.app",
+      "query": "echoes of aincrad online multiplayer",
+      "clicks": 1,
+      "impressions": 10,
+      "ctr": 0.1,
+      "position": 6.3
+    },
+    {
+      "site": "aincradwiki.vercel.app",
+      "query": "echoes of aincrad rapier build",
+      "clicks": 1,
+      "impressions": 14,
+      "ctr": 0.07142857142857142,
+      "position": 16.42857142857143
+    },
+    {
+      "site": "aincradwiki.vercel.app",
+      "query": "echoes of aincrad wiki",
+      "clicks": 1,
+      "impressions": 13,
+      "ctr": 0.07692307692307693,
+      "position": 7.461538461538462
+    },
+    {
+      "site": "aincradwiki.vercel.app",
+      "query": "golden gates echoes of aincrad",
+      "clicks": 1,
+      "impressions": 10,
+      "ctr": 0.1,
+      "position": 3.7
+    },
+    {
+      "site": "ironnestwiki.vercel.app",
+      "query": "iron nest missions",
+      "clicks": 4,
+      "impressions": 121,
+      "ctr": 0.03305785123966942,
+      "position": 5.355371900826446
+    },
+    {
+      "site": "ironnestwiki.vercel.app",
+      "query": "iron nest wiki",
+      "clicks": 3,
+      "impressions": 133,
+      "ctr": 0.022556390977443608,
+      "position": 9.1203007518797
+    },
+    {
+      "site": "ironnestwiki.vercel.app",
+      "query": "iron nest cat",
+      "clicks": 2,
+      "impressions": 29,
+      "ctr": 0.06896551724137931,
+      "position": 7.103448275862069
+    },
+    {
+      "site": "ironnestwiki.vercel.app",
+      "query": "how to play iron nest heavy turret simulator",
+      "clicks": 1,
+      "impressions": 12,
+      "ctr": 0.08333333333333333,
+      "position": 4.833333333333334
+    },
+    {
+      "site": "ironnestwiki.vercel.app",
+      "query": "iron nest calculate flight time",
+      "clicks": 1,
+      "impressions": 10,
+      "ctr": 0.1,
+      "position": 7.1
+    },
+    {
+      "site": "ironnestwiki.vercel.app",
+      "query": "iron nest dimensions",
+      "clicks": 1,
+      "impressions": 10,
+      "ctr": 0.1,
+      "position": 8.3
+    },
+    {
+      "site": "ironnestwiki.vercel.app",
+      "query": "iron nest first mission",
+      "clicks": 1,
+      "impressions": 11,
+      "ctr": 0.09090909090909091,
+      "position": 10.636363636363637
+    },
+    {
+      "site": "ironnestwiki.vercel.app",
+      "query": "iron nest flight time",
+      "clicks": 1,
+      "impressions": 9,
+      "ctr": 0.1111111111111111,
+      "position": 21.11111111111111
+    },
+    {
+      "site": "ironnestwiki.vercel.app",
+      "query": "iron nest heavy turret simulator walkthrough",
+      "clicks": 1,
+      "impressions": 6,
+      "ctr": 0.16666666666666666,
+      "position": 13
+    },
+    {
+      "site": "ironnestwiki.vercel.app",
+      "query": "iron nest how to calculate flight time",
+      "clicks": 1,
+      "impressions": 12,
+      "ctr": 0.08333333333333333,
+      "position": 6.833333333333333
+    },
+    {
+      "site": "ironnestwiki.vercel.app",
+      "query": "iron nest medals",
+      "clicks": 1,
+      "impressions": 56,
+      "ctr": 0.017857142857142856,
+      "position": 5.267857142857143
+    },
+    {
+      "site": "ironnestwiki.vercel.app",
+      "query": "iron nest shell travel time",
+      "clicks": 1,
+      "impressions": 14,
+      "ctr": 0.07142857142857142,
+      "position": 12.428571428571429
+    },
+    {
+      "site": "ironnestwiki.vercel.app",
+      "query": "answer dude",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 8
+    },
+    {
+      "site": "ironnestwiki.vercel.app",
+      "query": "any tips for the game?",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 6
+    },
+    {
+      "site": "ironnestwiki.vercel.app",
+      "query": "are there tanks",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 4
+    },
+    {
+      "site": "ironnestwiki.vercel.app",
+      "query": "atmc shell iron nest",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 73.5
+    },
+    {
+      "site": "ironnestwiki.vercel.app",
+      "query": "atomic shell iron nest",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 70
+    },
+    {
+      "site": "ironnestwiki.vercel.app",
+      "query": "austere service medal iron nest",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 36
+    },
+    {
+      "site": "ironnestwiki.vercel.app",
+      "query": "bearing iron nest",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 10
+    },
+    {
+      "site": "ironnestwiki.vercel.app",
+      "query": "best way to farm them",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 3
+    },
+    {
+      "site": "ironnestwiki.vercel.app",
+      "query": "blind fire iron nest",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 27
+    },
+    {
+      "site": "ironnestwiki.vercel.app",
+      "query": "but is it hard",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 13
+    },
+    {
+      "site": "ironnestwiki.vercel.app",
+      "query": "can you unload a shell in iron nest",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 5
+    },
+    {
+      "site": "ironnestwiki.vercel.app",
+      "query": "co to jest",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 4
+    },
+    {
+      "site": "ironnestwiki.vercel.app",
+      "query": "combat damage",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 5
+    },
+    {
+      "site": "voidbreakerwiki.vercel.app",
+      "query": "void breaker wiki",
+      "clicks": 9,
+      "impressions": 113,
+      "ctr": 0.07964601769911504,
+      "position": 7.017699115044247
+    },
+    {
+      "site": "voidbreakerwiki.vercel.app",
+      "query": "void/breaker wiki",
+      "clicks": 4,
+      "impressions": 54,
+      "ctr": 0.07407407407407407,
+      "position": 8.185185185185185
+    },
+    {
+      "site": "voidbreakerwiki.vercel.app",
+      "query": "void breaker trophy guide",
+      "clicks": 3,
+      "impressions": 37,
+      "ctr": 0.08108108108108109,
+      "position": 6.081081081081081
+    },
+    {
+      "site": "voidbreakerwiki.vercel.app",
+      "query": "voidbreaker tips",
+      "clicks": 3,
+      "impressions": 19,
+      "ctr": 0.15789473684210525,
+      "position": 5.7894736842105265
+    },
+    {
+      "site": "voidbreakerwiki.vercel.app",
+      "query": "void breaker tips",
+      "clicks": 2,
+      "impressions": 19,
+      "ctr": 0.10526315789473684,
+      "position": 11.578947368421053
+    },
+    {
+      "site": "voidbreakerwiki.vercel.app",
+      "query": "void/breaker achievement guide",
+      "clicks": 2,
+      "impressions": 7,
+      "ctr": 0.2857142857142857,
+      "position": 8.428571428571429
+    },
+    {
+      "site": "voidbreakerwiki.vercel.app",
+      "query": "void/breaker tips",
+      "clicks": 2,
+      "impressions": 4,
+      "ctr": 0.5,
+      "position": 4.5
+    },
+    {
+      "site": "voidbreakerwiki.vercel.app",
+      "query": "voidbreaker wiki",
+      "clicks": 2,
+      "impressions": 19,
+      "ctr": 0.10526315789473684,
+      "position": 8.526315789473685
+    },
+    {
+      "site": "voidbreakerwiki.vercel.app",
+      "query": "on console",
+      "clicks": 1,
+      "impressions": 1,
+      "ctr": 1,
+      "position": 2
+    },
+    {
+      "site": "voidbreakerwiki.vercel.app",
+      "query": "void breaker achievements",
+      "clicks": 1,
+      "impressions": 5,
+      "ctr": 0.2,
+      "position": 9.8
+    },
+    {
+      "site": "voidbreakerwiki.vercel.app",
+      "query": "void breaker all mods",
+      "clicks": 1,
+      "impressions": 1,
+      "ctr": 1,
+      "position": 5
+    },
+    {
+      "site": "voidbreakerwiki.vercel.app",
+      "query": "void breaker builds",
+      "clicks": 1,
+      "impressions": 7,
+      "ctr": 0.14285714285714285,
+      "position": 7.285714285714286
+    },
+    {
+      "site": "voidbreakerwiki.vercel.app",
+      "query": "void breaker corrupted mods",
+      "clicks": 1,
+      "impressions": 28,
+      "ctr": 0.03571428571428571,
+      "position": 4.607142857142858
+    },
+    {
+      "site": "voidbreakerwiki.vercel.app",
+      "query": "void breaker entity rifle",
+      "clicks": 1,
+      "impressions": 22,
+      "ctr": 0.045454545454545456,
+      "position": 4.909090909090909
+    },
+    {
+      "site": "voidbreakerwiki.vercel.app",
+      "query": "void breaker greed test",
+      "clicks": 1,
+      "impressions": 43,
+      "ctr": 0.023255813953488372,
+      "position": 7.813953488372093
+    },
+    {
+      "site": "voidbreakerwiki.vercel.app",
+      "query": "void breaker guide",
+      "clicks": 1,
+      "impressions": 28,
+      "ctr": 0.03571428571428571,
+      "position": 11.642857142857142
+    },
+    {
+      "site": "voidbreakerwiki.vercel.app",
+      "query": "void breaker revolver",
+      "clicks": 1,
+      "impressions": 27,
+      "ctr": 0.037037037037037035,
+      "position": 5.7407407407407405
+    },
+    {
+      "site": "voidbreakerwiki.vercel.app",
+      "query": "void breaker tips and tricks",
+      "clicks": 1,
+      "impressions": 17,
+      "ctr": 0.058823529411764705,
+      "position": 6.9411764705882355
+    },
+    {
+      "site": "voidbreakerwiki.vercel.app",
+      "query": "void breaker walkthrough",
+      "clicks": 1,
+      "impressions": 7,
+      "ctr": 0.14285714285714285,
+      "position": 6.285714285714286
+    },
+    {
+      "site": "voidbreakerwiki.vercel.app",
+      "query": "void breaker weapons",
+      "clicks": 1,
+      "impressions": 8,
+      "ctr": 0.125,
+      "position": 6.625
+    },
+    {
+      "site": "voidbreakerwiki.vercel.app",
+      "query": "void/breaker corrupted mods",
+      "clicks": 1,
+      "impressions": 15,
+      "ctr": 0.06666666666666667,
+      "position": 4.133333333333333
+    },
+    {
+      "site": "voidbreakerwiki.vercel.app",
+      "query": "voidbreaker greed test",
+      "clicks": 1,
+      "impressions": 26,
+      "ctr": 0.038461538461538464,
+      "position": 6.576923076923077
+    },
+    {
+      "site": "voidbreakerwiki.vercel.app",
+      "query": "voidbreaker guide",
+      "clicks": 1,
+      "impressions": 5,
+      "ctr": 0.2,
+      "position": 8.8
+    },
+    {
+      "site": "voidbreakerwiki.vercel.app",
+      "query": "voidbreaker revolver",
+      "clicks": 1,
+      "impressions": 8,
+      "ctr": 0.125,
+      "position": 4.5
+    },
+    {
+      "site": "voidbreakerwiki.vercel.app",
+      "query": "voidbreaker weapons",
+      "clicks": 1,
+      "impressions": 7,
+      "ctr": 0.14285714285714285,
+      "position": 6.857142857142857
+    },
+    {
+      "site": "gotownwiki.vercel.app",
+      "query": "go go town layout",
+      "clicks": 5,
+      "impressions": 23,
+      "ctr": 0.21739130434782608,
+      "position": 1.6956521739130435
+    },
+    {
+      "site": "gotownwiki.vercel.app",
+      "query": "go go town layout ideas",
+      "clicks": 4,
+      "impressions": 40,
+      "ctr": 0.1,
+      "position": 2.5
+    },
+    {
+      "site": "gotownwiki.vercel.app",
+      "query": "gogo town layout",
+      "clicks": 4,
+      "impressions": 28,
+      "ctr": 0.14285714285714285,
+      "position": 2.7142857142857144
+    },
+    {
+      "site": "gotownwiki.vercel.app",
+      "query": "go go town guide",
+      "clicks": 3,
+      "impressions": 12,
+      "ctr": 0.25,
+      "position": 4.083333333333334
+    },
+    {
+      "site": "gotownwiki.vercel.app",
+      "query": "go-go town layout ideas",
+      "clicks": 3,
+      "impressions": 21,
+      "ctr": 0.14285714285714285,
+      "position": 2.5238095238095237
+    },
+    {
+      "site": "gotownwiki.vercel.app",
+      "query": "go go town couch co op",
+      "clicks": 2,
+      "impressions": 21,
+      "ctr": 0.09523809523809523,
+      "position": 3.4285714285714284
+    },
+    {
+      "site": "gotownwiki.vercel.app",
+      "query": "go go town wiki",
+      "clicks": 2,
+      "impressions": 45,
+      "ctr": 0.044444444444444446,
+      "position": 2.4444444444444446
+    },
+    {
+      "site": "gotownwiki.vercel.app",
+      "query": "gogo town layout ideas",
+      "clicks": 2,
+      "impressions": 20,
+      "ctr": 0.1,
+      "position": 3.25
+    },
+    {
+      "site": "gotownwiki.vercel.app",
+      "query": "gogo town wiki",
+      "clicks": 2,
+      "impressions": 24,
+      "ctr": 0.08333333333333333,
+      "position": 2.666666666666667
+    },
+    {
+      "site": "gotownwiki.vercel.app",
+      "query": "gogotown wiki",
+      "clicks": 2,
+      "impressions": 19,
+      "ctr": 0.10526315789473684,
+      "position": 3.0526315789473686
+    },
+    {
+      "site": "gotownwiki.vercel.app",
+      "query": "go go town automation",
+      "clicks": 1,
+      "impressions": 2,
+      "ctr": 0.5,
+      "position": 1
+    },
+    {
+      "site": "gotownwiki.vercel.app",
+      "query": "go go town coop",
+      "clicks": 1,
+      "impressions": 24,
+      "ctr": 0.041666666666666664,
+      "position": 4.75
+    },
+    {
+      "site": "gotownwiki.vercel.app",
+      "query": "go go town local co op",
+      "clicks": 1,
+      "impressions": 28,
+      "ctr": 0.03571428571428571,
+      "position": 2.392857142857143
+    },
+    {
+      "site": "gotownwiki.vercel.app",
+      "query": "go go town tips",
+      "clicks": 1,
+      "impressions": 17,
+      "ctr": 0.058823529411764705,
+      "position": 7.176470588235294
+    },
+    {
+      "site": "gotownwiki.vercel.app",
+      "query": "go go town update",
+      "clicks": 1,
+      "impressions": 38,
+      "ctr": 0.02631578947368421,
+      "position": 6.473684210526316
+    },
+    {
+      "site": "gotownwiki.vercel.app",
+      "query": "gogo town design",
+      "clicks": 1,
+      "impressions": 2,
+      "ctr": 0.5,
+      "position": 1.5
+    },
+    {
+      "site": "gotownwiki.vercel.app",
+      "query": "gogo town tips",
+      "clicks": 1,
+      "impressions": 12,
+      "ctr": 0.08333333333333333,
+      "position": 4.916666666666666
+    },
+    {
+      "site": "gotownwiki.vercel.app",
+      "query": "\"go-go town!\" game",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 47
+    },
+    {
+      "site": "gotownwiki.vercel.app",
+      "query": "??",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 5
+    },
+    {
+      "site": "gotownwiki.vercel.app",
+      "query": "altele",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 5
+    },
+    {
+      "site": "gotownwiki.vercel.app",
+      "query": "and popcorn?",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 4
+    },
+    {
+      "site": "gotownwiki.vercel.app",
+      "query": "auf der switch?",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 6
+    },
+    {
+      "site": "gotownwiki.vercel.app",
+      "query": "automatizar",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 2
+    },
+    {
+      "site": "gotownwiki.vercel.app",
+      "query": "bauen",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 3
+    },
+    {
+      "site": "gotownwiki.vercel.app",
+      "query": "best split screen games on steam",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1
+    },
+    {
+      "site": "bigwalkwiki.vercel.app",
+      "query": "big walk puzzles",
+      "clicks": 2,
+      "impressions": 57,
+      "ctr": 0.03508771929824561,
+      "position": 11.087719298245615
+    },
+    {
+      "site": "bigwalkwiki.vercel.app",
+      "query": "big walk wiki",
+      "clicks": 2,
+      "impressions": 113,
+      "ctr": 0.017699115044247787,
+      "position": 11.91150442477876
+    },
+    {
+      "site": "bigwalkwiki.vercel.app",
+      "query": "big walk",
+      "clicks": 1,
+      "impressions": 45,
+      "ctr": 0.022222222222222223,
+      "position": 15.444444444444445
+    },
+    {
+      "site": "bigwalkwiki.vercel.app",
+      "query": "big walk all gourds",
+      "clicks": 1,
+      "impressions": 1,
+      "ctr": 1,
+      "position": 8
+    },
+    {
+      "site": "bigwalkwiki.vercel.app",
+      "query": "big walk controller",
+      "clicks": 1,
+      "impressions": 9,
+      "ctr": 0.1111111111111111,
+      "position": 9
+    },
+    {
+      "site": "bigwalkwiki.vercel.app",
+      "query": "big walk easter eggs",
+      "clicks": 1,
+      "impressions": 6,
+      "ctr": 0.16666666666666666,
+      "position": 4.5
+    },
+    {
+      "site": "bigwalkwiki.vercel.app",
+      "query": "big walk inventory",
+      "clicks": 1,
+      "impressions": 9,
+      "ctr": 0.1111111111111111,
+      "position": 11
+    },
+    {
+      "site": "bigwalkwiki.vercel.app",
+      "query": "big walk island",
+      "clicks": 1,
+      "impressions": 30,
+      "ctr": 0.03333333333333333,
+      "position": 9.366666666666667
+    },
+    {
+      "site": "bigwalkwiki.vercel.app",
+      "query": "big walk puzzle pieces from other puzzles",
+      "clicks": 1,
+      "impressions": 2,
+      "ctr": 0.5,
+      "position": 12.5
+    },
+    {
+      "site": "bigwalkwiki.vercel.app",
+      "query": "big walk puzzle tier list",
+      "clicks": 1,
+      "impressions": 11,
+      "ctr": 0.09090909090909091,
+      "position": 6.636363636363637
+    },
+    {
+      "site": "bigwalkwiki.vercel.app",
+      "query": "big walk secrets",
+      "clicks": 1,
+      "impressions": 12,
+      "ctr": 0.08333333333333333,
+      "position": 7.5
+    },
+    {
+      "site": "bigwalkwiki.vercel.app",
+      "query": "big walk with 2 players",
+      "clicks": 1,
+      "impressions": 16,
+      "ctr": 0.0625,
+      "position": 7.6875
+    },
+    {
+      "site": "bigwalkwiki.vercel.app",
+      "query": "how to pick things up",
+      "clicks": 1,
+      "impressions": 1,
+      "ctr": 1,
+      "position": 2
+    },
+    {
+      "site": "bigwalkwiki.vercel.app",
+      "query": "how to play big walk with friends",
+      "clicks": 1,
+      "impressions": 3,
+      "ctr": 0.3333333333333333,
+      "position": 3
+    },
+    {
+      "site": "bigwalkwiki.vercel.app",
+      "query": "2 player big walk",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 11.333333333333334
+    },
+    {
+      "site": "bigwalkwiki.vercel.app",
+      "query": "all big walk puzzles",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 8
+    },
+    {
+      "site": "bigwalkwiki.vercel.app",
+      "query": "all items in big walk",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 74
+    },
+    {
+      "site": "bigwalkwiki.vercel.app",
+      "query": "all puzzles big walk",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 71
+    },
+    {
+      "site": "bigwalkwiki.vercel.app",
+      "query": "any other secrets",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 5
+    },
+    {
+      "site": "bigwalkwiki.vercel.app",
+      "query": "backpack big walk",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 16.5
+    },
+    {
+      "site": "bigwalkwiki.vercel.app",
+      "query": "best big walk puzzles",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 10
+    },
+    {
+      "site": "bigwalkwiki.vercel.app",
+      "query": "best multiplayer",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1
+    },
+    {
+      "site": "bigwalkwiki.vercel.app",
+      "query": "best multiplayer game nominees 2026",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1
+    },
+    {
+      "site": "bigwalkwiki.vercel.app",
+      "query": "big walk 15 gourd room",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 42
+    },
+    {
+      "site": "bigwalkwiki.vercel.app",
+      "query": "big walk 2 player",
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 12.4
+    },
+    {
+      "site": "zedzonewiki.vercel.app",
+      "query": "zed zone wiki",
+      "clicks": 41,
+      "impressions": 707,
+      "ctr": 0.05799151343705799,
+      "position": 7.741159830268741
+    },
+    {
+      "site": "zedzonewiki.vercel.app",
+      "query": "zed zone base building",
+      "clicks": 13,
+      "impressions": 80,
+      "ctr": 0.1625,
+      "position": 4.8
+    },
+    {
+      "site": "zedzonewiki.vercel.app",
+      "query": "zed zone building",
+      "clicks": 10,
+      "impressions": 31,
+      "ctr": 0.3225806451612903,
+      "position": 3.064516129032258
+    },
+    {
+      "site": "zedzonewiki.vercel.app",
+      "query": "zed zone build",
+      "clicks": 8,
+      "impressions": 26,
+      "ctr": 0.3076923076923077,
+      "position": 2.3846153846153846
+    },
+    {
+      "site": "zedzonewiki.vercel.app",
+      "query": "zed zone best traits",
+      "clicks": 6,
+      "impressions": 41,
+      "ctr": 0.14634146341463414,
+      "position": 5.2682926829268295
+    },
+    {
+      "site": "zedzonewiki.vercel.app",
+      "query": "zed zone base",
+      "clicks": 5,
+      "impressions": 38,
+      "ctr": 0.13157894736842105,
+      "position": 3.3684210526315788
+    },
+    {
+      "site": "zedzonewiki.vercel.app",
+      "query": "zedzone wiki",
+      "clicks": 5,
+      "impressions": 118,
+      "ctr": 0.0423728813559322,
+      "position": 9.008474576271187
+    },
+    {
+      "site": "zedzonewiki.vercel.app",
+      "query": "zed zone best build",
+      "clicks": 4,
+      "impressions": 23,
+      "ctr": 0.17391304347826086,
+      "position": 2.2608695652173916
+    },
+    {
+      "site": "zedzonewiki.vercel.app",
+      "query": "zed zone best base location",
+      "clicks": 3,
+      "impressions": 21,
+      "ctr": 0.14285714285714285,
+      "position": 4.9523809523809526
+    },
+    {
+      "site": "zedzonewiki.vercel.app",
+      "query": "zed zone character creation",
+      "clicks": 2,
+      "impressions": 15,
+      "ctr": 0.13333333333333333,
+      "position": 5.4
+    },
+    {
+      "site": "zedzonewiki.vercel.app",
+      "query": "zed zone console commands",
+      "clicks": 2,
+      "impressions": 69,
+      "ctr": 0.028985507246376812,
+      "position": 9.681159420289855
+    },
+    {
+      "site": "zedzonewiki.vercel.app",
+      "query": "zed zone guide",
+      "clicks": 2,
+      "impressions": 30,
+      "ctr": 0.06666666666666667,
+      "position": 6.1
+    },
+    {
+      "site": "zedzonewiki.vercel.app",
+      "query": "zed zone item id",
+      "clicks": 2,
+      "impressions": 36,
+      "ctr": 0.05555555555555555,
+      "position": 9.11111111111111
+    },
+    {
+      "site": "zedzonewiki.vercel.app",
+      "query": "zed zone roof",
+      "clicks": 2,
+      "impressions": 11,
+      "ctr": 0.18181818181818182,
+      "position": 4.090909090909091
+    },
+    {
+      "site": "zedzonewiki.vercel.app",
+      "query": "zed zone tips and tricks",
+      "clicks": 2,
+      "impressions": 5,
+      "ctr": 0.4,
+      "position": 6.4
+    },
+    {
+      "site": "zedzonewiki.vercel.app",
+      "query": "zed zone",
+      "clicks": 1,
+      "impressions": 68,
+      "ctr": 0.014705882352941176,
+      "position": 10.514705882352942
+    },
+    {
+      "site": "zedzonewiki.vercel.app",
+      "query": "zed zone 1.0",
+      "clicks": 1,
+      "impressions": 6,
+      "ctr": 0.16666666666666666,
+      "position": 6.166666666666667
+    },
+    {
+      "site": "zedzonewiki.vercel.app",
+      "query": "zed zone basement",
+      "clicks": 1,
+      "impressions": 11,
+      "ctr": 0.09090909090909091,
+      "position": 2.7272727272727275
+    },
+    {
+      "site": "zedzonewiki.vercel.app",
+      "query": "zed zone best gun",
+      "clicks": 1,
+      "impressions": 8,
+      "ctr": 0.125,
+      "position": 8.25
+    },
+    {
+      "site": "zedzonewiki.vercel.app",
+      "query": "zed zone best weapons",
+      "clicks": 1,
+      "impressions": 12,
+      "ctr": 0.08333333333333333,
+      "position": 8.25
+    },
+    {
+      "site": "zedzonewiki.vercel.app",
+      "query": "zed zone dedicated server",
+      "clicks": 1,
+      "impressions": 29,
+      "ctr": 0.034482758620689655,
+      "position": 3.7586206896551726
+    },
+    {
+      "site": "zedzonewiki.vercel.app",
+      "query": "zed zone does loot respawn",
+      "clicks": 1,
+      "impressions": 15,
+      "ctr": 0.06666666666666667,
+      "position": 10.133333333333333
+    },
+    {
+      "site": "zedzonewiki.vercel.app",
+      "query": "zed zone door",
+      "clicks": 1,
+      "impressions": 5,
+      "ctr": 0.2,
+      "position": 7.2
+    },
+    {
+      "site": "zedzonewiki.vercel.app",
+      "query": "zed zone id",
+      "clicks": 1,
+      "impressions": 8,
+      "ctr": 0.125,
+      "position": 9
+    },
+    {
+      "site": "zedzonewiki.vercel.app",
+      "query": "zed zone items",
+      "clicks": 1,
+      "impressions": 1,
+      "ctr": 1,
+      "position": 20
+    }
+  ],
+  "watchRows": [
+    {
+      "dir": "sephiriawiki",
+      "page": "/guides/weapons-guide",
+      "note": "1.0.31 重写",
+      "cur": {
+        "clicks": 10,
+        "impressions": 603,
+        "position": 31.281923714759536
+      },
+      "prev": {
+        "clicks": 2,
+        "impressions": 188,
+        "position": 14.25531914893617
+      }
+    },
+    {
+      "dir": "sephiriawiki",
+      "page": "/tier-list",
+      "note": "1.0.31 tier list",
+      "cur": {
+        "clicks": 14,
+        "impressions": 761,
+        "position": 25.057818659658345
+      },
+      "prev": {
+        "clicks": 19,
+        "impressions": 478,
+        "position": 9.269874476987448
+      }
+    },
+    {
+      "dir": "spiritvalewiki",
+      "page": "/guides/builds-guide",
+      "note": "0.31.0 build 更新",
+      "cur": {
+        "clicks": 4,
+        "impressions": 476,
+        "position": 31.470588235294116
+      },
+      "prev": {
+        "clicks": 6,
+        "impressions": 365,
+        "position": 11.73150684931507
+      }
+    },
+    {
+      "dir": "spiritvalewiki",
+      "page": "/guides/cards-guide",
+      "note": "0.31.0 cards 更新",
+      "cur": {
+        "clicks": 4,
+        "impressions": 602,
+        "position": 22.80066445182724
+      },
+      "prev": {
+        "clicks": 3,
+        "impressions": 429,
+        "position": 8.65034965034965
+      }
+    },
+    {
+      "dir": "themoundwiki",
+      "page": "/guides/enemy-bestiary",
+      "note": "enemies 直答 + FAQ",
+      "cur": {
+        "clicks": 145,
+        "impressions": 2271,
+        "position": 5.68560105680317
+      },
+      "prev": {
+        "clicks": 161,
+        "impressions": 1845,
+        "position": 5.022222222222222
+      }
+    },
+    {
+      "dir": "themoundwiki",
+      "page": "/guides/weapons-guide",
+      "note": "weapons 直答表",
+      "cur": {
+        "clicks": 30,
+        "impressions": 1573,
+        "position": 5.881754609027336
+      },
+      "prev": {
+        "clicks": 16,
+        "impressions": 956,
+        "position": 5.321129707112971
+      }
+    }
+  ]
+}
