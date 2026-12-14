@@ -2,7 +2,7 @@
 
 - 数据窗口：2026-11-16 → 2026-12-13（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
-- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 4 条、已有独立页 25 条、已有专门小节 7 条、只在正文提过 11 条。
+- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 5 条、已有独立页 27 条、已有专门小节 6 条、只在正文提过 13 条。
 
 > GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。
 
@@ -10,7 +10,7 @@
 
 | query | 曝光 | 点击 | CTR | 平均排名 | 建议页型 | 现有最接近的页 | 判定 |
 |---|---|---|---|---|---|---|---|
-| big walk wikipedia | 25 | 0 | 0.00% | 8.9 | 核心机制 | beginner-guide | 观察 |
+| big walk wikipedia | 31 | 0 | 0.00% | 9.0 | 核心机制 | beginner-guide | 观察 |
 
 共 1 条候选，其中「该写」0 条。
 
@@ -20,15 +20,17 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| can you play big walk with 2 people | 35 | 10.1 | beginner-guide |
-| is big walk good with 2 people | 31 | 8.5 | beginner-guide |
-| big walk dev team size | 25 | 9.1 | faq |
+| can you play big walk with 2 people | 40 | 10.0 | beginner-guide |
+| is big walk good with 2 people | 35 | 8.5 | beginner-guide |
+| big walk dev team size | 28 | 9.3 | faq |
+| big walk what happens if you lose a gourd | 19 | 4.5 | hidden-secrets-guide |
 | can you play the big walk with 2 people | 19 | 9.3 | beginner-guide |
-| big walk couch coop | 18 | 12.3 | faq |
-| big walk what happens if you lose a gourd | 17 | 4.3 | hidden-secrets-guide |
-| how many people do you need to play big walk | 15 | 17.7 | beginner-guide |
-| is big walk fun with 2 players | 12 | 9.4 | beginner-guide |
+| big walk couch coop | 17 | 12.4 | faq |
+| how many people do you need to play big walk | 16 | 17.3 | beginner-guide |
+| is big walk fun with 2 players | 14 | 8.9 | beginner-guide |
+| big walk day night cycle | 13 | 8.4 | beginner-guide |
+| can i play big walk with 2 people | 12 | 7.6 | beginner-guide |
+| what are the red things called in big walk | 12 | 9.7 | beginner-guide |
+| big walk can you join mid game | 11 | 9.4 | join-code-guide |
 | how many people can play big walk | 11 | 14.4 | beginner-guide |
-| what are the red things called in big walk | 11 | 9.5 | beginner-guide |
-| big walk day night cycle | 10 | 7.9 | beginner-guide |
 

@@ -10,7 +10,7 @@
 
 | query | 曝光 | 点击 | CTR | 平均排名 | 建议页型 | 现有最接近的页 | 判定 |
 |---|---|---|---|---|---|---|---|
-| fallen tear interactive map | 24 | 4 | 16.67% | 4.7 | 核心机制 | map-regions-guide | 观察 |
+| fallen tear interactive map | 23 | 4 | 17.39% | 4.6 | 核心机制 | map-regions-guide | 观察 |
 
 共 1 条候选，其中「该写」0 条。
 
@@ -20,5 +20,5 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| fallen tear the ascension full map | 11 | 5.3 | beginner-guide |
+| fallen tear the ascension full map | 10 | 5.5 | beginner-guide |
 

@@ -9,12 +9,12 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/fated-bonds-guide | 525 | 59 | 11.24% | 4.3 | 6.08% | 1.85 | fallen tear the ascension all bonds | — |
-| /guides/walkthrough-guide | 496 | 20 | 4.03% | 7.7 | 6.08% | 0.66 | fallen tear the ascension walkthrough | — |
-| /guides/map-regions-guide | 395 | 20 | 5.06% | 5.9 | 6.08% | 0.83 | fallen tear the ascension map | — |
-| /guides/progression-ascension-guide | 315 | 12 | 3.81% | 6.1 | 6.08% | 0.63 | fallen tear the ascension guide | — |
-| /guides/endings-guide | 229 | 27 | 11.79% | 4.7 | 6.08% | 1.94 | fallen tear guide | — |
-| /guides/boss-guide | 169 | 12 | 7.10% | 6.6 | 6.08% | 1.17 | fallen tear the ascension guide | — |
-| /guides/game-length-guide | 142 | 0 | 0.00% | 7.2 | 6.08% | 0.00 | fallen tear the ascension how long to beat | 改 title/description |
-| /tier-list | 121 | 9 | 7.44% | 9.0 | 6.08% | 1.22 | fallen tear the ascension all bonds | — |
+| /guides/fated-bonds-guide | 516 | 58 | 11.24% | 4.3 | 6.01% | 1.87 | fallen tear bonds | — |
+| /guides/walkthrough-guide | 494 | 20 | 4.05% | 7.6 | 6.01% | 0.67 | fallen tear the ascension walkthrough | — |
+| /guides/map-regions-guide | 389 | 20 | 5.14% | 5.9 | 6.01% | 0.86 | fallen tear the ascension map | — |
+| /guides/progression-ascension-guide | 316 | 11 | 3.48% | 6.1 | 6.01% | 0.58 | fallen tear the ascension guide | — |
+| /guides/endings-guide | 219 | 26 | 11.87% | 4.9 | 6.01% | 1.98 | fallen tear guide | — |
+| /guides/boss-guide | 160 | 11 | 6.88% | 6.8 | 6.01% | 1.14 | fallen tear the ascension guide | — |
+| /guides/game-length-guide | 141 | 0 | 0.00% | 7.3 | 6.01% | 0.00 | fallen tear the ascension how long to beat | 改 title/description |
+| /tier-list | 125 | 11 | 8.80% | 8.8 | 6.01% | 1.46 | fallen tear the ascension all bonds | — |
 

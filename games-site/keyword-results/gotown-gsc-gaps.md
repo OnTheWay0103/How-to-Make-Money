@@ -11,11 +11,10 @@
 | query | 曝光 | 点击 | CTR | 平均排名 | 建议页型 | 现有最接近的页 | 判定 |
 |---|---|---|---|---|---|---|---|
 | gogo town layout ideas | 20 | 2 | 10.00% | 3.3 | 核心机制 | best-layout-guide | 观察 |
-| industry refiners go go town | 12 | 0 | 0.00% | 6.0 | 核心机制 | achievement-guide | 观察 |
-| gogo town crossplay | 11 | 0 | 0.00% | 3.7 | 核心机制 | coop-multiplayer-guide | 观察 |
-| gogo town courier | 10 | 0 | 0.00% | 6.0 | 核心机制 | automation-guide | 观察 |
+| industry refiners go go town | 14 | 0 | 0.00% | 6.1 | 核心机制 | achievement-guide | 观察 |
+| gogo town courier | 11 | 0 | 0.00% | 6.0 | 核心机制 | automation-guide | 观察 |
 
-共 4 条候选，其中「该写」0 条。
+共 3 条候选，其中「该写」0 条。
 
 ## 只缺小节（已有页在排名，别新开页）
 
@@ -23,14 +22,14 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| gogo town | 74 | 10.6 | photo-mode-guide |
-| gogotown | 29 | 11.7 | photo-mode-guide |
-| gogo town layout | 27 | 2.8 | photo-mode-guide |
+| gogo town | 75 | 10.3 | photo-mode-guide |
+| gogotown | 30 | 12.1 | photo-mode-guide |
+| gogo town layout | 27 | 2.6 | photo-mode-guide |
 | gogo town wiki | 23 | 2.7 | photo-mode-guide |
-| gogo town multiplayer | 21 | 3.7 | photo-mode-guide |
 | gogotown wiki | 19 | 3.1 | photo-mode-guide |
-| gogo town coop | 18 | 4.3 | photo-mode-guide |
-| gogo town local coop | 15 | 3.7 | photo-mode-guide |
-| gogo town tips | 12 | 4.9 | photo-mode-guide |
+| gogo town multiplayer | 19 | 3.6 | photo-mode-guide |
+| gogo town local coop | 18 | 3.2 | photo-mode-guide |
+| gogo town coop | 15 | 4.3 | photo-mode-guide |
 | gogo town map | 12 | 5.3 | photo-mode-guide |
+| gogo town tips | 11 | 4.6 | photo-mode-guide |
 

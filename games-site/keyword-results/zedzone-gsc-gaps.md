@@ -11,7 +11,7 @@
 | query | 曝光 | 点击 | CTR | 平均排名 | 建议页型 | 现有最接近的页 | 判定 |
 |---|---|---|---|---|---|---|---|
 | zed zone character creation | 15 | 2 | 13.33% | 5.4 | 核心机制 | zed-zone-base-building | 观察 |
-| zed zone does loot respawn | 15 | 1 | 6.67% | 10.1 | 核心机制 | zed-zone-beginner-guide | 观察 |
+| zed zone does loot respawn | 14 | 1 | 7.14% | 10.5 | 核心机制 | zed-zone-beginner-guide | 观察 |
 | zed zone loot respawn | 14 | 0 | 0.00% | 7.0 | 核心机制 | zed-zone-beginner-guide | 观察 |
 | zed zone electricity | 11 | 0 | 0.00% | 4.5 | 核心机制 | zed-zone-base-building | 观察 |
 | zed zone split stack | 10 | 0 | 0.00% | 6.8 | 核心机制 | zed-zone-base-building | 观察 |
@@ -24,12 +24,12 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| zed zone best traits | 41 | 5.3 | zed-zone-best-build |
+| zed zone best traits | 40 | 5.3 | zed-zone-best-build |
 | zed zone workshop | 38 | 11.3 | zed-zone-base-building |
-| zed zone dedicated server | 28 | 3.8 | zed-zone-multiplayer |
-| zed zone tips | 25 | 6.6 | zed-zone-beginner-guide |
-| zed zone traits | 13 | 6.0 | zed-zone-best-build |
-| zed zone armor | 12 | 9.5 | zed-zone-beginner-guide |
+| zed zone dedicated server | 29 | 3.8 | zed-zone-multiplayer |
+| zed zone tips | 25 | 6.7 | zed-zone-beginner-guide |
 | zed zone roof | 11 | 4.1 | zed-zone-base-building |
 | zed zone basement | 11 | 2.7 | zed-zone-survival-guide |
+| zed zone armor | 11 | 9.5 | zed-zone-beginner-guide |
+| zed zone traits | 11 | 6.1 | zed-zone-best-build |
 

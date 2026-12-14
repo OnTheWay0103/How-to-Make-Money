@@ -9,7 +9,7 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/beginner-guide | 4980 | 70 | 1.41% | 7.2 | 4.98% | 0.28 | tape to tape tips | 改 title/description |
-| /guides/unlock-guide | 2311 | 115 | 4.98% | 5.9 | 4.98% | 1.00 | tape to tape benchwarmers | — |
-| /guides/talents-tier-list | 553 | 32 | 5.79% | 6.0 | 4.98% | 1.16 | tape to tape tier list | — |
+| /guides/beginner-guide | 4851 | 68 | 1.40% | 7.1 | 4.86% | 0.29 | tape to tape tips | 改 title/description |
+| /guides/unlock-guide | 2263 | 110 | 4.86% | 5.9 | 4.86% | 1.00 | tape to tape benchwarmers | — |
+| /guides/talents-tier-list | 590 | 35 | 5.93% | 5.9 | 4.86% | 1.22 | tape to tape tier list | — |
 

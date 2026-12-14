@@ -10,7 +10,7 @@
 
 | query | 曝光 | 点击 | CTR | 平均排名 | 建议页型 | 现有最接近的页 | 判定 |
 |---|---|---|---|---|---|---|---|
-| tape to tape evil skater | 12 | 0 | 0.00% | 5.8 | 核心机制 | achievements-guide | 观察 |
+| tape to tape evil skater | 11 | 0 | 0.00% | 5.6 | 核心机制 | achievements-guide | 观察 |
 
 共 1 条候选，其中「该写」0 条。
 
@@ -20,13 +20,13 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
+| tape to tape controls | 26 | 9.3 | beginner-guide |
 | tape to tape crit chance | 26 | 7.2 | achievements-guide |
-| tape to tape benchwarmer boost | 25 | 4.4 | relics-and-powerups |
-| tape to tape controls | 25 | 9.2 | beginner-guide |
-| benchwarmer boost tape to tape | 23 | 4.0 | relics-and-powerups |
-| tape to tape unlockables | 15 | 7.1 | achievements-guide |
+| tape to tape benchwarmer boost | 23 | 4.4 | relics-and-powerups |
+| benchwarmer boost tape to tape | 22 | 3.9 | relics-and-powerups |
+| tape to tape unlockables | 14 | 7.3 | achievements-guide |
 | bench bonus tape to tape | 12 | 5.5 | boss-guide |
-| tape to tape tutorial | 11 | 10.2 | beginner-guide |
-| tape to tape attributes | 10 | 8.1 | beginner-guide |
+| tape to tape attributes | 12 | 8.1 | beginner-guide |
 | tape to tape player size | 10 | 7.5 | beginner-guide |
+| tape to tape tutorial | 10 | 10.2 | beginner-guide |
 

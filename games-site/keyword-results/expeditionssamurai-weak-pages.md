@@ -9,14 +9,14 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/best-builds-guide | 618 | 36 | 5.83% | 6.7 | 4.58% | 1.27 | best abilities | — |
-| /guides/classes-guide | 521 | 26 | 4.99% | 8.0 | 4.58% | 1.09 | expeditions rome classes | — |
-| / | 504 | 21 | 4.17% | 9.7 | 4.58% | 0.91 | expeditions samurai | — |
-| /guides/romance-guide | 485 | 44 | 9.07% | 5.4 | 4.58% | 1.98 | expeditions samurai romance | — |
-| /guides | 288 | 7 | 2.43% | 9.2 | 4.58% | 0.53 | expeditions samurai wiki | — |
-| /guides/beginner-guide | 158 | 4 | 2.53% | 8.9 | 4.58% | 0.55 | opening story | — |
-| /tier-list | 149 | 8 | 5.37% | 9.9 | 4.58% | 1.17 | expeditions samurai companions | — |
-| /guides/mistakes-to-avoid-guide | 147 | 4 | 2.72% | 7.4 | 4.58% | 0.59 | expeditions samurai classes | — |
-| /guides/walkthrough-act-one | 133 | 7 | 5.26% | 4.5 | 4.58% | 1.15 | what is ikigai | — |
-| /guides/stealth-guide | 129 | 1 | 0.78% | 6.8 | 4.58% | 0.17 | — | 改 title/description |
+| /guides/best-builds-guide | 637 | 37 | 5.81% | 6.6 | 4.64% | 1.25 | best abilities | — |
+| /guides/classes-guide | 544 | 28 | 5.15% | 7.8 | 4.64% | 1.11 | expeditions rome classes | — |
+| /guides/romance-guide | 527 | 50 | 9.49% | 5.3 | 4.64% | 2.04 | expeditions samurai romance | — |
+| / | 513 | 22 | 4.29% | 9.6 | 4.64% | 0.92 | expeditions samurai | — |
+| /guides | 298 | 7 | 2.35% | 9.1 | 4.64% | 0.51 | expeditions samurai wiki | — |
+| /guides/beginner-guide | 162 | 4 | 2.47% | 8.8 | 4.64% | 0.53 | opening story | — |
+| /tier-list | 158 | 9 | 5.70% | 9.8 | 4.64% | 1.23 | expeditions samurai companions | — |
+| /guides/mistakes-to-avoid-guide | 152 | 4 | 2.63% | 7.3 | 4.64% | 0.57 | expeditions samurai classes | — |
+| /guides/walkthrough-act-one | 140 | 7 | 5.00% | 4.5 | 4.64% | 1.08 | what is ikigai | — |
+| /guides/stealth-guide | 132 | 1 | 0.76% | 6.8 | 4.64% | 0.16 | — | 改 title/description |
 

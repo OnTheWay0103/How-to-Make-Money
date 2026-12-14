@@ -9,15 +9,15 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/gift-guide | 10354 | 134 | 1.29% | 7.5 | 0.83% | 1.57 | moonlight peaks gift guide | — |
-| /guides/romance-guide | 9322 | 77 | 0.83% | 8.2 | 0.83% | 1.00 | can you date multiple people in moonlight peaks | — |
-| /guides/money-guide | 9298 | 105 | 1.13% | 6.3 | 0.83% | 1.37 | moonlight peaks money making | — |
-| /guides/potions-guide | 4188 | 7 | 0.17% | 7.9 | 0.83% | 0.20 | moonlight peaks alter ego elixir | 改 title/description |
-| /guides/beginner-guide | 2732 | 15 | 0.55% | 12.0 | 0.63% | 0.87 | moonlight peaks beginner tips | — |
-| /guides/fishing-guide | 2125 | 9 | 0.42% | 8.1 | 0.83% | 0.51 | moonlight peaks fish | — |
-| /guides/advanced-guide | 1978 | 14 | 0.71% | 12.3 | 0.63% | 1.13 | moonlight peaks tips | — |
-| /tier-list | 447 | 2 | 0.45% | 12.4 | 0.63% | 0.71 | moonlight peaks best crops | — |
-| /guides | 386 | 6 | 1.55% | 15.0 | 0.63% | 2.47 | moonlight peaks guide | — |
-| /guides/cooking-recipes-guide | 251 | 4 | 1.59% | 5.3 | 0.83% | 1.93 | moonlight peaks schnaps herstellen | — |
-| /guides/mining-guide | 167 | 1 | 0.60% | 6.5 | 0.83% | 0.72 | — | — |
+| /guides/gift-guide | 10299 | 136 | 1.32% | 7.5 | 0.84% | 1.57 | moonlight peaks gift guide | — |
+| /guides/romance-guide | 9274 | 78 | 0.84% | 8.2 | 0.84% | 1.00 | can you date multiple people in moonlight peaks | — |
+| /guides/money-guide | 9117 | 104 | 1.14% | 6.3 | 0.84% | 1.36 | moonlight peaks money making | — |
+| /guides/potions-guide | 4194 | 7 | 0.17% | 7.9 | 0.84% | 0.20 | moonlight peaks alter ego elixir | 改 title/description |
+| /guides/beginner-guide | 2669 | 14 | 0.52% | 12.0 | 0.54% | 0.97 | moonlight peaks beginner tips | — |
+| /guides/fishing-guide | 2110 | 8 | 0.38% | 8.1 | 0.84% | 0.45 | moonlight peaks fish | 改 title/description |
+| /guides/advanced-guide | 1970 | 11 | 0.56% | 12.2 | 0.54% | 1.03 | moonlight peaks tips | — |
+| /tier-list | 456 | 2 | 0.44% | 12.3 | 0.54% | 0.81 | moonlight peaks best crops | — |
+| /guides | 392 | 6 | 1.53% | 14.9 | 0.54% | 2.83 | moonlight peaks guide | — |
+| /guides/cooking-recipes-guide | 251 | 4 | 1.59% | 5.3 | 0.84% | 1.89 | moonlight peaks schnaps herstellen | — |
+| /guides/mining-guide | 166 | 1 | 0.60% | 6.5 | 0.84% | 0.72 | — | — |
 
