@@ -1,0 +1,8 @@
+候选词	来源	证据URL	绑定平台/事件	发现日期	窗口	初判	建议	备注
+ai visibility tracker	Product Hunt + App Store	https://www.producthunt.com/products/brandy-6	AI 搜索可见度	2026-12-14	数周	新词	进验证	Brandy 今天 PH；App Store 近两月 3 个 AI Visibility 新应用
+ai search visibility checker	App Store + 下拉	https://apps.apple.com/us/app/agent-c-ai-search-visibility/id6823002010	AI 搜索可见度	2026-12-14	数周	新词	进验证	下拉 9 条；App Store 13 个一年内
+agent skill scanner	Show HN	https://uvp.diaporia.com/	Agent 技能安全	2026-12-14	数天	极新	进验证	Show HN「low noise scanner for agent skills」；下拉 7 条
+claude skill scanner	Show HN + 下拉	https://uvp.diaporia.com/	Claude/Agent 技能安全	2026-12-14	数天	极新	进验证	下拉 8 条；有 Cisco/Snyk 关键词
+website conversion audit	Product Hunt	https://www.producthunt.com/products/website-conversion-audit	网站转化审计	2026-12-14	数周	新词	进验证	PH 今天；下拉 2 条
+free social media api	Product Hunt	https://www.producthunt.com/products/monid	社交数据 API	2026-12-14	数周	新词	进验证	Monid 今天 PH；下拉 10 条，偏红海
+pixverse v7	Product Hunt	https://www.producthunt.com/products/pixverse	AI 视频模型	2026-12-14	数天	极新	进验证	PH 今天；下拉 prompt 0 条
