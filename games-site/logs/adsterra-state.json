@@ -1098,5 +1098,15 @@
       "hash": "fdb6f38cfd1c",
       "deployedAt": "2026-12-14T11:01:00.561Z"
     }
+  },
+  "stagetourwiki": {
+    "global": {
+      "hash": "4b484537d78c",
+      "deployedAt": "2026-12-14T15:02:48.883Z"
+    },
+    "guide": {
+      "hash": "c704638203ae",
+      "deployedAt": "2026-12-14T15:02:48.883Z"
+    }
   }
 }
