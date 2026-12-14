@@ -1,8 +1,8 @@
 # Iron Nest Wiki（ironnestwiki.vercel.app）GSC 缺口词
 
-- 数据窗口：2026-11-15 → 2026-12-12（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-11-16 → 2026-12-13（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
-- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 2 条、已有独立页 25 条、已有专门小节 6 条、只在正文提过 6 条。
+- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 2 条、已有独立页 26 条、已有专门小节 7 条、只在正文提过 6 条。
 
 > GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。
 
@@ -12,9 +12,9 @@
 |---|---|---|---|---|---|---|---|
 | iron nest why should i use scout plane instead of the cheaper star shell | 28 | 0 | 0.00% | 10.3 | 核心机制 | reconnaissance-guide | 观察 |
 | iron nest tutorial | 18 | 0 | 0.00% | 25.8 | 核心机制 | achievements-medals-guide | 观察 |
+| iron nest controller | 12 | 0 | 0.00% | 5.8 | 核心机制 | achievements-medals-guide | 观察 |
 | iron nest minimum assets necessary | 11 | 0 | 0.00% | 20.5 | 核心机制 | system-requirements | 观察 |
 | iron nest dimensions | 10 | 1 | 10.00% | 8.3 | 核心机制 | achievements-medals-guide | 观察 |
-| iron nest controller | 10 | 0 | 0.00% | 5.7 | 核心机制 | achievements-medals-guide | 观察 |
 
 共 5 条候选，其中「该写」0 条。
 
@@ -24,10 +24,10 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| iron nest size | 20 | 23.1 | ballistic-calculator-guide |
-| iron nest shell travel time | 14 | 12.4 | systems-failure-guide |
+| iron nest size | 22 | 21.7 | ballistic-calculator-guide |
+| iron nest shell travel time | 13 | 13.0 | systems-failure-guide |
 | iron nest how to calculate flight time | 12 | 6.8 | ballistic-calculator-guide |
+| iron nest last mission | 12 | 8.5 | beginner-guide |
 | iron nest calculate flight time | 10 | 7.1 | ballistic-calculator-guide |
-| iron nest last mission | 10 | 8.3 | beginner-guide |
 | iron nest reset progress | 10 | 8.8 | achievements-medals-guide |
 

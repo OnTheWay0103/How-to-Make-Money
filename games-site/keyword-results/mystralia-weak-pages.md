@@ -1,6 +1,6 @@
 # Echoes of Mystralia Wiki（mystraliawiki.vercel.app）弱页 — CTR 自参照
 
-- 数据窗口：2026-11-15 → 2026-12-12（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-11-16 → 2026-12-13（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算。
 - 筛选：曝光 ≥ 100；按平均排名分桶（1-3 / 4-10 / 11-20 / 21-50）；桶内少于 3 页一律「样本不足」不判定。
 - 判定：页面 CTR < 同桶中位数 × 0.5 → 改标题；倍数 = 本页 CTR ÷ 同桶中位数。
@@ -9,10 +9,10 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides | 645 | 8 | 1.24% | 13.2 | — | — | echoes of mystralia | 样本不足 |
-| /guides/spell-crafting-guide | 338 | 8 | 2.37% | 9.3 | 2.37% | 1.00 | mages of mystralia spell crafting | — |
-| /guides/echoes-of-mystralia-sequel-guide | 334 | 3 | 0.90% | 9.8 | 2.37% | 0.38 | mages of mystralia 2 | 改 title/description |
-| /guides/best-spell-builds | 304 | 15 | 4.93% | 7.4 | 2.37% | 2.08 | echoes of mystralia best spells | — |
-| /guides/beginner-guide | 260 | 1 | 0.38% | 17.5 | — | — | echoes of mystralia | 样本不足 |
-| / | 210 | 1 | 0.48% | 22.6 | — | — | echoes of mystralia | 样本不足 |
+| /guides | 652 | 8 | 1.23% | 13.1 | — | — | echoes of mystralia | 样本不足 |
+| /guides/spell-crafting-guide | 347 | 8 | 2.31% | 9.1 | 2.31% | 1.00 | mages of mystralia spell crafting | — |
+| /guides/echoes-of-mystralia-sequel-guide | 337 | 3 | 0.89% | 9.7 | 2.31% | 0.39 | mages of mystralia 2 | 改 title/description |
+| /guides/best-spell-builds | 311 | 15 | 4.82% | 7.4 | 2.31% | 2.09 | echoes of mystralia best spells | — |
+| /guides/beginner-guide | 260 | 1 | 0.38% | 17.6 | — | — | echoes of mystralia | 样本不足 |
+| / | 214 | 2 | 0.93% | 22.2 | — | — | echoes of mystralia | 样本不足 |
 

@@ -1,6 +1,6 @@
 # CPM 2 Wiki（cpm2wiki.vercel.app）弱页 — CTR 自参照
 
-- 数据窗口：2026-11-15 → 2026-12-12（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-11-16 → 2026-12-13（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算。
 - 筛选：曝光 ≥ 100；按平均排名分桶（1-3 / 4-10 / 11-20 / 21-50）；桶内少于 3 页一律「样本不足」不判定。
 - 判定：页面 CTR < 同桶中位数 × 0.5 → 改标题；倍数 = 本页 CTR ÷ 同桶中位数。
@@ -9,8 +9,8 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/cpm2-coins-money-guide | 6036 | 78 | 1.29% | 5.6 | 1.29% | 1.00 | cpm 2 coin | — |
-| /guides/cpm2-faq | 1768 | 2 | 0.11% | 9.2 | 1.29% | 0.09 | is cpm2 on ps5 | 改 title/description |
-| / | 533 | 61 | 11.44% | 6.8 | 1.29% | 8.86 | cpm2 wiki | — |
-| /guides/cpm2-mods-version-guide | 273 | 10 | 3.66% | 12.0 | — | — | cpm 2 mods steam | 样本不足 |
+| /guides/cpm2-coins-money-guide | 6788 | 90 | 1.33% | 5.6 | 1.33% | 1.00 | cpm 2 coin | — |
+| /guides/cpm2-faq | 1926 | 2 | 0.10% | 8.9 | 1.33% | 0.08 | is cpm2 on ps5 | 改 title/description |
+| / | 549 | 62 | 11.29% | 6.8 | 1.33% | 8.52 | cpm2 wiki | — |
+| /guides/cpm2-mods-version-guide | 310 | 10 | 3.23% | 11.3 | — | — | cpm2 pc update | 样本不足 |
 
