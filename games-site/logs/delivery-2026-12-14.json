@@ -39,6 +39,25 @@
       "verify": "200",
       "commit": "edc83407",
       "words": 1500
+    },
+    {
+      "site": "stagetourwiki",
+      "types": ["新建站"],
+      "guides": [
+        "release-date-platforms",
+        "price-bundles-editions",
+        "controllers-compatibility",
+        "drums-guide",
+        "beginner-guide",
+        "multiplayer-crossplay",
+        "setlist-songs",
+        "bandmates-characters"
+      ],
+      "qa": "PASS",
+      "url": "https://stagetourwiki.vercel.app/guides/beginner-guide",
+      "verify": "200",
+      "commit": "a1b2c40a",
+      "words": 12342
     }
   ]
 }

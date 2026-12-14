@@ -15,7 +15,7 @@ ERROR 0 / WARN 11
 | L-TITLE-LEN | stagetourwiki.vercel.app/ | title 15 字符（口径 40–60） |
 | L-CANONICAL | stagetourwiki.vercel.app/ | 没有 rel=canonical（已知缺口，暂不处理） |
 | L-TITLE-LEN | stagetourwiki.vercel.app/guides | title 28 字符（口径 40–60） |
-| L-DESC-LEN | stagetourwiki.vercel.app/guides | description 123 字符（口径 140–160） |
+| L-DESC-LEN | stagetourwiki.vercel.app/guides | description 114 字符（口径 140–160） |
 | L-CANONICAL | stagetourwiki.vercel.app/guides | 没有 rel=canonical（已知缺口，暂不处理） |
 | L-TITLE-LEN | stagetourwiki.vercel.app/faq | title 74 字符（口径 40–60） |
 | L-CANONICAL | stagetourwiki.vercel.app/faq | 没有 rel=canonical（已知缺口，暂不处理） |

@@ -122,14 +122,14 @@ export default function TierListPage() {
               <tr className="border-b border-[#1d3038]/60">
                 <td className="py-2 pr-3 text-white">Lead</td>
                 <td className="py-2 pr-3">A</td>
-                <td className="py-2 pr-3">Guitar controller or keyboard</td>
+                <td className="py-2 pr-3">Guitar controller (keyboard/gamepad [Unconfirmed])</td>
                 <td className="py-2 pr-3">Yes</td>
                 <td className="py-2">Game Guide Ways to Play p.06-09</td>
               </tr>
               <tr className="border-b border-[#1d3038]/60">
                 <td className="py-2 pr-3 text-white">Groove</td>
                 <td className="py-2 pr-3">A</td>
-                <td className="py-2 pr-3">Guitar controller or keyboard</td>
+                <td className="py-2 pr-3">Guitar controller (keyboard/gamepad [Unconfirmed])</td>
                 <td className="py-2 pr-3">Yes</td>
                 <td className="py-2">Game Guide Ways to Play p.06-09</td>
               </tr>

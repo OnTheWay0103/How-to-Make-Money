@@ -6,7 +6,7 @@ import Link from 'next/link';
 const navLinks = [
   { href: '/', label: 'Home' },
   { href: '/guides', label: 'Guides' },
-  { href: '/tier-list', label: 'Upgrade Priority' },
+  { href: '/tier-list', label: 'Tier List' },
   { href: '/faq', label: 'FAQ' },
 ];
 

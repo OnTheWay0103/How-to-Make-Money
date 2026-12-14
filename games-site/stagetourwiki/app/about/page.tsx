@@ -16,7 +16,7 @@ export default function AboutPage() {
         STAGE TOUR Wiki is an <strong>unofficial fan-made resource</strong> for <em>STAGE TOUR</em>, developed and published by RedOctane Games.
       </p>
       <p>
-        We organize what is actually known about the game — systems, progression, bosses, items, and patch changes — and we separate
+        We organize what is actually known about the game — instruments, modes, setlist, hardware compatibility, and patch changes — and we separate
         confirmed information from speculation. Our goal is to be useful before you buy and accurate after every patch.
       </p>
 

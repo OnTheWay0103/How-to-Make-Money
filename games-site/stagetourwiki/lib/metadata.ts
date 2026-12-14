@@ -30,7 +30,7 @@ export const defaultMetadata: Metadata = {
     "STAGE TOUR tips",
     "STAGE TOUR tier list",
     "STAGE TOUR beginner guide",
-    "STAGE TOUR boss guide",
+    "STAGE TOUR songs",
     "STAGE TOUR achievements",
     "STAGE TOUR release date",
   ],

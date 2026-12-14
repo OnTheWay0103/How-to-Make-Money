@@ -55,9 +55,9 @@ Difficulty levels for Drums are Easy, Medium, Hard and Expert, with Drums also h
 
 | Setup | Pads / cymbals / pedals | What changes in play | Hardware requirement | Official source |
 |---|---|---|---|---|
-| Standard Drums | 4 pads, 0 cymbals, 1 kick pedal | Pad, kick and flam notes; silver bar for kick | Basic drum controller or keyboard/gamepad equivalent if supported | O2 FAQ, O3 Game Guide |
+| Standard Drums | 4 pads, 0 cymbals, 1 kick pedal | Pad, kick and flam notes; silver bar for kick | Drum controller or MIDI e-kit (keyboard/gamepad equivalent [Unconfirmed]) | O2 FAQ, O3 Game Guide |
 | Pro Drums | 4 pads, 3 cymbals, 1 kick pedal | Adds cymbal notes; pad vs cymbal must be matched correctly or it is a miss | Cymbal attachments for the Stage Tour Drum Kit or compatible drum kit | O2 FAQ, O3 Game Guide |
-| Expert+ (single pedal) | 4 pads plus optional cymbals, 1 pedal | Faster charts; Expert+ difficulty designed around double-bass sections | Expert+ is playable on a single pedal but fast double-bass patterns expect two | O2 FAQ, O3 Game Guide |
+| Expert+ (single pedal) | 4 pads plus optional cymbals, 1 pedal | Faster charts; Expert+ difficulty designed around double-bass sections | O2 FAQ states Expert+ requires two kick pedals; single-pedal playability [Unconfirmed] | O2 FAQ, O3 Game Guide |
 | Expert+ (double pedal) | 4 pads, optional 3 cymbals, 2 kick pedals | Each kick in fast double-bass is charted | Second kick pedal required to play double-bass notes individually | O2 FAQ, O3 Game Guide |
 | MIDI e-kit on PC | Any compatible MIDI e-drum kit | Uses your electronic drum kit through direct MIDI | PC direct MIDI support | O3 Game Guide |
 | MIDI e-kit on console | Any compatible MIDI e-drum kit plus adapter | Same MIDI drum input via adapter to the drum brain | Stage Tour Roadie MIDI Adapter connected to drum brain MIDI IN / USB MIDI IN | O3 Game Guide |

@@ -7,7 +7,7 @@ import type { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'All Guides',
   description:
-    "Complete STAGE TOUR guide collection — beginner guides, tier lists, boss strategies, mechanics explainers, and FAQ answers.",
+    "Complete STAGE TOUR guide collection — beginner guides, tier lists, hardware and mode explainers, and FAQ answers.",
 };
 
 export default function GuidesPage() {

@@ -1,3 +1,110 @@
+# QA Report — 2026-12-14 — stagetourwiki（新建，BUILD-STAGETOUR-2026-12-14）
+
+> 模式：**quick**（仅本轮新建 8 篇 + 模板路由页 `/faq` `/tier-list` + 基建）。工作目录 `games-site/`。只报告，未改站点代码/内容，未 commit。
+
+## 0. stagetourwiki — STAGE TOUR（appid 4452700，RedOctane Games，2026-12-14 上线）
+
+**结论：有条件 PASS（0 🔴 阻断 / 8 🟡 警告 / 2 🟢 建议；警告均不阻断上线）**
+
+- **虚构检测（8/8 篇逐篇核对官方源 O1–O9）**：✅ 未发现 🔴 明确虚构。游戏特有名词/数字均可落到 `keyword-results/stagetour-sources.md` 的官方条：Steam API 价格 $39.99 / ¥170 与 `recommendations 2,097`、官网 14 项硬件/套装价格（$129.99/$199.99/$299.99/$349.99/$109.99/$199.99/$19.99/$59.99/$29.99/$24.99/$69.99 等）、四平台 + Windows/Linux 无 macOS、PC 最低/推荐配置、八种语言、Legacy 兼容列表（PC 长名单 / PS5 / Xbox Series X|S / Switch 2 各短名单）、Drums 4 pad+kick、Pro Drums 3 cymbals、Expert+ 双踩、Roadie MIDI Adapter、Drum Tap Mode（5 键）、50+ bandmates 与官方点名 10 位（Rex Vandal 等，拼写逐一吻合）、7 个 venue 及城市、180+ Gibson/Epiphone/Kramer 琴与漆色示例、95 首及各年代数量 3/6/10/11/14/51、官方三套 Tour builds 及每张 pedal 数值、Judgements 评级阈值与命中窗、Tour 15 首 = 5 stages × 3 gigs / Stage Boss / Final Boss、Karaoke 至多 4 人且不判音准、Quickplay 1–4 人本地/在线 + crossplay、Launch Update 已知问题清单。未发现"单机声称联机"类反向虚构、未编造 DLC/季票/Boss 名。
+- **口径冲突如实标注**：发售日 **官方 FAQ 2026-12-10** 与 **Steam API 2026-12-09** 并列写在 release-date-platforms 页首页首段 + 专节、`/faq` Q1、首页 FAQ；`lib/schema.ts` `datePublished: 2026-12-10` 取 FAQ 主口径（未把冲突掩盖）。解锁时刻仅引 QR 12am ET Dec 10，其余标 `[Unconfirmed]`。Metallica 在 PDF 曲目抽取中未检出 → 明确标 `[Unconfirmed]`、未编造其曲名；2020s 仅列抽取到的曲目不补全；区域价、Steam Deck、Demo、Steam Workshop、角色创建器、Switch 2 鼓硬件/joy-con 方案、Switch 2 vs PS5 性能、零售补货日均标 `[Unconfirmed]`。
+- **诚实标注**：`[Unconfirmed]` 全英文（8 篇 0 个中文字符，无中文标记/机翻混用）；`[Official]` / `[Community]` 分层使用，社区源（stagetour.wiki 2026-08-27 快照、Steam 评测/讨论）均标 Community 且注明过时/玩家报告；Bandmates 未编个人传记与解锁条件；Drums/Controllers 社区报告与 O5 官方已知问题分开陈述。
+
+### 虚构检测抽样表（Content Quality Sampling）
+
+| # | 文件 | 抽查对象（游戏特有名词/数字） | 对照源 | 结果 |
+|---|---|---|---|---|
+| 1 | release-date-platforms.md | Dec 10 vs Steam 9 Dec、四平台、Win/Linux 无 macOS、8 语言、PC 配置、Switch 2 drums after launch、Launch Update 问题 | O1、O2、O3、O5、O6、O7 | ✅ 一致，冲突披露 |
+| 2 | price-bundles-editions.md | $39.99 / ¥170、14 项官网价、QR 为预购下载码非兑换码、12am ET、Purple Dot、Jan 28–Feb 11（年份标未写）、US 五零售、AUD $63 标社区 | O1、O2、O6、O8、B2 | ✅ 一致，无编造码 |
+| 3 | controllers-compatibility.md | Kramer 特性（hall-effect/硅胶品丝/dongle 藏颈）、全平台 legacy 名单与 `*`/`**`、跨平台互用、其他节奏游戏兼容、移除自定义键位 | O2、O3、O4、O5、B1/B2/B3 | ✅ 一致（🟡 4 见下） |
+| 4 | drums-guide.md | 4 pad+kick、Pro Drums 3 cymbals、Expert+ 双踩、Flam 1/64、MIDI/Roadie、5 键 Drum Tap、Drum Tuning Suite、No Kick、0.75x–1.25x、Tour 不支持 Drums/Vocals、Switch 2 无 legacy 鼓 | O2、O3、O4、O5、O7、B2/B3 | ✅ 一致（🟡 3 见下） |
+| 5 | beginner-guide.md | Calibration 示例谱面、No Fail、10 连击 +1 至 4x、Octane 100 / 25 / 50 开 Stage Power、Judgements 评级表与命中窗、Tour 15 首/5×3/Stage Boss、Signature Effect/Stars/Crowd Goals、Tutorials basic/advanced/pro | O2、O3、O5 | ✅ 一致 |
+| 6 | multiplayer-crossplay.md | Quickplay/Karaoke 1–4 本地或在线、Tour 单人、跨平台 yes、离线可玩、账号在 Settings 建、PvP 分类存在但无 ranked 细节、Practice 多人未确认 | O1、O2、O3、O5 | ✅ 一致（Practice 表格行略超前，见 🟡） |
+| 7 | setlist-songs.md | 95 首、年代 3/6/10/11/14/51、Reveal #17 77/95、#10 51、#9 48、#7 25、2027 DLC、Backstage Hub 点歌、1990s/2010s 完整 14 首、Metallica Unconfirmed | O2、O3、O7、O9、O1、B1 | ✅ 一致，未补造 2000s/2020s 缺项 |
+| 8 | bandmates-characters.md | 50+、10 位点名角色、3 种解锁路径、alternate styles、180+ 琴、14 个漆色示例、7 venue+城市、无自由创建器、无角色属性加成、无 GH 联动 | O1、O3、B1 | ✅ 一致，未编传记 |
+
+### 一致性核对
+
+| 项 | 各页 / 首页 / FAQ / tier-list / schema 表现 | 结果 |
+|---|---|---|
+| 发售日 | 全部主口径 Dec 10；Steam API 9 Dec 冲突在 release 页 + `/faq` Q1 + 首页 FAQ 披露；schema 12-10 | ✅ |
+| 价格 / 套装 | $39.99、$129.99 / $199.99 / $299.99 / $349.99、$109.99、$199.99、From $19.99、$59.99、$29.99、$24.99、$69.99 全站一致 | ✅ |
+| 平台 / OS | PC（Steam、Epic；Win+Linux，无 macOS）、PS5、Xbox Series X\|S、Switch 2；ESRB / PEGI·USK·ACB 一致 | ✅ |
+| 模式 / 人数 | Quickplay 1–4 本地/在线、Karaoke 1–4、Tour 单人 15 首（5×3，Stage Boss/Final Boss）、Judgements 见 Quickplay、Practice；Tour 首发无 Drums/Vocals | ✅ |
+| 歌单 | 95 首，1970s 3 / 1980s 6 / 1990s 10 / 2000s 11 / 2010s 14 / 2020s 51，2027 DLC 一致 | ✅ |
+| Bandmates | 50+、官方点名 10 位、3 解锁路径、180+ 琴一致 | ✅ |
+| 开发/发行 | RedOctane Games 全站一致（footer/about/terms/schema/正文） | ✅ |
+| 邮箱 / 信任页 | zhaoq8278@gmail.com（footer/contact/privacy 三处一致）；privacy/terms/about/contact 线上 200；Footer 链 Privacy + Terms | ✅ |
+
+### 模板 / 跨站残留（Residue Scan）
+
+| 站点 | 攻略数 | 模板残留 | 状态 |
+|---|---|---|---|
+| stagetourwiki | 8 | `node scripts/check-site-residue.mjs stagetourwiki` exit 0「无模板残留」；手动 grep 他站游戏名/域名/模板短语无命中（仅 "Mastodon" 被 `TODO` 大小写误命中，非残留）；无 Hugo shortcode；无 `ca-pub`（layout AdSense `<script>` 受空 `googleAdsenseId` 门控，线上 HTML 无 `adsbygoogle`/`ca-pub`）；无 codes 路由/页（QR/download code 仅在 price 页作"非游戏内兑换码"说明，按矩阵设计）；GA4 线上 `G-JMFJPJ9Q75` 生效；sitemap 16 条 URL（8 静态 + 8 攻略） | ✅ Clean（模板**语义**残留见 🟡 5–7，非他站名） |
+
+### 页面矩阵与来源检查
+
+- `node scripts/keyword-coverage.mjs --slug stagetour`：**P0 8/8 = 100%**，exit 0。矩阵外页仅 `faq`（矩阵「模板路由页」已登记，属预期路由，不算无意图页）。
+- 每页来源（frontmatter `sources` + `stagetour-sources.md`）：**每篇 ≥4 源（Official 3–5 + Community 1）**，均 ≥2 源且 ≥1 官方。✅
+- 无来源数字均标 `[Unconfirmed]`（全文 `[Unconfirmed]` 出现 0–12 次/页），未发现用总免责句漂白数值。
+
+### 格式 + 页型 + 词数
+
+| 页（slug） | 页型 | 正文词数* | 首段词数 | H1 | 问题式 H2 / H2 | 表格块（数据行） | 非文字元素 | related 块状 | 站内链接（去重） | title 字符** | description 字符 | `[Unconfirmed]` |
+|---|---|---:|---:|---:|---:|---:|:--:|:--:|---:|---:|---:|---:|
+| release-date-platforms | faq | 1,532 | 48 | 1 | 1 / 9 | 2（5+5） | ✅ 表格×2 | ✅ | 4 | 47 | 152 | 8 |
+| price-bundles-editions | faq | 1,551 | 47 | 1 | 2 / 6 | 1（14） | ✅ 表格 | ✅ | 5 | 48 | 158 | 7 |
+| controllers-compatibility | faq | 1,684 | 47 | 1 | 0 / 7 | 1（5） | ✅ 表格 | ✅ | 4 | 52 | 158 | 0 |
+| drums-guide | boss-or-mechanic | 1,788 | 54 | 1 | 1 / 9 | 2（7+7） | ✅ 表格×2 | ✅ | 3 | 49 | 154 | 3 |
+| beginner-guide | beginner | 1,859 | 49 | 1 | 0 / 8 | 3（7+6+10） | ✅ 表格×3 | ✅ | 6 | 50 | 157 | 0 |
+| multiplayer-crossplay | faq | 1,677 | 45 | 1 | 0 / 8 | 2（5+7） | ✅ 表格×2 | ✅ | 4 | 46 | 143 | 2 |
+| setlist-songs | faq | 1,455 | 49 | 1 | 2 / 9 | 2（6+14） | ✅ 表格×2 | ✅ | 4 | 49 | 158 | 5 |
+| bandmates-characters | boss-or-mechanic | 1,545 | 48 | 1 | 2 / 9 | 2（10+7） | ✅ 表格×2 | ✅ | 6 | 48 | 155 | 12 |
+
+\* QA 脚本口径正文词数（含表格文字），合计约 **13,091**（≥8,000，单篇均 ≥1,200）；`lint-guides.mjs --site stagetourwiki` exit 0 = **0 ERROR / 3 WARN**（beginner 1770 / drums 1705 / multiplayer 1629 超 800–1600 建议上界，规范只设下限，不阻断）。
+\** frontmatter title 46–52 全在 40–60；加模板后缀「 · STAGE TOUR Wiki」后 `/guides/bandmates-characters` 66 字符（seo-check WARN，按 2026-10-29 决定不处理）。description 143–158 全在 140–160。H1 线上实测 = 1（ReactMarkdown 移除正文首行 H1，标题由 frontmatter 渲染）。
+- 页型覆盖：新手 1、核心机制 2（drums / bandmates）、FAQ 5、`/tier-list` 模板路由已填实（编辑输入分级 + 官方 Tour builds，非空占位）；`codes` 页按矩阵**有意不建**（买断制、无游戏内兑换码，回答已并入 price 页）。无批量灌水痕迹（每页结构与内容独立）。
+
+### 基建检查
+
+| 站点 | Build | Deploy | Sitemap | GA4 | GSC | Dashboard | Ad slots | SEO (`--live`) |
+|---|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+| stagetourwiki | ✅ `pnpm build` exit 0（21 路由） | ✅ 抽检 6 路由 `/`、`/guides/setlist-songs`、`/guides/price-bundles-editions`、`/faq`、`/tier-list`、`/guides/bandmates-characters` 均 200、H1=1；`/privacy` `/terms` `/about` `/contact` `/guides` 200 | ✅ 16 URL 含 8 slug | ✅ `G-JMFJPJ9Q75` 线上 HTML 可见 | 🟡 验证文件 `public/google12f8715471cef7b7.html` 在位；`gsc-auth --status` 显示已见 123 属性全部已验证、台账 GSC=是 111 行对得上（不含新站）→ 新属性待人工建/验证 | ✅ `check-dashboard-registry --site stagetourwiki` exit 0 | 🟡 空 zone（见 🟡 1） | ✅ `seo-check --site stagetourwiki --live` exit 0，**ERROR 0 / WARN 11**（WARN = L-TITLE-LEN 5 + L-CANONICAL 4 + S-CANONICAL-STATIC 1 + L-DESC-LEN 1；`logs/seo-fix-stagetourwiki.md` 在位，ERROR 清单为空） |
+
+- 广告接线复核：`AdsterraSlot` 只在 `app/layout.tsx`（global）+ `components/PageAdBanner.tsx`（静态页 guide）+ `components/GuideLayout.tsx`（攻略页 guide，PageAdBanner 在 `/guides/*` 返回 null 防叠放）使用，**无页面手写广告**；空 zone 属预期缺口。
+
+### 🟡 警告（不阻断，记录备查）
+
+1. **广告位空 zone**：`node scripts/check-ad-slots.mjs stagetourwiki` / `--live` exit 1，global/SocialBar 与 guide/NativeBanner 均无 ID。渲染层接线正确；唯一入口是飞书「站点台账(人工)」两列，20:00 `sync-ledger-manual` 回填部署。本轮未编造/手改 zones。
+2. **GSC 属性待建/验证**：`public/google12f8715471cef7b7.html` 已就位，但 `gsc-auth --status` 对账 111 行未见 stagetourwiki；属性建立并验证后由 `gsc-submit-sitemaps.mjs` 自动提交 sitemap（人工活/下一轮体检补）。
+3. **drums-guide.md 两处官方源未直接支持的推断**：(a) 对比表行「Expert+ (single pedal) … Expert+ is playable on a single pedal」——O2 写的是「Pro Drums … Expert+ 需 two kick pedals / 快速 double bass 曲目兼容 Expert+（需两个 kick pedals）」，页面同文其余段落也写「Expert+ adds a second kick pedal」；建议改为「Expert+ 为双踩编排，单踏板非官方确认玩法」或标 `[Unconfirmed]`（不构成 🔴 虚构，属推断/表述张力）。(b) 表行 Standard Drums 硬件列「Basic drum controller or keyboard/gamepad equivalent if supported」——O1–O9 只确认 Arcade 4/5-Lane 用键盘/手柄，未说 Drums 可用键盘/手柄；建议删掉该半句或标 `[Unconfirmed]`。
+4. **输入默认硬件推断**：`beginner-guide.md` 表格与 `/tier-list` 对比表把 Lead/Groove 默认输入写「Guitar controller or keyboard」、Drums 写「Drum kit, MIDI e-kit or supported controller」；O2/O3 仅明确键盘/手柄用于 Arcade 4/5-Lane，O1 `about_the_game` 列出 PC Keyboard 作为可玩输入但未说明可用于 Lead/Groove（O2 明写「不用乐器控制器也能玩（Arcade 4-Lane/5-Lane 用标准手柄/键盘）」）。建议收窄为「Guitar controller」或标 `[Unconfirmed]`。
+5. **Header 导航标签模板语义残留（用户可见）**：`components/Header.tsx` 把 `/tier-list` 导航项标为「Upgrade Priority」，但该页是「STAGE TOUR Input Tier List and Tour Mode Builds」（非 RPG 升级优先级页）——建议改标签为「Tier List」（非阻断）。
+6. **模板语义残留与文案小瑕**：`app/terms/page.tsx` 第 23 行「connected to RedOctane Games or RedOctane Games.」（`{{DEVELOPER}} or {{PUBLISHER}}` 占位符两值相同导致重复）；`app/guides/page.tsx` description 含「boss strategies」、`app/about/page.tsx` 含「bosses, items」「upgrade priority」、`lib/metadata.ts` keywords 含「STAGE TOUR boss guide」等——属模板通用文案（about 同句在 56 站存在，全站级非本站在独有），与 STAGE TOUR 实际页型不符，建议后续统一清理。
+7. **信任页模板沿用项**：`privacy`/`terms` 「Last updated: October 24, 2026」；`privacy` 与 `terms` 仍写 Google AdSense 为广告方（项目 2026-10-25 起 AdSense 暂缓、只走 Adsterra）——模板通用文案，非阻断，建议合规审计时统一处理。
+8. **孤儿文件**：`content/home-content.md` 在站内代码无任何读取方（`rg home-content` 空；首页内容/FAQ 硬编码在 `app/page.tsx` + `getAllGuides`）——按 Profile 记孤儿，建议归档或由模板移除（未删改）。
+
+### 🟢 建议（不阻断）
+
+1. `lib/schema.ts` `videoGameSchema()`：`operatingSystem: 'Windows'`、`platform: ['Steam','PC']` 未含 Linux / PS5 / Xbox Series X\|S / Switch 2，`genre: ['Video Game']` 可补 Action/Music；`datePublished: 2026-12-10` 与官方 FAQ 一致（无需改）。
+2. 歌单页诚实说明 2000s 11 首与 2020s 51 首未完整摘录（PDF 文本抽取不全）；后续若拿到完整 95 首列表可补齐曲目表（当前留白优于编造）。
+3. `multiplayer-crossplay.md` Practice 表格行写「Single-player practice / Local practice」，同页正文又说 Practice 多人支持未确认——建议表格改为「Not specified / [Unconfirmed]」保持一致。
+
+### 证据命令摘要
+
+```
+node scripts/check-dashboard-registry.mjs --site stagetourwiki   → ✓ 已在 dashboard 注册 (exit 0)
+node scripts/check-ad-slots.mjs stagetourwiki / --live            → ❌ global、guide 无广告 ID (exit 1，预期缺口)
+node scripts/check-site-residue.mjs stagetourwiki                 → ✓ 无模板残留 (exit 0)
+node scripts/lint-guides.mjs stagetourwiki                        → 0 ERROR / 3 WARN (exit 0)
+node scripts/keyword-coverage.mjs --slug stagetour                → P0 8/8 100% (exit 0)
+node scripts/seo-check.mjs --site stagetourwiki --live            → ✅ 通过 ERROR 0 / WARN 11 (exit 0)
+cd stagetourwiki && pnpm build                                    → exit 0 (21 routes)
+curl -s https://stagetourwiki.vercel.app/{,guides/setlist-songs,faq,tier-list,...} → 200, H1=1
+```
+
+---
+
 # QA 报告 — 2026-12-08（04:00 轮，quick）
 
 > 本轮：新建 aminimawiki + groundworksimulatorwiki（各 8 篇）。下方 12-06 / 12-04 记录保留。

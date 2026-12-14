@@ -67,9 +67,9 @@ STAGE TOUR has six playable input types and four standard difficulties, plus one
 |---|---|---|---|---|
 | Arcade 4-Lane | Four-lane arcade notes | Gamepad or keyboard | Easy, Medium, Hard, Expert | Uses Green/Red/Blue/Orange; no strumming; official recommendation for new players |
 | Arcade 5-Lane | Five-lane arcade notes | Gamepad or keyboard | Easy, Medium, Hard, Expert | Adds Yellow mapped to two keys; six keys for five notes; more complex than 4-Lane |
-| Lead | Melody line, usually guitar but also keys, synths or horns | Guitar controller or keyboard | Easy, Medium, Hard, Expert | Classic 5-fret hold-fret-and-strum style; easy to start, harder to master |
-| Groove | Rhythm, bass, rhythm guitar, keys or synths | Guitar controller or keyboard | Easy, Medium, Hard, Expert | Companion to Lead in the band format |
-| Drums | Four pads plus kick pedal | Drum kit, MIDI e-kit or supported controller | Easy, Medium, Hard, Expert, Expert+ | Highest hardware requirement; Tour Mode launch does not support Drums |
+| Lead | Melody line, usually guitar but also keys, synths or horns | Guitar controller (keyboard/gamepad [Unconfirmed]) | Easy, Medium, Hard, Expert | Classic 5-fret hold-fret-and-strum style; easy to start, harder to master |
+| Groove | Rhythm, bass, rhythm guitar, keys or synths | Guitar controller (keyboard/gamepad [Unconfirmed]) | Easy, Medium, Hard, Expert | Companion to Lead in the band format |
+| Drums | Four pads plus kick pedal | Drum kit or MIDI e-kit | Easy, Medium, Hard, Expert, Expert+ | Highest hardware requirement; Tour Mode launch does not support Drums |
 | Vocals | Pitch and timing singing | Standard controller or keyboard plus USB mic | Easy, Medium, Hard, Expert | Judged on pitch and timing in standard modes; Karaoke judges timing only |
 
 The Game Guide explicitly recommends starting with **Arcade 4-Lane** for new players before trying Arcade 5-Lane. Arcade modes do not require strumming, so they teach timing and note reading without fret-and-strum coordination. [Official]

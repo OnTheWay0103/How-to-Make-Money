@@ -20,8 +20,7 @@ export default function TermsPage() {
       <h2>2. Description of Service</h2>
       <p>
         STAGE TOUR Wiki is an unofficial fan-made guide and wiki website for the video game &quot;STAGE TOUR.&quot; We provide game
-        guides, tips, strategies, and related information. We are not affiliated with, endorsed by, or connected to RedOctane Games or
-        RedOctane Games.
+        guides, tips, strategies, and related information. We are not affiliated with, endorsed by, or connected to RedOctane Games.
       </p>
 
       <h2>3. Intellectual Property</h2>
