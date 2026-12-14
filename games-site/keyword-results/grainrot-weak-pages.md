@@ -9,15 +9,14 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| / | 696 | 11 | 1.58% | 16.8 | 1.13% | 1.40 | grain rot | — |
-| /guides/game-mechanics-systems-guide | 581 | 1 | 0.17% | 16.7 | 1.13% | 0.15 | grain rot | 改 title/description |
-| /guides/how-to-repair-weapons-guide | 528 | 6 | 1.14% | 6.7 | — | — | grain rot how to repair weapons | 样本不足 |
-| /guides/beginner-guide | 299 | 0 | 0.00% | 38.8 | — | — | grain rot | 样本不足 |
-| /guides/elevator-modifiers-fuse-guide | 265 | 4 | 1.51% | 11.4 | 1.13% | 1.33 | grain rot elevator symbols | — |
-| /guides/all-enemies-guide | 230 | 6 | 2.61% | 12.1 | 1.13% | 2.31 | grain rot enemies | — |
-| /guides/multiplayer-matchmaking-guide | 165 | 1 | 0.61% | 13.7 | 1.13% | 0.54 | grain rot player limit | — |
-| /guides/outpost-upgrade-guide | 147 | 2 | 1.36% | 12.5 | 1.13% | 1.20 | grain rot guide | — |
-| /guides/solo-guide | 142 | 0 | 0.00% | 15.1 | 1.13% | 0.00 | grain rot guide | 改 title/description |
-| /guides/crafting-resources-guide | 130 | 1 | 0.77% | 21.2 | — | — | grain rot guide | 样本不足 |
-| /guides/co-op-guide | 111 | 1 | 0.90% | 16.3 | 1.13% | 0.80 | grain rot coop | — |
+| / | 719 | 12 | 1.67% | 16.4 | 0.81% | 2.06 | grain rot | — |
+| /guides/how-to-repair-weapons-guide | 595 | 6 | 1.01% | 6.5 | — | — | grain rot how to repair weapons | 样本不足 |
+| /guides/game-mechanics-systems-guide | 590 | 1 | 0.17% | 16.3 | 0.81% | 0.21 | grain rot | 改 title/description |
+| /guides/beginner-guide | 304 | 0 | 0.00% | 37.9 | — | — | grain rot | 样本不足 |
+| /guides/elevator-modifiers-fuse-guide | 269 | 4 | 1.49% | 11.4 | 0.81% | 1.84 | grain rot fuse | — |
+| /guides/all-enemies-guide | 229 | 6 | 2.62% | 12.1 | 0.81% | 3.24 | grain rot enemies | — |
+| /guides/multiplayer-matchmaking-guide | 162 | 1 | 0.62% | 13.9 | 0.81% | 0.76 | grain rot player limit | — |
+| /guides/solo-guide | 147 | 0 | 0.00% | 14.6 | 0.81% | 0.00 | grain rot solo | 改 title/description |
+| /guides/outpost-upgrade-guide | 138 | 1 | 0.72% | 12.9 | 0.81% | 0.90 | grain rot basement upgrade | — |
+| /guides/co-op-guide | 112 | 1 | 0.89% | 16.1 | 0.81% | 1.10 | grain rot coop | — |
 
