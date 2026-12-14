@@ -120,6 +120,7 @@
 | 109 | 🆕 groundworksimulatorwiki | ❓ | 8 | groundworksimulatorwiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 | 110 | 🆕 gunfirerebornbuildswiki | ❓ | 0 | gunfirerebornbuildswiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 | 111 | 🆕 hooplandwiki | ❓ | 8 | hooplandwiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
+| 112 | 🆕 stagetourwiki | ❓ | 8 | stagetourwiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 <!-- AUTO-END:overview-table -->
 
 ---
@@ -209,11 +210,11 @@
 <!-- AUTO-START:summary -->
 | 指标 | 数值 |
 |------|:--:|
-| **总站点数** | 111 |
-| **总攻略数** | 1649 |
-| **Vercel 部署** | 111/111 ✅ |
-| **GA4 已配置** | 111/111 |
-| **GSC 文件部署** | 111/111 ✅（账户级令牌，所有站共用同一文件） |
+| **总站点数** | 112 |
+| **总攻略数** | 1657 |
+| **Vercel 部署** | 112/112 ✅ |
+| **GA4 已配置** | 112/112 |
+| **GSC 文件部署** | 112/112 ✅（账户级令牌，所有站共用同一文件） |
 <!-- AUTO-END:summary -->
 
 | **Dashboard 注册** | 39/41（anomalypresidentwiki 本次已加入，PENDING；⚠️ doloctownwiki/sovereigntowerwiki 未注册 dashboard——预存在缺口，待主 Agent 补）；PENDING 待 GA4 Property 后补 propertyId：bombananawiki/crimsonmoonwiki/welcomeelderfieldwiki/fallentearwiki/anomalypresidentwiki |

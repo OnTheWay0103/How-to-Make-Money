@@ -45,6 +45,21 @@
       "noiseRate": 0.5806,
       "anchorRate": 0.4194,
       "newKeywords": 10
+    },
+    {
+      "at": "2026-12-14T13:31:29.231Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 144,
+      "dedup": 58,
+      "valid": 21,
+      "independent": 21,
+      "variants": 0,
+      "noise": 37,
+      "noiseRate": 0.6379,
+      "anchorRate": 0.3621,
+      "newKeywords": 1
     }
   ],
   "keywords": {
@@ -55,7 +70,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "works motorsport factory cheat engine": {
@@ -68,7 +83,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "works motorsport factory cheats": {
@@ -80,7 +95,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "works motorsport factory discord": {
@@ -91,7 +106,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "works motorsport factory download": {
@@ -102,7 +117,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "works motorsport factory free": {
@@ -133,7 +148,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "works motorsport factory guide": {
@@ -145,7 +160,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "works motorsport factory layout": {
@@ -156,7 +171,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "works motorsport factory mods": {
@@ -167,7 +182,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "works motorsport factory money": {
@@ -177,7 +192,7 @@
         "google_suggest:二阶:money"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "works motorsport factory money cheat": {
@@ -190,7 +205,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "works motorsport factory price": {
@@ -200,7 +215,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "works motorsport factory reddit": {
@@ -211,7 +226,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "works motorsport factory save file": {
@@ -253,7 +268,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "works motorsport factory wiki": {
@@ -264,7 +279,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "works motorsport factory wind tunnel": {
@@ -275,7 +290,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "works motorsport factory cheat table": {
@@ -339,7 +354,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "works motorsport factory how to make money": {
@@ -349,7 +364,7 @@
         "google_suggest:二阶:money"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "works motorsport factory steam": {
@@ -359,7 +374,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "works motorsport factory steam key": {
@@ -379,7 +394,19 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    },
+    "works motorsport factory loading dock": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:dock",
+        "google_suggest:二阶:loading",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     }
   },
@@ -387,5 +414,5 @@
     "Motorsport Factory"
   ],
   "locale": "en",
-  "updatedAt": "2026-12-06T20:25:13.801Z"
+  "updatedAt": "2026-12-14T13:31:29.231Z"
 }

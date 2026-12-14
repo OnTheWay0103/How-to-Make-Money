@@ -1,8 +1,8 @@
 # Glory To The Heroes™ — Google Suggest 关键词
 
-> 采集日期: 2026-12-04 | 原始建议: 253 | 去重: 145 | 有效词条数: 114 | 独立词数: 110（近重复变体 4） | 噪声率: 21.4% | 品牌锚定率: 78.6%
+> 采集日期: 2026-12-14 | 原始建议: 249 | 去重: 144 | 有效词条数: 114 | 独立词数: 110（近重复变体 4） | 噪声率: 20.8% | 品牌锚定率: 79.2%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `Glory To The Heroes™`，--resolve suggestqueries.google.com:443:172.217.194.101）
+> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `Glory To The Heroes™`，--resolve suggestqueries.google.com:443:142.251.12.102）
 > 别名: — | 品类: shooter
 
 ## 采集覆盖（证据链）
@@ -12,13 +12,13 @@
 | 裸词 | `Glory To The Heroes™` | 200 | 15 |
 | 品牌+game | `Glory To The Heroes™ game` | 200 | 15 |
 | 后缀:release date | `Glory To The Heroes™ release date` | 200 | 13 |
-| 后缀:mods | `Glory To The Heroes™ mods` | 200 | 4 |
+| 后缀:mods | `Glory To The Heroes™ mods` | 200 | 3 |
 | 后缀:weapons | `Glory To The Heroes™ weapons` | 200 | 5 |
 | 后缀:maps | `Glory To The Heroes™ maps` | 200 | 7 |
-| 后缀:game modes | `Glory To The Heroes™ game modes` | 200 | 6 |
+| 后缀:game modes | `Glory To The Heroes™ game modes` | 200 | 5 |
 | 后缀:settings | `Glory To The Heroes™ settings` | 200 | 7 |
 | 后缀:controls | `Glory To The Heroes™ controls` | 200 | 4 |
-| 后缀:multiplayer | `Glory To The Heroes™ multiplayer` | 200 | 6 |
+| 后缀:multiplayer | `Glory To The Heroes™ multiplayer` | 200 | 5 |
 | 后缀:co op | `Glory To The Heroes™ co op` | 200 | 4 |
 | 后缀:guide | `Glory To The Heroes™ guide` | 200 | 7 |
 | 后缀:tips | `Glory To The Heroes™ tips` | 200 | 0 |
@@ -42,7 +42,7 @@
 | 二阶:player | `Glory To The Heroes™ player` | 200 | 13 |
 | 二阶:2023 | `Glory To The Heroes™ 2023` | 200 | 6 |
 | 二阶:all | `Glory To The Heroes™ all` | 200 | 0 |
-| 二阶:available | `Glory To The Heroes™ available` | 200 | 6 |
+| 二阶:available | `Glory To The Heroes™ available` | 200 | 5 |
 
 ## 有效关键词（114 条，其中近重复变体 4 条）
 
@@ -112,7 +112,7 @@
 | glory to the heroes cost | google_suggest:后缀:co op<br>google_suggest:后缀:price | 待定 |  |
 | glory to the heroes demo | google_suggest:二阶:discord | 5 FAQ |  |
 | glory to the heroes film release date | google_suggest:二阶:2023<br>google_suggest:二阶:wikipedia | 5 FAQ |  |
-| glory to the heroes game download | google_suggest:后缀:game modes<br>google_suggest:后缀:mods<br>google_suggest:后缀:multiplayer<br>google_suggest:品牌+game | 待定 |  |
+| glory to the heroes game price | google_suggest:品牌+game | 5 FAQ |  |
 | glory to the heroes game ps4 | google_suggest:二阶:ps4<br>google_suggest:品牌+game | 待定 |  |
 | glory to the heroes game ps4 release date | google_suggest:二阶:ps4 | 5 FAQ |  |
 | glory to the heroes game ps5 | google_suggest:二阶:playtest<br>google_suggest:品牌+game<br>google_suggest:探针:ps5 | 5 FAQ |  |
@@ -225,7 +225,6 @@
 | glory ending explained | 同名/系列混淆 |
 | glory events | 同名/系列混淆 |
 | glory location | 同名/系列混淆 |
-| glory locations | 同名/系列混淆 |
 | glory maps | 同名/系列混淆 |
 | glory movie release date | 同名/系列混淆 |
 | glory name | 同名/系列混淆 |

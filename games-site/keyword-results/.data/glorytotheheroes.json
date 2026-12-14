@@ -61,6 +61,21 @@
       "noiseRate": 0.2138,
       "anchorRate": 0.7862,
       "newKeywords": 2
+    },
+    {
+      "at": "2026-12-14T13:42:06.005Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 249,
+      "dedup": 144,
+      "valid": 114,
+      "independent": 110,
+      "variants": 4,
+      "noise": 30,
+      "noiseRate": 0.2083,
+      "anchorRate": 0.7917,
+      "newKeywords": 0
     }
   ],
   "keywords": {
@@ -71,7 +86,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "ga ga glory to the heroes review": {
@@ -81,7 +96,7 @@
         "google_suggest:二阶:review"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "ga ga glory to the heroes wiki": {
@@ -91,7 +106,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "ga-ga glory to the heroes wikipedia": {
@@ -102,7 +117,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes": {
@@ -112,7 +127,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes 2023": {
@@ -125,7 +140,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes 2023 trailer": {
@@ -135,7 +150,7 @@
         "google_suggest:二阶:2023"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes all weapons": {
@@ -146,7 +161,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes console": {
@@ -157,7 +172,7 @@
         "google_suggest:后缀:controls"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes console release date": {
@@ -172,7 +187,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes console release date reddit": {
@@ -182,7 +197,7 @@
         "google_suggest:后缀:console"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes cost": {
@@ -193,7 +208,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes date de sortie": {
@@ -204,7 +219,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes demo": {
@@ -214,7 +229,7 @@
         "google_suggest:二阶:discord"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes discord": {
@@ -225,7 +240,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes discord server": {
@@ -235,7 +250,7 @@
         "google_suggest:二阶:discord"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes documentary": {
@@ -245,7 +260,7 @@
         "google_suggest:二阶:2023"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes film analysis": {
@@ -255,7 +270,7 @@
         "google_suggest:二阶:review"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes film release date": {
@@ -266,7 +281,7 @@
         "google_suggest:二阶:wikipedia"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes fps": {
@@ -276,7 +291,7 @@
         "google_suggest:后缀:settings"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes game": {
@@ -287,7 +302,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes game console": {
@@ -299,7 +314,7 @@
         "google_suggest:后缀:game modes"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes game discord": {
@@ -310,7 +325,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes game download": {
@@ -333,7 +348,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes game pc": {
@@ -344,7 +359,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes game ps4": {
@@ -355,7 +370,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes game ps4 release date": {
@@ -365,7 +380,7 @@
         "google_suggest:二阶:ps4"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes game ps5": {
@@ -377,7 +392,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes game reddit": {
@@ -388,7 +403,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes game release": {
@@ -399,7 +414,7 @@
         "google_suggest:后缀:game modes"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes game release date": {
@@ -410,7 +425,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes game review": {
@@ -421,7 +436,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes game steam": {
@@ -431,7 +446,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes game trailer": {
@@ -443,7 +458,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes game wiki": {
@@ -455,7 +470,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes game xbox": {
@@ -466,7 +481,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes game xbox release date": {
@@ -476,7 +491,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes game xbox series x": {
@@ -486,7 +501,7 @@
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes gameplay": {
@@ -499,7 +514,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes imdb": {
@@ -510,7 +525,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes kickstarter": {
@@ -520,7 +535,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes maps": {
@@ -530,7 +545,7 @@
         "google_suggest:后缀:maps"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes mobile": {
@@ -540,7 +555,7 @@
         "google_suggest:后缀:maps"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes movie": {
@@ -551,7 +566,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes movie 2023": {
@@ -561,7 +576,7 @@
         "google_suggest:二阶:2023"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes multiplayer": {
@@ -575,7 +590,7 @@
         "google_suggest:后缀:settings"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes on console": {
@@ -586,7 +601,7 @@
         "google_suggest:后缀:settings"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes patreon": {
@@ -596,7 +611,7 @@
         "google_suggest:后缀:mods"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes pc": {
@@ -607,7 +622,7 @@
         "google_suggest:二阶:playtest"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes pc release date": {
@@ -619,7 +634,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes playstation": {
@@ -630,7 +645,7 @@
         "google_suggest:二阶:playtest"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes playtest": {
@@ -641,7 +656,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes playtest dates": {
@@ -652,7 +667,7 @@
         "google_suggest:二阶:playtest"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes playtest player count": {
@@ -663,7 +678,7 @@
         "google_suggest:二阶:playtest"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes playtest reddit": {
@@ -674,7 +689,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes playtest release date": {
@@ -687,7 +702,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes playtest review": {
@@ -698,7 +713,7 @@
         "google_suggest:二阶:review"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes playtest steam": {
@@ -709,7 +724,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes playtest steam charts": {
@@ -720,7 +735,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes price": {
@@ -730,7 +745,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes ps4": {
@@ -742,7 +757,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes ps4 release date": {
@@ -755,7 +770,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes ps5": {
@@ -767,7 +782,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes ps5 price": {
@@ -778,7 +793,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes ps5 release date": {
@@ -790,7 +805,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes ps5 review": {
@@ -802,7 +817,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes reddit": {
@@ -813,7 +828,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes release": {
@@ -823,7 +838,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes release date": {
@@ -836,7 +851,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes release date game": {
@@ -848,7 +863,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": "glory to the heroes game release date"
     },
     "glory to the heroes release date ps4": {
@@ -858,7 +873,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": "glory to the heroes ps4 release date"
     },
     "glory to the heroes release date ps5": {
@@ -870,7 +885,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": "glory to the heroes ps5 release date"
     },
     "glory to the heroes release date steam": {
@@ -883,7 +898,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes release date xbox": {
@@ -895,7 +910,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes review": {
@@ -906,7 +921,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes roadmap": {
@@ -918,7 +933,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes rotten tomatoes": {
@@ -928,7 +943,7 @@
         "google_suggest:二阶:review"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes settings": {
@@ -938,7 +953,7 @@
         "google_suggest:后缀:settings"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes showtimes": {
@@ -959,7 +974,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes steam charts": {
@@ -970,7 +985,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes steam deck": {
@@ -980,7 +995,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes steam key": {
@@ -990,7 +1005,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes steam.player count": {
@@ -1001,7 +1016,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes steamdb": {
@@ -1011,7 +1026,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes ukraine": {
@@ -1021,7 +1036,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes update": {
@@ -1031,7 +1046,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes weapons": {
@@ -1041,7 +1056,7 @@
         "google_suggest:后缀:weapons"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes where to watch": {
@@ -1053,7 +1068,7 @@
         "google_suggest:后缀:weapons"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes wiki": {
@@ -1066,7 +1081,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes wikipedia": {
@@ -1077,7 +1092,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes wotr": {
@@ -1089,7 +1104,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes xbox": {
@@ -1100,7 +1115,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes xbox one": {
@@ -1110,7 +1125,7 @@
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes xbox release date": {
@@ -1120,7 +1135,7 @@
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": "glory to the heroes release date xbox"
     },
     "glory to the heroes xbox series s": {
@@ -1130,7 +1145,7 @@
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes xbox series x": {
@@ -1140,7 +1155,7 @@
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "how much is glory to the heroes": {
@@ -1150,7 +1165,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "is glory to the heroes coming to console": {
@@ -1160,7 +1175,7 @@
         "google_suggest:后缀:console"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "is glory to the heroes coming to ps5": {
@@ -1210,7 +1225,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "will glory to the heroes be on ps5": {
@@ -1220,7 +1235,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "will glory to the heroes be on xbox": {
@@ -1230,7 +1245,7 @@
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "can i play glory to the heroes on ps5": {
@@ -1240,7 +1255,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "does glory to the heroes have single player": {
@@ -1250,7 +1265,7 @@
         "google_suggest:二阶:player"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes best settings": {
@@ -1260,7 +1275,7 @@
         "google_suggest:后缀:settings"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes game price": {
@@ -1270,7 +1285,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes platforms": {
@@ -1280,7 +1295,7 @@
         "google_suggest:二阶:player"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes player count": {
@@ -1291,7 +1306,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes players": {
@@ -1301,7 +1316,7 @@
         "google_suggest:二阶:player"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes single player": {
@@ -1311,7 +1326,7 @@
         "google_suggest:二阶:player"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes streaming": {
@@ -1321,7 +1336,7 @@
         "google_suggest:二阶:available"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes video game": {
@@ -1331,7 +1346,7 @@
         "google_suggest:二阶:player"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "is glory to the heroes available on ps5": {
@@ -1342,7 +1357,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes game modes": {
@@ -1353,7 +1368,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "glory to the heroes mods": {
@@ -1363,11 +1378,11 @@
         "google_suggest:后缀:mods"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-12-03T20:16:43.675Z"
+  "updatedAt": "2026-12-14T13:42:06.005Z"
 }

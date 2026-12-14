@@ -1,8 +1,8 @@
 # Horns of Deliverance — Google Suggest 关键词
 
-> 采集日期: 2026-12-06 | 原始建议: 143 | 去重: 99 | 有效词条数: 15 | 独立词数: 15（近重复变体 0） | 噪声率: 84.9% | 品牌锚定率: 15.2%
+> 采集日期: 2026-12-14 | 原始建议: 138 | 去重: 96 | 有效词条数: 15 | 独立词数: 15（近重复变体 0） | 噪声率: 84.4% | 品牌锚定率: 15.6%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（31 次请求，失败 0；locale=en，锚定词 `Horns of Deliverance`，--resolve suggestqueries.google.com:443:142.251.10.138）
+> 采集方式: script `scripts/harvest-keywords.mjs`（31 次请求，失败 0；locale=en，锚定词 `Horns of Deliverance`，--resolve suggestqueries.google.com:443:142.251.12.102）
 > 别名: — | 品类: shooter
 
 > ⚠️ 独立词数 15 < 20（有效词条数 15）→ 可归因数只会更低，门槛 1 必然不过：按规则判「**搜索需求低**」，不进入建站评分。先确认锚定词写法是否正确，再判断是否真的没需求。
@@ -30,7 +30,7 @@
 | 后缀:price | `Horns of Deliverance price` | 200 | 8 |
 | 后缀:reddit | `Horns of Deliverance reddit` | 200 | 4 |
 | 探针:steam | `Horns of Deliverance steam` | 200 | 8 |
-| 探针:ps5 | `Horns of Deliverance ps5` | 200 | 5 |
+| 探针:ps5 | `Horns of Deliverance ps5` | 200 | 0 |
 | 探针:characters | `Horns of Deliverance characters` | 200 | 0 |
 | 探针:skills | `Horns of Deliverance skills` | 200 | 5 |
 | 二阶:discord | `Horns of Deliverance discord` | 200 | 7 |
@@ -95,7 +95,6 @@
 | different demon horns | 同名/系列混淆 |
 | drinking horns near me | 同名/系列混淆 |
 | hordes of demons | 同名/系列混淆 |
-| horizon forbidden west dlc ps5 price | 近音回退/无关 |
 | horknee discord | 近音回退/无关 |
 | horknee discord server | 近音回退/无关 |
 | horn instrument price | 近音回退/无关 |
@@ -106,7 +105,6 @@
 | horns mods bg3 | 同名/系列混淆 |
 | horns multifandom | 同名/系列混淆 |
 | horns nexus mods | 同名/系列混淆 |
-| horns of a devil | 同名/系列混淆 |
 | horns of a dilemma origin | 同名/系列混淆 |
 | horns of armageddon | 同名/系列混淆 |
 | horns of berserker bg3 reddit | 同名/系列混淆 |
@@ -156,7 +154,6 @@
 | kingdom deliverance 2 multiplayer | 同名/系列混淆 |
 | kingdom deliverance multiplayer | 同名/系列混淆 |
 | koizer horn price | 近音回退/无关 |
-| ps5 deliverance | 同名/系列混淆 |
 | reddit deliverance lost | 同名/系列混淆 |
 | steam deliverance | 同名/系列混淆 |
 | steam deliverance and reign | 同名/系列混淆 |

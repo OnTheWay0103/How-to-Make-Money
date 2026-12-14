@@ -1,0 +1,74 @@
+{
+  "slug": "bigpigdig",
+  "game": "Big Pig Dig",
+  "runs": [
+    {
+      "at": "2026-12-14T13:27:25.641Z",
+      "locale": "en",
+      "requests": 25,
+      "failures": 0,
+      "raw": 46,
+      "dedup": 34,
+      "valid": 4,
+      "independent": 4,
+      "variants": 0,
+      "noise": 30,
+      "noiseRate": 0.8824,
+      "anchorRate": 0.1176,
+      "newKeywords": 4
+    }
+  ],
+  "keywords": {
+    "big pig dig": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:badlands",
+        "google_suggest:二阶:dakota",
+        "google_suggest:二阶:south",
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    },
+    "big pig dig badlands": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:dakota",
+        "google_suggest:二阶:south",
+        "google_suggest:后缀:update",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    },
+    "big pig dig book": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    },
+    "big pig dig south dakota": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:dakota",
+        "google_suggest:二阶:south",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-14T13:27:25.641Z"
+}

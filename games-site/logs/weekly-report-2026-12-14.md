@@ -1,5 +1,6 @@
 # 周度数据复盘 2026-12-14
 
+> 飞书文档：https://jcn5oum2q1jh.feishu.cn/docx/HYHmdXQBNovCexxN02tcKrekncb
 > 窗口：GA4/Adsterra 近 30 天；GSC 2026-11-15 ~ 2026-12-12（28 天）。
 > 口径：PV/UV 取 GA4；GSC 点击/曝光与 Adsterra 点击/曝光分开看，MUST NOT 相加；RPM = 广告收入 ÷ GA4 PV；eCPM = 收入 ÷ Adsterra 曝光。
 > 站点：111 个 V1 目录；GA4 有数据 100 个；D 档（不再维护）8 个。
@@ -335,3 +336,29 @@ anomalypresidentwiki、beastreincarnationwiki、crimsonmoonwiki、doloctownwiki�
 | shroomandgloomwiki | 0 | 0 | 0% | 213 | 0 | 0.0% | $0.00 | 0 | — | 6 | GN | ✓ |  |
 | spiritcrossingwiki | 0 | 0 | 0% | 0 | 0 | — | $0.00 | 0 | — | 6 | GN | ✓ |  |
 | welcomeelderfieldwiki | 0 | 0 | 0% | 0 | 0 | — | $0.00 | 0 | — | 18 | GN | ✓ | D |
+
+---
+
+## 9. 本轮执行记录（复盘轮 2026-12-14 21:00，美东周一上午轮）
+
+### 已执行
+1. **新站体检（STEP -1）**：`check-new-sites.mjs` 最近 3 天 2 站（hooplandwiki、stagetourwiki）——hooplandwiki 全绿；stagetourwiki 广告位缺（人工飞书回填），看板线上未生效已由主 Agent 重新部署 dashboard 修复（现「看板线上=有」）。
+2. **GSC sitemap**：`gsc-submit-sitemaps.mjs` 检查 111｜提交 0｜已是最新 109｜跳过 2（gunfirerebornbuildswiki / steclassbuildswiki 无属性）。
+3. **零收入站广告位复核（§6 动作 1）**：`skillsandraidswiki`、`dressmakerwiki`、`minedeonwiki` 均 `check-ad-slots --live` exit 0；三者 PV 78/44/25，广告曝光 1/0/11，按样本波动观察。
+4. **枢纽页内链（命中率报告「本轮具体三条」）**：今日两篇新稿正文已链到对应枢纽页 — `shiftatmidnightwiki/anomaly-lens-guide` → `/guides/story-walkthrough`；`godzillameleewiki/sightings-guide` → `/guides/controls-guide`；已部署并线上 grep 验证（commit 64761c83）。
+5. **每日内容扩充**：`expansion-targets.mjs --json` eligible[] = shiftatmidnightwiki（PV30=1173）、godzillameleewiki（PV30=1098），两站 `--verify` exit 0；今日 12:23 轮已各产出 1 篇（anomaly-lens-guide 1,402w / sightings-guide 1,500w，commit edc83407，QA PASS，已部署），按「名单内每站每天各 1 篇」本轮不重复写稿。
+6. **新建站（21:00 扫描队列复核）**：建 `stagetourwiki`（STAGE TOUR，Steam 4452700，RedOctane Games，2026-12-10 官方 FAQ 口径，Steam API 记 12-09 冲突已在页面披露）— 8 篇 12,342 词（release-date-platforms / price-bundles-editions / controllers-compatibility / drums-guide / beginner-guide / multiplayer-crossplay / setlist-songs / bandmates-characters）+ `/faq` `/tier-list` 填实；闸门1 249/46、闸门2 SERP 复核 P=1（stagetour.wiki 厚站 1，无专属 hub）；GA4 `G-JMFJPJ9Q75` 自动建、dashboard 已注册并重新部署上线、`seo-check --live` ERROR 0、QA quick 有条件 PASS（0🔴/8🟡，已修 4 项内容/残留告警并重部署，commit a1b2c40a / d86c8a7d）；线上 200 / 单 H1 / sitemap 16。
+   队列另一候选 How to Hunt（#1）：SERP 无专属 wiki（P=0）但闸门 3 撞名排除（119 独立词几乎全是现实狩猎 how-to，指向本作仅 5-6 条），已写 `serp-verdicts.json` + `gate3-rejects.json`；差一点无标「三闸已过」候选，队列耗尽。
+7. **复盘轮**：`keyword-hit-rate.mjs --write`（111 站 / 1649 篇 / 下界 31.8%），`keyword-results/命中率分析.md` 补页任务回写本轮最值得重写 3 页（`shiftatmidnightwiki/story-walkthrough` 248 PV -51%、`gotownwiki/best-layout-guide` 188 PV -31%、`moonlightpeakswiki/money-guide` 188 PV -23%），commit 14931e85；`lifecycle-report.mjs --apply` 回写 28 条（加码 29 / 维持 30 / 观察中 44 / 不再维护 8 / 不可判定 0）；`portfolio-report.mjs` 生成周报。
+8. **QA deep（逾期 19 天补跑）**：`logs/qa-deep-2026-12-14.md` — residue 111 站干净、ad-slots 111/111、dashboard 无缺；`seo-check --all` ERROR 3 全在 `gunfirerebornbuildswiki`（S-SITEMAP / S-H1 / P-FILES，缺攻略文件；连续 3 天台账回填重部署被该 SEO ERROR 拦截）。
+
+### 需人工（飞书「站点台账(人工)」为唯一入口）
+- `stagetourwiki`：Adsterra 两个广告位代码（global / guide）待填；GSC 属性待建/验证（验证文件在位）。`check-ad-slots` 目前失败（新站空 zone 属预期）。
+- `gunfirerebornbuildswiki` / `steclassbuildswiki`：GSC 属性缺失，需人工建属性并验证，之后 `gsc-submit-sitemaps.mjs` 自动补提交。
+- `gunfirerebornbuildswiki`：结构层 3 条 SEO ERROR（0 篇攻略 / sitemap 不读 content/guides / GuideLayout 无 h1）+ 域名口径 `gunfirerebornbuilds.vercel.app` 与台账 `gunfirerebornbuildswiki.vercel.app` 不一致 + 连续 3 天重部署失败 —— 需人工决定改造为合规 wiki 站还是从 wiki 矩阵迁出（本轮未删未改）。
+
+### 未执行 / 下轮
+- §6 动作 3 低 CTR 重写：本轮未新改标题/首段（上轮已改 casualtiesunknownwiki / queensdomainwiki 两页，GSC 28 天窗口尚未覆盖更新后数据）；下轮优先按命中率报告「掉流量的三页」改写。
+- §6 动作 4 大盘品牌词补节+内链：仅完成上面「枢纽页内链」两项，其余未展开。
+- §6 动作 6 收入结构（NativeBanner CPM 高 → 流量导向攻略页）继续作为结构性方向，未做专门改动。
+- 21:00 三池扫描：A 1010 / B 43 / C 1327，类型闸拦 17，采词 20（首次 7 / 过期重采 13 / 5 天内跳过 6），过闸1 2，可建 2；队列 How to Hunt（闸3 排除）/ STAGE TOUR（本轮已建）。

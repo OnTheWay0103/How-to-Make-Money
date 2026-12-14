@@ -1,0 +1,25 @@
+{
+  "slug": "biggestbattlesimulatorinthewholeworld",
+  "game": "BIGGEST BATTLE SIMULATOR IN THE WHOLE WORLD",
+  "runs": [
+    {
+      "at": "2026-12-14T13:28:11.428Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 33,
+      "dedup": 16,
+      "valid": 0,
+      "independent": 0,
+      "variants": 0,
+      "noise": 16,
+      "noiseRate": 1,
+      "anchorRate": 0,
+      "newKeywords": 0
+    }
+  ],
+  "keywords": {},
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-14T13:28:11.428Z"
+}

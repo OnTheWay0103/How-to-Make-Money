@@ -1,0 +1,58 @@
+{
+  "slug": "attackontitan3aot3",
+  "game": "Attack on Titan 3 / A.O.T. 3",
+  "runs": [
+    {
+      "at": "2026-12-14T13:35:39.649Z",
+      "locale": "en",
+      "requests": 25,
+      "failures": 0,
+      "raw": 38,
+      "dedup": 23,
+      "valid": 3,
+      "independent": 3,
+      "variants": 0,
+      "noise": 20,
+      "noiseRate": 0.8696,
+      "anchorRate": 0.1304,
+      "newKeywords": 3
+    }
+  ],
+  "keywords": {
+    "attack on titan 3 / a.o.t. 3 demo": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    },
+    "attack on titan 3 / a.o.t. 3 digital deluxe edition": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:digital",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    },
+    "attack on titan 3 / a.o.t. 3 gameplay": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-14T13:35:39.649Z"
+}

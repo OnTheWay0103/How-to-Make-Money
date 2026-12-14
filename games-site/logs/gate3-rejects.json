@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-12-07T20:52:54.511Z",
+  "updatedAt": "2026-12-14T13:47:45.617Z",
   "rejects": {
     "autoimmune": {
       "name": "Auto Immune",
@@ -161,6 +161,11 @@
       "name": "booknook",
       "reason": "撞名：226 独立词/58 攻略型被实体手工书角（book nook kit / DIY book nook / steampunk book nook）与 LEGO 书角套件（lego book nook / lego harry potter book nook / lego sherlock book nook release date）淹没；'guide'类多为 book nook kit tips / best book nook kits for adults；真实指向 Steam 游戏（appid 4414620 Malapata Studio）的词极少，搜索意图是买/做实体套件而非玩游戏，闸门3不通过",
       "rejectedAt": "2026-12-07T20:52:54.510Z"
+    },
+    "howtohunt": {
+      "name": "How to Hunt",
+      "reason": "撞名（通用短语）：howtohunt.md 122 有效词 119 独立词几乎全是现实狩猎 how-to（how to hunt deer/coyotes/bobcats/big bucks/coons 与各州查询、rdr2/valheim/gta6 等其它游戏），指向 Steam appid 5208540 的仅 how to hunt game release date / pc game / gameplay / guide / steam price 等约 5-6 条；攻略型 122 属撞名虚高，无法填满 8 页",
+      "rejectedAt": "2026-12-14T13:47:45.616Z"
     }
   }
 }

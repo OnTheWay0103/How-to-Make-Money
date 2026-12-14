@@ -61,6 +61,21 @@
       "noiseRate": 0.7532,
       "anchorRate": 0.2468,
       "newKeywords": 1
+    },
+    {
+      "at": "2026-12-14T13:33:38.881Z",
+      "locale": "en",
+      "requests": 30,
+      "failures": 0,
+      "raw": 133,
+      "dedup": 84,
+      "valid": 25,
+      "independent": 25,
+      "variants": 0,
+      "noise": 59,
+      "noiseRate": 0.7024,
+      "anchorRate": 0.2976,
+      "newKeywords": 8
     }
   ],
   "keywords": {
@@ -71,7 +86,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "nuclear design bureau 4-3": {
@@ -81,7 +96,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "nuclear design bureau banned": {
@@ -112,7 +127,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "nuclear design bureau directive 4-3": {
@@ -123,7 +138,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "nuclear design bureau discord": {
@@ -133,7 +148,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "nuclear design bureau game": {
@@ -143,7 +158,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "nuclear design bureau game walkthrough": {
@@ -153,7 +168,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "nuclear design bureau gameplay": {
@@ -163,20 +178,19 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "nuclear design bureau guide": {
       "category": "Guide/Beginner",
       "pageType": "4 核心机制/Boss",
       "sources": [
-        "google_suggest:二阶:tutorial",
         "google_suggest:二阶:walkthrough",
         "google_suggest:后缀:tips",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "nuclear design bureau reddit": {
@@ -186,7 +200,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "nuclear design bureau steam": {
@@ -196,18 +210,17 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "nuclear design bureau tutorial": {
       "category": "Guide/Beginner",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:walkthrough",
-        "google_suggest:裸词"
+        "google_suggest:二阶:walkthrough"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "nuclear design bureau walkthrough": {
@@ -215,12 +228,11 @@
       "pageType": "4 核心机制/Boss",
       "sources": [
         "google_suggest:二阶:gameplay",
-        "google_suggest:二阶:tutorial",
         "google_suggest:后缀:guide",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "nuclear design bureau wiki": {
@@ -230,7 +242,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "nuclear design bureau game free download": {
@@ -240,7 +252,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "nuclear design bureau thermonuclear": {
@@ -250,7 +262,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "nuclear design bureau 1-4": {
@@ -260,7 +272,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2026-12-14",
       "variantOf": null
     },
     "nuclear design bureau directive 1-4": {
@@ -273,9 +285,92 @@
       "firstSeen": "2026-12-08",
       "lastSeen": "2026-12-08",
       "variantOf": null
+    },
+    "nuclear design bureau directive 5-9": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:directive"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    },
+    "nuclear design bureau game directive 3-2": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    },
+    "nuclear design bureau game guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    },
+    "nuclear design bureau game rds 37": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:rds",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    },
+    "nuclear design bureau rds-1": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:rds",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    },
+    "nuclear design bureau rds-37": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:rds",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    },
+    "nuclear design bureau rds-4": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:rds"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
+    },
+    "rds 4 tatyana nuclear design bureau": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:rds"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-12-07T20:47:10.274Z"
+  "updatedAt": "2026-12-14T13:33:38.881Z"
 }

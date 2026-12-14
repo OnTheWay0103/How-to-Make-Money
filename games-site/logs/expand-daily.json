@@ -428,8 +428,19 @@
       "eligible": [
         "shiftatmidnightwiki"
       ]
+    },
+    {
+      "date": "2026-12-14",
+      "round": "21:00 CST 复盘轮（launchd com.games-site.auto-build-site）",
+      "produced": 0,
+      "skipped": 0,
+      "note": "eligible[] 2 站：shiftatmidnightwiki（PV30=1173，加码）、godzillameleewiki（PV30=1098，加码），--verify 均 exit 0；两站今日 12:23 手动轮已各产出 1 篇并部署（anomaly-lens-guide / sightings-guide，commit edc83407，QA PASS），按「名单内每站每天各 1 篇」本轮不重复写稿；本轮另在正文补链枢纽页 story-walkthrough / controls-guide 并重新部署（commit 64761c83，线上已验证）。新建站 stagetourwiki 见 logs/daily-scan-2026-12-14.md。",
+      "eligible": [
+        "shiftatmidnightwiki",
+        "godzillameleewiki"
+      ]
     }
   ],
   "pvCheckedAt": "2026-12-14T05:23:49.024Z",
-  "roundNote": "2026-12-14 12:23 手动轮：check-new-sites 近 3 天 0 新站；GSC sitemap 提交 5（2 站无属性：gunfirerebornbuildswiki / steclassbuildswiki，待人工建属性）；扩充 eligible 2 站各 1 篇已完成并部署（见 runLog）；daily-scan 三池完成（C 1317 / B 43 / A 1047，采词 20，过闸1 3，可建 3），队列 POE2(P=3 跳过)/Hoop Land/STAGE TOUR，SERP 结论已回写 serp-verdicts.json；本轮建 Hoop Land 新站。"
+  "roundNote": "2026-12-14 21:00 复盘轮（launchd）：check-new-sites 近 3 天 2 站（hooplandwiki 全绿；stagetourwiki 广告位缺待人工飞书回填，dashboard 已重新部署上线）；GSC sitemap 提交 0（2 站无属性：gunfirerebornbuildswiki / steclassbuildswiki）；扩充 eligible 2 站（shiftatmidnightwiki / godzillameleewiki）--verify exit 0，今日 12:23 轮已各产出 1 篇（按每站每天 1 篇本轮不重复）；复盘轮命中率/生命周期/周报/QA deep 已完成；21:00 daily-scan 三池 A1010/B43/C1327，采词 20，过闸1 2；队列 How to Hunt（闸3 撞名排除）/ STAGE TOUR（已建 stagetourwiki，GA4 G-JMFJPJ9Q75）。"
 }

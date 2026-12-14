@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-12-14T05:23:12.968Z",
+  "updatedAt": "2026-12-14T13:47:45.585Z",
   "verdicts": {
     "callofdutymodernwarfare4": {
       "name": "Call of Duty: Modern Warfare 4",
@@ -509,9 +509,15 @@
     },
     "stagetour": {
       "name": "stagetour",
-      "note": "stagetour.wiki(115页)1个厚站；Wikipedia/Fandom博客非攻略hub，P=1",
-      "checkedAt": "2026-12-14T05:23:12.968Z",
+      "note": "12-14 21:00 SERP 'STAGE TOUR game wiki': 无专属攻略 hub（stagetour.com 官方FAQ不计、justdance.fandom 用户博客非hub、Wikipedia Draft/媒体单篇不计）；探测 stagetour.wiki 115 URL 厚站=1 → P=max(1,0)=1<3 可建",
+      "checkedAt": "2026-12-14T13:12:57.633Z",
       "p": 1
+    },
+    "howtohunt": {
+      "name": "howtohunt",
+      "note": "12-14 21:00 SERP 'How to Hunt game wiki Lazy Turtle Games': 无专属 wiki/Fandom hub，只有 Steam 页 + igamemag 新手单篇 + 数据库站（TryNextGame/IndieBunny/GameBrain）；P=max(探测不可读,0)=0",
+      "checkedAt": "2026-12-14T13:47:45.584Z",
+      "p": 0
     }
   }
 }

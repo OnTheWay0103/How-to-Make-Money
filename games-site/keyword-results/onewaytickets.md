@@ -1,8 +1,8 @@
 # One Way Tickets — Google Suggest 关键词
 
-> 采集日期: 2026-12-08 | 原始建议: 263 | 去重: 194 | 有效词条数: 80 | 独立词数: 80（近重复变体 0） | 噪声率: 58.8% | 品牌锚定率: 41.2%
+> 采集日期: 2026-12-14 | 原始建议: 249 | 去重: 188 | 有效词条数: 80 | 独立词数: 80（近重复变体 0） | 噪声率: 57.5% | 品牌锚定率: 42.5%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（33 次请求，失败 0；locale=en，锚定词 `One Way Tickets`，--resolve suggestqueries.google.com:443:142.251.10.139）
+> 采集方式: script `scripts/harvest-keywords.mjs`（33 次请求，失败 0；locale=en，锚定词 `One Way Tickets`，--resolve suggestqueries.google.com:443:142.251.12.102）
 > 别名: — | 品类: roguelite
 
 ## 采集覆盖（证据链）
@@ -11,7 +11,7 @@
 |---|---|---:|---:|
 | 裸词 | `One Way Tickets` | 200 | 15 |
 | 品牌+game | `One Way Tickets game` | 200 | 7 |
-| 后缀:release date | `One Way Tickets release date` | 200 | 14 |
+| 后缀:release date | `One Way Tickets release date` | 200 | 0 |
 | 后缀:tier list | `One Way Tickets tier list` | 200 | 5 |
 | 后缀:best build | `One Way Tickets best build` | 200 | 0 |
 | 后缀:unlock | `One Way Tickets unlock` | 200 | 4 |
@@ -74,11 +74,11 @@
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
 | are one way tickets always more expensive | google_suggest:二阶:expensive | 待定 |  |
-| are one way tickets cheaper | google_suggest:二阶:concert<br>google_suggest:后缀:reddit<br>google_suggest:后缀:release date | 待定 |  |
+| are one way tickets cheaper | google_suggest:二阶:concert<br>google_suggest:后缀:reddit | 待定 |  |
 | are one way tickets cheaper or more expensive | google_suggest:二阶:cheaper | 待定 |  |
 | are one way tickets cheaper than return | google_suggest:二阶:cheaper | 待定 |  |
 | are one way tickets cheaper than roundtrip | google_suggest:二阶:cheaper | 待定 |  |
-| are one way tickets more expensive | google_suggest:二阶:concert<br>google_suggest:后缀:reddit<br>google_suggest:后缀:release date<br>google_suggest:后缀:update | 待定 |  |
+| are one way tickets more expensive | google_suggest:二阶:concert<br>google_suggest:后缀:reddit<br>google_suggest:后缀:update | 待定 |  |
 | are one way tickets more expensive than return | google_suggest:二阶:expensive<br>google_suggest:二阶:more | 待定 |  |
 | are one way tickets more expensive than round trips | google_suggest:二阶:expensive | 待定 |  |
 | are one way tickets more than round trip | google_suggest:二阶:more | 待定 |  |
@@ -102,7 +102,7 @@
 | is buying one way tickets cheaper than round trip | google_suggest:二阶:buying | 待定 |  |
 | is it better to buy one way tickets | google_suggest:后缀:price | 待定 |  |
 | one way tickets around the world | google_suggest:二阶:round | 待定 |  |
-| one way tickets cheap | google_suggest:二阶:cheaper<br>google_suggest:裸词 | 待定 |  |
+| one way tickets cheap | google_suggest:裸词 | 待定 |  |
 | one way tickets cheaper | google_suggest:二阶:cheap | 待定 |  |
 | one way tickets cheaper than round trip | google_suggest:二阶:cheap<br>google_suggest:二阶:cheaper<br>google_suggest:二阶:round<br>google_suggest:二阶:trip | 待定 |  |
 | one way tickets concert | google_suggest:裸词 | 待定 |  |
@@ -114,10 +114,9 @@
 | one way tickets more expensive | google_suggest:二阶:expensive<br>google_suggest:二阶:more | 待定 |  |
 | one way tickets more expensive than round trip | google_suggest:二阶:expensive<br>google_suggest:二阶:more<br>google_suggest:二阶:round | 待定 |  |
 | one way tickets or round trip | google_suggest:二阶:round<br>google_suggest:二阶:trip<br>google_suggest:后缀:guide<br>google_suggest:后缀:items | 待定 |  |
-| one way tickets rojo | google_suggest:裸词 | 待定 |  |
 | one way tickets to atlanta | google_suggest:裸词 | 待定 |  |
+| one way tickets to california | google_suggest:裸词 | 待定 |  |
 | one way tickets to chicago | google_suggest:裸词 | 待定 |  |
-| one way tickets to denver | google_suggest:裸词 | 待定 |  |
 | one way tickets to destin florida | google_suggest:二阶:florida | 待定 |  |
 | one way tickets to florida | google_suggest:裸词 | 待定 |  |
 | one way tickets to hawaii | google_suggest:裸词 | 待定 |  |
@@ -128,11 +127,12 @@
 | one way tickets to miami florida | google_suggest:二阶:florida | 待定 |  |
 | one way tickets to new york | google_suggest:裸词 | 待定 |  |
 | one way tickets to orlando florida | google_suggest:二阶:florida<br>google_suggest:裸词 | 待定 |  |
+| one way tickets to phoenix arizona | google_suggest:裸词 | 待定 |  |
 | one way tickets to san diego | google_suggest:裸词 | 待定 |  |
 | one way tickets to sarasota florida | google_suggest:二阶:florida | 待定 |  |
 | one way tickets to tampa florida | google_suggest:二阶:florida | 待定 |  |
 | one way tickets vs round trip | google_suggest:二阶:round<br>google_suggest:二阶:trip<br>google_suggest:后缀:reddit | 待定 |  |
-| one-way tickets | google_suggest:后缀:beginner guide<br>google_suggest:后缀:guide<br>google_suggest:后缀:items<br>google_suggest:后缀:price<br>google_suggest:后缀:release date<br>google_suggest:后缀:tier list<br>google_suggest:品牌+game<br>google_suggest:探针:steam | 待定 |  |
+| one-way tickets | google_suggest:后缀:beginner guide<br>google_suggest:后缀:guide<br>google_suggest:后缀:items<br>google_suggest:后缀:price<br>google_suggest:后缀:tier list<br>google_suggest:品牌+game<br>google_suggest:探针:steam | 待定 |  |
 | two one way tickets | google_suggest:二阶:two | 待定 |  |
 | two one way tickets cheaper than round trip | google_suggest:二阶:cheap<br>google_suggest:二阶:cheaper<br>google_suggest:二阶:two | 待定 |  |
 | two one way tickets in french | google_suggest:二阶:two | 待定 |  |
@@ -167,12 +167,13 @@
 | one ưay ticket | 同名/系列混淆 |
 | one way airline ticket prices | 同名/系列混淆 |
 | one way airline tickets cheap | 同名/系列混淆 |
-| one way cheap flight to london | 同名/系列混淆 |
 | one way cheap flights to florida | 同名/系列混淆 |
 | one way cheap flights to london | 同名/系列混淆 |
 | one way cheap flights to new york | 同名/系列混淆 |
 | one way cheap tickets to india | 同名/系列混淆 |
 | one way cheapest flight from lisbon to delhi | 同名/系列混淆 |
+| one way cheapest flight from lisbon to kathmandu | 同名/系列混淆 |
+| one way cheapest flight to london | 同名/系列混淆 |
 | one way cheapest flights from dublin to london | 同名/系列混淆 |
 | one way concerts | 同名/系列混淆 |
 | one way flight and round trip difference | 同名/系列混淆 |
@@ -220,8 +221,6 @@
 | one way ticket bones | 同名/系列混淆 |
 | one way ticket concert | 同名/系列混淆 |
 | one way ticket costs | 同名/系列混淆 |
-| one way ticket date | 同名/系列混淆 |
-| one way ticket date de sortie | 同名/系列混淆 |
 | one way ticket documentary | 同名/系列混淆 |
 | one way ticket down | 同名/系列混淆 |
 | one way ticket ebook | 同名/系列混淆 |
@@ -233,15 +232,10 @@
 | one way ticket mama | 同名/系列混淆 |
 | one way ticket mama cass | 同名/系列混淆 |
 | one way ticket meaning | 同名/系列混淆 |
-| one way ticket movie release date | 同名/系列混淆 |
 | one way ticket part 2 | 同名/系列混淆 |
 | one way ticket plan | 同名/系列混淆 |
 | one way ticket price | 同名/系列混淆 |
-| one way ticket prices | 同名/系列混淆 |
 | one way ticket release date | 同名/系列混淆 |
-| one way ticket release date eruption | 同名/系列混淆 |
-| one way ticket release date leann rimes | 同名/系列混淆 |
-| one way ticket song release date | 同名/系列混淆 |
 | one way ticket steam game | 同名/系列混淆 |
 | one way ticket synonym | 同名/系列混淆 |
 | one way ticket ticket | 同名/系列混淆 |
