@@ -1,7 +1,7 @@
 # Agent 工作流改进方案
 
 > 2026-08-21 | 基于生财有术「AI Agent 架构师」岗位模板的方法论对照
-> 模板来源：`/Users/zhaoq0103/DEV/AI/Agent岗位模板/`
+> 模板来源：`/Users/zhaoq0103/DEV/AI/工具与能力/Agent岗位模板/`
 
 ---
 
