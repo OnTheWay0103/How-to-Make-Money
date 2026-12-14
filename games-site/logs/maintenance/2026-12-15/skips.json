@@ -1,0 +1,169 @@
+{
+  "date": "2026-12-15",
+  "queue": "logs/maintenance/2026-12-15/queue.json",
+  "skipped": [
+    {
+      "site": "voidbreakerwiki",
+      "query": "void breaker greed test / voidbreaker greed test / void breaker greed test in progress",
+      "score": 75,
+      "reason": "无真实素材：检索没有 VOID/BREAKER 的 greed test 机制或成就来源（疑为其他同名游戏或噪音查询）；不编内容。"
+    },
+    {
+      "site": "shiftatmidnightwiki",
+      "query": "shift at midnight tv tropes / tv tropes shift at midnight / tvtropes shift at midnight",
+      "score": 74,
+      "reason": "TV Tropes 站内没有 Shift At Midnight 词条，无来源；查询为站外导航意图，不写空页。"
+    },
+    {
+      "site": "voidbreakerwiki",
+      "query": "is voidbreaker multiplayer / voidbreaker multiplayer / will void breaker have multiplayer",
+      "score": 73,
+      "reason": "meta：/guides/faq 已有 H2「Is VOID/BREAKER multiplayer?」+ 5 行平台对照表和解释（2026-12-08 已补）。"
+    },
+    {
+      "site": "voidbreakerwiki",
+      "query": "voidbreaker mods / void breaker corrupted mods / void/breaker corrupted mods",
+      "score": 68,
+      "reason": "meta：beginner-guide 有「Gun modding without the overwhelm」+ 6 行 mod 表，weapons-and-unlocks 与 tier-list 也有 mods 章节；官方笔记未给出完整 corrupted mod 清单，不编。"
+    },
+    {
+      "site": "voidbreakerwiki",
+      "query": "void breaker scream trigger",
+      "score": 61,
+      "reason": "无真实素材：检索没有该机制/成就的可靠来源。"
+    },
+    {
+      "site": "sovereigntowerwiki",
+      "query": "sovereign tower trainer / sovereign tower cheat",
+      "score": 56,
+      "reason": "无官方来源，不写第三方作弊软件导流内容。"
+    },
+    {
+      "site": "dirttownwiki",
+      "query": "how to play dirt town with friends",
+      "score": 50,
+      "reason": "meta：已有独立 multiplayer-guide（角色分工、join 限制、co-op 表），money-guide 也有 crew multiplier 节；队列 targetPage 判错。"
+    },
+    {
+      "site": "cpm2wiki",
+      "query": "cpm2 drag race rewards",
+      "score": 48,
+      "reason": "meta：cpm2-coins-money-guide 已有 H2「The one-time money: drag racing, class by class」+ 分等级 payout 表。"
+    },
+    {
+      "site": "dirttownwiki",
+      "query": "dirt town dedicated server",
+      "score": 47,
+      "reason": "meta：faq「How Many Players Can Play Co-op?」与 multiplayer-guide 表均已写明 dedicated servers 未文档化 [Unconfirmed]。"
+    },
+    {
+      "site": "shiftatmidnightwiki",
+      "query": "elena park shift at midnight / shift at midnight elena park / anita varma / lisa cannon / net pongsak",
+      "score": 47,
+      "reason": "meta：all-doppelgangers-list 已有对应 H3「Who Is …?」小节。"
+    },
+    {
+      "site": "shiftatmidnightwiki",
+      "query": "shift at midnight deer man / shift at midnight antler guy",
+      "score": 46,
+      "reason": "meta：antler-men-forest-folk-guide 标题、keywords 与正文已覆盖 deer man / deer people 别称。"
+    },
+    {
+      "site": "shiftatmidnightwiki",
+      "query": "shift at midnight stuck stocking shelf",
+      "score": 28,
+      "reason": "meta：restocking-stuck-guide 全页专讲该 bug（报告时间线、co-op down-revive 解法、预防清单、表格）。"
+    },
+    {
+      "site": "shiftatmidnightwiki",
+      "query": "shift at midnight bad ending / time displacement headaches / does shift at midnight have controller support / shift at midnight norbert ending / shift at midnight mayor",
+      "score": 25,
+      "reason": "meta：分别已在 achievements-not-unlocking-guide + endings guide、new-customers-guide 表、accessibility-options-guide FAQ、norbert-the-gnome-guide「Norbert and the True Ending」、characters-guide 中完整回答。"
+    },
+    {
+      "site": "shiftatmidnightwiki",
+      "query": "why does the detective attack you in shift at midnight",
+      "score": 18,
+      "reason": "meta：private-investigator-guide 已有「Why does he attack you?」FAQ 与 Night 9 报告整理。"
+    },
+    {
+      "site": "voidbreakerwiki",
+      "query": "void breaker entity rifle / void breaker trophy guide / void breaker chaos fragments / how to get chaos fragments in void breaker",
+      "score": 46,
+      "reason": "meta：weapons-and-unlocks roster 表已有 Entity rifle 行及 Chaos Fragments 小节，achievements-guide 已有奖杯 H2 与 Chaos Terminal 段落。"
+    },
+    {
+      "site": "mycopunkwiki",
+      "query": "mycopunk character tier list / mycopunk upgrades list / mycopunk boundary incursion / unstable recursion mycopunk / mycopunk golden bruce / mycopunk ouroboros",
+      "score": 45,
+      "reason": "meta：characters-guide + /tier-list、upgrades-guide、progression-guide（Boundary Incursion）、missions-guide（Unstable Recursion、Golden Bruce easter egg 提及）已覆盖。"
+    },
+    {
+      "site": "mycopunkwiki",
+      "query": "mycopunk sector id token",
+      "score": 31,
+      "reason": "无可靠来源：公开资料没有可核实的 Sector ID Token 获取与用途。"
+    },
+    {
+      "site": "monomoonwiki",
+      "query": "golden feather of ajax location",
+      "score": 40,
+      "reason": "无来源：检索没有 Ajax 与 MONOMOON 金羽毛的关联（5 根金羽毛位置已在 golden-feathers-locations 覆盖）。"
+    },
+    {
+      "site": "deadlydaysroadtripwiki",
+      "query": "how often is there a fatal car crash",
+      "score": 45,
+      "reason": "错配：真实世界交通事故统计查询，与游戏无关。"
+    },
+    {
+      "site": "ironnestwiki",
+      "query": "how to dry shell beans / how can you preserve a hornet's nest",
+      "score": 45,
+      "reason": "错配：与 IRON NEST 游戏无关的噪音下拉词。"
+    },
+    {
+      "site": "cpm2wiki",
+      "query": "cpm 20cv vs magnacut",
+      "score": 45,
+      "reason": "错配：刀具钢材查询，与 CPM 2 游戏无关。"
+    },
+    {
+      "site": "voidbreakerwiki",
+      "query": "xeno crisis how many levels / how many rooms can be on one breaker",
+      "score": 45,
+      "reason": "错配/无来源：xeno crisis 是别的游戏；rooms on one breaker 无可靠 VOID/BREAKER 来源。"
+    },
+    {
+      "site": "sovereigntowerwiki",
+      "query": "seven knights pve tier list / tier list tower heroes / tower defense tier list / ultimate tower defense tower tier list / soul knight tier list",
+      "score": 40,
+      "reason": "错配：指向其他游戏。"
+    },
+    {
+      "site": "dragonswordwiki",
+      "query": "sotn ring of arcana location",
+      "score": 40,
+      "reason": "错配：指向 Castlevania: Symphony of the Night，不是 DragonSword。"
+    },
+    {
+      "site": "mistfallhunterwiki",
+      "query": "mistfall hunter duo tier list",
+      "score": 45,
+      "reason": "meta：team-composition-guide 有「Duo Compositions (Best to Viable)」，tier-list-guide 有 Solo/Squad/Overall tier list。"
+    },
+    {
+      "site": "cpm2wiki",
+      "query": "cpm2 coin car list",
+      "score": 40,
+      "reason": "低置信/口径冲突：官方不发布车价表，现有 cars guide 已明确价格随更新变化；第三方 coin car 列表无法双源核实。"
+    }
+  ],
+  "leftInQueue": {
+    "rowsTotal": 132,
+    "workItemsProcessed": 5,
+    "rowsCoveredByWorkItems": 13,
+    "rowsRemaining": 119,
+    "note": "队列未删行。本轮 5 个页面级事项覆盖 13 条同义/同一意图行（ironnest 1 + monomoon 2 + mycopunk codes 3 + mycopunk ouroboros 2 + sovereign romance 5）。"
+  }
+}

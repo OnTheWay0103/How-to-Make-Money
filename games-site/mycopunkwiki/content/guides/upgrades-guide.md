@@ -10,6 +10,7 @@ related:
   - builds-guide
   - progression-guide
   - beginner-guide
+  - mycopunk-computer-codes
 sources:
   - tier: "Official"
     text: "Every mission grants new mods for the upgrade grids; mods can be mixed, matched and stacked; grid-based upgrade system - Steam store page, https://store.steampowered.com/app/3247750/Mycopunk/, checked 2026-11-19"
@@ -57,6 +58,8 @@ The official notes use four rarity names:
 - **Exotic** — usually a behaviour change tied to one weapon or employee. Examples include Phantom Limb for the Lead Flinger, Plasma Arc for the Trident, Turkey's Bloodlust for the Carver, and Concussive Wave for the DMLR.
 
 Rarity is a signal, not a law. A Rare upgrade that fits your build can beat an Epic that breaks your grid. The game does not publish a rarity-to-power formula, so treat rarity as a starting point for reading an upgrade, not a ranking.
+
+One confirmed route to an employee **Exotic** is the 2FA ticket code printed on Ouroboros completion rewards — see the [computer codes guide](/guides/mycopunk-computer-codes) for how the ticket, Roachard's computer and the patch fixes work. [Official]
 
 ## Stacking and Diminishing Returns
 

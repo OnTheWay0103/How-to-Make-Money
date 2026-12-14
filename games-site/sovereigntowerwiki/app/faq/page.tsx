@@ -74,9 +74,13 @@ const FAQ_ITEMS = [
 
 export default function FAQPage() {
   return (
-    <>
+    <div className="max-w-3xl mx-auto px-4 py-12">
       <JsonLd data={faqPageSchema(FAQ_ITEMS)} />
+      <h1 className="text-3xl md:text-4xl font-bold text-white mb-2">Sovereign Tower FAQ</h1>
+      <p className="text-gray-400 mb-8">
+        Release date, price, platforms, knights, romance and system requirements — answered from official sources and clearly marked community reports.
+      </p>
       <FAQ items={FAQ_ITEMS} />
-    </>
+    </div>
   );
 }

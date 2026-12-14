@@ -3,11 +3,14 @@ title: "Reconnaissance & Intelligence Guide — Star Shells, Recon Planes & Spot
 description: "How battlefield intelligence works in IRON NEST: star shells, recon planes, spotter reports, teleprinter channels, the weather station module, and MOA corrections that turn vague intel into firing solutions."
 category: "Targeting"
 version: "1.0"
-updated: "2026-08-11"
+updated: "2026-12-15"
 keywords:
   - "iron nest reconnaissance"
   - "iron nest star shells"
   - "iron nest recon plane"
+  - "iron nest scout plane"
+  - "iron nest recon plane vs star shell"
+  - "iron nest recon cost"
   - "iron nest spotters"
   - "iron nest weather station"
   - "iron nest MOA correction"
@@ -16,6 +19,15 @@ related:
   - "shell-types-ammo-guide"
   - "story-walkthrough-guide"
   - "ballistic-calculator-guide"
+sources:
+  - tier: "Official"
+    text: "Developer reply (Developer Timo) in Steam discussion 'Really? Counter-Battery is pure luck mission': 'The scout plane does not trigger the counter battery timer and covers a lot more area.' and 'The star shell, on the other hand, does trigger the timer but it also gives you yellow correction data' — https://steamcommunity.com/app/2950790/discussions/0/567037624436535958/ (posted 18 Jun, accessed 2026-12-15)"
+  - tier: "Official"
+    text: "An interactive tactical map for plotting targets is part of the official Steam store description"
+  - tier: "Community"
+    text: "S.T.A.R. shell 12.74 km illumination and community requisition cost figures: shell-types-ammo-guide lists S.T.A.R. at 1 credit; Iron Nest DB punchcard tables list Scout Plane at 60 requisition (15 for the single-use card) and S.T.A.R. at 2; community cost tables differ, so read the live requisition card in-game — https://ironnestdb.com/punchcards (accessed 2026-12-15)"
+  - tier: "Editorial"
+    text: "The comparison table and when-to-buy recommendations are our synthesis of the developer reply and the community cost tables, 2026-12-15"
 ---
 
 # Reconnaissance & Intelligence — Turning Intel into Firepower
@@ -52,6 +64,27 @@ The S.T.A.R. illumination shell is the most important recon asset in the game. W
 ## Recon Planes — Topography and Coverage
 
 Recon plane runs fill in map blanks and reveal terrain, letting you adjust elevation to arc shells over ridges. The common mistake is photographing broad unrelated terrain — instead, **aim the recon flight along the corridor you'll be shooting** (e.g., ~90° east along a gorge) so the imagery matches your actual firing lane.
+
+## Scout Plane vs Star Shell: Why Pay More for the Plane?
+
+The star shell is cheaper, so why would anyone buy the scout plane? Because the two assets do different jobs, and the difference that matters in a dangerous mission is **counter-battery**. In a Steam thread about counter-battery luck, the developer (Developer Timo) put it plainly: *"The scout plane does not trigger the counter battery timer and covers a lot more area."* He contrasted it with the star shell: *"The star shell, on the other hand, does trigger the timer but it also gives you yellow correction data."* [Official]
+
+That single rule explains most of the "why is my budget gone" moments in tight missions:
+
+| Question | S.T.A.R. star shell | Scout plane |
+|---|---|---|
+| **Community cost table** | ~1 credit (some tables list 2) [Community] | ~60 credits; ~15 for the single-use card [Community] |
+| **What it shows you** | Lights a **12.74 km** area, revealing hidden positions and accurate range/bearing [Community] | Photographs a strip along your chosen heading, fills map blanks and reveals terrain/topography [Official][Community] |
+| **Counter-battery timer** | **Yes — triggers it** [Official] | **No — does not trigger it** [Official] |
+| **Correction data after impact** | Yes — yellow correction data [Official] | Not described as giving correction data; it is a terrain/coverage tool [Official] |
+| **Best use** | Night or fog; confirming a suspected cluster; repeated cheap checks | Surveying terrain before a long-range shot; planning when the timer is already dangerous |
+| **Medal impact** | Star shells do not count toward the shot limit in Fire and Light (community testing) | A 60-credit plane can blow tight requisition caps (e.g. Liberation gold's 0 recons and ≤10 requisition) [Community] |
+
+**When the star shell is the right buy.** You have a rough target area, the budget is tight, or the mission is night/fog. It is the default cheap recon, and the yellow correction data is genuinely useful for walking follow-up shells onto a cluster. The cost is that every shell starts ticking the counter-battery timer — so plan your first shots around the timer, not just the illumination. [Official]
+
+**When the scout plane earns its 60 credits.** You need to see terrain across a wide strip before choosing a firing lane (for example, whether a ridge blocks your arc), or counter-battery pressure is so high that starting the timer to look around would get you shelled. The developer confirms it covers much more area without triggering counter-battery. Aim the flight along the corridor you will actually shoot — not at unrelated terrain. [Official]
+
+**Costs drift — read the live card.** Community requisition tables disagree on the exact numbers (S.T.A.R. is 1 credit in our shell table and 2 in Iron Nest DB; the scout plane is listed at 60 with a 15-credit single-use card). Treat any fixed number as a snapshot and confirm the price on the in-game requisition card before a medal run. [Community] The [Requisition & Upgrade guide](/guides/requisition-upgrade-guide) covers credit budgets and medal spending, and the [Story Walkthrough](/guides/story-walkthrough-guide) lists the gold-medal caps that make a plane a poor buy.
 
 ## The Weather Station Module — Chapter 3 Onward
 

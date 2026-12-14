@@ -3,8 +3,8 @@ title: "MONOMOON Elevator Codes Guide: Floors, 79 and Feathers"
 description: "MONOMOON elevator codes explained: the sky-tower floor numbers 16, 13, 7 and 2, the 79 button order, the Red Temple lift trick, and the elevator golden feather."
 category: "Puzzle Solutions"
 version: "1.0"
-updated: "2026-12-04"
-keywords: ["monomoon elevator codes", "monomoon elevator code", "monomoon elevator 79", "monomoon elevator hint", "monomoon tower elevator", "monomoon blue elevator", "monomoon elevator feather"]
+updated: "2026-12-15"
+keywords: ["monomoon elevator codes", "monomoon elevator code", "monomoon elevator 79", "monomoon elevator hint", "monomoon elevator puzzle", "monomoon elevator puzzle hint", "monomoon tower elevator", "monomoon blue elevator", "monomoon elevator feather"]
 related:
   - red-temple-puzzle-solutions
   - golden-feathers-locations
@@ -97,6 +97,21 @@ The Red Temple uses a lift too, but it is not the sky-tower panel. The temple ap
 The goal is to catch the lift on its route instead of holding the mouse button for the entire ride. Community guides describe a second entrance blocked by a button, likely a shortcut. The temple entrance itself is around **(15,08)–(16,08)**, with sources differing by one column.
 
 Do not confuse the two elevators. The sky-tower lift uses drawn floor codes and a 79 sequence; the Red Temple lift is a movement puzzle with no numeric panel. If you are entering 16/13/7/2 at the temple, you are at the wrong lift.
+
+## Elevator Puzzle Hint Ladder (Spoiler-Light)
+
+Want the solution without the whole answer? Use one rung at a time and stop when the next step clicks. These hints are our editorial ordering of the community steps already cited on this page — they do not add new codes. [Editorial]
+
+| Rung | Hint | What it points at |
+|---|---|---|
+| **1 — Find the lift** | Look for the door that opens to the moon, not a normal building. | The sky-tower lift sits behind the swamp door at **10,07** |
+| **2 — Read the panel** | The lift is not "press up". It is teaching you which floors exist. | Each floor must be woken with its own drawn code |
+| **3 — Match floor to code** | Dragon is the largest number, castle next, swamp a single digit, coast the smallest. | Dragon **16**, Castle **13**, Swamp **7**, Coast **2** (drawn in the game's glyphs) |
+| **4 — Wake them all** | If the lift ignores your final input, one floor is still dark. | Wake all four floors one at a time and confirm each move |
+| **5 — The top-floor sequence** | After the four floors, the next input is a two-digit mark plus a route order. | Draw **79**, then press **swamp → castle → coast → dragon** |
+| **6 — The feather** | The elevator feather needs late-game knowledge, not a key item. | Red-moon Tome page 13, enter **7** and **9**, then **4th → 2nd → 1st → 3rd** from the top; ride up and jump across |
+
+The most common stuck point is rung 4: players enter the final sequence before every floor is awake. The second most common is drawing Arabic numerals instead of the game's glyphs — review the [runes and language guide](/guides/runes-translation-guide) first.
 
 ## Why the Elevator Codes Feel Obscure
 

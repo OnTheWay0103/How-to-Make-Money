@@ -3,7 +3,7 @@ title: "Advanced Tips & Tricks — The Operator's Playbook — Iron Nest Wiki"
 description: "Advanced IRON NEST tips and tricks from community play: twin-gun pre-loading, recoil buffer discipline, FDC pause management, deafening mitigation, clipboard habits, score farming and the mistakes that end missions."
 category: "Strategy"
 version: "1.0"
-updated: "2026-08-11"
+updated: "2026-12-15"
 keywords:
   - "iron nest tips"
   - "iron nest tricks"
@@ -17,6 +17,13 @@ related:
   - "counter-battery-survival-guide"
   - "systems-failure-guide"
   - "requisition-upgrade-guide"
+sources:
+  - tier: "Official"
+    text: "Counter-battery behaviour of star shell vs scout plane: developer reply (Developer Timo) in Steam discussion 'Really? Counter-Battery is pure luck mission' — https://steamcommunity.com/app/2950790/discussions/0/567037624436535958/ (posted 18 Jun, accessed 2026-12-15)"
+  - tier: "Community"
+    text: "Launch-week community play observations (twin-gun rhythm, deafening window, score farming, gold-medal habits)"
+  - tier: "Editorial"
+    text: "The operator playbook ordering and recommendations are our synthesis"
 ---
 
 # Advanced Tips & Tricks — The Operator's Playbook
@@ -70,7 +77,7 @@ Firing deafens you for roughly **10 seconds** — during which radio corrections
 
 ## The Star Shell Timing Trick
 
-S.T.A.R. illumination reveals a 12.74 km area and — critically — **does not trigger counter-battery fire**. The pro move: fire the star shell, solve while it burns, and have the kill shell loaded so it lands while the area is still lit. In night and fog missions this is effectively mandatory (see [reconnaissance](/guides/reconnaissance-guide)).
+S.T.A.R. illumination reveals a 12.74 km area and **does trigger the counter-battery timer** — the developer confirmed in a Steam reply that *"the star shell, on the other hand, does trigger the timer but it also gives you yellow correction data"*, while the scout plane does not trigger the timer. [Official] The pro move: fire the star shell, solve while it burns, and have the kill shell loaded so it lands while the area is still lit. In night and fog missions this is effectively mandatory (see [reconnaissance](/guides/reconnaissance-guide)). If you need terrain coverage without starting the timer, the [scout plane comparison](/guides/reconnaissance-guide#scout-plane-vs-star-shell-why-pay-more-for-the-plane) explains when the plane is worth its cost.
 
 ## Score Farming — The One-Shot Multi-Kill (Community-Reported)
 

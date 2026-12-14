@@ -3,8 +3,8 @@ title: "Mycopunk Missions and Modes: Ouroboros, Incursion, Threats"
 description: "Every Mycopunk mission type and mode confirmed by official notes: Incursion, Ouroboros, Blitz, special assignments, threat levels and the regions they run in."
 category: "Missions"
 version: "2.0.5"
-updated: "2026-11-19"
-keywords: ["mycopunk missions", "mycopunk game modes", "mycopunk maps", "mycopunk secret mission", "mycopunk ouroboros", "mycopunk incursion"]
+updated: "2026-12-15"
+keywords: ["mycopunk missions", "mycopunk game modes", "mycopunk maps", "mycopunk secret mission", "mycopunk ouroboros", "mycopunk ouroboros extract", "mycopunk how to leave ouroboros", "mycopunk incursion"]
 related:
   - beginner-guide
   - coop-guide
@@ -19,6 +19,12 @@ sources:
     text: "Ouroboros described as the roguelike mode; procedural levels and the Ice Floes region - Steam The Roadmap to 1.0, https://store.steampowered.com/news/app/3247750/view/1839676055889174, 2026-07-31"
   - tier: "Official"
     text: "The Swamp region with caves, industrial pipelines and forests; ice mounds and the cryo rollout - Steam Freeze and Fester update, https://store.steampowered.com/news/app/3247750/view/1841579228678901, checked 2026-11-19"
+  - tier: "Official"
+    text: "Fixed an issue that prevented players from continuing normal Ouroboros runs after defeating the amalgamation - Steam announcement '1.9.2', 2026-06-26, https://steamcommunity.com/games/3247750/announcements/detail/670621050832159902"
+  - tier: "Community"
+    text: "Steam discussion 'What is Ouroboros?' (opened 19 Dec 2025; later posts 27-28 May 2026): runs end when team revives run out; revives can be earned by beating bosses; players can extract during a run or after beating the Amalgamation; each room cleared awards currency used to extract upgrades found in the run; higher threat offers more cleansing currency and smaller-patterned upgrades - https://steamcommunity.com/app/3247750/discussions/0/691996029262937093/"
+  - tier: "Community"
+    text: "Mycopunk Paid Time Off guide notes that 'the Ouroboros continue-or-leave vote belongs to that mode' (checked 2026-10-28) - https://mycopunk.net/guides/paid-time-off/"
   - tier: "Editorial"
     text: "Mission priority recommendations are our judgment; the game does not publish a recommended mission order"
 ---
@@ -75,6 +81,23 @@ Ouroboros has a minimum player level, added in 1.0. The exact number is not publ
 Blitz is the short version. The 1.9 notes describe it as "a shorter variant of Ouroboros that lasts only 13 rooms, drops double upgrades, and automatically equips any upgrades you pick up". It unlocks after you play Ouroboros once, and patch 1.9.4 removed Contraband Scrap and shops from Blitz to keep it streamlined.
 
 Blitz is the best mode for testing a build quickly. Thirteen rooms is short enough to see whether a stacking plan works before you commit a long run.
+
+### How to Leave Ouroboros: Extract or Continue
+
+Ouroboros does not end only when you die. Community reports describe a **continue-or-leave vote** at the end-of-run decision point, and players can extract after defeating the **Amalgamation** (the final encounter, at the end of the reported 28-room cycle). Taking the extraction ends the run instead of looping again. [Community]
+
+What actually carries over is limited. Clearing rooms awards a run currency, and that currency is what lets you **extract selected upgrades** from the run; higher threat runs reportedly pay more cleansing currency and give smaller-patterned upgrades. Dying with no team revives left ends the run without that extraction. [Community]
+
+| Situation | What to do | What happens |
+|---|---|---|
+| You just beat the Amalgamation | Take the extraction / leave option at the continue-or-leave vote | Run ends; you spend run currency to keep selected upgrades [Community] |
+| You want a longer run | Choose continue | You keep going; do not assume another extraction appears at the same room count [Unconfirmed] |
+| All team revives are used | Run ends | No extraction; dying ends the run [Community] |
+| You want to quit before a boss | Use the mission's leave/abort option | Temporary drops are not guaranteed; this is not the same as a post-boss extraction [Unconfirmed] |
+| You killed the Amalgamation and cannot continue | Update to 1.9.2 or later | 1.9.2 fixed a bug that prevented continuing normal Ouroboros runs after killing the Amalgamation [Official] |
+| Clicking a terminal starts another loop | Look for the continue-or-leave vote instead of re-entering the terminal | Players have reported the exit terminal continuing the loop rather than extracting [Community] |
+
+Two cautions from the official notes and community threads: Ouroboros minimum level is set by the game but the exact number is not published, and **Blitz** (13 rooms) is a separate shorter variant — whether it offers the same extraction choice is not documented in the sources checked here. [Official][Unconfirmed] If you are specifically after the 2FA ticket code, see the [computer codes page](/guides/mycopunk-computer-codes).
 
 ## Threat Levels
 
