@@ -1108,5 +1108,25 @@
       "hash": "c704638203ae",
       "deployedAt": "2026-12-14T15:02:48.883Z"
     }
+  },
+  "redball4wiki": {
+    "global": {
+      "hash": "28e194f16265",
+      "deployedAt": "2026-12-15T15:11:57.485Z"
+    },
+    "guide": {
+      "hash": "374c8db5100c",
+      "deployedAt": "2026-12-15T15:11:57.485Z"
+    }
+  },
+  "gunsofeschatonwiki": {
+    "global": {
+      "hash": "91b5a9bd7cdf",
+      "deployedAt": "2026-12-15T15:12:57.392Z"
+    },
+    "guide": {
+      "hash": "5d6602879f76",
+      "deployedAt": "2026-12-15T15:12:57.392Z"
+    }
   }
 }
