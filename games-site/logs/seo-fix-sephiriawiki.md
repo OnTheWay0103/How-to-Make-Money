@@ -1,7 +1,7 @@
 # SEO 修复清单 — 2026-12-15
 
 站点：sephiriawiki　模式：本地 + 线上
-ERROR 0 / WARN 108
+ERROR 0 / WARN 107
 
 ## ERROR（必须修）
 
@@ -96,7 +96,6 @@ ERROR 0 / WARN 108
 | P-DESC-LEN | sephiriawiki/content/guides/staff-build-guide.md | description 282 字符（口径 140–160） |
 | P-WORDS | sephiriawiki/content/guides/staff-build-guide.md | 1155 词，低于项目口径 1200 |
 | P-TITLE-LEN | sephiriawiki/content/guides/stats-explained-guide.md | title 96 字符（口径 40–60） |
-| P-DESC-LEN | sephiriawiki/content/guides/stats-explained-guide.md | description 215 字符（口径 140–160） |
 | P-TITLE-LEN | sephiriawiki/content/guides/stuck-soft-lock-recovery-guide.md | title 90 字符（口径 40–60） |
 | P-DESC-LEN | sephiriawiki/content/guides/stuck-soft-lock-recovery-guide.md | description 275 字符（口径 140–160） |
 | P-DESC-LEN | sephiriawiki/content/guides/sword-shield-build-guide.md | description 239 字符（口径 140–160） |

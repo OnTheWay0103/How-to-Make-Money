@@ -144,3 +144,61 @@
 
 - fallentear 全站仍是 2026-08-31 预发布稿（多页写「September 16, 2026 launch」「until the game ships」），而 Steam 官方实际 1.0 上线为 **September 23, 2026**。本轮只修了 `map-regions-guide`；其余页（faq、boss-guide、beginner-guide、ea-to-10 等约 10 篇）建议后续单开一轮统一修正日期与预发布措辞。
 - 队列覆盖判定基于词面匹配，`shiftatmidnight tv tropes` / `voidbreaker mods` 等被标 new-page 但均有可承接旧页，本轮按默认规则做 add-section，未新开重复页。
+
+---
+
+# 第 5 轮（06:12 队列：151 条，12 站）
+
+队列：`logs/maintenance/2026-12-16/queue.json`（生成时间 2026-12-15T22:12:28.125Z；站点：laceysflashgames / restory / groundbranch / blinddescent / zombieassaultresurgence / phantomtower / godzillamelee / spiritvale / themound / sephiria / waterparksimulator / monomoon）。
+
+背景：同日上午已提交四轮（01:27、02:12、03:12、05:22）；本队列 151 行中大量为同批次站点的已覆盖项或错配噪音。本轮只做 5 个仍有真实缺口、且能找到 ≥2 独立来源（含官方）的条目。
+
+## 已处理（5 个页面级事项）
+
+| 站点 | 关键词（代表） | 动作 | 目标页 / 线上 URL | 补充内容 | 非文字元素 |
+|---|---|---|---|---|---|
+| waterparksimulatorwiki | waterpark simulator magic wand（25 曝光，pos 7.68，score 44） | new-page | `/guides/magic-wand-guide` | 新增《Waterpark Simulator Magic Wand: 1.1 Fantasy Tool Guide》：1.1（2026-11-30）Fantasy 更新新增工具；解锁走 Fantasy 专属研究树（官方与社区均未公布具体节点/花费，不编）；任务「Expel Bad Visitors Using a Magic Wand」只认魔杖，拳套/水枪/水压枪/推人/保安都不算；保安抢人时用员工管理 Day off；列出 1.1 新增内容、魔杖与其他工具对照、另外两个 Fantasy 任务（Broomstick 穿环、紫光水晶搜索与缺晶报告）、1.1.6 当前版本与社区 console 日期说明 | 2 张 ≥5 行表（1.1 新增内容表 8 行、工具是否计数表 7 行） |
+| groundbranchwiki | ground branch map editor（score 45，autocomplete） | add-section | `/guides/groundbranch-mods` | 新增 H2「Ground Branch Map Editor vs Mission Editor」：区分游戏内 Mission Editor（`editmission`）与真正的新地图制作；官方 FAQ 指向 UE 4.27 外置建图/Mod Kit；逐步写 Console 开法（Lone Wolf → 任一 Terrorist Hunt/Intel Retrieval → Ready Room → ` → editmission）、RMB+WASD/QE 移动、可放置对象、Mission mesh 不是地图编辑器替代（无 nav mesh、AI 不工作）、键位表、v1033 迁移（Bad Guy → Ky Bad Guy）与已知问题；frontmatter 补 4 个关键词与 2 条官方来源 | 2 张 ≥5 行表（任务对象表 12 行、键位表 7 行） |
+| themoundwiki | the mound interactive map（16 曝光，pos 8.69，score 27） | new-page | `/guides/interactive-map-guide` | 新增《The Mound Interactive Map: What Exists and What to Watch For》：明确无官方交互地图；Gamer Guides 第三方交互地图（1 张图、数百标记，页面计数约 680–809 浮动；登录限制；区域名是第三方且我们的 40 条官方公告/576 条评测复核为 0 命中）；Nexus MiniMap Mod（DogSay v1.1.3，UE4SS，功能/安装路径、多人 host 箭头 bug、无 POI 点）；游戏内地图 M/D-Pad Up、fort logbook 解锁新起点、rowboat map、Map item 与 Medallion 1.01 修复；5 条不踩坑规则与 FAQ | 2 张 ≥5 行表（地图选项对照表 6 行、MiniMap Mod 功能表 7 行） |
+| spiritvalewiki | spiritvale dragon knight build（21 曝光，pos 4.95，score 39） | new-page | `/guides/dragon-knight-guide` | 新增《SpiritVale Dragon Knight Guide — Unlock, Skills & Builds》：0.35（2026-10-31）新进阶职业，Knight Job Lv.50 + 三件 Conquered relic 任一；六技能（数值/CD/MP）、Spear Expertise→Dracomancy、三 Dragon Soul（Pyrescale/Stormscale/Rockscale 每级加成、Wyrmscale 派生、三终极技能）、Dragon Tamer 套装/三 Tome/九矛/关键 grimoire；三条 build 路线（明确标注 editorial synthesis，非官方梯队）；0.35 状态伤害改动、0.35.1/0.35.2 hotfix 与 FAQ | 3 张 ≥5 行表（技能表 8 行、Dragon Soul 表 3 行+、Wyrmscale 表 4 行；另 relic 表 3 行） |
+| sephiriawiki | sephiria chaos damage（24 曝光，pos 10.33，score 28） | add-section | `/guides/stats-explained-guide` | 新增 H2「Chaos Damage — not a separate element since the 2025 combat rework」：官方 2025-10-01 Combo System 公告对 Chaos 重新定义（对应 Fire/Ice/Lightning/Physical 全部类型，旧 Unclassified 改为 Void Damage）；列 Prismatic Magic Wand 1.0.31 元素并列→Chaos 规则、Duelist's Epaulette 250%/350%、The Inquisitor、Crimson Thorn、Keen-Eyed Rapier 1.1.3 的 270% 规则、0.9.5 修复；更新当前版本至 1.1.5（2026-12-04）并修正旧稿「最新为 1.0.33、无十月补丁」的过时表述；补 1.1.3/1.1.5/Combo 公告 3 条官方来源 | 新增 6 行 Chaos 来源表（页面原有表保留） |
+
+## 跳过（其余 146 行已归组写进 `skips.json` 的 `round5`）
+
+- godzillameleewiki 51 行：本日 round2 已补 stages-guide / tier-list-guide / beginner-guide；all-characters / unlock-all / sightings 等已覆盖；super knock down 无独立来源。
+- restorywiki 24 行：几乎全部为其他游戏/生活噪音（GTA、Ocarina、Cyberpunk、RDR2、steak in oven、one piece 等）；restory hltb / playtime / hltb restory 已由 faq-content 与 game-length-guide 覆盖。
+- sephiriawiki 17 行：planet build 系列与 tier list / guardian / hard mode / build preset 等已由现有专页小节覆盖；低分 autocomplete 无独立来源；chaos damage 本轮已补。
+- waterparksimulatorwiki 11 行：royal hammer / research points / cool down on fire 已覆盖；who made/created 已有开发者 CayPlay；star employees / coupon / inspo 无可靠来源或错配。
+- groundbranchwiki 7 行：console commands 已由 round1 覆盖；maps list / console release 已由 maps 与 release-faq 覆盖；grounded 两词为其他游戏错配；map size 无官方数据；vs operator 意图不明；map editor 本轮已补。
+- spiritvalewiki 6 行：scout/acolyte 与 fps boost 已覆盖；skyrim 错配；spirit valley guide 低置信；dragon knight 本轮已补。
+- laceysflashgameswiki 5 行：Magic Potions / Slacking 已在 all-minigames-list 有专门小节；lacey chabert / tv game 为错配或低置信。
+- monomoonwiki 4 行：金羽毛数量已覆盖；ajax 无来源；console 无记录。
+- themoundwiki 4 行：elder guardian minecraft 错配；monster list / creatures / tips 已覆盖；interactive map 本轮已补。
+- blinddescentwiki 5 行、zombieassaultresurgencewiki 5 行、phantomtowerwiki 7 行：均为其他游戏/IP 或无关主题（失明/真菌/Descenders、SAS 4/Zombie Army 4、Lee Sin/Phantom Troupe/鸣人/Line Tower Wars）错配。
+
+## 验证证据
+
+- `lint-guides.mjs <site> --changed`：5 站 0 ERROR（groundbranch-mods 2693 字与 stats-explained-guide 2045 字为既有长文 length WARN；3 篇新稿均通过 lint 且正文 1456–1545 字）
+- `seo-check.mjs --site <site> --live --report logs/seo-fix-<site>.md`：5 站 exit 0，ERROR 0（WARN 均为既有 canonical/描述/标题/词数类；新稿无新增 WARN）
+- `check-ad-slots.mjs <site> --live`：5 站 exit 0
+- `pnpm install`：spiritvalewiki 遇 `ERR_PNPM_IGNORED_BUILDS`（unrs-resolver），依赖已链接，不影响构建；其余 4 站已有 node_modules
+- `pnpm build`：5 站 exit 0（waterparksimulator / groundbranch / themound / spiritvale / sephiria）
+- 部署：5 站 `NODE_OPTIONS="--require /tmp/vercel-dns-patch.cjs" zsh deploy-wiki-site.sh <site>` exit 0，均写入 `logs/deploy-log.jsonl`（脚本打印「alias → 未知」，下方线上复验已证实生效）
+- 线上复验（`dig +short @1.1.1.1` + `curl --resolve`）：
+  - waterparksimulatorwiki `/guides/magic-wand-guide` HTTP 200、H1=1、命中 "Magic Wand" ×17；sitemap 含 magic-wand-guide（新 URL）
+  - groundbranchwiki `/guides/groundbranch-mods` HTTP 200、H1=1、命中 "Ground Branch Map Editor" ×2；sitemap 含 groundbranch-mods
+  - themoundwiki `/guides/interactive-map-guide` HTTP 200、H1=1、命中 "Interactive Map" ×2；sitemap 含 interactive-map-guide（新 URL）
+  - spiritvalewiki `/guides/dragon-knight-guide` HTTP 200、H1=1、命中 "Dragon Knight" ×7；sitemap 含 dragon-knight-guide（新 URL）
+  - sephiriawiki `/guides/stats-explained-guide` HTTP 200、H1=1、命中 "Chaos Damage" ×4；sitemap 含 stats-explained-guide
+- 新增 URL 3 个（magic-wand-guide、interactive-map-guide、dragon-knight-guide），均自动进 sitemap；未删除/改道既有 URL，无 301 需求。非文字元素全部为 ≥5 行结构化数据表，无新增图片文件。
+- 未改 `lib/seo-config.ts` / `lib/adsterra-zones.ts`，未新建站点。
+
+## 剩余队列
+
+151 条队列：本轮 5 个页面级事项覆盖 5 行；其余 146 行在 `skips.json` 的 `round5` 中按站记录跳过理由。
+
+## 备注
+
+- 本队列中 laceysflashgames、restory、godzillamelee、waterparksimulator、sephiria、monomoon 等站点均为本日早前轮次已处理过的站点再入队（队列生成未按处理结果排除），逐条复核后只做了尚有真实缺口的 5 条。
+- sephiriawiki 的 `mods-workshop-guide.md` 仍写着「默认版本 1.0.33 / 需 opt-in workshop-beta」，而官方 1.1.3（2026-11-13）已把 1.1.2 公测转正并关闭 workshop-beta 分支；本轮未改该页（不在本轮队列目标内，避免超 5 条），建议下一轮单独修正。
+- `logs/deploy-batch-2026-11-28/aviassemblywiki.log` 为早前遗留未跟踪文件，未纳入本次提交、未删除。

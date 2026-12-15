@@ -1,61 +1,61 @@
 # 旧站维护队列 2026-12-16
 
-- 本批站点：12 个（fallentearwiki, tapetotapewiki, expeditionssamuraiwiki, tearsofmetalwiki, bigwalkwiki, neonabyss2wiki, shiftatmidnightwiki, voidbreakerwiki, cpm2wiki, dragonswordwiki, ironnestwiki, casualtiesunknownwiki）
-- 任务总数：156
+- 本批站点：12 个（laceysflashgameswiki, restorywiki, groundbranchwiki, blinddescentwiki, zombieassaultresurgencewiki, phantomtowerwiki, godzillameleewiki, spiritvalewiki, themoundwiki, sephiriawiki, waterparksimulatorwiki, monomoonwiki）
+- 任务总数：151
 - GSC 窗口：2026-11-17 → 2026-12-14
-- 生成时间：2026-12-15T21:09:34.668Z
+- 生成时间：2026-12-15T22:12:28.129Z
 
 ## 优先任务 Top 30
 
 | # | 站点 | 类型 | 关键词 | 曝光 | 排名 | 覆盖 | 动作 | 目标页 | 分数 |
 |---|---|---|---|---:|---:|---|---|---|---:|
-| 1 | voidbreakerwiki | gsc-gap | void breaker greed test | 47 | 7.89 | none | new-page | - | 82 |
-| 2 | shiftatmidnightwiki | gsc-gap | shift at midnight tv tropes | 42 | 7.17 | none | new-page | - | 74 |
-| 3 | voidbreakerwiki | gsc-gap | is voidbreaker multiplayer | 58 | 5.24 | body | add-section | faq | 74 |
-| 4 | casualtiesunknownwiki | gsc-gap | casualty unknown multiplayer | 60 | 7.7 | body | add-section | console-commands-and-cheats | 73 |
-| 5 | voidbreakerwiki | gsc-gap | voidbreaker mods | 56 | 6.09 | body | add-section | beginner-guide | 70 |
-| 6 | tapetotapewiki | gsc-gap | tape to tape tips and tricks | 78 | 7.65 | heading | add-section | talents-tier-list | 68 |
-| 7 | voidbreakerwiki | gsc-gap | void breaker scream trigger | 36 | 4.92 | none | new-page | - | 66 |
-| 8 | tapetotapewiki | gsc-gap | tape to tape benchwarmers | 71 | 6.63 | heading | add-section | achievements-guide | 63 |
-| 9 | casualtiesunknownwiki | gsc-gap | can you play casualties unknown multiplayer | 50 | 7.42 | body | add-section | multiplayer-and-coop-guide | 61 |
-| 10 | bigwalkwiki | gsc-gap | big walk wikipedia | 35 | 9.14 | none | new-page | - | 59 |
-| 11 | casualtiesunknownwiki | gsc-gap | casualties unkown multiplayer | 35 | 9.43 | none | new-page | - | 59 |
-| 12 | tearsofmetalwiki | autocomplete | how to unlock more characters tears of metal | - | - | body | add-section | character-unlock-guide | 50 |
-| 13 | bigwalkwiki | gsc-gap | can you play big walk with 2 people | 43 | 9.98 | body | add-section | multiplayer-coop-guide | 50 |
-| 14 | voidbreakerwiki | gsc-gap | voidbreaker greed test | 28 | 6.61 | none | new-page | - | 50 |
-| 15 | cpm2wiki | gsc-gap | cpm2 drag race rewards | 39 | 5.87 | body | add-section | cpm2-coins-money-guide | 49 |
-| 16 | shiftatmidnightwiki | gsc-gap | elena park shift at midnight | 52 | 5.08 | heading | add-section | all-doppelgangers-list | 48 |
-| 17 | bigwalkwiki | gsc-gap | big walk push to talk button | 53 | 7.64 | heading | add-section | controls-guide | 46 |
-| 18 | shiftatmidnightwiki | gsc-gap | shift at midnight deer man | 37 | 6.95 | body | add-section | antler-men-forest-folk-guide | 46 |
-| 19 | cpm2wiki | gsc-gap | how to make money in cpm2 | 39 | 9.13 | body | add-section | cpm2-coins-money-guide | 46 |
-| 20 | ironnestwiki | gsc-gap | iron nest why should i use scout plane instead of the cheaper star shell | 28 | 10.25 | none | new-page | - | 46 |
-| 21 | tapetotapewiki | autocomplete | how to make tape without tape | - | - | body | add-section | achievements-guide | 45 |
-| 22 | tapetotapewiki | autocomplete | how to tape kinesiology tape | - | - | none | new-page | - | 45 |
-| 23 | tapetotapewiki | autocomplete | how to do tape binding | - | - | none | new-page | - | 45 |
-| 24 | tapetotapewiki | autocomplete | tape to tape how to score goals | - | - | body | add-section | beginner-guide | 45 |
-| 25 | tapetotapewiki | autocomplete | tape to tape can't score | - | - | body | add-section | beginner-guide | 45 |
-| 26 | tapetotapewiki | autocomplete | how to put tape in tape cutter | - | - | none | new-page | - | 45 |
-| 27 | tapetotapewiki | autocomplete | how to do tape transfer | - | - | heading | add-section | talents-tier-list | 45 |
-| 28 | tapetotapewiki | autocomplete | what is the best tape for tape in extensions | - | - | none | new-page | - | 45 |
-| 29 | tearsofmetalwiki | autocomplete | tears of metal characters tier list | - | - | body | add-section | heroes-tier-list | 45 |
-| 30 | tearsofmetalwiki | autocomplete | tears of metal character list | - | - | body | add-section | achievements-guide | 45 |
+| 1 | godzillameleewiki | gsc-gap | what are the two largest cities in godzilla destroy all monsters melee remastered | 209 | 4.89 | body | add-section | stages-guide | 269 |
+| 2 | godzillameleewiki | gsc-gap | godzilla destroy all monsters melee remastered tier list | 173 | 5.83 | body | add-section | tier-list-guide | 219 |
+| 3 | godzillameleewiki | gsc-gap | godzilla destroy all monsters melee remastered two largest cities | 132 | 6.78 | body | add-section | stages-guide | 164 |
+| 4 | godzillameleewiki | gsc-gap | godzilla destroy all monsters tier list | 109 | 5.82 | body | add-section | tier-list-guide | 138 |
+| 5 | godzillameleewiki | gsc-gap | how to use rage in godzilla destroy all monsters | 108 | 7.44 | body | add-section | beginner-guide | 132 |
+| 6 | godzillameleewiki | gsc-gap | godzilla destroy all monsters melee remastered largest cities | 90 | 4.07 | body | add-section | stages-guide | 117 |
+| 7 | godzillameleewiki | gsc-gap | two largest cities in godzilla destroy all monsters melee remastered | 85 | 4.93 | body | add-section | stages-guide | 109 |
+| 8 | waterparksimulatorwiki | gsc-gap | royal hammer waterpark simulator | 96 | 5.16 | heading | add-section | repair-breakdown-golden-hammer-guide | 88 |
+| 9 | godzillameleewiki | gsc-gap | what are the 2 largest cities in godzilla destroy all monsters | 55 | 6.73 | body | add-section | stages-guide | 68 |
+| 10 | godzillameleewiki | gsc-gap | what are the two largest cities in godzilla destroy all monsters | 51 | 6.08 | body | add-section | stages-guide | 64 |
+| 11 | sephiriawiki | gsc-gap | sephiria planet build | 71 | 7.59 | heading | add-section | combo-system-guide | 62 |
+| 12 | godzillameleewiki | gsc-gap | godzilla destroy all monsters melee tier list | 46 | 6.72 | body | add-section | tier-list-guide | 57 |
+| 13 | waterparksimulatorwiki | gsc-gap | waterpark simulator royal hammer | 61 | 4.13 | heading | add-section | repair-breakdown-golden-hammer-guide | 57 |
+| 14 | godzillameleewiki | gsc-gap | best character in godzilla destroy all monsters | 42 | 5.81 | body | add-section | all-characters-guide | 53 |
+| 15 | godzillameleewiki | gsc-gap | what does rage do in godzilla destroy all monsters | 42 | 7.5 | body | add-section | beginner-guide | 51 |
+| 16 | monomoonwiki | autocomplete | how many golden feathers monomoon | - | - | body | add-section | faq | 50 |
+| 17 | godzillameleewiki | gsc-gap | win melee matches in the two largest cities | 40 | 7.53 | body | add-section | stages-guide | 49 |
+| 18 | groundbranchwiki | gsc-gap | ground branch console commands | 55 | 7.27 | heading | add-section | groundbranch-settings-controls | 48 |
+| 19 | laceysflashgameswiki | autocomplete | lacey chabert net worth | - | - | none | new-page | - | 45 |
+| 20 | laceysflashgameswiki | autocomplete | how to play tv game | - | - | none | new-page | - | 45 |
+| 21 | restorywiki | autocomplete | how long to complete gta 6 | - | - | none | new-page | - | 45 |
+| 22 | restorywiki | autocomplete | how long to complete gta 5 story mode | - | - | none | new-page | - | 45 |
+| 23 | restorywiki | autocomplete | how long to complete ocarina of time | - | - | none | new-page | - | 45 |
+| 24 | restorywiki | autocomplete | how long to complete gta 5 | - | - | none | new-page | - | 45 |
+| 25 | restorywiki | autocomplete | how long to complete cyberpunk 2077 | - | - | none | new-page | - | 45 |
+| 26 | restorywiki | autocomplete | how long to complete rdr2 | - | - | none | new-page | - | 45 |
+| 27 | restorywiki | autocomplete | how long to complete an ironman | - | - | none | new-page | - | 45 |
+| 28 | restorywiki | autocomplete | how long to complete 1000 piece puzzle | - | - | none | new-page | - | 45 |
+| 29 | restorywiki | autocomplete | how long to complete mw4 campaign | - | - | none | new-page | - | 45 |
+| 30 | restorywiki | autocomplete | how to reshare stories | - | - | none | new-page | - | 45 |
 
 ## 分站摘要
 
 | 站点 | 游戏名 | PV(30d) | 状态 | GSC | 曝光 | 页面数 | 缺口 | 下拉数 | 任务数 | 下拉错误 |
 |---|---|---:|---|---|---:|---:|---:|---:|---:|---|
-| fallentearwiki | Fallen Tear: The Ascension | 361 | 加码 | ok | 2281 | 19 | 1 | 32 | 8 | - |
-| tapetotapewiki | Tape to Tape | 360 | 加码 | ok | 7250 | 8 | 8 | 41 | 16 | - |
-| expeditionssamuraiwiki | Expeditions: Samurai | 339 | 加码 | ok | 3155 | 35 | 0 | 37 | 1 | - |
-| tearsofmetalwiki | Tears of Metal | 317 | 加码 | ok | 5740 | 42 | 0 | 52 | 6 | - |
-| bigwalkwiki | Big Walk | 147 | 维持 | ok | 11298 | 18 | 12 | 56 | 22 | - |
-| neonabyss2wiki | Neon Abyss 2 | 120 | 加码 | ok | 1952 | 12 | 2 | 32 | 4 | - |
-| shiftatmidnightwiki | Shift At Midnight | 1201 | 加码 | ok | 39564 | 80 | 40 | 60 | 41 | - |
-| voidbreakerwiki | VOID/BREAKER | 491 | 加码 | ok | 11328 | 7 | 17 | 26 | 19 | - |
-| cpm2wiki | CPM 2 | 485 | 加码 | ok | 9813 | 9 | 4 | 51 | 17 | - |
-| dragonswordwiki | DragonSword: Awakening | 426 | 加码 | ok | 8744 | 24 | 0 | 52 | 2 | - |
-| ironnestwiki | IRON NEST: Heavy Turret Simulator | 396 | 加码 | ok | 13605 | 23 | 5 | 55 | 11 | - |
-| casualtiesunknownwiki | Casualties: Unknown | 281 | 维持 | ok | 27650 | 9 | 9 | 51 | 9 | - |
+| laceysflashgameswiki | Lacey | 240 | 加码 | ok | 6746 | 7 | 3 | 27 | 5 | - |
+| restorywiki | ReStory: Chill Electronics Repairs | 214 | 维持 | ok | 7114 | 19 | 3 | 55 | 24 | - |
+| groundbranchwiki | GROUND BRANCH | 185 | 加码 | ok | 5617 | 9 | 2 | 53 | 8 | - |
+| blinddescentwiki | Blind Descent | 172 | 加码 | ok | 1673 | 9 | 0 | 33 | 5 | - |
+| zombieassaultresurgencewiki | Zombie Assault: Resurgence | 168 | 维持 | ok | 1230 | 7 | 0 | 31 | 5 | - |
+| phantomtowerwiki | Phantom Tower | 113 | 加码 | ok | 994 | 22 | 0 | 38 | 7 | - |
+| godzillameleewiki | Godzilla: Destroy All Monsters Melee Remastered | 1089 | 加码 | ok | 21138 | 12 | 45 | 39 | 51 | - |
+| spiritvalewiki | SpiritVale | 883 | 加码 | ok | 9187 | 51 | 3 | 35 | 7 | - |
+| themoundwiki | The Mound: Omen of Cthulhu | 879 | 加码 | ok | 25457 | 45 | 3 | 46 | 5 | - |
+| sephiriawiki | Sephiria | 859 | 加码 | ok | 18921 | 48 | 7 | 49 | 18 | - |
+| waterparksimulatorwiki | Waterpark Simulator | 751 | 加码 | ok | 24545 | 31 | 10 | 34 | 12 | - |
+| monomoonwiki | MONOMOON | 220 | 维持 | ok | 6993 | 8 | 2 | 57 | 4 | - |
 
 ## 规则
 

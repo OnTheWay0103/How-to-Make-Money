@@ -3,7 +3,7 @@ title: "GROUND BRANCH Mods Guide: Quick Create and Mod Kit"
 description: "How GROUND BRANCH modding works in 1.0: Quick Create non-asset mods, the Epic-only Mod Kit, supported file types, uploads, and troubleshooting limits."
 category: "Mods"
 version: "1.0"
-updated: "2026-11-12"
+updated: "2026-12-16"
 date: "2026-11-12"
 keywords:
   - "ground branch mods"
@@ -12,11 +12,16 @@ keywords:
   - "ground branch modding"
   - "ground branch mods not working"
   - "ground branch steam workshop"
+  - "ground branch map editor"
+  - "ground branch mission editor"
+  - "ground branch custom maps"
+  - "ground branch editmission"
 related:
   - groundbranch-weapons
   - groundbranch-game-modes
   - groundbranch-multiplayer-coop
   - groundbranch-beginner-guide
+  - groundbranch-maps
 sources:
   - tier: "Official"
     title: "GROUND BRANCH on Steam"
@@ -48,6 +53,16 @@ sources:
     url: "https://store.steampowered.com/news/app/16900"
     date: "2026-11-12 (accessed)"
     text: "Official Steam news hub for appid 16900 (https://store.steampowered.com/news/app/16900, accessed 2026-11-12): carries the V1.0 Build Update #064 of 2026-07-16 and the Hotfix 1 to Hotfix 3 posts (#065 2026-07-23, #066 2026-07-30, #068 2026-08-25), plus Intel Report #034 of 2026-10-29 stating that V1.1.0 with Chapter 1 is scheduled for November 12 and remains on Unreal Engine 4."
+  - tier: "Official"
+    title: "GROUND BRANCH Wiki — Mission Editor"
+    url: "https://wiki.groundbranch.com/en/modding/mission-editor"
+    date: "accessed 2026-12-16"
+    text: "Official wiki page (© BlackFoot Studios, 2021-2024), fetched in full on 2026-12-16. Opening: select Lone Wolf from the main menu, open any mission (Terrorist Hunt or Intel Retrieval) for the target map, spawn in the Ready Room, press the console key (` by default) and type editmission. Navigation: hold right mouse button plus WASD/arrow keys for lateral movement and Q/E for vertical movement; middle mouse changes speed. Lists the mission objects (Insertion Point, Player Start, AI Spawn Point, AI Guard Point, AI Patrol Route, Spawn Protection Volume, Game Trigger, Extraction Point, Laptop Usable, Bomb, Mesh, Blocking, NavBlock, AI Hotspot, Hostage Spawn), toolbar functions, mission mesh warnings ('not intended to be used as a map editor replacement', AI will not function outside the normal map area because no nav mesh is present), known issues, key binds (F2 rename, Ctrl-C/Ctrl-X/Ctrl-V, Delete, Home snap to floor, W/E/R move/rotate/scale, F focus selected) and v1033 migration (AISpawnPoint class changed from Bad Guy to Ky Bad Guy)."
+  - tier: "Official"
+    title: "GROUND BRANCH — FAQ: Will there be a map editor?"
+    url: "https://www.groundbranch.com/about/faq/"
+    date: "accessed 2026-12-16"
+    text: "Official FAQ page, fetched in full on 2026-12-16. 'Will the game support mods? Yes. GROUND BRANCH is being developed with full mod support in mind and currently supports weapon mods, game modes and patches officially.' 'Will there be a map editor? Maps can be built using the freely distributed Unreal Engine 4 (v4.27) in preparation for the availability of our Software Development Kit (SDK).'"
 ---
 
 # GROUND BRANCH Mods: Quick Create, the Mod Kit, and What Actually Works
@@ -145,6 +160,66 @@ Beyond those four checks, the official wiki is the only documented troubleshooti
 Because the SDK ships base systems without maps or art, and because only weapon mods are supported today, the realistic asset-mod project is a weapon. Everything else — new maps, new game modes as assets, new character art — sits outside what the current toolchain documents.
 
 Non-asset mods cover more ground than players expect, though. Missions, game modes, mutators, localization, patches, custom kits and AI loadouts are all reachable through Quick Create, and all of them are Workshop-distributable. A group that wants to run a modified co-op session is usually better served by a mission file plus a mutator than by an engine project.
+
+## Ground Branch Map Editor vs Mission Editor
+
+Searches for "GROUND BRANCH map editor" usually mix two different tools. GROUND BRANCH has an in-game **Mission Editor** for building missions on existing maps, but it does **not** ship an in-game map editor for authoring new terrain. The official FAQ answers "Will there be a map editor?" by pointing at Unreal Engine 4 (v4.27): maps can be built there in preparation for the SDK, and the Mod Kit's documented support today is weapon mods only.
+
+That distinction is the one to carry into any tutorial:
+
+- **Mission Editor** — edit or create missions (spawns, objectives, triggers, extraction points) on a map that already exists. Opened with a console command. This is what `editmission` does.
+- **Custom map** — new terrain, geometry and nav mesh. The Mod Kit ships base systems without the game's maps or assets, and the official FAQ points at Unreal Engine 4 (v4.27) as the tool for building maps ahead of the SDK. There is no in-game button that turns the Mission Editor into a new map.
+
+### How to open the Mission Editor
+
+The official Mission Editor wiki gives this sequence:
+
+1. From the main menu select **Lone Wolf**, then open any mission (**Terrorist Hunt** or **Intel Retrieval**) for the map you want to edit.
+2. When you spawn in the **Ready Room**, press the console key (`` ` `` by default; it may be keypad `*` or another key on some keyboard layouts) and type **`editmission`**.
+3. The mission editor UI appears: menus and placeable mission objects on the left, the current mission-object list on the upper right, a data entry panel below it, and the toolbar at top centre-right.
+
+To get around the map while in edit mode, hold the **right mouse button** and press movement keys — **WASD** or arrow keys to move laterally, **Q/E** to move vertically — and move the mouse to look. The **middle mouse button** changes movement speed (or use the toolbar speed control). The wiki notes that the Ready Room is usually below the playable area and off to one side; point at the ceiling, hold right mouse and press W to fly up toward the map.
+
+### What the Mission Editor can place
+
+| Mission object | What it does |
+|---|---|
+| **Insertion Point** | Marks an insertion point in the level; shown on the map board |
+| **Player Start** | Actual player spawn locations, attached to insertion points |
+| **AI Spawn Point** | Where AI may spawn, depending on resistance level |
+| **AI Guard Point** | Where AI set to Guard will move to |
+| **AI Patrol Route** | Routes for AI set to Patrol |
+| **Spawn Protection Volume** | Area where one side cannot damage the other (used in Uplink for defenders near the laptop) |
+| **Game Trigger** | Volume that fires a game event when players enter (for example, extraction in Intel Retrieval) |
+| **Extraction Point** | Location of the extraction flare |
+| **Laptop Usable / Bomb** | Objective objects for Uplink, Intel Retrieval and Defuse |
+| **Mesh** | Predefined static meshes, usually to block sightlines to spawns or seal off parts of the map |
+| **Blocking / NavBlock** | Invisible volumes that block players (Blocking) or AI navigation (NavBlock); can be toggled with the Active property |
+| **AI Hotspot / Hostage Spawn** | Terrorist Hunt AI hotspot priority volume; hostage spawn for Hostage Rescue |
+
+### Mission meshes are not a map editor replacement
+
+The official wiki is blunt about this: mission meshes are for blocking sightlines to spawns or for sealing off parts of an existing map to make a variant mission (examples given: extra rocks around a spawn on the 747 map, and gates/walls/train carriages around the Depot compound). They are **not intended to be used as a map editor replacement**: they are not optimised, may lack suitable distance culling, and — the bigger problem — **AI will not function properly outside the normal map area** because no nav mesh exists there. Creating a new play area or new floors with mission meshes will not work.
+
+### Key binds and the v1033 migration
+
+| Key | Action |
+|---|---|
+| F2 | Rename selected object |
+| Ctrl-C / Ctrl-X / Ctrl-V | Copy / Cut / Paste |
+| Delete | Delete selected object |
+| Home | Snap to floor |
+| W / E / R | Move tool / Rotate tool / Scale tool |
+| F | Focus camera on selected actor |
+| `` ` `` (console) → `editmission` | Open the mission editor from the Ready Room |
+
+If you are bringing a mission forward from the v1033 era, the wiki lists one main actor change: the **AISpawnPoint** character class changed from **Bad Guy** to **Ky Bad Guy**; update those actors and the mission should work again. Game modes may also need updating, and bomb behaviour changed as well.
+
+Known issues the wiki records: on The Farm, placed laptops and bombs will not disappear even when disabled by game-mode scripts; AI only navigates where the nav mesh exists and you cannot see the nav mesh extent; user-placed static meshes cannot be turned on and off by game-mode scripts; the bot system is experimental and its participants cannot be nominated yet, so the wiki recommends avoiding bots in custom game modes for now.
+
+### So can I make a custom map?
+
+Not through the in-game editor. The official answer is that maps can be built with Unreal Engine 4 (v4.27) ahead of the SDK, while the Mod Kit itself ships base systems without maps or art assets. Missions, game modes, mutators, localization, patches, custom kits and AI loadouts remain the Quick Create non-asset route covered above. If what you want is a new mission on Border or Outpost, the Mission Editor is the tool; if you want new geography, it is an external Unreal project, not a menu inside GROUND BRANCH.
 
 ## Where modding meets the rest of the game
 

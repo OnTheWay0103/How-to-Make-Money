@@ -2,7 +2,7 @@
 
 - 数据窗口：2026-11-17 → 2026-12-14（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
-- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 4 条、已有独立页 91 条、已有专门小节 12 条、只在正文提过 55 条。
+- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 4 条、已有独立页 97 条、已有专门小节 10 条、只在正文提过 53 条。
 
 > GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。
 
@@ -10,18 +10,16 @@
 
 | query | 曝光 | 点击 | CTR | 平均排名 | 建议页型 | 现有最接近的页 | 判定 |
 |---|---|---|---|---|---|---|---|
-| shift at midnight tv tropes | 42 | 0 | 0.00% | 7.2 | 核心机制 | accessibility-options-guide | 观察 |
 | bubblzexe (shift at night - day 5 or shift at night - day 1 or shift at night - day 2) | 19 | 0 | 0.00% | 9.1 | 核心机制 | faq | 观察 |
 | tvtropes shift at midnight | 19 | 0 | 0.00% | 7.3 | 核心机制 | accessibility-options-guide | 观察 |
 | bubblzexe (shift at night - day 4 or shift at night - day 3 or spit roasting spider twink) | 18 | 0 | 0.00% | 8.6 | 核心机制 | faq | 观察 |
-| tv tropes shift at midnight | 18 | 0 | 0.00% | 7.6 | 核心机制 | accessibility-options-guide | 观察 |
 | shift at midnight gnome guy | 16 | 0 | 0.00% | 4.8 | 核心机制 | enemy-bestiary | 观察 |
 | shift at midnight net monk | 15 | 0 | 0.00% | 7.3 | 核心机制 | beginner-guide | 观察 |
 | shift at midnight trainer | 13 | 0 | 0.00% | 28.2 | 核心机制 | accessibility-options-guide | 观察 |
 | is shift at midnight controller compatible | 10 | 0 | 0.00% | 4.8 | FAQ | controller-support-steam-deck-guide | 观察 |
 | shift at midnight what happens if you dont pay the bill | 10 | 0 | 0.00% | 4.3 | 核心机制 | shop-rating-cleaning-guide | 观察 |
 
-共 10 条候选，其中「该写」0 条。
+共 8 条候选，其中「该写」0 条。
 
 ## 只缺小节（已有页在排名，别新开页）
 
@@ -30,7 +28,6 @@
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
 | shift at midnight deer man | 37 | 6.9 | antler-men-forest-folk-guide |
-| shift at midnight richard mccree | 33 | 8.0 | all-doppelgangers-list |
 | toby finch shift at midnight | 30 | 9.6 | new-customers-guide |
 | trey banks shift at midnight | 29 | 6.4 | new-customers-guide |
 | troy howes shift at midnight | 28 | 6.7 | new-customers-guide |
@@ -47,7 +44,6 @@
 | andal khan shift at midnight | 18 | 6.8 | advanced-tactics |
 | time displacement headaches shift at midnight | 18 | 13.6 | new-customers-guide |
 | shift at midnight you owe us life | 17 | 2.4 | bug-fixes-stuck-items-softlocks |
-| richard mccree shift at midnight | 17 | 9.1 | all-doppelgangers-list |
 | shift at midnight trey banks | 17 | 6.8 | new-customers-guide |
 | mateo benitez shift at midnight | 16 | 8.3 | new-customers-guide |
 | shift at midnight oswald snoot | 16 | 5.6 | new-customers-guide |

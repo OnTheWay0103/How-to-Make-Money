@@ -1,13 +1,14 @@
 ---
 title: "Sephiria Stats Explained — What Defense Penetration, Luck and 'Inventory Slot Level' Actually Do"
-description: "Sephiria shows Defense Penetration, True Damage, Luck and 'Inventory Slot Level' without defining any of them. Here is what each stat does, what players have actually tested, and which numbers are still unconfirmed."
+description: "Sephiria stats explained: Defense Penetration, True Damage, Chaos Damage, Luck and 'Inventory Slot Level' — what each stat does and what is still unconfirmed."
 category: "Guides"
-version: "1.0"
-updated: "2026-10-25"
+version: "1.1.5"
+updated: "2026-12-16"
 keywords:
   - "sephiria stats explained"
   - "sephiria defense penetration"
   - "sephiria true damage"
+  - "sephiria chaos damage"
   - "sephiria luck stat"
   - "sephiria inventory slot level"
   - "sephiria crit chance"
@@ -26,10 +27,25 @@ sources:
     date: "2026-09-11"
     text: "The current build reference (latest announcement before 2026-10-25). Under UI it lists 'Adjusted some text to read more naturally', and under item changes 'Heidi • Updated the effect text to match the actual effect' — the developer has been correcting descriptions whose wording did not match behaviour."
   - tier: "Official"
+    title: "Sephiria 1.1.5 Update"
+    url: "https://store.steampowered.com/news/app/2436940/view/1851095567577006"
+    date: "2026-12-04"
+    text: "Current build as of 2026-12-16 (read verbatim from the Steam News API). Boss fixes for Kovess, weapon range increases, a Light Arrow fix, and Fountain reward-detail and Fire Arrow fixes; no change to Chaos damage or the stat definitions in this patch."
+  - tier: "Official"
+    title: "Sephiria 1.1.3 Update"
+    url: "https://store.steampowered.com/news/app/2436940/view/1849192144187088"
+    date: "2026-11-13"
+    text: "Announces that 'The 1.1.2 public beta has been released as the official version. The existing workshop-beta branch has been disabled. To play version 1.1.3, please select Default Public Version.' Also adds the Keen-Eyed Rapier upgrade for Sword and Shield: its Exposed state makes weak-point explosions deal 'Chaos damage equal to 270% of your highest Elemental Damage value', affected by Dash Attack Damage."
+  - tier: "Official"
+    title: "Sephiria 'Combo System' Public Beta Announcement"
+    url: "https://store.steampowered.com/news/app/2436940/view/1811772772443871"
+    date: "2025-10-01"
+    text: "Defines the current Chaos damage rule under Combat Rule Changes: '(Previous) Chaos Damage: A separate attribute not corresponding to Fire, Ice, Lightning, Physical (Changed) Chaos Damage: An attribute that corresponds to all damage types including Fire, Ice, Lightning, Physical'. It adds that Chaos damage 'returns true for all four attack type conditions: Fire/Ice/Lightning/Physical' and that the old Unclassified concept was replaced by a new attribute called Void Damage."
+  - tier: "Official"
     title: "Sephiria 1.0.31 Update"
     url: "https://store.steampowered.com/news/app/2436940/view/1843481262692576"
     date: "2026-09-10"
-    text: "Adds a Comprehensive Training Grounds tutorial: 'You can enter the Comprehensive Training Grounds from the entrance to the Training Grounds. Open your inventory in the Comprehensive Training Grounds…'. Also lists the Midday Whetstone with the stat line 'True Damage +1/1/2/2/2', confirming True Damage is a real item stat rather than community shorthand."
+    text: "Adds a Comprehensive Training Grounds tutorial: 'You can enter the Comprehensive Training Grounds from the entrance to the Training Grounds. Open your inventory in the Comprehensive Training Grounds…'. Also lists the Midday Whetstone with the stat line 'True Damage +1/1/2/2/2', confirming True Damage is a real item stat rather than community shorthand. The same patch replaces the Sword and Shield Magic Wand upgrade with Prismatic Magic Wand: 'Changes Weapon Attack to use Magic Missile, with its element determined by Highest Elemental Damage. If 2 or more elements are tied for the highest value, it deals Chaos Damage instead.' It also lists Duelist's Epaulette's sword spirit scaling of Highest Elemental Damage (250% base, 350% evolved)."
   - tier: "Official"
     title: "Sephiria 0.11.5 Update: Training Grounds"
     url: "https://store.steampowered.com/news/app/2436940/view/1828894815560280"
@@ -74,11 +90,11 @@ sources:
 
 # Sephiria Stats Explained — What Defense Penetration, Luck and "Inventory Slot Level" Actually Do
 
-**Sephiria 1.0 / Updated: October 25, 2026**
+**Sephiria 1.1.5 / Updated: December 16, 2026**
 
-Sephiria's stat panel is generous with names and quiet about definitions. Defense Penetration, True Damage, Luck and "Inventory Slot Level" all appear on items and in the character sheet, but the game does not tell you what any of them changes. The result is a steady stream of the same questions: what is defense penetration, does luck do anything, what did that +3 actually upgrade.
+Sephiria's stat panel is generous with names and quiet about definitions. Defense Penetration, True Damage, Chaos Damage, Luck and "Inventory Slot Level" all appear on items and in the character sheet, but the game does not always spell out what they change. The result is a steady stream of the same questions: what is defense penetration, what does Chaos damage mean now, does luck do anything, what did that +3 actually upgrade.
 
-The newest build as of this guide is **1.0.33 (September 11, 2026)**; there is no October patch. TEAM HORAY is still correcting wording — 1.0.33 includes *"Updated the effect text to match the actual effect"* — so treat any description you read as a claim to verify, not a specification.
+The current build is **1.1.5 (December 4, 2026)**. The 1.1.0 update launched as a public beta on October 29; **1.1.3 (November 13)** made the 1.1.2 public beta the official version and disabled the `workshop-beta` branch. TEAM HORAY still corrects wording — 1.0.33 included *"Updated the effect text to match the actual effect"* — so treat any description you read as a claim to verify, not a specification.
 
 This page collects what is actually established about each stat, and separates tested answers from guesses. Where a claim rests on one player's testing, it is marked **[Unconfirmed]**.
 
@@ -118,6 +134,45 @@ True Damage is a real item stat, not community slang. Patch 1.0.31 lists the Mid
 Per the same testing thread, True Damage is added per instance of damage and is **not reduced by enemy defense** — the tester describes it as *"a flat(?) value added to each instance of damage you make"* **[Unconfirmed]**. That "per instance" wording is the part that matters: a fast weapon or a multi-tick effect applies the number far more often than a single heavy hit.
 
 True Damage also interacts with damage-over-time. Players confirm that **burn ticks can crit and can proc True Damage**, so a burn build is not locked out of either stat ([burn crit thread](https://www.reddit.com/r/sephiria/comments/1we3sti/can_burn_tick_crit/)).
+
+---
+
+## Chaos Damage — not a separate element since the 2025 combat rework
+
+Chaos damage sounds like a hidden fifth element, but TEAM HORAY changed what it means in the **'Combo System' Public Beta Announcement (October 1, 2025)**. The old definition was "a separate attribute not corresponding to Fire, Ice, Lightning, Physical." The current definition is an attribute that **corresponds to all damage types**, including Fire, Ice, Lightning and Physical — it "returns true for all four attack type conditions." The old "Unclassified" category was replaced by a new attribute called **Void Damage**, which is a separate thing from Chaos.
+
+That has three practical consequences:
+
+1. **Chaos counts as every attack type for condition checks.** If an effect checks whether a hit is Fire, Ice, Lightning or Physical, a Chaos hit returns true for all of them. It is not a neutral "untyped" damage bucket.
+2. **Chaos is not Void.** Several items that used to be Chaos were switched to Void (for example Lazarion's Amethyst Summon was changed from Chaos to Void in 0.9.3). Do not treat them as interchangeable.
+3. **Chaos is delivered by specific items and skills, often scaled from Highest Elemental Damage.** The stat itself is a damage attribute/tag, not a character-sheet number you stack directly; the item text tells you how the damage is calculated.
+
+### Items and skills that deal Chaos damage
+
+| Source | Chaos rule | Patch / status |
+|---|---|---|
+| **Prismatic Magic Wand** (Sword & Shield upgrade) | Weapon Attack uses Magic Missile; its element is set by **Highest Elemental Damage**. If two or more elements are tied for highest, it deals Chaos damage instead | 1.0.31; replaces the removed Magic Wand node |
+| **Duelist's Epaulette** (and Trainee version) | Sword spirit on Parry deals 250% of Highest Elemental Damage as Chaos damage; evolved adds Fury hits and the final combo strike at 350% | 1.0.31 notes |
+| **The Inquisitor** | Physical damage dealt with the weapon is treated as Chaos damage; Wound Explosion deals Chaos damage (stacks removed × 100) | 0.9.6 update |
+| **Crimson Thorn** | Aggravated Wound ticks deal Chaos damage instead of Void damage | 0.9.6 update |
+| **Keen-Eyed Rapier** | Exposed weak-point explosions deal Chaos damage equal to 270% of your highest Elemental Damage value; affected by Dash Attack Damage | 1.1.3 update |
+| **Shimmering Eyes** | A bug where the Chaos damage type was not applied properly in certain situations was fixed | 0.9.5 update |
+
+Two gotchas from the patch history: **Highest Elemental Damage** is the scaling stat these items name, so builds using them need element stats even though the hit reads "Chaos" (see the [Patch 1.0.31 build changes guide](/guides/patch-1-0-31-build-changes-guide)); and the old **Magic Wand** node no longer exists — 1.0.31 removed it and added Prismatic Magic Wand in its place.
+
+### Frequently asked Chaos damage questions
+
+**Does Chaos damage scale with Highest Elemental Damage?**
+Only when the item says so. Prismatic Magic Wand, Duelist's Epaulette and Keen-Eyed Rapier explicitly scale off Highest Elemental Damage; The Inquisitor's weapon text instead treats physical weapon damage as Chaos. Read the item text for the formula.
+
+**Is Chaos damage the same as Void damage?**
+No. The 2025 announcement replaced "Unclassified" with Void Damage, and later patches moved items between Chaos and Void by name (Lazarion's summon changed from Chaos to Void in 0.9.3).
+
+**Can a Chaos hit count as Fire/Ice/Lightning/Physical?**
+Yes — since the 2025 rework Chaos returns true for all four attack-type conditions. Use that when a combo or buff asks for a specific attack type.
+
+**Where is Chaos damage explained in game?**
+It is not in the stat panel. The definitions live in the official patch notes; the in-game item text is the practical reference for how each Chaos effect scales.
 
 ---
 

@@ -745,5 +745,262 @@
         "reason": "已完成 multiplayer 系 5 行（含 4 个错拼变体）；「casualties unknown chest drain」「chest drain casualties unknown」「casualties unknown cpr」「casualties unknown ringer's solution」已由 medical-and-injury-guide 与 beginner-guide 的医疗/物品表覆盖。"
       }
     ]
+  },
+  "round5": {
+    "queue": "logs/maintenance/2026-12-16/queue.json",
+    "queueGeneratedAt": "2026-12-15T22:12:28.125Z",
+    "total": 151,
+    "processedRows": 5,
+    "processedQueries": [
+      "waterpark simulator magic wand",
+      "ground branch map editor",
+      "the mound interactive map",
+      "spiritvale dragon knight build",
+      "sephiria chaos damage"
+    ],
+    "skipped": [
+      {
+        "site": "godzillameleewiki",
+        "queries": [
+          "what are the two largest cities in godzilla destroy all monsters melee remastered",
+          "godzilla destroy all monsters melee remastered tier list",
+          "godzilla destroy all monsters melee remastered two largest cities",
+          "godzilla destroy all monsters tier list",
+          "how to use rage in godzilla destroy all monsters",
+          "godzilla destroy all monsters melee remastered largest cities",
+          "two largest cities in godzilla destroy all monsters melee remastered",
+          "what are the 2 largest cities in godzilla destroy all monsters",
+          "what are the two largest cities in godzilla destroy all monsters",
+          "godzilla destroy all monsters melee tier list",
+          "best character in godzilla destroy all monsters",
+          "what does rage do in godzilla destroy all monsters",
+          "win melee matches in the two largest cities",
+          "godzilla destroy all monsters melee remastered characters",
+          "how to use rage in godzilla destroy all monsters remastered",
+          "godzilla destroy all monsters remastered tier list",
+          "largest cities in godzilla destroy all monsters",
+          "godzilla destroy all monsters melee remastered tier list maker",
+          "tier list godzilla monsters",
+          "godzilla destroy all monsters melee remastered roster list",
+          "godzilla destroy all monsters melee remastered roster tier list",
+          "godzilla destroy all monsters character tier list",
+          "godzilla destroy all monsters list",
+          "godzilla destroy all monsters melee remastered monster list",
+          "godzilla destroy all monsters melee remastered rage",
+          "godzilla destroy all monsters melee remastered 2 largest cities",
+          "godzilla destroy all monsters melee remastered kaiju list",
+          "godzilla destroy all monsters melee remastered sightings",
+          "beyond the boundary godzilla destroy all monsters",
+          "what are the 2 largest cities in godzilla destroy all monsters melee remastered",
+          "destroy all monsters melee remastered tier list",
+          "what are the largest cities in godzilla destroy all monsters",
+          "godzilla damm tier list",
+          "how to grab in godzilla destroy all monsters",
+          "how to use rage in godzilla destroy all monsters melee remastered",
+          "kiryu rage attack",
+          "godzilla damm remastered two largest cities",
+          "godzilla destroy all monsters melee remastered super knock down",
+          "godzilla destroy all monsters best character",
+          "godzilla destroy all monsters melee remastered beyond the boundary",
+          "godzilla destroy all monsters melee remastered how to use rage",
+          "win melee matches in the two largest cities to investigate",
+          "godzilla destroy all monsters melee two largest cities",
+          "godzilla destroy all monsters melee remastered rage attack not working",
+          "two largest cities in godzilla destroy all monsters",
+          "godzilla destroy all monsters beyond the boundary",
+          "how to do rage attack in godzilla destroy all monsters",
+          "godzilla dammr tier list",
+          "two largest cities godzilla destroy all monsters",
+          "godzilla damm remastered tier list",
+          "what are the two largest cities in godzilla destroy all monsters melee"
+        ],
+        "rows": 51,
+        "scoreMax": 269,
+        "reason": "本日 round2 已补 stages-guide（two largest cities）、tier-list-guide（tier list / DAMM）、beginner-guide（rage）；all-characters-guide / unlock-all-monsters-guide / sightings-guide / combat-mechanics-guide 已覆盖角色、Beyond the Boundary、sightings 与机制；super knock down 无独立来源；roster/monster/kaiju list 已由 all-characters-guide 覆盖。"
+      },
+      {
+        "site": "waterparksimulatorwiki",
+        "queries": [
+          "royal hammer waterpark simulator",
+          "waterpark simulator royal hammer",
+          "waterpark simulator star employees worth it",
+          "chaos water park coupon code",
+          "what does the royal hammer do in waterpark simulator",
+          "waterpark simulator inspo",
+          "who made waterpark simulator",
+          "who created waterpark simulator",
+          "waterpark simulator research points farm",
+          "waterpark simulator cool down people on fire",
+          "water park simulator royal hammer"
+        ],
+        "rows": 11,
+        "scoreMax": 88,
+        "reason": "royal hammer ×4 已由 repair-breakdown-golden-hammer-guide 覆盖；research points farm 由 research-tree-guide 覆盖；cool down people on fire 由 sauna-hot-tub-temperature-guide 覆盖；who made/created 开发者 CayPlay 已在站内多处提及；star employees worth it 无可靠机制来源；chaos water park coupon code 错配（其他游戏/低置信）；inspo 低置信设计词且现有 park-design/layout 指南覆盖；magic wand 本轮已补。"
+      },
+      {
+        "site": "sephiriawiki",
+        "queries": [
+          "sephiria planet build",
+          "sephiria builds tier list",
+          "sephiria builds planet",
+          "sephiria builds korean",
+          "sephiria build preset",
+          "sephiria build planner",
+          "sephiria planet build weapon",
+          "sephiria best planet build",
+          "sephiria best weapon for planet build",
+          "sephiria build planete",
+          "best companion build sephiria",
+          "best guardian build sephiria",
+          "sephira game",
+          "sephiria guardian build",
+          "sephiria hard mode rewards",
+          "sephiria highest dps build",
+          "planet build sephiria"
+        ],
+        "rows": 17,
+        "scoreMax": 62,
+        "reason": "planet build / builds tier list / build preset / best guardian build / hard mode rewards / highest dps build 已由 combo-system-guide、crossbow-build-guide、chapter-guide、hard-mode-guide、inventory-side-bag-guide 覆盖；builds korean / build planner / planete / sephira game / companion build 无可靠独立来源；chaos damage 本轮已补。"
+      },
+      {
+        "site": "monomoonwiki",
+        "queries": [
+          "how many golden feathers monomoon",
+          "golden feather of ajax location",
+          "monomoon console",
+          "monomoon how many golden feathers"
+        ],
+        "rows": 4,
+        "scoreMax": 50,
+        "reason": "golden feathers 数量已由 golden-feathers-locations（5 个）与 elevator-codes-guide 覆盖；golden feather of ajax location 无可靠来源；monomoon console 无官方/社区控制台记录，不编。"
+      },
+      {
+        "site": "groundbranchwiki",
+        "queries": [
+          "ground branch console commands",
+          "ground branch vs operator",
+          "ground branch maps list",
+          "ground branch map size",
+          "what are the best weapons in grounded",
+          "grounded list of weapons",
+          "will ground branch come to console"
+        ],
+        "rows": 7,
+        "scoreMax": 48,
+        "reason": "console commands 已由 round1 的 groundbranch-settings-controls 覆盖；maps list 已由 groundbranch-maps 覆盖；will ground branch come to console 已由 groundbranch-release-faq 覆盖（Windows only，无 console 公布）；ground branch vs operator 归属/意图不明确且无官方对比来源；map size 无官方尺寸数据；grounded 两词属 Grounded 其他游戏错配；map editor 本轮已补。"
+      },
+      {
+        "site": "laceysflashgameswiki",
+        "queries": [
+          "lacey chabert net worth",
+          "how to play tv game",
+          "maisie's magic potions",
+          "lacey's slacking guide",
+          "maisies magic potions"
+        ],
+        "rows": 5,
+        "scoreMax": 45,
+        "reason": "maisie's magic potions / maisies magic potions 与 lacey's slacking guide 已由 all-minigames-list 专门小节覆盖（含 Super Nova、Slacking 三连循环）；lacey chabert net worth 为现实人物错配；how to play tv game 低置信/错配。"
+      },
+      {
+        "site": "restorywiki",
+        "queries": [
+          "how long to complete gta 6",
+          "how long to complete gta 5 story mode",
+          "how long to complete ocarina of time",
+          "how long to complete gta 5",
+          "how long to complete cyberpunk 2077",
+          "how long to complete rdr2",
+          "how long to complete an ironman",
+          "how long to complete 1000 piece puzzle",
+          "how long to complete mw4 campaign",
+          "how to reshare stories",
+          "how long to beat days gone",
+          "how long to finish gta 6",
+          "how long to finish steak in oven",
+          "how long to finish one piece",
+          "how long to finish gta 5",
+          "how long to finish gta 5 story",
+          "how long to finish gta 6 story",
+          "how long to finish cyberpunk 2077",
+          "how long to finish ocarina of time",
+          "how long to finish rdr2",
+          "restore your island how long to beat",
+          "restory hltb",
+          "restory playtime",
+          "hltb restory"
+        ],
+        "rows": 24,
+        "scoreMax": 45,
+        "reason": "24 行几乎全部是其他游戏/生活噪音（GTA 6/5、Ocarina of Time、Cyberpunk 2077、RDR2、ironman、1000 piece puzzle、mw4、steak in oven、one piece、reshare stories、days gone）；restory hltb / restory playtime / hltb restory 已由 faq-content 与 game-length-guide 覆盖（开发者称主线 15+ 小时，Gamekult 约 10 小时）。"
+      },
+      {
+        "site": "spiritvalewiki",
+        "queries": [
+          "spiritvale builds scout",
+          "how to reset stats in skyrim",
+          "spirit vale leveling guide scout",
+          "spirit vale acolyte leveling guide",
+          "spirit valley guide",
+          "spiritvale fps boost"
+        ],
+        "rows": 6,
+        "scoreMax": 45,
+        "reason": "scout / acolyte leveling 已由 class-leveling-guide 覆盖；fps boost 已由 connection-server-guide 的 FPS 小节覆盖；how to reset stats in skyrim 为其他游戏错配；spirit valley guide 为低置信品牌词；dragon knight build 本轮已补。"
+      },
+      {
+        "site": "themoundwiki",
+        "queries": [
+          "is the elder guardian a boss in minecraft",
+          "the mound monster list",
+          "the mound omen of cthulhu creatures",
+          "the mound tips and tricks"
+        ],
+        "rows": 4,
+        "scoreMax": 45,
+        "reason": "is the elder guardian a boss in minecraft 为其他游戏错配；monster list / creatures / tips and tricks 已由 enemy-bestiary、blood-moon-guide、extraction-guide 覆盖；interactive map 本轮已补。"
+      },
+      {
+        "site": "blinddescentwiki",
+        "queries": [
+          "blind or partially blind pedestrians can be identified by",
+          "can you play descenders cross platform",
+          "can fungal infection cause blindness",
+          "can fungi be pathogenic",
+          "blind vs ante"
+        ],
+        "rows": 5,
+        "scoreMax": 40,
+        "reason": "5 行均为盲人/真菌/Descenders 等其他主题错配，无一款与 Blind Descent 游戏相关，全部跳过。"
+      },
+      {
+        "site": "zombieassaultresurgencewiki",
+        "queries": [
+          "sas 4 best heavy build",
+          "sas 4 heavy skill build",
+          "sas 4 heavy tank build",
+          "sas 4 meta heavy build",
+          "zombie army 4 best weapons"
+        ],
+        "rows": 5,
+        "scoreMax": 40,
+        "reason": "sas 4 / zombie army 4 属 SAS: Zombie Assault 4 或 Zombie Army 4 等其他游戏，非 Zombie Assault: Resurgence，全部错配跳过。"
+      },
+      {
+        "site": "phantomtowerwiki",
+        "queries": [
+          "phantom skin tier list",
+          "phantom troupe tier list",
+          "lee sin tier list",
+          "eternal sonata tier list",
+          "line tower wars best maze",
+          "naruto blazing phantom castle tier list",
+          "the sin phantom game tier list"
+        ],
+        "rows": 7,
+        "scoreMax": 40,
+        "reason": "phantom skin / phantom troupe / lee sin / eternal sonata / line tower wars / naruto blazing / the sin phantom game 均为其他游戏/IP 词，全部错配跳过。"
+      }
+    ]
   }
 }
