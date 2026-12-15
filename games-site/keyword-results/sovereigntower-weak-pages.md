@@ -9,14 +9,14 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides | 766 | 0 | 0.00% | 33.8 | 0.00% | — | sovereign tower trainer | — |
-| / | 617 | 4 | 0.65% | 15.4 | 1.16% | 0.56 | sovereign tower wiki | — |
-| /guides/romance-guide | 524 | 12 | 2.29% | 15.8 | 1.16% | 1.98 | sovereign tower romance options | — |
-| /tier-list | 396 | 14 | 3.54% | 9.2 | — | — | sovereign tower tier list | 样本不足 |
-| /guides/dragon-knight-guide | 269 | 2 | 0.74% | 13.3 | 1.16% | 0.64 | sovereign tower how to beat dragon knight | — |
-| /guides/recruit-brunhilda | 254 | 4 | 1.57% | 13.6 | 1.16% | 1.36 | how to recruit brunhilda | — |
-| /guides/tier-list | 188 | 9 | 4.79% | 9.7 | — | — | sovereign tower knights tier list | 样本不足 |
-| /guides/beginner-guide | 188 | 0 | 0.00% | 31.7 | 0.00% | — | sovereign tower trainer | — |
-| /guides/tower-upgrades | 141 | 0 | 0.00% | 21.9 | 0.00% | — | sovereign tower cheat | — |
-| /guides/core-mechanics | 102 | 0 | 0.00% | 25.2 | 0.00% | — | how many cycles in sovereign tower | — |
+| /guides | 781 | 1 | 0.13% | 33.1 | 0.00% | — | sovereign tower trainer | — |
+| / | 614 | 4 | 0.65% | 15.3 | 1.82% | 0.36 | sovereign tower wiki | 改 title/description |
+| /guides/romance-guide | 539 | 12 | 2.23% | 15.8 | 1.82% | 1.22 | sovereign tower romance options | — |
+| /tier-list | 387 | 14 | 3.62% | 9.3 | — | — | sovereign tower tier list | 样本不足 |
+| /guides/dragon-knight-guide | 282 | 4 | 1.42% | 13.0 | 1.82% | 0.78 | sovereign tower how to beat dragon knight | — |
+| /guides/recruit-brunhilda | 257 | 6 | 2.33% | 13.5 | 1.82% | 1.28 | how to recruit brunhilda | — |
+| /guides/tier-list | 199 | 9 | 4.52% | 9.6 | — | — | sovereign tower knights tier list | 样本不足 |
+| /guides/beginner-guide | 190 | 0 | 0.00% | 31.5 | 0.00% | — | sovereign tower trainer | — |
+| /guides/tower-upgrades | 140 | 0 | 0.00% | 21.7 | 0.00% | — | sovereign tower cheat | — |
+| /guides/core-mechanics | 103 | 0 | 0.00% | 25.0 | 0.00% | — | how many cycles in sovereign tower | — |
 

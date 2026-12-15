@@ -10,10 +10,10 @@
 
 | query | 曝光 | 点击 | CTR | 平均排名 | 建议页型 | 现有最接近的页 | 判定 |
 |---|---|---|---|---|---|---|---|
-| waterpark simulator magic wand | 23 | 0 | 0.00% | 7.4 | 核心机制 | achievements-guide | 观察 |
-| waterpark simulator inspo | 14 | 0 | 0.00% | 6.6 | 核心机制 | achievements-guide | 观察 |
+| waterpark simulator magic wand | 25 | 0 | 0.00% | 7.7 | 核心机制 | achievements-guide | 观察 |
+| waterpark simulator inspo | 15 | 0 | 0.00% | 6.7 | 核心机制 | achievements-guide | 观察 |
 | waterpark simulator channel energy through guests | 12 | 0 | 0.00% | 28.6 | 核心机制 | faq | 观察 |
-| waterpark simulator controller support | 11 | 0 | 0.00% | 7.3 | 核心机制 | faq | 观察 |
+| waterpark simulator controller support | 12 | 0 | 0.00% | 7.3 | 核心机制 | faq | 观察 |
 
 共 4 条候选，其中「该写」0 条。
 
@@ -23,11 +23,11 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| who made waterpark simulator | 21 | 9.8 | lifeguard-drowning-rescue-guide |
-| who created waterpark simulator | 19 | 9.1 | stuck-guests-fix-guide |
+| who made waterpark simulator | 22 | 9.7 | lifeguard-drowning-rescue-guide |
+| who created waterpark simulator | 21 | 9.1 | stuck-guests-fix-guide |
 | waterpark simulator cool down people on fire | 17 | 9.8 | sauna-hot-tub-temperature-guide |
-| how long is a day in waterpark simulator | 13 | 7.7 | achievements-guide |
-| waterpark simulator coop | 12 | 4.6 | chlorine-dirty-pool-water-guide |
+| how long is a day in waterpark simulator | 14 | 7.7 | achievements-guide |
+| waterpark simulator coop | 13 | 4.6 | chlorine-dirty-pool-water-guide |
 | waterpark simulator golden sledgehammer beach | 11 | 3.6 | repair-breakdown-golden-hammer-guide |
 | waterpark simulator how to hire more staff | 11 | 5.5 | beginner-guide |
 

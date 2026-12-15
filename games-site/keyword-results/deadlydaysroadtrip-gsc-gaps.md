@@ -10,7 +10,7 @@
 
 | query | 曝光 | 点击 | CTR | 平均排名 | 建议页型 | 现有最接近的页 | 判定 |
 |---|---|---|---|---|---|---|---|
-| deadly days roadtrip encyclopedia | 12 | 0 | 0.00% | 6.1 | 核心机制 | backpack-and-loot-guide | 观察 |
+| deadly days roadtrip encyclopedia | 13 | 0 | 0.00% | 5.9 | 核心机制 | backpack-and-loot-guide | 观察 |
 
 共 1 条候选，其中「该写」0 条。
 
