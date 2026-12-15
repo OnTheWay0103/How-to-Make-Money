@@ -721,4 +721,9 @@ export const SITES: SiteConfig[] = [
     propertyId: '570015970',
     gaId: 'G-FDX2K084GM',
   },
+  {
+    name: 'Beatblock Wiki',
+    propertyId: '570198727',
+    gaId: 'G-8VZSB35T8V',
+  },
 ];
