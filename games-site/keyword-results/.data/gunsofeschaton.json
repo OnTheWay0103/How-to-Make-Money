@@ -1,0 +1,921 @@
+{
+  "slug": "gunsofeschaton",
+  "game": "Guns of Eschaton",
+  "runs": [
+    {
+      "at": "2026-12-14T20:33:53.288Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 217,
+      "dedup": 144,
+      "valid": 86,
+      "independent": 81,
+      "variants": 5,
+      "noise": 58,
+      "noiseRate": 0.4028,
+      "anchorRate": 0.5972,
+      "newKeywords": 86
+    }
+  ],
+  "keywords": {
+    "guns of eschaton aetos": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "guns of eschaton character creation": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:character",
+        "google_suggest:探针:characters"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "guns of eschaton characters": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:character"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "guns of eschaton co op how many players": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:co op"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "guns of eschaton console demo": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:console"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "guns of eschaton console release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:console",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "guns of eschaton couch co op": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:co op"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "guns of eschaton date": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "guns of eschaton date de sortie": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "guns of eschaton demo boss": {
+      "category": "Boss/Characters",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:demo"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "guns of eschaton demo console": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:demo"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": "guns of eschaton console demo"
+    },
+    "guns of eschaton demo coop": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:demo"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "guns of eschaton demo impressions": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:demo"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "guns of eschaton demo length": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:demo"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "guns of eschaton demo multiplayer": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:demo",
+        "google_suggest:后缀:multiplayer"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "guns of eschaton demo ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:demo"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "guns of eschaton demo reddit": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:demo",
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "guns of eschaton demo release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "guns of eschaton demo review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:demo",
+        "google_suggest:二阶:review"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "guns of eschaton demo steam deck": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:demo",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "guns of eschaton demo walkthrough": {
+      "category": "Guide/Beginner",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:demo"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "guns of eschaton demo weapons": {
+      "category": "Weapons/Gear",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:demo",
+        "google_suggest:后缀:weapons"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "guns of eschaton demo xbox": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:demo"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "guns of eschaton game engine": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "guns of eschaton game length": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "guns of eschaton game release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "guns of eschaton gamepass": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "guns of eschaton gameplay": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "guns of eschaton gameplay trailer": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:gameplay",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "guns of eschaton gamescom": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "guns of eschaton guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "guns of eschaton hanged man": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "guns of eschaton hunter quest": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "guns of eschaton is it coop": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:will"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "guns of eschaton main character": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:character",
+        "google_suggest:探针:characters"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "guns of eschaton physical release": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "guns of eschaton ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "guns of eschaton ps5 demo": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": "guns of eschaton demo ps5"
+    },
+    "guns of eschaton ps5 disc": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "guns of eschaton ps5 gameplay": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "guns of eschaton ps5 physical": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "guns of eschaton ps5 physical release": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "guns of eschaton ps5 price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price",
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "guns of eschaton ps5 release": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release",
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "guns of eschaton ps5 release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "guns of eschaton ps5 review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review",
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "guns of eschaton quests": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:quest"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "guns of eschaton reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "guns of eschaton release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "guns of eschaton release date ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": "guns of eschaton ps5 release date"
+    },
+    "guns of eschaton release date reddit": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:reddit",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "guns of eschaton release date xbox": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "guns of eschaton release time": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "guns of eschaton reverend quest": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "guns of eschaton review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "guns of eschaton review ign": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "guns of eschaton review metacritic": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "guns of eschaton review reddit": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "guns of eschaton sheriff quest": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:sheriff",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "guns of eschaton sheriff revenge": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:sheriff",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "guns of eschaton side quests": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "guns of eschaton steam deck": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "guns of eschaton steam price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "guns of eschaton steamdb": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "guns of eschaton video game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "guns of eschaton walkthrough": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "guns of eschaton weapons": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "guns of eschaton weapons list": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:weapons"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "guns of eschaton wiki": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "guns of eschaton xbox demo": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:xbox"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": "guns of eschaton demo xbox"
+    },
+    "guns of eschaton xbox game pass": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:xbox",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "guns of eschaton xbox physical": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:xbox"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "guns of eschaton xbox physical copy": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:xbox"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "guns of eschaton xbox release": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release",
+        "google_suggest:二阶:xbox"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "guns of eschaton xbox release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:xbox"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": "guns of eschaton release date xbox"
+    },
+    "guns of eschaton xbox series x": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:xbox"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "guns of eschaton xbox store": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:xbox"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "how long will guns of eschaton be": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:will"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "will guns of eschaton be cross platform": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:will"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "will guns of eschaton be crossplay": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:will"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "will guns of eschaton be multiplayer": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:will",
+        "google_suggest:后缀:multiplayer"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "will guns of eschaton be on console": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:will",
+        "google_suggest:后缀:console"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "will guns of eschaton be on game pass": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:will",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "will guns of eschaton be on pc": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:will"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "will guns of eschaton be on ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:will",
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "will guns of eschaton be on xbox": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:will",
+        "google_suggest:二阶:xbox"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-14T20:33:53.288Z"
+}

@@ -30,6 +30,21 @@
       "noiseRate": 0.5077,
       "anchorRate": 0.4923,
       "newKeywords": 93
+    },
+    {
+      "at": "2026-12-14T20:27:34.710Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 295,
+      "dedup": 248,
+      "valid": 126,
+      "independent": 117,
+      "variants": 9,
+      "noise": 122,
+      "noiseRate": 0.4919,
+      "anchorRate": 0.5081,
+      "newKeywords": 22
     }
   ],
   "keywords": {
@@ -70,7 +85,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-10-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over eyes emoji": {
@@ -82,7 +97,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over face": {
@@ -92,7 +107,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over face anime meme": {
@@ -103,7 +118,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over face emoji": {
@@ -115,7 +130,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over face meme": {
@@ -127,7 +142,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over game": {
@@ -137,7 +152,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over game android": {
@@ -178,7 +193,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over game pc": {
@@ -198,7 +213,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over game ps4": {
@@ -219,7 +234,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over game ps5 price": {
@@ -230,7 +245,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over game release date": {
@@ -241,7 +256,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over game release date ps5": {
@@ -250,10 +265,11 @@
       "sources": [
         "google_suggest:二阶:date",
         "google_suggest:二阶:release",
-        "google_suggest:后缀:release date"
+        "google_suggest:后缀:release date",
+        "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over game steam": {
@@ -263,7 +279,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over game system requirements": {
@@ -280,11 +296,10 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:品牌+game",
-        "google_suggest:裸词"
+        "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over game xbox release date": {
@@ -304,7 +319,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over head": {
@@ -326,7 +341,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over head meme": {
@@ -338,7 +353,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over mouth": {
@@ -348,7 +363,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over mouth meme": {
@@ -360,7 +375,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over movie": {
@@ -370,7 +385,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over price game": {
@@ -380,7 +395,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": "hands over game price"
     },
     "hands over price steam": {
@@ -390,7 +405,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over ps5 game": {
@@ -400,7 +415,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": "hands over game ps5"
     },
     "hands over ps5 game release date": {
@@ -410,7 +425,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": "hands over game release date ps5"
     },
     "hands over ps5 price": {
@@ -421,7 +436,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over ps5 release": {
@@ -431,7 +446,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over ps5 release date": {
@@ -441,7 +456,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over release date game": {
@@ -453,7 +468,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": "hands over game release date"
     },
     "hands over steam game": {
@@ -463,7 +478,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": "hands over game steam"
     },
     "hands over steam price": {
@@ -473,7 +488,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": "hands over price steam"
     },
     "hands over steam release date": {
@@ -486,7 +501,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over steamdb": {
@@ -496,7 +511,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over tem crossplay": {
@@ -518,7 +533,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over xbox release date": {
@@ -531,7 +546,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "is hands over cross platform": {
@@ -678,30 +693,33 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:ears",
         "google_suggest:二阶:emoji"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over ears meme": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:ears",
         "google_suggest:二阶:meme"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over ears meme gif": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:ears",
         "google_suggest:二阶:meme"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over eyes anime meme": {
@@ -721,7 +739,7 @@
         "google_suggest:二阶:eyes"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over eyes emoji meaning": {
@@ -732,7 +750,7 @@
         "google_suggest:二阶:eyes"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over eyes emoji on keyboard": {
@@ -743,7 +761,7 @@
         "google_suggest:二阶:eyes"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over eyes gif": {
@@ -753,7 +771,7 @@
         "google_suggest:二阶:eyes"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over eyes glasses": {
@@ -763,7 +781,7 @@
         "google_suggest:二阶:eyes"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over eyes meaning": {
@@ -773,7 +791,7 @@
         "google_suggest:二阶:eyes"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over eyes meme": {
@@ -784,7 +802,7 @@
         "google_suggest:二阶:meme"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over eyes monkey emoji": {
@@ -794,7 +812,7 @@
         "google_suggest:二阶:eyes"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over eyes monkey emoji meaning": {
@@ -804,7 +822,7 @@
         "google_suggest:二阶:eyes"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over eyes movie": {
@@ -814,7 +832,7 @@
         "google_suggest:二阶:movie"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over eyes peeking": {
@@ -824,7 +842,7 @@
         "google_suggest:二阶:eyes"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over eyes peeking emoji": {
@@ -834,7 +852,7 @@
         "google_suggest:二阶:eyes"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over eyes pose": {
@@ -844,7 +862,7 @@
         "google_suggest:二阶:eyes"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over eyes reference": {
@@ -854,7 +872,7 @@
         "google_suggest:二阶:eyes"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over eyes scary movie": {
@@ -864,7 +882,7 @@
         "google_suggest:二阶:movie"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over face anime": {
@@ -874,7 +892,7 @@
         "google_suggest:二阶:face"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over face anime gif": {
@@ -894,7 +912,7 @@
         "google_suggest:二阶:face"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over face dance": {
@@ -904,7 +922,7 @@
         "google_suggest:二阶:face"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over face drawing": {
@@ -935,7 +953,7 @@
         "google_suggest:二阶:face"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over face gif": {
@@ -945,7 +963,7 @@
         "google_suggest:二阶:face"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over face jjk meme": {
@@ -955,7 +973,7 @@
         "google_suggest:二阶:face"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over face meme anime": {
@@ -965,7 +983,7 @@
         "google_suggest:二阶:meme"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": "hands over face anime meme"
     },
     "hands over face meme gif": {
@@ -975,7 +993,7 @@
         "google_suggest:二阶:meme"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over face pose": {
@@ -985,7 +1003,7 @@
         "google_suggest:二阶:face"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over face reference": {
@@ -995,7 +1013,7 @@
         "google_suggest:二阶:face"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over face soccer celebration": {
@@ -1005,7 +1023,7 @@
         "google_suggest:二阶:face"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over game ai": {
@@ -1015,17 +1033,18 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over game characters": {
       "category": "Boss/Characters",
       "pageType": "4 核心机制/Boss",
       "sources": [
+        "google_suggest:后缀:characters",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over game girl": {
@@ -1035,7 +1054,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over game pumpkins": {
@@ -1045,18 +1064,17 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over game reddit": {
       "category": "Info/发售平台",
       "pageType": "待定",
       "sources": [
-        "google_suggest:后缀:reddit",
-        "google_suggest:品牌+game"
+        "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over game trailer": {
@@ -1076,7 +1094,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over game wiki": {
@@ -1087,7 +1105,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over game xbox one": {
@@ -1097,7 +1115,7 @@
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over game xbox series x": {
@@ -1107,7 +1125,7 @@
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over head body language": {
@@ -1117,7 +1135,7 @@
         "google_suggest:二阶:head"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over head emoji meaning": {
@@ -1128,7 +1146,7 @@
         "google_suggest:二阶:head"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over head emoji meaning from girl": {
@@ -1139,7 +1157,7 @@
         "google_suggest:二阶:head"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over head gif": {
@@ -1149,7 +1167,7 @@
         "google_suggest:二阶:head"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over head monkey": {
@@ -1159,7 +1177,7 @@
         "google_suggest:二阶:head"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over head pose": {
@@ -1169,7 +1187,7 @@
         "google_suggest:二阶:head"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over head pregnancy": {
@@ -1189,7 +1207,7 @@
         "google_suggest:二阶:head"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over head stressed meme": {
@@ -1209,7 +1227,7 @@
         "google_suggest:二阶:head"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over head surprised meme": {
@@ -1239,7 +1257,7 @@
         "google_suggest:二阶:head"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over money meme": {
@@ -1249,7 +1267,7 @@
         "google_suggest:二阶:meme"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over mouth anime meme": {
@@ -1259,7 +1277,7 @@
         "google_suggest:二阶:mouth"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over mouth body language": {
@@ -1279,7 +1297,7 @@
         "google_suggest:二阶:mouth"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over mouth emoji": {
@@ -1290,7 +1308,7 @@
         "google_suggest:二阶:mouth"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over mouth emoji meaning": {
@@ -1301,7 +1319,7 @@
         "google_suggest:二阶:mouth"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over mouth gif": {
@@ -1311,7 +1329,7 @@
         "google_suggest:二阶:mouth"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over mouth goal celebration": {
@@ -1321,7 +1339,7 @@
         "google_suggest:二阶:mouth"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over mouth meme anime": {
@@ -1331,7 +1349,7 @@
         "google_suggest:二阶:meme"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": "hands over mouth anime meme"
     },
     "hands over mouth pose": {
@@ -1341,7 +1359,7 @@
         "google_suggest:二阶:mouth"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over mouth reference": {
@@ -1351,7 +1369,7 @@
         "google_suggest:二阶:mouth"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over mouth speed": {
@@ -1361,7 +1379,7 @@
         "google_suggest:二阶:mouth"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over mouth sticker": {
@@ -1381,7 +1399,7 @@
         "google_suggest:二阶:meme"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over release date": {
@@ -1392,7 +1410,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over reluctantly": {
@@ -1402,7 +1420,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over shoulder meme": {
@@ -1412,7 +1430,7 @@
         "google_suggest:二阶:meme"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over steam": {
@@ -1422,7 +1440,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over steam charts": {
@@ -1432,7 +1450,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over the city": {
@@ -1442,7 +1460,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over the city movie": {
@@ -1452,7 +1470,7 @@
         "google_suggest:二阶:movie"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "hands over xbox game": {
@@ -1462,7 +1480,7 @@
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": "hands over game xbox"
     },
     "is hands over game release": {
@@ -1472,7 +1490,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "when does hands over release": {
@@ -1482,11 +1500,231 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "hands over ears autism": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ears"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "hands over ears baby": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ears"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "hands over ears celebration": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ears"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "hands over ears drawing": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ears"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "hands over ears gif": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ears"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "hands over ears gif funny": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ears"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "hands over ears la la la": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ears"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "hands over ears lalala gif": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ears"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "hands over ears meaning": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ears"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "hands over ears painting": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ears"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "hands over ears screaming": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ears"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "hands over ears toddler": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ears"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "hands over eyes image": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:eyes"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "hands over face looking up meme": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:face"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "hands over face monkey emoji": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:face"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "hands over face reaction image": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:face"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "hands over game release date xbox": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "hands over head drawing reference": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:head"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "hands over head heart": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:head"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "hands over head reference": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:head"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "hands over head sleeping position": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:head"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "hands over steam key": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-27T20:39:45.239Z"
+  "updatedAt": "2026-12-14T20:27:34.710Z"
 }

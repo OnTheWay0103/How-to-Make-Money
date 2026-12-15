@@ -1,8 +1,8 @@
 # Sudden Attack Zero Point — Google Suggest 关键词
 
-> 采集日期: 2026-12-08 | 原始建议: 255 | 去重: 120 | 有效词条数: 44 | 独立词数: 44（近重复变体 0） | 噪声率: 63.3% | 品牌锚定率: 36.7%
+> 采集日期: 2026-12-15 | 原始建议: 247 | 去重: 120 | 有效词条数: 42 | 独立词数: 42（近重复变体 0） | 噪声率: 65.0% | 品牌锚定率: 35.0%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `Sudden Attack Zero Point`，--resolve suggestqueries.google.com:443:142.251.12.138）
+> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `Sudden Attack Zero Point`，--resolve suggestqueries.google.com:443:142.251.175.100）
 > 别名: — | 品类: shooter
 
 ## 采集覆盖（证据链）
@@ -34,17 +34,17 @@
 | 二阶:release | `Sudden Attack Zero Point release` | 200 | 10 |
 | 二阶:date | `Sudden Attack Zero Point date` | 200 | 9 |
 | 二阶:demo | `Sudden Attack Zero Point demo` | 200 | 10 |
-| 二阶:hack | `Sudden Attack Zero Point hack` | 200 | 11 |
 | 二阶:player | `Sudden Attack Zero Point player` | 200 | 9 |
-| 二阶:aimbot | `Sudden Attack Zero Point aimbot` | 200 | 6 |
+| 二阶:aimbot | `Sudden Attack Zero Point aimbot` | 200 | 5 |
 | 二阶:best | `Sudden Attack Zero Point best` | 200 | 7 |
 | 二阶:charts | `Sudden Attack Zero Point charts` | 200 | 10 |
-| 二阶:cheat | `Sudden Attack Zero Point cheat` | 200 | 10 |
+| 二阶:cheat | `Sudden Attack Zero Point cheat` | 200 | 9 |
 | 二阶:config | `Sudden Attack Zero Point config` | 200 | 6 |
 | 二阶:controller | `Sudden Attack Zero Point controller` | 200 | 7 |
 | 二阶:count | `Sudden Attack Zero Point count` | 200 | 7 |
+| 二阶:discord | `Sudden Attack Zero Point discord` | 200 | 5 |
 
-## 有效关键词（44 条，其中近重复变体 0 条）
+## 有效关键词（42 条，其中近重复变体 0 条）
 
 > 「来源」= 这个词由哪一轮锚定采到；同一词可能来自多轮，全部列出。
 
@@ -64,7 +64,7 @@
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
-| sudden attack zero point mod | google_suggest:二阶:hack<br>google_suggest:后缀:mods | 4 核心机制/Boss |  |
+| sudden attack zero point mod | google_suggest:后缀:mods | 4 核心机制/Boss |  |
 
 ### Maps（2）
 
@@ -112,25 +112,23 @@
 | sudden attack zero point wikipedia | google_suggest:后缀:wiki | 待定 |  |
 | when does sudden attack zero point release | google_suggest:二阶:release | 5 FAQ |  |
 
-### Other（15）
+### Other（13）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
-| hack para sudden attack zero point | google_suggest:二阶:hack | 待定 |  |
 | sudden attack zero point aimbot | google_suggest:裸词 | 待定 |  |
-| sudden attack zero point anti cheat | google_suggest:二阶:cheat<br>google_suggest:二阶:hack | 待定 |  |
-| sudden attack zero point cheat | google_suggest:二阶:hack<br>google_suggest:裸词 | 待定 |  |
+| sudden attack zero point anti cheat | google_suggest:二阶:cheat | 待定 |  |
+| sudden attack zero point cheat | google_suggest:裸词 | 待定 |  |
 | sudden attack zero point cheater | google_suggest:二阶:cheat | 待定 |  |
+| sudden attack zero point discord | google_suggest:裸词 | 待定 |  |
 | sudden attack zero point game engine | google_suggest:品牌+game | 待定 |  |
 | sudden attack zero point gameplay | google_suggest:品牌+game<br>google_suggest:裸词 | 待定 |  |
 | sudden attack zero point hack | google_suggest:二阶:aimbot<br>google_suggest:二阶:cheat<br>google_suggest:裸词 | 待定 |  |
-| sudden attack zero point hackers | google_suggest:二阶:hack | 待定 |  |
 | sudden attack zero point hacks | google_suggest:后缀:mods | 待定 |  |
 | sudden attack zero point player count | google_suggest:二阶:count<br>google_suggest:二阶:player<br>google_suggest:裸词 | 待定 |  |
 | sudden attack zero point players | google_suggest:二阶:player | 待定 |  |
 | sudden attack zero point ranks | google_suggest:裸词 | 待定 |  |
 | sudden attack zero point ryona | google_suggest:裸词 | 待定 |  |
-| sudden attack zero point wall hack | google_suggest:二阶:aimbot<br>google_suggest:二阶:cheat<br>google_suggest:二阶:hack<br>google_suggest:裸词 | 待定 |  |
 
 ## 噪声词（已剔除）
 
@@ -140,6 +138,8 @@
 | aimbot 0 | 近音回退/无关 |
 | best defense against zero day attacks | 同名/系列混淆 |
 | controller zero delay | 同名/系列混淆 |
+| discord zero day attack | 同名/系列混淆 |
+| discord zero day vulnerability | 同名/系列混淆 |
 | famous zero day attacks | 同名/系列混淆 |
 | how many first responders died in the 9/11 attack | 同名/系列混淆 |
 | how many planes crashed in 9/11 attack | 同名/系列混淆 |

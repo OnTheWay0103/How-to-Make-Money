@@ -1,9 +1,11 @@
 # THE DEAD WE KNEW: Open World Survival — Google Suggest 关键词
 
-> 采集日期: 2026-12-08 | 原始建议: 158 | 去重: 100 | 有效词条数: 15 | 独立词数: 15（近重复变体 0） | 噪声率: 85.0% | 品牌锚定率: 15.0%
+> 采集日期: 2026-12-15 | 原始建议: 81 | 去重: 62 | 有效词条数: 15 | 独立词数: 15（近重复变体 0） | 噪声率: 75.8% | 品牌锚定率: 24.2%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `THE DEAD WE KNEW: Open World Survival`，--resolve suggestqueries.google.com:443:142.251.10.138）
+> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 20；locale=en，锚定词 `THE DEAD WE KNEW: Open World Survival`，--resolve suggestqueries.google.com:443:142.251.175.138）
 > 别名: — | 品类: shooter
+
+> ⚠️ **20 次请求失败** —— 失败不等于 0 词，本报告的有效词数不可当作完整需求。
 
 > ⚠️ 独立词数 15 < 20（有效词条数 15）→ 可归因数只会更低，门槛 1 必然不过：按规则判「**搜索需求低**」，不进入建站评分。先确认锚定词写法是否正确，再判断是否真的没需求。
 
@@ -14,18 +16,18 @@
 | 裸词 | `THE DEAD WE KNEW: Open World Survival` | 200 | 15 |
 | 品牌+game | `THE DEAD WE KNEW: Open World Survival game` | 200 | 6 |
 | 后缀:release date | `THE DEAD WE KNEW: Open World Survival release date` | 200 | 7 |
-| 后缀:mods | `THE DEAD WE KNEW: Open World Survival mods` | 200 | 4 |
-| 后缀:weapons | `THE DEAD WE KNEW: Open World Survival weapons` | 200 | 3 |
-| 后缀:maps | `THE DEAD WE KNEW: Open World Survival maps` | 200 | 0 |
-| 后缀:game modes | `THE DEAD WE KNEW: Open World Survival game modes` | 200 | 0 |
-| 后缀:settings | `THE DEAD WE KNEW: Open World Survival settings` | 200 | 5 |
-| 后缀:controls | `THE DEAD WE KNEW: Open World Survival controls` | 200 | 5 |
-| 后缀:multiplayer | `THE DEAD WE KNEW: Open World Survival multiplayer` | 200 | 0 |
-| 后缀:co op | `THE DEAD WE KNEW: Open World Survival co op` | 200 | 0 |
-| 后缀:guide | `THE DEAD WE KNEW: Open World Survival guide` | 200 | 0 |
-| 后缀:tips | `THE DEAD WE KNEW: Open World Survival tips` | 200 | 4 |
-| 后缀:wiki | `THE DEAD WE KNEW: Open World Survival wiki` | 200 | 4 |
-| 后缀:update | `THE DEAD WE KNEW: Open World Survival update` | 200 | 4 |
+| 后缀:mods | `THE DEAD WE KNEW: Open World Survival mods` | — | 0 |
+| 后缀:weapons | `THE DEAD WE KNEW: Open World Survival weapons` | — | 0 |
+| 后缀:maps | `THE DEAD WE KNEW: Open World Survival maps` | — | 0 |
+| 后缀:game modes | `THE DEAD WE KNEW: Open World Survival game modes` | — | 0 |
+| 后缀:settings | `THE DEAD WE KNEW: Open World Survival settings` | — | 0 |
+| 后缀:controls | `THE DEAD WE KNEW: Open World Survival controls` | — | 0 |
+| 后缀:multiplayer | `THE DEAD WE KNEW: Open World Survival multiplayer` | — | 0 |
+| 后缀:co op | `THE DEAD WE KNEW: Open World Survival co op` | — | 0 |
+| 后缀:guide | `THE DEAD WE KNEW: Open World Survival guide` | — | 0 |
+| 后缀:tips | `THE DEAD WE KNEW: Open World Survival tips` | — | 0 |
+| 后缀:wiki | `THE DEAD WE KNEW: Open World Survival wiki` | — | 0 |
+| 后缀:update | `THE DEAD WE KNEW: Open World Survival update` | — | 0 |
 | 后缀:console | `THE DEAD WE KNEW: Open World Survival console` | 200 | 0 |
 | 后缀:price | `THE DEAD WE KNEW: Open World Survival price` | 200 | 7 |
 | 后缀:reddit | `THE DEAD WE KNEW: Open World Survival reddit` | 200 | 6 |
@@ -33,91 +35,68 @@
 | 探针:ps5 | `THE DEAD WE KNEW: Open World Survival ps5` | 200 | 5 |
 | 探针:characters | `THE DEAD WE KNEW: Open World Survival characters` | 200 | 5 |
 | 探针:skills | `THE DEAD WE KNEW: Open World Survival skills` | 200 | 4 |
-| 二阶:cena | `THE DEAD WE KNEW: Open World Survival cena` | 200 | 0 |
-| 二阶:crossplay | `THE DEAD WE KNEW: Open World Survival crossplay` | 200 | 6 |
-| 二阶:demo | `THE DEAD WE KNEW: Open World Survival demo` | 200 | 9 |
-| 二阶:early | `THE DEAD WE KNEW: Open World Survival early` | 200 | 7 |
-| 二阶:gameplay | `THE DEAD WE KNEW: Open World Survival gameplay` | 200 | 8 |
-| 二阶:player | `THE DEAD WE KNEW: Open World Survival player` | 200 | 8 |
-| 二阶:release | `THE DEAD WE KNEW: Open World Survival release` | 200 | 6 |
-| 二阶:review | `THE DEAD WE KNEW: Open World Survival review` | 200 | 6 |
+| 二阶:cena | `THE DEAD WE KNEW: Open World Survival cena` | — | 0 |
+| 二阶:crossplay | `THE DEAD WE KNEW: Open World Survival crossplay` | — | 0 |
+| 二阶:demo | `THE DEAD WE KNEW: Open World Survival demo` | — | 0 |
+| 二阶:early | `THE DEAD WE KNEW: Open World Survival early` | — | 0 |
+| 二阶:gameplay | `THE DEAD WE KNEW: Open World Survival gameplay` | — | 0 |
+| 二阶:player | `THE DEAD WE KNEW: Open World Survival player` | — | 0 |
+| 二阶:precio | `THE DEAD WE KNEW: Open World Survival precio` | — | 0 |
+| 二阶:release | `THE DEAD WE KNEW: Open World Survival release` | — | 0 |
+| 二阶:review | `THE DEAD WE KNEW: Open World Survival review` | 200 | 7 |
 | 二阶:xbox | `THE DEAD WE KNEW: Open World Survival xbox` | 200 | 6 |
 | 二阶:access | `THE DEAD WE KNEW: Open World Survival access` | 200 | 5 |
-| 二阶:count | `THE DEAD WE KNEW: Open World Survival count` | 200 | 3 |
-| 二阶:date | `THE DEAD WE KNEW: Open World Survival date` | 200 | 6 |
+| 二阶:count | `THE DEAD WE KNEW: Open World Survival count` | 200 | 4 |
 
 ## 有效关键词（15 条，其中近重复变体 0 条）
 
 > 「来源」= 这个词由哪一轮锚定采到；同一词可能来自多轮，全部列出。
 
-### How-to（1）
-
-| 关键词 | 来源 | 页型 | 备注 |
-|---|---|---|---|
-| the dead we knew open world survival how many players | google_suggest:二阶:player<br>google_suggest:裸词 | 待定 |  |
-
 ### Co-op/Multiplayer（1）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
-| the dead we knew open world survival crossplay | google_suggest:二阶:crossplay<br>google_suggest:裸词 | 5 FAQ |  |
+| the dead we knew open world survival crossplay | google_suggest:裸词 | 5 FAQ |  |
 
 ### Info/发售平台（9）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
-| the dead we knew open world survival demo | google_suggest:二阶:demo<br>google_suggest:裸词 | 5 FAQ |  |
-| the dead we knew open world survival early access | google_suggest:二阶:early<br>google_suggest:裸词 | 5 FAQ |  |
+| the dead we knew open world survival demo | google_suggest:裸词 | 5 FAQ |  |
+| the dead we knew open world survival early access | google_suggest:裸词 | 5 FAQ |  |
 | the dead we knew open world survival price | google_suggest:后缀:price<br>google_suggest:裸词 | 5 FAQ |  |
 | the dead we knew open world survival ps5 | google_suggest:探针:ps5<br>google_suggest:裸词 | 5 FAQ |  |
 | the dead we knew open world survival reddit | google_suggest:后缀:reddit<br>google_suggest:裸词 | 待定 |  |
-| the dead we knew open world survival release date | google_suggest:二阶:date<br>google_suggest:二阶:release<br>google_suggest:后缀:release date<br>google_suggest:裸词 | 5 FAQ |  |
+| the dead we knew open world survival release date | google_suggest:后缀:release date<br>google_suggest:裸词 | 5 FAQ |  |
 | the dead we knew open world survival review | google_suggest:二阶:review<br>google_suggest:裸词 | 5 FAQ |  |
 | the dead we knew open world survival steam | google_suggest:探针:steam<br>google_suggest:裸词 | 5 FAQ |  |
 | the dead we knew open world survival xbox | google_suggest:二阶:xbox<br>google_suggest:裸词 | 5 FAQ |  |
 
-### Other（4）
+### Other（5）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
 | the dead we knew open world survival | google_suggest:裸词 | 待定 |  |
 | the dead we knew open world survival cena | google_suggest:裸词 | 待定 |  |
-| the dead we knew open world survival gameplay | google_suggest:二阶:gameplay<br>google_suggest:品牌+game<br>google_suggest:裸词 | 待定 |  |
-| the dead we knew open world survival player count | google_suggest:二阶:player<br>google_suggest:裸词 | 待定 |  |
+| the dead we knew open world survival gameplay | google_suggest:品牌+game<br>google_suggest:裸词 | 待定 |  |
+| the dead we knew open world survival player count | google_suggest:裸词 | 待定 |  |
+| the dead we knew open world survival precio | google_suggest:裸词 | 待定 |  |
 
 ## 噪声词（已剔除）
 
 | 关键词 | 原因 |
 |---|---|
-| can you play dead island cross platform | 同名/系列混淆 |
 | can you play dead island on xbox one | 同名/系列混淆 |
 | characters in we are all dead | 同名/系列混淆 |
-| days gone best survival skills | 同名/系列混淆 |
-| dead island definitive edition ps4 review | 同名/系列混淆 |
-| dead island definitive edition tips | 同名/系列混淆 |
-| dead island definitive edition tips and tricks | 同名/系列混淆 |
-| dead survival mod | 同名/系列混淆 |
-| does dead island have crossplay | 同名/系列混淆 |
-| how hard is survival 2 in days gone | 同名/系列混淆 |
 | is 7 days to die open world | 同名/系列混淆 |
-| is days gone a survival game | 同名/系列混淆 |
 | is days gone open world | 同名/系列混淆 |
 | new open world survival zombie game | 同名/系列混淆 |
-| open world games that are cross platform | 同名/系列混淆 |
 | open world post apocalyptic survival games | 同名/系列混淆 |
-| open world survival crafting early access | 同名/系列混淆 |
-| open world survival crafting fest reddit | 同名/系列混淆 |
-| open world survival cross platform games | 同名/系列混淆 |
 | open world survival games | 同名/系列混淆 |
-| open world survival games crossplay | 同名/系列混淆 |
-| open world survival games list | 同名/系列混淆 |
 | open world survival games on steam deck | 同名/系列混淆 |
 | open world survival games without zombies | 同名/系列混淆 |
 | open world survival sale | 同名/系列混淆 |
 | open world survival xbox series x | 同名/系列混淆 |
-| open world zombie apocalypse modpack | 同名/系列混淆 |
-| open world zombie apocalypse survival games | 同名/系列混淆 |
-| open world zombie apocalypse survival strategy | 同名/系列混淆 |
 | open world zombie survival ps5 | 同名/系列混淆 |
 | ps4 open world survival games | 同名/系列混淆 |
 | ps5 open world survival games | 同名/系列混淆 |
@@ -130,49 +109,29 @@
 | skills for the end of the world | 同名/系列混淆 |
 | steam open world survival | 同名/系列混淆 |
 | steam open world survival games | 同名/系列混淆 |
-| survival mod openmw | 同名/系列混淆 |
 | survival of the dead review | 同名/系列混淆 |
-| survival open world zombie game | 同名/系列混淆 |
-| survival open world zombie games | 同名/系列混淆 |
 | survival skills for the apocalypse | 同名/系列混淆 |
 | survival skills for the end of the world | 同名/系列混淆 |
 | survival skills in zombie apocalypse | 同名/系列混淆 |
-| the day the world ended and a survival game started | 同名/系列混淆 |
 | the dead keep pre order | 同名/系列混淆 |
 | the dead past reddit | 同名/系列混淆 |
 | the dead woods krypt puzzle | 同名/系列混淆 |
-| the dead world | 同名/系列混淆 |
 | the end of the world 2023 release date | 同名/系列混淆 |
 | the end of the world as we knew it 2008 | 同名/系列混淆 |
 | the end of the world as we knew it documentary | 同名/系列混淆 |
-| the end of the world update | 同名/系列混淆 |
+| the end of the world as we know it teotwawki | 同名/系列混淆 |
 | the end of the world zombie apocalypse character sheet | 同名/系列混淆 |
 | the last survivor he ended his life from loneliness only to return before the zombie | 同名/系列混淆 |
 | the new world ending who died | 同名/系列混淆 |
 | the open world survival craft hunters | 同名/系列混淆 |
 | the open world survival craft hunters release date | 同名/系列混淆 |
-| the open world zombie game | 同名/系列混淆 |
 | the walking dead survival instinct open world | 同名/系列混淆 |
-| the world we knew 8d | 同名/系列混淆 |
-| the world we knew metal | 同名/系列混淆 |
-| the world we knew mod | 同名/系列混淆 |
 | the world we knew review | 同名/系列混淆 |
-| the world we knew sub | 同名/系列混淆 |
-| the world we knew wiki | 同名/系列混淆 |
-| the world we once knew book | 同名/系列混淆 |
-| weapon world dead end | 同名/系列混淆 |
-| what does dead island definitive edition include | 同名/系列混淆 |
-| wiki survival of the dead | 同名/系列混淆 |
 | xbox one open world survival games | 同名/系列混淆 |
 | xbox open world zombie survival games | 同名/系列混淆 |
 | xbox series x open world survival games | 同名/系列混淆 |
-| zombie apocalypse debate | 近音回退/无关 |
 | zombie character story | 近音回退/无关 |
 | zombie end of the world series | 同名/系列混淆 |
-| zombie open world survival | 同名/系列混淆 |
-| zombie open world survival craft | 同名/系列混淆 |
-| zombie open world survival games | 同名/系列混淆 |
-| zombie open world survival games pc | 同名/系列混淆 |
 | zombie survival guides denying the apocalypse | 同名/系列混淆 |
 
 ## 历史采集

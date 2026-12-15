@@ -16,6 +16,21 @@
       "noiseRate": 0.4,
       "anchorRate": 0.6,
       "newKeywords": 42
+    },
+    {
+      "at": "2026-12-14T20:46:10.516Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 112,
+      "dedup": 76,
+      "valid": 40,
+      "independent": 40,
+      "variants": 0,
+      "noise": 36,
+      "noiseRate": 0.4737,
+      "anchorRate": 0.5263,
+      "newKeywords": 3
     }
   ],
   "keywords": {
@@ -27,7 +42,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "bee space castroville tx": {
@@ -47,11 +62,10 @@
       "sources": [
         "google_suggest:二阶:design",
         "google_suggest:二阶:discovered",
-        "google_suggest:二阶:meaning",
-        "google_suggest:裸词"
+        "google_suggest:二阶:meaning"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "bee space design": {
@@ -61,7 +75,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "bee space design sdn bhd": {
@@ -72,7 +86,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "bee space design sdn bhd photos": {
@@ -83,7 +97,7 @@
         "google_suggest:二阶:photos"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "bee space design sdn bhd reviews": {
@@ -93,7 +107,7 @@
         "google_suggest:二阶:design"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "bee space discovered by": {
@@ -104,7 +118,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "bee space discovery": {
@@ -116,18 +130,17 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "bee space explained": {
       "category": "Guide/Beginner",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:definition",
         "google_suggest:二阶:meaning"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "bee space game": {
@@ -139,7 +152,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "bee space honey": {
@@ -149,7 +162,7 @@
         "google_suggest:二阶:photos"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "bee space honey castroville": {
@@ -169,7 +182,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "bee space meaning": {
@@ -177,15 +190,16 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:board",
-        "google_suggest:二阶:definition",
         "google_suggest:二阶:design",
+        "google_suggest:二阶:lettings",
         "google_suggest:二阶:movie",
         "google_suggest:后缀:release date",
         "google_suggest:后缀:wiki",
-        "google_suggest:品牌+game"
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "bee space measurement": {
@@ -195,7 +209,7 @@
         "google_suggest:二阶:meaning"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "bee space mm": {
@@ -205,7 +219,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "bee space movie": {
@@ -215,7 +229,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "bee space nottingham": {
@@ -225,7 +239,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "bee space photos": {
@@ -235,7 +249,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "bee space program": {
@@ -246,7 +260,7 @@
         "google_suggest:二阶:photos"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "bee space program art": {
@@ -256,18 +270,17 @@
         "google_suggest:二阶:program"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "bee space program artist": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:program",
-        "google_suggest:裸词"
+        "google_suggest:二阶:program"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "bee space program band": {
@@ -278,7 +291,7 @@
         "google_suggest:二阶:program"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "bee space program band comic": {
@@ -289,7 +302,7 @@
         "google_suggest:二阶:program"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "bee space program band merch": {
@@ -300,7 +313,7 @@
         "google_suggest:二阶:program"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "bee space program band merch comic": {
@@ -312,7 +325,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "bee space program band name": {
@@ -322,7 +335,7 @@
         "google_suggest:二阶:band"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "bee space program band shirt": {
@@ -334,7 +347,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "bee space program band shirt 3": {
@@ -345,7 +358,7 @@
         "google_suggest:二阶:program"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "bee space program buying merch": {
@@ -355,7 +368,7 @@
         "google_suggest:二阶:program"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "bee space program i think i dreamt this interaction": {
@@ -365,7 +378,7 @@
         "google_suggest:二阶:program"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "bee space program merch": {
@@ -375,7 +388,7 @@
         "google_suggest:二阶:program"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "bee space program merch comic": {
@@ -385,7 +398,7 @@
         "google_suggest:二阶:program"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "bee space program shirt": {
@@ -395,18 +408,17 @@
         "google_suggest:二阶:program"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "bee space program tumbler": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:program",
-        "google_suggest:裸词"
+        "google_suggest:二阶:program"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "bee space program tumblr band shirt": {
@@ -417,7 +429,7 @@
         "google_suggest:二阶:program"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "bee space surin": {
@@ -437,7 +449,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "how big is a bee space": {
@@ -461,14 +473,13 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:board",
-        "google_suggest:二阶:definition",
         "google_suggest:二阶:design",
         "google_suggest:二阶:discovered",
         "google_suggest:二阶:meaning",
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "what is bee space in mm": {
@@ -480,9 +491,39 @@
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-17",
       "variantOf": null
+    },
+    "bee space lettings": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "bee space marines": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "bee space steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-16T20:21:47.599Z"
+  "updatedAt": "2026-12-14T20:46:10.516Z"
 }

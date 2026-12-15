@@ -1,0 +1,373 @@
+{
+  "scannedAt": "2026-12-14T20:46:34.405Z",
+  "unavailable": false,
+  "unavailableReason": null,
+  "window": {
+    "A": {
+      "min": 0,
+      "max": 21,
+      "since": "2026-12-14",
+      "until": "2027-01-04"
+    },
+    "B": {
+      "minAge": 30,
+      "maxAge": 180,
+      "since": "2026-06-17"
+    },
+    "C": {
+      "days": 30,
+      "since": "2026-11-14"
+    }
+  },
+  "filters": {
+    "minReviews": 10,
+    "eaMinReviews": 300,
+    "minWords": 20,
+    "minGuideWords": 15,
+    "preMinWords": 12,
+    "preMinGuideWords": 8,
+    "pLimit": 3
+  },
+  "counts": {
+    "fetched": 9596,
+    "pools": {
+      "A": 991,
+      "B": 44,
+      "C": 1273
+    },
+    "typeRejected": {
+      "A": 0,
+      "B": 0,
+      "C": 17
+    },
+    "gate3Rejected": {
+      "A": 0,
+      "B": 4,
+      "C": 4,
+      "ttlDays": 30,
+      "slugs": [
+        "dirtybusiness",
+        "nazizombies",
+        "fish",
+        "stormforge",
+        "applecrumble",
+        "cecilia",
+        "hood",
+        "luckyme"
+      ]
+    },
+    "skipped": {
+      "built": 33,
+      "noDate": 1617,
+      "tooFewReviews": 5234,
+      "outOfWindow": 179
+    },
+    "harvested": 20,
+    "rotation": {
+      "days": 5,
+      "first": 8,
+      "stale": 12,
+      "skipped": 8
+    },
+    "historical": 0,
+    "gate1Pass": 2,
+    "buildable": 2,
+    "serp": {
+      "applied": 0,
+      "blocked": 0,
+      "ttlDays": 30
+    },
+    "serpPreRejected": {
+      "A": 0,
+      "B": 7,
+      "C": 2,
+      "ttlDays": 30,
+      "slugs": [
+        "tyr",
+        "sandustry",
+        "openfront",
+        "funnelrunners",
+        "thelanternofthelaughlesssaint",
+        "riftwizard3",
+        "frontwars",
+        "blacksmithmaster",
+        "kaetram"
+      ]
+    },
+    "eaState": {
+      "inEa": 44,
+      "exited": 33,
+      "unknown": 0
+    }
+  },
+  "buildQueue": [
+    {
+      "name": "Zombies Aren't Real",
+      "appid": 5185890,
+      "slug": "zombiesarentreal",
+      "pool": "B",
+      "eaState": "in-ea",
+      "releaseDate": "2026-11-13",
+      "ageDays": 31,
+      "daysToRelease": -31,
+      "reviews": 3667,
+      "words": 66,
+      "guideWords": 23,
+      "guideShare": 33.3,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "zombiesarentreal.wiki",
+          "status": "200",
+          "urls": 33,
+          "verdict": "厚",
+          "ageDays": null
+        },
+        {
+          "domain": "zombiesarentreal.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "zombiesarentrealwiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "B",
+      "lifecycle": {
+        "verdict": "长期候选",
+        "green": [
+          "多人/合作/在线PvP",
+          "在营 EA（有路线图）",
+          "模拟/经营/沙盒",
+          "创意工坊"
+        ],
+        "red": [],
+        "unchecked": [
+          "Build/职业/卡组深度（商店页无此字段，需人工判）",
+          "评测是否集中首月（无历史评测曲线）"
+        ],
+        "newsDays": 5,
+        "dlc": 1,
+        "multiplayer": true,
+        "workshop": true
+      },
+      "detail": {
+        "genres": [
+          "Strategy",
+          "Early Access"
+        ],
+        "movies": 2,
+        "shots": 6,
+        "developers": [
+          "Jogamedev"
+        ],
+        "publishers": [
+          "Jogamedev"
+        ]
+      }
+    },
+    {
+      "name": "Guns of Eschaton",
+      "appid": 3734220,
+      "slug": "gunsofeschaton",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-12-07",
+      "ageDays": 7,
+      "daysToRelease": -7,
+      "reviews": 577,
+      "words": 81,
+      "guideWords": 17,
+      "guideShare": 19.8,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "gunsofeschaton.wiki",
+          "status": "200",
+          "urls": 47,
+          "verdict": "厚",
+          "ageDays": null
+        },
+        {
+          "domain": "gunsofeschaton.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "gunsofeschatonwiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "lifecycle": {
+        "verdict": "长期候选",
+        "green": [
+          "多人/合作/在线PvP",
+          "有 DLC（2 个）"
+        ],
+        "red": [],
+        "unchecked": [
+          "Build/职业/卡组深度（商店页无此字段，需人工判）",
+          "评测是否集中首月（无历史评测曲线）"
+        ],
+        "newsDays": 0,
+        "dlc": 2,
+        "multiplayer": true,
+        "workshop": false
+      },
+      "detail": {
+        "genres": [
+          "Action",
+          "RPG"
+        ],
+        "movies": 7,
+        "shots": 12,
+        "developers": [
+          "Eschatology Entertainment"
+        ],
+        "publishers": [
+          "4Divinity"
+        ]
+      }
+    }
+  ],
+  "nearMiss": [
+    {
+      "name": "YOU ARE THE MONSTER",
+      "slug": "youarethemonster",
+      "eaState": "in-ea",
+      "reviews": 530,
+      "words": 73,
+      "guideWords": 11,
+      "guideShare": 14.9,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 11<15"
+    },
+    {
+      "name": "OFFBEAT",
+      "slug": "offbeat",
+      "eaState": "in-ea",
+      "reviews": 746,
+      "words": 218,
+      "guideWords": 10,
+      "guideShare": 4.5,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 10<15"
+    },
+    {
+      "name": "FRUKT",
+      "slug": "frukt",
+      "eaState": "in-ea",
+      "reviews": 379,
+      "words": 78,
+      "guideWords": 9,
+      "guideShare": 11,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 9<15"
+    },
+    {
+      "name": "Sudden Attack Zero Point",
+      "slug": "suddenattackzeropoint",
+      "eaState": "in-ea",
+      "reviews": 1887,
+      "words": 42,
+      "guideWords": 9,
+      "guideShare": 21.4,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 9<15"
+    },
+    {
+      "name": "Last Pirates: Die Together",
+      "slug": "lastpiratesdietogether",
+      "eaState": "in-ea",
+      "reviews": 455,
+      "words": 41,
+      "guideWords": 9,
+      "guideShare": 21.4,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 9<15"
+    },
+    {
+      "name": "TROLLHEIM: GNOMES",
+      "slug": "trollheimgnomes",
+      "eaState": null,
+      "reviews": 485,
+      "words": 31,
+      "guideWords": 8,
+      "guideShare": 25.8,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 8<15"
+    },
+    {
+      "name": "Hold The Mine",
+      "slug": "holdthemine",
+      "eaState": null,
+      "reviews": 394,
+      "words": 24,
+      "guideWords": 7,
+      "guideShare": 28,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 7<15"
+    },
+    {
+      "name": "Galvatein : Adventurers' Guild",
+      "slug": "galvateinadventurersguild",
+      "eaState": "in-ea",
+      "reviews": 950,
+      "words": 11,
+      "guideWords": 5,
+      "guideShare": 38.5,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 11<20"
+    },
+    {
+      "name": "HANDS OVER",
+      "slug": "handsover",
+      "eaState": "in-ea",
+      "reviews": 663,
+      "words": 117,
+      "guideWords": 2,
+      "guideShare": 1.6,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 2<15"
+    },
+    {
+      "name": "Professor Layton and the New World of Steam",
+      "slug": "professorlaytonandthenewworldofsteam",
+      "eaState": null,
+      "reviews": 440,
+      "words": 126,
+      "guideWords": 1,
+      "guideShare": 0.7,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 1<15"
+    }
+  ]
+}

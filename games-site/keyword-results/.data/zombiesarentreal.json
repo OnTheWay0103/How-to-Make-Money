@@ -91,6 +91,21 @@
       "noiseRate": 0.5094,
       "anchorRate": 0.4906,
       "newKeywords": 40
+    },
+    {
+      "at": "2026-12-14T20:28:41.433Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 215,
+      "dedup": 133,
+      "valid": 69,
+      "independent": 66,
+      "variants": 3,
+      "noise": 64,
+      "noiseRate": 0.4812,
+      "anchorRate": 0.5188,
+      "newKeywords": 26
     }
   ],
   "keywords": {
@@ -101,21 +116,22 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "zombies aren t real right": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:charts",
         "google_suggest:二阶:coop",
+        "google_suggest:二阶:corridor",
         "google_suggest:二阶:date",
         "google_suggest:二阶:gameplay",
+        "google_suggest:二阶:miami",
+        "google_suggest:二阶:mobile",
         "google_suggest:二阶:mutations",
+        "google_suggest:二阶:patch",
         "google_suggest:二阶:release",
-        "google_suggest:二阶:steamdb",
-        "google_suggest:二阶:strategy",
         "google_suggest:后缀:co op",
         "google_suggest:后缀:demo",
         "google_suggest:后缀:guide",
@@ -129,23 +145,24 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "zombies aren't real": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:charts",
         "google_suggest:二阶:coop",
+        "google_suggest:二阶:corridor",
         "google_suggest:二阶:date",
+        "google_suggest:二阶:deck",
         "google_suggest:二阶:gameplay",
+        "google_suggest:二阶:miami",
+        "google_suggest:二阶:mobile",
         "google_suggest:二阶:mutations",
+        "google_suggest:二阶:patch",
         "google_suggest:二阶:release",
         "google_suggest:二阶:right",
-        "google_suggest:二阶:roblox",
-        "google_suggest:二阶:steamdb",
-        "google_suggest:二阶:strategy",
         "google_suggest:后缀:beginner guide",
         "google_suggest:后缀:co op",
         "google_suggest:后缀:demo",
@@ -160,7 +177,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "zombies aren't real android": {
@@ -180,7 +197,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "zombies aren't real early access": {
@@ -202,7 +219,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "zombies aren't real game release date": {
@@ -212,7 +229,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-15",
       "variantOf": "zombies aren t real game release date"
     },
     "zombies aren't real mobile": {
@@ -222,7 +239,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "zombies aren't real price": {
@@ -232,7 +249,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "zombies aren't real release date": {
@@ -244,7 +261,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "zombies aren't real roblox": {
@@ -264,7 +281,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "zombies aren t real game android": {
@@ -304,11 +321,10 @@
       "category": "Info/发售平台",
       "pageType": "待定",
       "sources": [
-        "google_suggest:后缀:reddit",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "zombies aren't real roblox clone": {
@@ -338,7 +354,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "what does corridor do in zombies aren't real": {
@@ -359,7 +375,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "zombies aren't real ai": {
@@ -377,10 +393,11 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:coop",
-        "google_suggest:二阶:gameplay"
+        "google_suggest:二阶:gameplay",
+        "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "zombies aren't real coop": {
@@ -390,7 +407,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "zombies aren't real corridor": {
@@ -400,7 +417,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "zombies aren't real corridor and hold": {
@@ -410,7 +427,7 @@
         "google_suggest:二阶:corridor"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "zombies aren't real evac corridor": {
@@ -440,7 +457,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-15",
       "variantOf": "zombies aren t real game demo"
     },
     "zombies aren't real game engine": {
@@ -450,17 +467,18 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "zombies aren't real game mobile": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:mobile",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "zombies aren't real game mutations": {
@@ -471,18 +489,17 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "zombies aren't real game price": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:后缀:price",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "zombies aren't real game review": {
@@ -492,7 +509,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "zombies aren't real game strategy": {
@@ -503,7 +520,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "zombies aren't real game tactics": {
@@ -524,7 +541,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "zombies aren't real game zombie colors": {
@@ -544,7 +561,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "zombies aren't real guide": {
@@ -552,10 +569,11 @@
       "pageType": "4 核心机制/Boss",
       "sources": [
         "google_suggest:二阶:strategy",
-        "google_suggest:后缀:tips"
+        "google_suggest:后缀:tips",
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "zombies aren't real multiplayer": {
@@ -565,7 +583,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "zombies aren't real mutations": {
@@ -575,7 +593,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "zombies aren't real reddit": {
@@ -585,7 +603,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-15",
       "variantOf": "reddit zombies aren't real"
     },
     "zombies aren't real roblox copy": {
@@ -605,7 +623,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "zombies aren't real steam deck": {
@@ -615,7 +633,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "zombies aren't real steam game": {
@@ -625,7 +643,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "zombies aren't real steam key": {
@@ -635,7 +653,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "zombies aren't real steam price": {
@@ -645,7 +663,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "zombies aren't real steam workshop": {
@@ -655,7 +673,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "zombies aren't real steamdb": {
@@ -665,7 +683,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "zombies aren't real strategy": {
@@ -675,17 +693,18 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "zombies aren't real strategy guide": {
       "category": "Guide/Beginner",
       "pageType": "4 核心机制/Boss",
       "sources": [
-        "google_suggest:二阶:strategy"
+        "google_suggest:二阶:strategy",
+        "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "zombies aren't real tips": {
@@ -695,7 +714,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "zombies aren't real tips and tricks": {
@@ -705,7 +724,7 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "zombies aren't real tips reddit": {
@@ -715,7 +734,7 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "zombies aren't real wiki": {
@@ -725,11 +744,280 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "does zombies aren t real have coop": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:coop"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "does zombies aren't real have multiplayer": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:multiplayer"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "how does coop work in zombies aren't real": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:coop"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "how to play coop in zombies aren't real": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:二阶:coop"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "zombies aren t real walkthrough": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:gameplay",
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "zombies aren t real what do corridors do": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:corridor"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "zombies aren't real best strategy": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:strategy"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "zombies aren't real boston strategy": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:strategy"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "zombies aren't real co op mode": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:coop"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "zombies aren't real game corridor": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:corridor",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "zombies aren't real game discord": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "zombies aren't real game ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game",
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "zombies aren't real game where to play": {
+      "category": "How-to",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "zombies aren't real guide reddit": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:strategy",
+        "google_suggest:后缀:guide",
+        "google_suggest:后缀:reddit",
+        "google_suggest:后缀:tips"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "zombies aren't real how many co op": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:co op"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "zombies aren't real how to use corridor": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:corridor"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "zombies aren't real miami guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:miami",
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "zombies aren't real miami strategy": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:miami",
+        "google_suggest:二阶:strategy"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "zombies aren't real mobile free": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:mobile"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "zombies aren't real mobile port": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:mobile"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "zombies aren't real multiplayer mod": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:multiplayer"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "zombies aren't real patch notes": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:patch",
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "zombies aren't real phone": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:mobile"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "zombies aren't real san francisco strategy": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:strategy"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "zombies aren't real steam deck reddit": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "zombies aren't real update": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:patch"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-12-02T20:24:54.736Z"
+  "updatedAt": "2026-12-14T20:28:41.433Z"
 }

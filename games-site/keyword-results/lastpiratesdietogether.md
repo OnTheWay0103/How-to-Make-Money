@@ -1,8 +1,8 @@
 # Last Pirates: Die Together — Google Suggest 关键词
 
-> 采集日期: 2026-12-08 | 原始建议: 258 | 去重: 130 | 有效词条数: 40 | 独立词数: 39（近重复变体 1） | 噪声率: 69.2% | 品牌锚定率: 30.8%
+> 采集日期: 2026-12-15 | 原始建议: 257 | 去重: 138 | 有效词条数: 42 | 独立词数: 41（近重复变体 1） | 噪声率: 69.6% | 品牌锚定率: 30.4%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `Last Pirates: Die Together`，--resolve suggestqueries.google.com:443:142.251.10.102）
+> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `Last Pirates: Die Together`，--resolve suggestqueries.google.com:443:74.125.24.139）
 > 别名: — | 品类: coop
 
 ## 采集覆盖（证据链）
@@ -27,26 +27,32 @@
 | 后缀:reddit | `Last Pirates: Die Together reddit` | 200 | 10 |
 | 后缀:mods | `Last Pirates: Die Together mods` | 200 | 10 |
 | 后缀:best class | `Last Pirates: Die Together best class` | 200 | 4 |
-| 探针:steam | `Last Pirates: Die Together steam` | 200 | 11 |
+| 探针:steam | `Last Pirates: Die Together steam` | 200 | 12 |
 | 探针:ps5 | `Last Pirates: Die Together ps5` | 200 | 8 |
 | 探针:characters | `Last Pirates: Die Together characters` | 200 | 0 |
 | 探针:skills | `Last Pirates: Die Together skills` | 200 | 0 |
 | 二阶:mod | `Last Pirates: Die Together mod` | 200 | 9 |
 | 二阶:more | `Last Pirates: Die Together more` | 200 | 11 |
 | 二阶:players | `Last Pirates: Die Together players` | 200 | 9 |
+| 二阶:steamdb | `Last Pirates: Die Together steamdb` | 200 | 10 |
 | 二阶:cards | `Last Pirates: Die Together cards` | 200 | 9 |
 | 二阶:discord | `Last Pirates: Die Together discord` | 200 | 7 |
+| 二阶:enemies | `Last Pirates: Die Together enemies` | 200 | 8 |
 | 二阶:epic | `Last Pirates: Die Together epic` | 200 | 8 |
 | 二阶:gameplay | `Last Pirates: Die Together gameplay` | 200 | 8 |
 | 二阶:instant | `Last Pirates: Die Together instant` | 200 | 10 |
 | 二阶:monsters | `Last Pirates: Die Together monsters` | 200 | 12 |
 | 二阶:playtest | `Last Pirates: Die Together playtest` | 200 | 9 |
-| 二阶:release | `Last Pirates: Die Together release` | 200 | 10 |
-| 二阶:review | `Last Pirates: Die Together review` | 200 | 10 |
 
-## 有效关键词（40 条，其中近重复变体 1 条）
+## 有效关键词（42 条，其中近重复变体 1 条）
 
 > 「来源」= 这个词由哪一轮锚定采到；同一词可能来自多轮，全部列出。
+
+### Boss/Characters（1）
+
+| 关键词 | 来源 | 页型 | 备注 |
+|---|---|---|---|
+| last pirates die together enemies | google_suggest:二阶:enemies<br>google_suggest:裸词 | 4 核心机制/Boss |  |
 
 ### Mods（3）
 
@@ -73,28 +79,29 @@
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
-| last pirates die together crossplay | google_suggest:后缀:crossplay<br>google_suggest:裸词 | 5 FAQ |  |
+| last pirates die together crossplay | google_suggest:后缀:crossplay | 5 FAQ |  |
 | last pirates die together multiplayer | google_suggest:后缀:multiplayer | 5 FAQ |  |
 
-### Info/发售平台（18）
+### Info/发售平台（19）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
 | last pirates die together demo | google_suggest:后缀:demo | 5 FAQ |  |
 | last pirates die together demo download | google_suggest:后缀:demo | 5 FAQ |  |
-| last pirates die together demo steamdb | google_suggest:后缀:demo | 5 FAQ |  |
+| last pirates die together demo steamdb | google_suggest:二阶:steamdb<br>google_suggest:后缀:demo | 5 FAQ |  |
 | last pirates die together demo เล่น ได้ กี่ คน | google_suggest:后缀:demo | 5 FAQ |  |
 | last pirates die together demo 攻略 | google_suggest:后缀:demo | 5 FAQ |  |
 | last pirates die together monsters wiki | google_suggest:二阶:monsters | 待定 |  |
 | last pirates die together price | google_suggest:后缀:price | 5 FAQ |  |
 | last pirates die together ps5 | google_suggest:探针:ps5<br>google_suggest:裸词 | 5 FAQ |  |
 | last pirates die together reddit | google_suggest:后缀:reddit | 待定 |  |
-| last pirates die together release date | google_suggest:二阶:release<br>google_suggest:后缀:release date | 5 FAQ |  |
-| last pirates die together review | google_suggest:二阶:review<br>google_suggest:裸词 | 5 FAQ |  |
+| last pirates die together release date | google_suggest:后缀:release date | 5 FAQ |  |
+| last pirates die together review | google_suggest:裸词 | 5 FAQ |  |
 | last pirates die together steam | google_suggest:探针:steam<br>google_suggest:裸词 | 5 FAQ |  |
 | last pirates die together steam charts | google_suggest:探针:steam | 5 FAQ |  |
 | last pirates die together steam key | google_suggest:探针:steam | 5 FAQ |  |
 | last pirates die together steam price | google_suggest:后缀:price | 5 FAQ |  |
+| last pirates die together steamdb | google_suggest:二阶:steamdb<br>google_suggest:探针:steam | 5 FAQ |  |
 | last pirates die together wiki | google_suggest:后缀:wiki<br>google_suggest:裸词 | 待定 |  |
 | last pirates die together xbox | google_suggest:裸词 | 5 FAQ |  |
 | play last pirates die together demo | google_suggest:后缀:demo | 5 FAQ |  |
@@ -138,10 +145,10 @@
 | is just die already crossplay | 同名/系列混淆 |
 | is move or die cross platform | 同名/系列混淆 |
 | is one piece pirate warriors 4 crossplay | 近音回退/无关 |
+| is plunder pirates dead | 同名/系列混淆 |
 | last card rules jack | 同名/系列混淆 |
 | last games pirates | 同名/系列混淆 |
 | last known pirates | 同名/系列混淆 |
-| last match of orlando pirates | 同名/系列混淆 |
 | last pirate caribbean | 同名/系列混淆 |
 | last pirate ever | 同名/系列混淆 |
 | last pirate game 2023 | 同名/系列混淆 |
@@ -164,6 +171,7 @@
 | last pirates of the car | 同名/系列混淆 |
 | last pirates of the caribbean 5 | 同名/系列混淆 |
 | last pirates of the caribbean release date | 同名/系列混淆 |
+| last pirates of the caribbean villain | 同名/系列混淆 |
 | last pirates perfect game | 同名/系列混淆 |
 | last pirates playoff | 同名/系列混淆 |
 | last pirates playoff appearance | 同名/系列混淆 |
@@ -195,10 +203,14 @@
 | pirates player dies in plane crash | 同名/系列混淆 |
 | pirates ps5 | 同名/系列混淆 |
 | pirates ps5 game | 同名/系列混淆 |
+| pirates steamdb | 同名/系列混淆 |
+| pirates who don't do anything ending | 同名/系列混淆 |
 | pirates who don't do anything rock monster | 同名/系列混淆 |
+| piratesoftware steamdb | 近音回退/无关 |
 | reddit pirates 2 | 同名/系列混淆 |
 | steam pirate survival game | 近音回退/无关 |
 | steam pirates games | 同名/系列混淆 |
+| steamdb pirates of the caribbean | 同名/系列混淆 |
 | the last pirate reddit | 同名/系列混淆 |
 | what happened to the priest at the end of pirates 4 | 同名/系列混淆 |
 | when did the last pirate die | 同名/系列混淆 |
@@ -211,6 +223,7 @@
 | which players are leaving pirates | 同名/系列混淆 |
 | who was the last pirate alive | 同名/系列混淆 |
 | who was the last pirate to die | 同名/系列混淆 |
+| who were the enemies of pirates | 同名/系列混淆 |
 | who were the last pirates | 同名/系列混淆 |
 
 ## 历史采集
