@@ -9,16 +9,15 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/multiplayer-coop-guide | 3470 | 4 | 0.12% | 11.2 | 0.44% | 0.26 | can you play big walk with 2 players | 改 title/description |
-| /guides/hidden-secrets-guide | 2043 | 25 | 1.22% | 9.9 | 0.89% | 1.38 | big walk how many gourds | — |
-| /guides/controls-guide | 2030 | 18 | 0.89% | 7.4 | 0.89% | 1.00 | big walk controls | — |
-| /guides/inventory-carrying-guide | 1147 | 5 | 0.44% | 12.0 | 0.44% | 1.00 | is there an inventory in big walk | — |
-| /guides/puzzles-guide | 913 | 8 | 0.88% | 24.8 | 0.51% | 1.73 | big walk puzzles | — |
-| /guides/beginner-guide | 655 | 2 | 0.31% | 21.3 | 0.51% | 0.60 | how to play big walk | — |
-| / | 435 | 4 | 0.92% | 13.7 | 0.44% | 2.11 | big walk wiki | — |
-| /guides/island-exploration-guide | 272 | 2 | 0.74% | 16.3 | 0.44% | 1.69 | big walk island | — |
-| /guides/tools-guide | 258 | 0 | 0.00% | 14.7 | 0.44% | 0.00 | walkie talkie vs laser pointer | 改 title/description |
-| /guides/how-long-to-beat | 180 | 0 | 0.00% | 8.3 | 0.89% | 0.00 | give an estimation | 改 title/description |
-| /faq | 166 | 0 | 0.00% | 35.1 | 0.51% | 0.00 | big walk faq | 改 title/description |
-| /guides/walkthrough-guide | 141 | 1 | 0.71% | 24.3 | 0.51% | 1.40 | — | — |
+| /guides/multiplayer-coop-guide | 3726 | 4 | 0.11% | 11.0 | 0.34% | 0.32 | can you play big walk with 2 players | 改 title/description |
+| /guides/hidden-secrets-guide | 2125 | 28 | 1.32% | 9.7 | 0.86% | 1.54 | big walk how many gourds | — |
+| /guides/controls-guide | 2100 | 18 | 0.86% | 7.4 | 0.86% | 1.00 | big walk controls | — |
+| /guides/inventory-carrying-guide | 1190 | 4 | 0.34% | 11.8 | 0.34% | 1.00 | is there an inventory in big walk | — |
+| /guides/puzzles-guide | 948 | 8 | 0.84% | 24.1 | 0.69% | 1.22 | big walk puzzles | — |
+| / | 452 | 4 | 0.88% | 13.3 | 0.34% | 2.63 | big walk wiki | — |
+| /guides/island-exploration-guide | 280 | 2 | 0.71% | 16.0 | 0.34% | 2.13 | big walk island | — |
+| /guides/tools-guide | 258 | 0 | 0.00% | 14.6 | 0.34% | 0.00 | walkie talkie vs laser pointer | 改 title/description |
+| /guides/how-long-to-beat | 184 | 0 | 0.00% | 8.3 | 0.86% | 0.00 | give an estimation | 改 title/description |
+| /faq | 168 | 0 | 0.00% | 34.9 | 0.69% | 0.00 | big walk faq | 改 title/description |
+| /guides/walkthrough-guide | 144 | 1 | 0.69% | 24.0 | 0.69% | 1.00 | — | — |
 

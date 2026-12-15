@@ -1,7 +1,7 @@
 # SEO 修复清单 — 2026-12-15
 
 站点：casualtiesunknownwiki　模式：本地 + 线上
-ERROR 0 / WARN 11
+ERROR 0 / WARN 12
 
 ## ERROR（必须修）
 
@@ -12,6 +12,7 @@ ERROR 0 / WARN 11
 | 代码 | 位置 | 问题 |
 |---|---|---|
 | S-CANONICAL-STATIC | casualtiesunknownwiki/lib/metadata.ts | canonical 只在攻略页生成，静态页（/, /faq, /guides …）没有 canonical（已知缺口，暂不处理） |
+| P-DESC-LEN | casualtiesunknownwiki/content/guides/multiplayer-and-coop-guide.md | description 167 字符（口径 140–160） |
 | L-TITLE-LEN | casualtiesunknownwiki.vercel.app/ | title 24 字符（口径 40–60） |
 | L-CANONICAL | casualtiesunknownwiki.vercel.app/ | 没有 rel=canonical（已知缺口，暂不处理） |
 | L-TITLE-LEN | casualtiesunknownwiki.vercel.app/guides | title 37 字符（口径 40–60） |

@@ -2,7 +2,7 @@
 
 - 数据窗口：2026-11-17 → 2026-12-14（28 天）
 - 对照窗口：2026-10-20 → 2026-11-16（28 天）
-- 拉取时间：2026-12-15T19:11:06.341Z
+- 拉取时间：2026-12-15T21:08:12.266Z
 - 数据来自 GSC API，未估算；`—` = 该窗口没有数据或没有权限，不是 0。
 - 分批拉取时各站窗口可能不同；`logs/gsc-raw.json` 里每个站有自己的 `window` 字段。
 
@@ -21,19 +21,19 @@
 | ironnestwiki.vercel.app | ok | 13,605 | 107 | 0.79% | 13.7 | +21.6% |
 | gotownwiki.vercel.app | ok | 11,426 | 294 | 2.57% | 6.4 | -20.3% |
 | voidbreakerwiki.vercel.app | ok | 11,328 | 268 | 2.37% | 6.2 | +260.2% |
-| bigwalkwiki.vercel.app | ok | 10,732 | 71 | 0.66% | 13.2 | +82.7% |
+| bigwalkwiki.vercel.app | ok | 11,298 | 73 | 0.65% | 12.9 | +90.1% |
 | zedzonewiki.vercel.app | ok | 10,161 | 360 | 3.54% | 6.9 | +867.7% |
 | cpm2wiki.vercel.app | ok | 9,813 | 177 | 1.80% | 6.3 | +75384.6% |
 | gonefishingwiki.vercel.app | ok | 9,679 | 314 | 3.24% | 6.1 | +213.0% |
 | spiritvalewiki.vercel.app | ok | 9,187 | 177 | 1.93% | 16.4 | +39.8% |
 | dragonswordwiki.vercel.app | ok | 8,744 | 303 | 3.47% | 9.8 | +105.3% |
 | mycopunkwiki.vercel.app | ok | 8,492 | 135 | 1.59% | 7.3 | — |
-| tapetotapewiki.vercel.app | ok | 7,327 | 220 | 3.00% | 6.6 | +132.8% |
+| tapetotapewiki.vercel.app | ok | 7,250 | 218 | 3.01% | 6.5 | +107.1% |
 | restorywiki.vercel.app | ok | 7,114 | 158 | 2.22% | 9.0 | +17.5% |
 | monomoonwiki.vercel.app | ok | 6,993 | 151 | 2.16% | 8.0 | — |
 | laceysflashgameswiki.vercel.app | ok | 6,746 | 162 | 2.40% | 6.6 | +281.3% |
 | warhammersurvivorswiki.vercel.app | ok | 6,494 | 112 | 1.72% | 8.1 | +1483.9% |
-| tearsofmetalwiki.vercel.app | ok | 5,663 | 156 | 2.75% | 11.1 | +27.1% |
+| tearsofmetalwiki.vercel.app | ok | 5,740 | 170 | 2.96% | 11.1 | +31.7% |
 | groundbranchwiki.vercel.app | ok | 5,617 | 123 | 2.19% | 6.9 | +810.4% |
 | relicfirstguardianwiki.vercel.app | ok | 4,979 | 156 | 3.13% | 10.0 | -8.2% |
 | dirttownwiki.vercel.app | ok | 4,175 | 80 | 1.92% | 7.8 | — |
@@ -41,20 +41,20 @@
 | grainrotwiki.vercel.app | ok | 3,609 | 47 | 1.30% | 15.5 | +3.4% |
 | sovereigntowerwiki.vercel.app | ok | 3,576 | 52 | 1.45% | 19.1 | +1177.1% |
 | witchspirewiki.vercel.app | ok | 3,525 | 117 | 3.32% | 11.7 | -23.8% |
+| expeditionssamuraiwiki.vercel.app | ok | 3,155 | 194 | 6.15% | 7.7 | +76.4% |
 | lunariumwiki.vercel.app | ok | 3,154 | 65 | 2.06% | 9.6 | -23.6% |
-| expeditionssamuraiwiki.vercel.app | ok | 3,057 | 187 | 6.12% | 7.8 | +68.7% |
 | bombananawiki.vercel.app | ok | 2,682 | 27 | 1.01% | 10.9 | — |
 | dreadmoorwiki.vercel.app | ok | 2,655 | 69 | 2.60% | 7.2 | +46.4% |
 | dressmakerwiki.vercel.app | ok | 2,512 | 19 | 0.76% | 10.5 | +1531.2% |
 | 9kingswiki.vercel.app | ok | 2,503 | 23 | 0.92% | 9.0 | — |
 | beastreincarnationwiki.vercel.app | ok | 2,357 | 23 | 0.98% | 8.2 | +16.6% |
 | deeprockgalacticroguecorewiki.vercel.app | ok | 2,356 | 23 | 0.98% | 8.7 | — |
-| fallentearwiki.vercel.app | ok | 2,285 | 153 | 6.70% | 6.4 | +178.3% |
+| fallentearwiki.vercel.app | ok | 2,281 | 154 | 6.75% | 6.3 | +156.0% |
 | enshroudedwiki.vercel.app | ok | 2,225 | 16 | 0.72% | 12.2 | — |
 | mystraliawiki.vercel.app | ok | 2,223 | 46 | 2.07% | 11.3 | +129.6% |
 | mistfallhunterwiki.vercel.app | ok | 2,167 | 6 | 0.28% | 25.0 | +99.0% |
+| neonabyss2wiki.vercel.app | ok | 1,952 | 71 | 3.64% | 6.2 | +65.7% |
 | airframeultrawiki.vercel.app | ok | 1,950 | 48 | 2.46% | 7.1 | +64900.0% |
-| neonabyss2wiki.vercel.app | ok | 1,936 | 73 | 3.77% | 6.2 | +73.6% |
 | blinddescentwiki.vercel.app | ok | 1,673 | 98 | 5.86% | 6.9 | +1148.5% |
 | delveriumwiki.vercel.app | ok | 1,386 | 55 | 3.97% | 8.4 | -29.2% |
 | dinobladewiki.vercel.app | ok | 1,329 | 35 | 2.63% | 14.1 | -16.6% |

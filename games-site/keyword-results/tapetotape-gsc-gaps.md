@@ -2,7 +2,7 @@
 
 - 数据窗口：2026-11-17 → 2026-12-14（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
-- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 1 条、已有独立页 14 条、已有专门小节 5 条、只在正文提过 9 条。
+- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 1 条、已有独立页 13 条、已有专门小节 5 条、只在正文提过 8 条。
 
 > GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。
 
@@ -20,13 +20,12 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| tape to tape controls | 26 | 9.3 | beginner-guide |
-| tape to tape crit chance | 26 | 7.2 | achievements-guide |
+| tape to tape controls | 27 | 9.3 | beginner-guide |
+| tape to tape crit chance | 24 | 7.2 | achievements-guide |
 | tape to tape benchwarmer boost | 23 | 4.4 | relics-and-powerups |
-| benchwarmer boost tape to tape | 22 | 3.9 | relics-and-powerups |
-| tape to tape unlockables | 14 | 7.3 | achievements-guide |
-| bench bonus tape to tape | 12 | 5.5 | boss-guide |
+| benchwarmer boost tape to tape | 23 | 3.8 | relics-and-powerups |
+| tape to tape unlockables | 15 | 7.4 | achievements-guide |
 | tape to tape attributes | 12 | 8.1 | beginner-guide |
+| bench bonus tape to tape | 11 | 5.1 | boss-guide |
 | tape to tape player size | 10 | 7.5 | beginner-guide |
-| tape to tape tutorial | 10 | 10.2 | beginner-guide |
 

@@ -3,7 +3,7 @@ title: "VOID/BREAKER Beginner Guide: Movement, Mods and First Runs"
 description: "How VOID/BREAKER actually works in your first two hours: the run loop, dash and grapple movement, destruction, gun modding, hacks and what to buy first."
 category: "Beginner"
 version: "1.0"
-updated: "2026-11-06"
+updated: "2026-12-16"
 date: "2026-11-06"
 keywords:
   - "void breaker guide"
@@ -14,6 +14,11 @@ keywords:
   - "void breaker gun modding"
   - "void breaker how to play"
   - "void breaker first run"
+  - "voidbreaker mods"
+  - "void breaker mods"
+  - "void breaker nexus mods"
+  - "void breaker steam workshop"
+  - "void breaker vr mod"
 related:
   - weapons-and-unlocks
   - bosses-guide
@@ -44,6 +49,26 @@ sources:
     url: "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1848557880480269"
     date: "2026-11-04"
     text: "The 1.0 notes confirm Zone 6 and the finale boss, runs that can be completed linearly across zones 01-06 after the narrative, a museum endgame hub, the chassis terminal being accessible immediately, and 80 Steam achievements in total."
+  - tier: "Official"
+    title: "Steam appdetails API - app 2615540 (categories)"
+    url: "https://store.steampowered.com/api/appdetails?appids=2615540&l=english&cc=us"
+    date: "2026-12-16 (accessed)"
+    text: "appdetails lists Single-player, Steam Achievements, Full controller support, Steam Cloud and Family Sharing categories, with no Workshop field. The Steam Community workshop URL for app 2615540 redirects to the general Workshop hub, so there is no Steam Workshop listing for the game."
+  - tier: "Community"
+    title: "Nexus Mods - 999reroll (VOID/BREAKER mod 10)"
+    url: "https://www.nexusmods.com/voidbreaker/mods/10"
+    date: "2026-12-16 (search index; direct fetch blocked)"
+    text: "By lz5606, version 1.0.0 dated 29 November 2026. Raises the chest reroll cap to 999 via UE4SS installed into VOIDBREAKER/Binaries/Win64; config.lua sets MaxRerolls and ResetUsedFlag; writes nothing to save files; single-player/offline only."
+  - tier: "Community"
+    title: "Nexus Mods - Ragdolls Persist for Longer (VOID/BREAKER mod 8)"
+    url: "https://www.nexusmods.com/voidbreaker/mods/8"
+    date: "2026-12-16 (search index; direct fetch blocked)"
+    text: "By Beakless. Keeps normal enemy corpses for 120 game seconds before the vanilla disintegration so ragdolls stay live physics objects; requires a compatible UE4SS build in VOIDBREAKER/Binaries/Win64; LifetimeSeconds configurable in config.lua; no save-file changes."
+  - tier: "Community"
+    title: "GitHub - helpimaghost/VOIDBREAKER-VR (UEVR profile) + PCVR Central listing"
+    url: "https://github.com/helpimaghost/VOIDBREAKER-VR"
+    date: "2026-12-16 (search index)"
+    text: "Community UEVR profile for VOID/BREAKER installed through UEVR from uevr.io with SteamVR/OpenXR. Reports note the April 2026 recalibration update moved the game to UE 5.7 and broke UEVR until the profile caught up."
 ---
 
 # VOID/BREAKER Beginner Guide: Movement, Mods and First Runs
@@ -113,6 +138,38 @@ The store page promises "limitless weapon combinations using the ultimate gun-mo
 | Fire mode mods | Drops, shops, chests | How the weapon fires |
 | Melee mods | Drops, shops, chests | Melee damage, dash reset, laceration |
 | Weapon mods | Drops, shops, chests | Damage, fire rate, crit behaviour |
+
+## VOID/BREAKER Mods: In-Game Modules vs Community Mods
+
+Search "voidbreaker mods" and two different things come back. Most of the time it is the game's own module system — the passive, ability, fire-mode, melee and weapon mods covered above, which are official parts of a run. The other result is community mods: fan-made files that change how the PC game behaves.
+
+| What people call "mods" | What it is | Where it comes from | How it is installed |
+|---|---|---|---|
+| Gun mods / modules | Official in-game build layer | Drops, shops, chests [Official] | Nothing to install; part of the run |
+| Chassis | Official weapon variants | Chaos Fragments, Supporter's Pack [Official] | Unlock in game |
+| Community mods | Fan-made tweaks and overhauls | Nexus Mods (VOID/BREAKER hub) — not Steam Workshop [Community] | UE4SS scripts placed in the game folder |
+| VR profile | UEVR profile for PC VR play | GitHub `helpimaghost/VOIDBREAKER-VR` [Community] | UEVR + SteamVR/OpenXR |
+| Trainers / cheat tables | Third-party tools that edit stats or currency | Mod-engine and cheat sites [Community] | Use at your own risk; not official support |
+
+### Is there a Steam Workshop for VOID/BREAKER?
+
+No Workshop tab is listed for app 2615540 as of 16 December 2026: Steam's appdetails response includes Single-player, Steam Achievements, Full controller support, Steam Cloud and Family Sharing, with no Workshop field, and the app's workshop URL redirects to the general Workshop hub. [Official] Community mods are distributed through Nexus Mods and GitHub instead, which is why searching for "voidbreaker mods" returns both mod pages and guides to the in-game modules. [Community]
+
+### What community mods exist?
+
+Two documented Nexus Mods examples show the range:
+
+- **999reroll** (by lz5606, v1.0.0, 29 November 2026) — raises the chest reroll cap to 999. It needs a compatible UE4SS build in `VOIDBREAKER/Binaries/Win64/`; its `config.lua` exposes `MaxRerolls`, `ResetUsedFlag` and diagnostics. The mod writes nothing to save files and is single-player/offline only. [Community]
+- **Ragdolls Persist for Longer** (by Beakless) — keeps normal enemy corpses for around 120 game seconds before the standard disintegration, so physics ragdolls stay interactive longer. It also uses UE4SS (`Win64/ue4ss/Mods/LongerRagdolls`), with `LifetimeSeconds` configurable and no save-file changes. [Community]
+
+A **VR mod** also exists as a UEVR profile from `helpimaghost/VOIDBREAKER-VR`, installed through UEVR from uevr.io with SteamVR/OpenXR. Reports note that the game's April 2026 recalibration update moved to UE 5.7 and broke UEVR until the profile caught up — a reminder that unofficial mods follow the game's patches. [Community]
+
+### Before you install a community mod
+
+- **It is unofficial.** VOID/BREAKER is a single-player game, so there is no anti-cheat risk, but the developer does not support mods and patches can break UE4SS hooks. [Official][Community]
+- **Back up your save** before installing anything that hooks the game.
+- **Match the loader to the game version.** Both Nexus examples depend on UE4SS; check the mod's requirement against your build before copying files.
+- **Don't confuse the two lists.** If you are looking for build advice, the [Tier List](/guides/tier-list) and [Weapons and Unlocks guide](/guides/weapons-and-unlocks) cover in-game modules — no download needed.
 
 ## What to buy first: hacks, not guns
 

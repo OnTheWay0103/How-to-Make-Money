@@ -2,7 +2,7 @@
 
 - 数据窗口：2026-11-17 → 2026-12-14（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
-- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 9 条、已有独立页 23 条、已有专门小节 1 条、只在正文提过 9 条。
+- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 9 条、已有独立页 24 条、已有专门小节 1 条、只在正文提过 8 条。
 
 > GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。
 
@@ -22,7 +22,6 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| gone fishing ending | 28 | 4.4 | gone-fishing-lake-entity-boss |
 | gone fishing difficulty levels | 22 | 4.6 | gone-fishing-beginner-guide |
 | gone fishing beer bonus | 17 | 4.6 | gone-fishing-beginner-guide |
 | how to gamble in gone fishing | 15 | 6.7 | gone-fishing-beginner-guide |

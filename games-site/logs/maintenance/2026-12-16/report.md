@@ -1,61 +1,61 @@
 # 旧站维护队列 2026-12-16
 
-- 本批站点：12 个（relicfirstguardianwiki, warhammersurvivorswiki, witchspirewiki, aincradwiki, grainrotwiki, lunariumwiki, moonlightpeakswiki, gonefishingwiki, zedzonewiki, nivalisnightswiki, gotownwiki, queensdomainwiki）
-- 任务总数：214
+- 本批站点：12 个（fallentearwiki, tapetotapewiki, expeditionssamuraiwiki, tearsofmetalwiki, bigwalkwiki, neonabyss2wiki, shiftatmidnightwiki, voidbreakerwiki, cpm2wiki, dragonswordwiki, ironnestwiki, casualtiesunknownwiki）
+- 任务总数：156
 - GSC 窗口：2026-11-17 → 2026-12-14
-- 生成时间：2026-12-15T19:12:33.489Z
+- 生成时间：2026-12-15T21:09:34.668Z
 
 ## 优先任务 Top 30
 
 | # | 站点 | 类型 | 关键词 | 曝光 | 排名 | 覆盖 | 动作 | 目标页 | 分数 |
 |---|---|---|---|---:|---:|---|---|---|---:|
-| 1 | warhammersurvivorswiki | gsc-gap | warhammer survivors tier list | 278 | 8.19 | heading | add-section | warhammer-survivors-weapon-evolutions | 240 |
-| 2 | queensdomainwiki | gsc-gap | queens domain top of tower of knowledge | 215 | 8.47 | heading | add-section | tower-of-knowledge-walkthrough | 185 |
-| 3 | aincradwiki | gsc-gap | echoes of aincrad max level | 103 | 7.5 | heading | add-section | beginner-guide | 90 |
-| 4 | gotownwiki | gsc-gap | gogo town | 77 | 10.14 | body | add-section | photo-mode-guide | 90 |
-| 5 | moonlightpeakswiki | gsc-gap | moonlight peaks dating | 91 | 5.97 | heading | add-section | advanced-guide | 82 |
-| 6 | queensdomainwiki | gsc-gap | queens domain stuck in tower of knowledge | 91 | 8.59 | heading | add-section | tower-of-knowledge-walkthrough | 78 |
-| 7 | warhammersurvivorswiki | gsc-gap | warhammer survivors walkthrough | 80 | 7.01 | heading | add-section | warhammer-survivors-stages-guide | 71 |
-| 8 | queensdomainwiki | gsc-gap | strange silver etched skull queens domain | 57 | 7.67 | body | add-section | silver-skulls-and-mementos | 70 |
-| 9 | queensdomainwiki | gsc-gap | silver etched skulls queens domain | 50 | 7.42 | body | add-section | silver-skulls-and-mementos | 61 |
-| 10 | queensdomainwiki | gsc-gap | queens domain platinum | 68 | 7.24 | heading | add-section | endings-and-achievements | 60 |
-| 11 | aincradwiki | gsc-gap | echos of aincrad mods | 32 | 7.78 | none | new-page | - | 56 |
-| 12 | aincradwiki | gsc-gap | will echoes of aincrad be multiplayer | 44 | 7.61 | body | add-section | multiplayer-coop-guide | 54 |
-| 13 | queensdomainwiki | gsc-gap | queens domain first boss | 61 | 8.16 | heading | add-section | deimpo-mausoleum-walkthrough | 53 |
-| 14 | aincradwiki | gsc-gap | can you dual wield in echoes of aincrad | 59 | 6.71 | heading | add-section | builds-guide | 52 |
-| 15 | queensdomainwiki | gsc-gap | queens domain final boss | 59 | 7.8 | heading | add-section | all-bosses | 51 |
-| 16 | warhammersurvivorswiki | gsc-gap | warhammer survivors gold farm | 58 | 8.53 | heading | add-section | warhammer-survivors-unlock-guide | 50 |
-| 17 | moonlightpeakswiki | gsc-gap | moonlight peaks glückspulver | 27 | 4.63 | none | new-page | - | 50 |
-| 18 | queensdomainwiki | gsc-gap | queens domain hardest boss | 41 | 8.02 | body | add-section | all-bosses | 50 |
-| 19 | queensdomainwiki | gsc-gap | queens domain good ending | 40 | 7.95 | body | add-section | deimpo-mausoleum-walkthrough | 49 |
-| 20 | queensdomainwiki | gsc-gap | queens domain strange silver etched skull | 38 | 7.97 | body | add-section | silver-skulls-and-mementos | 46 |
-| 21 | relicfirstguardianwiki | autocomplete | how to start relic guardian wow forever | - | - | none | new-page | - | 45 |
-| 22 | warhammersurvivorswiki | autocomplete | warhammer survivors tier list characters | - | - | heading | add-section | warhammer-survivors-characters | 45 |
-| 23 | warhammersurvivorswiki | autocomplete | warhammer survivors weapon tier list | - | - | heading | add-section | warhammer-survivors-weapon-evolutions | 45 |
-| 24 | warhammersurvivorswiki | autocomplete | warhammer survivors evolutions tier list | - | - | heading | add-section | warhammer-survivors-weapon-evolutions | 45 |
-| 25 | warhammersurvivorswiki | autocomplete | warhammer survivors 40k tier list | - | - | heading | add-section | warhammer-survivors-weapon-evolutions | 45 |
-| 26 | warhammersurvivorswiki | autocomplete | warhammer survivors hero tier list | - | - | body | add-section | warhammer-survivors-characters | 45 |
-| 27 | warhammersurvivorswiki | autocomplete | warhammer survivors aos tier list | - | - | body | add-section | warhammer-survivors-stages-guide | 45 |
-| 28 | warhammersurvivorswiki | autocomplete | warhammer survivors 40k gold farm | - | - | body | add-section | warhammer-survivors-unlock-guide | 45 |
-| 29 | warhammersurvivorswiki | autocomplete | warhammer survivors best gold farm | - | - | heading | add-section | warhammer-survivors-unlock-guide | 45 |
-| 30 | warhammersurvivorswiki | autocomplete | warhammer survivors aos gold farm | - | - | body | add-section | warhammer-survivors-unlock-guide | 45 |
+| 1 | voidbreakerwiki | gsc-gap | void breaker greed test | 47 | 7.89 | none | new-page | - | 82 |
+| 2 | shiftatmidnightwiki | gsc-gap | shift at midnight tv tropes | 42 | 7.17 | none | new-page | - | 74 |
+| 3 | voidbreakerwiki | gsc-gap | is voidbreaker multiplayer | 58 | 5.24 | body | add-section | faq | 74 |
+| 4 | casualtiesunknownwiki | gsc-gap | casualty unknown multiplayer | 60 | 7.7 | body | add-section | console-commands-and-cheats | 73 |
+| 5 | voidbreakerwiki | gsc-gap | voidbreaker mods | 56 | 6.09 | body | add-section | beginner-guide | 70 |
+| 6 | tapetotapewiki | gsc-gap | tape to tape tips and tricks | 78 | 7.65 | heading | add-section | talents-tier-list | 68 |
+| 7 | voidbreakerwiki | gsc-gap | void breaker scream trigger | 36 | 4.92 | none | new-page | - | 66 |
+| 8 | tapetotapewiki | gsc-gap | tape to tape benchwarmers | 71 | 6.63 | heading | add-section | achievements-guide | 63 |
+| 9 | casualtiesunknownwiki | gsc-gap | can you play casualties unknown multiplayer | 50 | 7.42 | body | add-section | multiplayer-and-coop-guide | 61 |
+| 10 | bigwalkwiki | gsc-gap | big walk wikipedia | 35 | 9.14 | none | new-page | - | 59 |
+| 11 | casualtiesunknownwiki | gsc-gap | casualties unkown multiplayer | 35 | 9.43 | none | new-page | - | 59 |
+| 12 | tearsofmetalwiki | autocomplete | how to unlock more characters tears of metal | - | - | body | add-section | character-unlock-guide | 50 |
+| 13 | bigwalkwiki | gsc-gap | can you play big walk with 2 people | 43 | 9.98 | body | add-section | multiplayer-coop-guide | 50 |
+| 14 | voidbreakerwiki | gsc-gap | voidbreaker greed test | 28 | 6.61 | none | new-page | - | 50 |
+| 15 | cpm2wiki | gsc-gap | cpm2 drag race rewards | 39 | 5.87 | body | add-section | cpm2-coins-money-guide | 49 |
+| 16 | shiftatmidnightwiki | gsc-gap | elena park shift at midnight | 52 | 5.08 | heading | add-section | all-doppelgangers-list | 48 |
+| 17 | bigwalkwiki | gsc-gap | big walk push to talk button | 53 | 7.64 | heading | add-section | controls-guide | 46 |
+| 18 | shiftatmidnightwiki | gsc-gap | shift at midnight deer man | 37 | 6.95 | body | add-section | antler-men-forest-folk-guide | 46 |
+| 19 | cpm2wiki | gsc-gap | how to make money in cpm2 | 39 | 9.13 | body | add-section | cpm2-coins-money-guide | 46 |
+| 20 | ironnestwiki | gsc-gap | iron nest why should i use scout plane instead of the cheaper star shell | 28 | 10.25 | none | new-page | - | 46 |
+| 21 | tapetotapewiki | autocomplete | how to make tape without tape | - | - | body | add-section | achievements-guide | 45 |
+| 22 | tapetotapewiki | autocomplete | how to tape kinesiology tape | - | - | none | new-page | - | 45 |
+| 23 | tapetotapewiki | autocomplete | how to do tape binding | - | - | none | new-page | - | 45 |
+| 24 | tapetotapewiki | autocomplete | tape to tape how to score goals | - | - | body | add-section | beginner-guide | 45 |
+| 25 | tapetotapewiki | autocomplete | tape to tape can't score | - | - | body | add-section | beginner-guide | 45 |
+| 26 | tapetotapewiki | autocomplete | how to put tape in tape cutter | - | - | none | new-page | - | 45 |
+| 27 | tapetotapewiki | autocomplete | how to do tape transfer | - | - | heading | add-section | talents-tier-list | 45 |
+| 28 | tapetotapewiki | autocomplete | what is the best tape for tape in extensions | - | - | none | new-page | - | 45 |
+| 29 | tearsofmetalwiki | autocomplete | tears of metal characters tier list | - | - | body | add-section | heroes-tier-list | 45 |
+| 30 | tearsofmetalwiki | autocomplete | tears of metal character list | - | - | body | add-section | achievements-guide | 45 |
 
 ## 分站摘要
 
 | 站点 | 游戏名 | PV(30d) | 状态 | GSC | 曝光 | 页面数 | 缺口 | 下拉数 | 任务数 | 下拉错误 |
 |---|---|---:|---|---|---:|---:|---:|---:|---:|---|
-| relicfirstguardianwiki | The Relic: First Guardian | 389 | 加码 | ok | 4979 | 33 | 0 | 37 | 3 | - |
-| warhammersurvivorswiki | Warhammer Survivors | 175 | 维持 | ok | 6494 | 10 | 12 | 37 | 24 | - |
-| witchspirewiki | Witchspire | 173 | 维持 | ok | 3525 | 37 | 0 | 38 | 6 | - |
-| aincradwiki | Echoes of Aincrad | 161 | 维持 | ok | 15577 | 41 | 12 | 60 | 13 | - |
-| grainrotwiki | Grain Rot | 123 | 维持 | ok | 3609 | 39 | 0 | 36 | 1 | - |
-| lunariumwiki | Lunarium | 119 | 维持 | ok | 3154 | 21 | 0 | 30 | 6 | - |
-| moonlightpeakswiki | Moonlight Peaks | 732 | 加码 | ok | 35124 | 19 | 41 | 58 | 48 | - |
-| gonefishingwiki | GONE Fishing | 528 | 加码 | ok | 9679 | 8 | 7 | 45 | 13 | - |
-| zedzonewiki | ZED ZONE | 506 | 加码 | ok | 10161 | 9 | 5 | 24 | 8 | - |
-| nivalisnightswiki | Nivalis Nights | 493 | 加码 | ok | 20860 | 31 | 17 | 37 | 17 | - |
-| gotownwiki | Go-Go Town! | 490 | 加码 | ok | 11426 | 18 | 2 | 52 | 7 | - |
-| queensdomainwiki | Queen | 471 | 加码 | ok | 33021 | 13 | 62 | 60 | 68 | - |
+| fallentearwiki | Fallen Tear: The Ascension | 361 | 加码 | ok | 2281 | 19 | 1 | 32 | 8 | - |
+| tapetotapewiki | Tape to Tape | 360 | 加码 | ok | 7250 | 8 | 8 | 41 | 16 | - |
+| expeditionssamuraiwiki | Expeditions: Samurai | 339 | 加码 | ok | 3155 | 35 | 0 | 37 | 1 | - |
+| tearsofmetalwiki | Tears of Metal | 317 | 加码 | ok | 5740 | 42 | 0 | 52 | 6 | - |
+| bigwalkwiki | Big Walk | 147 | 维持 | ok | 11298 | 18 | 12 | 56 | 22 | - |
+| neonabyss2wiki | Neon Abyss 2 | 120 | 加码 | ok | 1952 | 12 | 2 | 32 | 4 | - |
+| shiftatmidnightwiki | Shift At Midnight | 1201 | 加码 | ok | 39564 | 80 | 40 | 60 | 41 | - |
+| voidbreakerwiki | VOID/BREAKER | 491 | 加码 | ok | 11328 | 7 | 17 | 26 | 19 | - |
+| cpm2wiki | CPM 2 | 485 | 加码 | ok | 9813 | 9 | 4 | 51 | 17 | - |
+| dragonswordwiki | DragonSword: Awakening | 426 | 加码 | ok | 8744 | 24 | 0 | 52 | 2 | - |
+| ironnestwiki | IRON NEST: Heavy Turret Simulator | 396 | 加码 | ok | 13605 | 23 | 5 | 55 | 11 | - |
+| casualtiesunknownwiki | Casualties: Unknown | 281 | 维持 | ok | 27650 | 9 | 9 | 51 | 9 | - |
 
 ## 规则
 

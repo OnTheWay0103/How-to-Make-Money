@@ -1,7 +1,7 @@
 # SEO 修复清单 — 2026-12-15
 
 站点：shiftatmidnightwiki　模式：本地 + 线上
-ERROR 0 / WARN 83
+ERROR 0 / WARN 82
 
 ## ERROR（必须修）
 
@@ -32,7 +32,6 @@ ERROR 0 / WARN 83
 | P-DESC-LEN | shiftatmidnightwiki/content/guides/doppelganger-guide.md | description 175 字符（口径 140–160） |
 | P-TITLE-LEN | shiftatmidnightwiki/content/guides/endings-explained-guide.md | title 65 字符（口径 40–60） |
 | P-DESC-LEN | shiftatmidnightwiki/content/guides/endings-explained-guide.md | description 213 字符（口径 140–160） |
-| P-WORDS | shiftatmidnightwiki/content/guides/endings-explained-guide.md | 1025 词，低于项目口径 1200 |
 | P-LEAD-LEN | shiftatmidnightwiki/content/guides/endings-explained-guide.md | 首段 19 词（口径 40–60） |
 | P-TITLE-LEN | shiftatmidnightwiki/content/guides/endless-mode-guide.md | title 65 字符（口径 40–60） |
 | P-DESC-LEN | shiftatmidnightwiki/content/guides/endless-mode-guide.md | description 185 字符（口径 140–160） |

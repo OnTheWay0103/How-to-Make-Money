@@ -97,3 +97,50 @@
 
 - 本轮源全部为实际抓取：zed-zone.wiki /data/mods（v1.0.20, 2026-11-20 校验）、GONE Fishing Steam 1.0 公告（2026-10-20）、isgame.org characters（12-13 更新）与 secrets（11-27 更新）、nivalis-nights.com 任务页与 Steam Complete Quest Guide、moonlightpeaks.wiki tips 指南（07-10 更新）。
 - 同日上午已提交的前两轮与本轮站点不重叠（本轮 5 站与 01:27/02:12 轮均不同）。
+
+---
+
+# 第 4 轮（05:09 队列：156 条，12 站）
+
+队列：`logs/maintenance/2026-12-16/queue.json`（生成时间 2026-12-15T21:09:34.665Z；站点：fallentear / tapetotape / expeditionssamurai / tearsofmetal / bigwalk / neonabyss2 / shiftatmidnight / voidbreaker / cpm2 / dragonsword / ironnest / casualtiesunknown）
+背景：同日上午已先后提交三轮（01:27 groundbranch 等 5 站；02:12/03:12 godzilla 等 8 站与 zedzone 等 5 站）。本队列多数高分行经逐条复核已有现有页覆盖，本轮只做 5 个仍有真实缺口/过时内容的高分行，覆盖 18 条同义/错拼/同意图行。
+
+## 已处理（5 个页面级事项，覆盖 18 条队列行）
+
+| 站点 | 关键词（代表） | 动作 | 目标页 / 线上 URL | 补充内容 | 非文字元素 |
+|---|---|---|---|---|---|
+| shiftatmidnightwiki | shift at midnight tv tropes（42 曝光，pos 7.17，score 74）+ tvtropes / tv tropes 变体（19/18 曝光） | add-section | `/guides/endings-explained-guide` | 新增 H2「Shift At Midnight TV Tropes: A Trope Breakdown」：说明截至 2026-12-16 未检索到专门 TV Tropes 作品页，按 TV Tropes 体例用标准 trope 名逐条拆解（Doppelganger / Graveyard Shift / Small-Town Conspiracy / The Slasher / Cosmic Horror / Red Herring / Three Endings / 1990s Retro Horror），并链接站内 enemy-bestiary / dentist-guide / endings-guide；frontmatter 补 tv tropes 关键词 + Steam store / Deltias 来源 | 新增 8 行「Trope / 含义 / 落点」表 |
+| voidbreakerwiki | voidbreaker mods（56 曝光，pos 6.09，score 70） | add-section | `/guides/beginner-guide` | 新增 H2「VOID/BREAKER Mods: In-Game Modules vs Community Mods」：区分官方游戏内 modules（passive/ability/fire-mode/melee/weapon）与社区 mod；确认无 Steam Workshop（steam appdetails 无 Workshop 字段、workshop URL 跳转到通用页），社区 mod 走 Nexus Mods：999reroll（lz5606，v1.0.0 2026-11-29，UE4SS，reroll 上限 999）、Ragdolls Persist for Longer（Beakless，尸体保留约 120 游戏秒）、GitHub helpimaghost/VOIDBREAKER-VR（UEVR profile，UE 5.7 后需更新）；补安装/备份/版本匹配提示；frontmatter 补关键词 + 5 条来源 | 新增 5 行 mod 类型对照表 |
+| casualtiesunknownwiki | casualty unknown multiplayer（60 曝光，pos 7.7，score 73）+ can you play / unkown / casulties / casualities 错拼变体（50/35/18/17 曝光） | add-section | `/guides/multiplayer-and-coop-guide` | 把过时页更新到 1.0/1.1：官方仍无 multiplayer（Steam 店页 single-player；1.0/1.1.0 补丁均无多人功能）；Casualties: Together 已支持正式版——5.5.0「Fullgame Update」（2026-11-10，target v1.0）、5.5.1–5.5.6（target v1.0.2）、5.5.9（2026-12-15，新增 v1.1.0 兼容、临时关闭 host transfer、注明 netcode 重写期较糙）；官方 2026-12-03 公告设「Multiplayer Mod」小节点名该 mod 并建议先通关；官方 1.1.0 补丁警告已装 mod 可能在更新后出问题；更新安装步骤（BepInEx 5.4.23.5、mod 包 mod 文件夹解压到游戏根目录、Linux WINEDLLOVERRIDES、Settings→General 的 Deactivate MP Mod）；frontmatter 补 4 个错拼关键词 + 5 条官方/社区来源 | 新增 4 行版本兼容表 + 扩展为 8 行的 mod 功能表 + 保留原 4 行限制表 |
+| shiftatmidnightwiki | elena park shift at midnight（52 曝光，pos 5.08，score 48）+ shift at midnight richard mccree / richard mccree shift at midnight（33/17 曝光） | add-section | `/guides/all-doppelgangers-list` | 原「No unique tell for Elena Park is documented」已过时：补 Elena Park 真实 tell = 职业矛盾（假货自称熬夜修化油器/car parts，数据库列为 Computer Engineer）；新增「Who Is Richard McCree?」：Shift 7 假货要紫瓶 leave-in conditioner 给 Bonnie，但 Bonnie 档案显示她是秃顶；主表补 Elena Park / Richard McCree 两行；frontmatter 补关键词 + 4 条社区来源 | 新增 4 行 Elena Park 检查对照表 |
+| fallentearwiki | fallen tear interactive map（23 曝光，4 clicks，pos 4.57，score 43）+ ascension interactive map / full map / golem ruins map / lilac mire walkthrough | add-section | `/guides/map-regions-guide` | 原页面是 2026-08-31 预发布稿（写着「until the game ships」「September 16 launch」）。重写为 1.0.5 现状：1.0 实际 2026-09-23 上线（Steam 官方公告）；新增 H2「Is There a Fallen Tear Interactive Map?」（无官方交互地图；列 in-game map / map pins / quest-hunt markers / Steam 社区「100% Collectible Maps」by Jabos / Demajen 付费合成图 / 无浏览器交互图）；新增 20 区社区索引表（Hill Crest → Zapana，含 Bonds/Fated Goals 可核细节）；新增 Lilac Mire 小节（Enid / Sendrin，4 个花谜密码 RBGY→Nargun's Cradle、RGGR→Shortcut、BYRG→Stat Boost Chest、GBYR→Gatoroth）；补 Post-Launch Map Changes（1.0.1 任务指示与修复 Lilac Mire 敌人；1.0.2 Teleport Rune、早期任务指示、rare hunt 地图标记、map pins 40→100；1.0.3 传送费减半） | 新增 6 行地图资源对照表、20 行区域索引表、4 行花谜密码表；保留原区域数表等 |
+
+## 跳过（其余 138 行已写进 `skips.json` 的 `round4`）
+
+- 已覆盖/已由站内专页覆盖：tapetotape 16 行（tips and tricks 已有 H2；benchwarmer 已有 8 quest 表；胶带类查询是现实物品错配）、tearsofmetal 6 行、bigwalk 22 行（2 人/合作/PTT/gourd/controls 等已覆盖；wikipedia 为导航词；ticket to ride 错配）、shiftatmidnight 其余 34 行、voidbreaker 18 行（greed test ×3 与 scream trigger 无可靠来源，不编；is multiplayer 已由 FAQ 覆盖；breaker 电气词/其他游戏错配）、cpm2 17 行（drag race rewards / coins 均已在 coins guide；20cv vs magnacut 刀具错配）、ironnest 11 行（scout plane vs star shell 已由 reconnaissance-guide 新 H2 覆盖；豆子/马蜂窝为现实噪音）、casualtiesunknown 其余 4 行（chest drain / cpr / Ringer's solution 已由 medical-and-injury-guide 覆盖）。
+- 留队列待核：fallentear trophy guide（无专页与可靠奖杯来源）、neonabyss2 teddy bear room（无来源确认是否独立房间）、dragonsword charlotte best team（归属页未核）。
+
+## 验证证据
+
+- `node scripts/lint-guides.mjs <site> --changed`：4 站 0 ERROR（WARN 为既有 h1 / length：shift all-doppelgangers 2173 字、voidbreaker beginner 2107、casualties multiplayer 1759；fallentear 全部通过）
+- `node scripts/seo-check.mjs --site <site> --live --report logs/seo-fix-<site>.md`：4 站 exit 0，ERROR 0（WARN：shift 82 / voidbreaker 11 / casualties 12 / fallentear 78，以既有 canonical / 描述长度 / 站内链接数为主）
+- `node scripts/check-ad-slots.mjs <site> --live`：4 站 exit 0
+- `pnpm build`：4 站 exit 0（shiftatmidnight / voidbreaker / casualtiesunknown / fallentear；casualties 与 fallentear 的 `pnpm install` 遇 ERR_PNPM_IGNORED_BUILDS 但不影响依赖与构建）
+- 部署：4 站 `NODE_OPTIONS="--require /tmp/vercel-dns-patch.cjs" zsh deploy-wiki-site.sh <site>` exit 0，均写入 `logs/deploy-log.jsonl`（脚本打印「alias → 未知」，下方线上复验已证实生效）
+- 线上复验（curl 直连线上域名）：
+  - `shiftatmidnightwiki.vercel.app/guides/all-doppelgangers-list` HTTP 200、H1=1、命中 "leave-in conditioner" ×6；sitemap 含 all-doppelgangers-list
+  - `shiftatmidnightwiki.vercel.app/guides/endings-explained-guide` HTTP 200、H1=1、命中 "Shift At Midnight TV Tropes" ×4；sitemap 含 endings-explained-guide
+  - `voidbreakerwiki.vercel.app/guides/beginner-guide` HTTP 200、H1=1、命中 "999reroll" ×2；sitemap 含 beginner-guide
+  - `casualtiesunknownwiki.vercel.app/guides/multiplayer-and-coop-guide` HTTP 200、H1=1、命中 "5.5.9" ×6；sitemap 含 multiplayer-and-coop-guide
+  - `fallentearwiki.vercel.app/guides/map-regions-guide` HTTP 200、H1=1、命中 "Is There a Fallen Tear Interactive Map" ×4；sitemap 含 map-regions-guide
+- 未新增/删除既有 URL（全部为原页 add-section，无 301 需求）；非文字元素均为结构化数据表，无新增图片文件。
+- 未改 `lib/seo-config.ts` / `lib/adsterra-zones.ts`，未新建站点。
+
+## 剩余队列
+
+156 条队列中 18 条由本轮 5 个页面级事项覆盖；其余 138 条在 `skips.json` 的 `round4` 中按站记录跳过理由（其中 3 条明确留队列待核：fallentear trophy guide、neonabyss2 teddy bear room、dragonsword charlotte best team）。
+
+## 备注
+
+- fallentear 全站仍是 2026-08-31 预发布稿（多页写「September 16, 2026 launch」「until the game ships」），而 Steam 官方实际 1.0 上线为 **September 23, 2026**。本轮只修了 `map-regions-guide`；其余页（faq、boss-guide、beginner-guide、ea-to-10 等约 10 篇）建议后续单开一轮统一修正日期与预发布措辞。
+- 队列覆盖判定基于词面匹配，`shiftatmidnight tv tropes` / `voidbreaker mods` 等被标 new-page 但均有可承接旧页，本轮按默认规则做 add-section，未新开重复页。

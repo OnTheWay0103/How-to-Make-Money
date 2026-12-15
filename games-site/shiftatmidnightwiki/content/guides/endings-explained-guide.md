@@ -3,8 +3,8 @@ title: "Shift At Midnight Ending Explained: What Each Ending Really Means"
 description: "Shift At Midnight's story and ending explained. What the True Ending, Grave Decision and Empty Home mean, who the Dentist really is, the sheriff theory, and the story questions the community still hasn't answered."
 category: "Guides"
 version: "1.0"
-updated: '2026-08-25'
-keywords: ["shift at midnight ending explained", "shift at midnight ending meaning", "shift at midnight explained", "shift at midnight story explained", "shift at midnight lore", "shift at midnight who is the dentist", "shift at midnight ending explained reddit"]
+updated: '2026-12-16'
+keywords: ["shift at midnight ending explained", "shift at midnight ending meaning", "shift at midnight explained", "shift at midnight story explained", "shift at midnight lore", "shift at midnight who is the dentist", "shift at midnight ending explained reddit", "shift at midnight tv tropes", "shift at midnight tropes", "shift at midnight horror tropes"]
 related:
   - endings-guide
   - story-walkthrough
@@ -15,8 +15,18 @@ sources:
     text: "13-shift story campaign at a rural 1993 gas station, the pet subplot, and Sheriff Clyde Dawson as the central supporting character — Steam store page and official materials"
   - tier: "Community"
     text: "The Dentist's identity theories (including the connection to the town's former mayor and to Clyde's family), the meaning-of-the-$250 framing, and the unresolved-story list are community-documented theories, not official lore"
+  - tier: "Official"
+    title: "Steam store page — Shift At Midnight (app 3722330)"
+    url: "https://store.steampowered.com/app/3722330/Shift_At_Midnight/"
+    date: "2026-12-16 (accessed)"
+    text: "Official description: a 1993 rural American gas station, a 13-shift story campaign, online co-op for up to 3 players, and customers who 'are not human and are in fact doppelgangers'; a missed doppelganger returns later that shift as a monster."
+  - tier: "Community"
+    title: "Deltias Gaming — Shift at Midnight: Complete Story and Endings Explained"
+    url: "https://deltiasgaming.com/shift-at-midnight-complete-story-and-endings-explained/"
+    date: "2026-12-16 (search index; direct fetch 403)"
+    text: "Community story explainer covering the gas-station frame, the Dentist, the sheriff and the three endings."
   - tier: "Editorial"
-    text: "The thematic reading of each ending and the 'what the game is about' framing are our analysis"
+    text: "The trope labels in the TV Tropes section are applied by us to the game's documented plot and mechanics; a TV Tropes site search on 2026-12-16 did not return a dedicated Shift At Midnight work page."
 ---
 
 ## Shift At Midnight Ending Explained
@@ -67,6 +77,30 @@ It's also why the two-account rule matters narratively: the game is asking wheth
 ## The Missing Dog Poster (and the Theme of Protection)
 
 On Night 10, a **missing dog poster** for a dog named **Guillermo** appears on the noticeboard — a phone number, a reward, and no way to act on it. Community investigation (including the official Discord) found the dog cannot be found anywhere: no model exists, the number can't be called, and no quest triggers. It's a **red herring** — environmental storytelling that reinforces the game's core theme: you're surrounded by things worth protecting, and some of them you can't save. Full details in the [Characters Guide](/guides/characters-guide).
+
+## Shift At Midnight TV Tropes: A Trope Breakdown
+
+Searches for "shift at midnight tv tropes" usually want the game's story catalogued in TV Tropes style. No dedicated TV Tropes work page for Shift At Midnight appeared in our searches on 16 December 2026, so this section does the same job using standard trope names — applied to what the game actually shows, with the source for each layer called out.
+
+| Trope | What it means in Shift At Midnight | Where it plays out |
+|---|---|---|
+| Doppelganger / Evil Twin | Customers are replaced by non-human copies; kill the fake before the sale completes or it returns as a monster | The core loop on every shift [Official] |
+| Graveyard Shift / Night-Shift Horror | A mundane 1993 rural gas-station job turns into survival horror after dark | The 13-shift campaign frame [Official] |
+| Small-Town Conspiracy | Sheriff Clyde Dawson, NET and the town's former mayor sit behind the gas-station threats | Clyde's offer, the fake Clyde on Night 9, the finale [Community] |
+| The Slasher | The Dentist: a tall, jaw-removing stalker who cannot be scanned or bargained with | First a factor around Shift 7; anchors the finale [Community] |
+| Cosmic Horror / The Entity | A sound-hunting presence that arrives when a fake escapes or a transaction completes | Missed doppelgangers and the lock-up alert [Official] |
+| Red Herring | The missing dog poster for Guillermo that cannot be resolved | Noticeboard, Night 10 [Community] |
+| Three Endings / Earn Your Happy Ending | True Ending, Grave Decision and Empty Home — the ending grades what you protected | Final night and the $250 surgery [Community] |
+| 1990s Retro Horror | 1993 setting, CRT-era technology and lo-fi visuals | Presentation and store description [Official] |
+
+A few notes on the reading:
+
+- **The doppelganger trope is mechanical, not just flavour.** The store page's warning that a missed doppelganger "will come back later that shift to try and kill you" is the horror engine; the [Enemy Bestiary](/guides/enemy-bestiary) lists what each fake becomes.
+- **The Slasher is separate from the doppelganger plot.** The Dentist sits outside the NET Database; the [Dentist Guide](/guides/dentist-guide) explains why he does not fit the screening loop.
+- **The endings are a moral ledger, not a binary.** The three outcomes map to what you protected — pet, sheriff, money — as the [Endings Guide](/guides/endings-guide) sets out by condition.
+- **Trope names overlap by design.** "Cosmic Horror" and "Doppelganger" cover the same shift from two angles; that is normal for TV Tropes-style cataloguing and is not a claim that the game cites any of them.
+
+The thematic argument is in the sections above; this table is the quick reference for the trope labels themselves.
 
 ## What Happens After the Ending
 

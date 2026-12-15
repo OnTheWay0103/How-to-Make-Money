@@ -3,8 +3,8 @@ title: "All Doppelgangers in Shift At Midnight: Complete List & How to Spot Each
 description: "Every doppelganger in Shift At Midnight and the tell that gives each one away. Tommy Delgado, Nathan Calloway, Agnes Wells, Harold Brant, Linda Carver and more — plus which shift each fake appears on."
 category: "Guides"
 version: "1.1"
-updated: "2026-12-07"
-keywords: ["shift at midnight all doppelgangers", "shift at midnight doppelganger list", "every doppelganger shift at midnight", "how to spot doppelgangers shift at midnight", "tommy delgado shift at midnight", "agnes wells shift at midnight", "shift at midnight herbert", "herbert the bear shift at midnight", "is herbert the bear a doppelganger"]
+updated: "2026-12-16"
+keywords: ["shift at midnight all doppelgangers", "shift at midnight doppelganger list", "every doppelganger shift at midnight", "how to spot doppelgangers shift at midnight", "tommy delgado shift at midnight", "agnes wells shift at midnight", "shift at midnight herbert", "herbert the bear shift at midnight", "is herbert the bear a doppelganger", "elena park shift at midnight", "shift at midnight elena park", "elena park doppelganger", "shift at midnight richard mccree", "richard mccree shift at midnight"]
 related:
   - doppelganger-guide
   - story-walkthrough
@@ -31,6 +31,26 @@ sources:
     url: "https://allthings.how/shift-at-midnight-every-doppelganger-across-all-12-nights/"
     date: "2026-12-07 (fetched)"
     text: "Lists Herbert as a Night 7 doppelganger and names 'a well-mannered bear' as an example of an obvious fake."
+  - tier: "Community"
+    title: "CheckpointGuides — Shift at Midnight all doppelgangers by night"
+    url: "https://checkpointguides.com/shift-at-midnight-all-doppelgangers-night-list/"
+    date: "2026-12-16 (fetched)"
+    text: "Lists Elena Park as a Doppelganger on Night 5, alongside the Driver and Anita Varma. Gives no individual tells beyond its general advice to run the standard check before completing a sale."
+  - tier: "Community"
+    title: "TposeGaming — Shift At Midnight Doppelgangers List: A Complete Guide"
+    url: "https://tposegaming.com/shift-at-midnight-doppelgangers/"
+    date: "2026-12-16 (fetched)"
+    text: "Gives Elena Park's tell: she says she worked a shift on car parts, but her actual job is computer engineer. Notes doppelganger lineups are randomly selected and can appear on different shifts."
+  - tier: "Community"
+    title: "GamesRef — Elena Park, Shift At Midnight resident file"
+    url: "https://gamesref.com/game/shift-at-midnight/residents/elena-park"
+    date: "2026-12-16 (search index; direct fetch 403)"
+    text: "Database profile lists Elena Park as a Computer Engineer (DOB 8/17/1968), doppelganger difficulty 3. Doppelganger greeting says she got off a late shift rebuilding a carburetor and claims to work on carburetors, engines and exhaust systems."
+  - tier: "Community"
+    title: "GamesRef — Richard McCree, Shift At Midnight resident file + DualShockers doppelganger list"
+    url: "https://gamesref.com/game/shift-at-midnight/residents/richard-mccree"
+    date: "2026-12-16 (search index; direct fetch 403)"
+    text: "Lists Richard McCree at the Taxation Office (DOB 03/28/1962), doppelganger difficulty 4. The doppelganger asks for leave-in conditioner in the purple bottle for Bonnie, while Bonnie McCree's record says she is bald; DualShockers' list summarises the tell as asking for hair products for his bald wife."
   - tier: "Editorial"
     text: "The separation of confirmed facts from community claims, and the 'obvious fake' framing, are our own editorial work built on the sources above."
 ---
@@ -56,6 +76,8 @@ For the full identification system — the question pool, the NET Database routi
 | **Linda Carver** | (random) | Has a tattoo on her **right hand** — the database says her tattoo is on her **left** |
 | **Travis Dunn** | (random) | The file says he **speaks with a lisp** — this one speaks perfectly |
 | **Elise Hart** | (random) | Claims she's heading to the beach because it's "such a sunny day" — **it is night** |
+| **Elena Park** | 5 | Claims she worked a **late shift on car parts / rebuilding a carburetor** — the database lists her job as **computer engineer** [Community] |
+| **Richard McCree** | 7 | Asks for **leave-in conditioner in the purple bottle for Bonnie** — Bonnie McCree's record says she is **bald**, and the copy contradicts itself when pressed [Community] |
 | **Agnes Wells** | 11 | The real Agnes Wells is a **3-year-old** — any adult claiming to be her is a doppelganger |
 | **Aria Romero** | 9 | Only visible as a fake through the **Anomaly Lens** |
 | **Yasmin Carvalho** | 12 | Only visible as a fake through the **Anomaly Lens** |
@@ -67,6 +89,7 @@ For the full identification system — the question pool, the NET Database routi
 - **Tommy Delgado** appears in his own walkthroughs under two guises — the sister tell is the one players report missing most often, because it requires actually reading the database entry for Catherine rather than just checking the customer's own file.
 - **Harold Brant's** age trick is the classic "numbers contradiction" — it's why the [Doppelganger Guide](/guides/doppelganger-guide) tells you to cross-check **occupation and birth date** against the database before anything else.
 - **The Anomaly Lens** customers are the reason some community guides recommend keeping the lens equipped as a second tool even after the Emotoscope unlocks — fakes that pass every ID check can still be caught on camera.
+- **Elena Park and Richard McCree** both fail on a cross-referenced detail rather than on their own answers: Elena's job title and Bonnie McCree's record are the contradiction. Keep those two entries open while screening Shift 5 and Shift 7.
 
 ---
 
@@ -122,7 +145,20 @@ Net Pongsak is listed as a fake on **Shift 10**, alongside Rudnick Wex and Vivie
 
 ### Who Is Elena Park?
 
-Elena Park is listed as a fake on **Shift 5**. That is the first blood-rain shift, the night the break-room painting event fires, and the point where the correct-bus rule begins. No unique tell for Elena Park is documented; treat her like any other customer and check the database before you draw.
+Elena Park is listed as a fake on **Shift 5** — the first blood-rain shift, the night the break-room painting event fires, and the point where the correct-bus rule begins. Community rosters agree on the shift, and her tell is an **occupation contradiction**:
+
+| Check | Real Elena Park (NET Database) | Doppelganger copy |
+|---|---|---|
+| Occupation | **Computer Engineer** [Community] | Says she got off a late shift "rebuilding a carburetor" and claims to work on carburetors, engines and exhaust systems [Community] |
+| How to verify | Read the occupation line in her file | Ask about her job and compare the spoken answer to the file |
+| Documented shift | — | Night / Shift 5 [Community] |
+| Lineup note | — | Several guides report nightly lineups are partly randomised, so Shift 5 is her documented slot, not a guaranteed script [Community] |
+
+The fast check is to open her NET Database entry before you draw: if her answer matches **Computer Engineer** and nothing else contradicts, she is human. Do not mix her up with **Elise Hart**, whose "sunny day at the beach" tell is a different fake.
+
+### Who Is Richard McCree?
+
+Richard McCree is listed as a fake on **Shift 7** — the night the Dentist arrives and the first Louisa Mari is fake. His tell sits in someone else's file: the copy asks for **leave-in conditioner in the purple bottle for Bonnie**, but **Bonnie McCree's record lists her as bald**, so the hair product makes no sense. When pressed, the copy contradicts itself ("Did I say leave-in conditioner? No, no I meant chocolates"). Cross-check Bonnie's entry in the database before completing the sale. [Community]
 
 ### Who Is Rudnick Wex?
 

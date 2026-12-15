@@ -483,5 +483,267 @@
         "reason": "剩余 16 行：photo/take photo 由 photo-mode-snapshot-quest-guide 覆盖（队列 target 判到 chess-tournament-guide 为误匹配）；cyberpunk noodle/ramen/restaurant manager 由 beginner-guide「Is Nivalis Nights a Cyberpunk Restaurant Game?」覆盖；honeycomb 由 no-customers-venue-empty-guide 的 Honeycomb 小节覆盖；the network 由 quest-marker-not-showing-guide 的 The Network 条目覆盖；best second business 由 day-night-cycle-guide 同名 H2 覆盖；character creation 由 character-customization-guide 覆盖；decorations 由 apartment-customization-guide 覆盖；buffet 由 fill-venue-inventory-stuck-guide/cooking-recipes-rotten-food-guide 的 Kitchen Buffet 数据覆盖；retirement party 由 quest-marker-not-showing-guide 覆盖；wikipedia 为站外导航意图。"
       }
     ]
+  },
+  "round4": {
+    "queue": "logs/maintenance/2026-12-16/queue.json",
+    "queueGeneratedAt": "2026-12-15T21:09:34.665Z",
+    "total": 156,
+    "processedRows": 18,
+    "processedQueries": [
+      "shift at midnight tv tropes",
+      "tvtropes shift at midnight",
+      "tv tropes shift at midnight",
+      "voidbreaker mods",
+      "casualty unknown multiplayer",
+      "can you play casualties unknown multiplayer",
+      "casualties unkown multiplayer",
+      "casulties unknown multiplayer",
+      "casualities unknown multiplayer",
+      "elena park shift at midnight",
+      "shift at midnight elena park",
+      "shift at midnight richard mccree",
+      "richard mccree shift at midnight",
+      "fallen tear interactive map",
+      "fallen tear the ascension interactive map",
+      "fallen tear the ascension full map",
+      "fallen tear the ascension golem ruins map",
+      "fallen tear the ascension lilac mire walkthrough"
+    ],
+    "skipped": [
+      {
+        "site": "fallentearwiki",
+        "queries": [
+          "fallen tear the ascension trophy guide",
+          "fallen ending explained",
+          "fallen explained"
+        ],
+        "rows": 3,
+        "scoreMax": 40,
+        "reason": "「fallen tear the ascension trophy guide」无专页且站点尚无可靠官方奖杯清单来源，本轮 5 个名额已满，留队列；「fallen ending explained」「fallen explained」已由 endings-guide 覆盖（队列 targetPage 误判到 fated-bonds-guide）；其余 5 条（interactive map ×2 / full map / golem ruins map / lilac mire walkthrough）已在本次 map-regions-guide 更新中覆盖。"
+      },
+      {
+        "site": "tapetotapewiki",
+        "queries": [
+          "tape to tape tips and tricks",
+          "tape to tape benchwarmers",
+          "how to make tape without tape",
+          "how to tape kinesiology tape",
+          "how to do tape binding",
+          "tape to tape how to score goals",
+          "tape to tape can't score",
+          "how to put tape in tape cutter",
+          "how to do tape transfer",
+          "what is the best tape for tape in extensions",
+          "tape to tape controls",
+          "tape to tape benchwarmer boost",
+          "tape to tape crit chance",
+          "tape to tape what does size do",
+          "tape to tape unlockables",
+          "tape to tape difficulty"
+        ],
+        "rows": 16,
+        "scoreMax": 68,
+        "reason": "「tape to tape tips and tricks」已由 talents-tier-list 的「Tape to Tape Tips and Tricks」H2 与表格覆盖；「tape to tape benchwarmers」已由 achievements-guide 的 8 个 Benchwarmer quests 表 + unlock-guide「Benchwarmer quests」小节覆盖；「how to score goals / can't score」已由 beginner-guide「How to score: the one-timer is the foundation」覆盖；「how to make tape without tape / kinesiology / tape binding / tape cutter / tape in extensions」是现实胶带/医用手胶带类查询，与游戏无关（错配）；controls / benchwarmer boost / crit chance / what does size do / unlockables / difficulty 为低曝光项，现有页已覆盖或需再核来源，留队列。"
+      },
+      {
+        "site": "expeditionssamuraiwiki",
+        "queries": [
+          "expeditions rome classes tier list"
+        ],
+        "rows": 1,
+        "scoreMax": 40,
+        "reason": "「expeditions rome classes tier list」是另一款游戏 Expeditions: Rome（历史策略 RPG），与本作 Expeditions: Samurai 错配。"
+      },
+      {
+        "site": "tearsofmetalwiki",
+        "queries": [
+          "how to unlock more characters tears of metal",
+          "tears of metal characters tier list",
+          "tears of metal character list",
+          "tears of metal character builds",
+          "tears of metal how to unlock other characters",
+          "tears of metal how to unlock 3rd character"
+        ],
+        "rows": 6,
+        "scoreMax": 50,
+        "reason": "已由现有页覆盖：character-unlock-guide 覆盖如何解锁/其他角色/第 3 角色（aodh-the-vigil-unlock-guide 也覆盖 Aodh）；heroes-tier-list 覆盖 characters tier list；achievements-guide 有角色清单；patch-notes / best-builds 覆盖 character builds。"
+      },
+      {
+        "site": "bigwalkwiki",
+        "queries": [
+          "big walk wikipedia",
+          "can you play big walk with 2 people",
+          "big walk push to talk button",
+          "can you play big walk with 2 players on the same console",
+          "can you play big walk with 2 players split screen",
+          "can you play big walk with 2 players local",
+          "can you complete big walk with 2 players",
+          "big walk 2 players walkthrough",
+          "big walk 2 players worth it",
+          "big walk puzzles map",
+          "big walk puzzles walkthrough",
+          "is big walk good with 2 people",
+          "can you play long walk with two people",
+          "can you play ticket to ride with 2 players",
+          "big walk dev team size",
+          "big walk what happens if you lose a gourd",
+          "can you play the big walk with 2 people",
+          "big walk couch coop",
+          "big walk gourd holder",
+          "how many people do you need to play big walk",
+          "big walk gourd holder location",
+          "big walk with 2 people"
+        ],
+        "rows": 22,
+        "scoreMax": 59,
+        "reason": "「big walk wikipedia」为导航型查询（找维基百科条目），不适合做攻略页；2 人/合作/本地分屏/同一主机等已由 multiplayer-coop-guide（2–12 人、无单机）与 join-code-guide、faq 覆盖；「push to talk button」已由 controls-guide 的按键表 + Voice Chat Controls 小节覆盖；gourd 相关问题已由 hidden-secrets-guide 的 Gourd Holders 小节覆盖；「can you play long walk with two people」为听错/他游戏，「ticket to ride」为另一款桌游错配；其余低曝光项留队列。"
+      },
+      {
+        "site": "neonabyss2wiki",
+        "queries": [
+          "neon abyss 2 wonder room walkthrough",
+          "neon abyss 2 teddy bear room walkthrough",
+          "neon abyss 2 teddy bear room",
+          "neon abyss 2 wonder room cat"
+        ],
+        "rows": 4,
+        "scoreMax": 45,
+        "reason": "「wonder room walkthrough / wonder room cat」已由现有 neon-abyss-2-wonder-room 页覆盖；「teddy bear room」无可靠来源确认是否为独立房间，留队列待核。"
+      },
+      {
+        "site": "shiftatmidnightwiki",
+        "queries": [
+          "shift at midnight deer man",
+          "shift at midnight norbert ending",
+          "net pongsak",
+          "trey banks shift at midnight",
+          "toby finch shift at midnight",
+          "troy howes shift at midnight",
+          "frank park shift at midnight",
+          "anita varma shift at midnight",
+          "youssef morad shift at midnight",
+          "shift at midnight stuck stocking shelf",
+          "shift at midnight gnome guy",
+          "oswald snoot",
+          "shift at midnight antler guy",
+          "jin seo shift at midnight",
+          "lisa cannon shift at midnight",
+          "oswald snoot shift at midnight",
+          "shift at midnight net monk",
+          "shift at midnight bad ending",
+          "shift at midnight frank park",
+          "final warning the never ending shift",
+          "andal khan shift at midnight",
+          "shift at midnight trey banks",
+          "shift at midnight oswald snoot",
+          "shift at midnight troy howes",
+          "mateo benitez shift at midnight",
+          "time displacement headaches shift at midnight",
+          "what happens if you shoot the dentist in shift at midnight",
+          "shift at midnight youssef morad",
+          "why does the detective attack you in shift at midnight",
+          "shift at midnight lisa cannon",
+          "does shift at midnight have controller support",
+          "shift at midnight net pongsak",
+          "norbert from shift at midnight",
+          "shift at midnight why does the detective attack you"
+        ],
+        "rows": 34,
+        "scoreMax": 46,
+        "reason": "已完成 7 行（tv tropes ×3、elena park ×2、richard mccree ×2，均写入对应页）；其余 34 行多为已有页覆盖（antler-men / norbert / new-customers-guide 的 45 顾客 tell 表 / all-doppelgangers-list / restocking-stuck / achievements-not-unlocking / after-night-13 / enemy-bestiary / accessibility / beginner FAQ 等），低曝光条目留队列。"
+      },
+      {
+        "site": "voidbreakerwiki",
+        "queries": [
+          "void breaker greed test",
+          "is voidbreaker multiplayer",
+          "void breaker scream trigger",
+          "voidbreaker greed test",
+          "how many rooms can be on one breaker",
+          "xeno crisis how many levels",
+          "void breaker greed test in progress",
+          "void breaker corrupted mods",
+          "void breaker chaos fragments",
+          "how to get chaos fragments in void breaker",
+          "void breaker additional execution",
+          "void breaker trophy guide",
+          "void breaker entity rifle",
+          "voidbreaker tips",
+          "will void breaker have multiplayer",
+          "voidbreaker multiplayer",
+          "void breaker tips",
+          "void/breaker corrupted mods"
+        ],
+        "rows": 18,
+        "scoreMax": 82,
+        "reason": "「void breaker greed test」×3 与「void breaker scream trigger」经 WebSearch 无任何游戏内可核实来源（搜索结果全是无关词），不编内容、留队列；「is voidbreaker multiplayer / will void breaker have multiplayer / voidbreaker multiplayer」已由 faq「Is VOID/BREAKER multiplayer?」H2 + 平台表覆盖；「corrupted mods」×2 已由 beginner-guide 的模块段（corrupted mods 说明）覆盖；「how many rooms can be on one breaker」是电气断路器类噪音词；「xeno crisis how many levels」为其他游戏错配；chaos fragments / entity rifle / additional execution / trophy / tips 等或已由现有页覆盖，或低曝光留队列。"
+      },
+      {
+        "site": "cpm2wiki",
+        "queries": [
+          "cpm2 drag race rewards",
+          "how to make money in cpm2",
+          "cpm 20cv vs magnacut",
+          "how to get coins in cpm2 fast",
+          "how to make coins in cpm2",
+          "how to get gold coins in cpm2",
+          "how to get more coins in cpm2",
+          "how to get 1000 coins in cpm2",
+          "how to get 10000 coins in cpm2",
+          "how to get 5000 coins in cpm2",
+          "how to get money fast in cpm2",
+          "how to get more money in cpm2",
+          "how to get easy money in cpm2",
+          "how to earn money fast in cpm2",
+          "cpm2 coin car list",
+          "cpm2 money method",
+          "cpm 2 size"
+        ],
+        "rows": 17,
+        "scoreMax": 49,
+        "reason": "「cpm2 drag race rewards / how to make money in cpm2 / coins fast / make coins / gold coins / more coins / get money fast / earn money fast」已由 cpm2-coins-money-guide 的 drag class 收益表、一次性 15,200 coins 与每日 1,800 coins 表覆盖；「how to get 1000/5000/10000 coins」对应 guide 中金额口径；「cpm 20cv vs magnacut」是刀具钢材查询，错配；coin car list / money method / size 为低曝光项，留队列。"
+      },
+      {
+        "site": "dragonswordwiki",
+        "queries": [
+          "sotn ring of arcana location",
+          "dragon sword awakening charlotte best team"
+        ],
+        "rows": 2,
+        "scoreMax": 40,
+        "reason": "「sotn ring of arcana location」是 Castlevania: Symphony of the Night 错配；「charlotte best team」由 hero-builds-guide 覆盖情况未在本轮逐条核验，留队列。"
+      },
+      {
+        "site": "ironnestwiki",
+        "queries": [
+          "iron nest why should i use scout plane instead of the cheaper star shell",
+          "how to play iron nest early",
+          "how to play iron nest playtest",
+          "how to dry shell beans",
+          "how can you preserve a hornet's nest",
+          "iron nest heavy turret simulator how to triangulate",
+          "iron nest medals explained",
+          "iron nest tutorial",
+          "iron nest size",
+          "iron nest second mission",
+          "iron nest liberation gold medals"
+        ],
+        "rows": 11,
+        "scoreMax": 46,
+        "reason": "「why should i use scout plane instead of the cheaper star shell」已由 reconnaissance-guide 的新 H2「Scout Plane vs Star Shell: Why Pay More for the Plane?」+ 对比表覆盖（12-15 更新）；「dry shell beans」「how to preserve a hornet's nest」为现实生活噪音词；triangulate 已由 target-spotting / requisition 指南覆盖；medals 已由 achievements-medals-guide 覆盖；其余低曝光项留队列。"
+      },
+      {
+        "site": "casualtiesunknownwiki",
+        "queries": [
+          "casualties unknown chest drain",
+          "casualties unknown cpr",
+          "casualties unknown ringer's solution",
+          "chest drain casualties unknown"
+        ],
+        "rows": 4,
+        "scoreMax": 32,
+        "reason": "已完成 multiplayer 系 5 行（含 4 个错拼变体）；「casualties unknown chest drain」「chest drain casualties unknown」「casualties unknown cpr」「casualties unknown ringer's solution」已由 medical-and-injury-guide 与 beginner-guide 的医疗/物品表覆盖。"
+      }
+    ]
   }
 }
