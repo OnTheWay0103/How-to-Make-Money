@@ -172,11 +172,33 @@ if [[ "$MAINTENANCE_WRITE" == "1" ]]; then
         WRITE_RC=1
         for ATTEMPT in 1 2 3; do
             OUT_TMP="$(mktemp)"
+            TO_FLAG="$(mktemp)"
+            # 2026-12-15：给维护 Agent 加 120 分钟硬超时。没有超时会占着锁不放，
+            # launchd 同 label 不会并发启动，后面的轮次全被跳过（12-15 第 3 轮挂了 5h40，
+            # 吞掉 04:40–07:10 四轮）。
             set +e
-            claude -p "$(cat docs/维护补页-Prompt.md)" \
+            CLAUDE_CODE_PRINT_BG_WAIT_CEILING_MS=0 claude -p "$(cat docs/维护补页-Prompt.md)" \
                 --permission-mode bypassPermissions \
-                --output-format text >"$OUT_TMP" 2>&1
+                --output-format text >"$OUT_TMP" 2>&1 &
+            MAINT_PID=$!
+            (
+                sleep "${MAINTENANCE_TIMEOUT_SEC:-7200}"
+                if kill -0 "$MAINT_PID" 2>/dev/null; then
+                    : > "$TO_FLAG"
+                    kill -TERM "$MAINT_PID" 2>/dev/null
+                    sleep 30
+                    kill -KILL "$MAINT_PID" 2>/dev/null
+                fi
+            ) &
+            TO_WATCHDOG=$!
+            wait "$MAINT_PID"
             WRITE_RC=$?
+            kill "$TO_WATCHDOG" 2>/dev/null
+            if [ -s "$TO_FLAG" ]; then
+                log "⏱ 维护 Agent 超过 ${MAINTENANCE_TIMEOUT_SEC:-7200}s 硬超时，已终止"
+                WRITE_RC=124
+            fi
+            rm -f "$TO_FLAG"
             set -e
             cat "$OUT_TMP" >>"$LOG_FILE"
             if [ "$WRITE_RC" -ne 0 ] && grep -q "unknown variant \`tool_definition\`" "$OUT_TMP" 2>/dev/null; then

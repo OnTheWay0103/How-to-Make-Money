@@ -1128,5 +1128,15 @@
       "hash": "5d6602879f76",
       "deployedAt": "2026-12-15T15:12:57.392Z"
     }
+  },
+  "gunfirerebornbuildswiki": {
+    "global": {
+      "hash": "6e16b8c7a91e",
+      "deployedAt": "2026-12-15T15:24:37.005Z"
+    },
+    "guide": {
+      "hash": "4b3f71a11eec",
+      "deployedAt": "2026-12-15T15:24:37.005Z"
+    }
   }
 }
