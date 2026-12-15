@@ -2,8 +2,8 @@
 title: "Dirt Town FAQ: Release Date, Price, Platforms & Demo"
 description: "Dirt Town's release date, price, Windows and Mac support, mobile and mod status, the demo, co-op player count, and how much content Early Access ships with."
 category: "Guides"
-version: "1.0"
-updated: "2026-12-06"
+version: "1.1"
+updated: "2026-12-16"
 date: "2026-12-06"
 keywords:
   - "dirt town release date"
@@ -14,6 +14,10 @@ keywords:
   - "dirt town mods"
   - "dirt town demo"
   - "dirt town co-op"
+  - "dirt town dedicated server"
+  - "dirt town dedicated servers"
+  - "how to play dirt town with friends"
+  - "dirt town crossplay"
 related:
   - beginner-guide
   - machines-guide
@@ -47,6 +51,8 @@ Dirt Town launched in Early Access on December 4, 2026, for Windows and macOS at
 | Mod support | Not documented [Unconfirmed] |
 | Demo | November 2026 demo; availability now [Unconfirmed] |
 | Co-op | Up to four players online [Official][Community] |
+| Dedicated servers | Not documented [Unconfirmed] |
+| Play with friends | Online co-op via Steam, up to four players [Official][Community] |
 | Maps | Flower Hill and The Valley [Community] |
 | Machines | 12 shipped in Early Access [Community] |
 | Achievements | 18 Steam achievements [Community] |
@@ -97,6 +103,25 @@ For the demo route, including the boulder drop zone, see the [Demo Walkthrough](
 Dirt Town supports **up to four players in online co-op** [Official][Community]. The store lists Single-player, Multi-player, Co-op, and Online Co-op as separate features [Official]. The community documentation describes a world pay multiplier of 1.0× for one player, 1.5× for two, 1.75× for three, and 2.0× for four [Community].
 
 What is not documented: local split-screen, dedicated servers, and crossplay between Windows and macOS. All three are [Unconfirmed]. The [Multiplayer Guide](/guides/multiplayer-guide) covers roles and practical co-op advice.
+
+## Does Dirt Town Have Dedicated Servers?
+
+**No dedicated server option is documented.** The Steam page lists Online Co-op, and community pages describe a four-player online session, but no official source we checked mentions dedicated servers, server hosting, or a server browser. [Official][Community] The mode appears to be session-based — one player hosts and the others join — but that is **[Unconfirmed]** until Skyturns documents the lobby flow. If dedicated servers matter to your group, plan for peer-hosted sessions and check the current build in-game.
+
+## How Do I Play Dirt Town With Friends?
+
+Dirt Town is **online co-op only** — up to four players join the same world through the Steam version [Official][Community]. There is no documented local split-screen or couch co-op, and crossplay between Windows and macOS is **[Unconfirmed]**. Both platforms run the same Early Access build (Windows and macOS) [Official]. The host picks the contract, and the crew's shared payout scales with the number of players in the world:
+
+| Players in the world | Pay multiplier | What it means for a crew |
+|---:|---:|---|
+| 1 | 1.0× | Solo baseline |
+| 2 | 1.5× | Best value per extra player |
+| 3 | 1.75× | Clean three-role split |
+| 4 | 2.0× | Highest ceiling, most coordination |
+| Hosting model | Session-based (no dedicated servers documented) | [Unconfirmed] |
+| Crossplay (Windows ↔ macOS) | Not documented | [Unconfirmed] |
+
+The multiplier is community-documented [Community], and the player-count structure is the same one the [Multiplayer Guide](/guides/multiplayer-guide) uses to assign excavator, hauler and dozer roles. For the solo opening, see the [Beginner Guide](/guides/beginner-guide).
 
 ## How Much Content Is in Early Access?
 

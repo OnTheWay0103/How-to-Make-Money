@@ -2,8 +2,8 @@
 title: "Godzilla Melee Remastered Stages: All 8 Maps Ranked by Use"
 description: "All eight destructible stages, day and night variants, weather, and which map suits beams, grabs, flyers and party play in the 2026 remaster."
 category: "Guides"
-version: "1.1"
-updated: "2026-12-08"
+version: "1.2"
+updated: "2026-12-16"
 date: "2026-11-11"
 keywords:
   - "godzilla destroy all monsters melee remastered stages"
@@ -15,6 +15,9 @@ keywords:
   - "godzilla destroy all monsters melee remastered two largest cities"
   - "godzilla destroy all monsters melee remastered largest cities"
   - "godzilla melee remastered osaka stage"
+  - "what are the two largest cities in godzilla destroy all monsters melee remastered"
+  - "win melee matches in the two largest cities"
+  - "godzilla beyond the boundary rumor"
 related:
   - combat-mechanics-guide
   - all-characters-guide
@@ -32,6 +35,16 @@ sources:
     url: "https://godzilladestroyallmonsters.wiki/guides/maps/"
     date: "2026-11-11 (accessed)"
     text: "Lists the eight stages — Tokyo, San Francisco, Osaka, London, Los Angeles, Seattle, Monster Island and the Vortaak Mothership — and states that eight locations times day/night give 'sixteen looks over the same eight collision maps', with 'Rain, storm, or clear' weather. Notes some 2002-era layout details are unconfirmed for the remaster, and that 'Locations can be unlocked in any order with currency.'"
+  - tier: "Community"
+    title: "Godzilla Unlock All Monsters: Full Roster Guide (2026) — Tpose Gaming"
+    url: "https://tposegaming.com/godzilla-how-to-unlock-all-monsters/"
+    date: "2026-11-11 (published); 2026-12-16 (accessed)"
+    text: "Identifies the Beyond the Boundary Rumor's 'Melee matches in the two largest cities' as Seattle Complete and San Francisco Complete; setup: open Custom Battle and pick Melee, add two bots because 'a 1v1 doesn't count', set COM difficulty Easy, keep Tournament Mode off, win five matches on Seattle Complete then five on San Francisco Complete (0/10 total). Also lists location Rumors Stadium Battle (four matches in Seattle) and Seaside Disaster (four in San Francisco), and says the Rumor wording itself never defines the cities."
+  - tier: "Community"
+    title: "Godzilla: Destroy all Trophy thoughts! — PSNProfiles forum"
+    url: "https://forum.psnprofiles.com/topic/201776-godzilla-destroy-all-trophy-thoughts/"
+    date: "2026-12-16 (accessed)"
+    text: "Players quote the Beyond the Boundary objective as requiring players to 'win melee matches in the two largest cities to investigate' and report that the Rumor wording does not name the cities, leaving the requirement ambiguous."
   - tier: "Editorial"
     text: "The stage rankings, the practice recommendations and the mode-by-mode picks are ours, built on the sourced descriptions. Where a layout claim is inherited from the 2002 game and not confirmed for the remaster, this page says so."
 ---
@@ -50,8 +63,9 @@ Stages are unlocked with currency in any order, not through the old progression 
 
 There is no in-game ranking of stages by size, population or importance. The remaster ships eight locations and unlocks them in any order, so "largest" is not a statistic the game exposes.
 
-Two useful answers follow from that:
+Three useful answers follow from that:
 
+- **If you are asking because of the in-game Rumor:** the **Beyond the Boundary** Rumor says to "win melee matches in the two largest cities to investigate", and the two cities it means are **Seattle Complete** and **San Francisco Complete** — not Tokyo and Osaka. The Rumor never names them, which is why the question is confusing. [Community]
 - **If you mean Japan's two largest cities in the roster:** Tokyo and Osaka. They are the only Japanese stages in the game, and the pair most players have in mind when they search for the "two largest cities".
 - **If you mean the two cities the remaster's launch material leads with:** Tokyo and San Francisco. Atari's release describes the game as set in "fully destructible cities" and names those two.
 
@@ -71,6 +85,27 @@ Everything else is either a non-Japanese city or a fictional arena. The table be
 Day and night apply to all eight, and weather — rain, storm or clear — is the remaster's addition. If you are choosing a stage rather than answering a trivia question, the learning order and the mode-by-mode picks are below.
 
 One caveat on the word "largest": Osaka is Japan's second-largest metropolitan area, but by municipal population Yokohama is second and Yokohama is not in the game. The remaster does not settle the argument, because it publishes no stage sizes at all.
+
+### Beyond the Boundary: What "Two Largest Cities" Means in the Rumor
+
+If you searched this because a Rumor is asking you to **"win Melee matches in the two largest cities to investigate"**, that objective is the **Beyond the Boundary** Rumor — and the two cities it means are **Seattle Complete** and **San Francisco Complete**, not Tokyo and Osaka. The Rumor text never names the maps, which is why players end up searching for the "two largest cities" in the first place. [Community]
+
+A community unlock guide that tested the Rumor reports these setup rules:
+
+1. Open **Custom Battle** and pick **Melee**.
+2. Use **at least three monsters** — add two bots, because a 1v1 does not count.
+3. Set COM difficulty to **Easy** (you need ten wins in total) and **keep Tournament Mode off**, since it switches research off.
+4. Win **five matches on Seattle Complete**, then **five on San Francisco Complete** — the counter runs from 0/10 to 10/10.
+
+Treat the map pair and the 5 + 5 counter as community-documented rather than official: Atari does not publish a Rumor table, and at least one player thread reports the wording is ambiguous about which cities count. [Community] Do not confuse Beyond the Boundary with the separate **Stadium Battle** (four matches in Seattle) and **Seaside Disaster** (four matches in San Francisco) location Rumors, which are their own objectives. [Community]
+
+| Question | Answer | Basis |
+|---|---|---|
+| "Two largest cities" in the Beyond the Boundary Rumor | Seattle Complete and San Francisco Complete | [Community] |
+| Japan's two largest cities in the roster | Tokyo and Osaka | [Editorial] |
+| Cities the launch press release leads with | Tokyo and San Francisco | [Official] |
+| Stadium Battle location Rumor | Seattle (four matches) | [Community] |
+| Seaside Disaster location Rumor | San Francisco (four matches) | [Community] |
 
 ## What Each Stage Wants You to Do
 

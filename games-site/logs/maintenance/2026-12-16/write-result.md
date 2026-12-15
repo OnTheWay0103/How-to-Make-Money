@@ -1,52 +1,52 @@
-# 旧站维护补页执行结果 2026-12-16
+# 旧站维护补页执行结果 2026-12-16（02:12 队列）
 
-队列：`logs/maintenance/2026-12-16/queue.json`（162 条，12 站，PV>100 且状态=加码/维持）
+队列：`logs/maintenance/2026-12-16/queue.json`（124 条，12 站，PV>100 且状态=加码/维持）
 
-## 已处理（5 个页面级事项，去重后覆盖 8 条同义/同意图行）
+## 已处理（5 个页面级事项，覆盖 41 条同义/同意图行）
 
 | 站点 | 关键词（代表） | 动作 | 目标页 / 线上 URL | 补充内容 | 非文字元素 |
 |---|---|---|---|---|---|
-| groundbranchwiki | ground branch console commands（55 曝光，pos 7.27，score 68） | add-section（队列 targetPage 判到 game-modes 是 token 误匹配，实际归入 settings-controls） | `/guides/groundbranch-settings-controls` | 新增 H2「Console Commands: Opening the Developer Console」：控制台开启方式（Tilde `~` / NumPad `*` / `^` `§` / `` ` `` `\` / 自定义 `+ConsoleKeys=F5` 与 `DefaultInput.ini` 路径）、Bot 指令（addbots / removebots / killbots / freezebots / unfreezebots + team ID 0/1/255 + 官方示例）、Admin 指令表（admin setup / admin / kick / ban / unban / say / motd / changemap / nextmap / resurrect / resurrectnear / restartserver）、无 RCON、editmission 历史备注；明确标注 2020–2021 构建说明、1.0 未重述处为 [Unconfirmed] | 两张表：控制台键位表 5 行 + Admin 指令表 8 行；另 Bot 指令表 5 行 |
-| casualtiesunknownwiki | casualties unknown npcs（23 曝光，pos 7.74，score 40）+ casualties unknown personajes（22 曝光，score 39） | new-page | `/guides/npcs-and-traders-guide` | 新页（lint 通过，seo-check 词数达标）：唯一 NPC = 层 1–8 救生舱里的 survivor trader；三类 Experiment/Milky/Dune 血量/拥抱门槛/库存差异；各预设刷出率与库存倍率；以物易物 60 价值上限、三档库存表（×0.7/+7、×1/+4、×1.5/0）、声望价格倍率表（0→×2.003、100→×1.0、200→×0.501）、声望初始公式与 Haggle/Hug/Threaten/Rest/Move/Friendly Bite 规则、敌对化与击杀后果、6 条实用建议、4 条 NPC FAQ；官方 1.0/1.0.1/1.0.2 补丁提及 trader 佐证 | 四张结构化表（3 行类型表、6 行预设表、3 档库存表、5 行价格倍率表） |
-| restorywiki | restory robot rerun（33 曝光，pos 7.42，score 58） | add-section | `/guides/assembly-competitions-guide` | 新增 H2「Robby the Robot Dog and Rerunning Competitions」：Robby 机器狗与竞赛许可证（25 部件 + 10 螺丝、参赛费 ¥2,830 / 奖励 ¥9,500 / 初始最佳 03:51，标社区来源）；能否重跑比赛（官方 1.0.035「reopen a completed competition」+ 社区练习仍可拿奖但不推进锦标赛、四阶段由剧情触发、无下一阶段时检查清单）；机器狗盒子消失的社区个案与手动多存档建议（官方 1.0.013r 新增 5 存档位）；frontmatter 补齐 sources 与 keywords | 新增 6 行重跑行为表 + 页面原有表 |
-| laceysflashgameswiki | how to play lacey games on mobile / for free / on mac（3 条 autocomplete，score 50） | add-section | `/guides/faq` | 新增 H2「How can I play Lacey's Flash Games on mobile, Mac, or for free?」：6 行平台/途径表（Windows、SteamOS/Linux、macOS 未上架、Android/iOS 未上架、免费仅 demo、第三方网页/镜像非官方）；分 mobile / Mac / free 三段解释，警告 APK 与网页镜像不是 Steam 版本；引用 Steam 商店与 demo 页 2026-12-16 复查结果 | 6 行平台对照表 |
-| dragonswordwiki | dragonsword: awakening team builder（18 曝光，pos 4.94，score 33） | add-section | `/guides/team-compositions` | 新增 H2「Is There a DragonSword: Awakening Team Builder?」：无官方 Hound13 组队工具；介绍两个社区工具（dragonswordawakening.wiki/tools/team-builder：3 英雄状态异常覆盖分析、缺 Stun/Bleed 提示、19 名首发英雄、localStorage；dragonswordawakening.com Team Combo Simulator：3-hero synergy canvas，均非官方关联）；5 条把 builder 当检查表的用法与站内规则对照；frontmatter 补 sources/keywords | 新表 2 行（页面原有 boss 弱点、英雄 kit、推荐阵容等多张 ≥5 行表，满足非文字要求） |
+| godzillameleewiki | what are the two largest cities in godzilla destroy all monsters melee remastered（209 曝光，pos 4.89，score 269）+ largest cities / win melee matches 系列 | add-section | `/guides/stages-guide` | 新增 H3「Beyond the Boundary: What "Two Largest Cities" Means in the Rumor」：游戏内 Beyond the Boundary Rumor 所指「two largest cities」= **Seattle Complete + San Francisco Complete**（非 Tokyo/Osaka）；社区实测设置步骤（Custom Battle → Melee、至少 3 只怪兽/加 2 个 bot、COM Easy、Tournament Mode off、Seattle Complete 5 胜 + San Francisco Complete 5 胜 = 0/10→10/10）；区分 Stadium Battle（Seattle 4 场）与 Seaside Disaster（San Francisco 4 场）两个地点 Rumor；原「Japan's two largest cities = Tokyo/Osaka」与「press release 点名 Tokyo/San Francisco」答案保留并标明依据；frontmatter 加 tposegaming 与 PSNProfiles 两来源 | 新增 5 行「Question / Answer / Basis」表；原 8 行 stage 表保留 |
+| godzillameleewiki | godzilla damm tier list（33 曝光，pos 6.73，score 59）+ dammr / damm remastered / tier list maker（new-page 行） | add-section | `/guides/tier-list-guide` | 新增 H2「Godzilla DAMM Tier List: What "DAMM" and "DAMMR" Mean」：DAMM = Destroy All Monsters Melee 社区缩写、DAMMR 加 Remastered；本页即该 tier list；官方无 tier list maker，站内 All Characters 指南可作自建 tier list 的 kit 来源；frontmatter 补 damm/dammr/tier list maker 关键词 | 新增 5 行缩写对照表；页面原有 S/A/B/C 与 Quick Answer 表保留 |
+| godzillameleewiki | how to use rage in godzilla destroy all monsters（108 曝光，pos 7.44，score 132）+ what does rage do / rage attack not working / kiryu rage attack 系列 | add-section | `/guides/beginner-guide` | 新增 H2「How to Use Rage in Godzilla Melee Remastered」：Rage 是城市内刷新拾取物（不是靠战斗积攒的 meter）；拾取后按 Rage 指令（原版布局 punch + fierce，看 Controls 页）；各怪兽专属超必杀（nuclear pulse / Oxygen Destroyer / Deathstorm），部分怪兽改为 melee 翻倍；Kiryu 为 Absolute Zero Cannon（官方 PS Blog 称 "punchy rage attack"）；别把窗口浪费在被格挡的 poke；不生效先检查是否真持有拾取物；FAQ 加「How do you use Rage?」；来源补 Rage 引文（community how-to-play 与官方 fighter guide） | 新增 6 行 Rage 细节表（获取/激活/效果/部分怪兽/Kiryu/时机） |
+| dirttownwiki | dirt town dedicated server（50 曝光，pos 8.56，score 60）+ how to play dirt town with friends（autocomplete，score 50） | add-section | `/guides/faq` | 新增 H2「Does Dirt Town Have Dedicated Servers?」（无官方 dedicated server / 服务器浏览器文档，模式看似 session-based 记 [Unconfirmed]）与 H2「How Do I Play Dirt Town With Friends?」（仅在线 co-op，Steam、最多 4 人；无本地分屏文档；Windows↔macOS crossplay [Unconfirmed]）；Quick Answers 补 Dedicated servers 与 Play with friends 两行 | 新增 6 行 co-op 人数/倍率/hosting/crossplay 表；原 Quick Answers 表保留 |
+| sephiriawiki | sephiria enjoy the peace（28 曝光，pos 8.11，score 48，new-page） | add-section（合并进章节点，未新开重复页） | `/guides/chapter-guide` | 在 Chapter 5 下新增 H3「"Enjoy the Peace": Village Reconstruction and Missing Rifts」：该目标为 Chapter 5 村庄重建阶段（Reconstruction / Enjoy the Peace / Savor the Peace），卡住多因漏掉 Rift；需走近并完成进入交互（不是只靠近），不用做任务；易漏点：gather wood 区域下方、最底部 field、村外相邻区域、村内/周边小白裂隙；够数量即推进（无官方确认总数/顺序）；白色无图 Rift 场景是设计；可试和 lower village 的 Aiba 对话；版本历史 v0.11.0→v0.11.1、v1.0.31 修复；来源 4 条 community（3 个 Steam 讨论 + sephiriagame.com） | 新增 6 行 Rift 检查点表；原 chapter overview / floor 表保留 |
 
-## 跳过（本轮 14 组 154 行，已写进 `skips.json`）
+## 跳过（本轮其余 83 行，已写进 `skips.json`）
 
-- voidbreakerwiki 19 行：greed test / scream trigger 无来源；multiplayer、mods、chaos fragments、entity rifle、trophy guide、tips 均已被现有页覆盖；xeno crisis / rooms on one breaker 错配；additional execution 无可靠来源（疑 Mod Maxxing 误写）。
-- shiftatmidnightwiki 41 行：tv tropes 无词条；人名/角色名查询均已在 all-doppelgangers-list 与 new-customers-guide 覆盖；deer man / norbert / bad ending / stocking shelf / dentist / controller 等均有专页或章节；final warning / net monk 低置信留待复核。
-- casualtiesunknownwiki 9 行：multiplayer 系列已被 multiplayer-and-coop-guide 全页覆盖（队列 targetPage 误判）；chest drain / cpr / ringer's solution 已在 medical-and-injury-guide / beginner-guide。
-- groundbranchwiki 7 行：maps list / map editor / map size / console version 均有现有页覆盖或无数值；grounded 与 vs operator 错配。
-- restorywiki 24 行：hltb / playtime 已由 game-length-guide + faq-content 覆盖；how long to complete/finish 系列为其他游戏/生活词噪音。
-- laceysflashgameswiki 5 行：maisie's magic potions / lacey's slacking 已有独立 H3 小节；lacey chabert 同名搜索；how to play tv game 低置信。
-- cpm2wiki 17 行：drag race rewards 与全部 coin/money 查询均被 cpm2-coins-money-guide 覆盖；cpm 20cv 错配；coin car list 官方无表。
-- ironnestwiki 11 行：scout plane vs star shell（昨日已补）、triangulate / medals / tutorial / second mission / liberation / size 均有现有页覆盖；dry shell beans / hornet's nest 错配；playtest 低置信。
-- blinddescentwiki 5 行、phantomtowerwiki 7 行：全部为医学/其他游戏错配噪音。
-- zombieassaultresurgencewiki 5 行：SAS 4 是前作 SAS: Zombie Assault 4（另一 appid），本站已声明旧作数值不适用。
-- dragonswordwiki 4 行：best team comps 已覆盖；sotn 错配；Charlotte 完整 kit 官方未公布，不编。
+- godzillameleewiki 剩余行：all-characters-guide 已覆盖 best character / 角色名册 / monster list / kaiju list 等；unlock-all-monsters-guide 已写 Beyond the Boundary 门槛；sightings-guide 覆盖 sightings；combat-mechanics-guide 覆盖相关机制（super knock down 无独立来源）；grab 已在 beginner-guide / controls-guide 覆盖。
+- waterparksimulatorwiki 12 行：royal hammer ×4、research points farm、cool down people on fire 均已由现有页/小节覆盖；who made / who created 开发者 CayPlay 已在站内多处提及；star employees worth it 无可靠机制来源；magic wand 有官方 1.1 补丁来源但本轮已满 5 条，留队列；chaos water park coupon code 与 inspo 低置信/错配。
+- sephiriawiki 18 行：planet build 系列已由 combo-system-guide「Planet builds」H2 覆盖；build tier list / highest dps / guardian build / hard mode rewards / build preset 均已有专门小节；其余低分 autocomplete 无可靠来源，留队列。
+- dirttownwiki 3 行：sand beach / ironstone / azurite 已由 money-guide 与 beginner-guide 的合同/材料价格表覆盖。
+- sovereigntowerwiki 9 行：trainer / cheat 属第三方修改器/作弊工具（无官方来源且不适合作为攻略内容）；characters tier list / knights ranked 已由 tier-list.md / knight-stats.md 覆盖；其余为 Seven Knights / Tower Heroes / Soul Knight 等其他游戏错配。
+- monomoonwiki 4 行：golden feathers 数量已由 golden-feathers-locations（5 个）与 elevator-codes-guide 覆盖；golden feather of ajax location 无可靠来源；monomoon console 无官方/社区控制台记录，不编。
+- mistfallhunterwiki 2 行：duo tier list 已有 boss-guide 逐 Boss Duo 推荐，无独立 duo tier list 来源；bellring games studio location 为公司地址查询，错配。
+- mycopunkwiki 8 行：upgrades list 已由 beginner-guide「Upgrades」小节 + upgrades-guide 覆盖；character tier list / mycologist build / boundary incursion / unstable recursion / golden bruce / sector id token 等已由现有指南覆盖或本轮无新增可靠来源，留队列。
+- deadlydaysroadtripwiki 2 行：road trip 时长为生活类噪音词；lethal league tier list 为其他游戏错配。
+- spiritvalewiki 7 行：scout/acolyte leveling 已由 class-leveling-guide 覆盖；fps boost 已由 connection-server-guide 的 FPS 小节覆盖；skyrim 错配；dragon knight build 仅见后续内容预告，无现成攻略来源；spirit valley guide 为低置信品牌词。
+- themoundwiki 5 行：elder guardian minecraft 为其他游戏错配；monster list / creatures / tips and tricks 已由 enemy-bestiary / blood-moon-guide / extraction-guide 覆盖；interactive map 无官方来源，留队列。
 
 ## 验证证据
 
-- `lint-guides.mjs <site> --changed`：5 站 0 ERROR（groundbranch 1 条 length WARN / restory 1 条既有 H1 WARN / dragonsword 3 条既有 WARN；新页 casualties 0 WARN）
-- `seo-check.mjs --site <site> --live --report logs/seo-fix-<site>.md`：5 站 exit 0，ERROR 0（casualties 新页补到 description 157 字符、词数过线，本地 WARN 从 13 降至 11，均为既有 canonical/静态页描述 WARN）
-- `check-ad-slots.mjs <site> --live`：5 站 exit 0
-- `pnpm build`：5 站 exit 0（restorywiki / dragonswordwiki 先 `pnpm install`，因 ignored build scripts 返回 1 但 node_modules 已就位，随后 build 成功）
-- 部署：5 站 `NODE_OPTIONS="--require /tmp/vercel-dns-patch.cjs" ./deploy-wiki-site.sh <site>` exit 0，均写入 `logs/deploy-log.jsonl`
+- `lint-guides.mjs <site> --changed`：3 站 0 ERROR（godzilla 3 篇有既有 h1/length WARN；sephiria chapter-guide 1 条 length WARN；dirttown 全部通过）
+- `seo-check.mjs --site <site> --live --report logs/seo-fix-<site>.md`：3 站 exit 0，ERROR 0（WARN 均为既有 canonical / 描述长度 / 词数口径）
+- `check-ad-slots.mjs <site> --live`：3 站 exit 0
+- `pnpm build`：3 站 exit 0（godzillameleewiki / dirttownwiki / sephiriawiki）
+- 部署：3 站 `NODE_OPTIONS="--require /tmp/vercel-dns-patch.cjs" zsh deploy-wiki-site.sh <site>` exit 0，均写入 `logs/deploy-log.jsonl`
 - 线上复验（`dig +short @1.1.1.1` + `curl --resolve`）：
-  - groundbranch `/guides/groundbranch-settings-controls` HTTP 200、H1=1、命中 Console Commands ×4；sitemap 含 slug
-  - casualties `/guides/npcs-and-traders-guide` HTTP 200、H1=1、命中 Survivors, Traders and Reputation ×12；sitemap 含 npcs-and-traders-guide
-  - restory `/guides/assembly-competitions-guide` HTTP 200、H1=1、命中 Rerunning Competitions ×4；sitemap 含 slug
-  - laceys `/guides/faq` HTTP 200、H1=1、命中 on mobile, Mac, or for free ×4；sitemap 含 faq
-  - dragonsword `/guides/team-compositions` HTTP 200、H1=1、命中 DragonSword: Awakening Team Builder ×4；sitemap 含 slug
-- 未新增/删除既有 URL（仅新增 `/guides/npcs-and-traders-guide`），无 301 需求。
+  - godzillameleewiki `/guides/stages-guide` HTTP 200、H1=1、命中 "Beyond the Boundary" ×16；sitemap.xml 含 stages-guide
+  - godzillameleewiki `/guides/tier-list-guide` HTTP 200、H1=1、命中 "DAMM" ×30；sitemap.xml 含 tier-list-guide
+  - godzillameleewiki `/guides/beginner-guide` HTTP 200、H1=1、命中 "How to Use Rage" ×4；sitemap.xml 含 beginner-guide
+  - dirttownwiki `/guides/faq` HTTP 200、H1=1、命中 "Dedicated Servers" ×4；sitemap.xml 含 faq
+  - sephiriawiki `/guides/chapter-guide` HTTP 200、H1=1、命中 "Enjoy the Peace" ×14；sitemap.xml 含 chapter-guide
+- 未新增/删除既有 URL（全部为原页 add-section），无 301 需求；未新增图片文件（非文字元素均为结构化数据表）。
+- 未改 `lib/seo-config.ts` / `lib/adsterra-zones.ts`，未新建站点。
 
 ## 剩余队列
 
-162 条未删行；5 个页面级事项覆盖 8 条，154 条已在 `skips.json` 记录跳过理由，队列文件保留原样，剩 154 条未处理。
+124 条队列中 41 条由本次 5 个页面级事项覆盖，83 条已在 `skips.json` 记录跳过理由（含留队列项：waterpark magic wand、the mound interactive map 等）；队列文件保留原样，剩 83 条未处理。
 
 ## 备注
 
-- 队列 targetPage 仍有 token 误匹配：`ground branch console commands` 判到 game-modes（因页面含 console version 字样），实际应进 settings-controls；`casualty unknown multiplayer` 判到 console-commands-and-cheats，实际已有 multiplayer 专页。
-- 工作区另有 180 个 `keyword-results/*-gsc-gaps.md` / `*-weak-pages.md` 的既有未提交改动（非本维护轮产生），本轮只提交本维护相关文件，未触碰这些改动。
-- 未改 `lib/seo-config.ts` / `lib/adsterra-zones.ts`，未新建站点。
+- 队列 targetPage 仍有 token 误匹配：`how to play dirt town with friends` 判到 money-guide（实际归入 faq / multiplayer-guide）；`how to use rage...` 判到 beginner-guide（此前内容散在 combat-mechanics-guide / controls-guide，本次已在 beginner-guide 补完整小节）；`best character` / `characters` 判到 all-characters-guide 但实际已被 tier-list-guide / all-characters-guide 覆盖。
+- 本轮 01:27 早班已另行提交 5 页（groundbranch / casualtiesunknown / restory / laceys / dragonsword），与本轮 02:12 队列的 12 站批次不重叠。

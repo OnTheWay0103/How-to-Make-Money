@@ -2,8 +2,8 @@
 title: "Godzilla Melee Remastered Beginner Guide: Start Strong"
 description: "Start strong in the 2026 kaiju remaster: which of the 12 monsters to pick first, the six combat verbs, energy rules, and the mistakes that lose fights fast."
 category: "Guides"
-version: "1.0"
-updated: "2026-11-11"
+version: "1.1"
+updated: "2026-12-16"
 date: "2026-11-11"
 keywords:
   - "godzilla destroy all monsters melee remastered beginner guide"
@@ -11,6 +11,10 @@ keywords:
   - "godzilla destroy all monsters melee remastered tips"
   - "godzilla melee remastered best starter"
   - "godzilla destroy all monsters melee remastered controls"
+  - "how to use rage in godzilla destroy all monsters"
+  - "what does rage do in godzilla destroy all monsters"
+  - "godzilla melee remastered rage attack"
+  - "godzilla melee remastered rage not working"
 related:
   - controls-guide
   - combat-mechanics-guide
@@ -22,13 +26,13 @@ sources:
   - tier: "Official"
     title: "PlayStation Blog — 'Godzilla: Destroy All Monsters Melee Remastered fighter guide'"
     url: "https://blog.playstation.com/2026/11/02/godzilla-destroy-all-monsters-melee-remastered-fighter-guide/"
-    date: "2026-11-02 (published); 2026-11-11 (accessed)"
-    text: "Publisher-side guide covering all 12 kaiju. Describes Heisei Godzilla as having a 'high amount of starting health and decent all-round stats', Anguirus as a defense/counter fighter whose 'spiked block damages attackers', and Kiryu as energy-hungry. Confirms the 12-kaiju roster split across beginner, zoning, grapple, rushdown, tank and speed archetypes."
+    date: "2026-11-02 (published); 2026-12-16 (accessed)"
+    text: "Publisher-side guide covering all 12 kaiju. Describes Heisei Godzilla as having a 'high amount of starting health and decent all-round stats', Anguirus as a defense/counter fighter whose 'spiked block damages attackers', Kiryu as energy-hungry with a 'punchy rage attack' via the Absolute Zero Cannon, and confirms the 12-kaiju roster split across beginner, zoning, grapple, rushdown, tank and speed archetypes."
   - tier: "Community"
     title: "How to Play — Godzilla Melee Remastered Wiki"
     url: "https://godzilladestroyallmonsters.wiki/guides/how-to-play/"
-    date: "2026-11-11 (accessed)"
-    text: "Community mechanics reference. Describes the six core verbs (punch, kick, fierce, grab, block, projectile), states 'Punch — fastest strike, lowest reach on most kits' and 'Energy is shared', explains that blocking 'stops most highs' while sweeps and throws still hurt, and notes the remaster is a '99 percent mechanical fidelity' rebuild of the 2002 game."
+    date: "2026-11-11 (published); 2026-12-16 (accessed)"
+    text: "Community mechanics reference. Describes the six core verbs (punch, kick, fierce, grab, block, projectile), states 'Punch — fastest strike, lowest reach on most kits' and 'Energy is shared', explains that blocking 'stops most highs' while sweeps and throws still hurt, and notes the remaster is a '99 percent mechanical fidelity' rebuild of the 2002 game. On Rage: 'Rage is not a meter you fill by existing'; 'A Rage pickup appears in the city' — grab it, then 'use the Rage input (punch plus fierce in the original) for a kaiju-specific super' such as a nuclear pulse, Oxygen Destroyer or Deathstorm; 'Some characters simply double their melee while raging'; 'Each kaiju's Rage animation is different'; 'Do not waste the window on a blocked poke.'"
   - tier: "Community"
     title: "Godzilla Unlock All Monsters: Full Roster Guide (2026)"
     url: "https://tposegaming.com/godzilla-how-to-unlock-all-monsters/"
@@ -72,6 +76,25 @@ Two things are new enough to change how you learn:
 - **Grab** — punch plus kick, or the dedicated grab button on Xbox. Throws into buildings are encouraged because the building does the damage for you.
 - **Block** — stops most highs. Sweeps and throws still hurt, chip damage adds up, and a patient opponent will simply grab you. Blocking is a delay, not a plan.
 - **Projectile** — tap for a cheap shot, hold for the beam. Energy is shared between taps, charged beams and flight, so every beam you throw is flight you cannot afford later.
+
+## How to Use Rage in Godzilla Melee Remastered
+
+Rage is a **pickup, not a meter**. It does not build up by fighting or taking damage: a Rage pickup spawns in the city during the match, you walk over it to collect it, and then you use the Rage command for a kaiju-specific super. [Community]
+
+- **Find the pickup.** Rage spawns on the map like Health and Energy pickups; if the opponent reaches it first, the window belongs to them. [Community]
+- **Input:** use the Rage command — punch + fierce in the original 2002 layout; check the [Controls guide](/guides/controls-guide) for the layout on your platform. [Community]
+- **What it does:** each kaiju's Rage is different — a nuclear pulse, the Oxygen Destroyer, a Deathstorm, and so on; some characters instead get doubled melee for the duration. Kiryu's rage attack is the Absolute Zero Cannon. [Community] [Official]
+- **When to spend it:** do not waste the window on a blocked poke. Rage multiplies what you are already doing, so trigger it when the opponent is committed, knocked down, or out of position. [Community]
+- **If it is not working:** check that you actually hold the pickup — the Rage command does nothing without it — and confirm the combination on the Controls screen. [Community]
+
+| Rage detail | What the sources say | Label |
+|---|---|---|
+| How you get it | A Rage pickup spawns in the city; walk over it to collect it | [Community] |
+| Activation | Rage command — punch + fierce in the original layout; check Controls | [Community] |
+| Typical effect | Kaiju-specific super: nuclear pulse, Oxygen Destroyer, Deathstorm, etc. | [Community] |
+| Some kaiju | Melee damage doubled while raging | [Community] |
+| Kiryu | "Punchy rage attack" via the Absolute Zero Cannon | [Official] |
+| Timing rule | Do not waste the window on a blocked poke | [Community] |
 
 ## Energy Discipline Is the Real Skill
 
@@ -123,3 +146,6 @@ Versus defaults to best of three rounds; Adventure fights are single rounds. A r
 
 **Do I need to play the 2002 original first?**
 No. The remaster keeps 99 percent mechanical fidelity, but none of the original's muscle memory is required — every verb is on the modern controller, with jump and crouch/sprint on the triggers and the right stick aiming your head.
+
+**How do you use Rage?**
+Collect the Rage pickup that spawns in the city, then use the Rage command (punch + fierce in the original layout) for a kaiju-specific super such as a nuclear pulse, the Oxygen Destroyer or a Deathstorm. Some monsters get doubled melee instead, and Kiryu's rage attack uses the Absolute Zero Cannon. Rage is not a meter, so the command does nothing until you hold the pickup. [Community] [Official]

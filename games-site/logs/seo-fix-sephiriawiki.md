@@ -1,7 +1,7 @@
-# SEO 修复清单 — 2026-10-29
+# SEO 修复清单 — 2026-12-15
 
 站点：sephiriawiki　模式：本地 + 线上
-ERROR 0 / WARN 114
+ERROR 0 / WARN 108
 
 ## ERROR（必须修）
 
@@ -13,19 +13,15 @@ ERROR 0 / WARN 114
 |---|---|---|
 | S-CANONICAL-STATIC | sephiriawiki/lib/metadata.ts | canonical 只在攻略页生成，静态页（/, /faq, /guides …）没有 canonical（已知缺口，暂不处理） |
 | P-DESC-LEN | sephiriawiki/content/guides/artifacts-guide.md | description 220 字符（口径 140–160） |
-| P-WORDS | sephiriawiki/content/guides/artifacts-guide.md | 720 词，低于项目口径 1200 |
+| P-WORDS | sephiriawiki/content/guides/artifacts-guide.md | 1032 词，低于项目口径 1200 |
 | P-LEAD-LEN | sephiriawiki/content/guides/artifacts-guide.md | 首段 25 词（口径 40–60） |
 | P-DESC-LEN | sephiriawiki/content/guides/beginner-guide.md | description 169 字符（口径 140–160） |
 | P-WORDS | sephiriawiki/content/guides/beginner-guide.md | 753 词，低于项目口径 1200 |
 | P-TITLE-LEN | sephiriawiki/content/guides/boss-guide.md | title 62 字符（口径 40–60） |
 | P-DESC-LEN | sephiriawiki/content/guides/boss-guide.md | description 225 字符（口径 140–160） |
-| P-WORDS | sephiriawiki/content/guides/boss-guide.md | 829 词，低于项目口径 1200 |
-| P-TITLE-LEN | sephiriawiki/content/guides/builds-guide.md | title 61 字符（口径 40–60） |
-| P-DESC-LEN | sephiriawiki/content/guides/builds-guide.md | description 185 字符（口径 140–160） |
-| P-WORDS | sephiriawiki/content/guides/builds-guide.md | 646 词，低于项目口径 1200 |
 | P-TITLE-LEN | sephiriawiki/content/guides/chapter-6-final-boss-guide.md | title 64 字符（口径 40–60） |
 | P-DESC-LEN | sephiriawiki/content/guides/chapter-6-final-boss-guide.md | description 234 字符（口径 140–160） |
-| P-WORDS | sephiriawiki/content/guides/chapter-6-final-boss-guide.md | 538 词，低于项目口径 1200 |
+| P-WORDS | sephiriawiki/content/guides/chapter-6-final-boss-guide.md | 775 词，低于项目口径 1200 |
 | P-DESC-LEN | sephiriawiki/content/guides/chapter-guide.md | description 198 字符（口径 140–160） |
 | P-TITLE-LEN | sephiriawiki/content/guides/combo-system-guide.md | title 83 字符（口径 40–60） |
 | P-DESC-LEN | sephiriawiki/content/guides/combo-system-guide.md | description 277 字符（口径 140–160） |
@@ -48,7 +44,6 @@ ERROR 0 / WARN 114
 | P-LEAD-LEN | sephiriawiki/content/guides/crash-launch-black-screen-fix-guide.md | 首段 101 词（口径 40–60） |
 | P-TITLE-LEN | sephiriawiki/content/guides/crossbow-build-guide.md | title 66 字符（口径 40–60） |
 | P-DESC-LEN | sephiriawiki/content/guides/crossbow-build-guide.md | description 219 字符（口径 140–160） |
-| P-WORDS | sephiriawiki/content/guides/crossbow-build-guide.md | 909 词，低于项目口径 1200 |
 | P-TITLE-LEN | sephiriawiki/content/guides/dagger-build-guide.md | title 65 字符（口径 40–60） |
 | P-DESC-LEN | sephiriawiki/content/guides/dagger-build-guide.md | description 205 字符（口径 140–160） |
 | P-DESC-LEN | sephiriawiki/content/guides/endgame-guide.md | description 222 字符（口径 140–160） |
@@ -67,7 +62,7 @@ ERROR 0 / WARN 114
 | P-WORDS | sephiriawiki/content/guides/greatsword-build-guide.md | 1007 词，低于项目口径 1200 |
 | P-TITLE-LEN | sephiriawiki/content/guides/hard-mode-guide.md | title 62 字符（口径 40–60） |
 | P-DESC-LEN | sephiriawiki/content/guides/hard-mode-guide.md | description 209 字符（口径 140–160） |
-| P-WORDS | sephiriawiki/content/guides/hard-mode-guide.md | 949 词，低于项目口径 1200 |
+| P-WORDS | sephiriawiki/content/guides/hard-mode-guide.md | 1189 词，低于项目口径 1200 |
 | P-DESC-LEN | sephiriawiki/content/guides/inscriptions-guide.md | description 193 字符（口径 140–160） |
 | P-WORDS | sephiriawiki/content/guides/inscriptions-guide.md | 479 词，低于项目口径 1200 |
 | P-TITLE-LEN | sephiriawiki/content/guides/katana-build-guide.md | title 98 字符（口径 40–60） |
@@ -111,8 +106,7 @@ ERROR 0 / WARN 114
 | P-DESC-LEN | sephiriawiki/content/guides/talents-guide.md | description 186 字符（口径 140–160） |
 | P-WORDS | sephiriawiki/content/guides/talents-guide.md | 408 词，低于项目口径 1200 |
 | P-LEAD-LEN | sephiriawiki/content/guides/talents-guide.md | 首段 24 词（口径 40–60） |
-| P-DESC-LEN | sephiriawiki/content/guides/weapons-guide.md | description 190 字符（口径 140–160） |
-| P-WORDS | sephiriawiki/content/guides/weapons-guide.md | 1066 词，低于项目口径 1200 |
+| P-LEAD-LEN | sephiriawiki/content/guides/weapons-guide.md | 首段 16 词（口径 40–60） |
 | P-INTERNAL | sephiriawiki/content/guides/wishing-fountain-capacity-guide.md | 站内攻略链接 0 条（建议 ≥3） |
 | L-TITLE-LEN | sephiriawiki.vercel.app/ | title 13 字符（口径 40–60） |
 | L-DESC-LEN | sephiriawiki.vercel.app/ | description 139 字符（口径 140–160） |
@@ -122,6 +116,6 @@ ERROR 0 / WARN 114
 | L-CANONICAL | sephiriawiki.vercel.app/guides | 没有 rel=canonical（已知缺口，暂不处理） |
 | L-TITLE-LEN | sephiriawiki.vercel.app/faq | title 69 字符（口径 40–60） |
 | L-CANONICAL | sephiriawiki.vercel.app/faq | 没有 rel=canonical（已知缺口，暂不处理） |
-| L-DESC-LEN | sephiriawiki.vercel.app/tier-list | description 203 字符（口径 140–160） |
+| L-TITLE-LEN | sephiriawiki.vercel.app/tier-list | title 65 字符（口径 40–60） |
 | L-CANONICAL | sephiriawiki.vercel.app/tier-list | 没有 rel=canonical（已知缺口，暂不处理） |
 | L-TITLE-LEN | sephiriawiki.vercel.app/guides/artifact-evolution-guide | title 68 字符（口径 40–60） |

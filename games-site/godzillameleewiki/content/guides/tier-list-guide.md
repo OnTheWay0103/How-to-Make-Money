@@ -2,8 +2,8 @@
 title: "Godzilla Melee Remastered Tier List: All 12 Kaiju Ranked"
 description: "Every monster ranked by competitive value and unlock priority, with the reasoning behind each tier and the specific matchups that flip the order."
 category: "Guides"
-version: "1.1"
-updated: "2026-12-03"
+version: "1.2"
+updated: "2026-12-16"
 date: "2026-11-11"
 keywords:
   - "godzilla destroy all monsters melee remastered tier list"
@@ -12,6 +12,9 @@ keywords:
   - "godzilla melee remastered kaiju ranking"
   - "godzilla melee remastered best starter"
   - "godzilla destroy all monsters melee remastered meta"
+  - "godzilla damm tier list"
+  - "godzilla damm remastered tier list"
+  - "godzilla destroy all monsters melee remastered tier list maker"
 related:
   - all-characters-guide
   - unlock-all-monsters-guide
@@ -52,6 +55,20 @@ If you only need the short version, this is the full ranking in one table. The r
 | **C** | Godzilla 2000 |
 
 The order is editorial, not official — there is no published tier list or frame data for the remaster. Use it as an unlock-priority guide first and a competitive ranking second.
+
+## Godzilla DAMM Tier List: What "DAMM" and "DAMMR" Mean
+
+Players searching for a "Godzilla DAMM tier list" or "DAMMR tier list" mean *Destroy All Monsters Melee* (and its Remastered edition) — **DAMM** is the community shorthand for the game's initials, and **DAMMR** adds the R. This page is that tier list; there is no separate DAMM version to find.
+
+There is also **no official tier list maker** from Atari or Pipeworks. If you want to build your own from the 12-monster roster, start from the table above and re-sort it using the matchup notes below; the [All Characters guide](/guides/all-characters-guide) has the per-monster kit notes to drop into any fan tier-list maker. Treat any third-party ranking as editorial opinion, not frame data. [Editorial]
+
+| Shorthand you may see | Stands for | Where it leads |
+|---|---|---|
+| DAMM | Destroy All Monsters Melee (2002 original) | The ranking logic on this page |
+| DAMMR | Destroy All Monsters Melee Remastered | This page |
+| DAMM tier list | The 12-kaiju ranking above | This page |
+| DAMMR roster | All 12 playable kaiju | [All Characters guide](/guides/all-characters-guide) |
+| Tier list maker | Fan-made drag-and-drop tools | No official maker exists |
 
 ## The Ranking
 

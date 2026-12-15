@@ -2,9 +2,9 @@
 title: "Chapter Guide — Complete Walkthrough of All 6 Chapters"
 description: "Detailed Sephiria chapter walkthrough covering all 6 chapters — enemy types, the difficulty curve, Chapter 3's three-phase boss, the Chapter 6 finale, recommended builds, and how to plan a full run."
 category: "Chapters"
-version: "1.0"
-updated: "2026-11-04"
-keywords: ["Sephiria chapters", "chapter guide", "chapter walkthrough", "tower climbing", "Sephiria chapter 3", "Sephiria mirrored library", "Sephiria chapter 6", "Sephiria difficulty spike"]
+version: "1.1"
+updated: "2026-12-16"
+keywords: ["Sephiria chapters", "chapter guide", "chapter walkthrough", "tower climbing", "Sephiria chapter 3", "Sephiria mirrored library", "Sephiria chapter 6", "Sephiria difficulty spike", "sephiria enjoy the peace", "sephiria chapter 5 stuck", "sephiria reconstruction enjoy the peace", "sephiria missing rift"]
 related:
   - boss-guide
   - chapter-6-final-boss-guide
@@ -17,6 +17,26 @@ sources:
     text: "The game has 6 chapters, and the story ends with Chapter 6"
   - tier: "Community"
     text: "Chapter 1-3 names (The Rooted Depths, The Whispering Halls, The Mirrored Library) and boss phase changes around 66%/33% HP are community-reported"
+  - tier: "Community"
+    title: "Stuck at chapter 5 \"Enjoy the peace\" — Steam Community discussion"
+    url: "https://steamcommunity.com/app/2436940/discussions/0/588434161796170224/"
+    date: "2026-12-16 (accessed)"
+    text: "Players report Chapter 5 'Enjoy the Peace' advances by finding and entering rifts: 'you don't need to do any of the quests you just need the rifts'; a commonly missed rift is 'in the area below where you gather the wood'; white screens with no images are intentional; opening rifts in the wrong order is not confirmed as a cause."
+  - tier: "Community"
+    title: "Am I stuck because of a bug? — Steam Community discussion"
+    url: "https://steamcommunity.com/app/2436940/discussions/0/567049339876151996/"
+    date: "2026-12-16 (accessed)"
+    text: "Players stuck at 'Enjoy the Peace' say 'there's a bunch of small white rift around the map you need to interact with'; rifts exist 'in the village and around it' and in 'the field at the very bottom'; 'you don't even need to break all the rifts, after you break enough the objective will change'; one player resolved it after finding a missed rift in the neighbouring area outside the village."
+  - tier: "Community"
+    title: "Stuck at \"Reconstruction Enjoy the peace\" | game soft locked? — Steam Community discussion"
+    url: "https://steamcommunity.com/app/2436940/discussions/0/572666202100371075/"
+    date: "2026-12-16 (accessed)"
+    text: "Another thread calls the Chapter 5 targets 'cracks around the map'; players suggest talking to the village leader, and one says 'Aiba in another location, down village'; no confirmed rift locations or order."
+  - tier: "Community"
+    title: "Sephiria Enjoy the Peace: Missing Rifts and Progress — Sephiria Game guide"
+    url: "https://sephiriagame.com/guides/enjoy-the-peace/"
+    date: "2026-12-16 (accessed)"
+    text: "Aggregates Steam reports: 'Enjoy the Peace' is the Chapter 5 village phase labelled Reconstruction and Enjoy the Peace (also Savor the Peace); open and enter each Rift rather than relying on building repairs or conversations; an easy Rift to miss is below the area where you gather wood; no verified total count or required order; white or image-free Rift scenes can be intentional; v0.11.0 Rift cutscene repetition and scene order fixed in 0.11.1, some simultaneous quest advancement fixed in 1.0.31; do the village and Rift checks before experimenting with save files."
   - tier: "Editorial"
     text: "Floor and boss strategy recommendations are our assessment"
 ---
@@ -117,6 +137,26 @@ A very hard chapter that gates Chapter 6. By now you should have a coherent arti
 
 - **Overgear before pushing further** — farm earlier chapters for sapphires and artifacts if this chapter slows you down (see the [Farming Guide](/guides/farming-guide)).
 - **Co-op note:** role assignment (frontline, ranged DPS, revive guard) matters more here than anywhere before it.
+
+### "Enjoy the Peace": Village Reconstruction and Missing Rifts
+
+If Chapter 5 gives you an objective called **Reconstruction / Enjoy the Peace** (also written "Savor the Peace") and you cannot advance, the usual cause is a **missing Rift** in or around the village — not a broken quest. [Community]
+
+- **Enter every Rift.** Rifts are the small white anomalies around the village and its outskirts — "you don't need to do any of the quests, you just need the rifts." Walk to each and complete its entry interaction; standing near it does not count. [Community]
+- **Check outside the village walls.** Reported missed spots include a rift in the **area below where you gather wood**, rifts in the **field at the very bottom**, and one in the **neighbouring area outside the village** — one player's objective advanced as soon as the missed rift was entered. [Community]
+- **You do not need all of them.** Players report the objective changes once you have entered enough rifts, so a missed Rift matters more than a specific count, and no verified total or fixed order has been published. [Community]
+- **White or image-free Rift scenes are intentional.** Let the short sequence finish and you return to the village; a frozen screen or app is a separate technical problem (see the [Stuck & Soft-Lock guide](/guides/stuck-soft-lock-recovery-guide)). [Community]
+- **Try talking to the village leader**, Aiba, in the lower village — some players say the objective advanced after that conversation; building repairs and optional conversations are not proven prerequisites. [Community]
+- **Check version history before blaming a bug.** v0.11.0 had a repeating Rift cutscene and wrong scene order, fixed in v0.11.1; v1.0.31 fixed some simultaneous quest-advancement cases. Do the village and Rift checks before experimenting with save files. [Community]
+
+| Check | Where / what | Why it matters |
+|---|---|---|
+| Wood-gathering area | The accessible area below the spot where you gather wood | Most commonly cited missed Rift [Community] |
+| Far field | The field at the very bottom of the map | Reported missed spot [Community] |
+| Neighbouring area | Outside the village boundary, adjacent map area | One player's blocker was resolved here [Community] |
+| Around the village | Inside the village and its outskirts | Multiple small white Rifts to enter [Community] |
+| Village leader | Aiba, lower village | Some players say this triggers progress [Community] |
+| White-screen Rifts | A Rift whose scene is white or image-free | Intended; let the sequence finish [Community] |
 
 ## Chapter 6: The Finale
 

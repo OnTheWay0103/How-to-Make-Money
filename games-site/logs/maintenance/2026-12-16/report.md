@@ -1,61 +1,61 @@
 # 旧站维护队列 2026-12-16
 
-- 本批站点：12 个（casualtiesunknownwiki, laceysflashgameswiki, restorywiki, groundbranchwiki, blinddescentwiki, zombieassaultresurgencewiki, phantomtowerwiki, shiftatmidnightwiki, voidbreakerwiki, cpm2wiki, dragonswordwiki, ironnestwiki）
-- 任务总数：162
+- 本批站点：12 个（monomoonwiki, mistfallhunterwiki, mycopunkwiki, dirttownwiki, deadlydaysroadtripwiki, mystraliawiki, sovereigntowerwiki, godzillameleewiki, spiritvalewiki, themoundwiki, sephiriawiki, waterparksimulatorwiki）
+- 任务总数：124
 - GSC 窗口：2026-11-17 → 2026-12-14
-- 生成时间：2026-12-15T17:12:30.977Z
+- 生成时间：2026-12-15T18:12:31.379Z
 
 ## 优先任务 Top 30
 
 | # | 站点 | 类型 | 关键词 | 曝光 | 排名 | 覆盖 | 动作 | 目标页 | 分数 |
 |---|---|---|---|---:|---:|---|---|---|---:|
-| 1 | voidbreakerwiki | gsc-gap | void breaker greed test | 47 | 7.89 | none | new-page | - | 82 |
-| 2 | shiftatmidnightwiki | gsc-gap | shift at midnight tv tropes | 42 | 7.17 | none | new-page | - | 74 |
-| 3 | voidbreakerwiki | gsc-gap | is voidbreaker multiplayer | 58 | 5.24 | body | add-section | faq | 74 |
-| 4 | casualtiesunknownwiki | gsc-gap | casualty unknown multiplayer | 60 | 7.7 | body | add-section | console-commands-and-cheats | 73 |
-| 5 | voidbreakerwiki | gsc-gap | voidbreaker mods | 56 | 6.09 | body | add-section | beginner-guide | 70 |
-| 6 | groundbranchwiki | gsc-gap | ground branch console commands | 55 | 7.27 | body | add-section | groundbranch-game-modes | 68 |
-| 7 | voidbreakerwiki | gsc-gap | void breaker scream trigger | 36 | 4.92 | none | new-page | - | 66 |
-| 8 | casualtiesunknownwiki | gsc-gap | can you play casualties unknown multiplayer | 50 | 7.42 | body | add-section | multiplayer-and-coop-guide | 61 |
-| 9 | casualtiesunknownwiki | gsc-gap | casualties unkown multiplayer | 35 | 9.43 | none | new-page | - | 59 |
-| 10 | restorywiki | gsc-gap | restory robot rerun | 33 | 7.42 | none | new-page | - | 58 |
-| 11 | laceysflashgameswiki | autocomplete | how to play lacey games on mobile | - | - | none | new-page | - | 50 |
-| 12 | laceysflashgameswiki | autocomplete | how to play lacey games for free | - | - | body | add-section | beginner-guide | 50 |
-| 13 | laceysflashgameswiki | autocomplete | how to play lacey games on mac | - | - | body | add-section | faq | 50 |
-| 14 | voidbreakerwiki | gsc-gap | voidbreaker greed test | 28 | 6.61 | none | new-page | - | 50 |
-| 15 | cpm2wiki | gsc-gap | cpm2 drag race rewards | 39 | 5.87 | body | add-section | cpm2-coins-money-guide | 49 |
-| 16 | shiftatmidnightwiki | gsc-gap | elena park shift at midnight | 52 | 5.08 | heading | add-section | all-doppelgangers-list | 48 |
-| 17 | shiftatmidnightwiki | gsc-gap | shift at midnight deer man | 37 | 6.95 | body | add-section | antler-men-forest-folk-guide | 46 |
-| 18 | cpm2wiki | gsc-gap | how to make money in cpm2 | 39 | 9.13 | body | add-section | cpm2-coins-money-guide | 46 |
-| 19 | ironnestwiki | gsc-gap | iron nest why should i use scout plane instead of the cheaper star shell | 28 | 10.25 | none | new-page | - | 46 |
-| 20 | laceysflashgameswiki | autocomplete | lacey chabert net worth | - | - | none | new-page | - | 45 |
-| 21 | laceysflashgameswiki | autocomplete | how to play tv game | - | - | none | new-page | - | 45 |
-| 22 | restorywiki | autocomplete | how long to complete gta 6 | - | - | none | new-page | - | 45 |
-| 23 | restorywiki | autocomplete | how long to complete gta 5 story mode | - | - | none | new-page | - | 45 |
-| 24 | restorywiki | autocomplete | how long to complete ocarina of time | - | - | none | new-page | - | 45 |
-| 25 | restorywiki | autocomplete | how long to complete gta 5 | - | - | none | new-page | - | 45 |
-| 26 | restorywiki | autocomplete | how long to complete cyberpunk 2077 | - | - | none | new-page | - | 45 |
-| 27 | restorywiki | autocomplete | how long to complete rdr2 | - | - | none | new-page | - | 45 |
-| 28 | restorywiki | autocomplete | how long to complete an ironman | - | - | none | new-page | - | 45 |
-| 29 | restorywiki | autocomplete | how long to complete 1000 piece puzzle | - | - | none | new-page | - | 45 |
-| 30 | restorywiki | autocomplete | how long to complete mw4 campaign | - | - | none | new-page | - | 45 |
+| 1 | godzillameleewiki | gsc-gap | what are the two largest cities in godzilla destroy all monsters melee remastered | 209 | 4.89 | body | add-section | stages-guide | 269 |
+| 2 | godzillameleewiki | gsc-gap | godzilla destroy all monsters melee remastered tier list | 173 | 5.83 | body | add-section | tier-list-guide | 219 |
+| 3 | godzillameleewiki | gsc-gap | godzilla destroy all monsters melee remastered two largest cities | 132 | 6.78 | body | add-section | stages-guide | 164 |
+| 4 | godzillameleewiki | gsc-gap | godzilla destroy all monsters tier list | 109 | 5.82 | body | add-section | tier-list-guide | 138 |
+| 5 | godzillameleewiki | gsc-gap | how to use rage in godzilla destroy all monsters | 108 | 7.44 | body | add-section | beginner-guide | 132 |
+| 6 | godzillameleewiki | gsc-gap | godzilla destroy all monsters melee remastered largest cities | 90 | 4.07 | body | add-section | stages-guide | 117 |
+| 7 | godzillameleewiki | gsc-gap | two largest cities in godzilla destroy all monsters melee remastered | 85 | 4.93 | body | add-section | stages-guide | 109 |
+| 8 | waterparksimulatorwiki | gsc-gap | royal hammer waterpark simulator | 96 | 5.16 | heading | add-section | repair-breakdown-golden-hammer-guide | 88 |
+| 9 | godzillameleewiki | gsc-gap | what are the 2 largest cities in godzilla destroy all monsters | 55 | 6.73 | body | add-section | stages-guide | 68 |
+| 10 | godzillameleewiki | gsc-gap | what are the two largest cities in godzilla destroy all monsters | 51 | 6.08 | body | add-section | stages-guide | 64 |
+| 11 | sephiriawiki | gsc-gap | sephiria planet build | 71 | 7.59 | heading | add-section | combo-system-guide | 62 |
+| 12 | dirttownwiki | gsc-gap | dirt town dedicated server | 50 | 8.56 | body | add-section | faq | 60 |
+| 13 | godzillameleewiki | gsc-gap | godzilla damm tier list | 33 | 6.73 | none | new-page | - | 59 |
+| 14 | sovereigntowerwiki | gsc-gap | sovereign tower trainer | 41 | 17.95 | none | new-page | - | 57 |
+| 15 | godzillameleewiki | gsc-gap | godzilla destroy all monsters melee tier list | 46 | 6.72 | body | add-section | tier-list-guide | 57 |
+| 16 | waterparksimulatorwiki | gsc-gap | waterpark simulator royal hammer | 61 | 4.13 | heading | add-section | repair-breakdown-golden-hammer-guide | 57 |
+| 17 | godzillameleewiki | gsc-gap | best character in godzilla destroy all monsters | 42 | 5.81 | body | add-section | all-characters-guide | 53 |
+| 18 | godzillameleewiki | gsc-gap | what does rage do in godzilla destroy all monsters | 42 | 7.5 | body | add-section | beginner-guide | 51 |
+| 19 | monomoonwiki | autocomplete | how many golden feathers monomoon | - | - | body | add-section | faq | 50 |
+| 20 | dirttownwiki | autocomplete | how to play dirt town with friends | - | - | body | add-section | money-guide | 50 |
+| 21 | godzillameleewiki | gsc-gap | win melee matches in the two largest cities | 40 | 7.53 | body | add-section | stages-guide | 49 |
+| 22 | sephiriawiki | gsc-gap | sephiria enjoy the peace | 28 | 8.11 | none | new-page | - | 48 |
+| 23 | mistfallhunterwiki | autocomplete | mistfall hunter duo tier list | - | - | heading | add-section | boss-guide | 45 |
+| 24 | mycopunkwiki | autocomplete | mycopunk upgrades list | - | - | heading | add-section | beginner-guide | 45 |
+| 25 | deadlydaysroadtripwiki | autocomplete | how long should a road trip be | - | - | body | add-section | beginner-guide | 45 |
+| 26 | sovereigntowerwiki | autocomplete | sovereign tower characters tier list | - | - | body | add-section | knight-recruitment-guide | 45 |
+| 27 | spiritvalewiki | autocomplete | spiritvale builds scout | - | - | heading | add-section | class-leveling-guide | 45 |
+| 28 | spiritvalewiki | autocomplete | how to reset stats in skyrim | - | - | none | new-page | - | 45 |
+| 29 | themoundwiki | autocomplete | is the elder guardian a boss in minecraft | - | - | none | new-page | - | 45 |
+| 30 | sephiriawiki | autocomplete | sephiria builds tier list | - | - | heading | add-section | crossbow-build-guide | 45 |
 
 ## 分站摘要
 
 | 站点 | 游戏名 | PV(30d) | 状态 | GSC | 曝光 | 页面数 | 缺口 | 下拉数 | 任务数 | 下拉错误 |
 |---|---|---:|---|---|---:|---:|---:|---:|---:|---|
-| casualtiesunknownwiki | Casualties: Unknown | 281 | 维持 | ok | 27650 | 8 | 11 | 51 | 11 | - |
-| laceysflashgameswiki | Lacey | 240 | 加码 | ok | 6746 | 7 | 3 | 27 | 8 | - |
-| restorywiki | ReStory: Chill Electronics Repairs | 214 | 维持 | ok | 7114 | 19 | 4 | 55 | 25 | - |
-| groundbranchwiki | GROUND BRANCH | 185 | 加码 | ok | 5617 | 9 | 2 | 53 | 8 | - |
-| blinddescentwiki | Blind Descent | 172 | 加码 | ok | 1673 | 9 | 0 | 33 | 5 | - |
-| zombieassaultresurgencewiki | Zombie Assault: Resurgence | 168 | 维持 | ok | 1230 | 7 | 0 | 31 | 5 | - |
-| phantomtowerwiki | Phantom Tower | 113 | 加码 | ok | 994 | 22 | 0 | 38 | 7 | - |
-| shiftatmidnightwiki | Shift At Midnight | 1201 | 加码 | ok | 39564 | 79 | 40 | 60 | 41 | - |
-| voidbreakerwiki | VOID/BREAKER | 491 | 加码 | ok | 11328 | 7 | 17 | 26 | 19 | - |
-| cpm2wiki | CPM 2 | 485 | 加码 | ok | 9813 | 9 | 4 | 51 | 17 | - |
-| dragonswordwiki | DragonSword: Awakening | 426 | 加码 | ok | 8744 | 24 | 1 | 52 | 5 | - |
-| ironnestwiki | IRON NEST: Heavy Turret Simulator | 396 | 加码 | ok | 13605 | 23 | 5 | 55 | 11 | - |
+| monomoonwiki | MONOMOON | 220 | 维持 | ok | 6993 | 8 | 2 | 57 | 4 | - |
+| mistfallhunterwiki | Mistfall Hunter | 217 | 加码 | ok | 2167 | 40 | 0 | 57 | 2 | - |
+| mycopunkwiki | Mycopunk | 168 | 维持 | ok | 8492 | 10 | 7 | 37 | 8 | - |
+| dirttownwiki | Dirt Town | 158 | 维持 | ok | 4175 | 9 | 4 | 29 | 5 | - |
+| deadlydaysroadtripwiki | Deadly Days: Roadtrip | 135 | 维持 | ok | 1050 | 8 | 0 | 27 | 2 | - |
+| mystraliawiki | Echoes of Mystralia | 121 | 加码 | ok | 2223 | 31 | 0 | 33 | 0 | - |
+| sovereigntowerwiki | Sovereign Tower | 104 | 加码 | ok | 3576 | 20 | 3 | 38 | 9 | - |
+| godzillameleewiki | Godzilla: Destroy All Monsters Melee Remastered | 1089 | 加码 | ok | 21138 | 11 | 45 | 39 | 51 | - |
+| spiritvalewiki | SpiritVale | 883 | 加码 | ok | 9187 | 51 | 3 | 35 | 7 | - |
+| themoundwiki | The Mound: Omen of Cthulhu | 879 | 加码 | ok | 25457 | 45 | 3 | 46 | 5 | - |
+| sephiriawiki | Sephiria | 859 | 加码 | ok | 18921 | 48 | 8 | 49 | 19 | - |
+| waterparksimulatorwiki | Waterpark Simulator | 751 | 加码 | ok | 24545 | 31 | 10 | 34 | 12 | - |
 
 ## 规则
 
