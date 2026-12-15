@@ -3,8 +3,8 @@ title: "Moonlight Peaks Beginner's Guide — First 5 Nights"
 description: "New to Moonlight Peaks? Learn the night-only core loop, unlock priorities, stamina and mana management, and the mistakes to avoid in your first five nights as a vampire in town."
 category: "Guides"
 version: "1.0"
-updated: "2026-11-04"
-keywords: ["moonlight peaks beginner guide", "moonlight peaks first days", "moonlight peaks getting started", "moonlight peaks tips"]
+updated: "2026-12-16"
+keywords: ["moonlight peaks beginner guide", "moonlight peaks first days", "moonlight peaks getting started", "moonlight peaks tips", "moonlight peaks tips and tricks", "moonlight peaks things to know", "moonlight peaks beginner tips"]
 related:
   - farming-guide
   - quests-guide
@@ -16,6 +16,11 @@ sources:
     text: "Night-only core loop with automatic return to your coffin at sunrise, 'the secrets of the seven families,' and roughly two dozen romanceable residents are from the Steam store description"
   - tier: "Community"
     text: "Specifics like the 6pm-6am night window, ~15-minute nights, the seven family names, Rabbicula at 2800 Coins, Love Potion at 2200 Coins, and quest timing are community-compiled from the demo and player reports, not published in official materials"
+  - tier: "Community"
+    title: "Moonlight Peaks Wiki — Tips: 30 Things Early Players Wish They Knew"
+    url: "https://moonlightpeaks.wiki/guides/moonlight-peaks-tips/"
+    date: "2026-07-10 (updated); 2026-12-16 (accessed)"
+    text: "Community tips guide (updated 10 July 2026, accessed 16 December 2026) compiled from previewers who logged 6–20+ hours of the pre-release build: the universal house storage is pulled from automatically by crafting stations; the wand starts broken and repairing it is an early main-quest objective, with Aqua Flow as a first self-watering spell; process crops rather than selling raw (grapes into juice or wine at a keg, wine slow but worth much more; mill turns crops into flour); cooked food restores stamina, wine does not restore energy; mana starts at 3 points and partly regenerates each day, and food restores mana; catching soul blobs with the bug net hits milestones including a time-slow perk; a default night is about 15 real-time minutes with a ~25-minute longer night unlock; there is no minimap and the full map shows character locations and shops; relationships unlock blueprints and materials; the game tracks the last 8 gifts per character; a move-tree spell relocates mature trees; holding a tool slows movement; crops are seasonal and die at season end while a greenhouse grows year-round; 100+ Vampsters hide in the world."
   - tier: "Editorial"
     text: "The first-5-nights priority checklist, stamina and mana management advice, and unlock priority order are our strategy"
 ---
@@ -94,6 +99,25 @@ Not every system unlocks on night one. Here's the order that gets you the most c
 | **Sleeping through the night schedule** | Festivals and character birthdays are date-specific | Check the calendar; birthdays matter for gifts (see the Gift Guide) |
 
 **Pro tip:** the early-game pacing complaints are real — progression is slow and upgrade costs are steep. The fix is simple: pick one money system (farming or potions) and stick with it for the first two weeks rather than dabbling in everything.
+
+## Moonlight Peaks Tips and Tricks: 10 Things to Do First
+
+The biggest time-savers players report from the first few in-game weeks are not obscure secrets — they are habits that stop you fighting systems that already work for you. These tips come from a community guide compiled from players who logged 6–20+ hours of the pre-release build; the couple of items that previewers flagged as build-dependent are noted in the table.
+
+| Tip | What to do | Why it matters |
+|---|---|---|
+| Use the universal house storage | Dump materials in the house storage and craft from any station | Crafting stations draw automatically from the house storage; individual chests are only for items you do not want consumed |
+| Repair your wand early | Push the main quest until the cracked wand is fixed | You start with a broken wand; repairing it gates spells, including the self-watering Aqua Flow spell |
+| Process, don't sell raw | Turn grapes into wine at a keg, mill crops into flour, and run several makers | Processed goods are worth much more than raw crops; Blood Grape wine is the early example |
+| Cook for stamina, brew for coins | Keep a pantry of cooked dishes alongside cash crops | Cooked food restores stamina; wine earns coins but does nothing for energy |
+| Spend mana deliberately | Remember you start with 3 mana and it only partly regenerates each day | Food also restores mana, so a stocked kitchen doubles as your spell budget |
+| Open the full map | Check the map before leaving the farm | There is no minimap; the map shows where characters, shops and points of interest are currently located |
+| Track the last 8 gifts | Check the relationship screen before gifting | The game remembers your last eight gifts per character, so you can stop guessing what they liked |
+| Drop tools while travelling | Put tools away and use shapeshifting for long trips | Holding a tool slows movement; Hellkitten and bat forms cover ground much faster |
+| Plan around seasons | Plant seasonal crops with the calendar open; build a greenhouse for favourites | Crops die when their season ends, while a greenhouse grows crops year-round |
+| Catch soul blobs and dig spots | Use the bug net on soul blobs; dig magical dig spots and mine caverns | Soul-blob milestones include a time-slowing perk [pre-release report]; dig spots and caverns feed materials and shinies |
+
+Two previewer notes are worth flagging as pre-release reports rather than launch facts: the ~25-minute longer-night unlock and the soul-blob time-slow perk were both seen before launch. The rest are core systems still visible in the guidance above.
 
 ## What to Know About Town Life
 

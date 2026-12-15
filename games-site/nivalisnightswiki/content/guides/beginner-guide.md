@@ -3,9 +3,9 @@ title: "Nivalis Nights Beginner Guide — Getting Started & First Hour"
 description: "Nivalis Nights beginner guide. Learn the cyberpunk life sim's core loop — inherit the noodle bar, run your first service, hire staff, and survive your first week in the city of Nivalis. First hour walkthrough included."
 category: "Beginner"
 version: "1.0"
-updated: "2026-12-08"
+updated: "2026-12-16"
 date: "2026-08-07"
-keywords: ["nivalis nights beginner guide", "nivalis nights getting started", "nivalis nights first hour", "nivalis nights how to play", "nivalis nights tips", "nivalis nights noodle bar", "cyberpunk restaurant game", "nivalis nights restaurant management"]
+keywords: ["nivalis nights beginner guide", "nivalis nights getting started", "nivalis nights first hour", "nivalis nights how to play", "nivalis nights tips", "nivalis nights noodle bar", "cyberpunk restaurant game", "nivalis nights restaurant management", "nivalis nights try a new restaurant", "a hackers guide to exploring nivalis", "nivalis nights travel restrictions", "nivalis nights kai galosh"]
 related:
   - best-business-guide
   - faq
@@ -34,6 +34,21 @@ sources:
     url: "https://game8.co/reviews/nivalis/nivalis-nights-review"
     date: "2026-09 (launch window)"
     text: "The review praises the city and presentation while criticising performance and the management loop's connection to the story."
+  - tier: "Official"
+    title: "Steam announcement - Nivalis Nights - Update #8"
+    url: "https://steamcommunity.com/games/1488490/announcements/detail/693151207443661190"
+    date: "2026-11-06 (published); 2026-12-16 (accessed)"
+    text: "Official Steam patch notes 'Nivalis Nights - Update #8' (6 November 2026, accessed 16 December 2026): fixes include 'Fixed Kai Galosh's farming request being impossible to finish once you had farmed every plant species. Existing saves are repaired when you load them.'"
+  - tier: "Community"
+    title: "Nivalis Nights Wiki & Guide - A Hacker's Guide to Exploring Nivalis"
+    url: "https://nivalis-nights.com/wiki/quests/a-hackers-guide-to-exploring-nivalis/"
+    date: "2026-12-16 (accessed)"
+    text: "Community quest guide (https://nivalis-nights.com/wiki/quests/a-hackers-guide-to-exploring-nivalis/, accessed 16 December 2026): quest given by Kai Galosh in 12 steps; starts through an Ava conversation ('How are you finding life in The Luz?') after finishing the Noodle Bar Introduction, from day 3; step 6 'Try a New Restaurant' reads 'Eating out is what tourists do, and you should too. Try one of your competitor's restaurants. Use the activity for research' with completion condition 'venues tried: as many as Kai Galosh asks for'; the route alternates returns to Kai Galosh with tasks including Complete a Quest in your Journal, Discover a New Vendor, Farm a new Plant Species, Catch a new Breed of Fish, Discover a Graffiti and Explore a New District."
+  - tier: "Community"
+    title: "Steam guide - Complete Quest Guide (Nivalis Nights)"
+    url: "https://steamcommunity.com/sharedfiles/filedetails/?id=3819145522"
+    date: "2026-12-16 (accessed)"
+    text: "Community quest guide (https://steamcommunity.com/sharedfiles/filedetails/?id=3819145522, accessed 16 December 2026): A Hacker's Guide to Exploring Nivalis is given by Kai Galosh; requires Day 3 or later, afternoon, and finishing the introduction; objectives list includes Meet Kai Galosh, Complete a Quest in your Journal, Discover a New Vendor, Try a New Restaurant ('Eating out is what tourists do, and you should too. Try one of your competitor's restaurants. Use the activity for research'), Farm a new Plant Species, Catch a new Breed of Fish, Discover a Graffiti and Explore a New District; the player reports back to Kai Galosh after each stage, and some dialogue choices raise friend points with Kai Galosh."
 ---
 
 # Nivalis Nights Beginner Guide — Getting Started & First Hour
@@ -138,6 +153,26 @@ Hitting business milestones earns **Achievement Points** that unlock access to n
 3. **Ignoring inventory.** Spoilage and stockouts both hurt — set reorder thresholds early.
 4. **Skipping relationships.** NPCs and factions can funnel customers to your business. Even a few friends in the right neighborhoods matter.
 5. **Hoarding cash.** Reinvest. The game rewards growth, not bank balances.
+
+## Try a New Restaurant: A Hacker's Guide to Exploring Nivalis Step 6
+
+"Try a New Restaurant" is not a free-roam hint — it is step 6 of the side quest **A Hacker's Guide to Exploring Nivalis**, given by Kai Galosh. The quest starts from Ava's conversation "How are you finding life in The Luz?" after you finish the Noodle Bar Introduction, from day 3 onward; Kai's chain is about lifting travel restrictions by acting like a tourist, so the steps alternate between doing an activity and reporting back to Kai Galosh.
+
+The step 6 objective text is: "Eating out is what tourists do, and you should too. Try one of your competitor's restaurants. Use the activity for research." Completion tracks **venues tried** — as many as Kai Galosh asks for — so visit a restaurant or other venue you do not own, use the activity there, and return to Kai Galosh once the objective ticks. The Steam guide lists the quest's start window as Day 3 or later in the afternoon; if the objective is not advancing, check that you are in that window and that you are visiting a competitor's venue rather than your own noodle bar.
+
+| Step | Objective | What to do |
+|---|---|---|
+| 1 | Meet Kai Galosh | Talk to Kai Galosh and learn about travel restrictions |
+| 2 | Complete a Quest in your Journal | Finish quests for Nivalis residents (as many as Kai asks for) |
+| 3 | Return to Kai Galosh | Report back; he gives the next tourism task |
+| 4 | Discover a New Vendor | Meet new vendors to build reputation |
+| 5 | Return to Kai Galosh | Report back again |
+| 6 | Try a New Restaurant | Try one of your competitor's restaurants; use the activity for research; the game counts venues tried |
+| 7 | Return to Kai Galosh | Report back for the next set of tasks |
+| 8–9 | Farm a new Plant Species / Catch a new Breed of Fish | Grow something in a greenhouse and catch a new fish species |
+| 10+ | Return, Discover a Graffiti, Explore a New District | Report to Kai, find graffiti, and explore a new district |
+
+Update #8 (6 November 2026) fixed a related Kai Galosh farming step that was impossible to finish once every plant species had been farmed, and says existing saves are repaired on load. If an earlier step in the chain stalls after the update, reload the save rather than restarting the quest.
 
 ## What to Do Before Your First Shift
 

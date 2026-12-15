@@ -2,8 +2,8 @@
 title: "Warhammer Survivors Unlock Guide: Every Character Route"
 description: "How every Warhammer Survivors character unlock works: starters, gold costs, challenge conditions, paint-pot recipes, battlefield rescues, and demo carry-over."
 category: "boss-or-mechanic"
-version: "1.1"
-updated: "2026-12-15"
+version: "1.2"
+updated: "2026-12-16"
 date: "2026-11-11"
 keywords:
   - "warhammer survivors unlocks"
@@ -15,6 +15,10 @@ keywords:
   - "warhammer survivors gold farm"
   - "warhammer survivors best way to farm gold"
   - "warhammer survivors 40k gold farm"
+  - "warhammer survivors mephiston"
+  - "warhammer survivors mephiston unlock"
+  - "warhammer survivors mephiston not unlocking"
+  - "warhammer survivors lordofdeath"
 related:
   - warhammer-survivors-characters
   - warhammer-survivors-beginner-guide
@@ -46,6 +50,16 @@ sources:
     url: "https://criticalhits.com.br/dicas/warhammer-survivors-melhores-builds-para-farmar-moedas/"
     date: "2026-11-16 (published); 2026-12-15 (accessed)"
     text: "Community coin-farming guide (https://criticalhits.com.br/dicas/warhammer-survivors-melhores-builds-para-farmar-moedas/, published 16 November 2026, accessed 2026-12-15): coins are kept even if the run is lost and fund upgrades; farm mini-bosses and chests across both universes; Golden Demon directly raises gold from chests and collected items; Endless War prevents the final boss from appearing and extends runs; unlock Seals and Rerolls through Objectives; gives early/mid/late builds by universe (Amalia Novena early 40K, Neave Blacktalon early AoS, Pask mid 40K, Lorai mid AoS, Balphamus Vaulk late 40K, Celestant-Prime late AoS); Storm Eagle Rocket should reach level 5+ so it stops destroying chests and skulls; Bandolier reaches 35% fire rate at max level. No coins-per-run figures given."
+  - tier: "Community"
+    title: "isgame.org — Warhammer Survivors Characters (Full Roster & Unlocks)"
+    url: "https://warhammersurvivors.isgame.org/characters/"
+    date: "2026-12-13 (updated); 2026-12-16 (accessed)"
+    text: "Unofficial fan wiki characters page (updated 13 December 2026, accessed 16 December 2026; labelled Free Update 1 live): lists 47 roster entries after Free Update 1 on 9 December 2026 added Brother Vesparin, Inquisitor Greyfax, Kyrae and Lugash (their exact unlock requirements not yet confirmed); says an unlock condition and a Coin price are separate steps, and most characters still cost Coins at character select after being made available; Chief Librarian Mephiston (Smite) has a 1600 Coin price and the unlock condition 'Acquire the Warhammer Paint Pots - Abaddon Black, Leadbelcher, Mephiston Red, Rakarth Flesh OR code lordofdeath'; roster reveals in tiers as milestones are hit (survive 1 minute on a later stage, rescue anyone, collect a Paint Pot, meet a merchant)."
+  - tier: "Community"
+    title: "isgame.org — Warhammer Survivors Secrets Menu & Incantation Codes"
+    url: "https://warhammersurvivors.isgame.org/secrets/"
+    date: "2026-11-27 (updated); 2026-12-16 (accessed)"
+    text: "Unofficial fan wiki secrets page (hotfix v2.1.6, updated 27 November 2026, accessed 16 December 2026): each universe has its own Secrets menu and relic; the 40K menu opens with The Book of Tzeentch, collected on Death World Invasion after using the Auspex from Desert Wasteland in a previous run; codes are typed in lowercase with no spaces and the main-menu Universe toggle must be set to 40K or the code does nothing; paint-pot entries marked Either work in both menus; lists Chief Librarian Mephiston's shortcut code as lordofdeath; incantation unlocks are permanent on the save and wiping the save is the only way back to normal progression; notes hotfix v2.1.6 already changed some unlock requirements on Steam."
   - tier: "Editorial"
     text: "Unlock order recommendations are ours, based on the sources above. No official unlock table exists, so every cost, condition and map location attributed to the community table should be re-checked after patches."
 ---
@@ -111,11 +125,28 @@ Two examples:
 | Character | Community-reported paint combination |
 |---|---|
 | Black Templars Castellan | Abaddon Black |
-| Mephiston | Abaddon Black + Leadbelcher + Mephiston Red + Rakarth Flesh (and possibly more) |
+| Mephiston | Abaddon Black + Leadbelcher + Mephiston Red + Rakarth Flesh |
 
-Six characters use this route according to the table, but only these two recipes were readable, and the Mephiston listing is truncated in the captured table. The names are real Citadel paint colours, which fits the game's Warhammer licence, and the pattern suggests single-colour unlocks for simpler forms and multi-colour unlocks for more elaborate ones.
+Six characters use this route according to the table, but only these two recipes were readable. An earlier capture of the Mephiston row was truncated after Rakarth Flesh; a December 2026 community table lists the same four colours as the complete condition. The names are real Citadel paint colours, which fits the game's Warhammer licence, and the pattern suggests single-colour unlocks for simpler forms and multi-colour unlocks for more elaborate ones.
 
 What we could **not** confirm is where paint pots come from. The official material we checked does not say whether they drop from bosses, come from chests, are bought with gold, or are awarded for stage clears. Any guide that states a specific paint-pot farming spot is going beyond what the sources support. Treat the acquisition method as `[Unconfirmed]` until Auroch Digital documents it.
+
+## Why Mephiston Is Not Unlocking: Four Paint Pots and the lordofdeath Code
+
+Mephiston is a Warhammer 40,000 champion whose starting weapon is Smite, and his unlock condition is a paint-pot collection rather than a run challenge. Community tables now give the recipe as exactly four Warhammer Paint Pots: **Abaddon Black, Leadbelcher, Mephiston Red and Rakarth Flesh**. If even one of those four is missing, the objective will not complete.
+
+There is also a shortcut code and a second hurdle people miss: completing the condition only makes Mephiston *available*; he still costs **1,600 Coins** at character select.
+
+| Check | What it should be | If it fails |
+|---|---|---|
+| Paint pots | All four: Abaddon Black, Leadbelcher, Mephiston Red, Rakarth Flesh | Collect the missing colour and check the Objective again |
+| Secrets-menu shortcut | Code `lordofdeath` (lowercase, no spaces) | Confirm the main-menu Universe toggle is set to Warhammer 40,000 — a code from the other universe does nothing |
+| Is the 40K Secrets menu open? | Needs The Book of Tzeentch from Death World Invasion, found using the Auspex from Desert Wasteland in an earlier run | Codes cannot be entered until you own that relic |
+| Character select | Mephiston listed with a 1,600 Coin price | Pay the Coins after the unlock registers; the objective only makes him available |
+| Roster tier reveal | Some champions appear only at higher select tiers; milestones include surviving 1 minute on a later stage, a rescue, collecting a Paint Pot and meeting a merchant | Keep progressing milestones and re-check the roster |
+| Save state | Incantation unlocks are permanent on that save; wiping the save removes them | Do not wipe a save expecting a code unlock to survive |
+
+Both methods come from community sources (isgame.org's characters and secrets pages, updated December 2026), so check the in-game Objective list after patches. The same characters page lists 47 roster entries after Free Update 1 on 9 December 2026 added four more champions, which is why older 32-character and 43-character tables no longer match the select screen.
 
 ## Route 5: battlefield rescues
 

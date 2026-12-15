@@ -10,7 +10,7 @@
 
 | query | 曝光 | 点击 | CTR | 平均排名 | 建议页型 | 现有最接近的页 | 判定 |
 |---|---|---|---|---|---|---|---|
-| warhammer survivors companions | 16 | 0 | 0.00% | 6.3 | 核心机制 | warhammer-survivors-beginner-guide | 观察 |
+| warhammer survivors companions | 17 | 1 | 5.88% | 5.9 | 核心机制 | warhammer-survivors-beginner-guide | 观察 |
 | warhammer survivors tierlist | 14 | 1 | 7.14% | 7.9 | tier-list | warhammer-survivors-beginner-guide | 观察 |
 
 共 2 条候选，其中「该写」0 条。

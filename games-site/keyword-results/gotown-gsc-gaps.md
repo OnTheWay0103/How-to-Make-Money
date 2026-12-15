@@ -2,7 +2,7 @@
 
 - 数据窗口：2026-11-17 → 2026-12-14（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
-- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 6 条、已有独立页 20 条、已有专门小节 2 条、只在正文提过 10 条。
+- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 6 条、已有独立页 19 条、已有专门小节 2 条、只在正文提过 10 条。
 
 > GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。
 
@@ -10,8 +10,8 @@
 
 | query | 曝光 | 点击 | CTR | 平均排名 | 建议页型 | 现有最接近的页 | 判定 |
 |---|---|---|---|---|---|---|---|
-| gogo town layout ideas | 20 | 2 | 10.00% | 3.3 | 核心机制 | best-layout-guide | 观察 |
-| industry refiners go go town | 14 | 0 | 0.00% | 6.1 | 核心机制 | achievement-guide | 观察 |
+| gogo town layout ideas | 19 | 2 | 10.53% | 3.2 | 核心机制 | best-layout-guide | 观察 |
+| industry refiners go go town | 13 | 0 | 0.00% | 6.3 | 核心机制 | achievement-guide | 观察 |
 | gogo town courier | 11 | 0 | 0.00% | 6.0 | 核心机制 | automation-guide | 观察 |
 
 共 3 条候选，其中「该写」0 条。
@@ -22,12 +22,12 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| gogo town | 75 | 10.3 | photo-mode-guide |
-| gogotown | 30 | 12.1 | photo-mode-guide |
-| gogo town layout | 27 | 2.6 | photo-mode-guide |
-| gogo town wiki | 23 | 2.7 | photo-mode-guide |
-| gogotown wiki | 19 | 3.1 | photo-mode-guide |
-| gogo town multiplayer | 19 | 3.6 | photo-mode-guide |
+| gogo town | 77 | 10.1 | photo-mode-guide |
+| gogotown | 29 | 11.9 | photo-mode-guide |
+| gogo town layout | 28 | 2.5 | photo-mode-guide |
+| gogo town wiki | 24 | 2.7 | photo-mode-guide |
+| gogotown wiki | 21 | 3.4 | photo-mode-guide |
+| gogo town multiplayer | 19 | 3.4 | photo-mode-guide |
 | gogo town local coop | 18 | 3.2 | photo-mode-guide |
 | gogo town coop | 15 | 4.3 | photo-mode-guide |
 | gogo town map | 12 | 5.3 | photo-mode-guide |

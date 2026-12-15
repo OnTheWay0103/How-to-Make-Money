@@ -3,7 +3,7 @@ title: "ZED ZONE Console Commands and Cheat Codes Explained"
 description: "Every ZED ZONE console command we could verify, the 2023 item ID table, how to open the console, and why trainers and console commands are risky in 1.0."
 category: "Console"
 version: "1.0"
-updated: "2026-11-11"
+updated: "2026-12-16"
 date: "2026-11-11"
 keywords:
   - "zed zone cheat codes"
@@ -12,6 +12,10 @@ keywords:
   - "zed zone console commands"
   - "zed zone item ids"
   - "zed zone additem"
+  - "zed zone workshop"
+  - "zed zone mods"
+  - "zed zone mod editor"
+  - "zed zone mod manager"
 related:
   - zed-zone-weapons
   - zed-zone-best-build
@@ -38,6 +42,11 @@ sources:
     url: "https://steamcommunity.com/app/1211600/allnews/"
     date: "2026-05-29 (published); 2026-11-11 (accessed)"
     text: "Official MOD support announcement (https://steamcommunity.com/app/1211600/allnews/, accessed 2026-11-11): a built-in editor can modify guns, melee weapons, ammunition, food and masks; mods upload to Steam Workshop with one click; .zedmod files or folders go into Mods/; a main-menu MOD Manager handles loading; item ID conflicts are reassigned automatically."
+  - tier: "Community"
+    title: "ZED ZONE Wiki — Mods & Workshop"
+    url: "https://zed-zone.wiki/data/mods/"
+    date: "2026-11-20 (last verified); 2026-12-16 (accessed)"
+    text: "Unofficial ZED ZONE wiki mods page (https://zed-zone.wiki/data/mods/, checked against version 1.0.20, last verified 2026-11-20, accessed 2026-12-16): official mod support with a built-in MOD Editor and one-click Steam Workshop upload since May 2026; Workshop subscriptions load on the next launch; .zedmod files or extracted mod folders go in Mods/<type folder>/ in the game root; Main menu → MOD Manager turns mods on and off, all mods are on by default, item ID conflicts are reassigned automatically, local mods load before Workshop ones; lists the mod type folders RangedWeapons, MeleeWeapons, Ammo, Magazine, GunPart, Arrow, Food, Container, FaceMask and ModPacks; the host's mods sync automatically to co-op joiners; patch notes 1.0.16–1.0.20 fixed mod toggling, executable warnings, removed-mod cleanup and MOD Manager diagnostics; Player.log records load results under [ModLoader]."
   - tier: "Editorial"
     text: "The safety advice, the 'test in a throwaway world' procedure and the risk table are our recommendations. We have not verified that the 2023 commands still work in 1.0, and we do not encourage using them in any ranked or competitive context."
 ---
@@ -146,9 +155,43 @@ If the console does not open at all, that is also an answer: the feature may hav
 
 The pattern is clear: the further you are from a private single-player world, the worse the idea becomes. The official rules only spell out the ranked case, but the safe reading is that console use is a single-player testing tool.
 
-## The legitimate alternative: mods
+## ZED ZONE Steam Workshop: How Mods Work
 
-If your goal is to change weapons, ammo, food or masks rather than to spawn items, the official MOD system is the supported route. The 2026-05-29 announcement describes a built-in editor with panels for parameters, textures, previews and localisation; one-click Steam Workshop upload; `.zedmod` files or folders in `Mods/`; and a main-menu MOD Manager. In co-op, the host's mods sync automatically to joiners.
+If your goal is to change weapons, ammo, food or masks rather than to spawn items, the official MOD system is the supported route. ZED ZONE has had official mod support, a built-in MOD Editor and one-click Steam Workshop uploads since the May 2026 announcement, and the host's mods sync to co-op joiners. The steps below follow the official announcement and the unofficial zed-zone.wiki mods guide (checked against version 1.0.20, last verified 2026-11-20).
+
+| Step | What to do | Where |
+|---|---|---|
+| 1 | Subscribe to a mod on the ZED ZONE Steam Workshop | Steam Workshop; the mod loads on your next launch |
+| 2 | Or install a `.zedmod` file | `Mods/<type folder>/` in the game root; create `Mods/` if it is missing |
+| 3 | Or install an extracted mod folder | Put the whole folder in the same `Mods/<type folder>/` path |
+| 4 | Turn mods on or off | Main menu → MOD Manager |
+| 5 | Join a modded co-op room | The host's mods sync automatically to joining players |
+
+All mods are on by default; item ID conflicts are reassigned automatically; local mods load before Workshop ones and the same mod is not loaded twice [Community]. Mods can add new items or replace vanilla ones, including skins or full reworks. The Face Mask editor is not exposed yet.
+
+| Mod type | Folder |
+|---|---|
+| Ranged weapon | `Mods/RangedWeapons/` |
+| Melee weapon | `Mods/MeleeWeapons/` |
+| Ammo | `Mods/Ammo/` |
+| Magazine | `Mods/Magazine/` |
+| Gun part | `Mods/GunPart/` |
+| Arrow | `Mods/Arrow/` |
+| Food | `Mods/Food/` |
+| Container | `Mods/Container/` |
+| Face mask | `Mods/FaceMask/` |
+| Mod pack | `Mods/ModPacks/` |
+
+To make a mod rather than install one, open **Main menu → MOD Editor → New** and pick a type. Start from a vanilla item with Import, then edit names and statistics (damage, fire interval, durability, reload time, range, noise, recoil, pellets, spread, ammo ID). The Texture Panel accepts a PNG up to 2 MB (larger than 256×256 is scaled down), the Locale Panel handles other languages, and publishing goes through the Workshop Upload Window [Official developer docs via Community]. The editor later gained repair recipes (Beta 0.9.95), mod sound effects (0.9.96) and disassembly products for ranged weapons (0.9.99.9.7).
+
+| Symptom | What changed in patches | Fix |
+|---|---|---|
+| Unsubscribing from a mod broke inventory slots | Fixed in Beta 0.9.98 | Update to a current build |
+| A `[Replace Native Game Item]` mod stayed active after being disabled | Fixed in 1.0.16–1.0.17: disabling it now reverts vanilla items | Toggle it off in the MOD Manager |
+| Old removed mod left unknown objects and chunks failed to load | Fixed in 1.0.18, along with localized mod item names and an [Open Folder] button | Update to 1.0.18+ |
+| A subscribed mod is not loading | Since 1.0.18–1.0.20 the MOD Manager marks local mods, lists subscribed mods that are not loaded and why, and warns when Steam is disconnected | Check the MOD Manager list and your Steam connection |
+| A mod contains executable files | 1.0.16–1.0.17 added warnings on the main menu and in the MOD Manager | Treat executable mods with caution |
+| You need to see why a mod failed to load | The log at `…\AppData\LocalLow\…\Player.log` records load results | Search the log for `[ModLoader]` |
 
 That is a different activity from console cheating: it changes the game's content in a reproducible, shareable way, and it is officially supported. If you want a custom weapon or a rebalanced ammo type, start there rather than with `AddItem`.
 

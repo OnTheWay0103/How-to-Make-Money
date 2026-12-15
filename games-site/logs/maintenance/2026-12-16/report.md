@@ -1,61 +1,61 @@
 # 旧站维护队列 2026-12-16
 
-- 本批站点：12 个（monomoonwiki, mistfallhunterwiki, mycopunkwiki, dirttownwiki, deadlydaysroadtripwiki, mystraliawiki, sovereigntowerwiki, godzillameleewiki, spiritvalewiki, themoundwiki, sephiriawiki, waterparksimulatorwiki）
-- 任务总数：124
+- 本批站点：12 个（relicfirstguardianwiki, warhammersurvivorswiki, witchspirewiki, aincradwiki, grainrotwiki, lunariumwiki, moonlightpeakswiki, gonefishingwiki, zedzonewiki, nivalisnightswiki, gotownwiki, queensdomainwiki）
+- 任务总数：214
 - GSC 窗口：2026-11-17 → 2026-12-14
-- 生成时间：2026-12-15T18:12:31.379Z
+- 生成时间：2026-12-15T19:12:33.489Z
 
 ## 优先任务 Top 30
 
 | # | 站点 | 类型 | 关键词 | 曝光 | 排名 | 覆盖 | 动作 | 目标页 | 分数 |
 |---|---|---|---|---:|---:|---|---|---|---:|
-| 1 | godzillameleewiki | gsc-gap | what are the two largest cities in godzilla destroy all monsters melee remastered | 209 | 4.89 | body | add-section | stages-guide | 269 |
-| 2 | godzillameleewiki | gsc-gap | godzilla destroy all monsters melee remastered tier list | 173 | 5.83 | body | add-section | tier-list-guide | 219 |
-| 3 | godzillameleewiki | gsc-gap | godzilla destroy all monsters melee remastered two largest cities | 132 | 6.78 | body | add-section | stages-guide | 164 |
-| 4 | godzillameleewiki | gsc-gap | godzilla destroy all monsters tier list | 109 | 5.82 | body | add-section | tier-list-guide | 138 |
-| 5 | godzillameleewiki | gsc-gap | how to use rage in godzilla destroy all monsters | 108 | 7.44 | body | add-section | beginner-guide | 132 |
-| 6 | godzillameleewiki | gsc-gap | godzilla destroy all monsters melee remastered largest cities | 90 | 4.07 | body | add-section | stages-guide | 117 |
-| 7 | godzillameleewiki | gsc-gap | two largest cities in godzilla destroy all monsters melee remastered | 85 | 4.93 | body | add-section | stages-guide | 109 |
-| 8 | waterparksimulatorwiki | gsc-gap | royal hammer waterpark simulator | 96 | 5.16 | heading | add-section | repair-breakdown-golden-hammer-guide | 88 |
-| 9 | godzillameleewiki | gsc-gap | what are the 2 largest cities in godzilla destroy all monsters | 55 | 6.73 | body | add-section | stages-guide | 68 |
-| 10 | godzillameleewiki | gsc-gap | what are the two largest cities in godzilla destroy all monsters | 51 | 6.08 | body | add-section | stages-guide | 64 |
-| 11 | sephiriawiki | gsc-gap | sephiria planet build | 71 | 7.59 | heading | add-section | combo-system-guide | 62 |
-| 12 | dirttownwiki | gsc-gap | dirt town dedicated server | 50 | 8.56 | body | add-section | faq | 60 |
-| 13 | godzillameleewiki | gsc-gap | godzilla damm tier list | 33 | 6.73 | none | new-page | - | 59 |
-| 14 | sovereigntowerwiki | gsc-gap | sovereign tower trainer | 41 | 17.95 | none | new-page | - | 57 |
-| 15 | godzillameleewiki | gsc-gap | godzilla destroy all monsters melee tier list | 46 | 6.72 | body | add-section | tier-list-guide | 57 |
-| 16 | waterparksimulatorwiki | gsc-gap | waterpark simulator royal hammer | 61 | 4.13 | heading | add-section | repair-breakdown-golden-hammer-guide | 57 |
-| 17 | godzillameleewiki | gsc-gap | best character in godzilla destroy all monsters | 42 | 5.81 | body | add-section | all-characters-guide | 53 |
-| 18 | godzillameleewiki | gsc-gap | what does rage do in godzilla destroy all monsters | 42 | 7.5 | body | add-section | beginner-guide | 51 |
-| 19 | monomoonwiki | autocomplete | how many golden feathers monomoon | - | - | body | add-section | faq | 50 |
-| 20 | dirttownwiki | autocomplete | how to play dirt town with friends | - | - | body | add-section | money-guide | 50 |
-| 21 | godzillameleewiki | gsc-gap | win melee matches in the two largest cities | 40 | 7.53 | body | add-section | stages-guide | 49 |
-| 22 | sephiriawiki | gsc-gap | sephiria enjoy the peace | 28 | 8.11 | none | new-page | - | 48 |
-| 23 | mistfallhunterwiki | autocomplete | mistfall hunter duo tier list | - | - | heading | add-section | boss-guide | 45 |
-| 24 | mycopunkwiki | autocomplete | mycopunk upgrades list | - | - | heading | add-section | beginner-guide | 45 |
-| 25 | deadlydaysroadtripwiki | autocomplete | how long should a road trip be | - | - | body | add-section | beginner-guide | 45 |
-| 26 | sovereigntowerwiki | autocomplete | sovereign tower characters tier list | - | - | body | add-section | knight-recruitment-guide | 45 |
-| 27 | spiritvalewiki | autocomplete | spiritvale builds scout | - | - | heading | add-section | class-leveling-guide | 45 |
-| 28 | spiritvalewiki | autocomplete | how to reset stats in skyrim | - | - | none | new-page | - | 45 |
-| 29 | themoundwiki | autocomplete | is the elder guardian a boss in minecraft | - | - | none | new-page | - | 45 |
-| 30 | sephiriawiki | autocomplete | sephiria builds tier list | - | - | heading | add-section | crossbow-build-guide | 45 |
+| 1 | warhammersurvivorswiki | gsc-gap | warhammer survivors tier list | 278 | 8.19 | heading | add-section | warhammer-survivors-weapon-evolutions | 240 |
+| 2 | queensdomainwiki | gsc-gap | queens domain top of tower of knowledge | 215 | 8.47 | heading | add-section | tower-of-knowledge-walkthrough | 185 |
+| 3 | aincradwiki | gsc-gap | echoes of aincrad max level | 103 | 7.5 | heading | add-section | beginner-guide | 90 |
+| 4 | gotownwiki | gsc-gap | gogo town | 77 | 10.14 | body | add-section | photo-mode-guide | 90 |
+| 5 | moonlightpeakswiki | gsc-gap | moonlight peaks dating | 91 | 5.97 | heading | add-section | advanced-guide | 82 |
+| 6 | queensdomainwiki | gsc-gap | queens domain stuck in tower of knowledge | 91 | 8.59 | heading | add-section | tower-of-knowledge-walkthrough | 78 |
+| 7 | warhammersurvivorswiki | gsc-gap | warhammer survivors walkthrough | 80 | 7.01 | heading | add-section | warhammer-survivors-stages-guide | 71 |
+| 8 | queensdomainwiki | gsc-gap | strange silver etched skull queens domain | 57 | 7.67 | body | add-section | silver-skulls-and-mementos | 70 |
+| 9 | queensdomainwiki | gsc-gap | silver etched skulls queens domain | 50 | 7.42 | body | add-section | silver-skulls-and-mementos | 61 |
+| 10 | queensdomainwiki | gsc-gap | queens domain platinum | 68 | 7.24 | heading | add-section | endings-and-achievements | 60 |
+| 11 | aincradwiki | gsc-gap | echos of aincrad mods | 32 | 7.78 | none | new-page | - | 56 |
+| 12 | aincradwiki | gsc-gap | will echoes of aincrad be multiplayer | 44 | 7.61 | body | add-section | multiplayer-coop-guide | 54 |
+| 13 | queensdomainwiki | gsc-gap | queens domain first boss | 61 | 8.16 | heading | add-section | deimpo-mausoleum-walkthrough | 53 |
+| 14 | aincradwiki | gsc-gap | can you dual wield in echoes of aincrad | 59 | 6.71 | heading | add-section | builds-guide | 52 |
+| 15 | queensdomainwiki | gsc-gap | queens domain final boss | 59 | 7.8 | heading | add-section | all-bosses | 51 |
+| 16 | warhammersurvivorswiki | gsc-gap | warhammer survivors gold farm | 58 | 8.53 | heading | add-section | warhammer-survivors-unlock-guide | 50 |
+| 17 | moonlightpeakswiki | gsc-gap | moonlight peaks glückspulver | 27 | 4.63 | none | new-page | - | 50 |
+| 18 | queensdomainwiki | gsc-gap | queens domain hardest boss | 41 | 8.02 | body | add-section | all-bosses | 50 |
+| 19 | queensdomainwiki | gsc-gap | queens domain good ending | 40 | 7.95 | body | add-section | deimpo-mausoleum-walkthrough | 49 |
+| 20 | queensdomainwiki | gsc-gap | queens domain strange silver etched skull | 38 | 7.97 | body | add-section | silver-skulls-and-mementos | 46 |
+| 21 | relicfirstguardianwiki | autocomplete | how to start relic guardian wow forever | - | - | none | new-page | - | 45 |
+| 22 | warhammersurvivorswiki | autocomplete | warhammer survivors tier list characters | - | - | heading | add-section | warhammer-survivors-characters | 45 |
+| 23 | warhammersurvivorswiki | autocomplete | warhammer survivors weapon tier list | - | - | heading | add-section | warhammer-survivors-weapon-evolutions | 45 |
+| 24 | warhammersurvivorswiki | autocomplete | warhammer survivors evolutions tier list | - | - | heading | add-section | warhammer-survivors-weapon-evolutions | 45 |
+| 25 | warhammersurvivorswiki | autocomplete | warhammer survivors 40k tier list | - | - | heading | add-section | warhammer-survivors-weapon-evolutions | 45 |
+| 26 | warhammersurvivorswiki | autocomplete | warhammer survivors hero tier list | - | - | body | add-section | warhammer-survivors-characters | 45 |
+| 27 | warhammersurvivorswiki | autocomplete | warhammer survivors aos tier list | - | - | body | add-section | warhammer-survivors-stages-guide | 45 |
+| 28 | warhammersurvivorswiki | autocomplete | warhammer survivors 40k gold farm | - | - | body | add-section | warhammer-survivors-unlock-guide | 45 |
+| 29 | warhammersurvivorswiki | autocomplete | warhammer survivors best gold farm | - | - | heading | add-section | warhammer-survivors-unlock-guide | 45 |
+| 30 | warhammersurvivorswiki | autocomplete | warhammer survivors aos gold farm | - | - | body | add-section | warhammer-survivors-unlock-guide | 45 |
 
 ## 分站摘要
 
 | 站点 | 游戏名 | PV(30d) | 状态 | GSC | 曝光 | 页面数 | 缺口 | 下拉数 | 任务数 | 下拉错误 |
 |---|---|---:|---|---|---:|---:|---:|---:|---:|---|
-| monomoonwiki | MONOMOON | 220 | 维持 | ok | 6993 | 8 | 2 | 57 | 4 | - |
-| mistfallhunterwiki | Mistfall Hunter | 217 | 加码 | ok | 2167 | 40 | 0 | 57 | 2 | - |
-| mycopunkwiki | Mycopunk | 168 | 维持 | ok | 8492 | 10 | 7 | 37 | 8 | - |
-| dirttownwiki | Dirt Town | 158 | 维持 | ok | 4175 | 9 | 4 | 29 | 5 | - |
-| deadlydaysroadtripwiki | Deadly Days: Roadtrip | 135 | 维持 | ok | 1050 | 8 | 0 | 27 | 2 | - |
-| mystraliawiki | Echoes of Mystralia | 121 | 加码 | ok | 2223 | 31 | 0 | 33 | 0 | - |
-| sovereigntowerwiki | Sovereign Tower | 104 | 加码 | ok | 3576 | 20 | 3 | 38 | 9 | - |
-| godzillameleewiki | Godzilla: Destroy All Monsters Melee Remastered | 1089 | 加码 | ok | 21138 | 11 | 45 | 39 | 51 | - |
-| spiritvalewiki | SpiritVale | 883 | 加码 | ok | 9187 | 51 | 3 | 35 | 7 | - |
-| themoundwiki | The Mound: Omen of Cthulhu | 879 | 加码 | ok | 25457 | 45 | 3 | 46 | 5 | - |
-| sephiriawiki | Sephiria | 859 | 加码 | ok | 18921 | 48 | 8 | 49 | 19 | - |
-| waterparksimulatorwiki | Waterpark Simulator | 751 | 加码 | ok | 24545 | 31 | 10 | 34 | 12 | - |
+| relicfirstguardianwiki | The Relic: First Guardian | 389 | 加码 | ok | 4979 | 33 | 0 | 37 | 3 | - |
+| warhammersurvivorswiki | Warhammer Survivors | 175 | 维持 | ok | 6494 | 10 | 12 | 37 | 24 | - |
+| witchspirewiki | Witchspire | 173 | 维持 | ok | 3525 | 37 | 0 | 38 | 6 | - |
+| aincradwiki | Echoes of Aincrad | 161 | 维持 | ok | 15577 | 41 | 12 | 60 | 13 | - |
+| grainrotwiki | Grain Rot | 123 | 维持 | ok | 3609 | 39 | 0 | 36 | 1 | - |
+| lunariumwiki | Lunarium | 119 | 维持 | ok | 3154 | 21 | 0 | 30 | 6 | - |
+| moonlightpeakswiki | Moonlight Peaks | 732 | 加码 | ok | 35124 | 19 | 41 | 58 | 48 | - |
+| gonefishingwiki | GONE Fishing | 528 | 加码 | ok | 9679 | 8 | 7 | 45 | 13 | - |
+| zedzonewiki | ZED ZONE | 506 | 加码 | ok | 10161 | 9 | 5 | 24 | 8 | - |
+| nivalisnightswiki | Nivalis Nights | 493 | 加码 | ok | 20860 | 31 | 17 | 37 | 17 | - |
+| gotownwiki | Go-Go Town! | 490 | 加码 | ok | 11426 | 18 | 2 | 52 | 7 | - |
+| queensdomainwiki | Queen | 471 | 加码 | ok | 33021 | 13 | 62 | 60 | 68 | - |
 
 ## 规则
 

@@ -50,3 +50,50 @@
 
 - 队列 targetPage 仍有 token 误匹配：`how to play dirt town with friends` 判到 money-guide（实际归入 faq / multiplayer-guide）；`how to use rage...` 判到 beginner-guide（此前内容散在 combat-mechanics-guide / controls-guide，本次已在 beginner-guide 补完整小节）；`best character` / `characters` 判到 all-characters-guide 但实际已被 tier-list-guide / all-characters-guide 覆盖。
 - 本轮 01:27 早班已另行提交 5 页（groundbranch / casualtiesunknown / restory / laceys / dragonsword），与本轮 02:12 队列的 12 站批次不重叠。
+
+---
+
+# 第 2 轮（03:12 队列：214 条，12 站）
+
+队列：`logs/maintenance/2026-12-16/queue.json`（生成时间 2026-12-15T19:12:33.486Z；站点：relicfirstguardian / warhammersurvivors / witchspire / aincrad / grainrot / lunarium / moonlightpeaks / gonefishing / zedzone / nivalisnights / gotown / queensdomain）
+背景：同日上午 01:27 与 02:12 两轮已处理其他批次（groundbranch 等 5 站、godzilla 等 3 站）；本队列自身也包含 12-15 已补内容，逐行复核后只做 5 个仍有真实缺口的高分行。
+
+## 已处理（5 个页面级事项，覆盖 5 条队列行）
+
+| 站点 | 关键词（代表） | 动作 | 目标页 / 线上 URL | 补充内容 | 非文字元素 |
+|---|---|---|---|---|---|
+| zedzonewiki | zed zone workshop（score 42，37 曝光，pos 11.32） | add-section | `/guides/zed-zone-console-commands` | 原「The legitimate alternative: mods」扩为完整 H2「ZED ZONE Steam Workshop: How Mods Work」：订阅 Workshop / `.zedmod` / 解压文件夹安装步骤、MOD Manager 默认全开与冲突自动重排、10 类 mod 存放文件夹、MOD Editor 制作/上传流程、合作模式 host mods 同步、0.9.98→1.0.20 修复与 Player.log `[ModLoader]` 排错；frontmatter 补 4 个关键词与 zed-zone.wiki 来源 | 3 张 ≥5 行表：安装步骤表（5 行）、mod 类型/文件夹表（10 行）、故障排查表（6 行） |
+| gonefishingwiki | gone fishing ending（score 36，28 曝光，pos 4.36） | add-section | `/guides/gone-fishing-lake-entity-boss` | 新增 H2「What Is the GONE Fishing Ending?」：1.0（2026-10-20）加入 "a proper ending"，触发为击败 Lake Entity 最终 Boss；奖励 MOBY rod + Jeremy Wade apprentice / Jeremy Wade difficulty；Season 1.0 神话鱼 Rhizo 在 Lake map 深水且需 MOBY；官方未描述分支结局。同时把 Rhizo 需求从社区未确认更新为官方 1.0 公告确认，并补 2 条 FAQ | 新增 5 行 Q/A/Basis 结局表（原有多张表保留） |
+| warhammersurvivorswiki | warhammer survivors mephiston not unlocking（score 34，28 曝光，pos 8.54） | add-section | `/guides/warhammer-survivors-unlock-guide` | 新增 H2「Why Mephiston Is Not Unlocking: Four Paint Pots and the lordofdeath Code」：完整四色颜料（Abaddon Black / Leadbelcher / Mephiston Red / Rakarth Flesh）、替代短码 `lordofdeath`（需 40K Secrets 菜单 = Desert Wasteland Auspex 找 Death World Invasion 的 The Book of Tzeentch；Universe 切 40K；小写无空格）、解锁后仍需 1600 Coins、roster tier 揭示里程碑、读档注意；并把 Route 4 Mephiston 配方从「(and possibly more)」改为四色完整，更新版本号 1.2 | 新增 6 行排查表（Check / 期望 / 失败处理） |
+| nivalisnightswiki | nivalis nights try a new restaurant（score 34，28 曝光，pos 8.07） | add-section | `/guides/beginner-guide` | 新增 H2「Try a New Restaurant: A Hacker's Guide to Exploring Nivalis Step 6」：该目标是 Kai Galosh 支线第 6 步（第 3 天后、下午、完成 Noodle Bar Introduction 后由 Ava 对话触发）；目标文本与完成条件（venues tried，去竞争对手餐厅使用 activity 做 research 后回报 Kai）；Update #8 修复 Kai Galosh 种植相关卡死；补来源（官方补丁 + nivalis-nights.com + Steam 攻略） | 新增 10 行步骤表（Step / Objective / What to do） |
+| moonlightpeakswiki | moonlight peaks tips and tricks（score 32，20 曝光，pos 11.8） | add-section | `/guides/beginner-guide` | 新增 H2「Moonlight Peaks Tips and Tricks: 10 Things to Do First」：通用储物（制作台自动取用）、早点修魔杖/Aqua Flow、加工不卖原料（葡萄→酒）、烹饪回体力/酿酒赚钱、法力部分回复、无小地图看全图、礼物记录最近 8 个、旅行收工具+变身、季节作物与温室、抓 soul blob/挖矿；预发布期两项（~25 分钟长夜、soul blob 时间减缓）明确标注 | 新增 10 行 Tip/What/Why 表 |
+
+## 跳过（剩余 209 行已归组写进 `skips.json` 的 `round2`）
+
+- 覆盖为主（均为 12-15 已补或站内已有专页/小节）：queensdomain 68 行（tower/skulls/platinum/bosses 已补；unoks/deimpo/red chest/coins 等已覆盖；initiate emergency shutdown、auto put away items、fish boss 无来源留队列）、moonlightpeaks 47 行（礼物/恋爱/Luck Dust/药水/钓鱼/节日/金钱等；housewarming gift 与 selene gifts 无来源留队列）、warhammersurvivors 23 行（tier list/walkthrough/gold farm/5 followers 已补；single weapon 挑战无来源留队列）、nivalisnights 16 行、aincrad 13 行、gonefishing 12 行（difficulty/beer/heart/gamble 有官方 FAQ 来源但本轮名额已满，留队列；shark man 已由 Big Fish Man/Shark 覆盖；boss baby 等无来源/错配）、zedzone 7 行、gotown 7 行、lunarium 6 行、witchspire 6 行（luck / base locations 无独立来源，留队列）、relicfirstguardian 3 行（奖杯路线无来源，留队列）、grainrot 1 行（现实木腐错配）。
+
+## 验证证据
+
+- `node scripts/lint-guides.mjs <site> --changed`：5 站全部 0 ERROR（WARN 为既有 h1 / length 提示：zedzone console 1883 字、gonefishing boss 1829、warhammer unlock 2438、nivalis beginner 1843、moonlight beginner 2353）
+- `node scripts/seo-check.mjs --site <site> --live --report logs/seo-fix-<site>.md`：5 站 exit 0，ERROR 0（WARN：zedzone 12 / gonefishing 17 / warhammer 11 / nivalis 66 / moonlight 58，均为既有 canonical/长度/词数 WARN）；部署后复跑仍全部 exit 0
+- `node scripts/check-ad-slots.mjs <site> --live`：5 站 exit 0
+- `pnpm install`：gonefishingwiki 因 `ERR_PNPM_IGNORED_BUILDS`（unrs-resolver）返回 1，但依赖已链接；其余 4 站已有 node_modules
+- `pnpm build`：5 站 exit 0（zedzone / gonefishing / warhammer / nivalis / moonlight）
+- 部署：5 站 `NODE_OPTIONS="--require /tmp/vercel-dns-patch.cjs" ./deploy-wiki-site.sh <site>` exit 0，均写入 `logs/deploy-log.jsonl`（脚本打印「alias → 未知」但下方线上复验已证实生效）
+- 线上复验（`dig +short @1.1.1.1` + `curl --resolve`）：
+  - zedzone `/guides/zed-zone-console-commands` HTTP 200、H1=1、命中「ZED ZONE Steam Workshop: How Mods Work」×4；sitemap 含 `zed-zone-console-commands`
+  - gonefishing `/guides/gone-fishing-lake-entity-boss` HTTP 200、H1=1、命中「What Is the GONE Fishing Ending?」×4；sitemap 含 `gone-fishing-lake-entity-boss`
+  - warhammer `/guides/warhammer-survivors-unlock-guide` HTTP 200、H1=1、命中「Why Mephiston Is Not Unlocking」×4；sitemap 含 `warhammer-survivors-unlock-guide`
+  - nivalis `/guides/beginner-guide` HTTP 200、H1=1、命中「Try a New Restaurant: A Hacker」×4；sitemap 含 `beginner-guide`
+  - moonlight `/guides/beginner-guide` HTTP 200、H1=1、命中「Moonlight Peaks Tips and Tricks」×4；sitemap 含 `beginner-guide`
+- 未新增/删除既有 URL（全部为原页 add-section），无 301 需求；非文字元素均为结构化数据表，无新增图片文件。
+- 未改 `lib/seo-config.ts` / `lib/adsterra-zones.ts`，未新建站点。
+
+## 剩余队列
+
+本队列 214 行：本轮 5 个页面级事项覆盖 5 行；其余 209 行在 `skips.json` 的 `round2` 中记录（含覆盖确认与留队列项，留队列主要集中在 gonefishing difficulty/beer/heart/gamble、warhammer single-weapon 挑战、moonlight housewarming/selene、queensdomain emergency shutdown/auto put away、witchspire luck/base、relic trophy 等）。队列文件保留原样，未删除行。
+
+## 备注
+
+- 本轮源全部为实际抓取：zed-zone.wiki /data/mods（v1.0.20, 2026-11-20 校验）、GONE Fishing Steam 1.0 公告（2026-10-20）、isgame.org characters（12-13 更新）与 secrets（11-27 更新）、nivalis-nights.com 任务页与 Steam Complete Quest Guide、moonlightpeaks.wiki tips 指南（07-10 更新）。
+- 同日上午已提交的前两轮与本轮站点不重叠（本轮 5 站与 01:27/02:12 轮均不同）。

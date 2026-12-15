@@ -1,4 +1,4 @@
-# SEO 修复清单 — 2026-12-08
+# SEO 修复清单 — 2026-12-15
 
 站点：nivalisnightswiki　模式：本地 + 线上
 ERROR 0 / WARN 66

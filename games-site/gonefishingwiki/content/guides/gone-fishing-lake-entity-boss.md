@@ -3,8 +3,8 @@ title: "GONE Fishing Horror Game Final Boss: Lake Entity Fight"
 description: "How the GONE Fishing horror game final boss fight works: the eyeball, rolling turtles and whale nuke, the 1.0 hotfix numbers, and what beating it unlocks."
 category: "Boss"
 version: "1.0"
-updated: "2026-10-26"
-keywords: ["gone fishing final boss", "gone fishing lake entity", "gone fishing boss guide", "gone fishing whale nuke", "gone fishing moby rod"]
+updated: "2026-12-16"
+keywords: ["gone fishing final boss", "gone fishing lake entity", "gone fishing boss guide", "gone fishing whale nuke", "gone fishing moby rod", "gone fishing ending", "gone fishing after final boss", "gone fishing how to beat the ending"]
 related:
   - gone-fishing-enemies-guide
   - gone-fishing-sacrifice-quota
@@ -22,6 +22,11 @@ sources:
     text: "Steam hotfix 'Were talking YETI, were talking fixes' (2026-10-22), read 2026-10-26 — fixed the final boss whale nuke dealing damage while invisible"
   - tier: "Community"
     text: "Steam discussion and patch discussion (app 3645890), read 2026-10-26 — phase order, the Rhizo encounter requiring the MOBY rod, and lobby preparation advice; treat the ordering as player-reported"
+  - tier: "Official"
+    title: "Steam announcement — GONE FISHING 1.0 FULL RELEASE IS NOW LIVE"
+    url: "https://steamcommunity.com/games/3645890/announcements/detail/686391894866921039"
+    date: "2026-10-20 (published); 2026-12-16 (accessed)"
+    text: "Official 1.0 announcement (https://steamcommunity.com/games/3645890/announcements/detail/686391894866921039, published 20 October 2026, accessed 2026-12-16): 1.0 added 'A proper ending' that gives 'a feeling of both accomplishment and understanding of what your purpose is in this strange land'; 'Once you defeat the boss, you will unlock the MOBY and become a true Jeremy Wade apprentice'; the new Season 1.0 mythical fish 'Rhizo can be found lurking in deep waters on the Lake map' and 'Defeating the boss and acquiring the MOBY rod is going to be required for this fish'; 1.0 also introduced 8 upgradable trinkets as the new progression system."
   - tier: "Editorial"
     text: "The survival plan, role split and mistake list are our recommendations, not developer guidance"
 ---
@@ -39,7 +44,7 @@ The store page has always framed the Lake Entity as something you can fight back
 | Beating it unlocks the MOBY rod | Official | 1.0 announcement |
 | Beating it unlocks Jeremy Wade difficulty | Official | 1.0 announcement |
 | Phase order and trigger | Player-reported | Community discussion |
-| Rhizo encounter needs MOBY | Player-reported | Community discussion |
+| Rhizo mythical fish needs the MOBY rod | Official | 1.0 announcement |
 
 The gap between official and community information is wide here. The developer confirms the fight and the rewards; it does not publish a phase-by-phase breakdown. Everything below that describes **how** the fight plays is community observation, cross-checked against the official hotfix notes where the numbers overlap.
 
@@ -120,7 +125,21 @@ Two rewards are confirmed by the 1.0 announcement:
 1. **The MOBY rod.** A new rod tied to the endgame, presumably the best available tool for the content that follows.
 2. **Jeremy Wade difficulty.** The hardest mode, and the one the official FAQ recommends for new players despite the warning that Hardcore cannot be disabled in it.
 
-Community reports add a third consequence: the **Rhizo** encounter requires the MOBY rod. Treat that as `[Unconfirmed]`; it is player-reported, not documented. If true, it means the boss is not optional content for completionists, because the MOBY is the key to whatever comes next.
+The same official 1.0 announcement adds a third consequence: **Rhizo**, the new Season 1.0 mythical fish, lurks in deep waters on the Lake map, and defeating the boss and acquiring the MOBY rod is required to catch it. That makes the boss the gate to the post-game legendary hunt rather than a side event.
+
+## What Is the GONE Fishing Ending?
+
+GONE Fishing has an ending, and it starts with the final boss fight. The 1.0 full release (20 October 2026) lists **"a proper ending"** as one of the three priorities that brought the game out of Early Access. The announcement describes the ending as giving "a feeling of both accomplishment and understanding of what your purpose is in this strange land." The boss it refers to is the Lake Entity fight covered on this page. The official material we checked describes one ending, not branching ending choices.
+
+| Question | Answer | Basis |
+|---|---|---|
+| Does GONE Fishing have an ending? | Yes — added in the 1.0 full release on 20 October 2026 | Official 1.0 announcement |
+| What triggers the ending? | Defeating the final boss, the Lake Entity fight covered on this page | Official 1.0 announcement |
+| What does the ending unlock? | The MOBY rod and "Jeremy Wade apprentice" status / Jeremy Wade difficulty | Official 1.0 announcement |
+| What happens after the ending? | Season 1.0's mythical fish Rhizo appears in deep waters on the Lake map and requires the MOBY rod | Official 1.0 announcement |
+| Are there alternate endings? | None described in the official 1.0 announcement | Official 1.0 announcement |
+
+The 1.0 announcement's other big change is the trinket progression system: eight upgradable trinkets replace the old line/rod/sinker upgrades, so the route to the ending is also a build-planning problem. None of that alters the ending trigger — it is still the boss kill described above.
 
 ## A Survival Plan That Works
 
@@ -145,7 +164,11 @@ The plan is short because the fight rewards discipline more than improvisation. 
 
 ## Common Questions
 
-**Do I need the MOBY rod to fight the boss?** No. The MOBY is the reward, per the 1.0 announcement. Community reports say a later encounter, Rhizo, needs it.
+**What is the ending of GONE Fishing?** Defeating the final boss completes the game's 1.0 ending. The official announcement says the ending gives players a sense of accomplishment and of their purpose in the world, and it rewards the MOBY rod plus Jeremy Wade difficulty. No alternate ending choice is described in official material.
+
+**Is there a post-game after the ending?** The official announcement does not describe a separate post-game mode; it does confirm that the Season 1.0 mythical fish Rhizo is found in deep waters on the Lake map and requires the MOBY rod, which you get from the ending.
+
+**Do I need the MOBY rod to fight the boss?** No. The MOBY is the reward, per the 1.0 announcement. The same announcement says the Rhizo mythical fish requires it.
 
 **Can the boss be fought solo?** The game supports single-player, and we found no official statement that the boss is group-only. Expect a much harder fight; community discussion assumes a group.
 
