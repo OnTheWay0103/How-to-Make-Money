@@ -1,6 +1,6 @@
 # 游戏攻略站 — 站点统计
 
-> 最后更新：2026-12-15 | 114 站 · 1677 篇攻略（表格与汇总由 `scripts/update-stats.mjs` 重算；12/15 21:00 轮新建 redball4wiki 8 篇 + gunsofeschatonwiki 8 篇；扩充 shiftatmidnightwiki +1 / godzillameleewiki +1）
+> 最后更新：2026-12-16 | 115 站 · 1688 篇攻略（表格与汇总由 `scripts/update-stats.mjs` 重算；12/16 04:00 轮新建 beatblockwiki 8 篇；扩充 shiftatmidnightwiki +1 / godzillameleewiki +1）
 
 ---
 
@@ -28,7 +28,7 @@
 | 17 | Vahrin's Call | 7/28 | 25 | vahrinscallwiki.vercel.app | ✅ | ✅ | ✅ | 7/27 游戏上线；8/4 +2（Stealth+Backstab、Parrying）；8/5 +2（PC Performance、Lore & Story）；8/6 +3（Skill Book Hunting、NPCs & Characters、Unique Weapons），GSC 待验证 |
 | 18 | The Relic | 7/28 | 32 | relicfirstguardianwiki.vercel.app | ✅ | ✅ | ✅ | 7/31 已上线；8/5 Coordinator 扩充 +2（Enemy Types、Status Effects），GSC 待验证 |
 | 19 | Graphite | 7/29 | 17 | graphitewiki.vercel.app | ✅ | ✅ | ✅ | 7/27 游戏上线，GSC 待验证 |
-| 20 | Shift At Midnight | 7/29 | 78 | shiftatmidnightwiki.vercel.app | ✅ | ✅ | ✅ | 7/22 游戏上线；8/4 +2（All Doppelgangers、Special Monsters）；8/5 +2（PC Performance、Patch Notes）；8/25 关键词驱动扩充 +3（结局解析/角色图鉴/联机 FAQ）+ 站级编造元数据修复（Fiddlesticks→Bun Muen/Kwalee、$9.99、3 结局），QA FAIL→修复→重部署验证 |
+| 20 | Shift At Midnight | 7/29 | 79 | shiftatmidnightwiki.vercel.app | ✅ | ✅ | ✅ | 7/22 游戏上线；8/4 +2（All Doppelgangers、Special Monsters）；8/5 +2（PC Performance、Patch Notes）；8/25 关键词驱动扩充 +3（结局解析/角色图鉴/联机 FAQ）+ 站级编造元数据修复（Fiddlesticks→Bun Muen/Kwalee、$9.99、3 结局），QA FAIL→修复→重部署验证 |
 | 21 | Moonlight Peaks | 7/31 | 18 | moonlightpeakswiki.vercel.app | ✅ | ✅ | ✅ | 7/7 游戏上线，20万销量，GSC 待验证 |
 | 22 | Bonehold | 7/30 | 24 | boneholdwiki.vercel.app | ✅ | ✅ | ✅ | 8/6 +3（System Requirements、Review Guide、Similar Games），GSC 待验证 |
 | 23 | Phantom Tower | 7/30 | 21 | phantomtowerwiki.vercel.app | ✅ | ✅ | ✅ | 8/25 关键词驱动扩充 +3（平台购买/道具图鉴/评测社区）+ best-builds 扩充，QA quick PASS 已重部署 |
@@ -62,7 +62,7 @@
 | 51 | 🆕 demonbluffwiki | ❓ | 6 | demonbluffwiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 | 52 | Zombie Assault: Resurgence | 10/30 | 6 | zombieassaultresurgencewiki.vercel.app | ✅ | ✅ | ✅ | 10/30 BUILD（#130，14/20 压线，需求封顶 3），Ninja Kiwi 丧尸合作射击 RPG，**10/28 发售当日 +2 天**，$11.99，单机/4 人 co-op；Steam 170 条 68% Mixed（D+2）；竞争者 `saszombieassault.wiki.gg`（厚）+ `zombieassaultresurgence.wiki`（16 页×3 语言）；6 篇 8,713 词（3 职业构筑 + 武器 tier list + 武器全表 + 改装升级），未建 codes 页（买断无兑换码）；seo-check --live exit 0；**Adsterra 两位 + GA4 + GSC 待人工** |
 | 53 | 🆕 deadlydaysroadtripwiki | ❓ | 7 | deadlydaysroadtripwiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
-| 54 | 🆕 casualtiesunknownwiki | ❓ | 7 | casualtiesunknownwiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
+| 54 | 🆕 casualtiesunknownwiki | ❓ | 8 | casualtiesunknownwiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 | 55 | 🆕 sulfurwiki | ❓ | 8 | sulfurwiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 | 56 | 🆕 laceysflashgameswiki | ❓ | 6 | laceysflashgameswiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 | 57 | 🆕 silicagamewiki | ❓ | 8 | silicagamewiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
@@ -71,7 +71,7 @@
 | 60 | 🆕 voidbreakerwiki | ❓ | 6 | voidbreakerwiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 | 61 | 🆕 tapetotapewiki | ❓ | 7 | tapetotapewiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 | 62 | 🆕 saloonsimulatorwiki | ❓ | 8 | saloonsimulatorwiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
-| 63 | 🆕 godzillameleewiki | ❓ | 10 | godzillameleewiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
+| 63 | 🆕 godzillameleewiki | ❓ | 11 | godzillameleewiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 | 64 | 🆕 zedzonewiki | ❓ | 8 | zedzonewiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 | 65 | 🆕 warhammersurvivorswiki | ❓ | 9 | warhammersurvivorswiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 | 66 | 🆕 tcgcardshopsimulatorwiki | ❓ | 8 | tcgcardshopsimulatorwiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
@@ -123,6 +123,7 @@
 | 112 | 🆕 stagetourwiki | ❓ | 8 | stagetourwiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 | 113 | 🆕 gunsofeschatonwiki | ❓ | 8 | gunsofeschatonwiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 | 114 | 🆕 redball4wiki | ❓ | 8 | redball4wiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
+| 115 | 🆕 beatblockwiki | ❓ | 8 | beatblockwiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 <!-- AUTO-END:overview-table -->
 
 ---
@@ -212,11 +213,11 @@
 <!-- AUTO-START:summary -->
 | 指标 | 数值 |
 |------|:--:|
-| **总站点数** | 114 |
-| **总攻略数** | 1677 |
-| **Vercel 部署** | 114/114 ✅ |
-| **GA4 已配置** | 114/114 |
-| **GSC 文件部署** | 114/114 ✅（账户级令牌，所有站共用同一文件） |
+| **总站点数** | 115 |
+| **总攻略数** | 1688 |
+| **Vercel 部署** | 115/115 ✅ |
+| **GA4 已配置** | 115/115 |
+| **GSC 文件部署** | 115/115 ✅（账户级令牌，所有站共用同一文件） |
 <!-- AUTO-END:summary -->
 
 | **Dashboard 注册** | 39/41（anomalypresidentwiki 本次已加入，PENDING；⚠️ doloctownwiki/sovereigntowerwiki 未注册 dashboard——预存在缺口，待主 Agent 补）；PENDING 待 GA4 Property 后补 propertyId：bombananawiki/crimsonmoonwiki/welcomeelderfieldwiki/fallentearwiki/anomalypresidentwiki |

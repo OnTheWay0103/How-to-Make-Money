@@ -6,17 +6,17 @@
   "sites": [
     {
       "site": "shiftatmidnightwiki",
-      "pv": 1164,
+      "pv": 1156,
       "lifeStatus": "加码",
-      "lastExpanded": "2026-12-14",
-      "lastProduced": "anomaly-lens-guide (1,402w)"
+      "lastExpanded": "2026-12-16",
+      "lastProduced": "update-1-2-relaxed-hardcore-endless-guide (1,500w)"
     },
     {
       "site": "godzillameleewiki",
-      "pv": 1091,
+      "pv": 1093,
       "lifeStatus": "加码",
-      "lastExpanded": "2026-12-14",
-      "lastProduced": "sightings-guide (1,500w)"
+      "lastExpanded": "2026-12-16",
+      "lastProduced": "online-multiplayer-guide (1,499w)"
     }
   ],
   "skips": [
@@ -231,7 +231,7 @@
       "caughtUpResult": "全站 43 个站点各 +1 篇；名单内 5 站 lastExpanded 已更新为 2026-10-23；无 SKIP。"
     }
   ],
-  "lastRun": "2026-12-14",
+  "lastRun": "2026-12-16",
   "catchUps": [
     {
       "date": "2026-10-23",
@@ -460,8 +460,19 @@
         "shiftatmidnightwiki",
         "godzillameleewiki"
       ]
+    },
+    {
+      "date": "2026-12-16",
+      "round": "04:00 CST（launchd com.games-site.auto-build-site）",
+      "produced": 2,
+      "skipped": 0,
+      "note": "2026-12-16 04:00 轮：eligible[] 2 站（shiftatmidnightwiki PV30=1156 / godzillameleewiki PV30=1093，均加码），--verify 均 exit 0；各产出 1 篇（shiftatmidnight: update-1-2-relaxed-hardcore-endless-guide 1,500w；godzilla: online-multiplayer-guide 1,499w），QA quick PASS，已部署并线上验证 200/H1=1/sitemap 含新页。新站体检 4 站（gunsofeschatonwiki / hooplandwiki / redball4wiki / stagetourwiki），其中 2 站看板本地注册但线上未生效 → 主 Agent 重新部署 dashboard 后复验全绿。GSC sitemap 提交 0（112 已最新，2 站无属性 skip）。daily-scan 三池 A1001/B44/C1291，采词 20，过闸1 2；队列 Beatblock（P_eff=1，可建 → 已建 beatblockwiki 8 篇 11,300 词，QA PASS，已部署）/ Trees Hate You（SERP P=3 跳过）。",
+      "eligible": [
+        "shiftatmidnightwiki",
+        "godzillameleewiki"
+      ]
     }
   ],
   "pvCheckedAt": "2026-12-14T05:23:49.024Z",
-  "roundNote": "2026-12-14 21:00 复盘轮（launchd）：check-new-sites 近 3 天 2 站（hooplandwiki 全绿；stagetourwiki 广告位缺待人工飞书回填，dashboard 已重新部署上线）；GSC sitemap 提交 0（2 站无属性：gunfirerebornbuildswiki / steclassbuildswiki）；扩充 eligible 2 站（shiftatmidnightwiki / godzillameleewiki）--verify exit 0，今日 12:23 轮已各产出 1 篇（按每站每天 1 篇本轮不重复）；复盘轮命中率/生命周期/周报/QA deep 已完成；21:00 daily-scan 三池 A1010/B43/C1327，采词 20，过闸1 2；队列 How to Hunt（闸3 撞名排除）/ STAGE TOUR（已建 stagetourwiki，GA4 G-JMFJPJ9Q75）。"
+  "roundNote": "2026-12-16 04:00 轮（launchd）：新站体检 4 站 → dashboard 重新部署（2 站线上生效）；GSC sitemap 0 提交；扩充 eligible 2 站各 1 篇已部署提交；daily-scan 三池 A1001/B44/C1291，采词 20，过闸1 2，Beatblock 可建 → 已建 beatblockwiki 8 篇 11,300 词（GA4 G-8VZSB35T8V）/ Trees Hate You P=3 跳过。"
 }

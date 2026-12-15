@@ -2411,6 +2411,20 @@
       "pipeline": "daily-scan 12-15 21:00 C Guns of Eschaton appid 3734220 (D+7, 597 reviews, 81 indep / 17 guide) -> P_eff=2 (SERP Fextralife + gunsofeschatongame.wiki 136 URL; probe 1) -> 8 guides + /faq + /tier-list + home-content -> pnpm build exit 0 -> seo local exit 0 -> deploy HTTP 200 -> seo live exit 0 -> dashboard registry exit 0",
       "qa": "QA quick PASS: 0 blocker; no template residue, no ca-pub; every guide >=2 sources incl Official; 8 guides 10,820 words; release date conflict declared (Steam Dec 7 vs press Dec 8); DLC correction (1 paid Pay to Lose DLC + 1 free demo, not 2 DLC); crossplay conflict (Xbox store vs official announcement no crossplay); region prices, Steam Deck, playtime, character creator marked Unconfirmed; ad zones + GSC property pending human ledger",
       "ga4": "G-FDX2K084GM"
+    },
+    {
+      "game": "BEATBLOCK",
+      "date": "2026-12-16",
+      "genre": "Rhythm-action (BubbleTabby / SKY HOUR WORKS; Steam release 2026-12-15, 1,488 reviews, Steam Workshop, level editor)",
+      "template": "wiki-base via new-site.mjs",
+      "mode": "new (daily-scan 12-16 04:00 C pool #1; appid 3045200; D+0; 1,488 reviews; 113 indep / 19 guide; P_eff=1; --no-codes)",
+      "guidesAdded": 8,
+      "guides": 8,
+      "words": 11300,
+      "deployed": true,
+      "pipeline": "daily-scan 12-16 04:00 C Beatblock appid 3045200 (D+0, 1,488 reviews, 113 indep / 19 guide) -> SERP P=1 (namu.wiki + gamewikipro page + mod guides; probe 0.5) -> 8 guides + /faq + /tier-list + home-content -> pnpm build exit 0 (21 pages) -> seo local exit 0 -> deploy HTTP 200 -> seo live exit 0 -> dashboard registry exit 0 -> keyword-coverage P0 8/8 100%",
+      "qa": "QA quick PASS: 0 blocker; no template residue, no ca-pub; every guide has Official source + >=5-row data table; 8 guides 11,300 words; ad zones + GSC property pending human ledger",
+      "ga4": "G-8VZSB35T8V"
     }
   ],
   "knownIssues": [
@@ -2554,5 +2568,5 @@
       "note": "Go-Go Town! (8/1) — 无战斗类攻略，内容侧重生产链、工人 AI、经济与游客满意度"
     }
   },
-  "roundNote": "2026-12-06 21:00 轮：三池 A1250/B40/C1529 候选，采词 20，过闸1 8 可建 8。SERP+闸3复核：Paint the Town（词实为 Paint the Town Red）、Magic Kingdom（词实为迪士尼乐园）、Worst Class Ever（70% 噪声、无攻略词）闸3排除并落盘；Sailwind P=1 建站 8 篇 10,395 词；LYSSA P=1 顺延明日。扩充名单仅 shiftatmidnightwiki（今日 04:00 已做 spin-wheel-guide）。新建站广告位与 GSC 属性待人工台账。"
+  "roundNote": "2026-12-16 04:00 轮：三池 A1001/B44/C1291 候选，采词 20，过闸1 2 可建 2。SERP 复核：Trees Hate You P=3（3 个专属 fan wiki 站）跳过；Beatblock P=1 建站 8 篇 11,300 词（beatblockwiki，GA4 G-8VZSB35T8V）。扩充 eligible 2 站各 1 篇（shiftatmidnight / godzillamelee）。新站广告位待人工飞书台账。"
 }

@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-16",
+  "rows": [
+    {
+      "site": "beatblockwiki",
+      "types": [
+        "新建站"
+      ],
+      "guides": [
+        "release-date-platforms",
+        "beginner-guide",
+        "atoms-songs-marathon",
+        "achievements-guide",
+        "level-editor-guide",
+        "workshop-custom-levels",
+        "multiplayer-coop",
+        "demo-free-versions"
+      ],
+      "qa": "PASS",
+      "url": "https://beatblockwiki.vercel.app/guides/beginner-guide",
+      "verify": "200",
+      "commit": "c2fc73b2",
+      "words": 11300
+    },
+    {
+      "site": "shiftatmidnightwiki",
+      "types": [
+        "扩充"
+      ],
+      "guides": [
+        "update-1-2-relaxed-hardcore-endless-guide"
+      ],
+      "qa": "PASS",
+      "url": "https://shiftatmidnightwiki.vercel.app/guides/update-1-2-relaxed-hardcore-endless-guide",
+      "verify": "200",
+      "commit": "fb7d27ad",
+      "words": 1500
+    },
+    {
+      "site": "godzillameleewiki",
+      "types": [
+        "扩充"
+      ],
+      "guides": [
+        "online-multiplayer-guide"
+      ],
+      "qa": "PASS",
+      "url": "https://godzillameleewiki.vercel.app/guides/online-multiplayer-guide",
+      "verify": "200",
+      "commit": "fb7d27ad",
+      "words": 1499
+    }
+  ]
+}
