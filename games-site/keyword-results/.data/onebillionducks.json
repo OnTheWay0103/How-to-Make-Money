@@ -1,0 +1,295 @@
+{
+  "slug": "onebillionducks",
+  "game": "One Billion Ducks",
+  "runs": [
+    {
+      "at": "2026-12-15T20:36:40.895Z",
+      "locale": "en",
+      "requests": 31,
+      "failures": 0,
+      "raw": 182,
+      "dedup": 93,
+      "valid": 26,
+      "independent": 25,
+      "variants": 1,
+      "noise": 67,
+      "noiseRate": 0.7204,
+      "anchorRate": 0.2796,
+      "newKeywords": 26
+    }
+  ],
+  "keywords": {
+    "catch one billion ducks": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:catch"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "variantOf": null
+    },
+    "catch one billion ducks codes": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:catch",
+        "google_suggest:二阶:codes"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "variantOf": null
+    },
+    "catch one billion ducks codes roblox": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:codes"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "variantOf": null
+    },
+    "catch one billion ducks discord": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:catch"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "variantOf": null
+    },
+    "catch one billion ducks roblox": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:catch",
+        "google_suggest:二阶:roblox"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "variantOf": null
+    },
+    "catch one billion ducks roblox codes": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:catch",
+        "google_suggest:二阶:roblox"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "variantOf": "catch one billion ducks codes roblox"
+    },
+    "catch one billion ducks wiki": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:catch",
+        "google_suggest:后缀:wiki"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "variantOf": null
+    },
+    "codes for kill one billion ducks": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:codes"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "variantOf": null
+    },
+    "games like one billion ducks": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:games",
+        "google_suggest:二阶:like",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "variantOf": null
+    },
+    "hunt one billion ducks codes": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:codes"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "variantOf": null
+    },
+    "kill one billion ducks roblox codes": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:roblox"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "variantOf": null
+    },
+    "one billion ducks codes": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "variantOf": null
+    },
+    "one billion ducks codes roblox": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:codes",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "variantOf": null
+    },
+    "one billion ducks demo": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "variantOf": null
+    },
+    "one billion ducks demo apk": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:demo"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "variantOf": null
+    },
+    "one billion ducks demo download": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:demo",
+        "google_suggest:二阶:download"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "variantOf": null
+    },
+    "one billion ducks download": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "variantOf": null
+    },
+    "one billion ducks game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:games",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "variantOf": null
+    },
+    "one billion ducks mobile": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "variantOf": null
+    },
+    "one billion ducks price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "variantOf": null
+    },
+    "one billion ducks ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "variantOf": null
+    },
+    "one billion ducks reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "variantOf": null
+    },
+    "one billion ducks roblox": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "variantOf": null
+    },
+    "one billion ducks steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "variantOf": null
+    },
+    "one billion ducks xbox": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "variantOf": null
+    },
+    "shoot one billion ducks codes": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:codes"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-15T20:36:40.895Z"
+}

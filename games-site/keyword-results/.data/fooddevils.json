@@ -30,6 +30,21 @@
       "noiseRate": 0.5432,
       "anchorRate": 0.4568,
       "newKeywords": 14
+    },
+    {
+      "at": "2026-12-15T20:43:19.075Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 133,
+      "dedup": 69,
+      "valid": 31,
+      "independent": 31,
+      "variants": 0,
+      "noise": 38,
+      "noiseRate": 0.5507,
+      "anchorRate": 0.4493,
+      "newKeywords": 4
     }
   ],
   "keywords": {
@@ -38,7 +53,6 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:dessert",
-        "google_suggest:二阶:rating",
         "google_suggest:二阶:release",
         "google_suggest:后缀:price",
         "google_suggest:后缀:reddit",
@@ -46,7 +60,7 @@
         "google_suggest:后缀:unlock"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-16",
       "variantOf": null
     },
     "food devils anime": {
@@ -56,7 +70,7 @@
         "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-16",
       "variantOf": null
     },
     "food devils characters": {
@@ -64,13 +78,12 @@
       "pageType": "4 核心机制/Boss",
       "sources": [
         "google_suggest:二阶:anime",
-        "google_suggest:二阶:rating",
         "google_suggest:后缀:demo",
         "google_suggest:后缀:wiki",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-16",
       "variantOf": null
     },
     "food devils console": {
@@ -91,7 +104,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-16",
       "variantOf": null
     },
     "food devils game": {
@@ -102,7 +115,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-16",
       "variantOf": null
     },
     "food devils game trailer": {
@@ -110,43 +123,42 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:release",
-        "google_suggest:二阶:trailer",
         "google_suggest:后缀:release date",
         "google_suggest:品牌+game",
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-16",
       "variantOf": null
     },
     "food devils gameplay": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:console",
         "google_suggest:二阶:nintendo",
         "google_suggest:二阶:platforms",
         "google_suggest:二阶:switch",
         "google_suggest:后缀:demo",
+        "google_suggest:后缀:meta",
         "google_suggest:后缀:unlock",
         "google_suggest:品牌+game",
         "google_suggest:探针:ps5",
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-16",
       "variantOf": null
     },
     "food devils kickstarter": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:console",
         "google_suggest:二阶:platforms",
+        "google_suggest:后缀:meta",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-16",
       "variantOf": null
     },
     "food devils lake": {
@@ -156,7 +168,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-16",
       "variantOf": null
     },
     "food devils lake nd": {
@@ -167,7 +179,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-16",
       "variantOf": null
     },
     "food devils nintendo switch store": {
@@ -179,7 +191,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-16",
       "variantOf": null
     },
     "food devils platforms": {
@@ -189,7 +201,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-16",
       "variantOf": null
     },
     "food devils rating": {
@@ -207,13 +219,13 @@
       "pageType": "5 FAQ",
       "sources": [
         "google_suggest:二阶:kickstarter",
+        "google_suggest:二阶:metacritic",
         "google_suggest:二阶:platforms",
-        "google_suggest:二阶:rating",
         "google_suggest:二阶:release",
         "google_suggest:二阶:switch",
-        "google_suggest:二阶:trailer",
         "google_suggest:后缀:demo",
         "google_suggest:后缀:items",
+        "google_suggest:后缀:meta",
         "google_suggest:后缀:price",
         "google_suggest:后缀:reddit",
         "google_suggest:后缀:unlock",
@@ -223,32 +235,30 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-16",
       "variantOf": null
     },
     "food devils reveal trailer": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:rating",
         "google_suggest:二阶:release",
-        "google_suggest:二阶:trailer",
         "google_suggest:后缀:reddit",
         "google_suggest:后缀:release date",
         "google_suggest:后缀:unlock"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-16",
       "variantOf": null
     },
     "food devils review": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:rating"
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-16",
       "variantOf": null
     },
     "food devils romance": {
@@ -258,7 +268,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-01",
+      "lastSeen": "2026-12-16",
       "variantOf": null
     },
     "food devils steam": {
@@ -271,7 +281,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-16",
       "variantOf": null
     },
     "food devils switch 2": {
@@ -282,7 +292,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-16",
       "variantOf": null
     },
     "food devils trailer": {
@@ -290,13 +300,12 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:platforms",
-        "google_suggest:二阶:rating",
         "google_suggest:二阶:release",
         "google_suggest:后缀:price",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-16",
       "variantOf": null
     },
     "food devils video game": {
@@ -311,7 +320,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-16",
       "variantOf": null
     },
     "food devils voice actors": {
@@ -322,7 +331,7 @@
         "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-16",
       "variantOf": null
     },
     "kosher food devils game": {
@@ -332,7 +341,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-16",
       "variantOf": null
     },
     "best food devils lake nd": {
@@ -402,7 +411,7 @@
         "google_suggest:二阶:nintendo"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-16",
       "variantOf": null
     },
     "food devils on horseback": {
@@ -412,21 +421,20 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-16",
       "variantOf": null
     },
     "food devils ps5": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:console",
         "google_suggest:二阶:gameplay",
         "google_suggest:二阶:nintendo",
         "google_suggest:二阶:platforms",
         "google_suggest:二阶:switch"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-16",
       "variantOf": null
     },
     "food devils reddit": {
@@ -443,13 +451,12 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:console",
         "google_suggest:二阶:nintendo",
         "google_suggest:后缀:unlock",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-16",
       "variantOf": null
     },
     "mexican food devils lake": {
@@ -479,11 +486,51 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-16",
+      "variantOf": null
+    },
+    "food devils metacritic": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:meta"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "variantOf": null
+    },
+    "food devils price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "variantOf": null
+    },
+    "food devils steamdb": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "variantOf": null
+    },
+    "food devils switch release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-28T16:01:59.037Z"
+  "updatedAt": "2026-12-15T20:43:19.075Z"
 }

@@ -1,0 +1,372 @@
+{
+  "scannedAt": "2026-12-15T20:47:12.260Z",
+  "unavailable": false,
+  "unavailableReason": null,
+  "window": {
+    "A": {
+      "min": 0,
+      "max": 21,
+      "since": "2026-12-15",
+      "until": "2027-01-05"
+    },
+    "B": {
+      "minAge": 30,
+      "maxAge": 180,
+      "since": "2026-06-18"
+    },
+    "C": {
+      "days": 30,
+      "since": "2026-11-15"
+    }
+  },
+  "filters": {
+    "minReviews": 10,
+    "eaMinReviews": 300,
+    "minWords": 20,
+    "minGuideWords": 15,
+    "preMinWords": 12,
+    "preMinGuideWords": 8,
+    "pLimit": 3
+  },
+  "counts": {
+    "fetched": 9575,
+    "pools": {
+      "A": 1001,
+      "B": 44,
+      "C": 1291
+    },
+    "typeRejected": {
+      "A": 3,
+      "B": 0,
+      "C": 17
+    },
+    "gate3Rejected": {
+      "A": 0,
+      "B": 4,
+      "C": 4,
+      "ttlDays": 30,
+      "slugs": [
+        "dirtybusiness",
+        "nazizombies",
+        "fish",
+        "stormforge",
+        "applecrumble",
+        "cecilia",
+        "hood",
+        "luckyme"
+      ]
+    },
+    "skipped": {
+      "built": 34,
+      "noDate": 1540,
+      "tooFewReviews": 5335,
+      "outOfWindow": 106
+    },
+    "harvested": 20,
+    "rotation": {
+      "days": 5,
+      "first": 13,
+      "stale": 7,
+      "skipped": 18
+    },
+    "historical": 0,
+    "gate1Pass": 2,
+    "buildable": 2,
+    "serp": {
+      "applied": 0,
+      "blocked": 0,
+      "ttlDays": 30
+    },
+    "serpPreRejected": {
+      "A": 0,
+      "B": 8,
+      "C": 2,
+      "ttlDays": 30,
+      "slugs": [
+        "tyr",
+        "sandustry",
+        "openfront",
+        "funnelrunners",
+        "thelanternofthelaughlesssaint",
+        "riftwizard3",
+        "frontwars",
+        "zombiesarentreal",
+        "blacksmithmaster",
+        "kaetram"
+      ]
+    },
+    "eaState": {
+      "inEa": 44,
+      "exited": 33,
+      "unknown": 0
+    }
+  },
+  "buildQueue": [
+    {
+      "name": "Beatblock",
+      "appid": 3045200,
+      "slug": "beatblock",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-12-15",
+      "ageDays": 0,
+      "daysToRelease": 0,
+      "reviews": 1488,
+      "words": 113,
+      "guideWords": 19,
+      "guideShare": 16.2,
+      "P": 0.5,
+      "P_eff": 0.5,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "beatblock.wiki",
+          "status": "000",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "beatblock.wiki.gg",
+          "status": "200",
+          "urls": 0,
+          "verdict": "薄",
+          "ageDays": 11087
+        },
+        {
+          "domain": "beatblockwiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "lifecycle": {
+        "verdict": "未定",
+        "green": [
+          "创意工坊"
+        ],
+        "red": [],
+        "unchecked": [
+          "更新频率（上线不足 90 天，无法判定）",
+          "Build/职业/卡组深度（商店页无此字段，需人工判）",
+          "评测是否集中首月（无历史评测曲线）"
+        ],
+        "newsDays": 0,
+        "dlc": 0,
+        "multiplayer": false,
+        "workshop": true
+      },
+      "detail": {
+        "genres": [
+          "Action",
+          "Casual",
+          "Indie"
+        ],
+        "movies": 3,
+        "shots": 5,
+        "developers": [
+          "BubbleTabby"
+        ],
+        "publishers": [
+          "SKY HOUR WORKS"
+        ]
+      }
+    },
+    {
+      "name": "Trees Hate You",
+      "appid": 4171850,
+      "slug": "treeshateyou",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-11-16",
+      "ageDays": 29,
+      "daysToRelease": -29,
+      "reviews": 790,
+      "words": 143,
+      "guideWords": 16,
+      "guideShare": 10.5,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "treeshateyou.wiki",
+          "status": "301",
+          "verdict": "无站"
+        },
+        {
+          "domain": "treeshateyou.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "treeshateyouwiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "lifecycle": {
+        "verdict": "未定",
+        "green": [
+          "有 DLC（2 个）"
+        ],
+        "red": [
+          "无多人/无工坊"
+        ],
+        "unchecked": [
+          "Build/职业/卡组深度（商店页无此字段，需人工判）",
+          "评测是否集中首月（无历史评测曲线）"
+        ],
+        "newsDays": 19,
+        "dlc": 2,
+        "multiplayer": false,
+        "workshop": false
+      },
+      "detail": {
+        "genres": [
+          "Adventure",
+          "Indie"
+        ],
+        "movies": 2,
+        "shots": 7,
+        "developers": [
+          "Tykenn"
+        ],
+        "publishers": [
+          "Tykenn"
+        ]
+      }
+    }
+  ],
+  "nearMiss": [
+    {
+      "name": "Defilade",
+      "slug": "defilade",
+      "eaState": null,
+      "reviews": 477,
+      "words": 100,
+      "guideWords": 10,
+      "guideShare": 9.7,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 10<15"
+    },
+    {
+      "name": "One Billion Ducks",
+      "slug": "onebillionducks",
+      "eaState": null,
+      "reviews": 166,
+      "words": 25,
+      "guideWords": 9,
+      "guideShare": 34.6,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 9<15"
+    },
+    {
+      "name": "Meltdown Crew",
+      "slug": "meltdowncrew",
+      "eaState": null,
+      "reviews": 337,
+      "words": 34,
+      "guideWords": 6,
+      "guideShare": 17.6,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 6<15"
+    },
+    {
+      "name": "Mik",
+      "slug": "mik",
+      "eaState": null,
+      "reviews": 355,
+      "words": 67,
+      "guideWords": 1,
+      "guideShare": 1.5,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 1<15"
+    },
+    {
+      "name": "Food Devils",
+      "slug": "fooddevils",
+      "eaState": null,
+      "reviews": 58,
+      "words": 31,
+      "guideWords": 1,
+      "guideShare": 3.2,
+      "P": 1.5,
+      "P_eff": 1.5,
+      "serp": null,
+      "why": "攻略型词 1<15"
+    },
+    {
+      "name": "Dawn Apart",
+      "slug": "dawnapart",
+      "eaState": null,
+      "reviews": 278,
+      "words": 20,
+      "guideWords": 1,
+      "guideShare": 5,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 1<15"
+    },
+    {
+      "name": "Muri: Wildwoods",
+      "slug": "muriwildwoods",
+      "eaState": null,
+      "reviews": 296,
+      "words": 13,
+      "guideWords": 1,
+      "guideShare": 7.7,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 13<20"
+    },
+    {
+      "name": "Melvor Idle 2: A RuneScape Adventure",
+      "slug": "melvoridle2arunescapeadventure",
+      "eaState": null,
+      "reviews": 2178,
+      "words": 10,
+      "guideWords": 1,
+      "guideShare": 10,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 10<20"
+    },
+    {
+      "name": "Boom and Bust: A Minister's Dilemma",
+      "slug": "boomandbustaministersdilemma",
+      "eaState": null,
+      "reviews": 0,
+      "words": 8,
+      "guideWords": 1,
+      "guideShare": 12.5,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 8<12"
+    },
+    {
+      "name": "Dropnauts",
+      "slug": "dropnauts",
+      "eaState": null,
+      "reviews": 162,
+      "words": 6,
+      "guideWords": 1,
+      "guideShare": 16.7,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 6<20"
+    }
+  ]
+}

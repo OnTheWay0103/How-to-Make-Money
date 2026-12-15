@@ -30,6 +30,21 @@
       "noiseRate": 0.4762,
       "anchorRate": 0.5238,
       "newKeywords": 23
+    },
+    {
+      "at": "2026-12-15T20:42:12.785Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 10,
+      "raw": 103,
+      "dedup": 72,
+      "valid": 29,
+      "independent": 28,
+      "variants": 1,
+      "noise": 43,
+      "noiseRate": 0.5972,
+      "anchorRate": 0.4028,
+      "newKeywords": 3
     }
   ],
   "keywords": {
@@ -47,24 +62,21 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:date",
         "google_suggest:后缀:update",
-        "google_suggest:后缀:wiki",
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-16",
       "variantOf": null
     },
     "malignus animations": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:discord",
         "google_suggest:后缀:mods"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-16",
       "variantOf": null
     },
     "malignus animations skyrim": {
@@ -74,20 +86,17 @@
         "google_suggest:后缀:mods"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-16",
       "variantOf": null
     },
     "malignus combos": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:后缀:beginner guide",
-        "google_suggest:后缀:best layout",
-        "google_suggest:后缀:guide",
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-16",
       "variantOf": null
     },
     "malignus commander": {
@@ -95,17 +104,12 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:combos",
-        "google_suggest:二阶:coop",
-        "google_suggest:二阶:discord",
-        "google_suggest:后缀:beginner guide",
-        "google_suggest:后缀:guide",
         "google_suggest:后缀:multiplayer",
-        "google_suggest:后缀:unlock",
         "google_suggest:探针:characters",
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-16",
       "variantOf": null
     },
     "malignus def": {
@@ -116,7 +120,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-16",
       "variantOf": null
     },
     "malignus definition": {
@@ -127,7 +131,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-16",
       "variantOf": null
     },
     "malignus discord": {
@@ -194,23 +198,15 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:coop",
-        "google_suggest:二阶:discord",
-        "google_suggest:二阶:gameplay",
-        "google_suggest:后缀:beginner guide",
-        "google_suggest:后缀:best layout",
+        "google_suggest:二阶:lol",
         "google_suggest:后缀:multiplayer",
-        "google_suggest:后缀:release date",
         "google_suggest:后缀:tier list",
-        "google_suggest:后缀:tips",
-        "google_suggest:后缀:unlock",
         "google_suggest:后缀:update",
-        "google_suggest:品牌+game",
         "google_suggest:探针:skills",
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-16",
       "variantOf": null
     },
     "malignus lol": {
@@ -220,7 +216,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-16",
       "variantOf": null
     },
     "malignus meaning": {
@@ -228,12 +224,10 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:def",
-        "google_suggest:二阶:definition",
-        "google_suggest:后缀:wiki",
-        "google_suggest:裸词"
+        "google_suggest:二阶:definition"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-16",
       "variantOf": null
     },
     "malignus mortifier": {
@@ -243,30 +237,23 @@
         "google_suggest:后缀:mods"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-16",
       "variantOf": null
     },
     "malignus mtg": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:date",
-        "google_suggest:二阶:release",
-        "google_suggest:后缀:guide",
+        "google_suggest:二阶:tcg",
         "google_suggest:后缀:mods",
-        "google_suggest:后缀:money",
         "google_suggest:后缀:multiplayer",
-        "google_suggest:后缀:release date",
-        "google_suggest:后缀:tips",
-        "google_suggest:后缀:unlock",
         "google_suggest:后缀:update",
         "google_suggest:探针:characters",
         "google_suggest:探针:ps5",
-        "google_suggest:探针:skills",
-        "google_suggest:裸词"
+        "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-16",
       "variantOf": null
     },
     "malignus mtg price": {
@@ -274,12 +261,12 @@
       "pageType": "5 FAQ",
       "sources": [
         "google_suggest:二阶:mtg",
-        "google_suggest:后缀:money",
+        "google_suggest:二阶:tcg",
         "google_suggest:后缀:price",
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-16",
       "variantOf": null
     },
     "malignus mtg reddit": {
@@ -287,23 +274,20 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:mtg",
-        "google_suggest:后缀:money",
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-16",
       "variantOf": null
     },
     "malignus mtg rules": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:mtg",
-        "google_suggest:后缀:guide",
-        "google_suggest:裸词"
+        "google_suggest:二阶:mtg"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-16",
       "variantOf": null
     },
     "malignus mtg ruling": {
@@ -333,19 +317,17 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-16",
       "variantOf": null
     },
     "malignus rs3": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:release",
-        "google_suggest:后缀:beginner guide",
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-16",
       "variantOf": null
     },
     "malignus rulings": {
@@ -365,7 +347,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-16",
       "variantOf": null
     },
     "malignus steam": {
@@ -383,24 +365,24 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:后缀:price",
-        "google_suggest:后缀:release date",
         "google_suggest:后缀:tier list",
-        "google_suggest:后缀:tips",
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-16",
       "variantOf": null
     },
     "malignus tcgplayer": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:scryfall",
+        "google_suggest:二阶:tcg",
         "google_suggest:后缀:price",
         "google_suggest:后缀:tier list"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-16",
       "variantOf": null
     },
     "malignus teferi's protection": {
@@ -471,7 +453,7 @@
         "google_suggest:二阶:definition"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-16",
       "variantOf": null
     },
     "malignus animation": {
@@ -604,10 +586,10 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:combos",
-        "google_suggest:二阶:coop"
+        "google_suggest:二阶:tcg"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-16",
       "variantOf": null
     },
     "malignus mtg español": {
@@ -617,17 +599,18 @@
         "google_suggest:二阶:mtg"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-16",
       "variantOf": null
     },
     "malignus mtg scryfall": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:mtg"
+        "google_suggest:二阶:mtg",
+        "google_suggest:二阶:scryfall"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-16",
       "variantOf": null
     },
     "malignus reddit": {
@@ -689,7 +672,7 @@
         "google_suggest:二阶:mtg"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-16",
       "variantOf": "malignus mtg combo"
     },
     "mtg malignus power in graveyard": {
@@ -699,11 +682,41 @@
         "google_suggest:二阶:mtg"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-16",
+      "variantOf": null
+    },
+    "malignus mortifier turn into mushroom": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:mortifier"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "variantOf": null
+    },
+    "malignus mortimer": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:mortifier"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "variantOf": null
+    },
+    "malignus steam key": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-28T17:05:34.288Z"
+  "updatedAt": "2026-12-15T20:42:12.785Z"
 }

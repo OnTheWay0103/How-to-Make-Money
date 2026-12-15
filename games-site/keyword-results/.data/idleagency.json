@@ -1,0 +1,46 @@
+{
+  "slug": "idleagency",
+  "game": "Idle Agency",
+  "runs": [
+    {
+      "at": "2026-12-15T20:38:16.264Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 20,
+      "dedup": 20,
+      "valid": 2,
+      "independent": 2,
+      "variants": 0,
+      "noise": 18,
+      "noiseRate": 0.9,
+      "anchorRate": 0.1,
+      "newKeywords": 2
+    }
+  ],
+  "keywords": {
+    "g idle agency": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "variantOf": null
+    },
+    "idle agency kpop": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-15T20:38:16.264Z"
+}

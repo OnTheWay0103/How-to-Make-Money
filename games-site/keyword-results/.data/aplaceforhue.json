@@ -16,10 +16,46 @@
       "noiseRate": 1,
       "anchorRate": 0,
       "newKeywords": 0
+    },
+    {
+      "at": "2026-12-15T20:32:33.769Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 29,
+      "dedup": 28,
+      "valid": 2,
+      "independent": 2,
+      "variants": 0,
+      "noise": 26,
+      "noiseRate": 0.9286,
+      "anchorRate": 0.0714,
+      "newKeywords": 2
     }
   ],
-  "keywords": {},
+  "keywords": {
+    "a place for hue game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "variantOf": null
+    },
+    "a place for hue steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "variantOf": null
+    }
+  },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-20T17:07:13.258Z"
+  "updatedAt": "2026-12-15T20:32:33.769Z"
 }

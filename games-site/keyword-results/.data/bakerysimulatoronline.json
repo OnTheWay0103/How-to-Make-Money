@@ -1,0 +1,64 @@
+{
+  "slug": "bakerysimulatoronline",
+  "game": "Bakery Simulator Online",
+  "runs": [
+    {
+      "at": "2026-12-15T20:27:55.438Z",
+      "locale": "en",
+      "requests": 24,
+      "failures": 0,
+      "raw": 61,
+      "dedup": 26,
+      "valid": 3,
+      "independent": 3,
+      "variants": 0,
+      "noise": 23,
+      "noiseRate": 0.8846,
+      "anchorRate": 0.1154,
+      "newKeywords": 3
+    }
+  ],
+  "keywords": {
+    "bakery simulator online": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:fix",
+        "google_suggest:二阶:free",
+        "google_suggest:后缀:best layout",
+        "google_suggest:后缀:demo",
+        "google_suggest:后缀:price",
+        "google_suggest:后缀:release date",
+        "google_suggest:后缀:unlock",
+        "google_suggest:探针:characters",
+        "google_suggest:探针:skills"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "variantOf": null
+    },
+    "bakery simulator online fix": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "variantOf": null
+    },
+    "bakery simulator online free": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-15T20:27:55.438Z"
+}

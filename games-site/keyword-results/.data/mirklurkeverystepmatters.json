@@ -16,6 +16,21 @@
       "noiseRate": 0.9268,
       "anchorRate": 0.0732,
       "newKeywords": 3
+    },
+    {
+      "at": "2026-12-15T20:39:05.397Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 54,
+      "dedup": 41,
+      "valid": 3,
+      "independent": 3,
+      "variants": 0,
+      "noise": 38,
+      "noiseRate": 0.9268,
+      "anchorRate": 0.0732,
+      "newKeywords": 1
     }
   ],
   "keywords": {
@@ -26,7 +41,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-16",
       "variantOf": null
     },
     "mirklurk every step matters download": {
@@ -48,11 +63,22 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-16",
+      "variantOf": null
+    },
+    "mirklurk every step matters wiki": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:wiki",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-28T16:02:47.433Z"
+  "updatedAt": "2026-12-15T20:39:05.397Z"
 }
