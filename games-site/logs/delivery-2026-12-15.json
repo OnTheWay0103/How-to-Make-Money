@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-15",
+  "rows": [
+    {
+      "site": "redball4wiki",
+      "types": [
+        "新建站"
+      ],
+      "guides": [
+        "release-date-platforms",
+        "beginner-guide",
+        "boss-guide",
+        "walkthrough-guide",
+        "worlds-episodes",
+        "achievements-guide",
+        "gold-medals-time-attack",
+        "multiplayer-coop"
+      ],
+      "qa": "PASS",
+      "url": "https://redball4wiki.vercel.app/guides/beginner-guide",
+      "verify": "200",
+      "commit": "a060c065",
+      "words": 11314
+    },
+    {
+      "site": "gunsofeschatonwiki",
+      "types": [
+        "新建站"
+      ],
+      "guides": [
+        "release-date-platforms",
+        "price-editions-dlc",
+        "demo-guide",
+        "beginner-guide",
+        "weapons-bullets-guide",
+        "hounds-builds",
+        "coop-crossplay",
+        "review-roundup"
+      ],
+      "qa": "PASS",
+      "url": "https://gunsofeschatonwiki.vercel.app/guides/beginner-guide",
+      "verify": "200",
+      "commit": "02501ec1",
+      "words": 10820
+    },
+    {
+      "site": "shiftatmidnightwiki",
+      "types": [
+        "扩充"
+      ],
+      "guides": [
+        "frame-drops-slow-items-fps-guide"
+      ],
+      "qa": "PASS",
+      "url": "https://shiftatmidnightwiki.vercel.app/guides/frame-drops-slow-items-fps-guide",
+      "verify": "200",
+      "commit": "2dced614",
+      "words": 1477
+    },
+    {
+      "site": "godzillameleewiki",
+      "types": [
+        "扩充"
+      ],
+      "guides": [
+        "lock-on-targeting-guide"
+      ],
+      "qa": "PASS",
+      "url": "https://godzillameleewiki.vercel.app/guides/lock-on-targeting-guide",
+      "verify": "200",
+      "commit": "2dced614",
+      "words": 1315
+    }
+  ]
+}

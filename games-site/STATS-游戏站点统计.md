@@ -1,6 +1,6 @@
 # 游戏攻略站 — 站点统计
 
-> 最后更新：2026-12-06 | 103 站 · 1592 篇攻略（表格与汇总由 `scripts/update-stats.mjs` 重算；12/06 本轮新建 dirttownwiki 8 篇，扩充 shiftatmidnightwiki +1 篇）
+> 最后更新：2026-12-15 | 114 站 · 1677 篇攻略（表格与汇总由 `scripts/update-stats.mjs` 重算；12/15 21:00 轮新建 redball4wiki 8 篇 + gunsofeschatonwiki 8 篇；扩充 shiftatmidnightwiki +1 / godzillameleewiki +1）
 
 ---
 
@@ -11,7 +11,7 @@
 |---|------|:--:|:--:|------|:--:|:--:|:--:|------|
 | 1 | Witchspire | 6/29 | 36 | witchspirewiki.vercel.app | ✅ | ✅ | ✅ | 8/1 反馈驱动 +3 新 +4 纠错；8/11 AdSense Phase1 合规：46→34，8 组合并（精灵/事件/配方/飞行/基建等），去 Patch 版本声明，虚构数字/元素清理 |
 | 2 | Mistfall Hunter | 7/01 | 39 | mistfallhunterwiki.vercel.app | ✅ | ✅ | ✅ | 8/11 AdSense Phase1 合规：53→38，9 组合并（PvP/新手/经济/撤离/赛季等），清除虚构职业/地图/Boss，patch-notes 重写为可验证模式 |
-| 3 | Aincrad | 7/07 | 39 | aincradwiki.vercel.app | ✅ | ✅ | ✅ | 8/11 AdSense Phase1 合规：47→38，9 组合并（伙伴/EX-Mod/Boss/楼层/成长等），武器/Boss/楼层设定校准，去 Patch 版本声明 |
+| 3 | Aincrad | 7/07 | 40 | aincradwiki.vercel.app | ✅ | ✅ | ✅ | 8/11 AdSense Phase1 合规：47→38，9 组合并（伙伴/EX-Mod/Boss/楼层/成长等），武器/Boss/楼层设定校准，去 Patch 版本声明 |
 | 4 | The Mound | 7/14 | 44 | themoundwiki.vercel.app | ✅ | ✅ | ✅ | 8/11 AdSense Phase1 合规：54→32，12 组合并，系统配置对齐 Steam 官方，Patch Notes 去 1.02 未验证声明；8/27 反馈驱动扩充 +1（weapon-durability-repair-guide，QA quick PASS 已部署）；9/2 EXPAND-011 反馈驱动扩充 +1（multiplayer-connection-fix-guide，QA quick PASS 已部署，geist 字体自托管）；9/3 EXPAND-013 反馈驱动扩充 +1（isolation-guide 离队隔离惩罚，QA quick PASS 已部署）；9/11 SKIP（1.04/1.05 均单通道，严格同尺）+ P0 7/7（EX-Mod 跨站污染、5 处 404 内链、编造地名 Mira Isle、AdSense ID 双源、补丁史 1.01–1.05），QA PASS 已部署；10/24 反馈驱动扩充 +1（tulu-cylinders-unlock-the-mound 圆筒契约不触发，QA quick PASS 已部署复验） |
 | 5 | SpiritVale | 7/12 | 50 | spiritvalewiki.vercel.app | ✅ | ✅ | ✅ | 8/1 内容配比规则 +1 世界 Boss 速查表（Echoing Spire）；8/28 EXPAND-007 反馈驱动扩充 +1（echoing-spire-endgame-guide 终点爬塔）+ P0 事实校准（免费→$14.99 买断、拍卖行 8/4 回归、职业名 Scout→Gunslinger/Weaver），QA 有条件 PASS 已部署；8/30 R1 P0 职业名旧体系批量修正完成（19 文件：Sniper 虚构职业全清、Gunslinger=Scout 进阶、Weaver=特殊进阶，QA PASS 已部署）；9/9 EXPAND-023 反馈驱动扩充 +1（account-ban-appeal-guide 封禁原因与申诉，结束 5 连 SKIP，QA quick PASS 已部署）；9/11 SKIP（0.31.0 仍单源）+ 线上 🔴 /guides/tier-list 404 修复，QA PASS 已部署；10/24 扩充 +1（advanced-artifacts-grimoires-guide 高级神器/Grimoires，官方系统驱动；当日反馈源均被现有页覆盖，反馈驱动缺口记 SKIP 待补，QA quick PASS 已部署复验） |
 | 6 | Skills & Raids | 7/15 | 19 | skillsandraidswiki.vercel.app | ✅ | ✅ | ✅ | 7/27 游戏上线 |
@@ -28,7 +28,7 @@
 | 17 | Vahrin's Call | 7/28 | 25 | vahrinscallwiki.vercel.app | ✅ | ✅ | ✅ | 7/27 游戏上线；8/4 +2（Stealth+Backstab、Parrying）；8/5 +2（PC Performance、Lore & Story）；8/6 +3（Skill Book Hunting、NPCs & Characters、Unique Weapons），GSC 待验证 |
 | 18 | The Relic | 7/28 | 32 | relicfirstguardianwiki.vercel.app | ✅ | ✅ | ✅ | 7/31 已上线；8/5 Coordinator 扩充 +2（Enemy Types、Status Effects），GSC 待验证 |
 | 19 | Graphite | 7/29 | 17 | graphitewiki.vercel.app | ✅ | ✅ | ✅ | 7/27 游戏上线，GSC 待验证 |
-| 20 | Shift At Midnight | 7/29 | 77 | shiftatmidnightwiki.vercel.app | ✅ | ✅ | ✅ | 7/22 游戏上线；8/4 +2（All Doppelgangers、Special Monsters）；8/5 +2（PC Performance、Patch Notes）；8/25 关键词驱动扩充 +3（结局解析/角色图鉴/联机 FAQ）+ 站级编造元数据修复（Fiddlesticks→Bun Muen/Kwalee、$9.99、3 结局），QA FAIL→修复→重部署验证 |
+| 20 | Shift At Midnight | 7/29 | 78 | shiftatmidnightwiki.vercel.app | ✅ | ✅ | ✅ | 7/22 游戏上线；8/4 +2（All Doppelgangers、Special Monsters）；8/5 +2（PC Performance、Patch Notes）；8/25 关键词驱动扩充 +3（结局解析/角色图鉴/联机 FAQ）+ 站级编造元数据修复（Fiddlesticks→Bun Muen/Kwalee、$9.99、3 结局），QA FAIL→修复→重部署验证 |
 | 21 | Moonlight Peaks | 7/31 | 18 | moonlightpeakswiki.vercel.app | ✅ | ✅ | ✅ | 7/7 游戏上线，20万销量，GSC 待验证 |
 | 22 | Bonehold | 7/30 | 24 | boneholdwiki.vercel.app | ✅ | ✅ | ✅ | 8/6 +3（System Requirements、Review Guide、Similar Games），GSC 待验证 |
 | 23 | Phantom Tower | 7/30 | 21 | phantomtowerwiki.vercel.app | ✅ | ✅ | ✅ | 8/25 关键词驱动扩充 +3（平台购买/道具图鉴/评测社区）+ best-builds 扩充，QA quick PASS 已重部署 |
@@ -71,7 +71,7 @@
 | 60 | 🆕 voidbreakerwiki | ❓ | 6 | voidbreakerwiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 | 61 | 🆕 tapetotapewiki | ❓ | 7 | tapetotapewiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 | 62 | 🆕 saloonsimulatorwiki | ❓ | 8 | saloonsimulatorwiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
-| 63 | 🆕 godzillameleewiki | ❓ | 9 | godzillameleewiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
+| 63 | 🆕 godzillameleewiki | ❓ | 10 | godzillameleewiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 | 64 | 🆕 zedzonewiki | ❓ | 8 | zedzonewiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 | 65 | 🆕 warhammersurvivorswiki | ❓ | 9 | warhammersurvivorswiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 | 66 | 🆕 tcgcardshopsimulatorwiki | ❓ | 8 | tcgcardshopsimulatorwiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
@@ -89,7 +89,7 @@
 | 78 | 🆕 breathedge2wiki | ❓ | 8 | breathedge2wiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 | 79 | 🆕 footballlifesimulatorwiki | ❓ | 7 | footballlifesimulatorwiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 | 80 | 🆕 backroomscodeyellowwiki | ❓ | 8 | backroomscodeyellowwiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
-| 81 | 🆕 mycopunkwiki | ❓ | 8 | mycopunkwiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
+| 81 | 🆕 mycopunkwiki | ❓ | 9 | mycopunkwiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 | 82 | 🆕 carnivalhuntwiki | ❓ | 8 | carnivalhuntwiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 | 83 | 🆕 queensdomainwiki | ❓ | 12 | queensdomainwiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 | 84 | 🆕 shroomandgloomwiki | ❓ | 6 | shroomandgloomwiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
@@ -121,6 +121,8 @@
 | 110 | 🆕 gunfirerebornbuildswiki | ❓ | 0 | gunfirerebornbuildswiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 | 111 | 🆕 hooplandwiki | ❓ | 8 | hooplandwiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 | 112 | 🆕 stagetourwiki | ❓ | 8 | stagetourwiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
+| 113 | 🆕 gunsofeschatonwiki | ❓ | 8 | gunsofeschatonwiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
+| 114 | 🆕 redball4wiki | ❓ | 8 | redball4wiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 <!-- AUTO-END:overview-table -->
 
 ---
@@ -210,11 +212,11 @@
 <!-- AUTO-START:summary -->
 | 指标 | 数值 |
 |------|:--:|
-| **总站点数** | 112 |
-| **总攻略数** | 1657 |
-| **Vercel 部署** | 112/112 ✅ |
-| **GA4 已配置** | 112/112 |
-| **GSC 文件部署** | 112/112 ✅（账户级令牌，所有站共用同一文件） |
+| **总站点数** | 114 |
+| **总攻略数** | 1677 |
+| **Vercel 部署** | 114/114 ✅ |
+| **GA4 已配置** | 114/114 |
+| **GSC 文件部署** | 114/114 ✅（账户级令牌，所有站共用同一文件） |
 <!-- AUTO-END:summary -->
 
 | **Dashboard 注册** | 39/41（anomalypresidentwiki 本次已加入，PENDING；⚠️ doloctownwiki/sovereigntowerwiki 未注册 dashboard——预存在缺口，待主 Agent 补）；PENDING 待 GA4 Property 后补 propertyId：bombananawiki/crimsonmoonwiki/welcomeelderfieldwiki/fallentearwiki/anomalypresidentwiki |

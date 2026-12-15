@@ -2383,6 +2383,34 @@
       "pipeline": "daily-scan 12-14 C STAGE TOUR appid 4452700 (D+4, 249 indep / 46 guide) -> P=1 (stagetour.wiki 115 URL thick; SERP no dedicated hub) -> 8 guides + /faq + /tier-list + home-content -> pnpm build exit 0 (21 pages) -> seo local exit 0 -> deploy HTTP 200 -> seo live exit 0 -> dashboard registry exit 0",
       "qa": "QA quick PASS: 0 blocker; no template residue, no ca-pub; every guide >=2 sources incl Official; 8 guides 12,342 words; release date conflict declared (official FAQ Dec 10 vs Steam API Dec 9); region prices, band kit bundle contents, Steam Deck/Steam OS, demo, Workshop, Metallica track, character creator, Switch 2 drums timing, Judgements player count marked Unconfirmed; ad zones + GSC property pending human ledger",
       "ga4": "G-JMFJPJ9Q75"
+    },
+    {
+      "game": "RED BALL 4",
+      "date": "2026-12-15",
+      "genre": "Physics platformer (Red Ball Games; Steam release 2026-12-06, $4.99, 75 levels, 80 achievements, single-player)",
+      "template": "wiki-base via new-site.mjs",
+      "mode": "new (daily-scan 12-15 21:00 C pool #1; appid 5030470; D+8; 141 reviews; 190 indep / 62 guide; P=1; --no-codes)",
+      "guidesAdded": 8,
+      "guides": 8,
+      "words": 11314,
+      "deployed": true,
+      "pipeline": "daily-scan 12-15 21:00 C Red Ball 4 appid 5030470 (D+8, 141 reviews, 190 indep / 62 guide) -> SERP P=1 (redball.fandom.com thick; probe 0) -> 8 guides + /faq + /tier-list + home-content -> pnpm build exit 0 -> seo local exit 0 -> deploy HTTP 200 -> seo live exit 0 -> dashboard registry exit 0 -> keyword-coverage P0 8/8 100%",
+      "qa": "QA quick PASS: 0 blocker; no template residue, no ca-pub; every guide has Official source + 8 tables/guides; release 2026-12-06, $4.99, 75 levels, 80 achievements; old-version Flash/mobile history vs Steam version conflict noted; ad zones + GSC property pending human ledger",
+      "ga4": "G-PP9NWV6NNX"
+    },
+    {
+      "game": "GUNS OF ESCHATON",
+      "date": "2026-12-15",
+      "genre": "Soulslike FPS (Eschatology Entertainment / 4Divinity; released 2026-12-07 Steam, action RPG)",
+      "template": "wiki-base via new-site.mjs",
+      "mode": "new (daily-scan 12-15 21:00 C pool #2; appid 3734220; D+7; 597 reviews; 81 indep / 17 guide; P_eff=2 (Fextralife + gunsofeschatongame.wiki); --no-codes)",
+      "guidesAdded": 8,
+      "guides": 8,
+      "words": 10820,
+      "deployed": true,
+      "pipeline": "daily-scan 12-15 21:00 C Guns of Eschaton appid 3734220 (D+7, 597 reviews, 81 indep / 17 guide) -> P_eff=2 (SERP Fextralife + gunsofeschatongame.wiki 136 URL; probe 1) -> 8 guides + /faq + /tier-list + home-content -> pnpm build exit 0 -> seo local exit 0 -> deploy HTTP 200 -> seo live exit 0 -> dashboard registry exit 0",
+      "qa": "QA quick PASS: 0 blocker; no template residue, no ca-pub; every guide >=2 sources incl Official; 8 guides 10,820 words; release date conflict declared (Steam Dec 7 vs press Dec 8); DLC correction (1 paid Pay to Lose DLC + 1 free demo, not 2 DLC); crossplay conflict (Xbox store vs official announcement no crossplay); region prices, Steam Deck, playtime, character creator marked Unconfirmed; ad zones + GSC property pending human ledger",
+      "ga4": "G-FDX2K084GM"
     }
   ],
   "knownIssues": [
