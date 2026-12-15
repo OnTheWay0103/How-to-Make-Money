@@ -1,0 +1,289 @@
+{
+  "slug": "standardprocedures",
+  "game": "Standard Procedures",
+  "runs": [
+    {
+      "at": "2026-12-15T13:43:00.512Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 227,
+      "dedup": 185,
+      "valid": 24,
+      "independent": 24,
+      "variants": 0,
+      "noise": 161,
+      "noiseRate": 0.8703,
+      "anchorRate": 0.1297,
+      "newKeywords": 24
+    }
+  ],
+  "keywords": {
+    "standard procedures": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:dpwh",
+        "google_suggest:二阶:fps",
+        "google_suggest:后缀:controls",
+        "google_suggest:后缀:settings",
+        "google_suggest:探针:skills",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "standard procedures definition": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:settings",
+        "google_suggest:后缀:wiki"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "standard procedures discord": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "standard procedures examples": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:settings",
+        "google_suggest:探针:skills"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "standard procedures for cleaning": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:count"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "standard procedures fps": {
+      "category": "Settings/Controls",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "standard procedures game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "standard procedures game discord": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:discord",
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "standard procedures game download": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:download",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "standard procedures game playtest": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "standard procedures game price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "standard procedures game reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:reddit",
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "standard procedures game tutorial": {
+      "category": "Guide/Beginner",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "standard procedures manual": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "standard procedures manual dpwh": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:dpwh",
+        "google_suggest:二阶:manual",
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "standard procedures meaning": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:count",
+        "google_suggest:二阶:definition",
+        "google_suggest:后缀:mods",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "standard procedures mods": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "standard procedures of hotel housekeeping": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "standard procedures player count": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:player",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "standard procedures steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "standard procedures steam charts": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "standard procedures steamdb": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "standard procedures template": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:download"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "standard procedures wiki": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-15T13:43:00.512Z"
+}

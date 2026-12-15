@@ -16,6 +16,21 @@
       "noiseRate": 0.8872,
       "anchorRate": 0.1128,
       "newKeywords": 15
+    },
+    {
+      "at": "2026-12-15T13:51:54.839Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 161,
+      "dedup": 153,
+      "valid": 22,
+      "independent": 21,
+      "variants": 1,
+      "noise": 131,
+      "noiseRate": 0.8562,
+      "anchorRate": 0.1438,
+      "newKeywords": 11
     }
   ],
   "keywords": {
@@ -36,7 +51,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "trafficity download": {
@@ -46,7 +61,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "trafficity early access": {
@@ -68,8 +83,8 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
-      "variantOf": null
+      "lastSeen": "2026-12-15",
+      "variantOf": "trafficity download free"
     },
     "trafficity game": {
       "category": "Other",
@@ -78,7 +93,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "trafficity game free": {
@@ -88,18 +103,17 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "trafficity game price": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:品牌+game",
-        "google_suggest:裸词"
+        "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "trafficity gameplay": {
@@ -110,7 +124,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "trafficity mobile": {
@@ -120,7 +134,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "trafficity online": {
@@ -152,18 +166,17 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "trafficity release time": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:release",
-        "google_suggest:裸词"
+        "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "trafficity steam": {
@@ -173,11 +186,122 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "trafficity discord": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "trafficity download free": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:download"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "trafficity free": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "trafficity game android": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "trafficity guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "trafficity how to remove traffic lights": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "trafficity layout": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "trafficity mac": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "trafficity mods": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "trafficity steam key": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:key",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "trafficity tips": {
+      "category": "Guide/Beginner",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-27T20:48:48.198Z"
+  "updatedAt": "2026-12-15T13:51:54.839Z"
 }

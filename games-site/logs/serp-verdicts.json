@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-12-14T13:47:45.585Z",
+  "updatedAt": "2026-12-15T13:59:46.337Z",
   "verdicts": {
     "callofdutymodernwarfare4": {
       "name": "Call of Duty: Modern Warfare 4",
@@ -518,6 +518,24 @@
       "note": "12-14 21:00 SERP 'How to Hunt game wiki Lazy Turtle Games': 无专属 wiki/Fandom hub，只有 Steam 页 + igamemag 新手单篇 + 数据库站（TryNextGame/IndieBunny/GameBrain）；P=max(探测不可读,0)=0",
       "checkedAt": "2026-12-14T13:47:45.584Z",
       "p": 0
+    },
+    "zombiesarentreal": {
+      "name": "Zombies Aren't Real",
+      "note": "12-15 21:00 SERP+sitemap：zombiesarentrealgame.wiki(23 URL 厚1) + zombiesarentreal.net(70 URL 厚1) + zombiesarentrealwiki.wiki(61 URL 厚1) = 3 厚站；另 gamehandbooks.com 有该游戏指南子站；探测仅 1 为下界",
+      "checkedAt": "2026-12-15T13:04:28.084Z",
+      "p": 3
+    },
+    "gunsofeschaton": {
+      "name": "Guns of Eschaton",
+      "note": "12-15 21:00 SERP+sitemap：Fextralife 官方 wiki hub（厚1，socket hang up 但站点确实存在）+ gunsofeschatongame.wiki(136 URL 厚1)；Wikipedia/BaiduBaike/gematsu/gamer.org 单篇不计 → P_serp=2；探测 1 → P_eff=2",
+      "checkedAt": "2026-12-15T13:04:28.118Z",
+      "p": 2
+    },
+    "redball4": {
+      "name": "Red Ball 4",
+      "note": "12-15 21:00 SERP：redball.fandom.com 专属厚站（Red Ball Wiki，含 Red Ball 4 + Boss Battles 页）计 1；Wikipedia(ru/cs)/Baidu Baike/minicliponline 播放页不计；探测 0 → P_serp=1",
+      "checkedAt": "2026-12-15T13:59:46.336Z",
+      "p": 1
     }
   }
 }

@@ -16,6 +16,21 @@
       "noiseRate": 0.9733,
       "anchorRate": 0.0267,
       "newKeywords": 2
+    },
+    {
+      "at": "2026-12-15T13:57:00.827Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 173,
+      "dedup": 112,
+      "valid": 15,
+      "independent": 15,
+      "variants": 0,
+      "noise": 97,
+      "noiseRate": 0.8661,
+      "anchorRate": 0.1339,
+      "newKeywords": 13
     }
   ],
   "keywords": {
@@ -26,21 +41,165 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     },
     "a thousand cloys game": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:games",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "a thousand cloys achievement guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:achievement",
+        "google_suggest:二阶:achievements",
+        "google_suggest:后缀:guide",
+        "google_suggest:后缀:tips",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "a thousand cloys achievements": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:achievement",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "a thousand cloys ending": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "a thousand cloys free download": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:free",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "a thousand cloys full map": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:full",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "a thousand cloys guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:tips",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "a thousand cloys hidden achievements": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:achievement",
+        "google_suggest:二阶:achievements"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "a thousand cloys igg games": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:games",
+        "google_suggest:二阶:igg",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "a thousand cloys magnetic ore": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:magnetic",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "a thousand cloys map": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "a thousand cloys reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "a thousand cloys remote base": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:remote",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "a thousand cloys steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-29T13:58:29.786Z"
+  "updatedAt": "2026-12-15T13:57:00.827Z"
 }

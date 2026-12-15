@@ -711,4 +711,14 @@ export const SITES: SiteConfig[] = [
     propertyId: '569646484',
     gaId: 'G-JMFJPJ9Q75',
   },
+  {
+    name: 'Red Ball 4 Wiki',
+    propertyId: '570021819',
+    gaId: 'G-PP9NWV6NNX',
+  },
+  {
+    name: 'Guns of Eschaton Wiki',
+    propertyId: '570015970',
+    gaId: 'G-FDX2K084GM',
+  },
 ];

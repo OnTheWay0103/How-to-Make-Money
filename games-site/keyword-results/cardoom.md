@@ -1,8 +1,8 @@
 # Cardoom — Google Suggest 关键词
 
-> 采集日期: 2026-11-17 | 原始建议: 226 | 去重: 226 | 有效词条数: 0 | 独立词数: 0（近重复变体 0） | 噪声率: 100.0% | 品牌锚定率: 0.0%
+> 采集日期: 2026-12-15 | 原始建议: 226 | 去重: 226 | 有效词条数: 0 | 独立词数: 0（近重复变体 0） | 噪声率: 100.0% | 品牌锚定率: 0.0%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（21 次请求，失败 0；locale=en，锚定词 `Cardoom`，--resolve suggestqueries.google.com:443:74.125.24.102）
+> 采集方式: script `scripts/harvest-keywords.mjs`（21 次请求，失败 0；locale=en，锚定词 `Cardoom`，--resolve suggestqueries.google.com:443:74.125.130.100）
 > 别名: — | 品类: roguelite
 
 > ⚠️ 独立词数 0 < 20（有效词条数 0）→ 可归因数只会更低，门槛 1 必然不过：按规则判「**搜索需求低**」，不进入建站评分。先确认锚定词写法是否正确，再判断是否真的没需求。
@@ -80,38 +80,37 @@
 | cardon men | 近音回退/无关 |
 | cardon prickly | 近音回退/无关 |
 | cardoni price | 近音回退/无关 |
+| cardooms | 近音回退/无关 |
 | cardoon | 近音回退/无关 |
-| cardoon ballard | 近音回退/无关 |
 | cardoon cafe | 近音回退/无关 |
 | cardoon cafe and provisions | 近音回退/无关 |
 | cardoon menu | 近音回退/无关 |
 | cardoon menu with prices | 近音回退/无关 |
-| cardoon mi | 近音回退/无关 |
 | cardoon michigan | 近音回退/无关 |
 | cardoon plant | 近音回退/无关 |
 | cardoon planting guide | 近音回退/无关 |
 | cardoon price | 近音回退/无关 |
 | cardoon recipe | 近音回退/无关 |
 | cardoon restaurant | 近音回退/无关 |
-| cardoon seeds | 近音回退/无关 |
 | cardoon sylvan lake | 近音回退/无关 |
 | cardoon vegetable | 近音回退/无关 |
 | cardoon vs artichoke | 近音回退/无关 |
+| cardoons near me | 近音回退/无关 |
 | cardozo price | 近音回退/无关 |
 | cardozo skills | 近音回退/无关 |
 | cards secret of grindea | 近音回退/无关 |
 | career skills card sort | 近音回退/无关 |
+| cartoon boss | 近音回退/无关 |
 | cartoon boss baby | 近音回退/无关 |
 | cartoon boss baby 2 | 近音回退/无关 |
-| cartoon boss baby full movie | 近音回退/无关 |
 | cartoon boss cat | 近音回退/无关 |
 | cartoon boss characters | 近音回退/无关 |
-| cartoon boss images | 近音回退/无关 |
+| cartoon boss image | 近音回退/无关 |
 | cartoon boss lady | 近音回退/无关 |
 | cartoon boss man | 近音回退/无关 |
-| cartoon boss vs leader | 近音回退/无关 |
+| cartoon boss picture | 近音回退/无关 |
+| cartoon boss tweed | 近音回退/无关 |
 | cartoon boss yelling at employee | 近音回退/无关 |
-| cartoon bosses | 近音回退/无关 |
 | cartoon bosses of the senate | 近音回退/无关 |
 | cartoon bossy | 近音回退/无关 |
 | cartoon bossy girl | 近音回退/无关 |
@@ -119,43 +118,44 @@
 | cartoon builds | 近音回退/无关 |
 | cartoon character builds | 近音回退/无关 |
 | cartoon characters | 近音回退/无关 |
-| cartoon characters 2000s | 近音回退/无关 |
-| cartoon characters drawing | 近音回退/无关 |
 | cartoon characters easy to draw | 近音回退/无关 |
-| cartoon characters female | 近音回退/无关 |
 | cartoon characters girl | 近音回退/无关 |
 | cartoon characters names | 近音回退/无关 |
-| cartoon characters with braces | 近音回退/无关 |
+| cartoon characters to draw | 近音回退/无关 |
+| cartoon characters with big noses | 近音回退/无关 |
+| cartoon characters with blue hair | 近音回退/无关 |
 | cartoon characters with curly hair | 近音回退/无关 |
 | cartoon characters with dreads | 近音回退/无关 |
 | cartoon characters with glasses | 近音回退/无关 |
-| cartoon characters with glasses female | 近音回退/无关 |
 | cartoon characters with glasses male | 近音回退/无关 |
 | cartoon characters with mustaches | 近音回退/无关 |
+| cartoon characters with orange hair | 近音回退/无关 |
+| cartoon characters with pink hair | 近音回退/无关 |
 | cartoon characters with red hair | 近音回退/无关 |
-| cartoon democrat donkey | 近音回退/无关 |
 | cartoon demogorgon | 近音回退/无关 |
 | cartoon demogorgon head | 近音回退/无关 |
 | cartoon demon | 近音回退/无关 |
 | cartoon demon characters | 近音回退/无关 |
-| cartoon demon child | 近音回退/无关 |
 | cartoon demon dog | 近音回退/无关 |
 | cartoon demon drawing | 近音回退/无关 |
 | cartoon demon eyes | 近音回退/无关 |
 | cartoon demon face | 近音回退/无关 |
+| cartoon demon gif | 近音回退/无关 |
 | cartoon demon girl | 近音回退/无关 |
 | cartoon demon hunter | 近音回退/无关 |
+| cartoon demon png | 近音回退/无关 |
 | cartoon demon show | 近音回退/无关 |
 | cartoon demon slayer | 近音回退/无关 |
-| cartoon demon tattoo | 近音回退/无关 |
+| cartoon demon wings | 近音回退/无关 |
 | cartoon fighting game ps5 | 近音回退/无关 |
+| cartoon game | 近音回退/无关 |
 | cartoon game characters | 近音回退/无关 |
 | cartoon game controller | 近音回退/无关 |
-| cartoon game free fire | 近音回退/无关 |
 | cartoon game show | 近音回退/无关 |
 | cartoon game show host | 近音回退/无关 |
 | cartoon gameboy | 近音回退/无关 |
 | cartoon gamer | 近音回退/无关 |
+| cartoon gamer girl | 近音回退/无关 |
 | cartoon games | 近音回退/无关 |
 | cartoon games 3d | 近音回退/无关 |
 | cartoon games for kids | 近音回退/无关 |
@@ -164,7 +164,6 @@
 | cartoon games ps2 | 近音回退/无关 |
 | cartoon games ps5 | 近音回退/无关 |
 | cartoon games sprunki | 近音回退/无关 |
-| cartoon hd update | 近音回退/无关 |
 | cartoon island update 2 | 近音回退/无关 |
 | cartoon island update 3 | 近音回退/无关 |
 | cartoon items | 近音回退/无关 |
@@ -173,6 +172,7 @@
 | cartoon network games ps5 | 近音回退/无关 |
 | cartoon network ps5 | 近音回退/无关 |
 | cartoon network update | 近音回退/无关 |
+| cartoon new update | 近音回退/无关 |
 | cartoon ps5 | 近音回退/无关 |
 | cartoon ps5 console | 近音回退/无关 |
 | cartoon ps5 controller | 近音回退/无关 |
@@ -187,9 +187,8 @@
 | cartoon steam coming out of ears | 近音回退/无关 |
 | cartoon steam ears | 近音回退/无关 |
 | cartoon steam engine | 近音回退/无关 |
-| cartoon steam lines | 近音回退/无关 |
-| cartoon steam locomotive | 近音回退/无关 |
 | cartoon steam out of ears | 近音回退/无关 |
+| cartoon steam out of ears gif | 近音回退/无关 |
 | cartoon steam png | 近音回退/无关 |
 | cartoon steam roller | 近音回退/无关 |
 | cartoon steam shovel | 近音回退/无关 |
@@ -198,11 +197,12 @@
 | cartoon steam whistle sound effect | 近音回退/无关 |
 | cartoon steamboat | 近音回退/无关 |
 | cartoon steampunk | 近音回退/无关 |
+| cartoon steamroller gif | 近音回退/无关 |
 | cartoon tier list | 近音回退/无关 |
+| cartoon tier list (2026) | 近音回退/无关 |
 | cartoon tier list 2000s | 近音回退/无关 |
 | cartoon tier list 2010s | 近音回退/无关 |
 | cartoon tier list 2025 | 近音回退/无关 |
-| cartoon tier list 2026 | 近音回退/无关 |
 | cartoon tier list 400 | 近音回退/无关 |
 | cartoon tier list 500 | 近音回退/无关 |
 | cartoon tier list 950 | 近音回退/无关 |
@@ -215,6 +215,7 @@
 | cartoon update | 近音回退/无关 |
 | cartoon update today | 近音回退/无关 |
 | cartoon update wolvesville | 近音回退/无关 |
+| cartoon video games ps5 | 近音回退/无关 |
 | cartoon wiki | 近音回退/无关 |
 | cartoon wiki 2025 | 近音回退/无关 |
 | cartoon wiki characters | 近音回退/无关 |
@@ -225,9 +226,9 @@
 | doraemon cartoon release date | 近音回退/无关 |
 | doraemon cartoon update | 近音回退/无关 |
 | fall cartoon items | 近音回退/无关 |
-| fat cartoon wiki | 近音回退/无关 |
 | firefly cartoon update | 近音回退/无关 |
 | fortnite cartoon update | 近音回退/无关 |
+| goat girl cartoon wiki | 近音回退/无关 |
 | halloween cartoon items | 近音回退/无关 |
 | he man cartoon release date | 近音回退/无关 |
 | he man cartoon wiki | 近音回退/无关 |
@@ -236,10 +237,9 @@
 | how to harvest cardoon | 近音回退/无关 |
 | iconic cartoon items | 近音回退/无关 |
 | moana cartoon release date | 近音回退/无关 |
+| motu patlu cartoon update | 近音回退/无关 |
 | mr bean cartoon release date | 近音回退/无关 |
 | mr bean cartoon wiki | 近音回退/无关 |
-| new cartoon ps5 game | 近音回退/无关 |
-| new cartoon update | 近音回退/无关 |
 | night shift cartoon update | 近音回退/无关 |
 | oko lele cartoon wikipedia | 近音回退/无关 |
 | pea pea cartoon wiki | 近音回退/无关 |

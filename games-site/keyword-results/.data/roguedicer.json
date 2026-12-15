@@ -1,0 +1,76 @@
+{
+  "slug": "roguedicer",
+  "game": "RogueDiceR",
+  "runs": [
+    {
+      "at": "2026-12-15T13:55:52.188Z",
+      "locale": "en",
+      "requests": 23,
+      "failures": 0,
+      "raw": 116,
+      "dedup": 111,
+      "valid": 5,
+      "independent": 5,
+      "variants": 0,
+      "noise": 106,
+      "noiseRate": 0.955,
+      "anchorRate": 0.045,
+      "newKeywords": 5
+    }
+  ],
+  "keywords": {
+    "roguedicer artist": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "roguedicer characters": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "roguedicer demo": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "roguedicer patch": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "roguedicer steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-15T13:55:52.188Z"
+}

@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-14T20:46:34.405Z",
+  "scannedAt": "2026-12-15T13:59:15.508Z",
   "unavailable": false,
   "unavailableReason": null,
   "window": {
@@ -29,16 +29,16 @@
     "pLimit": 3
   },
   "counts": {
-    "fetched": 9596,
+    "fetched": 9644,
     "pools": {
-      "A": 991,
+      "A": 972,
       "B": 44,
-      "C": 1273
+      "C": 1295
     },
     "typeRejected": {
-      "A": 0,
+      "A": 1,
       "B": 0,
-      "C": 17
+      "C": 15
     },
     "gate3Rejected": {
       "A": 0,
@@ -57,29 +57,29 @@
       ]
     },
     "skipped": {
-      "built": 33,
-      "noDate": 1617,
-      "tooFewReviews": 5234,
-      "outOfWindow": 179
+      "built": 32,
+      "noDate": 1647,
+      "tooFewReviews": 5280,
+      "outOfWindow": 147
     },
     "harvested": 20,
     "rotation": {
       "days": 5,
-      "first": 8,
-      "stale": 12,
-      "skipped": 8
+      "first": 11,
+      "stale": 9,
+      "skipped": 18
     },
-    "historical": 0,
+    "historical": 1,
     "gate1Pass": 2,
     "buildable": 2,
     "serp": {
-      "applied": 0,
+      "applied": 1,
       "blocked": 0,
       "ttlDays": 30
     },
     "serpPreRejected": {
       "A": 0,
-      "B": 7,
+      "B": 8,
       "C": 2,
       "ttlDays": 30,
       "slugs": [
@@ -90,6 +90,7 @@
         "thelanternofthelaughlesssaint",
         "riftwizard3",
         "frontwars",
+        "zombiesarentreal",
         "blacksmithmaster",
         "kaetram"
       ]
@@ -102,73 +103,48 @@
   },
   "buildQueue": [
     {
-      "name": "Zombies Aren't Real",
-      "appid": 5185890,
-      "slug": "zombiesarentreal",
-      "pool": "B",
-      "eaState": "in-ea",
-      "releaseDate": "2026-11-13",
-      "ageDays": 31,
-      "daysToRelease": -31,
-      "reviews": 3667,
-      "words": 66,
-      "guideWords": 23,
-      "guideShare": 33.3,
-      "P": 1,
-      "P_eff": 1,
+      "name": "Red Ball 4",
+      "appid": 5030470,
+      "slug": "redball4",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-12-06",
+      "ageDays": 8,
+      "daysToRelease": -8,
+      "reviews": 141,
+      "words": 190,
+      "guideWords": 62,
+      "guideShare": 32,
+      "P": 0,
+      "P_eff": 0,
       "serp": null,
       "probe": [
         {
-          "domain": "zombiesarentreal.wiki",
-          "status": "200",
-          "urls": 33,
-          "verdict": "厚",
-          "ageDays": null
+          "domain": "redball4.wiki",
+          "status": "000",
+          "verdict": "不可读"
         },
         {
-          "domain": "zombiesarentreal.wiki.gg",
+          "domain": "redball4.wiki.gg",
           "status": "401",
           "verdict": "不可读"
         },
         {
-          "domain": "zombiesarentrealwiki.com",
+          "domain": "redball4wiki.com",
           "status": "000",
           "verdict": "不可读"
         }
       ],
-      "source": "B",
+      "source": "C",
       "lifecycle": {
-        "verdict": "长期候选",
-        "green": [
-          "多人/合作/在线PvP",
-          "在营 EA（有路线图）",
-          "模拟/经营/沙盒",
-          "创意工坊"
-        ],
+        "verdict": "未核",
+        "green": [],
         "red": [],
         "unchecked": [
-          "Build/职业/卡组深度（商店页无此字段，需人工判）",
-          "评测是否集中首月（无历史评测曲线）"
-        ],
-        "newsDays": 5,
-        "dlc": 1,
-        "multiplayer": true,
-        "workshop": true
-      },
-      "detail": {
-        "genres": [
-          "Strategy",
-          "Early Access"
-        ],
-        "movies": 2,
-        "shots": 6,
-        "developers": [
-          "Jogamedev"
-        ],
-        "publishers": [
-          "Jogamedev"
+          "商店页取不到（appdetails 不可达）"
         ]
-      }
+      },
+      "detail": null
     },
     {
       "name": "Guns of Eschaton",
@@ -179,13 +155,17 @@
       "releaseDate": "2026-12-07",
       "ageDays": 7,
       "daysToRelease": -7,
-      "reviews": 577,
+      "reviews": 597,
       "words": 81,
       "guideWords": 17,
       "guideShare": 19.8,
       "P": 1,
-      "P_eff": 1,
-      "serp": null,
+      "P_eff": 2,
+      "serp": {
+        "p": 2,
+        "checkedAt": "2026-12-15T13:04:28.118Z",
+        "note": "12-15 21:00 SERP+sitemap：Fextralife 官方 wiki hub（厚1，socket hang up 但站点确实存在）+ gunsofeschatongame.wiki(136 URL 厚1)；Wikipedia/BaiduBaike/gematsu/gamer.org 单篇不计 → P_serp=2；探测 1 → P_eff=2"
+      },
       "probe": [
         {
           "domain": "gunsofeschaton.wiki",
@@ -240,134 +220,134 @@
   ],
   "nearMiss": [
     {
-      "name": "YOU ARE THE MONSTER",
-      "slug": "youarethemonster",
-      "eaState": "in-ea",
-      "reviews": 530,
-      "words": 73,
-      "guideWords": 11,
-      "guideShare": 14.9,
+      "name": "Apple Picker",
+      "slug": "applepicker",
+      "eaState": null,
+      "reviews": 11,
+      "words": 76,
+      "guideWords": 10,
+      "guideShare": 13,
       "P": 0,
       "P_eff": 0,
-      "serp": null,
-      "why": "攻略型词 11<15"
-    },
-    {
-      "name": "OFFBEAT",
-      "slug": "offbeat",
-      "eaState": "in-ea",
-      "reviews": 746,
-      "words": 218,
-      "guideWords": 10,
-      "guideShare": 4.5,
-      "P": 1,
-      "P_eff": 1,
       "serp": null,
       "why": "攻略型词 10<15"
     },
     {
-      "name": "FRUKT",
-      "slug": "frukt",
-      "eaState": "in-ea",
-      "reviews": 379,
-      "words": 78,
-      "guideWords": 9,
-      "guideShare": 11,
-      "P": 0,
-      "P_eff": 0,
-      "serp": null,
-      "why": "攻略型词 9<15"
-    },
-    {
-      "name": "Sudden Attack Zero Point",
-      "slug": "suddenattackzeropoint",
-      "eaState": "in-ea",
-      "reviews": 1887,
-      "words": 42,
-      "guideWords": 9,
-      "guideShare": 21.4,
+      "name": "Trafficity",
+      "slug": "trafficity",
+      "eaState": null,
+      "reviews": 571,
+      "words": 21,
+      "guideWords": 4,
+      "guideShare": 18.2,
       "P": 1,
       "P_eff": 1,
       "serp": null,
-      "why": "攻略型词 9<15"
+      "why": "攻略型词 4<15"
     },
     {
-      "name": "Last Pirates: Die Together",
-      "slug": "lastpiratesdietogether",
-      "eaState": "in-ea",
-      "reviews": 455,
-      "words": 41,
-      "guideWords": 9,
-      "guideShare": 21.4,
-      "P": 0,
-      "P_eff": 0,
-      "serp": null,
-      "why": "攻略型词 9<15"
-    },
-    {
-      "name": "TROLLHEIM: GNOMES",
-      "slug": "trollheimgnomes",
+      "name": "A Thousand Cloys",
+      "slug": "athousandcloys",
       "eaState": null,
-      "reviews": 485,
-      "words": 31,
-      "guideWords": 8,
-      "guideShare": 25.8,
-      "P": 0,
-      "P_eff": 0,
+      "reviews": 428,
+      "words": 15,
+      "guideWords": 4,
+      "guideShare": 26.7,
+      "P": 1,
+      "P_eff": 1,
       "serp": null,
-      "why": "攻略型词 8<15"
+      "why": "词不足 15<20"
     },
     {
-      "name": "Hold The Mine",
-      "slug": "holdthemine",
+      "name": "Standard Procedures",
+      "slug": "standardprocedures",
       "eaState": null,
-      "reviews": 394,
+      "reviews": 811,
       "words": 24,
-      "guideWords": 7,
-      "guideShare": 28,
-      "P": 0,
-      "P_eff": 0,
-      "serp": null,
-      "why": "攻略型词 7<15"
-    },
-    {
-      "name": "Galvatein : Adventurers' Guild",
-      "slug": "galvateinadventurersguild",
-      "eaState": "in-ea",
-      "reviews": 950,
-      "words": 11,
-      "guideWords": 5,
-      "guideShare": 38.5,
-      "P": 0,
-      "P_eff": 0,
-      "serp": null,
-      "why": "词不足 11<20"
-    },
-    {
-      "name": "HANDS OVER",
-      "slug": "handsover",
-      "eaState": "in-ea",
-      "reviews": 663,
-      "words": 117,
-      "guideWords": 2,
-      "guideShare": 1.6,
+      "guideWords": 3,
+      "guideShare": 12.5,
       "P": 1,
       "P_eff": 1,
       "serp": null,
-      "why": "攻略型词 2<15"
+      "why": "攻略型词 3<15"
     },
     {
-      "name": "Professor Layton and the New World of Steam",
-      "slug": "professorlaytonandthenewworldofsteam",
+      "name": "Sardoinky",
+      "slug": "sardoinky",
       "eaState": null,
-      "reviews": 440,
-      "words": 126,
-      "guideWords": 1,
-      "guideShare": 0.7,
+      "reviews": 433,
+      "words": 14,
+      "guideWords": 2,
+      "guideShare": 14.3,
       "P": 0,
       "P_eff": 0,
       "serp": null,
-      "why": "攻略型词 1<15"
+      "why": "词不足 14<20"
+    },
+    {
+      "name": "Theatre of War: Rearmed",
+      "slug": "theatreofwarrearmed",
+      "eaState": null,
+      "reviews": 154,
+      "words": 7,
+      "guideWords": 1,
+      "guideShare": 14.3,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 7<20"
+    },
+    {
+      "name": "RogueDiceR",
+      "slug": "roguedicer",
+      "eaState": null,
+      "reviews": 141,
+      "words": 5,
+      "guideWords": 1,
+      "guideShare": 20,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 5<20"
+    },
+    {
+      "name": "Bullet Factory",
+      "slug": "bulletfactory",
+      "eaState": null,
+      "reviews": 0,
+      "words": 45,
+      "guideWords": 0,
+      "guideShare": 0,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 0<8"
+    },
+    {
+      "name": "Barnburners",
+      "slug": "barnburners",
+      "eaState": null,
+      "reviews": 140,
+      "words": 22,
+      "guideWords": 0,
+      "guideShare": 0,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 0<15"
+    },
+    {
+      "name": "The Serena Villa Files",
+      "slug": "theserenavillafiles",
+      "eaState": null,
+      "reviews": 333,
+      "words": 9,
+      "guideWords": 0,
+      "guideShare": 0,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 9<20"
     }
   ]
 }

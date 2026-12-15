@@ -1,8 +1,8 @@
 # Abyss Haul — Google Suggest 关键词
 
-> 采集日期: 2026-11-19 | 原始建议: 23 | 去重: 23 | 有效词条数: 0 | 独立词数: 0（近重复变体 0） | 噪声率: 100.0% | 品牌锚定率: 0.0%
+> 采集日期: 2026-12-15 | 原始建议: 23 | 去重: 23 | 有效词条数: 0 | 独立词数: 0（近重复变体 0） | 噪声率: 100.0% | 品牌锚定率: 0.0%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（22 次请求，失败 0；locale=en，锚定词 `Abyss Haul`，--resolve suggestqueries.google.com:443:142.251.175.101）
+> 采集方式: script `scripts/harvest-keywords.mjs`（22 次请求，失败 0；locale=en，锚定词 `Abyss Haul`，--resolve suggestqueries.google.com:443:172.217.194.102）
 > 别名: — | 品类: sim
 
 > ⚠️ 独立词数 0 < 20（有效词条数 0）→ 可归因数只会更低，门槛 1 必然不过：按规则判「**搜索需求低**」，不进入建站评分。先确认锚定词写法是否正确，再判断是否真的没需求。
@@ -56,6 +56,7 @@
 | dot abyss all characters | 同名/系列混淆 |
 | duet night abyss all characters | 同名/系列混淆 |
 | duet night abyss all characters gameplay | 同名/系列混淆 |
+| duet night abyss all characters showcase | 同名/系列混淆 |
 | duet night abyss all characters skills | 同名/系列混淆 |
 | duet night abyss all characters wiki | 同名/系列混淆 |
 | luna abyss all characters | 同名/系列混淆 |
@@ -63,7 +64,6 @@
 | made in abyss all characters names | 同名/系列混淆 |
 | neon abyss all characters | 同名/系列混淆 |
 | neon abyss all characters unlocked | 同名/系列混淆 |
-| tales of abyss all characters | 同名/系列混淆 |
 | warriors abyss all characters | 同名/系列混淆 |
 | warriors abyss all characters unlocked | 同名/系列混淆 |
 | what is abyss | 同名/系列混淆 |

@@ -16,6 +16,21 @@
       "noiseRate": 0.9231,
       "anchorRate": 0.0769,
       "newKeywords": 1
+    },
+    {
+      "at": "2026-12-15T13:49:58.416Z",
+      "locale": "en",
+      "requests": 23,
+      "failures": 0,
+      "raw": 54,
+      "dedup": 14,
+      "valid": 2,
+      "independent": 2,
+      "variants": 0,
+      "noise": 12,
+      "noiseRate": 0.8571,
+      "anchorRate": 0.1429,
+      "newKeywords": 1
     }
   ],
   "keywords": {
@@ -23,6 +38,7 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:prologue",
         "google_suggest:后缀:co op",
         "google_suggest:后缀:controls",
         "google_suggest:后缀:game modes",
@@ -36,11 +52,22 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-22",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-12-15",
+      "variantOf": null
+    },
+    "dune mechanic survive the steampunk era prologue": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:prologue",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-21T16:59:52.127Z"
+  "updatedAt": "2026-12-15T13:49:58.416Z"
 }
