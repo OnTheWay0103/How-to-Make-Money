@@ -1,6 +1,6 @@
 # DragonSword Wiki（dragonswordwiki.vercel.app）GSC 缺口词
 
-- 数据窗口：2026-11-16 → 2026-12-13（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-11-17 → 2026-12-14（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
 - 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 1 条、已有独立页 36 条、已有专门小节 1 条、只在正文提过 2 条。
 
@@ -10,7 +10,7 @@
 
 | query | 曝光 | 点击 | CTR | 平均排名 | 建议页型 | 现有最接近的页 | 判定 |
 |---|---|---|---|---|---|---|---|
-| dragonsword: awakening team builder | 14 | 1 | 7.14% | 5.6 | 核心机制 | beginner-guide | 观察 |
+| dragonsword: awakening team builder | 18 | 1 | 5.56% | 4.9 | 核心机制 | beginner-guide | 观察 |
 
 共 1 条候选，其中「该写」0 条。
 
@@ -20,6 +20,6 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
+| dragonsword awakening team comps | 12 | 5.3 | kalsion-guide |
 | dragonsword awakening ryze build | 10 | 3.1 | system-requirements |
-| dragonsword awakening team comps | 10 | 5.3 | kalsion-guide |
 

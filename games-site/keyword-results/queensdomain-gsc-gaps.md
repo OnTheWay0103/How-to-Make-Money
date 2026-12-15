@@ -1,8 +1,8 @@
 # Queen（queensdomainwiki.vercel.app）GSC 缺口词
 
-- 数据窗口：2026-11-16 → 2026-12-13（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-11-17 → 2026-12-14（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
-- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 0 条、已有独立页 113 条、已有专门小节 31 条、只在正文提过 57 条。
+- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 0 条、已有独立页 113 条、已有专门小节 39 条、只在正文提过 49 条。
 
 > GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。
 
@@ -31,29 +31,22 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| queens domain stuck in tower of knowledge | 82 | 8.9 | all-bosses |
-| queens domain platinum | 60 | 7.1 | endings-and-achievements |
 | strange silver etched skull queens domain | 57 | 7.7 | endings-and-achievements |
-| queens domain final boss | 51 | 7.8 | all-bosses |
 | silver etched skulls queens domain | 50 | 7.4 | all-bosses |
-| queens domain skeleton boss | 42 | 6.6 | all-bosses |
 | queens domain good ending | 39 | 8.1 | deimpo-mausoleum-walkthrough |
 | queens domain strange silver etched skull | 38 | 8.0 | endings-and-achievements |
 | queens domain witch boss | 36 | 7.3 | all-bosses |
 | queens domain ending 4 explained | 34 | 6.4 | tower-of-knowledge-walkthrough |
-| queens domain hardest boss | 33 | 8.6 | siraatsu-castle-walkthrough |
+| queens domain hardest boss | 33 | 8.6 | all-bosses |
 | queens domain true ending | 30 | 7.6 | all-bosses |
-| stuck in tower of knowledge queens domain | 27 | 8.1 | all-bosses |
 | unoks remains | 26 | 7.7 | deimpo-mausoleum-walkthrough |
 | queens domain endings explained | 25 | 6.7 | tower-of-knowledge-walkthrough |
 | queens domain ending 2 requirements | 23 | 8.8 | endings-and-achievements |
 | queens domain how to dodge | 23 | 9.1 | beginner-guide |
-| queen's domain stuck in tower of knowledge | 21 | 8.2 | all-bosses |
 | queens domain ancient coin farm | 21 | 8.8 | beginner-guide |
 | queens domain tower of knowledge window | 21 | 7.7 | all-bosses |
 | queen's domain strange silver etched skull | 19 | 7.8 | endings-and-achievements |
 | queens domain merchant chests | 18 | 7.6 | all-bosses |
-| queen's domain final boss | 17 | 7.1 | all-bosses |
 | queens domain early game | 17 | 8.3 | all-bosses |
 | queens domain shop priority | 17 | 5.4 | endings-and-achievements |
 | queens domain silver etched skulls | 17 | 7.5 | all-bosses |
@@ -70,7 +63,7 @@
 | queens domain red chest | 14 | 5.9 | all-bosses |
 | the end of epha queens domain | 14 | 9.2 | tower-of-knowledge-walkthrough |
 | queens domain chest at start | 13 | 8.2 | all-bosses |
-| queens domain tower of knowledge underground flesh | 13 | 9.6 | weapons-and-evolutions |
+| queens domain tower of knowledge underground flesh | 13 | 9.6 | all-bosses |
 | pigeon fossil queens domain | 12 | 8.8 | silver-skulls-and-mementos |
 | queens domain coin farm | 12 | 9.9 | beginner-guide |
 | queens domain collect every treasure | 12 | 9.6 | ancient-world-walkthrough |
@@ -79,7 +72,6 @@
 | where to turn in silver skulls queens domain | 12 | 8.4 | all-bosses |
 | crystal skulls queens domain | 11 | 8.3 | all-bosses |
 | queens domain shop island | 11 | 7.2 | beginner-guide |
-| final boss queens domain | 10 | 7.5 | all-bosses |
 | queen's domain pigeon fossil | 10 | 8.4 | silver-skulls-and-mementos |
 | queens domain last chest | 10 | 7.8 | all-bosses |
 | queens domain the end of epha | 10 | 9.7 | tower-of-knowledge-walkthrough |

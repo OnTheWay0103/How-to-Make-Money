@@ -1,6 +1,6 @@
 # ReStory Wiki（restorywiki.vercel.app）弱页 — CTR 自参照
 
-- 数据窗口：2026-11-16 → 2026-12-13（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-11-17 → 2026-12-14（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算。
 - 筛选：曝光 ≥ 100；按平均排名分桶（1-3 / 4-10 / 11-20 / 21-50）；桶内少于 3 页一律「样本不足」不判定。
 - 判定：页面 CTR < 同桶中位数 × 0.5 → 改标题；倍数 = 本页 CTR ÷ 同桶中位数。
@@ -9,15 +9,16 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/walkthrough-guide | 2086 | 84 | 4.03% | 7.6 | 1.83% | 2.20 | restory or re-story | — |
-| /guides/game-length-guide | 1596 | 8 | 0.50% | 6.8 | 1.83% | 0.27 | how long to complete | 改 title/description |
-| /guides/repair-process-guide | 1039 | 19 | 1.83% | 8.8 | 1.83% | 1.00 | restory soldering iron | — |
-| /guides/characters-guide | 607 | 26 | 4.28% | 8.2 | 1.83% | 2.34 | restory characters | — |
-| /guides/reprogramming-guide | 426 | 4 | 0.94% | 12.0 | 0.80% | 1.17 | restory hacking program | — |
-| / | 363 | 1 | 0.28% | 14.7 | 0.80% | 0.34 | restory wiki | 改 title/description |
-| /guides/license-guide | 182 | 1 | 0.55% | 8.5 | 1.83% | 0.30 | restory buy a hacking program | 改 title/description |
-| /faq | 151 | 1 | 0.66% | 11.0 | 0.80% | 0.83 | restory time limit | — |
-| /guides/achievement-guide | 142 | 2 | 1.41% | 16.1 | 0.80% | 1.76 | restory chill electronics repairs ronin achievement | — |
-| /tier-list | 134 | 2 | 1.49% | 19.3 | 0.80% | 1.86 | restory best upgrades | — |
-| /guides/faq-content | 121 | 0 | 0.00% | 12.2 | 0.80% | 0.00 | — | 改 title/description |
+| /guides/walkthrough-guide | 2131 | 87 | 4.08% | 7.4 | 1.56% | 2.62 | restory or re-story | — |
+| /guides/game-length-guide | 1604 | 7 | 0.44% | 6.8 | 1.56% | 0.28 | how long to complete | 改 title/description |
+| /guides/repair-process-guide | 1012 | 21 | 2.08% | 9.1 | 1.56% | 1.33 | restory soldering iron | — |
+| /guides/characters-guide | 640 | 26 | 4.06% | 8.2 | 1.56% | 2.61 | restory characters | — |
+| /guides/reprogramming-guide | 439 | 4 | 0.91% | 11.9 | 0.79% | 1.16 | restory hacking program | — |
+| /guides/cleaning-guide | 358 | 3 | 0.84% | 10.0 | 1.56% | 0.54 | restory how to clean shop | — |
+| / | 347 | 1 | 0.29% | 15.2 | 0.79% | 0.37 | restory wiki | 改 title/description |
+| /guides/license-guide | 192 | 2 | 1.04% | 8.4 | 1.56% | 0.67 | restory buy a hacking program | — |
+| /faq | 151 | 1 | 0.66% | 11.0 | 0.79% | 0.84 | restory time limit | — |
+| /guides/achievement-guide | 144 | 2 | 1.39% | 16.0 | 0.79% | 1.77 | restory chill electronics repairs ronin achievement | — |
+| /tier-list | 140 | 2 | 1.43% | 18.9 | 0.79% | 1.82 | restory best upgrades | — |
+| /guides/faq-content | 105 | 0 | 0.00% | 12.8 | 0.79% | 0.00 | — | 改 title/description |
 

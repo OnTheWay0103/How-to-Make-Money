@@ -1,8 +1,8 @@
 # Godzilla: Destroy All Monsters Melee Remastered Wiki（godzillameleewiki.vercel.app）GSC 缺口词
 
-- 数据窗口：2026-11-16 → 2026-12-13（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-11-17 → 2026-12-14（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
-- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 2 条、已有独立页 47 条、已有专门小节 17 条、只在正文提过 14 条。
+- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 2 条、已有独立页 47 条、已有专门小节 18 条、只在正文提过 13 条。
 
 > GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。
 
@@ -37,7 +37,6 @@
 | how to do rage attack in godzilla destroy all monsters | 18 | 6.4 | all-characters-guide |
 | how to use rage attack godzilla destroy all monsters | 14 | 6.1 | all-characters-guide |
 | godzilla destroy all monsters melee remastered rage attack | 13 | 8.4 | all-characters-guide |
-| godzilla destroy all monsters melee remastered move list | 12 | 8.3 | all-characters-guide |
 | godzilla destroy all monsters melee remastered rage not working | 11 | 7.1 | combat-mechanics-guide |
 | godzilla destroy all monsters melee remastered tournament mode | 10 | 8.6 | faq-content |
 
