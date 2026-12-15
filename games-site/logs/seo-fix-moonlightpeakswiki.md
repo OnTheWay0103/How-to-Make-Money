@@ -16,7 +16,7 @@ ERROR 0 / WARN 58
 | P-DESC-LEN | moonlightpeakswiki/content/guides/advanced-guide.md | description 198 字符（口径 140–160） |
 | P-LEAD-LEN | moonlightpeakswiki/content/guides/advanced-guide.md | 首段 82 词（口径 40–60） |
 | P-DESC-LEN | moonlightpeakswiki/content/guides/beginner-guide.md | description 177 字符（口径 140–160） |
-| P-INTERNAL | moonlightpeakswiki/content/guides/beginner-guide.md | 站内攻略链接 0 条（建议 ≥3） |
+| P-INTERNAL | moonlightpeakswiki/content/guides/beginner-guide.md | 站内攻略链接 1 条（建议 ≥3） |
 | P-TITLE-LEN | moonlightpeakswiki/content/guides/characters-guide.md | title 64 字符（口径 40–60） |
 | P-DESC-LEN | moonlightpeakswiki/content/guides/characters-guide.md | description 181 字符（口径 140–160） |
 | P-INTERNAL | moonlightpeakswiki/content/guides/characters-guide.md | 站内攻略链接 0 条（建议 ≥3） |

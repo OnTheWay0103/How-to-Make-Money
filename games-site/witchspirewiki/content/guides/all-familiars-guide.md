@@ -3,8 +3,8 @@ title: "Witchspire Familiars Guide — Full Database & How to Catch Them"
 description: "Complete familiars guide for Witchspire. The real bonding mechanic (kill, spirit lingers, hold F — no capture orbs), incense table, starter picks, best first familiars, and the full database of 30+ familiars by region with crafting roles."
 category: "Guides"
 version: "0.1.4"
-updated: "2026-11-04"
-keywords: ["witchspire familiars", "witchspire familiar list", "witchspire familiar locations", "witchspire how to catch familiars", "witchspire how to bond", "witchspire incense guide", "witchspire spirit not appearing", "witchspire pet guide", "best familiars witchspire", "witchspire familiar database"]
+updated: "2026-12-16"
+keywords: ["witchspire familiars", "witchspire familiar list", "witchspire familiar locations", "witchspire how to catch familiars", "witchspire how to bond", "witchspire incense guide", "witchspire spirit not appearing", "witchspire pet guide", "best familiars witchspire", "witchspire familiar database", "witchspire lety", "witchspire lety location", "what does luck do witchspire", "witchspire luck stat", "can you increase your luck witchspire"]
 related:
   - best-coven-guide
   - beginner-guide
@@ -17,6 +17,16 @@ sources:
     text: "Familiars are a core companion system (befriend, level, assign to crafting, gathering, and combat tasks) — Steam store page"
   - tier: "Community"
     text: "Familiar names, the kill-and-bond mechanic, incense recipes, and bonding difficulty are community-reported"
+  - tier: "Community"
+    title: "Witchspire Wiki — Familiar Lety"
+    url: "https://witchspire.games/wiki/familiars/Familiar-Lety"
+    date: "2026-12-16 (accessed)"
+    text: "Community wiki page (https://witchspire.games/wiki/familiars/Familiar-Lety, accessed 2026-12-16): Lety is found in Timberline Basin outside Al'uunian Tower; the area is high-level with extreme cold and hostile Al'uunian mobs; brew an Elixir of Thermal Adaptability from Chili Seeds to resist freezing; clear tower guards with ranged Fire or Astral magic before engaging; use rich Spirit Incense made from Beeswax and Ritual Candles before the final blow. The page also lists agriculture, logging and herbalism automation roles, which differ from other community databases listing Sawmill as Lety's station."
+  - tier: "Community"
+    title: "GamesOMG — Witchspire Familiars Locations & Luck"
+    url: "https://gamesomg.com/witchspire-familiars/"
+    date: "2026-12-16 (accessed)"
+    text: "Community guide (https://gamesomg.com/witchspire-familiars/, accessed 2026-12-16): 'The Luck stat raises bonding odds'; Envar buffed Luck in the day-one patch ('Made luck more powerful'); guides say Luck is not a dump stat; Lety is found in Timberline Basin outside Al'uunian Tower and is listed for the Sawmill; the page flags that sources disagree on Lety's element (Nature or Nox)."
   - tier: "Editorial"
     text: "Starter and early-game familiar picks are our recommendations"
 ---
@@ -63,6 +73,35 @@ The "lingers or flies away" roll is your bonding chance. You can push it:
 - **Q: The spirit flew into the sky. Can I chase it?** No. That is a failed roll. The creature is gone until it respawns.
 - **Q: Do I need the creature at low HP?** No — that is a false mechanic from older guides. Kill it outright; the linger roll happens on death.
 - **Q: Does incense work in co-op?** Yes, but it only benefits the player who used it.
+
+---
+
+## What Does Luck Do in Witchspire?
+
+**Luck raises your bonding odds** — the chance that a killed familiar's spirit lingers on the ground instead of flying up into the sky. Community guides report that the Luck stat directly improves that roll, and that the day-one patch buffed it ("Made luck more powerful"), so it is not a dump stat if you plan to collect familiars. [Community] The in-game tooltip wording is not published by the developers, so treat the exact formula as community data. [Unconfirmed]
+
+How to use it:
+
+- **Gear and consumables** with Luck are the documented sources of the stat — check your equipment and consumables before a rare hunt. [Community]
+- **Stack it with the other modifiers.** Luck is one of four levers alongside incense (+10% to +25%), the **Spirit Charmer** Luminary node, and the **Foretellers** coven's reported +40% bonding rate. [Community]
+- **Timing still matters more than the stat.** Use incense just before the killing blow, not at the start of the fight; a failed linger roll consumes the incense.
+- **For Legendaries, assume re-rolls.** The current build has no guaranteed capture — stacking Luck + Shimmering Incense + Spirit Charmer + Foretellers is the community approach, with re-rolls expected.
+
+## Witchspire Lety Location: Timberline Basin
+
+**Lety is found in Timberline Basin, just outside the Al'uunian Tower.** It is a high-level spawn in a cold zone with aggressive Al'uunian enemies, so it is not an early-game grab despite Lety's value to base-building. [Community]
+
+| Lety at a glance | Detail |
+|---|---|
+| **Region** | Timberline Basin |
+| **Landmark** | Outside the Al'uunian Tower (roaming spawn, not a fixed pin) |
+| **Element** | Nature [Community] — some guides flag a Nature vs Nox dispute |
+| **Station role** | Sawmill — community databases list Lety as the Sawmill familiar / required station helper |
+| **Hazard** | Freezing cold plus hostile Al'uunian mobs around the tower |
+| **Preparation** | Brew an Elixir of Thermal Adaptability from Chili Seeds; clear tower guards with ranged Fire or Astral magic first |
+| **Bonding tip** | Burn Rich Spirit Incense (Beeswax + Ritual Candles) right before the final blow, then hold F on the lingering spirit |
+
+**Why Lety matters.** The Sawmill needs a compatible familiar, and community guides put Lety as the name to hunt if you want processed wood without doing it by hand. Some community pages also credit Lety with broader farming/Herbalism Kit automation, but that conflicts with the Sawmill listing — check the current build's station panel before you plan around it. [Community] Because spawns rove around the tower rather than sitting at one marker, clear the approach first and keep the cold timer in mind. [Community]
 
 ---
 

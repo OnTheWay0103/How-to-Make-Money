@@ -202,3 +202,55 @@
 - 本队列中 laceysflashgames、restory、godzillamelee、waterparksimulator、sephiria、monomoon 等站点均为本日早前轮次已处理过的站点再入队（队列生成未按处理结果排除），逐条复核后只做了尚有真实缺口的 5 条。
 - sephiriawiki 的 `mods-workshop-guide.md` 仍写着「默认版本 1.0.33 / 需 opt-in workshop-beta」，而官方 1.1.3（2026-11-13）已把 1.1.2 公测转正并关闭 workshop-beta 分支；本轮未改该页（不在本轮队列目标内，避免超 5 条），建议下一轮单独修正。
 - `logs/deploy-batch-2026-11-28/aviassemblywiki.log` 为早前遗留未跟踪文件，未纳入本次提交、未删除。
+
+---
+
+# 第 6 轮（07:12 队列：120 条，12 站）
+
+队列：`logs/maintenance/2026-12-16/queue.json`（生成时间 2026-12-15T23:12:27.032Z；站点：mistfallhunter / mycopunk / dirttown / deadlydaysroadtrip / mystralia / sovereigntower / moonlightpeaks / relicfirstguardian / warhammersurvivors / witchspire / aincrad / grainrot）。
+
+背景：同日上午已提交五轮；本队列 120 行中大量为此前轮次已覆盖或已判跳过的行。本轮对照 `keyword-results/*-gsc-gaps.md` 的「只缺小节」清单复核，只处理仍有真实缺口、且能找到 ≥2 独立来源的 5 个页面。
+
+## 已处理（5 个页面级事项，覆盖 11 条队列行）
+
+| 站点 | 关键词（代表） | 动作 | 目标页 / 线上 URL | 补充内容 | 非文字元素 |
+|---|---|---|---|---|---|
+| warhammersurvivorswiki | warhammer survivors survive 25 minutes with a single weapon（21 曝光，pos 5.7，score 27）+ survive 5 minutes（19 曝光）+ survive 25 minutes（18 曝光） | add-section | `/guides/warhammer-survivors-beginner-guide` | 新增 H2「Warhammer Survivors: Survive 25 Minutes With a Single Weapon」：5/10/15/20/25 分钟五个 40K 游戏内 Objectives（非 Steam 成就），全部奖励 Seal Power-up、共享前置「Survive 20 minutes in a Mission with any character」；单局累计不算；先打对应宇宙最终 Boss 解锁 starting-weapon cap 设为 1（Purity mode 强制）；被动可满级；进化若衍生独立武器会作废；避开 Magnet / XP 真空卡防强制选武器；Trooper+Lasgun 对 Mortarion 螺旋风筝、约 12 级停点把 XP 留到 25:00 后；Mortarion 25 分钟后 enrage 仍可致死但目标已判定；frontmatter 补 2 条社区来源与 4 个关键词 | 新增 5 行 Objectives/Reward/Prerequisite 表 |
+| witchspirewiki | how does luck work（score 45）+ can you increase your luck（score 40） | add-section | `/guides/all-familiars-guide` | 新增 H2「What Does Luck Do in Witchspire?」：Luck 提高击杀后灵魂停留（bonding）概率；day-one patch 加强 Luck（社区报告「Made luck more powerful」），不是 dump stat；来源为带 Luck 的装备/消耗品；与 incense（+10%~+25%）、Spirit Charmer、Foretellers（+40%）叠加；incense 要在最后一击前用、失败消耗 incense；传奇仍需重掷。另加 H2「Witchspire Lety Location: Timberline Basin」：Timberline Basin、Al'uunian Tower 外；高等级寒冷区，Elixir of Thermal Adaptability（Chili Seeds）抗冻，先远程 Fire/Astral 清守卫；Sawmill 绑定 Lety（部分来源列农业/采伐自动化，注明冲突）；Nature 元素注明部分来源 Nature vs Nox 分歧；Rich Spirit Incense 后击杀 hold F；frontmatter 补 2 条社区来源与 5 个关键词 | 新增 7 行 Lety at a glance 表（页面原有 incense/station 表保留） |
+| moonlightpeakswiki | moonlight peaks main story quests（36 曝光，pos 9.0，score 43）+ moonlight peaks main quests（30 曝光，pos 5.2，score 38）；顺带把「Making Money Fast in Your First Two Weeks」标题改为含 fastest way to make money 的表述 | add-section | `/guides/beginner-guide` | 新增 H2「Moonlight Peaks Main Story Quests in Order」：按顺序列出 Orlock's Wine Scheme → Mend it with Magic → A Bridge Too Far → Tension in the Crest Garden → A Croak and A Crest → 后续（Ambrosia's/Dracula's Crest、A Curious Passage）；写清起始方式、解锁内容（南地图、Cave of Echoes、Moonlight Tower、Ambrosia Graveyard 与 Death 路线）和卡关检查；链接 quests-guide；frontmatter 补 4 个关键词 | 新增 6 行 Story quest / Start / Unlocks 表 |
+| dirttownwiki | dirt town ironstone（19 曝光，pos 7.1，score 23）+ ironstone dirt town（10 曝光，score 45 autocomplete）+ dirt town azurite（17 曝光，pos 6.8，score 21） | add-section | `/guides/beginner-guide` | 把原「Materials Cheat Sheet」扩成 H2「Dirt Town Ironstone and Azurite: Prices and Value」：Azurite 600/t（fill 10/t 的 60 倍）、Ironstone 200/t（20 倍）、Quartz/Quartz gravel 550/t；Valley 用 Track feeder + 两辆 Hooklift 按吨结算；先看 job board 别卖合同要用的 sand/gravel；链接 money-guide；frontmatter 补 4 个关键词 | 保留并扩展现有 8 行材料价格表（≥5 行、有列头） |
+| mycopunkwiki | unstable recursion mycopunk（19 曝光，pos 5.8，score 24）+ mycopunk golden bruce（23 曝光，pos 16.3，score 23） | add-section | `/guides/missions-guide` | 新增 H2「Mycopunk Unstable Recursion: Accelerator Stacking in Ouroboros」：Accelerator 的 Epic 升级，官方 1.0 notes 确认仅能在 Ouroboros 叠加；档案描述自重复（社区）；Weapon Focus 设 Accelerator 提高掉率；2.0.5 同时给 Heavy 加轻度叠加惩罚。新增 H2「Mycopunk Golden Bruce: What It Is and What It Rewards」：官方 2.0.5（2026-11-09）修「hiding in a wall」；1.0 notes 关联 Lottery Larry token（社区转述）；社区对 5 次 Fulfillment 给 200 Employee Appreciation Score + Bruce Hat 与「每日数据日志倒计时」两说冲突，明确标 [Unconfirmed]；无官方坐标、scanner 信号靠近增强；frontmatter 补 3 条来源与 4 个关键词 | 新增 6 行 Unstable Recursion 表 + 5 行 Golden Bruce Q/A/Status 表 |
+
+## 跳过（其余 109 行已归组写进 `skips.json` 的 `round6`）
+
+- warhammersurvivorswiki 其余 21 行：tier list / character tier list / weapon tier list / evolutions tier list / walkthrough / gold farm / 5 followers 等已由现有 characters、weapon-evolutions、stages-guide、unlock-guide、followers-squad 覆盖；companions 归 followers-squad。
+- aincradwiki 13 行：max level / level cap / mods / multiplayer / multijoueur / dual wield / dagger build / fastest level up 均已由现有 beginner-guide、progression-guide、pc-mods-guide、multiplayer-coop-guide、builds-guide、dual-wield-build、leveling-guide 覆盖。
+- moonlightpeakswiki 其余 45 行：礼物/恋爱/药水/钓鱼/节日/金钱/德语 Luck Dust 等已由现有专页覆盖；housewarming gift / selene gifts / can you have kids 无可靠来源，留队列不编。
+- sovereigntowerwiki 9 行：trainer / cheat 为第三方修改器且无官方来源；characters tier list / knights ranked 已由 tier-list.md 与 knight-stats.md 覆盖；其余为 Seven Knights / Tower Heroes / Soul Knight 等其他游戏错配。
+- dirttownwiki 其余 3 行：how to play with friends / dedicated server 已由上一轮 faq 覆盖（本轮队列仍重复）；sand beach 已由 money-guide / beginner-guide 覆盖。
+- mycopunkwiki 其余 6 行：upgrades list / character tier list / boundary incursion / sector id token / mycologist build / tier list 已由现有页或 `/tier-list` 覆盖。
+- mistfallhunterwiki 2 行、deadlydaysroadtripwiki 2 行：duo tier list 已有 boss-guide 推荐；studio location 与 road trip 时长为错配/噪音；lethal league 为其他游戏。
+- relicfirstguardianwiki 3 行：wow forever 疑为 World of Warcraft 错配；full walkthrough 与 trophy roadmap 已有站内 walkthrough.md / trophy-guide.md（队列 targetPage 误匹配）。
+- witchspirewiki 其余 4 行：elements explained / list 已由 elements-mechanics-guide 覆盖；good base locations 已由 hearth-upgrade-guide 覆盖；character creation list 已由 character-creation-guide 覆盖。
+- grainrotwiki 1 行：现实木腐维修错配噪音。
+
+## 验证证据
+
+- `node scripts/lint-guides.mjs <site> --changed`：5 站 0 ERROR（长文 length WARN 为既有页：warhammer 2040 / witchspire 2478 / moonlight 2631 / mycopunk 2029；dirttown 全部通过）
+- `node scripts/seo-check.mjs --site <site> --live --report logs/seo-fix-<site>.md`：5 站 exit 0，ERROR 0
+- `node scripts/check-ad-slots.mjs <site> --live`：5 站 exit 0
+- `pnpm install`：witchspirewiki 报 `ERR_PNPM_IGNORED_BUILDS`（unrs-resolver），依赖已链接，不影响构建；其余 4 站已有 node_modules
+- `pnpm build`：5 站 exit 0（warhammersurvivors / witchspire / moonlightpeaks / dirttown / mycopunk）
+- 部署：5 站 `NODE_OPTIONS="--require /tmp/vercel-dns-patch.cjs" zsh deploy-wiki-site.sh <site>` 成功并写入 `logs/deploy-log.jsonl`
+- 线上复验（`dig +short @1.1.1.1` + `curl --resolve`）：
+  - warhammersurvivorswiki `/guides/warhammer-survivors-beginner-guide` HTTP 200、H1=1、命中 "Survive 25 Minutes With a Single Weapon" ×4；sitemap 含该 slug
+  - witchspirewiki `/guides/all-familiars-guide` HTTP 200、H1=1、命中 "Witchspire Lety Location" ×4；sitemap 含 all-familiars-guide
+  - moonlightpeakswiki `/guides/beginner-guide` HTTP 200、H1=1、命中 "Main Story Quests in Order" ×4；sitemap 含 beginner-guide
+  - dirttownwiki `/guides/beginner-guide` HTTP 200、H1=1、命中 "Dirt Town Ironstone and Azurite" ×4；sitemap 含 beginner-guide
+  - mycopunkwiki `/guides/missions-guide` HTTP 200、H1=1、命中 "Golden Bruce" ×22；sitemap 含 missions-guide
+- 未新增 URL（5 个均为原页 add-section/add-section 改题），无 301 需求；非文字元素全部为结构化数据表，未新增图片文件。
+- 未改 `lib/seo-config.ts` / `lib/adsterra-zones.ts`，未新建站点。
+
+## 剩余队列
+
+120 条队列：本轮 5 个页面级事项覆盖 11 行；其余 109 行在 `skips.json` 的 `round6` 中按站记录跳过理由。

@@ -3,8 +3,8 @@ title: "Mycopunk Missions and Modes: Ouroboros, Incursion, Threats"
 description: "Every Mycopunk mission type and mode confirmed by official notes: Incursion, Ouroboros, Blitz, special assignments, threat levels and the regions they run in."
 category: "Missions"
 version: "2.0.5"
-updated: "2026-12-15"
-keywords: ["mycopunk missions", "mycopunk game modes", "mycopunk maps", "mycopunk secret mission", "mycopunk ouroboros", "mycopunk ouroboros extract", "mycopunk how to leave ouroboros", "mycopunk incursion"]
+updated: "2026-12-16"
+keywords: ["mycopunk missions", "mycopunk game modes", "mycopunk maps", "mycopunk secret mission", "mycopunk ouroboros", "mycopunk ouroboros extract", "mycopunk how to leave ouroboros", "mycopunk incursion", "mycopunk golden bruce", "golden bruce mycopunk", "mycopunk unstable recursion", "unstable recursion mycopunk"]
 related:
   - beginner-guide
   - coop-guide
@@ -25,6 +25,23 @@ sources:
     text: "Steam discussion 'What is Ouroboros?' (opened 19 Dec 2025; later posts 27-28 May 2026): runs end when team revives run out; revives can be earned by beating bosses; players can extract during a run or after beating the Amalgamation; each room cleared awards currency used to extract upgrades found in the run; higher threat offers more cleansing currency and smaller-patterned upgrades - https://steamcommunity.com/app/3247750/discussions/0/691996029262937093/"
   - tier: "Community"
     text: "Mycopunk Paid Time Off guide notes that 'the Ouroboros continue-or-leave vote belongs to that mode' (checked 2026-10-28) - https://mycopunk.net/guides/paid-time-off/"
+  - tier: "Official"
+    text: "Patch 2.0.5 'The Racetrack' (9 November 2026): 'Golden Bruce was punished for hiding in a wall and will not do so again.' - Steam announcement, https://store.steampowered.com/news/app/3247750/view/689773669992366852 (mirror read 2026-12-16)"
+  - tier: "Community"
+    title: "Mycopunks Wiki — Golden Bruce"
+    url: "https://mycopunks.wiki/guides/mycopunk-golden-bruce"
+    date: "2026-11-06 (updated); 2026-12-16 (accessed)"
+    text: "Community guide (https://mycopunks.wiki/guides/mycopunk-golden-bruce, updated 2026-11-06, accessed 2026-12-16): Golden Bruce is a hidden hub collectible, not a boss; the 'Find the Golden Bruce' Fulfillment completes after five finds and awards 200 Employee Appreciation Score plus the Bruce Hat cosmetic; Lottery Larry tokens feed cosmetic skin rerolls; no official coordinates exist and the scanner signal strengthens near Bruce; the 1.0 hub rework moved several interactables."
+  - tier: "Community"
+    title: "Tpose Gaming — Mycopunk Golden Bruce: Location & Daily Rewards"
+    url: "https://tposegaming.com/mycopunk-golden-bruce/"
+    date: "2026-12-16 (accessed)"
+    text: "Community guide (https://tposegaming.com/mycopunk-golden-bruce/, accessed 2026-12-16): describes Golden Bruce as a daily hidden target that drops a Lottery Larry token, with a yellow data log countdown revealing the next location and a token timer; the first token completes 'Find the Golden Bruce' and awards the Bruce Hat; specific reset time not documented."
+  - tier: "Community"
+    title: "Mycopunk.fun — Unstable Recursion: Accelerator Upgrade"
+    url: "https://mycopunk.fun/mycopunk-unstable-recursion/"
+    date: "2026-12-16 (accessed)"
+    text: "Community guide (https://mycopunk.fun/mycopunk-unstable-recursion/, accessed 2026-12-16): Unstable Recursion is an Epic upgrade for the Accelerator weapon; its archive description intentionally repeats itself instead of stating a mechanical effect; copies can stack only in Ouroboros; setting Weapon Focus to Accelerator raises its upgrade drop rate."
   - tier: "Editorial"
     text: "Mission priority recommendations are our judgment; the game does not publish a recommended mission order"
 ---
@@ -98,6 +115,35 @@ What actually carries over is limited. Clearing rooms awards a run currency, and
 | Clicking a terminal starts another loop | Look for the continue-or-leave vote instead of re-entering the terminal | Players have reported the exit terminal continuing the loop rather than extracting [Community] |
 
 Two cautions from the official notes and community threads: Ouroboros minimum level is set by the game but the exact number is not published, and **Blitz** (13 rooms) is a separate shorter variant — whether it offers the same extraction choice is not documented in the sources checked here. [Official][Unconfirmed] If you are specifically after the 2FA ticket code, see the [computer codes page](/guides/mycopunk-computer-codes).
+
+## Mycopunk Unstable Recursion: Accelerator Stacking in Ouroboros
+
+**Unstable Recursion** is an Epic upgrade for the **Accelerator** weapon, and its main quirk is where it is allowed to stack: the official 1.0 notes say it **can only be stacked in Ouroboros**. Outside that mode, plan around a single copy rather than a stack. [Official]
+
+| Unstable Recursion | Detail | Source |
+|---|---|---|
+| **Weapon** | Accelerator | Community |
+| **Rarity** | Epic | Community |
+| **Stacking rule** | Copies can only be stacked in Ouroboros | Official 1.0 notes |
+| **Archive text** | Description repeats itself instead of stating a mechanical effect | Community |
+| **Drop tip** | Set Weapon Focus to Accelerator to raise its upgrade drop rate | Community |
+| **How to judge it** | Compare Accelerator performance with and without it before spending support upgrades | Editorial |
+
+The in-game archive text is the reason players look it up: it does not give a clean effect line, so the reliable takeaway is the mode rule — if you are building Accelerator in Ouroboros, copies stack; in normal missions, treat it as a one-copy pick. [Community] The 2.0.5 patch notes also added a mild stacking penalty to **Heavy** in Ouroboros, a reminder to check whether the current patch changes stacking rules before committing a long run. [Official]
+
+## Mycopunk Golden Bruce: What It Is and What It Rewards
+
+The **Golden Bruce** is a hidden hub collectible, not a mission boss. It sits behind the hub's Fulfillment board and shows up in patch notes as a mischievous object: the official **2.0.5** notes say "Golden Bruce was punished for hiding in a wall and will not do so again." [Official]
+
+| Question | What the sources say | Status |
+|---|---|---|
+| Is it a boss? | No — a hidden hub interactable tied to a Fulfillment and cosmetics | Community |
+| What does it drop? | Lottery Larry tokens, used for cosmetic skin rerolls at Larry's machine | Official (1.0 notes) + Community |
+| How many finds? | One guide says five finds complete "Find the Golden Bruce" for 200 Employee Appreciation Score and the Bruce Hat; another calls it a daily target with a data-log countdown | Sources conflict — [Unconfirmed] |
+| How to locate it | No official coordinates; community reports say the scanner signal strengthens near it and that it can sit on different hub levels | Community |
+| Known bug | 2.0.5 fixed a spawn hiding inside a wall | Official |
+
+The two community guides disagree about the exact cycle — one tracks five finds for the Fulfillment, the other describes a daily token loop with a countdown data log — so treat the number of finds and reset timing as unconfirmed until you check the Fulfillment counter in-game. [Unconfirmed] What is certain: tokens feed **Lottery Larry**'s skin reroll machine (not mission power), and the 2.0.5 wall fix means older route videos may point at a spot that has changed. [Community]
 
 ## Threat Levels
 

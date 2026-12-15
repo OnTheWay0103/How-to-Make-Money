@@ -1002,5 +1002,223 @@
         "reason": "phantom skin / phantom troupe / lee sin / eternal sonata / line tower wars / naruto blazing / the sin phantom game 均为其他游戏/IP 词，全部错配跳过。"
       }
     ]
+  },
+  "round6": {
+    "queue": "logs/maintenance/2026-12-16/queue.json",
+    "queueGeneratedAt": "2026-12-15T23:12:27.028Z",
+    "total": 120,
+    "processedRows": 11,
+    "processedQueries": [
+      "warhammer survivors survive 25 minutes with a single weapon",
+      "warhammer survivors survive 5 minutes with a single weapon",
+      "survive 25 minutes with a single weapon",
+      "how does luck work",
+      "can you increase your luck",
+      "moonlight peaks main story quests",
+      "moonlight peaks main quests",
+      "dirt town ironstone",
+      "dirt town azurite",
+      "mycopunk golden bruce",
+      "unstable recursion mycopunk"
+    ],
+    "skipped": [
+      {
+        "site": "warhammersurvivorswiki",
+        "queries": [
+          "warhammer survivors tier list",
+          "warhammer survivors walkthrough",
+          "warhammer survivors gold farm",
+          "warhammer survivors tier list characters",
+          "warhammer survivors weapon tier list",
+          "warhammer survivors evolutions tier list",
+          "warhammer survivors 40k tier list",
+          "warhammer survivors hero tier list",
+          "warhammer survivors aos tier list",
+          "warhammer survivors 40k gold farm",
+          "warhammer survivors best gold farm",
+          "warhammer survivors aos gold farm",
+          "warhammer survivors best way to farm gold",
+          "warhammer survivors character tier list",
+          "warhammer tier list",
+          "warhammer faction tier list",
+          "warhammer survivors 5 followers not working",
+          "warhammer survivors companions",
+          "warhammer survivor tier list",
+          "warhammer survivors mephiston not unlocking",
+          "warhammer survivors characters tier list"
+        ],
+        "rows": 21,
+        "scoreMax": 240,
+        "reason": "其余 21 行：tier list / walkthrough / gold farm / 5 followers 等已由 12-15 characters、weapon-evolutions、stages-guide、unlock-guide、followers-squad 覆盖；companions 归 followers-squad；本轮已补 single-weapon 目标小节（3 行）。"
+      },
+      {
+        "site": "aincradwiki",
+        "queries": [
+          "echoes of aincrad max level",
+          "echos of aincrad mods",
+          "will echoes of aincrad be multiplayer",
+          "can you dual wield in echoes of aincrad",
+          "how many blood echoes to max level",
+          "echoes of aincrad multijoueur",
+          "will echoes of aincrad have multiplayer",
+          "echoes of aincrad level cap",
+          "echoes of aincrad can you dual wield",
+          "is echoes of aincrad going to be multiplayer",
+          "echoes of aincrad dual wield daggers",
+          "echoes of aincrad dagger build",
+          "echoes of aincrad fastest way to level up"
+        ],
+        "rows": 13,
+        "scoreMax": 90,
+        "reason": "13 行：max level / level cap / mods / multiplayer / dual wield / dagger build / fastest level up 均由现有 beginner-guide、progression-guide、pc-mods-guide、multiplayer-coop-guide、builds-guide、dual-wield-build、leveling-guide 覆盖（上轮已复核）。"
+      },
+      {
+        "site": "moonlightpeakswiki",
+        "queries": [
+          "moonlight peaks dating",
+          "moonlight peaks glückspulver",
+          "moonlight peaks farm layout",
+          "moonlight peaks gift guide death",
+          "moonlight peaks gift guide ridge",
+          "moonlight peaks gift guide viktor",
+          "moonlight peaks gift guide sun god",
+          "moonlight peaks quests list",
+          "moonlight peaks romance tier list",
+          "moonlight peaks samael gifts",
+          "moonlight peaks housewarming gift",
+          "moonlight peaks glücksstaub",
+          "moonlight peaks favorite gifts",
+          "can you date multiple people in moonlight peaks",
+          "moonlight peaks dating multiple characters",
+          "what does noel like in moonlight peaks",
+          "moonlight peaks alter ego elixir",
+          "moonlight peaks twilight fish",
+          "what does noel like moonlight peaks",
+          "moonlight peaks heart events",
+          "can you have kids in moonlight peaks",
+          "moonlight peaks selene gifts",
+          "red velvet cupcake moonlight peaks",
+          "moonlight peaks dracula crest",
+          "moonlight peaks sunscreen",
+          "moonlight peaks best food to sell",
+          "moonlight peaks marriage candidates",
+          "twilight fish moonlight peaks",
+          "leftsee moonlight peaks",
+          "moonlight peaks death gifts",
+          "sabrina moonlight peaks gifts",
+          "what does brook like moonlight peaks",
+          "dating moonlight peaks",
+          "moonlight peaks likes and dislikes",
+          "moonlight peaks main quest",
+          "death gifts moonlight peaks",
+          "moonlight peaks diamond",
+          "moonlight peaks love interests",
+          "moonlight peaks easy money",
+          "alter ego elixir moonlight peaks",
+          "orlock moonlight peaks",
+          "moonlight peaks fiona gifts",
+          "moonlight peaks romance options",
+          "moonlight peaks viktor alter ego elixir",
+          "moonlight peaks alter ego elixir viktor"
+        ],
+        "rows": 45,
+        "scoreMax": 82,
+        "reason": "45 行：礼物/恋爱/药水/钓鱼/节日/金钱/德语 Luck Dust 等已由 gift-guide、romance-guide、potions-guide、fishing-guide、festivals-events-guide、advanced-guide 覆盖；主线和 main quests 2 行本轮已补进 beginner-guide；housewarming gift / selene gifts / can you have kids 等无可靠来源，留队列不编。"
+      },
+      {
+        "site": "sovereigntowerwiki",
+        "queries": [
+          "sovereign tower trainer",
+          "sovereign tower characters tier list",
+          "seven knights pve tier list",
+          "tier list tower heroes",
+          "tower defense tier list",
+          "ultimate tower defense tower tier list",
+          "soul knight tier list",
+          "sovereign tower knights ranked",
+          "sovereign tower cheat"
+        ],
+        "rows": 9,
+        "scoreMax": 57,
+        "reason": "9 行：trainer / cheat 为第三方修改器且无官方来源；characters tier list / knights ranked 已由 tier-list.md 与 knight-stats.md 覆盖；seven knights / tower heroes / tower defense / ultimate tower defense / soul knight 均为其他游戏错配。"
+      },
+      {
+        "site": "dirttownwiki",
+        "queries": [
+          "how to play dirt town with friends",
+          "dirt town dedicated server",
+          "dirt town sand beach"
+        ],
+        "rows": 3,
+        "scoreMax": 50,
+        "reason": "3 行：how to play with friends 与 dedicated server 已由上一轮 faq 覆盖；sand beach 已由 money-guide / beginner-guide 覆盖；本轮 ironstone / azurite 2 行已补进 beginner-guide 新 H2。"
+      },
+      {
+        "site": "mistfallhunterwiki",
+        "queries": [
+          "mistfall hunter duo tier list",
+          "bellring games studio location"
+        ],
+        "rows": 2,
+        "scoreMax": 45,
+        "reason": "2 行：duo tier list 已有 boss-guide 逐 Boss Duo 组合；bellring games studio location 为开发商地址查询，错配。"
+      },
+      {
+        "site": "mycopunkwiki",
+        "queries": [
+          "mycopunk upgrades list",
+          "mycopunk character tier list",
+          "mycopunk boundary incursion",
+          "mycopunk sector id token",
+          "mycopunk mycologist build",
+          "mycopunk tier list"
+        ],
+        "rows": 6,
+        "scoreMax": 45,
+        "reason": "6 行：upgrades list / character tier list / boundary incursion / sector id token / mycologist build / tier list 已由现有页或 /tier-list 覆盖；golden bruce 与 unstable recursion 2 行本轮已补进 missions-guide。"
+      },
+      {
+        "site": "deadlydaysroadtripwiki",
+        "queries": [
+          "how long should a road trip be",
+          "lethal league character tier list"
+        ],
+        "rows": 2,
+        "scoreMax": 45,
+        "reason": "2 行：how long should a road trip be 为生活类噪音词；lethal league character tier list 为其他游戏错配。"
+      },
+      {
+        "site": "relicfirstguardianwiki",
+        "queries": [
+          "how to start relic guardian wow forever",
+          "the relic first guardian full walkthrough",
+          "the relic first guardian trophy guide and roadmap"
+        ],
+        "rows": 3,
+        "scoreMax": 45,
+        "reason": "3 行：how to start relic guardian wow forever 疑为 World of Warcraft 错配；full walkthrough 与 trophy guide and roadmap 已由站内 walkthrough.md 与 trophy-guide.md 覆盖（队列 targetPage 误匹配到 all-bosses-list / review-roundup）。"
+      },
+      {
+        "site": "witchspirewiki",
+        "queries": [
+          "witchspire elements explained",
+          "witchspire elements list",
+          "witchspire good base locations",
+          "character creation list"
+        ],
+        "rows": 4,
+        "scoreMax": 45,
+        "reason": "4 行：elements explained / elements list 已由 elements-mechanics-guide 覆盖；good base locations 已由 hearth-upgrade-guide 覆盖；character creation list 已由 character-creation-guide 覆盖；本轮补了 luck 2 行与 Lety location。"
+      },
+      {
+        "site": "grainrotwiki",
+        "queries": [
+          "how to fix wood that is rotting"
+        ],
+        "rows": 1,
+        "scoreMax": 45,
+        "reason": "1 行：how to fix wood that is rotting 是现实木腐维修查询，与游戏无关，错配噪音。"
+      }
+    ]
   }
 }

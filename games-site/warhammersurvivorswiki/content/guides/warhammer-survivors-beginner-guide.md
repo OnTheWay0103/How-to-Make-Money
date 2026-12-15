@@ -3,7 +3,7 @@ title: "Warhammer Survivors Beginner Guide: Survive Early Runs"
 description: "A practical Warhammer Survivors beginner guide: how runs work, which weapons to commit to, how passives and evolutions fit, and what to spend gold on first."
 category: "beginner"
 version: "1.0"
-updated: "2026-11-11"
+updated: "2026-12-16"
 date: "2026-11-11"
 keywords:
   - "warhammer survivors beginner guide"
@@ -11,6 +11,10 @@ keywords:
   - "warhammer survivors tips"
   - "warhammer survivors how to play"
   - "warhammer survivors best start"
+  - "warhammer survivors survive 25 minutes with a single weapon"
+  - "survive 25 minutes with a single weapon"
+  - "warhammer survivors survive 5 minutes with a single weapon"
+  - "warhammer survivors single weapon objective"
 related:
   - warhammer-survivors-characters
   - warhammer-survivors-weapon-evolutions
@@ -37,6 +41,16 @@ sources:
     url: "https://gamingally.net/warhammer-survivors-how-to-get-5-followers/"
     date: "2026-11-11 (accessed)"
     text: "Community guide (https://gamingally.net/warhammer-survivors-how-to-get-5-followers/, accessed 2026-11-11): followers enter the upgrade pool once at least five characters are unlocked and each has survived five minutes; Lasgun brings Trooper Bartosz Kozlowski and Shield of Faith brings Sister Superior Amalia Novena."
+  - tier: "Community"
+    title: "Wikily — Warhammer Survivors Unlocks and Objectives (page 3)"
+    url: "https://wikily.gg/warhammer-survivors/unlocks?page=3"
+    date: "2026-12-16 (accessed)"
+    text: "Community objectives database (https://wikily.gg/warhammer-survivors/unlocks?page=3, accessed 2026-12-16): five Warhammer 40,000 objectives — 'Survive 5 / 10 / 15 / 20 / 25 minutes with a single weapon' — each reward a Seal (Power-up) and share the prerequisite 'Survive 20 minutes in a Mission with any character'; they are in-game objectives, not Steam achievements."
+  - tier: "Community"
+    title: "Steam Community — Survive with a single weapon discussion"
+    url: "https://steamcommunity.com/app/3669620/discussions/0/569303665181999375/"
+    date: "2026-12-16 (accessed)"
+    text: "Steam discussion (https://steamcommunity.com/app/3669620/discussions/0/569303665181999375/, accessed 2026-12-16): players report that beating the final boss of a universe unlocks a starting-weapon cap of 1–6, setting it to 1 stops extra weapon offers, and Purity mode enforces the restriction; passives are allowed and can be maxed; evolving the one weapon is generally allowed unless the evolution adds a separate weapon; avoid Magnet and XP-vacuum picks so forced level-ups do not add weapons; the minutes must be reached in one run; a reported clear used Trooper with a Lasgun kiting Mortarion in an expanding spiral with boots and regeneration, stopping around level 12 and leaving XP gems until after 25:00; Mortarion's enrage can still kill you after the objective triggers."
   - tier: "Editorial"
     text: "The order of operations below is our synthesis of the official systems and the community reports cited above. It is advice, not developer-published instruction; where Auroch Digital has published no number, we say so instead of inventing one."
 ---
@@ -114,6 +128,28 @@ Community tables give two concrete gold costs: Brother Luca Amasius at 200 and S
 **Treating every chest as a damage upgrade.** Chests are the evolution trigger. Open them when your build is ready, not the instant one drops.
 
 **Playing for kills instead of levels.** The score does not carry between runs; gold does, and gold is what buys the permanent upgrades.
+
+## Warhammer Survivors: Survive 25 Minutes With a Single Weapon
+
+The single-weapon runs are five in-game Warhammer 40,000 **Objectives**, not Steam achievements: survive **5, 10, 15, 20 and 25 minutes with a single weapon**. Every tier rewards the **Seal** power-up, and all five share one prerequisite — **survive 20 minutes in a mission with any character**. The 25-minute tier is the hardest and also the one players search for most. [Community]
+
+| Objective | Minutes | Reward | Prerequisite |
+|---|---:|---|---|
+| Survive 5 minutes with a single weapon | 5 | Seal (Power-up) | Survive 20 minutes in a Mission with any character |
+| Survive 10 minutes with a single weapon | 10 | Seal (Power-up) | Same |
+| Survive 15 minutes with a single weapon | 15 | Seal (Power-up) | Same |
+| Survive 20 minutes with a single weapon | 20 | Seal (Power-up) | Same |
+| Survive 25 minutes with a single weapon | 25 | Seal (Power-up) | Same |
+
+**How to make a single-weapon run practical.** The progress must happen in **one run** — minutes from separate attempts do not add together. [Community] The easiest setup reported by players is to beat the final boss of the universe first, which unlocks a **starting-weapon cap** (1–6); set it to **1** so the game stops offering other weapons, and enable **Purity mode** if you want the restriction enforced strictly. [Community]
+
+**What does not void the objective.** Passives are allowed — players report maxing every passive slot without losing credit — and levelling or evolving your one starting weapon is generally fine. The catch is evolutions that spawn a **separate** weapon: avoid or seal those recipes for the run. [Community]
+
+**What does void it.** Picking up a second weapon — including one spawned by another pickup — breaks the run for the objective. Skip weapon pickups on the map, and avoid the XP-vacuum card and the **Magnet** passive so a forced level-up cannot hand you an unwanted weapon. If you need a level-up buffer, kill packs at range and walk away from XP gems until after the timer passes. [Community]
+
+**Reports from the 25-minute attempts.** Players describe a successful 40K route as **Trooper with the Lasgun** kiting **Mortarion** in an expanding spiral on Perils of the Warp, taking movement boots and regeneration, stopping around **level 12** to avoid Mortarion's level-20 phase, and leaving XP gems on the ground until after 25:00. Reaching the 25-minute mark can still end in death — Mortarion has a hard enrage after the objective triggers — but the objective still completes when the timer crosses. For the shorter 5-minute tier, the same one-weapon setup on any standard stage is enough. [Community]
+
+The strategic takeaway fits the rest of this guide: a single-weapon run is the purest version of "commit to one weapon and its passive". For the paired passive of your chosen base weapon, check the [weapon evolutions page](/guides/warhammer-survivors-weapon-evolutions), and for the stages and boss timers see the [stages guide](/guides/warhammer-survivors-stages-guide) and [bosses guide](/guides/warhammer-survivors-bosses).
 
 ## Is Warhammer Survivors co-op?
 

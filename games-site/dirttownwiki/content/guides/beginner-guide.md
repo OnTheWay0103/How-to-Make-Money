@@ -3,7 +3,7 @@ title: "How to Play Dirt Town: Beginner Guide & First Steps"
 description: "New to Dirt Town? Learn the core loop, what to do in your first hour, how to earn your first money, and the beginner mistakes that waste time on Flower Hill."
 category: "Guides"
 version: "1.0"
-updated: "2026-12-06"
+updated: "2026-12-16"
 date: "2026-12-06"
 keywords:
   - dirt town how to play
@@ -13,6 +13,10 @@ keywords:
   - dirt town core loop
   - dirt town getting started
   - dirt town flower hill
+  - dirt town ironstone
+  - ironstone dirt town
+  - dirt town azurite
+  - dirt town material prices
 related:
   - money-guide
   - controls-guide
@@ -106,9 +110,13 @@ The Valley's "Sand beach" contract pays **21,600**: 6,600 to clear trees, topsoi
 
 Materials sell by the tonne. The valuable ones are Azurite (600/t), Quartz and Quartz gravel (550/t), and Ironstone (200/t). Rock and Gravel sit at 50 and 40, while Sand is 30 and most fill material is 10. Ice and Snow have no price. [Community]
 
-## Materials Cheat Sheet
+## Dirt Town Ironstone and Azurite: Prices and Value
 
-Keep this table handy when you decide what to dig and what to haul. [Community]
+Two ore names come up constantly when players ask what to dig in Dirt Town: **Azurite** and **Ironstone**. Both sell by the tonne at the Valley load-out, and both are worth far more than fill — but they sit at opposite ends of the ore table. [Community]
+
+- **Azurite — 600 per tonne.** The top-priced material in the documented table: sixty times the 10-per-tonne fill rate. If a cut exposes azurite, route the hauler there instead of treating the bucket as spoil. [Community]
+- **Ironstone — 200 per tonne.** Twenty times the fill rate and still worth a dedicated load, though it pays a third of azurite. Quartz and quartz gravel (550 per tonne) sit between the two. [Community]
+- **Selling, not storing.** On The Valley you dump material into the Track feeder hopper and the two Hooklift trucks pay per tonne, so throughput matters. Check the job board first — don't sell sand or gravel you still need for a contract. [Community]
 
 | Material | Price per tonne |
 |----------|----------------:|
@@ -121,7 +129,7 @@ Keep this table handy when you decide what to dig and what to haul. [Community]
 | Clay, Dirt, Topsoil, Duff, Moraine, Asphalt, Concrete | 10 |
 | Ice, Snow | No price |
 
-The lesson is simple: quartz-family ore is worth hauling across the map, while dirt and fill are only worth moving when a contract pays you to move them. [Editorial]
+The lesson is simple: quartz-family and azurite ore are worth hauling across the map, ironstone is a solid second-tier ore, while dirt and fill are only worth moving when a contract pays you to move them. [Editorial] The [money guide](/guides/money-guide) breaks down the Valley load-out and selling flow in full.
 
 ## Co-op Basics
 

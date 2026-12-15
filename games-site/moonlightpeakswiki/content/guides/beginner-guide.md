@@ -4,7 +4,7 @@ description: "New to Moonlight Peaks? Learn the night-only core loop, unlock pri
 category: "Guides"
 version: "1.0"
 updated: "2026-12-16"
-keywords: ["moonlight peaks beginner guide", "moonlight peaks first days", "moonlight peaks getting started", "moonlight peaks tips", "moonlight peaks tips and tricks", "moonlight peaks things to know", "moonlight peaks beginner tips"]
+keywords: ["moonlight peaks beginner guide", "moonlight peaks first days", "moonlight peaks getting started", "moonlight peaks tips", "moonlight peaks tips and tricks", "moonlight peaks things to know", "moonlight peaks beginner tips", "moonlight peaks main story quests", "moonlight peaks main quests", "moonlight peaks quests in order", "fastest way to make money in moonlight peaks"]
 related:
   - farming-guide
   - quests-guide
@@ -32,6 +32,21 @@ sources:
 Welcome to Moonlight Peaks, fledgling. You play the child of **Count Dracula**, who leaves the family castle behind to build a wholesome life in a supernatural town where nothing — not farming, not foraging, not friendship — happens before the sun goes down. This guide covers your first five nights: the core loop, what to unlock first, how to manage your **stamina** and **mana**, and the mistakes that slow down most new players.
 
 **Moonlight Peaks** is a gothic cozy vampire farming and life sim by Dutch indie studio **Little Chicken Game Company**, published by **XSEED Games / Marvelous USA**. It launched **July 7, 2026** on **Steam (PC), Nintendo Switch, Switch 2, and Android (Google Play Games)** (macOS support is also reported), with a **free demo** on Steam and a launch-period discount. The developer has reported strong early sales (over **200,000 copies in the first three weeks**), and the game holds a **"Very Positive"** rating on Steam — check the store page for current figures.
+
+## Moonlight Peaks Main Story Quests in Order
+
+The main story is a chain of quests that unlock the town in layers — the full walkthrough lives in the [Quest Guide](/guides/quests-guide), and this is the short version so you know what to chase first. [Community]
+
+| Story quest | How it starts | What it unlocks |
+|---|---|---|
+| **Orlock's Wine Scheme** | Orlock on Spring 1 — he hands you Blood Grape seeds and a shovel | Farming intro, first income (Blood Grape Wine) |
+| **Mend it with Magic** | Your mother's cauldron arrives; bring Fiona 2 Mana Essences | Cauldron and potion brewing |
+| **A Bridge Too Far** | After Orlock's Wine Scheme, around Day 11 — Orlock → Mina → Fiona → the three witches | South map: Misty Shores, Moonlight Tower, Ambrosia Graveyard, Ambrosia Mansion, and the path to Death |
+| **Tension in the Crest Garden** | Crest Garden northwest of Town Hall — talk to Alina, Aras and Dragan, then meet at The Broken Lamp | The Crest Garden mystery chain and the Howling Marshes search |
+| **A Croak and A Crest** | Follows the Crest Garden chain — Yabbis the frog has swallowed the Logan Crest; pay a fresh Copper Bar | Return the crest and trigger the Ambrosia Graveyard cutscene with Death |
+| **Later story** | After the crest chain (community-reported) | Ambrosia's Crest, Dracula's Crest, A Curious Passage and the road to Luna Bay / Pink Grove |
+
+**Priority order:** finish **Orlock's Wine Scheme** first, then push **A Bridge Too Far** — the bridge quest is the real mid-game gate. The cauldron quest can run in parallel because potions fund everything else. If "A Bridge Too Far" stalls, you probably missed a step: talk to Orlock both outside and inside The Broken Lamp, pay the tab, and speak to all three witches. [Community]
 
 ## The Core Loop: Everything Happens at Night
 
@@ -139,7 +154,7 @@ So "staying up" doesn't buy extra time — it just moves you home. What you cont
 
 **Pro tip:** the practical cost of a bad sunrise is position, not lost work. You wake in your coffin, so anything unfinished on the far side of the map waits until the next night.
 
-## Making Money Fast in Your First Two Weeks
+## Fastest Way to Make Money in Moonlight Peaks: First Two Weeks
 
 "Fast money" early on is less about finding a new method and more about not wasting the methods you already have:
 
