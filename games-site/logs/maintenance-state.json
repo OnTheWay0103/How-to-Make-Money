@@ -1,8 +1,8 @@
 {
   "sites": {
     "casualtiesunknownwiki": {
-      "lastProcessed": "2026-12-13T23:12:35.813Z",
-      "lastTasks": 12,
+      "lastProcessed": "2026-12-15T17:12:30.977Z",
+      "lastTasks": 11,
       "lastGscStatus": "ok"
     },
     "aincradwiki": {
@@ -46,7 +46,7 @@
       "lastGscStatus": "ok"
     },
     "shiftatmidnightwiki": {
-      "lastProcessed": "2026-12-14T17:12:26.259Z",
+      "lastProcessed": "2026-12-15T17:12:30.977Z",
       "lastTasks": 41,
       "lastGscStatus": "ok"
     },
@@ -81,7 +81,7 @@
       "lastGscStatus": "ok"
     },
     "blinddescentwiki": {
-      "lastProcessed": "2026-12-13T23:12:35.813Z",
+      "lastProcessed": "2026-12-15T17:12:30.977Z",
       "lastTasks": 5,
       "lastGscStatus": "ok"
     },
@@ -106,8 +106,8 @@
       "lastGscStatus": "no-data"
     },
     "cpm2wiki": {
-      "lastProcessed": "2026-12-14T17:12:26.259Z",
-      "lastTasks": 16,
+      "lastProcessed": "2026-12-15T17:12:30.977Z",
+      "lastTasks": 17,
       "lastGscStatus": "ok"
     },
     "deeprockgalacticroguecorewiki": {
@@ -166,8 +166,8 @@
       "lastGscStatus": "ok"
     },
     "dragonswordwiki": {
-      "lastProcessed": "2026-12-14T17:12:26.259Z",
-      "lastTasks": 4,
+      "lastProcessed": "2026-12-15T17:12:30.977Z",
+      "lastTasks": 5,
       "lastGscStatus": "ok"
     },
     "dreadmoorwiki": {
@@ -226,18 +226,18 @@
       "lastGscStatus": "ok"
     },
     "ironnestwiki": {
-      "lastProcessed": "2026-12-14T17:12:26.259Z",
+      "lastProcessed": "2026-12-15T17:12:30.977Z",
       "lastTasks": 11,
       "lastGscStatus": "ok"
     },
     "laceysflashgameswiki": {
-      "lastProcessed": "2026-12-13T23:12:35.813Z",
-      "lastTasks": 6,
+      "lastProcessed": "2026-12-15T17:12:30.977Z",
+      "lastTasks": 8,
       "lastGscStatus": "ok"
     },
     "groundbranchwiki": {
-      "lastProcessed": "2026-12-13T23:12:35.813Z",
-      "lastTasks": 6,
+      "lastProcessed": "2026-12-15T17:12:30.977Z",
+      "lastTasks": 8,
       "lastGscStatus": "ok"
     },
     "lowbudgetrepairswiki": {
@@ -381,7 +381,7 @@
       "lastGscStatus": "ok"
     },
     "voidbreakerwiki": {
-      "lastProcessed": "2026-12-14T17:12:26.259Z",
+      "lastProcessed": "2026-12-15T17:12:30.977Z",
       "lastTasks": 19,
       "lastGscStatus": "ok"
     },
@@ -396,13 +396,13 @@
       "lastGscStatus": "ok"
     },
     "zombieassaultresurgencewiki": {
-      "lastProcessed": "2026-12-13T23:12:35.813Z",
-      "lastTasks": 1,
+      "lastProcessed": "2026-12-15T17:12:30.977Z",
+      "lastTasks": 5,
       "lastGscStatus": "ok"
     },
     "restorywiki": {
-      "lastProcessed": "2026-12-13T23:12:35.813Z",
-      "lastTasks": 24,
+      "lastProcessed": "2026-12-15T17:12:30.977Z",
+      "lastTasks": 25,
       "lastGscStatus": "ok"
     },
     "witchspirewiki": {
@@ -426,7 +426,7 @@
       "lastGscStatus": "ok"
     },
     "phantomtowerwiki": {
-      "lastProcessed": "2026-12-13T23:12:35.813Z",
+      "lastProcessed": "2026-12-15T17:12:30.977Z",
       "lastTasks": 7,
       "lastGscStatus": "ok"
     },
@@ -436,5 +436,5 @@
       "lastGscStatus": "ok"
     }
   },
-  "lastRun": "2026-12-15"
+  "lastRun": "2026-12-16"
 }

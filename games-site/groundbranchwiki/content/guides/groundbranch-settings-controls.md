@@ -3,7 +3,7 @@ title: "GROUND BRANCH Settings and Controls: Documented Options"
 description: "Every GROUND BRANCH setting the official patch notes name: audio mix, dialogue slider, PiP scope scale, shadows, armor HUD, AI difficulty and the DX12 caveat."
 category: "Settings"
 version: "1.0"
-updated: "2026-11-12"
+updated: "2026-12-16"
 date: "2026-11-12"
 keywords:
   - "ground branch settings"
@@ -13,12 +13,41 @@ keywords:
   - "ground branch keybinds"
   - "ground branch armor hud"
   - "ground branch performance"
+  - "ground branch console commands"
+  - "ground branch console"
+  - "ground branch admin commands"
+  - "ground branch addbots"
 related:
   - groundbranch-beginner-guide
   - groundbranch-weapons
   - groundbranch-mods
   - groundbranch-release-faq
 sources:
+  - tier: "Official"
+    title: "Steam announcement — Build Update #027: Patch 1030.2"
+    url: "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/3884878205215175725"
+    date: "2020-10-29 (published); 2026-12-16 (accessed)"
+    text: "Experimental bot console commands added: addbots <number of bots> <team>, removebots <number> <team>, killbots <team>, freezebots <team>, unfreezebots <team>; team IDs 0 = Alpha (red), 1 = Bravo (blue), 255 = auto/random and non-team modes (Terrorist Hunt, Deathmatch, Last Man Standing); bots use Terrorist Hunt AI and cannot be given orders; original team IDs alpha/bravo corrected to 0/1."
+  - tier: "Official"
+    title: "Steam announcement — CTE Update #005: V1031 Testing 2 and CTE Update #006: V1031 Testing 3"
+    url: "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/4057152305713370838"
+    date: "2021-03-04 (published); 2026-12-16 (accessed)"
+    text: "CTE #005 set the console to the Tilde [~] key or the key left of [1]; CTE #006 says the universal-key fix did not work out and restores alternate keys in DefaultInput.ini: Multiply [*] (NumPad), Caret [^], Section [§], Grave [`], Backslash [\\]; custom key by adding +ConsoleKeys=F5 to the bottom of %LOCALAPPDATA%\\GroundBranch\\Saved\\Config\\WindowsNoEditor\\DefaultInput.ini and relaunching; delete lines to unbind; notes recommend clearing the config folder after updates."
+  - tier: "Official"
+    title: "Steam announcement — Build Update #031: Patch V1031.3 and BUILD UPDATE #028"
+    url: "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/4105572344343755350"
+    date: "2021-03-06 / 2021-05-12 (published); 2026-12-16 (accessed)"
+    text: "Build Update #028 documents a basic mission editor opened with the editmission console command; Build Update #031 reworks the in-game menu Admin button into a drop-down with the Admin Panel and a list of quick admin commands."
+  - tier: "Community"
+    title: "Steam Community — Adding Bots discussion"
+    url: "https://steamcommunity.com/app/16900/discussions/0/2977404149654226947/"
+    date: "2026-12-16 (accessed)"
+    text: "Echoes addbots/removebots/killbots/freezebots/unfreezebots syntax and team IDs 0/1/255 with the examples addbots 3 255, addbots 1 0, addbots 5 1 and addbots 10 255."
+  - tier: "Community"
+    title: "EmeraldHost — How to Add an Admin to Your Ground Branch Server"
+    url: "https://emeraldhost.de/en/guides/gameserver/ground-branch/add-admin"
+    date: "2026-12-16 (accessed)"
+    text: "Server admin docs: admin setup <password> (one-time super admin setup), admin (opens admin menu, also F8 or ESC menu), kick, ban, unban, say, motd, changemap/nextmap, resurrect (res), resurrectnear (resnear), restartserver; only admin setup and admin are formally documented console commands, the rest are reached through the admin menu; permissions defined per group in Admin.ini; no RCON interface."
   - tier: "Official"
     title: "Steam store page — GROUND BRANCH"
     url: "https://store.steampowered.com/app/16900/"
@@ -119,7 +148,7 @@ Two things follow. First, do not treat DX12 as the recommended path; the default
 
 ## Default keys the notes actually confirm
 
-Only two bindings are published anywhere in the official record.
+The V1.0 record publishes only two bindings; older pre-launch build notes also document the developer-console key, covered in the next section.
 
 | Key | Action | Source |
 |---|---|---|
@@ -127,6 +156,55 @@ Only two bindings are published anywhere in the official record.
 | K | Command Menu | V1.0 update, hostage interaction |
 
 The Command Menu is the documented way to interact with a hostage in Extraction: Follow Me, Move To and Take Cover all run through it. Shift for running arrived with the movement rework, which also remade walk, jog, sprint and strafe animations from new motion capture and retuned speeds.
+
+## Console Commands: Opening the Developer Console
+
+GROUND BRANCH has a developer console, separate from the "console version" question — the game is Windows only, with no PlayStation or Xbox release. The console key and the bot commands below come from official build notes during the 2020–2021 build cycle, before 1.0; the V1.0 patch notes do not restate them, so whether a given command is still enabled in your build is **[Unconfirmed]** until you test it. [Official]
+
+### How to open the console and rebind the key
+
+The default console key is **Tilde (`~`)** — the key to the left of `1` on a US layout. CTE Update #005 made Tilde the universal key and removed the old NumPad `*` bind; CTE Update #006 reversed that after the universal-key fix "didn't work out" and restored alternate keys in `DefaultInput.ini`. [Official]
+
+| Key / method | Status | Source |
+|---|---|---|
+| Tilde `~` | Default, key left of `1` on a US layout | CTE Update #005 / #006 |
+| NumPad `*` (Multiply) | Alternate key restored for non-US layouts | CTE Update #006 |
+| `^` (Caret) and `§` (Section) | Alternate keys where Tilde sits on some layouts | CTE Update #006 |
+| `` ` `` (Grave) and `\` (Backslash) | Alternate keys, including tenkeyless / 80% boards | CTE Update #006 |
+| Custom key | Add `+ConsoleKeys=F5` to the bottom of `DefaultInput.ini`, save and relaunch | CTE Update #006 |
+
+The file lives at `%LOCALAPPDATA%\GroundBranch\Saved\Config\WindowsNoEditor\DefaultInput.ini`. Adding `+ConsoleKeys=F5` makes F5 open the console; delete any `+ConsoleKeys=` line to remove that bind. The same update notes recommend clearing old files in that config folder after updates if input or settings behave oddly. [Official]
+
+### Bot commands
+
+Build Update #027 (Patch 1030.2, October 2020) introduced console commands for adding and controlling bots. The note labels the feature **experimental**: the bots use the same AI as Terrorist Hunt, cannot be given orders, and do not behave differently per game mode. [Official]
+
+| Command | Syntax | What it does |
+|---|---|---|
+| `addbots` | `addbots <number> <team>` | Adds bots to your team in Terrorist Hunt or PvP, or to a side in PvP |
+| `removebots` | `removebots <number> <team>` | Removes that many bots from the chosen team; `255` removes from both |
+| `killbots` | `killbots <team>` | Kills every bot on that team; `255` means all teams |
+| `freezebots` | `freezebots <team>` | Freezes every bot on that team; `255` means all teams |
+| `unfreezebots` | `unfreezebots <team>` | Unfreezes every bot on that team; `255` means all teams |
+
+Team IDs are **0** for Alpha (red), **1** for Bravo (blue), and **255** for auto/random or non-team modes (Terrorist Hunt, Deathmatch, Last Man Standing). The official note's examples include `addbots 3 255` (solo/co-op bots on your team), `addbots 1 0` (one bot on Alpha in PvP), `addbots 5 1` (five on Bravo), and `addbots 10 255` (ten spread automatically in PvP). The original post mislabelled the team IDs as `alpha`/`bravo`; the correction says to use `0` and `1`. The community "Adding Bots" thread repeats the same syntax. [Official] [Community]
+
+### Admin console commands
+
+On a server or co-op session where you have admin rights, the console and admin menu accept admin commands. Server documentation lists `admin setup <password>` as the one-time command that makes you a super admin, and `admin` to open the admin menu (also reachable with F8 or the ESC menu). The wider set below is documented by server hosts as admin actions; only `admin setup` and `admin` are described as console commands in the official record, and most players run the rest from the Admin Panel: [Community]
+
+| Command | What it does |
+|---|---|
+| `admin setup <password>` | One-time setup that grants super admin; the password is single-use |
+| `admin` | Opens the in-game admin menu (also F8 / ESC menu) |
+| `kick <player> [reason]` | Removes a player |
+| `ban <player> [reason]` / `unban <id>` | Bans a player temporarily or permanently; unbans by unique ID |
+| `say <message>` / `motd` | Sends a message to all players / shows the message of the day |
+| `changemap` / `nextmap` | Changes the map or advances to the next map in rotation |
+| `resurrect` (`res`) / `resurrectnear` (`resnear`) | Revives a downed player where they fell / at the nearest living player |
+| `restartserver` | Restarts the server |
+
+Server admins can restrict who may run these through the admin groups in `Admin.ini`, and Ground Branch has no RCON interface. [Community] Build Update #028 (March 2021) also documented a basic in-game mission editor opened with the `editmission` console command; it predates 1.0 and is listed here as historical build-note context. [Official]
 
 ## The honest gap: keybinds and FOV
 

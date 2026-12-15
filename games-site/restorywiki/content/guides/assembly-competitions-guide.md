@@ -1,14 +1,45 @@
 ---
 title: 'Assembly Competitions Guide — Winning the Device Contests'
 description: 'Everything known about ReStory: Chill Electronics Repairs assembly competitions — how they work, the un-buyable license only won here, the three competition achievements, and how to prepare to win in every device category.'
-keywords: ['restory assembly competition', 'restory competition guide', 'restory promise of akiba', 'restory star of akiba', 'restory legend of akiba', 'restory repair master', 'restory win competition']
+keywords: ['restory assembly competition', 'restory competition guide', 'restory promise of akiba', 'restory star of akiba', 'restory legend of akiba', 'restory repair master', 'restory win competition', 'restory robot rerun', 'restory robby', 'restory robot dog', 'restory reopen competition']
 category: Advanced
 version: '1.0.0'
-updated: '2026-11-04'
+updated: '2026-12-16'
 related:
   - license-guide
   - achievement-guide
   - repair-process-guide
+sources:
+  - tier: "Official"
+    title: "Steam announcement — The FUZZBY Update is Here!"
+    url: "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847286114049870"
+    date: "2026-10-27 (published); 2026-12-16 (accessed)"
+    text: "Names Robby the robot dog (fixed painting issues with his ears), marks devices that have set a record with a medal in the competition app, locks the ultrasonic cleaner during competition devices, adds automatic recovery of missing parts for damaged competition devices from older saves, and makes a device ordered normally no longer block ordering the same device for a competition."
+  - tier: "Official"
+    title: "Steam announcement — Patch 1.0.035 and Patch 1.0.010r"
+    url: "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849192144183697"
+    date: "2026-11-12 (1.0.035) / 2026-08-13 (1.0.010r); 2026-12-16 (accessed)"
+    text: "1.0.035: 'Screws can no longer be interacted with when you reopen a completed competition' and Robby has a new animation and sound effects when finishing repair. 1.0.010r: fixed minor bug with Robby's wires."
+  - tier: "Official"
+    title: "Steam announcement — Patch 1.0.013r"
+    url: "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1841579228668923"
+    date: "2026-08-21 (published); 2026-12-16 (accessed)"
+    text: "Patch 1.0.013r added 5 save slots alongside memory-leak, Mac and story-progression fixes."
+  - tier: "Community"
+    title: "ReStory Walkthrough — ReStory Robby Repair: Assembly and Parts"
+    url: "https://restorywalkthrough.com/games/restory-robby-repair"
+    date: "2026-12-16 (accessed)"
+    text: "Robby the robot dog is 25 parts and 10 screws assembled from Back Body Panel through Ear; the Robby license is not sold in the Parts Packuten and is awarded for winning the Akiba Repair Masters' Competition; competition entry fee ¥2,830, reward ¥9,500, initial best time 03:51; a mistake resets the parts while the timer continues; ultrasonic cleaner locked during competition devices after 1.0.033r."
+  - tier: "Community"
+    title: "ReStory Guide — Assembly Competitions: Unlock, Win & Robot Dog License"
+    url: "https://dq7reimagined.com/restory/assembly-competitions/"
+    date: "2026-12-16 (accessed)"
+    text: "Entry is gated behind the 'Get 25 reviews for your work' objective; installing the Competition Program email opens the device list; the championship has four required timed stages; after a result the program remains usable for practice and record-breaking practice can still yield prizes while not advancing the championship; the next required stage is triggered via story progress; if no next stage appears, verify the record, finish active story repairs and wait; Robot Dog/Robby license is tied to completing the championship."
+  - tier: "Community"
+    title: "ReStory Chill — Robby Repair Guide: 25 Parts & Unlock"
+    url: "https://restorychill.com/devices/robby/"
+    date: "2026-12-16 (accessed)"
+    text: "Reports a Steam bug thread where a crash/rollback left the robot dog box missing and the developer replied there is no autosave system; calls this an individual case report, not a confirmed universal bug or known recovery; advises manual saves in a separate slot before entering the competition or starting Robby, and recording build, day, location and save slot if the box disappears."
 ---
 
 ## Overview
@@ -67,6 +98,31 @@ The Nony Goman cassette player is the hardest job in the launch catalog, which m
 6. **Check the notepad and Sonic Bath before ordering a part.** A "missing" part may be on the table or still in a cleaning cycle.
 
 Practise that sequence until it is muscle memory, then take it into a competition. The same approach transfers to the other trouble spots — tiny phone boards and soldering jobs — which the [Repair Process Guide](/guides/repair-process-guide) covers in full.
+
+## Robby the Robot Dog and Rerunning Competitions
+
+The competition license players search for as the **robot dog license** belongs to **Robby**, the Aibo-style robot dog at the top of the device catalog. Robby is not a Parts Packuten purchase: winning the Akiba Repair Masters' competition route is the documented way to earn his license. The 1.0 patch notes also name Robby directly — fixing a wire bug (1.0.010r), fixing painting on his ears (FUZZBY update) and adding a repair-complete animation and sound (1.0.035). [Official] [Community]
+
+Community guides describe Robby's workbench job as **25 parts and 10 screws**, assembled from the Back Body Panel through to the Ear and disassembled in reverse. One guide lists the Robby competition attempt fee as ¥2,830, the reward as ¥9,500 and the initial best time as 03:51, with a mistake resetting the parts while the timer keeps running. Treat those figures as community-reported until your own build shows the same numbers. [Community]
+
+### Can you rerun a competition?
+
+Yes — completed competitions can be reopened. The clearest confirmation is in the official 1.0.035 patch notes, which fix screws being interactable "when you reopen a completed competition". [Official]
+
+| Situation | What happens | Source |
+|---|---|---|
+| Finish a competition attempt | Result is recorded; the Competition Program stays usable for practice | Community |
+| Reopen a completed competition | Allowed; 1.0.035 fixed screw interaction on reopened events | Official (1.0.035) |
+| Set a new record in practice | Community guides say practice can still pay prizes, but it does not advance the championship | Community |
+| Championship has four timed stages | The next required stage is triggered by story progress, not by grinding practice runs | Community |
+| No next stage appears | Check the current record was beaten, finish active story repairs, then wait for the next device announcement | Community |
+| After the fourth stage | Let surrounding story events resolve rather than redoing the competition | Community |
+
+Devices that have set a record are marked with a **medal in the competition app** (FUZZBY update), which is the quickest way to see which events you have already cleared before rerunning one. [Official] The next championship stage may be interrupted by story content — finish active story repairs first, then return to the Competition Program. [Community]
+
+### If the robot dog box goes missing
+
+Community reports describe a robot dog box disappearing after a crash or a save-and-quit reload, with the developer replying that ReStory has no autosave system. Those are individual case reports, not a confirmed universal bug, and there is no documented recovery. The practical defence is to **open a manual save in a separate slot** before entering the Robby competition or starting his repair; patch 1.0.013r added five save slots specifically for protecting progress. If the box does vanish, stop, back up the save, and note the build, in-game day, last location and save slot. [Community] [Official]
 
 ## Strategy for "Legend of Akiba" (Every Device Type)
 

@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-16",
+  "queue": "logs/maintenance/2026-12-16/queue.json",
+  "skipped": [
+    {
+      "site": "voidbreakerwiki",
+      "query": "void breaker greed test / is voidbreaker multiplayer / voidbreaker mods / void breaker scream trigger / voidbreaker greed test / how many rooms can be on one breaker / xeno crisis how many levels / void breaker greed test in progress / void breaker corrupted mods / void breaker chaos fragments / how to get chaos fragments in void breaker / void breaker additional execution / void breaker trophy guide / void breaker entity rifle / voidbreaker tips / will void breaker have multiplayer / voidbreaker multiplayer / void breaker tips / void/breaker corrupted mods",
+      "score": 82,
+      "rows": 19,
+      "reason": "无真实素材 / meta 已覆盖 / 错配：greed test 与 scream trigger 无可靠来源；multiplayer、mods、chaos fragments、entity rifle、trophy guide、tips 均已在 faq / beginner-guide / weapons-and-unlocks / achievements-guide 覆盖；xeno crisis 与 rooms on one breaker 错配或无来源；additional execution 无该成就/机制记录（疑为 Mod Maxxing 误写），不编。"
+    },
+    {
+      "site": "shiftatmidnightwiki",
+      "query": "shift at midnight tv tropes / elena park shift at midnight / shift at midnight deer man / shift at midnight norbert ending / shift at midnight richard mccree / net pongsak / trey banks shift at midnight / toby finch shift at midnight / troy howes shift at midnight / frank park shift at midnight / tvtropes shift at midnight / anita varma shift at midnight / tv tropes shift at midnight / youssef morad shift at midnight / shift at midnight stuck stocking shelf / shift at midnight gnome guy / oswald snoot / shift at midnight antler guy / jin seo shift at midnight / lisa cannon shift at midnight / oswald snoot shift at midnight / shift at midnight net monk / shift at midnight bad ending / shift at midnight frank park / final warning the never ending shift / andal khan shift at midnight / shift at midnight trey banks / richard mccree shift at midnight / shift at midnight elena park / shift at midnight oswald snoot / shift at midnight troy howes / mateo benitez shift at midnight / time displacement headaches shift at midnight / what happens if you shoot the dentist in shift at midnight / shift at midnight youssef morad / why does the detective attack you in shift at midnight / shift at midnight lisa cannon / does shift at midnight have controller support / shift at midnight net pongsak / norbert from shift at midnight / shift at midnight why does the detective attack you",
+      "score": 74,
+      "rows": 41,
+      "reason": "meta 已覆盖 / 无来源 / 错配：tv tropes 无本站词条；elena park、net pongsak、anita varma、lisa cannon、richard mccree、andal khan 等角色名已在 all-doppelgangers-list 的 H3 / 表覆盖；trey banks、toby finch、troy howes、frank park、youssef morad、oswald snoot、jin seo、mateo benitez 已在 new-customers-guide；deer man / antler guy 在 antler-men-forest-folk-guide；norbert ending / gnome guy / norbert 在 norbert-the-gnome-guide；bad ending 在 achievements-not-unlocking-guide / endings；stocking shelf 在 restocking-stuck-guide；dentist 提问在 dentist-guide（不可击杀）；controller 在 accessibility-options-guide；final warning / net monk 无可靠来源或疑为 Net Pongsak 误写，低置信留待复核。"
+    },
+    {
+      "site": "casualtiesunknownwiki",
+      "query": "casualty unknown multiplayer / can you play casualties unknown multiplayer / casualties unkown multiplayer / casulties unknown multiplayer / casualities unknown multiplayer",
+      "score": 73,
+      "rows": 5,
+      "reason": "meta：multiplayer-and-coop-guide 全页已答「无官方多人，只有 Casualties: Together 社区 mod」，并含 Steam 商店分类与 mod 说明；队列目标页 console-commands-and-cheats 为 token 误匹配。"
+    },
+    {
+      "site": "casualtiesunknownwiki",
+      "query": "casualties unknown chest drain / casualties unknown cpr / casualties unknown ringer's solution / chest drain casualties unknown",
+      "score": 32,
+      "rows": 4,
+      "reason": "meta：medical-and-injury-guide 已有 chest drain（血胸/智力 12）、CPR（mod 机制说明）与 Ringer's solution（失血补液）条目；beginner-guide 物品表也列 chest drain。"
+    },
+    {
+      "site": "groundbranchwiki",
+      "query": "ground branch vs operator / ground branch maps list / ground branch map editor / ground branch map size / what are the best weapons in grounded / grounded list of weapons / will ground branch come to console",
+      "score": 45,
+      "rows": 7,
+      "reason": "meta / 错配：maps list 已在 groundbranch-maps 阵容表；map editor 与 Mod Kit / Quick Create 已在 groundbranch-mods（含 .mis mission editor）；console version 已在 release-faq；grounded 与 vs operator 为其他游戏/无官方来源，属错配噪音；map size 无官方精确数值，不编。"
+    },
+    {
+      "site": "restorywiki",
+      "query": "restory hltb / restory playtime / hltb restory",
+      "score": 36,
+      "rows": 3,
+      "reason": "meta：game-length-guide（How Long to Beat & 100%）与 faq-content「How long is it?」已完整覆盖 10–20h 主线、15h+ 官方说法、100% 路线。"
+    },
+    {
+      "site": "restorywiki",
+      "query": "how long to complete gta 6 / how long to complete gta 5 story mode / how long to complete ocarina of time / how long to complete gta 5 / how long to complete cyberpunk 2077 / how long to complete rdr2 / how long to complete an ironman / how long to complete 1000 piece puzzle / how long to complete mw4 campaign / how to reshare stories / how long to beat days gone / how long to finish gta 6 / how long to finish steak in oven / how long to finish one piece / how long to finish gta 5 / how long to finish gta 5 story / how long to finish gta 6 story / how long to finish cyberpunk 2077 / how long to finish ocarina of time / how long to finish rdr2 / restore your island how long to beat",
+      "score": 45,
+      "rows": 21,
+      "reason": "错配噪音：how long to complete/finish 系列是其他游戏（GTA、塞尔达、赛博朋克、RDR2、MW4 等）与生活词（牛排、拼图）的补全泄漏，与 ReStory 无关；restore your island 是另一游戏。"
+    },
+    {
+      "site": "laceysflashgameswiki",
+      "query": "lacey chabert net worth / how to play tv game / maisie's magic potions / lacey's slacking guide / maisies magic potions",
+      "score": 45,
+      "rows": 5,
+      "reason": "meta / 错配：maisie's magic potions 与 lacey's slacking 在 all-minigames-list 已有独立 H3 小节（walkthrough-all-endings 也覆盖 Slacking）；lacey chabert net worth 是演员同名搜索；how to play tv game 未指向本游戏明确内容（低置信留待复核）。"
+    },
+    {
+      "site": "cpm2wiki",
+      "query": "cpm2 drag race rewards / how to make money in cpm2 / cpm 20cv vs magnacut / how to get coins in cpm2 fast / how to make coins in cpm2 / how to get gold coins in cpm2 / how to get more coins in cpm2 / how to get 1000 coins in cpm2 / how to get 10000 coins in cpm2 / how to get 5000 coins in cpm2 / how to get money fast in cpm2 / how to get more money in cpm2 / how to get easy money in cpm2 / how to earn money fast in cpm2 / cpm2 coin car list / cpm2 money method / cpm 2 size",
+      "score": 49,
+      "rows": 17,
+      "reason": "meta / 错配：drag race rewards 与 how to make money / coins 系列均在 cpm2-coins-money-guide（分等级 payout 表、每日 routine、一次性奖励表）；coin car list 官方无车价表且与 cars guide 口径冲突；cpm 20cv vs magnacut 为刀具钢材错配；cpm2 money method / cpm 2 size 低置信留待复核。"
+    },
+    {
+      "site": "ironnestwiki",
+      "query": "iron nest why should i use scout plane instead of the cheaper star shell / how to play iron nest early / how to play iron nest playtest / how to dry shell beans / how can you preserve a hornet's nest / iron nest heavy turret simulator how to triangulate / iron nest medals explained / iron nest tutorial / iron nest size / iron nest second mission / iron nest liberation gold medals",
+      "score": 46,
+      "rows": 11,
+      "reason": "meta / 错配：scout plane vs star shell 已在 reconnaissance-guide（2026-12-15 补）；triangulate 在 target-spotting-guide / requisition-upgrade-guide；medals 在 achievements-medals-guide / glossary-guide；tutorial / second mission / Liberation gold medals 在 story-walkthrough-guide；size 在 map-measurements-guide；dry shell beans / hornet's nest 为错配噪音；playtest 查询无独立可核实内容。"
+    },
+    {
+      "site": "blinddescentwiki",
+      "query": "blind or partially blind pedestrians can be identified by / can you play descenders cross platform / can fungal infection cause blindness / can fungi be pathogenic / blind vs ante",
+      "score": 40,
+      "rows": 5,
+      "reason": "错配噪音：失明医学查询（blind pedestrians、fungal infection）、Descenders 其他游戏、blind vs ante 等，与 Blind Descent 游戏无关。"
+    },
+    {
+      "site": "zombieassaultresurgencewiki",
+      "query": "sas 4 best heavy build / sas 4 heavy skill build / sas 4 heavy tank build / sas 4 meta heavy build / zombie army 4 best weapons",
+      "score": 40,
+      "rows": 5,
+      "reason": "不同游戏：SAS 4 = SAS: Zombie Assault 4（2014, app 678800），本站是续作 Zombie Assault: Resurgence（app 2747660）；heavy-class-guide 已明确 SAS4 技能数值不适用，不把旧作内容搬进本作页。"
+    },
+    {
+      "site": "phantomtowerwiki",
+      "query": "phantom skin tier list / phantom troupe tier list / lee sin tier list / eternal sonata tier list / line tower wars best maze / naruto blazing phantom castle tier list / the sin phantom game tier list",
+      "score": 40,
+      "rows": 7,
+      "reason": "错配噪音：phantom troupe（猎人）、lee sin（LoL）、eternal sonata、line tower wars、naruto blazing 等均为其他作品/游戏；phantom skin tier list 与 the sin phantom game tier list 未指向本站可核实内容。"
+    },
+    {
+      "site": "dragonswordwiki",
+      "query": "dragonsword awakening best team comps / dragon sword awakening best team comps / sotn ring of arcana location / dragon sword awakening charlotte best team",
+      "score": 40,
+      "rows": 4,
+      "reason": "meta / 错配：best team comps 已在 team-compositions 覆盖（含 6 套 confirmed comps 与 ailment 规则）；sotn ring of arcana 是 Castlevania: SotN 错配；charlotte best team 官方未公布 Charlotte 完整 kit（站内已标未确认），不编。"
+    }
+  ]
+}

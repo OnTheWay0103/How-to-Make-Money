@@ -3,8 +3,8 @@ title: "Lacey's Flash Games FAQ — Release, Price, Length & Horror"
 description: "Is Lacey's Flash Games a real game? How long is it, what does it cost, is it multiplayer, and how scary is it? Straight answers from official sources."
 category: "FAQ"
 version: "1.0 (Steam, 2026-10-31)"
-updated: "2026-11-03"
-keywords: ["Lacey's Flash Games release date", "is Lacey's Flash Games a real game", "is Lacey's Flash Games a horror game", "Lacey's Flash Games how long", "Lacey's Flash Games price", "Lacey's Flash Games platforms", "Lacey's Flash Games multiplayer"]
+updated: "2026-12-16"
+keywords: ["Lacey's Flash Games release date", "is Lacey's Flash Games a real game", "is Lacey's Flash Games a horror game", "Lacey's Flash Games how long", "Lacey's Flash Games price", "Lacey's Flash Games platforms", "Lacey's Flash Games multiplayer", "how to play lacey games on mobile", "how to play lacey games for free", "how to play lacey games on mac", "lacey games mac"]
 related:
   - beginner-guide
   - walkthrough-all-endings
@@ -16,6 +16,10 @@ sources:
     text: "Steam store page — release date 31 Oct 2026, developer/publisher, price, platforms, languages, single-player, mature content, Mixed 386 reviews at 64% positive (https://store.steampowered.com/app/3459340/, fetched 2026-11-03)"
   - tier: "Official"
     text: "Steam demo page — separate demo app 3492230 (https://store.steampowered.com/app/3492230/, fetched 2026-11-03)"
+  - tier: "Official"
+    text: "Steam store and demo pages re-checked 2026-12-16 — full game lists Windows and SteamOS + Linux only (Windows 10 / Ubuntu 20.04 LTS 64-bit or SteamOS 3.0 minimums), no macOS or mobile store tab, and a 'Download Lacey's Flash Games Demo' link to the separate demo app 3492230"
+  - tier: "Community"
+    text: "SteamDB demo app 3492230 depots and patches pages (https://steamdb.info/app/3492230/depots/, fetched 2026-12-16 via search summary) — demo build distributes a Windows executable Laceys_Flash_Games_Demo.exe, parent app 3459340"
   - tier: "Community"
     text: "SteamDB demo app 3492230 — demo build listed February 28, 2025; full app store date shown as 2026 (https://steamdb.info/app/3492230/, fetched 2026-11-03 via search summary)"
   - tier: "Editorial"
@@ -88,6 +92,25 @@ The exact length depends on how much of the ARG and how many endings you chase. 
 Yes. The demo is a **separate Steam app (ID 3492230)**, not a mode inside the full game. It is free to download. Community walkthroughs say the demo covers the Wardrobe, Petshop, and Love Meter minigames, which are enough to test the core loop and the horror tone.
 
 The demo released earlier than the full game; SteamDB lists a February 28, 2025 build. The full game launched on October 31, 2026. If you are unsure about the price, play the demo first.
+
+## How can I play Lacey's Flash Games on mobile, Mac, or for free?
+
+Short answers: there is **no official mobile version**, **no native Mac build**, and the **only free version is the demo**. The table below lists what Steam actually offers as of 2026-12-16.
+
+| Platform / route | Official status | What to use |
+|---|---|---|
+| Windows (Steam) | Supported | Full game app 3459340; Windows 10, 8 GB RAM, DirectX 9.0c, 900 MB minimum |
+| SteamOS / Linux | Supported | Ubuntu 20.04 LTS 64-bit or SteamOS 3.0, 8 GB RAM, 500 MB minimum |
+| macOS | Not listed | No native Mac build on Steam; unofficial compatibility layers only, unsupported by the developer [Unconfirmed] |
+| Android / iOS | Not listed | No official mobile release or APK; browser "play online" mirrors are not the Steam build |
+| Free | Demo only | Separate free demo app 3492230; covers the Wardrobe, Petshop and Love Meter minigames |
+| Browser / third-party portals | Not official | Avoid APK, "unblocked" and mirror downloads; they are not the Steam build and may lack the ARG |
+
+**On mobile:** Steam lists only Windows and SteamOS/Linux, and there is no Android or iOS listing. Sites offering "Lacey's Flash Games unblocked" or an APK are hosting something else under the name — not the Steam build. Do not install an APK or run a mirror download; watch the ARG and endings on a PC copy instead.
+
+**On Mac:** the Steam page has no macOS tab or requirements. The Linux build exists, and unofficial tools such as Wine or CrossOver can sometimes run Windows games, but that is unsupported and may break — check the current patch notes before relying on it. [Unconfirmed]
+
+**For free:** the demo is a **separate free Steam app (3492230)**, not a mode inside the full game. Play it first if you want to test the loop without paying US$24.99. The full game has no free version; any site claiming a free full download is offering a mirror, not an official release.
 
 ## Is it worth buying at launch?
 

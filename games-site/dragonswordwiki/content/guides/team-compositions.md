@@ -3,14 +3,25 @@ title: 'Best Team Compositions — Team Synergy & Ailment Building Guide'
 description: 'The best team compositions in DragonSword: Awakening, built on confirmed mechanics — status ailment stacking, Signal Skill chains, the starter trio, the Bleed Chain core, and the post-launch roster.'
 category: 'Builds'
 version: '1.0'
-updated: '2026-11-04'
-keywords: ['dragon sword awakening best team', 'dragonsword awakening team composition', 'dragonsword awakening team synergy', 'dragonsword awakening best party', 'dragonsword awakening status ailment combos', 'dragonsword awakening best starting heroes', 'dragonsword awakening tag team combos']
+updated: '2026-12-16'
+keywords: ['dragon sword awakening best team', 'dragonsword awakening team composition', 'dragonsword awakening team synergy', 'dragonsword awakening best party', 'dragonsword awakening status ailment combos', 'dragonsword awakening best starting heroes', 'dragonsword awakening tag team combos', 'dragonsword awakening team builder', 'dragonsword awakening team comps']
 related:
   - tier-list
   - combat-guide
   - hero-builds-guide
   - beginner-guide
   - hero-unlock-guide
+sources:
+  - tier: "Community"
+    title: "DragonSword: Awakening Team Builder Tool — dragonswordawakening.wiki"
+    url: "https://dragonswordawakening.wiki/tools/team-builder/"
+    date: "2026-12-16 (accessed)"
+    text: "Community-made 'Interactive three-hero team planner analyzing Status Ailment coverage and combo synergy suggestions'; you pick three heroes and it flags missing effects such as Stun or Bleed and suggests build archetypes; covers the 19 launch heroes plus demo-availability flags; selections persist in browser localStorage; site says it is not affiliated with Hound13."
+  - tier: "Community"
+    title: "DragonSwordAwakening — Team Combo Simulator"
+    url: "https://dragonswordawakening.com/"
+    date: "2026-12-16 (accessed)"
+    text: "Fan wiki and database offering an interactive 'Team Combo Simulator' described as a 3-hero synergy canvas; footer states it is a fan wiki not affiliated with Hound13."
 ---
 
 # Best Team Compositions — Team Synergy & Ailment Building Guide
@@ -172,6 +183,25 @@ Story progression (exact method TBD) — she is the highest-priority early unloc
 
 **What team for co-op?**
 In [co-op raids](/guides/dungeon-raids) (up to 3 players), coordinate so each player covers a different chain — e.g., one player runs the Bleed core while another stacks Stun, keeping every switch under an ailment.
+
+## Is There a DragonSword: Awakening Team Builder?
+
+There is **no official Hound13 team builder** as of December 2026. Two community tools fill the gap. Both are fan projects — not affiliated with the developer — and their recommendations are planning aids, not game data. [Community]
+
+| Tool | What it does | Coverage and notes |
+|---|---|---|
+| dragonswordawakening.wiki/tools/team-builder | Interactive three-hero planner: pick three heroes, see their combined Status Ailment coverage, get gaps flagged (for example missing Stun or Bleed) and matching archetype suggestions | 19 launch heroes plus demo-availability flags; selections saved in browser localStorage |
+| dragonswordawakening.com Team Combo Simulator | Interactive "3-hero synergy canvas" for experimenting with hero combinations | Fan wiki and database; no published scoring rules on the page |
+
+Use a builder as a checklist, not an oracle. The game's own rules on this page still decide whether a team works:
+
+- **Mono-stacking beats variety.** A planner may flag "no Stun" when your team is built to chain two Bleed heroes plus a breaker — that is intentional, not a bug.
+- **Match the ailment to a finisher.** Coverage only matters if someone in the party can convert stacks into Signal Skill damage.
+- **Stun is the safe default.** If the planner shows an empty Stun slot, check whether your breaker is already locking targets.
+- **A tool cannot see your unlocks.** Verify you actually own each hero on the [Hero Unlock Guide](/guides/hero-unlock-guide) before chasing a suggested comp.
+- **Cross-check with the confirmed kits.** Kit roles come from the [Hero Builds Guide](/guides/hero-builds-guide); if a builder lists a hero whose kit is not officially detailed yet (Charlotte and Roxy, for example), treat its advice as community speculation.
+
+For the teams players are actually running, see the six compositions above; for hero-by-hero build direction, use the [Hero Builds Guide](/guides/hero-builds-guide).
 
 ## Final Advice
 
