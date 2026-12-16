@@ -9,14 +9,14 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/brienne-build-guide | 471 | 14 | 2.97% | 7.2 | 2.78% | 1.07 | tears of metal brienne build | — |
-| /guides/ruadh-build-guide | 423 | 13 | 3.07% | 6.8 | 2.78% | 1.11 | tears of metal ruadh | — |
-| /guides/boss-guide | 399 | 5 | 1.25% | 7.9 | 2.78% | 0.45 | tears of metal bosses | 改 title/description |
-| /guides/beginner-guide | 385 | 2 | 0.52% | 18.6 | 1.23% | 0.42 | tears of metal wiki | 改 title/description |
-| /guides/heroes-tier-list | 382 | 25 | 6.54% | 13.1 | 1.23% | 5.30 | tears of metal best character | — |
-| /tier-list | 324 | 4 | 1.23% | 14.2 | 1.23% | 1.00 | tears of metal wiki | — |
-| /guides/equipment-guide | 276 | 17 | 6.16% | 9.4 | 2.78% | 2.22 | tiers of metal | — |
-| /guides/multiplayer-connection-fix-guide | 225 | 5 | 2.22% | 6.5 | 2.78% | 0.80 | tears of metal crossplay | — |
-| /guides/village-upgrade-guide | 180 | 5 | 2.78% | 9.2 | 2.78% | 1.00 | tears of metal wiki | — |
-| /guides/save-system-guide | 158 | 3 | 1.90% | 6.7 | 2.78% | 0.68 | how long is a run | — |
+| /guides/brienne-build-guide | 484 | 14 | 2.89% | 7.2 | 2.27% | 1.27 | tears of metal brienne build | — |
+| /guides/ruadh-build-guide | 429 | 13 | 3.03% | 6.9 | 2.27% | 1.33 | tears of metal ruadh | — |
+| /guides/boss-guide | 409 | 5 | 1.22% | 7.9 | 2.27% | 0.54 | tears of metal bosses | — |
+| /guides/beginner-guide | 390 | 2 | 0.51% | 18.6 | 1.23% | 0.42 | tears of metal wiki | 改 title/description |
+| /guides/heroes-tier-list | 383 | 25 | 6.53% | 13.1 | 1.23% | 5.30 | tears of metal best character | — |
+| /tier-list | 325 | 4 | 1.23% | 14.2 | 1.23% | 1.00 | tears of metal wiki | — |
+| /guides/equipment-guide | 284 | 18 | 6.34% | 9.3 | 2.27% | 2.79 | tiers of metal | — |
+| /guides/multiplayer-connection-fix-guide | 220 | 5 | 2.27% | 6.5 | 2.27% | 1.00 | tears of metal crossplay | — |
+| /guides/village-upgrade-guide | 182 | 4 | 2.20% | 9.2 | 2.27% | 0.97 | tears of metal wiki | — |
+| /guides/save-system-guide | 162 | 3 | 1.85% | 7.0 | 2.27% | 0.81 | how long is a run | — |
 

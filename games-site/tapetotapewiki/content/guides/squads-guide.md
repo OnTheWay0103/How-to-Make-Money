@@ -7,9 +7,12 @@ keywords:
   - "tape to tape squads"
   - "tape to tape best squad"
   - "tape to tape squad list"
+  - "tape to tape what does size do"
+  - "tape to tape size"
+  - "tape to tape player size"
 category: "Core Systems"
 version: "1.0"
-updated: "2026-11-07"
+updated: "2026-12-17"
 related:
   - beginner-guide
   - unlock-guide
@@ -23,6 +26,16 @@ sources:
     text: "GameTruth, Tape to Tape 1.0 Beginner Guide: Passing and Squads, published 2026-10-26, updated 2026-11-06."
   - tier: "Community"
     text: "Superstar Reviews, Tape to Tape Beginner Tips, 2026-11-04."
+  - tier: "Community"
+    title: "Tape to Tape fan guide site (tapetotape.sbs), Tape to Tape Player Size: Big vs Small Skaters"
+    url: "https://tapetotape.sbs/guides/player-size/"
+    date: "2026-11-02 (reviewed); 2026-12-17 (accessed)"
+    text: "Quotes an in-game glossary report (24 October 2026): 'larger skaters hit harder, withstand more contact and occupy more space'; 'smaller skaters accelerate, stop and turn more quickly.' Says Size does not automatically raise the displayed Speed or Checking number and gives no numeric multipliers or universal best size; cites a 13 May 2026 official Beta history as historical corroboration that body size matters."
+  - tier: "Community"
+    title: "Tape to Tape Wiki — How to Poke Check in Tape to Tape: Default vs Modern"
+    url: "https://tapetotape.wiki/how-to-poke-check"
+    date: "2026-11-25 (last checked); 2026-12-17 (accessed)"
+    text: "States body-check results depend on speed, size and the Checking attribute — 'size and the Checking attribute set the outcome' — with no numbers or thresholds; player cards show base Checking alongside shot power, accuracy and speed."
 ---
 
 # Tape to Tape Squads Guide — All 19 Squads and How to Choose
@@ -97,6 +110,25 @@ Use this order of questions:
 8. **Do you want to score from the blue line?** Pick Defense.
 
 If you are torn between two, pick the one that removes fewer systems. Every system a squad removes is a system you cannot use to solve a problem later.
+
+## What Does Size Do in Tape to Tape?
+
+Player **Size** is a real attribute, not a cosmetic slider. A community quotation of the in-game glossary sums up the trade: "larger skaters hit harder, withstand more contact and occupy more space"; "smaller skaters accelerate, stop and turn more quickly." [Community]
+
+Body checks are where Size shows up directly: check outcomes depend on speed, size and the Checking attribute, so a bigger checker has an edge in the physical game while a smaller skater wins races and direction changes. [Community]
+
+- **Displayed numbers do not move.** A larger Size does not automatically raise the shown Speed or Checking stat — players checked after the 24 October update saw no change. Judge Size on top of the card's attributes, talents and squad rules, not instead of them. [Community]
+- **There is no universal best size.** Lean bigger for contact defenders and bodycheck-heavy squads such as Violence; lean smaller for puck carriers who need sharp stops and direction changes. [Editorial]
+- **Size-changing rewards.** The glossary supports a size-changing effect, but community guides name no specific reward, multiplier or threshold. Read the reward's exact wording (which player it affects and what changes), compare the displayed attributes before and after, then test the role in practice. [Community]
+
+| If your skater is... | Lean bigger | Lean smaller | Why |
+|---|---|---|---|
+| A contact defender on Violence | Yes | | Hits harder and absorbs contact |
+| A checking checker in a checking build | Yes | | Check outcome depends on size, Checking and speed |
+| A puck carrier who turns in tight space | | Yes | Faster acceleration, stops and turns |
+| A rush winger chasing loose pucks | | Yes | Wins races and direction changes |
+| A net-front screen on a setup line | Yes | | Occupies more space |
+| A utility skater in a mixed lineup | Situational | Situational | Read the role; no universal best size |
 
 ## Benchwarmers and roster size
 

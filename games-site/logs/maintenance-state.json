@@ -1,8 +1,8 @@
 {
   "sites": {
     "casualtiesunknownwiki": {
-      "lastProcessed": "2026-12-15T21:09:34.669Z",
-      "lastTasks": 9,
+      "lastProcessed": "2026-12-16T18:12:30.680Z",
+      "lastTasks": 5,
       "lastGscStatus": "ok"
     },
     "aincradwiki": {
@@ -11,8 +11,8 @@
       "lastGscStatus": "ok"
     },
     "godzillameleewiki": {
-      "lastProcessed": "2026-12-15T22:12:28.129Z",
-      "lastTasks": 51,
+      "lastProcessed": "2026-12-16T18:12:30.680Z",
+      "lastTasks": 52,
       "lastGscStatus": "ok"
     },
     "gotownwiki": {
@@ -21,7 +21,7 @@
       "lastGscStatus": "ok"
     },
     "bigwalkwiki": {
-      "lastProcessed": "2026-12-15T21:09:34.669Z",
+      "lastProcessed": "2026-12-16T18:12:30.680Z",
       "lastTasks": 22,
       "lastGscStatus": "ok"
     },
@@ -31,7 +31,7 @@
       "lastGscStatus": "ok"
     },
     "expeditionssamuraiwiki": {
-      "lastProcessed": "2026-12-15T21:09:34.669Z",
+      "lastProcessed": "2026-12-16T18:12:30.680Z",
       "lastTasks": 1,
       "lastGscStatus": "ok"
     },
@@ -186,8 +186,8 @@
       "lastGscStatus": "ok"
     },
     "fallentearwiki": {
-      "lastProcessed": "2026-12-15T21:09:34.669Z",
-      "lastTasks": 8,
+      "lastProcessed": "2026-12-16T18:12:30.680Z",
+      "lastTasks": 6,
       "lastGscStatus": "ok"
     },
     "enshroudedwiki": {
@@ -346,22 +346,22 @@
       "lastGscStatus": "no-data"
     },
     "spiritvalewiki": {
-      "lastProcessed": "2026-12-15T22:12:28.129Z",
-      "lastTasks": 7,
+      "lastProcessed": "2026-12-16T18:12:30.680Z",
+      "lastTasks": 5,
       "lastGscStatus": "ok"
     },
     "themoundwiki": {
-      "lastProcessed": "2026-12-15T22:12:28.129Z",
+      "lastProcessed": "2026-12-16T18:12:30.680Z",
       "lastTasks": 5,
       "lastGscStatus": "ok"
     },
     "sephiriawiki": {
-      "lastProcessed": "2026-12-15T22:12:28.129Z",
-      "lastTasks": 18,
+      "lastProcessed": "2026-12-16T18:12:30.680Z",
+      "lastTasks": 17,
       "lastGscStatus": "ok"
     },
     "waterparksimulatorwiki": {
-      "lastProcessed": "2026-12-15T22:12:28.129Z",
+      "lastProcessed": "2026-12-16T18:12:30.680Z",
       "lastTasks": 12,
       "lastGscStatus": "ok"
     },
@@ -371,8 +371,8 @@
       "lastGscStatus": "ok"
     },
     "tapetotapewiki": {
-      "lastProcessed": "2026-12-15T21:09:34.669Z",
-      "lastTasks": 16,
+      "lastProcessed": "2026-12-16T18:12:30.680Z",
+      "lastTasks": 15,
       "lastGscStatus": "ok"
     },
     "zedzonewiki": {
@@ -391,7 +391,7 @@
       "lastGscStatus": "ok"
     },
     "tearsofmetalwiki": {
-      "lastProcessed": "2026-12-15T21:09:34.669Z",
+      "lastProcessed": "2026-12-16T18:12:30.680Z",
       "lastTasks": 6,
       "lastGscStatus": "ok"
     },
@@ -421,7 +421,7 @@
       "lastGscStatus": "ok"
     },
     "neonabyss2wiki": {
-      "lastProcessed": "2026-12-15T21:09:34.669Z",
+      "lastProcessed": "2026-12-16T18:12:30.680Z",
       "lastTasks": 4,
       "lastGscStatus": "ok"
     },

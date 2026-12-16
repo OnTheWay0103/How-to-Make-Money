@@ -9,9 +9,12 @@ keywords:
   - "tape to tape steam achievements"
   - "tape to tape benchwarmers"
   - "tape to tape benchwarmer quests"
+  - "tape to tape crit chance"
+  - "tape to tape critical chance"
+  - "tape to tape critical shot"
 category: "Completion"
 version: "1.0"
-updated: "2026-12-08"
+updated: "2026-12-17"
 related:
   - unlock-guide
   - squads-guide
@@ -24,7 +27,12 @@ sources:
   - tier: "Community"
     text: "DQ7 Reimagined, Tape to Tape Walkthrough: All 3 Acts and Final Boss, accessed 2026-11-07 — 108 achievements and eight Benchwarmer quests."
   - tier: "Community"
-    text: "DQ7 Reimagined, Tape to Tape Benchwarmer Quests: Best Builds for All 8, updated 2026-11-11 — the eight single-run quest requirements and recommended builds; also notes that recruiting a Benchwarmer is not the same as finishing that player's quest."
+    text: "DQ7 Reimagined, Tape to Tape Benchwarmer Quests: Best Builds for All 8, updated 2026-11-11 — the eight single-run quest requirements and recommended builds, including Ricky Kirby's 100% Critical Chance combo (Stix +10%, Glass Cannon +50%, Game Seven Glasses +50% in the last 20 seconds of a period, Point Sniper +20% near the blue line / 30% upgraded); also notes that recruiting a Benchwarmer is not the same as finishing that player's quest."
+  - tier: "Community"
+    title: "Tape to Tape fan guide site (tapetotape.sbs), Tape to Tape Golden Helmet: Wearer and Relic Effects"
+    url: "https://tapetotape.sbs/guides/golden-helmet-effects/"
+    date: "2026-12-17 (accessed)"
+    text: "States the Golden Helmet marks the run's current top scorer and that its crit-chance bonus depends on the equipped relic or power-up rather than a fixed universal percentage; advises reading the equipped item's effect text and re-checking the wearer when the scoring lead changes."
   - tier: "Community"
     text: "Tape to Tape fan guide site (tapetotape.sbs), Tape to Tape Benchwarmer Quests: Eight Goals Explained, accessed 2026-12-08 — a second account of the eight Benchwarmer objectives; requires a squad with open bench space to bring Benchwarmers on a run."
 ---
@@ -94,6 +102,22 @@ Community guides document eight Benchwarmer quests. Each quest is a single-run o
 The table is community documentation, not a developer list, so treat the exact counters as the numbers players have tested. [Community] The structure is what matters: each quest asks for one run built around a single condition, so plan the squad, relics and talents before you start rather than hoping the condition happens.
 
 A Benchwarmer you never use is a missed opportunity. If your squad has bench space, fill it; if it does not, that restriction is worth knowing before you plan a completion run. The [squads guide](/guides/squads-guide) covers which squads open bench slots, and the [unlock guide](/guides/unlock-guide) covers the challenge system that recruits them.
+
+## Tape to Tape Critical Chance: How to Reach 100% for Ricky Kirby
+
+**Critical Chance** is a player stat that decides whether a shot becomes a critical shot. Community guides list four crit-chance sources for Ricky Kirby's 100% quest: [Community]
+
+| Source | Bonus | Condition | Notes |
+|---|---|---|---|
+| Stix | +10% Crit | Passive | Ricky Kirby starts with it |
+| Glass Cannon | +50% Crit | Passive | Non-critical shots break your stick |
+| Game Seven Glasses | +50% Crit | Final 20 seconds of a period | Temporary window — time the shot |
+| Point Sniper | +20% Crit (30% upgraded) | Near the blue line | Moving closer to the goal removes the bonus |
+| Ricky Kirby quest | Requires 100% Crit | Single run | Checks the shot was taken at 100%+, not that it scored |
+
+Stack Stix + Glass Cannon + Game Seven Glasses for 110% during the final 20 seconds of a period, or swap Glass Cannon for Point Sniper and shoot from the blue line. Route crit bonuses to Ricky, and do not shoot before a temporary buff starts or after leaving Point Sniper's area. [Community]
+
+Two cautions. First, the percentages come from a community guide updated 2026-11-11 and 1.0 rebalanced relics and power-ups, so confirm the numbers on your build's item cards; Excellent Rectangle does not publish a stat sheet. [Community][Official] Second, not every "crit" label is a universal bonus: the **Golden Helmet** goes to the run's current top scorer, and its crit-chance bonus depends on the relic or power-up equipped rather than a fixed percentage — read the actual effect text and re-check the wearer when the scoring lead changes. [Community]
 
 ## The completionist's run structure
 

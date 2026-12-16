@@ -45,3 +45,55 @@
 ## 剩余队列
 
 213 条队列中 12 条由本次 5 个页面级事项覆盖；其余 205 条在 `skips.json` 中按站记录跳过理由（含留队列项：queensdomain tower of wisdom 别名、auto put away items；voidbreaker greed test；zedzone does loot respawn；cpm2 cpm 2 size；gotown map size；nivalis 等）。
+
+---
+
+# 第 2 轮（02:12 队列：150 条，12 站）
+
+队列：`logs/maintenance/2026-12-17/queue.json`（生成时间 2026-12-16T18:12:30.676Z；站点：tapetotape / fallentear / expeditionssamurai / tearsofmetal / casualtiesunknown / bigwalk / neonabyss2 / godzillamelee / spiritvale / themound / sephiria / waterparksimulator）
+说明：本批与 2026-12-16 02:12 队列为同一批 12 站；高分行中的 godzilla「two largest cities / tier list / rage」、sephiria「planet build」、waterpark「royal hammer」、tapetotape「tips and tricks / benchwarmers」等已由 12-15 / 12-16 轮覆盖（GSC 窗口滞后），本轮逐行复核后只做 5 个仍有真实缺口且有 ≥2 来源的小节。
+
+## 已处理（5 个页面级事项，覆盖 5 条队列行）
+
+| 站点 | 关键词（代表） | 动作 | 目标页 / 线上 URL | 补充内容 | 非文字元素 |
+|---|---|---|---|---|---|
+| waterparksimulatorwiki | waterpark simulator star employees worth it（自动补全，score 45） | add-section | `/guides/staff-management-guide` | 新增 H2「Star Staff: Are Star Employees Worth It?」：星号是「工作室彩蛋署名不是强度评级」（开发者 Hai Cayplay 原话 "star doesn't alway mean super duper stats. The star staff is an easter egg."）；Mama（保安 $1,000/天，海报解锁，会清光流氓导致 Museum/Yogi 需要流氓的步骤卡住，1.0.91 用 Day off 规避；9-13 后玩家报告体力掉得快，有反例报告解雇重聘后恢复 1,100 体力/18s 恢复）、Kade（救生员，8-21 加入，海报秘密解锁，玩家称是 CaseOh 梗型雇佣）；随机星员工（Caylus、Sophia、DorianE、Quackso 强；Travis 105s 休息；Patrik 慢；Hugo/Nick 弱）；星员工不自动优于普通候选，按工资+属性读；super staff 排核心岗之后 | 新增 10 行星员工对照表；页面原有 staff types / hiring order 表保留 |
+| godzillameleewiki | godzilla destroy all monsters melee remastered super knock down（25 曝光，pos 7.36，score 31） | add-section | `/guides/beginner-guide` | 新增 H2「Super Knockdown: What It Is and How to Trigger It」+ 1 条 FAQ：Super Knockdown 是最强击退（「flying several hundred meters away」，红闪；白闪=格挡）；三条触发路径（Rage 攻击本身 / Rage 期间 Knockdown→Super Knockdown、Stagger→Knockdown / 非 Rage 仅对极度脆弱目标强击）；2002 原版数据（Wikizilla，remaster 99% 机械保真，标注未逐帧在 remaster 复验）；Rage 25 秒 +20% 伤害、用 Rage 攻击即结束 Rage，权衡是否保留普攻；两奖杯 Super Scales（对 King Ghidorah 25 次）、Super Armor（对 Kiryu 25 次），任意模式累计；双手柄本地 Versus、Rage token、Down+攻击键（Ghidorah Down+X / Kiryu Down+Circle）、一 token 可多次击倒 | 新增 6 行击退类型表（Light / Stagger / Knockdown / Super Knockdown / Null / Stun）；原 Rage 表保留 |
+| tapetotapewiki | tape to tape controls（27 曝光，pos 10.93，score 31） | add-section | `/guides/beginner-guide` | 新增 H2「Tape to Tape Controls (Xbox, PlayStation and Keyboard)」：Settings → Controls 为最终依据（1.0 改了移动/手感）；Tpose Gaming 1.0 按键表（移动/传球/垫传/腕射/重击射门/身体冲撞/戳球/技能）；默认戳球是位置重叠不是按钮（Modern Squad 改手动）；推荐手柄、旧 2023 Xbox 表已过时；守门员按键要在球门前查、守门员属性不是按键 | 新增 8 行 Xbox/PlayStation/Keyboard 按键表；原页面表格保留 |
+| tapetotapewiki | tape to tape crit chance（24 曝光，pos 7.21，score 30） | add-section | `/guides/achievements-guide` | 新增 H2「Tape to Tape Critical Chance: How to Reach 100% for Ricky Kirby」：Critical Chance 决定射击是否暴击；四来源与数值（Stix +10%、Glass Cannon +50% 非暴击断杆、Game Seven Glasses 每节最后 20 秒 +50%、Point Sniper 蓝线附近 +20%/升级 30%）；Stix+Glass Cannon+Game Seven Glasses 最后 20s = 110%；Ricky 任务判定「出手时 ≥100%」不是进球；数值来自 2026-11-11 社区攻略、1.0 重平衡过，以卡面为准；Golden Helmet 暴击加成随装备 relic/power-up 变化、非固定百分比 | 新增 5 行暴击来源/条件表（含表头 6 行）；原 Benchwarmer 表保留 |
+| tapetotapewiki | tape to tape what does size do（22 曝光，pos 6.77，score 20） | add-section | `/guides/squads-guide` | 新增 H2「What Does Size Do in Tape to Tape?」：Size 非外观——in-game glossary 引文「larger skaters hit harder, withstand more contact and occupy more space」「smaller skaters accelerate, stop and turn more quickly」；身体冲撞结果取决于 speed + size + Checking；Size 不会自动提高显示 Speed/Checking（10-24 后玩家实测无变化）；无通用最优体型；size-changing reward 要读原文/对比前后/实战测试；无官方倍率/阈值 | 新增 6 行「角色 × 大小体型」决策表；原 squad 表保留 |
+
+## 跳过（其余 145 行已按站写进 `skips.json`）
+
+- tapetotapewiki 11 行：tips and tricks / benchwarmers / how to score goals / difficulty 已在 talents-tier-list、achievements-guide、beginner-guide 覆盖；kinesiology tape、tape binding、tape cutter、tape in extensions、make tape without tape 为现实胶带/接发词误入；tape transfer、benchwarmer boost 无可靠机制来源留队列。
+- godzillameleewiki 51 行：two largest cities / largest cities / win melee matches 系列（2026-12-16 已补 stages-guide + Beyond the Boundary）、tier list / DAMM 系列（12-16 已补 tier-list-guide）、rage 系列（12-16 已补 beginner-guide）、all-characters / roster / monster list / kaiju list、sightings、beyond the boundary、grab 均已覆盖；super knock down 本轮已补。
+- bigwalkwiki 22 行：2 人/多人的 split screen、local、couch coop、same console、how many people 均已在 multiplayer-coop-guide / faq 答「无本地合作确认、2–12 人在线」；push to talk、gourd holder/lose gourd、puzzles、walkthrough 已覆盖；big walk wikipedia 为导航词；dev team size 无官方人数来源留队列；ticket to ride / long walk 为错配。
+- sephiriawiki 17 行：planet build 系列已在 combo-system-guide「Planet builds」；build tier list / highest dps 在 crossbow-build-guide；build preset 在 inventory-side-bag-guide；guardian build 在 chapter-guide；hard mode rewards 在 hard-mode-guide；build planner / best companion build 无可靠来源留队列；korean / build planete 低置信或拼写变体。
+- fallentearwiki 6 行：lilac mire / golem ruins / full map / ending explained 已由 map-regions-guide 与 endings-guide 覆盖；trophy guide 成就列表社区源冲突（EA 12 个 vs 1.0 61 个未证实、无官方列表）留队列不编。
+- tearsofmetalwiki 6 行：character unlock / 3rd character / tier list / character list / character builds 均已有专页或专节。
+- casualtiesunknownwiki 5 行：multiplayer 与 chest drain / CPR / Ringer's solution 已由 multiplayer-and-coop-guide 与 medical-and-injury-guide 覆盖。
+- neonabyss2wiki 4 行：wonder room 已由 neon-abyss-2-wonder-room 覆盖；teddy bear room 与 wonder room cat 经 WebSearch 无任何官方/社区确认，不编、留队列。
+- themoundwiki 5 行：monster list / creatures / tips and tricks 已由 enemy-bestiary / blood-moon-guide / extraction-guide 覆盖；elder guardian minecraft 为错配。
+- spiritvalewiki 5 行：scout / acolyte leveling 与 fps boost 已由 class-leveling-guide / connection-server-guide 覆盖；skyrim 为错配。
+- waterparksimulatorwiki 11 行：royal hammer 系列已由 repair-breakdown-golden-hammer-guide 覆盖；star employees 本轮已补；research points farm、cool down people on fire 已覆盖；who created/made 开发者 CayPlay 已在站内多页写明；how long is a day 无已验证真实日长、chaos water park coupon code 错配、inspo 低置信，留队列。
+- expeditionssamuraiwiki 1 行：expeditions rome classes tier list 为另一游戏 Expeditions: Rome 错配。
+
+## 验证证据
+
+- `node scripts/lint-guides.mjs <site> --changed`：3 站 0 ERROR（waterpark 2 篇通过；godzilla 4 篇 5 WARN 均为既有 h1 / length；tapetotape 3 篇 2 条 length WARN）
+- `node scripts/seo-check.mjs --site <site> --live --report logs/seo-fix-<site>.md`：3 站 exit 0，ERROR 0（waterpark 54 WARN / godzilla 9 / tapetotape 5，均为既有 canonical/长度/词数）
+- `node scripts/check-ad-slots.mjs <site> --live`：3 站 exit 0
+- `pnpm build`：3 站 exit 0（waterparksimulatorwiki / godzillameleewiki / tapetotapewiki）
+- 部署：3 站 `NODE_OPTIONS="--require /tmp/vercel-dns-patch.cjs" zsh deploy-wiki-site.sh <site>` exit 0，均写入 `logs/deploy-log.jsonl`（脚本打印「alias → 未知」，下方线上复验证实）
+- 线上复验（`dig +short @1.1.1.1` + `curl --resolve`）：
+  - waterparksimulatorwiki `/guides/staff-management-guide` HTTP 200、H1=1、命中 "Star Staff" ×4 / "Mama" ×8 / "Caylus" ×8；sitemap 含 staff-management-guide
+  - godzillameleewiki `/guides/beginner-guide` HTTP 200、H1=1、命中 "Super Knockdown" ×20 / "Super Scales" ×6 / "red flash" ×4；sitemap 含 beginner-guide
+  - tapetotapewiki `/guides/beginner-guide` HTTP 200、H1=1、命中 "Tape to Tape Controls" ×4 / "Saucer pass" ×2 / "Settings → Controls" ×8；sitemap 含 beginner-guide
+  - tapetotapewiki `/guides/achievements-guide` HTTP 200、H1=1、命中 "Critical Chance" ×10 / "Game Seven Glasses" ×8 / "Golden Helmet" ×4；sitemap 含 achievements-guide
+  - tapetotapewiki `/guides/squads-guide` HTTP 200、H1=1、命中 "What Does Size Do" ×4 / "larger skaters" ×4 / "Size-changing rewards" ×2；sitemap 含 squads-guide
+- 未新增/删除既有 URL（5 个均为原页 add-section），无 301 需求；非文字元素全部为 ≥5 行结构化数据表，未新增图片文件。
+- 未改 `lib/seo-config.ts` / `lib/adsterra-zones.ts`，未新建站点。
+
+## 剩余队列
+
+150 条队列中 5 条由本轮 5 个页面级事项覆盖；其余 145 条在 `skips.json` 中按站记录跳过理由（第 1 轮 01:12 队列的 skips 已另存 `skips-round1.json`）。留队列项：tapetotape tape transfer / benchwarmer boost；bigwalk dev team size；sephiria build planner / best companion build；fallentear trophy guide；neonabyss2 teddy bear room / wonder room cat；waterpark how long is a day。

@@ -9,15 +9,14 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/multiplayer-coop-guide | 3726 | 4 | 0.11% | 11.0 | 0.34% | 0.32 | can you play big walk with 2 players | 改 title/description |
-| /guides/hidden-secrets-guide | 2125 | 28 | 1.32% | 9.7 | 0.86% | 1.54 | big walk how many gourds | — |
-| /guides/controls-guide | 2100 | 18 | 0.86% | 7.4 | 0.86% | 1.00 | big walk controls | — |
-| /guides/inventory-carrying-guide | 1190 | 4 | 0.34% | 11.8 | 0.34% | 1.00 | is there an inventory in big walk | — |
-| /guides/puzzles-guide | 948 | 8 | 0.84% | 24.1 | 0.69% | 1.22 | big walk puzzles | — |
-| / | 452 | 4 | 0.88% | 13.3 | 0.34% | 2.63 | big walk wiki | — |
-| /guides/island-exploration-guide | 280 | 2 | 0.71% | 16.0 | 0.34% | 2.13 | big walk island | — |
+| /guides/hidden-secrets-guide | 2236 | 28 | 1.25% | 9.5 | 0.84% | 1.49 | big walk gourds | — |
+| /guides/controls-guide | 2138 | 18 | 0.84% | 7.5 | 0.84% | 1.00 | big walk controls | — |
+| /guides/inventory-carrying-guide | 1228 | 4 | 0.33% | 11.7 | 0.34% | 0.97 | is there an inventory in big walk | — |
+| /guides/puzzles-guide | 967 | 8 | 0.83% | 24.0 | 0.70% | 1.17 | big walk puzzles | — |
+| / | 449 | 4 | 0.89% | 13.0 | 0.34% | 2.65 | big walk wiki | — |
+| /guides/island-exploration-guide | 288 | 1 | 0.35% | 15.8 | 0.34% | 1.03 | big walk island | — |
 | /guides/tools-guide | 258 | 0 | 0.00% | 14.6 | 0.34% | 0.00 | walkie talkie vs laser pointer | 改 title/description |
-| /guides/how-long-to-beat | 184 | 0 | 0.00% | 8.3 | 0.86% | 0.00 | give an estimation | 改 title/description |
-| /faq | 168 | 0 | 0.00% | 34.9 | 0.69% | 0.00 | big walk faq | 改 title/description |
-| /guides/walkthrough-guide | 144 | 1 | 0.69% | 24.0 | 0.69% | 1.00 | — | — |
+| /guides/how-long-to-beat | 194 | 0 | 0.00% | 8.3 | 0.84% | 0.00 | give an estimation | 改 title/description |
+| /faq | 163 | 0 | 0.00% | 35.1 | 0.70% | 0.00 | big walk faq | 改 title/description |
+| /guides/walkthrough-guide | 142 | 1 | 0.70% | 24.1 | 0.70% | 1.00 | — | — |
 

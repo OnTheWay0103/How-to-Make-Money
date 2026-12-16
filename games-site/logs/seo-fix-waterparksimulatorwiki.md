@@ -1,7 +1,7 @@
-# SEO 修复清单 — 2026-12-15
+# SEO 修复清单 — 2026-12-16
 
 站点：waterparksimulatorwiki　模式：本地 + 线上
-ERROR 0 / WARN 55
+ERROR 0 / WARN 54
 
 ## ERROR（必须修）
 
@@ -48,7 +48,6 @@ ERROR 0 / WARN 55
 | P-DESC-LEN | waterparksimulatorwiki/content/guides/slide-ride-tier-list.md | description 217 字符（口径 140–160） |
 | P-WORDS | waterparksimulatorwiki/content/guides/slide-ride-tier-list.md | 1172 词，低于项目口径 1200 |
 | P-DESC-LEN | waterparksimulatorwiki/content/guides/staff-management-guide.md | description 195 字符（口径 140–160） |
-| P-WORDS | waterparksimulatorwiki/content/guides/staff-management-guide.md | 702 词，低于项目口径 1200 |
 | P-TITLE-LEN | waterparksimulatorwiki/content/guides/visitor-happiness-guide.md | title 72 字符（口径 40–60） |
 | P-DESC-LEN | waterparksimulatorwiki/content/guides/visitor-happiness-guide.md | description 176 字符（口径 140–160） |
 | P-WORDS | waterparksimulatorwiki/content/guides/visitor-happiness-guide.md | 656 词，低于项目口径 1200 |

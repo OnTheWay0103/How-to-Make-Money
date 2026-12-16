@@ -9,37 +9,37 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| / | 1712 | 14 | 0.82% | 23.7 | 0.65% | 1.27 | sephiria | — |
-| /guides | 1689 | 7 | 0.41% | 26.4 | 0.65% | 0.64 | sephiria luck | — |
-| /guides/chapter-guide | 1274 | 16 | 1.26% | 13.1 | 1.60% | 0.79 | sephiria enjoy the peace | — |
-| /guides/hard-mode-guide | 1158 | 38 | 3.28% | 7.0 | 1.55% | 2.11 | sephiria hard mode | — |
-| /guides/costume-stats-and-character-unlocks-guide | 947 | 10 | 1.06% | 11.4 | 1.60% | 0.66 | sephiria costumes | — |
-| /guides/inscriptions-guide | 931 | 3 | 0.32% | 9.2 | 1.55% | 0.21 | inscription wiki | 改 title/description |
-| /guides/staff-build-guide | 887 | 12 | 1.35% | 13.5 | 1.60% | 0.85 | sephiria staff | — |
-| /guides/patch-1-0-31-build-changes-guide | 848 | 3 | 0.35% | 22.3 | 0.65% | 0.55 | sephiria chaos damage | — |
-| /tier-list | 753 | 13 | 1.73% | 25.3 | 0.65% | 2.68 | sephiria weapon tier list | — |
-| /guides/crossbow-build-guide | 704 | 13 | 1.85% | 12.1 | 1.60% | 1.15 | sephiria highest dps build | — |
-| /guides/weapons-guide | 655 | 10 | 1.53% | 29.5 | 0.65% | 2.37 | sephiria sapphire | — |
-| /guides/boss-guide | 647 | 14 | 2.16% | 9.3 | 1.55% | 1.39 | sephiria fight | — |
-| /guides/farming-guide | 598 | 14 | 2.34% | 14.8 | 1.60% | 1.46 | sephiria sapphire | — |
-| /guides/faq-content | 484 | 0 | 0.00% | 11.2 | 1.60% | 0.00 | sephiria demo vs full game | 改 title/description |
-| /guides/endgame-guide | 479 | 18 | 3.76% | 17.2 | 1.60% | 2.35 | 세피리아 무한모드 | — |
-| /guides/controls-settings-guide | 465 | 2 | 0.43% | 7.5 | 1.55% | 0.28 | i’m playing on controller | 改 title/description |
-| /guides/greatsword-build-guide | 416 | 8 | 1.92% | 12.7 | 1.60% | 1.20 | sephiria greatsword | — |
-| /guides/chapter-6-final-boss-guide | 410 | 10 | 2.44% | 12.6 | 1.60% | 1.52 | sephiria final boss | — |
-| /guides/talents-guide | 399 | 8 | 2.01% | 12.1 | 1.60% | 1.25 | sephiria talent points | — |
-| /guides/artifacts-guide | 383 | 1 | 0.26% | 15.5 | 1.60% | 0.16 | sephiria bond artifacts | 改 title/description |
-| /guides/multiplayer-connection-fix-guide | 355 | 4 | 1.13% | 8.6 | 1.55% | 0.73 | sephiria online fix | — |
-| /guides/full-release-guide | 321 | 1 | 0.31% | 21.8 | 0.65% | 0.48 | sephiria release date | 改 title/description |
-| /guides/sword-shield-build-guide | 302 | 7 | 2.32% | 12.1 | 1.60% | 1.45 | sephiria dash build | — |
-| /guides/inventory-side-bag-guide | 282 | 3 | 1.06% | 11.2 | 1.60% | 0.67 | 세피리아 가방 정리 모드 | — |
-| /guides/coop-guide | 249 | 2 | 0.80% | 16.2 | 1.60% | 0.50 | sephiria coop | — |
-| /guides/katana-build-guide | 239 | 3 | 1.26% | 14.1 | 1.60% | 0.78 | sephiria katana build | — |
-| /guides/mystic-pot-guide | 234 | 5 | 2.14% | 13.6 | 1.60% | 1.34 | mystic pot | — |
-| /guides/beginner-guide | 155 | 1 | 0.65% | 34.3 | 0.65% | 1.00 | sephiria wiki | — |
-| /faq | 128 | 0 | 0.00% | 27.9 | 0.65% | 0.00 | sephiria | 改 title/description |
-| /guides/artifact-evolution-guide | 127 | 5 | 3.94% | 7.4 | 1.55% | 2.53 | resonance stone sephiria | — |
-| /guides/solo-guide | 121 | 4 | 3.31% | 28.1 | 0.65% | 5.12 | climbing the tower alone | — |
-| /guides/save-file-guide | 106 | 1 | 0.94% | 5.3 | 1.55% | 0.61 | sepheria | — |
-| /guides/game-length-guide | 101 | 2 | 1.98% | 9.8 | 1.55% | 1.27 | — | — |
+| /guides | 1716 | 7 | 0.41% | 26.3 | 0.64% | 0.64 | sephiria trainer | — |
+| / | 1715 | 13 | 0.76% | 23.8 | 0.64% | 1.18 | sephiria | — |
+| /guides/chapter-guide | 1287 | 17 | 1.32% | 13.1 | 1.75% | 0.75 | sephiria enjoy the peace | — |
+| /guides/hard-mode-guide | 1161 | 40 | 3.45% | 7.1 | 1.66% | 2.07 | sephiria hard mode | — |
+| /guides/costume-stats-and-character-unlocks-guide | 952 | 10 | 1.05% | 11.4 | 1.75% | 0.60 | sephiria costumes | — |
+| /guides/inscriptions-guide | 936 | 3 | 0.32% | 9.1 | 1.66% | 0.19 | inscription wiki | 改 title/description |
+| /guides/staff-build-guide | 870 | 12 | 1.38% | 13.7 | 1.75% | 0.79 | sephiria staff | — |
+| /guides/patch-1-0-31-build-changes-guide | 861 | 3 | 0.35% | 22.2 | 0.64% | 0.54 | sephiria chaos damage | — |
+| /tier-list | 751 | 12 | 1.60% | 25.4 | 0.64% | 2.49 | sephiria weapon tier list | — |
+| /guides/crossbow-build-guide | 723 | 13 | 1.80% | 12.0 | 1.75% | 1.03 | sephiria highest dps build | — |
+| /guides/weapons-guide | 666 | 10 | 1.50% | 29.1 | 0.64% | 2.34 | sephiria sapphire | — |
+| /guides/boss-guide | 645 | 14 | 2.17% | 9.3 | 1.66% | 1.31 | sephiria fight | — |
+| /guides/farming-guide | 596 | 14 | 2.35% | 14.8 | 1.75% | 1.34 | sephiria sapphire | — |
+| /guides/faq-content | 482 | 0 | 0.00% | 11.2 | 1.75% | 0.00 | sephiria demo vs full game | 改 title/description |
+| /guides/endgame-guide | 470 | 17 | 3.62% | 17.7 | 1.75% | 2.06 | 세피리아 무한모드 | — |
+| /guides/controls-settings-guide | 467 | 2 | 0.43% | 7.5 | 1.66% | 0.26 | i’m playing on controller | 改 title/description |
+| /guides/greatsword-build-guide | 425 | 9 | 2.12% | 12.6 | 1.75% | 1.21 | sephiria greatsword | — |
+| /guides/chapter-6-final-boss-guide | 407 | 9 | 2.21% | 12.7 | 1.75% | 1.26 | sephiria final boss | — |
+| /guides/talents-guide | 401 | 8 | 2.00% | 12.1 | 1.75% | 1.14 | sephiria talent points | — |
+| /guides/artifacts-guide | 382 | 1 | 0.26% | 15.4 | 1.75% | 0.15 | sephiria bond artifacts | 改 title/description |
+| /guides/multiplayer-connection-fix-guide | 372 | 5 | 1.34% | 8.5 | 1.66% | 0.81 | sephiria online fix | — |
+| /guides/full-release-guide | 322 | 2 | 0.62% | 21.8 | 0.64% | 0.97 | sephiria release date | — |
+| /guides/sword-shield-build-guide | 301 | 7 | 2.33% | 12.1 | 1.75% | 1.33 | sephiria dash build | — |
+| /guides/inventory-side-bag-guide | 278 | 3 | 1.08% | 11.2 | 1.75% | 0.62 | sephiria 1.0.33 | — |
+| /guides/coop-guide | 251 | 2 | 0.80% | 16.3 | 1.75% | 0.45 | sephiria coop | 改 title/description |
+| /guides/mystic-pot-guide | 241 | 5 | 2.07% | 13.5 | 1.75% | 1.18 | mystic pot | — |
+| /guides/katana-build-guide | 234 | 4 | 1.71% | 13.6 | 1.75% | 0.97 | sephiria katana build | — |
+| /guides/beginner-guide | 156 | 1 | 0.64% | 34.1 | 0.64% | 1.00 | sephiria wiki | — |
+| /faq | 131 | 0 | 0.00% | 27.4 | 0.64% | 0.00 | sephiria | 改 title/description |
+| /guides/artifact-evolution-guide | 126 | 5 | 3.97% | 7.4 | 1.66% | 2.39 | resonance stone sephiria | — |
+| /guides/solo-guide | 121 | 4 | 3.31% | 28.1 | 0.64% | 5.16 | climbing the tower alone | — |
+| /guides/save-file-guide | 102 | 1 | 0.98% | 5.4 | 1.66% | 0.59 | sepheria | — |
+| /guides/game-length-guide | 101 | 2 | 1.98% | 9.7 | 1.66% | 1.19 | — | — |
 

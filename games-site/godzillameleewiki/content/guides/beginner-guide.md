@@ -3,7 +3,7 @@ title: "Godzilla Melee Remastered Beginner Guide: Start Strong"
 description: "Start strong in the 2026 kaiju remaster: which of the 12 monsters to pick first, the six combat verbs, energy rules, and the mistakes that lose fights fast."
 category: "Guides"
 version: "1.1"
-updated: "2026-12-16"
+updated: "2026-12-17"
 date: "2026-11-11"
 keywords:
   - "godzilla destroy all monsters melee remastered beginner guide"
@@ -15,6 +15,9 @@ keywords:
   - "what does rage do in godzilla destroy all monsters"
   - "godzilla melee remastered rage attack"
   - "godzilla melee remastered rage not working"
+  - "godzilla destroy all monsters melee remastered super knock down"
+  - "super knock down godzilla destroy all monsters"
+  - "godzilla melee remastered super knockdown"
 related:
   - controls-guide
   - combat-mechanics-guide
@@ -38,6 +41,16 @@ sources:
     url: "https://tposegaming.com/godzilla-how-to-unlock-all-monsters/"
     date: "2026-11-11 (accessed)"
     text: "Roster and unlock guide listing four starters (Heisei Godzilla, Anguirus, Megalon, Gigan) and eight monsters unlocked through the G-Force Lab. States 'only four are playable from the start' and that Survival Mode 'pays double Research Points'."
+  - tier: "Community"
+    title: "Wikizilla — Godzilla: Destroy All Monsters Melee (2002) mechanics"
+    url: "https://wikizilla.org/wiki/Godzilla:_Destroy_All_Monsters_Melee"
+    date: "2026-12-17 (accessed)"
+    text: "Documents the 2002 original's knockback types — Light, Stagger, Knockdown, SuperKnockdown and Null — plus Stun: 'SuperKnockdown causes you to be launched into the air flying several hundred meters away'; 'It is only caused when you're hit by a Rage attack or when you're hit by a strong attack you are very vulnerable to'; 'While in Rage, Knockdown attacks normally become SuperKnockdown attacks.' Also states the Rage pickup enrages for 25 seconds, enraged monsters inflict 20 percent more damage and are more likely to knock an enemy down, a Rage attack ends the enraged state, and red flashes indicate SuperKnockdown. The page covers the 2002 original, not the 2026 remaster."
+  - tier: "Community"
+    title: "Dayngls' Guides — Godzilla: Destroy All Monsters Melee Remastered Trophy Guide & Roadmap"
+    url: "https://daynglsgameguides.com/2026/11/06/godzilla-destroy-all-monsters-melee-remastered-trophy-guide-roadmap/"
+    date: "2026-11-06 (published); 2026-12-17 (accessed)"
+    text: "Lists Super Scales ('Perform 25 Super Knock Down attacks against Ghidorah') and Super Armor ('Perform 25 Super Knock Down attacks against Kiryu'), both earnable in any mode and cumulative across matches. Describes Rage tokens as red Godzilla-branded power-ups dropped by the UFO, Super Knock Downs as Rage + Down on the left stick + the character-specific attack button (Godzilla: Down + X / Down + Circle), and notes one Rage token can produce several knockdowns by using the second controller's stick to stand the target up."
   - tier: "Editorial"
     text: "The beginner drill order, the first-session plan, the mistake list and the recommended practice routine are our own recommendations built from the sourced mechanics above."
 ---
@@ -96,6 +109,36 @@ Rage is a **pickup, not a meter**. It does not build up by fighting or taking da
 | Kiryu | "Punchy rage attack" via the Absolute Zero Cannon | [Official] |
 | Timing rule | Do not waste the window on a blocked poke | [Community] |
 
+## Super Knockdown: What It Is and How to Trigger It
+
+A **Super Knockdown** is the strongest knockback in the game: instead of dropping to the floor, the opponent is launched into the air "flying several hundred meters away". The impact shows a **red flash** (a white flash means the hit was blocked). [Community]
+
+The knockback table below is documented for the 2002 original, which the community reference says the remaster rebuilds at "99 percent mechanical fidelity". It has not been re-tested frame-by-frame in the remaster. [Community]
+
+| Knockback type | What happens | Trigger |
+|---|---|---|
+| Light | Slight, momentary reaction | Weak attacks or hits the monster partly resists |
+| Stagger | Pushed back a few steps, still standing | Medium hits; becomes Knockdown during Rage |
+| Knockdown | Knocked to the floor; must get up | Heavy hits; becomes Super Knockdown during Rage |
+| Super Knockdown | Launched several hundred metres through the air | Rage attack, or a strong hit on a very vulnerable target |
+| Null | Little damage, no reaction | A weak attack the monster strongly resists |
+| Stun | Cannot attack for a period | Freeze tanks, Paralysing Goo, Tasers, low foot hits |
+
+There are three routes to a Super Knockdown:
+
+- **The Rage attack.** The Rage command itself causes a Super Knockdown, and using it ends the enraged state immediately. [Community]
+- **Enraged knockdowns.** While in Rage, ordinary Knockdown attacks normally become Super Knockdowns, and Staggers become Knockdowns. [Community]
+- **Vulnerability.** Outside Rage, a Super Knockdown only happens when a strong attack lands on a target that is very vulnerable to it. [Community]
+
+That changes how you spend the Rage pickup. In the original, Rage lasts 25 seconds, adds 20 percent damage and makes knockdowns more likely; using the Rage attack ends it early. If the opponent is blocking or out of range, swinging with enraged Knockdowns for the rest of the window can be worth more than firing the super and losing the buff. [Community]
+
+The remaster has two achievements/trophies built on it:
+
+- **Super Scales** — Perform 25 Super Knock Down attacks against King Ghidorah.
+- **Super Armor** — Perform 25 Super Knock Down attacks against Kiryu.
+
+Both are cumulative across matches and work in any mode according to the trophy guide. A community route uses local Versus with two controllers: unlock the target, pick Godzilla against Ghidorah or Kiryu, wait for a red Rage token (a trophy guide reports it drops from the UFO), then use Down on the left stick plus the character's attack button — Down + X for Ghidorah, Down + Circle for Kiryu on PlayStation. Some players report an uppercut (Up + A) or a fully charged atomic breath as alternatives on Xbox, and one Rage token can produce several knockdowns: nudge the second controller's stick to stand the target up, then hit again before Rage expires. Check the Controls screen for your platform. [Community]
+
 ## Energy Discipline Is the Real Skill
 
 Most beginner losses are not damage problems; they are empty-bar problems. The community guide's priority list is worth memorising:
@@ -149,3 +192,6 @@ No. The remaster keeps 99 percent mechanical fidelity, but none of the original'
 
 **How do you use Rage?**
 Collect the Rage pickup that spawns in the city, then use the Rage command (punch + fierce in the original layout) for a kaiju-specific super such as a nuclear pulse, the Oxygen Destroyer or a Deathstorm. Some monsters get doubled melee instead, and Kiryu's rage attack uses the Absolute Zero Cannon. Rage is not a meter, so the command does nothing until you hold the pickup. [Community] [Official]
+
+**What is a Super Knock Down?**
+It is the game's strongest knockback — the opponent is launched several hundred metres through the air, shown by a red impact flash. It comes from a Rage attack or a strong hit on a very vulnerable target, and while you are enraged your normal Knockdowns become Super Knockdowns. Two trophies ask for 25 of them against King Ghidorah (Super Scales) and Kiryu (Super Armor). [Community]

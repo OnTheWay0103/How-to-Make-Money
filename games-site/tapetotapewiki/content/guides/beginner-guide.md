@@ -7,9 +7,12 @@ keywords:
   - "tape to tape tutorial"
   - "tape to tape guide"
   - "tape to tape how to play"
+  - "tape to tape controls"
+  - "tape to tape keyboard controls"
+  - "tape to tape controller bindings"
 category: "Beginner"
 version: "1.0"
-updated: "2026-11-07"
+updated: "2026-12-17"
 related:
   - squads-guide
   - unlock-guide
@@ -23,6 +26,16 @@ sources:
     text: "GameTruth, Tape to Tape 1.0 Beginner Guide: Passing and Squads, published 2026-10-26, updated 2026-11-06."
   - tier: "Community"
     text: "Superstar Reviews, Tape to Tape Beginner Tips, 2026-11-04."
+  - tier: "Community"
+    title: "Tpose Gaming — Tape to Tape Gameplay Guide: Controls, Scoring & Tips"
+    url: "https://tposegaming.com/tape-to-tape-gameplay-control-tips/"
+    date: "2026-10-25 (published); 2026-10-28 (updated); 2026-12-17 (accessed)"
+    text: "Controller (Xbox / PS) and keyboard bindings: Move WASD/arrows, Pass A/Cross/J/Spacebar, Saucer Pass LB/L1/K, Wrist Shot X/Square/L, Slapshot Hold B/Circle/Hold I, Bodycheck RS/RT/R2/Shift, Pokecheck RB/R1/U (Squad-dependent), Special Ability Y/Triangle/O. Notes a controller is recommended and 1.0 altered movement and controls; Modern Squad uses manual pokechecks."
+  - tier: "Community"
+    title: "Tape to Tape Wiki — Tape to Tape Controls: Xbox Reference & Settings"
+    url: "https://tapetotape.wiki/controls"
+    date: "2026-11-23 (last checked); 2026-12-17 (accessed)"
+    text: "Says the in-game Settings → Controls screen is the authority for your build, squad and platform; the Xbox layout (LS skate, A pass, X shoot, B body check) dates from Early Access around 2023-05 and is not an official 1.0 chart. Default poke check is positional stick overlap and some squads such as Modern use a manual poke button. Goalie bindings should be checked in the crease; goalie attributes (Standing, Butterfly, PokeCheck, Pass Power, Shot Power) are stats, not inputs."
 ---
 
 # Tape to Tape Beginner Guide — First Run Tips and Scoring
@@ -46,6 +59,29 @@ Matches come in several shapes. Standard matches are ordinary hockey. Elite matc
 Map stops are the upgrade layer. The official store description names five of them: the Training Center boosts attributes, the No. 1 Fan unlocks a new player talent, the Infirmary lets you sacrifice a player for the good of the team, the Blademaster handles upgrades, and you can bribe referees. Community guides add a Coach stop for Relics, a General Manager stop for free agents, a Chaos stop for power-ups with a drawback, and a Nurse stop for recovery.
 
 The practical rhythm is: play a match, take a stop, play a match, take a stop. The stop choices compound. A run where you take three random stops is usually weaker than a run where all three push the same plan.
+
+## Tape to Tape Controls (Xbox, PlayStation and Keyboard)
+
+The in-game **Settings → Controls** screen is the authority for your build, squad and platform — 1.0 changed movement and handling, and some squads change the rules (the **Modern** squad switches poke checks to a manual button). The table below is the community reference from Tpose Gaming's 1.0 guide; confirm it against your menu before relying on it. [Community]
+
+| Action | Xbox | PlayStation | Keyboard |
+|---|---|---|---|
+| Move / skate | Left stick | Left stick | WASD / arrow keys |
+| Pass | A | Cross | J / Spacebar |
+| Saucer pass | LB | L1 | K |
+| Wrist shot (tap shoot) | X | Square | L |
+| Slapshot (hold shoot) | Hold B | Hold Circle | Hold I |
+| Bodycheck | Right stick / RT | Right stick / R2 | Shift |
+| Pokecheck | RB (Squad-dependent) | R1 (Squad-dependent) | U |
+| Special ability | Y | Triangle | O |
+
+Three caveats matter more than the exact letters:
+
+- **Poke check is positional by default.** In the classic ruleset it is not a face button: move your stick to overlap the puck-carrier's stick and the poke animation triggers. The Modern squad adds manual pokechecks, which is when a button appears. [Community]
+- **Controller is recommended.** Community guides note keyboard works but is clunky (no mouse aiming for shots or passes), and an older Xbox layout from 2023 puts body check on B — pre-1.0 bindings are historical and not 1.0-certified. [Community]
+- **Goalie controls differ.** Open Settings → Controls while in the crease to check goalie bindings; goalie stats (Standing, Butterfly, PokeCheck, Pass Power, Shot Power) are attributes, not inputs. [Community]
+
+If a button does nothing after a patch or squad change, check Settings → Controls and spend two minutes in practice on pass, shoot, check and poke overlap. [Community]
 
 ## How to score: the one-timer is the foundation
 

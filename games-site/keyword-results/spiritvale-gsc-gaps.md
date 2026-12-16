@@ -10,8 +10,8 @@
 
 | query | 曝光 | 点击 | CTR | 平均排名 | 建议页型 | 现有最接近的页 | 判定 |
 |---|---|---|---|---|---|---|---|
-| spirit valley guide | 15 | 0 | 0.00% | 6.3 | 核心机制 | account-ban-appeal-guide | 观察 |
 | white-collar-aura-farmers.vercel.app | 14 | 0 | 0.00% | 6.5 | 核心机制 | account-ban-appeal-guide | 观察 |
+| spirit valley guide | 13 | 0 | 0.00% | 6.4 | 核心机制 | account-ban-appeal-guide | 观察 |
 
 共 2 条候选，其中「该写」0 条。
 

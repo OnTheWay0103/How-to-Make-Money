@@ -9,15 +9,15 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/best-builds-guide | 652 | 37 | 5.67% | 6.6 | 4.18% | 1.36 | best abilities | — |
-| /guides/classes-guide | 572 | 28 | 4.90% | 7.7 | 4.18% | 1.17 | expeditions rome classes | — |
-| /guides/romance-guide | 544 | 52 | 9.56% | 5.3 | 4.18% | 2.29 | expeditions samurai romance | — |
-| / | 526 | 22 | 4.18% | 9.5 | 4.18% | 1.00 | expeditions samurai | — |
-| /guides | 300 | 8 | 2.67% | 9.1 | 4.18% | 0.64 | expeditions samurai wiki | — |
-| /guides/beginner-guide | 169 | 4 | 2.37% | 8.8 | 4.18% | 0.57 | opening story | — |
-| /tier-list | 163 | 11 | 6.75% | 9.7 | 4.18% | 1.61 | expeditions samurai companions | — |
-| /guides/mistakes-to-avoid-guide | 157 | 4 | 2.55% | 7.3 | 4.18% | 0.61 | expeditions samurai classes | — |
-| /guides/walkthrough-act-one | 151 | 7 | 4.64% | 4.4 | 4.18% | 1.11 | does this matter | — |
-| /guides/stealth-guide | 139 | 1 | 0.72% | 6.7 | 4.18% | 0.17 | — | 改 title/description |
-| /guides/coop-multiplayer-guide | 131 | 2 | 1.53% | 10.0 | 4.18% | 0.37 | expedition 33 co op | 改 title/description |
+| /guides/best-builds-guide | 675 | 39 | 5.78% | 6.6 | 4.11% | 1.41 | best abilities | — |
+| /guides/classes-guide | 583 | 28 | 4.80% | 7.6 | 4.11% | 1.17 | expeditions rome classes | — |
+| /guides/romance-guide | 561 | 50 | 8.91% | 5.4 | 4.11% | 2.17 | expeditions samurai romance | — |
+| / | 535 | 22 | 4.11% | 9.5 | 4.11% | 1.00 | expeditions samurai | — |
+| /guides | 301 | 8 | 2.66% | 9.1 | 4.11% | 0.65 | expeditions samurai wiki | — |
+| /guides/beginner-guide | 167 | 4 | 2.40% | 8.7 | 4.11% | 0.58 | opening story | — |
+| /tier-list | 166 | 11 | 6.63% | 9.7 | 4.11% | 1.61 | expeditions samurai companions | — |
+| /guides/mistakes-to-avoid-guide | 161 | 4 | 2.48% | 7.2 | 4.11% | 0.60 | expeditions samurai classes | — |
+| /guides/walkthrough-act-one | 154 | 7 | 4.55% | 4.5 | 4.11% | 1.11 | does this matter | — |
+| /guides/stealth-guide | 139 | 1 | 0.72% | 6.6 | 4.11% | 0.17 | — | 改 title/description |
+| /guides/coop-multiplayer-guide | 132 | 2 | 1.52% | 10.0 | 4.11% | 0.37 | expedition 33 co op | 改 title/description |
 

@@ -1,61 +1,61 @@
 # 旧站维护队列 2026-12-17
 
-- 本批站点：12 个（psychosleuthwiki, lunariumwiki, queensdomainwiki, gonefishingwiki, zedzonewiki, nivalisnightswiki, gotownwiki, shiftatmidnightwiki, cpm2wiki, voidbreakerwiki, dragonswordwiki, ironnestwiki）
-- 任务总数：213
+- 本批站点：12 个（tapetotapewiki, fallentearwiki, expeditionssamuraiwiki, tearsofmetalwiki, casualtiesunknownwiki, bigwalkwiki, neonabyss2wiki, godzillameleewiki, spiritvalewiki, themoundwiki, sephiriawiki, waterparksimulatorwiki）
+- 任务总数：150
 - GSC 窗口：2026-11-18 → 2026-12-15
-- 生成时间：2026-12-16T17:12:31.858Z
+- 生成时间：2026-12-16T18:12:30.680Z
 
 ## 优先任务 Top 30
 
 | # | 站点 | 类型 | 关键词 | 曝光 | 排名 | 覆盖 | 动作 | 目标页 | 分数 |
 |---|---|---|---|---:|---:|---|---|---|---:|
-| 1 | queensdomainwiki | gsc-gap | queens domain top of tower of knowledge | 237 | 8.44 | heading | add-section | tower-of-knowledge-walkthrough | 204 |
-| 2 | gotownwiki | gsc-gap | gogo town | 77 | 10.14 | body | add-section | photo-mode-guide | 90 |
-| 3 | queensdomainwiki | gsc-gap | queens domain stuck in tower of knowledge | 96 | 8.56 | heading | add-section | tower-of-knowledge-walkthrough | 82 |
-| 4 | voidbreakerwiki | gsc-gap | void breaker greed test | 46 | 7.98 | none | new-page | - | 80 |
-| 5 | voidbreakerwiki | gsc-gap | is voidbreaker multiplayer | 57 | 5.21 | body | add-section | faq | 73 |
-| 6 | voidbreakerwiki | gsc-gap | voidbreaker mods | 58 | 6.09 | body | add-section | beginner-guide | 73 |
-| 7 | queensdomainwiki | gsc-gap | strange silver etched skull queens domain | 57 | 7.67 | body | add-section | silver-skulls-and-mementos | 70 |
-| 8 | voidbreakerwiki | gsc-gap | void breaker scream trigger | 36 | 4.92 | none | new-page | - | 66 |
-| 9 | queensdomainwiki | gsc-gap | queens domain platinum | 70 | 7.29 | heading | add-section | endings-and-achievements | 62 |
-| 10 | queensdomainwiki | gsc-gap | queens domain first boss | 70 | 8.07 | heading | add-section | deimpo-mausoleum-walkthrough | 61 |
-| 11 | queensdomainwiki | gsc-gap | silver etched skulls queens domain | 50 | 7.42 | body | add-section | silver-skulls-and-mementos | 61 |
-| 12 | queensdomainwiki | gsc-gap | queens domain final boss | 61 | 7.9 | heading | add-section | all-bosses | 53 |
-| 13 | cpm2wiki | gsc-gap | cpm2 drag race rewards | 41 | 5.9 | body | add-section | cpm2-coins-money-guide | 52 |
-| 14 | voidbreakerwiki | gsc-gap | voidbreaker greed test | 29 | 6.62 | none | new-page | - | 52 |
-| 15 | queensdomainwiki | gsc-gap | queens domain hardest boss | 42 | 8 | body | add-section | all-bosses | 51 |
-| 16 | cpm2wiki | gsc-gap | how to make money in cpm2 | 42 | 9.14 | body | add-section | cpm2-coins-money-guide | 50 |
-| 17 | queensdomainwiki | gsc-gap | queens domain good ending | 40 | 7.95 | body | add-section | deimpo-mausoleum-walkthrough | 49 |
-| 18 | queensdomainwiki | gsc-gap | queens domain ending 4 explained | 38 | 6.58 | body | add-section | tower-of-knowledge-walkthrough | 47 |
-| 19 | queensdomainwiki | gsc-gap | top of tower of knowledge queens domain | 55 | 9.24 | heading | add-section | tower-of-knowledge-walkthrough | 47 |
-| 20 | shiftatmidnightwiki | gsc-gap | shift at midnight deer man | 38 | 6.53 | body | add-section | antler-men-forest-folk-guide | 47 |
-| 21 | queensdomainwiki | gsc-gap | queens domain strange silver etched skull | 38 | 7.97 | body | add-section | silver-skulls-and-mementos | 46 |
-| 22 | ironnestwiki | gsc-gap | iron nest why should i use scout plane instead of the cheaper star shell | 28 | 10.25 | none | new-page | - | 46 |
-| 23 | lunariumwiki | autocomplete | lunarium game map | - | - | body | add-section | exploration-guide | 45 |
-| 24 | lunariumwiki | autocomplete | lunarium interactive map | - | - | none | new-page | - | 45 |
-| 25 | lunariumwiki | autocomplete | how long to beat golden sun | - | - | none | new-page | - | 45 |
-| 26 | lunariumwiki | autocomplete | how long to beat dusk | - | - | none | new-page | - | 45 |
-| 27 | lunariumwiki | autocomplete | how long to beat for the king | - | - | body | add-section | boss-guide | 45 |
-| 28 | queensdomainwiki | autocomplete | queens domain ending 2 requirements | - | - | body | add-section | endings-and-achievements | 45 |
-| 29 | queensdomainwiki | autocomplete | queens domain endings explained | - | - | body | add-section | tower-of-knowledge-walkthrough | 45 |
-| 30 | queensdomainwiki | gsc-gap | queens domain witch boss | 37 | 7.38 | body | add-section | all-bosses | 45 |
+| 1 | godzillameleewiki | gsc-gap | what are the two largest cities in godzilla destroy all monsters melee remastered | 213 | 4.88 | body | add-section | stages-guide | 274 |
+| 2 | godzillameleewiki | gsc-gap | godzilla destroy all monsters melee remastered tier list | 177 | 5.79 | body | add-section | tier-list-guide | 224 |
+| 3 | godzillameleewiki | gsc-gap | godzilla destroy all monsters melee remastered two largest cities | 138 | 6.66 | body | add-section | stages-guide | 172 |
+| 4 | godzillameleewiki | gsc-gap | godzilla destroy all monsters tier list | 110 | 5.82 | body | add-section | tier-list-guide | 139 |
+| 5 | godzillameleewiki | gsc-gap | how to use rage in godzilla destroy all monsters | 106 | 7.4 | body | add-section | beginner-guide | 130 |
+| 6 | godzillameleewiki | gsc-gap | two largest cities in godzilla destroy all monsters melee remastered | 93 | 4.83 | body | add-section | stages-guide | 120 |
+| 7 | godzillameleewiki | gsc-gap | godzilla destroy all monsters melee remastered largest cities | 91 | 4.03 | body | add-section | stages-guide | 119 |
+| 8 | waterparksimulatorwiki | gsc-gap | royal hammer waterpark simulator | 98 | 5.21 | heading | add-section | repair-breakdown-golden-hammer-guide | 89 |
+| 9 | tapetotapewiki | gsc-gap | tape to tape tips and tricks | 82 | 7.59 | heading | add-section | talents-tier-list | 72 |
+| 10 | godzillameleewiki | gsc-gap | what are the 2 largest cities in godzilla destroy all monsters | 57 | 6.58 | body | add-section | stages-guide | 71 |
+| 11 | godzillameleewiki | gsc-gap | what are the two largest cities in godzilla destroy all monsters | 54 | 5.87 | body | add-section | stages-guide | 68 |
+| 12 | bigwalkwiki | gsc-gap | big walk wikipedia | 39 | 9.18 | none | new-page | - | 66 |
+| 13 | sephiriawiki | gsc-gap | sephiria planet build | 72 | 7.57 | heading | add-section | combo-system-guide | 63 |
+| 14 | casualtiesunknownwiki | gsc-gap | can you play casualties unknown multiplayer | 50 | 7.42 | body | add-section | multiplayer-and-coop-guide | 61 |
+| 15 | tapetotapewiki | gsc-gap | tape to tape benchwarmers | 65 | 6.75 | heading | add-section | achievements-guide | 58 |
+| 16 | godzillameleewiki | gsc-gap | win melee matches in the two largest cities | 47 | 7.36 | body | add-section | stages-guide | 58 |
+| 17 | godzillameleewiki | gsc-gap | godzilla destroy all monsters melee tier list | 46 | 6.72 | body | add-section | tier-list-guide | 57 |
+| 18 | waterparksimulatorwiki | gsc-gap | waterpark simulator royal hammer | 61 | 4.15 | heading | add-section | repair-breakdown-golden-hammer-guide | 57 |
+| 19 | bigwalkwiki | gsc-gap | can you play big walk with 2 people | 46 | 10.02 | body | add-section | multiplayer-coop-guide | 54 |
+| 20 | godzillameleewiki | gsc-gap | best character in godzilla destroy all monsters | 43 | 5.7 | body | add-section | all-characters-guide | 54 |
+| 21 | godzillameleewiki | gsc-gap | what does rage do in godzilla destroy all monsters | 42 | 7.5 | body | add-section | beginner-guide | 51 |
+| 22 | tearsofmetalwiki | autocomplete | how to unlock more characters tears of metal | - | - | body | add-section | character-unlock-guide | 50 |
+| 23 | bigwalkwiki | gsc-gap | big walk push to talk button | 53 | 7.64 | heading | add-section | controls-guide | 46 |
+| 24 | tapetotapewiki | autocomplete | how to make tape without tape | - | - | body | add-section | achievements-guide | 45 |
+| 25 | tapetotapewiki | autocomplete | how to tape kinesiology tape | - | - | none | new-page | - | 45 |
+| 26 | tapetotapewiki | autocomplete | how to do tape binding | - | - | none | new-page | - | 45 |
+| 27 | tapetotapewiki | autocomplete | tape to tape how to score goals | - | - | body | add-section | beginner-guide | 45 |
+| 28 | tapetotapewiki | autocomplete | tape to tape can't score | - | - | body | add-section | beginner-guide | 45 |
+| 29 | tapetotapewiki | autocomplete | how to put tape in tape cutter | - | - | none | new-page | - | 45 |
+| 30 | tapetotapewiki | autocomplete | how to do tape transfer | - | - | heading | add-section | talents-tier-list | 45 |
 
 ## 分站摘要
 
 | 站点 | 游戏名 | PV(30d) | 状态 | GSC | 曝光 | 页面数 | 缺口 | 下拉数 | 任务数 | 下拉错误 |
 |---|---|---:|---|---|---:|---:|---:|---:|---:|---|
-| psychosleuthwiki | Psycho-Sleuth | 109 | 维持 | ok | 892 | 9 | 0 | 27 | 2 | - |
-| lunariumwiki | Lunarium | 114 | 维持 | ok | 3133 | 21 | 0 | 30 | 5 | - |
-| queensdomainwiki | Queen | 516 | 加码 | ok | 35398 | 13 | 71 | 60 | 77 | - |
-| gonefishingwiki | GONE Fishing | 507 | 加码 | ok | 9842 | 8 | 6 | 50 | 11 | - |
-| zedzonewiki | ZED ZONE | 493 | 加码 | ok | 10043 | 9 | 6 | 24 | 9 | - |
-| nivalisnightswiki | Nivalis Nights | 471 | 加码 | ok | 20774 | 31 | 15 | 37 | 15 | - |
-| gotownwiki | Go-Go Town! | 470 | 加码 | ok | 11382 | 18 | 2 | 52 | 7 | - |
-| shiftatmidnightwiki | Shift At Midnight | 1184 | 加码 | ok | 39803 | 80 | 38 | 60 | 39 | - |
-| cpm2wiki | CPM 2 | 517 | 加码 | ok | 10424 | 9 | 4 | 51 | 17 | - |
-| voidbreakerwiki | VOID/BREAKER | 489 | 加码 | ok | 10905 | 7 | 17 | 26 | 19 | - |
-| dragonswordwiki | DragonSword: Awakening | 425 | 加码 | ok | 8869 | 24 | 0 | 52 | 2 | - |
-| ironnestwiki | IRON NEST: Heavy Turret Simulator | 393 | 加码 | ok | 13738 | 23 | 5 | 56 | 10 | - |
+| tapetotapewiki | Tape to Tape | 362 | 加码 | ok | 7145 | 8 | 7 | 41 | 15 | - |
+| fallentearwiki | Fallen Tear: The Ascension | 351 | 加码 | ok | 2307 | 19 | 0 | 32 | 6 | - |
+| expeditionssamuraiwiki | Expeditions: Samurai | 343 | 加码 | ok | 3208 | 35 | 0 | 37 | 1 | - |
+| tearsofmetalwiki | Tears of Metal | 317 | 加码 | ok | 5781 | 42 | 0 | 52 | 6 | - |
+| casualtiesunknownwiki | Casualties: Unknown | 267 | 维持 | ok | 27032 | 9 | 5 | 51 | 5 | - |
+| bigwalkwiki | Big Walk | 153 | 维持 | ok | 11640 | 18 | 12 | 56 | 22 | - |
+| neonabyss2wiki | Neon Abyss 2 | 121 | 加码 | ok | 1949 | 12 | 2 | 32 | 4 | - |
+| godzillameleewiki | Godzilla: Destroy All Monsters Melee Remastered | 1091 | 加码 | ok | 21386 | 12 | 46 | 39 | 52 | - |
+| spiritvalewiki | SpiritVale | 875 | 加码 | ok | 9293 | 52 | 1 | 35 | 5 | - |
+| themoundwiki | The Mound: Omen of Cthulhu | 872 | 加码 | ok | 25885 | 46 | 3 | 46 | 5 | - |
+| sephiriawiki | Sephiria | 861 | 加码 | ok | 18969 | 48 | 6 | 49 | 17 | - |
+| waterparksimulatorwiki | Waterpark Simulator | 767 | 加码 | ok | 24867 | 32 | 10 | 34 | 12 | - |
 
 ## 规则
 
