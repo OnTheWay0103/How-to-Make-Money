@@ -9,15 +9,14 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/hearth-upgrade-guide | 710 | 24 | 3.38% | 6.2 | 3.38% | 1.00 | witchspire best base location | — |
-| /guides/crafting-guide | 502 | 7 | 1.39% | 13.9 | 0.70% | 1.99 | witchspire metal scrap | — |
-| /guides/spell-gems-guide | 465 | 28 | 6.02% | 4.4 | 3.38% | 1.78 | witchspire spell gems | — |
-| /guides | 434 | 5 | 1.15% | 25.3 | — | — | witchspire wiki | 样本不足 |
-| / | 328 | 32 | 9.76% | 12.9 | 0.70% | 13.95 | witchspire wiki | — |
-| /guides/elements-mechanics-guide | 228 | 12 | 5.26% | 7.5 | 3.38% | 1.56 | witchspire elements | — |
-| /guides/timberline-basin-guide | 186 | 6 | 3.23% | 6.9 | 3.38% | 0.95 | investigate the tower witchspire | — |
-| /guides/best-coven-guide | 162 | 1 | 0.62% | 12.3 | 0.70% | 0.88 | witchspire best class | — |
-| /guides/main-quest-walkthrough | 143 | 1 | 0.70% | 18.4 | 0.70% | 1.00 | activate the bridge witchspire | — |
-| /faq | 137 | 0 | 0.00% | 11.4 | 0.70% | 0.00 | witchspire wiki | 改 title/description |
-| /guides/coop-troubleshooting-guide | 119 | 0 | 0.00% | 7.2 | 3.38% | 0.00 | witchspire servers | 改 title/description |
+| /guides/hearth-upgrade-guide | 714 | 24 | 3.36% | 6.3 | 3.36% | 1.00 | witchspire best base location | — |
+| /guides/crafting-guide | 506 | 6 | 1.19% | 13.9 | 0.95% | 1.25 | witchspire metal scrap | — |
+| /guides/spell-gems-guide | 469 | 28 | 5.97% | 4.5 | 3.36% | 1.78 | witchspire spell gems | — |
+| /guides | 426 | 5 | 1.17% | 25.5 | — | — | witchspire wiki | 样本不足 |
+| / | 329 | 32 | 9.73% | 13.4 | 0.95% | 10.27 | witchspire wiki | — |
+| /guides/elements-mechanics-guide | 230 | 13 | 5.65% | 7.5 | 3.36% | 1.68 | witchspire elements | — |
+| /guides/timberline-basin-guide | 188 | 6 | 3.19% | 6.9 | 3.36% | 0.95 | investigate the tower witchspire | — |
+| /guides/best-coven-guide | 164 | 1 | 0.61% | 12.4 | 0.95% | 0.64 | witchspire best class | — |
+| /guides/main-quest-walkthrough | 141 | 1 | 0.71% | 19.0 | 0.95% | 0.75 | activate the bridge witchspire | — |
+| /guides/coop-troubleshooting-guide | 116 | 0 | 0.00% | 7.2 | 3.36% | 0.00 | witchspire servers | 改 title/description |
 

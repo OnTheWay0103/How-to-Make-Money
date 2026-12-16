@@ -1,0 +1,1351 @@
+{
+  "date": "2026-12-17",
+  "round": "03:12 queue (round 3)",
+  "queue": "logs/maintenance/2026-12-17/queue.json",
+  "total": 136,
+  "processedRows": 5,
+  "processed": [
+    {
+      "site": "warhammersurvivorswiki",
+      "query": "warhammer survivors tier list",
+      "action": "add-section",
+      "target": "warhammer-survivors-weapon-evolutions"
+    },
+    {
+      "site": "moonlightpeakswiki",
+      "query": "moonlight peaks dating",
+      "action": "add-section",
+      "target": "advanced-guide"
+    },
+    {
+      "site": "monomoonwiki",
+      "query": "how many golden feathers monomoon",
+      "action": "add-section",
+      "target": "faq"
+    },
+    {
+      "site": "moonlightpeakswiki",
+      "query": "moonlight peaks twilight fish",
+      "action": "add-section",
+      "target": "fishing-guide"
+    },
+    {
+      "site": "mycopunkwiki",
+      "query": "mycopunk character tier list",
+      "action": "add-section",
+      "target": "characters-guide"
+    }
+  ],
+  "skipped": [
+    {
+      "site": "warhammersurvivorswiki",
+      "query": "warhammer survivors walkthrough",
+      "score": 70,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：stages-guide 有 H2「Warhammer Survivors Walkthrough: First Run to Both Finales」",
+      "queueAction": "add-section",
+      "targetPage": "warhammer-survivors-stages-guide"
+    },
+    {
+      "site": "warhammersurvivorswiki",
+      "query": "warhammer survivors gold farm",
+      "score": 50,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：unlock-guide 12-15 已补 H2「Warhammer Survivors Gold Farm: Fastest Coin Builds」",
+      "queueAction": "add-section",
+      "targetPage": "warhammer-survivors-unlock-guide"
+    },
+    {
+      "site": "groundbranchwiki",
+      "query": "ground branch console commands",
+      "score": 48,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：settings-controls 12-16 已补 H2「Console Commands: Opening the Developer Console」（含 bot/admin 命令表）",
+      "queueAction": "add-section",
+      "targetPage": "groundbranch-settings-controls"
+    },
+    {
+      "site": "laceysflashgameswiki",
+      "query": "how to play tv game",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "指向不明：『TV game』不是本作已记录的小游戏名，无可靠来源，留队列",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "restorywiki",
+      "query": "how long to complete gta 6",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "自动补全错配：非 ReStory 内容（GTA/赛博朋克/RDR2/塞尔达/动漫/现实词等），不写",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "restorywiki",
+      "query": "how long to complete gta 6 story mode",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "自动补全错配：非 ReStory 内容（GTA/赛博朋克/RDR2/塞尔达/动漫/现实词等），不写",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "restorywiki",
+      "query": "how long to complete gta 5 story mode",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "自动补全错配：非 ReStory 内容（GTA/赛博朋克/RDR2/塞尔达/动漫/现实词等），不写",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "restorywiki",
+      "query": "how long to complete ocarina of time",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "自动补全错配：非 ReStory 内容（GTA/赛博朋克/RDR2/塞尔达/动漫/现实词等），不写",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "restorywiki",
+      "query": "how long to complete gta 5",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "自动补全错配：非 ReStory 内容（GTA/赛博朋克/RDR2/塞尔达/动漫/现实词等），不写",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "restorywiki",
+      "query": "how long to complete cyberpunk 2077",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "自动补全错配：非 ReStory 内容（GTA/赛博朋克/RDR2/塞尔达/动漫/现实词等），不写",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "restorywiki",
+      "query": "how long to complete rdr2",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "自动补全错配：非 ReStory 内容（GTA/赛博朋克/RDR2/塞尔达/动漫/现实词等），不写",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "restorywiki",
+      "query": "how long to complete an ironman",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "自动补全错配：非 ReStory 内容（GTA/赛博朋克/RDR2/塞尔达/动漫/现实词等），不写",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "restorywiki",
+      "query": "how long to complete 1000 piece puzzle",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "自动补全错配：非 ReStory 内容（GTA/赛博朋克/RDR2/塞尔达/动漫/现实词等），不写",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "restorywiki",
+      "query": "how to reshare stories",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "自动补全错配：非 ReStory 内容（GTA/赛博朋克/RDR2/塞尔达/动漫/现实词等），不写",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "restorywiki",
+      "query": "how long to beat days gone",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "自动补全错配：非 ReStory 内容（GTA/赛博朋克/RDR2/塞尔达/动漫/现实词等），不写",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "restorywiki",
+      "query": "how long to finish gta 6",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "自动补全错配：非 ReStory 内容（GTA/赛博朋克/RDR2/塞尔达/动漫/现实词等），不写",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "restorywiki",
+      "query": "how long to finish steak in oven",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "自动补全错配：非 ReStory 内容（GTA/赛博朋克/RDR2/塞尔达/动漫/现实词等），不写",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "restorywiki",
+      "query": "how long to finish one piece",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "自动补全错配：非 ReStory 内容（GTA/赛博朋克/RDR2/塞尔达/动漫/现实词等），不写",
+      "queueAction": "add-section",
+      "targetPage": "repair-process-guide"
+    },
+    {
+      "site": "restorywiki",
+      "query": "how long to finish gta 5",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "自动补全错配：非 ReStory 内容（GTA/赛博朋克/RDR2/塞尔达/动漫/现实词等），不写",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "restorywiki",
+      "query": "how long to finish gta 5 story",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "自动补全错配：非 ReStory 内容（GTA/赛博朋克/RDR2/塞尔达/动漫/现实词等），不写",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "restorywiki",
+      "query": "how long to finish gta 6 story",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "自动补全错配：非 ReStory 内容（GTA/赛博朋克/RDR2/塞尔达/动漫/现实词等），不写",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "restorywiki",
+      "query": "how long to finish cyberpunk 2077",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "自动补全错配：非 ReStory 内容（GTA/赛博朋克/RDR2/塞尔达/动漫/现实词等），不写",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "restorywiki",
+      "query": "how long to finish ocarina of time",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "自动补全错配：非 ReStory 内容（GTA/赛博朋克/RDR2/塞尔达/动漫/现实词等），不写",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "restorywiki",
+      "query": "how long to finish rdr2",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "自动补全错配：非 ReStory 内容（GTA/赛博朋克/RDR2/塞尔达/动漫/现实词等），不写",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "groundbranchwiki",
+      "query": "ground branch vs operator",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "指向不明/无可靠来源：未找到对照对象『Operator』或两家社区对比，留队列",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "groundbranchwiki",
+      "query": "ground branch maps list",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：groundbranch-maps H2「The map roster at a glance」完整地图表",
+      "queueAction": "add-section",
+      "targetPage": "groundbranch-maps"
+    },
+    {
+      "site": "groundbranchwiki",
+      "query": "ground branch map editor",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：groundbranch-mods 12-16 已补 H2「Ground Branch Map Editor vs Mission Editor」",
+      "queueAction": "add-section",
+      "targetPage": "groundbranch-mods"
+    },
+    {
+      "site": "groundbranchwiki",
+      "query": "ground branch map size",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "无可靠来源：地图尺寸无官方或社区数据，留队列不编",
+      "queueAction": "add-section",
+      "targetPage": "groundbranch-game-modes"
+    },
+    {
+      "site": "groundbranchwiki",
+      "query": "what are the best weapons in grounded",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "自动补全错配：Grounded 是另一款游戏，不写",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "moonlightpeakswiki",
+      "query": "moonlight peaks farm layout",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：farming-guide / how-to-move-buildings-guide 覆盖农场布局；本轮无新增来源",
+      "queueAction": "add-section",
+      "targetPage": "beginner-guide"
+    },
+    {
+      "site": "moonlightpeakswiki",
+      "query": "moonlight peaks gift guide death",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：gift-guide Khazan/Henderson/Standalone 表含 Death 完整 loved 清单",
+      "queueAction": "add-section",
+      "targetPage": "characters-guide"
+    },
+    {
+      "site": "moonlightpeakswiki",
+      "query": "moonlight peaks gift guide ridge",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：gift-guide Logan Family 表含 Ridge",
+      "queueAction": "add-section",
+      "targetPage": "gift-guide"
+    },
+    {
+      "site": "moonlightpeakswiki",
+      "query": "moonlight peaks gift guide viktor",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "无可靠来源：gift-guide 已注明 Viktor 无社区 Loved 送礼表（仅日历生日），不编",
+      "queueAction": "add-section",
+      "targetPage": "gift-guide"
+    },
+    {
+      "site": "moonlightpeakswiki",
+      "query": "moonlight peaks gift guide sun god",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "无可靠来源：gift-guide 两张社区表均无 Sun God 条目，留队列不编",
+      "queueAction": "add-section",
+      "targetPage": "festivals-events-guide"
+    },
+    {
+      "site": "moonlightpeakswiki",
+      "query": "moonlight peaks quests list",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：quests-guide 为完整任务链页 + beginner-guide 主线任务顺序节",
+      "queueAction": "add-section",
+      "targetPage": "beginner-guide"
+    },
+    {
+      "site": "moonlightpeakswiki",
+      "query": "moonlight peaks romance tier list",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：romance-guide「All Dateable Characters by Family」24 人名单；无可靠社区 romance tier list 来源，不编榜",
+      "queueAction": "add-section",
+      "targetPage": "gift-guide"
+    },
+    {
+      "site": "relicfirstguardianwiki",
+      "query": "how to start relic guardian wow forever",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "自动补全错配：WoW/其他内容，非 The Relic: First Guardian，不写",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "mistfallhunterwiki",
+      "query": "mistfall hunter duo tier list",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：boss-guide 有「Boss Tier List (Difficulty vs. Reward)」及 solo/duo/team 阵容表；无独立 duo tier list 来源，留队列",
+      "queueAction": "add-section",
+      "targetPage": "boss-guide"
+    },
+    {
+      "site": "warhammersurvivorswiki",
+      "query": "warhammer survivors tier list characters",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：本轮 weapon-evolutions 新增 H2「Warhammer Survivors Tier List: Characters, Weapons and Evolutions After Free Update 1」涵盖角色/武器/进化榜",
+      "queueAction": "add-section",
+      "targetPage": "warhammer-survivors-characters"
+    },
+    {
+      "site": "warhammersurvivorswiki",
+      "query": "warhammer survivors weapon tier list",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：本轮 weapon-evolutions 新增 H2「Warhammer Survivors Tier List: Characters, Weapons and Evolutions After Free Update 1」涵盖角色/武器/进化榜",
+      "queueAction": "add-section",
+      "targetPage": "warhammer-survivors-weapon-evolutions"
+    },
+    {
+      "site": "warhammersurvivorswiki",
+      "query": "warhammer survivors evolutions tier list",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：本轮 weapon-evolutions 新增 H2「Warhammer Survivors Tier List: Characters, Weapons and Evolutions After Free Update 1」涵盖角色/武器/进化榜",
+      "queueAction": "add-section",
+      "targetPage": "warhammer-survivors-weapon-evolutions"
+    },
+    {
+      "site": "warhammersurvivorswiki",
+      "query": "warhammer survivors 40k tier list",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：本轮 weapon-evolutions 新增 H2「Warhammer Survivors Tier List: Characters, Weapons and Evolutions After Free Update 1」涵盖角色/武器/进化榜",
+      "queueAction": "add-section",
+      "targetPage": "warhammer-survivors-weapon-evolutions"
+    },
+    {
+      "site": "warhammersurvivorswiki",
+      "query": "warhammer survivors hero tier list",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：本轮 weapon-evolutions 新增 H2「Warhammer Survivors Tier List: Characters, Weapons and Evolutions After Free Update 1」涵盖角色/武器/进化榜",
+      "queueAction": "add-section",
+      "targetPage": "warhammer-survivors-characters"
+    },
+    {
+      "site": "warhammersurvivorswiki",
+      "query": "warhammer survivors aos tier list",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：本轮 weapon-evolutions 新增 H2「Warhammer Survivors Tier List: Characters, Weapons and Evolutions After Free Update 1」涵盖角色/武器/进化榜",
+      "queueAction": "add-section",
+      "targetPage": "warhammer-survivors-stages-guide"
+    },
+    {
+      "site": "warhammersurvivorswiki",
+      "query": "warhammer survivors 40k gold farm",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：unlock-guide 12-15 已补 H2「Warhammer Survivors Gold Farm: Fastest Coin Builds」",
+      "queueAction": "add-section",
+      "targetPage": "warhammer-survivors-unlock-guide"
+    },
+    {
+      "site": "warhammersurvivorswiki",
+      "query": "warhammer survivors best gold farm",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：unlock-guide 12-15 已补 H2「Warhammer Survivors Gold Farm: Fastest Coin Builds」",
+      "queueAction": "add-section",
+      "targetPage": "warhammer-survivors-unlock-guide"
+    },
+    {
+      "site": "warhammersurvivorswiki",
+      "query": "warhammer survivors aos gold farm",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：unlock-guide 12-15 已补 H2「Warhammer Survivors Gold Farm: Fastest Coin Builds」",
+      "queueAction": "add-section",
+      "targetPage": "warhammer-survivors-unlock-guide"
+    },
+    {
+      "site": "warhammersurvivorswiki",
+      "query": "warhammer survivors best way to farm gold",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：unlock-guide 12-15 已补 H2「Warhammer Survivors Gold Farm: Fastest Coin Builds」",
+      "queueAction": "add-section",
+      "targetPage": "warhammer-survivors-unlock-guide"
+    },
+    {
+      "site": "mycopunkwiki",
+      "query": "mycopunk upgrades list",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：upgrades-guide + beginner-guide「Upgrades: The One System to Learn First」",
+      "queueAction": "add-section",
+      "targetPage": "beginner-guide"
+    },
+    {
+      "site": "moonlightpeakswiki",
+      "query": "moonlight peaks glückspulver",
+      "score": 44,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：potions-guide H2「Moonlight Peaks Lucky Dust — How to Get Luck Dust」即 Luck Dust（德语检索词，无独立新内容）",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "moonlightpeakswiki",
+      "query": "moonlight peaks samael gifts",
+      "score": 41,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：gift-guide「Loved Gifts by Character」Ambrosia 表含 Samael（any wine、maki、Diamond、Red Rose 等）",
+      "queueAction": "add-section",
+      "targetPage": "gift-guide"
+    },
+    {
+      "site": "monomoonwiki",
+      "query": "golden feather of ajax location",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "无可靠来源：WebSearch 未见 MONOMOON 与 Ajax 的关联（疑其他游戏/错配），留队列不编",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "laceysflashgameswiki",
+      "query": "maisies magic potions guide",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：all-minigames-list 第 11 节 Maisie's Magic Potions 已写；社区源（SteamAH/GGames 同作者）仍标注 Super Nova 指令未确认，无可新增确认解法",
+      "queueAction": "add-section",
+      "targetPage": "all-minigames-list"
+    },
+    {
+      "site": "laceysflashgameswiki",
+      "query": "maisies magic potions secret",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：all-minigames-list 第 11 节 Maisie's Magic Potions 已写；社区源（SteamAH/GGames 同作者）仍标注 Super Nova 指令未确认，无可新增确认解法",
+      "queueAction": "add-section",
+      "targetPage": "all-minigames-list"
+    },
+    {
+      "site": "laceysflashgameswiki",
+      "query": "magic potion drink recipe",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "自动补全错配：现实饮品配方，非本游戏内容，不写",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "restorywiki",
+      "query": "restore your island how long to beat",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "自动补全错配：非 ReStory 内容（GTA/赛博朋克/RDR2/塞尔达/动漫/现实词等），不写",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "groundbranchwiki",
+      "query": "grounded list of weapons",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "自动补全错配：Grounded 是另一款游戏，不写",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "blinddescentwiki",
+      "query": "blind or partially blind pedestrians can be identified by",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "自动补全错配：非 Blind Descent 内容（盲人/Descenders/真菌等词），不写",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "blinddescentwiki",
+      "query": "can you play descenders cross platform",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "自动补全错配：非 Blind Descent 内容（盲人/Descenders/真菌等词），不写",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "blinddescentwiki",
+      "query": "can fungal infection cause blindness",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "自动补全错配：非 Blind Descent 内容（盲人/Descenders/真菌等词），不写",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "blinddescentwiki",
+      "query": "can fungi be pathogenic",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "自动补全错配：非 Blind Descent 内容（盲人/Descenders/真菌等词），不写",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "blinddescentwiki",
+      "query": "blind vs ante",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "自动补全错配：非 Blind Descent 内容（盲人/Descenders/真菌等词），不写",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "zombieassaultresurgencewiki",
+      "query": "sas 4 best heavy build",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：heavy-class-guide「A tank-first build order」「Which weapons fit a Heavy」与 assault-class-guide build 顺序（SAS 4 为系列简称检索词）",
+      "queueAction": "add-section",
+      "targetPage": "heavy-class-guide"
+    },
+    {
+      "site": "zombieassaultresurgencewiki",
+      "query": "sas 4 heavy skill build",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：heavy-class-guide「A tank-first build order」「Which weapons fit a Heavy」与 assault-class-guide build 顺序（SAS 4 为系列简称检索词）",
+      "queueAction": "add-section",
+      "targetPage": "assault-class-guide"
+    },
+    {
+      "site": "zombieassaultresurgencewiki",
+      "query": "sas 4 heavy tank build",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：heavy-class-guide「A tank-first build order」「Which weapons fit a Heavy」与 assault-class-guide build 顺序（SAS 4 为系列简称检索词）",
+      "queueAction": "add-section",
+      "targetPage": "heavy-class-guide"
+    },
+    {
+      "site": "zombieassaultresurgencewiki",
+      "query": "sas 4 meta heavy build",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：heavy-class-guide 为 Heavy 专页；无『meta』官方/社区排名来源，不另开页",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "zombieassaultresurgencewiki",
+      "query": "zombie army 4 best weapons",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "自动补全错配：Zombie Army 4 是另一款游戏，不写",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "phantomtowerwiki",
+      "query": "line tower wars best maze",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "自动补全错配：其他游戏/作品（Line Tower Wars、Valorant Phantom、Phantom Troupe、Lee Sin、Eternal Sonata、Naruto Blazing 等），不写",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "phantomtowerwiki",
+      "query": "phantom skin tier list",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "自动补全错配：其他游戏/作品（Line Tower Wars、Valorant Phantom、Phantom Troupe、Lee Sin、Eternal Sonata、Naruto Blazing 等），不写",
+      "queueAction": "add-section",
+      "targetPage": "review-and-community-guide"
+    },
+    {
+      "site": "phantomtowerwiki",
+      "query": "phantom troupe tier list",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "自动补全错配：其他游戏/作品（Line Tower Wars、Valorant Phantom、Phantom Troupe、Lee Sin、Eternal Sonata、Naruto Blazing 等），不写",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "phantomtowerwiki",
+      "query": "lee sin tier list",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "自动补全错配：其他游戏/作品（Line Tower Wars、Valorant Phantom、Phantom Troupe、Lee Sin、Eternal Sonata、Naruto Blazing 等），不写",
+      "queueAction": "add-section",
+      "targetPage": "class-tier-list"
+    },
+    {
+      "site": "phantomtowerwiki",
+      "query": "eternal sonata tier list",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "自动补全错配：其他游戏/作品（Line Tower Wars、Valorant Phantom、Phantom Troupe、Lee Sin、Eternal Sonata、Naruto Blazing 等），不写",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "phantomtowerwiki",
+      "query": "naruto blazing phantom castle tier list",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "自动补全错配：其他游戏/作品（Line Tower Wars、Valorant Phantom、Phantom Troupe、Lee Sin、Eternal Sonata、Naruto Blazing 等），不写",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "phantomtowerwiki",
+      "query": "the sin phantom game tier list",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "指向不明/错配：未找到与本作对应的『The Sin Phantom』，不写",
+      "queueAction": "add-section",
+      "targetPage": "class-tier-list"
+    },
+    {
+      "site": "relicfirstguardianwiki",
+      "query": "the relic first guardian full walkthrough",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：walkthrough-guide「Walkthrough — Main Story & Progression」已有完整主线攻略页",
+      "queueAction": "add-section",
+      "targetPage": "all-bosses-list"
+    },
+    {
+      "site": "relicfirstguardianwiki",
+      "query": "the relic first guardian trophy guide and roadmap",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：trophy-guide「Trophy & Achievement Guide」+ review-roundup 已有",
+      "queueAction": "add-section",
+      "targetPage": "review-roundup"
+    },
+    {
+      "site": "mistfallhunterwiki",
+      "query": "bellring games studio location",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "指向不明：无官方/社区来源说明工作室地点，且非游戏内容，留队列",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "warhammersurvivorswiki",
+      "query": "warhammer survivors character tier list",
+      "score": 40,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：本轮 weapon-evolutions 新增 H2「Warhammer Survivors Tier List: Characters, Weapons and Evolutions After Free Update 1」涵盖角色/武器/进化榜",
+      "queueAction": "add-section",
+      "targetPage": "warhammer-survivors-characters"
+    },
+    {
+      "site": "warhammersurvivorswiki",
+      "query": "warhammer tier list",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：本轮 weapon-evolutions 新增 H2「Warhammer Survivors Tier List: Characters, Weapons and Evolutions After Free Update 1」涵盖角色/武器/进化榜",
+      "queueAction": "add-section",
+      "targetPage": "warhammer-survivors-weapon-evolutions"
+    },
+    {
+      "site": "warhammersurvivorswiki",
+      "query": "warhammer faction tier list",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：本轮 weapon-evolutions 新增 H2「Warhammer Survivors Tier List: Characters, Weapons and Evolutions After Free Update 1」涵盖角色/武器/进化榜",
+      "queueAction": "add-section",
+      "targetPage": "warhammer-survivors-bosses"
+    },
+    {
+      "site": "warhammersurvivorswiki",
+      "query": "warhammer survivors 5 followers not working",
+      "score": 38,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：followers-squad 有 H2「5 Followers Not Working? Why the Objective Does Not Complete」",
+      "queueAction": "add-section",
+      "targetPage": "warhammer-survivors-followers-squad"
+    },
+    {
+      "site": "monomoonwiki",
+      "query": "monomoon console",
+      "score": 37,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "本轮已补：faq 平台节改题「Is MONOMOON on console? Switch, PS5 or Xbox?」并更新至 12-17",
+      "queueAction": "add-section",
+      "targetPage": "faq"
+    },
+    {
+      "site": "restorywiki",
+      "query": "restory hltb",
+      "score": 36,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：game-length-guide 即 HowLongToBeat 类时长页（主线 15+ 小时、评测量测对照）",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "moonlightpeakswiki",
+      "query": "moonlight peaks housewarming gift",
+      "score": 36,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "无可靠来源：未找到官方/两家社区确认的 housewarming gift 独立机制，留队列",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "moonlightpeakswiki",
+      "query": "can you date multiple people in moonlight peaks",
+      "score": 34,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：romance-guide H2「Can You Date Multiple People at Once?」+ 本轮 advanced-guide 约会小节",
+      "queueAction": "add-section",
+      "targetPage": "romance-guide"
+    },
+    {
+      "site": "monomoonwiki",
+      "query": "monomoon how many golden feathers",
+      "score": 33,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "本轮已补：faq 新增「How many golden feathers are there in MONOMOON?」小节覆盖",
+      "queueAction": "add-section",
+      "targetPage": "faq"
+    },
+    {
+      "site": "moonlightpeakswiki",
+      "query": "moonlight peaks glücksstaub",
+      "score": 32,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：potions-guide H2「Moonlight Peaks Lucky Dust — How to Get Luck Dust」即 Luck Dust（德语检索词，无独立新内容）",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "moonlightpeakswiki",
+      "query": "moonlight peaks alter ego elixir",
+      "score": 31,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：potions-guide 有 H3「Alter Ego Elixir」与「Viktor and the Alter Ego Elixir」",
+      "queueAction": "add-section",
+      "targetPage": "potions-guide"
+    },
+    {
+      "site": "moonlightpeakswiki",
+      "query": "moonlight peaks dating multiple characters",
+      "score": 31,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：romance-guide H2「Can You Date Multiple People at Once?」+ 本轮 advanced-guide 约会小节",
+      "queueAction": "add-section",
+      "targetPage": "romance-guide"
+    },
+    {
+      "site": "warhammersurvivorswiki",
+      "query": "warhammer survivors companions",
+      "score": 31,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：followers-squad 页即随从/同伴系统；companions 为同义检索词，不另开页避免自相残杀",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "moonlightpeakswiki",
+      "query": "can you have kids in moonlight peaks",
+      "score": 30,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "本轮已补：advanced-guide 新增「Can you have kids in Moonlight Peaks?」小节覆盖",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "moonlightpeakswiki",
+      "query": "what does noel like in moonlight peaks",
+      "score": 30,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：gift-guide Webb Family 表含 Noel 完整 loved 清单",
+      "queueAction": "add-section",
+      "targetPage": "characters-guide"
+    },
+    {
+      "site": "laceysflashgameswiki",
+      "query": "maisie's magic potions",
+      "score": 29,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：all-minigames-list 第 11 节 Maisie's Magic Potions 已写；社区源（SteamAH/GGames 同作者）仍标注 Super Nova 指令未确认，无可新增确认解法",
+      "queueAction": "add-section",
+      "targetPage": "all-minigames-list"
+    },
+    {
+      "site": "restorywiki",
+      "query": "hltb restory",
+      "score": 29,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：game-length-guide 即 HowLongToBeat 类时长页（主线 15+ 小时、评测量测对照）",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "restorywiki",
+      "query": "restory playtime",
+      "score": 29,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：faq-content「How long is it?」+ game-length-guide 完整时长页",
+      "queueAction": "add-section",
+      "targetPage": "faq-content"
+    },
+    {
+      "site": "moonlightpeakswiki",
+      "query": "moonlight peaks favorite gifts",
+      "score": 28,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：gift-guide 全页 Loved Gifts 表",
+      "queueAction": "add-section",
+      "targetPage": "gift-guide"
+    },
+    {
+      "site": "monomoonwiki",
+      "query": "monomoon wikipedia",
+      "score": 27,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "品牌/导航词（wikipedia），无内容缺口，不写",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "moonlightpeakswiki",
+      "query": "moonlight peaks selene gifts",
+      "score": 27,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "无可靠来源：gift-guide 两张社区表均无 Selene，角色不在已核对名单，留队列",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "moonlightpeakswiki",
+      "query": "red velvet cupcake moonlight peaks",
+      "score": 25,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "留队列：已核实为初始烹饪配方（1 Flour + 1 Cocoa Powder，售 350）且为 Mastersoup 第 3 轮甜点选项；本轮 5 条已满，下轮补 festivals-events-guide",
+      "queueAction": "add-section",
+      "targetPage": "festivals-events-guide"
+    },
+    {
+      "site": "moonlightpeakswiki",
+      "query": "what does noel like moonlight peaks",
+      "score": 25,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：gift-guide Webb Family 表含 Noel 完整 loved 清单",
+      "queueAction": "add-section",
+      "targetPage": "characters-guide"
+    },
+    {
+      "site": "mycopunkwiki",
+      "query": "mycopunk boundary incursion",
+      "score": 25,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：progression-guide 已写 Boundary Incursion 为武器 32 级奖励升级（非独立任务）",
+      "queueAction": "add-section",
+      "targetPage": "progression-guide"
+    },
+    {
+      "site": "moonlightpeakswiki",
+      "query": "moonlight peaks heart events",
+      "score": 24,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：advanced-guide H2「Heart Events: When They Trigger and What They Unlock」",
+      "queueAction": "add-section",
+      "targetPage": "advanced-guide"
+    },
+    {
+      "site": "moonlightpeakswiki",
+      "query": "moonlight peaks best food to sell",
+      "score": 24,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：cooking-recipes-guide H2「Most Expensive Dishes: What Tops the Price List」与 Best Money Recipes 表",
+      "queueAction": "add-section",
+      "targetPage": "cooking-recipes-guide"
+    },
+    {
+      "site": "moonlightpeakswiki",
+      "query": "moonlight peaks dracula crest",
+      "score": 24,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "无可靠来源：社区指南未见 Dracula Crest 机制说明，留队列",
+      "queueAction": "add-section",
+      "targetPage": "characters-guide"
+    },
+    {
+      "site": "moonlightpeakswiki",
+      "query": "moonlight peaks sunscreen",
+      "score": 24,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：advanced-guide H2「Sunscreen Potion: What It Does and What It Costs」",
+      "queueAction": "add-section",
+      "targetPage": "advanced-guide"
+    },
+    {
+      "site": "warhammersurvivorswiki",
+      "query": "warhammer survivors mephiston not unlocking",
+      "score": 24,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：unlock-guide 12-16 已补 H2「Why Mephiston Is Not Unlocking: Four Paint Pots and the lordofdeath Code」",
+      "queueAction": "add-section",
+      "targetPage": "warhammer-survivors-unlock-guide"
+    },
+    {
+      "site": "groundbranchwiki",
+      "query": "will ground branch come to console",
+      "score": 23,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：release-faq「What platforms is it on? Is there a PS5 or Xbox version?」写明 Windows only、无主机版公告",
+      "queueAction": "add-section",
+      "targetPage": "groundbranch-game-modes"
+    },
+    {
+      "site": "mycopunkwiki",
+      "query": "mycopunk sector id token",
+      "score": 23,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：mycopunk-computer-codes「Server Access Codes are a different thing」已说明 Sector ID token 不是 2FA 码",
+      "queueAction": "add-section",
+      "targetPage": "mycopunk-computer-codes"
+    },
+    {
+      "site": "moonlightpeakswiki",
+      "query": "leftsee moonlight peaks",
+      "score": 22,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：fishing-guide 已写 Leftsee（140 金币，地下水域）",
+      "queueAction": "add-section",
+      "targetPage": "fishing-guide"
+    },
+    {
+      "site": "moonlightpeakswiki",
+      "query": "moonlight peaks death gifts",
+      "score": 22,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：gift-guide Khazan/Henderson/Standalone 表含 Death 完整 loved 清单",
+      "queueAction": "add-section",
+      "targetPage": "characters-guide"
+    },
+    {
+      "site": "moonlightpeakswiki",
+      "query": "moonlight peaks marriage candidates",
+      "score": 22,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：romance-guide「All Dateable Characters by Family」24 人名单；无可靠社区 romance tier list 来源，不编榜",
+      "queueAction": "add-section",
+      "targetPage": "advanced-guide"
+    },
+    {
+      "site": "moonlightpeakswiki",
+      "query": "twilight fish moonlight peaks",
+      "score": 22,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "本轮已补：fishing-guide 新增「Moonlight Peaks Twilight Fish: Where to Catch It and What It's For」小节覆盖",
+      "queueAction": "add-section",
+      "targetPage": "fishing-guide"
+    },
+    {
+      "site": "warhammersurvivorswiki",
+      "query": "warhammer survivor tier list",
+      "score": 22,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：本轮 weapon-evolutions 新增 H2「Warhammer Survivors Tier List: Characters, Weapons and Evolutions After Free Update 1」涵盖角色/武器/进化榜",
+      "queueAction": "add-section",
+      "targetPage": "warhammer-survivors-weapon-evolutions"
+    },
+    {
+      "site": "moonlightpeakswiki",
+      "query": "sabrina moonlight peaks gifts",
+      "score": 21,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：gift-guide Webb Family 表含 Sabrina",
+      "queueAction": "add-section",
+      "targetPage": "characters-guide"
+    },
+    {
+      "site": "laceysflashgameswiki",
+      "query": "maisies magic potions",
+      "score": 19,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：all-minigames-list 第 11 节 Maisie's Magic Potions 已写；社区源（SteamAH/GGames 同作者）仍标注 Super Nova 指令未确认，无可新增确认解法",
+      "queueAction": "add-section",
+      "targetPage": "all-minigames-list"
+    },
+    {
+      "site": "warhammersurvivorswiki",
+      "query": "warhammer survivors survive 25 minutes with a single weapon",
+      "score": 19,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：beginner-guide 12-16 已补 H2「Survive 25 Minutes With a Single Weapon」",
+      "queueAction": "add-section",
+      "targetPage": "warhammer-survivors-beginner-guide"
+    },
+    {
+      "site": "mycopunkwiki",
+      "query": "mycopunk mycologist build",
+      "score": 19,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：characters-guide Mycologist 节 + builds-guide；无独立 community mycologist build 来源，留队列",
+      "queueAction": "add-section",
+      "targetPage": "builds-guide"
+    },
+    {
+      "site": "moonlightpeakswiki",
+      "query": "death gifts moonlight peaks",
+      "score": 18,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：gift-guide Khazan/Henderson/Standalone 表含 Death 完整 loved 清单",
+      "queueAction": "add-section",
+      "targetPage": "characters-guide"
+    },
+    {
+      "site": "moonlightpeakswiki",
+      "query": "dating moonlight peaks",
+      "score": 18,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "本轮已补：advanced-guide 新增「Moonlight Peaks Dating: Dates, Multiple Partners and the Hurt Status」小节覆盖",
+      "queueAction": "add-section",
+      "targetPage": "advanced-guide"
+    },
+    {
+      "site": "moonlightpeakswiki",
+      "query": "moonlight peaks diamond",
+      "score": 18,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：advanced-guide H2「Where to Get Diamonds (and Whether to Sell Them)」",
+      "queueAction": "add-section",
+      "targetPage": "advanced-guide"
+    },
+    {
+      "site": "moonlightpeakswiki",
+      "query": "what does brook like moonlight peaks",
+      "score": 18,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：gift-guide「More Residents」表含 Brook",
+      "queueAction": "add-section",
+      "targetPage": "characters-guide"
+    },
+    {
+      "site": "warhammersurvivorswiki",
+      "query": "warhammer survivors characters tier list",
+      "score": 18,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：本轮 weapon-evolutions 新增 H2「Warhammer Survivors Tier List: Characters, Weapons and Evolutions After Free Update 1」涵盖角色/武器/进化榜",
+      "queueAction": "add-section",
+      "targetPage": "warhammer-survivors-characters"
+    },
+    {
+      "site": "mycopunkwiki",
+      "query": "mycopunk tier list",
+      "score": 18,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：站内 /tier-list 独立页（GSC pos ~9.1）；本轮 characters-guide 补员工 tier list 节",
+      "queueAction": "add-section",
+      "targetPage": "weapons-guide"
+    },
+    {
+      "site": "laceysflashgameswiki",
+      "query": "lacey's slacking guide",
+      "score": 17,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：all-minigames-list 第 2 节 Lacey's Slacking 已写完整破局步骤",
+      "queueAction": "add-section",
+      "targetPage": "all-minigames-list"
+    },
+    {
+      "site": "warhammersurvivorswiki",
+      "query": "warhammer survivors survive 5 minutes with a single weapon",
+      "score": 17,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：beginner-guide 12-16 已补 H2「Survive 25 Minutes With a Single Weapon」",
+      "queueAction": "add-section",
+      "targetPage": "warhammer-survivors-beginner-guide"
+    },
+    {
+      "site": "warhammersurvivorswiki",
+      "query": "survive 25 minutes with a single weapon",
+      "score": 16,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：beginner-guide 12-16 已补 H2「Survive 25 Minutes With a Single Weapon」",
+      "queueAction": "add-section",
+      "targetPage": "warhammer-survivors-beginner-guide"
+    },
+    {
+      "site": "moonlightpeakswiki",
+      "query": "moonlight peaks easy money",
+      "score": 15,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：money-guide + advanced-guide「Money Milestones」「How to Make Money Fast」",
+      "queueAction": "add-section",
+      "targetPage": "museum-guide"
+    },
+    {
+      "site": "moonlightpeakswiki",
+      "query": "alter ego elixir moonlight peaks",
+      "score": 15,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：potions-guide 有 H3「Alter Ego Elixir」与「Viktor and the Alter Ego Elixir」",
+      "queueAction": "add-section",
+      "targetPage": "potions-guide"
+    },
+    {
+      "site": "moonlightpeakswiki",
+      "query": "orlock moonlight peaks",
+      "score": 15,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：characters-guide/quests-guide/gift-guide 均有 Orlock（Ambrosia 家族、Orlock's Wine Scheme）",
+      "queueAction": "add-section",
+      "targetPage": "quests-guide"
+    },
+    {
+      "site": "moonlightpeakswiki",
+      "query": "moonlight peaks romance options",
+      "score": 14,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：romance-guide「All Dateable Characters by Family」24 人名单；无可靠社区 romance tier list 来源，不编榜",
+      "queueAction": "add-section",
+      "targetPage": "romance-guide"
+    },
+    {
+      "site": "moonlightpeakswiki",
+      "query": "moonlight peaks alter ego elixir viktor",
+      "score": 12,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：potions-guide 有 H3「Alter Ego Elixir」与「Viktor and the Alter Ego Elixir」",
+      "queueAction": "add-section",
+      "targetPage": "potions-guide"
+    }
+  ]
+}

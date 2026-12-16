@@ -149,3 +149,54 @@
 ## 剩余队列
 
 136 条队列中 5 条由本轮 5 个页面级事项覆盖；其余 131 条在 `skips.json` 中按站记录跳过理由（第 1 轮 01:12 队列 skips 在 `skips-round1.json`，第 2 轮 02:12 队列 skips 在 `skips-round2.json`）。留队列项：moonlight red velvet cupcake / housewarming gift / dracula crest / viktor 礼物 / sun god / selene；groundbranch vs operator / map size；laceys how to play tv game；monomoon golden feather of ajax location；zombieassault sas 4 meta heavy build；mistfall duo tier list / bellring studio location；mycopunk mycologist build。
+
+---
+
+# 第 4 轮（06:12 队列：196 条，12 站）
+
+队列：`logs/maintenance/2026-12-17/queue.json`（生成时间 2026-12-16T22:12:30.355Z；站点：witchspire / dirttown / aincrad / deadlydaysroadtrip / grainrot / mystralia / shiftatmidnight / cpm2 / queensdomain / gonefishing / zedzone / voidbreaker）
+说明：本轮高分行（top of tower of knowledge、max level、is voidbreaker multiplayer、voidbreaker mods、queens domain platinum、first boss 等）经逐页复核多数已在页面有对应小节（GSC 窗口滞后），按「已覆盖」跳过；本轮做 5 个仍有真实缺口且拿到 ≥2 独立来源的页面级事项。第 3 轮 03:12 队列的 skips 已另存 `skips-round3.json`。
+
+## 已处理（5 个页面级事项，覆盖 12 条队列行）
+
+| 站点 | 关键词（代表） | 动作 | 目标页 / 线上 URL | 补充内容 | 非文字元素 |
+|---|---|---|---|---|---|
+| queensdomainwiki | queens domain ending 2 requirements + ending 2 hint + 2nd/second ending + ending 2 walkthrough / not working | add-section | `/guides/endings-and-achievements` | 新增 H2「Forging the True Holy Sword Akunra: Ending 2 Requirements in Full」：7 步表（Endu +10 → Soul Bound Endu +10 → 5 Wind Gems → Storm Gem → 8 Sipeha seals → Altar of Purification → 用 Akunra 击杀 Siraatsu）；Jigeki's Lens 三部件（Deimpo 电梯底、Rotting Cavern 追逐大鱼、Ancient World 桥下）与 Fish-Man Island 四 Ceremonial Stone Tiaras 组合（颜色顺序标社区来源）；写明来源冲突：祭坛位置（Deimpo Mausoleum 最低层 vs Verdant Hollow 的 Temple of Puwema）、Endu 升级步数、Storm Gem 使用顺序无已验流程、Unok's Remains 是否必需；成就 Blade Bathed in Holy Light，Akunra 锻造 16.4% / Ending 2 15.0% | 新增加固流程 8 行（含表头）结构化表 |
+| queensdomainwiki | queens domain merchant chests（21 曝光，pos 7.57）+ queens domain last chest（15，7.07） | add-section | `/guides/map-and-treasure-rooms` | 新增 H2「Yellow Merchant Chests: Umbada's Lost Merchandise Key」：钥匙=在 Umbada 商店累计花 >1,000 Ancient Coins 解锁 Let's Make a Deal 后再次对话取得（卖宝物不算、击杀 Forgotten Sentinel 不算）；一把钥匙开两个黄色 lost merchandise 宝箱；Verdant Hollow 井底（Knight's Encampment 北，约 155 m from Cliff Edge monument）→ Stone Duck Smasher（19 Power Impact 锤，清状态）；Umbada's Islet 山顶（Familiar Location 上方 68–70 m / 21 m）→ Mr Quackers（3 Power 物理投掷武器，立即回收）；两箱计入 Emptied Coffers（108）；无黄色 Seal Breaker；写清 Stone Duck Smasher 位置一处指南与两处跟踪站的冲突 | 新增 2 张结构化表：5 行问答表 + 2 行宝箱表（页面原有表保留） |
+| gonefishingwiki | gone fishing boss baby + gone fishing boss baby bait（自动补全） | add-section | `/guides/gone-fishing-legendary-fish` | 新增 H2「Boss Baby Bait: What the Boss Baby Jar Does」：Boss Baby jar 是避开 bait score 系统的专属饵——纸面 666 但完全忽略 score，每次抛竿只钓 Baby 且无其他鱼；Cabin Merchant 每天卖 1 个；oddity 与 Arm/Leg 掷骰在它上面不触发；官方 10-22「BUFFS BUFFS BUFFS」公告原文「Fixed a bug where the BossBaby bait would catch NON boss baby things.」；文件 tag `BossBaby3AM`；说明它不适用于 Nessie/Lochness 的 bait-score 路线 | 新增 6 行（含表头 7 行）问答表 |
+| zedzonewiki | zed zone does loot respawn（15 曝光，pos 10.2） | add-section | `/guides/zed-zone-survival-guide` | 新增 H2「Do Loot and Supplies Respawn in ZED ZONE?」：敌人刷新（读档重生，刷新尸体是随机战利品来源，[Community]）；商人每 3 天整店轮换且卖出的物品同步被替换（官方 Beta 0.9.99.8.15 原文）；货架/散落物不刷新；容器不刷；汽油泵永不回油；Loot Abundance 设置可调（1.0.20 新增 [Extinct] ×0.25 / [Nightmare] ×0.05；Beta 0.9.99.8.15 起覆盖车辆/背包/衣物）；写明医院尸体复生是 Beta 0.9.99.8 修掉的 bug 而非刷新机制 | 新增 6 行（含表头 7 行）结构化表 |
+| grainrotwiki | grain rot ai usage（15 曝光，pos 7.67） | add-section | `/guides/release-date-faq` | 新增 H2「Does GRAIN ROT Use AI? Generative AI Disclosure and Enemy AI」：拆分「生成式 AI 披露」与「敌人 AI」两件事——预发布 Steam Demo 页曾披露「generative AI was used for the voice-over of a small number of characters」（igamemag 7-27/10-27、grain-rot.online 8-11 复核）；当前正式版 Steam 页（app 4450620，2026-12-17 实抓）无 AI Generated Content 披露；未覆盖角色/模型/行数，也无 AI 美术/代码/关卡声明；缺失披露不能证明最终版不用 AI；敌人 AI 是官方文案「react to sound, movement, and each other」的三感模型（声音为主触发、移动扩仇恨、相互呼应），与生成式 AI 无关 | 新增 5 行（含表头 6 行）结构化表 |
+
+## 跳过（其余 184 行已按站写进 `skips.json`）
+
+- queensdomainwiki 69 行：ending 2 簇与黄箱本轮已补；tower of knowledge / top of tower / stuck / secret door / lever / window / secrets / entrance / basement flesh 等已由 tower-of-knowledge-walkthrough 对应小节覆盖；silver etched skull 簇由 silver-skulls-and-mementos（69 个按区域表 + All heads）覆盖；platinum / secret ending / eat ending / credits / every chest / endings explained 由 endings-and-achievements 与 all-bosses 覆盖；first/final/hardest/skeleton/witch/fish boss 由 all-bosses 别名表覆盖；ancient coin farm / shop priority / money farm / sell treasures 由 shop-and-ancient-coins 覆盖；initiate emergency shutdown 第 1 轮已补；okjubo 为 Okbujo 拼写变体、diempo 为 Deimpo 拼写变体、tower of wisdom 为 Tower of Knowledge 错名；auto put away items 无可靠来源（仅模组/消耗品 storage 道具）。
+- shiftatmidnightwiki 39 行：frank park / toby finch / trey banks / youssef morad / troy howes / oswald snoot / jin seo / mateo benitez / dave buster 等由 new-customers-guide 覆盖；net pongsak / anita varma / lisa cannon / ramona delgado 由 all-doppelgangers-list 覆盖；net monk 为 Net Pongsak 听写变体、gnome guy 指 Norbert；deer man / antler guy / forest people 由 antler-men-forest-folk-guide 覆盖；norbert ending 由 norbert-the-gnome-guide FAQ 覆盖；stuck stocking shelf 由 restocking-stuck-guide 覆盖；tvtropes 由 endings-explained-guide 覆盖；detective attack 由 private-investigator-guide 覆盖；shoot the dentist 由 dentist-guide 覆盖；controller support 由 controller-support-steam-deck-guide 覆盖；mayor 由 characters-guide 覆盖；final warning the never ending shift 无可靠来源留队列。
+- voidbreakerwiki 19 行：multiplayer 由 faq 覆盖；mods / corrupted mods / scream trigger / tips 由 beginner-guide 覆盖；additional execution 由 weapons-and-unlocks（第 1 轮已补）覆盖；chaos fragments / trophy guide / entity rifle 由 achievements-guide / weapons-and-unlocks 覆盖；greed test / greed test in progress 无可靠来源（app 2615540 无该机制，疑为同名其他游戏）；xeno crisis how many levels 为另一款游戏。
+- cpm2wiki 17 行：coins/money 簇、drag race rewards、coin car list、money method 由 cpm2-coins-money-guide（含 drag race 分档表）与 beginner/maps 页覆盖；cpm 20cv vs magnacut 为现实刀具钢材；cpm 2 size 问题不明留队列。
+- aincradwiki 13 行：max level / level cap 由 beginner-guide 与 progression-guide 覆盖；multiplier / multiplayer / multijoueur 由 multiplayer-coop-guide 覆盖；dual wield 由独立页 dual-wield-build 覆盖；echos of aincrad mods 为拼写变体、已有 pc-mods-guide / ex-mod-guide；fastest way to level up 由 leveling-guide 覆盖；how many blood echoes to max level 为 Bloodborne 混词。
+- zedzonewiki 8 行：loot respawn 本轮已补；boil water 由 survival-guide 覆盖；workshop 由 console-commands 覆盖；map 由 base-building 覆盖；tips 由 beginner-guide 覆盖；best counters / best traits / character creation 由 best-build 覆盖；zone by zip code 为现实邮编查询。
+- gonefishingwiki 5 行：boss baby / boss baby bait 本轮已补；guide service / richland chambers / texoma 为现实钓鱼导钓服务；tips and tricks 由 beginner-guide 覆盖；shark man 由 enemies-guide 覆盖。
+- dirttownwiki 6 行：dedicated server / how to play with friends 由 faq 与 multiplayer-guide 覆盖；dirty town mobile 为错名且 faq 已答无手机版；sand beach / ironstone / azurite 由 money-guide / beginner-guide 覆盖。
+- witchspirewiki 5 行：elements 由 elements-mechanics-guide 独立页覆盖；good base locations 由 hearth-upgrade-guide 覆盖；how does luck work 由 all-familiars-guide 覆盖；character creation list 由 character-creation-guide 覆盖。
+- deadlydaysroadtripwiki 2 行：how long should a road trip be 为通用/现实问句；lethal league character tier list 为另一款游戏。
+- grainrotwiki 1 行（ai usage 本轮已补后剩余）：how to fix wood that is rotting 为现实木腐问题。
+
+## 验证证据
+
+- `node scripts/lint-guides.mjs <site>`：4 站 exit 0、0 ERROR（queensdomain 4 WARN length；gonefishing 8 WARN h1/length；zedzone 9 WARN h1/length；grainrot 全部通过）
+- `node scripts/seo-check.mjs --site <site> --live --report logs/seo-fix-<site>.md`：4 站 exit 0、ERROR 0（queensdomain WARN 13 / gonefishing 17 / zedzone 12 / grainrot 108，均为既有 canonical/长度/词数；报告落 `logs/seo-fix-<site>.md`）
+- `node scripts/check-ad-slots.mjs <site> --live`：4 站通过 1/1（exit 0）
+- `pnpm build`：4 站 exit 0（queensdomain / gonefishing / zedzone / grainrot）；`.next/server/app/guides/*.html` 均含新小节标题。注：gonefishing 与 grainrot 的 `pnpm install` 因 pnpm 12 ignored builds（unrs-resolver）报错，使用仓库已有 node_modules 直接 `pnpm build` 通过
+- 部署：4 站 `NODE_OPTIONS="--require /tmp/vercel-dns-patch.cjs" zsh deploy-wiki-site.sh <site>` exit 0，写入 `logs/deploy-log.jsonl`（脚本打印 alias → 未知，下方线上复验证实）
+- 线上复验（`dig +short @1.1.1.1` + `curl --resolve`）：
+  - queensdomainwiki `/guides/endings-and-achievements` HTTP 200、H1=1、命中 "Forging the True Holy Sword Akunra" ×4 / "Sipeha seals" ×8 / "Blade Bathed in Holy Light" ×4；sitemap 含 endings-and-achievements
+  - queensdomainwiki `/guides/map-and-treasure-rooms` HTTP 200、H1=1、命中 "Yellow Merchant Chests" ×4 / "Umbada's Lost Merchandise Key" ×7 / "Mr Quackers" ×8；sitemap 含 map-and-treasure-rooms
+  - gonefishingwiki `/guides/gone-fishing-legendary-fish` HTTP 200、H1=1、命中 "Boss Baby Bait" ×4 / "BossBaby3AM" ×6 / "666" ×6；sitemap 含 gone-fishing-legendary-fish
+  - zedzonewiki `/guides/zed-zone-survival-guide` HTTP 200、H1=1、命中 "Do Loot and Supplies Respawn" ×4 / "every 3 days" ×10 / "Extinct" ×6；sitemap 含 zed-zone-survival-guide
+  - grainrotwiki `/guides/release-date-faq` HTTP 200、H1=1、命中 "Does GRAIN ROT Use AI" ×6 / "voice-over" ×8 / "sound, movement" ×6；sitemap 含 release-date-faq
+- 未新增/删除既有 URL（5 个均为原页 add-section），无 301 需求；非文字元素全部为 ≥5 行结构化数据表，未新增图片文件。
+- 未改 `lib/seo-config.ts` / `lib/adsterra-zones.ts`，未新建站点。
+
+## 剩余队列
+
+196 条队列中 12 条由本轮 5 个页面级事项覆盖；其余 184 条在 `skips.json` 中按站记录跳过理由（第 1 轮 skips 在 `skips-round1.json`，第 2 轮在 `skips-round2.json`，第 3 轮在 `skips-round3.json`）。留队列（无可靠来源/问题不明，待后续核实）：queensdomain auto put away items；voidbreaker greed test / greed test in progress；shiftatmidnight final warning the never ending shift；cpm2 cpm 2 size；shiftatmidnight net monk/gnome guy 仅拼写变体不另立页；deadlydaysroadtrip how long should a road trip be。
