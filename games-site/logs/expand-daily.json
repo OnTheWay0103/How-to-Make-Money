@@ -6,17 +6,17 @@
   "sites": [
     {
       "site": "shiftatmidnightwiki",
-      "pv": 1156,
+      "pv": 1127,
       "lifeStatus": "加码",
-      "lastExpanded": "2026-12-16",
-      "lastProduced": "update-1-2-relaxed-hardcore-endless-guide (1,500w)"
+      "lastExpanded": "2026-12-17",
+      "lastProduced": "no-sound-audio-issues-guide (1,499w)"
     },
     {
       "site": "godzillameleewiki",
-      "pv": 1093,
+      "pv": 1094,
       "lifeStatus": "加码",
-      "lastExpanded": "2026-12-16",
-      "lastProduced": "online-multiplayer-guide (1,499w)"
+      "lastExpanded": "2026-12-17",
+      "lastProduced": "military-tanks-freeze-guide (1,430w)"
     }
   ],
   "skips": [
@@ -236,7 +236,7 @@
       "caughtUpResult": "全站 43 个站点各 +1 篇；名单内 5 站 lastExpanded 已更新为 2026-10-23；无 SKIP。"
     }
   ],
-  "lastRun": "2026-12-16",
+  "lastRun": "2026-12-17",
   "catchUps": [
     {
       "date": "2026-10-23",

@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470" role="img" aria-labelledby="title desc">
+  <title id="title">Godzilla Melee Remastered military aggro loop</title>
+  <desc id="desc">A five-step diagram: wrecking buildings draws military aggro, freeze tanks lock you in place, baiting your opponent into building damage shifts the aggro to them, and the loop repeats.</desc>
+
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#f59e0b"/>
+    </marker>
+    <marker id="arrowloop" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#94a3b8"/>
+    </marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="470" rx="18" fill="#0f172a"/>
+  <rect x="1" y="1" width="1198" height="468" rx="18" fill="none" stroke="#334155" stroke-width="2"/>
+
+  <text x="600" y="52" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="26" font-weight="700" fill="#f8fafc">Godzilla Melee Remastered — Military Aggro Loop</text>
+  <text x="600" y="80" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" fill="#94a3b8">Community-reported pattern in city matches · unofficial diagram</text>
+
+  <!-- Step 1 -->
+  <g filter="url(#shadow)">
+    <rect x="30" y="120" width="210" height="158" rx="12" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+  </g>
+  <circle cx="58" cy="150" r="16" fill="#f59e0b"/>
+  <text x="58" y="156" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#0f172a">1</text>
+  <text x="84" y="155" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#f8fafc">Wreck buildings</text>
+  <text x="46" y="192" font-family="system-ui, sans-serif" font-size="13" fill="#cbd5e1">Cities reward collateral</text>
+  <text x="46" y="212" font-family="system-ui, sans-serif" font-size="13" fill="#cbd5e1">damage in Destruction</text>
+  <text x="46" y="232" font-family="system-ui, sans-serif" font-size="13" fill="#cbd5e1">Mode and city brawls.</text>
+
+  <!-- Arrow 1->2 -->
+  <line x1="242" y1="199" x2="256" y2="199" stroke="#f59e0b" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- Step 2 -->
+  <g filter="url(#shadow)">
+    <rect x="260" y="120" width="210" height="158" rx="12" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+  </g>
+  <circle cx="288" cy="150" r="16" fill="#f59e0b"/>
+  <text x="288" y="156" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#0f172a">2</text>
+  <text x="314" y="155" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#f8fafc">Army targets you</text>
+  <text x="276" y="192" font-family="system-ui, sans-serif" font-size="13" fill="#cbd5e1">Players report the army</text>
+  <text x="276" y="212" font-family="system-ui, sans-serif" font-size="13" fill="#cbd5e1">focuses the monster with</text>
+  <text x="276" y="232" font-family="system-ui, sans-serif" font-size="13" fill="#cbd5e1">the most collateral damage.</text>
+
+  <!-- Arrow 2->3 -->
+  <line x1="472" y1="199" x2="486" y2="199" stroke="#f59e0b" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- Step 3 (highlight) -->
+  <g filter="url(#shadow)">
+    <rect x="490" y="120" width="210" height="158" rx="12" fill="#172554" stroke="#38bdf8" stroke-width="3"/>
+  </g>
+  <circle cx="518" cy="150" r="16" fill="#38bdf8"/>
+  <text x="518" y="156" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#082f49">3</text>
+  <text x="544" y="155" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#f8fafc">Freeze tanks lock you</text>
+  <text x="506" y="192" font-family="system-ui, sans-serif" font-size="13" fill="#bae6fd">A freeze beam holds you</text>
+  <text x="506" y="212" font-family="system-ui, sans-serif" font-size="13" fill="#bae6fd">in place for a free hit.</text>
+  <text x="506" y="232" font-family="system-ui, sans-serif" font-size="13" fill="#bae6fd">Mash get-up, not block.</text>
+
+  <!-- Arrow 3->4 -->
+  <line x1="702" y1="199" x2="716" y2="199" stroke="#f59e0b" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- Step 4 -->
+  <g filter="url(#shadow)">
+    <rect x="720" y="120" width="210" height="158" rx="12" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+  </g>
+  <circle cx="748" cy="150" r="16" fill="#f59e0b"/>
+  <text x="748" y="156" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#0f172a">4</text>
+  <text x="774" y="155" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#f8fafc">Bait opponent</text>
+  <text x="736" y="192" font-family="system-ui, sans-serif" font-size="13" fill="#cbd5e1">Make them throw you into</text>
+  <text x="736" y="212" font-family="system-ui, sans-serif" font-size="13" fill="#cbd5e1">a building, or fire a beam</text>
+  <text x="736" y="232" font-family="system-ui, sans-serif" font-size="13" fill="#cbd5e1">through one.</text>
+
+  <!-- Arrow 4->5 -->
+  <line x1="932" y1="199" x2="946" y2="199" stroke="#f59e0b" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- Step 5 -->
+  <g filter="url(#shadow)">
+    <rect x="950" y="120" width="210" height="158" rx="12" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+  </g>
+  <circle cx="978" cy="150" r="16" fill="#22c55e"/>
+  <text x="978" y="156" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#052e16">5</text>
+  <text x="1004" y="155" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#f8fafc">Aggro shifts</text>
+  <text x="966" y="192" font-family="system-ui, sans-serif" font-size="13" fill="#cbd5e1">The army turns on the</text>
+  <text x="966" y="212" font-family="system-ui, sans-serif" font-size="13" fill="#cbd5e1">new top destroyer —</text>
+  <text x="966" y="232" font-family="system-ui, sans-serif" font-size="13" fill="#cbd5e1">not you.</text>
+
+  <!-- Loop arrow back from 5 to 1 -->
+  <path d="M 1055 282 L 1055 330 Q 1055 345 1040 345 L 145 345 Q 130 345 130 330 L 130 286" fill="none" stroke="#94a3b8" stroke-width="2.5" stroke-dasharray="8 6" marker-end="url(#arrowloop)"/>
+  <rect x="500" y="328" width="200" height="32" rx="8" fill="#0f172a"/>
+  <text x="600" y="349" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#cbd5e1">Repeat while buildings fall</text>
+
+  <!-- Footer -->
+  <text x="600" y="410" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#94a3b8">Community-reported behavior, not an official tutorial. Sources: Steam discussions (Nov–Dec 2026); community How to Play primer.</text>
+  <text x="600" y="432" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#64748b">Original diagram by godzillameleewiki — no game footage or screenshots used.</text>
+</svg>
