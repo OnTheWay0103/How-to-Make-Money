@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-17",
+  "rows": [
+    {
+      "site": "shiftatmidnightwiki",
+      "types": ["扩充"],
+      "guides": ["no-sound-audio-issues-guide"],
+      "qa": "PASS",
+      "url": "https://shiftatmidnightwiki.vercel.app/guides/no-sound-audio-issues-guide",
+      "verify": "200",
+      "commit": "239f212f",
+      "words": 1499
+    },
+    {
+      "site": "godzillameleewiki",
+      "types": ["扩充"],
+      "guides": ["military-tanks-freeze-guide"],
+      "qa": "PASS",
+      "url": "https://godzillameleewiki.vercel.app/guides/military-tanks-freeze-guide",
+      "verify": "200",
+      "commit": "239f212f",
+      "words": 1430
+    }
+  ]
+}

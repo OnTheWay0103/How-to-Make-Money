@@ -67,3 +67,8 @@
 骨架先出 3–5 页，发售日前后再扩到 8 页；跳票只改发售日页，MUST NOT 改 URL。
 
 **闸门 3 MUST 人工扫一眼词表**：通用词品牌（Silica / BULWARK / Dream / Rise）会把非游戏词算进攻略型分类。
+## 主 Agent 复核结论（2026-12-17 04:00 轮）
+
+- **OpenFront**（队列 #1，B 池 in-ea，D+90，评测 1727，独立词 195，攻略型 73，P_探测=1）：WebSearch `OpenFront game wiki` 命中 openfront.wiki（社区 wiki，含 units/strategy/settings）、wiki.openfront.io（技术公式 wiki）、openfront.website（多语言 buildings wiki）、openfront.ru 等 ≥3 个专属厚站 → **P = max(1, 3) = 3 ≥ 3，今天跳过**；已回写 `logs/serp-verdicts.json`（TTL 30 天）。
+- 词表人工扫查：198 词均指向 openfront.io 浏览器 RTS（无其他品牌撞名）。
+- **差一点** 10 条全部在闸门 1 已不过（why 均为词数/攻略型词不足），无「三闸已过」可顺延条目 → 本轮无可建候选，报「今天没有」，未降闸门。
