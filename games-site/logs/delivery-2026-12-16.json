@@ -49,6 +49,28 @@
       "verify": "200",
       "commit": "fb7d27ad",
       "words": 1499
+    },
+    {
+      "site": "tyrwiki",
+      "types": [
+        "新建站"
+      ],
+      "guides": [
+        "release-date-platforms",
+        "updates-patch-notes",
+        "beginner-guide",
+        "tanks-list",
+        "armor-penetration-guide",
+        "spotting-camouflage-guide",
+        "builds-shells-components-guide",
+        "ranked-multiplayer-guide",
+        "ikarus-guide"
+      ],
+      "qa": "PASS",
+      "url": "https://tyrwiki.vercel.app/guides/beginner-guide",
+      "verify": "200",
+      "commit": "da2f5257",
+      "words": 11496
     }
   ]
 }
