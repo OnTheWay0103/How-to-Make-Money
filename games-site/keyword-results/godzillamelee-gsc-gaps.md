@@ -2,7 +2,7 @@
 
 - 数据窗口：2026-11-18 → 2026-12-15（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
-- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 2 条、已有独立页 49 条、已有专门小节 25 条、只在正文提过 11 条。
+- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 2 条、已有独立页 49 条、已有专门小节 26 条、只在正文提过 10 条。
 
 > GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。
 
@@ -24,7 +24,6 @@
 |---|---|---|---|
 | win melee matches in the two largest cities | 47 | 7.4 | stages-guide |
 | how to use rage in godzilla destroy all monsters ps5 | 44 | 5.8 | beginner-guide |
-| godzilla destroy all monsters melee remastered super knock down | 25 | 7.4 | beginner-guide |
 | kiryu rage attack | 23 | 6.9 | all-characters-guide |
 | win melee matches in the two largest cities to investigate | 23 | 6.9 | stages-guide |
 | godzilla destroy all monsters melee remastered rage attack not working | 20 | 7.8 | beginner-guide |

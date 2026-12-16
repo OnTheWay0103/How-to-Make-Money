@@ -97,3 +97,55 @@
 ## 剩余队列
 
 150 条队列中 5 条由本轮 5 个页面级事项覆盖；其余 145 条在 `skips.json` 中按站记录跳过理由（第 1 轮 01:12 队列的 skips 已另存 `skips-round1.json`）。留队列项：tapetotape tape transfer / benchwarmer boost；bigwalk dev team size；sephiria build planner / best companion build；fallentear trophy guide；neonabyss2 teddy bear room / wonder room cat；waterpark how long is a day。
+
+---
+
+# 第 3 轮（03:12 队列：136 条，12 站）
+
+队列：`logs/maintenance/2026-12-17/queue.json`（生成时间 2026-12-16T19:12:34.718Z；站点：warhammersurvivors / moonlightpeaks / monomoon / groundbranch / laceysflashgames / restory / blinddescent / zombieassaultresurgence / phantomtower / relicfirstguardian / mistfallhunter / mycopunk）
+说明：高分行中 warhammer gold farm（12-15 已补）、ground branch console commands（12-16 已补）、walkthrough（stages-guide 已有）、moonlight alter ego elixir / samael gifts（potions / gift-guide 已有）多为 GSC 窗口滞后或队列覆盖判定滞后；本轮逐行复核后做 5 个仍有真实缺口且有 ≥2 来源的页面级事项。第 2 轮 02:12 队列的 skips 已另存 `skips-round2.json`。
+
+## 已处理（5 个页面级事项，覆盖 5 条队列行）
+
+| 站点 | 关键词（代表） | 动作 | 目标页 / 线上 URL | 补充内容 | 非文字元素 |
+|---|---|---|---|---|---|
+| warhammersurvivorswiki | warhammer survivors tier list（279 曝光，点击 9，pos 8.24，score 241）+ 同簇 tier list 子词 | add-section | `/guides/warhammer-survivors-weapon-evolutions` | 新增 H2「Warhammer Survivors Tier List: Characters, Weapons and Evolutions After Free Update 1」：汇总 12-11 社区角色榜（40K S：Morvenn Vahl / Pask / Saint Celestine / Mephiston / Titus / Kozlowski；AoS S：Celestant-Prime / Yndrasta）、武器榜与 Free Update 1（12-09：4 新英雄 + 10 武器=5 基础+5 进化）及 12-15 热修；新增 Free Update 1 武器表（Narthecium→Vivispectrum、Condemnor Boltgun→Vortex Grenade、War-Iron→Runic Power、Heartseeker Bow→Blood Arrows、Battle Horn→Banner of Apotheosis，社区 3.0.1 配对均标注未在游戏内验证）；4 新英雄初评（Vesparin 最稳/预测 A、Greyfax 对灵能者关卡依赖、Kyrae 站桩蓄力风险、Lugash 上下判定）；Hotfix 2.1.8（Meltagun / Assault Cannon / Ripper Pistol / Emperor's Wrath 加强、Boltgun / Fusil Cannon 瞄准辅助、D6 掷 1 不炸、敌人 HP 削减、灰 Skull Gem 每杀得 XP、绿箱进化修复）与 12-15 热修（Max Mahon 每级 1% 力量修复、自爆小 Boss 掉箱、Bale Eye 崩溃修复） | 新增 2 张结构化表：6 行综合分档表 + 6 行（含表头）Free Update 1 武器/进化表；原武器表保留 |
+| moonlightpeakswiki | moonlight peaks dating（91 曝光，pos 5.95，score 82）+ can you have kids（30） | add-section | `/guides/advanced-guide` | 新增 H2「Moonlight Peaks Dating: Dates, Multiple Partners and the Hurt Status」：4 心 Invite → Ask on Date（无道具要求）；约会在睡觉后的下一晚开始、每晚只一人来接且最新邀请优先；约会为角色专属小游戏（插花/陶艺/烤棉花糖等），差评仍转为 Dating；4 心选项缺失=有心事件待触发或剧情锁（Samael 需 Luna Bay 线）；多线约会允许（仅低度吃醋台词）；提出求婚时其他约会对象全部变 Hurt（掉 4 心、拒收礼物、店主暂不便），痊愈后仍锁 4 心直到离婚；忽略数天可能导致分手+Hurt（GameRant 独有，已注明分歧）；离婚由 Llemi（Pink Grove）处理；新增 H3「Can you have kids in Moonlight Peaks?」答否（GameWatcher、PC Gamer、导演 Yannis Bolman 在 Siliconera 访谈原话「isn't a feature at the moment」） | 新增 8 行（含表头）约会步骤/解锁条件/风险表；原页面表保留 |
+| monomoonwiki | how many golden feathers monomoon（自动补全，score 50）+ monomoon how many golden feathers（27 曝光）+ monomoon console（30 曝光，pos 6.57） | add-section | `/guides/faq` | 新增 H2「How many golden feathers are there in MONOMOON?」：答 **5 根**（monomoon.org、apr​asi、社区地图层一致）；每根在 Tome 末页揭示一句诗（标签 sea / earth / sky / moon / forgetting），集齐完成「最后解锁」诗篇；一条粉丝站提到城堡门上方可能第 6 根但无已验路线 → 5 为确认数；附 5 行位置/坐标/前置条件表；答「第一根先拿哪根」= boulder room 路线最短；平台节改题「Is MONOMOON on console? Switch, PS5 or Xbox?」并更新至 12-17（仍无主机版公告） | 新增 5 行（含表头 6 行）金羽毛位置/前置条件表 |
+| mycopunkwiki | mycopunk character tier list（22 曝光，pos 6.59，score 27）+ mycopunk tier list（15 曝光） | add-section | `/guides/characters-guide` | 新增 H2「Mycopunk Character Tier List (Community)」：社区榜按**单人清关上限**（mycopunk-guide.wiki 2.0.3，10-29）—— S Bruiser（Modular Construction，可单刷 Predicament）、S Wrangler（Eyes Up Here，Deadly）、A Mycologist（Eye of the Storm，20 级后 Deadly，需 3 Epic+铺垫）、A Scrapper（Eye in the Sky，Treacherous，飞行需 9–11 格且室内图失效）、B Glider（Star Fuel，Treacherous，单人有治疗才强）；说明与站内 /tier-list（新存档前十小时视角：Glider S、Bruiser/Scrapper A、Wrangler B、Mycologist C）的判据差异；并记录另一社区榜（mycopunk-game.wiki 按机动性：Glider/Scrapper 前二、Bruiser 垫底）的分歧；无官方 pick/win rate | 新增 5 行（含表头 6 行）员工分档/关键升级/单人上限表；原 utility 表保留 |
+| moonlightpeakswiki | moonlight peaks twilight fish（24 曝光，pos 8.29，score 29）+ twilight fish moonlight peaks（20 曝光，pos 11.8） | add-section | `/guides/fishing-guide` | 新增 H2「Moonlight Peaks Twilight Fish: Where to Catch It and What It's For」：Luna Bay、**18:00–20:00（6–8 PM）**、四季可钓、Uncommon 小影、基础钓竿即可、售 120（1★ 150 / 2★ 180）、捐博物馆 + Twilight Mana Maki 食材；注明部分聚合站误写 6–8 AM（详情鱼库与 GameRant 均为傍晚）；顺带列出同水域 Moonflutter（满月，1★ 280）、Furybud（Rare Large 180，需高级竿） | 新增 8 行（含表头 9 行）Twilight 鱼事实表；原 fish 表保留 |
+
+## 跳过（其余 131 行已按站写进 `skips.json`）
+
+- moonlightpeakswiki 38 行：dating / kids / twilight fish 本轮已补；samael / noel / sabrina / brook / death / ridge gifts、alter ego elixir、heart events、sunscreen、diamond、best food to sell、favorite gifts、romance options / marriage candidates、multiple dating、leftsee、quests list、farm layout、easy money、orlock 等已由 gift-guide / potions-guide / romance-guide / advanced-guide / cooking-recipes-guide / fishing-guide / quests-guide 覆盖；glückspulver / glücksstaub 为 Luck Dust 德语检索词（potions-guide 已有）；glücksspulver 之外的 viktor / sun god / selene / housewarming / dracula crest 无可靠来源留队列；red velvet cupcake 已核实（初始配方 1 Flour+1 Cocoa Powder、售 350、Mastersoup 第 3 轮甜点可选项）留队列下轮补。
+- restorywiki 24 行：how long to complete/finish GTA 6/5、Cyberpunk、RDR2、Ocarina of Time、Days Gone、One Piece、ironman、1000 piece puzzle、steak in oven、how to reshare stories、restore your island 等为自动补全混入其他游戏/现实词；restory playtime 与 restory hltb / hltb restory 已由 faq-content 与 game-length-guide 覆盖。
+- warhammersurvivorswiki 23 行：tier list 同簇子词由本轮 weapon-evolutions 新节覆盖；walkthrough（stages-guide 已有）、gold farm（unlock-guide 12-15 已补）、5 followers not working（followers-squad 已有）、mephiston not unlocking（unlock-guide 12-16 已补）、survive 25/5 minutes single weapon（beginner-guide 12-16 已补）均已覆盖；companions 为 followers 同义词，不另开页。
+- groundbranchwiki 8 行：console commands（settings-controls 12-16 已补）、maps list（maps 页地图表）、map editor（mods 12-16 已补）、will ground branch come to console（release-faq 已答 Windows only）均已覆盖；vs operator / map size 无可靠来源留队列；grounded 系列为另一款游戏错配。
+- laceysflashgameswiki 7 行：maisie's magic potions 系列与 lacey's slacking guide 已由 all-minigames-list 对应小节覆盖（Super Nova 社区源仍标注未确认）；magic potion drink recipe 为现实饮品错配；how to play tv game 指向不明留队列。
+- phantomtowerwiki 7 行：Line Tower Wars / phantom skin tier list（Valorant）/ phantom troupe / Lee Sin / Eternal Sonata / Naruto Blazing / The Sin Phantom 均为其他游戏错配。
+- mycopunkwiki 5 行：upgrades list、boundary incursion、sector id token、mycologist build、mycopunk tier list（站内 /tier-list）均已覆盖；character tier list 本轮已补。
+- blinddescentwiki 5 行：blind pedestrians / Descenders crossplay / fungal infection blindness / fungi pathogenic / blind vs ante 均为自动补全错配。
+- zombieassaultresurgencewiki 5 行：sas 4 heavy build 系列由 heavy-class-guide / assault-class-guide 的 build 顺序覆盖（SAS 4 为系列简称）；zombie army 4 best weapons 为另一游戏错配。
+- monomoonwiki 4 行：how many golden feathers / console 本轮已补；golden feather of ajax location 经 WebSearch 未见 MONOMOON 与 Ajax 关联留队列；monomoon wikipedia 为品牌/导航词。
+- relicfirstguardianwiki 3 行：full walkthrough 已由 walkthrough.md 覆盖；trophy guide and roadmap 已由 trophy-guide.md + review-roundup.md 覆盖；how to start relic guardian wow forever 为 WoW 错配。
+- mistfallhunterwiki 2 行：duo tier list 已由 boss-guide 的 Boss Tier List + 阵容表覆盖；bellring games studio location 无来源且非游戏内容留队列。
+
+## 验证证据
+
+- `node scripts/lint-guides.mjs <site>`：4 站 0 ERROR（warhammer 1 篇 1 WARN length；moonlight 2 篇 2 WARN length；monomoon 1 篇 1 WARN length；mycopunk 1 篇 1 WARN length）
+- `node scripts/seo-check.mjs --site <site> --live --report logs/seo-fix-<site>.md`：4 站 exit 0，ERROR 0（warhammer 11 WARN / moonlight 58 / monomoon 12 / mycopunk 11，均为既有 canonical/长度/词数）
+- `node scripts/check-ad-slots.mjs <site> --live`：4 站 exit 0
+- `pnpm install && pnpm build`：4 站 exit 0（warhammersurvivorswiki / moonlightpeakswiki / monomoonwiki / mycopunkwiki）；`.next/server/app/guides/*.html` 均含新小节标题
+- 部署：4 站 `NODE_OPTIONS="--require /tmp/vercel-dns-patch.cjs" zsh deploy-wiki-site.sh <site>` exit 0，均写入 `logs/deploy-log.jsonl`（脚本打印「alias → 未知」，下方线上复验证实）
+- 线上复验（`dig +short @1.1.1.1` + `curl --resolve`）：
+  - warhammersurvivorswiki `/guides/warhammer-survivors-weapon-evolutions` HTTP 200、H1=1、命中 "After Free Update 1" ×4 / "Vivispectrum" ×8 / "Hotfix v2.1.8" ×8 / "Max Mahon" ×6；sitemap 含 warhammer-survivors-weapon-evolutions
+  - moonlightpeakswiki `/guides/advanced-guide` HTTP 200、H1=1、命中 "Moonlight Peaks Dating" ×4 / "Hurt status" ×6 / "Can you have kids" ×6；sitemap 含 advanced-guide
+  - moonlightpeakswiki `/guides/fishing-guide` HTTP 200、H1=1、命中 "Twilight fish" ×2 / "Luna Bay" ×18 / "6:00–8:00 PM" ×8；sitemap 含 fishing-guide
+  - monomoonwiki `/guides/faq` HTTP 200、H1=1、命中 "How many golden feathers" ×4 / "Is MONOMOON on console" ×4 / "sea, earth, sky, moon" ×4；sitemap 含 faq
+  - mycopunkwiki `/guides/characters-guide` HTTP 200、H1=1、命中 "Mycopunk Character Tier List" ×4 / "Modular Construction" ×4 / "Eyes Up Here" ×4 / "Star Fuel" ×10；sitemap 含 characters-guide
+- 未新增/删除既有 URL（5 个均为原页 add-section），无 301 需求；非文字元素全部为 ≥5 行结构化数据表，未新增图片文件。
+- 未改 `lib/seo-config.ts` / `lib/adsterra-zones.ts`，未新建站点。
+
+## 剩余队列
+
+136 条队列中 5 条由本轮 5 个页面级事项覆盖；其余 131 条在 `skips.json` 中按站记录跳过理由（第 1 轮 01:12 队列 skips 在 `skips-round1.json`，第 2 轮 02:12 队列 skips 在 `skips-round2.json`）。留队列项：moonlight red velvet cupcake / housewarming gift / dracula crest / viktor 礼物 / sun god / selene；groundbranch vs operator / map size；laceys how to play tv game；monomoon golden feather of ajax location；zombieassault sas 4 meta heavy build；mistfall duo tier list / bellring studio location；mycopunk mycologist build。

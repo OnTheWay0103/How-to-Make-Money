@@ -10,7 +10,7 @@
 
 | query | 曝光 | 点击 | CTR | 平均排名 | 建议页型 | 现有最接近的页 | 判定 |
 |---|---|---|---|---|---|---|---|
-| ground branch walkthrough | 10 | 2 | 20.00% | 5.4 | 核心机制 | groundbranch-beginner-guide | 观察 |
+| ground branch walkthrough | 11 | 2 | 18.18% | 5.1 | 核心机制 | groundbranch-beginner-guide | 观察 |
 
 共 1 条候选，其中「该写」0 条。
 

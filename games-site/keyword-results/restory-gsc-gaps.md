@@ -11,7 +11,7 @@
 | query | 曝光 | 点击 | CTR | 平均排名 | 建议页型 | 现有最接近的页 | 判定 |
 |---|---|---|---|---|---|---|---|
 | restory hltb | 20 | 0 | 0.00% | 5.7 | 核心机制 | achievement-guide | 观察 |
-| hltb restory | 15 | 0 | 0.00% | 5.4 | 核心机制 | achievement-guide | 观察 |
+| hltb restory | 16 | 0 | 0.00% | 5.3 | 核心机制 | achievement-guide | 观察 |
 
 共 2 条候选，其中「该写」0 条。
 
@@ -21,6 +21,6 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| restory playtime | 22 | 5.7 | faq-content |
+| restory playtime | 23 | 5.7 | faq-content |
 | restory game characters | 13 | 6.2 | achievement-guide |
 

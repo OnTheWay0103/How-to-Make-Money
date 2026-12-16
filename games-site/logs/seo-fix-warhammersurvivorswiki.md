@@ -1,4 +1,4 @@
-# SEO 修复清单 — 2026-12-15
+# SEO 修复清单 — 2026-12-16
 
 站点：warhammersurvivorswiki　模式：本地 + 线上
 ERROR 0 / WARN 11

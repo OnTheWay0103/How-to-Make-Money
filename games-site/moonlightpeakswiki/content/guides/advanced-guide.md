@@ -2,15 +2,45 @@
 title: "Moonlight Peaks Advanced Guide — Time Management & Late-Game Tips"
 description: "Advanced Moonlight Peaks guide: optimize your 6pm–6am night schedule, run the potion economy (Love Potion 2200 Coins), use bat/hellkitten/mermaid forms, plan marriage, and set real money milestones."
 category: "Guides"
-version: "1.0"
-updated: "2026-11-04"
-keywords: ["moonlight peaks advanced guide", "moonlight peaks time management", "moonlight peaks potion economy", "moonlight peaks late game tips", "moonlight peaks shapeshift strategy", "moonlight peaks nokturna tips"]
+version: "1.1"
+updated: "2026-12-17"
+keywords: ["moonlight peaks advanced guide", "moonlight peaks time management", "moonlight peaks potion economy", "moonlight peaks late game tips", "moonlight peaks shapeshift strategy", "moonlight peaks nokturna tips", "moonlight peaks dating", "moonlight peaks dating guide", "can you have kids in moonlight peaks", "moonlight peaks hurt status", "moonlight peaks dates"]
 related:
   - potions-guide
   - money-guide
   - shapeshifting-guide
   - quests-guide
   - nokturna-guide
+sources:
+  - tier: "Official"
+    text: "Steam store description confirms romance with roughly 'two dozen romanceable characters'; the game's director Yannis Bolman told Siliconera that having children 'isn't a feature at the moment; it was something that didn't quite fit our current scope. However, we never say never.' — https://www.siliconera.com/interview-learning-more-about-the-vampire-farming-sim-moonlight-peaks/ (accessed 2026-12-17)"
+  - tier: "Community"
+    title: "PixelTwelve — Moonlight Peaks Marriage Guide: Dating, Jealousy, Weddings, and Divorce"
+    url: "https://pixeltwelve.com/articles/moonlight-peaks-marriage-dating-jealousy-divorce-guide"
+    date: "2026-12-17 (accessed)"
+    text: "Community guide (https://pixeltwelve.com/articles/moonlight-peaks-marriage-dating-jealousy-divorce-guide, accessed 2026-12-17): asks out at 4 hearts via Invite -> Ask on Date with no item required; the date begins at the start of the next night after sleeping and only one resident collects you; a poor date minigame still changes the status to Dating; dates remain available after marriage; engagement at 8 hearts plus the 8-heart scene shows Fiancée with an 11-heart meter, married life returns to 10 hearts; proposing makes every other Dating partner Hurt at 4 broken hearts, refusing gifts temporarily, and Hurt shopkeepers can inconvenience their businesses until it clears; divorce via Llemi leaves the ex at 4 hearts as a Friend with no Hurt label; children, pregnancy and adoption are not included; Ask on Date can be absent at 4 hearts if a heart scene is pending or the route is story-locked (Samael via Luna Bay)."
+  - tier: "Community"
+    title: "VGSources — Can You Date Multiple Characters in Moonlight Peaks?"
+    url: "https://vgsources.com/can-you-date-multiple-characters-in-moonlight-peaks-what-changes-when-you-propose/"
+    date: "2026-12-17 (accessed)"
+    text: "Community guide (https://vgsources.com/can-you-date-multiple-characters-in-moonlight-peaks-what-changes-when-you-propose/, accessed 2026-12-17): multiple Dating relationships coexist with no established penalty for dating other candidates; the Hurt/reset effect triggers at the proposal milestone (8 hearts + 8-heart scene + end of a date), not when a second date unlocks; other partners become Hurt and drop to 4 hearts; the immediate Hurt/reset is not undone by divorce; if several invitations are issued on the same night, the most recently invited person appears first."
+  - tier: "Community"
+    title: "GameRant — Be Careful Dating Multiple People in Moonlight Peaks!"
+    url: "https://gamerant.com/moonlight-peaks-date-multiple-people-break-up-guide/"
+    date: "2026-12-17 (accessed)"
+    text: "Community guide (https://gamerant.com/moonlight-peaks-date-multiple-people-break-up-guide/, accessed 2026-12-17): reports that neglecting a partner — stopping talk and gifts for several days — can cause a breakup and Hurt status, with the character refusing to talk for a few days; also covers breakups via Llemi."
+  - tier: "Community"
+    title: "GameWatcher — All Dating, Bachelors & Marriage Options in Moonlight Peaks"
+    url: "https://www.gamewatcher.com/all-dating-bachelors-and-marriage-options-moonlight-peaks-love-and-romance"
+    date: "2026-12-17 (accessed)"
+    text: "Community guide (https://www.gamewatcher.com/all-dating-bachelors-and-marriage-options-moonlight-peaks-love-and-romance, accessed 2026-12-17): lists 23 romanceable characters, says you can play the field with only low-level jealousy, and answers the children FAQ 'Currently, no.'"
+  - tier: "Community"
+    title: "PC Gamer — How to get married in Moonlight Peaks, or divorced"
+    url: "https://www.pcgamer.com/games/life-sim/moonlight-peaks-marriage-divorce/"
+    date: "2026-12-17 (accessed)"
+    text: "Community guide (https://www.pcgamer.com/games/life-sim/moonlight-peaks-marriage-divorce/, accessed 2026-12-17): states you cannot have children in Moonlight Peaks, but you can get divorced."
+  - tier: "Editorial"
+    text: "The dating and kids section applies the community-reported mechanics to the advanced-guide context; where guides disagree (neglect decay) we say so instead of picking one."
 ---
 
 # Moonlight Peaks — Advanced Guide: Time Management & Late-Game Tips
@@ -97,11 +127,46 @@ Dating in Moonlight Peaks is deliberately low-stakes, and the mechanics are simp
 - **4 hearts unlocks the "ask out" option.** After that you get **daily kisses** and can schedule **dates** — bouquet arranging, marshmallow roasting, talking at venues, gifting on a date, and festival dates.
 - **There is no jealousy system.** You can ask out every dateable character and run several relationships at once; hearts don't decay because you're seeing someone else, and dating one resident never blocks or slows another.
 - **Each relationship is tracked independently**, and there's no rejection mechanic at the 4-heart threshold.
-- **Marriage is the only exclusivity.** Once you marry, every other romance candidate is locked at **4 hearts** until you divorce via Llemi.
+- **Proposal is the exclusivity trigger.** Once you propose, every other dating partner becomes **Hurt** and drops to **4 hearts**, and stays locked there through marriage until you divorce via Llemi. The details are in the dating section below.
 
 The advanced play is "date everyone, decide later": the cost of a wide social calendar is time, not relationship points. Budget one gift run per night and a dozen relationships can keep climbing at once.
 
 **Pro tip:** a failed date minigame **loses points**, so don't schedule dates on nights when you're rushing to beat the sunrise. A clean date is worth more than two distracted ones.
+
+## Moonlight Peaks Dating: Dates, Multiple Partners and the Hurt Status
+
+Dating in Moonlight Peaks runs on the heart meter, but the details that trip players up are about timing — when the date actually happens, what a failed date costs, and what proposing does to everyone else you are seeing. This section expands the short dating summary above with the launch-build mechanics reported by community guides.
+
+### How to start dating and when a date happens
+
+1. **Reach 4 hearts.** Talk daily and give liked or loved gifts; 2 hearts unlocks hugs.
+2. **Invite → Ask on Date.** At 4 hearts the option appears in the interaction menu — no bouquet or special item is needed. If it is missing at 4 hearts, a heart scene may be waiting: check the map for that character's sparkle marker, visit it, then talk again. A panel that shows only four possible hearts means the route is story-locked (Samael is the documented example, unlocked through the Luna Bay storyline), not that you missed a gift.
+3. **Sleep — the date happens the next night.** The date does not start immediately; it begins at the start of the following night, when the resident collects you. Only one resident can collect you per night, and pending invitations are not tracked clearly: the most recently invited person appears first while others queue. Invite one person per night to avoid the wrong date.
+4. **Finish the date.** A date is dialogue plus a character-specific minigame or activity — reported examples include flower arranging, pottery and marshmallow roasting. A poor result loses some points, but the relationship still changes to **Dating** afterward. Once dating you get daily kisses and can keep scheduling dates, including after marriage to fill the two spouse hearts.
+
+| Dating step | Unlock | What happens | What to watch out for |
+|---|---|---|---|
+| Hug | 2 hearts | Physical affection option | — |
+| Ask on Date | 4 hearts + no pending heart scene | Invite → Ask on Date; the date begins the next night after sleeping | Pending invites stack; the latest invite is collected first |
+| Date | After asking out | Dialogue and a character-specific minigame | A bad minigame loses points, but the relationship still becomes Dating |
+| Daily kiss | Dating | Once per day | — |
+| Propose | 8 hearts + 8-heart scene, at the end of a date | Becomes Fiancée (meter expands to 11 hearts, then 10 married hearts) | Every other dating partner becomes Hurt and drops to 4 hearts |
+| Neglect | While dating | Days without talking or gifting can trigger a breakup | GameRant reports breakup + Hurt status; other guides do not describe neglect decay |
+| Break up / Divorce | Llemi in the Pink Grove (requires Luna Bay) | Ex resets to a 4-heart friend | Dating breakup adds temporary Hurt; divorce leaves no Hurt label |
+
+### Dating multiple characters: what actually happens
+
+Multiple simultaneous Dating relationships are allowed before a proposal, and asking out someone new does not end or penalise existing ones. Guides describe only low-level jealousy remarks rather than a mechanic, and the relationship panel tracks each person separately.
+
+The consequence arrives at the proposal, not at the second date:
+
+- **Proposing to one partner makes every other dating partner Hurt.** Their display drops to **4 broken hearts**, dialogue turns unhappy, and they temporarily refuse gifts. A Hurt shopkeeper or service NPC can make that business awkward until the status clears (PixelTwelve). After it clears, normal friendship returns, but the 4-heart marriage lock remains until divorce.
+- **A later divorce does not undo the hurt/reset.** Divorcing frees the 4-heart lock and lets old partners be courted again, but their lost progress restarts from 4 hearts.
+- **Neglect vs proposal:** GameRant warns that ignoring a partner for several days — no talking or gifting — can lead to a breakup and Hurt status. PixelTwelve and VGSources do not describe a neglect decay; the proposal trigger is the consistent report across every guide.
+
+### Can you have kids in Moonlight Peaks?
+
+**No.** Children are not a feature in the launch build. GameWatcher's FAQ answers "Currently, no.", and PC Gamer states you cannot have children (but you can get divorced). The game's director, Yannis Bolman, told Siliconera: "As for a family, having children isn't a feature at the moment; it was something that didn't quite fit our current scope. However, we never say never." NPCs have families — Orlock's children include Mina and Evan — but your own household stays with your spouse.
 
 ## Marrying a Vampire (and Turning a Human)
 
@@ -110,7 +175,7 @@ Your spouse's species changes one thing about marriage, not the mechanics:
 - **Marrying a human can turn them into a vampire.** The wedding itself is unchanged.
 - **The heart ladder is the same regardless of species:** 2 = hug, 4 = ask out, 8 = proposal (after the 8-heart cutscene, at the end of a date). Married life adds two final hearts, for **10 total**.
 - **Your spouse moves in**, and every other romance candidate freezes at 4 hearts until you divorce via Llemi in the Pink Grove.
-- **There is no child-rearing feature** in the game — marriage is about the two of you, not heirs.
+- **There is no child-rearing feature** in the game — see "Can you have kids in Moonlight Peaks?" above — marriage is about the two of you, not heirs.
 
 **Pro tip:** if the vampire transformation is the point for you, court a **human** — Persephone, Jada, or Winston Henderson. **Winston's** loved gifts are documented in the Gift Guide (Blue Azalea, Shakshuka, Alchemist's Globe, Golden Egg, Diamond, Drippy Hat).
 

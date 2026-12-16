@@ -2,9 +2,9 @@
 title: "Moonlight Peaks Fishing Guide — Spots, Bait & Fish Uses"
 description: "Moonlight Peaks fishing guide: the best fishing spots from Moonlit Pines to Misty Shores, how the cast-bite-reel minigame works, the Goliath fish (500 Coins) and other rare catches, and which fish to keep."
 category: "Guides"
-version: "1.0"
-updated: "2026-11-04"
-keywords: ["moonlight peaks fishing", "moonlight peaks fish locations", "moonlight peaks goliath fish", "moonlight peaks best fish"]
+version: "1.1"
+updated: "2026-12-17"
+keywords: ["moonlight peaks fishing", "moonlight peaks fish locations", "moonlight peaks goliath fish", "moonlight peaks best fish", "moonlight peaks twilight fish", "twilight fish moonlight peaks", "moonlight peaks fish list"]
 related:
   - mining-guide
   - gift-guide
@@ -14,6 +14,21 @@ sources:
     text: "Fishing is a confirmed feature per the Steam store description"
   - tier: "Community"
     text: "The 22 fish species, spot locations, the shadow-cast-bite-reel minigame, the rare Goliath catch, and rod unlock via Noel are community-reported from the demo and player reports"
+  - tier: "Community"
+    title: "Moonlight Peaks Guide — Fish Database"
+    url: "https://moonlightpeaksguide.com/database/fish"
+    date: "2026-12-17 (accessed)"
+    text: "Community fish database (https://moonlightpeaksguide.com/database/fish, accessed 2026-12-17): Twilight is caught at Luna Bay in early evening (18:00–20:00 / 6:00–8:00 PM), in all four seasons, Uncommon and small-sized, with no special rod needed, selling for 120 Coins base, 150 at one star and 180 at two stars. Lists Twilight and Daybreaker (03:00–06:00 at Moonlit Pines) as the time-gated fish; all Large and Very Large fish require the Premium Fishing Rod. Also notes other Luna Bay catches: Furybud (Rare, Large, 180 Coins), Moonflutter (Uncommon, full moon, 280 Coins at one star) and Snuffy (95 Coins), plus Moonflutter requiring a full moon, Mouthout requiring rain, Fortipod winter-only and Goldy spring–summer."
+  - tier: "Community"
+    title: "Moonlight Peaks Wiki — Fish List: All 22 Fish, Locations & How to Catch Them"
+    url: "https://moonlightpeaks.wiki/guides/fish-list/"
+    date: "2026-12-17 (accessed)"
+    text: "Community fish list (https://moonlightpeaks.wiki/guides/fish-list/, accessed 2026-12-17): 22 fish species; Twilight at Luna Bay, early evening, no season requirement, Uncommon. Also lists the condition-gated fish: Daybreaker at Moonlit Pines in the morning, Mouthout at Silverveil Lake while raining, Moonflutter at Luna Bay on a full moon, Fortipod at Silverveil Lake in winter, and Goldy in the rivers flowing into Silverveil Lake in spring and summer."
+  - tier: "Community"
+    title: "GameRant — Every Fish You Can Catch in Moonlight Peaks (& How)"
+    url: "https://gamerant.com/all-fish-moonlight-peaks/"
+    date: "2026-12-17 (accessed)"
+    text: "Community fish guide (https://gamerant.com/all-fish-moonlight-peaks/, accessed 2026-12-17 via search summary): agrees Twilight is a Luna Bay catch with an early-evening 6:00–8:00 PM window, available year-round, small shadow (basic rod), selling for 120 Coins base and used for the Twilight Mana Maki recipe and Museum donation."
   - tier: "Editorial"
     text: "Which fish to keep and where to fish for money are our strategy"
 ---
@@ -69,6 +84,27 @@ Fishing has a short gear track that follows the same upgrade economy as everythi
 | **Seasonal variation** | Some fish (e.g. Goldy) only appear in specific seasons | Check your catch list per season |
 
 **Pro tip:** don't chain one spot all night. Cover two or three spots per session — the rare fish (like Goliath) are reported from specific waters, so fish where the species list says they live.
+
+## Moonlight Peaks Twilight Fish: Where to Catch It and What It's For
+
+Twilight is an easy fish to miss because it only bites in a short window. It is one of two fish that community fish databases flag as time-gated (the other is Daybreaker at Moonlit Pines, 3:00–6:00 AM), and it is caught at **Luna Bay** in the early evening.
+
+| Detail | Twilight fish |
+|---|---|
+| Where | Luna Bay (coastal water) |
+| Time window | Early evening, **6:00–8:00 PM** (18:00–20:00) |
+| Season | All four seasons — no season requirement |
+| Rarity / shadow | **Uncommon**, small shadow |
+| Rod | Any Fishing Rod — the basic rod works on small shadows |
+| Sell price | **120 Coins** base; 150 at 1 star, 180 at 2 stars |
+| Museum | Donate the first one to the Museum Aquarium |
+| Cooking | Ingredient for **Twilight Mana Maki** at the Cooking Station |
+
+**Time-window confusion:** at least two aggregator pages list Twilight as a 6:00–8:00 AM fish, but the detailed fish databases and GameRant list **6:00–8:00 PM**. If it is not biting at dawn, that is why — fish Luna Bay in the early evening.
+
+Twilight is a small shadow, so the basic rod from Noel is enough; the Premium Fishing Rod is only needed for Large and Very Large fish. Its 120-Coin base price is modest next to the Goliath (500 Coins), so the first catch is most valuable as a Museum donation and a Twilight Mana Maki ingredient — one of the Mana dishes Noel loves.
+
+Luna Bay is worth a longer session because two other catches share the water: **Moonflutter** only appears there on a full moon and sells for 280 Coins at one star, while **Furybud** is a Rare, Large catch (180 Coins) that needs the Premium Rod. Pack for the evening window, check the moon phase, and combine the trip with the Museum run.
 
 ## What Fish Are Good For
 

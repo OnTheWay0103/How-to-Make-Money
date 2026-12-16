@@ -2,9 +2,9 @@
 title: "Mycopunk Characters: All 5 Employees and Best Picks"
 description: "All five Mycopunk employees, their abilities, how to unlock the Mycologist, and which pick best suits solo play, co-op support or front-line damage."
 category: "Characters"
-version: "2.0.5"
-updated: "2026-11-19"
-keywords: ["mycopunk characters", "mycopunk best character", "mycopunk all characters", "mycopunk best employee", "mycopunk playable characters", "mycopunk best class"]
+version: "2.0.6"
+updated: "2026-12-17"
+keywords: ["mycopunk characters", "mycopunk best character", "mycopunk all characters", "mycopunk best employee", "mycopunk playable characters", "mycopunk best class", "mycopunk character tier list", "mycopunk tier list"]
 related:
   - beginner-guide
   - builds-guide
@@ -21,8 +21,18 @@ sources:
     text: "Scrapper Grapple Pole physics discussed (real line physics vs faked tentacle physics) - Pigeons at Devlog 9/11/26, https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1843481262696596, 2026-09-11"
   - tier: "Community"
     text: "Ability names not individually listed in official notes: Wrangler (Rocket Lasso, Air Dash), Bruiser (Hard-Light Projector), Scrapper (Jetpack), Glider (Rocket Salvo, Wingsuit) - https://bloxodes.com/wiki/mycopunk/employees, checked 2026-11-19"
+  - tier: "Community"
+    title: "Mycopunk Guide — Mycopunk Tier List: All Five Employees Ranked (2.0.3)"
+    url: "https://mycopunk-guide.wiki/guides/tier-list"
+    date: "2026-10-29 (updated); 2026-12-17 (accessed)"
+    text: "Community tier list (https://mycopunk-guide.wiki/guides/tier-list, updated 29 October 2026 for patch 2.0.3, accessed 2026-12-17): ranks by solo clear ceiling — S Bruiser (Modular Construction, soloes Predicament), S Wrangler (Eyes Up Here, Deadly), A Mycologist (Eye of the Storm, Deadly after level 20, needs three Epics and setup time), A Scrapper (Eye in the Sky, Treacherous, flight uptime costs 9–11 cells and interiors switch it off), B Glider (Star Fuel, Treacherous, strong with co-op healing, weak alone). Role ranking: solo carry Bruiser / Wrangler runner-up; team damage Wrangler; boss killer Mycologist; beginner-friendly Wrangler."
+  - tier: "Community"
+    title: "Mycopunk Game Wiki — Best Class: Every Employee"
+    url: "https://mycopunk-game.wiki/weapons/best-class/"
+    date: "2026-12-17 (accessed)"
+    text: "Community guide (https://mycopunk-game.wiki/weapons/best-class/, accessed 2026-12-17): ranks solo play by movement rather than clear ceiling — Glider and Scrapper top, Wrangler close behind, Bruiser last ('excellent with three friends and miserable alone'); describes role picks and a four-player composition."
   - tier: "Editorial"
-    text: "The best-pick recommendations are our judgment based on the official ability descriptions; the game publishes no win-rate or damage statistics per employee"
+    text: "The best-pick recommendations are our judgment based on the official ability descriptions; the game publishes no win-rate or damage statistics per employee. The community tier list is presented as one criteria-specific ranking, not as a fact."
 ---
 
 # Mycopunk Characters: All 5 Employees and Best Picks
@@ -116,6 +126,22 @@ What you can compare is utility:
 | Apply pressure over time | Mycologist | Official infection passive and Sporelift/Fungal Skewer |
 
 Our [tier list](/tier-list) turns that into an explicit, sourced priority order, and the [builds guide](/guides/builds-guide) covers how to pair employees with weapons. If you are still learning the mission flow, the [beginner guide](/guides/beginner-guide) starts there.
+
+## Mycopunk Character Tier List (Community)
+
+No official tier list exists, and the community lists that do exist rank different questions. The most detailed one (mycopunk-guide.wiki, patch 2.0.3, updated 29 October 2026) ranks the five employees by **solo clear ceiling** — the highest threat difficulty each can clear solo — and names the upgrade that decides the pick:
+
+| Employee | Community tier | Deciding upgrade | Solo clear ceiling | Caveat |
+|---|---|---|---|---|
+| Bruiser | S | Modular Construction | Predicament | Only employee who can solo Predicament; low raw damage |
+| Wrangler | S | Eyes Up Here | Deadly | Strongest for threats 1–4; lacks a defensive layer |
+| Mycologist | A | Eye of the Storm | Deadly (after level 20) | Best boss damage after 20; needs three Epics and setup time |
+| Scrapper | A | Eye in the Sky | Treacherous | Flight uptime costs 9–11 cells; interiors (Titan City, Ice Floes tunnels) switch it off |
+| Glider | B | Star Fuel | Treacherous | Strong with co-op healing, weak alone; build shifts with team comp |
+
+**Why this differs from our [tier list](/tier-list):** the /tier-list page ranks for a fresh save's first ten hours, with no unlocks — Glider S (escape plus a ranged option), Bruiser and Scrapper A, Wrangler B, Mycologist C because she is locked behind Expedition Alpha. The community table above asks which employee clears the hardest solo content at full setup, which is the opposite end of the game; both can be right for their own question.
+
+A second community guide (mycopunk-game.wiki) ranks solo play by mobility instead of clear ceiling — Glider and Scrapper top, Wrangler close behind, Bruiser last ("excellent with three friends and miserable alone"). The spread is why you should read the criteria before the letters: Pigeons at Play publishes no pick or win rates, and the community table is dated to patch 2.0.3 while our tier list is dated to 2.0.5.
 
 ## What We Could Not Confirm
 

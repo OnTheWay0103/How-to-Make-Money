@@ -9,6 +9,6 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/weapon-mods-and-upgrading | 552 | 24 | 4.35% | 5.3 | — | — | zombie assault resurgence mods | 样本不足 |
-| / | 539 | 16 | 2.97% | 7.3 | — | — | zombie assault resurgence wiki | 样本不足 |
+| /guides/weapon-mods-and-upgrading | 535 | 23 | 4.30% | 5.4 | — | — | zombie assault resurgence mods | 样本不足 |
+| / | 523 | 14 | 2.68% | 7.3 | — | — | zombie assault resurgence wiki | 样本不足 |
 

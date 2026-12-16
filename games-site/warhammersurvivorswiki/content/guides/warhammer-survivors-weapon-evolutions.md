@@ -2,8 +2,8 @@
 title: "Warhammer Survivors Weapon Evolutions: Formula List"
 description: "Warhammer Survivors weapon evolutions explained: the three-step trigger, verified 40K and Age of Sigmar formulas, universal recipes, and follower evolutions."
 category: "boss-or-mechanic"
-version: "1.1"
-updated: "2026-12-15"
+version: "1.2"
+updated: "2026-12-17"
 date: "2026-11-11"
 keywords:
   - "warhammer survivors weapon evolutions"
@@ -15,6 +15,9 @@ keywords:
   - "warhammer survivors evolutions tier list"
   - "warhammer survivors 40k weapon tier list"
   - "warhammer survivors best weapons"
+  - "warhammer survivors tier list"
+  - "warhammer survivors tierlist"
+  - "warhammer survivors best characters"
 related:
   - warhammer-survivors-beginner-guide
   - warhammer-survivors-followers-squad
@@ -66,6 +69,36 @@ sources:
     url: "https://www.lagofast.com/en/blog/warhammer-survivors-best-builds-weapons/"
     date: "2026-11-12 (updated); 2026-12-15 (accessed)"
     text: "Community role guide (https://www.lagofast.com/en/blog/warhammer-survivors-best-builds-weapons/, last updated 12 November 2026, accessed 2026-12-15): names Chainsword, Boltgun, Lasgun, Tempest Axes, Nebulous Sea-Fog, Fusil-Cannon and Boltstorm Pistol as strong weapon foundations, and advises covering close defence, screen coverage, crowd control and boss damage rather than taking the highest listed damage weapon."
+  - tier: "Official"
+    title: "Press release — Warhammer Survivors first FREE content update OUT NOW"
+    url: "https://www.gamespress.com/ko-KR/Warhammer-Survivors-first-FREE-content-update-OUT-NOW"
+    date: "2026-12-09 (published); 2026-12-17 (accessed)"
+    text: "Official press release (9 December 2026, accessed 2026-12-17): Free Update 1 adds four champions — Brother Vesparin (Space Marine Apothecary Biologis), Inquisitor Greyfax (psyker), Blood Stalker Kyrae (Daughters of Khaine archer) and Lugash (duardin Doomseeker) — and ten weapons. Names Narthecium (protects from damage and heals), Condemnor and Vortex Grenade, War-Iron and its evolution Runic Power, Heartseeker Bow and Blood Arrows, Battle Horn, Vivispectrum and Banner of Apotheosis. A follow-up hotfix with balance, stability and QoL changes was scheduled for 15 December."
+  - tier: "Official"
+    title: "Steam announcement — Warhammer Survivors Hotfix v2.1.8"
+    url: "https://steamcommunity.com/games/3669620/announcements/detail/683019904491716641"
+    date: "2026-11-25 (published); 2026-12-17 (accessed)"
+    text: "Official Steam announcement (Auroch Digital, 25 November 2026, accessed 2026-12-17): Hotfix v2.1.8 is the post-launch balance patch, buffing several weapons (Meltagun, Assault Cannon, Ripper Pistol, Emperor's Wrath) and adding aim assist to Boltgun and Fusil Cannon. The full text was mirrored by community patch trackers because Steam pages are script-rendered."
+  - tier: "Community"
+    title: "Kult — Warhammer Survivors Hotfix v2.1.8 patch notes"
+    url: "https://joinkult.gg/games/warhammer-survivors/patches/hotfix-v2-1-8-79520c40"
+    date: "2026-11-25 (published); 2026-12-17 (accessed)"
+    text: "Community patch-note mirror (https://joinkult.gg/games/warhammer-survivors/patches/hotfix-v2-1-8-79520c40, accessed 2026-12-17): lists 47 changes dated 25 November 2026 — Assault Cannon damage up and nearest-then-next-closest targeting; Meltagun damage and duration up; Ripper Pistol rate of fire and projectile speed up; Emperor's Wrath damage and knockback up; Boltgun and Fusil Cannon aim assist; D6 now scales with the rolled face and a roll of 1 no longer explodes; Sustained Fire Dice scales with the roll and still damages on 1; Strength and Reload enhancements up; max health reduced for Orks, Carnifex, Biovore, Zoanthropes, Beasts of Nurgle and Poxwalkers; Gallowdark's first miniboss becomes a Nurgling and Ork Stronghold's a Boy; grey Skull Gem added so every kill gives XP; miniboss health bars, better rare-chest luck, shorter chest animation and a green-chest evolution fix."
+  - tier: "Community"
+    title: "Invenglobal — Warhammer Survivors Free Update 1 adds four champions and 10 weapons"
+    url: "https://labs.invenglobal.com/articles/29765/warhammer-survivors-free-update-1-adds-four-champions-and-10-weapons"
+    date: "2026-12-10 (published); 2026-12-17 (accessed)"
+    text: "Community news article (https://labs.invenglobal.com/articles/29765/warhammer-survivors-free-update-1-adds-four-champions-and-10-weapons, accessed 2026-12-17): Free Update 1 released 9 December 2026 with four champions and ten weapons (five standard, five evolutions); lists the named weapons and the 15 December follow-up hotfix — new enemy event moments in Gallowdark, selected character description in the pause menu, self-destructing minibosses drop a chest, Max Mahon's 1% Strength per level now applied correctly, chests no longer drop outside playable areas, Bale Eye crash fixed, and mobile tap-and-release level-up selection."
+  - tier: "Community"
+    title: "GameWikiStation — Warhammer Survivors weapons, evolutions and passives"
+    url: "https://gamewikistation.com/games/warhammer-survivors/reference/equipment/"
+    date: "2026-12-17 (accessed)"
+    text: "Community equipment reference (https://gamewikistation.com/games/warhammer-survivors/reference/equipment/, accessed 2026-12-17): reports five Free Update 1 / 3.0.1 evolution pairings — Narthecium + Hourglass → Vivispectrum, Condemnor Boltgun + Magnet → Vortex Grenade, War-Iron + Hourglass → Runic Power, Heartseeker Bow + Lightning Bolt → Blood Arrows, Battle Horn + Bugman's Tankard → Banner of Apotheosis. The page marks every pairing as not yet verified in-game and notes four are Gift-type evolutions that keep the base weapon while War-Iron replaces it. Official notes name the weapons and results but not the passives."
+  - tier: "Community"
+    title: "MyGamePadTester — Warhammer Survivors Tier List: Best Characters Ranked"
+    url: "https://mygamepadtester.com/blogs/warhammer-survivors-tier-list"
+    date: "2026-12-11 (updated); 2026-12-17 (accessed)"
+    text: "Community tier list (https://mygamepadtester.com/blogs/warhammer-survivors-tier-list, updated 11 December 2026 for Hotfix v2.1.9 plus Free Update 1, accessed 2026-12-17): Warhammer 40,000 S tier — High Abbess Morvenn Vahl, Knight-Commander Pask, Saint Celestine, Chief Librarian Mephiston, Lieutenant Titus, Trooper Bartosz Kozlowski; Age of Sigmar S tier — Celestant-Prime, Yndrasta. Leaves the four Free Update 1 champions unranked (Vesparin the safest and predicted future A; Greyfax stage-dependent vs Psykers; Kyrae risky because Heartseeker Bow charges while standing still; Lugash rewards vertical positioning). Notes Max Mahon was demoted to B because his Strength-per-level bonus was not applying, with a return to A expected after the 15 December fix. A balance patch was scheduled for 15 December, after which rankings were to be revised."
   - tier: "Editorial"
     text: "Every recipe below is a community table, not an Auroch Digital publication. We list only formulas that were readable in the cited sources and mark the rest as unconfirmed instead of filling in plausible pairs."
 ---
@@ -192,6 +225,45 @@ Community lists disagree at the edges. Shield of Faith is rated S as a defensive
 - **Gift weapons occupy free slots.** Ripper Pistol, Bale Eye, Side Sponsons, Voice of the God-King, Thengavar, Ghost of Rhea and both Ghal Maraz stages do not cost a weapon slot, so a base weapon that evolves into a gift is worth more than its raw damage suggests.
 - **Bane evolutions gate Extremis fights.** If a stage's Extremis boss needs a specific Bane evolution, that recipe is S-tier for that stage regardless of the global list.
 - **Shared passives double up.** Ardcoat, Figure Case and Lightning Bolt each finish two recipes, so the passive behind your chosen evolution is rarely wasted.
+
+## Warhammer Survivors Tier List: Characters, Weapons and Evolutions After Free Update 1
+
+This is the consolidated answer to "warhammer survivors tier list" as of **17 December 2026**, after Hotfix v2.1.8 (25 November), Hotfix v2.1.9 (1 December), **Free Update 1** (9 December) and its **15 December hotfix**. Auroch Digital publishes neither a tier list nor damage values, so every ranking below is community work. The snapshot combines the 11 December character tier list, the weapon ranking above, the Hotfix v2.1.8 notes and the Free Update 1 press release. The four Free Update 1 champions were still marked "New" and unranked on 11 December — two days of play was not enough to place them.
+
+| Category | S tier | Strong or A-tier picks | What changed recently |
+|---|---|---|---|
+| Warhammer 40,000 champions | High Abbess Morvenn Vahl, Knight-Commander Pask, Saint Celestine, Chief Librarian Mephiston, Lieutenant Titus, Trooper Bartosz Kozlowski | Marneus Calgar, Tor Garadon, Brother Luca Amasius, Black Templars Castellan, Chaplain Fo'Baran, Malum Caedo, Sister Superior Amalia Novena, Aveline Aboyé, Technoarcheologist Daedalosus | Boltgun (Luca) and Fusil Cannon gained aim assist in 2.1.8; Meltagun evolution buffed |
+| Age of Sigmar champions | Celestant-Prime, Yndrasta | Lord-Commander Carthalos, Valius, Shakana Goldenblade, Neave Blacktalon, Armand Callis, Hendrick, Gotrek Gurnisson, Maleneth Witchblade, Lyssa Revenya | No AoS champion buffs in 2.1.8; new AoS champions Kyrae and Lugash unranked |
+| Weapons (launch set) | Astartes Chainsword, Tempest Axes | Lasgun (S/A), Boltgun (A/S), Whirlwind Battery (A/S), Fidelis (A/S), Stormcharged Warhammer (A/S) | 2.1.8 buffed Meltagun, Assault Cannon, Ripper Pistol and Emperor's Wrath; D6 and Sustained Fire Dice now scale with the rolled face |
+| Free Update 1 champions (9 Dec) | — (unranked; Vesparin early read as A) | Brother Vesparin (safest), Inquisitor Greyfax (Psyker-stage niche), Blood Stalker Kyrae (stand-still charge), Lugash (vertical melee) | Added with five standard weapons and five evolutions; unlock conditions not yet confirmed |
+| Free Update 1 evolutions | — | Vivispectrum, Vortex Grenade, Runic Power, Blood Arrows, Banner of Apotheosis | Official names; passive pairings are reported and unverified in-game |
+
+### Free Update 1 weapons and reported evolutions
+
+Auroch's 9 December press release names the five new standard weapons and five results but not the passives. The pairings below come from a community equipment reference, which marks all five as **not yet verified in-game**; confirm the companion passive on the level-up tooltip before committing a run.
+
+| Base weapon | Champion | Reported passive | Result | Reported type | Status |
+|---|---|---|---|---|---|
+| Narthecium | Brother Vesparin | Hourglass | Vivispectrum | Gift — base weapon kept | Reported 3.0.1 pairing; unverified in-game |
+| Condemnor Boltgun | Inquisitor Greyfax | Magnet | Vortex Grenade | Gift — base weapon kept | Reported 3.0.1 pairing; unverified in-game |
+| War-Iron | Lugash | Hourglass | Runic Power | Evolution — replaces base | Reported 3.0.1 pairing; unverified in-game |
+| Heartseeker Bow | Blood Stalker Kyrae | Lightning Bolt | Blood Arrows | Gift — base weapon kept | Reported 3.0.1 pairing; unverified in-game |
+| Battle Horn | No champion tied in notes | Bugman's Tankard | Banner of Apotheosis | Gift — base weapon kept | Reported 3.0.1 pairing; unverified in-game |
+
+### What the Free Update 1 champions do
+
+- **Brother Vesparin** (40K, Space Marine Apothecary Biologis) — **Narthecium** protects from damage and heals. The 11 December tier list calls him the safest of the four, notes up to **+100 Wounds by level 50**, and predicts a future A tier.
+- **Inquisitor Greyfax** (40K, psyker) — **Condemnor** plus **Vortex Grenade**. Her bonus targets Psykers, so her value is stage-dependent.
+- **Blood Stalker Kyrae** (AoS, Daughters of Khaine archer) — **Heartseeker Bow** charges while standing still and evolves into **Blood Arrows**, which the tier list calls risky in a swarm game.
+- **Lugash** (AoS, duardin Doomseeker) — **War-Iron** hits above and below the player and evolves into **Runic Power**, so close-combat positioning matters more than with a normal melee weapon.
+
+### Hotfix 2.1.8 and the 15 December hotfix
+
+- **Hotfix v2.1.8 (25 November)** is the balance patch that moves the list: **Assault Cannon** (damage up; fires at the nearest target then sprays toward the next closest), **Meltagun** (damage and duration up), **Ripper Pistol** (rate of fire and projectile speed up) and **Emperor's Wrath** (damage and knockback up) were buffed. **Boltgun** and **Fusil Cannon** gained aim assist; **D6** now scales with the rolled face and a roll of 1 no longer explodes, while **Sustained Fire Dice** scales with the roll and still damages on 1. Enemy max health was cut for Orks, Carnifex, Biovore, Zoanthropes, Beasts of Nurgle and Poxwalkers; Gallowdark's first miniboss became a Nurgling and Ork Stronghold's a Boy. A grey Skull Gem means every kill grants XP, minibosses got health bars, rare chests got a luck-poor pity rule, and a green chest that failed to evolve a weapon despite meeting the conditions was fixed.
+- **Hotfix v2.1.9 (1 December)** was the stability pass the 11 December tier list was updated against; Free Update 1 followed on **9 December**.
+- **15 December hotfix** (Free Update 1 follow-up): new enemy event moments in Gallowdark, the selected champion's description in the pause menu, self-destructing minibosses now drop a chest, **Max Mahon's 1% Strength per level is applied correctly** (the tier list had demoted him to B for this bug and expected a return to A), chests no longer drop outside playable areas, and the Bale Eye crash was fixed.
+
+Two caveats stay attached to any Warhammer Survivors tier list. Community lists disagree at the margins and no official pick-rate or damage data exists, so treat the order as a planning aid rather than a ranking. And the 15 December hotfix arrived after the quoted lists were published — full patch notes were promised for the following week, so check whether a placement moved once those notes are out.
 
 ## How to plan a run around evolutions
 

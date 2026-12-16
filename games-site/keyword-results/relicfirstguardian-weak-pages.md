@@ -9,18 +9,18 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides | 1840 | 49 | 2.66% | 7.4 | 2.85% | 0.93 | the relic: first guardian + dlc | — |
-| /guides/builds-guide | 492 | 14 | 2.85% | 8.8 | 2.85% | 1.00 | the relic first guardian character creation | — |
-| / | 466 | 12 | 2.58% | 13.3 | 2.58% | 1.00 | the relic first guardian | — |
-| /guides/controls-settings-guide | 435 | 8 | 1.84% | 7.1 | 2.85% | 0.64 | the relic first guardian system requirements | — |
-| /guides/walkthrough | 397 | 16 | 4.03% | 13.6 | 2.58% | 1.57 | the relic first guardian walkthrough | — |
-| /guides/weapons-guide | 298 | 14 | 4.70% | 7.0 | 2.85% | 1.65 | the relic first guardian weapons | — |
-| /guides/all-bosses-list | 289 | 18 | 6.23% | 5.3 | 2.85% | 2.18 | the relic first guardian bosses | — |
-| /guides/secret-areas | 168 | 5 | 2.98% | 18.2 | 2.58% | 1.16 | the relic first guardian journal locations | — |
-| /guides/difficulty-guide | 140 | 4 | 2.86% | 7.1 | 2.85% | 1.00 | the relic first guardian mods | — |
-| /tier-list | 138 | 7 | 5.07% | 8.2 | 2.85% | 1.78 | the relic first guardian wiki | — |
-| /guides/artifacts-guide | 131 | 0 | 0.00% | 24.9 | — | — | gear relics | 样本不足 |
-| /guides/resource-loot-guide | 126 | 0 | 0.00% | 17.0 | 2.58% | 0.00 | farm gold | 改 title/description |
-| /guides/combat-guide | 117 | 2 | 1.71% | 9.0 | 2.85% | 0.60 | how to start relic guardian | — |
-| /guides/editions-preorder-guide | 105 | 0 | 0.00% | 14.8 | 2.58% | 0.00 | the relic: first guardian + dlc | 改 title/description |
+| /guides | 1818 | 45 | 2.48% | 7.4 | 2.86% | 0.87 | the relic: first guardian + dlc | — |
+| /guides/builds-guide | 486 | 14 | 2.88% | 8.5 | 2.86% | 1.01 | the relic first guardian character creation | — |
+| / | 472 | 13 | 2.75% | 13.1 | 2.75% | 1.00 | the relic first guardian | — |
+| /guides/controls-settings-guide | 434 | 7 | 1.61% | 7.0 | 2.86% | 0.56 | the relic first guardian system requirements | — |
+| /guides/walkthrough | 390 | 16 | 4.10% | 13.8 | 2.75% | 1.49 | the relic first guardian walkthrough | — |
+| /guides/all-bosses-list | 301 | 18 | 5.98% | 5.4 | 2.86% | 2.09 | the relic first guardian bosses | — |
+| /guides/weapons-guide | 299 | 17 | 5.69% | 7.1 | 2.86% | 1.99 | the relic first guardian weapons | — |
+| /guides/secret-areas | 173 | 7 | 4.05% | 17.3 | 2.75% | 1.47 | the relic first guardian journal locations | — |
+| /tier-list | 144 | 7 | 4.86% | 8.2 | 2.86% | 1.70 | the relic first guardian wiki | — |
+| /guides/difficulty-guide | 141 | 4 | 2.84% | 7.1 | 2.86% | 0.99 | the relic first guardian mods | — |
+| /guides/artifacts-guide | 128 | 0 | 0.00% | 24.8 | — | — | gear relics | 样本不足 |
+| /guides/resource-loot-guide | 124 | 0 | 0.00% | 15.9 | 2.75% | 0.00 | farm gold | 改 title/description |
+| /guides/combat-guide | 117 | 2 | 1.71% | 8.9 | 2.86% | 0.60 | how to start relic guardian | — |
+| /guides/editions-preorder-guide | 108 | 0 | 0.00% | 14.5 | 2.75% | 0.00 | the relic: first guardian + dlc | 改 title/description |
 

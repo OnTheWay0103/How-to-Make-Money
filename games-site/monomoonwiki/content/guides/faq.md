@@ -2,9 +2,9 @@
 title: "MONOMOON FAQ: Release Date, Price, Platforms, Length"
 description: "MONOMOON FAQ: release date November 11 2026, $11.99 price, PC and Steam Deck status, Switch and PS5 status, game length, combat, multiplayer and achievements."
 category: "FAQ"
-version: "1.2"
-updated: "2026-12-04"
-keywords: ["monomoon release date", "monomoon price", "monomoon platforms", "monomoon switch", "monomoon ps5", "monomoon steam deck", "monomoon game length", "monomoon multiplayer"]
+version: "1.3"
+updated: "2026-12-17"
+keywords: ["monomoon release date", "monomoon price", "monomoon platforms", "monomoon switch", "monomoon ps5", "monomoon steam deck", "monomoon game length", "monomoon multiplayer", "monomoon golden feathers", "how many golden feathers monomoon", "monomoon console", "monomoon xbox"]
 related:
   - beginner-guide
   - map-coordinates-guide
@@ -25,11 +25,26 @@ sources:
     text: "Steam Deck Verified status listed in the 11/16–11/22/26 verified highlights — SteamDeckHQ, https://steamdeckhq.com/news/steam-deck-verified-highlights-11-16-26-11-22-26/ (fetched 2026-12-04)"
   - tier: "Community"
     text: "Steam Deck Verified status and approximate 98% positive Steam user reviews in the launch window (community trackers; changes daily) — Steam Index, https://steamidx.com/app/monomoon (fetched 2026-12-04)"
+  - tier: "Community"
+    title: "monomoon.org — Monomoon Golden Feathers: All 5 Locations"
+    url: "https://monomoon.org/golden-feathers/"
+    date: "2026-12-17 (accessed)"
+    text: "Community guide (https://monomoon.org/golden-feathers/, sources checked 2026-11-15, accessed 2026-12-17): five golden feathers documented in the Chinese Steam guide and monomoon.site; each adds a piece of a poem to the last Tome page with fragment labels sea, earth, sky, moon and forgetting; lists the elevator shaft, castle moon painting, ice slide, moon-form room and frog room routes, and flags one unverified possible extra entry 'above the castle door'."
+  - tier: "Community"
+    title: "Aprasi — MONOMOON Walkthrough: Complete Guide to All Secrets"
+    url: "https://www.aprasi.com/de/blogs/trending-topics/monomoon-walkthrough-complete-guide"
+    date: "2026-12-17 (accessed)"
+    text: "Community walkthrough (https://www.aprasi.com/de/blogs/trending-topics/monomoon-walkthrough-complete-guide, accessed 2026-12-17): confirms five golden feathers; each reveals part of a poem on the Tome's back cover written in the game's language, described as the last unlock in the game; locations named include the elevator shaft near room [13,2], room [14,2] and the moon painting above the castle."
+  - tier: "Community"
+    title: "monomoon.org — Is Monomoon on Switch, PS5, or Xbox?"
+    url: "https://monomoon.org/platforms/consoles/"
+    date: "2026-12-17 (accessed)"
+    text: "Community platforms tracker (https://monomoon.org/platforms/consoles/, accessed 2026-12-17): no Switch, Switch 2, PS5 or Xbox release announced as of its late-November 2026 check; PC/Steam only, and controller support does not imply a console port."
 ---
 
 # MONOMOON FAQ: Release Date, Price, Platforms, Length
 
-MONOMOON released on **November 11, 2026** for **PC via Steam** at **$11.99 USD** with a 10% launch discount. It is a single-player, dialogue-free puzzle metroidvania with **no combat**, roughly **10 hours** for the main path, and deeper layers that continue after the credits. There is **no announced Switch, PS5, or Xbox version** as of December 4, 2026.
+MONOMOON released on **November 11, 2026** for **PC via Steam** at **$11.99 USD** with a 10% launch discount. It is a single-player, dialogue-free puzzle metroidvania with **no combat**, roughly **10 hours** for the main path, and deeper layers that continue after the credits. There is **no announced Switch, PS5, or Xbox version** as of December 17, 2026.
 
 Those are the short answers. The rest of this page covers the questions that come up before buying: platforms, Steam Deck status, length, multiplayer, achievements, DLC, languages, system requirements, and what kind of game it actually is.
 
@@ -51,11 +66,25 @@ MONOMOON is on **PC via Steam**. The Steam appdetails lists Windows only; Mac an
 
 The game supports **controllers**, including Xbox and PlayStation controllers, but the developers recommend **keyboard and mouse** for the best experience because the moon cursor is a point-and-click input. Controller support does not imply console versions.
 
-## Is MONOMOON on Switch, PS5, or Xbox?
+## Is MONOMOON on console? Switch, PS5 or Xbox?
 
-**Not announced as of December 4, 2026.** No official Nintendo Switch, Switch 2, PlayStation 5, or Xbox release has been confirmed. Multiple release-tracking sites list the game as PC-only, and neither the Steam page nor the official press release mentions a console version.
+**Not announced as of December 17, 2026.** No official Nintendo Switch, Switch 2, PlayStation 5, or Xbox release has been confirmed. Multiple release-tracking sites list the game as PC-only, and neither the Steam page nor the official press release mentions a console version. Community platform trackers were still listing PC/Steam only in late November 2026, with no December console announcement.
 
-Treat "MONOMOON Switch" and "MONOMOON PS5" searches as unanswered rather than confirmed. If a console version is announced later, the release date, price, and control scheme may differ from the PC version.
+Treat "MONOMOON console", "MONOMOON Switch" and "MONOMOON PS5" searches as unanswered rather than confirmed. The full controller support listed on Steam is a PC feature, not evidence of a console port. If a console version is announced later, the release date, price, and control scheme may differ from the PC version.
+
+## How many golden feathers are there in MONOMOON?
+
+**Five.** Every complete community guide agrees on five golden feathers (monomoon.org, the aprasi walkthrough, and the community map layers cited on the [golden feathers page](/guides/golden-feathers-locations)). They are separate from the blue feathers that fill your Tome: each golden feather reveals one stanza of a poem on the Tome's last page, and collecting all five completes it — community guides call that poem the game's last unlock. The published fragment labels are **sea, earth, sky, moon, and forgetting**. One fan guide mentions a possible extra feather "above the castle door" with no verified route; it may be the same as the castle painting feather, so five is the confirmed count.
+
+| # | Location | Community coordinate | Prerequisite |
+|---|---|---|---|
+| 1 | Elevator top (sky-tower lift) | ~10,17 (fan guide lists the shaft near 13,02) | Red moon + Tome page 13; elevator 7 and 9; panel order 4th, 2nd, 1st, 3rd from the top |
+| 2 | Castle's ninth painting | 16,18 (thorns at 13,18) | Red-moon pages 8–9 + note sequence + roll entry from 14,18 to 15,18 |
+| 3 | Ice-area steps | 16,14 (from 18,14 → 17,14) | Moon-phase transformation |
+| 4 | Right side of the boulder room (moon-form room) | 13,02 / 14,02 (fan guide says ~13,12) | Moon-phase transformation |
+| 5 | Dark room above the frog | 14,02 (from 15,01) | Moon-phase transformation; let the frog swallow you |
+
+**Which golden feather should you collect first?** The boulder-room feather is the shortest route once the moon-phase transformation is unlocked. The elevator and castle feathers also need the red-moon Tome pages, so leave them until you can read those pages. The [golden feathers locations guide](/guides/golden-feathers-locations) has the step-by-step route for each one.
 
 ## How long is MONOMOON?
 
