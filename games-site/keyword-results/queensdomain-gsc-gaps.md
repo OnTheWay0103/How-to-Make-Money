@@ -2,7 +2,7 @@
 
 - 数据窗口：2026-11-18 → 2026-12-15（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
-- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 0 条、已有独立页 119 条、已有专门小节 51 条、只在正文提过 56 条。
+- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 0 条、已有独立页 119 条、已有专门小节 55 条、只在正文提过 52 条。
 
 > GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。
 
@@ -37,15 +37,12 @@
 | queens domain ending 4 explained | 38 | 6.6 | tower-of-knowledge-walkthrough |
 | queens domain strange silver etched skull | 38 | 8.0 | endings-and-achievements |
 | queens domain witch boss | 37 | 7.4 | all-bosses |
-| queens domain true ending | 35 | 7.5 | all-bosses |
 | unoks remains | 32 | 7.7 | deimpo-mausoleum-walkthrough |
-| queens domain ending 2 requirements | 30 | 8.6 | endings-and-achievements |
 | queens domain endings explained | 28 | 6.9 | tower-of-knowledge-walkthrough |
 | queens domain tower of knowledge window | 25 | 7.0 | all-bosses |
 | queens domain fish boss | 24 | 5.9 | all-bosses |
 | queens domain how to dodge | 24 | 9.1 | beginner-guide |
 | queens domain early game | 21 | 8.0 | all-bosses |
-| queens domain merchant chests | 21 | 7.6 | all-bosses |
 | queens domain red chest | 20 | 6.3 | all-bosses |
 | queen's domain strange silver etched skull | 19 | 7.8 | endings-and-achievements |
 | queens domain shop priority | 19 | 5.1 | endings-and-achievements |
@@ -85,5 +82,4 @@
 | queens domain wodasos embrace | 10 | 9.0 | tower-of-knowledge-walkthrough |
 | silver etched skulls | 10 | 8.8 | all-bosses |
 | skull door queens domain | 10 | 9.0 | all-bosses |
-| true ending queens domain | 10 | 6.9 | all-bosses |
 
