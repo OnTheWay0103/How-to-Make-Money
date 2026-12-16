@@ -1,0 +1,383 @@
+{
+  "date": "2026-12-17",
+  "queue": "logs/maintenance/2026-12-17/queue.json",
+  "total": 213,
+  "processedRows": 12,
+  "processed": [
+    {
+      "site": "gonefishingwiki",
+      "query": "gone fishing difficulty levels",
+      "action": "add-section",
+      "target": "gone-fishing-beginner-guide"
+    },
+    {
+      "site": "gonefishingwiki",
+      "query": "gone fishing beer bonus",
+      "action": "add-section",
+      "target": "gone-fishing-beginner-guide"
+    },
+    {
+      "site": "gonefishingwiki",
+      "query": "how to gamble in gone fishing",
+      "action": "add-section",
+      "target": "gone-fishing-beginner-guide"
+    },
+    {
+      "site": "gonefishingwiki",
+      "query": "gone fishing how to gamble",
+      "action": "add-section",
+      "target": "gone-fishing-beginner-guide"
+    },
+    {
+      "site": "gonefishingwiki",
+      "query": "what does the heart do in gone fishing",
+      "action": "add-section",
+      "target": "gone-fishing-beginner-guide"
+    },
+    {
+      "site": "voidbreakerwiki",
+      "query": "void breaker scream trigger",
+      "action": "add-section",
+      "target": "beginner-guide"
+    },
+    {
+      "site": "voidbreakerwiki",
+      "query": "voidbreaker scream trigger",
+      "action": "add-section",
+      "target": "beginner-guide"
+    },
+    {
+      "site": "voidbreakerwiki",
+      "query": "scream trigger void breaker",
+      "action": "add-section",
+      "target": "beginner-guide"
+    },
+    {
+      "site": "voidbreakerwiki",
+      "query": "void breaker additional execution",
+      "action": "add-section",
+      "target": "weapons-and-unlocks"
+    },
+    {
+      "site": "queensdomainwiki",
+      "query": "queens domain initiate emergency shutdown",
+      "action": "add-section",
+      "target": "ancient-world-walkthrough"
+    },
+    {
+      "site": "queensdomainwiki",
+      "query": "queens domain emergency shutdown",
+      "action": "add-section",
+      "target": "ancient-world-walkthrough"
+    },
+    {
+      "site": "queensdomainwiki",
+      "query": "queens domain money farm",
+      "action": "add-section",
+      "target": "shop-and-ancient-coins"
+    }
+  ],
+  "skipped": [
+    {
+      "site": "queensdomainwiki",
+      "queries": [
+        "queens domain top of tower of knowledge",
+        "queens domain stuck in tower of knowledge",
+        "strange silver etched skull queens domain",
+        "queens domain platinum",
+        "queens domain first boss",
+        "silver etched skulls queens domain",
+        "queens domain final boss",
+        "queens domain hardest boss",
+        "queens domain good ending",
+        "queens domain ending 4 explained",
+        "top of tower of knowledge queens domain",
+        "queens domain strange silver etched skull",
+        "queens domain ending 2 requirements",
+        "queens domain endings explained",
+        "queens domain witch boss",
+        "queens domain tower of knowledge entrance secret door",
+        "queens domain ending 2 hint",
+        "queens domain ending 2 walkthrough",
+        "queens domain ending 2 not working",
+        "queens domain 2nd ending",
+        "queens domain after ending 2",
+        "queens domain okjubo",
+        "queens domain true ending",
+        "queens domain skeleton boss",
+        "queens domain tower of knowledge top",
+        "unoks remains",
+        "queens domain ancient coin farm",
+        "queens domain under tower of knowledge",
+        "queens domain temple of knowledge",
+        "queen's domain top of tower of knowledge",
+        "queens domain diempo mausoleum",
+        "queens domain tower of wisdom",
+        "queens domain 3rd ending",
+        "queens domain tower of knowledge window",
+        "queens domain fish boss",
+        "queens domain how to dodge",
+        "queens domain auto put away items",
+        "queens domain third ending",
+        "queens domain secret ending",
+        "queens domain merchant chests",
+        "queens domain red chest",
+        "queens domain early game",
+        "stuck in tower of knowledge queens domain",
+        "queens domain shop priority",
+        "queen's domain strange silver etched skull",
+        "silver skull rewards queens domain",
+        "queens domain chest at start",
+        "queens domain resting",
+        "queens domain tower of knowledge lever",
+        "queens domain every chest",
+        "queen's domain tower of knowledge secrets",
+        "queens domain credits",
+        "queens domain silver etched skulls",
+        "queens domain tower of knowledge secrets",
+        "queen's domain stuck in tower of knowledge",
+        "queens domain first ending",
+        "queens domain how to get into tower of knowledge",
+        "queens domain silver skull rewards",
+        "first boss queens domain",
+        "queen's domain first boss",
+        "queens domain basement flesh",
+        "queens domain last chest",
+        "queen's domain tower of knowledge top",
+        "queens domain can you get all endings in one playthrough",
+        "queens domain tower of knowledge dungeon",
+        "queens domain tower of knowledge underground flesh",
+        "the end of epha queens domain",
+        "queen's domain areas",
+        "temple of knowledge queens domain",
+        "queen's domain final boss",
+        "queen's domain silver skull rewards",
+        "queens domain eat ending",
+        "queens domain how to get to the top of the tower of knowledge",
+        "queens domain is it safe to sell treasures",
+        "queens domain second ending"
+      ],
+      "rows": 75,
+      "scoreMax": 204,
+      "reason": "已覆盖为主：tower of knowledge / top / stuck / levers / secrets / entrance / dungeon / 2nd ending 等由 tower-of-knowledge-walkthrough 与 endings-and-achievements 覆盖；deimpo mausoleum、silver skulls、endings 1-4、okjubo（页面拼写 Okbujo，Herald of Okbujo 在 all-bosses/key-items/endings 三页）、first/final/hardest/witch/fish/skeleton boss、red chest/merchant chests/shop priority 等已有专页或小节；tower of wisdom 为玩家对 Tower of Knowledge 的别称（Steam 讨论 11-07），内容已在该页、别名 FAQ 留队列；initiate/emergency shutdown 与 money farm 本轮已补；auto put away items 无可靠来源，留队列不编。"
+    },
+    {
+      "site": "gotownwiki",
+      "queries": [
+        "gogo town",
+        "go go town map ideas",
+        "gogo town map",
+        "gogo town map size",
+        "gogo town best layout",
+        "gogo town farm layout",
+        "gogo town coop"
+      ],
+      "rows": 7,
+      "scoreMax": 90,
+      "reason": "gogo town / gogotown 品牌词、gogo town map/coop 等已由首页、coop-multiplayer-guide、best-layout-guide 覆盖；layout ideas / best layout / farm layout 已有 best-layout-guide（队列 target photo-mode-guide 为匹配错误）；map size 未找到官方数据，留队列。"
+    },
+    {
+      "site": "voidbreakerwiki",
+      "queries": [
+        "void breaker greed test",
+        "is voidbreaker multiplayer",
+        "voidbreaker mods",
+        "voidbreaker greed test",
+        "how many rooms can be on one breaker",
+        "xeno crisis how many levels",
+        "how to get chaos fragments in void breaker",
+        "void breaker chaos fragments",
+        "void breaker corrupted mods",
+        "void breaker entity rifle",
+        "void breaker greed test in progress",
+        "void breaker trophy guide",
+        "voidbreaker tips",
+        "void breaker tips",
+        "voidbreaker multiplayer",
+        "void/breaker corrupted mods",
+        "will void breaker have multiplayer"
+      ],
+      "rows": 17,
+      "scoreMax": 80,
+      "reason": "greed test 系列（greed test / greed test in progress）仅一条 Steam 讨论提到「greed test chamber」是 Fragmented Zone，无第二独立来源，留队列不编；multiplayer 系列（3 行）由 faq 的 Is VOID/BREAKER multiplayer 小节覆盖；mods/tips/corrupted mods 由 beginner-guide 与 weapons-and-unlocks 覆盖；chaos fragments / entity rifle / trophy guide 由 weapons-and-unlocks / achievements-guide 覆盖；how many rooms can be on one breaker、xeno crisis how many levels 为其他游戏/歧义噪音。"
+    },
+    {
+      "site": "cpm2wiki",
+      "queries": [
+        "cpm2 drag race rewards",
+        "how to make money in cpm2",
+        "cpm 20cv vs magnacut",
+        "how to get coins in cpm2 fast",
+        "how to make coins in cpm2",
+        "how to get gold coins in cpm2",
+        "how to get more coins in cpm2",
+        "how to get 1000 coins in cpm2",
+        "how to get 10000 coins in cpm2",
+        "how to get 5000 coins in cpm2",
+        "how to get money fast in cpm2",
+        "how to get more money in cpm2",
+        "how to get easy money in cpm2",
+        "how to earn money fast in cpm2",
+        "cpm2 coin car list",
+        "cpm2 money method",
+        "cpm 2 size"
+      ],
+      "rows": 17,
+      "scoreMax": 52,
+      "reason": "drag race rewards / how to make money / coins / gold coins / money method 等由 cpm2-coins-money-guide（drag race class 与 rally 一次性收益表）、cpm2-beginner-guide、cpm2-cars-buy-sell-guide 覆盖；coin car list 无此清单；cpm 20cv vs magnacut 是刀具钢材词（非游戏）；cpm 2 size 无官方数值，留队列。"
+    },
+    {
+      "site": "shiftatmidnightwiki",
+      "queries": [
+        "shift at midnight deer man",
+        "shift at midnight norbert ending",
+        "frank park shift at midnight",
+        "net pongsak",
+        "toby finch shift at midnight",
+        "trey banks shift at midnight",
+        "youssef morad shift at midnight",
+        "tvtropes shift at midnight",
+        "anita varma shift at midnight",
+        "troy howes shift at midnight",
+        "oswald snoot",
+        "shift at midnight stuck stocking shelf",
+        "shift at midnight gnome guy",
+        "lisa cannon shift at midnight",
+        "shift at midnight net monk",
+        "jin seo shift at midnight",
+        "shift at midnight antler guy",
+        "oswald snoot shift at midnight",
+        "shift at midnight frank park",
+        "andal khan shift at midnight",
+        "final warning the never ending shift",
+        "shift at midnight bad ending",
+        "shift at midnight troy howes",
+        "shift at midnight trey banks",
+        "time displacement headaches shift at midnight",
+        "shift at midnight forest people",
+        "mateo benitez shift at midnight",
+        "ramona delgado shift at midnight",
+        "shift at midnight dave buster",
+        "shift at midnight oswald snoot",
+        "what happens if you shoot the dentist in shift at midnight",
+        "why does the detective attack you in shift at midnight",
+        "does shift at midnight have controller support",
+        "shift at midnight lisa cannon",
+        "shift at midnight mayor",
+        "shift at midnight net pongsak",
+        "shift at midnight why does the detective attack you",
+        "money shift game",
+        "norbert from shift at midnight"
+      ],
+      "rows": 39,
+      "scoreMax": 47,
+      "reason": "deer man / antler guy / forest people 由 antler-men-forest-folk-guide 覆盖；norbert ending / gnome guy / norbert from 由 norbert-the-gnome-guide 覆盖；Frank Park、Toby Finch、Trey Banks、Youssef Morad、Troy Howes、Oswald Snoot、Jin Seo、Mateo Benitez、Dave Buster 等 45 位新客由 new-customers-guide 覆盖；Net Pongsak、Anita Varma、Lisa Cannon、Ramona Delgado 等由 all-doppelgangers-list 覆盖；stuck stocking shelf 由 restocking-stuck-guide 覆盖；dentist/detective/controller/mayor 由 dentist-guide、beginner-guide、accessibility-options-guide、characters-guide 覆盖；tvtropes 为第三方站查询；final warning the never ending shift 指向不明、无来源，留队列；money shift game 为其他/歧义词。"
+    },
+    {
+      "site": "ironnestwiki",
+      "queries": [
+        "iron nest why should i use scout plane instead of the cheaper star shell",
+        "how to play iron nest early",
+        "how to play iron nest playtest",
+        "iron nest heavy turret simulator how to triangulate",
+        "iron nest medals explained",
+        "iron nest how to pet cat",
+        "iron nest tutorial",
+        "iron nest size",
+        "iron nest second mission",
+        "iron nest liberation gold medals"
+      ],
+      "rows": 10,
+      "scoreMax": 46,
+      "reason": "scout plane vs star shell 已有 reconnaissance-guide 的「Scout Plane vs Star Shell: Why Pay More for the Plane?」专节（本轮复核）；triangulate / medals / pet cat / size / second mission / liberation gold / tutorial / early / playtest 由 target-spotting-guide、requisition-upgrade-guide、achievements-medals-guide、cat-companion-guide、map-measurements-guide、story-walkthrough-guide、tips-tricks-guide 覆盖。"
+    },
+    {
+      "site": "lunariumwiki",
+      "queries": [
+        "lunarium game map",
+        "lunarium interactive map",
+        "how long to beat golden sun",
+        "how long to beat dusk",
+        "how long to beat for the king"
+      ],
+      "rows": 5,
+      "scoreMax": 45,
+      "reason": "game map 由 exploration-guide（四个区域与 Reading the Lunarium Map 小节）覆盖；interactive map 无官方/社区交互地图来源，留队列；how long to beat golden sun / dusk / for the king 为其他游戏（Golden Sun / Dusk / For The King）错配。"
+    },
+    {
+      "site": "gonefishingwiki",
+      "queries": [
+        "gone fishing guide service",
+        "gone fishing guide service richland chambers",
+        "gone fishing guide service texoma",
+        "gone fishing boss baby",
+        "gone fishing boss baby bait",
+        "gone fishing game tips and tricks",
+        "gone fishing shark man"
+      ],
+      "rows": 7,
+      "scoreMax": 45,
+      "reason": "guide service / richland chambers / texoma 为现实钓鱼向导服务（非游戏）错配；boss baby / boss baby bait 指向不明、无来源；game tips and tricks 已由 beginner-guide 覆盖；shark man 由 gone-fishing-enemies-guide 的 Big Fish Man/Shark 覆盖。"
+    },
+    {
+      "site": "zedzonewiki",
+      "queries": [
+        "zed zone how to boil water",
+        "zone by zip code",
+        "zed best counters",
+        "zed zone best traits",
+        "zed zone tips",
+        "zed zone workshop",
+        "zed zone map",
+        "zed zone does loot respawn",
+        "zed zone character creation"
+      ],
+      "rows": 9,
+      "scoreMax": 45,
+      "reason": "boil water 由 zed-zone-survival-guide 覆盖；best traits / best counters / character creation 由 zed-zone-best-build 覆盖；tips 由 zed-zone-beginner-guide 覆盖；workshop 由 zed-zone-console-commands 覆盖（12-16 已补）；map 由 zed-zone-base-building / beginner-guide 覆盖；zone by zip code 为现实邮编噪音；does loot respawn 社区讨论称容器/世界物资不直接重生、但敌人/NPC 重生带物资，无官方原文，留队列。"
+    },
+    {
+      "site": "psychosleuthwiki",
+      "queries": [
+        "psycho list of deaths",
+        "list of all known mental disorders"
+      ],
+      "rows": 2,
+      "scoreMax": 40,
+      "reason": "psycho list of deaths 由 endings-and-deaths 覆盖；list of all known mental disorders 为现实医学词错配。"
+    },
+    {
+      "site": "dragonswordwiki",
+      "queries": [
+        "sotn ring of arcana location",
+        "dragon sword awakening charlotte best team"
+      ],
+      "rows": 2,
+      "scoreMax": 40,
+      "reason": "sotn ring of arcana location 为 Castlevania: Symphony of the Night 错配；charlotte best team 由 hero-builds-guide 覆盖。"
+    },
+    {
+      "site": "nivalisnightswiki",
+      "queries": [
+        "cyberpunk cafe game",
+        "cyberpunk noodle shop game",
+        "nivalis nights how to take a photo",
+        "cyberpunk ramen shop game",
+        "nivalis nights how to take photo",
+        "nivalis nights honeycomb",
+        "nivalis nights take photo",
+        "cyberpunk ramen game",
+        "cyberpunk restaurant manager",
+        "nivalis nights the network",
+        "nivalis nights wikipedia",
+        "nivalis nights best second business",
+        "does nivalis nights have character creation",
+        "nivalis nights decorations",
+        "nivalis nights retirement party"
+      ],
+      "rows": 15,
+      "scoreMax": 37,
+      "reason": "how to take a photo / take photo 由 photo-mode-snapshot-quest-guide 覆盖（队列 target 误配到 chess/apartment）；honeycomb 由 no-customers-venue-empty-guide 的 Honeycomb 小节覆盖；the network 由 quest-marker-not-showing-guide 覆盖；best second business 由 day-night-cycle-guide / best-business-guide 覆盖；character creation 由 character-customization-guide 覆盖；decorations 由 apartment-customization-guide 覆盖；retirement party 由 thaddeus-retirement-quest-guide / quest-marker-not-showing-guide 覆盖；cyberpunk cafe/noodle/ramen/restaurant manager 为邻接游戏对比词，由 cloudpunk-comparison-guide / beginner-guide 覆盖；wikipedia 为低价值第三方词。"
+    }
+  ]
+}

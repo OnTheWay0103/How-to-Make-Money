@@ -3,7 +3,7 @@ title: "VOID/BREAKER Weapons Guide: Every Gun and Unlock Path"
 description: "Every weapon in VOID/BREAKER, from the starting pistol to the endgame revolver, plus how chassis, schematics, Voidium and decryptors actually gate unlocks."
 category: "Weapons"
 version: "1.0"
-updated: "2026-11-06"
+updated: "2026-12-17"
 date: "2026-11-06"
 keywords:
   - "void breaker unlock weapons"
@@ -14,6 +14,9 @@ keywords:
   - "void breaker gun modding"
   - "void breaker pickaxe"
   - "void breaker best weapon"
+  - "void breaker additional execution"
+  - "void breaker executions"
+  - "void breaker repeater"
 related:
   - beginner-guide
   - tier-list
@@ -49,6 +52,36 @@ sources:
     url: "https://api.steampowered.com/ISteamUserStats/GetGlobalAchievementPercentagesForApp/v2/?gameid=2615540"
     date: "2026-11-06 (accessed)"
     text: "Steam's public API lists separate mastery achievements for the Pistol, Assault, Shotgun, SMG, Marksman, Sniper and LMG, which confirms those seven weapons exist in the shipping build. All seven mastery achievements are below 0.1% globally, so the rates say nothing useful about weapon strength."
+  - tier: "Official"
+    title: "Steam achievements - VOID/BREAKER (app 2615540)"
+    url: "https://steamcommunity.com/stats/2615540/achievements/"
+    date: "2026-12-17 (accessed)"
+    text: "Official achievement descriptions fetched from the Steam Community page: Mod Maxxing (ACH_ModMaxxing) reads 'Repeat a module to have 4 or more executions'; New Payload (ACH_NewPayload) reads 'Equip a projectile module'; Switch Up (ACH_SwitchUp) reads 'Equip a fire mode module'. 80 achievements are listed in total."
+  - tier: "Official"
+    title: "Steam announcement - HARD RESET major update (February 2026)"
+    url: "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1824644522848327"
+    date: "2026-02-17"
+    text: "HARD RESET patch notes state: 'Weapon chassis mods are now visible in the modification screen, allowing some effects to be repeated.'"
+  - tier: "Official"
+    title: "Steam announcement - Version 1.0.11 Patch Notes (27 November 2026)"
+    url: "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852990205"
+    date: "2026-11-27"
+    text: "Version 1.0.11 includes: 'Fix for catalyst adapter mod repeater effect not working correctly'."
+  - tier: "Community"
+    title: "Steam discussion - Can someone explain what 'executions' means in terms of the mods for this game?"
+    url: "https://steamcommunity.com/app/2615540/discussions/1/603039151637536117/"
+    date: "2025-08-21 (posted); 2026-12-17 (accessed)"
+    text: "Players explain that executions add the repeatable effect the module describes (for example extra projectiles or larger area), compare it to stacking an item in Risk of Rain 2, and advise reading the bottom of a mod card in inventory to see how repeating it affects that mod because some mods get nothing from repeats."
+  - tier: "Community"
+    title: "Steam discussion - Do multiple of the same upgrade = repeater effectively?"
+    url: "https://steamcommunity.com/app/2615540/discussions/1/571554831822591194/"
+    date: "2026-11-14 (posted); 2026-12-17 (accessed)"
+    text: "Players report duplicate copies of the same module stack, note that a repeater effect can be described on the mod itself (for example 'continues to stack indefinitely'), and one reply says duplicate copies also help with a chaos modifier that prevents mods from having more than two repeats."
+  - tier: "Community"
+    title: "Steam guide - All Modules (by Joe Biden's Prostate)"
+    url: "https://steamcommunity.com/sharedfiles/filedetails/?id=3552733131"
+    date: "updated 2025-09-11 (accessed 2026-12-17)"
+    text: "Community-compiled module list from the Early Access period. Lists Utility modules including Down/Up/Left/Right Slot Repeater, Row Repeater, Column Repeater, Row/Column/Linear/Sphere/Slot Invoker and Corner Resonator. The guide predates later patches and uses the old Body category name, so treat module names as a 2025 snapshot."
 ---
 
 # VOID/BREAKER Weapons Guide: Every Gun and Unlock Path
@@ -135,6 +168,24 @@ Mods are where most of a weapon's power comes from. The current categories are p
 | Weapon | High Caliber, Critical Wounds | Lower fire rate for more damage; crits can apply Laceration |
 
 The 1.0 notes confirm all player projectiles received higher velocity, and the RECALIBRATION update made melee damage scale with enemy health so melee stays relevant in later zones. [Official]
+
+## Module Executions: What "Additional Execution" and Repeaters Mean
+
+Community threads keep asking what "executions" mean, because the inventory does not spell it out. The short answer: an execution is one stack or repeat of a module, and adding an execution makes that module's repeatable effect stronger. [Community]
+
+- **What it affects:** each module's card states at the bottom how repeating it scales — for example extra projectiles on a projectile module, or a larger area on another — and some modules explicitly get nothing from repeats. [Community]
+- **How to add executions:** duplicate copies of the same module stack, and slot "repeater" / "invoker" utility modules (a 2025 community module list names Up, Down, Left and Right Slot Repeater, Row and Column Repeater, plus several Invoker types) add executions to the modules in that slot. [Community]
+- **Official wording:** the Steam achievement Mod Maxxing (`ACH_ModMaxxing`) reads "Repeat a module to have 4 or more executions". The HARD RESET patch notes say chassis mods became visible in the modification screen "allowing some effects to be repeated", and Version 1.0.11 fixed the Catalyst Adapter's repeater effect not working correctly. [Official]
+
+| Term you see | What it means | Where to check it |
+|---|---|---|
+| Execution | One stack or repeat of a module's repeatable effect | Module card in the inventory |
+| Additional execution | One more stack, from a duplicate copy or a repeater effect | Compare the module text before and after |
+| Repeater effect | The line at the bottom of a module that says what repeating it changes | Bottom of the module card |
+| Slot Repeater / Invoker | Utility modules that target a slot and repeat or copy what is in it | Community module list (2025 names; verify in-game) |
+| Mod Maxxing | Achievement for repeating a module to 4 or more executions | Steam achievements |
+
+Not every module has a repeatable effect. Community advice is to read the "repeater" line at the bottom of the mod card before building around duplicates, because for some modules it does nothing. [Community] One player also reports a chaos modifier that prevents mods from having more than two repeats, and says extra copies of the same module are a way around that limit for that run. [Community]
 
 ## Four builds the patch notes actually support
 

@@ -3,12 +3,14 @@ title: "Queen's Domain Shop and Ancient Coins Guide"
 description: "How Umbada's shop unlocks in Queen's Domain, where Ancient Coins come from, what to buy first, if selling Treasure is safe, and the 1,000-coin achievement."
 category: "Items"
 version: "1.0"
-updated: "2026-12-05"
+updated: "2026-12-17"
 date: "2026-12-05"
 keywords:
   - "queen's domain shop"
   - "queen's domain umbada"
   - "queen's domain ancient coins"
+  - "queen's domain money farm"
+  - "queen's domain gold farm"
   - "queen's domain sell treasure"
   - "queen's domain duck figurines"
   - "queen's domain 1000 coins achievement"
@@ -42,6 +44,21 @@ sources:
     url: "https://outputlag.com/guides/queens-domain-key-items-upgrades/"
     date: "2026-12-05 (accessed)"
     text: "Umbada sells the Cestus for 20 Ancient Coins and Spirit Oil for 15 in late stock, and stocks the Reinforced Jar Club. Handing 10 Silver Skulls to the door under the Petrified Garden yields the Ancient Stone Duck Figurine, which makes Umbada add a charm for each collectible type, including a skull charm."
+  - tier: "Community"
+    title: "Steam discussion - Best XP/Gold Farm Spot"
+    url: "https://steamcommunity.com/app/1799840/discussions/0/563673245657876435/"
+    date: "2026-11-12 (posted); 2026-12-17 (accessed)"
+    text: "Players' gold routes: Lakeside - Verdant Hollow save pillar has 2 Orphic Undulacritas up toward the elevator that drop 7 gold about 60-70% of the time, and an Occultist Manticore a little further that drops 8 gold; equip Extravagant Hourglass (XP/Gold drop boost) and Fossilized Fish (Loot Drop Boost). Another reply recommends the Castle Foyer: snipers drop money consistently and shield ladies can drop a bag of 7 coins, with AOE weapons clearing the room fast. Another report says the Tower of Knowledge statues/books route has plenty of gold on the ground and a rotation of about a minute."
+  - tier: "Community"
+    title: "Steam discussion - The Petrified Gardens spirit oil farm seems useless?"
+    url: "https://steamcommunity.com/app/1799840/discussions/0/563673858906815202/"
+    date: "2026-11-17 (posted); 2026-12-17 (accessed)"
+    text: "Players report farming the occult manticores for gold gets much easier with Epha daggers, mention the Tower of Knowledge gargoyle-puzzle book bugs as an alternative, and say killing the two enemies outside the save crystal then teleporting back resets them without resting (one player reports ~8-second runs with the Iron Fist)."
+  - tier: "Community"
+    title: "Steam discussion - Any suggestions for areas to farm"
+    url: "https://steamcommunity.com/app/1799840/discussions/0/563673880626182244/"
+    date: "2026-11-19 (posted); 2026-12-17 (accessed)"
+    text: "Replies to a money-farm question: sell unneeded Treasure to Umbada first; check the bestiary ('pokedex') which lists every monster's drops; and exploring unvisited areas and secrets for gold and treasures is more effective than farming basic enemies."
 ---
 
 # Queen's Domain Shop and Ancient Coins Guide
@@ -78,6 +95,25 @@ Treasure is a dedicated item category. The Filthy Loot Sack is the example the s
 | Selling Treasure | Filthy Loot Sack and similar sacks convert to coins on demand |
 
 A practical habit is to bank coins before a vault run rather than after. You will usually want the 24-coin Blood Key Stone (community-reported) before you can open the next vault, and spending the coins you just found on the key keeps the chain moving.
+
+## Queen's Domain Money Farm: Best Ancient Coin Routes
+
+Once the shop is open, community farm threads converge on a few short loops. Basic enemies are not the best target: a save-crystal loop in Verdant Hollow, the castle foyer and selling stored Treasure all pay faster in reported gold drops. [Community]
+
+| Route | Target | Reported drop | Reset / note |
+|---|---|---|---|
+| Verdant Hollow lakeside save pillar | 2 Orphic Undulacritas up toward the elevator | 7 gold each, dropping roughly 60–70% of the time | Teleport back to the save pillar to reset them without resting |
+| Verdant Hollow lakeside, further up | 1 Occultist Manticore | 8 gold | Much easier with Epha daggers |
+| Siraatsu Castle foyer | Josami Knights: snipers and shield ladies | Snipers drop money consistently; shield ladies can drop a bag of 7 coins | Use luck boosts; AOE weapons such as grenades or Wodaso's Cube clear the room faster |
+| Tower of Knowledge statues/books | Tiny book bugs around the gargoyle puzzle | Plenty of gold on the ground, plus strong weapon XP | Community reports a roughly one-minute rotation; best at high level with group-clearing weapons |
+| Your stash at Umbada's outpost | Sell Filthy Loot Sack and other Treasure | Converts stored loot to Ancient Coins | No other use for Treasure; do this before grinding |
+| Unexplored areas and secrets | Gold pickups, chests and vaults | Varies | Players report clearing new areas beats farming basic enemies |
+
+**Equip the farming accessories.** Community posts recommend the Extravagant Hourglass (XP/gold drop boost) and Fossilized Fish (loot drop boost) before starting a loop. [Community]
+
+**Check the bestiary first.** Players report the bestiary ("pokedex") lists each monster's drops, so you can confirm what drops gold before committing to a route. [Community]
+
+**Late-game note:** the Verdant Hollow loop is not only for coins — the undulacritas and manticore are also weapon-XP targets, so one loop can fund Spirit Oil while leveling weapons. The Petrified Garden centipedes (two spawn near its save crystal after resting) are the reported Spirit Oil farm, not a gold farm. [Community]
 
 ## What to buy first
 

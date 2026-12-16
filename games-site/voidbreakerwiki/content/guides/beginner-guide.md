@@ -3,13 +3,17 @@ title: "VOID/BREAKER Beginner Guide: Movement, Mods and First Runs"
 description: "How VOID/BREAKER actually works in your first two hours: the run loop, dash and grapple movement, destruction, gun modding, hacks and what to buy first."
 category: "Beginner"
 version: "1.0"
-updated: "2026-12-16"
+updated: "2026-12-17"
 date: "2026-11-06"
 keywords:
   - "void breaker guide"
   - "void breaker beginner guide"
   - "void breaker walkthrough"
   - "void breaker tips"
+  - "void breaker scream trigger"
+  - "voidbreaker scream trigger"
+  - "scream trigger void breaker"
+  - "scream trigger"
   - "void breaker movement"
   - "void breaker gun modding"
   - "void breaker how to play"
@@ -69,6 +73,26 @@ sources:
     url: "https://github.com/helpimaghost/VOIDBREAKER-VR"
     date: "2026-12-16 (search index)"
     text: "Community UEVR profile for VOID/BREAKER installed through UEVR from uevr.io with SteamVR/OpenXR. Reports note the April 2026 recalibration update moved the game to UE 5.7 and broke UEVR until the profile caught up."
+  - tier: "Official"
+    title: "Steam discussion - scream_trigger.mic corrupted firemode (developer reply)"
+    url: "https://steamcommunity.com/app/2615540/discussions/3/568176624311321436/"
+    date: "2026-11-09 (posted); 2026-11-10 (developer reply)"
+    text: "Developer liv replies: 'we are aware of some issues with the SCREAM_TRIGGER.MIC not working. It will go off of your System Default Mic, so ensure that is the correct one!' The thread is marked as answered by that reply."
+  - tier: "Official"
+    title: "Steam discussion - Use of (spoiler) limited on systems with many devices (developer reply)"
+    url: "https://steamcommunity.com/app/2615540/discussions/3/571554831822713934/"
+    date: "2026-11-14 to 2026-11-16"
+    text: "Player reports Scream_trigger.mic fails to find the correct audio device on nonstandard audio setups; another player with two mics and a virtual device says the game picks the wrong mic. Developer liv on 16 November 2026: 'we're aware of some issues with the SCREAM_TRIGGER.MIC and are looking for a solution!'"
+  - tier: "Community"
+    title: "Steam discussions - Scream Trigger bug reports (four threads)"
+    url: "https://steamcommunity.com/app/2615540/discussions/3/568176624311311383/"
+    date: "2026-11-04 to 2026-11-12 (accessed 2026-12-17)"
+    text: "Four threads: 'Scream Trigger Issue' (9 Nov, works normally unless a Discord call holds the mic), 'scream_trigger item not working' (11 Nov, must enable the fire mode on the weapon wheel; stops after pause or opening inventory/map, developer liv flagged it), 'Scream Trigger permanently stops working after corruptor' (4 Nov, v1.0.7_4488, developer liv logged it; save/quit/resume workaround confirmed 12 Nov), and the v1.0.8_4488 'scream_trigger.mic corrupted firemode isn't working' thread."
+  - tier: "Official"
+    title: "Steam announcement - Version 1.0.11 Patch Notes (27 November 2026)"
+    url: "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852990205"
+    date: "2026-11-27"
+    text: "Latest VOID/BREAKER patch note checked for a SCREAM_TRIGGER.MIC or microphone fix; none is listed."
 ---
 
 # VOID/BREAKER Beginner Guide: Movement, Mods and First Runs
@@ -170,6 +194,23 @@ A **VR mod** also exists as a UEVR profile from `helpimaghost/VOIDBREAKER-VR`, i
 - **Back up your save** before installing anything that hooks the game.
 - **Match the loader to the game version.** Both Nexus examples depend on UE4SS; check the mod's requirement against your build before copying files.
 - **Don't confuse the two lists.** If you are looking for build advice, the [Tier List](/guides/tier-list) and [Weapons and Unlocks guide](/guides/weapons-and-unlocks) cover in-game modules — no download needed.
+
+## VOID/BREAKER Scream Trigger (SCREAM_TRIGGER.MIC): How the Mic Fire Mode Works
+
+Scream Trigger — internal name `SCREAM_TRIGGER.MIC` — is a corrupted fire-mode module that lets you fire your weapon by screaming into your microphone instead of pressing the fire button. Players describe the mechanic as funny and usable, but several bugs were still open in the 1.0.7–1.0.8 builds, and no fix is listed in the latest patch notes we could check (Version 1.0.11, 27 November 2026). [Community][Official]
+
+**What it does.** The module's stats apply like any other mod; what changes is how the gun fires: it listens to your microphone and fires when it hears you. One player confirmed the fix for "it does nothing" was simply selecting the Scream Trigger fire mode on the weapon wheel before trying to yell. [Community]
+
+| Question | Answer |
+|---|---|
+| Which microphone does it listen to? | The system default input device — developer liv: "It will go off of your System Default Mic, so ensure that is the correct one!" [Official] |
+| Do the stats still work if screaming does not? | Yes. Players report the bonus stats apply while the mic trigger fails, so a bugged module still works as a plain stat boost. [Community] |
+| Why does it stop firing mid-run? | Two reported triggers: pausing or opening the inventory/map, and picking up a corruptor that disables grenades and abilities. [Community] |
+| Is there a workaround? | Save and quit, then resume before a fight — players in the bug thread report this brings it back. [Community] |
+| Does it work with multiple mics or Discord? | Not reliably. Players with two microphones, a virtual audio device or an active Discord call report the game keeps the wrong or old device; Discord appears to hold the mic even when muted. [Community] |
+| Has it been fixed? | Not in any patch note we could find through Version 1.0.11. Developer liv replied to the 9–16 November 2026 reports that the issue was logged, flagged to Daniel, and that the team was "looking for a solution". [Official] |
+
+**Before you build a run around it:** set the right default microphone in your OS sound settings, select the Scream Trigger fire mode on the weapon wheel, and save-quit-resume if the gun goes quiet after a menu. It is a fun run-altering modifier, not a reliable pick for a no-hit attempt. [Community]
 
 ## What to buy first: hacks, not guns
 

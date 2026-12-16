@@ -1,32 +1,32 @@
 # GSC 总览
 
-- 数据窗口：2026-11-17 → 2026-12-14（28 天）
-- 对照窗口：2026-10-20 → 2026-11-16（28 天）
-- 拉取时间：2026-12-15T23:11:04.491Z
+- 数据窗口：2026-11-18 → 2026-12-15（28 天）
+- 对照窗口：2026-10-21 → 2026-11-17（28 天）
+- 拉取时间：2026-12-16T17:11:09.148Z
 - 数据来自 GSC API，未估算；`—` = 该窗口没有数据或没有权限，不是 0。
 - 分批拉取时各站窗口可能不同；`logs/gsc-raw.json` 里每个站有自己的 `window` 字段。
 
 | 站点 | 状态 | 曝光 | 点击 | CTR | 平均排名 | 曝光环比 |
 |---|---|---|---|---|---|---|
-| shiftatmidnightwiki.vercel.app | ok | 39,564 | 537 | 1.36% | 7.1 | -0.9% |
+| shiftatmidnightwiki.vercel.app | ok | 39,803 | 559 | 1.40% | 7.1 | -1.2% |
+| queensdomainwiki.vercel.app | ok | 35,398 | 324 | 0.92% | 8.0 | — |
 | moonlightpeakswiki.vercel.app | ok | 35,124 | 418 | 1.19% | 8.6 | +2.1% |
-| queensdomainwiki.vercel.app | ok | 33,021 | 302 | 0.91% | 8.1 | — |
 | casualtiesunknownwiki.vercel.app | ok | 27,650 | 157 | 0.57% | 7.9 | +94.1% |
 | themoundwiki.vercel.app | ok | 25,457 | 497 | 1.95% | 6.3 | +59.7% |
 | waterparksimulatorwiki.vercel.app | ok | 24,545 | 377 | 1.54% | 7.5 | +37.8% |
 | godzillameleewiki.vercel.app | ok | 21,138 | 839 | 3.97% | 5.5 | +954.8% |
-| nivalisnightswiki.vercel.app | ok | 20,860 | 252 | 1.21% | 10.5 | -16.2% |
+| nivalisnightswiki.vercel.app | ok | 20,774 | 237 | 1.14% | 10.5 | -17.2% |
 | sephiriawiki.vercel.app | ok | 18,921 | 356 | 1.88% | 15.9 | +57.5% |
 | aincradwiki.vercel.app | ok | 15,577 | 389 | 2.50% | 7.8 | +0.1% |
-| ironnestwiki.vercel.app | ok | 13,605 | 107 | 0.79% | 13.7 | +21.6% |
-| gotownwiki.vercel.app | ok | 11,426 | 294 | 2.57% | 6.4 | -20.3% |
-| voidbreakerwiki.vercel.app | ok | 11,328 | 268 | 2.37% | 6.2 | +260.2% |
+| ironnestwiki.vercel.app | ok | 13,738 | 106 | 0.77% | 13.7 | +21.4% |
+| gotownwiki.vercel.app | ok | 11,382 | 297 | 2.61% | 6.4 | -20.9% |
 | bigwalkwiki.vercel.app | ok | 11,298 | 73 | 0.65% | 12.9 | +90.1% |
-| zedzonewiki.vercel.app | ok | 10,161 | 360 | 3.54% | 6.9 | +867.7% |
-| cpm2wiki.vercel.app | ok | 9,813 | 177 | 1.80% | 6.3 | +75384.6% |
-| gonefishingwiki.vercel.app | ok | 9,679 | 314 | 3.24% | 6.1 | +213.0% |
+| voidbreakerwiki.vercel.app | ok | 10,905 | 256 | 2.35% | 6.1 | +186.3% |
+| cpm2wiki.vercel.app | ok | 10,424 | 187 | 1.79% | 6.3 | +18187.7% |
+| zedzonewiki.vercel.app | ok | 10,043 | 346 | 3.45% | 6.9 | +655.1% |
+| gonefishingwiki.vercel.app | ok | 9,842 | 316 | 3.21% | 6.1 | +207.6% |
 | spiritvalewiki.vercel.app | ok | 9,187 | 177 | 1.93% | 16.4 | +39.8% |
-| dragonswordwiki.vercel.app | ok | 8,744 | 303 | 3.47% | 9.8 | +105.3% |
+| dragonswordwiki.vercel.app | ok | 8,869 | 313 | 3.53% | 9.7 | +109.7% |
 | mycopunkwiki.vercel.app | ok | 8,492 | 135 | 1.59% | 7.3 | — |
 | tapetotapewiki.vercel.app | ok | 7,250 | 218 | 3.01% | 6.5 | +107.1% |
 | restorywiki.vercel.app | ok | 7,114 | 158 | 2.22% | 9.0 | +17.5% |
@@ -42,7 +42,7 @@
 | sovereigntowerwiki.vercel.app | ok | 3,576 | 52 | 1.45% | 19.1 | +1177.1% |
 | witchspirewiki.vercel.app | ok | 3,525 | 117 | 3.32% | 11.7 | -23.8% |
 | expeditionssamuraiwiki.vercel.app | ok | 3,155 | 194 | 6.15% | 7.7 | +76.4% |
-| lunariumwiki.vercel.app | ok | 3,154 | 65 | 2.06% | 9.6 | -23.6% |
+| lunariumwiki.vercel.app | ok | 3,133 | 61 | 1.95% | 9.7 | -24.9% |
 | bombananawiki.vercel.app | ok | 2,682 | 27 | 1.01% | 10.9 | — |
 | dreadmoorwiki.vercel.app | ok | 2,655 | 69 | 2.60% | 7.2 | +46.4% |
 | dressmakerwiki.vercel.app | ok | 2,512 | 19 | 0.76% | 10.5 | +1531.2% |
@@ -64,6 +64,7 @@
 | phantomtowerwiki.vercel.app | ok | 994 | 42 | 4.23% | 8.8 | +39.0% |
 | killerbeanwiki.vercel.app | ok | 957 | 10 | 1.04% | 8.8 | — |
 | demonbluffwiki.vercel.app | ok | 953 | 20 | 2.10% | 9.4 | +429.4% |
+| psychosleuthwiki.vercel.app | ok | 892 | 80 | 8.97% | 6.3 | — |
 | aviassemblywiki.vercel.app | ok | 858 | 14 | 1.63% | 6.9 | — |
 | lightyearfrontierwiki.vercel.app | ok | 786 | 7 | 0.89% | 10.3 | +7045.5% |
 | electoralcarnagewiki.vercel.app | ok | 781 | 10 | 1.28% | 8.4 | — |
@@ -96,7 +97,7 @@
 | groundworksimulatorwiki.vercel.app | forbidden | — | — | — | — | — |
 | lyssawiki.vercel.app | no-data | — | — | — | — | — |
 
-合计：ok 81 / no-data 4 / forbidden 2 / error 0
+合计：ok 82 / no-data 4 / forbidden 2 / error 0
 
 ## 无权限的站
 

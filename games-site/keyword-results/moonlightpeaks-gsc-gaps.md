@@ -1,8 +1,8 @@
 # Moonlight Peaks Wiki（moonlightpeakswiki.vercel.app）GSC 缺口词
 
-- 数据窗口：2026-11-17 → 2026-12-14（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-11-18 → 2026-12-15（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
-- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 4 条、已有独立页 108 条、已有专门小节 26 条、只在正文提过 48 条。
+- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 4 条、已有独立页 115 条、已有专门小节 25 条、只在正文提过 42 条。
 
 > GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。
 
@@ -28,16 +28,13 @@
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
 | moonlight peaks samael gifts | 37 | 8.5 | advanced-guide |
-| moonlight peaks main story quests | 36 | 9.0 | beginner-guide |
-| moonlight peaks main quests | 30 | 5.2 | beginner-guide |
-| moonlight peaks fastest way to make money | 26 | 3.2 | beginner-guide |
 | moonlight peaks dating multiple characters | 26 | 8.8 | advanced-guide |
 | what does noel like in moonlight peaks | 26 | 8.2 | advanced-guide |
 | moonlight peaks food sell price | 25 | 7.2 | cooking-recipes-guide |
 | moonlight peaks favorite gifts | 24 | 5.1 | farming-guide |
 | moonlight peaks twilight fish | 24 | 8.1 | festivals-events-guide |
 | what does noel like moonlight peaks | 24 | 8.8 | advanced-guide |
-| moonlight peaks dracula crest | 22 | 9.0 | characters-guide |
+| moonlight peaks dracula crest | 22 | 9.0 | beginner-guide |
 | red velvet cupcake moonlight peaks | 22 | 8.4 | festivals-events-guide |
 | leftsee moonlight peaks | 20 | 12.2 | fishing-guide |
 | twilight fish moonlight peaks | 20 | 11.7 | festivals-events-guide |
@@ -51,14 +48,11 @@
 | moonlight peaks love interests | 16 | 13.0 | beginner-guide |
 | moonlight peaks highest selling items | 15 | 2.4 | money-guide |
 | moonlight peaks likes and dislikes | 15 | 6.2 | gift-guide |
-| moonlight peaks main quest | 15 | 6.2 | beginner-guide |
 | moonlight peaks romance options | 15 | 19.3 | advanced-guide |
-| fastest way to make money in moonlight peaks | 14 | 5.8 | beginner-guide |
 | henbane moonlight peaks | 14 | 6.4 | advanced-guide |
-| moonlight peaks a curious passage | 14 | 10.4 | quests-guide |
+| moonlight peaks a curious passage | 14 | 10.4 | beginner-guide |
 | moonlight peaks aras gifts | 14 | 7.4 | advanced-guide |
 | moonlight peaks leftsee | 14 | 8.4 | fishing-guide |
-| moonlight peaks quests in order | 13 | 10.1 | beginner-guide |
 | moonlight peaks what happens at 6am | 13 | 7.4 | advanced-guide |
 | orbis moonlight peaks | 13 | 9.4 | cooking-recipes-guide |
 | aras gifts moonlight peaks | 12 | 8.3 | advanced-guide |

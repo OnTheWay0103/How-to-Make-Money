@@ -1,6 +1,6 @@
 # ZED ZONE Wiki（zedzonewiki.vercel.app）弱页 — CTR 自参照
 
-- 数据窗口：2026-11-17 → 2026-12-14（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-11-18 → 2026-12-15（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算。
 - 筛选：曝光 ≥ 100；按平均排名分桶（1-3 / 4-10 / 11-20 / 21-50）；桶内少于 3 页一律「样本不足」不判定。
 - 判定：页面 CTR < 同桶中位数 × 0.5 → 改标题；倍数 = 本页 CTR ÷ 同桶中位数。
@@ -9,10 +9,10 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/zed-zone-base-building | 3841 | 139 | 3.62% | 6.0 | 3.06% | 1.18 | zed zone base building | — |
-| /guides/zed-zone-best-build | 2887 | 110 | 3.81% | 6.9 | 3.06% | 1.24 | zed zone best traits | — |
-| / | 1925 | 59 | 3.06% | 8.9 | 3.06% | 1.00 | zed zone wiki | — |
-| /guides/zed-zone-beginner-guide | 1254 | 23 | 1.83% | 7.7 | 3.06% | 0.60 | zed zone does loot respawn | — |
-| /guides/zed-zone-multiplayer | 1148 | 23 | 2.00% | 6.9 | 3.06% | 0.65 | zed zone dedicated server | — |
+| /guides/zed-zone-base-building | 3823 | 134 | 3.51% | 6.0 | 3.03% | 1.16 | zed zone base building | — |
+| /guides/zed-zone-best-build | 2861 | 104 | 3.64% | 6.9 | 3.03% | 1.20 | zed zone best traits | — |
+| / | 1917 | 58 | 3.03% | 8.8 | 3.03% | 1.00 | zed zone wiki | — |
+| /guides/zed-zone-beginner-guide | 1242 | 22 | 1.77% | 7.7 | 3.03% | 0.59 | zed zone does loot respawn | — |
+| /guides/zed-zone-multiplayer | 1137 | 22 | 1.93% | 6.9 | 3.03% | 0.64 | zed zone dedicated server | — |
 | /about | 142 | 4 | 2.82% | 11.4 | — | — | zed zone wiki | 样本不足 |
 

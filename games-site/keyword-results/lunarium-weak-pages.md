@@ -1,6 +1,6 @@
 # Lunarium Wiki（lunariumwiki.vercel.app）弱页 — CTR 自参照
 
-- 数据窗口：2026-11-17 → 2026-12-14（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-11-18 → 2026-12-15（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算。
 - 筛选：曝光 ≥ 100；按平均排名分桶（1-3 / 4-10 / 11-20 / 21-50）；桶内少于 3 页一律「样本不足」不判定。
 - 判定：页面 CTR < 同桶中位数 × 0.5 → 改标题；倍数 = 本页 CTR ÷ 同桶中位数。
@@ -9,11 +9,11 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| / | 1373 | 13 | 0.95% | 9.4 | 2.25% | 0.42 | lunarium | 改 title/description |
-| /guides/archipelago-walkthrough | 514 | 25 | 4.86% | 5.9 | 2.25% | 2.16 | lunarium walkthrough | — |
-| /guides/skill-tree-guide | 409 | 11 | 2.69% | 8.3 | 2.25% | 1.19 | lunarium map | — |
-| /guides/equipment-guide | 254 | 6 | 2.36% | 8.4 | 2.25% | 1.05 | cái này để làm gì | — |
-| /guides/faq | 251 | 0 | 0.00% | 14.8 | — | — | lunarium | 样本不足 |
-| /guides/tier-list | 202 | 3 | 1.49% | 7.6 | 2.25% | 0.66 | lunarium mods | — |
-| /guides/lune-guide | 140 | 3 | 2.14% | 8.6 | 2.25% | 0.95 | lunarium walkthrough | — |
+| / | 1370 | 13 | 0.95% | 9.5 | 2.12% | 0.45 | lunarium | 改 title/description |
+| /guides/archipelago-walkthrough | 518 | 23 | 4.44% | 5.9 | 2.12% | 2.09 | lunarium walkthrough | — |
+| /guides/skill-tree-guide | 412 | 10 | 2.43% | 8.4 | 2.12% | 1.14 | lunarium map | — |
+| /guides/equipment-guide | 253 | 5 | 1.98% | 8.4 | 2.12% | 0.93 | cái này để làm gì | — |
+| /guides/faq | 248 | 0 | 0.00% | 14.8 | — | — | lunarium | 样本不足 |
+| /guides/tier-list | 195 | 3 | 1.54% | 8.2 | 2.12% | 0.72 | lunarium mods | — |
+| /guides/lune-guide | 132 | 3 | 2.27% | 8.8 | 2.12% | 1.07 | lunarium walkthrough | — |
 

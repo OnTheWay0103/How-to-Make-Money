@@ -3,13 +3,15 @@ title: "Queen's Domain Ancient World Walkthrough: Shock Rifle"
 description: "A Queen's Domain Ancient World walkthrough: cross the dome teleporters, claim the Shock Rifle, solve three Power Towers and open the Siraatsu Castle gate."
 category: "Walkthrough"
 version: "1.0"
-updated: "2026-12-05"
+updated: "2026-12-17"
 date: "2026-12-05"
 keywords:
   - "queen's domain ancient world"
   - "queen's domain ancient world walkthrough"
   - "queen's domain shock rifle"
   - "queen's domain power tower puzzle"
+  - "queen's domain initiate emergency shutdown"
+  - "queen's domain emergency shutdown"
   - "queen's domain seal breakers"
   - "queen's domain electricity puzzle"
   - "queen's domain cobalt blue seal breaker"
@@ -42,6 +44,26 @@ sources:
     url: "https://outputlag.com/guides/queens-domain-siraatsu-castle-walkthrough-seal-breakers/"
     date: "2026-12-05 (accessed)"
     text: "Cross-checks the Seal Breaker system. Identifies the 'purple' breaker as the Cobalt Blue Seal Breaker in the Ancient World lab one room past the Shock Rifle, lists the Orange Ocre and Teal Green breakers, and explains that the three generator towers must be shut down to open the castle bridge. Route details come from community playthroughs."
+  - tier: "Official"
+    title: "Steam announcement - Queen's Domain version 1.01.04 patch (6 November 2026)"
+    url: "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1848664643344301"
+    date: "2026-11-06"
+    text: "Patch notes include: 'Added options to make some late game puzzles less frustrating.' The note does not name the emergency shutdown terminal."
+  - tier: "Community"
+    title: "Steam discussion - What do i do in this room (ancient world)"
+    url: "https://steamcommunity.com/app/1799840/discussions/0/563673525951781013/"
+    date: "2026-11-16 (posted)"
+    text: "A player who climbed into a tower reports activating an emergency shutdown: 'turning off the glowy thing and spawning more drones'. Replies say you still need to shut down all three blue towers to open the bridge gate, and that 'you can either do the puzzle or pay 15g to skip it'."
+  - tier: "Community"
+    title: "Steam discussion - Am I in trouble? (emergency shutdown and the scientist terminals)"
+    url: "https://steamcommunity.com/app/1799840/discussions/0/563674159937479337/"
+    date: "2026-11-22 (posted)"
+    text: "A player who activated emergency shutdown without the tower key asks whether it blocks the scientist's data terminals. Reply: 'the terminals at the top of the towers are just for people who couldn't figure out the puzzle. The terminals for the scientist are completely different, you're fine'; a later reply repeats that the top terminals let you 'pay 15g to skip' the Shock Gun puzzle."
+  - tier: "Community"
+    title: "Steam discussion - Puzzle Solution for Electro Puzzle (emergency shutdown cost)"
+    url: "https://steamcommunity.com/app/1799840/discussions/0/563672611395043855/"
+    date: "2026-11-04 (posted); 2026-11-14 (comment)"
+    text: "Players confirm the Power Tower puzzles have no reset, and a 14 November 2026 comment says: 'They've since patched this, but I don't think putting a 15c emergency shutdown option on your horribly designed puzzle is the answer.'"
 ---
 
 # Queen's Domain Ancient World Walkthrough: Shock Rifle
@@ -81,7 +103,23 @@ This is the item players call the "purple" Seal Breaker. Nothing in the game use
 
 Three blue pyramid Power Towers stand across the region, and each carries an electricity puzzle at its top. The puzzle is a grid of connected energy orbs. Shooting an orb with the Shock Rifle toggles that orb and flips its immediate neighbours, so one shot changes several nodes. The goal is to light every orb at once. When a tower's grid is fully lit, the tower shuts down and stays down.
 
-The critical warning is that the towers have no reset button. If you scramble a grid, you cannot clear it from the panel. You have two ways out. Reload the last Crystal Monument save, which is why you should save before every climb, or reproduce your exact ON/OFF pattern in an online Power Tower solver that returns the shots needed. The second option only works if you can input your current state accurately, so photograph or note the board before you start experimenting. The [Map and Treasure Rooms Guide](/guides/map-and-treasure-rooms) explains why Crystal Monuments are your real navigation and save system here.
+The critical warning is that the towers have no reset button. If you scramble a grid, you cannot clear it from the panel. You have three ways out: reload the last Crystal Monument save, which is why you should save before every climb; reproduce your exact ON/OFF pattern in an online Power Tower solver that returns the shots needed; or use the emergency shutdown terminal at the top of the tower added in patch 1.01.04, which community reports price at about 15 coins (see the next section). The solver option only works if you can input your current state accurately, so photograph or note the board before you start experimenting. The [Map and Treasure Rooms Guide](/guides/map-and-treasure-rooms) explains why Crystal Monuments are your real navigation and save system here.
+
+## Initiate Emergency Shutdown: How to Skip a Power Tower Puzzle
+
+Patch 1.01.04 on 6 November 2026 added "options to make some late game puzzles less frustrating". [Official] Community reports identify one of those options for the Ancient World: an **emergency shutdown** terminal at the top of a Power Tower that shuts the tower down without solving the orb grid. [Community]
+
+| What players report | Detail | Basis |
+|---|---|---|
+| Where the option is | At the top of a Power Tower, on the terminal once you reach the upper platform | Steam discussions, 16–22 Nov 2026 [Community] |
+| What it does | Pick "activate emergency shutdown" and the tower's glowing machine goes dark; players report the tower then counts toward the three-tower bridge gate | Steam discussions, 16 Nov 2026 [Community] |
+| What it costs | 15 coins per use (threads write it as "15g" and "15c") | Steam discussions, 14–22 Nov 2026 [Community] |
+| Side effects | More drones spawn after the shutdown | Steam discussion, 16 Nov 2026 [Community] |
+| Does it break Ossi's data terminals? | No — the scientist's data terminals are separate; a player who shut a tower down early was told they were fine | Steam discussion, 22 Nov 2026 [Community] |
+
+Players describe the terminal as the game's built-in skip for people who could not solve the orb grid, not a different route or ending. [Community] One player who reached a tower early, without the intended key, used the terminal and was told the scientist's quest was unaffected as long as the separate data terminals were still untouched. [Community]
+
+**Use it when:** you have scrambled a grid after your last save, the solver route is not working for you, or you are low on patience and have coins to spare. At 15 coins a skip, it is cheaper than losing a long climb — but if you are trying to learn the puzzle, the Shock Rifle solve is still free. [Editorial]
 
 There is no fixed order for the three towers in the sources checked, and the game does not put a clear checklist on screen. Track them yourself. When all three are dark, the massive gate on the castle bridge unseals, and the road to Siraatsu Castle opens. Community stats put 25.9 percent of players in the castle, so the towers are the real bottleneck between "reached the region" and "finished the region."
 
@@ -110,7 +148,7 @@ The fights on the other side of the region are covered elsewhere. Josami Lord Sa
 
 ## Common mistakes
 
-1. **Climbing a tower before saving.** The grids have no reset. A scrambled board without a Crystal Monument save can cost the whole climb.
+1. **Climbing a tower before saving.** The grids have no reset. A scrambled board without a Crystal Monument save can cost the whole climb unless you have about 15 coins for the emergency shutdown terminal.
 2. **Assuming the green breaker is in the Ancient World.** The Teal Green Seal Breaker drops from the Noble Sentinel on the Deimpo Mausoleum roof. The Ancient World never supplies it.
 3. **Arriving without Puwema's Lens.** The green sigils on the entrance do not open for anything else. Backtrack to the Mausoleum instead of hunting a workaround.
 4. **Leaving the lab island with only the rifle.** The Cobalt Blue Seal Breaker is in the same building, in a chest that looks like scenery. Check every rusted desk.
@@ -125,7 +163,10 @@ You need Puwema's Lens from the Deimpo Mausoleum to dispel the green divine sigi
 Each tower top holds a grid of connected energy orbs. Shooting an orb with the Shock Rifle toggles it and flips its neighbours. Light every orb at the same time to shut the tower down. There is no reset switch, so save first or use a solver.
 
 **I scrambled a tower and there is no reset. What now?**
-Reload your last Crystal Monument save, or input your exact current ON/OFF pattern into a Power Tower solver and follow the shots it returns. Both are community-documented workarounds; the game itself offers neither.
+Reload your last Crystal Monument save, input your exact current ON/OFF pattern into a Power Tower solver, or use the emergency shutdown terminal at the top of the tower (added in patch 1.01.04; community-reported cost about 15 coins). The save reload and solver are community workarounds; the emergency shutdown is the built-in late-game puzzle option.
+
+**What is the emergency shutdown in the Ancient World?**
+A terminal at the top of a Power Tower that shuts the tower down for about 15 coins instead of solving the Shock Rifle orb puzzle. Players report it counts toward opening the castle bridge and does not interfere with Ossi's data terminals. [Community]
 
 **Where do I get the green Seal Breaker?**
 Not in the Ancient World. The Teal Green Seal Breaker drops from the Noble Sentinel on the roof of the Deimpo Mausoleum. The castle does not require it, and the towers do not either.

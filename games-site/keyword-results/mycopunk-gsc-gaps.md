@@ -1,8 +1,8 @@
 # Mycopunk Wiki（mycopunkwiki.vercel.app）GSC 缺口词
 
-- 数据窗口：2026-11-17 → 2026-12-14（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-11-18 → 2026-12-15（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
-- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 1 条、已有独立页 28 条、已有专门小节 2 条、只在正文提过 16 条。
+- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 1 条、已有独立页 31 条、已有专门小节 2 条、只在正文提过 13 条。
 
 > GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。
 
@@ -21,11 +21,9 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| mycopunk golden bruce | 23 | 16.3 | missions-guide |
 | mycopunk character tier list | 22 | 6.6 | beginner-guide |
 | mycopunk boundary incursion | 20 | 5.5 | progression-guide |
 | mycopunk sector id token | 19 | 8.9 | mycopunk-computer-codes |
-| unstable recursion mycopunk | 19 | 5.8 | missions-guide |
 | mycopunk mycologist build | 16 | 9.1 | beginner-guide |
 | mycopunk tier list | 15 | 7.3 | beginner-guide |
 | mycopunk enemies | 14 | 5.1 | beginner-guide |
@@ -34,7 +32,6 @@
 | boundary incursion mycopunk | 11 | 6.5 | progression-guide |
 | mycopunk abomination assault | 11 | 5.7 | beginner-guide |
 | mycopunk how to use heavy weapons | 11 | 7.8 | builds-guide |
-| mycopunk unstable recursion | 11 | 5.5 | missions-guide |
 | mycopunk upgrade crafting | 11 | 11.4 | beginner-guide |
 | mycopunk plate launcher build | 10 | 7.5 | builds-guide |
 
