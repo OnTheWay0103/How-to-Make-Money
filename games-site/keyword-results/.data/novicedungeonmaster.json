@@ -1,0 +1,136 @@
+{
+  "slug": "novicedungeonmaster",
+  "game": "Novice Dungeon Master",
+  "runs": [
+    {
+      "at": "2026-12-16T20:30:30.139Z",
+      "locale": "en",
+      "requests": 27,
+      "failures": 0,
+      "raw": 92,
+      "dedup": 50,
+      "valid": 10,
+      "independent": 10,
+      "variants": 0,
+      "noise": 40,
+      "noiseRate": 0.8,
+      "anchorRate": 0.2,
+      "newKeywords": 10
+    }
+  ],
+  "keywords": {
+    "novice dungeon master": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:engine",
+        "google_suggest:二阶:evolution",
+        "google_suggest:二阶:switch",
+        "google_suggest:二阶:スマホ",
+        "google_suggest:后缀:guide",
+        "google_suggest:后缀:tips",
+        "google_suggest:后缀:unlock",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "novice dungeon master cheat engine": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cheat",
+        "google_suggest:二阶:engine",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "novice dungeon master evolution": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "novice dungeon master guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:tips",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "novice dungeon master steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "novice dungeon master switch": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "novice dungeon master wiki": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "novice dungeon master スマホ": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "novice dungeon master 攻略": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "novice dungeon master 進化": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-16T20:30:30.139Z"
+}

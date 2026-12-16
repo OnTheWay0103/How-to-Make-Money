@@ -16,6 +16,21 @@
       "noiseRate": 0.4812,
       "anchorRate": 0.5188,
       "newKeywords": 69
+    },
+    {
+      "at": "2026-12-16T20:31:37.484Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 197,
+      "dedup": 139,
+      "valid": 77,
+      "independent": 76,
+      "variants": 1,
+      "noise": 62,
+      "noiseRate": 0.446,
+      "anchorRate": 0.554,
+      "newKeywords": 14
     }
   ],
   "keywords": {
@@ -29,7 +44,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "reshine auto": {
@@ -39,7 +54,7 @@
         "google_suggest:二阶:car"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "reshine beauty": {
@@ -49,7 +64,7 @@
         "google_suggest:后缀:beginner guide"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "reshine beauty clinic and salon": {
@@ -69,7 +84,7 @@
         "google_suggest:二阶:beauty"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "reshine beauty studio": {
@@ -79,7 +94,7 @@
         "google_suggest:二阶:beauty"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "reshine body serum": {
@@ -89,7 +104,7 @@
         "google_suggest:二阶:beauty"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "reshine car": {
@@ -99,7 +114,7 @@
         "google_suggest:二阶:detailing"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "reshine car detailing": {
@@ -111,7 +126,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "reshine car studio": {
@@ -121,7 +136,7 @@
         "google_suggest:二阶:car"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "reshine car studio reviews": {
@@ -131,7 +146,7 @@
         "google_suggest:二阶:car"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "reshine car wash": {
@@ -141,7 +156,7 @@
         "google_suggest:二阶:car"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "reshine china": {
@@ -151,7 +166,7 @@
         "google_suggest:二阶:com"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "reshine com": {
@@ -167,7 +182,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "reshine company": {
@@ -187,7 +202,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "reshine detailing": {
@@ -196,11 +211,10 @@
       "sources": [
         "google_suggest:二阶:car",
         "google_suggest:二阶:date",
-        "google_suggest:后缀:demo",
-        "google_suggest:裸词"
+        "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "reshine detailing 318": {
@@ -210,7 +224,7 @@
         "google_suggest:二阶:detailing"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "reshine detailing llc": {
@@ -221,7 +235,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "reshine discount code": {
@@ -233,7 +247,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "reshine ft dezz": {
@@ -243,7 +257,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "reshine game": {
@@ -253,17 +267,18 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "reshine game ai": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:品牌+game"
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "reshine game android": {
@@ -294,7 +309,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "reshine game mac": {
@@ -304,7 +319,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "reshine game mobile": {
@@ -314,7 +329,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "reshine game platforms": {
@@ -324,7 +339,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "reshine game price": {
@@ -334,7 +349,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "reshine game ps5": {
@@ -346,7 +361,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "reshine game ps5 release date": {
@@ -358,7 +373,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "reshine game release": {
@@ -368,7 +383,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "reshine game release date": {
@@ -382,7 +397,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "reshine game steam": {
@@ -392,18 +407,19 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "reshine game switch": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:switch",
         "google_suggest:品牌+game",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "reshine game switch 2": {
@@ -413,7 +429,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "reshine game where to play": {
@@ -434,7 +450,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "reshine game xbox release date": {
@@ -445,7 +461,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "reshine hair": {
@@ -456,7 +472,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "reshine hair beauty": {
@@ -467,7 +483,7 @@
         "google_suggest:二阶:hair"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "reshine hair bundles": {
@@ -477,7 +493,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "reshine hair com": {
@@ -488,7 +504,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "reshine hair coupon code": {
@@ -498,7 +514,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "reshine hair review": {
@@ -506,10 +522,12 @@
       "pageType": "5 FAQ",
       "sources": [
         "google_suggest:二阶:release",
-        "google_suggest:二阶:reviews"
+        "google_suggest:二阶:review",
+        "google_suggest:二阶:reviews",
+        "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "reshine hair reviews": {
@@ -520,17 +538,19 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "reshine hair reviews complaints": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:reviews"
+        "google_suggest:二阶:review",
+        "google_suggest:二阶:reviews",
+        "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "reshine hair store": {
@@ -541,7 +561,7 @@
         "google_suggest:二阶:hair"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "reshine hair website": {
@@ -551,7 +571,7 @@
         "google_suggest:二阶:hair"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "reshine hair wigs": {
@@ -561,7 +581,7 @@
         "google_suggest:二阶:hair"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "reshine llc": {
@@ -573,7 +593,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "reshine nw llc": {
@@ -583,7 +603,7 @@
         "google_suggest:二阶:llc"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "reshine ps5": {
@@ -593,7 +613,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "reshine release date": {
@@ -605,7 +625,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "reshine renewables": {
@@ -615,7 +635,7 @@
         "google_suggest:二阶:llc"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "reshine renewables inc": {
@@ -625,7 +645,7 @@
         "google_suggest:二阶:llc"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "reshine reviews": {
@@ -638,11 +658,12 @@
         "google_suggest:后缀:best build",
         "google_suggest:后缀:guide",
         "google_suggest:后缀:price",
+        "google_suggest:后缀:reddit",
         "google_suggest:后缀:tips",
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "reshine services llc": {
@@ -652,17 +673,18 @@
         "google_suggest:二阶:llc"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "reshine skin clinic reviews": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:review",
         "google_suggest:二阶:reviews"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "reshine steam": {
@@ -672,17 +694,18 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "reshine steam game": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:探针:steam"
+        "google_suggest:探针:steam",
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": "reshine game steam"
     },
     "reshine steam price": {
@@ -692,7 +715,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "reshine steam release date": {
@@ -705,7 +728,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "reshine supporter pack bundle": {
@@ -726,7 +749,7 @@
         "google_suggest:二阶:date"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "reshine wigs": {
@@ -737,7 +760,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "reshine wigs reviews": {
@@ -747,7 +770,7 @@
         "google_suggest:二阶:reviews"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "reshine ゲーム ps5": {
@@ -757,11 +780,151 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "reshine game download": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "reshine game length": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "reshine game reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "reshine game review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "reshine nintendo switch": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "reshine ps5 review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "reshine steam deck": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "reshine steam key": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "reshine steamdb": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "reshine switch": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "reshine switch 2": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "reshine trophy guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "reshine wig reviews": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "reshine ゲーム switch": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-28T13:44:27.085Z"
+  "updatedAt": "2026-12-16T20:31:37.484Z"
 }

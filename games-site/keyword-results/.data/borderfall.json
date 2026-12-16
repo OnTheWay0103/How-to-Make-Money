@@ -1,0 +1,242 @@
+{
+  "slug": "borderfall",
+  "game": "Borderfall",
+  "runs": [
+    {
+      "at": "2026-12-16T20:25:12.558Z",
+      "locale": "en",
+      "requests": 32,
+      "failures": 0,
+      "raw": 171,
+      "dedup": 135,
+      "valid": 18,
+      "independent": 17,
+      "variants": 1,
+      "noise": 117,
+      "noiseRate": 0.8667,
+      "anchorRate": 0.1333,
+      "newKeywords": 18
+    }
+  ],
+  "keywords": {
+    "borderfall": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:http",
+        "google_suggest:后缀:guide",
+        "google_suggest:后缀:wiki"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "borderfall game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "borderfall guild": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:guide",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "borderfall horse": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "borderfall location": {
+      "category": "Other",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:guild",
+        "google_suggest:后缀:best layout",
+        "google_suggest:后缀:how to",
+        "google_suggest:后缀:unlock",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "borderfall location octopath 2": {
+      "category": "Other",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:location",
+        "google_suggest:后缀:unlock",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "borderfall location octopath traveler 2": {
+      "category": "Other",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:location",
+        "google_suggest:二阶:traveler",
+        "google_suggest:后缀:best layout"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "borderfall map": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:location",
+        "google_suggest:后缀:best layout"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "borderfall octopath": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:guild",
+        "google_suggest:二阶:http",
+        "google_suggest:二阶:operation",
+        "google_suggest:二阶:traveler",
+        "google_suggest:后缀:best layout",
+        "google_suggest:后缀:guide",
+        "google_suggest:后缀:how to",
+        "google_suggest:后缀:unlock",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "borderfall octopath 2": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:guild",
+        "google_suggest:二阶:http",
+        "google_suggest:二阶:octopath",
+        "google_suggest:二阶:operation",
+        "google_suggest:后缀:best layout",
+        "google_suggest:后缀:guide",
+        "google_suggest:后缀:how to",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "borderfall octopath 2 location": {
+      "category": "Other",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:octopath"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": "borderfall location octopath 2"
+    },
+    "borderfall octopath traveler": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:octopath",
+        "google_suggest:二阶:operation",
+        "google_suggest:二阶:traveler",
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "borderfall octopath traveler 2": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:octopath",
+        "google_suggest:二阶:operation",
+        "google_suggest:二阶:traveler"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "borderfall ot2": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:octopath",
+        "google_suggest:二阶:operation",
+        "google_suggest:二阶:traveler",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "borderfall steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "borderfall zone": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:location"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "http://borderfall.net": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "operation borderfall": {
+      "category": "Modes/Missions",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:operation",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-16T20:25:12.558Z"
+}

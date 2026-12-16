@@ -1,8 +1,8 @@
 # Ranger’s Path: National Park Simulator — Google Suggest 关键词
 
-> 采集日期: 2026-11-28 | 原始建议: 211 | 去重: 122 | 有效词条数: 42 | 独立词数: 40（近重复变体 2） | 噪声率: 65.6% | 品牌锚定率: 34.4%
+> 采集日期: 2026-12-17 | 原始建议: 211 | 去重: 123 | 有效词条数: 42 | 独立词数: 40（近重复变体 2） | 噪声率: 65.8% | 品牌锚定率: 34.2%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `Ranger’s Path: National Park Simulator`，--resolve suggestqueries.google.com:443:172.253.144.139）
+> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `Ranger’s Path: National Park Simulator`，--resolve suggestqueries.google.com:443:74.125.24.102）
 > 别名: — | 品类: sim
 
 ## 采集覆盖（证据链）
@@ -40,9 +40,9 @@
 | 二阶:console | `Ranger’s Path: National Park Simulator console` | 200 | 6 |
 | 二阶:gameplay | `Ranger’s Path: National Park Simulator gameplay` | 200 | 7 |
 | 二阶:microsoft | `Ranger’s Path: National Park Simulator microsoft` | 200 | 5 |
+| 二阶:nintendo | `Ranger’s Path: National Park Simulator nintendo` | 200 | 5 |
 | 二阶:ps4 | `Ranger’s Path: National Park Simulator ps4` | 200 | 6 |
 | 二阶:steamdb | `Ranger’s Path: National Park Simulator steamdb` | 200 | 4 |
-| 二阶:switch | `Ranger’s Path: National Park Simulator switch` | 200 | 5 |
 
 ## 有效关键词（42 条，其中近重复变体 2 条）
 
@@ -76,10 +76,11 @@
 | ranger's path national park simulator download | google_suggest:二阶:download<br>google_suggest:裸词 | 待定 |  |
 | ranger's path national park simulator download android | google_suggest:二阶:download | 待定 |  |
 | ranger's path national park simulator game download | google_suggest:品牌+game | 待定 |  |
+| ranger’s path national park simulator nintendo switch | google_suggest:二阶:nintendo<br>google_suggest:裸词 | 5 FAQ |  |
 | ranger's path national park simulator pc steam | google_suggest:探针:steam | 5 FAQ |  |
 | ranger's path national park simulator price | google_suggest:后缀:price<br>google_suggest:裸词 | 5 FAQ |  |
 | ranger's path national park simulator ps4 | google_suggest:二阶:ps4<br>google_suggest:裸词 | 待定 |  |
-| ranger's path national park simulator ps5 | google_suggest:探针:ps5<br>google_suggest:裸词 | 5 FAQ |  |
+| ranger’s path national park simulator ps5 | google_suggest:探针:ps5<br>google_suggest:裸词 | 5 FAQ |  |
 | ranger's path national park simulator ps5 release | google_suggest:二阶:release<br>google_suggest:探针:ps5 | 5 FAQ |  |
 | ranger's path national park simulator ps5 release date | google_suggest:探针:ps5 | 5 FAQ |  |
 | ranger's path national park simulator ps5 review | google_suggest:二阶:review<br>google_suggest:探针:ps5 | 5 FAQ |  |
@@ -88,13 +89,12 @@
 | ranger's path national park simulator release date | google_suggest:二阶:date<br>google_suggest:二阶:release<br>google_suggest:后缀:release date<br>google_suggest:裸词 | 5 FAQ |  |
 | ranger's path national park simulator release date ps5 | google_suggest:二阶:date<br>google_suggest:二阶:release<br>google_suggest:后缀:release date | 5 FAQ | 近重复于「ranger's path national park simulator ps5 release date」 |
 | ranger's path national park simulator release date xbox | google_suggest:二阶:date<br>google_suggest:二阶:release<br>google_suggest:后缀:release date | 5 FAQ |  |
-| ranger's path national park simulator review | google_suggest:二阶:review<br>google_suggest:裸词 | 5 FAQ |  |
+| ranger’s path national park simulator review | google_suggest:二阶:review<br>google_suggest:裸词 | 5 FAQ |  |
 | ranger's path national park simulator steam | google_suggest:探针:steam<br>google_suggest:裸词 | 5 FAQ |  |
 | ranger's path national park simulator steam charts | google_suggest:探针:steam | 5 FAQ |  |
 | ranger's path national park simulator steam deck | google_suggest:探针:steam | 5 FAQ |  |
 | ranger's path national park simulator steam key | google_suggest:探针:steam | 5 FAQ |  |
 | ranger’s path national park simulator steamdb | google_suggest:二阶:steamdb<br>google_suggest:探针:steam | 5 FAQ |  |
-| ranger's path national park simulator switch | google_suggest:二阶:switch<br>google_suggest:裸词 | 5 FAQ |  |
 | ranger's path national park simulator update | google_suggest:后缀:update | 待定 |  |
 | ranger's path national park simulator wiki | google_suggest:后缀:wiki | 待定 |  |
 | ranger's path national park simulator wikipedia | google_suggest:后缀:wiki | 待定 |  |
@@ -112,7 +112,7 @@
 | ranger's path national park simulator date de sortie | google_suggest:二阶:date<br>google_suggest:后缀:release date | 待定 |  |
 | ranger's path national park simulator game | google_suggest:品牌+game | 待定 |  |
 | ranger’s path national park simulator game engine | google_suggest:品牌+game | 待定 |  |
-| ranger's path national park simulator gameplay | google_suggest:二阶:gameplay<br>google_suggest:品牌+game<br>google_suggest:裸词 | 待定 |  |
+| ranger’s path national park simulator gameplay | google_suggest:二阶:gameplay<br>google_suggest:品牌+game<br>google_suggest:裸词 | 待定 |  |
 | ranger's path national park simulator microsoft windows store | google_suggest:二阶:microsoft<br>google_suggest:裸词 | 待定 |  |
 
 ## 噪声词（已剔除）
@@ -125,6 +125,7 @@
 | national park ranger day in the life | 同名/系列混淆 |
 | national park ranger game | 同名/系列混淆 |
 | national park ranger salary per month | 同名/系列混淆 |
+| nintendo ds ranger gps | 同名/系列混淆 |
 | park ranger 9 | 同名/系列混淆 |
 | park ranger character | 同名/系列混淆 |
 | park ranger d | 同名/系列混淆 |
@@ -167,6 +168,7 @@
 | ranger multiplayer | 同名/系列混淆 |
 | ranger national park | 同名/系列混淆 |
 | ranger national park salary | 同名/系列混淆 |
+| ranger nintendo | 同名/系列混淆 |
 | ranger nintendo switch | 同名/系列混淆 |
 | ranger park game | 同名/系列混淆 |
 | ranger park service | 同名/系列混淆 |
@@ -183,7 +185,6 @@
 | ranger station in the sims 4 | 同名/系列混淆 |
 | ranger station wiki | 同名/系列混淆 |
 | ranger steam | 同名/系列混淆 |
-| ranger switch game | 同名/系列混淆 |
 | ranger tracker parks | 同名/系列混淆 |
 | ranger xbox | 同名/系列混淆 |
 | ranger's life dlc | 同名/系列混淆 |

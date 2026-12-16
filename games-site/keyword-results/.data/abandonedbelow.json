@@ -30,10 +30,36 @@
       "noiseRate": 1,
       "anchorRate": 0,
       "newKeywords": 0
+    },
+    {
+      "at": "2026-12-16T20:22:02.579Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 16,
+      "dedup": 16,
+      "valid": 1,
+      "independent": 1,
+      "variants": 0,
+      "noise": 15,
+      "noiseRate": 0.9375,
+      "anchorRate": 0.0625,
+      "newKeywords": 1
     }
   ],
-  "keywords": {},
+  "keywords": {
+    "abandoned below game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    }
+  },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-27T13:23:36.556Z"
+  "updatedAt": "2026-12-16T20:22:02.579Z"
 }

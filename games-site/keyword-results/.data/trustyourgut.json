@@ -16,6 +16,21 @@
       "noiseRate": 0.1622,
       "anchorRate": 0.8378,
       "newKeywords": 155
+    },
+    {
+      "at": "2026-12-16T20:27:28.033Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 298,
+      "dedup": 193,
+      "valid": 165,
+      "independent": 164,
+      "variants": 1,
+      "noise": 28,
+      "noiseRate": 0.1451,
+      "anchorRate": 0.8549,
+      "newKeywords": 27
     }
   ],
   "keywords": {
@@ -26,37 +41,40 @@
         "google_suggest:二阶:book"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "always trust your gut meme": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:always",
         "google_suggest:二阶:meme"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "always trust your gut meme template": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:always",
         "google_suggest:二阶:meme"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "always trust your gut reddit": {
       "category": "Info/发售平台",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:always",
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "can you trust your gut feeling": {
@@ -66,7 +84,7 @@
         "google_suggest:二阶:you"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "do you trust your gut feeling": {
@@ -76,7 +94,7 @@
         "google_suggest:二阶:you"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "do you trust your gut reddit": {
@@ -86,7 +104,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "don t trust your gut reddit": {
@@ -96,7 +114,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "dont trust your gut book": {
@@ -106,7 +124,7 @@
         "google_suggest:二阶:book"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "how to trust your gut when you have anxiety": {
@@ -116,7 +134,7 @@
         "google_suggest:二阶:you"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "is trust your gut good advice": {
@@ -126,7 +144,7 @@
         "google_suggest:二阶:advice"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "maybelline trust your gut discontinued": {
@@ -136,7 +154,7 @@
         "google_suggest:二阶:maybelline"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "maybelline trust your gut liner": {
@@ -146,7 +164,7 @@
         "google_suggest:二阶:maybelline"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "maybelline trust your gut lip": {
@@ -156,7 +174,7 @@
         "google_suggest:二阶:maybelline"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "maybelline trust your gut reddit": {
@@ -167,7 +185,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "maybelline trust your gut review": {
@@ -177,7 +195,7 @@
         "google_suggest:二阶:maybelline"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "ora trust your gut reddit": {
@@ -187,7 +205,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "should you trust your gut": {
@@ -197,7 +215,7 @@
         "google_suggest:二阶:you"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "should you trust your gut feeling": {
@@ -207,7 +225,7 @@
         "google_suggest:二阶:you"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "should you trust your gut feeling about cheating": {
@@ -217,7 +235,7 @@
         "google_suggest:二阶:you"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "should you trust your gut feeling about someone": {
@@ -227,7 +245,7 @@
         "google_suggest:二阶:you"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "should you trust your gut feeling in a relationship": {
@@ -237,7 +255,7 @@
         "google_suggest:二阶:you"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "should you trust your gut feeling or is it anxiety": {
@@ -247,7 +265,7 @@
         "google_suggest:二阶:you"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "should you trust your gut in a relationship": {
@@ -257,7 +275,7 @@
         "google_suggest:二阶:you"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "should you trust your gut or heart": {
@@ -267,7 +285,7 @@
         "google_suggest:二阶:you"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "should you trust your gut reddit": {
@@ -277,7 +295,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut activity": {
@@ -288,7 +306,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut advice": {
@@ -298,7 +316,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut amazon": {
@@ -312,7 +330,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut before you trust your heart": {
@@ -322,7 +340,7 @@
         "google_suggest:二阶:you"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut book": {
@@ -333,7 +351,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut book amazon": {
@@ -344,7 +362,7 @@
         "google_suggest:二阶:book"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut book barnes and noble": {
@@ -354,7 +372,7 @@
         "google_suggest:二阶:book"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut book by jennifer": {
@@ -364,7 +382,7 @@
         "google_suggest:二阶:book"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut book eugene": {
@@ -374,7 +392,7 @@
         "google_suggest:二阶:book"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut book jennifer fisher": {
@@ -384,7 +402,7 @@
         "google_suggest:二阶:book"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut book pdf": {
@@ -394,7 +412,7 @@
         "google_suggest:二阶:book"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut book review": {
@@ -404,7 +422,7 @@
         "google_suggest:二阶:book"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut book tour": {
@@ -414,7 +432,7 @@
         "google_suggest:二阶:book"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut books": {
@@ -431,7 +449,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut business": {
@@ -442,7 +460,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut capsules": {
@@ -452,7 +470,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut cartoon": {
@@ -462,7 +480,7 @@
         "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut cookbook": {
@@ -472,7 +490,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut cookbook amazon": {
@@ -482,7 +500,7 @@
         "google_suggest:二阶:amazon"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut dating reddit": {
@@ -493,7 +511,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut def": {
@@ -503,7 +521,7 @@
         "google_suggest:二阶:demi"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut definition": {
@@ -513,7 +531,7 @@
         "google_suggest:二阶:demi"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut demi": {
@@ -523,7 +541,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut demi fair": {
@@ -534,7 +552,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut diet": {
@@ -548,7 +566,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut documentary": {
@@ -559,7 +577,7 @@
         "google_suggest:后缀:secrets"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut etymology": {
@@ -569,7 +587,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut example": {
@@ -579,7 +597,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut examples": {
@@ -591,7 +609,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut feeling": {
@@ -668,11 +686,10 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:feeling",
         "google_suggest:二阶:meme"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut feeling quotes": {
@@ -699,11 +716,10 @@
       "category": "Info/发售平台",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:feeling",
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut feeling stories": {
@@ -713,7 +729,7 @@
         "google_suggest:二阶:stories"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut follow your heart": {
@@ -723,7 +739,7 @@
         "google_suggest:二阶:you"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut game": {
@@ -733,7 +749,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut game android": {
@@ -763,7 +779,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut game ps5": {
@@ -774,7 +790,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut game reddit": {
@@ -785,18 +801,17 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut game release date": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:后缀:release date",
-        "google_suggest:品牌+game"
+        "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut game steam": {
@@ -814,10 +829,11 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:后缀:wiki",
-        "google_suggest:品牌+game"
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut game xbox": {
@@ -827,7 +843,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut games": {
@@ -838,7 +854,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut health": {
@@ -853,7 +869,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut in relationships reddit": {
@@ -863,7 +879,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut in spanish": {
@@ -873,19 +889,20 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut ingredients": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:后缀:characters",
         "google_suggest:后缀:items",
         "google_suggest:后缀:price",
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut is bad advice": {
@@ -895,7 +912,7 @@
         "google_suggest:二阶:advice"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut joe and juice calories": {
@@ -905,27 +922,29 @@
         "google_suggest:二阶:juice"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut joe and juice nutrition": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:joe",
         "google_suggest:二阶:juice"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut joe and juice smoothie": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:joe",
         "google_suggest:二阶:juice"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut joe and the juice": {
@@ -936,7 +955,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut joe and the juice benefits": {
@@ -947,7 +966,7 @@
         "google_suggest:二阶:juice"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut joe and the juice calories": {
@@ -958,7 +977,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": "trust your gut joe and juice calories"
     },
     "trust your gut joe and the juice fiber content": {
@@ -968,7 +987,7 @@
         "google_suggest:二阶:juice"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut joe and the juice ingredients": {
@@ -979,7 +998,7 @@
         "google_suggest:二阶:juice"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut joe and the juice kcal": {
@@ -990,7 +1009,7 @@
         "google_suggest:二阶:juice"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut joe and the juice macros": {
@@ -1001,7 +1020,7 @@
         "google_suggest:二阶:juice"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut joe and the juice nutrition": {
@@ -1022,7 +1041,7 @@
         "google_suggest:二阶:juice"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut joe and the juice price": {
@@ -1033,7 +1052,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut joe and the juice protein": {
@@ -1044,7 +1063,7 @@
         "google_suggest:二阶:juice"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut joe and the juice recipe": {
@@ -1055,7 +1074,7 @@
         "google_suggest:二阶:juice"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut joe and the juice reddit": {
@@ -1066,7 +1085,7 @@
         "google_suggest:二阶:juice"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut joe and the juice review": {
@@ -1076,7 +1095,7 @@
         "google_suggest:二阶:juice"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut joe and the juice reviews": {
@@ -1086,7 +1105,7 @@
         "google_suggest:二阶:joe"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut joe juice": {
@@ -1096,7 +1115,7 @@
         "google_suggest:二阶:juice"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut lip crayon": {
@@ -1116,7 +1135,7 @@
         "google_suggest:二阶:amazon"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut llc": {
@@ -1126,7 +1145,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut maybelline": {
@@ -1136,7 +1155,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut maybelline 10": {
@@ -1146,7 +1165,7 @@
         "google_suggest:二阶:maybelline"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut maybelline crayon": {
@@ -1156,7 +1175,7 @@
         "google_suggest:二阶:maybelline"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut maybelline dupe": {
@@ -1166,7 +1185,7 @@
         "google_suggest:二阶:maybelline"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut maybelline ink crayon": {
@@ -1177,7 +1196,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut maybelline lip crayon": {
@@ -1187,7 +1206,7 @@
         "google_suggest:二阶:maybelline"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut maybelline lip liner": {
@@ -1197,7 +1216,7 @@
         "google_suggest:二阶:maybelline"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut maybelline lipstick": {
@@ -1207,7 +1226,7 @@
         "google_suggest:二阶:maybelline"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut maybelline superstay": {
@@ -1217,7 +1236,7 @@
         "google_suggest:二阶:maybelline"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut maybelline superstay ink crayon": {
@@ -1227,7 +1246,7 @@
         "google_suggest:二阶:maybelline"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut maybelline swatch": {
@@ -1237,7 +1256,7 @@
         "google_suggest:二阶:maybelline"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut meaning": {
@@ -1249,7 +1268,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut meditation": {
@@ -1259,7 +1278,7 @@
         "google_suggest:后缀:meta"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut meme": {
@@ -1269,7 +1288,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut meme funny": {
@@ -1280,7 +1299,7 @@
         "google_suggest:后缀:meta"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut meme gif": {
@@ -1290,7 +1309,7 @@
         "google_suggest:二阶:meme"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut memes": {
@@ -1300,7 +1319,7 @@
         "google_suggest:后缀:meta"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut microbiome": {
@@ -1311,7 +1330,7 @@
         "google_suggest:后缀:meta"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut newsweek": {
@@ -1321,7 +1340,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut not your heart": {
@@ -1331,7 +1350,7 @@
         "google_suggest:二阶:you"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut origin": {
@@ -1341,7 +1360,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut pdf": {
@@ -1352,7 +1371,7 @@
         "google_suggest:后缀:unlock"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut pills": {
@@ -1362,7 +1381,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut pin": {
@@ -1372,7 +1391,7 @@
         "google_suggest:后缀:unlock"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut products": {
@@ -1384,7 +1403,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut program": {
@@ -1399,7 +1418,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut protocol": {
@@ -1413,7 +1432,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut quotes": {
@@ -1423,7 +1442,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut recipe book": {
@@ -1433,7 +1452,7 @@
         "google_suggest:二阶:book"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut reddit": {
@@ -1445,7 +1464,7 @@
         "google_suggest:后缀:unlock"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut reviews": {
@@ -1456,7 +1475,10 @@
         "google_suggest:二阶:amazon",
         "google_suggest:二阶:demi",
         "google_suggest:二阶:stories",
+        "google_suggest:后缀:best build",
+        "google_suggest:后缀:characters",
         "google_suggest:后缀:demo",
+        "google_suggest:后缀:guide",
         "google_suggest:后缀:items",
         "google_suggest:后缀:price",
         "google_suggest:后缀:release date",
@@ -1465,7 +1487,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut roulette game": {
@@ -1485,7 +1507,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut shop": {
@@ -1496,7 +1518,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut smoothie": {
@@ -1516,7 +1538,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": "trust your gut game steam"
     },
     "trust your gut steamdb": {
@@ -1526,7 +1548,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut stories": {
@@ -1537,7 +1559,7 @@
         "google_suggest:后缀:tier list"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut stories reddit": {
@@ -1551,7 +1573,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut tea": {
@@ -1561,7 +1583,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut theme": {
@@ -1573,7 +1595,7 @@
         "google_suggest:后缀:tier list"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut trivia": {
@@ -1583,7 +1605,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut video game": {
@@ -1603,7 +1625,7 @@
         "google_suggest:二阶:amazon"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut warriors": {
@@ -1613,7 +1635,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "trust your gut worriers": {
@@ -1623,18 +1645,19 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "when to trust your gut": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:后缀:guide",
         "google_suggest:后缀:release date",
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "where did trust your gut come from": {
@@ -1644,7 +1667,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "why you should trust your gut": {
@@ -1654,11 +1677,282 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "always trust your gut artinya": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:always"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "always trust your gut feeling": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:always"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "always trust your gut in spanish": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:always"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "always trust your gut in tagalog": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:always"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "always trust your gut meaning": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:always"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "always trust your gut quotes": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:always"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "always trust your gut quotes relationships": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:always"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "is it always good to trust your gut": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:best build"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "trust your gut game best strategy": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "trust your gut game builds": {
+      "category": "Build/Class",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "trust your gut game characters": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "trust your gut game discord": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "trust your gut game ending": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "trust your gut game free": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "trust your gut game guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:guide",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "trust your gut game ladder or elevator": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "trust your gut game mods": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "trust your gut game strategy": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "trust your gut game tips": {
+      "category": "Guide/Beginner",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:二阶:advice"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "trust your gut is always right": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:always"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "trust your gut joe calories": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:joe"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "trust your gut probiotic": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "trust your gut smoothie joe": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:joe"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "trust your gut steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "trust your gut steam deck": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "trust your gut steam key": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "why is it important to trust your gut": {
+      "category": "How-to",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-29T20:49:11.889Z"
+  "updatedAt": "2026-12-16T20:27:28.033Z"
 }

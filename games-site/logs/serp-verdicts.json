@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-12-16T13:51:41.833Z",
+  "updatedAt": "2026-12-16T20:38:41.686Z",
   "verdicts": {
     "callofdutymodernwarfare4": {
       "name": "Call of Duty: Modern Warfare 4",
@@ -46,9 +46,9 @@
     },
     "openfront": {
       "name": "openfront",
-      "p": 3,
-      "note": "11-16 21:00 SERP: openfront.wiki（英文社区主 wiki，跟踪 v0.34.21 + patch notes）｜wikiwiki.jp/openfront（日文非官方 wiki，新手/地图/建筑/模式页齐全）｜openfront.fyi（长文攻略站，FFA rating / lobby 指南）｜openfront.website（strategy/how-to-win）；探测 1，取 max=3",
-      "checkedAt": "2026-11-16T13:30:25.756Z"
+      "note": "2026-12-17 SERP 'OpenFront game wiki': openfront.wiki (community wiki, v0.36.0, units/strategy/settings) + wiki.openfront.io (technical formulas wiki, CC BY-SA) + openfront.website (multilingual buildings wiki) + openfront.ru wiki — ≥3 专属厚站；探测 1 → P=max(1,3)=3≥3 今天跳过",
+      "checkedAt": "2026-12-16T20:38:41.685Z",
+      "p": 3
     },
     "autoimmune": {
       "name": "Auto Immune",

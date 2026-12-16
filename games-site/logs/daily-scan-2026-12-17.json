@@ -1,0 +1,308 @@
+{
+  "scannedAt": "2026-12-16T20:35:17.556Z",
+  "unavailable": false,
+  "unavailableReason": null,
+  "window": {
+    "A": {
+      "min": 0,
+      "max": 21,
+      "since": "2026-12-16",
+      "until": "2027-01-06"
+    },
+    "B": {
+      "minAge": 30,
+      "maxAge": 180,
+      "since": "2026-06-19"
+    },
+    "C": {
+      "days": 30,
+      "since": "2026-11-16"
+    }
+  },
+  "filters": {
+    "minReviews": 10,
+    "eaMinReviews": 300,
+    "minWords": 20,
+    "minGuideWords": 15,
+    "preMinWords": 12,
+    "preMinGuideWords": 8,
+    "pLimit": 3
+  },
+  "counts": {
+    "fetched": 9660,
+    "pools": {
+      "A": 1018,
+      "B": 41,
+      "C": 1320
+    },
+    "typeRejected": {
+      "A": 0,
+      "B": 0,
+      "C": 20
+    },
+    "gate3Rejected": {
+      "A": 0,
+      "B": 4,
+      "C": 5,
+      "ttlDays": 30,
+      "slugs": [
+        "dirtybusiness",
+        "nazizombies",
+        "fish",
+        "stormforge",
+        "applecrumble",
+        "cecilia",
+        "autoimmune",
+        "hood",
+        "luckyme"
+      ]
+    },
+    "skipped": {
+      "built": 35,
+      "noDate": 1577,
+      "tooFewReviews": 5371,
+      "outOfWindow": 66
+    },
+    "harvested": 20,
+    "rotation": {
+      "days": 5,
+      "first": 14,
+      "stale": 6,
+      "skipped": 17
+    },
+    "historical": 0,
+    "gate1Pass": 1,
+    "buildable": 1,
+    "serp": {
+      "applied": 0,
+      "blocked": 0,
+      "ttlDays": 30
+    },
+    "serpPreRejected": {
+      "A": 0,
+      "B": 6,
+      "C": 2,
+      "ttlDays": 30,
+      "slugs": [
+        "sandustry",
+        "funnelrunners",
+        "thelanternofthelaughlesssaint",
+        "riftwizard3",
+        "frontwars",
+        "zombiesarentreal",
+        "blacksmithmaster",
+        "kaetram"
+      ]
+    },
+    "eaState": {
+      "inEa": 41,
+      "exited": 33,
+      "unknown": 0
+    }
+  },
+  "buildQueue": [
+    {
+      "name": "OpenFront",
+      "appid": 3560670,
+      "slug": "openfront",
+      "pool": "B",
+      "eaState": "in-ea",
+      "releaseDate": "2026-09-17",
+      "ageDays": 90,
+      "daysToRelease": -90,
+      "reviews": 1727,
+      "words": 195,
+      "guideWords": 73,
+      "guideShare": 36.9,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "openfront.wiki",
+          "status": "200",
+          "urls": 270,
+          "verdict": "厚",
+          "ageDays": 402
+        },
+        {
+          "domain": "openfront.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "openfrontwiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "B",
+      "lifecycle": {
+        "verdict": "长期候选",
+        "green": [
+          "多人/合作/在线PvP",
+          "近90天更新（2 天前）",
+          "模拟/经营/沙盒"
+        ],
+        "red": [],
+        "unchecked": [
+          "Build/职业/卡组深度（商店页无此字段，需人工判）",
+          "评测是否集中首月（无历史评测曲线）"
+        ],
+        "newsDays": 2,
+        "dlc": 2,
+        "multiplayer": true,
+        "workshop": false
+      },
+      "detail": {
+        "genres": [
+          "Indie",
+          "Massively Multiplayer",
+          "Strategy",
+          "Early Access"
+        ],
+        "movies": 1,
+        "shots": 8,
+        "developers": [
+          "OpenFront Inc",
+          "Evan Pellegrini"
+        ],
+        "publishers": [
+          "OpenFront Inc"
+        ]
+      }
+    }
+  ],
+  "nearMiss": [
+    {
+      "name": "Going my way?",
+      "slug": "goingmyway",
+      "eaState": null,
+      "reviews": 177,
+      "words": 137,
+      "guideWords": 10,
+      "guideShare": 7.1,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 10<15"
+    },
+    {
+      "name": "Drink the Ocean",
+      "slug": "drinktheocean",
+      "eaState": null,
+      "reviews": 190,
+      "words": 56,
+      "guideWords": 10,
+      "guideShare": 15.9,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 10<15"
+    },
+    {
+      "name": "Trust Your Gut",
+      "slug": "trustyourgut",
+      "eaState": null,
+      "reviews": 378,
+      "words": 164,
+      "guideWords": 9,
+      "guideShare": 5.5,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 9<15"
+    },
+    {
+      "name": "Ranger’s Path: National Park Simulator",
+      "slug": "rangerspathnationalparksimulator",
+      "eaState": null,
+      "reviews": 515,
+      "words": 40,
+      "guideWords": 5,
+      "guideShare": 11.9,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 5<15"
+    },
+    {
+      "name": "Reshine",
+      "slug": "reshine",
+      "eaState": null,
+      "reviews": 1161,
+      "words": 76,
+      "guideWords": 3,
+      "guideShare": 3.9,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 3<15"
+    },
+    {
+      "name": "Borderfall",
+      "slug": "borderfall",
+      "eaState": null,
+      "reviews": 138,
+      "words": 17,
+      "guideWords": 2,
+      "guideShare": 11.1,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 17<20"
+    },
+    {
+      "name": "President FC: Football Club Owner",
+      "slug": "presidentfcfootballclubowner",
+      "eaState": null,
+      "reviews": 132,
+      "words": 15,
+      "guideWords": 1,
+      "guideShare": 6.7,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 15<20"
+    },
+    {
+      "name": "Novice Dungeon Master",
+      "slug": "novicedungeonmaster",
+      "eaState": null,
+      "reviews": 180,
+      "words": 10,
+      "guideWords": 1,
+      "guideShare": 10,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 10<20"
+    },
+    {
+      "name": "PAWSHOT",
+      "slug": "pawshot",
+      "eaState": null,
+      "reviews": 201,
+      "words": 7,
+      "guideWords": 1,
+      "guideShare": 12.5,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "词不足 7<20"
+    },
+    {
+      "name": "A Wasteland Full of Cats",
+      "slug": "awastelandfullofcats",
+      "eaState": null,
+      "reviews": 177,
+      "words": 5,
+      "guideWords": 1,
+      "guideShare": 20,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 5<20"
+    }
+  ]
+}

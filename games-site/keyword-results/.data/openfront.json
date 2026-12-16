@@ -31,6 +31,21 @@
       "noiseRate": 0.3514,
       "anchorRate": 0.6486,
       "newKeywords": 0
+    },
+    {
+      "at": "2026-12-16T20:18:54.848Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 338,
+      "dedup": 298,
+      "valid": 198,
+      "independent": 195,
+      "variants": 3,
+      "noise": 100,
+      "noiseRate": 0.3356,
+      "anchorRate": 0.6644,
+      "newKeywords": 31
     }
   ],
   "keywords": {
@@ -41,7 +56,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "https openfront": {
@@ -201,7 +216,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "https://openfront.io/": {
@@ -211,7 +226,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": "https openfront io"
     },
     "openfront advanced tips": {
@@ -221,7 +236,7 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront ai guide": {
@@ -231,7 +246,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront ai strategy": {
@@ -241,7 +256,7 @@
         "google_suggest:二阶:strategy"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront ai tips": {
@@ -251,7 +266,7 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront alternative reddit": {
@@ -261,7 +276,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront basic strategy": {
@@ -271,7 +286,7 @@
         "google_suggest:二阶:strategy"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront beginner guide": {
@@ -282,7 +297,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront beginner tips": {
@@ -293,7 +308,7 @@
         "google_suggest:后缀:beginner guide"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront best economy": {
@@ -303,7 +318,7 @@
         "google_suggest:二阶:economy"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront best strategy": {
@@ -313,7 +328,7 @@
         "google_suggest:二阶:strategy"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront best tips": {
@@ -323,7 +338,7 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront bots reddit": {
@@ -333,7 +348,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront building guide": {
@@ -343,7 +358,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront cheat codes": {
@@ -353,7 +368,7 @@
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront cheats reddit": {
@@ -363,7 +378,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront doomsday clock": {
@@ -383,7 +398,7 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront economy explained": {
@@ -393,7 +408,7 @@
         "google_suggest:二阶:economy"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront economy guide": {
@@ -404,7 +419,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront economy reddit": {
@@ -414,7 +429,7 @@
         "google_suggest:二阶:economy"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront economy strategy": {
@@ -424,7 +439,7 @@
         "google_suggest:二阶:economy"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront economy tips": {
@@ -435,7 +450,7 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront factory guide": {
@@ -446,7 +461,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront factory layout": {
@@ -456,7 +471,7 @@
         "google_suggest:二阶:factory"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront factory level": {
@@ -466,7 +481,7 @@
         "google_suggest:二阶:factory"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront factory maxxing": {
@@ -476,7 +491,7 @@
         "google_suggest:二阶:factory"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront factory mechanics": {
@@ -486,7 +501,7 @@
         "google_suggest:二阶:factory"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront factory meta": {
@@ -496,7 +511,7 @@
         "google_suggest:二阶:factory"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront factory or port": {
@@ -506,7 +521,7 @@
         "google_suggest:二阶:factory"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront factory placement": {
@@ -516,7 +531,7 @@
         "google_suggest:二阶:factory"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront factory reddit": {
@@ -526,7 +541,7 @@
         "google_suggest:二阶:factory"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront factory setup": {
@@ -536,7 +551,7 @@
         "google_suggest:二阶:factory"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront factory strategy": {
@@ -547,7 +562,7 @@
         "google_suggest:二阶:strategy"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront factory to city ratio": {
@@ -557,7 +572,7 @@
         "google_suggest:二阶:factory"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront factory upgrade": {
@@ -567,7 +582,7 @@
         "google_suggest:二阶:factory"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront factory vs port": {
@@ -587,7 +602,7 @@
         "google_suggest:二阶:factory"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront fast economy": {
@@ -597,17 +612,18 @@
         "google_suggest:二阶:economy"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront future updates": {
       "category": "Info/发售平台",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:updates",
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront game": {
@@ -617,7 +633,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront game download": {
@@ -627,7 +643,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront game guide": {
@@ -638,7 +654,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront game how to play": {
@@ -658,7 +674,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront game iran": {
@@ -668,7 +684,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront game mechanics": {
@@ -678,7 +694,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront game mobile": {
@@ -689,7 +705,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront game of thrones map": {
@@ -699,7 +715,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront game online": {
@@ -709,17 +725,17 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront game reddit": {
       "category": "Info/发售平台",
       "pageType": "待定",
       "sources": [
-        "google_suggest:品牌+game"
+        "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront game strategy": {
@@ -729,7 +745,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront game tips": {
@@ -739,7 +755,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront game wiki": {
@@ -749,7 +765,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront gameplay": {
@@ -759,7 +775,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront games like": {
@@ -769,7 +785,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront github": {
@@ -779,7 +795,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront guide reddit": {
@@ -799,7 +815,7 @@
         "google_suggest:二阶:economy"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront io": {
@@ -807,11 +823,13 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:tricks",
+        "google_suggest:二阶:updates",
+        "google_suggest:后缀:codes",
         "google_suggest:后缀:update",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront io beginner tips": {
@@ -821,7 +839,7 @@
         "google_suggest:二阶:beginner"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront io economy": {
@@ -831,7 +849,7 @@
         "google_suggest:二阶:economy"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront io economy explained": {
@@ -841,7 +859,7 @@
         "google_suggest:二阶:economy"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront io economy guide": {
@@ -851,7 +869,7 @@
         "google_suggest:二阶:economy"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront io economy tips": {
@@ -861,7 +879,7 @@
         "google_suggest:二阶:economy"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront io guide reddit": {
@@ -871,7 +889,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront io mobile apk": {
@@ -881,7 +899,7 @@
         "google_suggest:二阶:mobile"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront io mobile app": {
@@ -891,7 +909,7 @@
         "google_suggest:二阶:mobile"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront io mobile controls": {
@@ -901,7 +919,7 @@
         "google_suggest:二阶:mobile"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront io mobile download": {
@@ -911,7 +929,7 @@
         "google_suggest:二阶:mobile"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront io mobile reddit": {
@@ -921,7 +939,7 @@
         "google_suggest:二阶:mobile"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront io multiplayer": {
@@ -931,7 +949,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront io new update": {
@@ -942,7 +960,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront io news": {
@@ -952,7 +970,7 @@
         "google_suggest:二阶:new"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront io price": {
@@ -962,18 +980,17 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront io pro tips": {
       "category": "Guide/Beginner",
       "pageType": "2 Beginner",
       "sources": [
-        "google_suggest:二阶:pro",
-        "google_suggest:后缀:tips"
+        "google_suggest:二阶:pro"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront io ps5": {
@@ -983,7 +1000,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront io release date": {
@@ -995,7 +1012,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront io steam release date": {
@@ -1003,11 +1020,10 @@
       "pageType": "5 FAQ",
       "sources": [
         "google_suggest:二阶:release",
-        "google_suggest:后缀:release date",
-        "google_suggest:探针:steam"
+        "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront io strategy": {
@@ -1027,7 +1043,7 @@
         "google_suggest:二阶:strategy"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront io tips and tricks": {
@@ -1037,7 +1053,7 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront io tips reddit": {
@@ -1047,7 +1063,7 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront io tricks": {
@@ -1057,7 +1073,7 @@
         "google_suggest:二阶:tricks"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront io update": {
@@ -1067,7 +1083,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront io wiki factory": {
@@ -1077,18 +1093,17 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront io wikipedia": {
       "category": "Info/发售平台",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:wikipedia",
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront latest update": {
@@ -1098,7 +1113,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront meta reddit": {
@@ -1108,7 +1123,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront mirv reddit": {
@@ -1118,7 +1133,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront mitochondria strategy": {
@@ -1128,7 +1143,7 @@
         "google_suggest:二阶:strategy"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront mobile": {
@@ -1138,7 +1153,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront mobile alternative": {
@@ -1148,7 +1163,7 @@
         "google_suggest:二阶:mobile"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront mobile apk": {
@@ -1158,7 +1173,7 @@
         "google_suggest:二阶:mobile"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront mobile app": {
@@ -1168,7 +1183,7 @@
         "google_suggest:二阶:mobile"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront mobile controls": {
@@ -1178,7 +1193,7 @@
         "google_suggest:二阶:mobile"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront mobile ios": {
@@ -1195,11 +1210,10 @@
       "category": "Info/发售平台",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:mobile",
-        "google_suggest:后缀:reddit"
+        "google_suggest:二阶:mobile"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront money guide": {
@@ -1209,7 +1223,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront money strategy": {
@@ -1219,17 +1233,18 @@
         "google_suggest:二阶:strategy"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront new maps": {
       "category": "Maps",
       "pageType": "4 核心机制/Boss",
       "sources": [
+        "google_suggest:二阶:map",
         "google_suggest:二阶:new"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront new meta": {
@@ -1239,7 +1254,7 @@
         "google_suggest:二阶:new"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront new ui": {
@@ -1249,7 +1264,7 @@
         "google_suggest:二阶:new"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront new update": {
@@ -1260,7 +1275,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront new version": {
@@ -1270,7 +1285,7 @@
         "google_suggest:二阶:new"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront news": {
@@ -1280,7 +1295,7 @@
         "google_suggest:二阶:new"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront next update": {
@@ -1290,7 +1305,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront opening strategy": {
@@ -1300,7 +1315,7 @@
         "google_suggest:二阶:strategy"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront optimal strategy": {
@@ -1310,7 +1325,7 @@
         "google_suggest:二阶:strategy"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront pro guide": {
@@ -1321,7 +1336,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront pro tutorial": {
@@ -1331,7 +1346,7 @@
         "google_suggest:二阶:pro"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront program link error": {
@@ -1341,7 +1356,7 @@
         "google_suggest:二阶:pro"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront programming language": {
@@ -1351,7 +1366,7 @@
         "google_suggest:二阶:pro"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront proxy": {
@@ -1361,7 +1376,7 @@
         "google_suggest:二阶:pro"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront quick guide": {
@@ -1371,7 +1386,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront reddit": {
@@ -1381,7 +1396,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront reddit guide": {
@@ -1391,7 +1406,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": "openfront guide reddit"
     },
     "openfront release date": {
@@ -1402,7 +1417,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront release date steam": {
@@ -1414,7 +1429,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront release notes": {
@@ -1424,7 +1439,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront start guide": {
@@ -1434,7 +1449,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront starting strategy": {
@@ -1444,7 +1459,7 @@
         "google_suggest:二阶:strategy"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront starting tips": {
@@ -1454,7 +1469,7 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront stats": {
@@ -1464,7 +1479,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront steam": {
@@ -1474,7 +1489,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront steam achievements": {
@@ -1484,7 +1499,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront steam charts": {
@@ -1494,7 +1509,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront steam db": {
@@ -1514,7 +1529,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront steam download": {
@@ -1534,7 +1549,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront steam price": {
@@ -1545,7 +1560,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront steam reddit": {
@@ -1556,7 +1571,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront steam release": {
@@ -1567,7 +1582,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront steam release date": {
@@ -1577,7 +1592,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": "openfront release date steam"
     },
     "openfront steam vs browser": {
@@ -1587,7 +1602,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront steam vs web": {
@@ -1597,7 +1612,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront strategy": {
@@ -1607,7 +1622,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront strategy game": {
@@ -1617,7 +1632,7 @@
         "google_suggest:二阶:strategy"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": "openfront game strategy"
     },
     "openfront strategy guide": {
@@ -1628,7 +1643,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront tactics reddit": {
@@ -1638,7 +1653,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront tips": {
@@ -1648,7 +1663,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront tips and tricks": {
@@ -1659,7 +1674,7 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront tips and tricks reddit": {
@@ -1670,7 +1685,7 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront tips for beginners": {
@@ -1680,7 +1695,7 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront tips reddit": {
@@ -1700,7 +1715,7 @@
         "google_suggest:二阶:strategy"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront tutorial reddit": {
@@ -1710,7 +1725,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront update log": {
@@ -1720,7 +1735,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront update reddit": {
@@ -1730,7 +1745,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront wiki": {
@@ -1740,7 +1755,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront wiki city": {
@@ -1750,7 +1765,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront wiki factory": {
@@ -1760,7 +1775,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": "openfront factory wiki"
     },
     "openfront wiki gold": {
@@ -1770,7 +1785,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront wiki port": {
@@ -1780,7 +1795,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront wiki sam": {
@@ -1790,7 +1805,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront wiki trains": {
@@ -1800,7 +1815,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront wikipedia": {
@@ -1810,7 +1825,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront.io beginner guide": {
@@ -1821,7 +1836,7 @@
         "google_suggest:后缀:beginner guide"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront.io game": {
@@ -1831,7 +1846,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront.io pro": {
@@ -1841,7 +1856,7 @@
         "google_suggest:二阶:pro"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront.io problems": {
@@ -1851,7 +1866,7 @@
         "google_suggest:二阶:pro"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront.io proxy": {
@@ -1861,7 +1876,7 @@
         "google_suggest:二阶:pro"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront.io release": {
@@ -1871,7 +1886,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "openfront.oi": {
@@ -1881,7 +1896,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "reddit openfront cheaters": {
@@ -1891,7 +1906,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "reddit openfront factories": {
@@ -1901,7 +1916,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "reddit openfront io": {
@@ -1911,7 +1926,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "reddit openfront lag": {
@@ -1921,7 +1936,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "reddit openfront strategy": {
@@ -1931,7 +1946,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "steam openfront io": {
@@ -1951,7 +1966,7 @@
         "google_suggest:二阶:strategy"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": "openfront io strategy"
     },
     "tips openfront io": {
@@ -1961,7 +1976,7 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "when did openfront release": {
@@ -1971,7 +1986,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "wiki openfront io": {
@@ -1981,11 +1996,324 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "openfront ai": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "openfront best economy strategy": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:economy"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "openfront biggest map": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:map"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "openfront compact map": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:map"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "openfront creator codes": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:后缀:codes"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "openfront custom maps": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:map"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "openfront economy meta": {
+      "category": "Tier List",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:economy"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "openfront factory stacking": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:factory"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "openfront game android": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "openfront game free": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "openfront guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "openfront io maps": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:map"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "openfront io mobile": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:mobile"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "openfront io updates": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:updates"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "openfront map editor": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:map"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "openfront map generator": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:map"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "openfront map list": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:map"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "openfront map maker": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:map"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "openfront map rotation": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:map"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "openfront map size": {
+      "category": "Maps",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:map"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "openfront map stats": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:map"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "openfront map tier list": {
+      "category": "Tier List",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:map",
+        "google_suggest:后缀:tier list"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "openfront maps": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:map"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "openfront max economy": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:economy"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "openfront multiplayer tips": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:后缀:multiplayer",
+        "google_suggest:后缀:tips"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "openfront pro tips": {
+      "category": "Guide/Beginner",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:二阶:pro",
+        "google_suggest:后缀:tips"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "openfront steam key": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "openfront steam mods": {
+      "category": "Mods",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "openfront steam version": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "openfront updates": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "openfront world map": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:map"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-16T20:32:44.667Z"
+  "updatedAt": "2026-12-16T20:18:54.848Z"
 }

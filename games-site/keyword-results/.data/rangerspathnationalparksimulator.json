@@ -16,6 +16,21 @@
       "noiseRate": 0.6557,
       "anchorRate": 0.3443,
       "newKeywords": 42
+    },
+    {
+      "at": "2026-12-16T20:33:40.160Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 211,
+      "dedup": 123,
+      "valid": 42,
+      "independent": 40,
+      "variants": 2,
+      "noise": 81,
+      "noiseRate": 0.6585,
+      "anchorRate": 0.3415,
+      "newKeywords": 4
     }
   ],
   "keywords": {
@@ -26,7 +41,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "ranger's path national park simulator console": {
@@ -37,7 +52,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "ranger's path national park simulator date de sortie": {
@@ -48,7 +63,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "ranger's path national park simulator demo": {
@@ -59,7 +74,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "ranger's path national park simulator download": {
@@ -70,7 +85,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "ranger's path national park simulator download android": {
@@ -80,7 +95,7 @@
         "google_suggest:二阶:download"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "ranger's path national park simulator game": {
@@ -90,7 +105,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "ranger's path national park simulator game download": {
@@ -100,7 +115,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "ranger’s path national park simulator game engine": {
@@ -110,7 +125,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "ranger's path national park simulator gameplay": {
@@ -133,7 +148,7 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "ranger's path national park simulator microsoft windows store": {
@@ -144,7 +159,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "ranger’s path national park simulator mod thai": {
@@ -155,7 +170,7 @@
         "google_suggest:后缀:mods"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "ranger's path national park simulator mod ไทย": {
@@ -166,7 +181,7 @@
         "google_suggest:后缀:mods"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "ranger's path national park simulator multiplayer": {
@@ -177,7 +192,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "ranger's path national park simulator pc steam": {
@@ -187,7 +202,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "ranger's path national park simulator price": {
@@ -198,7 +213,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "ranger's path national park simulator ps4": {
@@ -209,7 +224,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "ranger's path national park simulator ps5": {
@@ -231,7 +246,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "ranger's path national park simulator ps5 release date": {
@@ -241,7 +256,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "ranger's path national park simulator ps5 review": {
@@ -252,7 +267,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "ranger's path national park simulator reddit": {
@@ -262,7 +277,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "ranger’s path national park simulator release": {
@@ -272,7 +287,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "ranger's path national park simulator release date": {
@@ -285,7 +300,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "ranger's path national park simulator release date ps5": {
@@ -297,7 +312,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": "ranger's path national park simulator ps5 release date"
     },
     "ranger's path national park simulator release date xbox": {
@@ -309,7 +324,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "ranger's path national park simulator review": {
@@ -331,7 +346,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "ranger's path national park simulator steam charts": {
@@ -341,7 +356,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "ranger's path national park simulator steam deck": {
@@ -351,7 +366,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "ranger's path national park simulator steam key": {
@@ -361,7 +376,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "ranger’s path national park simulator steamdb": {
@@ -372,7 +387,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "ranger's path national park simulator switch": {
@@ -393,7 +408,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "ranger's path national park simulator walkthrough": {
@@ -405,7 +420,7 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "ranger's path national park simulator wiki": {
@@ -415,7 +430,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "ranger's path national park simulator wikipedia": {
@@ -425,7 +440,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "ranger's path national park simulator xbox": {
@@ -436,7 +451,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "ranger's path national park simulator xbox release date": {
@@ -446,7 +461,7 @@
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": "ranger's path national park simulator release date xbox"
     },
     "ranger's path national park simulator xbox series x": {
@@ -456,7 +471,7 @@
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "will ranger's path national park simulator be on xbox": {
@@ -466,11 +481,56 @@
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "ranger’s path national park simulator gameplay": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:gameplay",
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "ranger’s path national park simulator nintendo switch": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:nintendo",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "ranger’s path national park simulator ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "ranger’s path national park simulator review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-28T13:31:44.276Z"
+  "updatedAt": "2026-12-16T20:33:40.160Z"
 }

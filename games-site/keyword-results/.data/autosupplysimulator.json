@@ -1,0 +1,25 @@
+{
+  "slug": "autosupplysimulator",
+  "game": "Auto Supply Simulator",
+  "runs": [
+    {
+      "at": "2026-12-16T20:17:00.717Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 95,
+      "dedup": 85,
+      "valid": 0,
+      "independent": 0,
+      "variants": 0,
+      "noise": 85,
+      "noiseRate": 1,
+      "anchorRate": 0,
+      "newKeywords": 0
+    }
+  ],
+  "keywords": {},
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-16T20:17:00.717Z"
+}

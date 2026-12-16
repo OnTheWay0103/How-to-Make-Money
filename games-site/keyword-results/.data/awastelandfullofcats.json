@@ -1,0 +1,78 @@
+{
+  "slug": "awastelandfullofcats",
+  "game": "A Wasteland Full of Cats",
+  "runs": [
+    {
+      "at": "2026-12-16T20:22:55.422Z",
+      "locale": "en",
+      "requests": 26,
+      "failures": 0,
+      "raw": 61,
+      "dedup": 31,
+      "valid": 5,
+      "independent": 5,
+      "variants": 0,
+      "noise": 26,
+      "noiseRate": 0.8387,
+      "anchorRate": 0.1613,
+      "newKeywords": 5
+    }
+  ],
+  "keywords": {
+    "a wasteland full of cats fallout": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "a wasteland full of cats game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "a wasteland full of cats platforms": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "a wasteland full of cats release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "a wasteland full of cats walkthrough": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-16T20:22:55.422Z"
+}

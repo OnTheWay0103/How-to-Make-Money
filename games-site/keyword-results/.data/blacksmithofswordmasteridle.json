@@ -1,0 +1,25 @@
+{
+  "slug": "blacksmithofswordmasteridle",
+  "game": "Blacksmith of sword master ~ IDLE ~",
+  "runs": [
+    {
+      "at": "2026-12-16T20:20:30.659Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 107,
+      "dedup": 44,
+      "valid": 0,
+      "independent": 0,
+      "variants": 0,
+      "noise": 44,
+      "noiseRate": 1,
+      "anchorRate": 0,
+      "newKeywords": 0
+    }
+  ],
+  "keywords": {},
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-16T20:20:30.659Z"
+}
