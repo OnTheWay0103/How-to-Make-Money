@@ -16,6 +16,21 @@
       "noiseRate": 0.9776,
       "anchorRate": 0.0224,
       "newKeywords": 3
+    },
+    {
+      "at": "2026-12-16T13:32:42.293Z",
+      "locale": "en",
+      "requests": 31,
+      "failures": 0,
+      "raw": 263,
+      "dedup": 224,
+      "valid": 15,
+      "independent": 15,
+      "variants": 0,
+      "noise": 209,
+      "noiseRate": 0.933,
+      "anchorRate": 0.067,
+      "newKeywords": 12
     }
   ],
   "keywords": {
@@ -23,7 +38,8 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:后缀:beginner guide",
+        "google_suggest:二阶:day",
+        "google_suggest:二阶:hour",
         "google_suggest:后缀:demo",
         "google_suggest:后缀:price",
         "google_suggest:后缀:reddit",
@@ -31,25 +47,25 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-16",
       "variantOf": null
     },
     "10 calls per hour": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:day",
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-16",
       "variantOf": null
     },
     "10 calls police": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:后缀:beginner guide",
-        "google_suggest:后缀:characters",
+        "google_suggest:二阶:day",
         "google_suggest:后缀:codes",
         "google_suggest:后缀:demo",
         "google_suggest:后缀:price",
@@ -58,15 +74,137 @@
         "google_suggest:后缀:update",
         "google_suggest:后缀:wiki",
         "google_suggest:品牌+game",
+        "google_suggest:探针:characters",
         "google_suggest:探针:steam",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-16",
+      "variantOf": null
+    },
+    "10 calls ka rijal 2025": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:rijal"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "variantOf": null
+    },
+    "10 calls ka rijal 2026": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:rijal"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "variantOf": null
+    },
+    "10 calls ka rijal 2026 date": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:rijal"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "variantOf": null
+    },
+    "10 calls ka rijal 2026 pdf": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:rijal"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "variantOf": null
+    },
+    "10 calls ka rijal 2026 result": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:rijal"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "variantOf": null
+    },
+    "10 calls ka rijal 2026 time": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:rijal"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "variantOf": null
+    },
+    "10 calls ka rijal 2027": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "variantOf": null
+    },
+    "10 calls ka rijalt 2023": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:rijal"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "variantOf": null
+    },
+    "10 calls ka rijalt 2024": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:rijal"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "variantOf": null
+    },
+    "10 calls ka rijalt 2026": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:rijal"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "variantOf": null
+    },
+    "10 calls to action": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:action"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "variantOf": null
+    },
+    "10 calls to action for natural scientists": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:action",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-11T23:55:04.856Z"
+  "updatedAt": "2026-12-16T13:32:42.293Z"
 }

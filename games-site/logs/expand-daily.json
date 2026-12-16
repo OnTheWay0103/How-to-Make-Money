@@ -209,6 +209,11 @@
       "site": "godzillameleewiki",
       "date": "2026-12-15",
       "reason": "今日 04:00 轮已产出 1 篇 lock-on-targeting-guide（已部署，QA PASS，本机 21:00 轮 STEP 0 已 commit），满足「名单内每站每天 1 篇」；本轮 21:00 不写第 2 篇。--verify exit 0（PV30=1089，状态=加码）。"
+    },
+    {
+      "site": "shiftatmidnightwiki",
+      "date": "2026-12-16",
+      "reason": "今日 04:00 轮已产出 1 篇 update-1-2-relaxed-hardcore-endless-guide（已部署，QA PASS，已提交 fb7d27ad），满足「名单内每站每天 1 篇」；本轮 21:00 不写第 2 篇。--verify exit 0（PV30=1184，状态=加码）。"
     }
   ],
   "runGaps": [

@@ -2425,6 +2425,20 @@
       "pipeline": "daily-scan 12-16 04:00 C Beatblock appid 3045200 (D+0, 1,488 reviews, 113 indep / 19 guide) -> SERP P=1 (namu.wiki + gamewikipro page + mod guides; probe 0.5) -> 8 guides + /faq + /tier-list + home-content -> pnpm build exit 0 (21 pages) -> seo local exit 0 -> deploy HTTP 200 -> seo live exit 0 -> dashboard registry exit 0 -> keyword-coverage P0 8/8 100%",
       "qa": "QA quick PASS: 0 blocker; no template residue, no ca-pub; every guide has Official source + >=5-row data table; 8 guides 11,300 words; ad zones + GSC property pending human ledger",
       "ga4": "G-8VZSB35T8V"
+    },
+    {
+      "game": "TYR",
+      "date": "2026-12-16",
+      "genre": "Free-to-play multiplayer tank shooter (Stoke Games; Steam EA 2026-09-02, 4,292 reviews Very Positive, 280 indep / 69 guide keywords)",
+      "template": "wiki-base via new-site.mjs",
+      "mode": "new (daily-scan 12-16 21:00 B pool #1; appid 2445260; in-ea D+104; 4,291 reviews; 280 indep / 69 guide; P_probe=0, SERP P=1; --no-codes)",
+      "guidesAdded": 9,
+      "guides": 9,
+      "words": 11496,
+      "deployed": true,
+      "pipeline": "daily-scan 12-16 21:00 B Tyr appid 2445260 (in-ea, D+104, 4,291 reviews, 280 indep / 69 guide) -> SERP P=1 (tyrhq.com dedicated guide site, no Fextralife/Game8/Fandom hub; probe 0) -> 9 guides (8 P0 + ikarus-guide P1) + /faq + /tier-list + home-content -> pnpm build exit 0 (22 pages) -> seo local exit 0 -> deploy HTTP 200 -> seo live exit 0 -> dashboard registry exit 0 -> keyword-coverage P0 8/8 100%",
+      "qa": "QA quick PASS: 0 blocker; no template residue, no ca-pub; every guide has Official source + >=5-row data table; 9 guides 11,496 words; ad zones + GSC property pending human ledger",
+      "ga4": "G-5PMJ8DBHND"
     }
   ],
   "knownIssues": [
@@ -2568,5 +2582,5 @@
       "note": "Go-Go Town! (8/1) — 无战斗类攻略，内容侧重生产链、工人 AI、经济与游客满意度"
     }
   },
-  "roundNote": "2026-12-16 04:00 轮：三池 A1001/B44/C1291 候选，采词 20，过闸1 2 可建 2。SERP 复核：Trees Hate You P=3（3 个专属 fan wiki 站）跳过；Beatblock P=1 建站 8 篇 11,300 词（beatblockwiki，GA4 G-8VZSB35T8V）。扩充 eligible 2 站各 1 篇（shiftatmidnight / godzillamelee）。新站广告位待人工飞书台账。"
+  "roundNote": "2026-12-16 21:00 轮：三池 A1003/B43/C1321 候选，类型闸拦 19，采词 20，过闸1 3 可建 3。SERP+闸3 复核：Tyr P=1 建站 9 篇 11,496 词（tyrwiki，GA4 G-5PMJ8DBHND）；Sandcastle P=1 但闸门3 撞名排除（水上乐园/Daymare/Builder/Jellycat，真游戏词约20、攻略型<15）；GEARSMITH P=0 但闸门3 撞名排除（MTN 品牌/万智牌卡牌，指向本作 0-1 词）。扩充 eligible 1 站（shiftatmidnight）今日 04:00 已产出 1 篇，本轮 skip 记入 expand-daily.json。新站广告位与 GSC 属性待人工飞书台账。"
 }

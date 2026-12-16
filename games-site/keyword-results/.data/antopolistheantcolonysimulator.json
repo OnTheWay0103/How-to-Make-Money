@@ -1,0 +1,36 @@
+{
+  "slug": "antopolistheantcolonysimulator",
+  "game": "Antopolis: The Ant Colony Simulator",
+  "runs": [
+    {
+      "at": "2026-12-16T13:30:33.856Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 100,
+      "dedup": 45,
+      "valid": 1,
+      "independent": 1,
+      "variants": 0,
+      "noise": 44,
+      "noiseRate": 0.9778,
+      "anchorRate": 0.0222,
+      "newKeywords": 1
+    }
+  ],
+  "keywords": {
+    "antopolis the ant colony simulator": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-16T13:30:33.856Z"
+}

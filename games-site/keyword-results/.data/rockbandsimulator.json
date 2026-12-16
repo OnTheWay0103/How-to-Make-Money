@@ -16,6 +16,21 @@
       "noiseRate": 0.6618,
       "anchorRate": 0.3382,
       "newKeywords": 23
+    },
+    {
+      "at": "2026-12-16T13:46:21.182Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 198,
+      "dedup": 86,
+      "valid": 34,
+      "independent": 34,
+      "variants": 0,
+      "noise": 52,
+      "noiseRate": 0.6047,
+      "anchorRate": 0.3953,
+      "newKeywords": 17
     }
   ],
   "keywords": {
@@ -27,28 +42,25 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-16",
       "variantOf": null
     },
     "rock band simulator": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:console",
-        "google_suggest:二阶:crowbar",
         "google_suggest:二阶:discord",
-        "google_suggest:二阶:free",
+        "google_suggest:二阶:download",
         "google_suggest:二阶:games",
-        "google_suggest:二阶:mobile",
+        "google_suggest:二阶:mods",
         "google_suggest:二阶:online",
         "google_suggest:后缀:characters",
         "google_suggest:后缀:demo",
         "google_suggest:后缀:multiplayer",
-        "google_suggest:品牌+game",
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-16",
       "variantOf": null
     },
     "rock band simulator console": {
@@ -78,7 +90,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-16",
       "variantOf": null
     },
     "rock band simulator discord": {
@@ -88,7 +100,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-16",
       "variantOf": null
     },
     "rock band simulator free": {
@@ -105,28 +117,27 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:trailer",
         "google_suggest:后缀:release date",
         "google_suggest:探针:skills",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-16",
       "variantOf": null
     },
     "rock band simulator game online": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:free",
+        "google_suggest:二阶:gameplay",
         "google_suggest:二阶:games",
-        "google_suggest:二阶:mobile",
         "google_suggest:二阶:online",
+        "google_suggest:后缀:guide",
         "google_suggest:后缀:multiplayer",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-16",
       "variantOf": null
     },
     "rock band simulator game release date": {
@@ -136,7 +147,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-16",
       "variantOf": null
     },
     "rock band simulator game steam": {
@@ -147,26 +158,29 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-16",
       "variantOf": null
     },
     "rock band simulator games": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:console",
+        "google_suggest:二阶:akim",
         "google_suggest:二阶:date",
+        "google_suggest:二阶:download",
+        "google_suggest:二阶:gameplay",
+        "google_suggest:二阶:igg",
         "google_suggest:二阶:indie",
-        "google_suggest:二阶:mobile",
-        "google_suggest:二阶:system",
         "google_suggest:后缀:best build",
+        "google_suggest:后缀:guide",
         "google_suggest:后缀:price",
         "google_suggest:后缀:reddit",
+        "google_suggest:后缀:wiki",
         "google_suggest:探针:ps5",
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-16",
       "variantOf": null
     },
     "rock band simulator indie game": {
@@ -177,7 +191,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-16",
       "variantOf": null
     },
     "rock band simulator mobile": {
@@ -197,33 +211,33 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-16",
       "variantOf": null
     },
     "rock band simulator online": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:console",
-        "google_suggest:二阶:crowbar",
+        "google_suggest:二阶:akim",
         "google_suggest:二阶:date",
         "google_suggest:二阶:discord",
-        "google_suggest:二阶:free",
+        "google_suggest:二阶:download",
         "google_suggest:二阶:games",
+        "google_suggest:二阶:igg",
         "google_suggest:二阶:indie",
-        "google_suggest:二阶:mobile",
-        "google_suggest:二阶:system",
+        "google_suggest:二阶:mods",
         "google_suggest:后缀:best build",
         "google_suggest:后缀:characters",
         "google_suggest:后缀:demo",
+        "google_suggest:后缀:guide",
         "google_suggest:后缀:multiplayer",
         "google_suggest:后缀:price",
         "google_suggest:后缀:reddit",
-        "google_suggest:品牌+game",
+        "google_suggest:后缀:tips",
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-16",
       "variantOf": null
     },
     "rock band simulator price": {
@@ -233,7 +247,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-16",
       "variantOf": null
     },
     "rock band simulator ps5": {
@@ -243,7 +257,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-16",
       "variantOf": null
     },
     "rock band simulator release date": {
@@ -255,7 +269,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-16",
       "variantOf": null
     },
     "rock band simulator steam": {
@@ -265,7 +279,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-16",
       "variantOf": null
     },
     "rock band simulator system requirements": {
@@ -296,11 +310,189 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-16",
+      "variantOf": null
+    },
+    "rock band simulator akim": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "variantOf": null
+    },
+    "rock band simulator cheat": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:codes"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "variantOf": null
+    },
+    "rock band simulator cheat engine": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cheat",
+        "google_suggest:后缀:codes"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "variantOf": null
+    },
+    "rock band simulator cheats": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cheat"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "variantOf": null
+    },
+    "rock band simulator download": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "variantOf": null
+    },
+    "rock band simulator download free": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:download"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "variantOf": null
+    },
+    "rock band simulator game download": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:download",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "variantOf": null
+    },
+    "rock band simulator gameplay": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "variantOf": null
+    },
+    "rock band simulator guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:tips"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "variantOf": null
+    },
+    "rock band simulator igg games": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:gameplay",
+        "google_suggest:二阶:games",
+        "google_suggest:二阶:igg",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "variantOf": null
+    },
+    "rock band simulator mods": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "variantOf": null
+    },
+    "rock band simulator reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "variantOf": null
+    },
+    "rock band simulator soundtrack": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "variantOf": null
+    },
+    "rock band simulator steam key": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "variantOf": null
+    },
+    "rock band simulator steam price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "variantOf": null
+    },
+    "rock band simulator steamdb": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "variantOf": null
+    },
+    "rock band simulator walkthrough": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:gameplay",
+        "google_suggest:后缀:guide",
+        "google_suggest:后缀:tips",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-27T13:34:48.843Z"
+  "updatedAt": "2026-12-16T13:46:21.182Z"
 }

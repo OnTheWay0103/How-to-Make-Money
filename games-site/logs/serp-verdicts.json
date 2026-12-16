@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-12-15T20:47:33.822Z",
+  "updatedAt": "2026-12-16T13:51:41.833Z",
   "verdicts": {
     "callofdutymodernwarfare4": {
       "name": "Call of Duty: Modern Warfare 4",
@@ -10,9 +10,9 @@
     },
     "tyr": {
       "name": "Tyr",
-      "p": 3,
-      "note": "11-16 SERP: tyrhq.com 专属厚站 + gamewiki.games + tposegaming 全坦克；另撞名 Mu Online Tyr 套装 / tyr shoes",
-      "checkedAt": "2026-11-15T23:37:21.134Z"
+      "note": "SERP: tyrhq.com 专属攻略站（guides/faq、advanced-spotting-guide、armor-and-modules、builds/browse；Vercel checkpoint 挡 sitemap，按薄站 0.5~1 计）；tposegaming/grindnstrat/ggguides/gameplay.tips/destructoid 为通用站单篇不计；无 Fextralife/Game8/Fandom 专属 hub。P=max(0,1)=1<3",
+      "checkedAt": "2026-12-16T13:51:41.772Z",
+      "p": 1
     },
     "phantombladezero": {
       "name": "Phantom Blade Zero",
@@ -548,6 +548,18 @@
       "note": "12-16 SERP: treeshateyou-wiki.site（自称 40 篇 fan wiki）+ trees-hate-you.wiki（walkthrough 专属站）+ treehateyou.com（FAQ/guides，另有 treeshateyou-game.com）≥3 个专属攻略站；探测 0 → P=max(0,3)=3≥3 今天跳过",
       "checkedAt": "2026-12-15T20:47:33.822Z",
       "p": 3
+    },
+    "sandcastle": {
+      "name": "Sandcastle",
+      "note": "SERP: sandcastle.wiki 专属 fan wiki（sitemap 52 条 URL，含 demo/tools/beaches/collectibles/controls，厚站计 1）；intoindiegames.com 单篇不计；无 Fextralife/Game8。P=max(1,1)=1<3（另见闸门3 撞名排除）",
+      "checkedAt": "2026-12-16T13:51:41.803Z",
+      "p": 1
+    },
+    "gearsmith": {
+      "name": "GEARSMITH",
+      "note": "SERP 无专属 wiki/hub：结果全是 Steam 商店/聚合站（tuxdb/newgamesradar）与 IGN 游戏库条目，另有 gunsmithgame fandom/Blacksmith Master wiki 等无关同名；P=max(0,0)=0<3（另见闸门3 撞名排除）",
+      "checkedAt": "2026-12-16T13:51:41.833Z",
+      "p": 0
     }
   }
 }

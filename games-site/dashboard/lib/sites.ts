@@ -726,4 +726,9 @@ export const SITES: SiteConfig[] = [
     propertyId: '570198727',
     gaId: 'G-8VZSB35T8V',
   },
+  {
+    name: 'Tyr Wiki',
+    propertyId: '570378487',
+    gaId: 'G-5PMJ8DBHND',
+  },
 ];

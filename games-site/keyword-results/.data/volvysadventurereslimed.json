@@ -16,6 +16,21 @@
       "noiseRate": 0.9423,
       "anchorRate": 0.0577,
       "newKeywords": 3
+    },
+    {
+      "at": "2026-12-16T13:42:25.722Z",
+      "locale": "en",
+      "requests": 26,
+      "failures": 0,
+      "raw": 138,
+      "dedup": 71,
+      "valid": 8,
+      "independent": 8,
+      "variants": 0,
+      "noise": 63,
+      "noiseRate": 0.8873,
+      "anchorRate": 0.1127,
+      "newKeywords": 5
     }
   ],
   "keywords": {
@@ -26,7 +41,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-16",
       "variantOf": null
     },
     "volvy's adventure reslimed ps5": {
@@ -37,22 +52,76 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-16",
       "variantOf": null
     },
     "volvy's adventure reslimed steam": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:探针:steam",
-        "google_suggest:裸词"
+        "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-16",
+      "variantOf": null
+    },
+    "volvy's adventure reslimed how long to beat": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:beat",
+        "google_suggest:二阶:long",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "variantOf": null
+    },
+    "volvy’s adventure reslimed metacritic": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:metacritic",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "variantOf": null
+    },
+    "volvy’s adventure reslimed on steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "variantOf": null
+    },
+    "volvy’s adventure reslimed review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "variantOf": null
+    },
+    "volvy's adventure reslimed soundtrack": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:soundtrack",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-29T20:43:31.635Z"
+  "updatedAt": "2026-12-16T13:42:25.722Z"
 }

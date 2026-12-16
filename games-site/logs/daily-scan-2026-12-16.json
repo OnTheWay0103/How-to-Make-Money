@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-15T20:47:12.260Z",
+  "scannedAt": "2026-12-16T13:48:17.927Z",
   "unavailable": false,
   "unavailableReason": null,
   "window": {
@@ -29,21 +29,21 @@
     "pLimit": 3
   },
   "counts": {
-    "fetched": 9575,
+    "fetched": 9531,
     "pools": {
-      "A": 1001,
-      "B": 44,
-      "C": 1291
+      "A": 1003,
+      "B": 43,
+      "C": 1321
     },
     "typeRejected": {
-      "A": 3,
+      "A": 0,
       "B": 0,
-      "C": 17
+      "C": 19
     },
     "gate3Rejected": {
       "A": 0,
       "B": 4,
-      "C": 4,
+      "C": 5,
       "ttlDays": 30,
       "slugs": [
         "dirtybusiness",
@@ -52,26 +52,27 @@
         "stormforge",
         "applecrumble",
         "cecilia",
+        "autoimmune",
         "hood",
         "luckyme"
       ]
     },
     "skipped": {
-      "built": 34,
-      "noDate": 1540,
-      "tooFewReviews": 5335,
-      "outOfWindow": 106
+      "built": 36,
+      "noDate": 1472,
+      "tooFewReviews": 5360,
+      "outOfWindow": 71
     },
     "harvested": 20,
     "rotation": {
       "days": 5,
       "first": 13,
       "stale": 7,
-      "skipped": 18
+      "skipped": 17
     },
     "historical": 0,
-    "gate1Pass": 2,
-    "buildable": 2,
+    "gate1Pass": 3,
+    "buildable": 3,
     "serp": {
       "applied": 0,
       "blocked": 0,
@@ -79,11 +80,10 @@
     },
     "serpPreRejected": {
       "A": 0,
-      "B": 8,
+      "B": 7,
       "C": 2,
       "ttlDays": 30,
       "slugs": [
-        "tyr",
         "sandustry",
         "openfront",
         "funnelrunners",
@@ -96,118 +96,122 @@
       ]
     },
     "eaState": {
-      "inEa": 44,
+      "inEa": 43,
       "exited": 33,
       "unknown": 0
     }
   },
   "buildQueue": [
     {
-      "name": "Beatblock",
-      "appid": 3045200,
-      "slug": "beatblock",
-      "pool": "C",
-      "eaState": null,
-      "releaseDate": "2026-12-15",
-      "ageDays": 0,
-      "daysToRelease": 0,
-      "reviews": 1488,
-      "words": 113,
-      "guideWords": 19,
-      "guideShare": 16.2,
-      "P": 0.5,
-      "P_eff": 0.5,
-      "serp": null,
-      "probe": [
-        {
-          "domain": "beatblock.wiki",
-          "status": "000",
-          "verdict": "不可读"
-        },
-        {
-          "domain": "beatblock.wiki.gg",
-          "status": "200",
-          "urls": 0,
-          "verdict": "薄",
-          "ageDays": 11087
-        },
-        {
-          "domain": "beatblockwiki.com",
-          "status": "000",
-          "verdict": "不可读"
-        }
-      ],
-      "source": "C",
-      "lifecycle": {
-        "verdict": "未定",
-        "green": [
-          "创意工坊"
-        ],
-        "red": [],
-        "unchecked": [
-          "更新频率（上线不足 90 天，无法判定）",
-          "Build/职业/卡组深度（商店页无此字段，需人工判）",
-          "评测是否集中首月（无历史评测曲线）"
-        ],
-        "newsDays": 0,
-        "dlc": 0,
-        "multiplayer": false,
-        "workshop": true
-      },
-      "detail": {
-        "genres": [
-          "Action",
-          "Casual",
-          "Indie"
-        ],
-        "movies": 3,
-        "shots": 5,
-        "developers": [
-          "BubbleTabby"
-        ],
-        "publishers": [
-          "SKY HOUR WORKS"
-        ]
-      }
-    },
-    {
-      "name": "Trees Hate You",
-      "appid": 4171850,
-      "slug": "treeshateyou",
-      "pool": "C",
-      "eaState": null,
-      "releaseDate": "2026-11-16",
-      "ageDays": 29,
-      "daysToRelease": -29,
-      "reviews": 790,
-      "words": 143,
-      "guideWords": 16,
-      "guideShare": 10.5,
+      "name": "Tyr",
+      "appid": 2445260,
+      "slug": "tyr",
+      "pool": "B",
+      "eaState": "in-ea",
+      "releaseDate": "2026-09-02",
+      "ageDays": 104,
+      "daysToRelease": -104,
+      "reviews": 4291,
+      "words": 280,
+      "guideWords": 69,
+      "guideShare": 24,
       "P": 0,
       "P_eff": 0,
       "serp": null,
       "probe": [
         {
-          "domain": "treeshateyou.wiki",
-          "status": "301",
-          "verdict": "无站"
+          "domain": "tyr.wiki",
+          "status": "000",
+          "verdict": "不可读"
         },
         {
-          "domain": "treeshateyou.wiki.gg",
+          "domain": "tyr.wiki.gg",
           "status": "401",
           "verdict": "不可读"
         },
         {
-          "domain": "treeshateyouwiki.com",
+          "domain": "tyrwiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "B",
+      "lifecycle": {
+        "verdict": "长期候选",
+        "green": [
+          "多人/合作/在线PvP",
+          "近90天更新（5 天前）",
+          "模拟/经营/沙盒"
+        ],
+        "red": [],
+        "unchecked": [
+          "Build/职业/卡组深度（商店页无此字段，需人工判）",
+          "评测是否集中首月（无历史评测曲线）"
+        ],
+        "newsDays": 5,
+        "dlc": 1,
+        "multiplayer": true,
+        "workshop": false
+      },
+      "detail": {
+        "genres": [
+          "Action",
+          "Indie",
+          "Strategy",
+          "Free To Play",
+          "Early Access"
+        ],
+        "movies": 8,
+        "shots": 13,
+        "developers": [
+          "Stoke Games"
+        ],
+        "publishers": [
+          "Stoke Games"
+        ]
+      }
+    },
+    {
+      "name": "Sandcastle",
+      "appid": 3216520,
+      "slug": "sandcastle",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-12-15",
+      "ageDays": 0,
+      "daysToRelease": 0,
+      "reviews": 199,
+      "words": 274,
+      "guideWords": 69,
+      "guideShare": 24.7,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "sandcastle.wiki",
+          "status": "200",
+          "urls": 52,
+          "verdict": "厚",
+          "ageDays": null
+        },
+        {
+          "domain": "sandcastle.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "sandcastlewiki.com",
           "status": "000",
           "verdict": "不可读"
         }
       ],
       "source": "C",
       "lifecycle": {
-        "verdict": "未定",
+        "verdict": "长期候选",
         "green": [
-          "有 DLC（2 个）"
+          "有 DLC（2 个）",
+          "模拟/经营/沙盒"
         ],
         "red": [
           "无多人/无工坊"
@@ -216,153 +220,223 @@
           "Build/职业/卡组深度（商店页无此字段，需人工判）",
           "评测是否集中首月（无历史评测曲线）"
         ],
-        "newsDays": 19,
+        "newsDays": 0,
         "dlc": 2,
         "multiplayer": false,
         "workshop": false
       },
       "detail": {
         "genres": [
-          "Adventure",
-          "Indie"
+          "Casual",
+          "Indie",
+          "Simulation"
         ],
-        "movies": 2,
-        "shots": 7,
+        "movies": 1,
+        "shots": 12,
         "developers": [
-          "Tykenn"
+          "Bubblebird Studio"
         ],
         "publishers": [
-          "Tykenn"
+          "Future Friends Games"
+        ]
+      }
+    },
+    {
+      "name": "GEARSMITH",
+      "appid": 5467120,
+      "slug": "gearsmith",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-12-11",
+      "ageDays": 4,
+      "daysToRelease": -4,
+      "reviews": 215,
+      "words": 22,
+      "guideWords": 23,
+      "guideShare": 100,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "gearsmith.wiki",
+          "status": "000",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "gearsmith.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "gearsmithwiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "lifecycle": {
+        "verdict": "长期候选",
+        "green": [
+          "多人/合作/在线PvP",
+          "模拟/经营/沙盒"
+        ],
+        "red": [],
+        "unchecked": [
+          "更新频率（News 接口不可达）",
+          "Build/职业/卡组深度（商店页无此字段，需人工判）",
+          "评测是否集中首月（无历史评测曲线）"
+        ],
+        "newsDays": null,
+        "dlc": 0,
+        "multiplayer": true,
+        "workshop": false
+      },
+      "detail": {
+        "genres": [
+          "Action",
+          "Adventure",
+          "Indie",
+          "RPG",
+          "Strategy"
+        ],
+        "movies": 4,
+        "shots": 10,
+        "developers": [
+          "Starwick Studio"
+        ],
+        "publishers": [
+          "Starwick Studio"
         ]
       }
     }
   ],
   "nearMiss": [
     {
-      "name": "Defilade",
-      "slug": "defilade",
+      "name": "Rock Band Simulator",
+      "slug": "rockbandsimulator",
       "eaState": null,
-      "reviews": 477,
-      "words": 100,
-      "guideWords": 10,
-      "guideShare": 9.7,
-      "P": 1,
-      "P_eff": 1,
-      "serp": null,
-      "why": "攻略型词 10<15"
-    },
-    {
-      "name": "One Billion Ducks",
-      "slug": "onebillionducks",
-      "eaState": null,
-      "reviews": 166,
-      "words": 25,
-      "guideWords": 9,
-      "guideShare": 34.6,
-      "P": 0,
-      "P_eff": 0,
-      "serp": null,
-      "why": "攻略型词 9<15"
-    },
-    {
-      "name": "Meltdown Crew",
-      "slug": "meltdowncrew",
-      "eaState": null,
-      "reviews": 337,
+      "reviews": 1237,
       "words": 34,
-      "guideWords": 6,
-      "guideShare": 17.6,
+      "guideWords": 4,
+      "guideShare": 11.8,
       "P": 1,
       "P_eff": 1,
       "serp": null,
-      "why": "攻略型词 6<15"
+      "why": "攻略型词 4<15"
     },
     {
-      "name": "Mik",
-      "slug": "mik",
+      "name": "The Regreening",
+      "slug": "theregreening",
       "eaState": null,
-      "reviews": 355,
-      "words": 67,
+      "reviews": 217,
+      "words": 21,
       "guideWords": 1,
-      "guideShare": 1.5,
-      "P": 0,
-      "P_eff": 0,
-      "serp": null,
-      "why": "攻略型词 1<15"
-    },
-    {
-      "name": "Food Devils",
-      "slug": "fooddevils",
-      "eaState": null,
-      "reviews": 58,
-      "words": 31,
-      "guideWords": 1,
-      "guideShare": 3.2,
-      "P": 1.5,
-      "P_eff": 1.5,
-      "serp": null,
-      "why": "攻略型词 1<15"
-    },
-    {
-      "name": "Dawn Apart",
-      "slug": "dawnapart",
-      "eaState": null,
-      "reviews": 278,
-      "words": 20,
-      "guideWords": 1,
-      "guideShare": 5,
+      "guideShare": 4.8,
       "P": 1,
       "P_eff": 1,
       "serp": null,
       "why": "攻略型词 1<15"
     },
     {
-      "name": "Muri: Wildwoods",
-      "slug": "muriwildwoods",
+      "name": "Tiny Fortress",
+      "slug": "tinyfortress",
       "eaState": null,
-      "reviews": 296,
-      "words": 13,
+      "reviews": 285,
+      "words": 7,
       "guideWords": 1,
-      "guideShare": 7.7,
+      "guideShare": 14.3,
       "P": 0,
       "P_eff": 0,
       "serp": null,
-      "why": "词不足 13<20"
+      "why": "词不足 7<20"
     },
     {
-      "name": "Melvor Idle 2: A RuneScape Adventure",
-      "slug": "melvoridle2arunescapeadventure",
+      "name": "The Retrospection Of Tomorrow",
+      "slug": "theretrospectionoftomorrow",
       "eaState": null,
-      "reviews": 2178,
-      "words": 10,
+      "reviews": 183,
+      "words": 7,
       "guideWords": 1,
-      "guideShare": 10,
+      "guideShare": 14.3,
       "P": 0,
       "P_eff": 0,
       "serp": null,
-      "why": "词不足 10<20"
+      "why": "词不足 7<20"
     },
     {
-      "name": "Boom and Bust: A Minister's Dilemma",
-      "slug": "boomandbustaministersdilemma",
+      "name": "Steel Wolverines: Modern Armored Combat",
+      "slug": "steelwolverinesmodernarmoredcombat",
       "eaState": null,
-      "reviews": 0,
+      "reviews": 146,
+      "words": 1,
+      "guideWords": 1,
+      "guideShare": 100,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 1<20"
+    },
+    {
+      "name": "Night Lab",
+      "slug": "nightlab",
+      "eaState": null,
+      "reviews": 141,
+      "words": 54,
+      "guideWords": 0,
+      "guideShare": 0,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 0<15"
+    },
+    {
+      "name": "10 calls",
+      "slug": "10calls",
+      "eaState": null,
+      "reviews": 18,
+      "words": 15,
+      "guideWords": 0,
+      "guideShare": 0,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 15<20"
+    },
+    {
+      "name": "Volvy’s Adventure: Reslimed",
+      "slug": "volvysadventurereslimed",
+      "eaState": null,
+      "reviews": 353,
       "words": 8,
-      "guideWords": 1,
-      "guideShare": 12.5,
+      "guideWords": 0,
+      "guideShare": 0,
       "P": 0,
       "P_eff": 0,
       "serp": null,
-      "why": "词不足 8<12"
+      "why": "词不足 8<20"
     },
     {
-      "name": "Dropnauts",
-      "slug": "dropnauts",
+      "name": "Navigator Project",
+      "slug": "navigatorproject",
       "eaState": null,
-      "reviews": 162,
+      "reviews": 251,
+      "words": 8,
+      "guideWords": 0,
+      "guideShare": 0,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 8<20"
+    },
+    {
+      "name": "Touhou Chess",
+      "slug": "touhouchess",
+      "eaState": null,
+      "reviews": 325,
       "words": 6,
-      "guideWords": 1,
-      "guideShare": 16.7,
+      "guideWords": 0,
+      "guideShare": 0,
       "P": 0,
       "P_eff": 0,
       "serp": null,
