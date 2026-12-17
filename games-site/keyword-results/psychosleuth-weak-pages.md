@@ -9,6 +9,7 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/endings-and-deaths | 397 | 35 | 8.82% | 5.9 | — | — | psycho sleuth ending | 样本不足 |
-| / | 366 | 36 | 9.84% | 6.9 | — | — | psycho sleuth wiki | 样本不足 |
+| /guides/endings-and-deaths | 427 | 38 | 8.90% | 5.9 | 9.51% | 0.94 | psycho sleuth ending | — |
+| / | 410 | 39 | 9.51% | 6.9 | 9.51% | 1.00 | psycho sleuth wiki | — |
+| /guides/cognitive-disorders-guide | 103 | 13 | 12.62% | 5.6 | 9.51% | 1.33 | psycho sleuth all disorders | — |
 

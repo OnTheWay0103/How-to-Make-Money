@@ -2,7 +2,7 @@
 
 - 数据窗口：2026-11-19 → 2026-12-16（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
-- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 2 条、已有独立页 44 条、已有专门小节 8 条、只在正文提过 7 条。
+- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 2 条、已有独立页 44 条、已有专门小节 9 条、只在正文提过 7 条。
 
 > GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。
 
@@ -10,7 +10,7 @@
 
 | query | 曝光 | 点击 | CTR | 平均排名 | 建议页型 | 现有最接近的页 | 判定 |
 |---|---|---|---|---|---|---|---|
-| waterpark simulator inspo | 15 | 0 | 0.00% | 6.3 | 核心机制 | achievements-guide | 观察 |
+| waterpark simulator inspo | 16 | 0 | 0.00% | 6.3 | 核心机制 | achievements-guide | 观察 |
 | waterpark simulator channel energy through guests | 12 | 0 | 0.00% | 28.6 | 核心机制 | faq | 观察 |
 | waterpark simulator controller support | 12 | 0 | 0.00% | 7.3 | 核心机制 | faq | 观察 |
 
@@ -26,7 +26,7 @@
 | who made waterpark simulator | 22 | 9.7 | lifeguard-drowning-rescue-guide |
 | waterpark simulator cool down people on fire | 17 | 9.8 | sauna-hot-tub-temperature-guide |
 | how long is a day in waterpark simulator | 15 | 7.7 | achievements-guide |
-| waterpark simulator coop | 13 | 4.6 | chlorine-dirty-pool-water-guide |
+| waterpark simulator coop | 14 | 5.1 | chlorine-dirty-pool-water-guide |
 | waterpark simulator golden sledgehammer beach | 11 | 3.6 | repair-breakdown-golden-hammer-guide |
 | waterpark simulator how to hire more staff | 11 | 5.5 | beginner-guide |
 
