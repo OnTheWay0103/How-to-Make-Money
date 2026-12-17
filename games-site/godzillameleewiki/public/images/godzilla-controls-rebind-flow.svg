@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" role="img" aria-labelledby="title desc">
+  <title id="title">Godzilla Melee Remastered controls and controller troubleshooting flow</title>
+  <desc id="desc">A decision diagram for Godzilla Melee Remastered controls: controller players on Steam can remap through Steam Input, console players have no reported in-game rebind, PlayStation controllers may show Xbox prompt icons, keyboard players need an English keyboard layout, players report no mouse support, and the developer stated there is no keyboard remapping.</desc>
+
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#94a3b8"/>
+    </marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="680" rx="18" fill="#0f172a"/>
+  <rect x="1" y="1" width="1198" height="678" rx="18" fill="none" stroke="#334155" stroke-width="2"/>
+
+  <text x="600" y="48" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="26" font-weight="700" fill="#f8fafc">Godzilla Melee Remastered — Controls &amp; Controller Flow</text>
+  <text x="600" y="74" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#94a3b8">Player-reported checks and workarounds as of December 18, 2026 · unofficial diagram</text>
+
+  <!-- Top question -->
+  <g filter="url(#shadow)">
+    <rect x="410" y="96" width="380" height="52" rx="12" fill="#1e293b" stroke="#f59e0b" stroke-width="2"/>
+  </g>
+  <text x="600" y="128" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#f8fafc">Controls feel wrong or will not respond?</text>
+
+  <!-- Branch lines -->
+  <path d="M 500 148 L 500 178 L 300 178 L 300 204" fill="none" stroke="#94a3b8" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <path d="M 700 148 L 700 178 L 900 178 L 900 204" fill="none" stroke="#94a3b8" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- Left column: controller -->
+  <rect x="30" y="212" width="540" height="330" rx="14" fill="#111c33" stroke="#334155" stroke-width="2"/>
+  <text x="56" y="244" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#38bdf8">Using a controller</text>
+
+  <!-- Controller rows -->
+  <rect x="50" y="262" width="500" height="76" rx="10" fill="#1e293b" stroke="#22c55e" stroke-width="2"/>
+  <text x="68" y="288" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#bbf7d0">Playing on Steam?</text>
+  <text x="68" y="310" font-family="system-ui, sans-serif" font-size="13" fill="#cbd5e1">Players report remapping controller buttons through Steam Input /</text>
+  <text x="68" y="328" font-family="system-ui, sans-serif" font-size="13" fill="#cbd5e1">Steam Controller Settings — not an in-game menu. [Community]</text>
+
+  <rect x="50" y="352" width="500" height="70" rx="10" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+  <text x="68" y="378" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#f8fafc">On a console?</text>
+  <text x="68" y="400" font-family="system-ui, sans-serif" font-size="13" fill="#cbd5e1">No in-game rebinding reported; default layout (one GC pad user</text>
+  <text x="68" y="416" font-family="system-ui, sans-serif" font-size="13" fill="#cbd5e1">reports B and X swapped on PC). [Community]</text>
+
+  <rect x="50" y="436" width="500" height="84" rx="10" fill="#1e293b" stroke="#f59e0b" stroke-width="2"/>
+  <text x="68" y="462" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#fde68a">Prompts show Xbox icons?</text>
+  <text x="68" y="484" font-family="system-ui, sans-serif" font-size="13" fill="#cbd5e1">Players with PS4/PS5 pads report Xbox button icons; a demo</text>
+  <text x="68" y="502" font-family="system-ui, sans-serif" font-size="13" fill="#cbd5e1">thread asks for PlayStation prompts. No confirmed prompt toggle.</text>
+
+  <!-- Right column: keyboard -->
+  <rect x="630" y="212" width="540" height="330" rx="14" fill="#111c33" stroke="#334155" stroke-width="2"/>
+  <text x="656" y="244" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#38bdf8">Using keyboard &amp; mouse on PC</text>
+
+  <rect x="650" y="262" width="500" height="70" rx="10" fill="#1e293b" stroke="#f59e0b" stroke-width="2"/>
+  <text x="668" y="288" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#fde68a">Keys doing the wrong move?</text>
+  <text x="668" y="310" font-family="system-ui, sans-serif" font-size="13" fill="#cbd5e1">Players report switching the OS keyboard layout to English (US)</text>
+  <text x="668" y="326" font-family="system-ui, sans-serif" font-size="13" fill="#cbd5e1">fixes mismapped actions; non-English layouts mis-map keys. [Community]</text>
+
+  <rect x="650" y="346" width="500" height="70" rx="10" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+  <text x="668" y="372" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#f8fafc">Expecting mouse aim or clicks?</text>
+  <text x="668" y="394" font-family="system-ui, sans-serif" font-size="13" fill="#cbd5e1">Players report zero mouse support; actions sit on fixed letter and</text>
+  <text x="668" y="410" font-family="system-ui, sans-serif" font-size="13" fill="#cbd5e1">punctuation keys. A developer says keyboard is playable. [Community]</text>
+
+  <rect x="650" y="430" width="500" height="90" rx="10" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+  <text x="668" y="456" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#bae6fd">No rebind menu in Settings?</text>
+  <text x="668" y="478" font-family="system-ui, sans-serif" font-size="13" fill="#cbd5e1">Developer reply (Nov 3, 2026): "It is playable with a keyboard</text>
+  <text x="668" y="496" font-family="system-ui, sans-serif" font-size="13" fill="#cbd5e1">... No remapping for keyboard." Hotfixes 11/3 and 11/4 add none.</text>
+
+  <!-- Footer -->
+  <rect x="30" y="562" width="1140" height="88" rx="12" fill="#172554" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="56" y="592" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#dbeafe">Steam store listing: "Full controller support" · "Gamepad Recommended" · controller_support: full</text>
+  <text x="56" y="616" font-family="system-ui, sans-serif" font-size="13" fill="#bfdbfe">Official post-launch notes through Dec 18, 2026 cover VSync (11/3), save-data roster lockout and Steam audio output (11/4) — no key rebinding.</text>
+  <text x="56" y="638" font-family="system-ui, sans-serif" font-size="12" fill="#93c5fd">Sources: Steam store appdetails; Steam Community threads and developer replies; Steam News API. Original explanatory diagram — not game footage.</text>
+</svg>

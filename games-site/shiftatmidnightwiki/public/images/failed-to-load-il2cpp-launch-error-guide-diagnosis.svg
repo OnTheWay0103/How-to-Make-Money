@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="620" viewBox="0 0 900 620" role="img" aria-labelledby="title desc">
+  <title id="title">Shift At Midnight Failed to load il2cpp diagnosis flow</title>
+  <desc id="desc">Flowchart: if the game shows Failed to load il2cpp on launch, open Event Viewer CodeIntegrity Operational log and look for Event ID 3077. If 3077 names GameAssembly.dll, Smart App Control is blocking the file: update Windows Security intelligence, unblock game files, and remove stale mod loaders. If no 3077 event exists, check antivirus quarantine, verify files and remove mod loaders.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#f59e0b"/>
+    </marker>
+    <style>
+      .t { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #f3f4f6; }
+      .h { font-weight: 700; }
+      .muted { fill: #cbd5e1; }
+      .accent { fill: #fbbf24; }
+      .box { fill: #1a1a3e; stroke: #4c4c8a; stroke-width: 2; rx: 12; }
+      .box-warn { fill: #2a2333; stroke: #f59e0b; stroke-width: 2; rx: 12; }
+      .box-ok { fill: #162a2a; stroke: #34d399; stroke-width: 2; rx: 12; }
+    </style>
+  </defs>
+
+  <rect width="900" height="620" fill="#0f1020"/>
+
+  <text x="450" y="36" text-anchor="middle" class="t h" font-size="21">Shift At Midnight: "Failed to load il2cpp" diagnosis</text>
+  <text x="450" y="60" text-anchor="middle" class="t muted" font-size="13">Startup error before the title screen · status 18 December 2026</text>
+
+  <!-- Start node -->
+  <rect x="245" y="82" width="410" height="54" class="box"/>
+  <text x="450" y="105" text-anchor="middle" class="t h" font-size="15">Game will not launch</text>
+  <text x="450" y="125" text-anchor="middle" class="t muted" font-size="13">Error text: "Failed to load il2cpp" (Unity IL2CPP runtime)</text>
+
+  <line x1="450" y1="136" x2="450" y2="170" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Event Viewer step -->
+  <rect x="120" y="176" width="660" height="86" class="box"/>
+  <text x="450" y="200" text-anchor="middle" class="t h" font-size="15">Check Event Viewer before changing Windows settings</text>
+  <text x="450" y="222" text-anchor="middle" class="t muted" font-size="13">Applications and Services Logs → Microsoft → Windows → CodeIntegrity → Operational</text>
+  <text x="450" y="244" text-anchor="middle" class="t accent" font-size="13">Filter for Event ID 3077 (blocked in enforcement mode) and 3089 (signature details)</text>
+
+  <!-- Branch lines -->
+  <path d="M 450 262 L 450 288 L 235 288 L 235 316" fill="none" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M 450 288 L 665 288 L 665 316" fill="none" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="335" y="306" text-anchor="middle" class="t accent" font-size="12" font-weight="700">YES: 3077 names GameAssembly.dll</text>
+  <text x="565" y="306" text-anchor="middle" class="t muted" font-size="12" font-weight="700">NO 3077 event found</text>
+
+  <!-- Left branch: SAC -->
+  <rect x="45" y="322" width="380" height="238" class="box-warn"/>
+  <text x="235" y="348" text-anchor="middle" class="t h" font-size="15">Smart App Control blocked the DLL</text>
+  <text x="235" y="368" text-anchor="middle" class="t muted" font-size="12">Path confirmed in one 16 Dec 2026 player report</text>
+  <text x="65" y="396" class="t" font-size="13">1. Update Windows Security intelligence, then restart</text>
+  <text x="65" y="420" class="t" font-size="13">2. Unblock game files: Properties → General → Unblock</text>
+  <text x="65" y="444" class="t" font-size="13">3. Remove stale mod loader (BepInEx / MelonLoader)</text>
+  <text x="65" y="468" class="t" font-size="13">4. Verify files in Steam once; protect your save first</text>
+  <text x="65" y="492" class="t" font-size="13">5. Report Event 3077 details to the developer</text>
+  <text x="65" y="516" class="t accent" font-size="13">Last resort: Smart App Control Off (reduces protection)</text>
+  <text x="65" y="540" class="t muted" font-size="12">No official fix named as of 18 Dec 2026</text>
+
+  <!-- Right branch: non-SAC -->
+  <rect x="475" y="322" width="380" height="238" class="box-ok"/>
+  <text x="665" y="348" text-anchor="middle" class="t h" font-size="15">Other IL2CPP causes</text>
+  <text x="665" y="368" text-anchor="middle" class="t muted" font-size="12">No Smart App Control event in the log</text>
+  <text x="495" y="396" class="t" font-size="13">1. Check antivirus quarantine for GameAssembly.dll</text>
+  <text x="495" y="420" class="t" font-size="13">2. Remove BepInEx / MelonLoader leftovers</text>
+  <text x="495" y="444" class="t" font-size="13">3. Verify game files and restart the PC</text>
+  <text x="495" y="468" class="t" font-size="13">4. Install the Visual C++ Redistributable</text>
+  <text x="495" y="492" class="t" font-size="13">5. Update GPU drivers</text>
+  <text x="495" y="516" class="t" font-size="13">6. If the crash is mid-shift, use the crash guide</text>
+  <text x="495" y="540" class="t muted" font-size="12">Generic IL2CPP causes: not confirmed for this game</text>
+
+  <!-- Footer note -->
+  <text x="450" y="588" text-anchor="middle" class="t muted" font-size="11.5">Sources: Steam reports 15–16 Dec 2026 · Microsoft Learn Q&amp;A (Event 3077) · Loop Dungeon developer post 19 Oct 2026</text>
+  <text x="450" y="606" text-anchor="middle" class="t muted" font-size="11.5">Cross-game workarounds are not confirmed by the Shift At Midnight developer.</text>
+</svg>

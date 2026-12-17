@@ -2,21 +2,21 @@
   "description": "每日内容扩充跟踪（docs/每日内容扩充计划.md）—— 名单由 scripts/expansion-targets.mjs --apply 生成，MUST NOT 手改 sites 数组",
   "mechanism": "daily-per-site",
   "ruleUpdated": "2026-09-02",
-  "pvSnapshotDate": "2026-12-14",
+  "pvSnapshotDate": "2026-12-17",
   "sites": [
     {
       "site": "shiftatmidnightwiki",
-      "pv": 1127,
+      "pv": 1174,
       "lifeStatus": "加码",
-      "lastExpanded": "2026-12-17",
-      "lastProduced": "no-sound-audio-issues-guide (1,499w)"
+      "lastExpanded": "2026-12-18",
+      "lastProduced": "failed-to-load-il2cpp-launch-error-guide (1,463w)"
     },
     {
       "site": "godzillameleewiki",
-      "pv": 1094,
+      "pv": 1102,
       "lifeStatus": "加码",
-      "lastExpanded": "2026-12-17",
-      "lastProduced": "military-tanks-freeze-guide (1,430w)"
+      "lastExpanded": "2026-12-18",
+      "lastProduced": "controller-rebinding-guide (1,497w)"
     }
   ],
   "skips": [
@@ -236,7 +236,7 @@
       "caughtUpResult": "全站 43 个站点各 +1 篇；名单内 5 站 lastExpanded 已更新为 2026-10-23；无 SKIP。"
     }
   ],
-  "lastRun": "2026-12-17",
+  "lastRun": "2026-12-18",
   "catchUps": [
     {
       "date": "2026-10-23",
@@ -249,49 +249,49 @@
   "pvSource": "dashboard /api/traffic，窗口 最近 30 天（GA4 30daysAgo → today）",
   "watchlist": [
     {
+      "site": "sephiriawiki",
+      "pv": 869,
+      "lastExpanded": "2026-10-30",
+      "lastProduced": "mods-workshop-guide (1,287w)",
+      "note": "PV30=937 已跌破 1000，移出每日名单；复核过线自动回归"
+    },
+    {
       "site": "spiritvalewiki",
-      "pv": 908,
+      "pv": 864,
       "lastExpanded": "2026-10-27",
       "lastProduced": "party-exp-and-loot-sharing-guide (1,335w)",
       "note": "已产出后跌破 1000，下次复核过线自动回归"
     },
     {
       "site": "themoundwiki",
-      "pv": 907,
+      "pv": 861,
       "lastExpanded": "2026-10-24",
       "note": "2026-10-26 复核跌破 1000 移出每日名单；当日新页 SKIP（无 ≥3 独立玩家来源选题），改做 1.06 补丁校准"
     },
     {
-      "site": "sephiriawiki",
-      "pv": 871,
-      "lastExpanded": "2026-10-30",
-      "lastProduced": "mods-workshop-guide (1,287w)",
-      "note": "PV30=937 已跌破 1000，移出每日名单；复核过线自动回归"
-    },
-    {
       "site": "waterparksimulatorwiki",
-      "pv": 729,
+      "pv": 754,
       "lastExpanded": "2026-11-06",
       "lastProduced": "ticket-machine-entrance-queue-guide (1,494w)",
       "note": "PV30=922 已跌破 1000，移出每日名单；复核过线自动回归"
     },
     {
       "site": "nivalisnightswiki",
-      "pv": 481,
+      "pv": 428,
       "lastExpanded": "2026-11-04",
       "lastProduced": "save-guide (1,337w)",
       "note": "PV30=959 已跌破 1000，移出每日名单；复核过线自动回归"
     },
     {
       "site": "tearsofmetalwiki",
-      "pv": 313,
+      "pv": 320,
       "lastExpanded": "2026-10-27",
       "lastProduced": "armor-sets-gear-unlock-guide (1,396w)",
       "note": "已产出后跌破 1000，下次复核过线自动回归"
     },
     {
       "site": "grainrotwiki",
-      "pv": 109,
+      "pv": 131,
       "lastExpanded": "2026-10-26",
       "lastProduced": "save-files-and-coop-progress-guide (1,500w)",
       "note": "已产出后跌破 1000，下次复核过线自动回归"
@@ -478,6 +478,6 @@
       ]
     }
   ],
-  "pvCheckedAt": "2026-12-14T05:23:49.024Z",
+  "pvCheckedAt": "2026-12-17T20:13:33.150Z",
   "roundNote": "2026-12-16 04:00 轮（launchd）：新站体检 4 站 → dashboard 重新部署（2 站线上生效）；GSC sitemap 0 提交；扩充 eligible 2 站各 1 篇已部署提交；daily-scan 三池 A1001/B44/C1291，采词 20，过闸1 2，Beatblock 可建 → 已建 beatblockwiki 8 篇 11,300 词（GA4 G-8VZSB35T8V）/ Trees Hate You P=3 跳过。"
 }
