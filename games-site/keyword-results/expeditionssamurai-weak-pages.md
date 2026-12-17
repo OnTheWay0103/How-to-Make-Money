@@ -1,6 +1,6 @@
 # Expeditions: Samurai Wiki（expeditionssamuraiwiki.vercel.app）弱页 — CTR 自参照
 
-- 数据窗口：2026-11-18 → 2026-12-15（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-11-19 → 2026-12-16（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算。
 - 筛选：曝光 ≥ 100；按平均排名分桶（1-3 / 4-10 / 11-20 / 21-50）；桶内少于 3 页一律「样本不足」不判定。
 - 判定：页面 CTR < 同桶中位数 × 0.5 → 改标题；倍数 = 本页 CTR ÷ 同桶中位数。
@@ -9,15 +9,15 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/best-builds-guide | 675 | 39 | 5.78% | 6.6 | 4.11% | 1.41 | best abilities | — |
-| /guides/classes-guide | 583 | 28 | 4.80% | 7.6 | 4.11% | 1.17 | expeditions rome classes | — |
-| /guides/romance-guide | 561 | 50 | 8.91% | 5.4 | 4.11% | 2.17 | expeditions samurai romance | — |
-| / | 535 | 22 | 4.11% | 9.5 | 4.11% | 1.00 | expeditions samurai | — |
-| /guides | 301 | 8 | 2.66% | 9.1 | 4.11% | 0.65 | expeditions samurai wiki | — |
-| /guides/beginner-guide | 167 | 4 | 2.40% | 8.7 | 4.11% | 0.58 | opening story | — |
-| /tier-list | 166 | 11 | 6.63% | 9.7 | 4.11% | 1.61 | expeditions samurai companions | — |
-| /guides/mistakes-to-avoid-guide | 161 | 4 | 2.48% | 7.2 | 4.11% | 0.60 | expeditions samurai classes | — |
-| /guides/walkthrough-act-one | 154 | 7 | 4.55% | 4.5 | 4.11% | 1.11 | does this matter | — |
-| /guides/stealth-guide | 139 | 1 | 0.72% | 6.6 | 4.11% | 0.17 | — | 改 title/description |
-| /guides/coop-multiplayer-guide | 132 | 2 | 1.52% | 10.0 | 4.11% | 0.37 | expedition 33 co op | 改 title/description |
+| /guides/best-builds-guide | 701 | 40 | 5.71% | 6.6 | 3.95% | 1.45 | best abilities | — |
+| /guides/classes-guide | 611 | 28 | 4.58% | 7.6 | 3.95% | 1.16 | expeditions rome classes | — |
+| /guides/romance-guide | 572 | 52 | 9.09% | 5.4 | 3.95% | 2.30 | expeditions samurai romance | — |
+| / | 532 | 21 | 3.95% | 9.5 | 3.95% | 1.00 | expeditions samurai | — |
+| /guides | 311 | 10 | 3.22% | 8.9 | 3.95% | 0.81 | expeditions samurai wiki | — |
+| /guides/beginner-guide | 177 | 4 | 2.26% | 8.7 | 3.95% | 0.57 | opening story | — |
+| /tier-list | 172 | 11 | 6.40% | 9.6 | 3.95% | 1.62 | expeditions samurai companions | — |
+| /guides/mistakes-to-avoid-guide | 166 | 4 | 2.41% | 7.2 | 3.95% | 0.61 | expeditions samurai classes | — |
+| /guides/walkthrough-act-one | 163 | 7 | 4.29% | 4.5 | 3.95% | 1.09 | does this matter | — |
+| /guides/stealth-guide | 143 | 1 | 0.70% | 6.5 | 3.95% | 0.18 | — | 改 title/description |
+| /guides/coop-multiplayer-guide | 141 | 2 | 1.42% | 9.7 | 3.95% | 0.36 | expedition 33 co op | 改 title/description |
 

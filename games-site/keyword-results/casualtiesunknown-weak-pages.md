@@ -1,6 +1,6 @@
 # Casualties: Unknown Wiki（casualtiesunknownwiki.vercel.app）弱页 — CTR 自参照
 
-- 数据窗口：2026-11-18 → 2026-12-15（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-11-19 → 2026-12-16（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算。
 - 筛选：曝光 ≥ 100；按平均排名分桶（1-3 / 4-10 / 11-20 / 21-50）；桶内少于 3 页一律「样本不足」不判定。
 - 判定：页面 CTR < 同桶中位数 × 0.5 → 改标题；倍数 = 本页 CTR ÷ 同桶中位数。
@@ -9,12 +9,12 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/multiplayer-and-coop-guide | 10885 | 49 | 0.45% | 7.8 | 0.38% | 1.19 | casualties unknown multiplayer | — |
-| /guides/console-commands-and-cheats | 4769 | 19 | 0.40% | 8.4 | 0.38% | 1.06 | casualties unknown commands | — |
-| /guides/characters-and-unlock-guide | 4747 | 28 | 0.59% | 7.5 | 0.38% | 1.57 | casualties unknown characters | — |
-| /guides/medical-and-injury-guide | 2060 | 6 | 0.29% | 7.8 | 0.38% | 0.77 | casualties unknown medicine | — |
-| / | 1826 | 5 | 0.27% | 8.7 | 0.38% | 0.73 | casualties unknown wiki | — |
-| /guides/beginner-guide | 1407 | 5 | 0.36% | 9.5 | 0.38% | 0.94 | casualties unknown guide | — |
-| /guides/layers-and-endings-guide | 648 | 2 | 0.31% | 7.4 | 0.38% | 0.82 | layer 11 casualties unknown | — |
-| /tier-list | 580 | 35 | 6.03% | 5.9 | 0.38% | 16.01 | casualties unknown tier list | — |
+| /guides/multiplayer-and-coop-guide | 10869 | 49 | 0.45% | 7.8 | 0.38% | 1.20 | casualties unknown multiplayer | — |
+| /guides/console-commands-and-cheats | 4645 | 18 | 0.39% | 8.4 | 0.38% | 1.03 | casualties unknown commands | — |
+| /guides/characters-and-unlock-guide | 4549 | 25 | 0.55% | 7.5 | 0.38% | 1.46 | casualties unknown characters | — |
+| /guides/medical-and-injury-guide | 1967 | 6 | 0.31% | 7.8 | 0.38% | 0.81 | casualties unknown medicine | — |
+| / | 1797 | 5 | 0.28% | 8.7 | 0.38% | 0.74 | casualties unknown wiki | — |
+| /guides/beginner-guide | 1367 | 5 | 0.37% | 9.6 | 0.38% | 0.97 | casualties unknown guide | — |
+| /guides/layers-and-endings-guide | 630 | 2 | 0.32% | 7.4 | 0.38% | 0.84 | layer 11 casualties unknown | — |
+| /tier-list | 573 | 35 | 6.11% | 5.9 | 0.38% | 16.22 | casualties unknown tier list | — |
 

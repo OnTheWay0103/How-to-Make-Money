@@ -2,9 +2,9 @@
 title: "Moonlight Peaks Quest Guide — Story Walkthrough & Quest Chains"
 description: "Moonlight Peaks story walkthrough: A Bridge Too Far, Tension in the Crest Garden, A Croak and A Crest, Mend it with Magic, the Blood Grapes quest, and how every quest chain unlocks the south map and Death."
 category: "Guides"
-version: "1.0"
-updated: "2026-11-04"
-keywords: ["moonlight peaks quest guide", "moonlight peaks a bridge too far", "moonlight peaks death quest", "moonlight peaks story walkthrough"]
+version: "1.1"
+updated: "2026-12-18"
+keywords: ["moonlight peaks quest guide", "moonlight peaks a bridge too far", "moonlight peaks death quest", "moonlight peaks story walkthrough", "moonlight peaks housewarming gift", "moonlight peaks a new beginning", "moonlight peaks quests list"]
 related:
   - beginner-guide
   - mining-guide
@@ -14,6 +14,16 @@ sources:
     text: "The story thread about 'the secrets of the seven families' is per the Steam store description; individual quest details below are not published in official materials"
   - tier: "Community"
     text: "Quest chains ('Orlock's Wine Scheme', 'Mend it with Magic', 'A Bridge Too Far', the Crest Garden line), unlock order, and the path to Death are community-reported from the demo and player reports"
+  - tier: "Community"
+    title: "Cozy Corner Gaming — Moonlight Peaks Quest Guide: A New Beginning"
+    url: "https://cozycornergaming.com/2026/07/19/moonlight-peaks-quest-guide-a-new-beginning/"
+    date: "2026-12-18 (accessed; published 2026-07-19)"
+    text: "Community quest walkthrough (https://cozycornergaming.com/2026/07/19/moonlight-peaks-quest-guide-a-new-beginning/, accessed 2026-12-18): the 'A New Beginning' trigger requires finishing 'The Magic of Crops' and 'The Quest For Mana', having or finishing 'The Need For Herbs', meeting the Skull Girl 2-3 times (tavern and north of the farm near Yabbis), using the Mana Extractor at least once, letting roughly two in-game days pass in sunny weather with no holidays or events, then re-entering town; summer is the earliest season for the Skull Girl. After delivering a Fried Egg to Ludo (needs a Barn with at least one Cheeken), the next day you bring a housewarming gift to the Hendersons; the game gives no guidance and 'you can give anything in your inventory'; you hand it over at the housewarming party and the quest finishes when the party ends. The Henderson family then moves into town."
+  - tier: "Community"
+    title: "Moonlight Peaks Guide — A New Beginning Quest Walkthrough"
+    url: "https://moonlightpeaksguide.com/quests/a-new-beginning"
+    date: "2026-12-18 (accessed)"
+    text: "Community quest database (https://moonlightpeaksguide.com/quests/a-new-beginning, accessed 2026-12-18): lists 'A New Beginning' as Story Quest #16 ('Family Crests') with Ludo as primary NPC, steps 'Bring Ludo a Fried Egg', 'Prepare a housewarming gift the following day' and 'Deliver the gift to the Hendersons', and the reward 'Henderson home becomes part of the town' in Howling Marshes and Town. Says there is no exact calendar or relationship gate and advises following the active story journal and mailbox."
   - tier: "Editorial"
     text: "The quest-priority advice and milestone guidance are our strategy"
 ---
@@ -154,7 +164,23 @@ Crest Garden: Tension in the Crest Garden
 
 ## Beyond the Crest: Later Quests (Reported)
 
-The story continues past the Crest Garden chain. Community walkthroughs document quests involving **Ambrosia's Crest** and **Dracula's Crest**, gold-tier materials, and **Ludo's "A Curious Passage"** (which unlocks **Luna Bay** and, with the Museum, the road to Llemi's Pink Grove). Details are still being compiled — treat anything beyond the Crest Garden chain as unconfirmed until verified in-game.
+The story continues past the Crest Garden chain. Community walkthroughs document quests involving **Ambrosia's Crest** and **Dracula's Crest**, gold-tier materials, **Ludo's "A Curious Passage"** (which unlocks **Luna Bay** and, with the Museum, the road to Llemi's Pink Grove), and **"A New Beginning"** (the Henderson housewarming quest covered below). Details are still being compiled — treat anything beyond the Crest Garden chain as unconfirmed until verified in-game.
+
+## Moonlight Peaks Housewarming Gift: "A New Beginning" Quest Walkthrough
+
+The housewarming gift players ask about is part of **"A New Beginning"**, the story quest that brings the **Henderson family** (Jada, Persephone and Winston) to town. The confusing part: the game never tells you what the present has to be — **any item in your inventory works**.
+
+| Step | What to do | Details |
+|---|---|---|
+| 1. Bring Ludo a Fried Egg | Cook 1x Egg at the Cooking Station and hand it to Ludo | You need a Barn with at least one Cheeken; the Fried Egg uses the cooking timing mini-game and any star quality is accepted |
+| 2. Advance a day | Sleep and wait for the next day | The housewarming party is scheduled for the following day |
+| 3. Pick the housewarming gift | Take any item from your inventory | No specific item is required; the game gives no prompt for which item to pick |
+| 4. Attend the housewarming party | The Hendersons' house is below the coffin shop | Deliver the gift at the party; the quest completes when the party ends |
+| 5. Reward | The Henderson home becomes part of town | The Hendersons join the town as residents after the quest |
+
+**How the quest starts (community-reported trigger):** finish **"The Magic of Crops"** and **"The Quest For Mana"** (and have **"The Need For Herbs"** underway or complete), run into the **Skull Girl** two or three times (the tavern and the area north of the farm near Yabbis), use the **Mana Extractor** at least once, then let roughly **two in-game days** pass in sunny weather with no holidays or events and re-enter town. Summer is cited as the earliest season for meeting the Skull Girl. One database lists the quest with "no exact calendar or relationship gate" (as Story Quest #16, "Family Crests") and points players to the active story journal and mailbox instead — if the trigger conditions do not fire, treat it as story-gated and keep following the journal.
+
+**What the gift does not do:** this is a scripted event, not a personal gift — sources note the reaction is the same regardless of what you hand over, and there is no relationship bonus. Save your loved gifts for the Hendersons *after* they move in (see the [Gift Guide](/guides/gift-guide)), and keep a cheap spare item such as a Fried Egg or a forage find ready the night before the party.
 
 ## Quest Tips Summary
 

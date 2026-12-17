@@ -2,10 +2,10 @@
 title: "Big Walk How Long to Beat — Game Length & Completion Guide"
 description: "How long does Big Walk take to beat? Estimated playtime for the main story, main + extras and 100% completion, plus factors like group size and what early players report."
 category: "Guides"
-version: "1.0"
-updated: "2026-08-05"
+version: "1.1"
+updated: "2026-12-18"
 date: "2026-08-05"
-keywords: ["big walk how long to beat", "big walk game length", "big walk playtime", "big walk completion time", "big walk 100 percent"]
+keywords: ["big walk how long to beat", "big walk game length", "big walk playtime", "big walk completion time", "big walk 100 percent", "big walk dev team size", "big walk developer", "house house team size"]
 related:
   - "walkthrough-guide"
   - "trophies-achievements"
@@ -14,8 +14,18 @@ related:
 sources:
   - tier: "Official"
     text: "The 1.4 km squared island size and the ~10 hour main-walk preview estimate come from developer and preview statements"
+  - tier: "Official"
+    title: "Big Walk Credits — House House"
+    url: "https://bigwalk.game/credits/"
+    date: "2026-12-18 (accessed)"
+    text: "Official credits page (https://bigwalk.game/credits/, accessed 2026-12-18): the House House core team is listed as Nico Disseldorp, Stuart Gillespie-Cook, Jake Strasser and Michael McMaster, with Kalonica Quigley; audio partners are A Shell in the Pit (Em Halberstadt, sound design; Nicholas Zhang, sound programming) and AKSFX (Sam Gill and Luke Neher, music); QA is Mickie Rubock and Sarah Pavlich; publisher is Panic. The page does not state an overall headcount, but the House House roster is four plus Kalonica Quigley for five."
   - tier: "Community"
     text: "Week-one playtimes (7 to 15+ hours) come from early player reports; the completionist estimate is the site's own, flagged as not yet verified"
+  - tier: "Community"
+    title: "Kotaku — The Big Interview With The Developers Of Big Walk"
+    url: "https://kotaku.com/the-creators-of-big-walk-break-down-the-goty-contenders-development-puzzles-and-stunning-ending-2000725133"
+    date: "2026-12-18 (accessed via search summary)"
+    text: "Interview coverage (accessed 2026-12-18 via search summary): describes House House as a five-person full-time studio during Big Walk's development — founders Nico Disseldorp (programmer/designer), Jake Strasser (world/environment, technical art), Stuart Gillespie-Cook (design, animation, QA) and Michael McMaster (aesthetics), plus Kalonica Quigley, the first hire after Untitled Goose Game, who joined as 3D artist and built 80-100 native plant models; development took about six years, growing out of a COVID-lockdown prototype."
   - tier: "Editorial"
     text: "Playtime estimates are explicitly labeled in the guide as estimates, not measurements"
 ---
@@ -107,6 +117,24 @@ Early reports from launch-week players, collected from forums and Discord:
 *Sample size: small. These are anecdotes, not averages — we will build a real median once more runs complete.*
 
 ---
+
+## Who Made Big Walk? The Five-Person Team Behind the Six-Year Walk
+
+Big Walk was developed by **House House**, a **five-person** Melbourne studio — four founders plus one hire. The official credits page lists the core team as **Nico Disseldorp, Stuart Gillespie-Cook, Jake Strasser and Michael McMaster, with Kalonica Quigley**. That is the core development team; outside audio and QA partners are credited separately, which is why you sometimes see a larger headcount quoted.
+
+| Person | Role (credits and interviews) |
+|---|---|
+| **Nico Disseldorp** | Co-founder — programmer / designer |
+| **Jake Strasser** | Co-founder — world and environment, technical art |
+| **Stuart Gillespie-Cook** | Co-founder — design, animation, QA |
+| **Michael McMaster** | Co-founder — aesthetics |
+| **Kalonica Quigley** | First hire after Untitled Goose Game — 3D artist (80–100 native plant models; co-designed the map with Strasser) |
+
+**Support partners (not on the House House headcount):** A Shell in the Pit — Em Halberstadt (sound design) and Nicholas Zhang (sound programming); AKSFX — Sam Gill and Luke Neher (music); QA — Mickie Rubock and Sarah Pavlich. Publisher is **Panic**; the credits also name Popagenda, Shipmates, Huwiz QA/UX and localization teams.
+
+**Why the team size matters to playtime:** a five-person studio spent about **six years** on Big Walk, starting from a COVID-lockdown prototype. That long, small-team development is the reason the island is hand-lined and densely packed rather than procedurally generated — which is also why 1.4 km² takes a group 8–12 hours to cross on the main path.
+
+**Still asking?** The [Big Walk FAQ](/guides/faq) covers the developer and publisher, and the [Walkthrough Guide](/guides/walkthrough-guide) breaks the island into acts.
 
 ## Replay Value
 

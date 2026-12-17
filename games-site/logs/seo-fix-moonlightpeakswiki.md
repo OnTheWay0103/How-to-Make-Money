@@ -1,7 +1,7 @@
-# SEO 修复清单 — 2026-12-16
+# SEO 修复清单 — 2026-12-17
 
 站点：moonlightpeakswiki　模式：本地 + 线上
-ERROR 0 / WARN 58
+ERROR 0 / WARN 57
 
 ## ERROR（必须修）
 
@@ -22,7 +22,6 @@ ERROR 0 / WARN 58
 | P-INTERNAL | moonlightpeakswiki/content/guides/characters-guide.md | 站内攻略链接 0 条（建议 ≥3） |
 | P-TITLE-LEN | moonlightpeakswiki/content/guides/cooking-recipes-guide.md | title 79 字符（口径 40–60） |
 | P-DESC-LEN | moonlightpeakswiki/content/guides/cooking-recipes-guide.md | description 213 字符（口径 140–160） |
-| P-INTERNAL | moonlightpeakswiki/content/guides/cooking-recipes-guide.md | 站内攻略链接 2 条（建议 ≥3） |
 | P-TITLE-LEN | moonlightpeakswiki/content/guides/farm-animals-guide.md | title 66 字符（口径 40–60） |
 | P-DESC-LEN | moonlightpeakswiki/content/guides/farm-animals-guide.md | description 198 字符（口径 140–160） |
 | P-WORDS | moonlightpeakswiki/content/guides/farm-animals-guide.md | 659 词，低于项目口径 1200 |
@@ -35,7 +34,7 @@ ERROR 0 / WARN 58
 | P-DESC-LEN | moonlightpeakswiki/content/guides/fishing-guide.md | description 205 字符（口径 140–160） |
 | P-LEAD-LEN | moonlightpeakswiki/content/guides/fishing-guide.md | 首段 90 词（口径 40–60） |
 | P-INTERNAL | moonlightpeakswiki/content/guides/fishing-guide.md | 站内攻略链接 0 条（建议 ≥3） |
-| P-INTERNAL | moonlightpeakswiki/content/guides/gift-guide.md | 站内攻略链接 0 条（建议 ≥3） |
+| P-INTERNAL | moonlightpeakswiki/content/guides/gift-guide.md | 站内攻略链接 1 条（建议 ≥3） |
 | P-TITLE-LEN | moonlightpeakswiki/content/guides/mining-guide.md | title 64 字符（口径 40–60） |
 | P-DESC-LEN | moonlightpeakswiki/content/guides/mining-guide.md | description 183 字符（口径 140–160） |
 | P-WORDS | moonlightpeakswiki/content/guides/mining-guide.md | 1063 词，低于项目口径 1200 |
@@ -50,7 +49,7 @@ ERROR 0 / WARN 58
 | P-INTERNAL | moonlightpeakswiki/content/guides/potions-guide.md | 站内攻略链接 0 条（建议 ≥3） |
 | P-TITLE-LEN | moonlightpeakswiki/content/guides/quests-guide.md | title 62 字符（口径 40–60） |
 | P-DESC-LEN | moonlightpeakswiki/content/guides/quests-guide.md | description 205 字符（口径 140–160） |
-| P-INTERNAL | moonlightpeakswiki/content/guides/quests-guide.md | 站内攻略链接 0 条（建议 ≥3） |
+| P-INTERNAL | moonlightpeakswiki/content/guides/quests-guide.md | 站内攻略链接 1 条（建议 ≥3） |
 | P-TITLE-LEN | moonlightpeakswiki/content/guides/romance-guide.md | title 74 字符（口径 40–60） |
 | P-DESC-LEN | moonlightpeakswiki/content/guides/romance-guide.md | description 167 字符（口径 140–160） |
 | P-INTERNAL | moonlightpeakswiki/content/guides/romance-guide.md | 站内攻略链接 0 条（建议 ≥3） |

@@ -2,14 +2,34 @@
 title: "Moonlight Peaks Cooking & Recipes Guide — Best Dishes for Stamina, Mana & Money"
 description: "How cooking works in Moonlight Peaks — the Cooking Station, star-quality system, cookbooks from Coffee and Coffins, the Keg for wines, and the best recipes for stamina, mana and profit, with full ingredient lists."
 category: "Guides"
-version: "1.0"
-updated: "2026-11-04"
-keywords: ["moonlight peaks cooking", "moonlight peaks recipes", "moonlight peaks best recipes", "moonlight peaks cookbook", "moonlight peaks mana recipes", "moonlight peaks keg", "moonlight peaks food guide"]
+version: "1.1"
+updated: "2026-12-18"
+keywords: ["moonlight peaks cooking", "moonlight peaks recipes", "moonlight peaks best recipes", "moonlight peaks cookbook", "moonlight peaks mana recipes", "moonlight peaks keg", "moonlight peaks food guide", "moonlight peaks red velvet cupcake", "red velvet cupcake moonlight peaks", "moonlight peaks mastersoup"]
 related:
   - potions-guide
   - money-guide
   - farming-guide
   - festivals-events-guide
+sources:
+  - tier: "Official"
+    text: "Cooking, the Cooking Station, the Keg and cookbooks are core Moonlight Peaks systems per the Steam store description; individual recipe ingredient and price values below are community-documented, not published by the developer"
+  - tier: "Community"
+    title: "Moonlight Peaks Guide — Red Velvet Cupcake: Recipe & Ingredients"
+    url: "https://moonlightpeaksguide.com/database/recipes/red-velvet-cupcake"
+    date: "2026-12-18 (accessed; page reviewed 2026-09-03)"
+    text: "Community recipe database (https://moonlightpeaksguide.com/database/recipes/red-velvet-cupcake, accessed 2026-12-18): Red Velvet Cupcake is a Dessert made at the Cooking Station from 1x Flour and 1x Cocoa Powder, available from the start, yielding one item, with Energy 3 (base) / 4 (1 star) / 5 (2 stars), Mana 0, and sell price 350 (base) / 440 (1 star) / 520 (2 stars). The page marks its data as a community-maintained wiki snapshot rather than in-game tested."
+  - tier: "Community"
+    title: "Cozy Gaming Panda — Moonlight Peaks: The Complete Cooking and Recipe Guide"
+    url: "https://cozygamingpanda.com/moonlight-peaks-the-complete-cooking-and-recipe-guide/"
+    date: "2026-12-18 (accessed)"
+    text: "Community recipe guide (https://cozygamingpanda.com/moonlight-peaks-the-complete-cooking-and-recipe-guide/, accessed 2026-12-18): lists Red Velvet Cupcake with ingredients 1x Flour and 1x Cocoa Powder, Energy 3, sell price 350, unlocked from the start of the game; lists no festival use and says it is not one of the Evernight Festival recipes."
+  - tier: "Community"
+    title: "TheGamer — Moonlight Peaks: Best Recipes for Energy, Money, and Mana"
+    url: "https://www.thegamer.com/moonlight-peaks-recipes-energy-mana-money-cooking-guide/"
+    date: "2026-12-18 (accessed via search summary)"
+    text: "Community recipe table (https://www.thegamer.com/moonlight-peaks-recipes-energy-mana-money-cooking-guide/, accessed 2026-12-18 via search summary): lists Red Velvet Cupcake at No Star 350 Coins and 1 Star 440 Coins with Energy 3 / 4 / 5, agreeing with the other checked guides on the 1x Flour + 1x Cocoa Powder recipe and the 350 base price; its table cuts off before the 2-star price."
+  - tier: "Editorial"
+    text: "The recipe-family grouping, cookbook priority and money advice are our strategy"
 ---
 
 # Moonlight Peaks — Cooking & Recipes Guide: Stamina, Mana & Money Dishes
@@ -114,6 +134,25 @@ Two things fall out of the table: **star quality is the biggest multiplier** on 
 The recipe is a processing chain, not a foraging one: you need **Red Wine** first, so the drink only makes sense once your Keg is already turning grapes into wine. The same bottle of Red Wine that Samael loves is also a Gluhwein ingredient.
 
 **Pro tip:** combine the two facts. Death loves Gluhwein and trash, and hates Cloth, Charcoal, Fertilizer, Coin, Rice, Dried Coffee, Fibre, and Heart Stone — so a Gluhwein plus a Plastic Rings from your junk chest is a high-affinity gift night with zero shop spending.
+
+## Red Velvet Cupcake: Recipe, Price and Mastersoup Use
+
+**Red Velvet Cupcake** is the plainest dessert in the game: two basic ingredients, no cookbook, and a 350-Coin base price that makes it a dependable early filler between the expensive Mana dishes. Players search for it because it is cheap to make and shows up on the Mastersoup festival list.
+
+| Detail | Red Velvet Cupcake |
+|---|---|
+| **Recipe** | 1x Flour + 1x Cocoa Powder |
+| **Station** | **Cooking Station** — not the Keg |
+| **Unlock** | Available from the start; no cookbook needed |
+| **Energy** | 3 base / 4 at 1 Star / 5 at 2 Stars |
+| **Mana** | 0 |
+| **Sell price** | 350 Coins base / 440 at 1 Star / 520 at 2 Stars |
+| **Festival use** | Listed among the **Mastersoup** dessert options (Autumn 5th Night) |
+| **Gift note** | Orlock's loved-gift list includes cupcake flavors — check the star icon before relying on it |
+
+**How confident is the data?** The three recipe guides checked on December 18, 2026 agree on the recipe (1x Flour + 1x Cocoa Powder), the from-the-start unlock, the 350-Coin base price and the 350 → 440 step from No Star to 1 Star. The **2-Star 520-Coin** figure comes from Moonlight Peaks Guide's wiki snapshot only — the other tables stop at 1 Star — so treat the top price as community-reported until you see it in your own save.
+
+**Mastersoup note:** our [Festivals & Events Guide](/guides/festivals-events-guide) lists Red Velvet Cupcake in the Mastersoup dessert round alongside Blood Orange Cupcake, Raspberry Cupcake, Ollebrod and Crimson Pudding, while Cozy Gaming Panda's recipe guide lists no festival use for it and notes it is not an Evernight Festival recipe. If you are cooking for Mastersoup, check the in-game recipe list before bulk-cooking; otherwise use it as an easy stamina snack (3–5 Stamina) or a low-cost sale item.
 
 ## Recipe Families
 

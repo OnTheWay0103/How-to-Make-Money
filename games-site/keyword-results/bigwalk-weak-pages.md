@@ -1,6 +1,6 @@
 # Big Walk Wiki（bigwalkwiki.vercel.app）弱页 — CTR 自参照
 
-- 数据窗口：2026-11-18 → 2026-12-15（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-11-19 → 2026-12-16（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算。
 - 筛选：曝光 ≥ 100；按平均排名分桶（1-3 / 4-10 / 11-20 / 21-50）；桶内少于 3 页一律「样本不足」不判定。
 - 判定：页面 CTR < 同桶中位数 × 0.5 → 改标题；倍数 = 本页 CTR ÷ 同桶中位数。
@@ -9,14 +9,14 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/hidden-secrets-guide | 2236 | 28 | 1.25% | 9.5 | 0.84% | 1.49 | big walk gourds | — |
-| /guides/controls-guide | 2138 | 18 | 0.84% | 7.5 | 0.84% | 1.00 | big walk controls | — |
-| /guides/inventory-carrying-guide | 1228 | 4 | 0.33% | 11.7 | 0.34% | 0.97 | is there an inventory in big walk | — |
-| /guides/puzzles-guide | 967 | 8 | 0.83% | 24.0 | 0.70% | 1.17 | big walk puzzles | — |
-| / | 449 | 4 | 0.89% | 13.0 | 0.34% | 2.65 | big walk wiki | — |
-| /guides/island-exploration-guide | 288 | 1 | 0.35% | 15.8 | 0.34% | 1.03 | big walk island | — |
-| /guides/tools-guide | 258 | 0 | 0.00% | 14.6 | 0.34% | 0.00 | walkie talkie vs laser pointer | 改 title/description |
-| /guides/how-long-to-beat | 194 | 0 | 0.00% | 8.3 | 0.84% | 0.00 | give an estimation | 改 title/description |
-| /faq | 163 | 0 | 0.00% | 35.1 | 0.70% | 0.00 | big walk faq | 改 title/description |
+| /guides/hidden-secrets-guide | 2280 | 31 | 1.36% | 9.5 | 0.86% | 1.57 | big walk gourds | — |
+| /guides/controls-guide | 2197 | 19 | 0.86% | 7.4 | 0.86% | 1.00 | big walk controls | — |
+| /guides/inventory-carrying-guide | 1249 | 5 | 0.40% | 11.6 | 0.37% | 1.08 | is there an inventory in big walk | — |
+| /guides/puzzles-guide | 977 | 8 | 0.82% | 24.0 | 0.70% | 1.16 | big walk puzzles | — |
+| / | 441 | 4 | 0.91% | 12.9 | 0.37% | 2.45 | big walk wiki | — |
+| /guides/island-exploration-guide | 294 | 1 | 0.34% | 15.6 | 0.37% | 0.92 | big walk island | — |
+| /guides/tools-guide | 263 | 0 | 0.00% | 14.7 | 0.37% | 0.00 | walkie talkie vs laser pointer | 改 title/description |
+| /guides/how-long-to-beat | 205 | 0 | 0.00% | 8.2 | 0.86% | 0.00 | give an estimation | 改 title/description |
+| /faq | 164 | 0 | 0.00% | 34.4 | 0.70% | 0.00 | big walk faq | 改 title/description |
 | /guides/walkthrough-guide | 142 | 1 | 0.70% | 24.1 | 0.70% | 1.00 | — | — |
 

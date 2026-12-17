@@ -2,23 +2,37 @@
 title: "Big Walk FAQ — Release Date, Price, Platforms & More"
 description: "Big Walk FAQ: release date, price, platforms, crossplay, player count, PS Plus, game length, voice chat, and whether Big Walk has combat — answered."
 category: "FAQ"
-version: "1.0"
-updated: "2026-08-04"
+version: "1.1"
+updated: "2026-12-18"
 keywords:
   - "big walk release date"
   - "big walk price"
   - "big walk platforms"
   - "big walk ps plus"
   - "big walk crossplay"
+  - "big walk dev team size"
+  - "who made big walk"
+  - "house house team size"
 related:
   - "beginner-guide"
   - "multiplayer-coop-guide"
   - "system-requirements"
+  - "how-long-to-beat"
 sources:
   - tier: "Official"
     text: "Release date (August 4, 2026), platforms (Steam PC and Mac, PS5, Switch 2), price ($19.99 with 25% launch discount), and developer / publisher (House House / Panic) verified against the Steam store page and press materials"
+  - tier: "Official"
+    title: "Big Walk Credits — House House"
+    url: "https://bigwalk.game/credits/"
+    date: "2026-12-18 (accessed)"
+    text: "Official credits page (https://bigwalk.game/credits/, accessed 2026-12-18): House House core team listed as Nico Disseldorp, Stuart Gillespie-Cook, Jake Strasser and Michael McMaster, with Kalonica Quigley; audio partners A Shell in the Pit and AKSFX, QA Mickie Rubock and Sarah Pavlich, publisher Panic."
   - tier: "Community"
     text: "The PlayStation Plus Essential day-one listing for August 2026 is as reported at launch; platform subscription details follow normal store rules"
+  - tier: "Community"
+    title: "Kotaku — The Big Interview With The Developers Of Big Walk"
+    url: "https://kotaku.com/the-creators-of-big-walk-break-down-the-goty-contenders-development-puzzles-and-stunning-ending-2000725133"
+    date: "2026-12-18 (accessed via search summary)"
+    text: "Interview coverage (accessed 2026-12-18 via search summary): describes House House as a five-person full-time studio — four founders plus Kalonica Quigley, the first hire after Untitled Goose Game, who joined as 3D artist; Big Walk took about six years to develop from a COVID-lockdown prototype."
   - tier: "Editorial"
     text: "Purchase and platform guidance is our assessment of the official store listings"
 ---
@@ -40,7 +54,10 @@ Tuesday, **August 4, 2026**, at 6am PDT / 9am EDT / 1pm UTC / 2pm BST.
 **Steam (PC and Mac), PlayStation 5, and Nintendo Switch 2.** It is not on Xbox.
 
 **Who made it?**
-**House House**, the ~10-person Melbourne studio behind Untitled Goose Game and Push Me Pull You, published by **Panic** (Firewatch, Thank Goodness You're Here!).
+**House House**, the five-person Melbourne studio behind Untitled Goose Game and Push Me Pull You, published by **Panic** (Firewatch, Thank Goodness You're Here!).
+
+**How big is the team behind Big Walk?**
+**Five people.** The official credits page lists four founders — Nico Disseldorp, Stuart Gillespie-Cook, Jake Strasser and Michael McMaster — "with" Kalonica Quigley, the studio's first hire after Untitled Goose Game. Audio and QA partners (A Shell in the Pit, AKSFX, and QA) are credited separately, and Big Walk took about six years to develop. See the [How Long to Beat guide](/guides/how-long-to-beat) for the full team breakdown.
 
 ---
 

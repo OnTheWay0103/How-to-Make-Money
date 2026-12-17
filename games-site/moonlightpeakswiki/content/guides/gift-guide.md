@@ -2,9 +2,9 @@
 title: "Moonlight Peaks Gift Guide — Birthdays, Mom & Loved Gifts"
 description: "Moonlight Peaks gift guide: loved gifts for every documented character, all birthdays including Mom on Spring 22, and where to farm the best presents."
 category: "Guides"
-version: "1.1"
-updated: "2026-12-15"
-keywords: ["moonlight peaks gift guide", "moonlight peaks loved gifts", "moonlight peaks gifts list", "moonlight peaks birthdays", "moonlight peaks moms birthday", "moonlight peaks mom birthday", "moonlight peaks yabbis gifts", "moonlight peaks yabbis loved gifts", "moonlight peaks yabbis", "moonlight peaks friendship", "moonlight peaks pumpkin head gifts", "moonlight peaks saga gifts", "moonlight peaks brook gifts", "moonlight peaks luna gifts", "moonlight peaks llemi gifts", "moonlight peaks mina gifts", "moonlight peaks jada loved gifts", "moonlight peaks evan gifts", "moonlight peaks rei gifts", "ludo gifts moonlight peaks", "noel moonlight peaks gifts"]
+version: "1.2"
+updated: "2026-12-18"
+keywords: ["moonlight peaks gift guide", "moonlight peaks loved gifts", "moonlight peaks gifts list", "moonlight peaks birthdays", "moonlight peaks moms birthday", "moonlight peaks mom birthday", "moonlight peaks yabbis gifts", "moonlight peaks yabbis loved gifts", "moonlight peaks yabbis", "moonlight peaks friendship", "moonlight peaks pumpkin head gifts", "moonlight peaks saga gifts", "moonlight peaks brook gifts", "moonlight peaks luna gifts", "moonlight peaks llemi gifts", "moonlight peaks mina gifts", "moonlight peaks jada loved gifts", "moonlight peaks evan gifts", "moonlight peaks rei gifts", "ludo gifts moonlight peaks", "noel moonlight peaks gifts", "moonlight peaks moon goddess gifts", "moonlight peaks selene gifts", "moonlight peaks moon goddess"]
 related:
   - romance-guide
   - characters-guide
@@ -24,6 +24,16 @@ sources:
     url: "https://thegamesedge.com/moonlight-peaks-loved-gifts-guide-romance-tips"
     date: "2026-12-15 (accessed; published 2026-07-09)"
     text: "A second loved-gift list naming specific items for Saga, Luna, Mina, Jada, Alina, Dragan and Elvira, with no data for Llemi, Rei, Kim, Brook, Pumpkin Head or Persephone. Where the two lists differ (for example Luna's flowers versus flowerpots), this guide records the conflict instead of picking one as definitive."
+  - tier: "Community"
+    title: "Moonlight Peaks Guide — Gift Finder: Moon Goddess"
+    url: "https://moonlightpeaksguide.com/tools/gift-finder?resident=moon-goddess"
+    date: "2026-12-18 (accessed; page reviewed 2026-09-11)"
+    text: "Community gift finder (https://moonlightpeaksguide.com/tools/gift-finder?resident=moon-goddess, accessed 2026-12-18): for the Moon Goddess, loved gifts are Diamond, Golden Egg, Graduation Cap, Mana Moon Cupcake, Mana Moon Jam, Moon Juice, Moon Milkshake, Moonfruit, Moonlight Flowers and Sunburst; liked gifts are Purple Flowers, Moon Crystal, Purple Kthonia, Pink Azalea, Mana Milkshake, Pink Plumeria and Yellow Plumeria; disliked is Mana Essence; no Hated category is published."
+  - tier: "Community"
+    title: "TPose Gaming — Moonlight Peaks Gift Guide: Best & Worst Gifts for All Characters"
+    url: "https://tposegaming.com/moonlight-peaks-gift-guide/"
+    date: "2026-12-18 (accessed)"
+    text: "Community gift guide (https://tposegaming.com/moonlight-peaks-gift-guide/, accessed 2026-12-18): for the Moon Goddess, loved gifts are Mana Moon Jam, Diamond, Golden Egg and Moonfruit; hated gifts are Trash and Ore. The guide calls her only Moon Goddess and does not give a liked or disliked tier."
   - tier: "Editorial"
     text: "The two-tier gift economy, the 'check the star icon' rule and the Mom's-birthday workaround are our recommendations"
 ---
@@ -191,6 +201,26 @@ The launch-window tables above only covered part of the town. This second table 
 | **Kim** (mermaid) | Pink flowers, white flowers, Chocolate Cupcake, Diamond, Golden Egg | Avoid critters and clams | Spring 19 |
 
 Notes on names and gaps: **Sabrina's** reported birthday is Winter 23 (the earlier table showed a dash). **Viktor** has a calendar birthday (Winter 3) but neither source checked gives him a loved-gift table — he is the bat-transformed relative, not a romance candidate. **Vlad** and **Ray** do not appear in these sources; GamingRoute spells the mermaid **Rei**, which may be the same character players call Ray. If you are looking for a gift for a name not in either table, test a Diamond or Golden Egg first and check the relationship star icon before spending a rare item.
+
+## Moon Goddess (Selene) Gifts: Loved, Liked and Hated Items
+
+The **Moon Goddess** — the deity players also call **Selene** — is not on the 24-name dateable roster, so there is no romance route here. She is the Deity you meet in the **Forest and Deep Forest** on the full moon (the 15th, and the two days prior), and maxing her friendship yields a **Chakra Tuner** for the Deity Collection (see the [Festivals & Events Guide](/guides/festivals-events-guide)). Players searching "selene gifts" or "moon goddess gifts" are usually trying to raise that Deity friendship — this is what the community gift lists say works.
+
+| Gift | Reaction | Notes |
+|---|---|---|
+| **Diamond** | Loved | Named by both checked gift lists — the easiest safe present |
+| **Golden Egg** | Loved | Named by both checked gift lists |
+| **Moonlight Flowers** (Blue / Purple) | Loved | The Moonlight Flower group, not ordinary flowers |
+| **Moonfruit**, **Moon Juice**, **Mana Moon Jam**, **Mana Moon Cupcake**, **Moon Milkshake** | Loved | The moon-fruit cooking family |
+| **Graduation Cap**, **Sunburst** | Loved | Listed by the Moonlight Peaks Guide gift finder |
+| **Purple flowers** (Purple Azalea, Purple Rose, Purple Tulips, Purple Lavender, Purple Kthonia), **Pink / Yellow Plumeria** | Liked | A second list adds Moon Crystal, Pink Azalea and Mana Milkshake as likes |
+| **Moon Crystal** | Liked | Also a loved gift for several other residents |
+| **Mana Essence** | Disliked | Do not gift |
+| **Trash, Ore** | Hated | Both checked lists agree these are bad gifts |
+
+**Sources disagree on the edges:** the Moonlight Peaks Guide gift finder (reviewed 2026-09-11) records Mana Essence as disliked and publishes no Hated category, while TPose Gaming lists Trash and Ore as hated. A third list (Pocket Tactics, via search summary) adds seeds, conches, clams and insects to the avoid list and treats other flowers, juices, hats and coffee as likes. Both checked lists agree on the safe core: **Diamond, Golden Egg, Moonlight Flowers, Moonfruit and the Moon/Mana Moon dishes are loved**, and **Trash and Ore are bad gifts**. No birthday is listed for her in the checked gift data, so treat the friendship gain as a normal gifting loop.
+
+**Timing note:** because she only appears around the full moon, bring her gift on the 15th (or the two days before) while you are in the Forest or Deep Forest — a Diamond or Golden Egg in your inventory covers the trip without a special recipe. The in-game relationship star icon is still the final check.
 
 ## Gifts Fiona Hates (and Why It Matters)
 
