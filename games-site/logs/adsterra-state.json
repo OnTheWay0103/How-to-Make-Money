@@ -1138,5 +1138,25 @@
       "hash": "4b3f71a11eec",
       "deployedAt": "2026-12-15T15:24:37.005Z"
     }
+  },
+  "beatblockwiki": {
+    "global": {
+      "hash": "a0c8371071be",
+      "deployedAt": "2026-12-17T01:39:18.182Z"
+    },
+    "guide": {
+      "hash": "3e82c76aa0a7",
+      "deployedAt": "2026-12-17T01:39:18.182Z"
+    }
+  },
+  "tyrwiki": {
+    "global": {
+      "hash": "97cfb5709229",
+      "deployedAt": "2026-12-17T01:40:14.095Z"
+    },
+    "guide": {
+      "hash": "150178244e2e",
+      "deployedAt": "2026-12-17T01:40:14.095Z"
+    }
   }
 }
