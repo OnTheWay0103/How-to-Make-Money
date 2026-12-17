@@ -1,8 +1,8 @@
 # Console Shop Simulator — Google Suggest 关键词
 
-> 采集日期: 2026-11-29 | 原始建议: 252 | 去重: 205 | 有效词条数: 38 | 独立词数: 38（近重复变体 0） | 噪声率: 81.5% | 品牌锚定率: 18.5%
+> 采集日期: 2026-12-18 | 原始建议: 251 | 去重: 204 | 有效词条数: 38 | 独立词数: 38（近重复变体 0） | 噪声率: 81.4% | 品牌锚定率: 18.6%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `Console Shop Simulator`，--resolve suggestqueries.google.com:443:172.253.158.138）
+> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `Console Shop Simulator`，--resolve suggestqueries.google.com:443:74.125.24.100）
 > 别名: — | 品类: sim
 
 ## 采集覆盖（证据链）
@@ -21,7 +21,7 @@
 | 后缀:beginner guide | `Console Shop Simulator beginner guide` | 200 | 4 |
 | 后缀:update | `Console Shop Simulator update` | 200 | 7 |
 | 后缀:mods | `Console Shop Simulator mods` | 200 | 10 |
-| 后缀:multiplayer | `Console Shop Simulator multiplayer` | 200 | 13 |
+| 后缀:multiplayer | `Console Shop Simulator multiplayer` | 200 | 12 |
 | 后缀:demo | `Console Shop Simulator demo` | 200 | 7 |
 | 后缀:price | `Console Shop Simulator price` | 200 | 10 |
 | 后缀:reddit | `Console Shop Simulator reddit` | 200 | 5 |
@@ -34,9 +34,9 @@
 | 二阶:online | `Console Shop Simulator online` | 200 | 10 |
 | 二阶:save | `Console Shop Simulator save` | 200 | 8 |
 | 二阶:android | `Console Shop Simulator android` | 200 | 10 |
-| 二阶:arcade | `Console Shop Simulator arcade` | 200 | 5 |
-| 二阶:cheats | `Console Shop Simulator cheats` | 200 | 9 |
-| 二阶:crypto | `Console Shop Simulator crypto` | 200 | 5 |
+| 二阶:arcade | `Console Shop Simulator arcade` | 200 | 6 |
+| 二阶:cheats | `Console Shop Simulator cheats` | 200 | 7 |
+| 二阶:crypto | `Console Shop Simulator crypto` | 200 | 6 |
 | 二阶:gameplay | `Console Shop Simulator gameplay` | 200 | 8 |
 | 二阶:pop | `Console Shop Simulator pop` | 200 | 8 |
 | 二阶:sell | `Console Shop Simulator sell` | 200 | 9 |
@@ -123,7 +123,6 @@
 | arcade store simulator | 同名/系列混淆 |
 | beginner console setup | 同名/系列混淆 |
 | beginners guide console | 同名/系列混淆 |
-| can you play job simulator multiplayer | 同名/系列混淆 |
 | card game shop simulator mods | 同名/系列混淆 |
 | card shop simulator console | 同名/系列混淆 |
 | card shop simulator multiplayer console | 同名/系列混淆 |
@@ -136,7 +135,6 @@
 | console arcade systems | 同名/系列混淆 |
 | console arcades | 同名/系列混淆 |
 | console character | 同名/系列混淆 |
-| console cheats net | 同名/系列混淆 |
 | console cheats sims | 同名/系列混淆 |
 | console cheats sims 4 | 同名/系列混淆 |
 | console commands money | 同名/系列混淆 |
@@ -153,6 +151,8 @@
 | console demo cs2 | 同名/系列混淆 |
 | console demos | 同名/系列混淆 |
 | console for money | 同名/系列混淆 |
+| console game reviews | 同名/系列混淆 |
+| console game setup | 同名/系列混淆 |
 | console games for android | 同名/系列混淆 |
 | console games shop near me | 同名/系列混淆 |
 | console mod shop | 同名/系列混淆 |
@@ -213,7 +213,6 @@
 | multiplayer store simulator | 同名/系列混淆 |
 | online shop simulator | 同名/系列混淆 |
 | popmart simulator | 同名/系列混淆 |
-| price of simulator | 同名/系列混淆 |
 | ps5 simulator console | 同名/系列混淆 |
 | ps5 store simulator | 同名/系列混淆 |
 | shop simulator games ps4 | 同名/系列混淆 |
@@ -225,15 +224,14 @@
 | shop simulator tips | 同名/系列混淆 |
 | shopping simulator prices | 同名/系列混淆 |
 | simulator game meaning | 同名/系列混淆 |
+| simulator prices | 同名/系列混淆 |
 | simulator sell | 同名/系列混淆 |
 | simulator shop games | 同名/系列混淆 |
 | simulator shop gui | 同名/系列混淆 |
 | single player console games | 同名/系列混淆 |
 | steam console price | 同名/系列混淆 |
 | steamdb console | 同名/系列混淆 |
-| steamdb tabletop game shop simulator | 同名/系列混淆 |
 | store simulator android | 同名/系列混淆 |
-| store simulator cheats | 同名/系列混淆 |
 | store simulator console | 同名/系列混淆 |
 | store simulator mobile | 同名/系列混淆 |
 | store simulator price | 同名/系列混淆 |
@@ -264,6 +262,7 @@
 | tabletop game shop simulator steam charts | 同名/系列混淆 |
 | tabletop game shop simulator steam deck | 同名/系列混淆 |
 | tabletop game shop simulator steam key | 同名/系列混淆 |
+| tabletop game shop simulator steamdb | 同名/系列混淆 |
 | tabletop game shop simulator tips | 同名/系列混淆 |
 | tabletop game shop simulator tips and tricks | 同名/系列混淆 |
 | tabletop game shop simulator trainer | 同名/系列混淆 |

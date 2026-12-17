@@ -16,6 +16,21 @@
       "noiseRate": 0.8146,
       "anchorRate": 0.1854,
       "newKeywords": 38
+    },
+    {
+      "at": "2026-12-17T20:38:11.967Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 251,
+      "dedup": 204,
+      "valid": 38,
+      "independent": 38,
+      "variants": 0,
+      "noise": 166,
+      "noiseRate": 0.8137,
+      "anchorRate": 0.1863,
+      "newKeywords": 0
     }
   ],
   "keywords": {
@@ -26,7 +41,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "console shop simulator apk android": {
@@ -36,7 +51,7 @@
         "google_suggest:二阶:android"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "console shop simulator arcade": {
@@ -46,7 +61,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "console shop simulator cheats": {
@@ -56,7 +71,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "console shop simulator crypto": {
@@ -66,7 +81,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "console shop simulator find the pop cat": {
@@ -76,7 +91,7 @@
         "google_suggest:二阶:pop"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "console shop simulator gameplay": {
@@ -86,7 +101,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "console shop simulator games": {
@@ -96,7 +111,7 @@
         "google_suggest:二阶:gameplay"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "console shop simulator geld cheat": {
@@ -106,7 +121,7 @@
         "google_suggest:二阶:cheats"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "console shop simulator guide": {
@@ -116,7 +131,7 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "console shop simulator how to do online orders": {
@@ -127,7 +142,7 @@
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "console shop simulator how to move furniture": {
@@ -137,7 +152,7 @@
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "console shop simulator how to sell gift cards": {
@@ -148,7 +163,7 @@
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "console shop simulator how to sell online": {
@@ -160,7 +175,7 @@
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "console shop simulator mods": {
@@ -170,7 +185,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "console shop simulator mods download": {
@@ -181,7 +196,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "console shop simulator money cheat": {
@@ -193,7 +208,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "console shop simulator money glitch": {
@@ -203,7 +218,7 @@
         "google_suggest:后缀:money"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "console shop simulator online orders": {
@@ -213,7 +228,7 @@
         "google_suggest:二阶:online"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "console shop simulator online sales": {
@@ -224,7 +239,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "console shop simulator para android": {
@@ -234,7 +249,7 @@
         "google_suggest:二阶:android"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "console shop simulator pc": {
@@ -244,7 +259,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "console shop simulator pop cat": {
@@ -255,7 +270,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "console shop simulator ps5": {
@@ -265,7 +280,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "console shop simulator save file location": {
@@ -275,7 +290,7 @@
         "google_suggest:二阶:save"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "console shop simulator save game": {
@@ -286,7 +301,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "console shop simulator save game location": {
@@ -296,7 +311,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "console shop simulator steam": {
@@ -306,7 +321,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "console shop simulator steam deck": {
@@ -316,7 +331,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "console shop simulator steam key": {
@@ -327,7 +342,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "console shop simulator steam workshop": {
@@ -337,7 +352,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "console shop simulator steamdb": {
@@ -347,7 +362,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "console shop simulator tips": {
@@ -357,7 +372,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "console shop simulator tips and tricks": {
@@ -367,7 +382,7 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "console shop simulator trainer": {
@@ -377,7 +392,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "console shop simulator unlimited money": {
@@ -388,7 +403,7 @@
         "google_suggest:后缀:money"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "games like console shop simulator": {
@@ -398,7 +413,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "is console shop simulator multiplayer": {
@@ -408,11 +423,11 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-28T20:11:49.934Z"
+  "updatedAt": "2026-12-17T20:38:11.967Z"
 }

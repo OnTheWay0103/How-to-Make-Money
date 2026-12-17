@@ -1,0 +1,685 @@
+{
+  "slug": "archa",
+  "game": "Archa",
+  "runs": [
+    {
+      "at": "2026-12-17T20:19:40.600Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 315,
+      "dedup": 302,
+      "valid": 65,
+      "independent": 64,
+      "variants": 1,
+      "noise": 237,
+      "noiseRate": 0.7848,
+      "anchorRate": 0.2152,
+      "newKeywords": 65
+    }
+  ],
+  "keywords": {
+    "1000 archa": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:100"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "ala archa": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ala"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "ala archa cable car": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ala"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "ala archa gorge": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ala"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "ala archa hike": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ala"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "ala archa hotel": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ala"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "ala archa kyrgyzstan": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ala"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "ala archa national park": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ala"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "ala archa national park kyrgyzstan": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ala"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "ala archa national park photos": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ala"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "ala archa national park reviews": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:ala"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "ala archa national park weather": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ala"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "ala archa park": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ala"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "ala archa reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "ala archa river trail": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ala"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "ala archa vodka": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:vodka"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "ala archa weather": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ala"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "archa 100 4 game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:100",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "archa 50 demonu": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:demonu",
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "archa alaska": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ala"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "archa beer alcohol percentage": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:beer"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "archa beer calories": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:beer"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "archa beer can": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:beer"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "archa beer english": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:beer"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "archa beer ingredients": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:beer"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "archa beer logo": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:beer"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "archa beer origin": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:beer"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "archa beer price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:beer"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "archa beer price malaysia": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:beer"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "archa beer price philippines": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:beer",
+        "google_suggest:二阶:philippines",
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "archa beer reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:beer"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "archa beer review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:beer"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "archa beer thailand": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:beer"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "archa beer thailand price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:beer",
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "archa beer thailand review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:beer"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "archa coin": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:co op"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "archa lager beer": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:lager"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "archa lager beer price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:lager",
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "archa lager beer review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:lager"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "archa latin": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:lager"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "archa law": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:lager"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "archa nine lager": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:lager"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "archa nova bazar": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:nova"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "archa nova bgg": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:nova"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "archa nova board game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:nova",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "archa nova cz": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:nova"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "archa nova deskova hra": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:nova"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "archa nova eden": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:nova"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "archa nova hra": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:nova"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "archa nova insert": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:nova"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "archa nova online": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:nova"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "archa nova pravidla": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:nova"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "archa nova recenze": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:nova"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "archa nova rozsirenie": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:nova"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "archa nova sanctuary": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:nova"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "archa nova steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "archa nova vodní světy": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:nova"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "archa nova zatrolene hry": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:nova"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "archa premium vodka": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:vodka"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "archa vodka price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:vodka",
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "archa vodka ultra light": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:vodka"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "noemova archa smart": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:smart"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "noemova archa smart games": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:smart"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "price archa beer": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": "archa beer price"
+    },
+    "smart games archa": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:games",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-17T20:19:40.600Z"
+}

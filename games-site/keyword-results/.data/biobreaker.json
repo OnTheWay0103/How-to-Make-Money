@@ -1,0 +1,47 @@
+{
+  "slug": "biobreaker",
+  "game": "Bio-Breaker",
+  "runs": [
+    {
+      "at": "2026-12-17T20:20:24.198Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 34,
+      "dedup": 31,
+      "valid": 2,
+      "independent": 2,
+      "variants": 0,
+      "noise": 29,
+      "noiseRate": 0.9355,
+      "anchorRate": 0.0645,
+      "newKeywords": 2
+    }
+  ],
+  "keywords": {
+    "bio breaker": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:beginner guide",
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "biobreaker": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-17T20:20:24.198Z"
+}

@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-12-17T14:14:22.081Z",
+  "updatedAt": "2026-12-17T20:41:28.622Z",
   "verdicts": {
     "callofdutymodernwarfare4": {
       "name": "Call of Duty: Modern Warfare 4",
@@ -22,8 +22,8 @@
     },
     "sandustry": {
       "name": "Sandustry",
-      "note": "2026-11-17 复核：发行商 Hooded Horse 官方维基 wiki.hoodedhorse.com/Sandustry；另 sandustry.wiki(2026-08-07，发行前6天) / sandustry.org(2026-08-15，发行后2天，162页)",
-      "checkedAt": "2026-11-17T15:23:22.375Z",
+      "note": "SERP: official publisher wiki wiki.hoodedhorse.com/Sandustry + fan wikis sandustrywiki.org / sandustry.wiki / bloxodes.com/wiki/sandustry",
+      "checkedAt": "2026-12-17T20:41:25.802Z",
       "official": true
     },
     "breathedge2": {
@@ -75,10 +75,10 @@
       "p": 3
     },
     "funnelrunners": {
-      "name": "funnelrunners",
-      "note": "funnelrunners.co 专属站（含补丁日志）+ funnel-runners.wiki 专属（探测 74 条 URL）+ katkat/ninewiki/intoindiegames 多篇",
-      "checkedAt": "2026-11-17T15:29:20.521Z",
-      "p": 3
+      "name": "Funnel Runners",
+      "note": "SERP: only dedicated site funnelrunners.co (wiki+guides); ninewiki/intoindiegames single guides; PCGamingWiki generic; P=max(probe 1, SERP 1)=1 < 3 -> passes",
+      "checkedAt": "2026-12-17T20:41:28.622Z",
+      "p": 1
     },
     "thelanternofthelaughlesssaint": {
       "name": "thelanternofthelaughlesssaint",

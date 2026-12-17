@@ -16,6 +16,21 @@
       "noiseRate": 0.8413,
       "anchorRate": 0.1587,
       "newKeywords": 20
+    },
+    {
+      "at": "2026-12-17T20:34:22.248Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 219,
+      "dedup": 134,
+      "valid": 22,
+      "independent": 22,
+      "variants": 0,
+      "noise": 112,
+      "noiseRate": 0.8358,
+      "anchorRate": 0.1642,
+      "newKeywords": 4
     }
   ],
   "keywords": {
@@ -23,11 +38,10 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:games",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "our life now & forever": {
@@ -37,7 +51,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "our life now & forever ao3": {
@@ -70,7 +84,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "our life now & forever demo": {
@@ -81,7 +95,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "our life now & forever full game": {
@@ -93,7 +107,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "our life now & forever game": {
@@ -104,7 +118,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "our life now & forever gameplay": {
@@ -112,11 +126,10 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:gameplay",
-        "google_suggest:品牌+game",
-        "google_suggest:裸词"
+        "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "our life now & forever itch": {
@@ -126,7 +139,7 @@
         "google_suggest:二阶:itch"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "our life now & forever itch io": {
@@ -137,7 +150,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "our life now & forever patreon": {
@@ -147,7 +160,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "our life now & forever qiu": {
@@ -158,18 +171,17 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "our life now & forever reddit": {
       "category": "Info/发售平台",
       "pageType": "待定",
       "sources": [
-        "google_suggest:后缀:reddit",
-        "google_suggest:裸词"
+        "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "our life now & forever release": {
@@ -179,17 +191,15 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "our life now & forever release date": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:date",
         "google_suggest:二阶:full",
         "google_suggest:二阶:gameplay",
-        "google_suggest:二阶:games",
         "google_suggest:二阶:release",
         "google_suggest:二阶:updates",
         "google_suggest:后缀:boss",
@@ -204,7 +214,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "our life now & forever steam": {
@@ -214,7 +224,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "our life now & forever tamarack": {
@@ -225,7 +235,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "our life now & forever updates": {
@@ -236,7 +246,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "our life now & forever wiki": {
@@ -247,11 +257,57 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "our life now & forever beta": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:beta",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "our life now & forever dlc": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:dlc",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "our life now & forever step 3": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:step",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "our life now & forever video game release news": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release",
+        "google_suggest:二阶:video",
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-29T13:51:09.478Z"
+  "updatedAt": "2026-12-17T20:34:22.248Z"
 }

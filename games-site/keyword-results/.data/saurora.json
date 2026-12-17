@@ -16,6 +16,21 @@
       "noiseRate": 0.97,
       "anchorRate": 0.03,
       "newKeywords": 12
+    },
+    {
+      "at": "2026-12-17T20:28:36.828Z",
+      "locale": "en",
+      "requests": 32,
+      "failures": 0,
+      "raw": 379,
+      "dedup": 370,
+      "valid": 11,
+      "independent": 11,
+      "variants": 0,
+      "noise": 359,
+      "noiseRate": 0.9703,
+      "anchorRate": 0.0297,
+      "newKeywords": 3
     }
   ],
   "keywords": {
@@ -36,7 +51,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "saurora grace age": {
@@ -47,19 +62,17 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "saurora grace headshave": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:grace",
-        "google_suggest:二阶:headshave",
-        "google_suggest:裸词"
+        "google_suggest:二阶:grace"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "saurora grace instagram": {
@@ -70,7 +83,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "saurora grace partner": {
@@ -81,7 +94,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "saurora grace this morning": {
@@ -103,7 +116,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "saurora meaning": {
@@ -120,10 +133,11 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:meaning"
+        "google_suggest:二阶:name",
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "saurora talks": {
@@ -133,7 +147,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "saurora this morning": {
@@ -145,9 +159,39 @@
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-11-28",
       "variantOf": null
+    },
+    "saurora game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "saurora grace the sun": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:grace"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "saurora space": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-28T15:44:31.178Z"
+  "updatedAt": "2026-12-17T20:28:36.828Z"
 }

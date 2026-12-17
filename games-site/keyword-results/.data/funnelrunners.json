@@ -46,6 +46,21 @@
       "noiseRate": 0.2796,
       "anchorRate": 0.7204,
       "newKeywords": 0
+    },
+    {
+      "at": "2026-12-17T20:22:40.450Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 267,
+      "dedup": 203,
+      "valid": 148,
+      "independent": 141,
+      "variants": 7,
+      "noise": 55,
+      "noiseRate": 0.2709,
+      "anchorRate": 0.7291,
+      "newKeywords": 36
     }
   ],
   "keywords": {
@@ -57,7 +72,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners all characters": {
@@ -68,7 +83,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners all maps": {
@@ -80,17 +95,18 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners best price": {
       "category": "Best/Ranking",
       "pageType": "3 Tier List",
       "sources": [
+        "google_suggest:二阶:best",
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners bunker": {
@@ -100,7 +116,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners character creation": {
@@ -110,7 +126,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners coming to ps5": {
@@ -130,7 +146,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners crossplay": {
@@ -140,7 +156,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners discord": {
@@ -150,7 +166,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners esta para ps5": {
@@ -170,7 +186,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners full release date": {
@@ -178,11 +194,10 @@
       "pageType": "5 FAQ",
       "sources": [
         "google_suggest:二阶:date",
-        "google_suggest:二阶:release",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners future updates": {
@@ -202,7 +217,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners game bunker": {
@@ -223,7 +238,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners game engine": {
@@ -233,7 +248,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners game key": {
@@ -243,7 +258,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners game outfits": {
@@ -264,7 +279,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners game ps5": {
@@ -274,18 +289,17 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners game reddit": {
       "category": "Info/发售平台",
       "pageType": "待定",
       "sources": [
-        "google_suggest:后缀:reddit",
-        "google_suggest:品牌+game"
+        "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners game release date": {
@@ -293,12 +307,11 @@
       "pageType": "5 FAQ",
       "sources": [
         "google_suggest:二阶:date",
-        "google_suggest:二阶:release",
         "google_suggest:后缀:release date",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners game steam": {
@@ -308,7 +321,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners game trailer": {
@@ -318,17 +331,18 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners game wiki": {
       "category": "Info/发售平台",
       "pageType": "待定",
       "sources": [
-        "google_suggest:后缀:wiki"
+        "google_suggest:后缀:wiki",
+        "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners game xbox": {
@@ -339,7 +353,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners gamepass": {
@@ -349,7 +363,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners gameplay": {
@@ -359,7 +373,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners gameplay trailer": {
@@ -381,7 +395,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners local co op": {
@@ -391,7 +405,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners low price": {
@@ -401,7 +415,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners map size": {
@@ -412,18 +426,17 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners maps": {
       "category": "Maps",
       "pageType": "4 核心机制/Boss",
       "sources": [
-        "google_suggest:后缀:map",
-        "google_suggest:裸词"
+        "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners mods": {
@@ -433,7 +446,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners more maps": {
@@ -444,7 +457,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners multiplayer not working": {
@@ -454,7 +467,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners new map": {
@@ -462,10 +475,11 @@
       "pageType": "4 核心机制/Boss",
       "sources": [
         "google_suggest:二阶:new",
-        "google_suggest:后缀:map"
+        "google_suggest:后缀:map",
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners new map release date": {
@@ -474,12 +488,11 @@
       "sources": [
         "google_suggest:二阶:date",
         "google_suggest:二阶:new",
-        "google_suggest:二阶:release",
         "google_suggest:后缀:map",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners new update": {
@@ -490,7 +503,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners next map": {
@@ -501,7 +514,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners next update": {
@@ -512,7 +525,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners online fix reddit": {
@@ -522,7 +535,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners only one map": {
@@ -532,7 +545,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners other maps": {
@@ -543,7 +556,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners para ps5": {
@@ -564,7 +577,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners patch notes": {
@@ -574,7 +587,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners price": {
@@ -594,7 +607,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners price pc": {
@@ -604,7 +617,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners price steam": {
@@ -614,7 +627,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners protocol nerd achievement guide": {
@@ -625,7 +638,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners ps5": {
@@ -635,18 +648,17 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": "funnel runners for ps5"
     },
     "funnel runners ps5 price": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:后缀:price",
-        "google_suggest:探针:ps5"
+        "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners ps5 release": {
@@ -666,7 +678,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners release date": {
@@ -678,7 +690,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners release date console": {
@@ -686,11 +698,10 @@
       "pageType": "5 FAQ",
       "sources": [
         "google_suggest:二阶:date",
-        "google_suggest:二阶:release",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": "funnel runners console release date"
     },
     "funnel runners release date ps5": {
@@ -698,11 +709,10 @@
       "pageType": "5 FAQ",
       "sources": [
         "google_suggest:二阶:date",
-        "google_suggest:二阶:release",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": "funnel runners ps5 release date"
     },
     "funnel runners release date reddit": {
@@ -710,12 +720,11 @@
       "pageType": "5 FAQ",
       "sources": [
         "google_suggest:二阶:date",
-        "google_suggest:二阶:release",
         "google_suggest:后缀:reddit",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners release date xbox": {
@@ -723,11 +732,10 @@
       "pageType": "5 FAQ",
       "sources": [
         "google_suggest:二阶:date",
-        "google_suggest:二阶:release",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners release price": {
@@ -737,7 +745,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners review reddit": {
@@ -747,7 +755,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners road map": {
@@ -757,7 +765,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners roadmap": {
@@ -777,7 +785,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners solo reddit": {
@@ -787,7 +795,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners steam": {
@@ -797,7 +805,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners steam account": {
@@ -807,7 +815,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners steam charts": {
@@ -817,7 +825,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners steam deck": {
@@ -827,7 +835,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners steam deck reddit": {
@@ -837,7 +845,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners steam fix": {
@@ -847,7 +855,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners steam game": {
@@ -857,7 +865,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": "funnel runners game steam"
     },
     "funnel runners steam key": {
@@ -868,17 +876,18 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
-      "variantOf": null
+      "lastSeen": "2026-12-18",
+      "variantOf": "funnel runners key steam"
     },
     "funnel runners steam key cheap": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:key",
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners steam machine": {
@@ -888,7 +897,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners steam player count": {
@@ -898,8 +907,8 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
-      "variantOf": null
+      "lastSeen": "2026-12-18",
+      "variantOf": "funnel runners player count steam"
     },
     "funnel runners steam price": {
       "category": "Info/发售平台",
@@ -908,7 +917,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": "funnel runners price steam"
     },
     "funnel runners steam price history": {
@@ -918,7 +927,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners steam release date": {
@@ -926,12 +935,11 @@
       "pageType": "5 FAQ",
       "sources": [
         "google_suggest:二阶:date",
-        "google_suggest:二阶:release",
         "google_suggest:后缀:release date",
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners steamdb": {
@@ -963,7 +971,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners update": {
@@ -973,7 +981,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners update log": {
@@ -993,18 +1001,17 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners walkthrough": {
       "category": "Guide/Beginner",
       "pageType": "4 核心机制/Boss",
       "sources": [
-        "google_suggest:二阶:gameplay",
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners xbox": {
@@ -1014,7 +1021,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": "funnel runners for xbox"
     },
     "funnel runners xbox price": {
@@ -1025,7 +1032,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "is funnel runners good reddit": {
@@ -1035,7 +1042,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners achievements": {
@@ -1045,7 +1052,7 @@
         "google_suggest:二阶:achievement"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners all items": {
@@ -1055,17 +1062,18 @@
         "google_suggest:二阶:all"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners all key shop": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:all"
+        "google_suggest:二阶:all",
+        "google_suggest:二阶:key"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners all outfits": {
@@ -1075,7 +1083,7 @@
         "google_suggest:二阶:all"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners all suits": {
@@ -1132,10 +1140,10 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:bunker"
+        "google_suggest:二阶:key"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners bunker locked": {
@@ -1165,7 +1173,7 @@
         "google_suggest:二阶:console"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners coming to xbox": {
@@ -1175,7 +1183,7 @@
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners console release": {
@@ -1185,7 +1193,7 @@
         "google_suggest:二阶:console"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners console release date": {
@@ -1195,7 +1203,7 @@
         "google_suggest:二阶:console"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners date de sortie": {
@@ -1205,7 +1213,7 @@
         "google_suggest:二阶:date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners de cuantos jugadores es": {
@@ -1245,7 +1253,7 @@
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners for android": {
@@ -1355,7 +1363,7 @@
         "google_suggest:二阶:new"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners lone wolf achievement": {
@@ -1365,7 +1373,7 @@
         "google_suggest:二阶:achievement"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners mary poppins achievement": {
@@ -1375,7 +1383,7 @@
         "google_suggest:二阶:achievement"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners new biome": {
@@ -1395,7 +1403,7 @@
         "google_suggest:二阶:maps"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners news": {
@@ -1405,7 +1413,7 @@
         "google_suggest:二阶:new"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners newspaper": {
@@ -1415,17 +1423,18 @@
         "google_suggest:二阶:new"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners official release date": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:date"
+        "google_suggest:二阶:date",
+        "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners para android": {
@@ -1452,11 +1461,10 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:para",
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners protocol nerd achievement": {
@@ -1466,7 +1474,7 @@
         "google_suggest:二阶:achievement"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners release time": {
@@ -1486,7 +1494,7 @@
         "google_suggest:二阶:all"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners secret bunker": {
@@ -1516,7 +1524,7 @@
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners trigger all protocol information": {
@@ -1526,7 +1534,7 @@
         "google_suggest:二阶:all"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners up here achievement": {
@@ -1536,7 +1544,7 @@
         "google_suggest:二阶:achievement"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners what does the newspaper do": {
@@ -1546,7 +1554,7 @@
         "google_suggest:二阶:new"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners xbox game pass": {
@@ -1566,18 +1574,17 @@
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners xbox release": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:release",
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners xbox release date": {
@@ -1587,7 +1594,7 @@
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": "funnel runners release date xbox"
     },
     "funnel runners xbox series s": {
@@ -1597,7 +1604,7 @@
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funnel runners xbox series x": {
@@ -1607,7 +1614,7 @@
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "is funnel runners on xbox 1": {
@@ -1617,7 +1624,7 @@
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "when will funnel runners release": {
@@ -1629,9 +1636,370 @@
       "firstSeen": "2026-11-12",
       "lastSeen": "2026-11-17",
       "variantOf": null
+    },
+    "funnel runners 2 player": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:player"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "funnel runners active players": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:player"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "funnel runners allkeys": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:all"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "funnel runners best graphics settings": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "funnel runners best settings": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "funnel runners buy key": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:key"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "funnel runners cd key": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:key"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "funnel runners cheap key": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:key"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "funnel runners game free": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "funnel runners game mobile": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "funnel runners game system requirements": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "funnel runners good": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "funnel runners how many players": {
+      "category": "How-to",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:player"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "funnel runners how many players can play": {
+      "category": "How-to",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:player"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "funnel runners key eneba": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:key"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "funnel runners key steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:key"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "funnel runners more players": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:player"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "funnel runners more players mod": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:player"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "funnel runners new items": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:new"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "funnel runners new outfits": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:new"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "funnel runners panic station": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "funnel runners pc key": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:key"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "funnel runners player cap": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:player"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "funnel runners player count": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:player",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "funnel runners player count steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:player"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "funnel runners player limit": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:player"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "funnel runners players": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:player"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "funnel runners shelter key": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:key"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "funnel runners single player": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:player"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "funnel runners steam db": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "funnel runners steam key eneba": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:key"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "funnel runners steam players": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:player"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "funnel runners storm shelter key": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:key"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "funnel runners turn the key": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:key"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "funnel runners upcoming updates": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "is funnel runners on xbox game pass": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:xbox"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-17T15:09:30.635Z"
+  "updatedAt": "2026-12-17T20:22:40.450Z"
 }
