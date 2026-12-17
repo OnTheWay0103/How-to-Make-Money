@@ -3,8 +3,8 @@ title: 'Release Date, Platforms & FAQ — Everything We Know About Grain Rot'
 description: 'Grain Rot release date (August 7, 2026), platforms, price ($9.99), demo info, system requirements, and FAQs — every confirmed fact about the horror co-op extraction builder, with unverified items clearly marked.'
 category: 'Game Info'
 version: '1.0'
-updated: '2026-08-11'
-keywords: ['grain rot release date', 'grain rot platforms', 'grain rot price', 'grain rot demo', 'grain rot system requirements', 'grain rot faq', 'grain rot ps5', 'grain rot xbox']
+updated: '2026-12-17'
+keywords: ['grain rot release date', 'grain rot platforms', 'grain rot price', 'grain rot demo', 'grain rot system requirements', 'grain rot faq', 'grain rot ps5', 'grain rot xbox', 'grain rot ai usage', 'does grain rot use ai', 'grain rot ai voice']
 related:
   - full-release-guide
   - demo-guide
@@ -16,6 +16,14 @@ sources:
     text: "Released August 7, 2026 on Steam as a full 1.0 release; developed by Beck & Branch Games and published by Neem Interactive; PC via Steam is the only announced platform — Steam store page"
   - tier: "Official"
     text: "Full release ships with 11 supported languages (English and German with full audio) — Steam store page"
+  - tier: "Official"
+    text: "Steam store page, GRAIN ROT (app 4450620), fetched 2026-12-17 — the current listing shows no AI Generated Content disclosure; official description: 'The Deep Layers are filled with Corrupted vessels, reacting to sound, movement, and each other in ways that are impossible to predict.'"
+  - tier: "Community"
+    text: "GRAIN ROT AI Disclosure Explained (grain-rot.online/game-info/ai-disclosure/, reviewed and updated 2026-08-11), read 2026-12-17 — the pre-release Steam Demo page carried a disclosure that generative AI was used for some character voice-over; the current full-release page did not show a disclosure when checked; the specific characters, model/provider and line count are not named. URL: https://grain-rot.online/game-info/ai-disclosure/"
+  - tier: "Community"
+    text: "igamemag — GRAIN ROT on PS5 & Xbox? Player Count, Roadmap & AI (published 2026-07-27, updated 2026-10-27), read 2026-12-17 — when first covered in July 2026 the Steam page carried a disclosure saying generative AI was used for the voice-over of a small number of characters; the disclosure is no longer displayed and the developers have not mentioned generative AI in announcements. URL: https://igamemag.com/en-gb/grain-rot-release-date/"
+  - tier: "Community"
+    text: "grain-rot.com/ai — Does GRAIN ROT Use AI? Enemy AI & Three-Sense Model, read 2026-12-17 — describes the Corrupted enemy AI as sound (primary trigger), movement (sprinting near enemies widens aggro) and coordination (alerted enemies draw others and flank), emergent and event-driven rather than scripted patrol routes; exact noise thresholds and aggro distances are unpublished. URL: http://grain-rot.com/ai/"
   - tier: "Editorial"
     text: "FAQ answers on this page are the site's own summaries of the confirmed facts above"
 ---
@@ -84,6 +92,22 @@ A **free demo** is available now on Steam (released June 12, 2026):
 - **Developer:** Beck & Branch Games — a two-person indie studio (Michel Strömbeck and Nikolai Nyqvist); Grain Rot is their debut title.
 - **Publisher:** Neem Interactive.
 - **Community:** official Discord, TikTok, Instagram, X, and Reddit links are on the Steam page.
+
+## Does GRAIN ROT Use AI? Generative AI Disclosure and Enemy AI
+
+Searches for "grain rot ai usage" mix two different questions: whether the game uses generative AI, and how the enemy AI works. They have separate answers.
+
+| Question | What the evidence shows | Status |
+|---|---|---|
+| Did the game carry a generative-AI disclosure? | The pre-release Steam Demo page carried a disclosure saying generative AI was used for the voice-over of a small number of characters; an earlier report also described AI-assisted tools with the team keeping creative control | Community report (igamemag, grain-rot.online) |
+| Is the disclosure still on the store page? | The current full-release Steam page (app 4450620) showed no AI Generated Content disclosure when checked on 2026-12-17; the retired demo page no longer exposes its full store content | Checked 2026-12-17 / reported 2026-08-11 |
+| What did the disclosure cover? | Only some character voice-over — no source names the characters, the model or provider, or the line count, and none claims AI-generated art, code, animation or level design | Community report |
+| Have the developers explained the change? | No developer announcement found in our sources mentions generative AI | Community report |
+| What is the "AI" in "enemy AI"? | The Corrupted react to sound, movement and each other; sound is the primary trigger, movement widens aggro, and alerted enemies chain-react | Official store copy + community guide |
+
+**Do not read the missing disclosure as proof of anything.** The absence of a current disclosure cannot prove the final build uses no AI, and it does not explain why the earlier one disappeared (a storefront change or revised submission is possible, but unconfirmed). [Community] If this matters to you, check the current Steam store page before buying; it is the authoritative, self-reported source.
+
+**The enemy AI question is unrelated to generative AI.** Grain Rot's official description says the Corrupted "react to sound, movement, and each other in ways that are impossible to predict." A community guide breaks that into three inputs — sound (the main trigger), movement (sprinting near enemies widens aggro), and coordination (alerted enemies draw others and flank) — and describes the model as emergent and event-driven rather than fixed patrol routes. Exact noise thresholds and aggro distances are unpublished. [Community]
 
 ## FAQ
 

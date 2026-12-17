@@ -3,7 +3,7 @@ title: "Queen's Domain Map, All Chests & 5 Treasure Rooms"
 description: "Queen's Domain has no in-game map, only a compass. All chest types, the Emptied Coffers rule, and how to open the five Blood, Velvet and Jade treasure rooms."
 category: "Exploration"
 version: "1.0"
-updated: "2026-12-05"
+updated: "2026-12-17"
 date: "2026-11-25"
 keywords:
   - "queen's domain full map"
@@ -17,6 +17,10 @@ keywords:
   - "queen's domain jade key stone"
   - "queen's domain ancient coins"
   - "queen's domain interactive map"
+  - "queens domain merchant chests"
+  - "queens domain yellow chests"
+  - "queens domain lost merchandise key"
+  - "queens domain last chest"
 related:
   - beginner-guide
   - weapons-and-evolutions
@@ -61,6 +65,21 @@ sources:
     url: "https://queensdomain.org/guides/mask-of-second-sight/"
     date: "2026-12-05 (accessed)"
     text: "Two of the four God Lenses come from chests: Wodaso's Lens is in the chest inside the round house on the starting island (opened with the Deimpo roof key), and Sipeha's Lens is in the gilded chest behind the altar at the summit of Verdant Hollow's temple."
+  - tier: "Community"
+    title: "Output Lag - Queen's Domain Yellow Chest Locations & Key"
+    url: "https://outputlag.com/guides/queens-domain-yellow-chests-lost-merchandise-key/"
+    date: "2026-12-17 (accessed; page updated 2026-12-13, verified on patch 1.01.07)"
+    text: "Umbada's Lost Merchandise Key comes from spending more than 1,000 Ancient Coins at Umbada's Trading Outpost; crossing the threshold unlocks Let's Make a Deal and talking to Umbada again hands over the key. Only coins spent count — selling treasure does not. One key opens both bright yellow 'lost merchandise' chests: Verdant Hollow's boarded well north of Knight's Encampment (about 155 m from Cliff Edge Crystal Monument) holds Stone Duck Smasher (19 Power Impact hammer, Slow, charged attack/aura cures statuses, counts for Extensive Armaments); Umbada's Islet grassy hilltop above Familiar Location Crystal Monument holds Mr Quackers (3 Power Physical throwing weapon that returns instantly, counts for Versatile Volley). Both count toward Emptied Coffers (108 total); no yellow Seal Breaker exists; no third yellow chest."
+  - tier: "Community"
+    title: "QueensDomain.wikitactics - All 108 chest locations"
+    url: "https://queensdomain.wikitactics.com/chests/?kind=locked"
+    date: "2026-12-17 (accessed; edition 2026-11-23, v1.01.08a)"
+    text: "Emptied Coffers requires all 108 (open 105 chests and defeat 3 mimics, each counts once). Marks two chests as requiring Umbada's Lost Merchandise Key: #13 Umbada's Islet, Mr Quackers, 68 m from the Familiar Location Crystal Monument and 21 m above; #94 Verdant Hollow, Stone Duck Smasher, 155 m from the Cliff Edge Crystal Monument and 35 m below."
+  - tier: "Community"
+    title: "GameHandbooks - Umbada's Islet walkthrough"
+    url: "https://gamehandbooks.com/queens-domain/guides/umbadas-islet-walkthrough/"
+    date: "2026-12-17 (accessed; page updated 2026-11-18, PC 1.01.07 reference)"
+    text: "Spend 1,000 Ancient Coins at Umbada's shop to receive the cargo key; defeating the Forgotten Sentinel does not count; Let's Make a Deal is the 1,000-coin milestone. The key opens the island's yellow chest for Mr Quackers and another yellow chest for Stone Duck Smasher (this page words the latter as the well below the Deimpo entrance, conflicting with the Verdant Hollow location in the other trackers)."
   - tier: "Editorial"
     title: "Navigation habits, route order and FAQ"
     url: "https://queensdomainwiki.vercel.app/guides/map-and-treasure-rooms"
@@ -117,6 +136,25 @@ Chests you can verify from community sources, and why they matter:
 | Summit chest | Top of the Tower of Knowledge, beside a Strange Silver Etched Skull | Collectible route marker |
 
 So: use this page for the five vaults and the Keystone chain, and treat "open every chest" as a long-tail goal that needs your own notes. If a chest is locked, the key is usually in the same area, and the key items guide covers the ones tied to progression.
+
+## Yellow Merchant Chests: Umbada's Lost Merchandise Key
+
+Searches for "Queen's Domain merchant chests" or "last chest" usually mean the two bright yellow "lost merchandise" chests, not the five treasure vaults. Both sit behind one key from Umbada, and the key is a spending reward rather than a drop. [Community]
+
+| Question | Answer | Status |
+|---|---|---|
+| Key name | Umbada's Lost Merchandise Key | [Community] |
+| How to get it | Spend more than 1,000 Ancient Coins at Umbada's Trading Outpost (cumulative); the "Let's Make a Deal" milestone fires, then talk to Umbada again to receive the key | [Community] |
+| What does not count | Selling treasure does not count toward the 1,000 — only coins spent. Defeating the Forgotten Sentinel on Umbada's Islet does not count either | [Community] |
+| How many chests | Exactly two yellow chests, and one key opens both. No yellow Seal Breaker exists; the seven Seal Breakers belong to doors, not these chests | [Community] |
+| Chest achievement | Both yellow chests count toward "Emptied Coffers" — one tracker puts the total at 108 (105 chests plus 3 mimics) | [Community] |
+
+| Chest | Location | Contents |
+|---|---|---|
+| Verdant Hollow | Bottom of the boarded well north of Knight's Encampment, about 155 m from the Cliff Edge Crystal Monument; break the boards, drop, Wind Dash left to the landing with a beached boat and skeletons | **Stone Duck Smasher** — 19 Power Impact hammer, Slow speed; charged attack and aura cure status conditions; counts toward Extensive Armaments |
+| Umbada's Islet | Grassy hilltop above the Familiar Location Crystal Monument, about 68–70 m away and 21 m above; take the cave path uphill past a plain chest holding the Lilly Pendant and Ginger Pendant | **Mr Quackers** — 3 Power Physical throwing weapon that returns instantly, so it can be thrown nonstop; counts toward Versatile Volley |
+
+Why the islet chest is often called the last one: it sits on high ground reached by a long Wind Dash route or the Cestus jump, so most players open the Verdant Hollow chest first. One walkthrough places the Stone Duck Smasher chest in "the well below the Deimpo entrance", which conflicts with the Verdant Hollow location given by two chest trackers; the Verdant Hollow spot about 155 m from Cliff Edge is the corroborated one. [Community]
 
 ## All five treasure rooms
 

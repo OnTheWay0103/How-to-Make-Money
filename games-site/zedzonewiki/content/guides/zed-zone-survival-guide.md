@@ -3,7 +3,7 @@ title: "ZED ZONE Survival Guide: Water, Sleep and Radiation"
 description: "How ZED ZONE handles water, sleep, temperature, seasons and radiation in 1.0, separating confirmed patch mechanics from community reports and guesswork."
 category: "Survival"
 version: "1.0"
-updated: "2026-11-11"
+updated: "2026-12-17"
 date: "2026-11-11"
 keywords:
   - "zed zone how to boil water"
@@ -12,6 +12,9 @@ keywords:
   - "zed zone water"
   - "zed zone radiation"
   - "zed zone temperature"
+  - "zed zone does loot respawn"
+  - "zed zone loot respawn"
+  - "zed zone restock"
 related:
   - zed-zone-beginner-guide
   - zed-zone-base-building
@@ -43,6 +46,21 @@ sources:
     url: "https://steamcommunity.com/app/1211600/allnews/"
     date: "2026-11-06 (published); 2026-11-11 (accessed)"
     text: "Official 1.0 announcement (https://steamcommunity.com/app/1211600/allnews/, accessed 2026-11-11): radiation storms surround the nuclear power plant and build dose until radiation sickness; gas masks, Radiation Cloak and Heavy Radiation Armor block part of it; Iodine Tablets and Anti-Radiation Medicine extend survival; starting the plant's backup cooling weakens the storm. Farming adds planter boxes and 12 crops, and outdoor planters are watered by rain."
+  - tier: "Official"
+    title: "Steam announcement — 1.0.20 Patch: Performance, Aim Warning, Nicknames"
+    url: "https://steamcommunity.com/games/1211600/announcements/detail/710040868515479904"
+    date: "2026-11-19 (published); 2026-12-17 (accessed)"
+    text: "Official 1.0.20 patch notes (announcement 710040868515479904): '[Loot Abundance] has two new, harder options' — [Extinct] (×0.25) and [Nightmare] (×0.05); arrows and bolts deal half damage to trees and ore; enemy aim warning; companion nicknames."
+  - tier: "Official"
+    title: "Steam announcement — Beta0.9.99.8.15 New Skill Tree, Power System Update"
+    url: "https://steamcommunity.com/games/1211600/announcements/detail/694274460775091086"
+    date: "2026-10-10 (published); 2026-12-17 (accessed)"
+    text: "Official Beta 0.9.99.8.15 patch notes (announcement 694274460775091086): 'Merchants now swap out their entire stock every 3 days (fixes merchants' goods not restocking); items you sold to them are also replaced when they restock.' Loot: randomly generated loot reduced by about a third with guns cut in half, gun shop shelves and basement gun racks unaffected; loot in vehicles, backpacks and clothing is now also affected by the Loot Abundance setting."
+  - tier: "Community"
+    title: "ZED ZONE Wiki — Traders and Loot: Restocks, Doctor, Loot Respawn"
+    url: "https://zed-zone.wiki/survival/traders-and-loot/"
+    date: "2026-12-17 (accessed; checked against v1.0.20, last verified 2026-11-20)"
+    text: "Traders swap their full inventory every 3 days (Official), and items sold to them are replaced at the same time, so buy-backs are impossible after restock. Shelves do not refill ('Not in the sense of shelves refilling'); gasoline pumps never refill; containers are one-time loot sources with no restock claimed. Enemies keep spawning and looting fresh bodies is how players report getting new random loot (Unverified / dev reply on Steam says new enemies re-spawn on load). Hospital corpses returning after loading was a bug fixed in Beta 0.9.99.8. Loot Abundance scales random loot; 1.0.20 added [Extinct] ×0.25 and [Nightmare] ×0.05; Beta 0.9.99.8.15 applied the setting to vehicles, backpacks and clothing and cut random loot by about a third and guns by half (gun shop shelves and basement racks exempt)."
   - tier: "Community"
     text: "Community reports describe boiling contaminated water at a campfire with a cooking hob and cooking pot. We could not verify that recipe against an official source (the community page returned HTTP 403 at the time of checking), so treat the exact station and container as unconfirmed until you test it in-game."
 ---
@@ -111,6 +129,23 @@ Two practical consequences follow. First, an indoor or underground farm is more 
 A well is the difference between a base that can sustain a long session and one that forces a supply run every hour. The store page lists wells among the buildable structures, alongside storage and workbenches. The official material does not publish a well's build cost, output rate or required depth, so the practical advice is to build one as soon as your base has a roof and a door.
 
 Until the well is up, store both water types separately. The 1.0.13 change means recipes will consume contaminated water first, which is efficient, but it also means a mixed container can hide how much clean water you actually have. Keep one container for dirty water and one for clean water so you can see the reserve that matters.
+
+## Do Loot and Supplies Respawn in ZED ZONE?
+
+Short answer: **enemies respawn, trader stock rotates every 3 days, and almost nothing else refills.** Do not plan a supply run around emptying the same shelves twice.
+
+| Thing | Does it come back? | Detail | Status |
+|---|---|---|---|
+| Enemy spawns | Yes | New enemies spawn when you load a save; looting fresh bodies is the main renewable source of random loot | [Community] |
+| Trader stock | Every 3 days | Merchants swap their entire stock every 3 days, including items you sold to them; buy-backs are gone at the next restock | Official (Beta 0.9.99.8.15) |
+| Shelves and loose loot | No | No shelf-refill mechanic; random loot is scaled by the Loot Abundance setting instead | [Community] |
+| Containers / storage boxes | No restock documented | Container contents are a one-time pickup; storage boxes hold what you put in them | [Community] |
+| Gasoline pumps | No | Pumps never refill; craft fuel instead | [Community] |
+| Loot Abundance setting | Adjustable | Scales random loot; since Beta 0.9.99.8.15 also vehicles, backpacks and clothing; 1.0.20 added [Extinct] (×0.25) and [Nightmare] (×0.05) | Official |
+
+Two patch notes set the current baseline. Beta 0.9.99.8.15 cut randomly generated loot by about a third and guns by half — gun shop shelves and basement gun racks were exempt — and locked in the 3-day merchant swap. The 1.0.20 notes added the two harder Loot Abundance tiers. If you need a steady supply of food, medicine or ammo, the reliable loop is enemy drops plus traders every 3 days, not re-clearing the same shelves. [Official]
+
+Players who remember hospital corpses returning after a reload are remembering a bug fixed in Beta 0.9.99.8, not a restock feature. [Community]
 
 ## Injury triage and the camp doctor
 

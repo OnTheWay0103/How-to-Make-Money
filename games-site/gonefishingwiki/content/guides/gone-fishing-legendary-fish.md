@@ -3,8 +3,8 @@ title: "GONE Fishing Horror Game Legendary Fish: Nessie Guide"
 description: "A GONE Fishing horror game legendary fish guide: the Nessie and Lochness reports, the verified bait-score levers, depth thresholds, and a realistic hunt plan."
 category: "Reference"
 version: "1.0"
-updated: "2026-10-26"
-keywords: ["gone fishing legendary fish", "gone fishing nessie", "gone fishing lochness", "gone fishing how to catch legendary", "gone fishing bait score"]
+updated: "2026-12-17"
+keywords: ["gone fishing legendary fish", "gone fishing nessie", "gone fishing lochness", "gone fishing how to catch legendary", "gone fishing bait score", "gone fishing boss baby", "gone fishing boss baby bait", "gone fishing boss baby jar"]
 related:
   - gone-fishing-beginner-guide
   - gone-fishing-lake-entity-boss
@@ -20,6 +20,12 @@ sources:
     text: "Fandom Species page, read 2026-10-26 — Nessie listed as Very Rare, findable on all maps, weight reported between roughly 690 and 125,000 lbs; community-compiled, not developer data"
   - tier: "Community"
     text: "Steam discussion (app 3645890), read 2026-10-26 — Jeremy Wade difficulty adds a +20% weight bonus and raises legendary and mythical catch rates; Hardcore cannot be disabled in that mode"
+  - tier: "Official"
+    text: "Steam announcement 'BUFFS BUFFS BUFFS' (GONE Fishing, app 3645890, published 2026-10-22), read 2026-12-17 — Adjustments: 'Fixed a bug where the BossBaby bait would catch NON boss baby things.' URL: https://steamcommunity.com/games/3645890/announcements/detail/704408827984875155"
+  - tier: "Community"
+    text: "GamesOMG - GONE Fishing Bait Guide: Best Bait & Scores (Build 27097452, 2026-12-05), read 2026-12-17 — Boss Baby jar: lists 666 on paper but ignores the score system; hooks the Baby on every cast and nothing else; the Cabin Merchant sells one per day; oddity and Arm/Leg rolls still happen on any bait except the Boss Baby jar. URL: https://gamesomg.com/gone-fishing-bait-guide/"
+  - tier: "Community"
+    text: "GamesOMG - GONE Fishing Map fish tables, read 2026-12-17 — the catch 'Baby' is listed as biting only on the bait the game files tag BossBaby3AM. URL: https://gamesomg.com/gone-fishing-map/"
   - tier: "Editorial"
     text: "The hunt plan and the expectation-setting are our judgment, not developer guidance"
 ---
@@ -80,6 +86,23 @@ If you want the highest chance per hour, improve the levers in the order that co
 7. **Day count.** The FAQ's day-40 benchmark exists because the levers compound. A day-20 player with perfect gear is still behind a day-40 player with the same gear.
 
 The order is deliberately boring. Most players who complain that legendaries never bite are fishing at 1,800 depth with 40-value bait and a level-one sinker.
+
+## Boss Baby Bait: What the Boss Baby Jar Does
+
+One bait sits outside the score system entirely. The **Boss Baby jar** — the bait the game files tag `BossBaby3AM` — is the only documented way to catch the Baby. [Community]
+
+| Question | Answer | Confidence |
+|---|---|---|
+| What does it do? | Hooks the Baby on every cast and nothing else | [Community] |
+| Does bait score matter? | No — its paper score is 666, but it ignores the score system completely | [Community] |
+| Where do you get it? | The Cabin Merchant sells one per day | [Community] |
+| Which fish does it catch? | The Baby; the game files tag the bait `BossBaby3AM` | [Community] |
+| Do oddity or Arm/Leg rolls apply? | No — those special outcomes still happen on every bait except the Boss Baby jar | [Community] |
+| Has the patch history mentioned it? | Yes — the 22 October 2026 "BUFFS BUFFS BUFFS" update fixed a bug where "the BossBaby bait would catch NON boss baby things" | [Official] |
+
+Because the jar bypasses the score system, the usual levers — depth, sinker, beer, totem, day count and storms — do not change the result: you buy the jar, cast it, and land the Baby. The October 2026 official patch note confirms the design intent (the bait is meant to catch only Boss Baby things), while the one-per-day Cabin Merchant limit and the 666 paper score come from a community bait guide compiled from the game files. [Official][Community]
+
+The Boss Baby jar is not a Nessie or Lochness bait: it ignores the bait-score route this page's levers describe. Use it when you specifically want the Baby, not as a general legendary bait. [Editorial]
 
 ## Weather, Storms and Timing
 

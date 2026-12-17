@@ -3,7 +3,7 @@ title: "Queen's Domain All Endings (1-4): How to Get Each"
 description: "How to get every Queen's Domain ending: ending 2 with Akunra, ending 3 with Okbujo's Judgement and Banish, ending 4 with all 69 skulls, plus 53 achievements."
 category: "Endings"
 version: "1.0"
-updated: "2026-12-15"
+updated: "2026-12-17"
 date: "2026-11-25"
 keywords:
   - "queen's domain all endings"
@@ -19,6 +19,10 @@ keywords:
   - "queens domain 100 percent completion"
   - "queen's domain okbujo's judgement"
   - "queen's domain memento mirror"
+  - "queens domain ending 2 requirements"
+  - "queens domain 2nd ending"
+  - "queens domain true holy sword akunra"
+  - "queens domain how to reforge akunra"
 related:
   - beginner-guide
   - weapons-and-evolutions
@@ -53,6 +57,21 @@ sources:
     url: "https://outputlag.com/guides/queens-domain-achievements-guide/"
     date: "2026-12-15 (accessed; page updated 2026-12-13, verified on patch 1.01.07)"
     text: "Groups the 53 achievements into story and areas (11), bosses (8), endings and swords (6), character quests and challenges (14), collections (10), 100% counters (3) and completion (1). Reports no missable achievements and one save needed; the completion reward is the Nyx Thorn Blade (999 Power), claimed from Challenges after the other 52. Recommends four passes: opening pass to Ending 1, early unlock pass (10 and 30 skulls) plus Akunra and Ending 2, cleanup pass for quests, Banish for Ending 3, all 69 skulls and the ritual for Ending 4, then a final grind leaving Perfected Weaponry until last once all Data Modules and the Extravagant Hourglass are available. Lists collectible counts (77 main weapons, 63 upgrades, 33 accessories, 22 throwing types, 93 treasures, 42 travel points, 108 chests, 89 secret doors), pitfalls (Jar Club and Trident break into Symbol of Jigeki and Ruby Trident Key at weapon level 5; rusted weapons evolve at level 10; talk to the Herald before leaving; take Banish before Eat; Grimoire rewards never count) and rarest Steam rates (Queen's Domain 5.2%, Perfected Weaponry 5.7%, Concealed Passages 6.2%, checked 2026-12-07)."
+  - tier: "Community"
+    title: "QueensDomain.org - Queen's Domain All 4 Endings Guide"
+    url: "https://queensdomain.org/guides/endings/"
+    date: "2026-12-17 (accessed; page verified 2026-11-23, v1.01.07)"
+    text: "Ending 2 'A Kingdom Free From Darkness' triggers by defeating Queen Siraatsu with True Holy Sword Akunra. Akunra chain: raise Holy Sword Endu to +10 to become Soul Bound Endu, raise that to +10 again, collect all 5 Wind Gems and the Storm Gem from the Tower of Knowledge, then reforge at a secret Altar of Purification placed on the lowest level of Deimpo Mausoleum. Steam global rates listed: Ending 2 15.0%, Akunra forged 16.4%. The page does not cover the Sipeha seals, Jigeki's Lens or the Temple of Puwema."
+  - tier: "Community"
+    title: "queens-domain.wiki - Holy Sword Endu Evolution: Storm Gem"
+    url: "https://queens-domain.wiki/weapons/sword-evolution/"
+    date: "2026-12-17 (accessed; published 2026-10-18, updated 2026-12-09)"
+    text: "Order: Holy Sword Endu, five Wind Gems, Storm Gem, True Holy Sword Akunra. The purification altar past the gatekeeper (Temple of Puwema) checks two things: a maxed Endu ('if the upgrades are not finished, the altar refuses the reforging') and all eight Sipeha seals, which sit on seated Sipeha statues around the island and only appear with the Mask of Second Sight equipped. Forging unlocks the achievement 'Blade Bathed in Holy Light'. The page states no verified sequence exists for using the Storm Gem and that tested forge inputs are still missing."
+  - tier: "Community"
+    title: "queensdomain.site - Queen's Domain True Holy Sword: The Seal Most Players Miss"
+    url: "https://www.queensdomain.site/guides/queens-domain-true-holy-sword"
+    date: "2026-12-17 (accessed; sources checked 2026-11-21)"
+    text: "Eight Sipeha seals: two in the Tower of Knowledge, two in a secret room beneath the Isle of Neasied teleport behind hidden walls, one in Deimpo Mausoleum stairs below its teleport, one in Record of Sin, one on Fish-Man Island shoreline below gold arrows, one in Rotting Cavern. Jigeki's Lens parts: Deimpo Mausoleum bottom of the elevator, Rotting Cavern large fish, Ancient World under a bridge; assemble at the Fish-Man Island clifftop with four Ceremonial Stone Tiaras (pattern given as red-white-white, white-red-white, white-white-white, white-red-red). Notes guides disagree on whether the Altar of Purification is in the Temple of Puwema or the lowest layer of Deimpo Mausoleum."
   - tier: "Editorial"
     title: "Order advice, achievement priorities and FAQ"
     url: "https://queensdomainwiki.vercel.app/guides/endings-and-achievements"
@@ -96,6 +115,26 @@ Ending 2 requires reforging Endu into the True Holy Sword Akunra and using it ag
 Two practical notes. First, level the Endu line early; the [Weapons and Evolutions Guide](/guides/weapons-and-evolutions) explains why it is the one weapon worth prioritizing even if you prefer another moveset. Second, save at the last Crystal Monument before the fight. You will want to retry with a different sword, and the run back is long.
 
 On the Akunra route, community reports describe an Enraged Queen phase at roughly 5,000 HP. That is a longer fight, not a different ending condition: the ending still depends on the weapon, not on how many phases you clear.
+
+## Forging the True Holy Sword Akunra: Ending 2 Requirements in Full
+
+The weapon check is only the last step. The reforge that produces True Holy Sword Akunra is a chain of its own, and it is the part most Ending 2 searches are really asking about. No official source publishes the forge inputs, so every requirement below is community-reported. [Community]
+
+| Step | Requirement | Where or how | Status |
+|---|---|---|---|
+| 1 | Level Holy Sword Endu to +10 | Starts as the Shrine Guardian reward; upgrade the Endu line at the forge | [Community] |
+| 2 | Evolve into Soul Bound Endu, then level it to +10 again | The sword changes form at the level cap; QueensDomain.org describes two separate +10 steps | [Community] |
+| 3 | Collect all 5 Wind Gems | Island-wide detection; achievement "Feel the Wind" | [Community] |
+| 4 | Recover the Storm Gem | Top of the Tower of Knowledge, beside the altar | [Community]; achievement "Raging Tempest" |
+| 5 | Dispel all 8 Sipeha seals | Seated Sipeha statues around the island; they only appear with the Mask of Second Sight equipped | [Community] |
+| 6 | Reforge at the Altar of Purification | Guides disagree: Temple of Puwema in Verdant Hollow past the gatekeepers Dragon Lord Usunha and Malachite Dragon Wujomiod, or a secret altar on the lowest level of Deimpo Mausoleum | [Community]; conflicting location |
+| 7 | Finish Queen Siraatsu with Akunra | Ending 2, "A Kingdom Free From Darkness" | [Community] |
+
+**The seal and lens problem.** One seal — the one in the Rotting Cavern — cannot be removed without Jigeki's Lens. The lens is assembled from three parts: the bottom of the Deimpo Mausoleum elevator, the large fish that chases you across the Rotting Cavern water, and a spot under a bridge in the Ancient World. Take the parts to the Fish-Man Island clifftop where the four Ceremonial Stone Tiaras stand. One guide gives the tiara pattern from left to right as Red-White-White, White-Red-White, White-White-White, White-Red-Red; another source only confirms the tiaras are part of the assembly, so treat the exact sequence as community-reported. [Community]
+
+**Where sources disagree, and how to handle it.** QueensDomain.org puts the Altar of Purification on the lowest level of the Deimpo Mausoleum; queens-domain.wiki and queensdomain.site place it at the purification altar past the gatekeeper in the Temple of Puwema. Queensdomain.site says both may be part of the same chain, so save at a Crystal Monument and check both. QueensDomain.org describes Endu +10 and then Soul Bound Endu +10 again; queens-domain.wiki only says "upgraded to the max" and notes the altar refuses the reforge if upgrades are incomplete. No source has a verified test sequence for using the Storm Gem, and Unok's Remains is listed as a material by two guides but omitted by others. [Community]
+
+Forging Akunra unlocks the achievement "Blade Bathed in Holy Light". Steam global stats cited in November 2026 put Akunra forging at about 16.4% of players and Ending 2 at about 15.0%, so most players who forge the sword go on to use it for the ending. [Community]
 
 ## Ending 3: God Slayer
 
