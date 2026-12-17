@@ -9,14 +9,14 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/groundbranch-settings-controls | 1116 | 23 | 2.06% | 6.5 | 1.57% | 1.31 | ground branch console commands | — |
-| /guides/groundbranch-weapons | 1086 | 29 | 2.67% | 6.1 | 1.57% | 1.70 | ground branch weapons | — |
-| /guides/groundbranch-multiplayer-coop | 798 | 4 | 0.50% | 7.1 | 1.57% | 0.32 | ground branch multiplayer | 改 title/description |
-| /guides/groundbranch-beginner-guide | 765 | 12 | 1.57% | 8.5 | 1.57% | 1.00 | ground branch wiki | — |
-| /guides/groundbranch-maps | 721 | 37 | 5.13% | 4.8 | 1.57% | 3.27 | ground branch maps | — |
-| /guides/groundbranch-mods | 512 | 5 | 0.98% | 7.8 | 1.57% | 0.62 | ground branch mods | — |
-| /guides/groundbranch-release-faq | 357 | 0 | 0.00% | 8.9 | 1.57% | 0.00 | is ground branch coming to console | 改 title/description |
-| / | 217 | 6 | 2.76% | 7.2 | 1.57% | 1.76 | ground branch wiki | — |
-| /guides/groundbranch-game-modes | 183 | 2 | 1.09% | 8.0 | 1.57% | 0.70 | ground branch onyx flame intel locations | — |
+| /guides/groundbranch-settings-controls | 1117 | 23 | 2.06% | 6.5 | 1.59% | 1.30 | ground branch console commands | — |
+| /guides/groundbranch-weapons | 1085 | 29 | 2.67% | 6.1 | 1.59% | 1.69 | ground branch weapons | — |
+| /guides/groundbranch-multiplayer-coop | 794 | 5 | 0.63% | 7.1 | 1.59% | 0.40 | ground branch multiplayer | 改 title/description |
+| /guides/groundbranch-beginner-guide | 757 | 12 | 1.59% | 8.5 | 1.59% | 1.00 | ground branch wiki | — |
+| /guides/groundbranch-maps | 719 | 36 | 5.01% | 4.8 | 1.59% | 3.16 | ground branch maps | — |
+| /guides/groundbranch-mods | 524 | 7 | 1.34% | 7.7 | 1.59% | 0.84 | ground branch mods | — |
+| /guides/groundbranch-release-faq | 359 | 0 | 0.00% | 8.9 | 1.59% | 0.00 | is ground branch coming to console | 改 title/description |
+| / | 225 | 6 | 2.67% | 7.2 | 1.59% | 1.68 | ground branch wiki | — |
+| /guides/groundbranch-game-modes | 182 | 2 | 1.10% | 8.1 | 1.59% | 0.69 | ground branch onyx flame intel locations | — |
 | /guides | 146 | 3 | 2.05% | 13.7 | — | — | ground branch wiki | 样本不足 |
 

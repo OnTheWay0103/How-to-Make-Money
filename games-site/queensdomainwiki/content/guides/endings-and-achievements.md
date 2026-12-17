@@ -2,8 +2,8 @@
 title: "Queen's Domain All Endings (1-4): How to Get Each"
 description: "How to get every Queen's Domain ending: ending 2 with Akunra, ending 3 with Okbujo's Judgement and Banish, ending 4 with all 69 skulls, plus 53 achievements."
 category: "Endings"
-version: "1.0"
-updated: "2026-12-17"
+version: "1.1"
+updated: "2026-12-18"
 date: "2026-11-25"
 keywords:
   - "queen's domain all endings"
@@ -23,6 +23,11 @@ keywords:
   - "queens domain 2nd ending"
   - "queens domain true holy sword akunra"
   - "queens domain how to reforge akunra"
+  - "queens domain good ending"
+  - "queen's domain good ending"
+  - "queens domain 3rd ending"
+  - "queens domain third ending"
+  - "which ending is the good ending queens domain"
 related:
   - beginner-guide
   - weapons-and-evolutions
@@ -72,6 +77,21 @@ sources:
     url: "https://www.queensdomain.site/guides/queens-domain-true-holy-sword"
     date: "2026-12-17 (accessed; sources checked 2026-11-21)"
     text: "Eight Sipeha seals: two in the Tower of Knowledge, two in a secret room beneath the Isle of Neasied teleport behind hidden walls, one in Deimpo Mausoleum stairs below its teleport, one in Record of Sin, one on Fish-Man Island shoreline below gold arrows, one in Rotting Cavern. Jigeki's Lens parts: Deimpo Mausoleum bottom of the elevator, Rotting Cavern large fish, Ancient World under a bridge; assemble at the Fish-Man Island clifftop with four Ceremonial Stone Tiaras (pattern given as red-white-white, white-red-white, white-white-white, white-red-red). Notes guides disagree on whether the Altar of Purification is in the Temple of Puwema or the lowest layer of Deimpo Mausoleum."
+  - tier: "Community"
+    title: "OutputLag — Queen's Domain Endings: All 4 Endings and How to Get Them"
+    url: "https://outputlag.com/guides/queens-domain-endings-all-four-endings-and-how-to-unlock-each/"
+    date: "2026-12-18 (accessed)"
+    text: "Covers all four endings and states the game 'does not label one' as good; Ending 4 is the rarest and requires the most work, so many players treat it as the final ending. All four endings are decided at the same place and can be earned on one save; nothing locks the player out after the credits, the save carries on, and there is no New Game Plus."
+  - tier: "Community"
+    title: "queens-domain.wiki — All 4 Endings and How to Unlock Them"
+    url: "https://queens-domain.wiki/guide/all-endings/"
+    date: "2026-12-18 (accessed)"
+    text: "Gives the four ending conditions and explicitly does not label any ending good, best, canonical or 'true' (the word True appears only in the weapon name True Holy Sword Akunra). Calls Ending 1 the default and Ending 4 the secret; all endings share one save and nothing locks you out."
+  - tier: "Community"
+    title: "Tpose Gaming — All Queen's Domain Endings and How to Unlock Them"
+    url: "https://tposegaming.com/all-queens-domain-endings-and-how-to-unlock-them/"
+    date: "2026-12-18 (accessed)"
+    text: "Uses only the labels default for Ending 1 and secret for Ending 4, and describes Ending 4 (Eat) as the most time-consuming route. Lists the same four conditions and says you can continue on the same save after finishing."
   - tier: "Editorial"
     title: "Order advice, achievement priorities and FAQ"
     url: "https://queensdomainwiki.vercel.app/guides/endings-and-achievements"
@@ -101,6 +121,19 @@ The weapon must be the one doing the work. Owning Akunra is not enough; it has t
 - **Ending 4 - Eat:** hand all 69 Strange Silver Etched Skulls to the door under the Petrified Garden, complete the ritual, repeat the God Slayer route, and choose **Eat** instead of Banish.
 
 Two warnings that save a replay. First, the final dialogue choice only exists after the Soul of Sipeha, so ending 3 and ending 4 are decided in the same run. Second, the weapon check looks at what actually lands the finishing blow, not what is in your inventory; swapping to Akunra for the last hit is supposed to work, but finishing with your normal weapon does not.
+
+## Is There a Good Ending in Queen's Domain? Ending 2 vs Ending 3
+
+There is no official "good ending" label. Every community guide we checked (OutputLag, QueensDomain.org, queens-domain.wiki and Tpose Gaming) declines to call any ending good, best or true — "True" in True Holy Sword Akunra is part of the weapon's name, not a ranking of Ending 2. When players search for the good ending, the answer they mean is usually **Ending 2: A Kingdom Free From Darkness**, the route where Siraatsu is stopped and the kingdom is freed. **Ending 3: God Slayer** is the deeper resolution for players who finish the optional Mementos, because it strikes at Sipeha itself rather than only the Queen. Ending 4 (Eat) is the secret, darkest and longest route, not the "good" one.
+
+| # | Ending | Community reading | What it takes |
+|---|---|---|---|
+| 1 | Most Unfortunate | Default / worst outcome | Beat Siraatsu with any ordinary weapon |
+| 2 | A Kingdom Free From Darkness | The "good ending" most searches mean | Reforge True Holy Sword Akunra and land the final blow with it |
+| 3 | God Slayer (3rd / third ending) | Deeper resolution; needs the optional Memento chain | Forge Okbujo's Judgement, beat Siraatsu and Soul of Sipeha, choose Banish |
+| 4 | Eat (secret) | Dark secret ending; longest grind | 69 Strange Silver Etched Skulls, complete the ritual, repeat Ending 3 and choose Eat |
+
+If you only plan one special run, Ending 2 is the conventional pick — it is the one the True Holy Sword route is built for. If you want the most complete story payoff, do Ending 3 next. Both are on the same save, and a guide note from QueensDomain.org confirms you cannot lock yourself out of an ending; after the credits the save continues.
 
 ## Ending 1: Most Unfortunate
 
@@ -228,6 +261,12 @@ Yes. After the credits you keep playing on the same save. The recommended order 
 
 **What is the secret ending?**
 The fourth ending, Eat. It requires all 69 Strange Silver Etched Skulls, the Petrified Garden ritual, and choosing Eat after the Soul of Sipeha instead of Banish.
+
+**Which ending is the good ending?**
+The game does not label one. Ending 2 (A Kingdom Free From Darkness) is the one most players call the good ending because it frees the kingdom; Ending 3 (God Slayer) is the deeper resolution because it also defeats Sipeha. Ending 4 (Eat) is the secret, darkest route.
+
+**What is the 3rd ending (third ending)?**
+Ending 3 is God Slayer: collect the eight Mementos, forge Okbujo's Judgement, beat Queen Siraatsu and the Soul of Sipeha with it, then choose Banish. It is the setup Ending 4 builds on.
 
 **How many achievements are there?**
 53, including one completion trophy. A December 2026 tracker splits them into 11 story and area entries, 8 bosses, 6 endings and swords, 14 character quests and challenges, 10 collections, 3 100% counters and 1 completion achievement.

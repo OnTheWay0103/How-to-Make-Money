@@ -2,8 +2,8 @@
 title: "Queen's Domain Deimpo Mausoleum Walkthrough: Six Sigils"
 description: "A Queen's Domain Deimpo Mausoleum walkthrough: the acid-dagger entrance, Puwema's Lens, the Mask of Second Sight, all six green sigils and Poenir and Duenir."
 category: "Walkthrough"
-version: "1.0"
-updated: "2026-12-05"
+version: "1.1"
+updated: "2026-12-18"
 date: "2026-12-05"
 keywords:
   - "queen's domain deimpo mausoleum"
@@ -14,6 +14,9 @@ keywords:
   - "queen's domain poenir and duenir"
   - "queen's domain demonic servitude"
   - "queen's domain unsealed tomb"
+  - "queens domain unoks remains"
+  - "queen's domain unok's remains"
+  - "queen's domain unok remains"
 related:
   - ancient-world-walkthrough
   - siraatsu-castle-walkthrough
@@ -37,6 +40,16 @@ sources:
     url: "https://queensdomain.org/areas/"
     date: "2026-12-05 (accessed)"
     text: "Area overview from Steam achievement names and player reports. Notes the Mausoleum's teleporter, the spider caves near the entrance, the rooftop reached through the round windows with a boss guarding the key to the Wodaso lens house, the Knight Expedition key, Chef Gagi, and a 1.01.06 boss rebalance. The site states it is an unofficial fan wiki."
+  - tier: "Community"
+    title: "neasied.wiki — Unok's Remains: What It's For & Where to Find It"
+    url: "https://neasied.wiki/items/unoks-remains"
+    date: "2026-12-18 (accessed)"
+    text: "Key Item with game ID KingSword_Remnant_Item; no stat effects and cannot be sold. Describes the bent, broken remains of the Holy Sword Unok, including six cracked, magic-drained holy gems. Lore: when King Gius Abraon struck Queen Siraatsu with the sword, it shattered against her inhuman breast, awakening her from a long slumber and dooming the king. Map pin in the Ventilation Shaft (Mausoleum Depths) at 644,1359; also listed as given by King Gius Abraon."
+  - tier: "Community"
+    title: "queensdomainguide.wiki — Queen's Domain Holy Sword Endu: Wind Dash & Akunra Evolution"
+    url: "https://queensdomainguide.wiki/guides/holy-sword-endu/"
+    date: "2026-12-18 (accessed)"
+    text: "Defeating Poenir and Duenir in Deimpo Mausoleum yields both Unok's Remains and the Mask of Second Sight. Unok's Remains is listed as a forge ingredient for True Holy Sword Akunra alongside a Level 10 Soul Bound Endu and the 8 Sipeha Seals (Mask of Second Sight with Sipeha's Lens; Temple of Puwema in Verdant Hollow after Usunha and Wujomiod). Result has 17 Power and 10 built-in Wind Dashes and is required for Ending 2."
   - tier: "Community"
     title: "Output Lag - Key items and upgrades"
     url: "https://outputlag.com/guides/queens-domain-key-items-upgrades/"
@@ -127,6 +140,20 @@ The route drops through a long shaft that players call the ventilation shaft, an
 
 The [Ancient World Walkthrough](/guides/ancient-world-walkthrough) picks up from the bottom of the shaft. If you are already planning the endgame, the [Siraatsu Castle Walkthrough](/guides/siraatsu-castle-walkthrough) and the [All Bosses Guide](/guides/all-bosses) cover what waits past the castle bridge.
 
+## Unok's Remains: What It Is and What It Unlocks
+
+Unok's Remains is the key item lying beside the wounded King Gius Abraon after the Poenir and Duenir fight. It has no stats and cannot be sold, but it is one of the inputs the community guides list for forging the True Holy Sword Akunra and reaching Ending 2.
+
+| Question | Answer |
+|---|---|
+| What is it? | A Key Item (game ID `KingSword_Remnant_Item`); no stat effects, cannot be sold |
+| What is the lore? | The bent, broken remains of the Holy Sword Unok, including six cracked, magic-drained holy gems. Unok shattered on Queen Siraatsu's inhuman breast when King Gius Abraon struck her, waking her from a long slumber and dooming the king |
+| Where do I pick it up? | Past the Poenir and Duenir arena, beside the wounded King Gius Abraon; the area map pin sits in the Ventilation Shaft / Mausoleum Depths at 644,1359. Pick it up before taking the fissure to the Ancient World |
+| What does it forge? | True Holy Sword Akunra, together with a Level 10 Soul Bound Endu and the 8 Sipeha Seals (the guide places the altar in the Temple of Puwema in Verdant Hollow) |
+| Which ending does it serve? | Ending 2, A Kingdom Free From Darkness. The forged sword has 17 Power and 10 built-in Wind Dashes |
+
+One honesty note: the community guides disagree on details. QueensDomain.org and Tpose Gaming list the Akunra materials without naming Unok's Remains, while neasied.wiki and queensdomainguide.wiki both tie it to the forge and say two guides list it as a material. Treat it as a pickup you should never walk past before leaving for the Ancient World; it is not sellable, so keeping it costs nothing. For the full sword chain, see the [Endings and Achievements Guide](/guides/endings-and-achievements).
+
 ## Common mistakes
 
 1. **Carrying the mask instead of equipping it.** The sigils only appear while the mask is in an accessory slot. If nothing glows, check your equipment screen first.
@@ -158,6 +185,9 @@ It is a known bug still reported after the November 12 patch. Kill the bat where
 
 **Where do I go after Poenir and Duenir?**
 Talk to King Gius Abraon past the arena, collect Unok's Remains, and go through the fissure and down the shaft to the Ancient World.
+
+**What is Unok's Remains used for?**
+It is a key item (no stats, cannot be sold) that community guides list as a forge input for the True Holy Sword Akunra along with a Level 10 Soul Bound Endu and the 8 Sipeha Seals, leading to Ending 2. It is also the broken Holy Sword Unok of the game's lore.
 
 ## Bottom line
 

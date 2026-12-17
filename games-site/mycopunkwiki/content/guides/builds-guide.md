@@ -1,10 +1,10 @@
 ---
 title: "Mycopunk Builds: Weapon, Grid and Team Compositions"
-description: "How to build in Mycopunk without a meta spreadsheet: grid space, patterns, elements, three starter builds and team compositions that cover each role."
+description: "How to build in Mycopunk: grid space, patterns, elements, three starter shells, a Mycologist infection loadout and team compositions by role."
 category: "Builds"
 version: "2.0.5"
-updated: "2026-11-19"
-keywords: ["mycopunk builds", "mycopunk gun builds", "mycopunk meta builds", "mycopunk best builds", "mycopunk weapon builds", "mycopunk build guide"]
+updated: "2026-12-18"
+keywords: ["mycopunk builds", "mycopunk gun builds", "mycopunk meta builds", "mycopunk best builds", "mycopunk weapon builds", "mycopunk build guide", "mycopunk mycologist build", "mycopunk mycologist", "mycopunk mycologist upgrades", "mycopunk mycologist guide"]
 related:
   - weapons-guide
   - upgrades-guide
@@ -19,6 +19,16 @@ sources:
     text: "Every mission grants stackable mods for upgrade grids; arsenal includes weapons and power tools - Steam store page, https://store.steampowered.com/app/3247750/Mycopunk/, checked 2026-11-19"
   - tier: "Community"
     text: "Community role labels for the five employees (tank, support, mobility) - https://bloxodes.com/wiki/mycopunk/employees, checked 2026-11-19"
+  - tier: "Community"
+    title: "Mycopunk Guide — Mycologist Build: Infection and DoT Engine"
+    url: "https://mycopunk-guide.wiki/guides/mycologist-build"
+    date: "2026-12-18 (accessed)"
+    text: "Unofficial build guide: Infection builds via Sporelift (2.0.3 fixed a tooltip pointing to the wrong source); Eye of the Storm consumes infection while firing and decay scales with infection held when firing starts; even with Eye equipped the utility button still places Fungal Skewer. Recommended cell layout: Eye of the Storm 3, Engineered Infection 3, infection/duration Epics 3-4, Elemental Cocktail 3, Reinforced Plating 1-2, damage Epic 3, fillers 4-6; three-Epic shell online around level 18-20. Leveling order: Engineered Infection at 13, Eye of the Storm then duration Epics at 14-18, Elemental Cocktail at 19+. Rotation: stack Skewers (do not fire), anchor, spend with Eye of the Storm, reset; roughly 6 seconds setup for 4 seconds output. Weapons: Carver (Sharing Lunch heals allies after 2.0.2), Shocklance, Swarm Launcher; avoid precision weapons. Weak in Predicament, short missions, mobile bosses and solo below level 20; avoid a second Mycologist."
+  - tier: "Community"
+    title: "Power Up Gaming — Mycopunk Mycologist Guide: How to Unlock & Best Builds"
+    url: "https://powerupgaming.co.uk/2026/10/21/mycopunk-mycologist-guide-how-to-unlock-best-builds/"
+    date: "2026-12-18 (accessed)"
+    text: "Rescue the Mycologist in the Expedition Alpha special mission in the HUB. Kit: Infection passive (builds when taking damage or using the mobility skill; excessive Infection lowers maximum health), Sporelift (hold jump to launch upward; longer hold gives a stronger jump and adds Infection), Fungal Skewer (ground spikes that immobilize; spend Infection for bonus damage). Over 30 unique employee upgrades starting at Rare; priority is Sporelift and Infection buildup first, then Fungal Skewer. Weapon picks: Diffraction Driver (level 10), Snowball Grenade (X11-B), Cycler, Plate Launcher, Swarm Launcher, Shocklance, Globbler, Carver; works best with Bruiser/Glider/Wrangler in 3-4 player squads."
   - tier: "Editorial"
     text: "The three starter shells and team compositions are our suggestions built from published upgrade effects; they are not developer-recommended builds"
 ---
@@ -74,6 +84,30 @@ Solo changes the third constraint. The 1.0 notes lower the maximum enemy count o
 **Why it works:** it turns weapon swapping into a damage rotation. You fire the Accelerator, swap, deal damage with the other gun, swap back to a full magazine. Confident Queen is the alternative path for players who would rather have a bigger magazine than a refill gimmick.
 
 **What it is bad at:** builds that only want one weapon. The whole shell spends a weapon slot on synergy, so it is a poor choice if your other slot is a utility tool you rarely fire.
+
+## Mycopunk Mycologist Build: Infection and Sporelift Loadout
+
+The Mycologist is the 1.0 employee rescued in **Expedition Alpha**, and her kit runs on one resource: **Infection**. Community build guides converge on a two-step loop — stack Infection, then spend it with **Eye of the Storm** — with **Engineered Infection** as the upgrade that makes the loop work. Everything in this section is community-reported, because the official notes list her abilities but not a build.
+
+**How the kit fits together.** Infection builds through **Sporelift** (hold jump; a longer hold jumps higher and adds more Infection) and through taking damage. Higher Infection strengthens her utility, but pushing it too far lowers maximum health, so the stack is something to spend, not hoard. **Fungal Skewer** places ground spikes that immobilise enemies and can spend Infection for bonus damage; even with Eye of the Storm equipped, the utility button still places a Skewer. **Eye of the Storm** consumes Infection while firing, with the decay rate set by how much Infection you held when you started firing. The community guide notes patch 2.0.2 changed Eye of the Storm to this behaviour, and says firing during setup wastes the stack — "you are firing while stacking".
+
+| Slot | Cells | Purpose |
+|---|---:|---|
+| Eye of the Storm | 3 | The spend window |
+| Engineered Infection | 3 | Infection fill rate — the key multiplier |
+| Infection / duration Epics | 3–4 | Faster stacks and longer spend windows |
+| Elemental Cocktail | 3 | Adds elemental damage to the damage-over-time |
+| Reinforced Plating | 1–2 | Survival floor |
+| Damage Epic | 3 | Direct damage between windows |
+| Standards / fillers | 4–6 | Elemental-affinity standards first |
+
+This is a three-Epic setup, so it usually comes online around **level 18–20**. The community leveling order is: levels 1–12 take elemental-affinity standards, Reinforced Plating and one direct-damage Epic; **level 13 Engineered Infection**; levels 14–18 Eye of the Storm and then duration Epics; level 19+ Elemental Cocktail; level 25+ rim standards.
+
+**Rotation:** place Skewers into a group and let Infection rise without firing → fight near the Skewers so targets stay in the infection zone → hold fire with Eye of the Storm active → restack during the cooldown. Expect roughly six seconds of setup for four seconds of damage. Fill rate matters more than window length, which is why Engineered Infection comes before Eye of the Storm.
+
+**Weapons and grenades.** The community picks depend on role: **Diffraction Driver** (level 10 ion scattergun, recommended by Power Up Gaming), **Snowball Grenade** (cryo grenade from X11-B), **Carver** (Sharing Lunch now heals allies after 2.0.2), **Shocklance** for boss phases and **Swarm Launcher** for packs. Skip precision weapons — much of the fight is spent not firing. Pair her with a Bruiser holding a doorway and a Carver for health chunks; two Mycologists compete for the same window and clean stacks.
+
+**When not to bring her.** The six-second setup is too slow under Predicament pressure, short missions such as Regulated Rampage end before the rotation pays off, mobile bosses outrun the Skewers, and solo below level 20 does not have enough cells for both the engine and a survival floor. She shines in long boss phases such as the Amalgamation and Abomination, Onslaught swarms and tanky-enemy weeks.
 
 ## Team Composition: Cover the Four Jobs
 

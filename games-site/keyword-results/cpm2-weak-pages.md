@@ -9,7 +9,7 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/cpm2-coins-money-guide | 8159 | 107 | 1.31% | 5.6 | 1.31% | 1.00 | cpm 2 coin | — |
-| /guides/cpm2-faq | 2207 | 3 | 0.14% | 8.7 | 1.31% | 0.10 | is cpm2 on ps5 | 改 title/description |
-| / | 550 | 64 | 11.64% | 6.7 | 1.31% | 8.87 | cpm2 wiki | — |
+| /guides/cpm2-coins-money-guide | 8639 | 119 | 1.38% | 5.6 | 1.38% | 1.00 | cpm 2 coin | — |
+| /guides/cpm2-faq | 2290 | 3 | 0.13% | 8.6 | 1.38% | 0.10 | is cpm2 on ps5 | 改 title/description |
+| / | 551 | 64 | 11.62% | 6.7 | 1.38% | 8.43 | cpm2 wiki | — |
 

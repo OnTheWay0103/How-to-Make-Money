@@ -1,7 +1,7 @@
-# SEO 修复清单 — 2026-12-15
+# SEO 修复清单 — 2026-12-17
 
 站点：restorywiki　模式：本地 + 线上
-ERROR 0 / WARN 55
+ERROR 0 / WARN 54
 
 ## ERROR（必须修）
 
@@ -28,7 +28,6 @@ ERROR 0 / WARN 55
 | P-TITLE-LEN | restorywiki/content/guides/faq-content.md | title 72 字符（口径 40–60） |
 | P-DESC-LEN | restorywiki/content/guides/faq-content.md | description 228 字符（口径 140–160） |
 | P-DESC-LEN | restorywiki/content/guides/game-length-guide.md | description 231 字符（口径 140–160） |
-| P-WORDS | restorywiki/content/guides/game-length-guide.md | 1008 词，低于项目口径 1200 |
 | P-DESC-LEN | restorywiki/content/guides/license-guide.md | description 209 字符（口径 140–160） |
 | P-WORDS | restorywiki/content/guides/license-guide.md | 540 词，低于项目口径 1200 |
 | P-LEAD-LEN | restorywiki/content/guides/license-guide.md | 首段 19 词（口径 40–60） |

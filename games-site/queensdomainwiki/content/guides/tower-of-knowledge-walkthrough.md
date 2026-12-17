@@ -2,8 +2,8 @@
 title: "Queen's Domain Tower of Knowledge Walkthrough & Puzzles"
 description: "Queen's Domain Tower of Knowledge walkthrough: the full route, seven-gargoyle puzzle, Manticore, Necronomicon, flesh barriers and six-book shelf order."
 category: "Walkthrough"
-version: "1.1"
-updated: "2026-12-15"
+version: "1.2"
+updated: "2026-12-18"
 date: "2026-11-25"
 keywords:
   - "queen's domain tower of knowledge walkthrough"
@@ -22,6 +22,11 @@ keywords:
   - "queens domain tower of knowledge lever"
   - "queens domain storm gem"
   - "queens domain forbidden archives key"
+  - "queens domain the end of epha"
+  - "queen's domain end of epha"
+  - "the end of epha queens domain"
+  - "queens domain tower of wisdom"
+  - "queens domain temple of knowledge"
 related:
   - beginner-guide
   - weapons-and-evolutions
@@ -65,6 +70,26 @@ sources:
     url: "https://outputlag.com/guides/queens-domain-tower-of-knowledge-walkthrough/"
     date: "2026-12-15 (accessed; page updated 2026-12-07)"
     text: "Documents where players get stuck: the Storm Gem does not open the two golden doors beside its altar; a Wind Dash to the wall switch under the platform rotates the staircase, and Budaen lies in the hallway outside the book-slot room by candles beside a flesh wall, handing over the Forbidden Archives Key. The six-book shelf uses The Great Work IV: Rubedo, The History of Dragons, Dams and Weirs, Upim's Fairy Tales, The Old Ones Beyond and Koko's Sapphic Adventure; The Rotting God belongs to the Record of Sin puzzle while The Ratty Bug Compendium and The End of Epha are decoys, and single-book slots elsewhere accept any book. The Acid Vial coats daggers so they can kill the faces on flesh patches, with commonly missed faces noted; patch 1.01.06 fixed a bug where library obstacles failed to clear. The three outside beacons light with the Azure Torch, and the entrance secret door needs both high open-mouthed gargoyles hit with the torch's alternate blue-fireball attack."
+  - tier: "Community"
+    title: "neasied.wiki — The End of Epha: What It's For & Where to Find It"
+    url: "https://neasied.wiki/items/the-end-of-epha"
+    date: "2026-12-18 (accessed)"
+    text: "Key Item with game ID BookKey_00_WarHistory_Item; not sellable. Location: Tower of Knowledge Floor 1, map pin at 677, 961. No stat effects — 'this item matters for the story or the world.' Lore: a record of decisive battles in a war between the Kingdom of Epha (allied with Bamaen) and the Kingdom of Muojwi; Epha appears to have won at severe cost, and both kingdoms collapsed thousands of years ago."
+  - tier: "Community"
+    title: "queensdomain.online — Queen's Domain Books: Where to Find Each Book"
+    url: "https://queensdomain.online/walkthrough/books"
+    date: "2026-12-18 (accessed)"
+    text: "Places The End of Epha in the Tower of Knowledge 'on the table left of the stairs' near the trapdoor. Says it is not one of the six library books or the four Record of Sin books — one of four 'other books' — and claims placing it in the right-hand bookshelf of the Floor 2 entrance room opens a secret door."
+  - tier: "Community"
+    title: "FlipBros Gaming — The End of Epha"
+    url: "https://flipbrosgaming.com/games/queens-domain/items/key-items/the-end-of-epha"
+    date: "2026-12-18 (accessed)"
+    text: "Classified as a key item but functions purely as a lore book. Location: on a table beside the basement trapdoor in the Tower of Knowledge. No puzzle or progression use; it is not one of the six missing library books or the four god books and cannot be placed anywhere. This conflicts with queensdomain.online's secret-door claim, so the page reports both."
+  - tier: "Community"
+    title: "TechRaptor — Queen's Domain Tower of Knowledge Walkthrough"
+    url: "https://techraptor.net/gaming/guides/queens-domain-tower-of-knowledge-walkthrough"
+    date: "2026-12-18 (search index; page returns 403 to automated fetch)"
+    text: "A Tower of Knowledge walkthrough that uses the heading 'To the Temple of Knowledge' while describing the route from Obmuer Temple to the Tower. That is a naming inconsistency inside one guide, not a separate dungeon; no official or major guide uses 'Tower of Wisdom', and searches for that phrase resolve to the Tower of Knowledge."
   - tier: "Editorial"
     title: "Route order, prep checklist and FAQ"
     url: "https://queensdomainwiki.vercel.app/guides/tower-of-knowledge-walkthrough"
@@ -121,7 +146,7 @@ The northeast tunnel holds three gargoyles, including two Gargoyle Arbelists. Pu
 
 ## Occult Knives and the lobby return
 
-At the top, a chest gives three Occult Knives, homing throwing weapons, excellent against flying enemies and switches. Pull the lever to open the foyer grate, land on the chandelier for Ancient Coins, and save at the monument. Back at the trapdoor, the left hallway has a Candle Crawler and the book The End of Epha.
+At the top, a chest gives three Occult Knives, homing throwing weapons, excellent against flying enemies and switches. Pull the lever to open the foyer grate, land on the chandelier for Ancient Coins, and save at the monument. Back at the trapdoor, the left hallway has a Candle Crawler and the book [The End of Epha](#the-end-of-epha-tower-of-wisdom-and-temple-of-knowledge).
 
 ## Occult Spear and the Manticore
 
@@ -197,6 +222,31 @@ Locations: Upim's Fairy Tales is at Obmuer Temple on the second island, in the c
 
 Completing it opens Tower Storage, containing the [Mechanical Lance](/guides/weapons-and-evolutions) and the book Wodaso's Embrace. These six books do not complete I'm Not Paying the Late Fee; additional books and the four-book Record of Sin puzzle are also required.
 
+## The End of Epha, Tower of Wisdom and Temple of Knowledge
+
+Three searches keep landing on this tower and have nothing to do with the six-book shelf: the book **The End of Epha**, the name "Tower of Wisdom", and the name "Temple of Knowledge". Here is what each one actually is.
+
+**The End of Epha** is a Key Item (`BookKey_00_WarHistory_Item`, not sellable) on the **first-floor table left of the stairs, beside the basement trapdoor** — the one the Occult Knives route mentions in the left hallway. Its text records the war between the Kingdom of Epha (allied with your homeland of Bamaen) and the Kingdom of Muojwi: Epha appears to have won at a severe cost, and both kingdoms fell thousands of years ago. It is **not** one of the six library books and not one of the four God Books.
+
+| Question | Answer |
+|---|---|
+| Where is The End of Epha? | Tower of Knowledge Floor 1, on the table left of the stairs near the trapdoor (map pin 677, 961) |
+| Does it go on the six-book shelf? | No. The shelf accepts The Great Work IV - Rubedo, The History of Dragons, Dams and Weirs, Upim's Fairy Tales, The Old Ones Beyond and Koko's Sapphic Adventure only |
+| Is it a God Book for the Record of Sin? | No. It is not one of the four God Books |
+| What does it do? | neasied.wiki and FlipBros Gaming list it as a lore-only key item with no stat effects. queensdomain.online says it is one of four "other books" and that placing it in the right-hand bookshelf of the Floor 2 entrance room opens a secret door — treat that use as community-reported because the two sources disagree |
+| Can I sell it? | No — it is a key item and not sellable |
+
+**"Tower of Wisdom"** is not a location in the game. No official source or major guide uses that name; searches for it resolve to the Tower of Knowledge. **"Temple of Knowledge"** appears as a heading in TechRaptor's walkthrough ("To the Temple of Knowledge") while describing the route from Obmuer Temple to the Tower; that is an inconsistent name inside one guide, not a separate dungeon.
+
+**The tower's actual secrets, in one checklist.** Most "Tower of Knowledge secrets" searches are one of these, each covered above:
+
+- **Entrance beacons and secret door:** light the three outside beacons with the Azure Torch, and hit both high open-mouthed gargoyles with the torch's alternate blue-fireball attack.
+- **Hidden wall above the entrance:** The Old Ones Beyond is inside the library through the secret wall above the entrance.
+- **Three Orbewa Eggs:** behind the early bookcases, atop the lobby bookcase, and on the exterior ledge from the upper window.
+- **Gargoyle puzzle:** only Gargoyle III and Gargoyle VII, with Azure Torch; wrong statues turn hostile.
+- **Storm Gem and Forbidden Archives Key:** the Storm Gem is at the top altar; the wall switch below rotates the staircase, and Budaen gives the key.
+- **Single-book slots:** the small bookshelves beside doors and cages accept any book, unlike the six-book puzzle. If you find extra books such as The Ratty Bug Compendium, try them there rather than forcing them into the numbered shelf.
+
 ## Orbewa Eggs and the exit
 
 Three Orbewa Eggs sit behind the early bookcases, atop the lobby bookcase, and on the exterior ledge from the upper window. Collect all three before you fast-travel out. Then head north from Obmuer Temple's cave entrance to continue the main route.
@@ -238,6 +288,12 @@ Yes, for the flesh barriers inside the tower and for upgrading the Throwing Dagg
 
 ### What is the bookshelf order?
 The Great Work IV - Rubedo, The History of Dragons, Dams and Weirs, Upim's Fairy Tales, The Old Ones Beyond, Koko's Sapphic Adventure, in shelves I through VI. The reward is Tower Storage with the Mechanical Lance.
+
+### Where is The End of Epha?
+On the Tower of Knowledge's first floor, on the table left of the stairs beside the basement trapdoor. It is a lore key item, not one of the six shelf books or the four God Books; neasied.wiki and FlipBros Gaming call it lore-only, while queensdomain.online reports placing it in the single-book bookshelf on Floor 2 opens a secret door.
+
+### Is the Tower of Wisdom the same as the Tower of Knowledge?
+There is no official area called the Tower of Wisdom — no major guide uses that name, and searches for it resolve to the Tower of Knowledge. "Temple of Knowledge" shows up as a heading in TechRaptor's walkthrough for the same tower route, not a separate location.
 
 ### What about ending 2 in Queen's Domain?
 This walkthrough covers the Tower of Knowledge dungeon, not the ending routes. Ending 2, "A Kingdom Free From Darkness", and the other endings are explained in the [endings and achievements guide](/guides/endings-and-achievements).

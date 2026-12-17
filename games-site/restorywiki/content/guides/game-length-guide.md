@@ -1,10 +1,10 @@
 ---
 title: 'How Long to Beat & 100% — Game Length and Completion Roadmap'
 description: 'How long ReStory: Chill Electronics Repairs takes — the 15+ hour main story, reviewer times (10-20 hours), and a realistic 100% completion roadmap covering the 365-day achievement, 1,000 cleaned parts, 50 spare-part boxes and more.'
-keywords: ['restory how long to beat', 'restory game length', 'restory 100 percent', 'restory completion guide', 'restory how many hours', 'restory is it long', 'restory 100 achievements', 'restory completion time']
+keywords: ['restory how long to beat', 'restory game length', 'restory 100 percent', 'restory completion guide', 'restory how many hours', 'restory is it long', 'restory 100 achievements', 'restory completion time', 'restory hltb', 'hltb restory', 'restory playtime', 'restory howlongtobeat']
 category: Info
-version: '1.0.0'
-updated: '2026-11-04'
+version: '1.1.0'
+updated: '2026-12-18'
 related:
   - walkthrough-guide
   - achievement-guide
@@ -15,6 +15,11 @@ sources:
     text: "The developer's 15+ hour main-story estimate is attributed to an official developer statement in this guide"
   - tier: "Community"
     text: "Reviewer playtimes (~10 hours to credits per Gamekult, 20 hours per TechRaptor) are attributed reviewer figures"
+  - tier: "Community"
+    title: "HowLongToBeat — ReStory: Chill Electronics Repairs"
+    url: "https://howlongtobeat.com/game/179171"
+    date: "2026-12-18 (accessed)"
+    text: "Player-polled playtimes: Main Story 11h 38m average (median 11h 06m; rushed 8h 11m; leisure 15h 48m; 75 votes); Main + Sides 15h 42m (median 14h 45m; rushed 12h 18m; leisure 31h 43m; 71 votes); Completionist 28h 23m (median 26h 06m; rushed 20h 19m; leisure 43h 49m; 26 votes); All PlayStyles 15h 51m (172 total votes); community score 7.6. Figures are player-submitted and change as votes are added."
   - tier: "Editorial"
     text: "The 100% completion roadmap and hours-planning are our analysis"
 ---
@@ -37,6 +42,24 @@ This guide breaks down both numbers and gives you a realistic roadmap for the fu
 | **Plenty of replayability** after the story | Developer statement; branching choices and randomized orders |
 
 **Takeaway:** plan for ~15 hours for a normal playthrough. Speed-focused players can reach the credits around 10 hours; slow, zen-paced players will stretch past 20.
+
+---
+
+## ReStory HLTB: HowLongToBeat Times and How They Compare
+
+HowLongToBeat (HLTB) votes give a different number from the developer's "15+ hours" line. The HLTB Main Story average is **11h 38m**, and Main + Sides is **15h 42m**. Here is the full poll, accessed 2026-12-18.
+
+| HLTB category | Average | Median | Rushed | Leisure | Votes |
+|---|---:|---:|---:|---:|---:|
+| Main Story | 11h 38m | 11h 06m | 8h 11m | 15h 48m | 75 |
+| Main + Sides | 15h 42m | 14h 45m | 12h 18m | 31h 43m | 71 |
+| Completionist | 28h 23m | 26h 06m | 20h 19m | 43h 49m | 26 |
+| All PlayStyles | 15h 51m | 13h 52m | 9h 55m | 37h 37m | 172 total |
+| Community score | 7.6 / 10 | — | — | — | — |
+
+**Why the numbers differ.** HLTB's 11h 38m Main Story average is close to Gamekult's ~10-hour credits run and below the developer's 15+ hour estimate; HLTB's 15h 42m Main + Sides matches the developer figure almost exactly. HLTB's "Completionist" (28h 23m) means finishing the story and side content, not unlocking every achievement. ReStory's 100% achievement list adds the 365-day, 168-hour awake and 1,000-part counters, which is why this guide's achievement-completion estimate is 40–80+ hours. Use HLTB if you are asking "how long is the game?", and the 100% roadmap below if you are asking "how long to platinum it?".
+
+All HLTB numbers are player-submitted polls and shift as votes arrive, so treat a few tenths of an hour either way as noise.
 
 ---
 
