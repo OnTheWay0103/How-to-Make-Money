@@ -11,7 +11,7 @@
 | query | 曝光 | 点击 | CTR | 平均排名 | 建议页型 | 现有最接近的页 | 判定 |
 |---|---|---|---|---|---|---|---|
 | godzilla destroy all monsters melee remastered biggest cities | 30 | 0 | 0.00% | 2.6 | 核心机制 | faq | 观察 |
-| what are the two biggest cities in godzilla destroy all monsters melee remastered | 17 | 0 | 0.00% | 4.7 | FAQ | faq | 观察 |
+| what are the two biggest cities in godzilla destroy all monsters melee remastered | 18 | 0 | 0.00% | 4.5 | FAQ | faq | 观察 |
 | godzilla damm remastered two largest cities | 15 | 0 | 0.00% | 4.8 | 核心机制 | all-characters-guide | 观察 |
 
 共 3 条候选，其中「该写」0 条。
@@ -22,10 +22,10 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| win melee matches in the two largest cities | 47 | 7.4 | stages-guide |
-| how to use rage in godzilla destroy all monsters ps5 | 44 | 5.8 | beginner-guide |
+| win melee matches in the two largest cities | 53 | 7.2 | stages-guide |
+| how to use rage in godzilla destroy all monsters ps5 | 45 | 5.8 | beginner-guide |
+| win melee matches in the two largest cities to investigate | 24 | 6.9 | stages-guide |
 | kiryu rage attack | 23 | 6.9 | all-characters-guide |
-| win melee matches in the two largest cities to investigate | 23 | 6.9 | stages-guide |
 | godzilla destroy all monsters melee remastered rage attack not working | 20 | 7.8 | beginner-guide |
 | how to do rage attack in godzilla destroy all monsters | 18 | 6.4 | all-characters-guide |
 | how to use rage attack godzilla destroy all monsters | 14 | 6.1 | all-characters-guide |

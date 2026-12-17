@@ -3,8 +3,8 @@ title: "The Mound Extraction Guide — How to Get Out Alive"
 description: "Complete extraction guide for The Mound: Omen of Cthulhu. The hidden Forest Awakens timer, how to get your haul back to the boat, following the Ox Wagon's trail out, signals that it's time to leave, route planning, and the most common ways players fail to extract."
 category: "Guides"
 version: "1.0"
-updated: "2026-11-04"
-keywords: ["themound extraction", "how to extract themound", "themound hidden timer", "themound extraction tips", "forest awakening", "themound ox wagon trail"]
+updated: "2026-12-18"
+keywords: ["themound extraction", "how to extract themound", "themound hidden timer", "themound extraction tips", "forest awakening", "themound ox wagon trail", "the mound tips and tricks", "the mound omen of cthulhu tips and tricks", "themound tips and tricks"]
 related:
   - contracts-guide
   - ox-cart-guide
@@ -175,6 +175,27 @@ Before you even think about extracting, set yourself up for success:
 | Forest Awakens | Stop looting and commit to the walk out — the longer you stay, the worse the spawns get |
 
 > **Fighting elites on the way out?** See the [Threat & Weakness Chart](/guides/boss-weakness-drops-chart) for what the developer does and does not confirm about the game's toughest enemies.
+
+---
+
+## The Mound Tips and Tricks: Quick Survival Rules
+
+Most extraction failures start long before the walk out. These are the repeatable rules third-party guides agree on, condensed from OutputLag's co-op difficulty guide and Into Indie Games' beginner tips:
+
+| Rule | What to do | Why it matters | Source |
+|---|---|---|---|
+| Stay tight | Regroup stragglers; call or whistle them back | Lone players lose sanity faster, attract enemies and may mistake allies for undead | OutputLag |
+| Assign roles on the Galleon | One medallion carrier, one crucifix bearer, at least one machete user, one ranged fighter | Equipment is shared by the party — one Flintlock Pistol means one carrier | OutputLag, Into Indie Games |
+| Control noise | Crouch, move slowly, backstab from behind with a knife; avoid gunfire, horn blasts and medallion pings | Loud actions raise the forest's cumulative anger and spawn more and stronger enemies | OutputLag, Into Indie Games |
+| Read hidden sanity signs | Watch for a breathing screen, warped colours, false allies and "undead" teammates | Sanity has no visible meter; eat a blue mushroom to restore it and stay near teammates to slow the drain | OutputLag |
+| Use the medallion sparingly | Trust the holder's directions; only the holder sees accurate treasure markers | Others see different terrain, spikes, totems or nothing; pings can anger the forest | OutputLag |
+| Melee rules that matter | Machete to the head or neck; backstab for silent kills; decapitate to stop revivals | Body hits and basic melee do not stop undead from getting back up | OutputLag |
+| Crucifix is control, not a kill | Hold it toward demons to make them retreat and become vulnerable; a teammate must finish them | It does not kill on its own | OutputLag |
+| Loot in priority order | Idols first, then chests, firewood and mushrooms; dump heavy loot into the Ox Wagon | Inventory space is tight; the wagon is the only overflow and a mobile regroup point | OutputLag, Into Indie Games |
+| Know the quota and bail out early | Quota is usually around 2,000 gold and runs pay roughly 1,500–2,500; extract if time is short | Leaving with less gold beats dying; early extraction forfeits Contract Tokens, not the haul | OutputLag, Into Indie Games |
+| Recover corrupted teammates | Stop attacking; heal them with a ration or ammonia salts | A teammate whose sanity is depleted can turn hostile | OutputLag |
+
+These tips are third-party editorial guidance rather than developer-published mechanics. Where a number appears — the ~2,000 gold quota and the 1,500–2,500 run yield — it is the guide's play estimate, not a datamined constant. [Editorial] For how the wagon and the boatman close the run, see the [Ox Cart Guide](/guides/ox-cart-guide) and the contract rules in the [Contracts Guide](/guides/contracts-guide).
 
 ---
 

@@ -101,3 +101,53 @@
 ## 剩余队列
 
 222 条队列中 15 条由本次 5 个页面级事项覆盖；其余 207 条在 `logs/maintenance/2026-12-18/skips-round2.json` 记录跳过理由。留队列项（无可靠来源/指向不明/无数据）：queensdomain `queens domain auto put away items`；shiftatmidnight `final warning the never ending shift`；cpm2 `cpm 2 size`；groundbranch `ground branch map size` / `ground branch vs operator`；mistfallhunter `bellring games studio location`。
+
+---
+
+# 第 3 轮（03:12 队列：136 条，12 站）
+
+队列：`logs/maintenance/2026-12-18/queue.json`（生成时间 2026-12-17T19:12:24Z；站点：zedzone / voidbreaker / dirttown / aincrad / witchspire / grainrot / deadlydaysroadtrip / mystralia / godzillamelee / spiritvale / sephiria / themound；GSC 窗口 2026-11-19 → 2026-12-16）
+说明：本批头部高分项（godzilla two largest cities / tier list / rage、aincrad max level / dual wield / mods / multiplayer、voidbreaker multiplayer / mods / scream trigger、dirttown dedicated server / with friends / mobile / sand beach / ironstone-azurite、zedzone traits / workshop / map / loot respawn、witchspire elements / luck / base locations / character creation、spiritvale scout/acolyte/fps、sephiria planet build / tier list / preset、themound monster list 等）经逐页复核已在 12-15~12-17 轮或既有专页覆盖，GSC 窗口滞后导致重复出现。本轮只做 5 个仍有真实缺口、且拿到 ≥2 独立来源的页面级事项（全部 add-section，无新页），覆盖 9 条队列行 + 1 条 gap 报告行。
+
+## 已处理（5 个页面级事项，覆盖 9 条队列行 + 1 条 gap 行）
+
+| 站点 | 关键词（代表） | 动作 | 目标页 / 线上 URL | 补充内容 | 非文字元素 |
+|---|---|---|---|---|---|
+| voidbreakerwiki | void breaker chaos fragments（27 曝光，pos 6.56）+ how to get chaos fragments in void breaker（27 曝光，pos 7.22）+ void breaker entity rifle（22 曝光，pos 4.91） | add-section | `/guides/achievements-guide` | 新增 H2「How to Get Chaos Fragments in VOID/BREAKER」：Chaos Terminal 在通关 Zone 3 后解锁 → 开启 modifier 或提高主难度提高 Chaos Rating → 解锁 Chaos Missions → 完成 Chaos Missions 得 Chaos Fragments → 在 chassis terminal 解锁 weapon chassis（Chaos Terminal 更新首发 16 个，ASCENSION 随 Sniper Rifle 再加 4 个）；1.0 起 museum 为 endgame hub、Chaos Terminal 仍 Zone 3 后解锁；命名注意：PS5 奖杯写 Chaos Level（Chaos Weaver 20 / Chaos Master 30），官方公告写 Chaos Rating；附 ACH_ChaosStarter 等 4 个成就。新增 H2「Entity Rifle and the 1.0 Endgame Weapons」：1.0（2026-11-04）加入 Revolver / Flamethrower / Entity rifle 三把 endgame 武器 + LMG；官方 1.0 notes 未公布解锁条件，第三方建议每次 run 后查基地 weapon screen；Runs 间用 Voidium/Decryptors 购买、每次 run 只能带一把武器；Steam 公开 mastery 成就只有 7 把武器，无 Entity rifle mastery；ACH_FullArsenal / ACH_Gunstoppable 无公开条件文本（标 [Unconfirmed]） | 新增 6 行步骤表 + 4 行 endgame 武器表 |
+| voidbreakerwiki | voidbreaker tips（19 曝光，pos 6.0）+ void breaker tips（17 曝光，pos 12.71） | add-section | `/guides/beginner-guide` | 新增 H2「VOID/BREAKER Tips and Tricks: Ten Habits That Survive 1.0」：把子弹当地形用 dash i-frames 穿过去而非硬吃（官方 ASCENSION 教学）；近战四拍 approach→condition→contact→exit；Laceration 三来源（Serrated Edge / Critical Wounds / Sharp Debris）选一个；Melee Reclaim 命中刷新 dash、提前选落点（不是无敌）；每把枪定一个角色并先看卡片/弹药/module 槽；堆 3 个 module 协同而非数值；碎片区找 schematic 并研究才进掉落池；Voidium 优先永久 hack tiers、decrypt 自动给第一层；Glossary/Intel 重看教学；1.0 打完 Zone 6 最终 Boss 再评 build（旧五区路线不完整、Chaos Missions 在 barrier 结束）；注明第三方 fan guide 无帧数数据 | 新增 10 行 tips 表 |
+| themoundwiki | haunter of the dark the mound（16 曝光，pos 5.94；gap 报告另含 the mound haunter of the dark 12 曝光） | add-section | `/guides/boss-weakness-drops-chart` | 新增 H2「Haunter of the Dark: What the Sources Say」：不是 boss、不在官方 40 条公告 / 576 条评测语料里（0 命中），属第三方生物图鉴词条；汇总 4 份第三方来源（Gamer Guides creature codex：单眼注视「pierces the mind rather than the flesh」、皮革翅膀+甲壳质肢体、Jungle X:10382 Y:8662 Fort opposite the Logbook tent；Wikipedia Documented Entities：肉须+暗紫翼+单眼、随机出现于视线高度、对视快速掉血、目标昏厥或移开视线即消失；GameWatcher 敌人清单：会飞、显眼大眼；Grindnstrat 分级 B tier「more unsettling than mechanically difficult」）；打法按 gaze hazard 处理（断视线、别盯眼、不指望弱点表），无已证实掉落/血量/弱点数值；注明 Gamer Guides 与 Wikipedia 直读 403/超时经 search index 读取；呼应页面「游戏没有 boss tier」的结论 | 新增 4 行来源对照表 |
+| themoundwiki | the mound omen of cthulhu tips and tricks（17 曝光，pos 4.41）+ the mound tips and tricks（16 曝光，pos 6.0） | add-section | `/guides/extraction-guide` | 新增 H2「The Mound Tips and Tricks: Quick Survival Rules」：10 条跨指南共识规则表——紧贴队伍（落单更快掉 sanity、引怪、把队友误认成 undead）、上 Galleon 前分角色（medallion 持有者 / 十字架 / 砍刀 / 远程；装备全队共享）、控噪（蹲行、背刺匕首、别乱开枪/吹号/medallion ping，噪音累积升高森林愤怒）、看隐藏 sanity 征兆（呼吸屏、变色、假队友；吃蓝蘑菇、靠近队友）、medallion 少 ping（只有持有者看到准确宝物标记）、近战打头/颈、斩首阻止复活、十字架只是控制不是击杀、loot 优先级（Idol → 箱子 → 柴火 → 蘑菇，重物丢 Ox Wagon）、配额约 2,000 gold / 单局 1,500–2,500、提前撤离只丢 Contract Tokens 不丢 haul、队友被腐化先停手用 ration/ammonia salts 救；注明为第三方指南数值为游玩估计非 datamine | 新增 10 行规则表 |
+| zedzonewiki | zed zone tips（23 曝光，pos 6.7） | add-section | `/guides/zed-zone-beginner-guide` | 新增 H2「ZED ZONE Tips and Tricks: Ten Rules That Keep Runs Alive」：首小时只做四件事（水、热源、容器、床）；生水（雨/河/湖）先烧开、罐头饮料作储备；睡床存盘+设重生点、「Wait Here」不恢复状态（官方 0.9.98）；枪是闹钟——早期用石斧/撬棍，弓/弩作安静远程，枪声会唤醒 Dormant Hordes 并标上 PDA（官方 1.0 公告）；一个守得住的房间胜过三栋半搜刮建筑（关门放 Simple Workbench）；1.0.5 操作（Q 翻窗、R 拿光容器、长按 E 连续拾取）；保留弹壳；别近战军人僵尸（头盔挡爆头）；早期别碰车（警报拉来一群）；篝火过夜要有屋顶、宰尸体取 mutant tissue 做 doses；注明两个 fan wiki 非官方，patch 号与数值按社区来源对待 | 新增 10 行 rules 表（该页首张结构化表） |
+
+## 跳过（其余 127 行已按站写进 `logs/maintenance/2026-12-18/skips-round3.json`）
+
+- godzillameleewiki 51 行：two largest / biggest cities、tier list（含 DAMM/DAMMR/tier list maker）、rage（含 not working / ps5）、beyond the boundary、sightings、super knock down、grab、角色/roster/kaiju list 均已由 stages-guide / tier-list-guide / beginner-guide / all-characters-guide / unlock-all-monsters-guide / sightings-guide / faq-content 覆盖；biggest cities 虽有 30+18 曝光但 stages-guide 已有同义大节，不新开页避免自相残杀。
+- aincradwiki 13 行：max level / level cap（progression-guide「Level Cap and Cardinal Rank Cap」）、mods（pc-mods-guide / ex-mod-guide）、dual wield / daggers / dagger build（builds-guide + combat-system-guide + dual-wield-build）、multiplayer / multijoueur（multiplayer-coop-guide + pvp-duel-guide）、fastest way to level up（leveling-guide）全部已覆盖；how many blood echoes to max level 为 Bloodborne 术语错配。
+- sephiriawiki 19 行：planet build 系列（combo-system-guide「Planet builds」）、builds tier list（crossbow-build-guide）、build preset（inventory-side-bag-guide）、build code（coop-freeze-recovery-guide）、guardian build（chapter-guide）、best companion build（builds-guide + costume-stats）、hard mode rewards（hard-mode-guide）、highest dps build（crossbow-build-guide）、sephira game（品牌错拼）已覆盖；build planner / build planete 未找到官方或社区工具、builds korean 指向不明，留队列不编。
+- voidbreakerwiki 14 行：greed test 三行（47/28/16 曝光）经检索官方公告/Steam/第三方指南均无此机制或成就（同名 "Greed Test" 属 Gamble With Your Friends 的 Crash 挑战），留队列不编；multiplayer ×3、mods / corrupted mods ×3、scream trigger、trophy guide、additional execution 均已覆盖；how many rooms can be on one breaker 为电工断路器错配，xeno crisis 为另一游戏。
+- zedzonewiki 8 行：boil water（survival-guide 水源小节）、best traits / character creation（best-build 特质大节）、workshop（console-commands）、map（base-building）、loot respawn（survival-guide）已覆盖；zone by zip code 为美国邮编查询、zed best counters 为 LoL 英雄 Zed 错配。
+- dirttownwiki 6 行：dedicated server / with friends / mobile（faq 三个 H2）、sand beach（money-guide H2）、ironstone / azurite（beginner-guide H2）全部已覆盖。
+- witchspirewiki 5 行：elements（all-familiars「Element Coverage Strategy」+ elements-mechanics「The Six Elements」）、luck（all-familiars H2）、base locations（hearth-upgrade-guide「Base Location Suggestions」）、character creation（character-creation-guide）已覆盖。
+- spiritvalewiki 5 行：scout / acolyte 升级（class-leveling-guide 两个小节）、fps boost（connection-server-guide H2）已覆盖；how to reset stats in skyrim 为其他游戏错配。
+- themoundwiki 3 行：monster list 与 creatures 由 enemy-bestiary / blood-moon-guide 承接；elder guardian 为 Minecraft 错配。
+- grainrotwiki 1 行（木料腐烂为现实问题）、deadlydaysroadtripwiki 2 行（road trip 为现实旅行、lethal league 为另一游戏）均为错配噪音。
+
+## 验证证据
+
+- `node scripts/lint-guides.mjs <site> --changed`：3 站 0 ERROR（voidbreaker 2 篇 length WARN；themound 2 篇 length + sources WARN（该站 frontmatter 无 sources，正文有 Sources 节）；zedzone 2 篇 h1 WARN（该站模板正文无 markdown H1）+ length WARN）
+- `node scripts/seo-check.mjs --site <site> --live --report logs/seo-fix-<site>.md`：3 站 exit 0，ERROR 0（voidbreaker 11 WARN / themound 94 / zedzone 12，均为既有 canonical/长度/词数/首段）
+- `node scripts/check-ad-slots.mjs <site> --live`：3 站 exit 0（各 1/1 通过）
+- `pnpm build`：3 站 exit 0（voidbreakerwiki / themoundwiki / zedzonewiki）
+- 部署：3 站 `NODE_OPTIONS="--require /tmp/vercel-dns-patch.cjs" zsh deploy-wiki-site.sh <site>` exit 0，均写入 `logs/deploy-log.jsonl`（脚本打印 alias → 未知，下方线上复验证实）
+- 线上复验（`dig +short @1.1.1.1` + `curl --resolve`）：
+  - voidbreakerwiki `/guides/achievements-guide` HTTP 200、H1=1、命中 "How to Get Chaos Fragments in VOID/BREAKER" ×4；sitemap 含 achievements-guide
+  - voidbreakerwiki `/guides/beginner-guide` HTTP 200、H1=1、命中 "Ten Habits That Survive 1.0" ×4；sitemap 含 beginner-guide
+  - themoundwiki `/guides/boss-weakness-drops-chart` HTTP 200、H1=1、命中 "Haunter of the Dark: What the Sources Say" ×4；sitemap 含 boss-weakness-drops-chart
+  - themoundwiki `/guides/extraction-guide` HTTP 200、H1=1、命中 "The Mound Tips and Tricks: Quick Survival Rules" ×4；sitemap 含 extraction-guide
+  - zedzonewiki `/guides/zed-zone-beginner-guide` HTTP 200、H1=1、命中 "Ten Rules That Keep Runs Alive" ×4；sitemap 含 zed-zone-beginner-guide
+- 本轮 5 个页面级事项（9 条队列行）均为原页 add-section，无新增/删除 URL，无 301 需求；非文字元素全部为 ≥5 行结构化数据表（未新增图片文件）。
+- 未改 `lib/seo-config.ts` / `lib/adsterra-zones.ts`，未新建站点。
+
+## 剩余队列
+
+136 条队列中 9 条由本次 5 个页面级事项覆盖；其余 127 条在 `logs/maintenance/2026-12-18/skips-round3.json` 记录跳过理由。留队列项：voidbreaker `greed test` 三行（无可靠来源）、sephiria `build planner` / `sephiria build planete` / `sephiria builds korean`（无来源/指向不明）。另 gap 报告 `zed zone dedicated server`（26 曝光，pos 3.7，只缺小节，landing zed-zone-multiplayer）未进本轮队列但因已定位且只缺小节，列入下轮优先。

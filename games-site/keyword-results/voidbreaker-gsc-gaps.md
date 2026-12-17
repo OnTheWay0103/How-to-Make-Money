@@ -10,8 +10,8 @@
 
 | query | 曝光 | 点击 | CTR | 平均排名 | 建议页型 | 现有最接近的页 | 判定 |
 |---|---|---|---|---|---|---|---|
-| void breaker greed test | 46 | 1 | 2.17% | 8.0 | 核心机制 | achievements-guide | 观察 |
-| voidbreaker greed test | 29 | 1 | 3.45% | 6.6 | 核心机制 | — | 观察 |
+| void breaker greed test | 47 | 1 | 2.13% | 8.0 | 核心机制 | achievements-guide | 观察 |
+| voidbreaker greed test | 28 | 1 | 3.57% | 6.7 | 核心机制 | — | 观察 |
 | void breaker greed test in progress | 16 | 0 | 0.00% | 7.8 | 核心机制 | achievements-guide | 观察 |
 | void breaker greed test room | 14 | 0 | 0.00% | 8.1 | 核心机制 | achievements-guide | 观察 |
 | void breaker tips and tricks | 13 | 1 | 7.69% | 8.0 | guide | achievements-guide | 观察 |
@@ -26,12 +26,12 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| how to get chaos fragments in void breaker | 28 | 7.2 | achievements-guide |
-| void breaker chaos fragments | 28 | 6.5 | achievements-guide |
+| how to get chaos fragments in void breaker | 27 | 7.2 | achievements-guide |
+| void breaker chaos fragments | 27 | 6.6 | achievements-guide |
 | void breaker corrupted mods | 26 | 4.7 | beginner-guide |
 | void breaker entity rifle | 22 | 4.9 | achievements-guide |
-| void breaker tips | 19 | 12.2 | beginner-guide |
 | voidbreaker tips | 19 | 6.0 | beginner-guide |
+| void breaker tips | 17 | 12.7 | beginner-guide |
 | void/breaker corrupted mods | 15 | 4.1 | beginner-guide |
 | void breaker repeater effects | 14 | 11.0 | weapons-and-unlocks |
 | void breaker secrets | 12 | 5.8 | achievements-guide |

@@ -3,13 +3,15 @@ title: "VOID/BREAKER Beginner Guide: Movement, Mods and First Runs"
 description: "How VOID/BREAKER actually works in your first two hours: the run loop, dash and grapple movement, destruction, gun modding, hacks and what to buy first."
 category: "Beginner"
 version: "1.0"
-updated: "2026-12-17"
+updated: "2026-12-18"
 date: "2026-11-06"
 keywords:
   - "void breaker guide"
   - "void breaker beginner guide"
   - "void breaker walkthrough"
   - "void breaker tips"
+  - "voidbreaker tips"
+  - "void breaker tips and tricks"
   - "void breaker scream trigger"
   - "voidbreaker scream trigger"
   - "scream trigger void breaker"
@@ -93,6 +95,16 @@ sources:
     url: "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852990205"
     date: "2026-11-27"
     text: "Latest VOID/BREAKER patch note checked for a SCREAM_TRIGGER.MIC or microphone fix; none is listed."
+  - tier: "Third-party"
+    title: "VOID/BREAKER Guide — What Is VOID/BREAKER?"
+    url: "https://voidbreakerguide.wiki/guides/what-is-void-breaker/"
+    date: "checked 2026-11-26 (game version 1.0); 2026-12-18 (accessed)"
+    text: "Advises treating bullets as terrain — 'read and slide through, not tank' — and stacking three modules around synergies rather than raw upgrades (examples: freezing projectile, ricochet that seeks the nearest target, infinite ammo for six seconds). Hacks persist across runs and decrypting a hack now grants its first tier; modules reset at the end of a run. Fragmented zones hide schematics that permanently add modules to the loot pool. Revised for 1.0, hotfix 1.0.8."
+  - tier: "Third-party"
+    title: "Cobalt Graphics — VOID/BREAKER Melee, Laceration & Dash Reset Guide"
+    url: "https://games.cobaltgraphics.eu/void-breaker/guides/melee-laceration-and-dash-resets/"
+    date: "2026-12-18 (accessed)"
+    text: "Melee runs on a four-beat loop — approach, condition, contact, exit — with the exit chosen before committing. Laceration sources: Serrated Edge (melee hits), Critical Wounds (critical hits), Sharp Debris (destruction); pick one rather than installing all three. Melee Reclaim refreshes dash once a melee strike lands; plan the next dash landing. Revisit unlocked tutorials through Glossary/Intel; give a new gun one role and inspect its card, ammo and module slots first. In 1.0, finish the story through Zone 6's final boss and update to the current hotfix."
 ---
 
 # VOID/BREAKER Beginner Guide: Movement, Mods and First Runs
@@ -250,6 +262,25 @@ Two combat rules changed in ways that matter to new players. Enemies are no long
 **Judging weapons before fire-mode mods.** The same gun behaves differently once you install a tailored fire-mode module. [Official]
 
 **Reading launch-window guides.** The game changed substantially across HARD RESET, RECALIBRATION, ASCENSION and 1.0; advice about boss pillars, Voidmax or Schematic Hyperdrive is obsolete. [Official]
+
+## VOID/BREAKER Tips and Tricks: Ten Habits That Survive 1.0
+
+These are the habits that hold up in the current build, separated from launch-window advice and labelled by source:
+
+| Tip | Why it helps | Source |
+|---|---|---|
+| Treat enemy fire as terrain, not as something to tank | Dash i-frames let you slide through a projectile wall; the tutorial now teaches exactly that | [Official] [Third-party] |
+| Melee in four beats: approach → condition → contact → exit | Pick your exit before committing; a hit you cannot escape from is not a successful trade | [Third-party] |
+| Pick one Laceration source, not all three | Serrated Edge (melee hits), Critical Wounds (crits) or Sharp Debris (destruction) — fit it to what you already do | [Official] [Third-party] |
+| Plan the dash after Melee Reclaim | A landed melee strike refreshes dash; choose the landing before you close in, and remember it is not invulnerability | [Third-party] |
+| Give each gun one role | Room clear, priority target or close-range payoff — inspect card, ammo and module slots before building | [Third-party] |
+| Stack modules for synergy, not raw upgrades | Three modules are where a gun stops resembling what you picked up (freeze projectile, seeking ricochet, six-second infinite ammo) | [Third-party] |
+| Detour into fragmented zones for schematics | Researching a schematic is the only way a new module enters the drop pool | [Official] [Third-party] |
+| Bank Voidium for permanent hack tiers | Hacks persist across runs; shop rerolls are a luxury, and decrypting a hack now grants its first tier | [Official] [Third-party] |
+| Revisit tutorials through Glossary/Intel | If a mechanic has not clicked, the unlocked tutorial sections are still readable | [Third-party] |
+| Finish 1.0's story through Zone 6 before calling a build tested | The five-zone Early Access route is incomplete in 1.0; Chaos Missions end at the barrier, and old hotfixes left bugs in stacking and projectile velocity | [Third-party] |
+
+Two caveats: the third-party guides are fan-written and do not publish frame data, so treat exact numbers as absent rather than wrong; and anything that recommends Voidmax, Schematic Hyperdrive or boss pillars is from a pre-HARD RESET build. [Editorial]
 
 ## FAQ
 

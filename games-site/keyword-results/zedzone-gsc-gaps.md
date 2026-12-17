@@ -11,9 +11,8 @@
 | query | 曝光 | 点击 | CTR | 平均排名 | 建议页型 | 现有最接近的页 | 判定 |
 |---|---|---|---|---|---|---|---|
 | zed zone electricity | 13 | 0 | 0.00% | 4.0 | 核心机制 | zed-zone-base-building | 观察 |
-| zed zone split stack | 10 | 0 | 0.00% | 6.8 | 核心机制 | zed-zone-base-building | 观察 |
 
-共 2 条候选，其中「该写」0 条。
+共 1 条候选，其中「该写」0 条。
 
 ## 只缺小节（已有页在排名，别新开页）
 
@@ -21,8 +20,8 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| zed zone dedicated server | 26 | 3.9 | zed-zone-multiplayer |
-| zed zone tips | 24 | 6.8 | zed-zone-beginner-guide |
+| zed zone dedicated server | 26 | 3.7 | zed-zone-multiplayer |
+| zed zone tips | 23 | 6.7 | zed-zone-beginner-guide |
 | zed zone roof | 11 | 4.1 | zed-zone-base-building |
 | zed zone basement | 11 | 2.7 | zed-zone-survival-guide |
 | zed zone armor | 11 | 9.5 | zed-zone-beginner-guide |

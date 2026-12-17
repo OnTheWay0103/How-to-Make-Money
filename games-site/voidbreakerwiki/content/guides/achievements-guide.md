@@ -3,7 +3,7 @@ title: "VOID/BREAKER Achievements Guide: All 80 and How to Unlock"
 description: "All 80 VOID/BREAKER Steam achievements by category, with official global unlock rates, the ten published display names, and honest gaps where data is private."
 category: "Achievements"
 version: "1.0"
-updated: "2026-12-08"
+updated: "2026-12-18"
 date: "2026-11-06"
 keywords:
   - "void breaker achievement guide"
@@ -16,6 +16,9 @@ keywords:
   - "void breaker weapon mastery"
   - "void breaker ps5 trophies"
   - "void breaker platinum"
+  - "void breaker chaos fragments"
+  - "how to get chaos fragments in void breaker"
+  - "void breaker entity rifle"
 related:
   - beginner-guide
   - bosses-guide
@@ -50,12 +53,27 @@ sources:
     title: "Steam announcement - 1.0 launch and patch notes (November 2026)"
     url: "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1848557880480269"
     date: "2026-11-04"
-    text: "The 1.0 notes confirm that the game now has 80 Steam achievements in total, that Zone 6 and a finale boss were added, that the museum is the endgame hub, and that runs can be completed linearly across zones 01-06 after the narrative ends."
+    text: "The 1.0 notes confirm that the game now has 80 Steam achievements in total, that Zone 6 and a finale boss were added, that the museum is the endgame hub, and that runs can be completed linearly across zones 01-06 after the narrative ends. The patch also adds the LMG and three endgame weapons: the Revolver, the Flamethrower and the Entity rifle."
   - tier: "Official"
     title: "Steam announcement - ASCENSION major update (June 2026)"
     url: "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1834602721196787"
     date: "2026-06-07"
     text: "ASCENSION states that a previous bug stopped the Root Access achievement from unlocking and that opening the hacks menu would pop it for affected players. It also confirms the Chaos Terminal loop and the Voltaic enemy variant that can disable parts of the player's kit."
+  - tier: "Official"
+    title: "Steam announcement - Chaos Terminal update (6 November 2025)"
+    url: "https://steamdb.info/patchnotes/20578517/"
+    date: "2025-11-06 (published); 2026-12-18 (read via mirror)"
+    text: "The Chaos Terminal unlocks after clearing Zone 3. Turning on modifiers or raising the main difficulty level raises Chaos Rating and unlocks new Chaos Missions; completing missions pays Chaos Fragments, and fragments unlock unique weapon chassis — 16 of them shipped with the update."
+  - tier: "Third-party"
+    title: "VOID/BREAKER Guide — Zones and Progression"
+    url: "https://voidbreakerguide.wiki/guides/zones-and-progression/"
+    date: "2026-12-18 (accessed)"
+    text: "Checked against hotfix 1.0.8: 'After clearing Zone 03 you unlock the Chaos Terminal, which is the post-story loop.' The terminal raises difficulty and Chaos Rating and issues Chaos Missions; completing missions pays Chaos Fragments, and fragments unlock weapon chassis. The chassis terminal sits in the hub; ASCENSION added four more chassis with the sniper rifle. Stopping at the credits means skipping the Chaos Terminal."
+  - tier: "Third-party"
+    title: "How to Video Game — VOID/BREAKER: How to Unlock Weapons"
+    url: "https://howtovideogame.com/void-breaker-unlock-weapons-how/"
+    date: "2026-12-18 (accessed)"
+    text: "The 1.0 patch adds the LMG, Revolver, Flamethrower and Entity rifle; the Revolver, Flamethrower and Entity rifle are described as endgame weapons, and the 1.0 notes do not give their unlock condition — the guide advises checking the weapon screen in your base after each run. Weapons are bought between runs with Voidium and Decryptors; one weapon is chosen before each run and cannot be switched mid-run."
 ---
 
 # VOID/BREAKER Achievements Guide: All 80 and How to Unlock
@@ -153,6 +171,19 @@ The existence of these seven is the clearest official confirmation of the base w
 
 `ACH_FullArsenal` and `ACH_Gunstoppable` sit in the same 0.0% band and, by identifier, look like collection or total-kill milestones. [Unconfirmed]
 
+## Entity Rifle and the 1.0 Endgame Weapons
+
+The **Entity rifle** is one of three endgame weapons added in the 1.0 patch (4 November 2026), with the Revolver and Flamethrower; the LMG shipped in the same update. The 1.0 notes name the weapons but publish no unlock condition for any of them, and the only third-party advice is to check the weapon screen in your base after each run. [Official] [Third-party] Guns are bought between runs at the base with Voidium and Decryptors, and you pick one weapon before each run — weapons cannot be switched mid-run. [Third-party]
+
+| Weapon | Added | Unlock condition published? | Separate mastery achievement |
+|---|---|---|---|
+| Revolver | 1.0 (2026-11-04) | No — check base weapon screen after runs [Third-party] | Not listed [Official] |
+| Flamethrower | 1.0 (2026-11-04) | No — check base weapon screen after runs [Third-party] | Not listed [Official] |
+| Entity rifle | 1.0 (2026-11-04) | No — check base weapon screen after runs [Third-party] | Not listed [Official] |
+| LMG | 1.0 (2026-11-04), four chassis | No — check base weapon screen after runs [Third-party] | `ACH_LMGMastery` [Official] |
+
+Steam's public global achievement list carries mastery achievements only for the seven weapons in the table above (Pistol, Assault Rifle, Shotgun, SMG, Marksman, Sniper Rifle, LMG); there is no separate Entity rifle mastery achievement in that list. [Official] The collection identifiers `ACH_FullArsenal` and `ACH_Gunstoppable` have no published condition text, so whether they include the Entity rifle is unconfirmed. [Unconfirmed] For the full roster and currency rules see the [Weapons and Unlocks guide](/guides/weapons-and-unlocks); for rankings see the [Tier List](/guides/tier-list).
+
 ## Challenge, chaos and loop achievements
 
 The Chaos Terminal unlocks after Zone 3 and turns difficulty modifiers into rewards. [Official] A cluster of achievements matches that system:
@@ -168,6 +199,23 @@ The Chaos Terminal unlocks after Zone 3 and turns difficulty modifiers into rewa
 | ACH_DeathLoop | 0.0% | Extreme loop |
 
 The loop achievements are more common than the chaos ones, which fits the unlock order: you can raise difficulty before you can run Chaos Missions. [Official]
+
+## How to Get Chaos Fragments in VOID/BREAKER
+
+Chaos Fragments are the currency that unlocks weapon chassis in the endgame Chaos loop. The route is short, but it starts after the Zone 3 boss:
+
+| Step | What to do | Evidence |
+|---|---|---|
+| 1 | Clear **Zone 3** to unlock the **Chaos Terminal** in the hub | [Official] |
+| 2 | At the terminal, enable modifiers or raise the main difficulty to raise your **Chaos Rating** | [Official] |
+| 3 | Higher Chaos Rating opens new **Chaos Missions** | [Official] |
+| 4 | Complete Chaos Missions to earn **Chaos Fragments** | [Official] |
+| 5 | Spend Fragments at the chassis terminal to unlock **weapon chassis** — variants with their own visuals and handling | [Official] |
+| 6 | Track the chaos achievements: `ACH_ChaosStarter` (0.3%), `ACH_ChaosBringer` (0.2%), `ACH_ChaosWeaver` (0.0%), `ACH_ChaosMaster` (0.0%) | [Official] |
+
+The Chaos Terminal update (6 November 2025) introduced the loop and said Chaos Fragments earned from Chaos Missions unlock unique weapon chassis — **16 of them** at the time. [Official] ASCENSION added four more weapon chassis alongside the Sniper Rifle. [Official] A third-party progression guide describes the same chain — the terminal unlocks after Zone 03, Chaos Missions pay Fragments, Fragments unlock chassis — and notes the terminal is the post-story loop, so stopping at the credits skips it. [Third-party] In 1.0 the museum is the endgame hub; the Chaos Terminal loop still unlocks after Zone 3, and runs can be played linearly across Zones 01–06 after the narrative ends. [Official]
+
+Two naming cautions. First, the PS5 trophy list calls the same ladder **Chaos Level** — Chaos Weaver at 20 and Chaos Master at 30 — while the official announcements describe raising "Chaos Rating" through modifiers and difficulty. [Third-party] Second, the Steam achievement identifiers track Chaos Missions and progression rather than spending: `ACH_ChaosStarter` sits at 0.3%, between the common boss achievements and the long-tail masteries, which fits needing Zone 3 cleared first. [Editorial]
 
 ## Economy, collection and oddities
 

@@ -3,13 +3,14 @@ title: "ZED ZONE Beginner's Guide: Survive Your First Week"
 description: "A practical ZED ZONE beginner's guide for 1.0: where the tutorial starts, what to loot first, how to choose a base, and the mistakes that end new runs."
 category: "Beginner"
 version: "1.0"
-updated: "2026-11-11"
+updated: "2026-12-18"
 date: "2026-11-11"
 keywords:
   - "zed zone beginner's guide"
   - "zed zone guide"
   - "zed zone tips"
   - "zed zone tips and tricks"
+  - "zed zone beginner tips"
   - "zed zone tutorial"
   - "zed zone walkthrough"
 related:
@@ -35,6 +36,16 @@ sources:
     text: "Official 1.0 announcement (https://steamcommunity.com/app/1211600/allnews/, accessed 2026-11-11): 1.0 adds tutorialised Standard worlds, co-op for up to 8 players, Far Island, ten new areas, farming with 12 crops, and Cataclysm and Horde modes."
   - tier: "Editorial"
     text: "The hour-by-hour and day-by-day priorities below are our synthesis of the official systems. They are recommendations, not developer-published instructions; where the game publishes no number, we say so instead of inventing one."
+  - tier: "Community"
+    title: "ZED ZONE Wiki (zedzone.wiki) — Beginner Guide: Hour to Week"
+    url: "https://zedzone.wiki/guide/beginner-guide/"
+    date: "2026-12-18 (accessed)"
+    text: "Fan-run wiki, not official: first hour has four priorities (water, heat source, container, bed); rocks and plant fibre unlock the stone axe, hammer and rope; a single defended room beats three half-looted ones; car alarms can pull infected; keep spent shell casings for ammo crafting; helmets soak headshots; players and companions enter a downed/revive state in 1.0; right-click trading. The site warns patch facts conflict across mirrors, so patch numbers are unverified."
+  - tier: "Community"
+    title: "ZED ZONE Wiki (thezedzone.wiki) — ZED ZONE Tips: 20 Survival Tricks for the 1.0 Era"
+    url: "https://thezedzone.wiki/guides/tips-and-tricks/"
+    date: "2026-11-10 (updated); 2026-12-18 (accessed)"
+    text: "Fan-run wiki, not official, compiled for version 1.0.11: boil rain, river or lake water at a campfire or cooking hob; sleep in a bed to save and set respawn; gunfire pulls infected and wakes Dormant Hordes, which then show on the PDA; 1.0.5 movement tech — Q climbs through windows, R takes everything from a container, hold E for continuous pickup; spend doses on one weapon path and one survival path; keep a roof over campfire nights; butcher corpses for mutant tissue; prioritize gun shops and supermarkets, then hospitals carefully."
 ---
 
 Your first week in ZED ZONE is about information, not combat. Loot the crash site, follow the new Standard-mode tutorial, secure clean water and a bed, and put a roof over a doorway before you pick fights. This guide turns the official 1.0 systems into a practical order of operations.
@@ -103,6 +114,25 @@ The exact pace depends on your map and difficulty, so treat the following as a p
 **Treating water as a single resource.** Since 1.0.13, recipes accept both contaminated water and clean water, and the game prioritises contaminated water first. That is convenient, but it does not mean every water source is safe to drink. The [survival guide](/guides/zed-zone-survival-guide) separates what the patch confirms from what the community reports.
 
 **Building a box with one door.** A single entrance is a single failure point. Even a second door or a window you can climb through changes a bad fight into an escape.
+
+## ZED ZONE Tips and Tricks: Ten Rules That Keep Runs Alive
+
+The tips below combine what two third-party ZED ZONE wikis (zedzone.wiki and thezedzone.wiki) agree on with the official 1.0 systems covered above. Both wikis are fan-run and not affiliated with the developer; where they cite patch numbers, check them against the official Steam announcements before relying on exact values.
+
+| Tip | What to do | Why | Source |
+|---|---|---|---|
+| First hour is exactly four things | Secure water, a heat source, a container and a bed | Everything else can wait until the second hour | zedzone.wiki |
+| Boil untreated water | Boil rain, river and lake water at a campfire or cooking hob before drinking | Untreated water can cause sickness that snowballs into lost stamina and stats | thezedzone.wiki |
+| Bed = save + respawn | Sleep in a proper bed before risky pushes | A bed saves the game and sets your respawn point; the official notes also say "Wait Here" skips the night without restoring condition | thezedzone.wiki [Official] |
+| Guns are alarm clocks | Use quiet tools (stone axe, crowbar) early; bow or crossbow as the quiet ranged option | Gunfire wakes Dormant Hordes near hospitals and in the wild, and the PDA marks them once awake | thezedzone.wiki [Official] |
+| One defended room beats three half-looted ones | Clear one small building, close the door and place a Simple Workbench inside | A closable door and a bed matter more than a whole street | zedzone.wiki |
+| Use the 1.0.5 movement tech | Q opens/climbs through a window; R takes everything from a container; hold E for continuous pickup | Quiet entry plus fast looting lets you leave before noise settles | thezedzone.wiki |
+| Keep spent shell casings | Pick up casings and save ammo for special infected | Casings are needed for ammo crafting | zedzone.wiki |
+| Do not melee military zombies | Aim for exposed legs or use a ranged weapon | Helmets soak headshots | zedzone.wiki |
+| Treat early cars as alarms | Loot vehicles only once you have a firearm with ammo | A car alarm can pull a block of infected onto you | zedzone.wiki |
+| Keep a roof over campfire nights | Stay out of rain, shelter the fire, and butcher corpses for mutant tissue | Wet and cold drain warmth and food; tissue refines into doses for the skill tree | thezedzone.wiki |
+
+The fan wikis mix official patch notes with community reports and some Early Access-era advice, so treat the patch numbers and exact values as community-sourced unless they match the official announcements. For what the game itself confirms about water, sleep, temperature and radiation, see the [Survival Guide](/guides/zed-zone-survival-guide).
 
 ## Choosing a mode
 

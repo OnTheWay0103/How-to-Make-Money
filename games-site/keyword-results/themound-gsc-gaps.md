@@ -21,7 +21,7 @@
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
 | the mound omen of cthulhu tips and tricks | 17 | 4.4 | extraction-guide |
+| haunter of the dark the mound | 16 | 5.9 | boss-weakness-drops-chart |
 | the mound tips and tricks | 16 | 6.0 | extraction-guide |
-| haunter of the dark the mound | 14 | 6.2 | boss-weakness-drops-chart |
-| the mound haunter of the dark | 14 | 8.2 | boss-weakness-drops-chart |
+| the mound haunter of the dark | 12 | 8.1 | boss-weakness-drops-chart |
 

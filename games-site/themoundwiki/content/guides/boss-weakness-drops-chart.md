@@ -3,8 +3,8 @@ title: "The Mound — Is There Boss Content? What the Record Shows"
 description: "The Mound: Omen of Cthulhu has no boss tier. The six named bosses this page used to list do not exist — 'boss' appears 0 times in all 40 official announcements. What the game actually escalates with: the Forest Awakens, contract tiers, and the late-game horrors, verified against the corpora."
 category: "Guides"
 version: "1.0"
-updated: "2026-09-17"
-keywords: ["themound boss", "does the mound have bosses", "themound boss fight", "themound endgame", "themound forest awakens", "themound biggest enemies", "themound final mission"]
+updated: "2026-12-18"
+keywords: ["themound boss", "does the mound have bosses", "themound boss fight", "themound endgame", "themound forest awakens", "themound biggest enemies", "themound final mission", "haunter of the dark the mound", "the mound haunter of the dark", "themound haunter of the dark"]
 related:
   - legendary-hunts
   - walkthrough-guide
@@ -118,6 +118,23 @@ the source is a creature profile.
 > Shub-Niggurath, Hound of Tindalos, Formless Spawn and others) that appears **0 times** in the
 > official announcements and **0 times** in the reviews. We have not merged those into this page. Our
 > [Enemy Bestiary](/guides/enemy-bestiary) keeps them in a clearly-labelled third-party section.
+
+---
+
+## Haunter of the Dark: What the Sources Say
+
+**Short answer:** the Haunter of the Dark is not a boss, and it is not in the developer's own record. It is a **third-party-documented creature** — it appears in a published creature codex, an enemy list, a fan tier list and Wikipedia's entity section — but returns **0 hits in the 40 official announcements and the 576-review corpus** used to build this site's bestiary. The table above lists "The Haunter" as player-reported (one review mention); the fuller name "Haunter of the Dark" comes from the third-party codex side, and the two may or may not be the same label.
+
+| Source | What it says about the Haunter of the Dark | Label |
+|---|---|---|
+| Gamer Guides creature codex | A single luminous stare "pierces the mind rather than the flesh"; meeting the gaze unravels thoughts; leathery wings on a body with crustacean limbs and chitinous protrusions; appears and vanishes from darkness. Map pin: The Jungle, X: 10382 Y: 8662, "in the Fort, opposite the Logbook tent" | [Third-party] |
+| Wikipedia, "Documented Entities" | Shrouded in tendrils of flesh with leathery dark-purple wings; one large singular eye; appears and disappears at random at eye height; eye contact drains life rapidly; vanishes when the victim is unconscious or the gaze is averted | [Third-party] |
+| GameWatcher enemy list | A flying beast with a prominent eye you notice quickly; no location or weakness given | [Third-party] |
+| Grindnstrat enemy tier list | B tier — "more unsettling than mechanically difficult"; no specific combat or avoidance tactic offered | [Third-party] |
+
+**How to treat it in a run.** Treat it as a gaze hazard, not a boss pull: break line of sight, don't stand and stare, and don't expect a weakness table. The codex and Wikipedia descriptions agree on the central mechanic — looking at the eye is the danger, and breaking the gaze is the counter — while the tier list says it is not mechanically hard once you stop looking at it. Neither the official announcements nor the review corpus name it, so no drops, health or weakness values appear here: there is no sourced number to give. The map location (Fort opposite the Logbook tent, in the Jungle) comes from one third-party database and fits the Fort and Logbook routes described in the [Maps and Locations guide](/guides/maps-locations-guide), but it is unverified against official material. [Third-party]
+
+> **Sources and access note (2026-12-18):** Gamer Guides and Wikipedia returned 403 or timed out on direct fetch, so their entries were read through the search index; GameWatcher and Grindnstrat were fetched directly. None of the four is an official source, which is why this section sits under a page that starts by saying the game has no boss tier. Adding a third-party creature entry does not make it an official boss.
 
 ---
 
