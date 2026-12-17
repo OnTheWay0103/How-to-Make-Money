@@ -731,4 +731,9 @@ export const SITES: SiteConfig[] = [
     propertyId: '570378487',
     gaId: 'G-5PMJ8DBHND',
   },
+  {
+    name: 'Funnel Runners Wiki',
+    propertyId: '570827383',
+    gaId: 'G-P9F4DP7NJ8',
+  },
 ];

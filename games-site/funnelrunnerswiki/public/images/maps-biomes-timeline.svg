@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 380" width="960" height="380" role="img" aria-labelledby="title desc">
+  <title id="title">Funnel Runners biomes and map variations timeline</title>
+  <desc id="desc">Timeline showing American Suburbs live at launch on July 16 2026 with three map variations, The Great Plains live on October 26 2026 with three variations after November 5 2026, and planned High Sierras and Desert biomes with no release date.</desc>
+  <rect width="960" height="380" rx="16" fill="#071013"/>
+  <text x="40" y="52" fill="#e5e7eb" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700">Funnel Runners — Biomes &amp; Map Variations</text>
+  <text x="40" y="78" fill="#9ca3af" font-family="Arial, Helvetica, sans-serif" font-size="13">Status as of December 18, 2026 — based on official Steam store and Steam News announcements</text>
+  <line x1="60" y1="128" x2="900" y2="128" stroke="#1d3038" stroke-width="4"/>
+  <circle cx="150" cy="128" r="9" fill="#22d3ee"/>
+  <circle cx="480" cy="128" r="9" fill="#22d3ee"/>
+  <circle cx="810" cy="128" r="9" fill="none" stroke="#f59e0b" stroke-width="3" stroke-dasharray="4 4"/>
+  <rect x="40" y="160" width="280" height="180" rx="12" fill="#0e1b20" stroke="#1d3038"/>
+  <text x="58" y="188" fill="#67e8f9" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" letter-spacing="1">LIVE · LAUNCH BIOME</text>
+  <text x="58" y="214" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700">American Suburbs</text>
+  <text x="58" y="238" fill="#9ca3af" font-family="Arial, Helvetica, sans-serif" font-size="12">Launched July 16, 2026 (Early Access)</text>
+  <text x="58" y="262" fill="#d1d5db" font-family="Arial, Helvetica, sans-serif" font-size="12">3 procedural map variations</text>
+  <text x="58" y="284" fill="#9ca3af" font-family="Arial, Helvetica, sans-serif" font-size="12">Houses, parks, gas stations, grocery</text>
+  <text x="58" y="302" fill="#9ca3af" font-family="Arial, Helvetica, sans-serif" font-size="12">store, sheriff station, Park Lake</text>
+  <text x="58" y="322" fill="#6b7280" font-family="Arial, Helvetica, sans-serif" font-size="11">Random areas + 200+ possible spawns</text>
+  <rect x="340" y="160" width="280" height="180" rx="12" fill="#0e1b20" stroke="#1d3038"/>
+  <text x="358" y="188" fill="#67e8f9" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" letter-spacing="1">LIVE · SECOND BIOME</text>
+  <text x="358" y="214" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700">The Great Plains</text>
+  <text x="358" y="238" fill="#9ca3af" font-family="Arial, Helvetica, sans-serif" font-size="12">Added October 26, 2026 (Patch #014)</text>
+  <text x="358" y="262" fill="#d1d5db" font-family="Arial, Helvetica, sans-serif" font-size="12">2 variations at launch → 3 on Nov 5, 2026</text>
+  <text x="358" y="284" fill="#9ca3af" font-family="Arial, Helvetica, sans-serif" font-size="12">Farmsteads, barns, corn fields, open</text>
+  <text x="358" y="302" fill="#9ca3af" font-family="Arial, Helvetica, sans-serif" font-size="12">rural terrain, mud pools, rakes</text>
+  <text x="358" y="322" fill="#6b7280" font-family="Arial, Helvetica, sans-serif" font-size="11">Less shelter when tornadoes arrive</text>
+  <rect x="640" y="160" width="280" height="180" rx="12" fill="#0e1b20" stroke="#3b2f16" stroke-dasharray="6 4"/>
+  <text x="658" y="188" fill="#fbbf24" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" letter-spacing="1">PLANNED · NO DATE</text>
+  <text x="658" y="214" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700">The High Sierras &amp; The Desert</text>
+  <text x="658" y="238" fill="#9ca3af" font-family="Arial, Helvetica, sans-serif" font-size="12">Named in the Steam Early Access roadmap</text>
+  <text x="658" y="262" fill="#d1d5db" font-family="Arial, Helvetica, sans-serif" font-size="12">Roadmap plans 3 to 4 new biomes</text>
+  <text x="658" y="284" fill="#9ca3af" font-family="Arial, Helvetica, sans-serif" font-size="12">New weather events also promised</text>
+  <text x="658" y="302" fill="#9ca3af" font-family="Arial, Helvetica, sans-serif" font-size="12">Release dates not announced</text>
+  <text x="658" y="322" fill="#6b7280" font-family="Arial, Helvetica, sans-serif" font-size="11">[Unconfirmed] until an official date lands</text>
+</svg>
