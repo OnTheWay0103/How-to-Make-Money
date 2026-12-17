@@ -231,7 +231,7 @@ for CLAUDE_ATTEMPT in $(seq 1 "$CLAUDE_ATTEMPTS"); do
     (
         sleep "$ROUND_TIMEOUT_SEC"
         if kill -0 "$CLAUDE_PID" 2>/dev/null; then
-            : > "$TIMEOUT_FLAG"
+            echo 1 > "$TIMEOUT_FLAG"
             kill -TERM "$CLAUDE_PID" 2>/dev/null
             sleep 30
             kill -KILL "$CLAUDE_PID" 2>/dev/null

@@ -184,7 +184,7 @@ if [[ "$MAINTENANCE_WRITE" == "1" ]]; then
             (
                 sleep "${MAINTENANCE_TIMEOUT_SEC:-7200}"
                 if kill -0 "$MAINT_PID" 2>/dev/null; then
-                    : > "$TO_FLAG"
+                    echo 1 > "$TO_FLAG"
                     kill -TERM "$MAINT_PID" 2>/dev/null
                     sleep 30
                     kill -KILL "$MAINT_PID" 2>/dev/null
