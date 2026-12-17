@@ -1,7 +1,7 @@
 {
   "sites": {
     "casualtiesunknownwiki": {
-      "lastProcessed": "2026-12-17T17:12:31.636Z",
+      "lastProcessed": "2026-12-17T21:12:23.970Z",
       "lastTasks": 5,
       "lastGscStatus": "ok"
     },
@@ -21,12 +21,12 @@
       "lastGscStatus": "ok"
     },
     "bigwalkwiki": {
-      "lastProcessed": "2026-12-17T17:12:31.636Z",
-      "lastTasks": 25,
+      "lastProcessed": "2026-12-17T21:12:23.970Z",
+      "lastTasks": 24,
       "lastGscStatus": "ok"
     },
     "gonefishingwiki": {
-      "lastProcessed": "2026-12-17T18:12:30.958Z",
+      "lastProcessed": "2026-12-17T21:12:23.970Z",
       "lastTasks": 5,
       "lastGscStatus": "ok"
     },
@@ -46,7 +46,7 @@
       "lastGscStatus": "ok"
     },
     "shiftatmidnightwiki": {
-      "lastProcessed": "2026-12-17T18:12:30.958Z",
+      "lastProcessed": "2026-12-17T21:12:23.970Z",
       "lastTasks": 37,
       "lastGscStatus": "ok"
     },
@@ -71,7 +71,7 @@
       "lastGscStatus": "ok"
     },
     "boneholdwiki": {
-      "lastProcessed": "2026-12-17T17:12:31.636Z",
+      "lastProcessed": "2026-12-17T21:12:23.970Z",
       "lastTasks": 2,
       "lastGscStatus": "ok"
     },
@@ -106,7 +106,7 @@
       "lastGscStatus": "no-data"
     },
     "cpm2wiki": {
-      "lastProcessed": "2026-12-17T18:12:30.958Z",
+      "lastProcessed": "2026-12-17T21:12:23.970Z",
       "lastTasks": 18,
       "lastGscStatus": "ok"
     },
@@ -231,8 +231,8 @@
       "lastGscStatus": "ok"
     },
     "laceysflashgameswiki": {
-      "lastProcessed": "2026-12-17T17:12:31.636Z",
-      "lastTasks": 7,
+      "lastProcessed": "2026-12-17T21:12:23.970Z",
+      "lastTasks": 8,
       "lastGscStatus": "ok"
     },
     "groundbranchwiki": {
@@ -311,7 +311,7 @@
       "lastGscStatus": "ok"
     },
     "monomoonwiki": {
-      "lastProcessed": "2026-12-17T17:12:31.636Z",
+      "lastProcessed": "2026-12-17T21:12:23.970Z",
       "lastTasks": 3,
       "lastGscStatus": "ok"
     },
@@ -391,7 +391,7 @@
       "lastGscStatus": "ok"
     },
     "tearsofmetalwiki": {
-      "lastProcessed": "2026-12-17T17:12:31.636Z",
+      "lastProcessed": "2026-12-17T21:12:23.970Z",
       "lastTasks": 3,
       "lastGscStatus": "ok"
     },
@@ -411,7 +411,7 @@
       "lastGscStatus": "ok"
     },
     "queensdomainwiki": {
-      "lastProcessed": "2026-12-17T18:12:30.958Z",
+      "lastProcessed": "2026-12-17T21:12:23.970Z",
       "lastTasks": 83,
       "lastGscStatus": "ok"
     },
@@ -421,7 +421,7 @@
       "lastGscStatus": "ok"
     },
     "neonabyss2wiki": {
-      "lastProcessed": "2026-12-17T17:12:31.636Z",
+      "lastProcessed": "2026-12-17T21:12:23.970Z",
       "lastTasks": 4,
       "lastGscStatus": "ok"
     },
@@ -431,8 +431,8 @@
       "lastGscStatus": "ok"
     },
     "sovereigntowerwiki": {
-      "lastProcessed": "2026-12-17T17:12:31.636Z",
-      "lastTasks": 9,
+      "lastProcessed": "2026-12-17T21:12:23.970Z",
+      "lastTasks": 7,
       "lastGscStatus": "ok"
     },
     "psychosleuthwiki": {
