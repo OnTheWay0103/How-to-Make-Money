@@ -1,0 +1,68 @@
+{
+  "slug": "rollforordersorteveryset",
+  "game": "Roll for Order: Sort Every Set!",
+  "runs": [
+    {
+      "at": "2026-12-17T14:02:33.035Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 67,
+      "dedup": 40,
+      "valid": 4,
+      "independent": 4,
+      "variants": 0,
+      "noise": 36,
+      "noiseRate": 0.9,
+      "anchorRate": 0.1,
+      "newKeywords": 4
+    }
+  ],
+  "keywords": {
+    "roll for order sort every set": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "roll for order sort every set ai": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "roll for order sort every set steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "roll for order sort every set скачать": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:скачать",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-17T14:02:33.035Z"
+}

@@ -1,0 +1,392 @@
+{
+  "slug": "27photos",
+  "game": "27 Photos",
+  "runs": [
+    {
+      "at": "2026-12-17T13:53:47.596Z",
+      "locale": "en",
+      "requests": 31,
+      "failures": 0,
+      "raw": 136,
+      "dedup": 84,
+      "valid": 35,
+      "independent": 35,
+      "variants": 0,
+      "noise": 49,
+      "noiseRate": 0.5833,
+      "anchorRate": 0.4167,
+      "newKeywords": 35
+    }
+  ],
+  "keywords": {
+    "27 photos challenge": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:catch",
+        "google_suggest:二阶:updates",
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "café 27 photos": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "catch 27 photos": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:catch",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "catch 27 photos menu": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:catch"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "ios 27 photos": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ios"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "ios 27 photos ai": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ios"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "ios 27 photos airpods": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ios"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "ios 27 photos app": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:app",
+        "google_suggest:二阶:ios"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "ios 27 photos app changes": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:app",
+        "google_suggest:二阶:ios"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "ios 27 photos app crashing": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:app"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "ios 27 photos app features": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:app",
+        "google_suggest:二阶:ios"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "ios 27 photos app icon": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:app",
+        "google_suggest:二阶:ios"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "ios 27 photos app icon png": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:app"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "ios 27 photos app reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:app",
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "ios 27 photos app updates": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:app",
+        "google_suggest:二阶:ios",
+        "google_suggest:二阶:updates",
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "ios 27 photos bug": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ios"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "ios 27 photos changes": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ios"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "ios 27 photos features": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ios"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "ios 27 photos icon": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ios"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "ios 27 photos keywords": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ios"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "ios 27 photos not sending": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ios"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "ios 27 photos reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "ios 27 photos update": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ios",
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "ios 27 photos updates": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:updates"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "is 27 photos": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "macos 27 photos app": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:app"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "park 27 photos": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:park"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "park 27 photos and prices": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:park",
+        "google_suggest:二阶:prices",
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "port 27 photos": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:port",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "port 27 photos menu": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:port"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "port 27 photos menu specials": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:port"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "port 27 photos menu with prices": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:port"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "port 27 photos menu with prices pdf": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:port"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "port 27 photos today": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:port"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "restoran 27 photos": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:restoran",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-17T13:53:47.596Z"
+}

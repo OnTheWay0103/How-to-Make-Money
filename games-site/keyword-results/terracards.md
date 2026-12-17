@@ -1,8 +1,8 @@
 # Terracards — Google Suggest 关键词
 
-> 采集日期: 2026-12-02 | 原始建议: 111 | 去重: 60 | 有效词条数: 40 | 独立词数: 40（近重复变体 0） | 噪声率: 33.3% | 品牌锚定率: 66.7%
+> 采集日期: 2026-12-17 | 原始建议: 104 | 去重: 55 | 有效词条数: 40 | 独立词数: 40（近重复变体 0） | 噪声率: 27.3% | 品牌锚定率: 72.7%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（33 次请求，失败 0；locale=en，锚定词 `Terracards`，--resolve suggestqueries.google.com:443:172.253.158.100）
+> 采集方式: script `scripts/harvest-keywords.mjs`（33 次请求，失败 0；locale=en，锚定词 `Terracards`，--resolve suggestqueries.google.com:443:74.125.24.102）
 > 别名: — | 品类: roguelite
 
 ## 采集覆盖（证据链）
@@ -10,7 +10,7 @@
 | 锚定批次 | 查询 | HTTP | 返回条数 |
 |---|---|---:|---:|
 | 裸词 | `Terracards` | 200 | 15 |
-| 品牌+game | `Terracards game` | 200 | 7 |
+| 品牌+game | `Terracards game` | 200 | 4 |
 | 后缀:release date | `Terracards release date` | 200 | 5 |
 | 后缀:tier list | `Terracards tier list` | 200 | 4 |
 | 后缀:best build | `Terracards best build` | 200 | 0 |
@@ -18,7 +18,7 @@
 | 后缀:guide | `Terracards guide` | 200 | 3 |
 | 后缀:boss | `Terracards boss` | 200 | 4 |
 | 后缀:wiki | `Terracards wiki` | 200 | 2 |
-| 后缀:beginner guide | `Terracards beginner guide` | 200 | 4 |
+| 后缀:beginner guide | `Terracards beginner guide` | 200 | 0 |
 | 后缀:items | `Terracards items` | 200 | 4 |
 | 后缀:characters | `Terracards characters` | 200 | 5 |
 | 后缀:demo | `Terracards demo` | 200 | 0 |
@@ -51,14 +51,14 @@
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
-| terracards best strategy | google_suggest:二阶:best<br>google_suggest:二阶:builds<br>google_suggest:二阶:strategy<br>google_suggest:后缀:beginner guide<br>google_suggest:裸词 | 3 Tier List |  |
+| terracards best strategy | google_suggest:二阶:best<br>google_suggest:二阶:builds<br>google_suggest:二阶:strategy<br>google_suggest:裸词 | 3 Tier List |  |
 
 ### Build/Class（2）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
 | terracards build | google_suggest:后缀:boss<br>google_suggest:后缀:characters<br>google_suggest:后缀:guide<br>google_suggest:后缀:items<br>google_suggest:后缀:meta<br>google_suggest:后缀:tier list<br>google_suggest:探针:skills | 4 核心机制/Boss |  |
-| terracards builds | google_suggest:二阶:best<br>google_suggest:二阶:build<br>google_suggest:后缀:beginner guide<br>google_suggest:裸词 | 4 核心机制/Boss |  |
+| terracards builds | google_suggest:二阶:best<br>google_suggest:二阶:build<br>google_suggest:裸词 | 4 核心机制/Boss |  |
 
 ### Mods（2）
 
@@ -71,8 +71,8 @@
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
-| terracards game guide | google_suggest:后缀:beginner guide<br>google_suggest:后缀:guide<br>google_suggest:后缀:secrets<br>google_suggest:探针:ps5 | 4 核心机制/Boss |  |
-| terracards guide | google_suggest:二阶:best<br>google_suggest:二阶:build<br>google_suggest:二阶:builds<br>google_suggest:二阶:cards<br>google_suggest:二阶:strategy<br>google_suggest:后缀:beginner guide<br>google_suggest:后缀:boss<br>google_suggest:后缀:characters<br>google_suggest:后缀:items<br>google_suggest:后缀:meta<br>google_suggest:后缀:secrets<br>google_suggest:后缀:tier list<br>google_suggest:后缀:unlock<br>google_suggest:探针:ps5<br>google_suggest:探针:skills<br>google_suggest:裸词 | 4 核心机制/Boss |  |
+| terracards game guide | google_suggest:后缀:guide<br>google_suggest:后缀:secrets<br>google_suggest:品牌+game<br>google_suggest:探针:ps5 | 4 核心机制/Boss |  |
+| terracards guide | google_suggest:二阶:best<br>google_suggest:二阶:build<br>google_suggest:二阶:builds<br>google_suggest:二阶:cards<br>google_suggest:二阶:strategy<br>google_suggest:后缀:boss<br>google_suggest:后缀:characters<br>google_suggest:后缀:items<br>google_suggest:后缀:meta<br>google_suggest:后缀:secrets<br>google_suggest:后缀:tier list<br>google_suggest:后缀:unlock<br>google_suggest:品牌+game<br>google_suggest:探针:ps5<br>google_suggest:探针:skills<br>google_suggest:裸词 | 4 核心机制/Boss |  |
 | terracards tips | google_suggest:后缀:guide<br>google_suggest:后缀:secrets<br>google_suggest:裸词 | 2 Beginner |  |
 
 ### Info/发售平台（13）
@@ -121,16 +121,11 @@
 
 | 关键词 | 原因 |
 |---|---|
-| drinking deck card games | 近音回退/无关 |
-| games like terra cards | 近音回退/无关 |
-| really fun card games | 近音回退/无关 |
 | tarot cards reading | 近音回退/无关 |
 | tarot cards wiki | 近音回退/无关 |
 | tera cards movie | 近音回退/无关 |
 | terra cards best build | 近音回退/无关 |
-| terra cards game | 近音回退/无关 |
 | terra cards game download | 近音回退/无关 |
-| terra cards game strategy | 近音回退/无关 |
 | terra cards mobile apk | 近音回退/无关 |
 | terra cards steam key | 近音回退/无关 |
 | terra movie netflix | 近音回退/无关 |

@@ -16,10 +16,100 @@
       "noiseRate": 1,
       "anchorRate": 0,
       "newKeywords": 0
+    },
+    {
+      "at": "2026-12-17T13:56:37.447Z",
+      "locale": "en",
+      "requests": 28,
+      "failures": 0,
+      "raw": 144,
+      "dedup": 29,
+      "valid": 7,
+      "independent": 7,
+      "variants": 0,
+      "noise": 22,
+      "noiseRate": 0.7586,
+      "anchorRate": 0.2414,
+      "newKeywords": 7
     }
   ],
-  "keywords": {},
+  "keywords": {
+    "50 trillion grains of sand beta": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "50 trillion grains of sand demo": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "50 trillion grains of sand game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:games",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "50 trillion grains of sand play": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "50 trillion grains of sand similar games": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:games",
+        "google_suggest:二阶:similar",
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "50 trillion grains of sand xbox": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "50 trillion grains of sand скачать": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    }
+  },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-25T17:08:38.242Z"
+  "updatedAt": "2026-12-17T13:56:37.447Z"
 }

@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-12-16T20:38:41.686Z",
+  "updatedAt": "2026-12-17T14:14:22.081Z",
   "verdicts": {
     "callofdutymodernwarfare4": {
       "name": "Call of Duty: Modern Warfare 4",
@@ -560,6 +560,12 @@
       "note": "SERP 无专属 wiki/hub：结果全是 Steam 商店/聚合站（tuxdb/newgamesradar）与 IGN 游戏库条目，另有 gunsmithgame fandom/Blacksmith Master wiki 等无关同名；P=max(0,0)=0<3（另见闸门3 撞名排除）",
       "checkedAt": "2026-12-16T13:51:41.833Z",
       "p": 0
+    },
+    "muvluvgirlsgarden": {
+      "name": "Muv-Luv Girls Garden",
+      "note": "2026-12-17 21:00 SERP 复核: kamigame.jp/muvluv-gg 专属攻略站（前衛/サポートキャラ一覧等）+ muvluv-girls-garden.wikiru.jp 日文专属 wiki + muvluvgirlsgardengame.wiki 英文攻略 hub（guides/reroll/maze/tier list）；≥3 专属站，P=max(1,3)=3≥3 今天跳过",
+      "checkedAt": "2026-12-17T14:14:22.081Z",
+      "p": 3
     }
   }
 }

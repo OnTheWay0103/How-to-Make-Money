@@ -1,0 +1,37 @@
+  0) lint 本次改动...
+
+🔍 lint aviassemblywiki — 0 篇（本次改动）
+
+结果：全部通过 ✅
+  0b) 模板残留检查...
+✓ aviassemblywiki 无模板残留
+  0d) SEO 合规检查（本地）...
+SEO 合规检查 — 1 站（本地）
+
+⚠️  WARN（口径偏离，不阻塞）
+  S-CANONICAL-STATIC  ×1
+    - aviassemblywiki/lib/metadata.ts: canonical 只在攻略页生成，静态页（/, /faq, /guides …）没有 canonical（已知缺口，暂不处理）
+  P-INTERNAL  ×1
+    - aviassemblywiki/content/guides/aviassembly-helicopter-vtol.md: 站内攻略链接 2 条（建议 ≥3）
+
+结果：✅ 通过  ERROR 0 / WARN 2
+🚀 部署 aviassemblywiki (project=aviassemblywiki)
+  1) 确保 rootDirectory 为空...
+  ⚠️ rootDirectory PATCH 失败（token 过期？）— 忽略，rootDirectory 本应已为空
+  2) vercel deploy --prod ...
+❌ 部署失败 (exit 1)，输出末尾：
+<claude-code-hint v="1" type="plugin" value="vercel@claude-plugins-official" />
+Vercel CLI 58.9.4 (Node.js 24.4.0)
+Deploying aviassemblywiki
+{
+  "status": "error",
+  "reason": "deploy_failed",
+  "message": "fetch failed",
+  "next": [
+    {
+      "command": "vercel deploy",
+      "when": "retry deploy"
+    }
+  ]
+}
+Error: fetch failed

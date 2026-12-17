@@ -16,6 +16,21 @@
       "noiseRate": 0.0331,
       "anchorRate": 0.9669,
       "newKeywords": 292
+    },
+    {
+      "at": "2026-12-17T13:55:41.731Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 345,
+      "dedup": 308,
+      "valid": 301,
+      "independent": 299,
+      "variants": 2,
+      "noise": 7,
+      "noiseRate": 0.0227,
+      "anchorRate": 0.9773,
+      "newKeywords": 60
     }
   ],
   "keywords": {
@@ -26,7 +41,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "aasld autoimmune guidelines": {
@@ -44,10 +59,11 @@
       "category": "Guide/Beginner",
       "pageType": "4 核心机制/Boss",
       "sources": [
-        "google_suggest:二阶:guidelines"
+        "google_suggest:二阶:guidelines",
+        "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "ashwagandha autoimmune reddit": {
@@ -57,7 +73,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "astaxanthin autoimmune reddit": {
@@ -67,7 +83,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "auto immune blood tests": {
@@ -117,7 +133,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "auto immune disease bryan johnson": {
@@ -127,7 +143,7 @@
         "google_suggest:二阶:bryan"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "auto immune disease caused by": {
@@ -167,7 +183,7 @@
         "google_suggest:二阶:disease"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "auto immune disease diseases": {
@@ -178,7 +194,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "auto immune disease doctor": {
@@ -188,7 +204,7 @@
         "google_suggest:二阶:disease"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "auto immune disease meaning": {
@@ -199,17 +215,18 @@
         "google_suggest:二阶:meaning"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "auto immune disease names": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:disease"
+        "google_suggest:二阶:disease",
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "auto immune disease of the liver": {
@@ -229,7 +246,7 @@
         "google_suggest:二阶:disease"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "auto immune disease reddit": {
@@ -239,7 +256,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "auto immune disease test": {
@@ -247,11 +264,10 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:disease",
-        "google_suggest:二阶:test",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "auto immune disease test in hindi": {
@@ -282,7 +298,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "auto immune diseases and their symptoms": {
@@ -292,7 +308,7 @@
         "google_suggest:二阶:diseases"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "auto immune diseases caused by stress": {
@@ -304,7 +320,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "auto immune diseases from stress": {
@@ -314,7 +330,7 @@
         "google_suggest:二阶:diseases"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "auto immune diseases in cats": {
@@ -331,11 +347,10 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:disease",
         "google_suggest:二阶:diseases"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "auto immune diseases in humans": {
@@ -345,7 +360,7 @@
         "google_suggest:二阶:diseases"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "auto immune diseases in women": {
@@ -353,10 +368,11 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:disease",
-        "google_suggest:二阶:diseases"
+        "google_suggest:二阶:diseases",
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "auto immune diseases names": {
@@ -366,7 +382,7 @@
         "google_suggest:二阶:diseases"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "auto immune diseases of the liver": {
@@ -376,7 +392,7 @@
         "google_suggest:二阶:diseases"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "auto immune diseases of the skin": {
@@ -386,7 +402,7 @@
         "google_suggest:二阶:diseases"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "auto immune diseases similar to lupus": {
@@ -396,7 +412,7 @@
         "google_suggest:二阶:diseases"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "auto immune disorder causes": {
@@ -406,7 +422,7 @@
         "google_suggest:二阶:disorder"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "auto immune disorder diet": {
@@ -416,7 +432,7 @@
         "google_suggest:二阶:disorder"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "auto immune disorder in dogs": {
@@ -426,7 +442,7 @@
         "google_suggest:二阶:disorder"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "auto immune disorder in spanish": {
@@ -436,7 +452,7 @@
         "google_suggest:二阶:disorder"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "auto immune disorder list": {
@@ -447,7 +463,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "auto immune disorder lupus": {
@@ -457,7 +473,7 @@
         "google_suggest:二阶:disorder"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "auto immune disorder meaning": {
@@ -467,7 +483,7 @@
         "google_suggest:二阶:meaning"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "auto immune disorder means": {
@@ -477,7 +493,7 @@
         "google_suggest:二阶:disorder"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "auto immune disorder of the skin": {
@@ -507,7 +523,7 @@
         "google_suggest:二阶:disorder"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "auto immune disorder symptoms": {
@@ -518,7 +534,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "auto immune disorder symptoms in women": {
@@ -528,7 +544,7 @@
         "google_suggest:二阶:disorder"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "auto immune disorder test": {
@@ -538,7 +554,7 @@
         "google_suggest:二阶:disorder"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "auto immune disorder test name": {
@@ -555,11 +571,10 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:test",
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "auto immune disorder treatment": {
@@ -569,7 +584,7 @@
         "google_suggest:二阶:disorder"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "auto immune drugs": {
@@ -579,7 +594,7 @@
         "google_suggest:二阶:pills"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "auto immune game download": {
@@ -589,7 +604,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "auto immune levels": {
@@ -619,7 +634,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "auto immune meaning in bengali": {
@@ -629,7 +644,7 @@
         "google_suggest:二阶:meaning"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "auto immune meaning in chinese": {
@@ -639,7 +654,7 @@
         "google_suggest:二阶:meaning"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "auto immune meaning in english": {
@@ -649,7 +664,7 @@
         "google_suggest:二阶:meaning"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "auto immune meaning in hindi": {
@@ -659,7 +674,7 @@
         "google_suggest:二阶:meaning"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "auto immune meaning in kannada": {
@@ -679,7 +694,7 @@
         "google_suggest:二阶:meaning"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "auto immune meaning in marathi": {
@@ -709,7 +724,7 @@
         "google_suggest:二阶:meaning"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "auto immune meaning in telugu": {
@@ -719,7 +734,7 @@
         "google_suggest:二阶:meaning"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "auto immune meaning in urdu": {
@@ -729,7 +744,7 @@
         "google_suggest:二阶:meaning"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "auto immune pills": {
@@ -739,7 +754,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "auto immune profile test": {
@@ -759,18 +774,17 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "auto immune steam game": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:品牌+game",
-        "google_suggest:探针:steam"
+        "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "auto immune tablets": {
@@ -780,7 +794,7 @@
         "google_suggest:二阶:pills"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "auto immune test for thyroid": {
@@ -800,7 +814,7 @@
         "google_suggest:二阶:wikipedia"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "auto immune wikipedia": {
@@ -810,7 +824,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune": {
@@ -820,7 +834,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune atrophic gastritis with metaplasia": {
@@ -830,7 +844,7 @@
         "google_suggest:后缀:meta"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune best vitamins": {
@@ -840,7 +854,7 @@
         "google_suggest:后缀:best build"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune bo": {
@@ -850,7 +864,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune bodybuilding": {
@@ -860,7 +874,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune boost": {
@@ -870,7 +884,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune boosters": {
@@ -880,7 +894,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune caused by covid": {
@@ -940,7 +954,7 @@
         "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune democracy": {
@@ -950,7 +964,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune der": {
@@ -960,7 +974,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune des": {
@@ -970,7 +984,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune diet": {
@@ -981,7 +995,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune diet book": {
@@ -991,7 +1005,7 @@
         "google_suggest:二阶:diet"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune diet food list": {
@@ -1001,7 +1015,7 @@
         "google_suggest:二阶:diet"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune diet list": {
@@ -1011,7 +1025,7 @@
         "google_suggest:二阶:diet"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune diet meal plan": {
@@ -1021,7 +1035,7 @@
         "google_suggest:二阶:diet"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune diet pdf": {
@@ -1031,7 +1045,7 @@
         "google_suggest:二阶:diet"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune diet plan": {
@@ -1041,7 +1055,7 @@
         "google_suggest:二阶:diet"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune diet plan pdf": {
@@ -1061,7 +1075,7 @@
         "google_suggest:二阶:diet"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune diet recipes": {
@@ -1071,7 +1085,7 @@
         "google_suggest:二阶:diet"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune diet recipes breakfast": {
@@ -1081,7 +1095,7 @@
         "google_suggest:二阶:diet"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune diet reddit": {
@@ -1091,7 +1105,7 @@
         "google_suggest:二阶:diet"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune diet vs anti inflammatory diet": {
@@ -1111,7 +1125,7 @@
         "google_suggest:二阶:diet"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune dietitian near me": {
@@ -1121,7 +1135,7 @@
         "google_suggest:二阶:diet"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune disease": {
@@ -1132,7 +1146,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune disease best supplements": {
@@ -1142,7 +1156,7 @@
         "google_suggest:后缀:best build"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune disease best vitamins": {
@@ -1152,7 +1166,7 @@
         "google_suggest:后缀:best build"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune disease characteristics": {
@@ -1162,7 +1176,7 @@
         "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune disease demographics": {
@@ -1172,7 +1186,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune disease guidelines": {
@@ -1182,7 +1196,7 @@
         "google_suggest:后缀:beginner guide"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune disease in spanish": {
@@ -1192,7 +1206,7 @@
         "google_suggest:二阶:disease"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune disease list": {
@@ -1202,7 +1216,7 @@
         "google_suggest:二阶:disease"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune disease list reddit": {
@@ -1212,7 +1226,7 @@
         "google_suggest:后缀:tier list"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune disease list wikipedia": {
@@ -1223,7 +1237,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune disease programs": {
@@ -1233,7 +1247,7 @@
         "google_suggest:二阶:program"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune disease psa": {
@@ -1243,7 +1257,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune disease relapse": {
@@ -1253,7 +1267,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune disease symptoms": {
@@ -1263,7 +1277,7 @@
         "google_suggest:二阶:disease"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune disease tier list": {
@@ -1273,7 +1287,7 @@
         "google_suggest:后缀:tier list"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune disease top 10": {
@@ -1283,7 +1297,7 @@
         "google_suggest:后缀:tier list"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune disease update": {
@@ -1293,7 +1307,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune disease uptodate": {
@@ -1303,7 +1317,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune disease wiki": {
@@ -1313,7 +1327,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune diseases": {
@@ -1323,7 +1337,7 @@
         "google_suggest:二阶:diseases"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune diseases in children": {
@@ -1343,7 +1357,7 @@
         "google_suggest:二阶:diseases"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune diseases that cause hives": {
@@ -1364,7 +1378,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune disorder characteristics": {
@@ -1374,7 +1388,7 @@
         "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune disorders caused by covid": {
@@ -1385,7 +1399,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune disorders wikipedia": {
@@ -1396,7 +1410,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune doctor": {
@@ -1406,7 +1420,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune dream demon lyrics": {
@@ -1416,7 +1430,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune encephalitis demographics": {
@@ -1426,7 +1440,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune encephalitis guidelines": {
@@ -1437,7 +1451,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune encephalitis treatment guidelines": {
@@ -1448,7 +1462,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune encephalitis update": {
@@ -1458,7 +1472,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune encephalitis wiki": {
@@ -1468,7 +1482,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune encephalitis wikipedia": {
@@ -1478,7 +1492,7 @@
         "google_suggest:二阶:wikipedia"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune exercise program": {
@@ -1488,7 +1502,7 @@
         "google_suggest:二阶:program"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune flare up triggers": {
@@ -1498,7 +1512,7 @@
         "google_suggest:后缀:secrets"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune gameplay": {
@@ -1508,7 +1522,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune gastritis": {
@@ -1528,7 +1542,7 @@
         "google_suggest:二阶:guidelines"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune gastritis treatment guidelines": {
@@ -1539,7 +1553,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune gastritis wiki": {
@@ -1549,7 +1563,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune gastritis wikipedia": {
@@ -1559,7 +1573,7 @@
         "google_suggest:二阶:wikipedia"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune gifts": {
@@ -1569,7 +1583,7 @@
         "google_suggest:后缀:items"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune guide": {
@@ -1580,7 +1594,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune guide human garage": {
@@ -1590,7 +1604,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune guidelines": {
@@ -1602,7 +1616,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune health secrets": {
@@ -1612,7 +1626,7 @@
         "google_suggest:后缀:secrets"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune health secrets podcast": {
@@ -1622,7 +1636,7 @@
         "google_suggest:后缀:secrets"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune hemolytic anemia update": {
@@ -1632,7 +1646,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune hemolytic anemia wiki": {
@@ -1642,7 +1656,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune hemolytic anemia wikipedia": {
@@ -1652,7 +1666,7 @@
         "google_suggest:二阶:wikipedia"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune hepatitis": {
@@ -1662,7 +1676,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune hepatitis guidelines": {
@@ -1673,7 +1687,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune hepatitis guidelines 2025": {
@@ -1684,7 +1698,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune hepatitis treatment guidelines": {
@@ -1695,7 +1709,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune hepatitis update": {
@@ -1705,7 +1719,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune hepatitis wiki": {
@@ -1715,7 +1729,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune hepatitis wikipedia": {
@@ -1725,7 +1739,7 @@
         "google_suggest:二阶:wikipedia"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune ideas": {
@@ -1735,7 +1749,7 @@
         "google_suggest:后缀:items"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune issues after covid": {
@@ -1745,7 +1759,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune liver disease wiki": {
@@ -1755,7 +1769,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune meaning in arabic": {
@@ -1765,7 +1779,7 @@
         "google_suggest:二阶:meaning"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune metabolic disorders": {
@@ -1775,7 +1789,7 @@
         "google_suggest:后缀:meta"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune metabolic syndrome": {
@@ -1785,7 +1799,7 @@
         "google_suggest:后缀:meta"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune metallic taste in mouth": {
@@ -1795,7 +1809,7 @@
         "google_suggest:后缀:meta"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune metaplasia": {
@@ -1805,7 +1819,7 @@
         "google_suggest:后缀:meta"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune metaplastic": {
@@ -1815,7 +1829,7 @@
         "google_suggest:后缀:meta"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune metaplastic atrophic": {
@@ -1825,7 +1839,7 @@
         "google_suggest:后缀:meta"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune metaplastic atrophic gastritis": {
@@ -1845,7 +1859,7 @@
         "google_suggest:后缀:meta"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune metaplastic atrophic gastritis life expectancy": {
@@ -1865,7 +1879,7 @@
         "google_suggest:后缀:meta"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune metaplastic atrophic gastritis vs pernicious anemia": {
@@ -1875,7 +1889,7 @@
         "google_suggest:后缀:meta"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune metaplastic atrophic gastritis with intestinal metaplasia": {
@@ -1885,7 +1899,7 @@
         "google_suggest:后缀:meta"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune metaplastic gastritis": {
@@ -1895,7 +1909,7 @@
         "google_suggest:后缀:meta"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune metastatic atrophic gastritis": {
@@ -1905,7 +1919,7 @@
         "google_suggest:后缀:meta"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune must haves": {
@@ -1915,7 +1929,7 @@
         "google_suggest:后缀:items"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune neutropenia updates etiology pathology and treatment": {
@@ -1925,7 +1939,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune news": {
@@ -1935,7 +1949,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune news today": {
@@ -1945,7 +1959,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune pancreatitis guidelines": {
@@ -1956,7 +1970,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune pancreatitis wiki": {
@@ -1966,7 +1980,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune panel cost": {
@@ -1976,7 +1990,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune pills": {
@@ -1986,7 +2000,7 @@
         "google_suggest:二阶:pills"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune polyglandular syndrome wiki": {
@@ -2006,7 +2020,7 @@
         "google_suggest:二阶:program"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune program": {
@@ -2016,7 +2030,7 @@
         "google_suggest:二阶:program"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune program diet": {
@@ -2026,7 +2040,7 @@
         "google_suggest:二阶:program"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune protocol diet wikipedia": {
@@ -2036,7 +2050,7 @@
         "google_suggest:二阶:wikipedia"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune protocol for beginners": {
@@ -2046,7 +2060,7 @@
         "google_suggest:后缀:beginner guide"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune psa": {
@@ -2056,7 +2070,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune psoriatic": {
@@ -2066,7 +2080,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune psp": {
@@ -2076,7 +2090,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune rash": {
@@ -2086,7 +2100,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune reddit": {
@@ -2096,7 +2110,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune registry": {
@@ -2106,7 +2120,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune registry inc": {
@@ -2116,7 +2130,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune relapse": {
@@ -2126,7 +2140,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune school": {
@@ -2136,7 +2150,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune sciatica": {
@@ -2146,7 +2160,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune secrets": {
@@ -2156,7 +2170,7 @@
         "google_suggest:后缀:secrets"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune secrets documentary": {
@@ -2166,7 +2180,7 @@
         "google_suggest:后缀:secrets"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune secrets jonathan otto": {
@@ -2176,7 +2190,7 @@
         "google_suggest:后缀:secrets"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune secrets review": {
@@ -2186,7 +2200,7 @@
         "google_suggest:后缀:secrets"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune secrets series": {
@@ -2196,7 +2210,7 @@
         "google_suggest:后缀:secrets"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune shopping list": {
@@ -2206,7 +2220,7 @@
         "google_suggest:后缀:items"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune skin": {
@@ -2216,7 +2230,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune skin treatment": {
@@ -2226,7 +2240,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune strength": {
@@ -2236,7 +2250,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune stuff": {
@@ -2246,7 +2260,7 @@
         "google_suggest:后缀:items"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune sykdommer liste": {
@@ -2256,7 +2270,7 @@
         "google_suggest:后缀:tier list"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune syndrome list": {
@@ -2266,7 +2280,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune system": {
@@ -2296,7 +2310,7 @@
         "google_suggest:二阶:test"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune test positive": {
@@ -2316,17 +2330,18 @@
         "google_suggest:二阶:test"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune tests list": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:test",
         "google_suggest:后缀:tier list"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune thyroid disease wikipedia": {
@@ -2336,7 +2351,7 @@
         "google_suggest:二阶:wikipedia"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune thyroiditis treatment guidelines": {
@@ -2346,7 +2361,7 @@
         "google_suggest:二阶:guidelines"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune thyroiditis wiki": {
@@ -2356,7 +2371,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune training": {
@@ -2366,7 +2381,7 @@
         "google_suggest:后缀:beginner guide"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune update": {
@@ -2376,7 +2391,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune vs immune": {
@@ -2386,7 +2401,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune wiki": {
@@ -2396,7 +2411,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "autoimmune wikipedia": {
@@ -2406,7 +2421,7 @@
         "google_suggest:二阶:wikipedia"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "best autoimmune": {
@@ -2416,7 +2431,7 @@
         "google_suggest:后缀:best build"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "best autoimmune books": {
@@ -2426,7 +2441,7 @@
         "google_suggest:后缀:best build"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "bryan auto immune disease": {
@@ -2436,7 +2451,7 @@
         "google_suggest:二阶:bryan"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "bryan autoimmune": {
@@ -2446,7 +2461,7 @@
         "google_suggest:二阶:bryan"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "bryan johnson auto immune": {
@@ -2466,7 +2481,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "can a cold trigger autoimmune disease": {
@@ -2476,7 +2491,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "can a virus trigger autoimmune disease": {
@@ -2486,7 +2501,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "can infection trigger autoimmune disease": {
@@ -2506,7 +2521,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "can you work with autoimmune disease": {
@@ -2516,7 +2531,7 @@
         "google_suggest:二阶:program"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "carnivore diet autoimmune reddit": {
@@ -2526,7 +2541,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "carpal boss autoimmune": {
@@ -2536,7 +2551,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "characters with autoimmune disease": {
@@ -2546,7 +2561,7 @@
         "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "cost of autoimmune disease": {
@@ -2556,7 +2571,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "demodex and autoimmune diseases": {
@@ -2566,7 +2581,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "demodex autoimmune": {
@@ -2576,7 +2591,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "demodex mites and autoimmune disease": {
@@ -2586,7 +2601,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "demodex mites autoimmune": {
@@ -2596,7 +2611,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "demographics of autoimmune": {
@@ -2606,7 +2621,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "demographics of autoimmune hepatitis": {
@@ -2627,7 +2642,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "endometriosis autoimmune reddit": {
@@ -2637,7 +2652,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "epatite autoimmune wikipedia": {
@@ -2647,7 +2662,7 @@
         "google_suggest:二阶:wikipedia"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "gastrite auto immune bryan": {
@@ -2667,7 +2682,7 @@
         "google_suggest:二阶:bryan"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "gastrite autoimmune wikipedia": {
@@ -2677,7 +2692,7 @@
         "google_suggest:二阶:wikipedia"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "glp 1 autoimmune reddit": {
@@ -2687,7 +2702,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "glutathione autoimmune reddit": {
@@ -2697,7 +2712,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "hepatite auto immune guidelines": {
@@ -2708,7 +2723,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "hepatitis autoimmune guidelines": {
@@ -2719,7 +2734,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": "autoimmune hepatitis guidelines"
     },
     "how autoimmune diseases develop": {
@@ -2749,7 +2764,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "is autoimmune a weakened immune system": {
@@ -2769,7 +2784,7 @@
         "google_suggest:二阶:bryan"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "maladie auto immune wikipedia": {
@@ -2780,7 +2795,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "malattia autoimmune wikipedia": {
@@ -2790,7 +2805,7 @@
         "google_suggest:二阶:wikipedia"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "nad+ autoimmune reddit": {
@@ -2800,7 +2815,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "naltrexone autoimmune reddit": {
@@ -2810,7 +2825,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "private auto immune testing": {
@@ -2830,7 +2845,7 @@
         "google_suggest:二阶:program"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "sculptra autoimmune reddit": {
@@ -2840,7 +2855,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "skills autoimmune disease": {
@@ -2850,7 +2865,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "tablets for autoimmune disease": {
@@ -2860,7 +2875,7 @@
         "google_suggest:二阶:pills"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "tirzepatide autoimmune reddit": {
@@ -2870,7 +2885,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "types of auto autoimmune disease": {
@@ -2883,7 +2898,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "what can you take for autoimmune disorders": {
@@ -2893,18 +2908,17 @@
         "google_suggest:二阶:pills"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "what is an auto autoimmune disease": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:bryan",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "what is an autoimmune virus": {
@@ -2924,7 +2938,7 @@
         "google_suggest:二阶:program"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "what is mg autoimmune disease": {
@@ -2954,7 +2968,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "why am i prone to autoimmune diseases": {
@@ -2976,9 +2990,610 @@
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-17",
       "variantOf": null
+    },
+    "auto immune disease from stress": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:disease"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "auto immune diseases caused by trauma": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:diseases"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "auto immune diseases in kids": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:diseases"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "auto immune disorder doctor": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:disorder"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "auto immune disorder icd 10": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:disorder"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "auto immune disorder meaning in hindi": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:meaning"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "auto immune maladie c est quoi": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:maladie"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "auto immune maladie de crohn": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:maladie"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "auto immune maladie def": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:maladie"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "auto immune maladie en anglais": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:maladie"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "auto immune maladie en arabe": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:maladie"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "auto immune maladie peau": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:maladie"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "autoimmune bryan johnson": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:bryan"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "autoimmune diet breakfast ideas": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:diet"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "autoimmune diet protocol recipes": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:diet"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "autoimmune disease in dogs": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:disease"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "autoimmune diseases that cause rashes": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:diseases"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "autoimmune hepatitis demographics": {
+      "category": "Settings/Controls",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "autoimmune meaning in kannada": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:meaning"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "autoimmune meaning in marathi": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:meaning"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "autoimmune meaning in tagalog": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:meaning"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "autoimmune metaplastic atrophic gastritis diagnosis": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:meta"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "autoimmune metaplastic atrophic gastritis pathology": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:meta"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "autoimmune pancreatitis treatment guidelines": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:guidelines"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "autoimmune problems after covid": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "autoimmune steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "autoimmune steatorrhea": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "autoimmune test ana": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:test"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "autoimmune test for thyroid": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:test"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "autoimmune test kit": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:test"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "autoimmune test positive means": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:test"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "autoimmune testing": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:test"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "autoimmune testing at home": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:test"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "autoimmune testing blood work": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:test"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "autoimmune testing doctor": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:test"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "autoimmune testing labs": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:test"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "autoimmune testing near me": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:test"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "autoimmune testing panel": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:test"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "autoimmune tests for lupus": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:test"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "bryan johnson autoimmune": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:bryan"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": "autoimmune bryan johnson"
+    },
+    "bryan johnson autoimmune disease": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:bryan"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "bryan johnson autoimmune disease cause": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:bryan"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "bryan johnson autoimmune disease reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:bryan"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "bryan johnson autoimmune gastritis reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:bryan"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "bryan johnson autoimmune reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:bryan"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "bryan johnson has autoimmune disease": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:bryan"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "can an autoimmune flare cause a fever": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "gastrite auto immune maladie de biermer": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:maladie"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "gastrite autoimmune bryan": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:bryan"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "gastritis autoimmune bryan johnson": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:bryan"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "how long does autoimmune last": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:price",
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "maladie auto immune maladie coeliaque": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:maladie"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "maladie auto immune maladie de basedow": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:maladie"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "maladie auto immune maladie de berger": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:maladie"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "maladie auto immune maladie de biermer": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:maladie"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "maladie auto immune maladie de charcot": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:maladie"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "maladie auto immune maladie de raynaud": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:maladie"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "maladie auto immune maladie de verneuil": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:maladie"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "maladie auto immune symptomes": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:maladie"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "maladie auto immune wiki": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:wiki"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-16T20:20:34.725Z"
+  "updatedAt": "2026-12-17T13:55:41.731Z"
 }

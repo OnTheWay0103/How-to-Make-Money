@@ -16,6 +16,21 @@
       "noiseRate": 0.8664,
       "anchorRate": 0.1336,
       "newKeywords": 31
+    },
+    {
+      "at": "2026-12-17T14:05:56.177Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 270,
+      "dedup": 233,
+      "valid": 30,
+      "independent": 29,
+      "variants": 1,
+      "noise": 203,
+      "noiseRate": 0.8712,
+      "anchorRate": 0.1288,
+      "newKeywords": 9
     }
   ],
   "keywords": {
@@ -76,7 +91,7 @@
         "google_suggest:二阶:thrones"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "harma def": {
@@ -86,7 +101,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "harma definition": {
@@ -96,7 +111,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "harma dog head": {
@@ -106,7 +121,7 @@
         "google_suggest:二阶:dogshead"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "harma dogshead asoiaf": {
@@ -116,7 +131,7 @@
         "google_suggest:二阶:dogshead"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "harma dogshead game of thrones": {
@@ -127,7 +142,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "harma game of thrones": {
@@ -135,21 +150,23 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:dogshead",
+        "google_suggest:二阶:gameplay",
         "google_suggest:二阶:thrones",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "harma game reddit": {
       "category": "Info/发售平台",
       "pageType": "待定",
       "sources": [
+        "google_suggest:后缀:reddit",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "harma game review": {
@@ -159,7 +176,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "harma game steam": {
@@ -169,7 +186,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "harma got": {
@@ -179,7 +196,7 @@
         "google_suggest:二阶:thrones"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "harma mean": {
@@ -189,7 +206,7 @@
         "google_suggest:后缀:meta"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "harma meaning": {
@@ -200,7 +217,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "harma meaning in hindi": {
@@ -221,7 +238,7 @@
         "google_suggest:后缀:meta"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "harma metaal en techniek": {
@@ -231,7 +248,7 @@
         "google_suggest:二阶:metaal"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "harma name origin": {
@@ -241,7 +258,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "harma real estate": {
@@ -252,7 +269,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "harma the dogshead": {
@@ -262,7 +279,7 @@
         "google_suggest:二阶:thrones"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "harma video game": {
@@ -273,7 +290,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "harma wheel dq11": {
@@ -324,7 +341,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "wheel of harma guide dq11": {
@@ -334,11 +351,101 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-17",
       "variantOf": "wheel of harma dq11 guide"
+    },
+    "harma dogshead actress": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:dogshead"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "harma game switch": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "harma gameplay": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "harma games": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:gameplay"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "harma metacritic": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:meta"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "harma name meaning": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:name"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "harma name meaning in urdu": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:name"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "harma steam charts": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "harma steam game": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": "harma game steam"
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-30T13:30:39.859Z"
+  "updatedAt": "2026-12-17T14:05:56.177Z"
 }

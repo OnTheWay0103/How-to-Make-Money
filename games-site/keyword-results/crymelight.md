@@ -1,8 +1,8 @@
 # CRYMELIGHT — Google Suggest 关键词
 
-> 采集日期: 2026-11-28 | 原始建议: 200 | 去重: 173 | 有效词条数: 47 | 独立词数: 47（近重复变体 0） | 噪声率: 72.8% | 品牌锚定率: 27.2%
+> 采集日期: 2026-12-17 | 原始建议: 204 | 去重: 178 | 有效词条数: 54 | 独立词数: 52（近重复变体 2） | 噪声率: 69.7% | 品牌锚定率: 30.3%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（33 次请求，失败 0；locale=en，锚定词 `CRYMELIGHT`，--resolve suggestqueries.google.com:443:74.125.200.113）
+> 采集方式: script `scripts/harvest-keywords.mjs`（33 次请求，失败 0；locale=en，锚定词 `CRYMELIGHT`，--resolve suggestqueries.google.com:443:74.125.24.113）
 > 别名: — | 品类: roguelite
 
 ## 采集覆盖（证据链）
@@ -11,7 +11,7 @@
 |---|---|---:|---:|
 | 裸词 | `CRYMELIGHT` | 200 | 15 |
 | 品牌+game | `CRYMELIGHT game` | 200 | 8 |
-| 后缀:release date | `CRYMELIGHT release date` | 200 | 7 |
+| 后缀:release date | `CRYMELIGHT release date` | 200 | 8 |
 | 后缀:tier list | `CRYMELIGHT tier list` | 200 | 4 |
 | 后缀:best build | `CRYMELIGHT best build` | 200 | 5 |
 | 后缀:unlock | `CRYMELIGHT unlock` | 200 | 3 |
@@ -24,48 +24,55 @@
 | 后缀:demo | `CRYMELIGHT demo` | 200 | 8 |
 | 后缀:price | `CRYMELIGHT price` | 200 | 0 |
 | 后缀:update | `CRYMELIGHT update` | 200 | 2 |
-| 后缀:reddit | `CRYMELIGHT reddit` | 200 | 4 |
+| 后缀:reddit | `CRYMELIGHT reddit` | 200 | 5 |
 | 后缀:meta | `CRYMELIGHT meta` | 200 | 6 |
 | 后缀:secrets | `CRYMELIGHT secrets` | 200 | 4 |
-| 探针:steam | `CRYMELIGHT steam` | 200 | 10 |
+| 探针:steam | `CRYMELIGHT steam` | 200 | 11 |
 | 探针:ps5 | `CRYMELIGHT ps5` | 200 | 10 |
 | 探针:skills | `CRYMELIGHT skills` | 200 | 4 |
+| 二阶:release | `CRYMELIGHT release` | 200 | 9 |
 | 二阶:physical | `CRYMELIGHT physical` | 200 | 12 |
-| 二阶:release | `CRYMELIGHT release` | 200 | 7 |
-| 二阶:switch | `CRYMELIGHT switch` | 200 | 13 |
+| 二阶:review | `CRYMELIGHT review` | 200 | 7 |
+| 二阶:switch | `CRYMELIGHT switch` | 200 | 14 |
 | 二阶:date | `CRYMELIGHT date` | 200 | 6 |
-| 二阶:review | `CRYMELIGHT review` | 200 | 6 |
 | 二阶:bosses | `CRYMELIGHT bosses` | 200 | 5 |
 | 二阶:copy | `CRYMELIGHT copy` | 200 | 6 |
 | 二阶:deluxe | `CRYMELIGHT deluxe` | 200 | 6 |
 | 二阶:gameplay | `CRYMELIGHT gameplay` | 200 | 4 |
 | 二阶:metacritic | `CRYMELIGHT metacritic` | 200 | 5 |
 | 二阶:steamdb | `CRYMELIGHT steamdb` | 200 | 4 |
-| 二阶:tea | `CRYMELIGHT tea` | 200 | 7 |
+| 二阶:trophy | `CRYMELIGHT trophy` | 200 | 4 |
 
-## 有效关键词（47 条，其中近重复变体 0 条）
+## 有效关键词（54 条，其中近重复变体 2 条）
 
 > 「来源」= 这个词由哪一轮锚定采到；同一词可能来自多轮，全部列出。
 
-### Boss/Characters（1）
+### Boss/Characters（2）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
 | crymelight bosses | google_suggest:后缀:boss | 4 核心机制/Boss |  |
+| crymelight characters | google_suggest:裸词 | 4 核心机制/Boss |  |
+
+### Settings/Controls（1）
+
+| 关键词 | 来源 | 页型 | 备注 |
+|---|---|---|---|
+| crymelight switch 2 performance | google_suggest:二阶:switch | 5 FAQ |  |
 
 ### Guide/Beginner（1）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
-| crymelight trophy guide | google_suggest:后缀:guide | 4 核心机制/Boss |  |
+| crymelight trophy guide | google_suggest:二阶:trophy<br>google_suggest:后缀:guide<br>google_suggest:裸词 | 4 核心机制/Boss |  |
 
-### Info/发售平台（34）
+### Info/发售平台（41）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
 | crymelight demo | google_suggest:裸词 | 5 FAQ |  |
 | crymelight demo english | google_suggest:后缀:demo | 5 FAQ |  |
-| crymelight demo ps5 | google_suggest:后缀:demo<br>google_suggest:探针:ps5 | 5 FAQ |  |
+| crymelight demo ps5 | google_suggest:后缀:demo | 5 FAQ |  |
 | crymelight demo reddit | google_suggest:后缀:demo<br>google_suggest:后缀:reddit | 5 FAQ |  |
 | crymelight game release date | google_suggest:二阶:date<br>google_suggest:二阶:release<br>google_suggest:后缀:release date<br>google_suggest:品牌+game | 5 FAQ |  |
 | crymelight game review | google_suggest:二阶:review<br>google_suggest:品牌+game | 5 FAQ |  |
@@ -75,14 +82,21 @@
 | crymelight physical copy ps5 | google_suggest:二阶:physical | 5 FAQ |  |
 | crymelight physical copy switch | google_suggest:二阶:physical | 5 FAQ |  |
 | crymelight ps5 | google_suggest:裸词 | 5 FAQ |  |
+| crymelight ps5 demo | google_suggest:探针:ps5 | 5 FAQ | 近重复于「crymelight demo ps5」 |
 | crymelight ps5 physical | google_suggest:探针:ps5 | 5 FAQ |  |
+| crymelight ps5 review | google_suggest:探针:ps5 | 5 FAQ |  |
 | crymelight ps5 switch pc release | google_suggest:二阶:switch<br>google_suggest:探针:ps5 | 5 FAQ |  |
 | crymelight reddit | google_suggest:裸词 | 待定 |  |
+| crymelight reddit review | google_suggest:后缀:reddit | 5 FAQ |  |
 | crymelight release date | google_suggest:二阶:date<br>google_suggest:二阶:release<br>google_suggest:裸词 | 5 FAQ |  |
+| crymelight release date ps5 | google_suggest:二阶:release<br>google_suggest:后缀:release date | 5 FAQ |  |
+| crymelight release time | google_suggest:二阶:release | 5 FAQ |  |
 | crymelight review | google_suggest:裸词 | 5 FAQ |  |
+| crymelight review reddit | google_suggest:二阶:review | 5 FAQ | 近重复于「crymelight reddit review」 |
 | crymelight steam | google_suggest:裸词 | 5 FAQ |  |
 | crymelight steam delay | google_suggest:探针:steam | 5 FAQ |  |
 | crymelight steam demo release | google_suggest:探针:steam | 5 FAQ |  |
+| crymelight steam key | google_suggest:探针:steam | 5 FAQ |  |
 | crymelight steam price | google_suggest:探针:steam | 5 FAQ |  |
 | crymelight steam release | google_suggest:探针:steam | 5 FAQ |  |
 | crymelight steam release date | google_suggest:探针:steam | 5 FAQ |  |
@@ -90,7 +104,7 @@
 | crymelight switch | google_suggest:裸词 | 5 FAQ |  |
 | crymelight switch 1 | google_suggest:二阶:switch | 5 FAQ |  |
 | crymelight switch 2 | google_suggest:二阶:switch<br>google_suggest:裸词 | 5 FAQ |  |
-| crymelight switch 2 physical | google_suggest:二阶:physical<br>google_suggest:二阶:switch<br>google_suggest:裸词 | 5 FAQ |  |
+| crymelight switch 2 physical | google_suggest:二阶:physical<br>google_suggest:二阶:switch | 5 FAQ |  |
 | crymelight switch 2 physical copy | google_suggest:二阶:switch | 5 FAQ |  |
 | crymelight switch 2 release date | google_suggest:二阶:switch | 5 FAQ |  |
 | crymelight switch 2 review | google_suggest:二阶:switch | 5 FAQ |  |
@@ -98,7 +112,7 @@
 | crymelight switch review | google_suggest:二阶:switch | 5 FAQ |  |
 | クライム ライト crymelight switch | google_suggest:二阶:switch | 5 FAQ |  |
 
-### Other（11）
+### Other（9）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
@@ -106,13 +120,11 @@
 | crymelight game | google_suggest:裸词 | 待定 |  |
 | crymelight game length | google_suggest:品牌+game | 待定 |  |
 | crymelight game physical copy | google_suggest:二阶:copy<br>google_suggest:二阶:physical<br>google_suggest:品牌+game | 待定 |  |
-| crymelight gameplay | google_suggest:品牌+game<br>google_suggest:裸词 | 待定 |  |
-| crymelight metacritic | google_suggest:后缀:meta | 待定 |  |
+| crymelight gameplay | google_suggest:品牌+game | 待定 |  |
+| crymelight metacritic | google_suggest:后缀:meta<br>google_suggest:裸词 | 待定 |  |
 | crymelight physical | google_suggest:裸词 | 待定 |  |
 | crymelight physical copy | google_suggest:二阶:copy<br>google_suggest:二阶:physical<br>google_suggest:裸词 | 待定 |  |
 | crymelight physical edition | google_suggest:二阶:physical | 待定 |  |
-| crymelight tea party box | google_suggest:二阶:tea<br>google_suggest:裸词 | 待定 |  |
-| crymelight tea party box edition | google_suggest:二阶:tea | 待定 |  |
 
 ## 噪声词（已剔除）
 
@@ -145,7 +157,6 @@
 | crybaby deluxe edition melanie martinez | 近音回退/无关 |
 | crybaby deluxe edition vinyl | 近音回退/无关 |
 | cryfemal metallum | 近音回退/无关 |
-| cryl tea | 近音回退/无关 |
 | crylight | 近音回退/无关 |
 | crylight photonics | 近音回退/无关 |
 | crylight photonics inc | 近音回退/无关 |
@@ -163,6 +174,7 @@
 | crystal beginner guide | 近音回退/无关 |
 | crystal boss osrs | 近音回退/无关 |
 | crystal boss remnant 2 | 近音回退/无关 |
+| crystal camera trophy | 近音回退/无关 |
 | crystal chamber guide | 近音回退/无关 |
 | crystal characters cartoon | 近音回退/无关 |
 | crystal clear ps5 controller | 近音回退/无关 |
@@ -186,7 +198,6 @@
 | crystal light release | 近音回退/无关 |
 | crystal light release date | 近音回退/无关 |
 | crystal light review reddit | 近音回退/无关 |
-| crystal light tea party | 近音回退/无关 |
 | crystal light tier list | 近音回退/无关 |
 | crystal light wiki | 近音回退/无关 |
 | crystal light wikipedia | 近音回退/无关 |
@@ -199,10 +210,9 @@
 | crystal secret 2 | 近音回退/无关 |
 | crystal skillchompas | 近音回退/无关 |
 | crystal skillman | 近音回退/无关 |
-| crystal tea light | 近音回退/无关 |
-| crystal tealight candles | 近音回退/无关 |
 | crystal tier list | 近音回退/无关 |
 | crystal tier list minecraft | 近音回退/无关 |
+| crystal torch trophy | 近音回退/无关 |
 | crystal unlock | 近音回退/无关 |
 | crystal unlock ftl | 近音回退/无关 |
 | crystal unlocking mechanism | 近音回退/无关 |
@@ -228,7 +238,7 @@
 | crystalline skirmish destiny 2 | 近音回退/无关 |
 | crystalline sliver secret lair | 近音回退/无关 |
 | crystalline steam | 近音回退/无关 |
-| crystalline tea | 近音回退/无关 |
+| crystalline trophies | 近音回退/无关 |
 | crystalline update | 近音回退/无关 |
 | crystalline wiki | 近音回退/无关 |
 | crystallite wikipedia | 近音回退/无关 |

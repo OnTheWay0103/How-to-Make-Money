@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-16T20:35:17.556Z",
+  "scannedAt": "2026-12-17T14:13:40.997Z",
   "unavailable": false,
   "unavailableReason": null,
   "window": {
@@ -29,21 +29,21 @@
     "pLimit": 3
   },
   "counts": {
-    "fetched": 9660,
+    "fetched": 9696,
     "pools": {
-      "A": 1018,
+      "A": 993,
       "B": 41,
-      "C": 1320
+      "C": 1349
     },
     "typeRejected": {
-      "A": 0,
+      "A": 2,
       "B": 0,
-      "C": 20
+      "C": 21
     },
     "gate3Rejected": {
       "A": 0,
       "B": 4,
-      "C": 5,
+      "C": 4,
       "ttlDays": 30,
       "slugs": [
         "dirtybusiness",
@@ -52,27 +52,26 @@
         "stormforge",
         "applecrumble",
         "cecilia",
-        "autoimmune",
         "hood",
         "luckyme"
       ]
     },
     "skipped": {
       "built": 35,
-      "noDate": 1577,
-      "tooFewReviews": 5371,
-      "outOfWindow": 66
+      "noDate": 1511,
+      "tooFewReviews": 5384,
+      "outOfWindow": 149
     },
     "harvested": 20,
     "rotation": {
       "days": 5,
-      "first": 14,
-      "stale": 6,
-      "skipped": 17
+      "first": 12,
+      "stale": 8,
+      "skipped": 18
     },
     "historical": 0,
-    "gate1Pass": 1,
-    "buildable": 1,
+    "gate1Pass": 2,
+    "buildable": 2,
     "serp": {
       "applied": 0,
       "blocked": 0,
@@ -80,7 +79,7 @@
     },
     "serpPreRejected": {
       "A": 0,
-      "B": 6,
+      "B": 7,
       "C": 2,
       "ttlDays": 30,
       "slugs": [
@@ -90,6 +89,7 @@
         "riftwizard3",
         "frontwars",
         "zombiesarentreal",
+        "openfront",
         "blacksmithmaster",
         "kaetram"
       ]
@@ -102,207 +102,249 @@
   },
   "buildQueue": [
     {
-      "name": "OpenFront",
-      "appid": 3560670,
-      "slug": "openfront",
-      "pool": "B",
-      "eaState": "in-ea",
-      "releaseDate": "2026-09-17",
-      "ageDays": 90,
-      "daysToRelease": -90,
-      "reviews": 1727,
-      "words": 195,
-      "guideWords": 73,
-      "guideShare": 36.9,
+      "name": "Muv-Luv Girls Garden",
+      "appid": 4789870,
+      "slug": "muvluvgirlsgarden",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-11-23",
+      "ageDays": 23,
+      "daysToRelease": -23,
+      "reviews": 405,
+      "words": 105,
+      "guideWords": 48,
+      "guideShare": 42.5,
       "P": 1,
       "P_eff": 1,
       "serp": null,
       "probe": [
         {
-          "domain": "openfront.wiki",
+          "domain": "muvluvgirlsgarden.wiki",
           "status": "200",
-          "urls": 270,
+          "urls": 48,
           "verdict": "厚",
-          "ageDays": 402
+          "ageDays": null
         },
         {
-          "domain": "openfront.wiki.gg",
+          "domain": "muvluvgirlsgarden.wiki.gg",
           "status": "401",
           "verdict": "不可读"
         },
         {
-          "domain": "openfrontwiki.com",
+          "domain": "muvluvgirlsgardenwiki.com",
           "status": "000",
           "verdict": "不可读"
         }
       ],
-      "source": "B",
+      "source": "C",
+      "lifecycle": {
+        "verdict": "未核",
+        "green": [],
+        "red": [],
+        "unchecked": [
+          "商店页取不到（appdetails 不可达）"
+        ]
+      },
+      "detail": null
+    },
+    {
+      "name": "Auto Immune",
+      "appid": 2139330,
+      "slug": "autoimmune",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-12-07",
+      "ageDays": 9,
+      "daysToRelease": -9,
+      "reviews": 11,
+      "words": 299,
+      "guideWords": 37,
+      "guideShare": 12.3,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "autoimmune.wiki",
+          "status": "000",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "autoimmune.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "autoimmunewiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
       "lifecycle": {
         "verdict": "长期候选",
         "green": [
           "多人/合作/在线PvP",
-          "近90天更新（2 天前）",
           "模拟/经营/沙盒"
         ],
         "red": [],
         "unchecked": [
+          "更新频率（上线不足 90 天，无法判定）",
           "Build/职业/卡组深度（商店页无此字段，需人工判）",
           "评测是否集中首月（无历史评测曲线）"
         ],
         "newsDays": 2,
-        "dlc": 2,
+        "dlc": 1,
         "multiplayer": true,
         "workshop": false
       },
       "detail": {
         "genres": [
-          "Indie",
-          "Massively Multiplayer",
+          "Casual",
           "Strategy",
           "Early Access"
         ],
         "movies": 1,
-        "shots": 8,
+        "shots": 7,
         "developers": [
-          "OpenFront Inc",
-          "Evan Pellegrini"
+          "Distant Signal Games"
         ],
         "publishers": [
-          "OpenFront Inc"
+          "Distant Signal Games"
         ]
       }
     }
   ],
   "nearMiss": [
     {
-      "name": "Going my way?",
-      "slug": "goingmyway",
+      "name": "Fart Together",
+      "slug": "farttogether",
       "eaState": null,
-      "reviews": 177,
-      "words": 137,
+      "reviews": 155,
+      "words": 110,
       "guideWords": 10,
-      "guideShare": 7.1,
+      "guideShare": 8.4,
       "P": 0,
       "P_eff": 0,
       "serp": null,
       "why": "攻略型词 10<15"
     },
     {
-      "name": "Drink the Ocean",
-      "slug": "drinktheocean",
+      "name": "Terracards",
+      "slug": "terracards",
       "eaState": null,
-      "reviews": 190,
-      "words": 56,
-      "guideWords": 10,
-      "guideShare": 15.9,
-      "P": 1,
-      "P_eff": 1,
-      "serp": null,
-      "why": "攻略型词 10<15"
-    },
-    {
-      "name": "Trust Your Gut",
-      "slug": "trustyourgut",
-      "eaState": null,
-      "reviews": 378,
-      "words": 164,
-      "guideWords": 9,
-      "guideShare": 5.5,
-      "P": 1,
-      "P_eff": 1,
-      "serp": null,
-      "why": "攻略型词 9<15"
-    },
-    {
-      "name": "Ranger’s Path: National Park Simulator",
-      "slug": "rangerspathnationalparksimulator",
-      "eaState": null,
-      "reviews": 515,
+      "reviews": 751,
       "words": 40,
-      "guideWords": 5,
-      "guideShare": 11.9,
+      "guideWords": 8,
+      "guideShare": 20,
+      "P": 0.5,
+      "P_eff": 0.5,
+      "serp": null,
+      "why": "攻略型词 8<15"
+    },
+    {
+      "name": "CRYMELIGHT",
+      "slug": "crymelight",
+      "eaState": null,
+      "reviews": 324,
+      "words": 52,
+      "guideWords": 4,
+      "guideShare": 7.4,
       "P": 0,
       "P_eff": 0,
       "serp": null,
-      "why": "攻略型词 5<15"
+      "why": "攻略型词 4<15"
     },
     {
-      "name": "Reshine",
-      "slug": "reshine",
+      "name": "Pocket Pilots",
+      "slug": "pocketpilots",
       "eaState": null,
-      "reviews": 1161,
-      "words": 76,
+      "reviews": 167,
+      "words": 19,
       "guideWords": 3,
-      "guideShare": 3.9,
+      "guideShare": 15.8,
       "P": 1,
       "P_eff": 1,
       "serp": null,
-      "why": "攻略型词 3<15"
+      "why": "词不足 19<20"
     },
     {
-      "name": "Borderfall",
-      "slug": "borderfall",
+      "name": "HARMA",
+      "slug": "harma",
       "eaState": null,
-      "reviews": 138,
-      "words": 17,
+      "reviews": 355,
+      "words": 29,
       "guideWords": 2,
-      "guideShare": 11.1,
-      "P": 0,
-      "P_eff": 0,
-      "serp": null,
-      "why": "词不足 17<20"
-    },
-    {
-      "name": "President FC: Football Club Owner",
-      "slug": "presidentfcfootballclubowner",
-      "eaState": null,
-      "reviews": 132,
-      "words": 15,
-      "guideWords": 1,
       "guideShare": 6.7,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 2<15"
+    },
+    {
+      "name": "Rock and Found",
+      "slug": "rockandfound",
+      "eaState": null,
+      "reviews": 161,
+      "words": 11,
+      "guideWords": 2,
+      "guideShare": 18.2,
       "P": 0,
       "P_eff": 0,
       "serp": null,
-      "why": "词不足 15<20"
+      "why": "词不足 11<20"
     },
     {
-      "name": "Novice Dungeon Master",
-      "slug": "novicedungeonmaster",
+      "name": "Line Up and Wait",
+      "slug": "lineupandwait",
       "eaState": null,
-      "reviews": 180,
-      "words": 10,
+      "reviews": 125,
+      "words": 56,
       "guideWords": 1,
-      "guideShare": 10,
+      "guideShare": 1.6,
       "P": 0,
       "P_eff": 0,
       "serp": null,
-      "why": "词不足 10<20"
+      "why": "攻略型词 1<15"
     },
     {
-      "name": "PAWSHOT",
-      "slug": "pawshot",
+      "name": "Witch the Showdown",
+      "slug": "witchtheshowdown",
       "eaState": null,
-      "reviews": 201,
+      "reviews": 100,
+      "words": 14,
+      "guideWords": 1,
+      "guideShare": 7.1,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "词不足 14<20"
+    },
+    {
+      "name": "Desert Cleaner",
+      "slug": "desertcleaner",
+      "eaState": null,
+      "reviews": 156,
       "words": 7,
       "guideWords": 1,
-      "guideShare": 12.5,
-      "P": 1,
-      "P_eff": 1,
+      "guideShare": 14.3,
+      "P": 0,
+      "P_eff": 0,
       "serp": null,
       "why": "词不足 7<20"
     },
     {
-      "name": "A Wasteland Full of Cats",
-      "slug": "awastelandfullofcats",
+      "name": "Cinema Simulator 2027",
+      "slug": "cinemasimulator2027",
       "eaState": null,
-      "reviews": 177,
-      "words": 5,
+      "reviews": 625,
+      "words": 3,
       "guideWords": 1,
-      "guideShare": 20,
+      "guideShare": 33.3,
       "P": 0,
       "P_eff": 0,
       "serp": null,
-      "why": "词不足 5<20"
+      "why": "词不足 3<20"
     }
   ]
 }

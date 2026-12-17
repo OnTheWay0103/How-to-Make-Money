@@ -1,0 +1,25 @@
+{
+  "slug": "underthejadegate",
+  "game": "Under the Jade Gate",
+  "runs": [
+    {
+      "at": "2026-12-17T13:57:20.848Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 24,
+      "dedup": 22,
+      "valid": 0,
+      "independent": 0,
+      "variants": 0,
+      "noise": 22,
+      "noiseRate": 1,
+      "anchorRate": 0,
+      "newKeywords": 0
+    }
+  ],
+  "keywords": {},
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-17T13:57:20.848Z"
+}

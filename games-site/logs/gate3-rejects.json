@@ -1,11 +1,11 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-12-16T13:51:43.670Z",
+  "updatedAt": "2026-12-17T14:14:22.112Z",
   "rejects": {
     "autoimmune": {
       "name": "Auto Immune",
-      "reason": "撞名：292 词里 143 条医疗/健康词，指向本作仅 3 条（auto immune game download / auto immune steam game / auto immune wiki）；攻略型 39 条含 aasld autoimmune guidelines 等医学指南，属分类虚高",
-      "rejectedAt": "2026-11-16T20:41:51.269Z"
+      "reason": "2026-12-17 21:00 复核（上轮 11-16 撞名结论 TTL 30 天到期）：305 词条/299 独立词里 198 条是自身免疫疾病医疗词（hepatitis/thyroid/guidelines/vitamins/diet 等），指向本作（Steam appid 2139330 自动免疫细胞塔防）仅 auto immune game download / auto immune steam game / autoimmune gameplay / autoimmune steam / auto immune wiki 约 5 条；攻略型 37 条多为医学指南，属分类虚高 → 闸门 3 不通过",
+      "rejectedAt": "2026-12-17T14:14:22.111Z"
     },
     "catacomb": {
       "name": "Catacomb",

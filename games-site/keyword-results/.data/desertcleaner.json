@@ -1,0 +1,109 @@
+{
+  "slug": "desertcleaner",
+  "game": "Desert Cleaner",
+  "runs": [
+    {
+      "at": "2026-12-17T14:12:28.601Z",
+      "locale": "en",
+      "requests": 30,
+      "failures": 0,
+      "raw": 91,
+      "dedup": 67,
+      "valid": 7,
+      "independent": 7,
+      "variants": 0,
+      "noise": 60,
+      "noiseRate": 0.8955,
+      "anchorRate": 0.1045,
+      "newKeywords": 7
+    }
+  ],
+  "keywords": {
+    "arizona desert cleaner ants study": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ants",
+        "google_suggest:二阶:arizona",
+        "google_suggest:二阶:study",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "desert cleaner": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:arizona",
+        "google_suggest:二阶:download",
+        "google_suggest:二阶:free",
+        "google_suggest:二阶:skill",
+        "google_suggest:二阶:study",
+        "google_suggest:二阶:tree",
+        "google_suggest:品牌+game",
+        "google_suggest:探针:skills"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "desert cleaner free download": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:free",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "desert cleaner game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "desert cleaner skill tree": {
+      "category": "Build/Class",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:skill",
+        "google_suggest:二阶:tree",
+        "google_suggest:探针:skills"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "desert cleaner steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "desert cleaner steamdb": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-17T14:12:28.601Z"
+}

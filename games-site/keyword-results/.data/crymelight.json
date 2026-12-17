@@ -30,6 +30,21 @@
       "noiseRate": 0.7283,
       "anchorRate": 0.2717,
       "newKeywords": 27
+    },
+    {
+      "at": "2026-12-17T13:59:26.201Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 204,
+      "dedup": 178,
+      "valid": 54,
+      "independent": 52,
+      "variants": 2,
+      "noise": 124,
+      "noiseRate": 0.6966,
+      "anchorRate": 0.3034,
+      "newKeywords": 9
     }
   ],
   "keywords": {
@@ -50,18 +65,17 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "crymelight demo ps5": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:后缀:demo",
-        "google_suggest:探针:ps5"
+        "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "crymelight demo reddit": {
@@ -72,7 +86,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "crymelight game": {
@@ -82,7 +96,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "crymelight game physical copy": {
@@ -94,7 +108,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "crymelight game review": {
@@ -105,28 +119,28 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "crymelight gameplay": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:品牌+game",
-        "google_suggest:裸词"
+        "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "crymelight metacritic": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:后缀:meta"
+        "google_suggest:后缀:meta",
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "crymelight physical": {
@@ -136,7 +150,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "crymelight ps5": {
@@ -146,7 +160,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "crymelight ps5 physical": {
@@ -156,7 +170,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "crymelight ps5 switch pc release": {
@@ -167,7 +181,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "crymelight reddit": {
@@ -177,7 +191,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "crymelight release date": {
@@ -189,7 +203,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "crymelight review": {
@@ -199,7 +213,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "crymelight steam": {
@@ -209,7 +223,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "crymelight steam demo release": {
@@ -219,7 +233,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "crymelight switch": {
@@ -229,7 +243,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "crymelight switch 2": {
@@ -240,7 +254,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "crymelight tea party box": {
@@ -261,7 +275,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "crymelight deluxe edition": {
@@ -272,7 +286,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "crymelight demo english": {
@@ -282,7 +296,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "crymelight game length": {
@@ -292,7 +306,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "crymelight game release date": {
@@ -305,7 +319,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "crymelight nintendo switch": {
@@ -315,7 +329,7 @@
         "google_suggest:二阶:switch"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "crymelight nintendo switch 2": {
@@ -325,7 +339,7 @@
         "google_suggest:二阶:switch"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "crymelight nintendo switch 2 game": {
@@ -335,7 +349,7 @@
         "google_suggest:二阶:switch"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "crymelight physical copy": {
@@ -347,7 +361,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "crymelight physical copy ps5": {
@@ -357,7 +371,7 @@
         "google_suggest:二阶:physical"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "crymelight physical copy switch": {
@@ -367,7 +381,7 @@
         "google_suggest:二阶:physical"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "crymelight physical edition": {
@@ -377,7 +391,7 @@
         "google_suggest:二阶:physical"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "crymelight steam delay": {
@@ -387,7 +401,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "crymelight steam price": {
@@ -397,7 +411,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "crymelight steam release": {
@@ -407,7 +421,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "crymelight steam release date": {
@@ -417,7 +431,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "crymelight steamdb": {
@@ -427,7 +441,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "crymelight switch 1": {
@@ -437,7 +451,7 @@
         "google_suggest:二阶:switch"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "crymelight switch 2 physical": {
@@ -445,11 +459,10 @@
       "pageType": "5 FAQ",
       "sources": [
         "google_suggest:二阶:physical",
-        "google_suggest:二阶:switch",
-        "google_suggest:裸词"
+        "google_suggest:二阶:switch"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "crymelight switch 2 physical copy": {
@@ -459,7 +472,7 @@
         "google_suggest:二阶:switch"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "crymelight switch 2 release date": {
@@ -469,7 +482,7 @@
         "google_suggest:二阶:switch"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "crymelight switch 2 review": {
@@ -479,7 +492,7 @@
         "google_suggest:二阶:switch"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "crymelight switch physical": {
@@ -490,7 +503,7 @@
         "google_suggest:二阶:switch"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "crymelight switch review": {
@@ -500,7 +513,7 @@
         "google_suggest:二阶:switch"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "crymelight tea party box edition": {
@@ -517,10 +530,12 @@
       "category": "Guide/Beginner",
       "pageType": "4 核心机制/Boss",
       "sources": [
-        "google_suggest:后缀:guide"
+        "google_suggest:二阶:trophy",
+        "google_suggest:后缀:guide",
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     },
     "クライム ライト crymelight switch": {
@@ -530,11 +545,102 @@
         "google_suggest:二阶:switch"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "crymelight characters": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "crymelight ps5 demo": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": "crymelight demo ps5"
+    },
+    "crymelight ps5 review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "crymelight reddit review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "crymelight release date ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "crymelight release time": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "crymelight review reddit": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": "crymelight reddit review"
+    },
+    "crymelight steam key": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "variantOf": null
+    },
+    "crymelight switch 2 performance": {
+      "category": "Settings/Controls",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-27T20:33:24.409Z"
+  "updatedAt": "2026-12-17T13:59:26.201Z"
 }
