@@ -1158,5 +1158,15 @@
       "hash": "150178244e2e",
       "deployedAt": "2026-12-17T01:40:14.095Z"
     }
+  },
+  "funnelrunnerswiki": {
+    "global": {
+      "hash": "afef6f00ed17",
+      "deployedAt": "2026-12-17T23:48:22.576Z"
+    },
+    "guide": {
+      "hash": "a58728d9e3fb",
+      "deployedAt": "2026-12-17T23:48:22.576Z"
+    }
   }
 }
