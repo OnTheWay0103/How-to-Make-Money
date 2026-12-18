@@ -1,6 +1,6 @@
 # The Relic: First Guardian Wiki（relicfirstguardianwiki.vercel.app）GSC 缺口词
 
-- 数据窗口：2026-11-19 → 2026-12-16（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-11-20 → 2026-12-17（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
 - 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 4 条、已有独立页 6 条、已有专门小节 0 条、只在正文提过 1 条。
 
@@ -10,7 +10,7 @@
 
 | query | 曝光 | 点击 | CTR | 平均排名 | 建议页型 | 现有最接近的页 | 判定 |
 |---|---|---|---|---|---|---|---|
-| the relic first guardian character creation | 19 | 0 | 0.00% | 2.8 | 核心机制 | faq | 观察 |
+| the relic first guardian character creation | 18 | 0 | 0.00% | 2.7 | 核心机制 | faq | 观察 |
 
 共 1 条候选，其中「该写」0 条。
 

@@ -1,8 +1,8 @@
 # Queen（queensdomainwiki.vercel.app）GSC 缺口词
 
-- 数据窗口：2026-11-19 → 2026-12-16（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-11-20 → 2026-12-17（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
-- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 0 条、已有独立页 128 条、已有专门小节 67 条、只在正文提过 57 条。
+- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 0 条、已有独立页 128 条、已有专门小节 68 条、只在正文提过 56 条。
 
 > GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。
 
@@ -29,12 +29,12 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| strange silver etched skull queens domain | 57 | 7.7 | endings-and-achievements |
+| strange silver etched skull queens domain | 57 | 7.7 | all-bosses |
 | silver etched skulls queens domain | 50 | 7.4 | all-bosses |
 | queens domain hardest boss | 47 | 7.7 | all-bosses |
 | queens domain ending 4 explained | 43 | 6.8 | tower-of-knowledge-walkthrough |
 | queens domain witch boss | 39 | 7.3 | all-bosses |
-| queens domain strange silver etched skull | 38 | 8.0 | endings-and-achievements |
+| queens domain strange silver etched skull | 38 | 8.0 | all-bosses |
 | queens domain endings explained | 31 | 7.0 | tower-of-knowledge-walkthrough |
 | queens domain how to dodge | 29 | 8.6 | beginner-guide |
 | queens domain fish boss | 28 | 6.2 | all-bosses |
@@ -45,20 +45,19 @@
 | queens domain early game | 21 | 8.0 | all-bosses |
 | queens domain shop priority | 21 | 4.9 | endings-and-achievements |
 | queens domain red chest | 20 | 6.3 | all-bosses |
-| queen's domain strange silver etched skull | 19 | 7.8 | endings-and-achievements |
+| queen's domain strange silver etched skull | 19 | 7.8 | all-bosses |
 | queens domain first ending | 19 | 8.9 | all-bosses |
-| queens domain tower of knowledge lever | 19 | 8.1 | deimpo-mausoleum-walkthrough |
+| queens domain tower of knowledge lever | 19 | 8.1 | all-bosses |
 | queens domain tower of knowledge secrets | 19 | 8.3 | all-bosses |
 | queens domain every chest | 18 | 7.4 | all-bosses |
-| queens domain resting | 18 | 8.8 | beginner-guide |
+| queens domain resting | 18 | 8.8 | all-bosses |
 | queens domain shop island | 18 | 7.6 | beginner-guide |
 | queen's domain tower of knowledge secrets | 17 | 7.8 | all-bosses |
 | queens domain credits | 17 | 6.6 | endings-and-achievements |
 | queens domain last chest | 17 | 6.9 | all-bosses |
 | queens domain silver etched skulls | 17 | 7.5 | all-bosses |
-| queens domain recommended level | 16 | 6.6 | all-bosses |
 | queens domain how many bosses | 15 | 10.1 | all-bosses |
-| queens domain collect every treasure | 15 | 9.6 | ancient-world-walkthrough |
+| queens domain collect every treasure | 15 | 9.6 | all-bosses |
 | queens domain tower of knowledge underground flesh | 15 | 9.7 | all-bosses |
 | queens domain first chest | 14 | 6.9 | all-bosses |
 | queen's domain silver etched skulls | 14 | 7.5 | all-bosses |

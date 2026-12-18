@@ -1,8 +1,8 @@
 # Tape to Tape Wiki（tapetotapewiki.vercel.app）GSC 缺口词
 
-- 数据窗口：2026-11-19 → 2026-12-16（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-11-20 → 2026-12-17（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
-- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 1 条、已有独立页 14 条、已有专门小节 9 条、只在正文提过 4 条。
+- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 1 条、已有独立页 13 条、已有专门小节 9 条、只在正文提过 4 条。
 
 > GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。
 
@@ -21,7 +21,7 @@
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
 | tape to tape unlockables | 13 | 7.8 | achievements-guide |
-| tape to tape attributes | 12 | 8.1 | beginner-guide |
+| tape to tape attributes | 13 | 8.2 | beginner-guide |
 | bench bonus tape to tape | 10 | 4.9 | achievements-guide |
 | tape to tape tutorial | 10 | 10.0 | beginner-guide |
 
