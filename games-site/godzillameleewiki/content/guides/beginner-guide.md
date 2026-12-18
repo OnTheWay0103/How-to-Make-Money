@@ -2,8 +2,8 @@
 title: "Godzilla Melee Remastered Beginner Guide: Start Strong"
 description: "Start strong in the 2026 kaiju remaster: which of the 12 monsters to pick first, the six combat verbs, energy rules, and the mistakes that lose fights fast."
 category: "Guides"
-version: "1.1"
-updated: "2026-12-17"
+version: "1.2"
+updated: "2026-12-19"
 date: "2026-11-11"
 keywords:
   - "godzilla destroy all monsters melee remastered beginner guide"
@@ -18,6 +18,7 @@ keywords:
   - "godzilla destroy all monsters melee remastered super knock down"
   - "super knock down godzilla destroy all monsters"
   - "godzilla melee remastered super knockdown"
+  - "how to grab in godzilla destroy all monsters"
 related:
   - controls-guide
   - combat-mechanics-guide
@@ -89,6 +90,28 @@ Two things are new enough to change how you learn:
 - **Grab** — punch plus kick, or the dedicated grab button on Xbox. Throws into buildings are encouraged because the building does the damage for you.
 - **Block** — stops most highs. Sweeps and throws still hurt, chip damage adds up, and a patient opponent will simply grab you. Blocking is a delay, not a plan.
 - **Projectile** — tap for a cheap shot, hold for the beam. Energy is shared between taps, charged beams and flight, so every beam you throw is flight you cannot afford later.
+
+### How to Grab and Throw in Godzilla Melee Remastered
+
+A grab is the answer to a blocking opponent, and the input is simple once you stop mashing: **punch plus kick** in the original layout, or the **dedicated grab button on Xbox**. The community mechanics reference lists grab as one of the six core verbs and confirms the punch-plus-kick input, and the remaster keeps 99 percent mechanical fidelity with the original. [Community]
+
+The rules that decide when to use it:
+
+- **Grab beats block.** Blocking stops most highs, but throws still connect — and a patient opponent will simply grab you. [Community]
+- **Strikes beat grab startup.** Punch is half of a grab input, so panic-mashing punch can turn into an accidental throw attempt; the triangle is resolved by timing. [Community] [Editorial]
+- **Throw into a building.** Grabs are worth more near cover: the building does the damage, and buildings can be grabbed as thrown props. [Community]
+- **Use the roster's grapplers.** Orga is the official fighter guide's "best grappler in the game" — long reach and strong close/mid grabs, but sluggish getting there. Anguirus is fast, aggressive, with high defence and solid grapples; Mecha-King Ghidorah is a long-range grappler. [Official]
+- **Practise the sequence.** Walk into range, punch, grab and throw into a building — the opening drill above exists for exactly this. [Editorial]
+
+| Opponent or situation | Answer | Why | Basis |
+|---|---|---|---|
+| Blocking | Grab | Grab beats block; throws still hurt through block | [Community] |
+| Mashing strikes in grab range | Block | Block stops most highs; sweeps and throws still hurt | [Community] |
+| Trying to start a grab in open ground | Strike first | Strikes beat grab startup; punch is half the grab input | [Community] |
+| Fighting near a building | Grab, then throw into it | Buildings are throwable props and do the damage | [Community] |
+| Playing Orga | Close to grab range | "Best grappler in the game"; the approach is the hard part | [Official] |
+
+For the full input table by platform, see the [Controls Guide](/guides/controls-guide); for the block/grab/strike triangle in more detail, see the [Combat Mechanics Guide](/guides/combat-mechanics-guide).
 
 ## How to Use Rage in Godzilla Melee Remastered
 

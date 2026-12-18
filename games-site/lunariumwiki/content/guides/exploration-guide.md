@@ -2,14 +2,17 @@
 title: "Exploration Guide — The Four Regions & Hidden Treasures"
 description: "How exploration works in Lunarium: the four real regions (Firleaves, Cyanstone, White Reef Isles, Paradise), benches, Nihilus-blocked paths, Astral Shards, embroidery blueprints, verified secrets, and where the hidden content hides."
 category: "Guides"
-version: "1.0"
-updated: "2026-11-04"
+version: "1.1"
+updated: "2026-12-19"
 keywords:
   - lunarium exploration
   - lunarium regions
   - lunarium hidden areas
   - lunarium astral shards
   - lunarium treasure locations
+  - lunarium game map
+  - lunarium interactive map
+  - lunarium full collection map
 related:
   - forest-walkthrough
   - castle-walkthrough
@@ -19,13 +22,23 @@ related:
 sources:
   - tier: "Official"
     text: "The game is structured around four regions — Firleaves, Cyanstone, White Reef Isles, and Paradise — with a central hub, rather than an open world — official materials and walkthrough coverage"
+  - tier: "Official"
+    title: "Steam — Lunarium: The Full Collection Map Feature Is Now Live! (2026-09-10)"
+    url: "https://store.steampowered.com/news/app/2939790/view/1843481262690862"
+    date: "2026-09-10 (published); 2026-12-19 (accessed)"
+    text: "Official update: 'After reaching a certain point toward the later part of the main story, the Crow will call the protagonists back to the collection room in the temple and give them an important item that can reveal the locations of undiscovered collectibles on the map. Once you obtain the item, the locations of undiscovered collectibles will be displayed on the map. If you'd rather search for them yourself, you can also disable this feature by talking to the Little Crow.'"
+  - tier: "Official"
+    title: "Steam — Lunarium v1.0.24 Patch Notes (2026-10-13)"
+    url: "https://store.steampowered.com/news/app/2939790/view/1846018067943576"
+    date: "2026-10-13 (published); 2026-12-19 (accessed)"
+    text: "Patch note lists 'Fixed an incorrect collectible marker on the map.'"
   - tier: "Editorial"
     text: "Treasure-hunting and exploration priorities are this guide's own advice"
 ---
 
 # Exploration Guide — The Four Regions & Hidden Treasures
 
-**Lunarium 1.0 / Updated: August 1, 2026**
+**Lunarium 1.0+ / Updated: December 19, 2026**
 
 Lunarium is not an open world and not a metroidvania — it's a **linear four-region ARPG with light exploration**. But "light" doesn't mean empty: the game hides meaningful upgrades (Astral Shards, embroidery blueprints, key items) in side rooms and optional paths, and the hub-return loop rewards thorough play.
 
@@ -56,6 +69,24 @@ The Lunarium map is a fixed route, not an open world: four regions in order, wit
 - **No fast-travel web.** There are four regions and no documented fast-travel network — plan each region's exploration as one continuous run between benches.
 
 That is the whole map structure. The detailed route notes for each region are in the four walkthrough guides linked below.
+
+## Lunarium Interactive Map and the Full Collection Map
+
+If you are searching for a Lunarium interactive map, there is **no official third-party interactive map** for the game. The map tool that does exist is in-game: the **Full Collection Map**, added in the September 10, 2026 update. [Official]
+
+How it unlocks, per the official Steam announcement:
+
+- **When:** after reaching a certain point in the later part of the main story.
+- **Who gives it:** the Crow calls the protagonists back to the collection room in the temple and gives them an important item.
+- **What it does:** once you obtain the item, the locations of undiscovered collectibles are displayed on the in-game map.
+- **How to turn it off:** talk to the Little Crow if you would rather find the collectibles yourself.
+- **Marker fix:** v1.0.24 (October 13, 2026) fixed an incorrect collectible marker on the map — update to v1.0.24 or later for corrected positions. [Official]
+
+![Lunarium Full Collection Map unlock flow: reach the later main story, the Crow calls you to the temple collection room, receive the item, undiscovered collectibles appear on the map, and you can disable it by talking to the Little Crow](/images/lunarium-collection-map-flow.svg)
+
+*Figure: how Lunarium's official Full Collection Map unlocks (Steam update 2026-09-10; marker fix in v1.0.24).*
+
+The map is still the linear four-region structure described above — four regions in order, one hub at Starfall Village, and no fast-travel network. The detailed routes are in the four region walkthrough guides.
 
 ## 2. Core Exploration Mechanics (Confirmed)
 

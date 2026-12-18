@@ -2,9 +2,9 @@
 title: "Football Life Simulator Match Guide: Scenarios and Scoring"
 description: "How matches work in Football Life Simulator: moment-to-moment scenarios instead of 90 minutes, the actions you control, and what each match achievement asks."
 category: "Matches"
-version: "v1.03"
-updated: "2026-11-18"
-keywords: ["football life simulator gameplay", "football life simulator match", "football life simulator how to score", "football life simulator controls"]
+version: "v1.3.1"
+updated: "2026-12-19"
+keywords: ["football life simulator gameplay", "football life simulator match", "football life simulator how to score", "football life simulator controls", "football life simulator matches not working", "football life simulator schedule bug"]
 related:
   - training-guide
   - beginner-guide
@@ -23,6 +23,36 @@ sources:
     text: "TechTudo, 2025-11-03: matches are played moment to moment with quick decisions based on reaction time and timing, actions include dribbling, shooting and sliding tackles, matches are not very deep - https://www.techtudo.com.br/guia/2025/11/football-life-simulator-game-permite-viver-carreira-igual-a-de-neymar-edjogos.ghtml, checked 2026-11-18"
   - tier: "Community"
     text: "MegaGames hands-on: match day minigames framed around free kicks, crucial passes and intercepting the ball; match fitness listed as a resource - https://megagames.com/games/football-life-simulator, checked 2026-11-18"
+  - tier: "Official"
+    title: "Steam — Football Life Simulator v1.1 - Story Quests and Fixes (2026-11-18)"
+    url: "https://store.steampowered.com/news/app/3158270/view/1849827110424509"
+    date: "2026-11-18 (published); 2026-12-19 (accessed)"
+    text: "Career and Schedule fixes: 'Fixed past-season league matches replaying in a loop when the league schedule fell out of sync with the date.' 'Tournament matches that are too late to play are now simulated instead of blocking your schedule.'"
+  - tier: "Official"
+    title: "Steam — Football Life Simulator v1.11 - Fast Travel, Match Balls and Fixes (2026-11-20)"
+    url: "https://store.steampowered.com/news/app/3158270/view/1849827110432609"
+    date: "2026-11-20 (published); 2026-12-19 (accessed)"
+    text: "Fixes include: 'Fixed an error that could occur when leaving a match.' Also adds fast travel (Drive or Teleport from the big map while driving) and competition-specific match balls."
+  - tier: "Official"
+    title: "Steam — Football Life Simulator v1.2.1 - Bug Fixes and General Improvements (2026-11-27)"
+    url: "https://store.steampowered.com/news/app/3158270/view/1850460852989786"
+    date: "2026-11-27 (published); 2026-12-19 (accessed)"
+    text: "Bug Fixes: 'League matches that are more than a day overdue are now simulated instead of blocking your schedule.'"
+  - tier: "Official"
+    title: "Steam — Football Life Simulator v1.3.0 - New Career Start, Redesigned Phone and More (2026-12-02)"
+    url: "https://store.steampowered.com/news/app/3158270/view/1851095567569803"
+    date: "2026-12-02 (published); 2026-12-19 (accessed)"
+    text: "Fixes include: 'Fixed the World Cup sometimes skipping the group stage and starting at the Round of 32.' Also adds a new onboarding for new careers, redesigned phone apps and social events."
+  - tier: "Official"
+    title: "Steam — Football Life Simulator v1.3.1 - Bug Fixes (2026-12-04)"
+    url: "https://store.steampowered.com/news/app/3158270/view/1851095567578355"
+    date: "2026-12-04 (published); 2026-12-19 (accessed)"
+    text: "Fixes include: 'Fixed saves crashing on load when an investment had matured or a planned payment had come due since you last played.' Also fixes casino slot machine payouts and a home date cutscene."
+  - tier: "Official"
+    title: "Steam — Football Life Simulator Update #11 – New Features & Bug Fixes (2026-01-10)"
+    url: "https://store.steampowered.com/news/app/3158270/view/1821288646582635"
+    date: "2026-01-10 (published); 2026-12-19 (accessed)"
+    text: "Bug fixes: 'Fixed the issue where matches could get stuck due to certain scenarios.' (Early Access era, before the 1.0 rebuild.)"
 ---
 
 # Football Life Simulator Match Guide: Scenarios and Scoring
@@ -114,6 +144,26 @@ Several things that get written about this game are not verifiable from official
 **What "Master of the Field" actually requires.** The achievement exists, 1.4% of players have it, and its description is "Reign over the green". That is all the official text says.
 
 If you find a screenshot or a patch note that answers one of these, the [contact page](/contact) takes corrections. Every page here carries its sources so you can check the claim rather than trust it.
+
+## Matches Not Working? Schedule and Match Fixes (v1.1–v1.3.1)
+
+If a match will not load, the calendar is stuck, or a fixture keeps replaying, check your version first: the latest patch described in the official notes is **v1.3.1 (December 4, 2026)**. Several match and schedule bugs have been fixed since the 1.0 rebuild, so update on Steam first. [Official]
+
+| Symptom | Official fix note | Fixed in |
+|---|---|---|
+| Past-season league matches replay in a loop | "Fixed past-season league matches replaying in a loop when the league schedule fell out of sync with the date." | v1.1 (2026-11-18) |
+| Schedule blocked by a stale tournament match | "Tournament matches that are too late to play are now simulated instead of blocking your schedule." | v1.1 (2026-11-18) |
+| Schedule blocked by an overdue league match | "League matches that are more than a day overdue are now simulated instead of blocking your schedule." | v1.2.1 (2026-11-27) |
+| Error when leaving a match | "Fixed an error that could occur when leaving a match." | v1.11 (2026-11-20) |
+| Match stuck in a scenario | "Fixed the issue where matches could get stuck due to certain scenarios." | Update #11 (2026-01-10, Early Access era) |
+| World Cup starts at the Round of 32 | "Fixed the World Cup sometimes skipping the group stage and starting at the Round of 32." | v1.3.0 (2026-12-02) |
+| Save crashes on load | "Fixed saves crashing on load when an investment had matured or a planned payment had come due since you last played." | v1.3.1 (2026-12-04) |
+
+What to do if a match or the calendar is still stuck after updating:
+
+1. **Confirm the version.** If you are below v1.3.1, update through Steam and verify the files.
+2. **Report it with detail.** The official patch posts ask players to report problems on the Steam forums or Discord. Include your version, the competition and date on the calendar, and the screen that froze.
+3. **Do not confuse the two games.** "Football Life 27" / SP Football Life 2027 is a separate community PES 2021 mod, not **Football Life Simulator** by Ludu Arts.
 
 ## Where to Go Next
 

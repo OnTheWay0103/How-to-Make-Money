@@ -1,0 +1,1131 @@
+{
+  "date": "2026-12-19",
+  "round": "01:12 queue",
+  "queue": "logs/maintenance/2026-12-19/queue.json",
+  "total": 113,
+  "processedRows": 10,
+  "processed": [
+    {
+      "site": "vahrinscallwiki",
+      "query": "vahrins call map size",
+      "impressions": null,
+      "score": 45,
+      "action": "add-section",
+      "target": "exploration-navigation-guide",
+      "note": "add-section：exploration-navigation-guide 新增 H2「Vahrin's Call Map Size, Interactive Maps and the Upper City」+ 7 行汇总表（TechRaptor「over 20 distinct zones」/ Press Play Gaming「more than two dozen areas」、TechRaptor 互动地图、Patch 1.2.0 Upper City/Academy 快速旅行点、Patch 1.1.0 超宽地图、Patch 1.0.18 Mountain Path 路标）；sources 补 5 条"
+    },
+    {
+      "site": "vahrinscallwiki",
+      "query": "vahrins call interactive map",
+      "impressions": null,
+      "score": 45,
+      "action": "new-page",
+      "target": "-",
+      "note": "add-section：同上新节，说明无官方交互地图、TechRaptor 地图枢纽覆盖 10 个命名区域及标记类别"
+    },
+    {
+      "site": "vahrinscallwiki",
+      "query": "vahrins call academy map",
+      "impressions": null,
+      "score": 45,
+      "action": "new-page",
+      "target": "-",
+      "note": "add-section：同上新节「Where the Upper City and Academy fit」，Patch 1.2.0 确认 Academy 存在（门外新增 fast travel post），布局未公布"
+    },
+    {
+      "site": "vahrinscallwiki",
+      "query": "vahrins call upper city map",
+      "impressions": null,
+      "score": 45,
+      "action": "add-section",
+      "target": "boss-guide",
+      "note": "add-section：同上新节，Patch 1.2.0 Upper City/Academy 快速旅行点 + 未确认布局提示"
+    },
+    {
+      "site": "vahrinscallwiki",
+      "query": "forsaken realms vahrins call map",
+      "impressions": null,
+      "score": 45,
+      "action": "add-section",
+      "target": "zones-areas-guide",
+      "note": "add-section：同上新节，全称 Forsaken Realms: Vahrin's Call 地图规模与互动地图"
+    },
+    {
+      "site": "footballlifesimulatorwiki",
+      "query": "why are the games not working",
+      "impressions": null,
+      "score": 45,
+      "action": "add-section",
+      "target": "achievements-guide",
+      "note": "add-section：match-guide 新增 H2「Matches Not Working? Schedule and Match Fixes (v1.1–v1.3.1)」+ 7 行官方修复表（v1.1 赛季赛程循环/杯赛阻塞、v1.11 离场报错、v1.2.1 逾期联赛模拟、v1.3.0 世界杯小组赛、v1.3.1 读档崩溃）+ patch 来源 6 条"
+    },
+    {
+      "site": "relicfirstguardianwiki",
+      "query": "the relic first guardian trophy guide and roadmap",
+      "impressions": null,
+      "score": 40,
+      "action": "add-section",
+      "target": "review-roundup",
+      "note": "add-section：trophy-guide 重写为 37 个 Steam 成就全表（名称+flavor 描述+Steam 全球解锁率 0.5%–39.1%，2026-12-19）+「Trophy Roadmap」+ 更新 FAQ/sources"
+    },
+    {
+      "site": "lunariumwiki",
+      "query": "lunarium game map",
+      "impressions": null,
+      "score": 45,
+      "action": "add-section",
+      "target": "exploration-guide",
+      "note": "add-section：exploration-guide 新增 H2「Lunarium Interactive Map and the Full Collection Map」+ 原创 SVG 流程图（解锁路径）+ sources 补 2 条官方 Steam 公告/补丁"
+    },
+    {
+      "site": "lunariumwiki",
+      "query": "lunarium interactive map",
+      "impressions": null,
+      "score": 45,
+      "action": "new-page",
+      "target": "-",
+      "note": "add-section：同上新节，明确无官方第三方互动地图，官方 Full Collection Map 于 2026-09-10 加入、v1.0.24 修 collectible marker"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "how to grab in godzilla destroy all monsters",
+      "impressions": 23,
+      "score": 29,
+      "action": "add-section",
+      "target": "beginner-guide",
+      "note": "add-section：beginner-guide 在 The Six Verbs 下新增 H3「How to Grab and Throw in Godzilla Melee Remastered」+ 5 行抓投规则表（输入 punch+kick / Xbox grab 键、grab beats block、strikes beat grab startup、throw into building、Orga/Anguirus/MKG）"
+    }
+  ],
+  "skipped": [
+    {
+      "site": "vahrinscallwiki",
+      "query": "vahrins call market map",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：puzzles-secrets-guide 已有「The Vault of Vahrin (Market)」小节；本轮 exploration 新节亦列 TechRaptor Market 地图与标记",
+      "queueAction": "add-section",
+      "targetPage": "puzzles-secrets-guide"
+    },
+    {
+      "site": "vahrinscallwiki",
+      "query": "vahrins call forest edge map",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：skill-book-hunting-guide 已有 Forest Edge（5 本书）小节与区域档案，exploration 新节列 Forest Edge 互动地图",
+      "queueAction": "add-section",
+      "targetPage": "skill-book-hunting-guide"
+    },
+    {
+      "site": "vahrinscallwiki",
+      "query": "what games can you play on call",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "错配：call 为电话/通话语义，与 Vahrin's Call 无关",
+      "queueAction": "add-section",
+      "targetPage": "best-builds-guide"
+    },
+    {
+      "site": "vahrinscallwiki",
+      "query": "what games can u play on call",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "错配：call 为电话/通话语义，与 Vahrin's Call 无关",
+      "queueAction": "add-section",
+      "targetPage": "best-builds-guide"
+    },
+    {
+      "site": "footballlifesimulatorwiki",
+      "query": "how to play football life 27",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "错配：Football Life 27 / SP Football Life 2027 为 PES 2021 社区模组，另一款游戏",
+      "queueAction": "add-section",
+      "targetPage": "match-guide"
+    },
+    {
+      "site": "footballlifesimulatorwiki",
+      "query": "that's not how the game works",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "噪音：网络流行语短语，非游戏查询",
+      "queueAction": "add-section",
+      "targetPage": "beginner-guide"
+    },
+    {
+      "site": "dragonswordwiki",
+      "query": "dragon sword awakening charlotte best team",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "无可靠来源：Charlotte 仅确认在 19 人名单内，官方未公布 kit；team-compositions.md 明确把 Charlotte 归入社区推测，不编",
+      "queueAction": "add-section",
+      "targetPage": "hero-builds-guide"
+    },
+    {
+      "site": "dragonswordwiki",
+      "query": "sotn ring of arcana location",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "错配：Ring of Arcana / SOTN 指 Castlevania: Symphony of the Night，与 DragonSword: Awakening 无关",
+      "queueAction": "new-page",
+      "targetPage": "-"
+    },
+    {
+      "site": "ironnestwiki",
+      "query": "iron nest why should i use scout plane instead of the cheaper star shell",
+      "score": 46,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：reconnaissance-guide 已有「Scout Plane vs Star Shell: Why Pay More for the Plane?」小节",
+      "queueAction": "new-page",
+      "targetPage": "-"
+    },
+    {
+      "site": "ironnestwiki",
+      "query": "how to play iron nest early",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：beginner-guide 12-18 已新增「IRON NEST Playtest, Demo and Early Access: How to Play Early」小节",
+      "queueAction": "add-section",
+      "targetPage": "beginner-guide"
+    },
+    {
+      "site": "ironnestwiki",
+      "query": "how to play iron nest playtest",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：beginner-guide 12-18 已新增「IRON NEST Playtest, Demo and Early Access: How to Play Early」小节",
+      "queueAction": "add-section",
+      "targetPage": "beginner-guide"
+    },
+    {
+      "site": "ironnestwiki",
+      "query": "iron nest heavy turret simulator how to triangulate",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：requisition-upgrade-guide 已有「How to Triangulate Without Buying Recon」小节",
+      "queueAction": "add-section",
+      "targetPage": "requisition-upgrade-guide"
+    },
+    {
+      "site": "ironnestwiki",
+      "query": "iron nest medals explained",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：achievements-medals-guide 专页 + glossary-guide KPS/奖章词条已覆盖",
+      "queueAction": "add-section",
+      "targetPage": "glossary-guide"
+    },
+    {
+      "site": "ironnestwiki",
+      "query": "iron nest how to pet cat",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：cat-companion-guide 12-18 已新增「Can You Pet the Cat in IRON NEST?」小节",
+      "queueAction": "add-section",
+      "targetPage": "cat-companion-guide"
+    },
+    {
+      "site": "ironnestwiki",
+      "query": "iron nest tutorial",
+      "score": 28,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：beginner-guide 专页已覆盖 The Core Loop / 操作循环",
+      "queueAction": "add-section",
+      "targetPage": "beginner-guide"
+    },
+    {
+      "site": "ironnestwiki",
+      "query": "iron nest size",
+      "score": 24,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "问题不明/无可靠来源：「iron nest size」未指代对象（地图尺寸/游戏体积/口径），不编造，留队列",
+      "queueAction": "add-section",
+      "targetPage": "ballistic-calculator-guide"
+    },
+    {
+      "site": "ironnestwiki",
+      "query": "iron nest second mission",
+      "score": 17,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：story-walkthrough-guide「Phase 1 — Training Missions / Fire and Light」已覆盖第二任务",
+      "queueAction": "add-section",
+      "targetPage": "tips-tricks-guide"
+    },
+    {
+      "site": "ironnestwiki",
+      "query": "iron nest liberation gold medals",
+      "score": 15,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：story-walkthrough-guide「Liberation」小节已列金牌要求（0 ally kills / 6+ consecutive / ≤30 requisition）",
+      "queueAction": "add-section",
+      "targetPage": "story-walkthrough-guide"
+    },
+    {
+      "site": "expeditionssamuraiwiki",
+      "query": "expeditions rome classes tier list",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "错配：Expeditions: Rome 为另一游戏",
+      "queueAction": "add-section",
+      "targetPage": "beginner-guide"
+    },
+    {
+      "site": "relicfirstguardianwiki",
+      "query": "how to start relic guardian wow forever",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "错配：World of Warcraft 相关查询，与 The Relic: First Guardian 无关",
+      "queueAction": "new-page",
+      "targetPage": "-"
+    },
+    {
+      "site": "relicfirstguardianwiki",
+      "query": "the relic first guardian full walkthrough",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：walkthrough 专页已覆盖主线结构与各区域（沿用 12-18 判定，GSC/下拉重复）",
+      "queueAction": "add-section",
+      "targetPage": "all-bosses-list"
+    },
+    {
+      "site": "tapetotapewiki",
+      "query": "tape to tape tips and tricks",
+      "score": 76,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：talents-tier-list 12-08 已新增 H2「Tape to Tape Tips and Tricks」+「Which tip applies to your current run」",
+      "queueAction": "add-section",
+      "targetPage": "talents-tier-list"
+    },
+    {
+      "site": "tapetotapewiki",
+      "query": "tape to tape benchwarmers",
+      "score": 54,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：achievements-guide 已有「Benchwarmer quests and achievements」、squads-guide 已有「Benchwarmers and roster size」与「Benchwarmer Boost」小节",
+      "queueAction": "add-section",
+      "targetPage": "achievements-guide"
+    },
+    {
+      "site": "tapetotapewiki",
+      "query": "how to make tape without tape",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "错配：现实胶带/贴布问题，与 Tape to Tape 游戏无关",
+      "queueAction": "add-section",
+      "targetPage": "achievements-guide"
+    },
+    {
+      "site": "tapetotapewiki",
+      "query": "how to tape kinesiology tape",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "错配：现实胶带/贴布问题，与 Tape to Tape 游戏无关",
+      "queueAction": "new-page",
+      "targetPage": "-"
+    },
+    {
+      "site": "tapetotapewiki",
+      "query": "how to do tape binding",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "错配：现实胶带/贴布问题，与 Tape to Tape 游戏无关",
+      "queueAction": "add-section",
+      "targetPage": "beginner-guide"
+    },
+    {
+      "site": "tapetotapewiki",
+      "query": "tape to tape how to score goals",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：beginner-guide 已有「How to score: the one-timer is the foundation」与 12-18「Tape to Tape Can't Score?」小节",
+      "queueAction": "add-section",
+      "targetPage": "beginner-guide"
+    },
+    {
+      "site": "tapetotapewiki",
+      "query": "tape to tape can't score",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：beginner-guide 已有「How to score: the one-timer is the foundation」与 12-18「Tape to Tape Can't Score?」小节",
+      "queueAction": "add-section",
+      "targetPage": "beginner-guide"
+    },
+    {
+      "site": "tapetotapewiki",
+      "query": "how to put tape in tape cutter",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "错配：现实胶带/贴布问题，与 Tape to Tape 游戏无关",
+      "queueAction": "new-page",
+      "targetPage": "-"
+    },
+    {
+      "site": "tapetotapewiki",
+      "query": "how to do tape transfer",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：talents-tier-list「A tier: Power Transfer and the Tomahawk package」已说明 Power Transfer 传球增益",
+      "queueAction": "add-section",
+      "targetPage": "talents-tier-list"
+    },
+    {
+      "site": "tapetotapewiki",
+      "query": "what is the best tape for tape in extensions",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "错配：现实胶带/贴布问题，与 Tape to Tape 游戏无关",
+      "queueAction": "new-page",
+      "targetPage": "-"
+    },
+    {
+      "site": "tapetotapewiki",
+      "query": "benchwarmer boost tape to tape",
+      "score": 23,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：achievements-guide 已有「Benchwarmer quests and achievements」、squads-guide 已有「Benchwarmers and roster size」与「Benchwarmer Boost」小节",
+      "queueAction": "add-section",
+      "targetPage": "squads-guide"
+    },
+    {
+      "site": "tapetotapewiki",
+      "query": "tape to tape controls",
+      "score": 22,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：beginner-guide 12-17 已新增「Tape to Tape Controls (Xbox, PlayStation and Keyboard)」表",
+      "queueAction": "add-section",
+      "targetPage": "beginner-guide"
+    },
+    {
+      "site": "tapetotapewiki",
+      "query": "tape to tape crit chance",
+      "score": 21,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：achievements-guide 12-17 已新增「Tape to Tape Critical Chance: How to Reach 100% for Ricky Kirby」",
+      "queueAction": "add-section",
+      "targetPage": "achievements-guide"
+    },
+    {
+      "site": "tapetotapewiki",
+      "query": "tape to tape benchwarmer boost",
+      "score": 20,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：achievements-guide 已有「Benchwarmer quests and achievements」、squads-guide 已有「Benchwarmers and roster size」与「Benchwarmer Boost」小节",
+      "queueAction": "add-section",
+      "targetPage": "squads-guide"
+    },
+    {
+      "site": "tapetotapewiki",
+      "query": "tape to tape what does size do",
+      "score": 20,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：squads-guide 12-17 已新增「What Does Size Do in Tape to Tape?」",
+      "queueAction": "add-section",
+      "targetPage": "squads-guide"
+    },
+    {
+      "site": "tapetotapewiki",
+      "query": "tape to tape difficulty",
+      "score": 15,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：beginner-guide 已有「Difficulty and the first run」小节",
+      "queueAction": "add-section",
+      "targetPage": "beginner-guide"
+    },
+    {
+      "site": "fallentearwiki",
+      "query": "fallen tear the ascension full map",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：map-regions-guide 已有「Is There a Fallen Tear Interactive Map?」与「All 20 Regions on the Community Map」",
+      "queueAction": "add-section",
+      "targetPage": "ea-to-10-version-guide"
+    },
+    {
+      "site": "fallentearwiki",
+      "query": "fallen tear the ascension lilac mire walkthrough",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：map-regions-guide 已有「Lilac Mire: Flower Passwords and Bonds」小节",
+      "queueAction": "add-section",
+      "targetPage": "map-regions-guide"
+    },
+    {
+      "site": "fallentearwiki",
+      "query": "fallen tear the ascension trophy guide",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "无可靠来源：社区 trophy 数说法冲突（EA 12 vs 1.0 61 未证实），沿用前轮判定留队列",
+      "queueAction": "add-section",
+      "targetPage": "temple-of-oras-guide"
+    },
+    {
+      "site": "fallentearwiki",
+      "query": "fallen tear the ascension golem ruins map",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：map-regions-guide 的 20 区域表与「Why the Official Names Use Godspire Ruins」已覆盖（沿用前轮判定）",
+      "queueAction": "add-section",
+      "targetPage": "map-regions-guide"
+    },
+    {
+      "site": "fallentearwiki",
+      "query": "fallen ending explained",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：endings-guide 专页已覆盖结局解释（fated-bonds-guide 亦有相关章节）",
+      "queueAction": "add-section",
+      "targetPage": "fated-bonds-guide"
+    },
+    {
+      "site": "fallentearwiki",
+      "query": "fallen explained",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：endings-guide 专页已覆盖结局解释（fated-bonds-guide 亦有相关章节）",
+      "queueAction": "add-section",
+      "targetPage": "fated-bonds-guide"
+    },
+    {
+      "site": "lunariumwiki",
+      "query": "how long to beat golden sun",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "错配：Golden Sun 为另一游戏",
+      "queueAction": "new-page",
+      "targetPage": "-"
+    },
+    {
+      "site": "lunariumwiki",
+      "query": "how long to beat dusk",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "错配：Dusk 为另一游戏",
+      "queueAction": "new-page",
+      "targetPage": "-"
+    },
+    {
+      "site": "lunariumwiki",
+      "query": "how long to beat for the king",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "错配：For The King 为另一游戏",
+      "queueAction": "add-section",
+      "targetPage": "boss-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "what are the two largest cities in godzilla destroy all monsters melee remastered",
+      "score": 290,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：stages-guide 12-16 已新增 H2「What Are the Two Largest Cities in Godzilla Melee Remastered?」+「Beyond the Boundary」小节与 5 行表，GSC 窗口滞后",
+      "queueAction": "add-section",
+      "targetPage": "stages-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "godzilla destroy all monsters melee remastered tier list",
+      "score": 232,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：tier-list-guide 已有完整 12 怪兽分级表 + 12-16 新增「Godzilla DAMM Tier List」小节，GSC 窗口滞后",
+      "queueAction": "add-section",
+      "targetPage": "tier-list-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "godzilla destroy all monsters melee remastered two largest cities",
+      "score": 180,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：stages-guide 12-16 已新增 H2「What Are the Two Largest Cities in Godzilla Melee Remastered?」+「Beyond the Boundary」小节与 5 行表，GSC 窗口滞后",
+      "queueAction": "add-section",
+      "targetPage": "stages-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "godzilla destroy all monsters tier list",
+      "score": 139,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：tier-list-guide 已有完整 12 怪兽分级表 + 12-16 新增「Godzilla DAMM Tier List」小节，GSC 窗口滞后",
+      "queueAction": "add-section",
+      "targetPage": "tier-list-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "two largest cities in godzilla destroy all monsters melee remastered",
+      "score": 128,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：stages-guide 12-16 已新增 H2「What Are the Two Largest Cities in Godzilla Melee Remastered?」+「Beyond the Boundary」小节与 5 行表，GSC 窗口滞后",
+      "queueAction": "add-section",
+      "targetPage": "stages-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "how to use rage in godzilla destroy all monsters",
+      "score": 112,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：beginner-guide 12-16 已新增「How to Use Rage in Godzilla Melee Remastered」+ 12-17「Super Knockdown」，controls-guide 亦有 Rage 小节，GSC 窗口滞后",
+      "queueAction": "add-section",
+      "targetPage": "beginner-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "what are the 2 largest cities in godzilla destroy all monsters",
+      "score": 74,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：stages-guide 12-16 已新增 H2「What Are the Two Largest Cities in Godzilla Melee Remastered?」+「Beyond the Boundary」小节与 5 行表，GSC 窗口滞后",
+      "queueAction": "add-section",
+      "targetPage": "stages-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "what are the two largest cities in godzilla destroy all monsters",
+      "score": 71,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：stages-guide 12-16 已新增 H2「What Are the Two Largest Cities in Godzilla Melee Remastered?」+「Beyond the Boundary」小节与 5 行表，GSC 窗口滞后",
+      "queueAction": "add-section",
+      "targetPage": "stages-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "win melee matches in the two largest cities",
+      "score": 69,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：stages-guide 12-16 已新增 H2「What Are the Two Largest Cities in Godzilla Melee Remastered?」+「Beyond the Boundary」小节与 5 行表，GSC 窗口滞后",
+      "queueAction": "add-section",
+      "targetPage": "stages-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "godzilla destroy all monsters melee tier list",
+      "score": 58,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：tier-list-guide 已有完整 12 怪兽分级表 + 12-16 新增「Godzilla DAMM Tier List」小节，GSC 窗口滞后",
+      "queueAction": "add-section",
+      "targetPage": "tier-list-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "best character in godzilla destroy all monsters",
+      "score": 54,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：all-characters-guide 已有 12 只怪兽逐个介绍与「The Roster at a Glance」；tier-list-guide 有分级（target 页为关键词误命中）",
+      "queueAction": "add-section",
+      "targetPage": "all-characters-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "what does rage do in godzilla destroy all monsters",
+      "score": 54,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：beginner-guide 12-16 已新增「How to Use Rage in Godzilla Melee Remastered」+ 12-17「Super Knockdown」，controls-guide 亦有 Rage 小节，GSC 窗口滞后",
+      "queueAction": "add-section",
+      "targetPage": "beginner-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "godzilla destroy all monsters melee remastered 2 largest cities",
+      "score": 48,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：stages-guide 12-16 已新增 H2「What Are the Two Largest Cities in Godzilla Melee Remastered?」+「Beyond the Boundary」小节与 5 行表，GSC 窗口滞后",
+      "queueAction": "add-section",
+      "targetPage": "stages-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "godzilla destroy all monsters melee remastered characters",
+      "score": 45,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：all-characters-guide 已有 12 只怪兽逐个介绍与「The Roster at a Glance」；tier-list-guide 有分级（target 页为关键词误命中）",
+      "queueAction": "add-section",
+      "targetPage": "all-characters-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "largest cities in godzilla destroy all monsters",
+      "score": 43,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：stages-guide 12-16 已新增 H2「What Are the Two Largest Cities in Godzilla Melee Remastered?」+「Beyond the Boundary」小节与 5 行表，GSC 窗口滞后",
+      "queueAction": "add-section",
+      "targetPage": "stages-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "how to use rage in godzilla destroy all monsters remastered",
+      "score": 42,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：beginner-guide 12-16 已新增「How to Use Rage in Godzilla Melee Remastered」+ 12-17「Super Knockdown」，controls-guide 亦有 Rage 小节，GSC 窗口滞后",
+      "queueAction": "add-section",
+      "targetPage": "beginner-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "godzilla destroy all monsters remastered tier list",
+      "score": 40,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：tier-list-guide 已有完整 12 怪兽分级表 + 12-16 新增「Godzilla DAMM Tier List」小节，GSC 窗口滞后",
+      "queueAction": "add-section",
+      "targetPage": "tier-list-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "godzilla destroy all monsters melee remastered tier list maker",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：tier-list-guide 已有完整 12 怪兽分级表 + 12-16 新增「Godzilla DAMM Tier List」小节，GSC 窗口滞后",
+      "queueAction": "add-section",
+      "targetPage": "tier-list-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "tier list godzilla monsters",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：tier-list-guide 已有完整 12 怪兽分级表 + 12-16 新增「Godzilla DAMM Tier List」小节，GSC 窗口滞后",
+      "queueAction": "add-section",
+      "targetPage": "tier-list-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "godzilla destroy all monsters melee remastered roster list",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：all-characters-guide 已有 12 只怪兽逐个介绍与「The Roster at a Glance」；tier-list-guide 有分级（target 页为关键词误命中）",
+      "queueAction": "add-section",
+      "targetPage": "beginner-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "godzilla destroy all monsters melee remastered roster tier list",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：tier-list-guide 已有完整 12 怪兽分级表 + 12-16 新增「Godzilla DAMM Tier List」小节，GSC 窗口滞后",
+      "queueAction": "add-section",
+      "targetPage": "tier-list-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "godzilla destroy all monsters character tier list",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：tier-list-guide 已有完整 12 怪兽分级表 + 12-16 新增「Godzilla DAMM Tier List」小节，GSC 窗口滞后",
+      "queueAction": "add-section",
+      "targetPage": "tier-list-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "godzilla destroy all monsters list",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：all-characters-guide 已有 12 只怪兽逐个介绍与「The Roster at a Glance」；tier-list-guide 有分级（target 页为关键词误命中）",
+      "queueAction": "add-section",
+      "targetPage": "beginner-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "godzilla destroy all monsters melee remastered monster list",
+      "score": 39,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：all-characters-guide 已有 12 只怪兽逐个介绍与「The Roster at a Glance」；tier-list-guide 有分级（target 页为关键词误命中）",
+      "queueAction": "add-section",
+      "targetPage": "beginner-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "godzilla destroy all monsters melee remastered sightings",
+      "score": 38,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：sightings-guide 专页已有「What Are Sightings」等小节，GSC 窗口滞后",
+      "queueAction": "add-section",
+      "targetPage": "sightings-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "godzilla destroy all monsters melee remastered rage",
+      "score": 38,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：beginner-guide 12-16 已新增「How to Use Rage in Godzilla Melee Remastered」+ 12-17「Super Knockdown」，controls-guide 亦有 Rage 小节，GSC 窗口滞后",
+      "queueAction": "add-section",
+      "targetPage": "beginner-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "godzilla destroy all monsters melee remastered kaiju list",
+      "score": 37,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：all-characters-guide 已有 12 只怪兽逐个介绍与「The Roster at a Glance」；tier-list-guide 有分级（target 页为关键词误命中）",
+      "queueAction": "add-section",
+      "targetPage": "beginner-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "what are the two biggest cities in godzilla destroy all monsters melee remastered",
+      "score": 35,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：stages-guide 12-16 已新增 H2「What Are the Two Largest Cities in Godzilla Melee Remastered?」+「Beyond the Boundary」小节与 5 行表，GSC 窗口滞后",
+      "queueAction": "new-page",
+      "targetPage": "-"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "win melee matches in the two largest cities to investigate",
+      "score": 33,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：stages-guide 12-16 已新增 H2「What Are the Two Largest Cities in Godzilla Melee Remastered?」+「Beyond the Boundary」小节与 5 行表，GSC 窗口滞后",
+      "queueAction": "add-section",
+      "targetPage": "stages-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "beyond the boundary godzilla destroy all monsters",
+      "score": 32,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：stages-guide Beyond the Boundary 小节 + unlock-all-monsters-guide 已写 Seattle/San Francisco 5+5 规则，GSC 窗口滞后",
+      "queueAction": "add-section",
+      "targetPage": "unlock-all-monsters-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "what are the 2 largest cities in godzilla destroy all monsters melee remastered",
+      "score": 32,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：stages-guide 12-16 已新增 H2「What Are the Two Largest Cities in Godzilla Melee Remastered?」+「Beyond the Boundary」小节与 5 行表，GSC 窗口滞后",
+      "queueAction": "add-section",
+      "targetPage": "stages-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "godzilla damm remastered two largest cities",
+      "score": 31,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：stages-guide 12-16 已新增 H2「What Are the Two Largest Cities in Godzilla Melee Remastered?」+「Beyond the Boundary」小节与 5 行表，GSC 窗口滞后",
+      "queueAction": "new-page",
+      "targetPage": "-"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "godzilla destroy all monsters melee remastered super knock down",
+      "score": 31,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：beginner-guide 12-17 已新增「Super Knockdown: What It Is and How to Trigger It」+ 6 行表，GSC 窗口滞后",
+      "queueAction": "add-section",
+      "targetPage": "beginner-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "what are the largest cities in godzilla destroy all monsters",
+      "score": 31,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：stages-guide 12-16 已新增 H2「What Are the Two Largest Cities in Godzilla Melee Remastered?」+「Beyond the Boundary」小节与 5 行表，GSC 窗口滞后",
+      "queueAction": "add-section",
+      "targetPage": "stages-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "destroy all monsters melee remastered tier list",
+      "score": 30,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：tier-list-guide 已有完整 12 怪兽分级表 + 12-16 新增「Godzilla DAMM Tier List」小节，GSC 窗口滞后",
+      "queueAction": "add-section",
+      "targetPage": "tier-list-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "godzilla damm tier list",
+      "score": 30,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：tier-list-guide 已有完整 12 怪兽分级表 + 12-16 新增「Godzilla DAMM Tier List」小节，GSC 窗口滞后",
+      "queueAction": "add-section",
+      "targetPage": "tier-list-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "how to use rage in godzilla destroy all monsters melee remastered",
+      "score": 30,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：beginner-guide 12-16 已新增「How to Use Rage in Godzilla Melee Remastered」+ 12-17「Super Knockdown」，controls-guide 亦有 Rage 小节，GSC 窗口滞后",
+      "queueAction": "add-section",
+      "targetPage": "beginner-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "kiryu rage attack",
+      "score": 28,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：beginner-guide 12-16 已新增「How to Use Rage in Godzilla Melee Remastered」+ 12-17「Super Knockdown」，controls-guide 亦有 Rage 小节，GSC 窗口滞后",
+      "queueAction": "add-section",
+      "targetPage": "all-characters-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "godzilla destroy all monsters melee two largest cities",
+      "score": 28,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：stages-guide 12-16 已新增 H2「What Are the Two Largest Cities in Godzilla Melee Remastered?」+「Beyond the Boundary」小节与 5 行表，GSC 窗口滞后",
+      "queueAction": "add-section",
+      "targetPage": "stages-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "godzilla destroy all monsters best character",
+      "score": 27,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：all-characters-guide 已有 12 只怪兽逐个介绍与「The Roster at a Glance」；tier-list-guide 有分级（target 页为关键词误命中）",
+      "queueAction": "add-section",
+      "targetPage": "all-characters-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "godzilla destroy all monsters melee remastered beyond the boundary",
+      "score": 27,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：stages-guide Beyond the Boundary 小节 + unlock-all-monsters-guide 已写 Seattle/San Francisco 5+5 规则，GSC 窗口滞后",
+      "queueAction": "add-section",
+      "targetPage": "unlock-all-monsters-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "two largest cities in godzilla destroy all monsters",
+      "score": 26,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：stages-guide 12-16 已新增 H2「What Are the Two Largest Cities in Godzilla Melee Remastered?」+「Beyond the Boundary」小节与 5 行表，GSC 窗口滞后",
+      "queueAction": "add-section",
+      "targetPage": "stages-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "godzilla destroy all monsters melee remastered rage attack not working",
+      "score": 24,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：beginner-guide 12-16 已新增「How to Use Rage in Godzilla Melee Remastered」+ 12-17「Super Knockdown」，controls-guide 亦有 Rage 小节，GSC 窗口滞后",
+      "queueAction": "add-section",
+      "targetPage": "beginner-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "how to do rage attack in godzilla destroy all monsters",
+      "score": 24,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：beginner-guide 12-16 已新增「How to Use Rage in Godzilla Melee Remastered」+ 12-17「Super Knockdown」，controls-guide 亦有 Rage 小节，GSC 窗口滞后",
+      "queueAction": "add-section",
+      "targetPage": "beginner-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "godzilla dammr tier list",
+      "score": 22,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：tier-list-guide 已有完整 12 怪兽分级表 + 12-16 新增「Godzilla DAMM Tier List」小节，GSC 窗口滞后",
+      "queueAction": "add-section",
+      "targetPage": "tier-list-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "godzilla destroy all monsters beyond the boundary",
+      "score": 22,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：stages-guide Beyond the Boundary 小节 + unlock-all-monsters-guide 已写 Seattle/San Francisco 5+5 规则，GSC 窗口滞后",
+      "queueAction": "add-section",
+      "targetPage": "unlock-all-monsters-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "what are the two largest cities in godzilla destroy all monsters melee",
+      "score": 22,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：stages-guide 12-16 已新增 H2「What Are the Two Largest Cities in Godzilla Melee Remastered?」+「Beyond the Boundary」小节与 5 行表，GSC 窗口滞后",
+      "queueAction": "add-section",
+      "targetPage": "stages-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "two largest cities godzilla destroy all monsters",
+      "score": 21,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：stages-guide 12-16 已新增 H2「What Are the Two Largest Cities in Godzilla Melee Remastered?」+「Beyond the Boundary」小节与 5 行表，GSC 窗口滞后",
+      "queueAction": "add-section",
+      "targetPage": "stages-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "godzilla damm remastered tier list",
+      "score": 20,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：tier-list-guide 已有完整 12 怪兽分级表 + 12-16 新增「Godzilla DAMM Tier List」小节，GSC 窗口滞后",
+      "queueAction": "add-section",
+      "targetPage": "tier-list-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "all kaiju in godzilla destroy all monsters melee remastered",
+      "score": 20,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：all-characters-guide 已有 12 只怪兽逐个介绍与「The Roster at a Glance」；tier-list-guide 有分级（target 页为关键词误命中）",
+      "queueAction": "add-section",
+      "targetPage": "beginner-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "godzilla destroy all monsters melee remastered move list",
+      "score": 18,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：controls-guide「The Full Input Set」+ beginner-guide「The Six Verbs」已列全部招式输入",
+      "queueAction": "add-section",
+      "targetPage": "beginner-guide"
+    },
+    {
+      "site": "spiritvalewiki",
+      "query": "spiritvale builds scout",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：class-leveling-guide 已有 Scout→Gunslinger（B 档）与 Acolyte→Priest（C 档）小节；builds-guide 第 4 节为 Gunslinger Boss Killer，gunslinger-guide 含 Scout 1-50 加点",
+      "queueAction": "add-section",
+      "targetPage": "class-leveling-guide"
+    },
+    {
+      "site": "spiritvalewiki",
+      "query": "how to reset stats in skyrim",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "错配：Skyrim 为另一游戏",
+      "queueAction": "new-page",
+      "targetPage": "-"
+    },
+    {
+      "site": "spiritvalewiki",
+      "query": "spirit vale leveling guide scout",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：class-leveling-guide 已有 Scout→Gunslinger（B 档）与 Acolyte→Priest（C 档）小节；builds-guide 第 4 节为 Gunslinger Boss Killer，gunslinger-guide 含 Scout 1-50 加点",
+      "queueAction": "add-section",
+      "targetPage": "class-leveling-guide"
+    },
+    {
+      "site": "spiritvalewiki",
+      "query": "spirit vale acolyte leveling guide",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：class-leveling-guide 已有 Scout→Gunslinger（B 档）与 Acolyte→Priest（C 档）小节；builds-guide 第 4 节为 Gunslinger Boss Killer，gunslinger-guide 含 Scout 1-50 加点",
+      "queueAction": "add-section",
+      "targetPage": "class-leveling-guide"
+    },
+    {
+      "site": "spiritvalewiki",
+      "query": "spirit valley guide",
+      "score": 27,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "错配：Spirit Valley 为另一款 creature-collector RPG（Otterside Games），与 SpiritVale 无关",
+      "queueAction": "new-page",
+      "targetPage": "-"
+    },
+    {
+      "site": "spiritvalewiki",
+      "query": "spiritvale fps boost",
+      "score": 19,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：connection-server-guide 已有「FPS Drops, Packet Loss and \"FPS Boost\": Fix the Right Problem」大节 + FAQ",
+      "queueAction": "add-section",
+      "targetPage": "connection-server-guide"
+    }
+  ]
+}
