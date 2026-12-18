@@ -3,13 +3,17 @@ title: "Beginner Guide: How to Play — Iron Nest Wiki"
 description: "New to IRON NEST: Heavy Turret Simulator? Learn the core loop — read orders, plot targets, calculate ballistics, load shells, aim and fire — plus every station inside the turret."
 category: "Beginner"
 version: "1.0"
-updated: "2026-11-04"
+updated: "2026-12-18"
 keywords:
   - "iron nest beginner guide"
   - "how to play iron nest"
   - "iron nest getting started"
   - "iron nest first hour"
   - "iron nest heavy turret simulator guide"
+  - "iron nest playtest"
+  - "iron nest demo"
+  - "how to play iron nest early"
+  - "iron nest tutorial"
 related:
   - "controls-guide"
   - "map-measurements-guide"
@@ -21,6 +25,12 @@ sources:
     text: "The six-stage loop — read teleprinter orders, take map measurements, calculate ballistics, load shells, aim and fire — matches the gameplay described on the official Steam store page"
   - tier: "Official"
     text: "Procedurally generated objectives, 15 regions, 100+ medals and two challenge modes are advertised in launch press coverage"
+  - tier: "Official"
+    text: "IRON NEST: Heavy Turret Simulator FAQ, Steam discussion by the developers — 'The official release date for IRON NEST version 1.0 is August 6, 2026.', 'The game is a full 1.0 release, with no Early Access.', playtests run through their Discord with access by raffle and no way to buy access, and the demo 'will remain permanently available on Steam' — https://steamcommunity.com/app/2950790/discussions/0/604170759802194525/ (accessed 2026-12-18)"
+  - tier: "Official"
+    text: "IRON NEST: Heavy Turret Simulator Demo store page, released 15 June 2026, free demo, Steam app 4300500 — https://store.steampowered.com/app/4300500/IRON_NEST_Heavy_Turret_Simulator_Demo/ (accessed 2026-12-18)"
+  - tier: "Community"
+    text: "Campaign mission order and early-mission details: Calibration Fire is Mission 1 (basic fire loop, no counter-battery timer or moving targets) and Fire and Light is Mission 2 (triangulation with two spotters plus STAR illumination) — Whisper of the House, Iron Nest guide, https://www.whisperofthehouse.com/iron-nest (accessed 2026-12-18); IRON NEST Missions, https://ironnest.app/missions/ (accessed 2026-12-18)"
   - tier: "Editorial"
     text: "The station-by-station workflow, clipboard habits and beginner tips are our recommendations, not official instructions"
 ---
@@ -140,6 +150,25 @@ At the trigger station: arm the gun (each gun arms separately), confirm all syst
 - It is **single-player only** — no multiplayer, no co-op. Just you, the machine, and High Command.
 - It is **not a math exam** — the machines calculate everything. Your job is to feed them the right inputs in the right order.
 - It has **procedurally generated objectives** — no two deployments are identical, and 15 regions, 100+ medals and 2 challenge modes give you reasons to keep firing.
+
+---
+
+## IRON NEST Playtest, Demo and Early Access: How to Play Early
+
+People asking "how do I play IRON NEST early?" are usually looking for an Early Access build or a pre-release playtest. There is no paid early-access version: the developers' Steam FAQ states the game is a full 1.0 release with no Early Access and gives **6 August 2026** as the launch date. The ways to play before or without buying are the free demo and occasional Discord playtests. [Official]
+
+| Way to play | Status | How to get it | Notes |
+|---|---|---|---|
+| Full 1.0 game | Released 6 August 2026 | Steam, GOG and Epic Games Store | No Early Access; includes the story campaign, 2 challenge modes and the cat companion |
+| Free demo | Released 15 June 2026 | Steam app 4300500, listed as "Free To Play / Game demo" | The developer FAQ says the demo will remain permanently available on Steam |
+| Open playtest | Ongoing before and through launch | Announced on the official Discord; access is by raffle | Access cannot be bought; Patreon support does not improve the odds |
+| Mission 1: Calibration Fire | In the full game | Start the campaign | Basic fire loop only — no counter-battery timer, hidden garrison or moving targets |
+| Mission 2: Fire and Light | In the full game | Complete Calibration Fire | Adds triangulation from two spotters and a STAR illumination shell step |
+| Console and VR versions | Planned | After the PC release | Console ports are described as a few months after PC; VR is planned after that |
+
+The first two campaign missions are the de facto tutorial. **Calibration Fire** strips the game back to the core loop: mark your position and the target, take a bearing and range, pick charges and elevation, load, rotate, elevate and fire. **Fire and Light** is the second mission and the one that introduces two-spotter triangulation and the S.T.A.R. illumination shell — the first point where the intelligence layer matters as much as the gun. Community walkthroughs treat these two as the training sequence even though the campaign is not a fixed level list. [Community]
+
+If you only want to try the game, install the free demo first. If you want to join a playtest, watch the official Discord for announcements and enter the raffle rather than buying access from anyone. [Official]
 
 ---
 

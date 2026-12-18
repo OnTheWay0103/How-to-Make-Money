@@ -10,9 +10,12 @@ keywords:
   - "tape to tape what does size do"
   - "tape to tape size"
   - "tape to tape player size"
+  - "tape to tape benchwarmer boost"
+  - "tape to tape bench slots"
+  - "tape to tape bench development"
 category: "Core Systems"
 version: "1.0"
-updated: "2026-12-17"
+updated: "2026-12-18"
 related:
   - beginner-guide
   - unlock-guide
@@ -36,6 +39,16 @@ sources:
     url: "https://tapetotape.wiki/how-to-poke-check"
     date: "2026-11-25 (last checked); 2026-12-17 (accessed)"
     text: "States body-check results depend on speed, size and the Checking attribute — 'size and the Checking attribute set the outcome' — with no numbers or thresholds; player cards show base Checking alongside shot power, accuracy and speed."
+  - tier: "Community"
+    title: "Tape to Tape fan guide site (tapetotape.sbs), Tape to Tape Bench Development and Lineup Guide"
+    url: "https://tapetotape.sbs/guides/bench-development-and-lineup/"
+    date: "2026-12-18 (accessed)"
+    text: "Says a player assigned to a Bench slot sits out a match and receives the reward attached to that specific slot; advises reading the slot reward in Edit Lineup, recording the player's attribute before assigning, and comparing it after the match. Notes the example screen showed +4 OVR and +8 attribute offers but calls these examples, not fixed rewards, and gives no growth formula or stacking cap; Oldschool removes the Bench."
+  - tier: "Community"
+    title: "DQ7 Reimagined — Tape to Tape Benchwarmer Quests: Best Builds for All 8"
+    url: "https://dq7reimagined.com/tape-to-tape/benchwarmer-quests/"
+    date: "2026-12-18 (accessed)"
+    text: "Lists the eight single-run Benchwarmer quests and notes Comfy Cushion creates a Bench that gives a random Talent after every game; Boring Dude's eight-talent objective does not count an attribute boost as a Talent; Mark Bench must stay in the active lineup for every game."
 ---
 
 # Tape to Tape Squads Guide — All 19 Squads and How to Choose
@@ -137,6 +150,28 @@ Squads with available bench space can bring additional Benchwarmers along for th
 Community guides add that Benchwarmers have personal quests that permanently improve them when completed, and that sitting out a whole match can grant attribute growth. Those details are [Community], but the strategic point holds: a Benchwarmer is not dead weight. It is insurance against injury and a long-term investment.
 
 A squad without bench space trades that insurance for something else. Before you commit, check what you are giving up.
+
+## Benchwarmer Boost: How Bench Slots Develop Reserves
+
+"Benchwarmer boost" refers to the development a reserve receives while sitting out a match on the Bench. In the normal campaign, a player placed in a Bench slot sits out that game and afterwards receives the attribute or OVR increase attached to that specific slot. Slots are not interchangeable: the reward is shown on the slot, so read it before you assign anyone. [Community]
+
+A release-period community guide reported example offers of **+4 OVR and +8 to a specific attribute**, but explicitly calls them examples from one screen — not fixed rewards for every slot, character or run. No growth formula, stacking cap or guaranteed number of games is documented, so judge results from your own lineup screen. [Community]
+
+| Step | What to do | Why |
+|---|---|---|
+| 1 | Open **Edit Lineup** and read the reward attached to each available Bench slot | Each slot has its own bonus; do not treat bench spots as identical |
+| 2 | Record the player's relevant attribute before assigning them | You need a baseline to check whether the boost actually applied |
+| 3 | Match the slot to the player's weakness | Speed for a slow skater; Shot Power or Accuracy for a finisher who reaches chances |
+| 4 | Keep a workable active lineup | The benched skater cannot help this match, so do not bench a core starter for a small gain |
+| 5 | Play the match with that player sitting | The development is tied to sitting out a game |
+| 6 | Compare displayed attributes after the match, then decide whether to promote | Promote only if the next lineup is stronger; change one player at a time |
+
+Caveats worth knowing before you plan around it:
+
+- **Not every squad has a bench.** The Oldschool squad removes the Bench entirely, so bench development does not exist there. [Community]
+- **Bench boost is not a Benchwarmer quest.** Benchwarmer quests are single-run objectives (for example Boring Dude's eight Talents); an attribute gain from a bench slot is not another Talent. [Community]
+- **The numbers are not official.** Excellent Rectangle does not publish a growth table, and the fan guide above says it is based on a release-period guide rather than a gameplay test. Treat the menu as the authority. [Community]
+- **Comfy Cushion changes the bench.** That relic creates a Bench that awards a random Talent after each game, according to community documentation — a separate effect from a slot's attribute reward. [Community]
 
 ## Squad-specific challenges and unlocks
 

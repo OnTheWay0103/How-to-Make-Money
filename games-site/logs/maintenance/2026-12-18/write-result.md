@@ -151,3 +151,49 @@
 ## 剩余队列
 
 136 条队列中 9 条由本次 5 个页面级事项覆盖；其余 127 条在 `logs/maintenance/2026-12-18/skips-round3.json` 记录跳过理由。留队列项：voidbreaker `greed test` 三行（无可靠来源）、sephiria `build planner` / `sephiria build planete` / `sephiria builds korean`（无来源/指向不明）。另 gap 报告 `zed zone dedicated server`（26 曝光，pos 3.7，只缺小节，landing zed-zone-multiplayer）未进本轮队列但因已定位且只缺小节，列入下轮优先。
+
+---
+
+# 第 4 轮（07:55 队列：187 条，12 站）
+
+队列：`logs/maintenance/2026-12-18/queue.json`（生成时间 2026-12-17T23:55:42Z；站点：dragonsword / ironnest / relicfirstguardian / expeditionssamurai / tapetotape / fallentear / psychosleuth / lunarium / shiftatmidnight / queensdomain / cpm2 / gonefishing；GSC 窗口 2026-11-19 → 2026-12-16）
+说明：本批 12 站中 7 站（queensdomain / shiftatmidnight / cpm2 / gonefishing / fallentear / expeditionssamurai / relicfirstguardian）的 153 行与第 1/2 轮完全重叠（GSC 窗口未变），逐行对照前轮 skips 后照旧跳过。其余 5 站里，tapetotape、ironnest、psychosleuth 共 27 行找到 5 个仍有真实缺口、且拿到 ≥2 独立来源的页面级事项；lunarium 的 interactive map 与 dragonsword 的 Charlotte 配队核实有料但受本轮 5 条上限未做，留队列下轮优先。
+
+## 已处理（5 个页面级事项，覆盖 8 条队列行）
+
+| 站点 | 关键词（代表） | 动作 | 目标页 / 线上 URL | 补充内容 | 非文字元素 |
+|---|---|---|---|---|---|
+| tapetotapewiki | tape to tape can't score（自动补全，score 45） | add-section | `/guides/beginner-guide` | 新增 H2「Tape to Tape Can't Score? How to Fix a Scoring Drought」：6 行排障表（射正门将胸口 / 单刀传球被救 / 射门打飞 / 无补射 / 多打少停滞 / 低难度顺高难度卡）；三条 1.0 习惯（Don't force every shot / Shoot on the catch / 15 分钟练习法：5 分钟 one-timer + 5 分钟 wrist release + 5 分钟 rebound tap）；Hotfix #2 与 1.0 门将重做提示；新增 3 个 source（tapetotape.wiki tips、tapetotape.wiki how-to-score、Steam "So uh... how do I score?" 讨论） | 新增 6 行「Symptom / What is happening / Fix」结构化表 |
+| tapetotapewiki | tape to tape benchwarmer boost（21 曝光，pos 4.29） | add-section | `/guides/squads-guide` | 新增 H2「Benchwarmer Boost: How Bench Slots Develop Reserves」：Bench 槽位奖励机制（坐下整场后拿该槽位附带的属性/OVR 加成，槽位不通用）、6 步操作表（Edit Lineup 读奖励→记录原属性→按弱点配槽→保持可用首发→打完对比→再决定晋升）、注意事项（Oldschool 无 Bench；bench boost ≠ Benchwarmer quest，属性提升不算 Talent；无官方成长公式与叠加上限）；新增 2 个 source（tapetotape.sbs bench-development-and-lineup、DQ7 Reimagined Benchwarmer Quests） | 新增 6 行步骤表 |
+| ironnestwiki | how to play iron nest early（自动补全）+ how to play iron nest playtest（自动补全）+ iron nest tutorial（24 曝光，pos 20.92）+ iron nest second mission（19 曝光，pos 8） | add-section | `/guides/beginner-guide` | 新增 H2「IRON NEST Playtest, Demo and Early Access: How to Play Early」：官方 FAQ 明确「full 1.0 release, with no Early Access」、1.0 发售 2026-08-06；免费 Demo 2026-06-15 上架 Steam app 4300500 且 FAQ 说永久保留；playtest 走官方 Discord 抽签、不能买、Patreon 不加概率；前两关 Mission 1 Calibration Fire（纯基础开火流程，无 counter-battery/移动目标）与 Mission 2 Fire and Light（双观察员三角定位 + STAR 照明）；新增 3 个 source（官方 Steam FAQ、官方 Demo 商店页、Whisper of the House / ironnest.app 任务顺序） | 新增 6 行「Way to play / Status / How to get it / Notes」表 |
+| ironnestwiki | iron nest how to pet cat（自动补全，score 40） | add-section | `/guides/cat-companion-guide` | 新增 H2「Can You Pet the Cat in IRON NEST?」：当前版本无抚摸按钮/动画，Options 里的 "pet cat" 只是开关不是交互；Steam 讨论「Can't pet cat」玩家确认并要 visible arms；6 行交互表（开关 / Upstairs / F 抱起 / G 赶走 / 开合自定义菜单重置 / 抚摸=无）；补充猫会回应 war horn 与炮声、会在炮弹上踩爪印；新增 Steam 讨论 source | 新增 6 行交互表 |
+| psychosleuthwiki | psycho list of deaths（自动补全，score 40） | add-section + 事实修正 | `/guides/endings-and-deaths` | 新增 H2「Psycho-Sleuth List of Deaths: All 10 Game Over Branches」：按章列举 10 个 GAME OVER 分支（Ch1 转开净化炉→The Death of Lena；Ch2 指认 Alice / 拒绝净化狼人；Ch3 提前召开审判→The Paradox Endures / 不让 Fayse 离开；Ch4 杀掉过去的 Eirys 与 Lena→The Death of the Beloved / 孤儿院回忆选择逃走→The Death of Eirys；Ch5 拒绝最终选拔 / 放弃决斗 / 指认 Fayse 为凶手），标注 4 个成就与无成就分支、HP 归零属机制失败、选坏结局不计错其次数与 Ch2 最终投票需手存；修正原「allowing a character to leave in chapter three」为「refusing to let Fayse leave」；新增 2 个 source（Ludens Media 10 分支表、NineWiki 英文选项名） | 新增 10 行死亡/GAME OVER 结构化表 |
+
+## 跳过（其余 179 行已写进 `logs/maintenance/2026-12-18/skips-round4.json`）
+
+- 7 个重叠站 153 行（queensdomain 83 / shiftatmidnight 37 / cpm2 18 / fallentear 6 / gonefishing 5 / relicfirstguardian 3 / expeditionssamurai 1）：与第 1/2 轮队列逐行相同，沿用前轮「已覆盖 / 错配 / 留队列」判定（详见 `skips-round4.json` 每行 reason；queensdomain 的 good ending / unoks remains / 3rd ending / tower of wisdom / temple of knowledge / secrets / the end of epha 已在 round 2 补过）。
+- tapetotapewiki 剩余 13 行：tips and tricks / benchwarmers / how to score goals / controls / crit chance / what does size do / difficulty 均已有专节覆盖；kinesiology tape / tape binding / tape cutter / tape in extensions 为现实胶带错配；make tape without tape、tape transfer 指向不明无来源。
+- ironnestwiki 剩余 5 行：scout plane vs star shell（reconnaissance-guide 已有同名 H2）、how to triangulate（requisition-upgrade-guide + target-spotting-guide）、medals explained（achievements-medals-guide + glossary）、liberation gold medals（story-walkthrough-guide 已有）均覆盖；`iron nest size` 指向不明（system-requirements 已有 5 GB 储存）。
+- lunariumwiki 5 行：game map 已覆盖 exploration-guide；golden sun / dusk / for the king 均为其他游戏错配；`lunarium interactive map` 留队列（已核实无独立网页交互地图，官方 2026-09 加入游戏内 Full Collection Map，下轮补 exploration-guide 小节）。
+- dragonswordwiki 2 行：sotn ring of arcana location 为 Castlevania SotN 错配；`dragon sword awakening charlotte best team` 留队列（社区已有 Charlotte+Johnny+Reina 配队来源，下轮补）。
+- psychosleuthwiki 剩余 1 行：list of all known mental disorders 为现实精神障碍清单错配（站内 cognitive-disorders-guide 已覆盖游戏内病能）。
+
+## 验证证据
+
+- `node scripts/lint-guides.mjs <site> --changed`：3 站 0 ERROR（tapetotapewiki 2 篇 length WARN；ironnestwiki 2 篇 length WARN；psychosleuthwiki 1 篇 length WARN，均为既有 1600 字建议区间）
+- `node scripts/seo-check.mjs --site <site> --live --report logs/seo-fix-<site>.md`：3 站通过，ERROR 0（tapetotapewiki WARN 5 / ironnestwiki WARN 75 / psychosleuthwiki WARN 13，均为既有 canonical/长度/首段词数）
+- `node scripts/check-ad-slots.mjs <site> --live`：3 站通过（各 1/1）
+- `pnpm build`：3 站 exit 0（tapetotapewiki / ironnestwiki / psychosleuthwiki）；`.next/server/app/guides/*.html` 均含新增小节标题。注：ironnestwiki 的 `pnpm install` 同前日因 pnpm 12 ignored builds（unrs-resolver）告警，build 仍 exit 0
+- 部署：3 站 `NODE_OPTIONS="--require /tmp/vercel-dns-patch.cjs" zsh deploy-wiki-site.sh <site>` exit 0，均写入 `logs/deploy-log.jsonl`（脚本打印 alias → 未知，下方线上复验）
+- 线上复验（`dig +short @1.1.1.1` + `curl --resolve`）：
+  - tapetotapewiki `/guides/beginner-guide` HTTP 200、H1=1、命中 "Tape to Tape Can't Score" ×3；sitemap 含 beginner-guide
+  - tapetotapewiki `/guides/squads-guide` HTTP 200、H1=1、命中 "Benchwarmer Boost" ×4；sitemap 含 squads-guide
+  - ironnestwiki `/guides/beginner-guide` HTTP 200、H1=1、命中 "IRON NEST Playtest, Demo and Early Access" ×4；sitemap 含 beginner-guide
+  - ironnestwiki `/guides/cat-companion-guide` HTTP 200、H1=1、命中 "Can You Pet the Cat in IRON NEST" ×4；sitemap 含 cat-companion-guide
+  - psychosleuthwiki `/guides/endings-and-deaths` HTTP 200、H1=1、命中 "Psycho-Sleuth List of Deaths" ×4；sitemap 含 endings-and-deaths
+- 本轮 5 处均为原页 add-section，无新增/删除 URL，无 301 需求；非文字元素全部为 ≥5 行结构化数据表（未新增图片文件）。
+- 未改 `lib/seo-config.ts` / `lib/adsterra-zones.ts`，未新建站点。
+
+## 剩余队列
+
+187 条队列中 8 条由本次 5 个页面级事项覆盖；其余 179 条在 `logs/maintenance/2026-12-18/skips-round4.json` 记录跳过理由。留队列项：lunariumwiki `lunarium interactive map`、dragonswordwiki `dragon sword awakening charlotte best team`；既有留队列项（无来源/指向不明）：queensdomain `auto put away items`、shiftatmidnight `final warning the never ending shift`、cpm2 `cpm 2 size`、fallentear trophy guide、scout plane 无（已覆盖）等仍保留。

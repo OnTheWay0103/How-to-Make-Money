@@ -10,9 +10,12 @@ keywords:
   - "tape to tape controls"
   - "tape to tape keyboard controls"
   - "tape to tape controller bindings"
+  - "tape to tape can't score"
+  - "tape to tape scoring drought"
+  - "how to score in tape to tape"
 category: "Beginner"
 version: "1.0"
-updated: "2026-12-17"
+updated: "2026-12-18"
 related:
   - squads-guide
   - unlock-guide
@@ -36,6 +39,21 @@ sources:
     url: "https://tapetotape.wiki/controls"
     date: "2026-11-23 (last checked); 2026-12-17 (accessed)"
     text: "Says the in-game Settings → Controls screen is the authority for your build, squad and platform; the Xbox layout (LS skate, A pass, X shoot, B body check) dates from Early Access around 2023-05 and is not an official 1.0 chart. Default poke check is positional stick overlap and some squads such as Modern use a manual poke button. Goalie bindings should be checked in the crease; goalie attributes (Standing, Butterfly, PokeCheck, Pass Power, Shot Power) are stats, not inputs."
+  - tier: "Community"
+    title: "Tape to Tape Wiki — Tape to Tape Tips and Tricks (1.0): Don't Force the Shot"
+    url: "https://tapetotape.wiki/tips"
+    date: "2026-12-18 (accessed)"
+    text: "Says not to force every shot: wait for a lane, rebound or one-timer setup. Its scoring-drought FAQ answers 'Stop skating at the logo and forcing shots' and explains that goalies track the puck carrier, so create a pass, shoot on the catch or attack the rebound. Notes 1.0 reworked goalies (saves, movement, positioning, rebounds, puck interactions) and that Hotfix #2 (CS14031, 28 Oct 2026) adjusted AI bodychecking on Pro and AI positioning."
+  - tier: "Community"
+    title: "Tape to Tape Wiki — Tape to Tape How to Score: One-Timers & Shots"
+    url: "https://tapetotape.wiki/how-to-score"
+    date: "2026-12-18 (accessed)"
+    text: "Lists common scoring problems: forcing low-percentage shots, shooting at the logo, slap shots telegraphing the wind-up, stacking Shot Power without Accuracy so pucks sail wide, and attacking from the same angle so goalies track it. Gives a 15-minute practice plan: five minutes of one-timers, five minutes of wrist releases under light pressure, five minutes of rebound taps after soft perimeter shots."
+  - tier: "Community"
+    title: "Steam Community — Tape to Tape discussion: 'So uh... how do I score?'"
+    url: "https://steamcommunity.com/app/1566200/discussions/0/4331977981789676097/"
+    date: "2026-12-18 (accessed)"
+    text: "Community thread on scoring droughts: sweep to one side then pass across for a tap-in one-timer, change the shooting angle with passing or stickhandling, and use screens and low shots for rebounds. Calls rebounds the easiest way to score; notes long or slow one-timer passes are easier to save and suggests a pass-pass-one-timer sequence to move the goalie further out of position."
 ---
 
 # Tape to Tape Beginner Guide — First Run Tips and Scoring
@@ -99,6 +117,27 @@ Goalies were reworked in 1.0. The launch announcement lists improved saves, move
 | Wrist shot (tap shoot) | Quick release from medium range | Less power, easier for the goalie to track |
 | Slapshot (hold, then release) | Blue line, with traffic in front | Slow wind-up, easy to block |
 | Rebound follow-up | After a saved shot | Depends on being first to the loose puck |
+
+## Tape to Tape Can't Score? How to Fix a Scoring Drought
+
+If you are playing well and still not scoring, the problem is usually shot selection rather than aim. Community 1.0 guides agree on the fix: stop skating straight at the goalie and forcing shots. Goalies track the puck carrier, so repeating the same shot from the same angle trains the AI rather than the net. Change the release point with a pass, shoot on the catch, or deliberately hunt a rebound. [Community]
+
+| Symptom | What is usually happening | Fix |
+|---|---|---|
+| Shots straight into the goalie's crest | The goalie is squared to the puck carrier and tracking the shot | Carry to one side, pass across the crease and shoot on the catch as the pass arrives |
+| One-timers keep getting saved | The pass is long or slow, or the lane is clogged, so the goalie has time to slide over | Shorten the pass, widen the lane before passing, or try a pass-pass-one-timer sequence |
+| Pucks sail wide or out of play | Shot Power is stacked without Accuracy; a slap shot's wind-up telegraphs the release | Balance Accuracy with power, release wrist shots quicker in tight space, and use slap shots mainly from the blue line |
+| One shot, no second chance | You are not reaching the rebound after a save | Take a soft perimeter shot on purpose to create a rebound and crash the net; check the post-shot player-switch setting |
+| Odd-man rush stalls | The pass goes into traffic or the receiver is not ready | Look for a trailer or a weak-side stick before the crease clogs; use saucer passes over sticks |
+| Easy wins on Rookie, stuck on Pro or Veteran | Higher difficulties close passing lanes and pressure the puck faster | Climb one difficulty at a time, value Speed and Accuracy over raw Shot Power, and take quick 1-on-1 or 2-on-1 chances |
+
+Three habits from the 1.0 community tips fix most droughts:
+
+- **Don't force every shot.** Wait for a lane, rebound or one-timer setup rather than firing into a crowded crease. [Community]
+- **Shoot on the catch.** A shot that leaves the stick as the pass arrives beats a shot aimed at the logo, because the goalie has less time to square up. [Community]
+- **Test it in practice.** A 15-minute routine works: five minutes of one-timers only, five minutes of wrist releases under light pressure, then five minutes of rebound taps after soft perimeter shots. [Community]
+
+If you are on a higher difficulty and your old wing-to-wing plays stopped working, the AI is not cheating — goaltenders were reworked in 1.0 and Hotfix #2 adjusted AI bodychecking and positioning. Widen the lane before you pass, and drop down a difficulty until the new release timing feels natural. [Official][Community]
 
 ## Faceoffs, bodychecks and defence
 

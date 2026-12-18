@@ -3,8 +3,8 @@ title: "Psycho-Sleuth Endings and Deaths: Every Bad End Explained"
 description: "Psycho-Sleuth's endings and deaths: how HP game overs work, the achievement-linked bad endings in chapters 1, 3 and 4, and how to avoid missing them."
 category: "Endings"
 version: "1.0"
-updated: "2026-12-05"
-keywords: ["psycho sleuth all deaths", "psycho sleuth bad endings", "psycho sleuth multiple endings", "psycho sleuth game over", "psycho sleuth achievements", "psycho sleuth ending guide"]
+updated: "2026-12-18"
+keywords: ["psycho sleuth all deaths", "psycho sleuth list of deaths", "psycho sleuth death list", "psycho sleuth bad endings", "psycho sleuth multiple endings", "psycho sleuth game over", "psycho sleuth achievements", "psycho sleuth ending guide"]
 related:
   - chapter-structure
   - characters-guide
@@ -23,6 +23,10 @@ sources:
     text: "Chapter 4 bad-ending triggers; save-before-choice advice — YekPeak, https://yekpeak.com/psycho-sleuth-chapter-four-walkthrough/ (fetched 2026-12-05)"
   - tier: "Community"
     text: "Five-chapter structure, 12 achievements and the November 18 chapter-select patch — WarpNav, https://warpnav.com/psycho-sleuth-game-guide (fetched 2026-12-05)"
+  - tier: "Community"
+    text: "Ten GAME OVER branches by chapter (chapter 1: 1; chapter 2: 2; chapter 3: 2; chapter 4: 2; chapter 5: 3) with exact choices and the four achievement-linked bad endings — Ludens Media, https://www.ludens.com.tw/psycho-sleuth-bad-endings/ (fetched 2026-12-18)"
+  - tier: "Community"
+    text: "English choice names for chapters 1–3 (turn on the cremator, accuse, call for a trial early, refuse to let Fayse leave) and achievement titles (The Death of Lena, The Paradox Endures) — NineWiki, https://ninewiki.com/walkthrough/psycho-sleuth-walkthrough-all-chapters-achievements/ (fetched 2026-12-18)"
 ---
 
 # Psycho-Sleuth Endings and Deaths: Every Bad End Explained
@@ -59,9 +63,28 @@ Community ending guides document four bad endings that are tied to Steam achieve
 
 ## The Ordinary Game Overs
 
-Not every bad end has an achievement. Community guides list several standard game overs that end the chapter without a trophy, including a wrong accusation in chapter two, allowing a character to leave in chapter three, and refusing the final selection in chapter five ([Community-reported]; Ludens Media; WarpNav, fetched 2026-12-05). These are the branches that cost time rather than completion percentage.
+Not every bad end has an achievement. Community guides list several standard game overs that end the chapter without a trophy, including a wrong accusation in chapter two, refusing to let Fayse leave in chapter three, and refusing the final selection in chapter five ([Community-reported]; Ludens Media; WarpNav, fetched 2026-12-05). These are the branches that cost time rather than completion percentage.
 
 The common thread is that they are all "stop investigating" choices. When the game offers you a way to shortcut the case, the safe move is almost always to keep going. If a prompt asks you to accuse, conclude, abandon or refuse, treat it as a fork and save first. If the chapter ends immediately, reload and take the other path.
+
+## Psycho-Sleuth List of Deaths: All 10 Game Over Branches
+
+Here is the full list of story game-over branches community guides have documented, in chapter order. **Spoiler warning:** the table names the choice that ends the chapter and what happens next. Steam achievement lists title the four missable bad endings The Death of Lena, The Paradox Endures, The Death of the Beloved and The Death of Eirys; earlier community guides shorten those to Lena's Death, Paradox, Death of the Beloved and Death of Eirys. [Community-reported]
+
+| # | Chapter | Choice that ends the run | What happens | Achievement |
+|---|---|---|---|---|
+| 1 | Chapter 1 | After the trial's Hyper 2 round, choose to turn on the cremator ("See Who the Killer Is" continues) | Lena is burned in the cremator | The Death of Lena |
+| 2 | Chapter 2 | Accuse Alice as the culprit | Alice is purified and the true culprit wins | None |
+| 3 | Chapter 2 | Refuse to purify the werewolf at the final decision ("Agree" continues) | Same bad outcome as the accusation | None |
+| 4 | Chapter 3 | Call for a trial early after the second Art Room scene ("Delay" continues) | A trial with no deaths lets the werewolf win — the paradox ending | The Paradox Endures |
+| 5 | Chapter 3 | Tell the Hierarch "No" when asked to let Fayse leave ("Yes" continues) | Fayse dies in the room; Lyle is killed in the next round | None |
+| 6 | Chapter 4 | Kill the past Eirys and Lena ("Wait and See" continues) | Present-day Lena and Eirys die as well | The Death of the Beloved |
+| 7 | Chapter 4 | Run instead of staying to fight in the orphanage flashback | Eirys is killed | The Death of Eirys |
+| 8 | Chapter 5 | Refuse the final selection against the God of Logic | The world converts to the Logic Church within a month | None |
+| 9 | Chapter 5 | Give up the duel with the God of Logic | Same outcome as refusing the selection | None |
+| 10 | Chapter 5 | Accuse Fayse as the final round's culprit | The misdirected answer lets the God of Logic rule | None |
+
+Two mechanics sit outside the table. **HP reaching zero** in a debate is also a game over, but it is a mechanical fail state rather than a story branch and it unlocks no achievement ([Community-reported]; Ludens Media; NoisyPixel). And **game-over choices do not add to your wrong-answer count**, so exploring a bad end does not hurt your chapter rank; most choices are preceded by an autosave. The exception community guides flag is the final vote in chapter two — save manually before it ([Community-reported]; Ludens Media; WarpNav).
 
 ## How Many Achievements and Endings Are There?
 

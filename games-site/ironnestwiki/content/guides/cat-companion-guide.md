@@ -3,7 +3,7 @@ title: "How to Find and Customize Your Cat in IRON NEST — Companion Guide"
 description: "Where the IRON NEST cat lives, how to enable upstairs roaming, which options customize its appearance, how to pick it up or shoo it, and how to reset a lost cat back to the hatch."
 category: "Reference"
 version: "1.0"
-updated: "2026-11-04"
+updated: "2026-12-18"
 keywords:
   - "iron nest cat"
   - "iron nest cat companion"
@@ -11,6 +11,8 @@ keywords:
   - "iron nest find cat"
   - "iron nest cat upstairs"
   - "iron nest pet cat"
+  - "iron nest how to pet cat"
+  - "can you pet the cat iron nest"
 related:
   - "crew-stations-guide"
   - "beginner-guide"
@@ -27,6 +29,8 @@ sources:
     text: "NineWiki, IRON NEST Heavy Turret Simulator: Cat Guide & Controls, 2026 — https://ninewiki.com/guide/iron-nest-heavy-turret-simulator-cat-guide-controls/"
   - tier: "Community"
     text: "Prodigy Gamers, Iron Nest Heavy Turret Simulator Cat Guide, August 8, 2026 — https://prodigygamers.com/2026/08/08/iron-nest-heavy-turret-simulator-cat-guide-how-to-find-customize-and-move-your-pet-cat/"
+  - tier: "Community"
+    text: "Steam Community discussion 'Can't pet cat', IRON NEST: Heavy Turret Simulator — players report there is no petting action, ask for visible arms to pet the cat, and note the cat reacts to the war horn and cannon fire — https://steamcommunity.com/app/2950790/discussions/0/588434161796269111/ (accessed 2026-12-18)"
   - tier: "Editorial"
     text: "The operating routine and the lost-cat checklist are our recommendations based on the confirmed menu behavior"
 ---
@@ -123,6 +127,25 @@ A practical routine:
 - **Before a firing solution**, shoo the cat off the station with G.
 - **When you want it nearby**, pick it up with F and place it on a clear surface.
 - **Do not carry it while operating stations.** Patch #6 fixed a bug where the cat could block your view while held and interacting with stations, but the clean habit is still to put it down first.
+
+## Can You Pet the Cat in IRON NEST?
+
+No — the current build has no dedicated petting button or petting animation. The phrase "pet cat" in **Options** is the name of the toggle that turns the companion on; it is not an action prompt. In a Steam discussion titled "Can't pet cat", players confirm the missing action and joke that the operator would need visible arms before petting could be implemented. [Community]
+
+What you can do with the cat is pick it up, move it, shoo it and customize it:
+
+| What you want to do | Input / setting | What happens | Source |
+|---|---|---|---|
+| Turn the cat on or off | Options → pet cat | Enables or disables the companion; community guides say it is on by default | Prodigy Gamers |
+| Let it roam the whole turret | Options → Upstairs | Off: stays around the personal quarters; On: can explore upper levels too | Prodigy Gamers; NineWiki |
+| Pick it up and move it | **F** | Carries the cat and lets you place it somewhere safe | Prodigy Gamers; NineWiki |
+| Shoo it away | **G** | The cat runs off so it stops blocking your view | Prodigy Gamers; NineWiki |
+| Bring a lost cat back | Open Cat Customization, then close it | The cat respawns next to the downstairs hatch | Prodigy Gamers; NineWiki |
+| Pet the cat | — | No petting action exists in the current build | Steam discussion "Can't pet cat" |
+
+The cat still reacts to the world, just not on command. Players in the same thread report that it jumps when you sound the war horn and reacts to cannon fire, and Prodigy Gamers notes it leaves a paw print on shells. None of that is a gameplay bonus — the cat does not aim, load, spot or affect achievements. [Community]
+
+If a petting interaction is ever patched in, it would appear in the Options/controls screen or patch notes first. Until then, the closest thing to petting is picking the cat up with F and putting it somewhere calm before a firing solution. [Editorial]
 
 ## The Patch History That Matters
 
