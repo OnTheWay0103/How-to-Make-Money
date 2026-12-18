@@ -10,7 +10,7 @@
 
 | query | 曝光 | 点击 | CTR | 平均排名 | 建议页型 | 现有最接近的页 | 判定 |
 |---|---|---|---|---|---|---|---|
-| laceygames wiki | 39 | 0 | 0.00% | 8.2 | wiki | codes-and-arg-secrets | 观察 |
+| laceygames wiki | 40 | 0 | 0.00% | 8.3 | wiki | codes-and-arg-secrets | 观察 |
 | lacey flash games wikipedia | 13 | 0 | 0.00% | 15.3 | 核心机制 | all-minigames-list | 观察 |
 | lacey games wikipedia | 12 | 1 | 8.33% | 5.7 | 核心机制 | all-minigames-list | 观察 |
 
@@ -22,15 +22,15 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| lacey games wiki | 318 | 5.3 | characters-guide |
-| lacey flash games wiki | 153 | 3.5 | characters-guide |
-| lacey's flash games wiki | 98 | 3.9 | characters-guide |
-| laceys flash games wiki | 44 | 4.6 | characters-guide |
-| lacey game wiki | 35 | 4.7 | characters-guide |
-| laceys games wiki | 26 | 5.3 | characters-guide |
-| lacey's games wiki | 24 | 4.9 | characters-guide |
-| lacey lacey games wiki | 17 | 8.9 | characters-guide |
+| lacey games wiki | 316 | 5.4 | characters-guide |
+| lacey flash games wiki | 151 | 3.5 | characters-guide |
+| lacey's flash games wiki | 97 | 3.9 | characters-guide |
+| laceys flash games wiki | 44 | 4.7 | characters-guide |
+| lacey game wiki | 32 | 4.8 | characters-guide |
+| lacey's games wiki | 27 | 5.2 | characters-guide |
+| laceys games wiki | 27 | 5.4 | characters-guide |
+| lacey lacey games wiki | 17 | 8.8 | characters-guide |
 | lacey wiki | 15 | 8.3 | characters-guide |
-| lacey flash game wiki | 11 | 6.6 | characters-guide |
-| peneticed@euroclipse.com.br | 10 | 5.1 | codes-and-arg-secrets |
+| peneticed@euroclipse.com.br | 11 | 5.1 | codes-and-arg-secrets |
+| lacey flash game wiki | 10 | 6.8 | characters-guide |
 

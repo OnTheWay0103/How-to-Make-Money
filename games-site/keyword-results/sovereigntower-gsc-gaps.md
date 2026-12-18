@@ -20,6 +20,6 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| sovereign tower knights ranked | 22 | 14.0 | recruit-chester |
-| sovereign tower time travel consequences | 10 | 9.8 | rewind-guide |
+| sovereign tower knights ranked | 23 | 13.9 | recruit-chester |
+| sovereign tower time travel consequences | 12 | 9.9 | rewind-guide |
 

@@ -9,16 +9,14 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/brienne-build-guide | 501 | 14 | 2.79% | 7.1 | 2.19% | 1.28 | tears of metal brienne build | — |
-| /guides/ruadh-build-guide | 435 | 13 | 2.99% | 6.9 | 2.19% | 1.37 | tears of metal ruadh | — |
-| /guides/boss-guide | 399 | 4 | 1.00% | 8.1 | 2.19% | 0.46 | tears of metal bosses | 改 title/description |
-| /guides/beginner-guide | 394 | 2 | 0.51% | 18.6 | 1.21% | 0.42 | tears of metal wiki | 改 title/description |
-| /guides/heroes-tier-list | 389 | 24 | 6.17% | 13.2 | 1.21% | 5.09 | tears of metal best character | — |
-| /tier-list | 330 | 4 | 1.21% | 14.2 | 1.21% | 1.00 | tears of metal wiki | — |
-| /guides/equipment-guide | 288 | 17 | 5.90% | 9.4 | 2.19% | 2.70 | tiers of metal | — |
-| /guides/multiplayer-connection-fix-guide | 226 | 5 | 2.21% | 6.5 | 2.19% | 1.01 | tears of metal crossplay | — |
-| /guides/village-upgrade-guide | 183 | 4 | 2.19% | 9.3 | 2.19% | 1.00 | tears of metal wiki | — |
-| /guides/save-system-guide | 166 | 3 | 1.81% | 7.0 | 2.19% | 0.83 | how long is a run | — |
-| /faq | 100 | 0 | 0.00% | 6.7 | 2.19% | 0.00 | tears of metal wiki | 改 title/description |
-| /guides | 100 | 0 | 0.00% | 6.7 | 2.19% | 0.00 | tears of metal wiki | 改 title/description |
+| /guides/brienne-build-guide | 514 | 14 | 2.72% | 7.0 | 2.22% | 1.23 | tears of metal brienne build | — |
+| /guides/ruadh-build-guide | 440 | 12 | 2.73% | 6.9 | 2.22% | 1.23 | tears of metal ruadh | — |
+| /guides/boss-guide | 409 | 4 | 0.98% | 8.1 | 2.22% | 0.44 | tears of metal bosses | 改 title/description |
+| /guides/beginner-guide | 394 | 2 | 0.51% | 18.6 | 1.22% | 0.42 | tears of metal wiki | 改 title/description |
+| /guides/heroes-tier-list | 390 | 23 | 5.90% | 13.3 | 1.22% | 4.84 | tears of metal best character | — |
+| /tier-list | 328 | 4 | 1.22% | 14.3 | 1.22% | 1.00 | tears of metal wiki | — |
+| /guides/equipment-guide | 290 | 17 | 5.86% | 9.4 | 2.22% | 2.64 | tiers of metal | — |
+| /guides/multiplayer-connection-fix-guide | 225 | 5 | 2.22% | 6.5 | 2.22% | 1.00 | tears of metal crossplay | — |
+| /guides/village-upgrade-guide | 185 | 4 | 2.16% | 9.3 | 2.22% | 0.97 | tears of metal wiki | — |
+| /guides/save-system-guide | 160 | 3 | 1.88% | 7.2 | 2.22% | 0.84 | how long is a run | — |
 
