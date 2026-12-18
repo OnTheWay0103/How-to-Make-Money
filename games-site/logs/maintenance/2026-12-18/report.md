@@ -1,61 +1,61 @@
 # 旧站维护队列 2026-12-18
 
-- 本批站点：12 个（dragonswordwiki, ironnestwiki, relicfirstguardianwiki, expeditionssamuraiwiki, tapetotapewiki, fallentearwiki, psychosleuthwiki, lunariumwiki, shiftatmidnightwiki, queensdomainwiki, cpm2wiki, gonefishingwiki）
-- 任务总数：187
+- 本批站点：12 个（tearsofmetalwiki, monomoonwiki, casualtiesunknownwiki, laceysflashgameswiki, bigwalkwiki, neonabyss2wiki, sovereigntowerwiki, boneholdwiki, godzillameleewiki, spiritvalewiki, sephiriawiki, themoundwiki）
+- 任务总数：134
 - GSC 窗口：2026-11-19 → 2026-12-16
-- 生成时间：2026-12-17T23:55:42.657Z
+- 生成时间：2026-12-18T00:05:54.586Z
 
 ## 优先任务 Top 30
 
 | # | 站点 | 类型 | 关键词 | 曝光 | 排名 | 覆盖 | 动作 | 目标页 | 分数 |
 |---|---|---|---|---:|---:|---|---|---|---:|
-| 1 | queensdomainwiki | gsc-gap | queens domain top of tower of knowledge | 261 | 8.39 | heading | add-section | tower-of-knowledge-walkthrough | 224 |
-| 2 | queensdomainwiki | gsc-gap | queens domain stuck in tower of knowledge | 104 | 8.49 | heading | add-section | tower-of-knowledge-walkthrough | 89 |
-| 3 | tapetotapewiki | gsc-gap | tape to tape tips and tricks | 88 | 7.52 | heading | add-section | talents-tier-list | 77 |
-| 4 | queensdomainwiki | gsc-gap | strange silver etched skull queens domain | 57 | 7.67 | body | add-section | silver-skulls-and-mementos | 70 |
-| 5 | queensdomainwiki | gsc-gap | queens domain platinum | 72 | 7.32 | heading | add-section | endings-and-achievements | 63 |
-| 6 | queensdomainwiki | gsc-gap | queens domain first boss | 71 | 8.08 | heading | add-section | deimpo-mausoleum-walkthrough | 61 |
-| 7 | queensdomainwiki | gsc-gap | silver etched skulls queens domain | 50 | 7.42 | body | add-section | silver-skulls-and-mementos | 61 |
-| 8 | tapetotapewiki | gsc-gap | tape to tape benchwarmers | 64 | 6.73 | heading | add-section | achievements-guide | 57 |
-| 9 | queensdomainwiki | gsc-gap | queens domain final boss | 66 | 7.83 | heading | add-section | all-bosses | 57 |
-| 10 | queensdomainwiki | gsc-gap | queens domain hardest boss | 46 | 7.83 | body | add-section | all-bosses | 56 |
-| 11 | cpm2wiki | gsc-gap | cpm2 drag race rewards | 44 | 5.93 | body | add-section | cpm2-coins-money-guide | 56 |
-| 12 | queensdomainwiki | gsc-gap | queens domain ending 4 explained | 42 | 6.76 | body | add-section | tower-of-knowledge-walkthrough | 52 |
-| 13 | cpm2wiki | gsc-gap | how to make money in cpm2 | 43 | 9.19 | body | add-section | cpm2-coins-money-guide | 51 |
-| 14 | queensdomainwiki | gsc-gap | top of tower of knowledge queens domain | 56 | 9.09 | heading | add-section | tower-of-knowledge-walkthrough | 48 |
-| 15 | ironnestwiki | gsc-gap | iron nest why should i use scout plane instead of the cheaper star shell | 28 | 10.25 | none | new-page | - | 46 |
-| 16 | queensdomainwiki | gsc-gap | queens domain strange silver etched skull | 38 | 7.97 | body | add-section | silver-skulls-and-mementos | 46 |
-| 17 | ironnestwiki | autocomplete | how to play iron nest early | - | - | body | add-section | tips-tricks-guide | 45 |
-| 18 | ironnestwiki | autocomplete | how to play iron nest playtest | - | - | none | new-page | - | 45 |
-| 19 | relicfirstguardianwiki | autocomplete | how to start relic guardian wow forever | - | - | none | new-page | - | 45 |
-| 20 | tapetotapewiki | autocomplete | how to make tape without tape | - | - | body | add-section | achievements-guide | 45 |
-| 21 | tapetotapewiki | autocomplete | how to tape kinesiology tape | - | - | none | new-page | - | 45 |
-| 22 | tapetotapewiki | autocomplete | how to do tape binding | - | - | body | add-section | beginner-guide | 45 |
-| 23 | tapetotapewiki | autocomplete | tape to tape how to score goals | - | - | body | add-section | beginner-guide | 45 |
-| 24 | tapetotapewiki | autocomplete | tape to tape can't score | - | - | body | add-section | beginner-guide | 45 |
-| 25 | tapetotapewiki | autocomplete | how to put tape in tape cutter | - | - | none | new-page | - | 45 |
-| 26 | tapetotapewiki | autocomplete | how to do tape transfer | - | - | heading | add-section | talents-tier-list | 45 |
-| 27 | tapetotapewiki | autocomplete | what is the best tape for tape in extensions | - | - | none | new-page | - | 45 |
-| 28 | lunariumwiki | autocomplete | lunarium game map | - | - | body | add-section | exploration-guide | 45 |
-| 29 | lunariumwiki | autocomplete | lunarium interactive map | - | - | none | new-page | - | 45 |
-| 30 | lunariumwiki | autocomplete | how long to beat golden sun | - | - | none | new-page | - | 45 |
+| 1 | godzillameleewiki | gsc-gap | what are the two largest cities in godzilla destroy all monsters melee remastered | 221 | 4.86 | body | add-section | stages-guide | 284 |
+| 2 | godzillameleewiki | gsc-gap | godzilla destroy all monsters melee remastered tier list | 179 | 5.77 | body | add-section | tier-list-guide | 226 |
+| 3 | godzillameleewiki | gsc-gap | godzilla destroy all monsters melee remastered two largest cities | 138 | 6.66 | body | add-section | stages-guide | 172 |
+| 4 | godzillameleewiki | gsc-gap | godzilla destroy all monsters tier list | 110 | 5.82 | body | add-section | tier-list-guide | 139 |
+| 5 | godzillameleewiki | gsc-gap | how to use rage in godzilla destroy all monsters | 103 | 7.33 | body | add-section | beginner-guide | 127 |
+| 6 | godzillameleewiki | gsc-gap | two largest cities in godzilla destroy all monsters melee remastered | 94 | 4.79 | body | add-section | stages-guide | 121 |
+| 7 | godzillameleewiki | gsc-gap | what are the 2 largest cities in godzilla destroy all monsters | 59 | 6.53 | body | add-section | stages-guide | 74 |
+| 8 | godzillameleewiki | gsc-gap | what are the two largest cities in godzilla destroy all monsters | 54 | 5.87 | body | add-section | stages-guide | 68 |
+| 9 | bigwalkwiki | gsc-gap | big walk wikipedia | 39 | 9.18 | none | new-page | - | 66 |
+| 10 | godzillameleewiki | gsc-gap | win melee matches in the two largest cities | 53 | 7.25 | body | add-section | stages-guide | 65 |
+| 11 | sephiriawiki | gsc-gap | sephiria planet build | 73 | 7.63 | heading | add-section | combo-system-guide | 64 |
+| 12 | casualtiesunknownwiki | gsc-gap | can you play casualties unknown multiplayer | 50 | 7.42 | body | add-section | multiplayer-and-coop-guide | 61 |
+| 13 | godzillameleewiki | gsc-gap | godzilla destroy all monsters melee tier list | 47 | 6.74 | body | add-section | tier-list-guide | 58 |
+| 14 | bigwalkwiki | gsc-gap | can you play big walk with 2 people | 47 | 10 | body | add-section | multiplayer-coop-guide | 55 |
+| 15 | godzillameleewiki | gsc-gap | best character in godzilla destroy all monsters | 43 | 5.7 | body | add-section | all-characters-guide | 54 |
+| 16 | godzillameleewiki | gsc-gap | what does rage do in godzilla destroy all monsters | 43 | 7.58 | body | add-section | beginner-guide | 53 |
+| 17 | tearsofmetalwiki | autocomplete | tears of metal characters tier list | - | - | body | add-section | heroes-tier-list | 45 |
+| 18 | tearsofmetalwiki | autocomplete | tears of metal character list | - | - | body | add-section | achievements-guide | 45 |
+| 19 | tearsofmetalwiki | autocomplete | tears of metal character builds | - | - | heading | add-section | patch-notes | 45 |
+| 20 | monomoonwiki | autocomplete | monomoon elevator secret | - | - | body | add-section | beginner-guide | 45 |
+| 21 | laceysflashgameswiki | autocomplete | lacey chabert net worth | - | - | none | new-page | - | 45 |
+| 22 | laceysflashgameswiki | autocomplete | how to play tv game | - | - | none | new-page | - | 45 |
+| 23 | bigwalkwiki | autocomplete | big walk gourd holder location | - | - | heading | add-section | hidden-secrets-guide | 45 |
+| 24 | bigwalkwiki | gsc-gap | big walk push to talk button | 52 | 7.67 | heading | add-section | controls-guide | 45 |
+| 25 | bigwalkwiki | autocomplete | can you play big walk with 2 players on the same console | - | - | body | add-section | join-code-guide | 45 |
+| 26 | bigwalkwiki | autocomplete | can you play big walk with 2 players split screen | - | - | body | add-section | multiplayer-coop-guide | 45 |
+| 27 | bigwalkwiki | autocomplete | can you play big walk with 2 players local | - | - | body | add-section | multiplayer-coop-guide | 45 |
+| 28 | bigwalkwiki | autocomplete | can you complete big walk with 2 players | - | - | body | add-section | endings-guide | 45 |
+| 29 | bigwalkwiki | autocomplete | big walk 2 players walkthrough | - | - | body | add-section | how-long-to-beat | 45 |
+| 30 | bigwalkwiki | autocomplete | big walk 2 players worth it | - | - | body | add-section | inventory-carrying-guide | 45 |
 
 ## 分站摘要
 
 | 站点 | 游戏名 | PV(30d) | 状态 | GSC | 曝光 | 页面数 | 缺口 | 下拉数 | 任务数 | 下拉错误 |
 |---|---|---:|---|---|---:|---:|---:|---:|---:|---|
-| dragonswordwiki | DragonSword: Awakening | 444 | 加码 | ok | 9046 | 24 | 0 | 52 | 2 | - |
-| ironnestwiki | IRON NEST: Heavy Turret Simulator | 393 | 加码 | ok | 13906 | 23 | 5 | 56 | 10 | - |
-| relicfirstguardianwiki | The Relic: First Guardian | 377 | 加码 | ok | 4959 | 33 | 0 | 37 | 3 | - |
-| expeditionssamuraiwiki | Expeditions: Samurai | 359 | 加码 | ok | 3288 | 35 | 0 | 37 | 1 | - |
-| tapetotapewiki | Tape to Tape | 352 | 加码 | ok | 7076 | 8 | 7 | 41 | 15 | - |
-| fallentearwiki | Fallen Tear: The Ascension | 337 | 加码 | ok | 2320 | 19 | 0 | 32 | 6 | - |
-| psychosleuthwiki | Psycho-Sleuth | 120 | 维持 | ok | 980 | 9 | 0 | 27 | 2 | - |
-| lunariumwiki | Lunarium | 115 | 维持 | ok | 3123 | 21 | 0 | 30 | 5 | - |
-| shiftatmidnightwiki | Shift At Midnight | 1209 | 加码 | ok | 40175 | 82 | 36 | 60 | 37 | - |
-| queensdomainwiki | Queen | 556 | 加码 | ok | 37267 | 13 | 77 | 60 | 83 | - |
-| cpm2wiki | CPM 2 | 549 | 加码 | ok | 10900 | 9 | 4 | 51 | 18 | - |
-| gonefishingwiki | GONE Fishing | 509 | 加码 | ok | 9876 | 8 | 2 | 50 | 5 | - |
+| tearsofmetalwiki | Tears of Metal | 323 | 加码 | ok | 5826 | 42 | 0 | 46 | 3 | - |
+| monomoonwiki | MONOMOON | 281 | 维持 | ok | 8623 | 8 | 1 | 57 | 3 | - |
+| casualtiesunknownwiki | Casualties: Unknown | 238 | 维持 | ok | 26503 | 9 | 5 | 51 | 5 | - |
+| laceysflashgameswiki | Lacey | 230 | 加码 | ok | 6808 | 7 | 3 | 33 | 8 | - |
+| bigwalkwiki | Big Walk | 159 | 维持 | ok | 11881 | 18 | 12 | 56 | 24 | - |
+| neonabyss2wiki | Neon Abyss 2 | 115 | 加码 | ok | 1970 | 12 | 2 | 32 | 4 | - |
+| sovereigntowerwiki | Sovereign Tower | 105 | 加码 | ok | 3631 | 21 | 1 | 38 | 7 | - |
+| boneholdwiki | Bonehold | 102 | 维持 | ok | 3363 | 25 | 0 | 40 | 2 | - |
+| godzillameleewiki | Godzilla: Destroy All Monsters Melee Remastered | 1099 | 加码 | ok | 21506 | 14 | 45 | 39 | 51 | - |
+| spiritvalewiki | SpiritVale | 863 | 加码 | ok | 9374 | 52 | 1 | 35 | 5 | - |
+| sephiriawiki | Sephiria | 862 | 加码 | ok | 19055 | 48 | 6 | 52 | 19 | - |
+| themoundwiki | The Mound: Omen of Cthulhu | 859 | 加码 | ok | 26427 | 46 | 1 | 46 | 3 | - |
 
 ## 规则
 

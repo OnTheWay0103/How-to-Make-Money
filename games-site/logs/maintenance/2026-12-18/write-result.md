@@ -197,3 +197,40 @@
 ## 剩余队列
 
 187 条队列中 8 条由本次 5 个页面级事项覆盖；其余 179 条在 `logs/maintenance/2026-12-18/skips-round4.json` 记录跳过理由。留队列项：lunariumwiki `lunarium interactive map`、dragonswordwiki `dragon sword awakening charlotte best team`；既有留队列项（无来源/指向不明）：queensdomain `auto put away items`、shiftatmidnight `final warning the never ending shift`、cpm2 `cpm 2 size`、fallentear trophy guide、scout plane 无（已覆盖）等仍保留。
+
+---
+
+# 第 5 轮（08:05 队列：134 条，12 站）
+
+队列：`logs/maintenance/2026-12-18/queue.json`（生成时间 2026-12-18T00:05:54Z；站点：tearsofmetal / monomoon / casualtiesunknown / laceysflashgames / bigwalk / neonabyss2 / sovereigntower / bonehold / godzillamelee / spiritvale / sephiria / themound；GSC 窗口 2026-11-19 → 2026-12-16）
+
+说明：**本轮 0 个页面改动**。134 行全部为已覆盖 / 错配 / 无可靠来源，没有拿到 ≥2 独立来源的新缺口，不为凑数写无来源内容。本批 12 站与第 1 轮（01:12 队列）相同，GSC 窗口未推进（仍止于 2026-12-16）；Top 1–16 全部来自 godzillameleewiki 的 51 行，对应页面已在 2026-12-17/12-18 补过并部署（`8d436cd3` / `f9791560`），GSC 数据滞后，尚未反映。唯一未被前轮评估的新行 `lacey chabert net worth` 是女演员同名错配。
+
+## 已处理（0 个页面级事项）
+
+无页面改动、无部署、无 commit 内容变更。
+
+## 跳过（134 行全部写进 `logs/maintenance/2026-12-18/skips-round5.json`）
+
+- 已覆盖 111 行：
+  - godzillameleewiki 51 行：stages-guide「What Are the Two Largest Cities in Godzilla Melee Remastered?」（含 Beyond the Boundary: Seattle Complete + San Francisco Complete）/ tier-list-guide「Godzilla Melee Remastered Tier List」「Godzilla DAMM Tier List」「Tier list maker」/ beginner-guide「How to Use Rage」「Super Knockdown」「The Six Verbs」（grab）/ all-characters-guide 12 kaiju 名册 + 「Choosing a Main」/ unlock-all-monsters-guide Beyond the Boundary / sightings-guide 专页；GSC 窗口滞后。
+  - bigwalkwiki 21 行（PTT、2 players / split screen / local、gourd 位置、puzzles）、sephiriawiki 16 行（Planet builds、build tier list、Guardian build、build preset、hard mode rewards、highest dps）、casualtiesunknownwiki 5 行（multiplayer、chest drain、CPR、Ringer's solution）、laceysflashgameswiki 5 行（Maisie's Magic Potions、Lacey's Slacking）、spiritvalewiki 4 行（Scout/Acolyte leveling、FPS boost）、tearsofmetalwiki 3 行（characters tier list / character list / builds）、sovereigntowerwiki 2 行（tier list、knights ranked）、themoundwiki 2 行（monster list、creatures）、monomoonwiki 1 行（elevator secret → elevator-codes-guide）、neonabyss2wiki 1 行（wonder room walkthrough → 专页）。
+- 错配 12 行：sovereigntower 5（Seven Knights / Tower Heroes / Ultimate Tower Defense / Soul Knight / 塔防泛词）、laceysflashgames 2（lacey chabert net worth 为女演员、magic potion drink recipe 为现实饮品）、bigwalk 2（Long Walk / Ticket to Ride）、bonehold 1（Sims 4 Bonehilda）、spiritvale 1（Skyrim respec）、themound 1（Minecraft Elder Guardian）。
+- 无可靠来源 / 歧义 6 行：neonabyss2 3（`teddy bear room` ×2、`wonder room cat`）、monomoon 1（`golden feather of ajax location`）、sephiria 1（`sephiria build planner`）、bonehold 1（`how to play bones game` 歧义）。
+- 指向不明 2 行：laceysflashgames `how to play tv game`、sephiria `sephiria builds korean`。
+- 品牌/导航词 3 行：bigwalk `big walk wikipedia`、monomoon `monomoon wikipedia`、sephiria `sephira game`。
+
+## 验证证据
+
+- 本轮无内容改动，无需 build / 部署 / lint / SEO 复检。
+- 本地复核：队列 134 行的 add-section `targetPage` 在对应站 `content/guides/` 全部存在（0 缺失）；逐页确认 12 站关键小节在位（stages-guide / tier-list-guide / beginner-guide / all-characters-guide / unlock-all-monsters-guide / combo-system-guide / connection-server-guide / controls-guide / multiplayer-and-coop-guide / all-minigames-list / elevator-codes-guide / hidden-secrets-guide / enemy-bestiary 等）。
+- 线上抽查（`dig +short @1.1.1.1` + `curl --resolve`）：
+  - godzillameleewiki `/guides/stages-guide` HTTP 200、H1=1、命中 "Two Largest Cities" ×3
+  - sephiriawiki `/guides/combo-system-guide` HTTP 200、H1=1、命中 "Planet builds" ×4
+  - bigwalkwiki `/guides/controls-guide` HTTP 200、H1=1、命中 "Push-to-Talk" ×18
+  - casualtiesunknownwiki `/guides/multiplayer-and-coop-guide` HTTP 200、H1=1、命中 "Casualties: Together" ×22
+- 未改 `lib/seo-config.ts` / `lib/adsterra-zones.ts`，未新建站点。
+
+## 剩余队列
+
+134 条全部在 `logs/maintenance/2026-12-18/skips-round5.json` 记录跳过理由，本轮 0 条消费。留队列项（等新来源/新 GSC 数据）：neonabyss2 `teddy bear room` / `teddy bear room walkthrough` / `wonder room cat`、monomoon `golden feather of ajax location`、sephiria `sephiria build planner` / `sephiria builds korean`、laceysflashgames `how to play tv game`、bonehold `how to play bones game`。下轮优先：等 GSC 窗口推进到 12-17 之后再评判 godzillameleewiki 是否仍有缺口（本轮已确认全部页面覆盖）。
