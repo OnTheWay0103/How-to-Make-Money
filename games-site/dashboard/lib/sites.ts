@@ -736,4 +736,9 @@ export const SITES: SiteConfig[] = [
     propertyId: '570827383',
     gaId: 'G-P9F4DP7NJ8',
   },
+  {
+    name: 'Winx Club - Moonlight Quest Wiki',
+    propertyId: '570944780',
+    gaId: 'G-YSGC69H4BE',
+  },
 ];
