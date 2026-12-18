@@ -1,9 +1,9 @@
 ---
-title: "Waterpark Simulator Repair: Breakdowns & Golden Hammer"
-description: "Waterpark Simulator repair guide: what puts attractions out of order, how the hammer and pool plug work, why staff idle, and where to find the Golden Hammer."
+title: "Waterpark Simulator Royal Hammer & Repair Guide: Breakdowns"
+description: "What the Royal Hammer does in Waterpark Simulator ($100,000 cosmetic), how it compares to the free Golden Hammer, and how to repair breakdowns fast."
 category: "Reference"
 version: "1.0.120"
-updated: "2026-11-04"
+updated: "2026-12-18"
 date: "2026-11-02"
 keywords:
   - "waterpark simulator repair"
@@ -14,6 +14,8 @@ keywords:
   - "waterpark simulator broken attraction"
   - "waterpark simulator golden sledgehammer"
   - "waterpark simulator royal hammer"
+  - "royal hammer waterpark simulator"
+  - "what does the royal hammer do in waterpark simulator"
 related:
   - staff-management-guide
   - research-tree-guide
@@ -94,11 +96,11 @@ sources:
   - tier: "Third-party"
     title: "Waterpark Simulator Tools: Duck Gun, Royal Hammer and More"
     url: "https://waterparksimulatorgame.wiki/guides/tools/"
-    date: "2026-11-02 (accessed)"
-    text: "Describes the Royal Hammer as a $100,000 Caymart cosmetic with the same repairs as the starter hammer; the Golden Hammer as a free one-hit repair since 14 August that resets each session and can become unreachable after full city expansion; and the sledgehammer as a demolition tool, not a repair tool."
+    date: "2026-11-02 (accessed); 2026-12-18 (re-checked)"
+    text: "Describes the Royal Hammer as a $100,000 Caymart cosmetic with the same repairs as the starter hammer; the Golden Hammer as a free one-hit repair since 14 August that resets each session and also spawns on the beach map since 21 August, and can become unreachable after full city expansion; and the sledgehammer as a building/demolition tool, not a repair tool."
 ---
 
-# Waterpark Simulator Repair: Breakdowns & Golden Hammer
+# Waterpark Simulator Royal Hammer & Repair Guide: Breakdowns
 
 A broken attraction in Waterpark Simulator stays out of order until you repair it with the hammer. Pools take two steps: repair the cracked pool, then refill the plug. Maintenance staff help, but only after a facility crosses their trigger threshold. The free Golden Hammer repairs anything in one hit and respawns each session.
 
@@ -161,15 +163,17 @@ Staff also rest, so one worker cannot cover every break. The [staff management g
 
 Counters are the other trade-off: repairs you perform feed personal progress, while staff repairs reportedly do not count toward the manual repair achievements. [Community] The [achievements guide](/guides/achievements-guide) lists those unlocks.
 
-## Golden Hammer vs Royal Hammer
+## Royal Hammer vs Golden Hammer: What Does the Royal Hammer Do?
 
-Only one of these changes repair speed.
+**What does the Royal Hammer do in Waterpark Simulator?** It repairs exactly like the starter hammer — CayPlay's 1.0 launch notes say it has *"No extra function beyond a regular hammer."* It is a $100,000 Caymart purchase that is purely cosmetic. [Official] [Community] The free Golden Hammer is the tool that actually changes repair speed; only one of the two changes anything.
 
-| Item | Cost | Repair effect | Persistence |
+| Tool | Cost | Repair effect | Persistence |
 |---|---|---|---|
 | Regular hammer | Starting tool | Baseline repair speed | Permanent |
-| Golden Hammer | Free pickup | Repairs anything in one hit | Resets each session |
-| Royal Hammer | $100,000 at Caymart [Community] | Same as a regular hammer | Permanent |
+| Golden Hammer | Free pickup (city park duck pile) | Repairs anything in one hit | Resets each session |
+| Golden Sledgehammer | Free pickup on the Beach map | One-hit golden repair pickup | Resets each session [Community] |
+| Royal Hammer | $100,000 at Caymart [Community] | Same as a regular hammer — cosmetic only | Permanent |
+| Sledgehammer | Build/demolish tool | Demolishes buildings; does not repair | Permanent |
 
 Official notes say the Golden Hammer *"now fixes anything in one hit"* and is *"more powerful than regular hammer."* [Official] A Golden Sledgehammer can also be found on the Beach map. [Official]
 

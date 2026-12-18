@@ -3,8 +3,8 @@ title: "Moonlight Peaks Farming Guide — Crops, Moonlight Mechanics & Blood Gra
 description: "How farming works in Moonlight Peaks: night-only crops, moonlight growth mechanics, Blood Grapes and Blood Wine, watering and harvest timing, stamina costs, and the best crops to grow."
 category: "Guides"
 version: "1.0"
-updated: "2026-08-01"
-keywords: ["moonlight peaks farming", "moonlight peaks crops", "moonlight peaks blood grapes", "moonlight peaks best crops"]
+updated: "2026-12-18"
+keywords: ["moonlight peaks farming", "moonlight peaks crops", "moonlight peaks blood grapes", "moonlight peaks best crops", "moonlight peaks farm layout", "moonlight peaks best farm layout", "moonlight peaks optimal farm layout"]
 related:
   - beginner-guide
   - potions-guide
@@ -12,6 +12,31 @@ related:
 sources:
   - tier: "Official"
     text: "Mystical crop farming is a core feature per the Steam store description, and the store page confirms the automatic return to your coffin at sunrise"
+  - tier: "Official"
+    title: "Patch Notes 1.2.3"
+    url: "https://store.steampowered.com/news/app/2209900/view/667248424192574360"
+    date: "2026-08-20"
+    text: "CayPlay patch notes: 'The Firefly Pollinator now shows a range indicator during decoration and while interacting with it'; 'The Firefly Pollinator now shows information about what it does while interacting with it'; 'Firefly Pollinators now consume 1 Firedrop per night'; 'Firefly Pollinator range has been decreased from 9 to 8'; the Pollinator's quality influence is now based on the number of days it pollinates a crop versus how long the crop takes to grow."
+  - tier: "Official"
+    title: "Patch Notes 1.3.9"
+    url: "https://store.steampowered.com/news/app/2209900/view/681888927386175749"
+    date: "2026-10-06"
+    text: "Official fix list: 'Fixed an issue where Scarecrows, Firefly Pollinators, and Beehives did not detect crops/flowers on different ground levels' and 'Fixed an issue where trees could not be placed inside a Greenhouse after picking them up using the Arborascend spell'."
+  - tier: "Third-party"
+    title: "Moonlight Peaks Wiki — Farm Helpers: Every Machine, Recipe & What It Makes"
+    url: "https://moonlightpeaks.wiki/guides/farm-helpers-and-machines/"
+    date: "2026-08-14 (updated); 2026-12-18 (accessed)"
+    text: "Lists Farm Helper recipes and footprints (Refiner 4×3, Furnace 2×2, Workbench 4×2, Cooking Station 2×2), the Herb Garden as the only place herbs grow, the Firefly Sanctuary's 23-Firedrop overnight cap and 10% Museum unlock, the Firefly Pollinator consuming Firedrops nightly (its listed 9×9 grid predates patch 1.2.3), the Bee House's 16 Honey per night cap depending on nearby flowers, and Q/E rotation with free pick-up and re-placement in the demo build."
+  - tier: "Third-party"
+    title: "Moonlight Peaks Wiki — Farming in Moonlight Peaks: Enchanted Crops & Moonlit Fields"
+    url: "https://moonlightpeaks.wiki/guides/farming-and-enchanted-crops/"
+    date: "2026-07-07 (updated); 2026-12-18 (accessed)"
+    text: "Describes enchanted crop quirks used for layout planning: some crops water the tiles around them like a living sprinkler, while soil-drying crops dry out the surrounding soil; recommends planting a small, fully-waterable patch rather than overreaching."
+  - tier: "Third-party"
+    title: "Moonlight Peaks Wiki — Greenhouse: Unlock, Cost & Year-Round Crops"
+    url: "https://moonlightpeaks.wiki/guides/greenhouse-unlock-guide/"
+    date: "2026-08-03 (published); 2026-12-18 (accessed)"
+    text: "Reports the Greenhouse unlocks at 80% Museum completion, is bought from Ridge for 50,000 coins, and grows crops as though in their native season regardless of the outdoor calendar."
   - tier: "Community"
     text: "Blood Grape growth cycles (5 nights to mature, regrow every 4), crop prices, keg processing, the Aquaflux spell for magic crops, and moonlight growth mechanics are community-reported from the demo and player reports"
   - tier: "Editorial"
@@ -20,7 +45,7 @@ sources:
 
 # Moonlight Peaks — Farming Guide: Crops & Moonlight Mechanics
 
-> Launch Version / Updated: August 1, 2026
+> Updated: December 18, 2026
 
 Farming in Moonlight Peaks is the game's foundation — and it runs on a rule no other farming sim teaches you: **crops grow under moonlight, not sunlight**. Every seed you plant grows during the night hours, and because you're returned to your coffin at sunrise, the night IS your growing season. This guide covers the core mechanics, **Blood Grapes**, mystical crops, watering, harvest timing, and which crops are actually worth your stamina.
 
@@ -163,6 +188,30 @@ The single best long-term farming decision is building your field around **multi
 | Cranberry | multi-harvest | — | Autumn–Winter |
 
 You pay for the seed once and harvest all season. Grapes pair with the **Keg** (crafted from 10 Wood) to become the game's best early processing chain; raspberries and strawberries go straight to the stall or the Jam Maker.
+
+## Moonlight Peaks Farm Layout: Pollinators, Sprinklers and Machine Lanes
+
+There is no official "best layout" in Moonlight Peaks — CayPlay has not published grid dimensions or a layout guide — but three placement rules genuinely change how a farm performs: the Firefly Pollinator's range, the watering quirks of enchanted crops, and the footprint of your Farm Helpers. Design the field around the Pollinator first, then fit everything else around it. [Official] [Community]
+
+| Layout anchor | Size / range | What it does | Where to place it |
+|---|---|---|---|
+| Firefly Pollinator | Range **8** since 1.2.3 (was 9); uses **1 Firedrop per night** [Official] | Improves crop quality for crops in range; shows a range indicator in decoration mode since 1.2.3 [Official] | Place first, then put the crops whose quality matters most inside the range [Community] |
+| Firefly Sanctuary | Produces up to **23 Firedrops** overnight; blueprint at 10% Museum completion [Community] | Generates Firedrops from nearby crops with no caught Firefly needed [Community] | Next to the Pollinator plot so it can keep the Pollinator supplied [Community] |
+| Bee House | **16 Honey** per night cap, scaled by nearby flowers [Community] | Produces Honey overnight; Honey sells for 20 Coins before any other use [Community] | Ring it with flowers you already grow — don't pull up gift or Museum flowers for it [Community] |
+| Herb Garden | Dedicated large plot [Community] | The only place herb crops grow — herbs cannot be planted on normal farmland [Community] | Give herbs their own lane next to the cauldron instead of mixing them into crop rows [Community] |
+| Greenhouse | **50,000 Coins** from Ridge; unlock at 80% Museum completion [Community] | Grows crops as if in their native season, year-round; trees can be placed inside (1.3.9 fix) [Official] [Community] | Use it as a stable lane for quest and out-of-season crops, not a replacement for outdoor fields [Community] |
+| Machines (Refiner 4×3, Furnace 2×2, Workbench 4×2, Cooking Station 2×2) | Fixed footprints; rotate with Q/E on PC (demo build) [Community] | Processes crops, wood, stone and ore into refined goods [Community] | Cluster in one machine row near storage; placement is forgiving because machines can be picked up, rotated and re-placed [Community] |
+
+**Layout rules that matter more than the grid:**
+
+- **Start with a patch you can fully water.** An unwatered crop loses a growth tick, so field size is capped by your nightly stamina before it is capped by space. [Community]
+- **Place the Pollinator before the field, not after.** The range indicator added in 1.2.3 shows the real coverage; old 9×9 diagrams predate that patch and now overstate the area. [Official]
+- **Keep crops on the same ground level as the Pollinator.** Patch 1.3.9 fixed Firefly Pollinators, Scarecrows and Beehives failing to detect crops and flowers on different ground levels. [Official]
+- **Plant sprinkler crops among thirsty neighbours, and soil-drying crops away from them.** Some enchanted crops water the tiles around them; others dry out the surrounding soil. [Community]
+- **Keep the Herb Garden and machines out of the crop rows.** Herbs only grow in the Herb Garden, and clear access to machines matters more than squeezing in one more row. [Community]
+- **Wait for the 10% Museum reward before finalising a field.** The Firefly Pollinator blueprint is the first layout-changing unlock; until then keep the layout loose and easy to rearrange. [Community]
+
+No official layout dimensions, optimal grid, or "best farm layout" has been published — treat any exact grid map online as player-tested rather than developer-confirmed. [Unconfirmed]
 
 ## Stamina Management for Farmers
 

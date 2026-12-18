@@ -1,10 +1,10 @@
 ---
 title: "Waterpark Simulator Park Ideas — 5 Theme Layouts That Work"
-description: "Waterpark Simulator park ideas and layout tips: five themed park plans, entrance flow, slide-to-pool ratios, food placement and trash coverage."
+description: "Waterpark Simulator park ideas and inspo: five themed park plans, entrance flow, slide-to-pool ratios, food placement and full trash coverage."
 category: "Deep Dive"
 version: "1.1"
-updated: "2026-11-25"
-keywords: ["waterpark simulator park ideas", "water park simulator ideas", "waterpark simulator layout", "waterpark simulator park design", "waterpark simulator best layout", "waterpark simulator entrance", "waterpark simulator trash can placement", "waterpark simulator path design", "waterpark simulator park planning"]
+updated: "2026-12-18"
+keywords: ["waterpark simulator park ideas", "water park simulator ideas", "waterpark simulator inspo", "waterpark simulator park inspo", "waterpark simulator layout", "waterpark simulator park design", "waterpark simulator best layout", "waterpark simulator entrance", "waterpark simulator trash can placement", "waterpark simulator path design", "waterpark simulator park planning"]
 related:
   - slide-ride-tier-list
   - visitor-happiness-guide
@@ -23,7 +23,7 @@ sources:
 
 A well-laid-out park is a park that mostly manages itself: guests flow, queues are short, puddles are concentrated, and your cleaning time collapses. A badly laid-out park makes every system in the game fight you. These are the layout principles that work in Waterpark Simulator 1.0.
 
-Last updated November 25, 2026.
+Last updated December 18, 2026.
 
 ## The Three Golden Rules
 
@@ -51,9 +51,9 @@ The most reliable park shape is a **figure-8 or loop**:
 - **Diving boards behind pools**, not in front — boards are a spectator crowd magnet and block the path if front-facing.
 - **Food court mid-loop**, not at the entrance and not at the far end. Guests get hungry after a ride or two; place stalls where the loop's midpoint is.
 
-## Park Ideas: Five Themes That Work
+## Waterpark Simulator Inspo: Five Park Ideas That Work
 
-The themes below are editorial plans built on the layout rules above. They are not official modes or DLC — they are ways to organize a park so the mechanics still work while the park looks like something. Pick one theme, build the loop, then decorate inside it.
+Looking for Waterpark Simulator inspo? The themes below are editorial plans built on the layout rules above. They are not official modes or DLC — they are ways to organize a park so the mechanics still work while the park looks like something. Pick one theme, build the loop, then decorate inside it.
 
 ### 1. Pirate Cove
 

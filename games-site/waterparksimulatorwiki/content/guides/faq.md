@@ -1,10 +1,10 @@
 ---
 title: "Waterpark Simulator FAQ — Everything You Need to Know"
-description: "Waterpark Simulator FAQ — release date, price, multiplayer, platforms, Steam Deck, system requirements, Museum, research points, save files, and more, answered for the 1.0 release."
+description: "Waterpark Simulator FAQ — who made it (CayPlay), release date, price, multiplayer, platforms, Steam Deck, Museum, research points and save files for 1.0."
 category: "Info"
 version: "1.0"
-updated: "2026-08-08"
-keywords: ["waterpark simulator faq", "waterpark simulator questions", "is waterpark simulator multiplayer", "waterpark simulator steam deck", "waterpark simulator save file location", "waterpark simulator how long to beat"]
+updated: "2026-12-18"
+keywords: ["waterpark simulator faq", "waterpark simulator questions", "who made waterpark simulator", "who created waterpark simulator", "waterpark simulator developer", "is waterpark simulator multiplayer", "waterpark simulator steam deck", "waterpark simulator save file location", "waterpark simulator how long to beat"]
 related:
   - price-platforms-system-requirements
   - beginner-guide
@@ -13,6 +13,16 @@ related:
 sources:
   - tier: "Official"
     text: "1.0 release date, $12.99 price, platforms, and 4-player co-op per official announcements"
+  - tier: "Official"
+    title: "Waterpark Simulator — Steam appdetails API"
+    url: "https://store.steampowered.com/api/appdetails?appids=3293260"
+    date: "2026-12-18 (accessed)"
+    text: "Steam appdetails lists developer and publisher CayPlay, release date 31 Jul 2026, genres Casual / Indie / Simulation, categories Single-player, Multi-player, Co-op and Online Co-op, and Windows as the platform."
+  - tier: "Third-party"
+    title: "COGconnected — Waterpark Simulator Version 1.0 and Console Release Arrives on 31 July"
+    url: "https://cogconnected.com/2026/07/waterpark-simulator-version-1-0-and-console-release-arrives-on-31-july/"
+    date: "2026-07-20"
+    text: "Reports CayPlay Studios was founded by YouTube creator Caylus Cunningham (more than 50 million subscribers across his channels) and longtime business partner Travis Richardson; says the 1.0 version launches on July 31, 2026 on Steam, PlayStation 5 and Xbox Series X|S, and that the price stays unchanged."
   - tier: "Community"
     text: "Community-documented answers for gameplay questions"
   - tier: "Editorial"
@@ -21,7 +31,7 @@ sources:
 
 # Waterpark Simulator FAQ — Everything You Need to Know
 
-Straight answers to the most common Waterpark Simulator questions. Last updated August 8, 2026 (1.0).
+Straight answers to the most common Waterpark Simulator questions. Last updated December 18, 2026 (1.0).
 
 ## Release & Pricing
 
@@ -33,6 +43,23 @@ It entered Steam Early Access on **August 22, 2025** and launched version **1.0 
 
 **What did Early Access players get?**
 The official soundtrack (permanently free) plus a special in-game gift.
+
+## Who Made Waterpark Simulator?
+
+Waterpark Simulator is developed and published by **CayPlay**, the independent studio founded by YouTube creator **Caylus Cunningham** and co-founder **Travis Richardson**. It entered Steam Early Access on August 22, 2025 and reached version 1.0 on July 31, 2026 on PC, PlayStation 5 and Xbox Series X|S. [Official] [Third-party]
+
+| Fact | Detail |
+|---|---|
+| Developer | CayPlay [Official] |
+| Publisher | CayPlay [Official] |
+| Founders | Caylus Cunningham (YouTube creator) and Travis Richardson (co-founder) [Third-party] |
+| Early Access launch | August 22, 2025 on Steam [Official] |
+| 1.0 release | July 31, 2026 on PC, PlayStation 5 and Xbox Series X\|S [Official] |
+| Price | $12.99 on Steam, unchanged at the 1.0 launch [Official] |
+| Genres | Casual, Indie, Simulation [Official] |
+| Modes | Single-player; co-op for up to 4 players, including online co-op [Official] |
+
+CayPlay is an independent studio rather than a large publisher, and it has continued to update the game after launch. For the release timeline and platform details, see the [Price, Platforms & System Requirements](/guides/price-platforms-system-requirements) page.
 
 ## Platforms & Compatibility
 

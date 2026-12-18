@@ -3,13 +3,14 @@ title: "Waterpark Simulator Sauna & Hot Tub Guide: Heat, Fire, Fixes"
 description: "How Waterpark Simulator saunas and hot tubs work: unlock them, match temperature and humidity requests, stop guests catching fire, and thaw frozen visitors."
 category: "Reference"
 version: "1.0.120"
-updated: "2026-11-03"
+updated: "2026-12-18"
 date: "2026-11-03"
 keywords:
   - "waterpark simulator sauna"
   - "waterpark simulator hot tub"
   - "waterpark simulator sauna temperature"
   - "waterpark simulator guests on fire"
+  - "waterpark simulator cool down people on fire"
   - "waterpark simulator ladle"
   - "waterpark simulator wellness"
   - "waterpark simulator hot tub frozen guest"
@@ -164,7 +165,9 @@ If the dial refuses to match, check these in order:
 3. **The park is closed.** Since 0.3.5, closed parks should not generate settings requests at all, so a request that appears during closing time is worth rechecking after the next update. [Official]
 4. **The facility is not powered or reachable.** A sauna that was moved or is boxed in by decorations cannot serve guests; the 0.3.18 patch specifically fixed the ladle disappearing when a sauna is moved. [Official]
 
-## Why guests catch fire, and how to cool them
+## Why Guests Catch Fire — How to Cool Down People on Fire in Waterpark Simulator
+
+**How do you cool down people on fire in Waterpark Simulator?** Switch to the water gun and spray the burning guest before they reach the exit — mops and spray cans do not count. [Community] [Third-party]
 
 Overheating is intentional. Put a guest inside, ignore their requested temperature, and push the dial to the top; community reports put the sauna trigger at 100 degrees Celsius. [Community] The guest runs out burning.
 

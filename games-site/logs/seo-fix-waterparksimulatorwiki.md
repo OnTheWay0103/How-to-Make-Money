@@ -1,7 +1,7 @@
-# SEO 修复清单 — 2026-12-16
+# SEO 修复清单 — 2026-12-18
 
 站点：waterparksimulatorwiki　模式：本地 + 线上
-ERROR 0 / WARN 54
+ERROR 0 / WARN 52
 
 ## ERROR（必须修）
 
@@ -22,8 +22,6 @@ ERROR 0 / WARN 54
 | P-TITLE-LEN | waterparksimulatorwiki/content/guides/endgame-guide.md | title 39 字符（口径 40–60） |
 | P-DESC-LEN | waterparksimulatorwiki/content/guides/endgame-guide.md | description 186 字符（口径 140–160） |
 | P-WORDS | waterparksimulatorwiki/content/guides/endgame-guide.md | 756 词，低于项目口径 1200 |
-| P-DESC-LEN | waterparksimulatorwiki/content/guides/faq.md | description 180 字符（口径 140–160） |
-| P-WORDS | waterparksimulatorwiki/content/guides/faq.md | 678 词，低于项目口径 800 |
 | P-LEAD-LEN | waterparksimulatorwiki/content/guides/faq.md | 首段 12 词（口径 40–60） |
 | P-TITLE-LEN | waterparksimulatorwiki/content/guides/hidden-content-easter-eggs-guide.md | title 61 字符（口径 40–60） |
 | P-DESC-LEN | waterparksimulatorwiki/content/guides/hidden-content-easter-eggs-guide.md | description 212 字符（口径 140–160） |

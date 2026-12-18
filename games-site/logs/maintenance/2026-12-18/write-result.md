@@ -234,3 +234,49 @@
 ## 剩余队列
 
 134 条全部在 `logs/maintenance/2026-12-18/skips-round5.json` 记录跳过理由，本轮 0 条消费。留队列项（等新来源/新 GSC 数据）：neonabyss2 `teddy bear room` / `teddy bear room walkthrough` / `wonder room cat`、monomoon `golden feather of ajax location`、sephiria `sephiria build planner` / `sephiria builds korean`、laceysflashgames `how to play tv game`、bonehold `how to play bones game`。下轮优先：等 GSC 窗口推进到 12-17 之后再评判 godzillameleewiki 是否仍有缺口（本轮已确认全部页面覆盖）。
+
+---
+
+# 第 6 轮（08:10 队列：127 条，12 站）
+
+队列：`logs/maintenance/2026-12-18/queue.json`（生成时间 2026-12-18T00:10:36Z；站点：warhammersurvivors / gotown / waterparksimulator / groundbranch / mistfallhunter / restory / mycopunk / blinddescent / moonlightpeaks / zedzone / zombieassaultresurgence / phantomtower；GSC 窗口 2026-11-19 → 2026-12-16）
+
+说明：127 行中 109 行与第 1–5 轮重叠（多数已覆盖/错配/无可靠来源，沿用前轮判定），18 行为本批首次评估（gotown 7 / waterparksimulator 11）。本轮做 5 个页面级事项（覆盖 9 行队列），其余 118 行写进 `skips-round6.json`；另补了第 1 轮留队列的 `moonlight peaks farm layout`（站内无 layout 小节，本轮从官方 1.2.3/1.3.9 补丁 + moonpeaks.wiki 拿到 ≥2 独立来源）。
+
+## 已处理（5 个页面级事项，覆盖 9 条队列行）
+
+| 站点 | 关键词（代表） | 动作 | 目标页 / 线上 URL | 补充内容 | 非文字元素 |
+|---|---|---|---|---|---|
+| waterparksimulatorwiki | who created waterpark simulator（25 曝光，pos 8.9）+ who made waterpark simulator（22 曝光，pos 9.7） | add-section | `/guides/faq` | 新增 H2「Who Made Waterpark Simulator?」：开发/发行 CayPlay（CayPlay Studios），创始人 Caylus Cunningham + Travis Richardson，EA 2025-08-22、1.0 2026-07-31、$12.99、Casual/Indie/Simulation、单人/最多 4 人 co-op；新增 Steam appdetails API 与 COGconnected（2026-07-20）两个来源 | 新增 8 行「Fact / Detail」事实表 |
+| waterparksimulatorwiki | royal hammer waterpark simulator（95 曝光，pos 5.06）+ waterpark simulator royal hammer（61 曝光，pos 4.15）+ what does the royal hammer do in waterpark simulator（31 曝光，pos 7.9）+ water park simulator royal hammer（18 曝光，pos 6.89） | add-section + title/description | `/guides/repair-breakdown-golden-hammer-guide` | 弱页（CTR 0.36%，倍数 0.36，弱页报告建议改 title/description）；title 改「Waterpark Simulator Royal Hammer & Repair Guide: Breakdowns」，description 改 148 字符含 Royal Hammer 直答；H2 改「Royal Hammer vs Golden Hammer: What Does the Royal Hammer Do?」并前置直答（$100,000 cosmetic，无额外功能）；工具对比表 3→5 行（补 Golden Sledgehammer、Sledgehammer） | 扩充为 5 行「Tool / Cost / Repair effect / Persistence」结构化表 |
+| waterparksimulatorwiki | waterpark simulator cool down people on fire（17 曝光，pos 9.8） | add-section | `/guides/sauna-hot-tub-temperature-guide` | H2 改「Why Guests Catch Fire — How to Cool Down People on Fire in Waterpark Simulator」+ 首句直答（water gun，mops/spray cans 不算，1.0.63 可按住扳机）；keywords 补查询词 | 页面已有 7 行 patch 表 + 6 行排障表 |
+| waterparksimulatorwiki | waterpark simulator inspo（16 曝光，pos 6.3） | add-section | `/guides/park-design-layout-guide` | H2 改「Waterpark Simulator Inspo: Five Park Ideas That Work」+ 直答句；description（143 字符）与 keywords 补 inspo；沿用既有 5 主题方案与 Theme Planning Table | 页面已有 5 行 Theme Planning Table + 6 行 Layout Mistakes 表 |
+| moonlightpeakswiki | moonlight peaks farm layout（自动补全，score 45，第 1 轮留队列） | add-section | `/guides/farming-guide` | 新增 H2「Moonlight Peaks Farm Layout: Pollinators, Sprinklers and Machine Lanes」：Firefly Pollinator（1.2.3 起 range 8、每晚 1 Firedrop、装饰模式显示范围）、Firefly Sanctuary（23 Firedrops）、Bee House（16 Honey）、Herb Garden（专属地块）、Greenhouse（80% 博物馆、50,000 Coins、1.3.9 可放树）、机器占地（Refiner 4×3 等，Q/E 旋转）；6 条布局规则 + 明确无官方最佳布局；新增官方 1.2.3 / 1.3.9 补丁与 moonpeaks.wiki 3 篇来源 | 新增 6 行「Layout anchor / Size / What it does / Where to place it」结构化表 |
+
+## 跳过（其余 118 行已写进 `logs/maintenance/2026-12-18/skips-round6.json`）
+
+- 前轮已评估/已处理 108 行（沿用前轮判定：已覆盖 / 错配 / 无可靠来源；含 zedzone `zed zone tips` 第 3 轮已补）。
+- waterparksimulator 未处理 3 行：`chaos water park coupon code` 指向不明/无来源不建页；`waterpark simulator research points farm` 已覆盖（research-tree-guide「Research Point Farming (Community-Proven)」4 条）；`how long is a day in waterpark simulator` 无可靠来源（官方只确认 Classic 约 6 PM 闭园、1.0 夜模式），留队列不编。
+- gotown 7 行：`gogo town` 为品牌/导航词；`go go town map ideas` / `gogo town map` / `gogo town best layout` / `gogo town farm layout` 已覆盖（best-layout-guide 三套模板 + Farm zone 小节）；`gogo town coop` 已覆盖（coop-multiplayer-guide）；`gogo town map size` 无可靠来源（官方未公布尺寸，faq-guide 已有解锁土地说明），留队列。
+
+## 验证证据
+
+- `node scripts/lint-guides.mjs <site> --changed`：2 站 0 ERROR（waterparksimulatorwiki 1 篇 length WARN；moonlightpeakswiki 3 篇 length WARN，均为既有 1600 字建议区间）
+- `node scripts/check-site-residue.mjs <site>`：2 站 0 残留（首次 faq 表格里 `CayPlay / CayPlay Studios` 被同公司重复规则拦下，改成两家分列后通过）
+- `node scripts/seo-check.mjs --site <site> --live --report logs/seo-fix-<site>.md`：2 站通过，ERROR 0（waterparksimulatorwiki WARN 52 / moonlightpeakswiki WARN 57，均为既有 canonical/长度/首段词数）
+- `node scripts/check-ad-slots.mjs <site> --live`：2 站通过（各 1/1）
+- `pnpm build`：2 站 exit 0；`.next/server/app/guides/*.html` 均含新增小节标题且 H1=1
+- 部署：2 站 `NODE_OPTIONS="--require /tmp/vercel-dns-patch.cjs" zsh deploy-wiki-site.sh <site>` exit 0，写入 `logs/deploy-log.jsonl`（水站 08:22:57 / 月光站 08:23:55；脚本打印 alias → 未知，下方线上复验）
+- 线上复验（`dig +short @1.1.1.1` + `curl --resolve`）：
+  - waterparksimulatorwiki `/guides/faq` HTTP 200、H1=1、命中 "Who Made Waterpark Simulator" ×4；1 表 9 行
+  - waterparksimulatorwiki `/guides/repair-breakdown-golden-hammer-guide` HTTP 200、H1=1、命中 "Royal Hammer vs Golden Hammer" ×4；1 表 6 行（5 行数据）；title 已为 "Waterpark Simulator Royal Hammer & Repair Guide: Breakdowns"
+  - waterparksimulatorwiki `/guides/sauna-hot-tub-temperature-guide` HTTP 200、H1=1、命中 "Cool Down People on Fire" ×4
+  - waterparksimulatorwiki `/guides/park-design-layout-guide` HTTP 200、H1=1、命中 "Waterpark Simulator Inspo" ×4
+  - moonlightpeakswiki `/guides/farming-guide` HTTP 200、H1=1、命中 "Moonlight Peaks Farm Layout" ×4；8 表渲染正常
+  - 两站 sitemap 均含全部目标 slug（faq / repair-breakdown-golden-hammer-guide / sauna-hot-tub-temperature-guide / park-design-layout-guide / farming-guide）
+- 本轮 5 处均为原页 add-section（含 title/description/H2 调整），无新增/删除 URL，无 301 需求；非文字元素全部为 ≥5 行结构化数据表（未新增图片文件）。
+- 未改 `lib/seo-config.ts` / `lib/adsterra-zones.ts`，未新建站点。
+
+## 剩余队列
+
+127 条队列中 9 条由本次 5 个页面级事项覆盖，其余 118 条在 `logs/maintenance/2026-12-18/skips-round6.json` 记录跳过理由。留队列项（等新来源/新数据）：gotown `gogo town map size`、waterparksimulator `how long is a day in waterpark simulator`、moonlightpeaks `moonlight peaks gift guide viktor` / `moonlight peaks romance tier list` / `moonlight peaks dracula crest`、mistfallhunter `mistfall hunter duo tier list` / `bellring games studio location`、groundbranch `ground branch vs operator` / `ground branch map size`、restory `how long to beat restore your island`。

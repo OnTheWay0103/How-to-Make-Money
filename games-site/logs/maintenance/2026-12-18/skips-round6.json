@@ -1,0 +1,1272 @@
+{
+  "date": "2026-12-18",
+  "round": "08:10 queue (round 6)",
+  "queue": "logs/maintenance/2026-12-18/queue.json",
+  "total": 127,
+  "processedRows": 9,
+  "processed": [
+    {
+      "site": "waterparksimulatorwiki",
+      "query": "royal hammer waterpark simulator",
+      "impressions": 95,
+      "score": 87,
+      "action": "add-section",
+      "target": "repair-breakdown-golden-hammer-guide",
+      "note": "title/description 含 Royal Hammer；H2 改为「Royal Hammer vs Golden Hammer: What Does the Royal Hammer Do?」并前置直答；工具对比表 3→5 行（补 Golden Sledgehammer / Sledgehammer）"
+    },
+    {
+      "site": "waterparksimulatorwiki",
+      "query": "waterpark simulator royal hammer",
+      "impressions": 61,
+      "score": 57,
+      "action": "add-section",
+      "target": "repair-breakdown-golden-hammer-guide",
+      "note": "同上：Royal Hammer 对比小节重命名 + 直答 + 5 行工具表；title/description 更新"
+    },
+    {
+      "site": "moonlightpeakswiki",
+      "query": "moonlight peaks farm layout",
+      "impressions": null,
+      "score": 45,
+      "action": "add-section",
+      "target": "farming-guide",
+      "note": "新增 H2「Moonlight Peaks Farm Layout: Pollinators, Sprinklers and Machine Lanes」+ 6 行布局锚点表 + 6 条规则；新增 1.2.3/1.3.9 官方补丁与 moonlightpeaks.wiki 3 篇来源"
+    },
+    {
+      "site": "waterparksimulatorwiki",
+      "query": "who created waterpark simulator",
+      "impressions": 25,
+      "score": 30,
+      "action": "add-section",
+      "target": "faq",
+      "note": "新增 H2「Who Made Waterpark Simulator?」+ 8 行事实表（Developer/Publisher CayPlay、Founders Caylus Cunningham & Travis Richardson、EA 2025-08-22、1.0 2026-07-31、Price $12.99、Genres、Modes）；新增 Steam appdetails API 与 COGconnected 两个来源"
+    },
+    {
+      "site": "waterparksimulatorwiki",
+      "query": "waterpark simulator inspo",
+      "impressions": 16,
+      "score": 29,
+      "action": "new-page",
+      "target": "park-design-layout-guide",
+      "note": "H2 改为「Waterpark Simulator Inspo: Five Park Ideas That Work」+ 直答句；description/keywords 补 inspo"
+    },
+    {
+      "site": "waterparksimulatorwiki",
+      "query": "what does the royal hammer do in waterpark simulator",
+      "impressions": 31,
+      "score": 27,
+      "action": "add-section",
+      "target": "repair-breakdown-golden-hammer-guide",
+      "note": "同上：H2 直接回答 what does the Royal Hammer do（$100,000 cosmetic，无额外功能）"
+    },
+    {
+      "site": "waterparksimulatorwiki",
+      "query": "who made waterpark simulator",
+      "impressions": 22,
+      "score": 26,
+      "action": "add-section",
+      "target": "faq",
+      "note": "同上：FAQ 新增「Who Made Waterpark Simulator?」节，直答开发/发行商 CayPlay 与创始人，8 行事实表"
+    },
+    {
+      "site": "waterparksimulatorwiki",
+      "query": "waterpark simulator cool down people on fire",
+      "impressions": 17,
+      "score": 20,
+      "action": "add-section",
+      "target": "sauna-hot-tub-temperature-guide",
+      "note": "H2 改为「Why Guests Catch Fire — How to Cool Down People on Fire in Waterpark Simulator」+ 首句直答（water gun；mops/spray cans 不算）"
+    },
+    {
+      "site": "waterparksimulatorwiki",
+      "query": "water park simulator royal hammer",
+      "impressions": 18,
+      "score": 16,
+      "action": "add-section",
+      "target": "repair-breakdown-golden-hammer-guide",
+      "note": "同上：Royal Hammer 小节 + 5 行工具对比表"
+    }
+  ],
+  "skipped": [
+    {
+      "site": "warhammersurvivorswiki",
+      "query": "warhammer survivors tier list",
+      "score": 235,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：warhammersurvivorswiki /guides/warhammer-survivors-weapon-evolutions 已有对应内容或由其承接（多轮复核，GSC 窗口滞后）",
+      "queueAction": "add-section",
+      "targetPage": "warhammer-survivors-weapon-evolutions"
+    },
+    {
+      "site": "gotownwiki",
+      "query": "gogo town",
+      "score": 89,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "品牌/导航词：Go-Go Town 游戏名本身，由首页/攻略索引承接，非内容缺口",
+      "queueAction": "add-section",
+      "targetPage": "photo-mode-guide"
+    },
+    {
+      "site": "warhammersurvivorswiki",
+      "query": "warhammer survivors walkthrough",
+      "score": 70,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：stages-guide 有 H2「Warhammer Survivors Walkthrough: First Run to Both Finales」",
+      "queueAction": "add-section",
+      "targetPage": "warhammer-survivors-stages-guide"
+    },
+    {
+      "site": "warhammersurvivorswiki",
+      "query": "warhammer survivors gold farm",
+      "score": 49,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：unlock-guide 12-15 已补 H2「Warhammer Survivors Gold Farm: Fastest Coin Builds」",
+      "queueAction": "add-section",
+      "targetPage": "warhammer-survivors-unlock-guide"
+    },
+    {
+      "site": "groundbranchwiki",
+      "query": "ground branch console commands",
+      "score": 48,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：settings-controls 12-16 已补 H2「Console Commands: Opening the Developer Console」（含 bot/admin 命令表）",
+      "queueAction": "add-section",
+      "targetPage": "groundbranch-settings-controls"
+    },
+    {
+      "site": "mistfallhunterwiki",
+      "query": "mistfall hunter duo tier list",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：boss-guide 有「Boss Tier List (Difficulty vs. Reward)」及 solo/duo/team 阵容表；无独立 duo tier list 来源，留队列",
+      "queueAction": "add-section",
+      "targetPage": "boss-guide"
+    },
+    {
+      "site": "restorywiki",
+      "query": "how long to complete gta 6",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "自动补全错配：非 ReStory 内容（GTA/赛博朋克/RDR2/塞尔达/动漫/现实词等），不写",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "restorywiki",
+      "query": "how long to complete gta 6 story mode",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "自动补全错配：非 ReStory 内容（GTA/赛博朋克/RDR2/塞尔达/动漫/现实词等），不写",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "restorywiki",
+      "query": "how long to complete gta 5 story mode",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "自动补全错配：非 ReStory 内容（GTA/赛博朋克/RDR2/塞尔达/动漫/现实词等），不写",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "restorywiki",
+      "query": "how long to complete gta 5",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "自动补全错配：非 ReStory 内容（GTA/赛博朋克/RDR2/塞尔达/动漫/现实词等），不写",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "restorywiki",
+      "query": "how long to complete ocarina of time",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "自动补全错配：非 ReStory 内容（GTA/赛博朋克/RDR2/塞尔达/动漫/现实词等），不写",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "restorywiki",
+      "query": "how long to complete cyberpunk 2077",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "自动补全错配：非 ReStory 内容（GTA/赛博朋克/RDR2/塞尔达/动漫/现实词等），不写",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "restorywiki",
+      "query": "how long to complete rdr2",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "自动补全错配：非 ReStory 内容（GTA/赛博朋克/RDR2/塞尔达/动漫/现实词等），不写",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "restorywiki",
+      "query": "how long to complete 1000 piece puzzle",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "自动补全错配：非 ReStory 内容（GTA/赛博朋克/RDR2/塞尔达/动漫/现实词等），不写",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "restorywiki",
+      "query": "how long to complete an ironman",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "自动补全错配：非 ReStory 内容（GTA/赛博朋克/RDR2/塞尔达/动漫/现实词等），不写",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "restorywiki",
+      "query": "how to reshare stories",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "自动补全错配：非 ReStory 内容（GTA/赛博朋克/RDR2/塞尔达/动漫/现实词等），不写",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "restorywiki",
+      "query": "how long to beat restore your island",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖或指向不明：现有内容/专页已覆盖或本轮复核后无 ≥2 独立来源，留队列不编",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "restorywiki",
+      "query": "how long to beat days gone",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "自动补全错配：非 ReStory 内容（GTA/赛博朋克/RDR2/塞尔达/动漫/现实词等），不写",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "restorywiki",
+      "query": "how long to finish gta 6",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "自动补全错配：非 ReStory 内容（GTA/赛博朋克/RDR2/塞尔达/动漫/现实词等），不写",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "restorywiki",
+      "query": "how long to finish steak in oven",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "自动补全错配：非 ReStory 内容（GTA/赛博朋克/RDR2/塞尔达/动漫/现实词等），不写",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "restorywiki",
+      "query": "how long to finish one piece",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "自动补全错配：非 ReStory 内容（GTA/赛博朋克/RDR2/塞尔达/动漫/现实词等），不写",
+      "queueAction": "add-section",
+      "targetPage": "repair-process-guide"
+    },
+    {
+      "site": "restorywiki",
+      "query": "how long to finish gta 5",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "自动补全错配：非 ReStory 内容（GTA/赛博朋克/RDR2/塞尔达/动漫/现实词等），不写",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "restorywiki",
+      "query": "how long to finish gta 6 story",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "自动补全错配：非 ReStory 内容（GTA/赛博朋克/RDR2/塞尔达/动漫/现实词等），不写",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "restorywiki",
+      "query": "how long to finish gta 5 story",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "自动补全错配：非 ReStory 内容（GTA/赛博朋克/RDR2/塞尔达/动漫/现实词等），不写",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "restorywiki",
+      "query": "how long to finish cyberpunk 2077",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "自动补全错配：非 ReStory 内容（GTA/赛博朋克/RDR2/塞尔达/动漫/现实词等），不写",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "restorywiki",
+      "query": "how long to finish ocarina of time",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "自动补全错配：非 ReStory 内容（GTA/赛博朋克/RDR2/塞尔达/动漫/现实词等），不写",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "restorywiki",
+      "query": "how long to finish rdr2",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "自动补全错配：非 ReStory 内容（GTA/赛博朋克/RDR2/塞尔达/动漫/现实词等），不写",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "mycopunkwiki",
+      "query": "mycopunk upgrades list",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：upgrades-guide + beginner-guide「Upgrades: The One System to Learn First」",
+      "queueAction": "add-section",
+      "targetPage": "beginner-guide"
+    },
+    {
+      "site": "groundbranchwiki",
+      "query": "ground branch vs operator",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "指向不明/无可靠来源：未找到对照对象『Operator』或两家社区对比，留队列",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "groundbranchwiki",
+      "query": "ground branch maps list",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：groundbranch-maps H2「The map roster at a glance」完整地图表",
+      "queueAction": "add-section",
+      "targetPage": "groundbranch-maps"
+    },
+    {
+      "site": "groundbranchwiki",
+      "query": "ground branch map editor",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：groundbranch-mods 12-16 已补 H2「Ground Branch Map Editor vs Mission Editor」",
+      "queueAction": "add-section",
+      "targetPage": "groundbranch-mods"
+    },
+    {
+      "site": "groundbranchwiki",
+      "query": "ground branch map size",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "无可靠来源：地图尺寸无官方或社区数据，留队列不编",
+      "queueAction": "add-section",
+      "targetPage": "groundbranch-game-modes"
+    },
+    {
+      "site": "groundbranchwiki",
+      "query": "what are the best weapons in grounded",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "自动补全错配：Grounded 是另一款游戏，不写",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "warhammersurvivorswiki",
+      "query": "warhammer survivors tier list characters",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：本轮 weapon-evolutions 新增 H2「Warhammer Survivors Tier List: Characters, Weapons and Evolutions After Free Update 1」涵盖角色/武器/进化榜",
+      "queueAction": "add-section",
+      "targetPage": "warhammer-survivors-characters"
+    },
+    {
+      "site": "warhammersurvivorswiki",
+      "query": "warhammer survivors weapon tier list",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：本轮 weapon-evolutions 新增 H2「Warhammer Survivors Tier List: Characters, Weapons and Evolutions After Free Update 1」涵盖角色/武器/进化榜",
+      "queueAction": "add-section",
+      "targetPage": "warhammer-survivors-weapon-evolutions"
+    },
+    {
+      "site": "warhammersurvivorswiki",
+      "query": "warhammer survivors evolutions tier list",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：本轮 weapon-evolutions 新增 H2「Warhammer Survivors Tier List: Characters, Weapons and Evolutions After Free Update 1」涵盖角色/武器/进化榜",
+      "queueAction": "add-section",
+      "targetPage": "warhammer-survivors-weapon-evolutions"
+    },
+    {
+      "site": "warhammersurvivorswiki",
+      "query": "warhammer survivors 40k tier list",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：本轮 weapon-evolutions 新增 H2「Warhammer Survivors Tier List: Characters, Weapons and Evolutions After Free Update 1」涵盖角色/武器/进化榜",
+      "queueAction": "add-section",
+      "targetPage": "warhammer-survivors-weapon-evolutions"
+    },
+    {
+      "site": "warhammersurvivorswiki",
+      "query": "warhammer survivors hero tier list",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：本轮 weapon-evolutions 新增 H2「Warhammer Survivors Tier List: Characters, Weapons and Evolutions After Free Update 1」涵盖角色/武器/进化榜",
+      "queueAction": "add-section",
+      "targetPage": "warhammer-survivors-characters"
+    },
+    {
+      "site": "warhammersurvivorswiki",
+      "query": "warhammer survivors aos tier list",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：本轮 weapon-evolutions 新增 H2「Warhammer Survivors Tier List: Characters, Weapons and Evolutions After Free Update 1」涵盖角色/武器/进化榜",
+      "queueAction": "add-section",
+      "targetPage": "warhammer-survivors-weapon-evolutions"
+    },
+    {
+      "site": "warhammersurvivorswiki",
+      "query": "warhammer survivors 40k gold farm",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：unlock-guide 12-15 已补 H2「Warhammer Survivors Gold Farm: Fastest Coin Builds」",
+      "queueAction": "add-section",
+      "targetPage": "warhammer-survivors-unlock-guide"
+    },
+    {
+      "site": "warhammersurvivorswiki",
+      "query": "warhammer survivors best gold farm",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：unlock-guide 12-15 已补 H2「Warhammer Survivors Gold Farm: Fastest Coin Builds」",
+      "queueAction": "add-section",
+      "targetPage": "warhammer-survivors-unlock-guide"
+    },
+    {
+      "site": "warhammersurvivorswiki",
+      "query": "warhammer survivors aos gold farm",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：unlock-guide 12-15 已补 H2「Warhammer Survivors Gold Farm: Fastest Coin Builds」",
+      "queueAction": "add-section",
+      "targetPage": "warhammer-survivors-unlock-guide"
+    },
+    {
+      "site": "warhammersurvivorswiki",
+      "query": "warhammer survivors best way to farm gold",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：unlock-guide 12-15 已补 H2「Warhammer Survivors Gold Farm: Fastest Coin Builds」",
+      "queueAction": "add-section",
+      "targetPage": "warhammer-survivors-unlock-guide"
+    },
+    {
+      "site": "blinddescentwiki",
+      "query": "blind descent infection fungi location",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：blinddescentwiki /guides/blind-descent-hazards-creatures-guide 已有对应内容或由其承接（多轮复核，GSC 窗口滞后）",
+      "queueAction": "add-section",
+      "targetPage": "blind-descent-hazards-creatures-guide"
+    },
+    {
+      "site": "moonlightpeakswiki",
+      "query": "moonlight peaks gift guide viktor",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "无可靠来源：characters-guide 说明 Viktor 非 romance 候选、无 loved-gift 表，留队列",
+      "queueAction": "add-section",
+      "targetPage": "gift-guide"
+    },
+    {
+      "site": "moonlightpeakswiki",
+      "query": "moonlight peaks gift guide kim",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：gift-guide「Kim」行（pink/white flowers / Chocolate Cupcake / Diamond / Golden Egg）",
+      "queueAction": "add-section",
+      "targetPage": "gift-guide"
+    },
+    {
+      "site": "moonlightpeakswiki",
+      "query": "moonlight peaks romance tier list",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "无统一社区榜单：无官方 tier list，社区只有 5-S 框架与个人排名，不编造，留队列",
+      "queueAction": "add-section",
+      "targetPage": "cooking-recipes-guide"
+    },
+    {
+      "site": "moonlightpeakswiki",
+      "query": "why is moon shade warmer than moonlight",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "错配：现实物理/天文问题，非游戏内容",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "zedzonewiki",
+      "query": "zed zone how to boil water",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：zed-zone-survival-guide 已有「Water: contaminated versus clean」+「Water storage and the first well」小节（煮沸法标 [Unconfirmed]），无 GSC 量",
+      "queueAction": "add-section",
+      "targetPage": "zed-zone-survival-guide"
+    },
+    {
+      "site": "moonlightpeakswiki",
+      "query": "moonlight peaks glückspulver",
+      "score": 44,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：Luck Dust 的德语检索词，potions-guide「Moonlight Peaks Lucky Dust — How to Get Luck Dust」专节",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "mistfallhunterwiki",
+      "query": "bellring games studio location",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "指向不明：无官方/社区来源说明工作室地点，且非游戏内容，留队列",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "groundbranchwiki",
+      "query": "grounded list of weapons",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "自动补全错配：Grounded 是另一款游戏，不写",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "warhammersurvivorswiki",
+      "query": "warhammer tier list",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：本轮 weapon-evolutions 新增 H2「Warhammer Survivors Tier List: Characters, Weapons and Evolutions After Free Update 1」涵盖角色/武器/进化榜",
+      "queueAction": "add-section",
+      "targetPage": "warhammer-survivors-weapon-evolutions"
+    },
+    {
+      "site": "warhammersurvivorswiki",
+      "query": "warhammer faction tier list",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：本轮 weapon-evolutions 新增 H2「Warhammer Survivors Tier List: Characters, Weapons and Evolutions After Free Update 1」涵盖角色/武器/进化榜",
+      "queueAction": "add-section",
+      "targetPage": "warhammer-survivors-bosses"
+    },
+    {
+      "site": "blinddescentwiki",
+      "query": "blind or partially blind pedestrians can be identified by",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "自动补全错配：非 Blind Descent 内容（盲人/Descenders/真菌等词），不写",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "blinddescentwiki",
+      "query": "can you play descenders cross platform",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "自动补全错配：非 Blind Descent 内容（盲人/Descenders/真菌等词），不写",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "blinddescentwiki",
+      "query": "can fungal infection cause blindness",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "自动补全错配：非 Blind Descent 内容（盲人/Descenders/真菌等词），不写",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "blinddescentwiki",
+      "query": "can fungi be pathogenic",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "自动补全错配：非 Blind Descent 内容（盲人/Descenders/真菌等词），不写",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "blinddescentwiki",
+      "query": "blind vs ante",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "自动补全错配：非 Blind Descent 内容（盲人/Descenders/真菌等词），不写",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "zombieassaultresurgencewiki",
+      "query": "sas 4 best heavy build",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：heavy-class-guide「A tank-first build order」「Which weapons fit a Heavy」与 assault-class-guide build 顺序（SAS 4 为系列简称检索词）",
+      "queueAction": "add-section",
+      "targetPage": "heavy-class-guide"
+    },
+    {
+      "site": "zombieassaultresurgencewiki",
+      "query": "sas 4 heavy skill build",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：heavy-class-guide「A tank-first build order」「Which weapons fit a Heavy」与 assault-class-guide build 顺序（SAS 4 为系列简称检索词）",
+      "queueAction": "add-section",
+      "targetPage": "assault-class-guide"
+    },
+    {
+      "site": "zombieassaultresurgencewiki",
+      "query": "sas 4 heavy tank build",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：heavy-class-guide「A tank-first build order」「Which weapons fit a Heavy」与 assault-class-guide build 顺序（SAS 4 为系列简称检索词）",
+      "queueAction": "add-section",
+      "targetPage": "heavy-class-guide"
+    },
+    {
+      "site": "zombieassaultresurgencewiki",
+      "query": "sas 4 meta heavy build",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：heavy-class-guide 为 Heavy 专页；无『meta』官方/社区排名来源，不另开页",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "zombieassaultresurgencewiki",
+      "query": "zombie army 4 best weapons",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "自动补全错配：Zombie Army 4 是另一款游戏，不写",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "phantomtowerwiki",
+      "query": "line tower wars best maze",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "自动补全错配：其他游戏/作品（Line Tower Wars、Valorant Phantom、Phantom Troupe、Lee Sin、Eternal Sonata、Naruto Blazing 等），不写",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "phantomtowerwiki",
+      "query": "phantom skin tier list",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "自动补全错配：其他游戏/作品（Line Tower Wars、Valorant Phantom、Phantom Troupe、Lee Sin、Eternal Sonata、Naruto Blazing 等），不写",
+      "queueAction": "add-section",
+      "targetPage": "review-and-community-guide"
+    },
+    {
+      "site": "phantomtowerwiki",
+      "query": "phantom troupe tier list",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "自动补全错配：其他游戏/作品（Line Tower Wars、Valorant Phantom、Phantom Troupe、Lee Sin、Eternal Sonata、Naruto Blazing 等），不写",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "phantomtowerwiki",
+      "query": "lee sin tier list",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "自动补全错配：其他游戏/作品（Line Tower Wars、Valorant Phantom、Phantom Troupe、Lee Sin、Eternal Sonata、Naruto Blazing 等），不写",
+      "queueAction": "add-section",
+      "targetPage": "class-tier-list"
+    },
+    {
+      "site": "phantomtowerwiki",
+      "query": "eternal sonata tier list",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "自动补全错配：其他游戏/作品（Line Tower Wars、Valorant Phantom、Phantom Troupe、Lee Sin、Eternal Sonata、Naruto Blazing 等），不写",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "phantomtowerwiki",
+      "query": "naruto blazing phantom castle tier list",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "自动补全错配：其他游戏/作品（Line Tower Wars、Valorant Phantom、Phantom Troupe、Lee Sin、Eternal Sonata、Naruto Blazing 等），不写",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "waterparksimulatorwiki",
+      "query": "chaos water park coupon code",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "指向不明/无可靠来源：自动补全词与 Waterpark Simulator 无关联（疑似其他水乐园游戏/优惠码），无官方或社区来源，不新建页",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "zedzonewiki",
+      "query": "zone by zip code",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "错配：zone by zip code 为美国邮编查询，与 ZED ZONE 无关",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "zedzonewiki",
+      "query": "zed best counters",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "错配：zed best counters 为 League of Legends 英雄 Zed 的 counter 查询",
+      "queueAction": "add-section",
+      "targetPage": "zed-zone-best-build"
+    },
+    {
+      "site": "gotownwiki",
+      "query": "go go town map ideas",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：best-layout-guide「Layout Ideas by Stage」「Zone-by-Zone Layout Ideas」+ 三套布局模板已提供地图布局思路",
+      "queueAction": "add-section",
+      "targetPage": "best-layout-guide"
+    },
+    {
+      "site": "gotownwiki",
+      "query": "gogo town map",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：best-layout-guide 全篇（城镇地图布局/分区）+ creative-mode-guide 独立地图；tokens 因 gogo/go-go 拼写差异未命中",
+      "queueAction": "add-section",
+      "targetPage": "photo-mode-guide"
+    },
+    {
+      "site": "gotownwiki",
+      "query": "gogo town map size",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "无可靠来源：官方未公布地图尺寸，Build and Bustle 仅说明地图变大、可通过 Real Estate Agent 用 EGO 买地（faq-guide 已有「How Do I Unlock More Land?」），留队列",
+      "queueAction": "add-section",
+      "targetPage": "photo-mode-guide"
+    },
+    {
+      "site": "gotownwiki",
+      "query": "gogo town best layout",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：best-layout-guide 标题即「Go-Go Town Layout Ideas — Best Town & Zone Templates」，含分阶段最佳布局",
+      "queueAction": "add-section",
+      "targetPage": "photo-mode-guide"
+    },
+    {
+      "site": "gotownwiki",
+      "query": "gogo town farm layout",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：best-layout-guide「Farm zone」小节（拆分 micro-farms、storage inside boundary）",
+      "queueAction": "add-section",
+      "targetPage": "photo-mode-guide"
+    },
+    {
+      "site": "warhammersurvivorswiki",
+      "query": "warhammer survivors character tier list",
+      "score": 38,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：本轮 weapon-evolutions 新增 H2「Warhammer Survivors Tier List: Characters, Weapons and Evolutions After Free Update 1」涵盖角色/武器/进化榜",
+      "queueAction": "add-section",
+      "targetPage": "warhammer-survivors-characters"
+    },
+    {
+      "site": "warhammersurvivorswiki",
+      "query": "warhammer survivors 5 followers not working",
+      "score": 38,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：followers-squad 有 H2「5 Followers Not Working? Why the Objective Does Not Complete」",
+      "queueAction": "add-section",
+      "targetPage": "warhammer-survivors-followers-squad"
+    },
+    {
+      "site": "moonlightpeakswiki",
+      "query": "moonlight peaks samael gifts",
+      "score": 37,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：gift-guide「Samael Ambrosia」行",
+      "queueAction": "add-section",
+      "targetPage": "gift-guide"
+    },
+    {
+      "site": "moonlightpeakswiki",
+      "query": "can you date multiple people in moonlight peaks",
+      "score": 36,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：advanced-guide「Moonlight Peaks Dating」(2026-12-17 已补)",
+      "queueAction": "add-section",
+      "targetPage": "romance-guide"
+    },
+    {
+      "site": "zedzonewiki",
+      "query": "zed zone best traits",
+      "score": 31,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：zed-zone-best-build 已有「ZED ZONE Best Traits: Character Creation Picks」大节（正/负 trait 表）",
+      "queueAction": "add-section",
+      "targetPage": "zed-zone-best-build"
+    },
+    {
+      "site": "zedzonewiki",
+      "query": "zed zone workshop",
+      "score": 30,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：zed-zone-console-commands 已有「ZED ZONE Steam Workshop: How Mods Work」大节",
+      "queueAction": "add-section",
+      "targetPage": "zed-zone-console-commands"
+    },
+    {
+      "site": "moonlightpeakswiki",
+      "query": "moonlight peaks alter ego elixir",
+      "score": 29,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：potions-guide「Alter Ego Elixir」小节",
+      "queueAction": "add-section",
+      "targetPage": "potions-guide"
+    },
+    {
+      "site": "zedzonewiki",
+      "query": "zed zone map",
+      "score": 29,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：zed-zone-base-building 已有「Map, PDA and waypoints」大节",
+      "queueAction": "add-section",
+      "targetPage": "zed-zone-base-building"
+    },
+    {
+      "site": "moonlightpeakswiki",
+      "query": "moonlight peaks favorite gifts",
+      "score": 28,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：gift-guide「Universal Good Gifts」+「Loved Gifts by Character」",
+      "queueAction": "add-section",
+      "targetPage": "gift-guide"
+    },
+    {
+      "site": "moonlightpeakswiki",
+      "query": "moonlight peaks glücksstaub",
+      "score": 28,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：Luck Dust 德语检索词，potions-guide Luck Dust 专节",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "mycopunkwiki",
+      "query": "mycopunk boundary incursion",
+      "score": 25,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：progression-guide 已写 Boundary Incursion 为武器 32 级奖励升级（非独立任务）",
+      "queueAction": "add-section",
+      "targetPage": "progression-guide"
+    },
+    {
+      "site": "warhammersurvivorswiki",
+      "query": "warhammer survivors mephiston not unlocking",
+      "score": 25,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：unlock-guide 12-16 已补 H2「Why Mephiston Is Not Unlocking: Four Paint Pots and the lordofdeath Code」",
+      "queueAction": "add-section",
+      "targetPage": "warhammer-survivors-unlock-guide"
+    },
+    {
+      "site": "moonlightpeakswiki",
+      "query": "leftsee moonlight peaks",
+      "score": 25,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：fishing-guide（underground waters / 140 Coins）",
+      "queueAction": "add-section",
+      "targetPage": "fishing-guide"
+    },
+    {
+      "site": "moonlightpeakswiki",
+      "query": "moonlight peaks sunscreen",
+      "score": 25,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：advanced-guide「Sunscreen Potion: What It Does and What It Costs」",
+      "queueAction": "add-section",
+      "targetPage": "advanced-guide"
+    },
+    {
+      "site": "waterparksimulatorwiki",
+      "query": "waterpark simulator research points farm",
+      "score": 24,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：research-tree-guide「Research Point Farming (Community-Proven)」小节已列 4 条（vandals graffiti / trash bags / water gun 不给点 / knock-out 已被 patch）",
+      "queueAction": "add-section",
+      "targetPage": "research-tree-guide"
+    },
+    {
+      "site": "moonlightpeakswiki",
+      "query": "moonlight peaks heart events",
+      "score": 24,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：advanced-guide「Heart Events: When They Trigger and What They Unlock」",
+      "queueAction": "add-section",
+      "targetPage": "advanced-guide"
+    },
+    {
+      "site": "moonlightpeakswiki",
+      "query": "moonlight peaks best food to sell",
+      "score": 24,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：cooking-recipes-guide「Best Money Recipes」与「Most Expensive Dishes」",
+      "queueAction": "add-section",
+      "targetPage": "cooking-recipes-guide"
+    },
+    {
+      "site": "moonlightpeakswiki",
+      "query": "moonlight peaks dracula crest",
+      "score": 24,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖/来源缺口：Crest Garden 线在 quests-guide / mining-guide；Dracula's Crest 无独立可靠来源，留队列",
+      "queueAction": "add-section",
+      "targetPage": "characters-guide"
+    },
+    {
+      "site": "mycopunkwiki",
+      "query": "mycopunk sector id token",
+      "score": 23,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：mycopunk-computer-codes「Server Access Codes are a different thing」已说明 Sector ID token 不是 2FA 码",
+      "queueAction": "add-section",
+      "targetPage": "mycopunk-computer-codes"
+    },
+    {
+      "site": "groundbranchwiki",
+      "query": "will ground branch come to console",
+      "score": 23,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：release-faq「What platforms is it on? Is there a PS5 or Xbox version?」写明 Windows only、无主机版公告",
+      "queueAction": "add-section",
+      "targetPage": "groundbranch-game-modes"
+    },
+    {
+      "site": "warhammersurvivorswiki",
+      "query": "warhammer survivor tier list",
+      "score": 22,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：本轮 weapon-evolutions 新增 H2「Warhammer Survivors Tier List: Characters, Weapons and Evolutions After Free Update 1」涵盖角色/武器/进化榜",
+      "queueAction": "add-section",
+      "targetPage": "warhammer-survivors-weapon-evolutions"
+    },
+    {
+      "site": "moonlightpeakswiki",
+      "query": "moonlight peaks dating multiple characters",
+      "score": 22,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：advanced-guide「Moonlight Peaks Dating」/「Dating multiple characters」",
+      "queueAction": "add-section",
+      "targetPage": "advanced-guide"
+    },
+    {
+      "site": "moonlightpeakswiki",
+      "query": "moonlight peaks marriage candidates",
+      "score": 22,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：romance-guide「All Dateable Characters by Family」+ characters-guide 24 人名单",
+      "queueAction": "add-section",
+      "targetPage": "advanced-guide"
+    },
+    {
+      "site": "moonlightpeakswiki",
+      "query": "what does noel like in moonlight peaks",
+      "score": 22,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：gift-guide「Noel Webb」行（Mana items 等）",
+      "queueAction": "add-section",
+      "targetPage": "gift-guide"
+    },
+    {
+      "site": "warhammersurvivorswiki",
+      "query": "warhammer survivors companions",
+      "score": 21,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：followers-squad 页即随从/同伴系统；companions 为同义检索词，不另开页避免自相残杀",
+      "queueAction": "add-section",
+      "targetPage": "warhammer-survivors-weapon-evolutions"
+    },
+    {
+      "site": "gotownwiki",
+      "query": "gogo town coop",
+      "score": 21,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：coop-multiplayer-guide（Steam 4 人 online/local、Switch 2 人、crossplay 表）；tokens 因 co-op/coop 拼写差异未命中",
+      "queueAction": "add-section",
+      "targetPage": "photo-mode-guide"
+    },
+    {
+      "site": "zedzonewiki",
+      "query": "zed zone tips",
+      "score": 20,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "前轮已处理（本轮前已补，GSC 窗口滞后）：新增 H2「ZED ZONE Tips and Tricks: Ten Rules That Keep Runs Alive」+ 10 行表",
+      "queueAction": "add-section",
+      "targetPage": "zed-zone-beginner-guide"
+    },
+    {
+      "site": "warhammersurvivorswiki",
+      "query": "warhammer survivors characters tier list",
+      "score": 18,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：本轮 weapon-evolutions 新增 H2「Warhammer Survivors Tier List: Characters, Weapons and Evolutions After Free Update 1」涵盖角色/武器/进化榜",
+      "queueAction": "add-section",
+      "targetPage": "warhammer-survivors-characters"
+    },
+    {
+      "site": "waterparksimulatorwiki",
+      "query": "how long is a day in waterpark simulator",
+      "score": 18,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "无可靠来源：官方未公布一天对应的现实时长（仅确认 Classic 约 6 PM 闭园、1.0 夜模式延长营业），无 ≥2 独立来源，留队列不编",
+      "queueAction": "add-section",
+      "targetPage": "faq"
+    },
+    {
+      "site": "moonlightpeakswiki",
+      "query": "moonlight peaks diamond",
+      "score": 18,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：advanced-guide「Where to Get Diamonds」+ gift-guide Universal Good Gifts",
+      "queueAction": "add-section",
+      "targetPage": "advanced-guide"
+    },
+    {
+      "site": "moonlightpeakswiki",
+      "query": "sabrina moonlight peaks gifts",
+      "score": 18,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：gift-guide「Sabrina」行（Luck Dust / Love Potions / Mana Coffee 等）",
+      "queueAction": "add-section",
+      "targetPage": "characters-guide"
+    },
+    {
+      "site": "moonlightpeakswiki",
+      "query": "what does noel like moonlight peaks",
+      "score": 18,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：gift-guide「Noel Webb」行",
+      "queueAction": "add-section",
+      "targetPage": "gift-guide"
+    },
+    {
+      "site": "warhammersurvivorswiki",
+      "query": "warhammer survivors survive 25 minutes with a single weapon",
+      "score": 17,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：beginner-guide 12-16 已补 H2「Survive 25 Minutes With a Single Weapon」",
+      "queueAction": "add-section",
+      "targetPage": "warhammer-survivors-beginner-guide"
+    },
+    {
+      "site": "warhammersurvivorswiki",
+      "query": "warhammer survivors survive 5 minutes with a single weapon",
+      "score": 17,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：beginner-guide 12-16 已补 H2「Survive 25 Minutes With a Single Weapon」",
+      "queueAction": "add-section",
+      "targetPage": "warhammer-survivors-beginner-guide"
+    },
+    {
+      "site": "warhammersurvivorswiki",
+      "query": "survive 25 minutes with a single weapon",
+      "score": 16,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：beginner-guide 12-16 已补 H2「Survive 25 Minutes With a Single Weapon」",
+      "queueAction": "add-section",
+      "targetPage": "warhammer-survivors-beginner-guide"
+    },
+    {
+      "site": "moonlightpeakswiki",
+      "query": "orlock moonlight peaks",
+      "score": 15,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：quests-guide「Orlock's Wine Scheme」/ gift-guide / characters-guide",
+      "queueAction": "add-section",
+      "targetPage": "quests-guide"
+    },
+    {
+      "site": "zedzonewiki",
+      "query": "zed zone character creation",
+      "score": 15,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：zed-zone-best-build 已有「ZED ZONE Best Traits: Character Creation Picks」大节（正/负 trait 表）",
+      "queueAction": "add-section",
+      "targetPage": "zed-zone-best-build"
+    },
+    {
+      "site": "moonlightpeakswiki",
+      "query": "alter ego elixir moonlight peaks",
+      "score": 14,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：potions-guide「Alter Ego Elixir」小节",
+      "queueAction": "add-section",
+      "targetPage": "potions-guide"
+    },
+    {
+      "site": "moonlightpeakswiki",
+      "query": "moonlight peaks romance options",
+      "score": 14,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：romance-guide / characters-guide 的 24 dateable 名单",
+      "queueAction": "add-section",
+      "targetPage": "romance-guide"
+    },
+    {
+      "site": "zedzonewiki",
+      "query": "zed zone does loot respawn",
+      "score": 12,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：zed-zone-survival-guide 已有「Do Loot and Supplies Respawn in ZED ZONE?」大节",
+      "queueAction": "add-section",
+      "targetPage": "zed-zone-survival-guide"
+    }
+  ]
+}
