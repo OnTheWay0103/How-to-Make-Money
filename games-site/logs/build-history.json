@@ -2439,6 +2439,20 @@
       "pipeline": "daily-scan 12-16 21:00 B Tyr appid 2445260 (in-ea, D+104, 4,291 reviews, 280 indep / 69 guide) -> SERP P=1 (tyrhq.com dedicated guide site, no Fextralife/Game8/Fandom hub; probe 0) -> 9 guides (8 P0 + ikarus-guide P1) + /faq + /tier-list + home-content -> pnpm build exit 0 (22 pages) -> seo local exit 0 -> deploy HTTP 200 -> seo live exit 0 -> dashboard registry exit 0 -> keyword-coverage P0 8/8 100%",
       "qa": "QA quick PASS: 0 blocker; no template residue, no ca-pub; every guide has Official source + >=5-row data table; 9 guides 11,496 words; ad zones + GSC property pending human ledger",
       "ga4": "G-5PMJ8DBHND"
+    },
+    {
+      "game": "Winx Club - Moonlight Quest",
+      "date": "2026-12-18",
+      "genre": "Open-world action-adventure (Balio Studio; Steam 2026-11-29/30, 531 reviews 55% Mixed, 98 indep / 18 guide keywords)",
+      "template": "wiki-base via new-site.mjs",
+      "mode": "new (daily-scan 12-18 21:00 C pool #3; appid 5189950; D+18; 531 reviews; 98 indep / 18 guide; P_probe=1, SERP P=1; --no-codes)",
+      "guidesAdded": 8,
+      "guides": 8,
+      "words": 10462,
+      "deployed": true,
+      "pipeline": "daily-scan 12-18 21:00 C Winx Club - Moonlight Quest appid 5189950 (D+18, 531 reviews, 98 indep / 18 guide) -> SERP P=1 (probe winxclubmoonlightquest.wiki 39 URLs thick = 1; Fandom single page 0.5; no Fextralife/Game8 hub) -> 8 P0 guides + /faq (10 Q&As) + /tier-list -> pnpm build exit 0 (21 pages) -> seo local exit 0 -> deploy HTTP 200 -> seo live exit 0 -> dashboard registry exit 0 -> keyword-coverage P0 8/8 100%",
+      "qa": "QA quick PASS: 0 blocker; no template residue, no ca-pub; every guide has Official source + >=5-row data table; 8 guides 10,462 words; ad zones + GSC property pending human ledger",
+      "ga4": "G-YSGC69H4BE"
     }
   ],
   "knownIssues": [

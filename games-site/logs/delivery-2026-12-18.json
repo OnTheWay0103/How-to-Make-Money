@@ -3,7 +3,9 @@
   "rows": [
     {
       "site": "funnelrunnerswiki",
-      "types": ["新建站"],
+      "types": [
+        "新建站"
+      ],
       "guides": [
         "release-date-platforms",
         "beginner-guide",
@@ -22,8 +24,12 @@
     },
     {
       "site": "shiftatmidnightwiki",
-      "types": ["扩充"],
-      "guides": ["failed-to-load-il2cpp-launch-error-guide"],
+      "types": [
+        "扩充"
+      ],
+      "guides": [
+        "failed-to-load-il2cpp-launch-error-guide"
+      ],
       "qa": "PASS",
       "url": "https://shiftatmidnightwiki.vercel.app/guides/failed-to-load-il2cpp-launch-error-guide",
       "verify": "200",
@@ -32,13 +38,38 @@
     },
     {
       "site": "godzillameleewiki",
-      "types": ["扩充"],
-      "guides": ["controller-rebinding-guide"],
+      "types": [
+        "扩充"
+      ],
+      "guides": [
+        "controller-rebinding-guide"
+      ],
       "qa": "PASS",
       "url": "https://godzillameleewiki.vercel.app/guides/controller-rebinding-guide",
       "verify": "200",
       "commit": "7927f76b",
       "words": 1497
+    },
+    {
+      "site": "winxclubmoonlightquestwiki",
+      "types": [
+        "新建站"
+      ],
+      "guides": [
+        "release-date-platforms",
+        "beginner-guide",
+        "story-walkthrough",
+        "bosses-and-trix-guide",
+        "characters-guide",
+        "multiplayer-coop",
+        "minigames-and-challenges",
+        "updates-patch-notes"
+      ],
+      "qa": "PASS",
+      "url": "https://winxclubmoonlightquestwiki.vercel.app/guides/beginner-guide",
+      "verify": "200",
+      "commit": "bae2355c",
+      "words": 10462
     }
   ]
 }
