@@ -1,15 +1,18 @@
 ---
 title: "Big Walk Hidden Secrets, Gourds & Pumpkins Guide"
-description: "Big Walk secrets, gourds and pumpkins: gourd types and locations, pumpkin transformations, purple gourd puzzles and hidden areas beyond the main path."
+description: "Big Walk secrets, easter eggs, gourds and pumpkins: hidden quests, gourd locations, the coloured-peg hunt, secret paint studio and off-path areas."
 category: "Secrets"
-version: "1.1"
-updated: "2026-11-25"
+version: "1.2"
+updated: "2026-12-19"
 keywords:
   - "big walk pumpkin"
   - "big walk pumpkin locations"
   - "big walk purple gourd"
   - "big walk hidden quests"
   - "big walk secrets"
+  - "big walk easter eggs"
+  - "big walk easter egg hunt"
+  - "big walk mister big walk"
   - "big walk gourd locations"
   - "big walk gourds"
   - "big walk secret areas"
@@ -21,15 +24,23 @@ related:
 sources:
   - tier: "Official"
     text: "Big Walk is a co-op adventure from House House; the Steam store page and official material confirm the open-island structure, co-op play and the gourd/puzzle reward loop this guide covers"
+  - tier: "Official"
+    text: "Gamereactor — House House Reddit AMA coverage (2026-08-13): co-founder Stuart Gillespie-Cook said 'we've had great success playing hide and seek amongst ourselves' and 'We hope the game world is generous enough to make your own games within it'"
   - tier: "Community"
     text: "Gourd types, the gourd-to-cutter machine questline, hidden areas, pumpkin transformations and purple gourd puzzle reports are community-sourced from launch-window play; unverified items are explicitly flagged"
+  - tier: "Community"
+    text: "Big Walk Wiki — 'The Matisse Connection: How Big Walk's End Credits Inspire Beautiful Community Art' (2026-09-25) and 'Who is Mister Big Walk? The Mysterious Developer Invading Private Lobbies' (2026-08-09), bigwalk.wiki (fetched 2026-12-19): end-credits drawing modelled on Matisse's La Danse and coloured from player skins; private-lobby visitor reports left unresolved with no House House statement"
+  - tier: "Community"
+    text: "Foro3D — 'Rebekah Valentine completa el puzle oculto de Big Walk y recibe su recompensa física' (2026-11-02): hidden URL in the main-menu credits led to a website with instructions and, after a wait, a mailed red confetti figure"
+  - tier: "Community"
+    text: "Community guides for the in-world secrets — Game Rant (Colored Pegs puzzle; Green Chair headphone puzzle), Big Walk Tips (camo box), KeenGamer (Big Makeover / hidden paint studio, 2026-08-12), Pixel Twelve (purple puzzles, updated 2026-10-09); checked 2026-12-19"
   - tier: "Editorial"
     text: "The gourd-carrying rules, pumpkin-hunting approach and hunt strategy are our recommendations"
 ---
 
 # Big Walk Hidden Secrets, Gourds & Quests Guide
 
-> Launch Version / Updated: August 5, 2026
+> Launch Version / Updated: December 19, 2026
 
 Big Walk hides more than the main path. Pre-release coverage confirmed that the island is packed with **hidden questlines, secret areas, and bonus objectives** that reward patient groups with gourds and unlocks. Because the game launched August 4, 2026, the community is still mapping these out — this guide collects what is confirmed and what is being discovered right now.
 
@@ -256,6 +267,28 @@ Previews confirmed the island contains **hidden questlines** beyond the main obj
 - [ ] Try **throwing items into the ocean** at marked spots (previews hint this is not always a waste).
 - [ ] Read every **sign and banner** from high ground.
 - [ ] Feed any **empty pedestal, socket, or basket** a gourd and document what happens.
+
+---
+
+## Big Walk Easter Eggs: What Is Real, What Is Meta, and What Is Rumor
+
+**Searching for "Big Walk easter eggs" turns up three different things:** in-world secret puzzles that the community nicknames easter eggs, meta secrets that happen around the game (credits art, a hidden URL), and a private-lobby rumor. This section sorts them by what the evidence actually supports. [Community]
+
+| Secret | What it actually is | How to trigger or find it | Evidence status |
+|---|---|---|---|
+| **Coloured Pegs "Easter Egg Hunt"** | A regular Yellow Tower puzzle: 36 wooden pegs (9 each of yellow, green, red and blue) scattered around a slot wheel near the Yellow Tower | Find all 36, slot them into the wheel, then press the red button beside it to release the red gourd for the tower | Community-confirmed across guides (Game Rant, Big Walk Wiki). Despite the nickname it is a normal puzzle, not a bonus |
+| **Green Chair / radio-station camo box** | A camouflaged box on a stone pedestal by a hidden microphone near the green-area radio station; the lid opens to reveal the Red Finger collectible | One player sits in the green clifftop chair; the other stands at the box; the chair player presses the yellow button beside the chair (standing, not sitting). Two players are needed | Community-confirmed across guides (Game Rant, Big Walk Tips); proximity chat may not reach between the two spots, so agree on a signal |
+| **Hidden paint studio ("Shiny" / Big Makeover)** | A scaffolded studio in the dark tunnel network with bronze, silver and gold metallic paint and the Shiny Paintbrush | Finish the Yellow Tower to unlock the tunnels; follow the coloured corridors (blue → green → red → purple) and drop to the lowest section; a second player must paint you with the Shiny Paintbrush — you cannot paint yourself | Community-confirmed across guides (KeenGamer 2026-08-12, Game Rant, NerdsChalk); landmark chain is consistent, turn-by-turn routes differ |
+| **End-credits Matisse homage** | After the final puzzle, the credits show a Matisse-style ring of dancing figures inspired by *La Danse* (1910), coloured to match each lobby player's actual skins; group size changes the width of the ring | Finish the final expedition and watch the credits | Reported by Big Walk Wiki (2026-09-25), with a community Reddit follow-up |
+| **Main-menu credits URL puzzle** | A hidden URL in the main-menu credits led to a website with instructions; after a wait of several days, journalist Rebekah Valentine received a mailed red confetti figure and a small extra | Inspect the main-menu credits for the link and follow the site's instructions | Reported by Foro3D (2026-11-02); House House has not published an official how-to |
+| **Mister Big Walk** | Uninvited visitors appearing in private lobbies, claiming to be "outsourced" or House House developers, helping groups solve puzzles | No reliable trigger — reports describe figures entering locked lobbies and talking through proximity chat | **Unresolved** (Big Walk Wiki, 2026-08-09): House House made no statement; could be hackers, testers or a stunt. Do not treat as a confirmed easter egg |
+| **Hide and seek (developer-endorsed)** | Not a coded mode — a way to play the open island. Co-founder Stuart Gillespie-Cook said the team had "great success playing hide and seek amongst ourselves" | Agree on house rules with your group and use the island's terrain, tunnels and props | Official developer comment at the Reddit AMA, reported by Gamereactor (2026-08-13) |
+
+**What the list leaves out.** There is **no official easter-egg catalogue**, and the community guides that cover these secrets say they do not claim to have found all of them. Treat any list that promises a complete count of "Big Walk easter eggs" with caution. [Community]
+
+**Where the secret ending fits.** The hidden room, the White Key and the seven purple post-game challenges are not a side easter egg — they are the route to the True ending and the "Big Game" achievement. That whole sequence is covered in the [Endings Guide](/guides/endings-guide) so this page does not repeat it. [Community]
+
+**Two practical warnings.** First, the hidden paint studio and the camo box both need a second player at the right spot — solo players cannot finish either. Second, "Mister Big Walk" is an unresolved lobby intrusion, not a feature: the reporting source advises against sharing account details over voice chat and points to the block/kick tools if a visitor becomes disruptive. [Community]
 
 ---
 
