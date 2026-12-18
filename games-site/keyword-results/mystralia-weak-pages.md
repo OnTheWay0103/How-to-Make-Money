@@ -9,10 +9,10 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides | 672 | 7 | 1.04% | 12.7 | — | — | echoes of mystralia | 样本不足 |
-| /guides/spell-crafting-guide | 369 | 11 | 2.98% | 9.0 | 2.98% | 1.00 | mages of mystralia spell crafting | — |
-| /guides/echoes-of-mystralia-sequel-guide | 335 | 3 | 0.90% | 9.7 | 2.98% | 0.30 | mages of mystralia 2 | 改 title/description |
-| /guides/best-spell-builds | 312 | 17 | 5.45% | 7.3 | 2.98% | 1.83 | echoes of mystralia best spells | — |
-| /guides/beginner-guide | 280 | 1 | 0.36% | 17.0 | — | — | echoes of mystralia | 样本不足 |
-| / | 224 | 3 | 1.34% | 21.4 | — | — | echoes of mystralia | 样本不足 |
+| /guides | 676 | 7 | 1.04% | 12.7 | — | — | echoes of mystralia | 样本不足 |
+| /guides/spell-crafting-guide | 377 | 12 | 3.18% | 8.9 | 3.18% | 1.00 | mages of mystralia spell crafting | — |
+| /guides/echoes-of-mystralia-sequel-guide | 344 | 3 | 0.87% | 9.6 | 3.18% | 0.27 | mages of mystralia 2 | 改 title/description |
+| /guides/best-spell-builds | 317 | 17 | 5.36% | 7.3 | 3.18% | 1.68 | echoes of mystralia best spells | — |
+| /guides/beginner-guide | 284 | 2 | 0.70% | 16.8 | — | — | echoes of mystralia | 样本不足 |
+| / | 227 | 3 | 1.32% | 21.2 | — | — | echoes of mystralia | 样本不足 |
 

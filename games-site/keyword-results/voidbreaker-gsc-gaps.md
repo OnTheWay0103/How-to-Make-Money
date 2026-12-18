@@ -13,7 +13,7 @@
 | void breaker greed test | 47 | 1 | 2.13% | 8.0 | 核心机制 | achievements-guide | 观察 |
 | voidbreaker greed test | 28 | 1 | 3.57% | 6.7 | 核心机制 | — | 观察 |
 | void breaker greed test in progress | 16 | 0 | 0.00% | 7.8 | 核心机制 | achievements-guide | 观察 |
-| void breaker greed test room | 14 | 0 | 0.00% | 8.1 | 核心机制 | achievements-guide | 观察 |
+| void breaker greed test room | 15 | 0 | 0.00% | 8.1 | 核心机制 | achievements-guide | 观察 |
 | greed test in progress void breaker | 13 | 0 | 0.00% | 5.9 | 核心机制 | achievements-guide | 观察 |
 | greed test void breaker | 10 | 0 | 0.00% | 8.4 | 核心机制 | achievements-guide | 观察 |
 
@@ -25,7 +25,7 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| void breaker corrupted mods | 26 | 4.7 | beginner-guide |
+| void breaker corrupted mods | 27 | 4.5 | beginner-guide |
 | void/breaker corrupted mods | 15 | 4.1 | beginner-guide |
 | void breaker repeater effects | 14 | 11.0 | weapons-and-unlocks |
 | void breaker secrets | 12 | 5.8 | achievements-guide |

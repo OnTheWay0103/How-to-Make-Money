@@ -9,16 +9,16 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/tower-of-knowledge-walkthrough | 9182 | 58 | 0.63% | 8.0 | 0.52% | 1.20 | queens domain tower of knowledge | — |
-| /guides/endings-and-achievements | 5565 | 11 | 0.20% | 8.4 | 0.52% | 0.38 | queens domain endings | 改 title/description |
-| /guides/all-bosses | 4449 | 45 | 1.01% | 7.4 | 0.52% | 1.93 | queens domain whale boss | — |
-| /guides/map-and-treasure-rooms | 3753 | 102 | 2.72% | 8.1 | 0.52% | 5.18 | queens domain all chests | — |
-| /guides/silver-skulls-and-mementos | 3121 | 49 | 1.57% | 7.8 | 0.52% | 2.99 | queens domain silver skulls | — |
-| /guides/deimpo-mausoleum-walkthrough | 2336 | 9 | 0.39% | 7.9 | 0.52% | 0.73 | queens domain mausoleum | — |
-| /guides/beginner-guide | 2330 | 17 | 0.73% | 8.2 | 0.52% | 1.39 | queens domain how to dodge | — |
-| /guides/ancient-world-walkthrough | 2256 | 8 | 0.35% | 8.2 | 0.52% | 0.68 | queens domain ancient world | — |
-| /guides/shop-and-ancient-coins | 1436 | 6 | 0.42% | 7.0 | 0.52% | 0.80 | queens domain ancient coin farm | — |
-| /tier-list | 1255 | 25 | 1.99% | 8.6 | 0.52% | 3.80 | queens domain what to buy first | — |
-| /guides/key-items-and-lenses | 537 | 1 | 0.19% | 9.6 | 0.52% | 0.35 | queens domain shop key | 改 title/description |
-| /guides/siraatsu-castle-walkthrough | 338 | 0 | 0.00% | 7.7 | 0.52% | 0.00 | queen's domain castle | 改 title/description |
+| /guides/tower-of-knowledge-walkthrough | 9818 | 65 | 0.66% | 7.9 | 0.55% | 1.20 | queens domain tower of knowledge | — |
+| /guides/endings-and-achievements | 6305 | 11 | 0.17% | 8.3 | 0.55% | 0.32 | queens domain endings | 改 title/description |
+| /guides/all-bosses | 4742 | 46 | 0.97% | 7.3 | 0.55% | 1.76 | queens domain whale boss | — |
+| /guides/map-and-treasure-rooms | 3898 | 109 | 2.80% | 8.0 | 0.55% | 5.08 | queens domain all chests | — |
+| /guides/silver-skulls-and-mementos | 3123 | 49 | 1.57% | 7.8 | 0.55% | 2.85 | queens domain silver skulls | — |
+| /guides/beginner-guide | 2458 | 19 | 0.77% | 8.2 | 0.55% | 1.40 | queens domain how to dodge | — |
+| /guides/deimpo-mausoleum-walkthrough | 2339 | 9 | 0.38% | 7.9 | 0.55% | 0.70 | queens domain mausoleum | — |
+| /guides/ancient-world-walkthrough | 2256 | 8 | 0.35% | 8.2 | 0.55% | 0.64 | queens domain ancient world | — |
+| /guides/shop-and-ancient-coins | 1592 | 7 | 0.44% | 7.0 | 0.55% | 0.80 | queens domain ancient coin farm | — |
+| /tier-list | 1328 | 29 | 2.18% | 8.5 | 0.55% | 3.96 | queens domain what to buy first | — |
+| /guides/key-items-and-lenses | 537 | 1 | 0.19% | 9.6 | 0.55% | 0.34 | queens domain shop key | 改 title/description |
+| /guides/siraatsu-castle-walkthrough | 338 | 0 | 0.00% | 7.7 | 0.55% | 0.00 | queen's domain castle | 改 title/description |
 

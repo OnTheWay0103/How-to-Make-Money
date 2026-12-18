@@ -1,0 +1,1350 @@
+{
+  "date": "2026-12-18",
+  "round": "08:05 queue (round 5)",
+  "queue": "logs/maintenance/2026-12-18/queue.json",
+  "total": 134,
+  "processedRows": 0,
+  "processed": [],
+  "skipped": [
+    {
+      "site": "tearsofmetalwiki",
+      "query": "tears of metal characters tier list",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：heroes-tier-list.md（Wallace S / Ruadh & Brienne A）",
+      "queueAction": "add-section",
+      "targetPage": "heroes-tier-list"
+    },
+    {
+      "site": "tearsofmetalwiki",
+      "query": "tears of metal character list",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：character-unlock-guide.md「Every Character in Tears of Metal」+ heroes-tier-list",
+      "queueAction": "add-section",
+      "targetPage": "achievements-guide"
+    },
+    {
+      "site": "tearsofmetalwiki",
+      "query": "tears of metal character builds",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：best-builds.md（Wallace / Brienne / Ruadh 三套 build）",
+      "queueAction": "add-section",
+      "targetPage": "patch-notes"
+    },
+    {
+      "site": "monomoonwiki",
+      "query": "monomoon elevator secret",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：elevator-codes-guide（79 sequence / elevator golden feather / hint ladder）",
+      "queueAction": "add-section",
+      "targetPage": "beginner-guide"
+    },
+    {
+      "site": "monomoonwiki",
+      "query": "golden feather of ajax location",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "无可靠来源：搜索未见 MONOMOON 与 Ajax 关联，留队列（2026-12-17 同样结论）",
+      "queueAction": "new-page",
+      "targetPage": null
+    },
+    {
+      "site": "monomoonwiki",
+      "query": "monomoon wikipedia",
+      "score": 27,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "品牌/导航词：用户要找 Wikipedia，非攻略需求",
+      "queueAction": "new-page",
+      "targetPage": null
+    },
+    {
+      "site": "casualtiesunknownwiki",
+      "query": "can you play casualties unknown multiplayer",
+      "score": 61,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：multiplayer-and-coop-guide 开头与 Quick answers 明确答 no built-in multiplayer，仅 Casualties: Together mod",
+      "queueAction": "add-section",
+      "targetPage": "multiplayer-and-coop-guide"
+    },
+    {
+      "site": "casualtiesunknownwiki",
+      "query": "casualties unknown chest drain",
+      "score": 31,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：medical-and-injury-guide「Hemothorax」+ beginner-guide 属性表（Intelligence 12 起可造 chest drain）",
+      "queueAction": "add-section",
+      "targetPage": "beginner-guide"
+    },
+    {
+      "site": "casualtiesunknownwiki",
+      "query": "casualties unknown cpr",
+      "score": 27,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：medical-and-injury-guide 说明 CPR 仅是多人 mod 节奏小游戏、非本体动作",
+      "queueAction": "add-section",
+      "targetPage": "medical-and-injury-guide"
+    },
+    {
+      "site": "casualtiesunknownwiki",
+      "query": "casualties unknown ringer's solution",
+      "score": 18,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：medical-and-injury-guide 止血表与携带物品表列出 Ringer's solution",
+      "queueAction": "add-section",
+      "targetPage": "medical-and-injury-guide"
+    },
+    {
+      "site": "casualtiesunknownwiki",
+      "query": "chest drain casualties unknown",
+      "score": 17,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：medical-and-injury-guide「Hemothorax」小节",
+      "queueAction": "add-section",
+      "targetPage": "beginner-guide"
+    },
+    {
+      "site": "laceysflashgameswiki",
+      "query": "lacey chabert net worth",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "错配：Lacey Chabert 是现实女演员（Mean Girls 等）的净资产查询，与《Lacey's Flash Games》恐怖解谜游戏无关；Google 下拉按 lacey 前缀误配，不建页",
+      "queueAction": "new-page",
+      "targetPage": null
+    },
+    {
+      "site": "laceysflashgameswiki",
+      "query": "how to play tv game",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "指向不明：无法确定是哪个小游戏，留队列",
+      "queueAction": "new-page",
+      "targetPage": null
+    },
+    {
+      "site": "laceysflashgameswiki",
+      "query": "maisies magic potions guide",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：all-minigames-list「11. Maisie's Magic Potions」",
+      "queueAction": "add-section",
+      "targetPage": "all-minigames-list"
+    },
+    {
+      "site": "laceysflashgameswiki",
+      "query": "maisies magic potions secret",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：all-minigames-list 说明 Super Nova 方法社区未确认；无新来源",
+      "queueAction": "add-section",
+      "targetPage": "all-minigames-list"
+    },
+    {
+      "site": "laceysflashgameswiki",
+      "query": "magic potion drink recipe",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "错配：现实饮品 recipe，非游戏内容",
+      "queueAction": "new-page",
+      "targetPage": null
+    },
+    {
+      "site": "laceysflashgameswiki",
+      "query": "maisie's magic potions",
+      "score": 30,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：all-minigames-list「11. Maisie's Magic Potions」",
+      "queueAction": "add-section",
+      "targetPage": "all-minigames-list"
+    },
+    {
+      "site": "laceysflashgameswiki",
+      "query": "maisies magic potions",
+      "score": 19,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：all-minigames-list「11. Maisie's Magic Potions」",
+      "queueAction": "add-section",
+      "targetPage": "all-minigames-list"
+    },
+    {
+      "site": "laceysflashgameswiki",
+      "query": "lacey's slacking guide",
+      "score": 18,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：all-minigames-list「2. Lacey's Slacking」",
+      "queueAction": "add-section",
+      "targetPage": "all-minigames-list"
+    },
+    {
+      "site": "bigwalkwiki",
+      "query": "big walk wikipedia",
+      "score": 66,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "导航/品牌词：用户要找 Wikipedia 词条，非攻略需求，不建页",
+      "queueAction": "new-page",
+      "targetPage": null
+    },
+    {
+      "site": "bigwalkwiki",
+      "query": "can you play big walk with 2 people",
+      "score": 55,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：multiplayer-coop-guide「Player Count: 2-12 Players」明确最少 2 人",
+      "queueAction": "add-section",
+      "targetPage": "multiplayer-coop-guide"
+    },
+    {
+      "site": "bigwalkwiki",
+      "query": "big walk gourd holder location",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：hidden-secrets-guide「Where to Put Extra Gourds: Gourd Holders and Sockets」写明 holder 无确认地点清单、test every empty socket",
+      "queueAction": "add-section",
+      "targetPage": "hidden-secrets-guide"
+    },
+    {
+      "site": "bigwalkwiki",
+      "query": "big walk push to talk button",
+      "score": 45,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：controls-guide H3「What Is the Push-to-Talk Button in Big Walk?」（V / L3 / LS）",
+      "queueAction": "add-section",
+      "targetPage": "controls-guide"
+    },
+    {
+      "site": "bigwalkwiki",
+      "query": "can you play big walk with 2 players on the same console",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：join-code-guide 与 multiplayer-coop-guide 说明在线加入、2-12 人跨平台；无本地同屏确认",
+      "queueAction": "add-section",
+      "targetPage": "join-code-guide"
+    },
+    {
+      "site": "bigwalkwiki",
+      "query": "can you play big walk with 2 players split screen",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：multiplayer-coop-guide 说明在线联机、无本地分屏合作确认",
+      "queueAction": "add-section",
+      "targetPage": "multiplayer-coop-guide"
+    },
+    {
+      "site": "bigwalkwiki",
+      "query": "can you play big walk with 2 players local",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：multiplayer-coop-guide 说明无本地合作确认、2-12 人在线",
+      "queueAction": "add-section",
+      "targetPage": "multiplayer-coop-guide"
+    },
+    {
+      "site": "bigwalkwiki",
+      "query": "can you complete big walk with 2 players",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：multiplayer-coop-guide 2-12 人（含 2 人）可完成全流程",
+      "queueAction": "add-section",
+      "targetPage": "endings-guide"
+    },
+    {
+      "site": "bigwalkwiki",
+      "query": "big walk 2 players walkthrough",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：multiplayer-coop-guide「For 2 players」+ walkthrough-guide",
+      "queueAction": "add-section",
+      "targetPage": "how-long-to-beat"
+    },
+    {
+      "site": "bigwalkwiki",
+      "query": "big walk 2 players worth it",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：multiplayer-coop-guide「For 2 players」小节",
+      "queueAction": "add-section",
+      "targetPage": "inventory-carrying-guide"
+    },
+    {
+      "site": "bigwalkwiki",
+      "query": "big walk puzzles map",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：puzzles-guide + island-exploration-guide（无地图菜单，地标导航）",
+      "queueAction": "add-section",
+      "targetPage": "beginner-guide"
+    },
+    {
+      "site": "bigwalkwiki",
+      "query": "big walk puzzles walkthrough",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：puzzles-guide「Confirmed Puzzle Types」+ walkthrough-guide",
+      "queueAction": "add-section",
+      "targetPage": "puzzles-guide"
+    },
+    {
+      "site": "bigwalkwiki",
+      "query": "big walk gourd map",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：hidden-secrets-guide「Known Gourd Locations by Region」+ 无地图菜单说明",
+      "queueAction": "add-section",
+      "targetPage": "beginner-guide"
+    },
+    {
+      "site": "bigwalkwiki",
+      "query": "big walk gourd locations map",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：hidden-secrets-guide「Known Gourd Locations by Region」",
+      "queueAction": "add-section",
+      "targetPage": "beginner-guide"
+    },
+    {
+      "site": "bigwalkwiki",
+      "query": "is big walk good with 2 people",
+      "score": 43,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：multiplayer-coop-guide「For 2 players」与 group-size 表",
+      "queueAction": "add-section",
+      "targetPage": "beginner-guide"
+    },
+    {
+      "site": "bigwalkwiki",
+      "query": "can you play long walk with two people",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "错配：Long Walk 为另一游戏/品牌词，非 Big Walk",
+      "queueAction": "add-section",
+      "targetPage": "beginner-guide"
+    },
+    {
+      "site": "bigwalkwiki",
+      "query": "can you play ticket to ride with 2 players",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "错配：Ticket to Ride 为桌游",
+      "queueAction": "new-page",
+      "targetPage": null
+    },
+    {
+      "site": "bigwalkwiki",
+      "query": "big walk what happens if you lose a gourd",
+      "score": 31,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：hidden-secrets-guide 说明 gourd 只有 drop/throw 才会失去，扔进海里会回到原处重生",
+      "queueAction": "add-section",
+      "targetPage": "hidden-secrets-guide"
+    },
+    {
+      "site": "bigwalkwiki",
+      "query": "can you play the big walk with 2 people",
+      "score": 24,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：multiplayer-coop-guide「Player Count: 2-12 Players」",
+      "queueAction": "add-section",
+      "targetPage": "multiplayer-coop-guide"
+    },
+    {
+      "site": "bigwalkwiki",
+      "query": "big walk couch coop",
+      "score": 19,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：multiplayer-coop-guide 无本地合作确认、2-12 人在线",
+      "queueAction": "add-section",
+      "targetPage": "multiplayer-coop-guide"
+    },
+    {
+      "site": "bigwalkwiki",
+      "query": "big walk gourd holder",
+      "score": 19,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：hidden-secrets-guide「Where to Put Extra Gourds: Gourd Holders and Sockets」",
+      "queueAction": "add-section",
+      "targetPage": "hidden-secrets-guide"
+    },
+    {
+      "site": "bigwalkwiki",
+      "query": "what are the red things called in big walk",
+      "score": 18,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：hidden-secrets-guide 开头说明红色物件是 gourds（previewers 称 babies/nubbins）；无新增来源",
+      "queueAction": "add-section",
+      "targetPage": "hidden-secrets-guide"
+    },
+    {
+      "site": "bigwalkwiki",
+      "query": "how many people do you need to play big walk",
+      "score": 15,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：multiplayer-coop-guide「Player Count: 2-12 Players」",
+      "queueAction": "add-section",
+      "targetPage": "multiplayer-coop-guide"
+    },
+    {
+      "site": "bigwalkwiki",
+      "query": "big walk with 2 people",
+      "score": 14,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：multiplayer-coop-guide 2-12 人与「For 2 players」",
+      "queueAction": "add-section",
+      "targetPage": "beginner-guide"
+    },
+    {
+      "site": "neonabyss2wiki",
+      "query": "neon abyss 2 wonder room walkthrough",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：neon-abyss-2-wonder-room.md 全页（Wonder Block / Pocket / Tino）；队列指向 beginner-guide 但专页更全",
+      "queueAction": "add-section",
+      "targetPage": "neon-abyss-2-beginner-guide"
+    },
+    {
+      "site": "neonabyss2wiki",
+      "query": "neon abyss 2 teddy bear room walkthrough",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "无可靠来源：搜索未见官方或社区确认 teddy bear room，不编造，留队列",
+      "queueAction": "new-page",
+      "targetPage": null
+    },
+    {
+      "site": "neonabyss2wiki",
+      "query": "neon abyss 2 teddy bear room",
+      "score": 30,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "无可靠来源：同上，未见官方/社区确认",
+      "queueAction": "new-page",
+      "targetPage": null
+    },
+    {
+      "site": "neonabyss2wiki",
+      "query": "neon abyss 2 wonder room cat",
+      "score": 19,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "无可靠来源：wonder-room 页与现有来源均无 cat 机制记载，留队列",
+      "queueAction": "add-section",
+      "targetPage": "neon-abyss-2-wonder-room"
+    },
+    {
+      "site": "sovereigntowerwiki",
+      "query": "sovereign tower characters tier list",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：tier-list 页「Our Tiers」/ Knight Tier List，另有 knight-recruitment-guide 名册",
+      "queueAction": "add-section",
+      "targetPage": "knight-recruitment-guide"
+    },
+    {
+      "site": "sovereigntowerwiki",
+      "query": "seven knights pve tier list",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "错配：Seven Knights 为另一游戏",
+      "queueAction": "new-page",
+      "targetPage": null
+    },
+    {
+      "site": "sovereigntowerwiki",
+      "query": "tier list tower heroes",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "错配：Tower Heroes 为另一游戏",
+      "queueAction": "new-page",
+      "targetPage": null
+    },
+    {
+      "site": "sovereigntowerwiki",
+      "query": "tower defense tier list",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "错配/泛词：塔防类泛查询，非 Sovereign Tower",
+      "queueAction": "new-page",
+      "targetPage": null
+    },
+    {
+      "site": "sovereigntowerwiki",
+      "query": "ultimate tower defense tower tier list",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "错配：Ultimate Tower Defense 为另一游戏",
+      "queueAction": "new-page",
+      "targetPage": null
+    },
+    {
+      "site": "sovereigntowerwiki",
+      "query": "soul knight tier list",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "错配：Soul Knight 为另一游戏",
+      "queueAction": "new-page",
+      "targetPage": null
+    },
+    {
+      "site": "sovereigntowerwiki",
+      "query": "sovereign tower knights ranked",
+      "score": 24,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：tier-list 页「Our Tiers (Editorial)」与 knight-stats 表",
+      "queueAction": "add-section",
+      "targetPage": "recruit-chester"
+    },
+    {
+      "site": "boneholdwiki",
+      "query": "how to play bones game",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "歧义/无来源：「bones game」不是 Bonehold 的常用称谓，未见官方/社区关联，不编造",
+      "queueAction": "add-section",
+      "targetPage": "similar-games-guide"
+    },
+    {
+      "site": "boneholdwiki",
+      "query": "bonehilda sims 4 how to get",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "错配：The Sims 4 的 Bonehilda",
+      "queueAction": "new-page",
+      "targetPage": null
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "what are the two largest cities in godzilla destroy all monsters melee remastered",
+      "score": 284,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：stages-guide 已有「What Are the Two Largest Cities in Godzilla Melee Remastered?」大节（biggest/largest 同义，含 Beyond the Boundary 的 Seattle Complete + San Francisco Complete 答案），GSC 窗口滞后；不新开页避免自相残杀",
+      "queueAction": "add-section",
+      "targetPage": "stages-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "godzilla destroy all monsters melee remastered tier list",
+      "score": 226,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：tier-list-guide 已有「Godzilla Melee Remastered Tier List」「Godzilla DAMM Tier List」「Tier list maker」等小节，GSC 窗口滞后",
+      "queueAction": "add-section",
+      "targetPage": "tier-list-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "godzilla destroy all monsters melee remastered two largest cities",
+      "score": 172,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：stages-guide 已有「What Are the Two Largest Cities in Godzilla Melee Remastered?」大节（biggest/largest 同义，含 Beyond the Boundary 的 Seattle Complete + San Francisco Complete 答案），GSC 窗口滞后；不新开页避免自相残杀",
+      "queueAction": "add-section",
+      "targetPage": "stages-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "godzilla destroy all monsters tier list",
+      "score": 139,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：tier-list-guide 已有「Godzilla Melee Remastered Tier List」「Godzilla DAMM Tier List」「Tier list maker」等小节，GSC 窗口滞后",
+      "queueAction": "add-section",
+      "targetPage": "tier-list-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "how to use rage in godzilla destroy all monsters",
+      "score": 127,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：beginner-guide 已有「How to Use Rage in Godzilla Melee Remastered」大节（含 Rage pickup / 输入 / 各 kaiju 差异），all-characters-guide 有 Kiryu rage 说明，GSC 窗口滞后",
+      "queueAction": "add-section",
+      "targetPage": "beginner-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "two largest cities in godzilla destroy all monsters melee remastered",
+      "score": 121,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：stages-guide 已有「What Are the Two Largest Cities in Godzilla Melee Remastered?」大节（biggest/largest 同义，含 Beyond the Boundary 的 Seattle Complete + San Francisco Complete 答案），GSC 窗口滞后；不新开页避免自相残杀",
+      "queueAction": "add-section",
+      "targetPage": "stages-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "what are the 2 largest cities in godzilla destroy all monsters",
+      "score": 74,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：stages-guide 已有「What Are the Two Largest Cities in Godzilla Melee Remastered?」大节（biggest/largest 同义，含 Beyond the Boundary 的 Seattle Complete + San Francisco Complete 答案），GSC 窗口滞后；不新开页避免自相残杀",
+      "queueAction": "add-section",
+      "targetPage": "stages-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "what are the two largest cities in godzilla destroy all monsters",
+      "score": 68,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：stages-guide 已有「What Are the Two Largest Cities in Godzilla Melee Remastered?」大节（biggest/largest 同义，含 Beyond the Boundary 的 Seattle Complete + San Francisco Complete 答案），GSC 窗口滞后；不新开页避免自相残杀",
+      "queueAction": "add-section",
+      "targetPage": "stages-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "win melee matches in the two largest cities",
+      "score": 65,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：stages-guide 已有「What Are the Two Largest Cities in Godzilla Melee Remastered?」大节（biggest/largest 同义，含 Beyond the Boundary 的 Seattle Complete + San Francisco Complete 答案），GSC 窗口滞后；不新开页避免自相残杀",
+      "queueAction": "add-section",
+      "targetPage": "stages-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "godzilla destroy all monsters melee tier list",
+      "score": 58,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：tier-list-guide 已有「Godzilla Melee Remastered Tier List」「Godzilla DAMM Tier List」「Tier list maker」等小节，GSC 窗口滞后",
+      "queueAction": "add-section",
+      "targetPage": "tier-list-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "best character in godzilla destroy all monsters",
+      "score": 54,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：all-characters-guide 全 12 kaiju 名册 + tier-list-guide 排名 + beginner-guide 名册说明，GSC 窗口滞后",
+      "queueAction": "add-section",
+      "targetPage": "all-characters-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "what does rage do in godzilla destroy all monsters",
+      "score": 53,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：beginner-guide 已有「How to Use Rage in Godzilla Melee Remastered」大节（含 Rage pickup / 输入 / 各 kaiju 差异），all-characters-guide 有 Kiryu rage 说明，GSC 窗口滞后",
+      "queueAction": "add-section",
+      "targetPage": "beginner-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "godzilla destroy all monsters melee remastered characters",
+      "score": 43,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：all-characters-guide 全 12 kaiju 名册 + tier-list-guide 排名 + beginner-guide 名册说明，GSC 窗口滞后",
+      "queueAction": "add-section",
+      "targetPage": "all-characters-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "how to use rage in godzilla destroy all monsters remastered",
+      "score": 41,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：beginner-guide 已有「How to Use Rage in Godzilla Melee Remastered」大节（含 Rage pickup / 输入 / 各 kaiju 差异），all-characters-guide 有 Kiryu rage 说明，GSC 窗口滞后",
+      "queueAction": "add-section",
+      "targetPage": "beginner-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "largest cities in godzilla destroy all monsters",
+      "score": 41,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：stages-guide 已有「What Are the Two Largest Cities in Godzilla Melee Remastered?」大节（biggest/largest 同义，含 Beyond the Boundary 的 Seattle Complete + San Francisco Complete 答案），GSC 窗口滞后；不新开页避免自相残杀",
+      "queueAction": "add-section",
+      "targetPage": "stages-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "godzilla destroy all monsters remastered tier list",
+      "score": 40,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：tier-list-guide 已有「Godzilla Melee Remastered Tier List」「Godzilla DAMM Tier List」「Tier list maker」等小节，GSC 窗口滞后",
+      "queueAction": "add-section",
+      "targetPage": "tier-list-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "godzilla destroy all monsters melee remastered 2 largest cities",
+      "score": 40,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：stages-guide 已有「What Are the Two Largest Cities in Godzilla Melee Remastered?」大节（biggest/largest 同义，含 Beyond the Boundary 的 Seattle Complete + San Francisco Complete 答案），GSC 窗口滞后；不新开页避免自相残杀",
+      "queueAction": "add-section",
+      "targetPage": "stages-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "godzilla destroy all monsters melee remastered tier list maker",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：tier-list-guide 已有「Godzilla Melee Remastered Tier List」「Godzilla DAMM Tier List」「Tier list maker」等小节，GSC 窗口滞后",
+      "queueAction": "add-section",
+      "targetPage": "tier-list-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "tier list godzilla monsters",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：tier-list-guide 已有「Godzilla Melee Remastered Tier List」「Godzilla DAMM Tier List」「Tier list maker」等小节，GSC 窗口滞后",
+      "queueAction": "add-section",
+      "targetPage": "tier-list-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "godzilla destroy all monsters melee remastered roster list",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：all-characters-guide 全 12 kaiju 名册 + tier-list-guide 排名 + beginner-guide 名册说明，GSC 窗口滞后",
+      "queueAction": "add-section",
+      "targetPage": "beginner-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "godzilla destroy all monsters melee remastered roster tier list",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：tier-list-guide 已有「Godzilla Melee Remastered Tier List」「Godzilla DAMM Tier List」「Tier list maker」等小节，GSC 窗口滞后",
+      "queueAction": "add-section",
+      "targetPage": "tier-list-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "godzilla destroy all monsters character tier list",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：tier-list-guide 已有「Godzilla Melee Remastered Tier List」「Godzilla DAMM Tier List」「Tier list maker」等小节，GSC 窗口滞后",
+      "queueAction": "add-section",
+      "targetPage": "tier-list-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "godzilla destroy all monsters list",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：对应现有页已有同名/同义小节（stages-guide / tier-list-guide / beginner-guide / all-characters-guide），GSC 窗口滞后",
+      "queueAction": "add-section",
+      "targetPage": "beginner-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "godzilla destroy all monsters melee remastered monster list",
+      "score": 39,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：all-characters-guide 全 12 kaiju 名册 + tier-list-guide 排名 + beginner-guide 名册说明，GSC 窗口滞后",
+      "queueAction": "add-section",
+      "targetPage": "beginner-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "godzilla destroy all monsters melee remastered sightings",
+      "score": 38,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：sightings-guide 专页承接，GSC 窗口滞后",
+      "queueAction": "add-section",
+      "targetPage": "sightings-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "godzilla destroy all monsters melee remastered rage",
+      "score": 38,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：beginner-guide 已有「How to Use Rage in Godzilla Melee Remastered」大节（含 Rage pickup / 输入 / 各 kaiju 差异），all-characters-guide 有 Kiryu rage 说明，GSC 窗口滞后",
+      "queueAction": "add-section",
+      "targetPage": "beginner-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "godzilla destroy all monsters melee remastered kaiju list",
+      "score": 35,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：all-characters-guide 全 12 kaiju 名册 + tier-list-guide 排名 + beginner-guide 名册说明，GSC 窗口滞后",
+      "queueAction": "add-section",
+      "targetPage": "beginner-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "what are the two biggest cities in godzilla destroy all monsters melee remastered",
+      "score": 33,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：stages-guide 已有「What Are the Two Largest Cities in Godzilla Melee Remastered?」大节（biggest/largest 同义，含 Beyond the Boundary 的 Seattle Complete + San Francisco Complete 答案），GSC 窗口滞后；不新开页避免自相残杀",
+      "queueAction": "new-page",
+      "targetPage": null
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "beyond the boundary godzilla destroy all monsters",
+      "score": 32,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：unlock-all-monsters-guide 已有 Beyond the Boundary（5 胜 Seattle Complete + 5 胜 San Francisco Complete，1v1 不算）说明，GSC 窗口滞后",
+      "queueAction": "add-section",
+      "targetPage": "unlock-all-monsters-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "what are the 2 largest cities in godzilla destroy all monsters melee remastered",
+      "score": 32,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：stages-guide 已有「What Are the Two Largest Cities in Godzilla Melee Remastered?」大节（biggest/largest 同义，含 Beyond the Boundary 的 Seattle Complete + San Francisco Complete 答案），GSC 窗口滞后；不新开页避免自相残杀",
+      "queueAction": "add-section",
+      "targetPage": "stages-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "godzilla destroy all monsters melee remastered super knock down",
+      "score": 31,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：beginner-guide 已有「Super Knockdown: What It Is and How to Trigger It」大节，GSC 窗口滞后",
+      "queueAction": "add-section",
+      "targetPage": "beginner-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "what are the largest cities in godzilla destroy all monsters",
+      "score": 31,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：stages-guide 已有「What Are the Two Largest Cities in Godzilla Melee Remastered?」大节（biggest/largest 同义，含 Beyond the Boundary 的 Seattle Complete + San Francisco Complete 答案），GSC 窗口滞后；不新开页避免自相残杀",
+      "queueAction": "add-section",
+      "targetPage": "stages-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "destroy all monsters melee remastered tier list",
+      "score": 30,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：tier-list-guide 已有「Godzilla Melee Remastered Tier List」「Godzilla DAMM Tier List」「Tier list maker」等小节，GSC 窗口滞后",
+      "queueAction": "add-section",
+      "targetPage": "tier-list-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "how to use rage in godzilla destroy all monsters melee remastered",
+      "score": 30,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：beginner-guide 已有「How to Use Rage in Godzilla Melee Remastered」大节（含 Rage pickup / 输入 / 各 kaiju 差异），all-characters-guide 有 Kiryu rage 说明，GSC 窗口滞后",
+      "queueAction": "add-section",
+      "targetPage": "beginner-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "win melee matches in the two largest cities to investigate",
+      "score": 30,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：stages-guide 已有「What Are the Two Largest Cities in Godzilla Melee Remastered?」大节（biggest/largest 同义，含 Beyond the Boundary 的 Seattle Complete + San Francisco Complete 答案），GSC 窗口滞后；不新开页避免自相残杀",
+      "queueAction": "add-section",
+      "targetPage": "stages-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "godzilla damm tier list",
+      "score": 29,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：tier-list-guide 已有「Godzilla Melee Remastered Tier List」「Godzilla DAMM Tier List」「Tier list maker」等小节，GSC 窗口滞后",
+      "queueAction": "add-section",
+      "targetPage": "tier-list-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "kiryu rage attack",
+      "score": 28,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：beginner-guide 已有「How to Use Rage in Godzilla Melee Remastered」大节（含 Rage pickup / 输入 / 各 kaiju 差异），all-characters-guide 有 Kiryu rage 说明，GSC 窗口滞后",
+      "queueAction": "add-section",
+      "targetPage": "all-characters-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "godzilla damm remastered two largest cities",
+      "score": 28,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：stages-guide 已有「What Are the Two Largest Cities in Godzilla Melee Remastered?」大节（biggest/largest 同义，含 Beyond the Boundary 的 Seattle Complete + San Francisco Complete 答案），GSC 窗口滞后；不新开页避免自相残杀",
+      "queueAction": "new-page",
+      "targetPage": null
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "how to grab in godzilla destroy all monsters",
+      "score": 28,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：beginner-guide「The Six Verbs」与 faq-content「How do you grab?」覆盖 grab 输入与投掷用法，GSC 窗口滞后",
+      "queueAction": "add-section",
+      "targetPage": "beginner-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "godzilla destroy all monsters best character",
+      "score": 27,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：all-characters-guide 全 12 kaiju 名册 + tier-list-guide 排名 + beginner-guide 名册说明，GSC 窗口滞后",
+      "queueAction": "add-section",
+      "targetPage": "all-characters-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "godzilla destroy all monsters melee remastered beyond the boundary",
+      "score": 27,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：unlock-all-monsters-guide 已有 Beyond the Boundary（5 胜 Seattle Complete + 5 胜 San Francisco Complete，1v1 不算）说明，GSC 窗口滞后",
+      "queueAction": "add-section",
+      "targetPage": "unlock-all-monsters-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "godzilla destroy all monsters melee two largest cities",
+      "score": 26,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：stages-guide 已有「What Are the Two Largest Cities in Godzilla Melee Remastered?」大节（biggest/largest 同义，含 Beyond the Boundary 的 Seattle Complete + San Francisco Complete 答案），GSC 窗口滞后；不新开页避免自相残杀",
+      "queueAction": "add-section",
+      "targetPage": "stages-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "two largest cities in godzilla destroy all monsters",
+      "score": 26,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：stages-guide 已有「What Are the Two Largest Cities in Godzilla Melee Remastered?」大节（biggest/largest 同义，含 Beyond the Boundary 的 Seattle Complete + San Francisco Complete 答案），GSC 窗口滞后；不新开页避免自相残杀",
+      "queueAction": "add-section",
+      "targetPage": "stages-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "godzilla destroy all monsters melee remastered rage attack not working",
+      "score": 24,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：beginner-guide 已有「How to Use Rage in Godzilla Melee Remastered」大节（含 Rage pickup / 输入 / 各 kaiju 差异），all-characters-guide 有 Kiryu rage 说明，GSC 窗口滞后",
+      "queueAction": "add-section",
+      "targetPage": "beginner-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "godzilla destroy all monsters beyond the boundary",
+      "score": 22,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：unlock-all-monsters-guide 已有 Beyond the Boundary（5 胜 Seattle Complete + 5 胜 San Francisco Complete，1v1 不算）说明，GSC 窗口滞后",
+      "queueAction": "add-section",
+      "targetPage": "unlock-all-monsters-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "how to do rage attack in godzilla destroy all monsters",
+      "score": 22,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：beginner-guide 已有「How to Use Rage in Godzilla Melee Remastered」大节（含 Rage pickup / 输入 / 各 kaiju 差异），all-characters-guide 有 Kiryu rage 说明，GSC 窗口滞后",
+      "queueAction": "add-section",
+      "targetPage": "beginner-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "godzilla dammr tier list",
+      "score": 21,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：tier-list-guide 已有「Godzilla Melee Remastered Tier List」「Godzilla DAMM Tier List」「Tier list maker」等小节，GSC 窗口滞后",
+      "queueAction": "add-section",
+      "targetPage": "tier-list-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "two largest cities godzilla destroy all monsters",
+      "score": 21,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：stages-guide 已有「What Are the Two Largest Cities in Godzilla Melee Remastered?」大节（biggest/largest 同义，含 Beyond the Boundary 的 Seattle Complete + San Francisco Complete 答案），GSC 窗口滞后；不新开页避免自相残杀",
+      "queueAction": "add-section",
+      "targetPage": "stages-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "godzilla damm remastered tier list",
+      "score": 20,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：tier-list-guide 已有「Godzilla Melee Remastered Tier List」「Godzilla DAMM Tier List」「Tier list maker」等小节，GSC 窗口滞后",
+      "queueAction": "add-section",
+      "targetPage": "tier-list-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "all kaiju in godzilla destroy all monsters melee remastered",
+      "score": 20,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：all-characters-guide 全 12 kaiju 名册 + tier-list-guide 排名 + beginner-guide 名册说明，GSC 窗口滞后",
+      "queueAction": "add-section",
+      "targetPage": "beginner-guide"
+    },
+    {
+      "site": "godzillameleewiki",
+      "query": "what are the two largest cities in godzilla destroy all monsters melee",
+      "score": 20,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：stages-guide 已有「What Are the Two Largest Cities in Godzilla Melee Remastered?」大节（biggest/largest 同义，含 Beyond the Boundary 的 Seattle Complete + San Francisco Complete 答案），GSC 窗口滞后；不新开页避免自相残杀",
+      "queueAction": "add-section",
+      "targetPage": "stages-guide"
+    },
+    {
+      "site": "spiritvalewiki",
+      "query": "spiritvale builds scout",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：class-leveling-guide 已有「Scout → Gunslinger (B-Tier)」「Acolyte → Priest (C-Tier)」小节",
+      "queueAction": "add-section",
+      "targetPage": "class-leveling-guide"
+    },
+    {
+      "site": "spiritvalewiki",
+      "query": "how to reset stats in skyrim",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "错配：how to reset stats in skyrim 为 Skyrim 问题",
+      "queueAction": "new-page",
+      "targetPage": null
+    },
+    {
+      "site": "spiritvalewiki",
+      "query": "spirit vale leveling guide scout",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：class-leveling-guide 已有「Scout → Gunslinger (B-Tier)」「Acolyte → Priest (C-Tier)」小节",
+      "queueAction": "add-section",
+      "targetPage": "class-leveling-guide"
+    },
+    {
+      "site": "spiritvalewiki",
+      "query": "spirit vale acolyte leveling guide",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：class-leveling-guide 已有「Scout → Gunslinger (B-Tier)」「Acolyte → Priest (C-Tier)」小节",
+      "queueAction": "add-section",
+      "targetPage": "class-leveling-guide"
+    },
+    {
+      "site": "spiritvalewiki",
+      "query": "spiritvale fps boost",
+      "score": 20,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：connection-server-guide 已有「FPS Drops, Packet Loss and \"FPS Boost\": Fix the Right Problem」大节",
+      "queueAction": "add-section",
+      "targetPage": "connection-server-guide"
+    },
+    {
+      "site": "sephiriawiki",
+      "query": "sephiria planet build",
+      "score": 64,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：combo-system-guide 已有「Planet builds: the #Planet combo and the planet damage layer」大节",
+      "queueAction": "add-section",
+      "targetPage": "combo-system-guide"
+    },
+    {
+      "site": "sephiriawiki",
+      "query": "sephiria builds tier list",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：crossbow-build-guide 已有「Sephiria Build Tier List — the 1.0 Ladder by Role」大节",
+      "queueAction": "add-section",
+      "targetPage": "crossbow-build-guide"
+    },
+    {
+      "site": "sephiriawiki",
+      "query": "sephiria builds planet",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：combo-system-guide 已有「Planet builds: the #Planet combo and the planet damage layer」大节",
+      "queueAction": "add-section",
+      "targetPage": "combo-system-guide"
+    },
+    {
+      "site": "sephiriawiki",
+      "query": "sephiria builds korean",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "指向不明：sephiria builds korean 可能是语言/地区变体，无可靠来源留队列",
+      "queueAction": "add-section",
+      "targetPage": "costume-stats-and-character-unlocks-guide"
+    },
+    {
+      "site": "sephiriawiki",
+      "query": "sephiria build planner",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "无可靠来源：未找到官方或社区 build planner 工具；sephiria build planete 为拼写变体，留队列不编",
+      "queueAction": "new-page",
+      "targetPage": null
+    },
+    {
+      "site": "sephiriawiki",
+      "query": "sephiria build code",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：coop-freeze-recovery-guide FAQ「Room codes or friend invites?」说明用 Steam 好友邀请、房间码易冻结；无 build code 系统",
+      "queueAction": "add-section",
+      "targetPage": "coop-freeze-recovery-guide"
+    },
+    {
+      "site": "sephiriawiki",
+      "query": "sephiria build preset",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：inventory-side-bag-guide 已有「Side Bag vs build presets — do not confuse them」大节（preset 7→15 槽）",
+      "queueAction": "add-section",
+      "targetPage": "inventory-side-bag-guide"
+    },
+    {
+      "site": "sephiriawiki",
+      "query": "sephiria build planet",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：combo-system-guide 已有「Planet builds: the #Planet combo and the planet damage layer」大节",
+      "queueAction": "add-section",
+      "targetPage": "combo-system-guide"
+    },
+    {
+      "site": "sephiriawiki",
+      "query": "sephiria planet build weapon",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：combo-system-guide 已有「Planet builds: the #Planet combo and the planet damage layer」大节",
+      "queueAction": "add-section",
+      "targetPage": "combo-system-guide"
+    },
+    {
+      "site": "sephiriawiki",
+      "query": "sephiria best planet build",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：combo-system-guide 已有「Planet builds: the #Planet combo and the planet damage layer」大节",
+      "queueAction": "add-section",
+      "targetPage": "combo-system-guide"
+    },
+    {
+      "site": "sephiriawiki",
+      "query": "sephiria best weapon for planet build",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：combo-system-guide 已有「Planet builds: the #Planet combo and the planet damage layer」大节",
+      "queueAction": "add-section",
+      "targetPage": "combo-system-guide"
+    },
+    {
+      "site": "sephiriawiki",
+      "query": "sephiria build planete",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：combo-system-guide 已有「Planet builds: the #Planet combo and the planet damage layer」大节",
+      "queueAction": "new-page",
+      "targetPage": null
+    },
+    {
+      "site": "sephiriawiki",
+      "query": "best companion build sephiria",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：builds-guide「Co-op Build Synergies」+ costume-stats-and-character-unlocks-guide 的 Companion damage 词条承接",
+      "queueAction": "add-section",
+      "targetPage": "costume-stats-and-character-unlocks-guide"
+    },
+    {
+      "site": "sephiriawiki",
+      "query": "best guardian build sephiria",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：chapter-guide 已有「The Guardian Build — When to Run Maximum Survivability」大节",
+      "queueAction": "add-section",
+      "targetPage": "chapter-guide"
+    },
+    {
+      "site": "sephiriawiki",
+      "query": "sephira game",
+      "score": 33,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "品牌/错拼导航词：sephira game 由 builds-guide + faq-content 承接",
+      "queueAction": "add-section",
+      "targetPage": "builds-guide"
+    },
+    {
+      "site": "sephiriawiki",
+      "query": "sephiria hard mode rewards",
+      "score": 21,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：hard-mode-guide 已写 Hard Mode 解锁为 endgame 挑战与奖励阶梯（6 modifiers / level 60）",
+      "queueAction": "add-section",
+      "targetPage": "hard-mode-guide"
+    },
+    {
+      "site": "sephiriawiki",
+      "query": "sephiria guardian build",
+      "score": 21,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：chapter-guide 已有「The Guardian Build — When to Run Maximum Survivability」大节",
+      "queueAction": "add-section",
+      "targetPage": "chapter-guide"
+    },
+    {
+      "site": "sephiriawiki",
+      "query": "sephiria highest dps build",
+      "score": 14,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：crossbow-build-guide 已有「Highest DPS Builds — Where the Crossbow Actually Sits」大节",
+      "queueAction": "add-section",
+      "targetPage": "crossbow-build-guide"
+    },
+    {
+      "site": "sephiriawiki",
+      "query": "planet build sephiria",
+      "score": 14,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：combo-system-guide 已有「Planet builds: the #Planet combo and the planet damage layer」大节",
+      "queueAction": "add-section",
+      "targetPage": "combo-system-guide"
+    },
+    {
+      "site": "themoundwiki",
+      "query": "is the elder guardian a boss in minecraft",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "错配：Elder Guardian 为 Minecraft 生物",
+      "queueAction": "new-page",
+      "targetPage": null
+    },
+    {
+      "site": "themoundwiki",
+      "query": "the mound monster list",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：enemy-bestiary 汇总官方/第三方生物名单（Y'm-bhi、Tue Tue、Mi-Go、Crawling Canopy、Huemul 等）",
+      "queueAction": "add-section",
+      "targetPage": "enemy-bestiary"
+    },
+    {
+      "site": "themoundwiki",
+      "query": "the mound omen of cthulhu creatures",
+      "score": 22,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：enemy-bestiary 为完整生物/敌人清单，blood-moon-guide 讲血月机制；GSC 落点偏移",
+      "queueAction": "add-section",
+      "targetPage": "blood-moon-guide"
+    }
+  ]
+}
