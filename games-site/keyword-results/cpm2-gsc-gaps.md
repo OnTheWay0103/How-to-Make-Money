@@ -24,8 +24,8 @@
 | how to make money in cpm2 | 48 | 9.2 | cpm2-cars-buy-sell-guide |
 | cpm2 drag race rewards | 45 | 6.0 | cpm2-beginner-guide |
 | is cpm 2 on ps5 | 44 | 8.3 | cpm2-faq |
-| cpm2 money method | 18 | 7.6 | cpm2-cars-buy-sell-guide |
 | cpm 2 size | 18 | 8.7 | cpm2-beginner-guide |
+| cpm2 money method | 17 | 7.4 | cpm2-cars-buy-sell-guide |
 | how to get coins in car parking multiplayer 2 | 17 | 7.1 | cpm2-beginner-guide |
 | cpm 2 ps5 | 16 | 8.3 | cpm2-faq |
 | how to make coins in cpm2 | 13 | 6.2 | cpm2-cars-buy-sell-guide |

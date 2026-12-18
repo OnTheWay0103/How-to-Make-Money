@@ -22,7 +22,7 @@
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
 | gone fishing strategy | 12 | 8.3 | gone-fishing-lake-entity-boss |
-| gone fishing best totems | 12 | 6.9 | gone-fishing-beginner-guide |
 | gone fishing progression | 12 | 11.6 | gone-fishing-lake-entity-boss |
 | gone fishing totems | 12 | 8.3 | gone-fishing-beginner-guide |
+| gone fishing best totems | 11 | 6.7 | gone-fishing-beginner-guide |
 

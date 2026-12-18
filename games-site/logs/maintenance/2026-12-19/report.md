@@ -1,61 +1,61 @@
 # 旧站维护队列 2026-12-19
 
-- 本批站点：12 个（mycopunkwiki, groundbranchwiki, warhammersurvivorswiki, blinddescentwiki, zombieassaultresurgencewiki, phantomtowerwiki, waterparksimulatorwiki, moonlightpeakswiki, gotownwiki, zedzonewiki, shiftatmidnightwiki, queensdomainwiki）
-- 任务总数：226
+- 本批站点：12 个（cpm2wiki, gonefishingwiki, voidbreakerwiki, nivalisnightswiki, dirttownwiki, witchspirewiki, aincradwiki, grainrotwiki, mystraliawiki, deadlydaysroadtripwiki, godzillameleewiki, spiritvalewiki）
+- 任务总数：140
 - GSC 窗口：2026-11-20 → 2026-12-17
-- 生成时间：2026-12-18T19:12:39.840Z
+- 生成时间：2026-12-18T20:43:40.200Z
 
 ## 优先任务 Top 30
 
 | # | 站点 | 类型 | 关键词 | 曝光 | 排名 | 覆盖 | 动作 | 目标页 | 分数 |
 |---|---|---|---|---:|---:|---|---|---|---:|
-| 1 | queensdomainwiki | gsc-gap | queens domain top of tower of knowledge | 272 | 8.38 | heading | add-section | tower-of-knowledge-walkthrough | 234 |
-| 2 | warhammersurvivorswiki | gsc-gap | warhammer survivors tier list | 262 | 8.21 | heading | add-section | warhammer-survivors-weapon-evolutions | 226 |
-| 3 | queensdomainwiki | gsc-gap | queens domain stuck in tower of knowledge | 108 | 8.43 | heading | add-section | tower-of-knowledge-walkthrough | 93 |
-| 4 | gotownwiki | gsc-gap | gogo town | 76 | 9.93 | body | add-section | photo-mode-guide | 89 |
-| 5 | warhammersurvivorswiki | gsc-gap | warhammer survivors walkthrough | 79 | 6.99 | heading | add-section | warhammer-survivors-stages-guide | 70 |
-| 6 | queensdomainwiki | gsc-gap | strange silver etched skull queens domain | 57 | 7.67 | body | add-section | silver-skulls-and-mementos | 70 |
-| 7 | queensdomainwiki | gsc-gap | queens domain platinum | 72 | 7.32 | heading | add-section | endings-and-achievements | 63 |
-| 8 | queensdomainwiki | gsc-gap | queens domain first boss | 72 | 8.13 | heading | add-section | deimpo-mausoleum-walkthrough | 62 |
-| 9 | queensdomainwiki | gsc-gap | silver etched skulls queens domain | 50 | 7.42 | body | add-section | silver-skulls-and-mementos | 61 |
-| 10 | queensdomainwiki | gsc-gap | queens domain final boss | 68 | 7.63 | heading | add-section | all-bosses | 59 |
-| 11 | queensdomainwiki | gsc-gap | queens domain hardest boss | 47 | 7.7 | body | add-section | all-bosses | 57 |
-| 12 | queensdomainwiki | gsc-gap | queens domain ending 4 explained | 43 | 6.81 | body | add-section | tower-of-knowledge-walkthrough | 53 |
-| 13 | queensdomainwiki | gsc-gap | top of tower of knowledge queens domain | 59 | 8.81 | heading | add-section | tower-of-knowledge-walkthrough | 50 |
-| 14 | groundbranchwiki | gsc-gap | ground branch console commands | 55 | 7.27 | heading | add-section | groundbranch-settings-controls | 48 |
-| 15 | warhammersurvivorswiki | gsc-gap | warhammer survivors gold farm | 56 | 8.52 | heading | add-section | warhammer-survivors-unlock-guide | 48 |
-| 16 | shiftatmidnightwiki | gsc-gap | frank park shift at midnight | 39 | 7.03 | body | add-section | new-customers-guide | 48 |
-| 17 | queensdomainwiki | gsc-gap | queens domain witch boss | 39 | 7.33 | body | add-section | all-bosses | 48 |
-| 18 | queensdomainwiki | gsc-gap | queens domain skeleton boss | 53 | 6.55 | heading | add-section | all-bosses | 47 |
-| 19 | moonlightpeakswiki | gsc-gap | moonlight peaks glückspulver | 25 | 5.16 | none | new-page | - | 46 |
-| 20 | queensdomainwiki | gsc-gap | queens domain strange silver etched skull | 38 | 7.97 | body | add-section | silver-skulls-and-mementos | 46 |
-| 21 | mycopunkwiki | autocomplete | mycopunk upgrades list | - | - | heading | add-section | beginner-guide | 45 |
-| 22 | groundbranchwiki | autocomplete | ground branch vs operator | - | - | none | new-page | - | 45 |
-| 23 | groundbranchwiki | autocomplete | ground branch maps list | - | - | body | add-section | groundbranch-maps | 45 |
-| 24 | groundbranchwiki | autocomplete | ground branch map editor | - | - | heading | add-section | groundbranch-mods | 45 |
-| 25 | groundbranchwiki | autocomplete | ground branch map size | - | - | body | add-section | groundbranch-game-modes | 45 |
-| 26 | groundbranchwiki | autocomplete | what are the best weapons in grounded | - | - | none | new-page | - | 45 |
-| 27 | warhammersurvivorswiki | autocomplete | warhammer survivors tier list characters | - | - | heading | add-section | warhammer-survivors-characters | 45 |
-| 28 | warhammersurvivorswiki | autocomplete | warhammer survivors weapon tier list | - | - | heading | add-section | warhammer-survivors-weapon-evolutions | 45 |
-| 29 | warhammersurvivorswiki | autocomplete | warhammer survivors evolutions tier list | - | - | heading | add-section | warhammer-survivors-weapon-evolutions | 45 |
-| 30 | warhammersurvivorswiki | autocomplete | warhammer survivors 40k tier list | - | - | heading | add-section | warhammer-survivors-weapon-evolutions | 45 |
+| 1 | godzillameleewiki | gsc-gap | what are the two largest cities in godzilla destroy all monsters melee remastered | 225 | 4.8 | body | add-section | stages-guide | 290 |
+| 2 | godzillameleewiki | gsc-gap | godzilla destroy all monsters melee remastered tier list | 183 | 5.69 | body | add-section | tier-list-guide | 232 |
+| 3 | godzillameleewiki | gsc-gap | godzilla destroy all monsters melee remastered two largest cities | 144 | 6.56 | body | add-section | stages-guide | 180 |
+| 4 | godzillameleewiki | gsc-gap | godzilla destroy all monsters tier list | 110 | 5.82 | body | add-section | tier-list-guide | 139 |
+| 5 | godzillameleewiki | gsc-gap | two largest cities in godzilla destroy all monsters melee remastered | 99 | 4.74 | body | add-section | stages-guide | 128 |
+| 6 | godzillameleewiki | gsc-gap | how to use rage in godzilla destroy all monsters | 91 | 7.33 | body | add-section | beginner-guide | 112 |
+| 7 | aincradwiki | gsc-gap | echoes of aincrad max level | 104 | 7.63 | heading | add-section | beginner-guide | 91 |
+| 8 | voidbreakerwiki | gsc-gap | void breaker greed test | 47 | 8 | none | new-page | - | 81 |
+| 9 | godzillameleewiki | gsc-gap | what are the 2 largest cities in godzilla destroy all monsters | 59 | 6.53 | body | add-section | stages-guide | 74 |
+| 10 | voidbreakerwiki | gsc-gap | is voidbreaker multiplayer | 57 | 5.14 | body | add-section | faq | 73 |
+| 11 | voidbreakerwiki | gsc-gap | voidbreaker mods | 57 | 6.09 | body | add-section | beginner-guide | 72 |
+| 12 | godzillameleewiki | gsc-gap | what are the two largest cities in godzilla destroy all monsters | 56 | 5.7 | body | add-section | stages-guide | 71 |
+| 13 | godzillameleewiki | gsc-gap | win melee matches in the two largest cities | 56 | 7.27 | body | add-section | stages-guide | 69 |
+| 14 | dirttownwiki | gsc-gap | dirt town dedicated server | 73 | 9.23 | heading | add-section | faq | 62 |
+| 15 | aincradwiki | gsc-gap | echos of aincrad mods | 35 | 7.89 | none | new-page | - | 61 |
+| 16 | godzillameleewiki | gsc-gap | godzilla destroy all monsters melee tier list | 47 | 6.74 | body | add-section | tier-list-guide | 58 |
+| 17 | cpm2wiki | gsc-gap | cpm2 drag race rewards | 45 | 6 | body | add-section | cpm2-coins-money-guide | 57 |
+| 18 | cpm2wiki | gsc-gap | how to make money in cpm2 | 48 | 9.23 | body | add-section | cpm2-coins-money-guide | 57 |
+| 19 | godzillameleewiki | gsc-gap | best character in godzilla destroy all monsters | 43 | 5.7 | body | add-section | all-characters-guide | 54 |
+| 20 | godzillameleewiki | gsc-gap | what does rage do in godzilla destroy all monsters | 44 | 7.64 | body | add-section | beginner-guide | 54 |
+| 21 | aincradwiki | gsc-gap | can you dual wield in echoes of aincrad | 60 | 6.73 | heading | add-section | builds-guide | 53 |
+| 22 | dirttownwiki | autocomplete | how to play dirt town with friends | - | - | heading | add-section | faq | 50 |
+| 23 | voidbreakerwiki | gsc-gap | voidbreaker greed test | 27 | 6.78 | none | new-page | - | 48 |
+| 24 | godzillameleewiki | gsc-gap | godzilla destroy all monsters melee remastered 2 largest cities | 37 | 4.62 | body | add-section | stages-guide | 48 |
+| 25 | aincradwiki | gsc-gap | will echoes of aincrad be multiplayer | 38 | 7.34 | body | add-section | multiplayer-coop-guide | 47 |
+| 26 | cpm2wiki | autocomplete | cpm 20cv vs magnacut | - | - | none | new-page | - | 45 |
+| 27 | cpm2wiki | autocomplete | how to get coins in cpm2 fast | - | - | heading | add-section | cpm2-coins-money-guide | 45 |
+| 28 | cpm2wiki | autocomplete | how to make coins in cpm2 | - | - | body | add-section | cpm2-coins-money-guide | 45 |
+| 29 | cpm2wiki | autocomplete | how to get gold coins in cpm2 | - | - | body | add-section | cpm2-coins-money-guide | 45 |
+| 30 | cpm2wiki | autocomplete | how to get more coins in cpm2 | - | - | body | add-section | cpm2-coins-money-guide | 45 |
 
 ## 分站摘要
 
 | 站点 | 游戏名 | PV(30d) | 状态 | GSC | 曝光 | 页面数 | 缺口 | 下拉数 | 任务数 | 下拉错误 |
 |---|---|---:|---|---|---:|---:|---:|---:|---:|---|
-| mycopunkwiki | Mycopunk | 188 | 维持 | ok | 9038 | 10 | 2 | 37 | 3 | - |
-| groundbranchwiki | GROUND BRANCH | 180 | 加码 | ok | 5640 | 9 | 2 | 53 | 8 | - |
-| warhammersurvivorswiki | Warhammer Survivors | 177 | 维持 | ok | 6585 | 10 | 12 | 37 | 24 | - |
-| blinddescentwiki | Blind Descent | 164 | 加码 | ok | 1766 | 9 | 0 | 34 | 6 | - |
-| zombieassaultresurgencewiki | Zombie Assault: Resurgence | 117 | 维持 | ok | 1154 | 7 | 0 | 27 | 5 | - |
-| phantomtowerwiki | Phantom Tower | 115 | 加码 | ok | 991 | 22 | 0 | 30 | 6 | - |
-| waterparksimulatorwiki | Waterpark Simulator | 770 | 加码 | ok | 25372 | 32 | 3 | 42 | 5 | - |
-| moonlightpeakswiki | Moonlight Peaks | 679 | 加码 | ok | 33465 | 19 | 21 | 57 | 24 | - |
-| gotownwiki | Go-Go Town! | 466 | 加码 | ok | 11354 | 18 | 3 | 52 | 8 | - |
-| zedzonewiki | ZED ZONE | 466 | 加码 | ok | 9852 | 9 | 6 | 23 | 10 | - |
-| shiftatmidnightwiki | Shift At Midnight | 1203 | 加码 | ok | 40795 | 82 | 39 | 60 | 40 | - |
-| queensdomainwiki | Queen | 578 | 加码 | ok | 39333 | 13 | 81 | 60 | 87 | - |
+| cpm2wiki | CPM 2 | 569 | 加码 | ok | 11395 | 9 | 5 | 52 | 19 | - |
+| gonefishingwiki | GONE Fishing | 505 | 加码 | ok | 9874 | 8 | 2 | 50 | 5 | - |
+| voidbreakerwiki | VOID/BREAKER | 443 | 加码 | ok | 10359 | 7 | 18 | 26 | 20 | - |
+| nivalisnightswiki | Nivalis Nights | 438 | 加码 | ok | 20716 | 32 | 10 | 37 | 10 | - |
+| dirttownwiki | Dirt Town | 190 | 维持 | ok | 5317 | 9 | 5 | 35 | 7 | - |
+| witchspirewiki | Witchspire | 156 | 维持 | ok | 3458 | 37 | 0 | 38 | 5 | - |
+| aincradwiki | Echoes of Aincrad | 154 | 维持 | ok | 16170 | 41 | 12 | 60 | 13 | - |
+| grainrotwiki | Grain Rot | 134 | 维持 | ok | 3949 | 39 | 0 | 35 | 1 | - |
+| mystraliawiki | Echoes of Mystralia | 127 | 加码 | ok | 2270 | 31 | 0 | 33 | 0 | - |
+| deadlydaysroadtripwiki | Deadly Days: Roadtrip | 117 | 维持 | ok | 1045 | 8 | 0 | 27 | 2 | - |
+| godzillameleewiki | Godzilla: Destroy All Monsters Melee Remastered | 1107 | 加码 | ok | 21452 | 14 | 46 | 39 | 52 | - |
+| spiritvalewiki | SpiritVale | 877 | 加码 | ok | 9402 | 52 | 2 | 35 | 6 | - |
 
 ## 规则
 

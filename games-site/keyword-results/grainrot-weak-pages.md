@@ -9,15 +9,15 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| / | 822 | 16 | 1.95% | 15.5 | 0.74% | 2.64 | grain rot | — |
-| /guides/how-to-repair-weapons-guide | 718 | 11 | 1.53% | 6.2 | — | — | grain rot how to repair weapons | 样本不足 |
-| /guides/game-mechanics-systems-guide | 678 | 2 | 0.29% | 15.1 | 0.74% | 0.40 | grain rot | 改 title/description |
-| /guides/beginner-guide | 319 | 0 | 0.00% | 36.5 | — | — | grain rot | 样本不足 |
-| /guides/all-enemies-guide | 263 | 6 | 2.28% | 11.4 | 0.74% | 3.09 | grain rot enemies | — |
-| /guides | 189 | 1 | 0.53% | 6.5 | — | — | grain rot wiki | 样本不足 |
-| /guides/multiplayer-matchmaking-guide | 177 | 3 | 1.69% | 13.1 | 0.74% | 2.30 | grain rot player limit | — |
-| /guides/outpost-upgrade-guide | 166 | 1 | 0.60% | 12.0 | 0.74% | 0.82 | grain rot basement upgrade | — |
-| /guides/solo-guide | 165 | 0 | 0.00% | 13.6 | 0.74% | 0.00 | grain rot guide | 改 title/description |
-| /guides/crafting-resources-guide | 154 | 1 | 0.65% | 19.8 | 0.74% | 0.88 | grain rot guide | — |
-| /guides/co-op-guide | 121 | 1 | 0.83% | 15.5 | 0.74% | 1.12 | grain rot coop | — |
+| / | 810 | 15 | 1.85% | 15.5 | 0.74% | 2.49 | grain rot | — |
+| /guides/how-to-repair-weapons-guide | 708 | 11 | 1.55% | 6.2 | — | — | grain rot how to repair weapons | 样本不足 |
+| /guides/game-mechanics-systems-guide | 664 | 2 | 0.30% | 15.3 | 0.74% | 0.41 | grain rot | 改 title/description |
+| /guides/beginner-guide | 315 | 0 | 0.00% | 36.6 | — | — | grain rot | 样本不足 |
+| /guides/all-enemies-guide | 258 | 6 | 2.33% | 11.5 | 0.74% | 3.13 | grain rot enemies | — |
+| /guides | 188 | 1 | 0.53% | 6.5 | — | — | grain rot wiki | 样本不足 |
+| /guides/multiplayer-matchmaking-guide | 176 | 3 | 1.70% | 13.1 | 0.74% | 2.29 | grain rot player limit | — |
+| /guides/outpost-upgrade-guide | 163 | 1 | 0.61% | 12.1 | 0.74% | 0.83 | grain rot basement upgrade | — |
+| /guides/solo-guide | 159 | 0 | 0.00% | 13.9 | 0.74% | 0.00 | grain rot guide | 改 title/description |
+| /guides/crafting-resources-guide | 153 | 1 | 0.65% | 19.9 | 0.74% | 0.88 | grain rot guide | — |
+| /guides/co-op-guide | 120 | 1 | 0.83% | 15.6 | 0.74% | 1.12 | grain rot coop | — |
 
