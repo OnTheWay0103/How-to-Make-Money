@@ -2,9 +2,9 @@
 title: "Waterpark Simulator FAQ — Everything You Need to Know"
 description: "Waterpark Simulator FAQ — who made it (CayPlay), release date, price, multiplayer, platforms, Steam Deck, Museum, research points and save files for 1.0."
 category: "Info"
-version: "1.0"
-updated: "2026-12-18"
-keywords: ["waterpark simulator faq", "waterpark simulator questions", "who made waterpark simulator", "who created waterpark simulator", "waterpark simulator developer", "is waterpark simulator multiplayer", "waterpark simulator steam deck", "waterpark simulator save file location", "waterpark simulator how long to beat"]
+version: "1.1"
+updated: "2026-12-19"
+keywords: ["waterpark simulator faq", "waterpark simulator questions", "who made waterpark simulator", "who created waterpark simulator", "waterpark simulator developer", "is waterpark simulator multiplayer", "waterpark simulator how many players", "waterpark simulator multiplayer how many players", "waterpark simulator max players", "waterpark simulator 4 player", "waterpark simulator steam deck", "waterpark simulator save file location", "waterpark simulator how long to beat"]
 related:
   - price-platforms-system-requirements
   - beginner-guide
@@ -23,6 +23,26 @@ sources:
     url: "https://cogconnected.com/2026/07/waterpark-simulator-version-1-0-and-console-release-arrives-on-31-july/"
     date: "2026-07-20"
     text: "Reports CayPlay Studios was founded by YouTube creator Caylus Cunningham (more than 50 million subscribers across his channels) and longtime business partner Travis Richardson; says the 1.0 version launches on July 31, 2026 on Steam, PlayStation 5 and Xbox Series X|S, and that the price stays unchanged."
+  - tier: "Official"
+    title: "Xbox Store — Waterpark Simulator"
+    url: "https://www.xbox.com/en-IE/games/store/waterpark-simulator/9n055wd1vc99"
+    date: "2026-12-19 (accessed)"
+    text: "Xbox Series X|S listing: 'Online co-op (2-4)' and 'Online multiplayer (2-4)', plus single-player support; no cross-play details listed."
+  - tier: "Official"
+    title: "PlayStation Store — Waterpark Simulator"
+    url: "https://store.playstation.com/en-us/concept/10017040"
+    date: "2026-12-19 (accessed)"
+    text: "PS5 listing: 1 player, 4 online players; online play optional."
+  - tier: "Community"
+    title: "TheGamesWatch — Waterpark Simulator 1.0 Co-Op Multiplayer Guide"
+    url: "https://thegameswatch.com/guides/waterpark-simulator-1-0-co-op-multiplayer-guide/"
+    date: "2026-12-19 (accessed)"
+    text: "Says you can invite '2-6 people' and that 'Max players 6', then warns the game 'might become unstable if you add more players' and that 'the recommended player count is actually 4 and not 6'."
+  - tier: "Community"
+    title: "CoopGamesDB — Waterpark Simulator"
+    url: "https://coopgamesdb.com/games/waterpark-simulator"
+    date: "2026-12-19 (accessed)"
+    text: "Lists 2-4 online co-op, solo supported, 'Up to 4 online', online co-op only with no split screen, PC/Steam."
   - tier: "Community"
     text: "Community-documented answers for gameplay questions"
   - tier: "Editorial"
@@ -31,7 +51,7 @@ sources:
 
 # Waterpark Simulator FAQ — Everything You Need to Know
 
-Straight answers to the most common Waterpark Simulator questions. Last updated December 18, 2026 (1.0).
+Straight answers to the most common Waterpark Simulator questions. Last updated December 19, 2026 (1.0).
 
 ## Release & Pricing
 
@@ -79,6 +99,19 @@ Yes, since 1.0: **co-op for up to 4 players**. Start a new park together or load
 
 **Can I play solo?**
 Yes — single-player is the original mode and works great. Co-op is optional.
+
+**How many players can play Waterpark Simulator?**
+Up to **4 players** in online co-op. The official 1.0 announcement and the console store listings agree on four: the Xbox Store lists "Online co-op (2-4)" and "Online multiplayer (2-4)", the PlayStation Store lists 4 online players, and the Steam listing supports Single-player, Multi-player, Co-op and Online Co-op. There is **no local or split-screen co-op**. [Official]
+
+| Platform | Online co-op | Local / split-screen | Basis |
+|---|---|---|---|
+| Steam (PC) | Up to **4** | No | Official 1.0 announcement; Steam appdetails lists Online Co-op |
+| Xbox Series X\|S | **2–4** | No | Xbox Store: "Online co-op (2-4)" and "Online multiplayer (2-4)" |
+| PlayStation 5 | **4** online | No | PlayStation Store listing: 1 player, 4 online players |
+| Cross-play | Not officially detailed | — | Not covered by the store listings; see the [co-op guide](/guides/co-op-multiplayer-guide) |
+| Community outlier | One guide claims lobbies accept 2–6, but says the game is unstable above 4 and recommends **4** | — | TheGamesWatch — community claim; official listings top out at 4 |
+
+**Where does the "6 players" claim come from?** At least one third-party co-op guide reports lobbies of "2–6" while warning the game becomes unstable above four and recommending four. The official storefront listings cap at four, so plan for **4 players** and treat the six-player figure as unconfirmed. [Community]
 
 ## Gameplay
 

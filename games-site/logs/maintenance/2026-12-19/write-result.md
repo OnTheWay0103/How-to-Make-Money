@@ -86,3 +86,47 @@
 ## 剩余队列
 
 102 条队列中 3 条由本次 2 个页面级事项覆盖；其余 99 条在 `logs/maintenance/2026-12-19/skips-round2.json` 按行记录跳过理由。留队列项（等新来源/新数据）：neonabyss2 `teddy bear room` / `teddy bear room walkthrough` / `wonder room cat`、monomoon `golden feather of ajax location`、sephiria `sephiria builds korean`、laceysflashgames `how to play tv game`、bonehold `how to play bones game`。
+
+---
+
+# 第 3 轮（03:12 队列：226 条，12 站）
+
+队列：`logs/maintenance/2026-12-19/queue.json`（生成时间 2026-12-18T19:12:39Z；站点：queensdomain / shiftatmidnight / warhammersurvivors / moonlightpeaks / zedzone / gotown / groundbranch / blinddescent / phantomtower / waterparksimulator / zombieassaultresurgence / mycopunk；GSC 窗口 2026-11-20 → 2026-12-17）
+
+说明：本批 12 站与 2026-12-15～12-18 多轮重叠，226 行中 219 行沿用前轮逐页复核结论（已覆盖 / 错配 / 无可靠来源 / 导航词）；7 行新进队列里 4 行已被 12-18 catch-up-4 或现有页覆盖（recommended level / whale boss / sunscreen potion / viktor alter ego elixir），1 行错配（Terraria Zenith），2 行可写（waterpark how many players、gotown industry refiners）。连同本轮新拿到来源的 `ground branch map size`（官方 FAQ 800×800m）、`ground branch vs operator`（Steam 官方数据 + Steam 讨论）、`moonlight peaks gift guide viktor`（TheGamesEdge + Guidexon）共落为 5 个页面级事项，覆盖 5 条队列行。
+
+## 已处理（5 个页面级事项，覆盖 5 条队列行）
+
+| 站点 | 关键词（代表） | 动作 | 目标页 / 线上 URL | 补充内容 | 非文字元素 |
+|---|---|---|---|---|---|
+| groundbranchwiki | ground branch vs operator（score 45，autocomplete） | new-page | `/guides/ground-branch-vs-operator` | 新页（1042 词）：Steam appdetails 官方对比（GROUND BRANCH 2026-07-16 1.0 / $23.99 / BlackFoot+MicroProse / Steam Workshop；OPERATOR 2023-08-01 EA / $29.99 / VECTOR INTERACTIVE / 无 Workshop；模式标签、成就、控制器支持）+ 官方 FAQ 地图/内容（12 maps / 3 arenas / 800×800m）+ Steam 讨论社区印象（门/墙穿透、物理、bug 警告、2024 旧帖注明）；FAQ 3 问；sources 5 条（2 官方 Steam + 1 官方 FAQ + 2 社区） | 12 行对比表（Category / GROUND BRANCH / OPERATOR / Basis） |
+| groundbranchwiki | ground branch map size（score 45，autocomplete） | add-section | `/guides/groundbranch-maps` | 新增 H2「How Big Are GROUND BRANCH Maps?」：官方 FAQ「sizes will vary but are expected to be no larger than 800 × 800 meters」；FAQ 内容计数 12 full maps / 3 arenas / The Farm；Steam 讨论历史对照（R6 ~200×200m、OGR ~400×400m、GB ~800×800m 部分可达 1km 但更窄，[Community]）；写明未公布 per-map 尺寸、FAQ 更新于 2024-05 早于 1.0；同步把「What is not documented」首句改为「除 800×800m 上限外无 per-map 数据」；sources 补 2 条 | 5 行尺寸对照表（Scope / Figure / Source and status） |
+| moonlightpeakswiki | moonlight peaks gift guide viktor（score 45，autocomplete） | add-section | `/guides/gift-guide` | 新增 H2「Viktor Gifts: Loved, Liked and Birthday Items」：Viktor 非 romance 候选但有生日 Winter 3；社区两表（TheGamesEdge + Guidexon）一致 Loves Diamond；Likes Yellow Plumeria / Blood Orange Cupcake / Cheese / Latte / Alter Ego Elixir；注明早期表未收录他、无 neutral/disliked 列表、以游戏内星标为准；更新原「neither source checked gives him a loved-gift table」注记指向新节；sources 补 2 条 | 7 行礼物表（Gift / Reaction / Notes） |
+| waterparksimulatorwiki | waterpark simulator multiplayer how many players（score 45，autocomplete） | add-section | `/guides/faq` | 「Multiplayer」新增 Q「How many players can play Waterpark Simulator?」：最多 4 人 online co-op，无本地/分屏；Xbox Store「Online co-op (2-4)」/「Online multiplayer (2-4)」、PS Store「1 player, 4 online players」、Steam 标签 Single/Multi/Co-op/Online Co-op；单独说明 TheGamesWatch 声称 2–6 但建议 4 且 >4 不稳为社区 outlier；sources 补 Xbox Store + PS Store + TheGamesWatch + CoopGamesDB 四条 | 5 行平台/人数表（Platform / Online co-op / Local / Basis） |
+| gotownwiki | industry refiners go go town（16 曝光，pos 5.94，score 29） | add-section（队列 target 空，改挂站内已承接该词的 crafting-production-guide） | `/guides/crafting-production-guide` | 新增 H2「Go-Go Town Industry Refiners: Machines, Footprints and Recipes」：明确「industry refiners = Processor 建筑」；Table Saw（Wood×2→Planks/Paper Ream）与 Foundry（Stone×2→Bricks；Metal Nugget×2→Metal Ingots）为 Starter Forestry/Mining（Tier 0 免费包）起步设备；补全 Loom / Fabricator / Assembler / Distiller / Food Processor / Roaster / Dairymaker / Seafood Converter / Advanced Materials Factory；命名冲突注记（旧称 Sawbench / Brick kiln / Assembly machine 等视为别名）；放置与上工规则；sources 补 5 条（Steam 官方 + wiki.gg + Gridworks + gogotown.top + 2UpSkill） | 11 行 Processor 表（Processor / Zone / Footprint / Cost / Recipe） |
+
+## 跳过（其余 221 行已写进 `logs/maintenance/2026-12-19/skips-round3.json`）
+
+- 高分覆盖项：queensdomain 87 行（tower of knowledge / stuck / silver skulls / platinum / first·final·witch·skeleton boss / ending 2·4 等，均由 12-15～12-18 已补小节覆盖）；warhammersurvivors 24 行（tier list / walkthrough / gold farm / survive 25 minutes / Mephiston 等 12-15～12-16 已补）；shiftatmidnight 40 行（frank park、deer man、toby finch、norbert ending 等已覆盖 / 顾客表已有）；moonlightpeaks 24 行（glückspulver=Luck Dust、gift kim、coop、sunscreen、alter ego elixir、heart events 等已覆盖；dracula crest 本轮 5 条上限已满且已找到来源留队列）；gotown 8 行（gogo town 品牌词、map ideas/best layout、coop 等已覆盖；map size 仍无官方数字）；groundbranch 8 行（console commands / maps list / map editor / grounded 错配；vs operator 与 map size 本轮已做）；mycopunk 3 行（upgrades list、boundary incursion、sector id token 已覆盖）；blinddescent 6 行（infection fungi location 已覆盖；其余为盲人/Descenders/真菌噪音错配）；waterparksimulator 5 行（research points / cool down people on fire 已覆盖；how long is a day 无来源；how many players 本轮已做）；zedzone 10 行（how to boil water / tips / workshop / traits / map / loot respawn 已覆盖；Zenith 为 Terraria 错配；其余 zip code/League Zed 错配）；phantomtower 6 行与 zombieassaultresurgence 5 行均为其他游戏错配或已覆盖。
+- 留队列项（本轮找到来源但受 5 条上限未做）：moonlightpeakswiki `moonlight peaks dracula crest`（Into Indie Games 第 8 部分全流程 + Moonlit Almanac「The Draculas」成就）、shiftatmidnightwiki `barry aoki shift at midnight`（GamesRef 角色页 + TheGamer/FuxoLogy：假货身高不符「magic beans」/真货修栅栏指甲白漆）。
+- 仍无可靠来源留队列：groundbranch `ground branch vs operator` 已做；`ground branch map size` 已做；gotown `gogo town map size`（官方未公布尺寸）、queensdomain `queens domain auto put away items`（基础版无此功能，仅 Nexus Mods 模组）。
+
+## 验证证据
+
+- `node scripts/lint-guides.mjs <site> --changed`：4 站 0 ERROR（groundbranch 1 WARN：maps 2354 字既有长文；moonlight 1 WARN：gift-guide 3533 字既有长文；waterpark / gotown 全过）
+- `node scripts/check-site-residue.mjs <site>`：4 站无模板残留
+- `node scripts/seo-check.mjs --site <site> --live --report logs/seo-fix-<site>.md`：4 站 exit 0，ERROR 0（live WARN：groundbranch 14 / moonlight 57 / waterpark 52 / gotown 55；新页 1042 词触发项目口径 1200 WARN，符合维护 new-page 800–1500 要求）
+- `node scripts/check-ad-slots.mjs <site> --live`：4 站 exit 0（1/1 通过）
+- `pnpm install && pnpm build`：4 站 exit 0；`.next/server/app/guides/groundbranch-maps.html` 含 "How Big Are GROUND BRANCH Maps"×4 + H1=1，`ground-branch-vs-operator.html` 含 "GROUND BRANCH vs OPERATOR"×22 + H1=1，`gift-guide.html` 含 "Viktor Gifts: Loved, Liked and Birthday Items"×4 + H1=1，`faq.html` 含 "How many players can play Waterpark Simulator?"×2 + H1=1，`crafting-production-guide.html` 含 "Go-Go Town Industry Refiners"×4 + H1=1
+- 部署：4 站 `NODE_OPTIONS="--require /tmp/vercel-dns-patch.cjs" zsh deploy-wiki-site.sh <site>` exit 0，写入 `logs/deploy-log.jsonl`（groundbranch 03:23:41 / moonlight 03:24:30 / waterpark 03:25:20 / gotown 03:26:20）；脚本报 alias → 未知，下方线上复验确认
+- 线上复验（`dig +short @1.1.1.1` + `curl --resolve`）：
+  - groundbranchwiki `/guides/groundbranch-maps` HTTP 200、H1=1、命中 "How Big Are GROUND BRANCH Maps" ×4；sitemap 含 groundbranch-maps
+  - groundbranchwiki `/guides/ground-branch-vs-operator` HTTP 200、H1=1、命中 "GROUND BRANCH vs OPERATOR" ×22；sitemap 含 ground-branch-vs-operator（新增 URL）
+  - moonlightpeakswiki `/guides/gift-guide` HTTP 200、H1=1、命中 "Viktor Gifts: Loved, Liked and Birthday Items" ×4；sitemap 含 gift-guide
+  - waterparksimulatorwiki `/guides/faq` HTTP 200、H1=1、命中 "How many players can play Waterpark Simulator?" ×2；sitemap 含 faq
+  - gotownwiki `/guides/crafting-production-guide` HTTP 200、H1=1、命中 "Go-Go Town Industry Refiners" ×4；sitemap 含 crafting-production-guide
+- 本轮 4 处 add-section + 1 处 new-page（新增 1 个 URL，无删除 URL，无 301 需求）；非文字元素均为新的 ≥5 行结构化数据表，未新增图片；未改 `lib/seo-config.ts` / `lib/adsterra-zones.ts`，未新建站点。
+
+## 剩余队列
+
+226 条队列中 5 条由本次 5 个页面级事项覆盖；其余 221 条在 `logs/maintenance/2026-12-19/skips-round3.json` 按行记录跳过理由。下轮可直接接手的已备料项：moonlightpeakswiki `moonlight peaks dracula crest`（→ quests-guide）、shiftatmidnightwiki `barry aoki shift at midnight`（→ all-doppelgangers-list）。

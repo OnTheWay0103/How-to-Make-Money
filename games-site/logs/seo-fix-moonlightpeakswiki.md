@@ -34,7 +34,7 @@ ERROR 0 / WARN 57
 | P-DESC-LEN | moonlightpeakswiki/content/guides/fishing-guide.md | description 205 字符（口径 140–160） |
 | P-LEAD-LEN | moonlightpeakswiki/content/guides/fishing-guide.md | 首段 90 词（口径 40–60） |
 | P-INTERNAL | moonlightpeakswiki/content/guides/fishing-guide.md | 站内攻略链接 0 条（建议 ≥3） |
-| P-INTERNAL | moonlightpeakswiki/content/guides/gift-guide.md | 站内攻略链接 1 条（建议 ≥3） |
+| P-INTERNAL | moonlightpeakswiki/content/guides/gift-guide.md | 站内攻略链接 2 条（建议 ≥3） |
 | P-TITLE-LEN | moonlightpeakswiki/content/guides/mining-guide.md | title 64 字符（口径 40–60） |
 | P-DESC-LEN | moonlightpeakswiki/content/guides/mining-guide.md | description 183 字符（口径 140–160） |
 | P-WORDS | moonlightpeakswiki/content/guides/mining-guide.md | 1063 词，低于项目口径 1200 |

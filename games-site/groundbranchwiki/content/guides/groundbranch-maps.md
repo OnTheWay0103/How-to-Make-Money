@@ -2,12 +2,15 @@
 title: "GROUND BRANCH Maps: Border, Outpost, Airbase and More"
 description: "A GROUND BRANCH map reference for 1.0: Border, Outpost, Airbase, Hospital and Creek, plus the Tanker, Rig, Small Town and Farm passes, with sub-maps."
 category: "Maps"
-version: "1.0"
-updated: "2026-11-12"
+version: "1.1"
+updated: "2026-12-19"
 date: "2026-11-12"
 keywords:
   - "ground branch maps"
   - "ground branch map list"
+  - "ground branch map size"
+  - "ground branch how big are maps"
+  - "ground branch map dimensions"
   - "ground branch border map"
   - "ground branch outpost map"
   - "ground branch airbase map"
@@ -34,6 +37,16 @@ sources:
     url: "https://store.steampowered.com/news/app/16900"
     date: "2026-08-25 (published); 2026-11-12 (accessed)"
     text: "Official hotfix notes from 23 July to 25 August 2026 (https://store.steampowered.com/news/app/16900, accessed 2026-11-12): the per-map fixes named in the notes — Outpost floor collision, breach slots and generator; the Airbase 747 breaker and the removal of the plane-only Defuse variant; Hospital blocking volumes and a new breaker; Border collision and door meshlink; the Compound kitchen blocking volume; further Outpost optimisation in Hotfix 3."
+  - tier: "Official"
+    title: "GROUND BRANCH — Official FAQ (content and map size)"
+    url: "https://www.groundbranch.com/faq/"
+    date: "2026-12-19 (accessed); FAQ last updated May 2024"
+    text: "Under 'Can larger maps be expected?' the official FAQ answers: 'Much like with our current maps, sizes will vary but are expected to be no larger than 800 × 800 meters.' Under 'How much content is in the game?' it lists 12 'full-fledged' maps, 3 arenas and a training complex (The Farm), with PvE and PvP modes and dynamic time-of-day. It also describes GROUND BRANCH as using 'smaller maps and a much smaller scope' than an open-world military sandbox such as Arma."
+  - tier: "Community"
+    title: "Steam Community — Ghost Recon & Ground Branch comparison (map size)"
+    url: "https://steamcommunity.com/app/16900/discussions/0/7187237851779247448/"
+    date: "2026-12-19 (accessed); thread 18 Sep 2023"
+    text: "A Steam discussion thread quotes community recollection of a developer-adjacent comment: Rainbow Six maps were about 200 × 200 m, original Ghost Recon about 400 × 400 m, and Ground Branch maps 'around 800 × 800 meters' with some potentially up to a kilometer but narrower. Community-reported, not an official per-map specification."
 ---
 
 # GROUND BRANCH Maps: Border, Outpost, Airbase and the 1.0 Passes
@@ -164,6 +177,22 @@ A few things follow from the notes that are worth carrying into a session. What 
 
 **Sub-maps are the tuning knob.** Border's four variants and Hospital's three exist so one location can carry several kinds of fight. If a session is not working, change the variant before you change the map.
 
+## How Big Are GROUND BRANCH Maps?
+
+**GROUND BRANCH maps vary in size, and the official ceiling is 800 × 800 meters.** The official FAQ answers "Can larger maps be expected?" with: "Much like with our current maps, sizes will vary but are expected to be no larger than 800 × 800 meters." That makes 0.64 km² the planning upper bound for a map — not a promise that every map fills that square. [Official]
+
+| Scope | Figure | Source and status |
+|---|---|---|
+| Official ceiling | No larger than **800 × 800 m** (~0.64 km²) | Official FAQ, "Can larger maps be expected?" (last updated May 2024) |
+| Current content | **12 full-fledged maps**, **3 arenas**, and **The Farm** training complex | Official FAQ, "How much content is in the game?" |
+| Community estimate of current maps | Roughly **800 × 800 m**, with some possibly up to ~1 km but narrower | Steam Community thread quoting a developer-adjacent comment — [Community], not an official spec |
+| Historical comparisons in that thread | Rainbow Six ~200 × 200 m; original Ghost Recon ~400 × 400 m | Steam Community thread — [Community] |
+| Per-map dimensions | **Not published** for any individual map (Border, Outpost, Airbase, etc.) | No official figure found; treat 800 × 800 m as a ceiling, not a measurement |
+
+**What that means in play.** If the community comparison is right, an 800 × 800 m map is roughly four times the footprint of an original Ghost Recon map and sixteen times a 200 × 200 m Rainbow Six box. [Community] GROUND BRANCH is still a CQB-first game rather than an open-world sandbox: the official FAQ describes it as using "smaller maps and a much smaller scope" than Arma. [Official] Read the ceiling as a sign that future maps will stay in the same compact tactical-shooter range.
+
+**What is still unknown.** No official source publishes the footprint of Border, Outpost, Airbase, Hospital, Creek or any classic map, and the 1.0 patch notes do not list sizes. The 800 × 800 m answer predates 1.0 (the FAQ page says "Last updated: May 2024"), so use it as a planning ceiling and check the in-game map screen for the real layout.
+
 ## What is not documented
 
-There are no official figures for map dimensions, player counts, or the number of objectives on any map, and this reference does not invent them. The notes also do not say which map Onyx Flame takes place on, whether Border or Outpost will ever join the Extraction rotation, or whether the removed Airbase Defuse variant returns. Where the official material is silent, treat that silence as the answer until a patch note says otherwise.
+Beyond the 800 × 800 m ceiling above, there are no official per-map dimensions, player counts, or objective counts for any map, and this reference does not invent them. The notes also do not say which map Onyx Flame takes place on, whether Border or Outpost will ever join the Extraction rotation, or whether the removed Airbase Defuse variant returns. Where the official material is silent, treat that silence as the answer until a patch note says otherwise.

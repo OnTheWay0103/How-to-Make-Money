@@ -2,9 +2,9 @@
 title: "Moonlight Peaks Gift Guide — Birthdays, Mom & Loved Gifts"
 description: "Moonlight Peaks gift guide: loved gifts for every documented character, all birthdays including Mom on Spring 22, and where to farm the best presents."
 category: "Guides"
-version: "1.2"
-updated: "2026-12-18"
-keywords: ["moonlight peaks gift guide", "moonlight peaks loved gifts", "moonlight peaks gifts list", "moonlight peaks birthdays", "moonlight peaks moms birthday", "moonlight peaks mom birthday", "moonlight peaks yabbis gifts", "moonlight peaks yabbis loved gifts", "moonlight peaks yabbis", "moonlight peaks friendship", "moonlight peaks pumpkin head gifts", "moonlight peaks saga gifts", "moonlight peaks brook gifts", "moonlight peaks luna gifts", "moonlight peaks llemi gifts", "moonlight peaks mina gifts", "moonlight peaks jada loved gifts", "moonlight peaks evan gifts", "moonlight peaks rei gifts", "ludo gifts moonlight peaks", "noel moonlight peaks gifts", "moonlight peaks moon goddess gifts", "moonlight peaks selene gifts", "moonlight peaks moon goddess"]
+version: "1.3"
+updated: "2026-12-19"
+keywords: ["moonlight peaks gift guide", "moonlight peaks loved gifts", "moonlight peaks gifts list", "moonlight peaks birthdays", "moonlight peaks moms birthday", "moonlight peaks mom birthday", "moonlight peaks yabbis gifts", "moonlight peaks yabbis loved gifts", "moonlight peaks yabbis", "moonlight peaks friendship", "moonlight peaks pumpkin head gifts", "moonlight peaks saga gifts", "moonlight peaks brook gifts", "moonlight peaks luna gifts", "moonlight peaks llemi gifts", "moonlight peaks mina gifts", "moonlight peaks jada loved gifts", "moonlight peaks evan gifts", "moonlight peaks rei gifts", "moonlight peaks viktor gifts", "moonlight peaks gift guide viktor", "what does viktor like moonlight peaks", "viktor moonlight peaks", "ludo gifts moonlight peaks", "noel moonlight peaks gifts", "moonlight peaks moon goddess gifts", "moonlight peaks selene gifts", "moonlight peaks moon goddess"]
 related:
   - romance-guide
   - characters-guide
@@ -34,6 +34,16 @@ sources:
     url: "https://tposegaming.com/moonlight-peaks-gift-guide/"
     date: "2026-12-18 (accessed)"
     text: "Community gift guide (https://tposegaming.com/moonlight-peaks-gift-guide/, accessed 2026-12-18): for the Moon Goddess, loved gifts are Mana Moon Jam, Diamond, Golden Egg and Moonfruit; hated gifts are Trash and Ore. The guide calls her only Moon Goddess and does not give a liked or disliked tier."
+  - tier: "Community"
+    title: "TheGamesEdge — Moonlight Peaks Character Gift Guide"
+    url: "https://thegamesedge.com/moonlight-peaks-character-gift-guide-best-gifts"
+    date: "2026-12-19 (accessed)"
+    text: "Lists Viktor as Loves Diamond; Likes Yellow Plumeria, Blood Orange Cupcake, Cheese, Latte, Alter Ego Elixir; no neutral or disliked list published for him. Also covers Saga, Brook, Luna, Llemi, Mina, Jada, Alina, Dragan, Elvira and Persephone with some conflicting entries (for example Luna's Blood Grapes listed as both liked and neutral)."
+  - tier: "Community"
+    title: "Guidexon — Moonlight Peaks Character Gift Guide"
+    url: "https://guidexon.com/moonlight-peaks-character-gift-guide/"
+    date: "2026-12-19 (accessed)"
+    text: "Separate community gift guide with the same Viktor entry: Loves Diamond; Likes Yellow Plumeria, Blood Orange Cupcake, Cheese, Latte, Alter Ego Elixir. Notes that some NPCs lack verified gift data."
   - tier: "Editorial"
     text: "The two-tier gift economy, the 'check the star icon' rule and the Mom's-birthday workaround are our recommendations"
 ---
@@ -200,7 +210,23 @@ The launch-window tables above only covered part of the town. This second table 
 | **Persephone Henderson** (human) | Rose Quartz, lavender, Lavender Tea, flower bouquets, Diamond, Golden Egg | Avoid fish; Pocket Tactics also lists Honey as a dislike and Cappuccino and Ginger Tea as loves | Spring 7 |
 | **Kim** (mermaid) | Pink flowers, white flowers, Chocolate Cupcake, Diamond, Golden Egg | Avoid critters and clams | Spring 19 |
 
-Notes on names and gaps: **Sabrina's** reported birthday is Winter 23 (the earlier table showed a dash). **Viktor** has a calendar birthday (Winter 3) but neither source checked gives him a loved-gift table — he is the bat-transformed relative, not a romance candidate. **Vlad** and **Ray** do not appear in these sources; GamingRoute spells the mermaid **Rei**, which may be the same character players call Ray. If you are looking for a gift for a name not in either table, test a Diamond or Golden Egg first and check the relationship star icon before spending a rare item.
+Notes on names and gaps: **Sabrina's** reported birthday is Winter 23 (the earlier table showed a dash). **Viktor** has a calendar birthday (Winter 3); the two launch-window lists above did not cover him, so his community gift entries are in the Viktor section below — he is the bat-transformed relative, not a romance candidate. **Vlad** and **Ray** do not appear in these sources; GamingRoute spells the mermaid **Rei**, which may be the same character players call Ray. If you are looking for a gift for a name not in either table, test a Diamond or Golden Egg first and check the relationship star icon before spending a rare item.
+
+## Viktor Gifts: Loved, Liked and Birthday Items
+
+**Viktor's loved gift in community lists is Diamond; his liked gifts are Yellow Plumeria, Blood Orange Cupcake, Cheese, Latte and Alter Ego Elixir.** Viktor is the Dracula-family relative turned into a bat who lives in a crypt — he is not a romance candidate, but he still has a birthday (Winter 3) and can receive gifts. [Community]
+
+| Gift | Reaction | Notes |
+|---|---|---|
+| **Diamond** | Loved | Listed as his only loved gift by both checked community lists (TheGamesEdge, Guidexon) |
+| **Yellow Plumeria** | Liked | Listed by both checks |
+| **Blood Orange Cupcake** | Liked | Listed by both checks |
+| **Cheese** | Liked | Listed by both checks |
+| **Latte** | Liked | Listed by both checks |
+| **Alter Ego Elixir** | Liked | The potion players use to change appearance (see the [Potions Guide](/guides/potions-guide)) |
+| **Birthday** | Winter 3 | Calendar date from Eurogamer's birthday list |
+
+**What is not confirmed:** earlier launch-window gift tables did not include Viktor at all, and one wiki-derived chart says no loved gift is confirmed for him. No neutral or disliked list was published by either checked source. Treat Diamond as community-reported and confirm with the relationship star icon before spending one — the same rule applies to every entry in this guide. [Community]
 
 ## Moon Goddess (Selene) Gifts: Loved, Liked and Hated Items
 
