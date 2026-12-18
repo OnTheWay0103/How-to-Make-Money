@@ -16,6 +16,21 @@
       "noiseRate": 0.8636,
       "anchorRate": 0.1364,
       "newKeywords": 3
+    },
+    {
+      "at": "2026-12-18T13:59:32.765Z",
+      "locale": "en",
+      "requests": 31,
+      "failures": 0,
+      "raw": 131,
+      "dedup": 83,
+      "valid": 15,
+      "independent": 15,
+      "variants": 0,
+      "noise": 68,
+      "noiseRate": 0.8193,
+      "anchorRate": 0.1807,
+      "newKeywords": 12
     }
   ],
   "keywords": {
@@ -26,18 +41,17 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "terminus day zero game": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:品牌+game",
-        "google_suggest:裸词"
+        "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "terminus day zero steam": {
@@ -48,11 +62,145 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "terminus day zero achievements": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:achievements",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "terminus day zero daisy": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:daisy",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "terminus day zero ending": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ending",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "terminus day zero gameplay": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:gameplay",
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "terminus day zero map": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:map",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "terminus day zero ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "terminus day zero reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:reddit",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "terminus day zero tinker bell": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:bell",
+        "google_suggest:二阶:tinker",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "terminus day zero tv tropes": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "terminus day zero walkthrough": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:gameplay",
+        "google_suggest:二阶:walkthrough",
+        "google_suggest:后缀:guide",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "terminus day zero wiki": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:wiki",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "terminus day zero русификатор": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:русификатор",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-29T14:00:58.618Z"
+  "updatedAt": "2026-12-18T13:59:32.765Z"
 }

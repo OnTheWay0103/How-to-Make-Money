@@ -1,8 +1,8 @@
 # Dice Have No Eyes — Google Suggest 关键词
 
-> 采集日期: 2026-11-29 | 原始建议: 139 | 去重: 86 | 有效词条数: 16 | 独立词数: 16（近重复变体 0） | 噪声率: 81.4% | 品牌锚定率: 18.6%
+> 采集日期: 2026-12-18 | 原始建议: 139 | 去重: 85 | 有效词条数: 16 | 独立词数: 16（近重复变体 0） | 噪声率: 81.2% | 品牌锚定率: 18.8%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（32 次请求，失败 0；locale=en，锚定词 `Dice Have No Eyes`，--resolve suggestqueries.google.com:443:74.125.200.102）
+> 采集方式: script `scripts/harvest-keywords.mjs`（32 次请求，失败 0；locale=en，锚定词 `Dice Have No Eyes`，--resolve suggestqueries.google.com:443:142.251.175.100）
 > 别名: — | 品类: roguelite
 
 > ⚠️ 独立词数 16 < 20（有效词条数 16）→ 可归因数只会更低，门槛 1 必然不过：按规则判「**搜索需求低**」，不进入建站评分。先确认锚定词写法是否正确，再判断是否真的没需求。
@@ -36,10 +36,10 @@
 | 二阶:free | `Dice Have No Eyes free` | 200 | 2 |
 | 二阶:gameplay | `Dice Have No Eyes gameplay` | 200 | 8 |
 | 二阶:gold | `Dice Have No Eyes gold` | 200 | 8 |
-| 二阶:igg | `Dice Have No Eyes igg` | 200 | 6 |
 | 二阶:impatient | `Dice Have No Eyes impatient` | 200 | 5 |
 | 二阶:mobile | `Dice Have No Eyes mobile` | 200 | 6 |
 | 二阶:ost | `Dice Have No Eyes ost` | 200 | 6 |
+| 二阶:review | `Dice Have No Eyes review` | 200 | 6 |
 | 二阶:steamdb | `Dice Have No Eyes steamdb` | 200 | 6 |
 | 二阶:switch | `Dice Have No Eyes switch` | 200 | 8 |
 | 二阶:stars | `Dice Have No Eyes stars` | 200 | 8 |
@@ -60,18 +60,19 @@
 |---|---|---|---|
 | dice have no eyes guide | google_suggest:裸词 | 4 核心机制/Boss |  |
 
-### Info/发售平台（6）
+### Info/发售平台（7）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
 | dice have no eyes free | google_suggest:裸词 | 待定 |  |
 | dice have no eyes reddit | google_suggest:裸词 | 待定 |  |
+| dice have no eyes review | google_suggest:裸词 | 5 FAQ |  |
 | dice have no eyes steam | google_suggest:裸词 | 5 FAQ |  |
 | dice have no eyes steamdb | google_suggest:探针:steam<br>google_suggest:裸词 | 5 FAQ |  |
 | dice have no eyes switch | google_suggest:裸词 | 5 FAQ |  |
 | dice have no eyes wiki | google_suggest:裸词 | 待定 |  |
 
-### Other（8）
+### Other（7）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
@@ -79,7 +80,6 @@
 | dice have no eyes game | google_suggest:裸词 | 待定 |  |
 | dice have no eyes gameplay | google_suggest:品牌+game | 待定 |  |
 | dice have no eyes gold stars | google_suggest:二阶:gold<br>google_suggest:二阶:stars<br>google_suggest:裸词 | 待定 |  |
-| dice have no eyes igg | google_suggest:裸词 | 待定 |  |
 | dice have no eyes impatient | google_suggest:裸词 | 待定 |  |
 | dice have no eyes mobile | google_suggest:裸词 | 待定 |  |
 | dice have no eyes ost | google_suggest:裸词 | 待定 |  |
@@ -89,9 +89,9 @@
 | 关键词 | 原因 |
 |---|---|
 | 5 dice dice games | 同名/系列混淆 |
+| alternatives to dice | 同名/系列混淆 |
 | demon game i have a dice of fate | 同名/系列混淆 |
 | devil eyes dice | 同名/系列混淆 |
-| dice and fold igg | 同名/系列混淆 |
 | dice app not working | 同名/系列混淆 |
 | dice character names | 同名/系列混淆 |
 | dice diamond eye | 同名/系列混淆 |
@@ -118,6 +118,7 @@
 | dice in dice games | 同名/系列混淆 |
 | dice legacy nintendo switch | 同名/系列混淆 |
 | dice legacy nintendo switch gameplay | 同名/系列混淆 |
+| dice never have i ever | 同名/系列混淆 |
 | dice nintendo switch | 同名/系列混淆 |
 | dice not working | 同名/系列混淆 |
 | dice only games | 同名/系列混淆 |
@@ -129,8 +130,8 @@
 | dice wiki webtoon | 同名/系列混淆 |
 | dice with a star | 同名/系列混淆 |
 | dice with moving eyes | 同名/系列混淆 |
-| dicefolk igg | 近音回退/无关 |
 | dicehavendnd reddit | 近音回退/无关 |
+| dicehavendnd review | 近音回退/无关 |
 | diceheart steam | 近音回退/无关 |
 | dicey dungeons ost extended | 近音回退/无关 |
 | dicey dungeons ost halloween | 近音回退/无关 |
@@ -139,10 +140,8 @@
 | eye have no eye deer | 同名/系列混淆 |
 | have you no eyes | 同名/系列混淆 |
 | how to find no eyes | 同名/系列混淆 |
-| i have no dice | 同名/系列混淆 |
 | i have no eyes but i can see the stars what am i | 同名/系列混淆 |
 | i have no eyes in spanish | 同名/系列混淆 |
-| my eyes don't open the same amount | 同名/系列混淆 |
 | no dice characters | 同名/系列混淆 |
 | no dice definition | 同名/系列混淆 |
 | no dice meaning | 同名/系列混淆 |

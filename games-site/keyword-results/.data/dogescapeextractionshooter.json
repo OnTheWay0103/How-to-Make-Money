@@ -1,0 +1,25 @@
+{
+  "slug": "dogescapeextractionshooter",
+  "game": "Dog Escape: Extraction Shooter",
+  "runs": [
+    {
+      "at": "2026-12-18T13:54:13.354Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 38,
+      "dedup": 22,
+      "valid": 0,
+      "independent": 0,
+      "variants": 0,
+      "noise": 22,
+      "noiseRate": 1,
+      "anchorRate": 0,
+      "newKeywords": 0
+    }
+  ],
+  "keywords": {},
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-18T13:54:13.354Z"
+}

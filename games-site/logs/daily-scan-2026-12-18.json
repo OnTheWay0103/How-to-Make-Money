@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-17T20:39:15.418Z",
+  "scannedAt": "2026-12-18T14:09:18.408Z",
   "unavailable": false,
   "unavailableReason": null,
   "window": {
@@ -29,24 +29,23 @@
     "pLimit": 3
   },
   "counts": {
-    "fetched": 9634,
+    "fetched": 9773,
     "pools": {
-      "A": 1082,
+      "A": 1043,
       "B": 41,
-      "C": 1282
+      "C": 1302
     },
     "typeRejected": {
       "A": 2,
       "B": 0,
-      "C": 21
+      "C": 20
     },
     "gate3Rejected": {
       "A": 0,
-      "B": 4,
+      "B": 3,
       "C": 4,
       "ttlDays": 30,
       "slugs": [
-        "dirtybusiness",
         "nazizombies",
         "fish",
         "stormforge",
@@ -57,21 +56,21 @@
       ]
     },
     "skipped": {
-      "built": 34,
-      "noDate": 1517,
-      "tooFewReviews": 5293,
-      "outOfWindow": 144
+      "built": 36,
+      "noDate": 1516,
+      "tooFewReviews": 5343,
+      "outOfWindow": 252
     },
     "harvested": 20,
     "rotation": {
       "days": 5,
-      "first": 12,
-      "stale": 8,
-      "skipped": 15
+      "first": 10,
+      "stale": 10,
+      "skipped": 16
     },
     "historical": 0,
-    "gate1Pass": 2,
-    "buildable": 2,
+    "gate1Pass": 4,
+    "buildable": 4,
     "serp": {
       "applied": 0,
       "blocked": 0,
@@ -79,13 +78,14 @@
     },
     "serpPreRejected": {
       "A": 0,
-      "B": 4,
+      "B": 5,
       "C": 3,
       "ttlDays": 30,
       "slugs": [
         "riftwizard3",
         "frontwars",
         "zombiesarentreal",
+        "sandustry",
         "openfront",
         "blacksmithmaster",
         "kaetram",
@@ -100,107 +100,80 @@
   },
   "buildQueue": [
     {
-      "name": "Sandustry",
-      "appid": 2764460,
-      "slug": "sandustry",
-      "pool": "B",
-      "eaState": "in-ea",
-      "releaseDate": "2026-08-13",
-      "ageDays": 126,
-      "daysToRelease": -126,
-      "reviews": 3915,
-      "words": 162,
-      "guideWords": 46,
-      "guideShare": 28,
-      "P": 2,
-      "P_eff": 2,
+      "name": "Deeper...",
+      "appid": 5390670,
+      "slug": "deeper",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-11-22",
+      "ageDays": 25,
+      "daysToRelease": -25,
+      "reviews": 145,
+      "words": 308,
+      "guideWords": 59,
+      "guideShare": 18.9,
+      "P": 0,
+      "P_eff": 0,
       "serp": null,
       "probe": [
         {
-          "domain": "sandustry.wiki",
-          "status": "200",
-          "urls": 91,
-          "verdict": "厚",
-          "ageDays": null
+          "domain": "deeper.wiki",
+          "status": "000",
+          "verdict": "不可读"
         },
         {
-          "domain": "sandustry.wiki.gg",
-          "status": "410",
-          "verdict": "无站"
+          "domain": "deeper.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
         },
         {
-          "domain": "sandustrywiki.com",
-          "status": "200",
-          "urls": 414,
-          "verdict": "厚",
-          "ageDays": null
+          "domain": "deeperwiki.com",
+          "status": "000",
+          "verdict": "不可读"
         }
       ],
-      "source": "B",
+      "source": "C",
       "lifecycle": {
-        "verdict": "长期候选",
-        "green": [
-          "近90天更新（1 天前）",
-          "模拟/经营/沙盒",
-          "创意工坊"
-        ],
+        "verdict": "未核",
+        "green": [],
         "red": [],
         "unchecked": [
-          "Build/职业/卡组深度（商店页无此字段，需人工判）",
-          "评测是否集中首月（无历史评测曲线）"
-        ],
-        "newsDays": 1,
-        "dlc": 0,
-        "multiplayer": false,
-        "workshop": true
-      },
-      "detail": {
-        "genres": [
-          "Simulation",
-          "Strategy",
-          "Early Access"
-        ],
-        "movies": 2,
-        "shots": 10,
-        "developers": [
-          "Lantto Games"
-        ],
-        "publishers": [
-          "Hooded Horse"
+          "商店页取不到（appdetails 不可达）"
         ]
-      }
+      },
+      "detail": null
     },
     {
-      "name": "Funnel Runners",
-      "appid": 3712080,
-      "slug": "funnelrunners",
+      "name": "Dirty Business",
+      "appid": 4324480,
+      "slug": "dirtybusiness",
       "pool": "B",
       "eaState": "in-ea",
-      "releaseDate": "2026-07-16",
-      "ageDays": 154,
-      "daysToRelease": -154,
-      "reviews": 2719,
-      "words": 141,
-      "guideWords": 34,
-      "guideShare": 23,
+      "releaseDate": "2026-07-22",
+      "ageDays": 148,
+      "daysToRelease": -148,
+      "reviews": 1154,
+      "words": 192,
+      "guideWords": 28,
+      "guideShare": 13.9,
       "P": 1,
       "P_eff": 1,
       "serp": null,
       "probe": [
         {
-          "domain": "funnelrunners.wiki",
+          "domain": "dirtybusiness.wiki",
           "status": "200",
-          "urls": 74,
+          "urls": 53,
           "verdict": "厚",
           "ageDays": null
         },
         {
-          "domain": "funnelrunners.wiki.gg",
+          "domain": "dirtybusiness.wiki.gg",
           "status": "401",
           "verdict": "不可读"
         },
         {
-          "domain": "funnelrunnerswiki.com",
+          "domain": "dirtybusinesswiki.com",
           "status": "000",
           "verdict": "不可读"
         }
@@ -210,7 +183,7 @@
         "verdict": "长期候选",
         "green": [
           "多人/合作/在线PvP",
-          "在营 EA（有路线图）",
+          "近90天更新（36 天前）",
           "模拟/经营/沙盒"
         ],
         "red": [],
@@ -218,159 +191,272 @@
           "Build/职业/卡组深度（商店页无此字段，需人工判）",
           "评测是否集中首月（无历史评测曲线）"
         ],
-        "newsDays": null,
+        "newsDays": 36,
         "dlc": 0,
         "multiplayer": true,
         "workshop": false
       },
       "detail": {
         "genres": [
-          "Action",
-          "Indie",
           "Simulation",
           "Early Access"
         ],
-        "movies": 4,
-        "shots": 13,
+        "movies": 1,
+        "shots": 15,
         "developers": [
-          "Supernova Studios LLC"
+          "Plan Dirty Games"
         ],
         "publishers": [
-          "Supernova Studios LLC"
+          "Plan Dirty Games"
+        ]
+      }
+    },
+    {
+      "name": "Winx Club - Moonlight Quest",
+      "appid": 5189950,
+      "slug": "winxclubmoonlightquest",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-11-29",
+      "ageDays": 18,
+      "daysToRelease": -18,
+      "reviews": 531,
+      "words": 98,
+      "guideWords": 18,
+      "guideShare": 17,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "winxclubmoonlightquest.wiki",
+          "status": "200",
+          "urls": 39,
+          "verdict": "厚",
+          "ageDays": null
+        },
+        {
+          "domain": "winxclubmoonlightquest.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "winxclubmoonlightquestwiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "lifecycle": {
+        "verdict": "未核",
+        "green": [],
+        "red": [],
+        "unchecked": [
+          "商店页取不到（appdetails 不可达）"
+        ]
+      },
+      "detail": null
+    },
+    {
+      "name": "Emberville",
+      "appid": 2295170,
+      "slug": "emberville",
+      "pool": "A",
+      "eaState": null,
+      "releaseDate": "2027-01-07",
+      "ageDays": -21,
+      "daysToRelease": 21,
+      "reviews": 0,
+      "words": 122,
+      "guideWords": 11,
+      "guideShare": 8.7,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "emberville.wiki",
+          "status": "404",
+          "verdict": "无站"
+        },
+        {
+          "domain": "emberville.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "embervillewiki.com",
+          "status": "200",
+          "urls": 34,
+          "verdict": "厚",
+          "ageDays": 177
+        }
+      ],
+      "source": "A",
+      "lifecycle": {
+        "verdict": "未定（未发售）",
+        "green": [],
+        "red": [],
+        "unchecked": [
+          "更新频率（未发售）",
+          "多人/工坊（未发售，无法判定运营形态）",
+          "Build/职业/卡组深度（商店页无此字段，需人工判）",
+          "评测是否集中首月（无历史评测曲线）"
+        ],
+        "newsDays": 52,
+        "dlc": 1,
+        "multiplayer": false,
+        "workshop": false
+      },
+      "detail": {
+        "genres": [
+          "Action",
+          "Adventure",
+          "Indie",
+          "RPG",
+          "Early Access"
+        ],
+        "movies": 2,
+        "shots": 22,
+        "developers": [
+          "Cygnus Cross"
+        ],
+        "publishers": [
+          "Cygnus Cross"
         ]
       }
     }
   ],
   "nearMiss": [
     {
-      "name": "The Tram",
-      "slug": "thetram",
+      "name": "Amber Eyes",
+      "slug": "ambereyes",
       "eaState": null,
-      "reviews": 108,
-      "words": 93,
-      "guideWords": 11,
-      "guideShare": 11.8,
+      "reviews": 134,
+      "words": 138,
+      "guideWords": 13,
+      "guideShare": 9.4,
       "P": 0,
       "P_eff": 0,
       "serp": null,
-      "why": "攻略型词 11<15"
+      "why": "攻略型词 13<15"
     },
     {
-      "name": "Console Shop Simulator",
-      "slug": "consoleshopsimulator",
+      "name": "Below the Stone",
+      "slug": "belowthestone",
       "eaState": null,
-      "reviews": 553,
-      "words": 38,
-      "guideWords": 11,
-      "guideShare": 28.9,
-      "P": 0,
-      "P_eff": 0,
+      "reviews": 443,
+      "words": 55,
+      "guideWords": 13,
+      "guideShare": 23.6,
+      "P": 1.5,
+      "P_eff": 1.5,
       "serp": null,
-      "why": "攻略型词 11<15"
+      "why": "攻略型词 13<15"
     },
     {
-      "name": "The Lantern of the Laughless Saint",
-      "slug": "thelanternofthelaughlesssaint",
+      "name": "Motocross The Game",
+      "slug": "motocrossthegame",
       "eaState": "in-ea",
-      "reviews": 1925,
-      "words": 32,
-      "guideWords": 11,
-      "guideShare": 34.4,
+      "reviews": 960,
+      "words": 108,
+      "guideWords": 12,
+      "guideShare": 10.3,
       "P": 1,
       "P_eff": 1,
       "serp": null,
-      "why": "攻略型词 11<15"
+      "why": "攻略型词 12<15"
     },
     {
-      "name": "Walk Hero",
-      "slug": "walkhero",
+      "name": "Dice Have No Eyes",
+      "slug": "dicehavenoeyes",
       "eaState": null,
-      "reviews": 149,
-      "words": 101,
-      "guideWords": 6,
-      "guideShare": 5.8,
-      "P": 1,
-      "P_eff": 1,
-      "serp": null,
-      "why": "攻略型词 6<15"
-    },
-    {
-      "name": "Wish Upon A Llama",
-      "slug": "wishuponallama",
-      "eaState": null,
-      "reviews": 142,
-      "words": 33,
+      "reviews": 542,
+      "words": 16,
       "guideWords": 2,
-      "guideShare": 6.1,
+      "guideShare": 12.5,
       "P": 1,
       "P_eff": 1,
       "serp": null,
-      "why": "攻略型词 2<15"
+      "why": "词不足 16<20"
     },
     {
-      "name": "9.8",
-      "slug": "98",
+      "name": "Terminus: Day Zero",
+      "slug": "terminusdayzero",
       "eaState": null,
-      "reviews": 13,
-      "words": 194,
-      "guideWords": 1,
-      "guideShare": 0.5,
-      "P": 0,
-      "P_eff": 0,
-      "serp": null,
-      "why": "攻略型词 1<15"
-    },
-    {
-      "name": "Our Life: Now & Forever",
-      "slug": "ourlifenowforever",
-      "eaState": null,
-      "reviews": 1230,
-      "words": 22,
-      "guideWords": 1,
-      "guideShare": 4.5,
+      "reviews": 276,
+      "words": 15,
+      "guideWords": 2,
+      "guideShare": 13.3,
       "P": 1,
       "P_eff": 1,
       "serp": null,
-      "why": "攻略型词 1<15"
+      "why": "词不足 15<20"
     },
     {
-      "name": "Archa",
-      "slug": "archa",
+      "name": "Flak Simulator",
+      "slug": "flaksimulator",
       "eaState": null,
-      "reviews": 0,
-      "words": 64,
-      "guideWords": 0,
-      "guideShare": 0,
+      "reviews": 127,
+      "words": 15,
+      "guideWords": 1,
+      "guideShare": 6.7,
       "P": 0,
       "P_eff": 0,
       "serp": null,
-      "why": "攻略型词 0<8"
+      "why": "词不足 15<20"
     },
     {
-      "name": "Saurora",
-      "slug": "saurora",
+      "name": "My Own Hero Party",
+      "slug": "myownheroparty",
       "eaState": null,
-      "reviews": 24,
+      "reviews": 125,
+      "words": 15,
+      "guideWords": 1,
+      "guideShare": 6.7,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 15<20"
+    },
+    {
+      "name": "Frog Collector",
+      "slug": "frogcollector",
+      "eaState": null,
+      "reviews": 138,
       "words": 11,
-      "guideWords": 0,
-      "guideShare": 0,
-      "P": 0,
-      "P_eff": 0,
+      "guideWords": 1,
+      "guideShare": 9.1,
+      "P": 1,
+      "P_eff": 1,
       "serp": null,
       "why": "词不足 11<20"
     },
     {
-      "name": "Incremental RTS",
-      "slug": "incrementalrts",
+      "name": "Emery Hearts",
+      "slug": "emeryhearts",
       "eaState": null,
-      "reviews": 150,
-      "words": 9,
-      "guideWords": 0,
-      "guideShare": 0,
+      "reviews": 17,
+      "words": 10,
+      "guideWords": 1,
+      "guideShare": 10,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 10<20"
+    },
+    {
+      "name": "Infinite Loop: Incremental",
+      "slug": "infiniteloopincremental",
+      "eaState": null,
+      "reviews": 139,
+      "words": 7,
+      "guideWords": 1,
+      "guideShare": 14.3,
       "P": 1,
       "P_eff": 1,
       "serp": null,
-      "why": "词不足 9<20"
+      "why": "词不足 7<20"
     }
   ]
 }

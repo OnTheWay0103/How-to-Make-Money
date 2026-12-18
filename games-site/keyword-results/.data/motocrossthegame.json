@@ -31,6 +31,21 @@
       "noiseRate": 0.4314,
       "anchorRate": 0.5686,
       "newKeywords": 18
+    },
+    {
+      "at": "2026-12-18T13:52:18.477Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 315,
+      "dedup": 204,
+      "valid": 117,
+      "independent": 108,
+      "variants": 9,
+      "noise": 87,
+      "noiseRate": 0.4265,
+      "anchorRate": 0.5735,
+      "newKeywords": 19
     }
   ],
   "keywords": {
@@ -41,7 +56,7 @@
         "google_suggest:二阶:get"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "can you get motocross the game on ps5": {
@@ -51,7 +66,7 @@
         "google_suggest:二阶:get"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "can you get motocross the game on xbox": {
@@ -61,7 +76,7 @@
         "google_suggest:二阶:get"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "does motocross the game have a release date": {
@@ -71,18 +86,17 @@
         "google_suggest:二阶:date"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "how much is motocross the game going to cost": {
       "category": "Info/发售平台",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:going",
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "how to download motocross the game": {
@@ -92,7 +106,7 @@
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "how to get motocross the game": {
@@ -103,7 +117,7 @@
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "how to get motocross the game early": {
@@ -139,7 +153,7 @@
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "how to get motocross the game on xbox": {
@@ -150,7 +164,7 @@
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "how to play motocross the game alpha": {
@@ -161,7 +175,7 @@
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "how to play motocross the game early": {
@@ -214,19 +228,18 @@
         "google_suggest:二阶:console"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "motocross the game": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:access",
         "google_suggest:二阶:alpha",
+        "google_suggest:二阶:buy",
         "google_suggest:二阶:early",
         "google_suggest:二阶:gameplay",
         "google_suggest:二阶:get",
-        "google_suggest:二阶:going",
         "google_suggest:后缀:beginner guide",
         "google_suggest:后缀:best layout",
         "google_suggest:后缀:demo",
@@ -244,28 +257,29 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "motocross the game 2026 gameplay": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:gameplay",
-        "google_suggest:二阶:play"
+        "google_suggest:二阶:2026",
+        "google_suggest:二阶:gameplay"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "motocross the game 2026 ps5": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:2026",
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "motocross the game 2026 release date": {
@@ -275,17 +289,18 @@
         "google_suggest:二阶:2026"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "motocross the game 2026 xbox": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:2026",
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "motocross the game acces anticipé": {
@@ -302,11 +317,10 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:access",
         "google_suggest:二阶:alpha"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "motocross the game alpha download": {
@@ -317,7 +331,7 @@
         "google_suggest:二阶:download"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "motocross the game alpha gameplay": {
@@ -326,11 +340,10 @@
       "sources": [
         "google_suggest:二阶:alpha",
         "google_suggest:二阶:gameplay",
-        "google_suggest:二阶:play",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "motocross the game alpha release": {
@@ -340,7 +353,7 @@
         "google_suggest:二阶:alpha"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "motocross the game buy": {
@@ -350,18 +363,19 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "motocross the game coming to console": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:coming",
         "google_suggest:二阶:console",
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "motocross the game console release": {
@@ -371,7 +385,7 @@
         "google_suggest:二阶:console"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "motocross the game console release date": {
@@ -382,7 +396,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "motocross the game date de sortie": {
@@ -392,7 +406,7 @@
         "google_suggest:二阶:date"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "motocross the game demo download": {
@@ -402,7 +416,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "motocross the game download": {
@@ -419,24 +433,21 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:access",
         "google_suggest:二阶:early",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "motocross the game early access date": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:access",
-        "google_suggest:二阶:date",
         "google_suggest:二阶:early"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "motocross the game early access download": {
@@ -446,19 +457,17 @@
         "google_suggest:二阶:early"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "motocross the game early access price": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:access",
-        "google_suggest:二阶:early",
-        "google_suggest:后缀:price"
+        "google_suggest:二阶:early"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "motocross the game early access release date": {
@@ -489,7 +498,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "motocross the game game vector": {
@@ -499,18 +508,17 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "motocross the game gameplay": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:play",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "motocross the game how to play": {
@@ -520,7 +528,7 @@
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "motocross the game kickstarter": {
@@ -530,7 +538,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "motocross the game launch date": {
@@ -540,7 +548,7 @@
         "google_suggest:二阶:date"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "motocross the game leaked gameplay": {
@@ -550,7 +558,7 @@
         "google_suggest:二阶:gameplay"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "motocross the game mtg release date": {
@@ -560,29 +568,27 @@
         "google_suggest:二阶:date"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "motocross the game new gameplay": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:gameplay",
-        "google_suggest:二阶:play"
+        "google_suggest:二阶:gameplay"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "motocross the game player count": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:console",
-        "google_suggest:二阶:play"
+        "google_suggest:二阶:console"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "motocross the game playstation": {
@@ -632,7 +638,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "motocross the game price aud": {
@@ -642,7 +648,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "motocross the game price on steam": {
@@ -662,7 +668,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "motocross the game ps5 pre order": {
@@ -672,19 +678,18 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "motocross the game ps5 price": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:后缀:price",
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
-      "variantOf": null
+      "lastSeen": "2026-12-18",
+      "variantOf": "motocross the game price ps5"
     },
     "motocross the game ps5 release": {
       "category": "Info/发售平台",
@@ -693,7 +698,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "motocross the game ps5 release date": {
@@ -704,7 +709,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "motocross the game release": {
@@ -714,7 +719,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "motocross the game release date": {
@@ -726,7 +731,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "motocross the game release date 2026": {
@@ -738,7 +743,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": "motocross the game 2026 release date"
     },
     "motocross the game release date and price": {
@@ -749,31 +754,28 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "motocross the game release date and time": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:date",
         "google_suggest:二阶:release",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "motocross the game release date for console": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:date",
-        "google_suggest:二阶:release",
-        "google_suggest:后缀:release date"
+        "google_suggest:二阶:date"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": "motocross the game console release date"
     },
     "motocross the game release date pc": {
@@ -785,7 +787,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "motocross the game release date ps5": {
@@ -797,7 +799,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": "motocross the game ps5 release date"
     },
     "motocross the game release date reddit": {
@@ -810,19 +812,18 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "motocross the game release date steam": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:date",
         "google_suggest:二阶:release",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "motocross the game release date xbox": {
@@ -835,7 +836,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "motocross the game release date xbox one": {
@@ -847,7 +848,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "motocross the game release date xbox series x": {
@@ -859,18 +860,17 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "motocross the game release price": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:release",
-        "google_suggest:后缀:price"
+        "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "motocross the game release schedule": {
@@ -880,17 +880,18 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "motocross the game release schedule 2026": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:2026",
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "motocross the game release time": {
@@ -900,7 +901,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "motocross the game releases 2026": {
@@ -910,7 +911,7 @@
         "google_suggest:二阶:2026"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "motocross the game steam": {
@@ -920,17 +921,18 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "motocross the game steam charts": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:探针:steam"
+        "google_suggest:探针:steam",
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "motocross the game steam deck": {
@@ -940,7 +942,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "motocross the game steam delay": {
@@ -950,7 +952,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "motocross the game steam key": {
@@ -960,7 +962,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "motocross the game steam price": {
@@ -970,8 +972,8 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
-      "variantOf": null
+      "lastSeen": "2026-12-18",
+      "variantOf": "motocross the game price steam"
     },
     "motocross the game steam release": {
       "category": "Info/发售平台",
@@ -980,7 +982,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "motocross the game steam release date": {
@@ -990,7 +992,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": "motocross the game release date steam"
     },
     "motocross the game steamdb": {
@@ -1000,7 +1002,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "motocross the game system requirements": {
@@ -1010,7 +1012,7 @@
         "google_suggest:二阶:console"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "motocross the game xbox": {
@@ -1020,7 +1022,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "motocross the game xbox one": {
@@ -1030,7 +1032,7 @@
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "motocross the game xbox pre order": {
@@ -1040,7 +1042,7 @@
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "motocross the game xbox price": {
@@ -1050,7 +1052,7 @@
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": "motocross the game price xbox"
     },
     "motocross the game xbox release": {
@@ -1060,7 +1062,7 @@
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "motocross the game xbox release date": {
@@ -1070,7 +1072,7 @@
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": "motocross the game release date xbox"
     },
     "motocross the game xbox series s": {
@@ -1080,7 +1082,7 @@
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "motocross the game xbox series x": {
@@ -1090,7 +1092,7 @@
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "motocross the game xbox x": {
@@ -1100,7 +1102,7 @@
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "mtg motocross the game date de sortie": {
@@ -1110,7 +1112,7 @@
         "google_suggest:二阶:date"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "mtg motocross the game download": {
@@ -1120,7 +1122,7 @@
         "google_suggest:二阶:download"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "mtg motocross the game ps5": {
@@ -1130,17 +1132,18 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "mtg motocross the game ps5 release date": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:date",
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "mtg motocross the game xbox": {
@@ -1150,7 +1153,7 @@
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "when does motocross the game come to console": {
@@ -1170,7 +1173,7 @@
         "google_suggest:二阶:get"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "will motocross the game be on console": {
@@ -1180,7 +1183,7 @@
         "google_suggest:二阶:console"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "did motocross the game get delayed": {
@@ -1262,7 +1265,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "motocross the game how to whip": {
@@ -1272,7 +1275,7 @@
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "motocross the game on console": {
@@ -1292,7 +1295,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "motocross the game sur steam": {
@@ -1312,17 +1315,18 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "motocross the game tips and tricks": {
       "category": "Guide/Beginner",
       "pageType": "2 Beginner",
       "sources": [
+        "google_suggest:后缀:guide",
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "motocross the game update today": {
@@ -1332,7 +1336,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "motocross the game updates": {
@@ -1352,7 +1356,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "will motocross the game have mods": {
@@ -1364,9 +1368,200 @@
       "firstSeen": "2026-12-04",
       "lastSeen": "2026-12-04",
       "variantOf": null
+    },
+    "how to pre order motocross the game": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "is motocross the game coming to ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:coming"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "motocross the game coming out": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:coming"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "motocross the game download free": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:download"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "motocross the game latest update": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "motocross the game leaderboard": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "motocross the game mods": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "motocross the game price ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "motocross the game price steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "motocross the game release date console": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": "motocross the game console release date"
+    },
+    "motocross the game update": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "when did motocross the game come out": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:coming"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "when is motocross the game coming out on console": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:coming"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "when is motocross the game coming out on pc": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:coming"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "when is motocross the game coming out on ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:coming"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "when is motocross the game coming out on xbox": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:coming"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "when is motocross the game coming to xbox": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:coming"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "when is mtg motocross the game coming out": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:coming"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "when is the next motocross the game update": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-12-03T20:29:55.572Z"
+  "updatedAt": "2026-12-18T13:52:18.477Z"
 }

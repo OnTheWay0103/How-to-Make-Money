@@ -16,6 +16,21 @@
       "noiseRate": 0.5135,
       "anchorRate": 0.4865,
       "newKeywords": 54
+    },
+    {
+      "at": "2026-12-18T14:05:19.899Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 257,
+      "dedup": 145,
+      "valid": 106,
+      "independent": 98,
+      "variants": 8,
+      "noise": 39,
+      "noiseRate": 0.269,
+      "anchorRate": 0.731,
+      "newKeywords": 64
     }
   ],
   "keywords": {
@@ -26,7 +41,7 @@
         "google_suggest:二阶:cost"
       ],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "will winx club moonlight quest be multiplayer": {
@@ -36,18 +51,17 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "winx club - moonlight quest nintendo switch": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:nintendo",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "winx club - moonlight quest price": {
@@ -57,7 +71,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "winx club - moonlight quest ps5": {
@@ -67,7 +81,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "winx club - moonlight quest release date": {
@@ -78,7 +92,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "winx club - moonlight quest steam": {
@@ -88,7 +102,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "winx club - moonlight quest switch": {
@@ -98,7 +112,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "winx club moonlight quest characters": {
@@ -108,7 +122,7 @@
         "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "winx club moonlight quest consoles": {
@@ -126,12 +140,11 @@
       "category": "Info/发售平台",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:cost",
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-01",
-      "variantOf": null
+      "lastSeen": "2026-12-18",
+      "variantOf": "winx club - moonlight quest cost"
     },
     "winx club moonlight quest date": {
       "category": "Other",
@@ -141,28 +154,28 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "winx club moonlight quest date de sortie": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:date"
+        "google_suggest:二阶:date",
+        "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "winx club moonlight quest demo": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:后缀:demo",
-        "google_suggest:裸词"
+        "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "winx club moonlight quest epic games": {
@@ -180,22 +193,20 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:品牌+game",
-        "google_suggest:裸词"
+        "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "winx club moonlight quest game pass": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:pass",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "winx club moonlight quest game price": {
@@ -206,7 +217,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "winx club moonlight quest game release date": {
@@ -214,12 +225,11 @@
       "pageType": "5 FAQ",
       "sources": [
         "google_suggest:二阶:date",
-        "google_suggest:二阶:release",
         "google_suggest:后缀:release date",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "winx club moonlight quest game steam": {
@@ -230,7 +240,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "winx club moonlight quest game switch": {
@@ -240,7 +250,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "winx club moonlight quest gameplay": {
@@ -258,11 +268,10 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:gamescom",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "winx club moonlight quest multiplayer": {
@@ -294,7 +303,7 @@
         "google_suggest:二阶:switch"
       ],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-18",
       "variantOf": "winx club - moonlight quest nintendo switch"
     },
     "winx club moonlight quest nintendo switch 2": {
@@ -311,12 +320,10 @@
       "category": "Boss/Characters",
       "pageType": "4 核心机制/Boss",
       "sources": [
-        "google_suggest:二阶:playable",
-        "google_suggest:后缀:characters",
-        "google_suggest:裸词"
+        "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "winx club moonlight quest playstation": {
@@ -343,20 +350,22 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:cost",
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-01",
-      "variantOf": null
+      "lastSeen": "2026-12-18",
+      "variantOf": "winx club - moonlight quest steam price"
     },
     "winx club moonlight quest ps5 valor": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:preço",
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "winx club moonlight quest release": {
@@ -376,7 +385,7 @@
         "google_suggest:二阶:date"
       ],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-18",
       "variantOf": "winx club - moonlight quest release date"
     },
     "winx club moonlight quest release date switch": {
@@ -384,11 +393,10 @@
       "pageType": "5 FAQ",
       "sources": [
         "google_suggest:二阶:date",
-        "google_suggest:二阶:release",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "winx club moonlight quest steam page": {
@@ -398,7 +406,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "winx club moonlight quest steam price": {
@@ -418,18 +426,17 @@
         "google_suggest:二阶:switch"
       ],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "winx club moonlight quest switch 2": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:switch",
-        "google_suggest:裸词"
+        "google_suggest:二阶:switch"
       ],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "winx club moonlight quest switch game": {
@@ -439,17 +446,18 @@
         "google_suggest:二阶:switch"
       ],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-18",
       "variantOf": "winx club moonlight quest game switch"
     },
     "winx club moonlight quest switch physical": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:physical",
         "google_suggest:二阶:switch"
       ],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "winx club moonlight quest switch pre order": {
@@ -459,7 +467,7 @@
         "google_suggest:二阶:switch"
       ],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "winx club moonlight quest switch price": {
@@ -471,7 +479,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "winx club moonlight quest switch release date": {
@@ -481,7 +489,7 @@
         "google_suggest:二阶:switch"
       ],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-18",
       "variantOf": "winx club moonlight quest release date switch"
     },
     "winx club moonlight quest switch vorbestellen": {
@@ -501,7 +509,7 @@
         "google_suggest:二阶:vai"
       ],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "winx club moonlight quest vai ser pago": {
@@ -511,7 +519,7 @@
         "google_suggest:二阶:vai"
       ],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "winx club moonlight quest vai ter coop": {
@@ -521,7 +529,7 @@
         "google_suggest:二阶:vai"
       ],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "winx club moonlight quest vai ter multiplayer": {
@@ -532,7 +540,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "winx club moonlight quest vai ter na steam": {
@@ -543,7 +551,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "winx club moonlight quest vai ter para pc": {
@@ -553,7 +561,7 @@
         "google_suggest:二阶:vai"
       ],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "winx club moonlight quest wiki": {
@@ -563,7 +571,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "winx club moonlight quest wikipedia": {
@@ -573,7 +581,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "winx club moonlight quest xbox game pass": {
@@ -586,9 +594,675 @@
       "firstSeen": "2026-12-01",
       "lastSeen": "2026-12-01",
       "variantOf": null
+    },
+    "is winx club moonlight quest co op": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:co op"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "will winx club moonlight quest have a physical copy": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:copy",
+        "google_suggest:二阶:physical"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "winx club - moonlight quest coop": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "winx club - moonlight quest cost": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "winx club - moonlight quest gameplay": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "winx club - moonlight quest physical copy": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:physical",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "winx club - moonlight quest physical release": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:physical"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "winx club - moonlight quest preço": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "winx club - moonlight quest prix steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "winx club - moonlight quest review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "winx club - moonlight quest steam charts": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "winx club - moonlight quest steam key": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "winx club - moonlight quest steam price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "winx club - moonlight quest steam verde": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "winx club - moonlight quest xbox": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "winx club moonlight quest all characters": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:all",
+        "google_suggest:后缀:characters"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "winx club moonlight quest all playable characters": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:all"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "winx club moonlight quest allkeyshop": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:all"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "winx club moonlight quest bosses": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:bosses",
+        "google_suggest:后缀:boss"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "winx club moonlight quest cloud tower code": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:code",
+        "google_suggest:后缀:codes"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "winx club moonlight quest code": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:code",
+        "google_suggest:后缀:codes"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "winx club moonlight quest é multiplayer": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:multiplayer"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "winx club moonlight quest full game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "winx club moonlight quest game engine": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "winx club moonlight quest game key": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "winx club moonlight quest game length": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "winx club moonlight quest guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:guide",
+        "google_suggest:后缀:tips"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "winx club moonlight quest instant gaming": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:gameplay"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "winx club moonlight quest mini game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "winx club moonlight quest nintendo switch download": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "winx club moonlight quest patch": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "winx club moonlight quest pc steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "winx club moonlight quest physical": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:physical"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "winx club moonlight quest physical copy": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:copy"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": "winx club - moonlight quest physical copy"
+    },
+    "winx club moonlight quest physical copy release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:copy",
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:physical",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "winx club moonlight quest precio": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:preço"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "winx club moonlight quest precio steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:preço",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "winx club moonlight quest preço pc": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:preço"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "winx club moonlight quest preço steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:preço"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "winx club moonlight quest preis steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "winx club moonlight quest prezzo": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:preço"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "winx club moonlight quest ps5 cd": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "winx club moonlight quest ps5 disc": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "winx club moonlight quest ps5 physical": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:physical",
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "winx club moonlight quest ps5 physical copy": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:copy",
+        "google_suggest:二阶:physical",
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "winx club moonlight quest ps5 release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:后缀:release date",
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "winx club moonlight quest ps5 купить": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "winx club moonlight quest ps5 цена": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "winx club moonlight quest quanto custa": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:preço"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "winx club moonlight quest steam deck": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "winx club moonlight quest steam preço": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": "winx club moonlight quest preço steam"
+    },
+    "winx club moonlight quest switch 2 physical": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:physical",
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "winx club moonlight quest switch amazon": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "winx club moonlight quest switch gameplay": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:gameplay",
+        "google_suggest:二阶:switch",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "winx club moonlight quest switch lite": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "winx club moonlight quest switch physical copy": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:copy",
+        "google_suggest:二阶:physical",
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "winx club moonlight quest switch review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "winx club moonlight quest switch update": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "winx club moonlight quest tem multiplayer": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:multiplayer"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "winx club moonlight quest the abandoned room code": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:code"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "winx club moonlight quest trophy guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:guide",
+        "google_suggest:后缀:tips"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "winx club moonlight quest update": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "winx club moonlight quest valor": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:preço"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "winx club moonlight quest walkthrough": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:gameplay",
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-30T20:45:07.562Z"
+  "updatedAt": "2026-12-18T14:05:19.899Z"
 }

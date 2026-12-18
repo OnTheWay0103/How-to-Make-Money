@@ -31,6 +31,21 @@
       "noiseRate": 0.2937,
       "anchorRate": 0.7063,
       "newKeywords": 0
+    },
+    {
+      "at": "2026-12-18T13:51:07.088Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 349,
+      "dedup": 282,
+      "valid": 202,
+      "independent": 192,
+      "variants": 10,
+      "noise": 80,
+      "noiseRate": 0.2837,
+      "anchorRate": 0.7163,
+      "newKeywords": 26
     }
   ],
   "keywords": {
@@ -41,7 +56,7 @@
         "google_suggest:二阶:tom"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business 2026 release date": {
@@ -53,7 +68,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business air date": {
@@ -64,7 +79,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business black ops 2": {
@@ -75,7 +90,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business books": {
@@ -86,7 +101,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business bright ideas": {
@@ -96,7 +111,7 @@
         "google_suggest:二阶:ideas"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business c4 review": {
@@ -116,7 +131,7 @@
         "google_suggest:后缀:money"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business cast": {
@@ -126,7 +141,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business cast tom walker": {
@@ -136,7 +151,7 @@
         "google_suggest:二阶:tom"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business channel 4": {
@@ -147,7 +162,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business channel 4 air date": {
@@ -157,7 +172,7 @@
         "google_suggest:二阶:date"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business channel 4 cast": {
@@ -167,7 +182,7 @@
         "google_suggest:二阶:channel"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business channel 4 cast tom walker": {
@@ -177,7 +192,7 @@
         "google_suggest:二阶:tom"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business channel 4 characters": {
@@ -187,7 +202,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business channel 4 date": {
@@ -197,7 +212,7 @@
         "google_suggest:二阶:date"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business channel 4 documentary": {
@@ -207,7 +222,7 @@
         "google_suggest:二阶:channel"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business channel 4 drama": {
@@ -217,7 +232,7 @@
         "google_suggest:二阶:channel"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business channel 4 episodes": {
@@ -227,7 +242,7 @@
         "google_suggest:二阶:channel"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business channel 4 heather": {
@@ -237,7 +252,7 @@
         "google_suggest:二阶:channel"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business channel 4 how many episodes": {
@@ -247,7 +262,7 @@
         "google_suggest:二阶:channel"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business channel 4 jonathan pie": {
@@ -257,7 +272,7 @@
         "google_suggest:二阶:channel"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business channel 4 parents guide": {
@@ -267,7 +282,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business channel 4 reddit": {
@@ -277,7 +292,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business channel 4 release date": {
@@ -287,7 +302,7 @@
         "google_suggest:二阶:channel"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business channel 4 release date bbc": {
@@ -299,7 +314,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business channel 4 release date bbc cast": {
@@ -309,7 +324,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business channel 4 release date on netflix": {
@@ -319,7 +334,7 @@
         "google_suggest:二阶:date"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business channel 4 release date sky": {
@@ -330,7 +345,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business channel 4 review": {
@@ -340,7 +355,7 @@
         "google_suggest:二阶:channel"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business channel 4 rotten tomatoes": {
@@ -350,7 +365,7 @@
         "google_suggest:二阶:tom"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business channel 4 start date": {
@@ -360,7 +375,7 @@
         "google_suggest:二阶:date"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business channel 4 tom mckay": {
@@ -370,7 +385,7 @@
         "google_suggest:二阶:tom"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business channel 4 tom walker": {
@@ -380,7 +395,7 @@
         "google_suggest:二阶:tom"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business channel 4 trailer": {
@@ -390,7 +405,7 @@
         "google_suggest:二阶:channel"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business channel 4 true story": {
@@ -400,7 +415,7 @@
         "google_suggest:二阶:channel"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business channel 4 when does it start": {
@@ -410,7 +425,7 @@
         "google_suggest:二阶:channel"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business channel 4 where to watch": {
@@ -420,7 +435,7 @@
         "google_suggest:二阶:channel"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business channel 4 wikipedia": {
@@ -430,7 +445,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business definition": {
@@ -440,7 +455,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business demo coop": {
@@ -450,7 +465,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business demo multiplayer": {
@@ -461,7 +476,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business demo steam": {
@@ -471,7 +486,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business documentary": {
@@ -481,7 +496,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business documentary bbc": {
@@ -491,7 +506,7 @@
         "google_suggest:二阶:documentary"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business documentary cast": {
@@ -501,7 +516,7 @@
         "google_suggest:二阶:documentary"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business documentary channel 4": {
@@ -511,7 +526,7 @@
         "google_suggest:二阶:documentary"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": "dirty business channel 4 documentary"
     },
     "dirty business documentary netflix": {
@@ -521,7 +536,7 @@
         "google_suggest:二阶:documentary"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business documentary reddit": {
@@ -532,7 +547,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business documentary review": {
@@ -542,7 +557,7 @@
         "google_suggest:二阶:documentary"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business documentary trailer": {
@@ -552,7 +567,7 @@
         "google_suggest:二阶:documentary"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business documentary uk": {
@@ -562,7 +577,7 @@
         "google_suggest:二阶:documentary"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business documentary where to watch": {
@@ -572,7 +587,7 @@
         "google_suggest:二阶:documentary"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business drama wikipedia": {
@@ -582,17 +597,18 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business dresden dolls": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:dresden",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business episode 1": {
@@ -602,7 +618,7 @@
         "google_suggest:二阶:episode"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business episode 1 cast": {
@@ -612,7 +628,7 @@
         "google_suggest:二阶:episode"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business episode 2": {
@@ -622,7 +638,7 @@
         "google_suggest:二阶:episode"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business episode 2 cast": {
@@ -632,7 +648,7 @@
         "google_suggest:二阶:episode"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business episode 3": {
@@ -642,7 +658,7 @@
         "google_suggest:二阶:episode"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business episode 3 cast": {
@@ -652,7 +668,7 @@
         "google_suggest:二阶:episode"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business episode 4": {
@@ -662,7 +678,7 @@
         "google_suggest:二阶:episode"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business episode game": {
@@ -683,7 +699,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business episode length": {
@@ -693,7 +709,7 @@
         "google_suggest:二阶:episode"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business episode reddit": {
@@ -704,7 +720,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business episode story": {
@@ -714,7 +730,7 @@
         "google_suggest:二阶:episode"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business episode the boys": {
@@ -724,7 +740,7 @@
         "google_suggest:二阶:episode"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business episodes 2026": {
@@ -734,7 +750,7 @@
         "google_suggest:二阶:episode"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business episodes list": {
@@ -744,7 +760,7 @@
         "google_suggest:二阶:episode"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business free of charge": {
@@ -762,11 +778,10 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:free",
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business free of charge game": {
@@ -796,7 +811,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business game": {
@@ -808,7 +823,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business game demo": {
@@ -818,7 +833,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business game discord": {
@@ -835,11 +850,10 @@
       "category": "Guide/Beginner",
       "pageType": "4 核心机制/Boss",
       "sources": [
-        "google_suggest:后缀:guide",
-        "google_suggest:品牌+game"
+        "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business game money": {
@@ -849,7 +863,7 @@
         "google_suggest:后缀:money"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business game money glitch": {
@@ -859,7 +873,7 @@
         "google_suggest:后缀:money"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business game multiplayer": {
@@ -869,17 +883,18 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business game price": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:后缀:price"
+        "google_suggest:后缀:price",
+        "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business game ps5": {
@@ -887,22 +902,20 @@
       "pageType": "5 FAQ",
       "sources": [
         "google_suggest:品牌+game",
-        "google_suggest:探针:ps5",
-        "google_suggest:裸词"
+        "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business game reddit": {
       "category": "Info/发售平台",
       "pageType": "待定",
       "sources": [
-        "google_suggest:后缀:reddit",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business game release": {
@@ -912,7 +925,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business game release date": {
@@ -922,7 +935,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business game review": {
@@ -932,18 +945,17 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business game steam": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:品牌+game",
-        "google_suggest:裸词"
+        "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business game steam deck": {
@@ -964,7 +976,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business game tips and tricks": {
@@ -984,7 +996,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business game unicorn": {
@@ -1004,7 +1016,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business game wiki": {
@@ -1014,7 +1026,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business game workers": {
@@ -1031,11 +1043,10 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:品牌+game",
-        "google_suggest:裸词"
+        "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business gameplay": {
@@ -1045,7 +1056,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business gioco ps5": {
@@ -1055,7 +1066,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business how to watch": {
@@ -1065,7 +1076,7 @@
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business ideas": {
@@ -1079,7 +1090,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business ideas to make money": {
@@ -1091,7 +1102,7 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business jeux ps5": {
@@ -1101,7 +1112,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business juego ps5": {
@@ -1111,7 +1122,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business live": {
@@ -1121,7 +1132,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business lyrics": {
@@ -1131,7 +1142,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business main characters": {
@@ -1141,19 +1152,19 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business meaning": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:tactics",
         "google_suggest:后缀:price",
-        "google_suggest:探针:characters"
+        "google_suggest:探针:characters",
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business mods": {
@@ -1163,7 +1174,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business money cheat": {
@@ -1173,7 +1184,7 @@
         "google_suggest:后缀:money"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business movie": {
@@ -1183,7 +1194,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business movie tom cruise": {
@@ -1193,7 +1204,7 @@
         "google_suggest:二阶:tom"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business name generator": {
@@ -1203,7 +1214,7 @@
         "google_suggest:二阶:names"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business names": {
@@ -1214,7 +1225,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business names generator": {
@@ -1225,7 +1236,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business news": {
@@ -1235,7 +1246,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business nexus mods": {
@@ -1245,7 +1256,7 @@
         "google_suggest:后缀:mods"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business pick up lines": {
@@ -1255,7 +1266,7 @@
         "google_suggest:后缀:best layout"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business plot": {
@@ -1265,7 +1276,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business podcast": {
@@ -1275,7 +1286,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business practice": {
@@ -1287,7 +1298,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business practices": {
@@ -1307,7 +1318,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business real characters": {
@@ -1317,7 +1328,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business recap": {
@@ -1327,7 +1338,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business release date": {
@@ -1338,7 +1349,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business release date channel 4": {
@@ -1350,7 +1361,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": "dirty business channel 4 release date"
     },
     "dirty business release date game": {
@@ -1362,7 +1373,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": "dirty business game release date"
     },
     "dirty business release date steam": {
@@ -1374,7 +1385,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business review channel 4": {
@@ -1421,22 +1432,20 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:review",
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business review rotten tomatoes": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:review",
         "google_suggest:二阶:tom"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business review telegraph": {
@@ -1487,7 +1496,7 @@
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business series 2026": {
@@ -1497,7 +1506,7 @@
         "google_suggest:二阶:series"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business series cast": {
@@ -1507,7 +1516,7 @@
         "google_suggest:二阶:series"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business series channel 4": {
@@ -1517,7 +1526,7 @@
         "google_suggest:二阶:series"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business series episodes": {
@@ -1527,7 +1536,7 @@
         "google_suggest:二阶:series"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business series how many episodes": {
@@ -1537,7 +1546,7 @@
         "google_suggest:二阶:series"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business series reddit": {
@@ -1548,7 +1557,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business series release date": {
@@ -1561,18 +1570,17 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business series review": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:review",
         "google_suggest:二阶:series"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business series trailer": {
@@ -1582,7 +1590,7 @@
         "google_suggest:二阶:series"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business series where to watch": {
@@ -1592,7 +1600,7 @@
         "google_suggest:二阶:series"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business slang": {
@@ -1602,7 +1610,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business song": {
@@ -1612,7 +1620,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business start date": {
@@ -1622,7 +1630,7 @@
         "google_suggest:二阶:date"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business steam": {
@@ -1632,7 +1640,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business steam cd key": {
@@ -1642,7 +1650,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business steam charts": {
@@ -1652,7 +1660,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business steam deck": {
@@ -1672,7 +1680,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": "dirty business demo steam"
     },
     "dirty business steam game": {
@@ -1682,7 +1690,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": "dirty business game steam"
     },
     "dirty business steam how many players": {
@@ -1692,7 +1700,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business steam key": {
@@ -1702,8 +1710,8 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
-      "variantOf": null
+      "lastSeen": "2026-12-18",
+      "variantOf": "dirty business key steam"
     },
     "dirty business steam mods": {
       "category": "Mods",
@@ -1713,7 +1721,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business steam price": {
@@ -1723,7 +1731,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": "dirty business price steam"
     },
     "dirty business steam reddit": {
@@ -1734,7 +1742,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business steam release date": {
@@ -1744,7 +1752,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": "dirty business release date steam"
     },
     "dirty business steam review": {
@@ -1754,7 +1762,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business steamdb": {
@@ -1764,7 +1772,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business tactics": {
@@ -1775,19 +1783,18 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business tactics reddit": {
       "category": "Info/发售平台",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:tactics",
         "google_suggest:后缀:tier list",
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business television show episode guide": {
@@ -1797,7 +1804,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business theme": {
@@ -1807,7 +1814,7 @@
         "google_suggest:后缀:best layout"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business tips": {
@@ -1827,7 +1834,7 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business to make money": {
@@ -1837,7 +1844,7 @@
         "google_suggest:后缀:money"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business toby jones": {
@@ -1847,7 +1854,7 @@
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business toby willison": {
@@ -1857,7 +1864,7 @@
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business tom cruise": {
@@ -1868,7 +1875,7 @@
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business tom mckay": {
@@ -1879,7 +1886,7 @@
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business tom walker": {
@@ -1890,7 +1897,7 @@
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business true story wikipedia": {
@@ -1900,7 +1907,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business tv review": {
@@ -1920,7 +1927,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business tv wiki": {
@@ -1930,7 +1937,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business vs schedule 1": {
@@ -1940,7 +1947,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business vs schedule 1 reddit": {
@@ -1950,7 +1957,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business walkthrough": {
@@ -1960,7 +1967,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business where to stream": {
@@ -1970,7 +1977,7 @@
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business where to watch australia": {
@@ -1980,7 +1987,7 @@
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business wiki game": {
@@ -1990,7 +1997,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": "dirty business game wiki"
     },
     "dirty business words": {
@@ -2000,7 +2007,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "dirty business youtube": {
@@ -2010,7 +2017,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "funny dirty business names": {
@@ -2020,7 +2027,7 @@
         "google_suggest:二阶:names"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "how do dirty business tactics work": {
@@ -2037,11 +2044,10 @@
       "category": "Co-op/Multiplayer",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:free",
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "is dirty business free of charge the full game": {
@@ -2071,7 +2077,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "steam dirty business free of charge": {
@@ -2091,7 +2097,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "the boys dirty business wiki": {
@@ -2101,7 +2107,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     },
     "when was dirty business released": {
@@ -2111,11 +2117,275 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "dirty business auf ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "dirty business best money": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:后缀:money"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "dirty business cd key": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:key"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "dirty business cheap key": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:key"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "dirty business dresden dolls chords": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:dresden"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "dirty business dresden dolls lyrics": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:dresden"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "dirty business dresden dolls lyrics meaning": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:dresden"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "dirty business dresden dolls meaning": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:dresden",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "dirty business dresden dolls piano": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:dresden"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "dirty business episodes": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:episode"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "dirty business game cheat": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "dirty business game key": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:key",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "dirty business game steam key": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:key"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "dirty business key eneba": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:key"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "dirty business key steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:key"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "dirty business keyforsteam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:key"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "dirty business money hack": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:money"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "dirty business pc key": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:key"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "dirty business reddit game": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": "dirty business game reddit"
+    },
+    "dirty business series": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "dirty business series wiki": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:series",
+        "google_suggest:后缀:wiki"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "dirty business spiel ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "dirty business steam free": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "dirty business steam key cheap": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:key",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "dirty business streaming": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "variantOf": null
+    },
+    "dirty business xbox release": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-17T20:35:19.160Z"
+  "updatedAt": "2026-12-18T13:51:07.088Z"
 }

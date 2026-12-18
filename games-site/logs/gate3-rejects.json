@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-12-17T14:14:22.112Z",
+  "updatedAt": "2026-12-18T14:11:07.124Z",
   "rejects": {
     "autoimmune": {
       "name": "Auto Immune",
@@ -13,9 +13,9 @@
       "rejectedAt": "2026-11-16T20:41:51.298Z"
     },
     "dirtybusiness": {
-      "name": "dirtybusiness",
-      "reason": "撞名：321 条非噪声词条里 83 条指向 Channel 4 纪录片/电视剧（channel 4 characters / where to watch / episode guide / parents guide / true story wikipedia / tv wiki），7 条是 Dirty Work（aespa / Steely Dan 歌曲）、1 条 dirty bomb mods；真正的游戏词约 30 条、攻略型约 10~12 < 15。192 独立词是撞名虚高",
-      "rejectedAt": "2026-11-17T23:53:33.041Z"
+      "name": "Dirty Business",
+      "reason": "2026-12-18 21:00 复核（11-17 撞名结论 30 天 TTL 今天到期，词表未变）：317 词条里 Channel 4 电视剧/Documentary（channel 4 cast/episodes/where to watch）、The Boys 剧集、Dresden Dolls 歌曲占主导（约 109 条）；指向 Steam appid 4324480 的游戏词约 74 条、其中攻略型约 10-12 条（game guide/tips/wiki/cheat/money glitch/mods ≈12，另有 best money）< 15，192 独立词是撞名虚高 → 闸门 3 不通过",
+      "rejectedAt": "2026-12-18T14:11:07.124Z"
     },
     "nazizombies": {
       "name": "Nazi Zombies",
@@ -176,6 +176,11 @@
       "name": "GEARSMITH",
       "reason": "撞名：23 条有效词几乎全部指向非游戏（MTN gearsmith 自行车/货架品牌：gearsmith bike shop/bikes/cargo pants/jacket/meat grinder；Magic 万智牌卡牌 Gearsmith Prodigy / Gearsmith Guardian；gearsmith.in 印度公司/info；gearsmith minecraft texture pack）；指向本作（appid 5467120，Starwick Studio 像素 roguelite）的词仅 'gearsmith steam' 等 0-1 条。噪声率 77.7%、品牌锚定 22.3%。攻略型 23 条是撞名虚高，闸门3不通过",
       "rejectedAt": "2026-12-16T13:51:43.670Z"
+    },
+    "deeper": {
+      "name": "Deeper...",
+      "reason": "2026-12-18 21:00 人工扫词表：撞名严重——锚定词 'deeper' 是通用词，308 独立词/59 攻略型词绝大多数指向 Deeper 探鱼器(Deeper sonar/pro/quest/chirp)、Deeper Network VPN、Deeper Life 教会(daily manna/retreat)、Deeper Well 专辑(Kacey Musgraves)、Deeper 电影(Tom Cruise)、Deeper Sleep、Roblox DEEPER、We Need to Go Deeper 等；指向 Steam appid 5390670（短篇潜水游戏，~145 评测）的词仅约 13 条（deeper... steam / deeper... game / deeper... game endings / deeper... horror game / deeper game demo / deeper game ps5 / deeper game release date 等），攻略型仅 deeper... game endings / deeper... horror game 等 2-3 条 → 闸门 3 不通过",
+      "rejectedAt": "2026-12-18T14:11:07.093Z"
     }
   }
 }
