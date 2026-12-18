@@ -9,14 +9,14 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/groundbranch-settings-controls | 1117 | 23 | 2.06% | 6.5 | 1.59% | 1.30 | ground branch console commands | — |
-| /guides/groundbranch-weapons | 1085 | 29 | 2.67% | 6.1 | 1.59% | 1.69 | ground branch weapons | — |
-| /guides/groundbranch-multiplayer-coop | 794 | 5 | 0.63% | 7.1 | 1.59% | 0.40 | ground branch multiplayer | 改 title/description |
-| /guides/groundbranch-beginner-guide | 757 | 12 | 1.59% | 8.5 | 1.59% | 1.00 | ground branch wiki | — |
-| /guides/groundbranch-maps | 719 | 36 | 5.01% | 4.8 | 1.59% | 3.16 | ground branch maps | — |
-| /guides/groundbranch-mods | 524 | 7 | 1.34% | 7.7 | 1.59% | 0.84 | ground branch mods | — |
-| /guides/groundbranch-release-faq | 359 | 0 | 0.00% | 8.9 | 1.59% | 0.00 | is ground branch coming to console | 改 title/description |
-| / | 225 | 6 | 2.67% | 7.2 | 1.59% | 1.68 | ground branch wiki | — |
-| /guides/groundbranch-game-modes | 182 | 2 | 1.10% | 8.1 | 1.59% | 0.69 | ground branch onyx flame intel locations | — |
-| /guides | 146 | 3 | 2.05% | 13.7 | — | — | ground branch wiki | 样本不足 |
+| /guides/groundbranch-settings-controls | 1115 | 22 | 1.97% | 6.3 | 1.46% | 1.35 | ground branch console commands | — |
+| /guides/groundbranch-weapons | 1083 | 27 | 2.49% | 6.3 | 1.46% | 1.71 | ground branch weapons | — |
+| /guides/groundbranch-multiplayer-coop | 798 | 5 | 0.63% | 7.0 | 1.46% | 0.43 | ground branch multiplayer | 改 title/description |
+| /guides/groundbranch-beginner-guide | 754 | 11 | 1.46% | 8.4 | 1.46% | 1.00 | ground branch wiki | — |
+| /guides/groundbranch-maps | 734 | 37 | 5.04% | 4.7 | 1.46% | 3.46 | ground branch maps | — |
+| /guides/groundbranch-mods | 533 | 6 | 1.13% | 7.5 | 1.46% | 0.77 | ground branch mods | — |
+| /guides/groundbranch-release-faq | 368 | 0 | 0.00% | 8.8 | 1.46% | 0.00 | is ground branch coming to console | 改 title/description |
+| / | 229 | 6 | 2.62% | 7.2 | 1.46% | 1.80 | ground branch wiki | — |
+| /guides/groundbranch-game-modes | 182 | 2 | 1.10% | 8.2 | 1.46% | 0.75 | — | — |
+| /guides | 144 | 3 | 2.08% | 13.8 | — | — | ground branch wiki | 样本不足 |
 
