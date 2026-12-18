@@ -1,4 +1,4 @@
-# SEO 修复清单 — 2026-12-15
+# SEO 修复清单 — 2026-12-18
 
 站点：nivalisnightswiki　模式：本地 + 线上
 ERROR 0 / WARN 66
@@ -14,7 +14,6 @@ ERROR 0 / WARN 66
 | S-CANONICAL-STATIC | nivalisnightswiki/lib/metadata.ts | canonical 只在攻略页生成，静态页（/, /faq, /guides …）没有 canonical（已知缺口，暂不处理） |
 | P-TITLE-LEN | nivalisnightswiki/content/guides/apartment-customization-guide.md | title 89 字符（口径 40–60） |
 | P-DESC-LEN | nivalisnightswiki/content/guides/apartment-customization-guide.md | description 192 字符（口径 140–160） |
-| P-WORDS | nivalisnightswiki/content/guides/apartment-customization-guide.md | 930 词，低于项目口径 1200 |
 | P-INTERNAL | nivalisnightswiki/content/guides/apartment-customization-guide.md | 站内攻略链接 1 条（建议 ≥3） |
 | P-DESC-LEN | nivalisnightswiki/content/guides/beginner-guide.md | description 218 字符（口径 140–160） |
 | P-TITLE-LEN | nivalisnightswiki/content/guides/best-business-guide.md | title 81 字符（口径 40–60） |
@@ -28,6 +27,7 @@ ERROR 0 / WARN 66
 | P-WORDS | nivalisnightswiki/content/guides/city-districts-guide.md | 563 词，低于项目口径 1200 |
 | P-TITLE-LEN | nivalisnightswiki/content/guides/cloudpunk-comparison-guide.md | title 66 字符（口径 40–60） |
 | P-DESC-LEN | nivalisnightswiki/content/guides/cloudpunk-comparison-guide.md | description 215 字符（口径 140–160） |
+| P-WORDS | nivalisnightswiki/content/guides/cyberpunk-cafe-restaurant-games.md | 1110 词，低于项目口径 1200 |
 | P-TITLE-LEN | nivalisnightswiki/content/guides/day-night-cycle-guide.md | title 76 字符（口径 40–60） |
 | P-DESC-LEN | nivalisnightswiki/content/guides/day-night-cycle-guide.md | description 228 字符（口径 140–160） |
 | P-LEAD-LEN | nivalisnightswiki/content/guides/day-night-cycle-guide.md | 首段 81 词（口径 40–60） |

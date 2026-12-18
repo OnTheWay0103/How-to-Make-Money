@@ -2,16 +2,48 @@
 title: "Hidden Locations & City Secrets Guide — Exploration in Nivalis Nights"
 description: "Nivalis Nights hidden locations guide. The secret side of the city — waterways under the support pillars, the lower city, ocean mysteries, fog-day exploration, and how Achievement Points unlock new areas."
 category: "Activities"
-version: "Pre-release"
-updated: "2026-08-09"
+version: "1.0"
+updated: "2026-12-18"
 date: "2026-08-09"
-keywords: ["nivalis nights hidden locations", "nivalis nights secrets", "nivalis nights exploration", "nivalis nights hidden areas", "nivalis nights lower city", "nivalis nights unlock areas", "nivalis nights easter eggs"]
+keywords: ["nivalis nights hidden locations", "nivalis nights secrets", "nivalis nights exploration", "nivalis nights hidden areas", "nivalis nights lower city", "nivalis nights unlock areas", "nivalis nights easter eggs", "nivalis nights the network", "nivalis nights gen debtor hideout"]
 related:
   - city-districts-guide
   - transportation-guide
   - fishing-guide
   - best-business-guide
   - day-night-cycle-guide
+  - quest-marker-not-showing-guide
+sources:
+  - tier: "Official"
+    title: "Steam announcement — Nivalis Nights Update #5 and Update #6"
+    url: "https://store.steampowered.com/news/app/1488490"
+    date: "2026-12-18 (cited via patch notes)"
+    text: "Update #5 (15 Oct 2026) fixed a conditional blocker at 'Escape a Health Inspection' in The Network ('go back to where you helped the GenDebtors. Ava will talk to you and you'll then be able to continue the quest') and an Ava dialogue line in the Retirement Party quest. Update #6 (22 Oct 2026) fixed a condition mismatch in the Network quest."
+  - tier: "Community"
+    title: "Nivalis Nights Wiki & Guide — The Network quest guide"
+    url: "https://nivalis-nights.com/wiki/quests/the-network/"
+    date: "2026-12-18 (accessed)"
+    text: "Edison Mattix gives The Network after The Scorpion; starts with Ava's 'The delivery from Mr. Mattix has arrived.' conversation; requirements Lims >= 20, day 2+, tutorial step 1; 43 steps; district gates The Stacks 5 AP, Metro Hub 20 AP, Helix Monumental 110 AP, Calypso Island 120 AP, Oil Rig and Meridian Market none listed; failure choice in Ava's 'So, about Edison and Mica...' conversation ('Yes. I'm out. I can't bear the responsibility.'); rewards +1,000 and +2,500 money, items, recipes Rain Drop Cake / Rudd Kebab / Mei Ling, and relationship gains for Edison Mattix (+3 Business, +7 Friendship), Mica Rain, Cirian Krell, Freya Portlet, Reehan Scott, Cecil Grimes and others."
+  - tier: "Community"
+    title: "Fextralife — The Network"
+    url: "https://nivalisnights.wiki.fextralife.com/The_Network"
+    date: "2026-12-18 (accessed via search)"
+    text: "Objective table with path A vs path B alternatives and choice-dependent steps for The Network."
+  - tier: "Community"
+    title: "Into Indie Games — Nivalis Nights Walkthrough Part 2"
+    url: "https://intoindiegames.com/walkthroughs/nivalis-nights-walkthrough-part-2-buying-more-venues-and-doing-quests/"
+    date: "2026-12-18 (accessed via search)"
+    text: "Narrative walkthrough: accept Edison's favor, deposit IDs in the Gen Debtor Hideout chest in The Stacks, CorpSec health inspection and fine, Cirian Krell at Helix Monumental, Mica Rain, Harmony and Windowpane Lager, Conland Containers / Alexander, Odin's Pub, Calypso Island via Reehan and Finlay Basin at the Oil Rig, Freya frees Edison's niece, Edison hides and sends a gift."
+  - tier: "Community"
+    title: "SteamAH — Nivalis Nights: All Quests Guide"
+    url: "https://steamah.com/nivalis-nights-all-quests-guide/"
+    date: "2026-12-18 (accessed via search)"
+    text: "Notes The Network's 20-Lim requirement and that spending the Lims before the trigger can lock the player out; lists the full objective chain."
+  - tier: "Editorial"
+    title: "Quest section placement and summary"
+    url: "https://nivalisnightswiki.vercel.app/guides/hidden-locations-guide"
+    date: "2026-12-18"
+    text: "Grouping The Network under hidden locations (Gen Debtor Hideout in The Stacks) and the 'keep a 20-Lim buffer' advice are our synthesis of the sources above."
 ---
 
 # Hidden Locations & City Secrets — The Secret Side of Nivalis
@@ -66,6 +98,53 @@ This changes the exploration calculus in two ways:
 2. **Business success and exploration are the same loop.** Hitting business milestones opens areas; new areas contain new business opportunities; those opportunities generate new milestones. The city rewards the full-loop player.
 
 > **What we don't know:** which specific areas are Achievement-gated, what the milestones are, and whether any areas require *non-business* achievements (relationships, chess, fishing). Expect a mix — and expect the most interesting areas to demand more than money.
+
+## The Network Quest: Gen Debtor Hideout, District Gates and Rewards
+
+**The Network** is the post-launch quest that turns Achievement Points into a map key. Given by **Edison Mattix**, it sends you into the Gen Debtor Hideout in The Stacks and then across the city to Helix Monumental, Calypso Island, the Oil Rig and Meridian Market. It is the one verified quest chain in Nivalis that is built around paying attention to the city around you. [Community]
+
+### How to Start The Network
+
+- **Prerequisite:** the earlier quest **The Scorpion**, then an Ava conversation — "The delivery from Mr. Mattix has arrived." [Community]
+- **Requirements:** at least **20 Lims**, day 2 or later, and tutorial step 1 done. Community guides warn that spending below 20 Lims before the trigger can lock you out, so keep a small buffer on your first days. [Community]
+- **Length:** 43 steps, with several branches. In the first talk with Edison, "Count me in." opens the Gen Debtor Hideout route; "I can't take the risk." sends you through Ava instead. [Community]
+
+### District Gates for The Network
+
+| District | Achievement Points needed |
+|---|---|
+| The Stacks | 5 AP |
+| Metro Hub | 20 AP |
+| Helix Monumental | 110 AP |
+| Calypso Island | 120 AP |
+| Oil Rig | None listed |
+| Meridian Market | None listed |
+
+Because two stops sit behind high Achievement Point gates, this is a quest to finish mid-game rather than on day 2. [Community]
+
+### Key Stops Along the Route
+
+- **Gen Debtor Hideout (The Stacks):** deposit Edison's IDs in the hideout chest. Walking into the hideout does not advance the quest — you have to interact with the chest. [Community]
+- **Health Inspection branch:** one route starts with escaping a CorpSec health inspection and paying a fine before Edison contacts you again. [Community]
+- **Helix Monumental:** find the Notary and Cirian Krell, then report back to Edison. [Community]
+- **Calypso Island / Oil Rig:** reach Calypso Island through Captain Reehan Scott, and deal with Finlay Basin at the Oil Rig and Freya Portlet on the island. Freya frees Edison's niece, and Edison later goes into hiding and sends a gift. [Community]
+- **Meridian Market:** the final delivery steps (41–43) — settle with Mica Rain, make amends with Edison and complete the delivery. [Community]
+
+### Failure Point
+
+In the Ava conversation "So, about Edison and Mica... The Network and…", choosing **"Yes. I'm out. I can't bear the responsibility."** ends the quest in failure and can cost 1 achievement point. Back up your save before that conversation if you are unsure. [Community]
+
+### The Network Rewards
+
+| Reward | Detail |
+|---|---|
+| Money | +1,000 and +2,500 from separate conversations |
+| Recipes | Rain Drop Cake, Rudd Kebab, Mei Ling |
+| Key items | Gen Debt IDs, Purple Processing Card, Chow Mein, Shimmer Sage Look-a-Like, Scorpion Shimmer Chip, Bone Fragment, Sheet Music |
+| Relationship gains | Edison Mattix: Business +3, Friendship +7; Mica Rain: Friendship +3, Business +2; Cirian Krell: Romance +2, Friendship +1, Business +1 |
+| Smaller gains | Reehan Scott, Freya Portlet, Finn Amano, Harmony, Banor, Alexander, Alexandria and Cecil Grimes |
+
+Official patch notes already track this quest: Update #5 (15 October 2026) fixed a conditional blocker at "Escape a Health Inspection" — if you are stuck there, return to where you helped the GenDebtors and Ava will talk to you — and Update #6 (22 October 2026) fixed a condition mismatch in The Network. If the quest looks stuck, update the game first, then follow the [Quest Marker Not Showing guide](/guides/quest-marker-not-showing-guide). [Official]
 
 ## Fog Days — The Explorer's Weather
 

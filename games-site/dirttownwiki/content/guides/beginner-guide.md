@@ -3,7 +3,7 @@ title: "How to Play Dirt Town: Beginner Guide & First Steps"
 description: "New to Dirt Town? Learn the core loop, what to do in your first hour, how to earn your first money, and the beginner mistakes that waste time on Flower Hill."
 category: "Guides"
 version: "1.0"
-updated: "2026-12-16"
+updated: "2026-12-18"
 date: "2026-12-06"
 keywords:
   - dirt town how to play
@@ -13,6 +13,8 @@ keywords:
   - dirt town core loop
   - dirt town getting started
   - dirt town flower hill
+  - dirt town valley map
+  - dirt town the valley
   - dirt town ironstone
   - ironstone dirt town
   - dirt town azurite
@@ -30,6 +32,16 @@ sources:
     text: "Maps, machine roles, contracts and mission payouts from the Dirt Town Wiki: https://dirttowngame.wiki/guides/complete-dirt-town-guide/"
   - tier: "Community"
     text: "Recommended beginner flow and controller advice from NineWiki: https://ninewiki.com/guide/dirt-town-complete-guide/"
+  - tier: "Community"
+    title: "CheckpointGuides — Dirt Town Missions Walkthrough: All 8 Valley Contracts"
+    url: "https://checkpointguides.com/dirt-town-valley-missions/"
+    date: "2026-12-18 (accessed)"
+    text: "Valley measures 680 by 928 m; starting equipment is a pickup with Forward Station trailer, articulated hauler, large wheel loader and crawler dozer; the excavator is earned in the Excavator mission and the crusher is free in the west. Lists all 8 missions (Excavator, Swamp, Quartz, Ore, Crusher, Sand beach, The gap, Up The Hill Part 2) with the suggested order, the 150-tonne Ore total (50 t from each deposit), Sand beach pay of $6,600 clearing + $15,000 sand, and notes the 11 December update stopped blasting the Up The Hill Part 2 boulder from failing the mission."
+  - tier: "Community"
+    title: "Dirt Towns Wiki — Dirt Town Valley Map: Flower Hill, Valley, Badlands"
+    url: "https://dirttowns.wiki/guides/dirt-town-maps-valley-flower-hill"
+    date: "2026-12-18 (accessed)"
+    text: "Valley is 680 x 928 m of pine forest, rock, water and swamp; the load-out sits in the southeast with a track feeder and hooklift trucks; deposits are ironstone in the centre and northeast and azurite in the northwest; the creek pipe costs $2,000 and can carry water under a road."
   - tier: "Editorial"
     text: "The ordering of the first-hour steps and the mistake list are our synthesis of the sources above; they are not developer statements."
 ---
@@ -54,6 +66,29 @@ There are two maps in Early Access. [Community]
 | The Valley | Larger map with a load-out area | Longer projects once the basics click |
 
 Start on **Flower Hill**. It is smaller, it teaches the controls, and its fixed contracts give you a clear first goal. Move to The Valley when you can grade a flat pad and run a hauler without fighting the camera. [Community]
+
+## The Valley Map: Layout, Load-Out and All 8 Contracts
+
+The Valley is the main Early Access site — a **680 m × 928 m** map (0.25 m cells) of pine forest, rock, water and swamp, with 896 wet water tiles and four roads. It does not appear in the demo, which is limited to Flower Hill. [Community]
+
+- **What you start with:** a pickup towing the Forward Station trailer, an articulated hauler, a large wheel loader and a crawler dozer. The excavator is rescued in the first mission, and a wheeled crusher sits free in the west. [Community]
+- **Load-out:** in the **southeast**, a paved loop beside a track feeder and hooklift trucks. Dump material into the hopper and the trucks haul it away, paying per tonne. [Community]
+- **Deposits:** ironstone in the centre and northeast; azurite in the northwest (worth three times ironstone); three quartz pillars to the east (inside the swamp), southwest and west. Each deposit needs its own graded road — the azurite haul especially wants switchbacks and gravel because loaded haulers slide. [Community]
+
+| # | Valley contract | What it asks |
+|---|---|---|
+| 1 | Excavator | Pull the stuck excavator out of the swamp edge with the dozer or loader |
+| 2 | Swamp | Drain the eastern basin to roughly 75% by cutting a downhill trench |
+| 3 | Quartz | Blast the three spires with drill, dynamite and detonator to about 90% removal |
+| 4 | Ore | Sell 50 t from each of the three deposits — 150 t total, counted on sale only |
+| 5 | Crusher | Crush rock with the free wheeled crusher in the west |
+| 6 | Sand beach | Clear trees and topsoil, then cover the shore with 0.5 m of clean sand |
+| 7 | The gap | Jump the pickup across the canyon gap and land on its wheels |
+| 8 | Up The Hill Part 2 | Anchor the northeast boulder and drag it to the northern hilltop clearing |
+
+[Community]
+
+Suggested order is Excavator → Swamp → Quartz → Ore → Crusher → Sand beach → The gap → Up The Hill Part 2. **Sand beach** is the early earner: $6,600 for clearing plus $15,000 for the sand. The other seven missions pay no fixed task money, so on The Valley your income comes from selling material at the load-out. Since the 11 December update, blasting the boulder apart no longer fails Up The Hill Part 2. One caveat: guides disagree on the Sand beach coverage threshold — CheckpointGuides lists 75% reaching 2 m from shore while other guides quote 80%, so trust the in-game contract text. [Community]
 
 ## The Core Loop in Plain English
 

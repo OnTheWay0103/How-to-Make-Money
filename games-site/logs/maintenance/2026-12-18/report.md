@@ -1,61 +1,61 @@
 # 旧站维护队列 2026-12-18
 
-- 本批站点：12 个（mistfallhunterwiki, restorywiki, mycopunkwiki, groundbranchwiki, warhammersurvivorswiki, blinddescentwiki, zombieassaultresurgencewiki, phantomtowerwiki, waterparksimulatorwiki, moonlightpeakswiki, zedzonewiki, gotownwiki）
-- 任务总数：127
+- 本批站点：12 个（voidbreakerwiki, nivalisnightswiki, dirttownwiki, aincradwiki, witchspirewiki, grainrotwiki, deadlydaysroadtripwiki, mystraliawiki, shiftatmidnightwiki, queensdomainwiki, cpm2wiki, gonefishingwiki）
+- 任务总数：216
 - GSC 窗口：2026-11-19 → 2026-12-16
-- 生成时间：2026-12-18T00:10:36.302Z
+- 生成时间：2026-12-18T00:28:02.883Z
 
 ## 优先任务 Top 30
 
 | # | 站点 | 类型 | 关键词 | 曝光 | 排名 | 覆盖 | 动作 | 目标页 | 分数 |
 |---|---|---|---|---:|---:|---|---|---|---:|
-| 1 | warhammersurvivorswiki | gsc-gap | warhammer survivors tier list | 273 | 8.28 | heading | add-section | warhammer-survivors-weapon-evolutions | 235 |
-| 2 | gotownwiki | gsc-gap | gogo town | 76 | 9.93 | body | add-section | photo-mode-guide | 89 |
-| 3 | waterparksimulatorwiki | gsc-gap | royal hammer waterpark simulator | 95 | 5.06 | heading | add-section | repair-breakdown-golden-hammer-guide | 87 |
-| 4 | warhammersurvivorswiki | gsc-gap | warhammer survivors walkthrough | 79 | 6.99 | heading | add-section | warhammer-survivors-stages-guide | 70 |
-| 5 | waterparksimulatorwiki | gsc-gap | waterpark simulator royal hammer | 61 | 4.15 | heading | add-section | repair-breakdown-golden-hammer-guide | 57 |
-| 6 | warhammersurvivorswiki | gsc-gap | warhammer survivors gold farm | 57 | 8.53 | heading | add-section | warhammer-survivors-unlock-guide | 49 |
-| 7 | groundbranchwiki | gsc-gap | ground branch console commands | 55 | 7.27 | heading | add-section | groundbranch-settings-controls | 48 |
-| 8 | mistfallhunterwiki | autocomplete | mistfall hunter duo tier list | - | - | heading | add-section | boss-guide | 45 |
-| 9 | restorywiki | autocomplete | how long to complete gta 6 | - | - | none | new-page | - | 45 |
-| 10 | restorywiki | autocomplete | how long to complete gta 6 story mode | - | - | none | new-page | - | 45 |
-| 11 | restorywiki | autocomplete | how long to complete gta 5 story mode | - | - | none | new-page | - | 45 |
-| 12 | restorywiki | autocomplete | how long to complete gta 5 | - | - | none | new-page | - | 45 |
-| 13 | restorywiki | autocomplete | how long to complete ocarina of time | - | - | none | new-page | - | 45 |
-| 14 | restorywiki | autocomplete | how long to complete cyberpunk 2077 | - | - | none | new-page | - | 45 |
-| 15 | restorywiki | autocomplete | how long to complete rdr2 | - | - | none | new-page | - | 45 |
-| 16 | restorywiki | autocomplete | how long to complete 1000 piece puzzle | - | - | none | new-page | - | 45 |
-| 17 | restorywiki | autocomplete | how long to complete an ironman | - | - | none | new-page | - | 45 |
-| 18 | restorywiki | autocomplete | how to reshare stories | - | - | none | new-page | - | 45 |
-| 19 | restorywiki | autocomplete | how long to beat restore your island | - | - | none | new-page | - | 45 |
-| 20 | restorywiki | autocomplete | how long to beat days gone | - | - | none | new-page | - | 45 |
-| 21 | restorywiki | autocomplete | how long to finish gta 6 | - | - | none | new-page | - | 45 |
-| 22 | restorywiki | autocomplete | how long to finish steak in oven | - | - | none | new-page | - | 45 |
-| 23 | restorywiki | autocomplete | how long to finish one piece | - | - | body | add-section | repair-process-guide | 45 |
-| 24 | restorywiki | autocomplete | how long to finish gta 5 | - | - | none | new-page | - | 45 |
-| 25 | restorywiki | autocomplete | how long to finish gta 6 story | - | - | none | new-page | - | 45 |
-| 26 | restorywiki | autocomplete | how long to finish gta 5 story | - | - | none | new-page | - | 45 |
-| 27 | restorywiki | autocomplete | how long to finish cyberpunk 2077 | - | - | none | new-page | - | 45 |
-| 28 | restorywiki | autocomplete | how long to finish ocarina of time | - | - | none | new-page | - | 45 |
-| 29 | restorywiki | autocomplete | how long to finish rdr2 | - | - | none | new-page | - | 45 |
-| 30 | mycopunkwiki | autocomplete | mycopunk upgrades list | - | - | heading | add-section | beginner-guide | 45 |
+| 1 | queensdomainwiki | gsc-gap | queens domain top of tower of knowledge | 272 | 8.38 | heading | add-section | tower-of-knowledge-walkthrough | 234 |
+| 2 | aincradwiki | gsc-gap | echoes of aincrad max level | 110 | 7.64 | heading | add-section | beginner-guide | 96 |
+| 3 | queensdomainwiki | gsc-gap | queens domain stuck in tower of knowledge | 108 | 8.43 | heading | add-section | tower-of-knowledge-walkthrough | 93 |
+| 4 | voidbreakerwiki | gsc-gap | void breaker greed test | 47 | 8 | none | new-page | - | 81 |
+| 5 | voidbreakerwiki | gsc-gap | is voidbreaker multiplayer | 59 | 5.24 | body | add-section | faq | 75 |
+| 6 | voidbreakerwiki | gsc-gap | voidbreaker mods | 57 | 6.09 | body | add-section | beginner-guide | 72 |
+| 7 | queensdomainwiki | gsc-gap | strange silver etched skull queens domain | 57 | 7.67 | body | add-section | silver-skulls-and-mementos | 70 |
+| 8 | queensdomainwiki | gsc-gap | queens domain platinum | 72 | 7.32 | heading | add-section | endings-and-achievements | 63 |
+| 9 | dirttownwiki | gsc-gap | dirt town dedicated server | 73 | 9.23 | heading | add-section | faq | 62 |
+| 10 | queensdomainwiki | gsc-gap | queens domain first boss | 72 | 8.13 | heading | add-section | deimpo-mausoleum-walkthrough | 62 |
+| 11 | aincradwiki | gsc-gap | echos of aincrad mods | 35 | 7.89 | none | new-page | - | 61 |
+| 12 | queensdomainwiki | gsc-gap | silver etched skulls queens domain | 50 | 7.42 | body | add-section | silver-skulls-and-mementos | 61 |
+| 13 | queensdomainwiki | gsc-gap | queens domain final boss | 68 | 7.63 | heading | add-section | all-bosses | 59 |
+| 14 | queensdomainwiki | gsc-gap | queens domain hardest boss | 47 | 7.7 | body | add-section | all-bosses | 57 |
+| 15 | cpm2wiki | gsc-gap | cpm2 drag race rewards | 45 | 6 | body | add-section | cpm2-coins-money-guide | 57 |
+| 16 | cpm2wiki | gsc-gap | how to make money in cpm2 | 48 | 9.23 | body | add-section | cpm2-coins-money-guide | 57 |
+| 17 | aincradwiki | gsc-gap | can you dual wield in echoes of aincrad | 60 | 6.73 | heading | add-section | builds-guide | 53 |
+| 18 | queensdomainwiki | gsc-gap | queens domain ending 4 explained | 43 | 6.81 | body | add-section | tower-of-knowledge-walkthrough | 53 |
+| 19 | voidbreakerwiki | gsc-gap | voidbreaker greed test | 28 | 6.68 | none | new-page | - | 50 |
+| 20 | dirttownwiki | autocomplete | how to play dirt town with friends | - | - | heading | add-section | faq | 50 |
+| 21 | queensdomainwiki | gsc-gap | top of tower of knowledge queens domain | 59 | 8.81 | heading | add-section | tower-of-knowledge-walkthrough | 50 |
+| 22 | shiftatmidnightwiki | gsc-gap | frank park shift at midnight | 40 | 7 | body | add-section | new-customers-guide | 49 |
+| 23 | aincradwiki | gsc-gap | will echoes of aincrad be multiplayer | 39 | 7.41 | body | add-section | multiplayer-coop-guide | 48 |
+| 24 | queensdomainwiki | gsc-gap | queens domain witch boss | 39 | 7.33 | body | add-section | all-bosses | 48 |
+| 25 | queensdomainwiki | gsc-gap | queens domain skeleton boss | 53 | 6.55 | heading | add-section | all-bosses | 47 |
+| 26 | queensdomainwiki | gsc-gap | queens domain strange silver etched skull | 38 | 7.97 | body | add-section | silver-skulls-and-mementos | 46 |
+| 27 | voidbreakerwiki | autocomplete | how many rooms can be on one breaker | - | - | body | add-section | beginner-guide | 45 |
+| 28 | dirttownwiki | autocomplete | dirt town valley map | - | - | body | add-section | beginner-guide | 45 |
+| 29 | dirttownwiki | autocomplete | how to play dirty town in mobile | - | - | none | new-page | - | 45 |
+| 30 | aincradwiki | gsc-gap | will echoes of aincrad have multiplayer | 37 | 7.68 | body | add-section | pvp-duel-guide | 45 |
 
 ## 分站摘要
 
 | 站点 | 游戏名 | PV(30d) | 状态 | GSC | 曝光 | 页面数 | 缺口 | 下拉数 | 任务数 | 下拉错误 |
 |---|---|---:|---|---|---:|---:|---:|---:|---:|---|
-| mistfallhunterwiki | Mistfall Hunter | 221 | 加码 | ok | 2168 | 40 | 0 | 57 | 2 | - |
-| restorywiki | ReStory: Chill Electronics Repairs | 213 | 维持 | ok | 7189 | 19 | 0 | 55 | 21 | - |
-| mycopunkwiki | Mycopunk | 184 | 维持 | ok | 8866 | 10 | 2 | 37 | 3 | - |
-| groundbranchwiki | GROUND BRANCH | 175 | 加码 | ok | 5635 | 9 | 2 | 53 | 8 | - |
-| warhammersurvivorswiki | Warhammer Survivors | 172 | 维持 | ok | 6543 | 10 | 12 | 37 | 24 | - |
-| blinddescentwiki | Blind Descent | 161 | 加码 | ok | 1748 | 9 | 0 | 34 | 6 | - |
-| zombieassaultresurgencewiki | Zombie Assault: Resurgence | 118 | 维持 | ok | 1169 | 7 | 0 | 31 | 5 | - |
-| phantomtowerwiki | Phantom Tower | 115 | 加码 | ok | 989 | 22 | 0 | 30 | 6 | - |
-| waterparksimulatorwiki | Waterpark Simulator | 758 | 加码 | ok | 25100 | 32 | 10 | 34 | 11 | - |
-| moonlightpeakswiki | Moonlight Peaks | 691 | 加码 | ok | 34038 | 19 | 20 | 57 | 25 | - |
-| zedzonewiki | ZED ZONE | 479 | 加码 | ok | 9946 | 9 | 6 | 24 | 9 | - |
-| gotownwiki | Go-Go Town! | 465 | 加码 | ok | 11392 | 18 | 2 | 52 | 7 | - |
+| voidbreakerwiki | VOID/BREAKER | 462 | 加码 | ok | 10832 | 7 | 18 | 26 | 20 | - |
+| nivalisnightswiki | Nivalis Nights | 453 | 加码 | ok | 21272 | 31 | 16 | 37 | 16 | - |
+| dirttownwiki | Dirt Town | 171 | 维持 | ok | 5317 | 9 | 5 | 35 | 8 | - |
+| aincradwiki | Echoes of Aincrad | 154 | 维持 | ok | 16546 | 41 | 12 | 60 | 13 | - |
+| witchspirewiki | Witchspire | 154 | 维持 | ok | 3530 | 37 | 0 | 38 | 5 | - |
+| grainrotwiki | Grain Rot | 133 | 维持 | ok | 4017 | 39 | 0 | 35 | 1 | - |
+| deadlydaysroadtripwiki | Deadly Days: Roadtrip | 129 | 维持 | ok | 1065 | 8 | 0 | 27 | 2 | - |
+| mystraliawiki | Echoes of Mystralia | 125 | 加码 | ok | 2305 | 31 | 0 | 33 | 0 | - |
+| shiftatmidnightwiki | Shift At Midnight | 1209 | 加码 | ok | 41795 | 82 | 39 | 60 | 40 | - |
+| queensdomainwiki | Queen | 556 | 加码 | ok | 39333 | 13 | 81 | 60 | 87 | - |
+| cpm2wiki | CPM 2 | 549 | 加码 | ok | 11511 | 9 | 5 | 51 | 19 | - |
+| gonefishingwiki | GONE Fishing | 509 | 加码 | ok | 10049 | 8 | 2 | 50 | 5 | - |
 
 ## 规则
 

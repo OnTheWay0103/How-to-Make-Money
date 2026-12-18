@@ -280,3 +280,52 @@
 ## 剩余队列
 
 127 条队列中 9 条由本次 5 个页面级事项覆盖，其余 118 条在 `logs/maintenance/2026-12-18/skips-round6.json` 记录跳过理由。留队列项（等新来源/新数据）：gotown `gogo town map size`、waterparksimulator `how long is a day in waterpark simulator`、moonlightpeaks `moonlight peaks gift guide viktor` / `moonlight peaks romance tier list` / `moonlight peaks dracula crest`、mistfallhunter `mistfall hunter duo tier list` / `bellring games studio location`、groundbranch `ground branch vs operator` / `ground branch map size`、restory `how long to beat restore your island`。
+
+---
+
+# 第 7 轮（08:28 队列：216 条，12 站）
+
+队列：`logs/maintenance/2026-12-18/queue.json`（生成时间 2026-12-18T00:28:02Z；站点：voidbreaker / nivalisnights / dirttown / aincrad / witchspire / grainrot / deadlydaysroadtrip / mystralia / shiftatmidnight / queensdomain / cpm2 / gonefishing；GSC 窗口 2026-11-19 → 2026-12-16）
+
+说明：216 行中 189 行与第 1–6 轮重叠（沿用前轮已覆盖/错配/无来源判定），27 行为本批首次评估（nivalisnights 16 行首次进入本队列批次，其余 11 行是 dirttown 2 / queensdomain 4 / shiftatmidnight 3 / voidbreaker 1 / cpm2 1 的新写法词）。逐行复核后做 5 个仍有真实缺口且拿到 ≥2 独立来源的页面级事项，覆盖 10 条队列行；其余 206 行写进 `skips-round7.json`。
+
+## 已处理（5 个页面级事项，覆盖 10 条队列行）
+
+| 站点 | 关键词（代表） | 动作 | 目标页 / 线上 URL | 补充内容 | 非文字元素 |
+|---|---|---|---|---|---|
+| nivalisnightswiki | cyberpunk cafe game（39）+ cyberpunk noodle shop game（32）+ cyberpunk ramen shop game（25）+ cyberpunk ramen game（21）+ cyberpunk restaurant manager（20） | new-page | `/guides/cyberpunk-cafe-restaurant-games` | 新建页「Cyberpunk Cafe & Restaurant Games Like Nivalis Nights」：区分为「经营模拟」与「叙事吧台/咖啡店」两类；Nivalis Nights 是唯一完整 cyberpunk restaurant management（noodle bar → ramen bars → restaurants/nightclubs，官方明示无 coffee cafe 类型）；列 VA-11 Hall-A / The Red Strings Club / Coffee Talk 1-2 / Coffee Talk Tokyo / Hookah Haze / Midnight Ramen / Midnight Ramen Shop / Cloudpunk 的开发商、发售日、玩法与 Steam 价格（2026-12-18 抓取）；含「if you want / pick / why」选择表与 FAQ | 10 行游戏对比表 + 6 行选择表（并 2 处「非文字元素」） |
+| nivalisnightswiki | nivalis nights the network（18） | add-section | `/guides/hidden-locations-guide` | 新增 H2「The Network Quest: Gen Debtor Hideout, District Gates and Rewards」：Edison Mattix 在 The Scorpion 之后给的任务；Ava 对话「The delivery from Mr. Mattix has arrived.」触发；条件 ≥20 Lims / day 2+ / tutorial step 1（社区指南提醒花光 Lims 会锁出）；43 步与分支（Count me in → Gen Debtor Hideout；I can't take the risk → 走 Ava）；The Stacks Gen Debtor Hideout 必须与 chest 互动交 IDs；Health Inspection / Helix Monumental（Notary、Cirian Krell）/ Calypso Island（Reehan Scott、Finlay Basin、Freya Portlet）/ Meridian Market 终局；失败选项「Yes. I'm out. I can't bear the responsibility.」可丢 1 成就点；奖励表（+1,000 / +2,500 金钱、3 食谱、7 钥匙物品、关系加成）；补 Update #5/#6 官方修复记录 | 6 行 District/AP 表 + 5 行 Rewards 表 |
+| nivalisnightswiki | nivalis nights decorations（14） | add-section | `/guides/apartment-customization-guide` | 新增 H2「Nivalis Nights Decorations: Furniture, Vendors and Comfort (Post-Launch)」+ 7 行事实表（02:00 收租、起始房 404-B Sub-Level 12 Lowtown 10/day、11 套出租房全 100/day 按 5–130 AP 解锁、18 个免费夜间庇护所、家具按风格售卖与 comfort 值、Hive Mall 最便宜 vs Meridian Market 最近、起始房家具约值 18,000 Lims 可卖给 Meridian Market 商户、画作计作装饰）；新增 H2「All 11 Homes and the 10 Decorating Jobs」+ 10 行 job 表（district / AP / 3 个有据可查的 pay 20,000–60,000 Lims）+ 工作流（5 小时后方可领款、一件物品可多行、风格只是摆设、Rollo Crime Scene 不计成就、Home Makeover / Certified Decorator）；version Pre-release → 1.0、sources 补 4 条、修掉过期尾注 | 7 行表 + 10 行表 |
+| dirttownwiki | dirt town valley map（45） | add-section | `/guides/beginner-guide` | 新增 H2「The Valley Map: Layout, Load-Out and All 8 Contracts」：The Valley 680×928 m（0.25 m cells、896 wet tiles、4 roads、demo 只有 Flower Hill）；起始设备（pickup+Forward Station、articulated hauler、large wheel loader、crawler dozer；excavator 在首任务救出；west 有免费 wheeled crusher）；load-out 在东南（track feeder + hooklift trucks）；矿点（中央/东北 ironstone、西北 azurite、东/西南/西 quartz 三柱）；8 个合同逐个说明与建议顺序（Excavator → Swamp → Quartz → Ore → Crusher → Sand beach → The gap → Up The Hill Part 2）；Sand beach $6,600 + $15,000、其余 7 任务无固定酬金；12-11 更新后 boulder 不能炸开；75% vs 80% 两说并记 | 8 行合同表 |
+| queensdomainwiki | queens domain recommended level（20）+ queens domain where to go after whale boss（20） | add-section | `/guides/all-bosses` | 新增 H2「Recommended Level by Area in Queen's Domain」：无官方等级推荐，Neasied Wiki 11 个区域估算 ~16 → ~71（含每区 Boss 与 HP）；说明假设全清一区、HP 取最高变体、缺 Umbada's Islet/Deimpo/Underworld；OutputLag 建议 Dagoom ~20 级且主武器近 Lv10 cap；本站 Deimpo 页 38–41；新增 H2「Where to Go After the Whale Boss (Dagoom)」：先与 Dagoom 脸对话才算击杀/否则重载回满、坐电梯出去存档、电梯井秘密（Travel Crystal Fragment、双 Trident Key 门后 Roasted Poultry 与 Silver Fish Treasure、电梯下 Strange Silver-Etched Skull 计入 Ending 4 的 69 skulls）、Erma 50 Orbewa Eggs → Crown of the Sea King、左侧楼梯 Azure Torch 点第二信标、spire 回 Isle of Neasied 开 lever gate 走右侧点第三信标 → Tower of Knowledge 开；QueensDomain.org 把 Verdant Hollow 列在 Dagoom 之后，两种顺序并记 | 11 行区域等级表 |
+
+## 跳过（其余 206 行已写进 `logs/maintenance/2026-12-18/skips-round7.json`）
+
+- 前轮已评估/已处理 189 行：沿用前轮判定（已覆盖 / 错配 / 无可靠来源；含 queensdomain、shiftatmidnight、cpm2、aincrad、witchspire、grainrot、deadlydaysroadtrip、gonefishing、mystralia、voidbreaker、dirttown 的部分行）。
+- nivalisnights 未处理 9 行：`how to take a photo` / `how to take photo` / `take photo` 已覆盖（photo-mode-snapshot-quest-guide 专页；队列指向 chess-tournament-guide 是匹配误命中，GSC 当前 pos 4.4–5.35）；`honeycomb` 已覆盖（no-customers-venue-empty-guide 专节 + 数据表）；`best second business` 已覆盖（day-night-cycle-guide 专节）；`retirement party` 已覆盖（thaddeus-retirement-quest-guide + quest-marker-not-showing-guide）；`stealing` 已覆盖（security-level-guide）；`buffet` 已覆盖（cooking-recipes-rotten-food-guide / fill-venue-inventory-stuck-guide 的 Kitchen Buffet 数据）；`wikipedia` 为导航词无专页。
+- dirttown 1 行：`dirt town max players` 已覆盖（multiplayer-guide + faq：最多 4 人 online co-op）。
+- shiftatmidnight 3 行：`trey banks` / `toby finch` 已覆盖（new-customers-guide 已有 tell）；`barry aoki` 已在 all-doppelgangers-list Shift 12 名单，单列 tell 小节本轮 5 条上限未做（留队列）。
+- queensdomain 2 行：`top of the tower of knowledge` 已覆盖（tower-of-knowledge-walkthrough H2 已有）；`coin farm` 已覆盖（shop-and-ancient-coins「Queen's Domain Money Farm」）。
+- voidbreaker 1 行：`void breaker greed test room` 无可靠来源（沿用 round 3：greed test 属其他游戏，留队列不编）。
+- cpm2 1 行：`how to get coins in car parking multiplayer 2` 已覆盖（cpm2-beginner-guide + cpm2-coins-money-guide）。
+
+## 验证证据
+
+- `node scripts/lint-guides.mjs <site> --changed`：3 站 0 ERROR（nivalis 1 WARN：hidden-locations 2522 字既有长文；dirttown 1 WARN：beginner 1832 字；queensdomain 4 WARN：含 all-bosses 2569 字等既有长文；apartment-customization-guide 1374 字与新建 cyberpunk-cafe-restaurant-games 1110 字未超）
+- `node scripts/check-site-residue.mjs <site>`：3 站无模板残留
+- `node scripts/seo-check.mjs --site <site> --live --report logs/seo-fix-<site>.md`：3 站 exit 0，ERROR 0（nivalis 66 WARN / dirttown 14 / queensdomain 13；新增页 title 53 字符、description 141 字符、首段 55 词在口径内）
+- `node scripts/check-ad-slots.mjs <site> --live`：3 站 exit 0
+- `pnpm build`：3 站 exit 0；`.next/server/app/guides/*.html` 含新标题/H2 且 H1=1（新页 `/guides/cyberpunk-cafe-restaurant-games` 进入构建路由）
+- 部署：3 站 `NODE_OPTIONS="--require /tmp/vercel-dns-patch.cjs" zsh deploy-wiki-site.sh <site>` exit 0，写入 `logs/deploy-log.jsonl`（nivalis 08:38:28 / dirttown 08:39:17 / queensdomain 08:40:08；脚本打印 alias → 未知，下方线上复验）
+- 线上复验（`dig +short @1.1.1.1` + `curl --resolve`）：
+  - nivalisnightswiki `/guides/cyberpunk-cafe-restaurant-games` HTTP 200、H1=1、命中 "Cyberpunk Cafe" ×5；sitemap 含 cyberpunk-cafe-restaurant-games
+  - nivalisnightswiki `/guides/hidden-locations-guide` HTTP 200、H1=1、命中 "The Network Quest" ×2
+  - nivalisnightswiki `/guides/apartment-customization-guide` HTTP 200、H1=1、命中 "All 11 Homes" ×2
+  - dirttownwiki `/guides/beginner-guide` HTTP 200、H1=1、命中 "The Valley Map" ×2
+  - queensdomainwiki `/guides/all-bosses` HTTP 200、H1=1、命中 "Recommended Level by Area" 与 "Where to Go After the Whale Boss" 各 ×2
+- 本轮 5 个事项：新增 1 个 URL（nivalisnightswiki `/guides/cyberpunk-cafe-restaurant-games`，sitemap 自动包含），其余 4 处为原页 add-section；无删页、无 301 需求；非文字元素全部为 ≥5 行结构化数据表，未新增图片文件。
+- 未改 `lib/seo-config.ts` / `lib/adsterra-zones.ts`，未新建站点。
+
+## 剩余队列
+
+216 条队列中 10 条由本次 5 个页面级事项覆盖；其余 206 条在 `skips-round7.json` 中按行记录跳过理由。留队列项（等新来源/本轮上限未做）：shiftatmidnight `barry aoki shift at midnight`（名单已覆盖，tell 小节未做）、voidbreaker `void breaker greed test room`（无可靠来源）、nivalisnights `nivalis nights wikipedia`（导航词）。

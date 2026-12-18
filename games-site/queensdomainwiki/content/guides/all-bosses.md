@@ -3,7 +3,7 @@ title: "Queen's Domain All Bosses in Order: Weaknesses & Rewards"
 description: "Queen's Domain bosses in order, from Shrine Guardian and the whale boss Dagoom to Queen Siraatsu: weaknesses, rewards and the fights that gate each ending."
 category: "Bosses"
 version: "1.0"
-updated: "2026-12-15"
+updated: "2026-12-18"
 date: "2026-11-25"
 keywords:
   - "queen's domain all bosses"
@@ -15,6 +15,9 @@ keywords:
   - "queen's domain hardest boss"
   - "queen's domain whale boss"
   - "queen's domain boss order"
+  - "queen's domain recommended level"
+  - "queen's domain where to go after whale boss"
+  - "queen's domain after dagoom"
   - "queen's domain queen siraatsu"
   - "queen's domain necronomicon"
 related:
@@ -52,6 +55,31 @@ sources:
     url: "https://outputlag.com/guides/queens-domain-bosses-in-order/"
     date: "2026-12-15 (accessed; page updated 2026-12-13, verified on patch 1.01.02)"
     text: "Lists 11 main bosses in order (Shrine Guardian, Royal Orbewa Guards, Dagoom, Necronomicon, Poenir and Duenir, Josami Lord Saijha, Gigantic Serf, Herald of Okbujo, Yuumed and Woyeki, Usunha and Wujomiod, Queen Siraatsu). Describes the Shrine Guardian as a heavily armored skeleton, places the optional Black Skeletal Witch Husipo in the main Forgotten Dungeon near the prison cells and the optional Black Skeletal Butcher in the underground dungeons. Names Queen Siraatsu as the final boss and notes that True Holy Sword Akunra triggers Enraged Queen Siraatsu while Okbujo's Judgement leads to the Soul of Sipeha."
+  - tier: "Community"
+    title: "Neasied Wiki — All Bosses in Order (area levels and HP)"
+    url: "https://neasied.wiki/bosses-in-order"
+    date: "2026-12-18 (accessed)"
+    text: "Area-by-area table: Isle of Neasied ~16 (Shrine Guardian 260, Grave Guardian 1,333); Obmuer Temple ~26 (Dagoom 1,500); Tower of Knowledge ~32 (Skeletal Executioner 900, Iron Star Lizard 980, The Necronomicon 3,000); Ventilation Shaft ~38 (Poenir 940, Duenir 2,300); Ancient World ~47 (Raging Star Lizard 600, Ancient Besom Cutter 2,900, Josami Lord Saijha 4,000); Siraatsu Castle ~54 (Duke Obetda 1,200, Drilling Unit X 1,300, Duchess Ubhaer 1,700, Besom Cutter Pro 1,800, Queen Siraatsu 2,600, Enraged Queen 5,000); Forgotten Dungeon ~57; Verdant Hollow ~62; Rotting Cavern ~65; Record of Sin ~69 (Herald of Okbujo 9,999); Petrified Garden ~71 (Lost King Ojjama 4,200, Soul of Sipeha 9,999). Levels assume every enemy in the area is defeated once; some bosses can be fought earlier or later."
+  - tier: "Community"
+    title: "OutputLag — Queen's Domain Dagoom the Sea King (Whale Boss) Fight Guide"
+    url: "https://outputlag.com/guides/queens-domain-dagoom-boss/"
+    date: "2026-12-18 (accessed)"
+    text: "Dagoom: recommended level around 20 with your main weapon close to its level 10 cap; 1,500 HP; no elemental weakness; rewards Silver Duck Figurine, 3,000 EXP, Treacherous Baleen, bestiary 30–31 and access to the lift route toward Erma and the third gargoyle beacon. After the fight, talk to Dagoom's face — resting, warping or reloading before speaking resets him to full health."
+  - tier: "Community"
+    title: "QueensDomain Guide — Obmuer Temple Walkthrough"
+    url: "https://queensdomainguide.wiki/walkthrough/obmuer-temple/"
+    date: "2026-12-18 (accessed)"
+    text: "After Dagoom: ride the exit elevator; dash into the prison gap for a Travel Crystal Fragment; two-Trident-Key tunnel chest with Silver Fish Treasure and Roasted Poultry; Strange Silver-Etched Skull under the elevator; Erma's 50 Orbewa Eggs reward the Crown of the Sea King; light the second beacon on the stairs left of the exit, fast-travel from the spire to Isle of Neasied and light the third beacon on the right path; then the Tower of Knowledge opens."
+  - tier: "Community"
+    title: "Showgamer — Queen's Domain Walkthrough Part 2: Obmuer Temple"
+    url: "https://showgamer.com/en/guides/7181-prohozhdenie-queen-s-domain-chast-2-hram-obmuer"
+    date: "2026-12-18 (accessed)"
+    text: "After Dagoom: a Crystal Monument and elevator sit past the arena; elevator-shaft secret gives a Travel Crystal Fragment; Erma's Orbewa Eggs quest; staircase on the left lights the second beacon with the Azure Torch; fast-travel spire returns to Isle of Neasied where the right-hand route lights the third beacon and unlocks the Tower of Knowledge entrance."
+  - tier: "Community"
+    title: "QueensDomain.org — Queen's Domain Walkthrough: All Areas Order & Route Map"
+    url: "https://queensdomain.org/guides/walkthrough/"
+    date: "2026-12-18 (accessed)"
+    text: "Eight-stage route: Starting Beach / Isle of Neasied, Obmuer Temple (Dagoom), Verdant Hollow, Tower of Knowledge (Necronomicon), Deimpo Mausoleum, Forgotten Dungeon and Rotting Cavern, Ancient World, Petrified Garden / Record of Sin / Siraatsu Castle. Lists Verdant Hollow as the next area after Dagoom."
   - tier: "Editorial"
     title: "Order, preparation rules and FAQ"
     url: "https://queensdomainwiki.vercel.app/guides/all-bosses"
@@ -80,6 +108,28 @@ Queen's Domain has over 100 enemies, mini bosses, and bosses, but the critical p
 
 Community guides disagree on the order after the Necronomicon, so use the table as a route sketch, not a law.
 
+## Recommended Level by Area in Queen's Domain
+
+Queen's Domain publishes no official level recommendations — the game never shows a suggested level for an area. The table below is a community estimate from Neasied Wiki: the level you will be around if you defeat every enemy in each area once, in the game's unlock order. Individual boss guides give lower numbers if you rush a boss. [Community]
+
+| Area | Expected level | Bosses (HP) |
+|---|---|---|
+| Isle of Neasied | ~16 | Shrine Guardian (260), Grave Guardian (1,333) |
+| Obmuer Temple | ~26 | Dagoom the Sea King (1,500) |
+| Tower of Knowledge | ~32 | Skeletal Executioner (900), Iron Star Lizard (980), The Necronomicon (3,000) |
+| Ventilation Shaft | ~38 | Poenir (940), Duenir (2,300) |
+| Ancient World | ~47 | Raging Star Lizard (600), Ancient Besom Cutter (2,900), Josami Lord Saijha (4,000) |
+| Siraatsu Castle | ~54 | Duke Obetda (1,200), Drilling Unit X (1,300), Duchess Ubhaer (1,700), Besom Cutter Pro (1,800), Queen Siraatsu (2,600) |
+| Forgotten Dungeon | ~57 | Black Skeletal Witch Husipo (3,200), Blood Angel Lord Woyeki (5,000), Blood Angel Lord Yuumed (6,000) |
+| Verdant Hollow | ~62 | Dragon Lord Usunha (2,900), Malachite Dragon Wujomiod (3,500) |
+| Rotting Cavern | ~65 | Irdunuub, Priestess of Jigeki (1,300) |
+| Record of Sin | ~69 | Herald of Okbujo (9,999) |
+| Petrified Garden | ~71 | Lost King Ojjama (4,200), Soul of Sipeha (9,999) |
+
+[Community]
+
+Three caveats before you plan around these numbers. Neasied Wiki assumes every enemy in an area is cleared once and warns that some bosses can be fought earlier or later than shown; the HP column is the highest value across a boss's variants; and the table covers 11 areas without Umbada's Islet, Deimpo Mausoleum or the Underworld. One boss-specific check: OutputLag recommends **around level 20** for Dagoom with your main weapon close to its level 10 cap, below the ~26 area estimate. Our [Deimpo Mausoleum walkthrough](/guides/deimpo-mausoleum-walkthrough) notes most players finish that area around **level 38–41**. [Community]
+
 ## Shrine Guardian: the tutorial that still kills
 
 The Shrine Guardian is the first real skill check: an armored skeleton with a long-reaching cleaver and a slow overhead that leaves a clear recovery window.
@@ -95,6 +145,17 @@ The Royal Guards Yepo, Erda, and Wami are a mini-boss gate, not a formal boss. A
 Dagoom the Sea King is the second major boss and the fight most players call the whale boss. The arena is flooded, the water is poisonous, currents push you around, and Dagoom summons fish while throwing area attacks. Kill the summoned fish when they clump, stay out of the poison, and swing only when the current lets you close. Throwing weapons are valuable here because the water makes melee positioning expensive.
 
 Dagoom rewards the Treacherous Baleen achievement and Silver Duck Figurine, and the exit reaches the third gargoyle beacon.
+
+## Where to Go After the Whale Boss (Dagoom)
+
+After Dagoom the Sea King falls at the end of Obmuer Temple, community walkthroughs agree on this exit sequence — the short answer is **the Tower of Knowledge**:
+
+1. **Talk to Dagoom before you leave.** Walk up to his face and talk to him; that is what counts as the kill and produces the Silver Duck Figurine. If you rest, warp or reload before speaking, he returns at full health. Cure any remaining poison first. [Community]
+2. **Ride the lift out and save.** A Crystal Monument and elevator sit just past the arena; save at the Lift Room monument before moving on. [Community]
+3. **Collect the elevator-shaft secrets.** Wind Dash off the moving lift into the prison gap for a Travel Crystal Fragment; a two-Trident-Key door leads to Roasted Poultry and Silver Fish Treasure; the Strange Silver-Etched Skull sits under the elevator platform and counts toward the 69 skulls for Ending 4. [Community]
+4. **Meet Erma, Matron of the Deep.** Take the left branch into the cave to meet Erma and start the 50 Orbewa Eggs quest — delivering the eggs yields the Crown of the Sea King, a Memento used for Endings 3 and 4. [Community]
+5. **Light the second and third Gargoyle beacons.** Climb the stairs on the left and strike the gargoyle with the Azure Torch to light the second beacon; use the spire fast-travel point back to the Isle of Neasied, pull the lever gate and take the right-hand path to light the third beacon. With all three beacons lit, the Tower of Knowledge entrance opens. [Community]
+6. **Next stop: Tower of Knowledge.** You can also fetch the Orbewa Egg near the Cemetery Precipice and Wind Dash north into the Tower. QueensDomain.org lists **Verdant Hollow** as the next area after Dagoom and puts the Tower after it, so the order between those two is flexible — the Tower is the one with the gate that needs the three beacons. [Community]
 
 ## Skeletal Executioner and Manticore: the Tower's gatekeepers
 
