@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="620" viewBox="0 0 900 620" role="img" aria-labelledby="title desc">
+  <title id="title">Shift At Midnight save missing or not syncing diagnosis flow</title>
+  <desc id="desc">Flowchart: if a Shift At Midnight save is missing on another PC, after a reinstall, or on GeForce NOW, close the game and back up the LocalLow save folder first. On Steam PCs, check the Steam Cloud toggle, let Steam finish syncing, compare the Cloud copy folder, and confirm who hosted a co-op campaign. On GeForce NOW, one player report says the platform lists Steam Cloud as unsupported and Install-to-Play uses temporary storage. Report the details in the Steam Bugs sub-forum.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#f59e0b"/>
+    </marker>
+    <style>
+      .t { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #f3f4f6; }
+      .h { font-weight: 700; }
+      .muted { fill: #cbd5e1; }
+      .accent { fill: #fbbf24; }
+      .box { fill: #1a1a3e; stroke: #4c4c8a; stroke-width: 2; rx: 12; }
+      .box-warn { fill: #2a2333; stroke: #f59e0b; stroke-width: 2; rx: 12; }
+      .box-ok { fill: #162a2a; stroke: #34d399; stroke-width: 2; rx: 12; }
+    </style>
+  </defs>
+
+  <rect width="900" height="620" fill="#0f1020"/>
+
+  <text x="450" y="36" text-anchor="middle" class="t h" font-size="21">Shift At Midnight: save missing or not syncing</text>
+  <text x="450" y="60" text-anchor="middle" class="t muted" font-size="13">Diagnosis flow · Steam Cloud added 20 August 2026 · status 19 December 2026</text>
+
+  <!-- Start node -->
+  <rect x="185" y="82" width="530" height="54" class="box"/>
+  <text x="450" y="105" text-anchor="middle" class="t h" font-size="15">Save missing on a new PC, after a reinstall, or on GeForce NOW?</text>
+  <text x="450" y="125" text-anchor="middle" class="t muted" font-size="13">Same Steam account · solo or co-op campaign</text>
+
+  <line x1="450" y1="136" x2="450" y2="168" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- First safety step -->
+  <rect x="120" y="174" width="660" height="74" class="box"/>
+  <text x="450" y="198" text-anchor="middle" class="t h" font-size="15">First: close the game and back up the LocalLow save folder</text>
+  <text x="450" y="220" text-anchor="middle" class="t muted" font-size="13">%USERPROFILE%\AppData\LocalLow\Kwalee\ShiftAtMidnight</text>
+  <text x="450" y="238" text-anchor="middle" class="t accent" font-size="12.5">Do not delete the folder or start a new game over the old slot yet</text>
+
+  <!-- Branch lines -->
+  <path d="M 450 248 L 450 272 L 235 272 L 235 300" fill="none" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M 450 272 L 665 272 L 665 300" fill="none" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="335" y="290" text-anchor="middle" class="t accent" font-size="12" font-weight="700">Steam PC / laptop / Steam Deck</text>
+  <text x="565" y="290" text-anchor="middle" class="t muted" font-size="12" font-weight="700">GeForce NOW (Install-to-Play)</text>
+
+  <!-- Left branch: Steam devices -->
+  <rect x="35" y="306" width="400" height="250" class="box-ok"/>
+  <text x="235" y="332" text-anchor="middle" class="t h" font-size="15">Check sync before copying files</text>
+  <text x="235" y="352" text-anchor="middle" class="t muted" font-size="12">What changed: new PC, reinstall, update, or co-op host?</text>
+  <text x="55" y="380" class="t" font-size="13">1. Steam: right-click game → Properties → Steam Cloud</text>
+  <text x="55" y="403" class="t" font-size="13">2. Confirm Cloud is On; let Steam finish syncing</text>
+  <text x="55" y="426" class="t" font-size="13">3. Compare the Cloud copy folder for your SteamID:</text>
+  <text x="70" y="446" class="t muted" font-size="12.5">Steam\userdata\&lt;SteamID&gt;\3722330</text>
+  <text x="55" y="469" class="t" font-size="13">4. On a conflict prompt, compare shift / day first</text>
+  <text x="55" y="492" class="t" font-size="13">5. Co-op: campaign belongs to the host's save</text>
+  <text x="55" y="518" class="t accent" font-size="12.5">Quit through the menu; avoid force-kill on results</text>
+  <text x="55" y="540" class="t muted" font-size="12">Steam Cloud added 20 Aug 2026 [Official]</text>
+
+  <!-- Right branch: GeForce NOW -->
+  <rect x="465" y="306" width="400" height="250" class="box-warn"/>
+  <text x="665" y="332" text-anchor="middle" class="t h" font-size="15">GeForce NOW: unconfirmed sync</text>
+  <text x="665" y="352" text-anchor="middle" class="t muted" font-size="12">Based on one player report, 17 Dec 2026</text>
+  <text x="485" y="380" class="t" font-size="13">• Player says GFN lists Steam Cloud unsupported</text>
+  <text x="485" y="403" class="t" font-size="13">• Player saw 0save.data and satm_prefs.data</text>
+  <text x="485" y="426" class="t" font-size="13">  in Steam Cloud storage</text>
+  <text x="485" y="449" class="t" font-size="13">• Install-to-Play uses temporary storage</text>
+  <text x="485" y="472" class="t" font-size="13">• No official statement from developer</text>
+  <text x="485" y="498" class="t accent" font-size="12.5">Do not start a new campaign expecting it to persist</text>
+  <text x="485" y="521" class="t" font-size="13">Keep playing on the PC that holds the local save</text>
+  <text x="485" y="540" class="t muted" font-size="12">[Community] [Unconfirmed]</text>
+
+  <!-- Report bar -->
+  <rect x="90" y="568" width="720" height="38" class="box"/>
+  <text x="450" y="592" text-anchor="middle" class="t" font-size="12">Report in Steam Bugs sub-forum: platform · what changed · Cloud toggle · files present · shift/day · solo or co-op host</text>
+
+  <!-- Footer note -->
+  <text x="450" y="616" text-anchor="middle" class="t muted" font-size="10.5">Sources: Steam News (20 Aug 2026, 15 Dec 2026) · Steam threads 26 Jul – 18 Dec 2026 · existing site Save Guide. Workarounds are not developer-confirmed.</text>
+</svg>
