@@ -2,7 +2,7 @@
 
 - 数据窗口：2026-11-21 → 2026-12-18（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
-- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 5 条、已有独立页 35 条、已有专门小节 6 条、只在正文提过 16 条。
+- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 5 条、已有独立页 35 条、已有专门小节 7 条、只在正文提过 15 条。
 
 > GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。
 
@@ -25,7 +25,6 @@
 | big walk what happens if you lose a gourd | 24 | 4.8 | hidden-secrets-guide |
 | can you play the big walk with 2 people | 22 | 8.7 | beginner-guide |
 | big walk couch coop | 17 | 12.1 | faq |
-| big walk can you join mid game | 15 | 9.0 | join-code-guide |
 | how many people do you need to play big walk | 15 | 17.4 | beginner-guide |
 | is big walk fun with 2 players | 14 | 9.0 | beginner-guide |
 | what are the red things called in big walk | 14 | 9.2 | beginner-guide |

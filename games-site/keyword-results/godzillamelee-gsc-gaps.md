@@ -11,7 +11,7 @@
 | query | 曝光 | 点击 | CTR | 平均排名 | 建议页型 | 现有最接近的页 | 判定 |
 |---|---|---|---|---|---|---|---|
 | godzilla destroy all monsters melee remastered biggest cities | 30 | 0 | 0.00% | 2.6 | 核心机制 | faq | 观察 |
-| godzilla damm remastered two largest cities | 19 | 0 | 0.00% | 4.7 | 核心机制 | adventure-challenge-guide | 观察 |
+| godzilla damm remastered two largest cities | 19 | 0 | 0.00% | 4.7 | 核心机制 | achievements-guide | 观察 |
 | what are the two biggest cities in godzilla destroy all monsters melee remastered | 19 | 0 | 0.00% | 4.3 | FAQ | faq | 观察 |
 
 共 3 条候选，其中「该写」0 条。
@@ -23,13 +23,13 @@
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
 | win melee matches in the two largest cities | 57 | 7.3 | stages-guide |
-| how to use rage in godzilla destroy all monsters ps5 | 42 | 6.1 | beginner-guide |
+| how to use rage in godzilla destroy all monsters ps5 | 42 | 6.1 | achievements-guide |
 | win melee matches in the two largest cities to investigate | 29 | 7.2 | stages-guide |
-| kiryu rage attack | 23 | 6.9 | adventure-challenge-guide |
+| kiryu rage attack | 23 | 6.9 | achievements-guide |
 | godzilla destroy all monsters melee remastered rage attack not working | 19 | 7.7 | beginner-guide |
-| how to do rage attack in godzilla destroy all monsters | 18 | 6.7 | adventure-challenge-guide |
-| how to use rage attack godzilla destroy all monsters | 14 | 6.1 | adventure-challenge-guide |
-| godzilla destroy all monsters melee remastered rage attack | 11 | 8.5 | adventure-challenge-guide |
+| how to do rage attack in godzilla destroy all monsters | 18 | 6.7 | achievements-guide |
+| how to use rage attack godzilla destroy all monsters | 14 | 6.1 | achievements-guide |
+| godzilla destroy all monsters melee remastered rage attack | 11 | 8.5 | achievements-guide |
 | godzilla destroy all monsters melee remastered rage not working | 11 | 7.1 | beginner-guide |
 | godzilla destroy all monsters melee remastered tournament mode | 10 | 8.6 | faq-content |
 | godzilla destroy all monsters melee remastered win melee matches in the two largest cities | 10 | 6.6 | stages-guide |

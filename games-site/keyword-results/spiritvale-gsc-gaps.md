@@ -10,9 +10,9 @@
 
 | query | 曝光 | 点击 | CTR | 平均排名 | 建议页型 | 现有最接近的页 | 判定 |
 |---|---|---|---|---|---|---|---|
-| spirit valley guide | 15 | 0 | 0.00% | 6.7 | 核心机制 | account-ban-appeal-guide | 观察 |
 | white-collar-aura-farmers.vercel.app | 14 | 0 | 0.00% | 6.5 | 核心机制 | account-ban-appeal-guide | 观察 |
-| spirit valley walkthrough | 10 | 0 | 0.00% | 7.0 | 核心机制 | account-ban-appeal-guide | 观察 |
+| spirit valley walkthrough | 12 | 0 | 0.00% | 7.1 | 核心机制 | account-ban-appeal-guide | 观察 |
+| spirit valley guide | 11 | 0 | 0.00% | 6.5 | 核心机制 | account-ban-appeal-guide | 观察 |
 
 共 3 条候选，其中「该写」0 条。
 
@@ -22,5 +22,5 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| spiritvale guild charter | 13 | 5.5 | dark-fortress-guide |
+| spiritvale guild charter | 12 | 5.7 | dark-fortress-guide |
 

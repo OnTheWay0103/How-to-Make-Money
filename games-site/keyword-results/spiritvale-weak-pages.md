@@ -9,31 +9,32 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/necromancer-build-guide | 781 | 14 | 1.79% | 7.7 | 2.24% | 0.80 | spiritvale necromancer build | — |
-| /guides/summoner-guide | 679 | 16 | 2.36% | 11.4 | 1.86% | 1.26 | spiritvale summoner build | — |
-| /guides/cards-guide | 620 | 4 | 0.65% | 21.9 | 0.69% | 0.93 | spirit vale cards | — |
-| /guides | 532 | 3 | 0.56% | 32.0 | 0.69% | 0.82 | spirit valley guide | — |
-| /guides/classes-guide | 493 | 3 | 0.61% | 23.7 | 0.69% | 0.88 | spiritvale reset stats | — |
-| /guides/leveling-guide | 482 | 11 | 2.28% | 11.1 | 1.86% | 1.22 | spirit vale leveling guide | — |
-| /guides/builds-guide | 482 | 4 | 0.83% | 30.8 | 0.69% | 1.20 | spiritvale builds | — |
-| /guides/knight-guide | 472 | 19 | 4.03% | 9.5 | 2.24% | 1.80 | spiritvale dragon knight build | — |
-| /guides/crafting-guide | 451 | 1 | 0.22% | 18.9 | 1.86% | 0.12 | spirit vale wiki | 改 title/description |
-| /guides/shinobi-guide | 421 | 10 | 2.38% | 9.2 | 2.24% | 1.06 | shinobi build | — |
-| /guides/gunslinger-guide | 420 | 3 | 0.71% | 9.9 | 2.24% | 0.32 | gunslinger guide | 改 title/description |
-| /guides/class-leveling-guide | 322 | 6 | 1.86% | 14.2 | 1.86% | 1.00 | spirit vale leveling guide | — |
-| /guides/job-change-reset | 310 | 14 | 4.52% | 6.6 | 2.24% | 2.02 | spiritvale reset stats | — |
-| /guides/class-tier-list | 285 | 6 | 2.11% | 7.2 | 2.24% | 0.94 | spirit wars tier list | — |
-| /guides/solo-guide | 268 | 8 | 2.99% | 19.2 | 1.86% | 1.60 | solo | — |
-| /guides/advanced-artifacts-grimoires-guide | 265 | 7 | 2.64% | 8.6 | 2.24% | 1.18 | bone legion | — |
-| /guides/priest-guide | 264 | 9 | 3.41% | 12.4 | 1.86% | 1.83 | spirit vale class tier list | — |
-| /guides/weapons-guide | 257 | 4 | 1.56% | 23.0 | 0.69% | 2.25 | spirit vale wiki | — |
-| / | 249 | 3 | 1.20% | 29.1 | 0.69% | 1.75 | spiritvale wiki | — |
-| /guides/connection-server-guide | 221 | 0 | 0.00% | 5.9 | 2.24% | 0.00 | spiritvale packet loss | 改 title/description |
-| /guides/pets-mounts-guide | 207 | 6 | 2.90% | 7.9 | 2.24% | 1.29 | vale mounts | — |
-| /guides/wizard-guide | 199 | 3 | 1.51% | 13.7 | 1.86% | 0.81 | spiritvale wizard build | — |
-| /guides/dark-fortress-guide | 193 | 0 | 0.00% | 25.7 | 0.69% | 0.00 | duskveil band wikipedia | 改 title/description |
-| /guides/beginner-guide | 137 | 1 | 0.73% | 18.4 | 1.86% | 0.39 | spirit vale wiki | 改 title/description |
-| /guides/endgame-guide | 136 | 1 | 0.74% | 33.1 | 0.69% | 1.07 | spiritvale guild charter | — |
-| /guides/party-exp-and-loot-sharing-guide | 131 | 1 | 0.76% | 8.8 | 2.24% | 0.34 | xp sharing | 改 title/description |
-| /guides/guild-guide | 124 | 2 | 1.61% | 12.9 | 1.86% | 0.87 | guild walkthrough | — |
+| /guides/necromancer-build-guide | 748 | 14 | 1.87% | 7.8 | 2.14% | 0.87 | spiritvale necromancer build | — |
+| /guides/summoner-guide | 686 | 16 | 2.33% | 11.4 | 1.73% | 1.34 | spiritvale summoner build | — |
+| /guides/cards-guide | 622 | 4 | 0.64% | 21.8 | 0.69% | 0.93 | spirit vale cards | — |
+| /guides | 532 | 3 | 0.56% | 31.7 | 0.69% | 0.81 | spirit valley guide | — |
+| /guides/classes-guide | 494 | 3 | 0.61% | 23.7 | 0.69% | 0.87 | spiritvale reset stats | — |
+| /guides/leveling-guide | 485 | 11 | 2.27% | 11.1 | 1.73% | 1.31 | spirit vale leveling guide | — |
+| /guides/builds-guide | 479 | 5 | 1.04% | 30.9 | 0.69% | 1.50 | spiritvale builds | — |
+| /guides/knight-guide | 460 | 17 | 3.70% | 9.7 | 2.14% | 1.73 | spiritvale dragon knight build | — |
+| /guides/crafting-guide | 449 | 1 | 0.22% | 19.0 | 1.73% | 0.13 | spirit vale wiki | 改 title/description |
+| /guides/gunslinger-guide | 422 | 3 | 0.71% | 10.0 | 2.14% | 0.33 | gunslinger guide | 改 title/description |
+| /guides/shinobi-guide | 413 | 9 | 2.18% | 9.3 | 2.14% | 1.02 | shinobi build | — |
+| /guides/class-leveling-guide | 328 | 6 | 1.83% | 14.0 | 1.73% | 1.05 | spirit vale leveling guide | — |
+| /guides/job-change-reset | 311 | 15 | 4.82% | 6.7 | 2.14% | 2.25 | spiritvale reset stats | — |
+| /guides/class-tier-list | 285 | 6 | 2.11% | 7.2 | 2.14% | 0.98 | spirit wars tier list | — |
+| /guides/solo-guide | 281 | 7 | 2.49% | 18.4 | 1.73% | 1.44 | solo | — |
+| /guides/advanced-artifacts-grimoires-guide | 262 | 7 | 2.67% | 8.6 | 2.14% | 1.25 | bone legion | — |
+| /guides/priest-guide | 259 | 9 | 3.47% | 12.5 | 1.73% | 2.00 | spirit vale class tier list | — |
+| /guides/weapons-guide | 258 | 4 | 1.55% | 22.9 | 0.69% | 2.23 | spirit vale wiki | — |
+| / | 251 | 3 | 1.20% | 28.9 | 0.69% | 1.72 | spiritvale wiki | — |
+| /guides/connection-server-guide | 227 | 0 | 0.00% | 5.9 | 2.14% | 0.00 | spiritvale packet loss | 改 title/description |
+| /guides/wizard-guide | 206 | 3 | 1.46% | 13.4 | 1.73% | 0.84 | spiritvale wizard build | — |
+| /guides/pets-mounts-guide | 205 | 5 | 2.44% | 8.1 | 2.14% | 1.14 | vale mounts | — |
+| /guides/dark-fortress-guide | 194 | 0 | 0.00% | 25.6 | 0.69% | 0.00 | duskveil band wikipedia | 改 title/description |
+| /guides/warrior-guide | 143 | 2 | 1.40% | 19.2 | 1.73% | 0.81 | beserler build spiritvale | — |
+| /guides/beginner-guide | 138 | 1 | 0.72% | 17.9 | 1.73% | 0.42 | spirit vale wiki | 改 title/description |
+| /guides/endgame-guide | 134 | 1 | 0.75% | 33.3 | 0.69% | 1.07 | spirit vale wiki | — |
+| /guides/party-exp-and-loot-sharing-guide | 123 | 1 | 0.81% | 8.7 | 2.14% | 0.38 | xp sharing | 改 title/description |
+| /guides/guild-guide | 122 | 2 | 1.64% | 12.9 | 1.73% | 0.95 | spiritvale guild charter | — |
 

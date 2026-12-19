@@ -1,61 +1,61 @@
 # 旧站维护队列 2026-12-20
 
-- 本批站点：12 个（waterparksimulatorwiki, tearsofmetalwiki, monomoonwiki, laceysflashgameswiki, mistfallhunterwiki, restorywiki, casualtiesunknownwiki, bigwalkwiki, boneholdwiki, neonabyss2wiki, sovereigntowerwiki, godzillameleewiki）
-- 任务总数：124
+- 本批站点：12 个（spiritvalewiki, moonlightpeakswiki, queensdomainwiki, gotownwiki, zedzonewiki, mycopunkwiki, groundbranchwiki, warhammersurvivorswiki, blinddescentwiki, phantomtowerwiki, sephiriawiki, cpm2wiki）
+- 任务总数：211
 - GSC 窗口：2026-11-21 → 2026-12-18
-- 生成时间：2026-12-19T19:12:39.126Z
+- 生成时间：2026-12-19T20:57:33.948Z
 
 ## 优先任务 Top 30
 
 | # | 站点 | 类型 | 关键词 | 曝光 | 排名 | 覆盖 | 动作 | 目标页 | 分数 |
 |---|---|---|---|---:|---:|---|---|---|---:|
-| 1 | godzillameleewiki | gsc-gap | what are the two largest cities in godzilla destroy all monsters melee remastered | 230 | 4.77 | body | add-section | stages-guide | 296 |
-| 2 | godzillameleewiki | gsc-gap | godzilla destroy all monsters melee remastered tier list | 174 | 5.78 | body | add-section | tier-list-guide | 220 |
-| 3 | godzillameleewiki | gsc-gap | godzilla destroy all monsters melee remastered two largest cities | 144 | 6.56 | body | add-section | stages-guide | 180 |
-| 4 | godzillameleewiki | gsc-gap | two largest cities in godzilla destroy all monsters melee remastered | 108 | 4.69 | body | add-section | stages-guide | 139 |
-| 5 | godzillameleewiki | gsc-gap | godzilla destroy all monsters tier list | 94 | 5.83 | body | add-section | tier-list-guide | 119 |
-| 6 | godzillameleewiki | gsc-gap | how to use rage in godzilla destroy all monsters | 74 | 7.39 | body | add-section | beginner-guide | 91 |
-| 7 | godzillameleewiki | gsc-gap | what are the 2 largest cities in godzilla destroy all monsters | 65 | 6.34 | body | add-section | stages-guide | 81 |
-| 8 | godzillameleewiki | gsc-gap | what are the two largest cities in godzilla destroy all monsters | 56 | 5.7 | body | add-section | stages-guide | 71 |
-| 9 | bigwalkwiki | gsc-gap | big walk wikipedia | 41 | 9.02 | none | new-page | - | 70 |
-| 10 | godzillameleewiki | gsc-gap | win melee matches in the two largest cities | 57 | 7.33 | body | add-section | stages-guide | 70 |
-| 11 | casualtiesunknownwiki | gsc-gap | can you play casualties unknown multiplayer | 50 | 7.42 | body | add-section | multiplayer-and-coop-guide | 61 |
-| 12 | godzillameleewiki | gsc-gap | godzilla destroy all monsters melee tier list | 49 | 6.9 | body | add-section | tier-list-guide | 61 |
-| 13 | bigwalkwiki | gsc-gap | can you play big walk with 2 people | 46 | 10.09 | body | add-section | multiplayer-coop-guide | 54 |
-| 14 | godzillameleewiki | gsc-gap | what does rage do in godzilla destroy all monsters | 44 | 7.73 | body | add-section | beginner-guide | 54 |
-| 15 | godzillameleewiki | gsc-gap | best character in godzilla destroy all monsters | 41 | 5.61 | body | add-section | all-characters-guide | 52 |
-| 16 | bigwalkwiki | gsc-gap | big walk push to talk button | 57 | 7.54 | heading | add-section | controls-guide | 50 |
-| 17 | godzillameleewiki | gsc-gap | godzilla destroy all monsters melee remastered 2 largest cities | 37 | 4.62 | body | add-section | stages-guide | 48 |
-| 18 | tearsofmetalwiki | autocomplete | tears of metal characters tier list | - | - | body | add-section | heroes-tier-list | 45 |
-| 19 | tearsofmetalwiki | autocomplete | tears of metal character list | - | - | body | add-section | achievements-guide | 45 |
-| 20 | tearsofmetalwiki | autocomplete | tears of metal character builds | - | - | heading | add-section | patch-notes | 45 |
-| 21 | monomoonwiki | autocomplete | monomoon elevator secret | - | - | body | add-section | beginner-guide | 45 |
-| 22 | laceysflashgameswiki | autocomplete | lacey chabert net worth | - | - | none | new-page | - | 45 |
-| 23 | laceysflashgameswiki | autocomplete | how to play tv game | - | - | none | new-page | - | 45 |
-| 24 | mistfallhunterwiki | autocomplete | mistfall hunter duo tier list | - | - | heading | add-section | boss-guide | 45 |
-| 25 | restorywiki | autocomplete | how to reshare stories | - | - | none | new-page | - | 45 |
-| 26 | restorywiki | autocomplete | how long to complete gta 6 | - | - | none | new-page | - | 45 |
-| 27 | restorywiki | autocomplete | how long to complete gta 6 story mode | - | - | none | new-page | - | 45 |
-| 28 | restorywiki | autocomplete | how long to complete gta 5 story mode | - | - | none | new-page | - | 45 |
-| 29 | restorywiki | autocomplete | how long to complete gta 5 | - | - | none | new-page | - | 45 |
-| 30 | restorywiki | autocomplete | how long to complete ocarina of time | - | - | none | new-page | - | 45 |
+| 1 | queensdomainwiki | gsc-gap | queens domain top of tower of knowledge | 284 | 8.37 | heading | add-section | tower-of-knowledge-walkthrough | 244 |
+| 2 | warhammersurvivorswiki | gsc-gap | warhammer survivors tier list | 260 | 8.2 | heading | add-section | warhammer-survivors-weapon-evolutions | 224 |
+| 3 | queensdomainwiki | gsc-gap | queens domain stuck in tower of knowledge | 114 | 8.39 | heading | add-section | tower-of-knowledge-walkthrough | 98 |
+| 4 | gotownwiki | gsc-gap | gogo town | 74 | 9.96 | body | add-section | crafting-production-guide | 86 |
+| 5 | queensdomainwiki | gsc-gap | strange silver etched skull queens domain | 57 | 7.67 | body | add-section | silver-skulls-and-mementos | 70 |
+| 6 | warhammersurvivorswiki | gsc-gap | warhammer survivors walkthrough | 79 | 6.99 | heading | add-section | warhammer-survivors-stages-guide | 70 |
+| 7 | queensdomainwiki | gsc-gap | queens domain final boss | 77 | 7.68 | heading | add-section | all-bosses | 67 |
+| 8 | queensdomainwiki | gsc-gap | queens domain platinum | 75 | 7.28 | heading | add-section | endings-and-achievements | 66 |
+| 9 | sephiriawiki | gsc-gap | sephiria planet build | 74 | 7.65 | heading | add-section | combo-system-guide | 65 |
+| 10 | queensdomainwiki | gsc-gap | queens domain first boss | 73 | 8.14 | heading | add-section | deimpo-mausoleum-walkthrough | 63 |
+| 11 | queensdomainwiki | gsc-gap | queens domain hardest boss | 50 | 7.42 | body | add-section | all-bosses | 61 |
+| 12 | queensdomainwiki | gsc-gap | silver etched skulls queens domain | 50 | 7.42 | body | add-section | silver-skulls-and-mementos | 61 |
+| 13 | queensdomainwiki | gsc-gap | queens domain ending 4 explained | 48 | 6.94 | body | add-section | tower-of-knowledge-walkthrough | 59 |
+| 14 | cpm2wiki | gsc-gap | cpm2 drag race rewards | 45 | 6.16 | body | add-section | cpm2-coins-money-guide | 57 |
+| 15 | cpm2wiki | gsc-gap | how to make money in cpm2 | 48 | 9.19 | body | add-section | cpm2-coins-money-guide | 57 |
+| 16 | queensdomainwiki | gsc-gap | top of tower of knowledge queens domain | 62 | 8.79 | heading | add-section | tower-of-knowledge-walkthrough | 53 |
+| 17 | moonlightpeakswiki | gsc-gap | moonlight peaks glückspulver | 27 | 5.44 | none | new-page | - | 49 |
+| 18 | queensdomainwiki | gsc-gap | queens domain skeleton boss | 55 | 6.62 | heading | add-section | all-bosses | 49 |
+| 19 | queensdomainwiki | gsc-gap | queens domain witch boss | 39 | 7.33 | body | add-section | all-bosses | 48 |
+| 20 | groundbranchwiki | gsc-gap | ground branch console commands | 54 | 7.2 | heading | add-section | groundbranch-settings-controls | 48 |
+| 21 | warhammersurvivorswiki | gsc-gap | warhammer survivors gold farm | 55 | 8.51 | heading | add-section | warhammer-survivors-unlock-guide | 47 |
+| 22 | queensdomainwiki | gsc-gap | queens domain strange silver etched skull | 38 | 7.97 | body | add-section | silver-skulls-and-mementos | 46 |
+| 23 | spiritvalewiki | autocomplete | how to reset stats in skyrim | - | - | none | new-page | - | 45 |
+| 24 | spiritvalewiki | autocomplete | spiritvale builds scout | - | - | heading | add-section | class-leveling-guide | 45 |
+| 25 | moonlightpeakswiki | autocomplete | why is moon shade warmer than moonlight | - | - | none | new-page | - | 45 |
+| 26 | moonlightpeakswiki | autocomplete | moonlight peaks romance tier list | - | - | body | add-section | cooking-recipes-guide | 45 |
+| 27 | queensdomainwiki | gsc-gap | queens domain temple of knowledge | 51 | 7.06 | heading | add-section | tower-of-knowledge-walkthrough | 45 |
+| 28 | queensdomainwiki | autocomplete | queens domain 2nd ending | - | - | body | add-section | endings-and-achievements | 45 |
+| 29 | queensdomainwiki | autocomplete | queens domain ending 2 requirements | - | - | heading | add-section | endings-and-achievements | 45 |
+| 30 | queensdomainwiki | autocomplete | queens domain endings explained | - | - | body | add-section | tower-of-knowledge-walkthrough | 45 |
 
 ## 分站摘要
 
 | 站点 | 游戏名 | PV(30d) | 状态 | GSC | 曝光 | 页面数 | 缺口 | 下拉数 | 任务数 | 下拉错误 |
 |---|---|---:|---|---|---:|---:|---:|---:|---:|---|
-| waterparksimulatorwiki | Waterpark Simulator | 766 | 加码 | ok | 25698 | 32 | 4 | 42 | 5 | - |
-| tearsofmetalwiki | Tears of Metal | 338 | 加码 | ok | 5834 | 42 | 0 | 51 | 4 | - |
-| monomoonwiki | MONOMOON | 337 | 维持 | ok | 9998 | 8 | 2 | 57 | 4 | - |
-| laceysflashgameswiki | Lacey | 236 | 加码 | ok | 6868 | 7 | 3 | 33 | 8 | - |
-| mistfallhunterwiki | Mistfall Hunter | 227 | 加码 | ok | 2128 | 40 | 0 | 57 | 2 | - |
-| restorywiki | ReStory: Chill Electronics Repairs | 220 | 维持 | ok | 7163 | 19 | 0 | 53 | 13 | - |
-| casualtiesunknownwiki | Casualties: Unknown | 217 | 维持 | ok | 25363 | 9 | 4 | 51 | 4 | - |
-| bigwalkwiki | Big Walk | 164 | 维持 | ok | 12365 | 18 | 12 | 56 | 22 | - |
-| boneholdwiki | Bonehold | 116 | 维持 | ok | 3509 | 25 | 0 | 40 | 2 | - |
-| neonabyss2wiki | Neon Abyss 2 | 113 | 加码 | ok | 1992 | 12 | 2 | 32 | 4 | - |
-| sovereigntowerwiki | Sovereign Tower | 107 | 加码 | ok | 3633 | 21 | 1 | 38 | 7 | - |
-| godzillameleewiki | Godzilla: Destroy All Monsters Melee Remastered | 1120 | 加码 | ok | 20994 | 15 | 45 | 32 | 49 | - |
+| spiritvalewiki | SpiritVale | 873 | 加码 | ok | 9396 | 52 | 2 | 35 | 6 | - |
+| moonlightpeakswiki | Moonlight Peaks | 659 | 加码 | ok | 32810 | 19 | 16 | 58 | 18 | - |
+| queensdomainwiki | Queen | 619 | 加码 | ok | 41186 | 13 | 86 | 60 | 91 | - |
+| gotownwiki | Go-Go Town! | 465 | 加码 | ok | 11223 | 18 | 2 | 52 | 7 | - |
+| zedzonewiki | ZED ZONE | 459 | 加码 | ok | 9495 | 9 | 6 | 23 | 10 | - |
+| mycopunkwiki | Mycopunk | 193 | 维持 | ok | 9091 | 10 | 2 | 37 | 3 | - |
+| groundbranchwiki | GROUND BRANCH | 185 | 加码 | ok | 5656 | 10 | 2 | 53 | 7 | - |
+| warhammersurvivorswiki | Warhammer Survivors | 174 | 维持 | ok | 6615 | 10 | 12 | 37 | 24 | - |
+| blinddescentwiki | Blind Descent | 165 | 加码 | ok | 1791 | 9 | 0 | 34 | 6 | - |
+| phantomtowerwiki | Phantom Tower | 115 | 加码 | ok | 988 | 22 | 0 | 30 | 6 | - |
+| sephiriawiki | Sephiria | 887 | 加码 | ok | 19076 | 48 | 6 | 52 | 18 | - |
+| cpm2wiki | CPM 2 | 613 | 加码 | ok | 11737 | 9 | 6 | 50 | 15 | - |
 
 ## 规则
 
