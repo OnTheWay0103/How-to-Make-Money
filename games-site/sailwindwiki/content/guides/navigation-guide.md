@@ -3,13 +3,16 @@ title: "Sailwind Navigation Guide: Charts, Compass, Dead Reckoning"
 description: "Sailwind navigation: plotting a course, triangulating landmarks, dead reckoning with the chip log, and using the sun compass, quadrant and chronometer."
 category: "Guides"
 version: "1.0"
-updated: "2026-12-06"
+updated: "2026-12-20"
 date: "2026-12-06"
 keywords:
   - sailwind navigation guide
   - sailwind celestial navigation
   - sailwind dead reckoning
   - sailwind map charting
+  - sailwind charting kit
+  - sailwind map tool
+  - sailwind all maps
   - sailwind sun compass
   - sailwind quadrant
 related:
@@ -24,6 +27,12 @@ sources:
     text: "Update 0.38 patch notes added manual anchor pick-up/drop and kedging, and improved anchor reliability — relevant to precise positioning. https://steamcommunity.com/games/1764530/announcements/"
   - tier: "Community"
     text: "Navigation tools and formulas from the Sailwind Wiki Navigation page and the Steam Community comprehensive guide: https://sailwind.fandom.com/wiki/Navigation"
+  - tier: "Official"
+    text: "Sailwind Update 0.34 patch notes (2025-11-26): 'You can now plot charts on your maps using the newly added charting kit.' Place a map on a table and use the kit to open the plotting system; draw lines and measure distances with a ruler, but 'lines cannot be erased'; charting kits are available in capital cities. Fixed the Al'Ankh map texture. https://gameupdatenotifier.com/g/sailwind/v/0-34"
+  - tier: "Community"
+    text: "Sailwind Wiki Navigation/Maps page (read via search summary 2026-12-20): Al'Ankh, Emerald and Aestrin maps are sold in most markets of their own region and in all capital cities; the Fire Fish Lagoon map is sold in Fire Fish markets only; the Ocean Map is sold in all capital cities and covers Al'Ankh, Emerald and Aestrin (Oasis and Happy Bay appear only on the Ocean Map). Also lists the MoffKalast/Sycosys interactive map, the Eurotrash Gaming Sailwind Companion and a GIMP ocean-chart/compass file. https://sailwind.fandom.com/wiki/Navigation/Maps"
+  - tier: "Community"
+    text: "MoffKalast/Sailwind-Map on GitHub (MIT licence): a fan-made rehost of Sycosys' web map with route drawing, heading/distance readouts, Trade Winds and Secrets toggles. https://github.com/MoffKalast/Sailwind-Map"
   - tier: "Editorial"
     text: "The order of the workflow and the practice drills are our synthesis; exact instrument values should be checked in game."
 ---
@@ -110,6 +119,34 @@ Each step adds one instrument. Trying to learn the quadrant and the chronometer 
 - **Reading the vane as wind direction over the ground.** The vane shows the wind relative to the boat, and your own motion creates apparent wind. A boat moving fast can make the wind feel more ahead than it is.
 - **Cutting a reef line on a falling tide.** Charted hazards are hazards.
 - **Sailing an upwind route on a schedule.** Tacking takes time; plan for it.
+
+## Sailwind Map Charting: Charting Kit, In-Game Maps and Route Plotting
+
+Update 0.34 (26 November 2025) turned paper maps into a working navigation tool. You can now plot charts on your maps using the newly added **charting kit**: place a map on a table and use the kit on it to open the chart-plotting system, then draw lines and measure distances with a ruler. The one rule to remember is that **lines cannot be erased**, so sketch the plan before you commit marks to the chart. Charting kits are purchased in capital cities, and the same patch corrected the Al'Ankh map texture. [Official]
+
+| Map item | Where to buy | Area covered |
+|---|---|---|
+| **Al'Ankh map** | Most Al'Ankh markets + all capital cities | Al'Ankh archipelago |
+| **Emerald Archipelago map** | Most Emerald markets + all capital cities | Emerald Archipelago |
+| **Aestrin map** | Most Aestrin markets + all capital cities | Aestrin archipelago |
+| **Fire Fish Lagoon map** | Most Fire Fish Lagoon markets only | Fire Fish Lagoon |
+| **Ocean Map** | All capital cities | Al'Ankh, Emerald and Aestrin; also shows Oasis and Happy Bay |
+
+**How to plot a course with the charting kit:**
+
+1. Buy a regional map where you are sailing, or the Ocean Map for a multi-archipelago crossing. [Community]
+2. Place the map on a table and use the charting kit to open the plotting interface. [Official]
+3. Mark your departure point and destination, then draw the route as a series of straight legs. [Editorial]
+4. Use the ruler to measure each leg and write down the bearing you intend to hold. [Official][Editorial]
+5. Keep the marks — they cannot be erased — and treat the first planned route as a draft, not a live track. [Official]
+
+**The three community map tools listed on the Sailwind Wiki [Community]:**
+
+- **MoffKalast/Sailwind-Map** — a browser-based fan map with pan/zoom, route drawing, heading and distance readouts, and toggles for Trade Routes, Trade Winds, Secrets and Map Borders.
+- **Eurotrash Gaming Sailwind Companion** — course plotting and distance measuring.
+- **GIMP ocean-chart/compass file** — an offline high-resolution chart file for plotting by hand.
+
+These are planning aids only. They are player-made and can lag behind patches, so use them to decide a route before you leave port, then trust your paper chart, compass and landmarks once you are under way. The [Sailwind interactive map guide](/guides/sailwind-interactive-map) covers the online tools and every map item in more detail.
 
 ## What the Map Does and Does Not Tell You
 

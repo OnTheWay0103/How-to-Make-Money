@@ -3,13 +3,16 @@ title: "Sailwind Fishing and Cooking Guide: Food and Nutrition"
 description: "Keep both nutrition bars up in Sailwind: fishing by latitude, preserving food with drying, smoking and salting, stove capacities, and cooking basics."
 category: "Guides"
 version: "1.0"
-updated: "2026-12-06"
+updated: "2026-12-20"
 date: "2026-12-06"
 keywords:
   - sailwind fishing guide
   - sailwind cooking guide
   - sailwind food guide
   - sailwind nutrition guide
+  - sailwind scurvy
+  - sailwind vitamins
+  - sailwind malnutrition
   - sailwind how to preserve food
   - sailwind fish
 related:
@@ -24,6 +27,12 @@ sources:
     text: "Sailwind store page lists fishing and cooking as core features; the 1.0 release confirms the current build. https://store.steampowered.com/app/1764530/Sailwind/"
   - tier: "Community"
     text: "Fish species, latitude ranges, stove capacities and preservation behaviour from the Sailwind Wiki (Fish, Stove, Smoker) and Steam nutrition discussions: https://sailwind.fandom.com/wiki/Fish"
+  - tier: "Official"
+    text: "Sailwind Update 0.29 patch notes (2024-12-01): adds a nutrition system requiring players to consume enough fruit and meat or fish 'to prevent scurvy or malnutrition', plus food spoilage and preservation (drying, smoking, salting), storage crates and a new large ship at Kicia Bay. https://gameupdatenotifier.com/g/sailwind/v/0-29"
+  - tier: "Community"
+    text: "Steam discussion 'Nutrition' (read 2026-12-20): two hidden tracks — protein (meat and fish) and vitamins (fruit, vegetables and mushrooms); a debuff appears when a bar falls below roughly a quarter (poster speculation); sleeping at an inn or tavern gives a full meal that resets both bars; oranges give a big vitamin boost, two bananas restored vitamins, two forest mushrooms fixed a deficiency after two weeks of a meat-only diet; bread buns and rice cakes are unclassified; Fire Fish Lagoon and Chronos are cited as places where the system matters; one poster's rough model is two bananas per day to maintain the buff (~20 bananas for ten days without produce). https://steamcommunity.com/app/1764530/discussions/0/4633737175312172572"
+  - tier: "Community"
+    text: "Steam discussion 'Scurvy At Aestrin' (read 2026-12-20): treats scurvy as a vitamin-deficiency condition; players list apples, carrots and cucumber available at Fort Aestrin; bread was corrected as 'only energy' with no vitamins; sleeping at inns removes scurvy as well as restoring all bars. https://steamcommunity.com/app/1764530/discussions/0/596262211620488668"
   - tier: "Editorial"
     text: "The meal plan and preservation workflow are our synthesis; exact fish ranges and spoilage timings are community-reported."
 ---
@@ -111,9 +120,29 @@ A useful habit is to check both bars before you leave port, not after the debuff
 
 Food interacts with everything else. A malnourished captain cannot hold a course, and a boat full of fresh food has less room for trade cargo. The [money and trading guide](/guides/money-trading-guide) explains how to balance cargo value against provisions, and the [beginner guide](/guides/beginner-guide) covers the first provisioning trip. If you are sailing with the co-op mod, note that food and cooking are shared with the crew, so one player's provisioning affects everyone (see the [mods and co-op guide](/guides/mods-coop-guide)).
 
-## What Happens If You Run Out of Vitamins?
+## Sailwind Scurvy: Causes, Symptoms and How to Cure It
 
-The vitamin bar is the one new captains forget, because fish is easy to catch and fruit is easy to leave behind. Community reports describe malnutrition and scurvy-style debuffs when the bar stays empty, which is a slow, compounding problem rather than an instant death. The fixes are cheap if you act early: oranges restore the bar quickly, roughly two bananas or mushrooms do the same, and a night at an inn resets both bars completely. If you are already at sea with no fruit, make for the nearest island and forage. [Community]
+Scurvy in Sailwind is the vitamin-deficiency condition added with the nutrition system in Update 0.29 (1 December 2024). The patch notes state that players need to eat enough fruit and meat or fish "to prevent scurvy or malnutrition" — in practice, living on fish and bread alone on a long crossing is what triggers it. [Official]
+
+**What causes it.** Community testing describes two hidden nutrition bars: **protein** from meat and fish, and **vitamins** from fruit, vegetables and mushrooms. When the vitamin bar runs low, the icon beside the hunger bar stays on the orange slice instead of the cheese icon; one poster reported the orange icon only cleared after sleeping at an inn. Players estimate the debuff starts once a hidden bar falls below roughly a quarter, though the exact threshold is not documented. [Community]
+
+**What it does.** Community reports describe a slow, compounding debuff rather than instant death — blurred vision, faster fatigue, sleep problems and eventually passing out — which is why it bites on multi-day ocean legs instead of short coastal hops. Players specifically cite the Fire Fish Lagoon and Chronos as places where the nutrition system matters most. If the bar stays empty for days, the voyage becomes hard to finish even though you are still alive. [Community]
+
+| Fix | What it does | How to use it | Evidence |
+|---|---|---|---|
+| **Sleep at an inn or tavern** | Full meal resets both nutrition bars and removes scurvy | Any port with an inn; cheapest fix near shore | Community-reported |
+| **Oranges** | Big vitamin boost | Carry a crate on long legs | Community-reported |
+| **Bananas** | About two restore the vitamin bar | Roughly two per day maintains the buff | Community-reported |
+| **Forest mushrooms** | Two fixed a deficiency after two weeks of meat only | Forage on island landfalls | Community-reported |
+| **Apples, carrots, cucumbers** | Vitamin foods | Players list them as sold at Fort Aestrin | Community-reported |
+| **Bread** | Fills hunger/energy only — no vitamins | Do not rely on it to prevent scurvy | Community-reported |
+| **Meat, fish and cheese** | Restore the protein track | Fish and cook fresh, or carry preserved protein | Community-reported |
+
+**The maths from one player's thread:** two bananas are roughly a day's vitamin maintenance, so ten days without produce would need about 20 bananas. Treat that as a rough planning rule, not a developer formula. [Community]
+
+**How to cure it mid-voyage.** If you are already seeing the deficiency warning, eat oranges or a couple of bananas or mushrooms and make for the nearest island to forage. A night at an inn is the complete reset. For a long crossing, the safe plan is preserved protein plus fruit or vegetables, with a few extras for bad weather days. [Community]
+
+If you are provisioning for a crossing, the [pre-crossing checklist](#pre-crossing-checklist) below lists what to carry; the [money and trading guide](/guides/money-trading-guide) explains how to fit provisions into a trading run.
 
 ## Cooking Versus Buying Preserved Crates
 

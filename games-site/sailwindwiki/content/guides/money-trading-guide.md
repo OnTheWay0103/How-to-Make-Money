@@ -3,7 +3,7 @@ title: "Sailwind Money Guide: Missions, Trading, and Trade Routes"
 description: "How to make money in Sailwind: office missions, reputation gates, the dynamic trade economy, currency exchange, and profitable early trade routes."
 category: "Guides"
 version: "1.0"
-updated: "2026-12-06"
+updated: "2026-12-20"
 date: "2026-12-06"
 keywords:
   - sailwind best way to make money
@@ -11,6 +11,8 @@ keywords:
   - sailwind money guide
   - sailwind trade routes
   - sailwind gold lions
+  - sailwind how to get gold
+  - sailwind gold lions fast
   - sailwind cargo
 related:
   - beginner-guide
@@ -24,6 +26,10 @@ sources:
     text: "Update 0.39 patch notes (2026-09-25) include economy adjustments and a new large ship; the 1.0 release confirms the current build. https://steamcommunity.com/games/1764530/announcements/"
   - tier: "Community"
     text: "Mission and reputation mechanics from the Sailwind Wiki Sailwind Offices page; routes and price behaviour from Steam discussion 'Best way to earn gold?': https://sailwind.fandom.com/wiki/Sailwind_Offices"
+  - tier: "Community"
+    text: "Steam discussion 'The economy downwind' (read 2026-12-20): at Gold Rock City the exchange table above the mission book converts Al'Ankh lions into Gold Lions — roughly 4,000 Al'Ankh lions converts to more than 120 Gold Lions, and a Sanbuq costs 75 Gold Lions. Al'Ankh price gaps shrink to about 20 lions or less after ~80 days; recovery estimates range from 2–3 weeks away to ~75 days for a full map circuit; one reply disputes that leaving resets the market. Cross-region trade to Emerald and Aestrin is described as much more profitable; cargo suggestions include spices and silk; a box of hooks can yield more than 20 lions profit from fish, which spoil unless caught off the docks; one player mentions smuggling for roughly 30 Gold Lions without giving a method. https://steamcommunity.com/app/1764530/discussions/0/599638390296645119"
+  - tier: "Community"
+    text: "Ship prices in Gold Lions (read via search summary 2026-12-20): Sanbuq 75, Junk 88, Brig 110, Baghlah 260, Jong 333. https://sailwind.fandom.com/wiki/Category:Ships"
   - tier: "Editorial"
     text: "The route examples and profit ranges are player-reported. We do not present them as guaranteed returns."
 ---
@@ -64,6 +70,30 @@ A useful trick is to treat missions as hints. If a port keeps asking for a good,
 Sailwind uses three regional currencies plus Gold Lions. Gold Lions are the currency used to buy ships, and you convert regional money into them at major ports. Dumping a large amount at once can crash the exchange rate, so convert in tranches and keep a working balance in each region you trade in. [Community]
 
 This is easy to neglect early, when you are rich in one region's money and poor in the currency you actually need. Plan conversions around your ship purchases, not around convenience.
+
+## How to Get Gold Lions Fast in Sailwind
+
+Gold Lions are the ship-buying currency, so "how to get gold" in Sailwind usually means "how do I turn regional trade into Gold Lions quickly." The community route is straightforward: build reputation and cash with office missions, trade high-value cargo between regions, convert at a major port's exchange, and buy the Sanbuq before the local market flattens out. [Community]
+
+| Milestone | Number | How players reach it | Source status |
+|---|---|---|---|
+| **First exchange** | ~4,000 Al'Ankh Lions → 120+ Gold Lions | Use the exchange table above the mission book in Gold Rock City | Community-reported |
+| **First large ship** | Sanbuq: 75 Gold Lions | Buy at Gold Rock City; one conversion leaves change for upgrades | Community-reported |
+| **Mid-game hulls** | Junk 88, Brig 110 Gold Lions | Dragon Cliffs and Fort Aestrin shipyards | Community-reported |
+| **Late-game hulls** | Baghlah 260, Jong 333 Gold Lions | Oasis (Update 0.39) and Kicia Bay | Community-reported |
+| **Fish side income** | 20+ lions profit per box of hooks | Sell fish caught off the docks; they spoil if kept too long | Community-reported |
+| **Smuggling** | About 30 extra Gold Lions | Mentioned by a player without a method | `[Unconfirmed]` |
+| **Market saturation** | Gaps of ~20 lions or less after ~80 days in Al'Ankh | Sell across regions instead of grinding one saturated market | Community-reported |
+
+**The fast path in order:**
+
+1. **Run office missions in Al'Ankh** until you have reputation level 1 and a few thousand Al'Ankh Lions. [Community]
+2. **Convert at the Gold Rock City exchange** — the table sits above the mission book. Roughly 4,000 Al'Ankh Lions converts to more than 120 Gold Lions, enough for the 75-Gold-Lion Sanbuq. [Community]
+3. **Buy the Sanbuq and leave Al'Ankh.** Multiple posters advise getting the Sanbuq early and sailing to Emerald and Aestrin, because cross-region margins are much higher than local ones. [Community]
+4. **Carry high-value goods and missions.** Spices and silk are suggested once you can afford them; inter-archipelago missions also unlock trading in each new region. [Community]
+5. **Plan a multi-day crossing.** One player reported about 9–10 days to Dragon Cliffs steering roughly 31 degrees east with a sun compass, noon clock and quadrant — bring provisions and navigation tools before you leave. [Community]
+
+Two cautions from the same thread. First, Al'Ankh's local market saturates: after about 80 days, port-to-port gaps were only 20 lions or less, so staying home earns less and less. Players disagree on how long the market takes to recover after you leave — estimates range from 2–3 weeks away to about 75 days for a full map circuit, and one reply disputes that leaving resets prices at all. Second, the smuggling figure is a passing mention with no method, so do not budget around it. [Community]
 
 ## Early Trade Routes
 
