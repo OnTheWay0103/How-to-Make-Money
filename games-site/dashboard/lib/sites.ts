@@ -741,4 +741,9 @@ export const SITES: SiteConfig[] = [
     propertyId: '570944780',
     gaId: 'G-YSGC69H4BE',
   },
+  {
+    name: 'Dumpster Gang Wiki',
+    propertyId: '571014670',
+    gaId: 'G-NY18GSVB73',
+  },
 ];
