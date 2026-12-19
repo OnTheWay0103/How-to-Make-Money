@@ -60,6 +60,21 @@
       "noiseRate": 0.8995,
       "anchorRate": 0.1005,
       "newKeywords": 4
+    },
+    {
+      "at": "2026-12-19T20:19:26.204Z",
+      "locale": "en",
+      "requests": 31,
+      "failures": 0,
+      "raw": 206,
+      "dedup": 176,
+      "valid": 16,
+      "independent": 16,
+      "variants": 0,
+      "noise": 160,
+      "noiseRate": 0.9091,
+      "anchorRate": 0.0909,
+      "newKeywords": 0
     }
   ],
   "keywords": {
@@ -71,7 +86,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "geoplanetical cheat table": {
@@ -81,7 +96,7 @@
         "google_suggest:二阶:cheat"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "geoplanetical discord": {
@@ -91,7 +106,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "geoplanetical game": {
@@ -101,7 +116,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "geoplanetical game review": {
@@ -111,7 +126,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "geoplanetical guide": {
@@ -121,7 +136,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "geoplanetical how to play": {
@@ -151,7 +166,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "geoplanetical reddit": {
@@ -161,7 +176,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "geoplanetical review": {
@@ -171,7 +186,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "geoplanetical steam": {
@@ -181,7 +196,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "geoplanetical steam key": {
@@ -189,11 +204,10 @@
       "pageType": "5 FAQ",
       "sources": [
         "google_suggest:二阶:key",
-        "google_suggest:探针:steam",
-        "google_suggest:裸词"
+        "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "geoplanetical steam unlocked": {
@@ -214,18 +228,17 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "geoplanetical updates": {
       "category": "Info/发售平台",
       "pageType": "待定",
       "sources": [
-        "google_suggest:后缀:update",
-        "google_suggest:裸词"
+        "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "geoplanetical war": {
@@ -245,7 +258,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "geoplanetical mod download": {
@@ -265,7 +278,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "geoplanetical commands": {
@@ -295,7 +308,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "geoplanetical workshop": {
@@ -311,5 +324,5 @@
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-12-14T05:07:12.745Z"
+  "updatedAt": "2026-12-19T20:19:26.204Z"
 }

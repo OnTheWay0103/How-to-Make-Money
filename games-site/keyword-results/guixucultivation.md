@@ -1,21 +1,21 @@
 # Guixu Cultivation — Google Suggest 关键词
 
-> 采集日期: 2026-12-14 | 原始建议: 134 | 去重: 74 | 有效词条数: 11 | 独立词数: 11（近重复变体 0） | 噪声率: 85.1% | 品牌锚定率: 14.9%
+> 采集日期: 2026-12-20 | 原始建议: 156 | 去重: 84 | 有效词条数: 14 | 独立词数: 14（近重复变体 0） | 噪声率: 83.3% | 品牌锚定率: 16.7%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（26 次请求，失败 0；locale=en，锚定词 `Guixu Cultivation`，--resolve suggestqueries.google.com:443:142.251.12.139）
+> 采集方式: script `scripts/harvest-keywords.mjs`（28 次请求，失败 0；locale=en，锚定词 `Guixu Cultivation`，--resolve suggestqueries.google.com:443:74.125.200.139）
 > 别名: — | 品类: sim
 
-> ⚠️ 独立词数 11 < 20（有效词条数 11）→ 可归因数只会更低，门槛 1 必然不过：按规则判「**搜索需求低**」，不进入建站评分。先确认锚定词写法是否正确，再判断是否真的没需求。
+> ⚠️ 独立词数 14 < 20（有效词条数 14）→ 可归因数只会更低，门槛 1 必然不过：按规则判「**搜索需求低**」，不进入建站评分。先确认锚定词写法是否正确，再判断是否真的没需求。
 
 ## 采集覆盖（证据链）
 
 | 锚定批次 | 查询 | HTTP | 返回条数 |
 |---|---|---:|---:|
-| 裸词 | `Guixu Cultivation` | 200 | 9 |
+| 裸词 | `Guixu Cultivation` | 200 | 12 |
 | 品牌+game | `Guixu Cultivation game` | 200 | 4 |
 | 后缀:release date | `Guixu Cultivation release date` | 200 | 5 |
 | 后缀:guide | `Guixu Cultivation guide` | 200 | 8 |
-| 后缀:tips | `Guixu Cultivation tips` | 200 | 0 |
+| 后缀:tips | `Guixu Cultivation tips` | 200 | 7 |
 | 后缀:money | `Guixu Cultivation money` | 200 | 5 |
 | 后缀:wiki | `Guixu Cultivation wiki` | 200 | 5 |
 | 后缀:best layout | `Guixu Cultivation best layout` | 200 | 5 |
@@ -33,12 +33,14 @@
 | 探针:ps5 | `Guixu Cultivation ps5` | 200 | 3 |
 | 探针:characters | `Guixu Cultivation characters` | 200 | 4 |
 | 探针:skills | `Guixu Cultivation skills` | 200 | 4 |
-| 二阶:mortal | `Guixu Cultivation mortal` | 200 | 11 |
+| 二阶:mortal | `Guixu Cultivation mortal` | 200 | 13 |
 | 二阶:realm | `Guixu Cultivation realm` | 200 | 11 |
+| 二阶:cheat | `Guixu Cultivation cheat` | 200 | 5 |
 | 二阶:trainer | `Guixu Cultivation trainer` | 200 | 6 |
+| 二阶:discord | `Guixu Cultivation discord` | 200 | 5 |
 | 二阶:gameplay | `Guixu Cultivation gameplay` | 200 | 2 |
 
-## 有效关键词（11 条，其中近重复变体 0 条）
+## 有效关键词（14 条，其中近重复变体 0 条）
 
 > 「来源」= 这个词由哪一轮锚定采到；同一词可能来自多轮，全部列出。
 
@@ -49,12 +51,13 @@
 | guixu cultivation mods | google_suggest:裸词 | 4 核心机制/Boss |  |
 | guixu cultivation mortal realm mods | google_suggest:二阶:mortal<br>google_suggest:二阶:realm<br>google_suggest:后缀:mods<br>google_suggest:裸词 | 4 核心机制/Boss |  |
 
-### Guide/Beginner（2）
+### Guide/Beginner（3）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
-| guixu cultivation guide | google_suggest:裸词 | 4 核心机制/Boss |  |
+| guixu cultivation guide | google_suggest:后缀:tips<br>google_suggest:裸词 | 4 核心机制/Boss |  |
 | guixu cultivation mortal realm guide | google_suggest:二阶:mortal<br>google_suggest:二阶:realm<br>google_suggest:后缀:guide<br>google_suggest:裸词 | 4 核心机制/Boss |  |
+| guixu cultivation mortal realm tips | google_suggest:二阶:mortal<br>google_suggest:裸词 | 2 Beginner |  |
 
 ### Info/发售平台（1）
 
@@ -62,12 +65,14 @@
 |---|---|---|---|
 | guixu cultivation steam | google_suggest:裸词 | 5 FAQ |  |
 
-### Other（6）
+### Other（8）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
+| guixu cultivation cheat | google_suggest:裸词 | 待定 |  |
 | guixu cultivation game | google_suggest:裸词 | 待定 |  |
 | guixu cultivation mortal realm | google_suggest:二阶:mortal<br>google_suggest:二阶:realm<br>google_suggest:裸词 | 待定 |  |
+| guixu cultivation mortal realm discord | google_suggest:二阶:discord<br>google_suggest:二阶:mortal<br>google_suggest:裸词 | 待定 |  |
 | guixu cultivation mortal realm gameplay | google_suggest:二阶:mortal<br>google_suggest:裸词 | 待定 |  |
 | guixu cultivation mortal realm key | google_suggest:二阶:realm | 待定 |  |
 | guixu cultivation mortal realm save location | google_suggest:二阶:mortal<br>google_suggest:二阶:realm | 4 核心机制/Boss |  |
@@ -83,6 +88,8 @@
 | cultivation character | 同名/系列混淆 |
 | cultivation character names | 同名/系列混淆 |
 | cultivation classes near me | 同名/系列混淆 |
+| cultivation discord rp | 同名/系列混淆 |
+| cultivation discord server | 同名/系列混淆 |
 | cultivation explained reddit | 同名/系列混淆 |
 | cultivation game chinese | 同名/系列混淆 |
 | cultivation game xianxia | 同名/系列混淆 |
@@ -92,6 +99,7 @@
 | cultivation mods for minecraft | 同名/系列混淆 |
 | cultivation novel tier list | 同名/系列混淆 |
 | cultivation realms xianxia | 同名/系列混淆 |
+| cultivation simulator cheats | 同名/系列混淆 |
 | cultivation simulator multiplayer | 同名/系列混淆 |
 | cultivation skills | 同名/系列混淆 |
 | cultivation skills definition | 同名/系列混淆 |
@@ -99,6 +107,9 @@
 | cultivation steam game | 同名/系列混淆 |
 | cultivation xianxia game | 同名/系列混淆 |
 | demonic cultivation xianxia | 同名/系列混淆 |
+| discord cultivation | 同名/系列混淆 |
+| discord cultivation bot | 同名/系列混淆 |
+| farming tips and tricks | 近音回退/无关 |
 | grow great vacancies | 近音回退/无关 |
 | gu cultivation | 同名/系列混淆 |
 | gu cultivation novels | 同名/系列混淆 |
@@ -135,6 +146,7 @@
 | wuxia money | 近音回退/无关 |
 | wuxia multiplayer games | 近音回退/无关 |
 | wuxiacraft how to cultivate | 近音回退/无关 |
+| xianxia cheats | 近音回退/无关 |
 | xianxia cultivation guide | 同名/系列混淆 |
 | xianxia cultivation reddit | 同名/系列混淆 |
 | xianxia money | 近音回退/无关 |

@@ -1,0 +1,378 @@
+{
+  "scannedAt": "2026-12-19T20:34:20.345Z",
+  "unavailable": false,
+  "unavailableReason": null,
+  "window": {
+    "A": {
+      "min": 0,
+      "max": 21,
+      "since": "2026-12-19",
+      "until": "2027-01-09"
+    },
+    "B": {
+      "minAge": 30,
+      "maxAge": 180,
+      "since": "2026-06-22"
+    },
+    "C": {
+      "days": 30,
+      "since": "2026-11-19"
+    }
+  },
+  "filters": {
+    "minReviews": 10,
+    "eaMinReviews": 300,
+    "minWords": 20,
+    "minGuideWords": 15,
+    "preMinWords": 12,
+    "preMinGuideWords": 8,
+    "pLimit": 3
+  },
+  "counts": {
+    "fetched": 8341,
+    "pools": {
+      "A": 1144,
+      "B": 42,
+      "C": 851
+    },
+    "typeRejected": {
+      "A": 1,
+      "B": 0,
+      "C": 19
+    },
+    "gate3Rejected": {
+      "A": 0,
+      "B": 4,
+      "C": 5,
+      "ttlDays": 30,
+      "slugs": [
+        "fish",
+        "stormforge",
+        "nazizombies",
+        "dirtybusiness",
+        "applecrumble",
+        "cecilia",
+        "luckyme",
+        "hunger",
+        "horseracingmanager"
+      ]
+    },
+    "skipped": {
+      "built": 30,
+      "noDate": 1474,
+      "tooFewReviews": 4362,
+      "outOfWindow": 225
+    },
+    "harvested": 20,
+    "rotation": {
+      "days": 5,
+      "first": 5,
+      "stale": 15,
+      "skipped": 1
+    },
+    "historical": 0,
+    "gate1Pass": 2,
+    "buildable": 2,
+    "serp": {
+      "applied": 0,
+      "blocked": 0,
+      "ttlDays": 30
+    },
+    "serpPreRejected": {
+      "A": 0,
+      "B": 5,
+      "C": 1,
+      "ttlDays": 30,
+      "slugs": [
+        "riftwizard3",
+        "frontwars",
+        "zombiesarentreal",
+        "sandustry",
+        "openfront",
+        "dragonquestmonstersthewitheredworld"
+      ]
+    },
+    "eaState": {
+      "inEa": 42,
+      "exited": 33,
+      "unknown": 0
+    }
+  },
+  "buildQueue": [
+    {
+      "name": "Dumpster Gang",
+      "appid": 2870790,
+      "slug": "dumpstergang",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-12-03",
+      "ageDays": 16,
+      "daysToRelease": -16,
+      "reviews": 1843,
+      "words": 95,
+      "guideWords": 25,
+      "guideShare": 25,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "dumpstergang.wiki",
+          "status": "200",
+          "urls": 67,
+          "verdict": "厚",
+          "ageDays": null
+        },
+        {
+          "domain": "dumpstergang.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "dumpstergangwiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "lifecycle": {
+        "verdict": "长期候选",
+        "green": [
+          "多人/合作/在线PvP",
+          "模拟/经营/沙盒"
+        ],
+        "red": [],
+        "unchecked": [
+          "更新频率（上线不足 90 天，无法判定）",
+          "Build/职业/卡组深度（商店页无此字段，需人工判）",
+          "评测是否集中首月（无历史评测曲线）"
+        ],
+        "newsDays": 1,
+        "dlc": 0,
+        "multiplayer": true,
+        "workshop": false
+      },
+      "detail": {
+        "genres": [
+          "Action",
+          "Casual",
+          "Indie",
+          "Simulation"
+        ],
+        "movies": 2,
+        "shots": 9,
+        "developers": [
+          "Coyote House Games"
+        ],
+        "publishers": [
+          "Curve Games"
+        ]
+      }
+    },
+    {
+      "name": "Rejected Draft",
+      "appid": 4574820,
+      "slug": "rejecteddraft",
+      "pool": "B",
+      "eaState": "in-ea",
+      "releaseDate": "2026-11-11",
+      "ageDays": 38,
+      "daysToRelease": -38,
+      "reviews": 360,
+      "words": 40,
+      "guideWords": 15,
+      "guideShare": 37.5,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "rejecteddraft.wiki",
+          "status": "200",
+          "urls": 24,
+          "verdict": "厚",
+          "ageDays": null
+        },
+        {
+          "domain": "rejecteddraft.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "rejecteddraftwiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "B",
+      "lifecycle": {
+        "verdict": "长期候选",
+        "green": [
+          "在营 EA（有路线图）",
+          "模拟/经营/沙盒"
+        ],
+        "red": [
+          "无多人/无工坊"
+        ],
+        "unchecked": [
+          "Build/职业/卡组深度（商店页无此字段，需人工判）",
+          "评测是否集中首月（无历史评测曲线）"
+        ],
+        "newsDays": 11,
+        "dlc": 1,
+        "multiplayer": false,
+        "workshop": false
+      },
+      "detail": {
+        "genres": [
+          "Casual",
+          "Indie",
+          "RPG",
+          "Simulation",
+          "Strategy",
+          "Early Access"
+        ],
+        "movies": 1,
+        "shots": 12,
+        "developers": [
+          "Kuzzi"
+        ],
+        "publishers": [
+          "KuzziGames"
+        ]
+      }
+    }
+  ],
+  "nearMiss": [
+    {
+      "name": "Gunman Contracts - Stand Alone",
+      "slug": "gunmancontractsstandalone",
+      "eaState": "in-ea",
+      "reviews": 1965,
+      "words": 47,
+      "guideWords": 9,
+      "guideShare": 18.8,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 9<15"
+    },
+    {
+      "name": "Japanese Ramen Simulator",
+      "slug": "japaneseramensimulator",
+      "eaState": "in-ea",
+      "reviews": 939,
+      "words": 33,
+      "guideWords": 6,
+      "guideShare": 18.2,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 6<15"
+    },
+    {
+      "name": "One Way Tickets",
+      "slug": "onewaytickets",
+      "eaState": "in-ea",
+      "reviews": 1822,
+      "words": 80,
+      "guideWords": 5,
+      "guideShare": 6.3,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 5<15"
+    },
+    {
+      "name": "Nuclear Design Bureau",
+      "slug": "nucleardesignbureau",
+      "eaState": "in-ea",
+      "reviews": 553,
+      "words": 26,
+      "guideWords": 5,
+      "guideShare": 19.2,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 5<15"
+    },
+    {
+      "name": "Guixu Cultivation",
+      "slug": "guixucultivation",
+      "eaState": "in-ea",
+      "reviews": 539,
+      "words": 14,
+      "guideWords": 5,
+      "guideShare": 35.7,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 14<20"
+    },
+    {
+      "name": "The Guild 1 Remake: Europa 1410",
+      "slug": "theguild1remakeeuropa1410",
+      "eaState": "in-ea",
+      "reviews": 924,
+      "words": 22,
+      "guideWords": 4,
+      "guideShare": 18.2,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 4<15"
+    },
+    {
+      "name": "Geoplanetical",
+      "slug": "geoplanetical",
+      "eaState": "in-ea",
+      "reviews": 893,
+      "words": 16,
+      "guideWords": 3,
+      "guideShare": 18.8,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 16<20"
+    },
+    {
+      "name": "Dungeons & Dynasties",
+      "slug": "dungeonsdynasties",
+      "eaState": "in-ea",
+      "reviews": 541,
+      "words": 11,
+      "guideWords": 3,
+      "guideShare": 27.3,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 11<20"
+    },
+    {
+      "name": "Wonderia",
+      "slug": "wonderia",
+      "eaState": "in-ea",
+      "reviews": 342,
+      "words": 49,
+      "guideWords": 1,
+      "guideShare": 2,
+      "P": 1.5,
+      "P_eff": 1.5,
+      "serp": null,
+      "why": "攻略型词 1<15"
+    },
+    {
+      "name": "Berserk Heroes Online",
+      "slug": "berserkheroesonline",
+      "eaState": "in-ea",
+      "reviews": 307,
+      "words": 10,
+      "guideWords": 0,
+      "guideShare": 0,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 10<20"
+    }
+  ]
+}

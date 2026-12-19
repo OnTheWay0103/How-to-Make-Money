@@ -2453,6 +2453,20 @@
       "pipeline": "daily-scan 12-18 21:00 C Winx Club - Moonlight Quest appid 5189950 (D+18, 531 reviews, 98 indep / 18 guide) -> SERP P=1 (probe winxclubmoonlightquest.wiki 39 URLs thick = 1; Fandom single page 0.5; no Fextralife/Game8 hub) -> 8 P0 guides + /faq (10 Q&As) + /tier-list -> pnpm build exit 0 (21 pages) -> seo local exit 0 -> deploy HTTP 200 -> seo live exit 0 -> dashboard registry exit 0 -> keyword-coverage P0 8/8 100%",
       "qa": "QA quick PASS: 0 blocker; no template residue, no ca-pub; every guide has Official source + >=5-row data table; 8 guides 10,462 words; ad zones + GSC property pending human ledger",
       "ga4": "G-YSGC69H4BE"
+    },
+    {
+      "game": "Dumpster Gang",
+      "date": "2026-12-20",
+      "genre": "Co-op physics sandbox raccoon heist (Coyote House Games / Curve Games; Steam 2026-12-03, 1,845 reviews 94% Very Positive, 95 indep / 25 guide keywords)",
+      "template": "wiki-base via new-site.mjs",
+      "mode": "new (daily-scan 12-20 04:00 C pool #1; appid 2870790; D+16; 1843 reviews; 95 indep / 25 guide; P_probe=1, SERP P=2; --no-codes)",
+      "guidesAdded": 8,
+      "guides": 8,
+      "words": 11225,
+      "deployed": true,
+      "pipeline": "daily-scan 12-20 04:00 C Dumpster Gang appid 2870790 (D+16, 1843 reviews, 95 indep / 25 guide) -> SERP P=2 (probe dumpstergang.wiki 67 URLs thick = 1; dumpstergangs.wiki 22 URLs thick 1 + wikily.gg hub thin 0.5-1; no Fextralife/Game8/Fandom hub) -> 8 P0 guides + /faq (10 Q&As) + /tier-list -> pnpm build exit 0 (21 pages) -> seo local exit 0 -> deploy HTTP 200 -> seo live exit 0 -> dashboard registry exit 0 -> keyword-coverage P0 8/8 100%",
+      "qa": "QA quick PASS: 0 blocker; no template residue, no ca-pub; every guide has Official source + >=5-row data table; 8 guides 11,225 words; ad zones + GSC property pending human ledger",
+      "ga4": "G-NY18GSVB73"
     }
   ],
   "knownIssues": [

@@ -1,8 +1,8 @@
 # Japanese Ramen Simulator — Google Suggest 关键词
 
-> 采集日期: 2026-12-14 | 原始建议: 225 | 去重: 122 | 有效词条数: 32 | 独立词数: 32（近重复变体 0） | 噪声率: 73.8% | 品牌锚定率: 26.2%
+> 采集日期: 2026-12-20 | 原始建议: 225 | 去重: 119 | 有效词条数: 33 | 独立词数: 33（近重复变体 0） | 噪声率: 72.3% | 品牌锚定率: 27.7%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `Japanese Ramen Simulator`，--resolve suggestqueries.google.com:443:74.125.68.139）
+> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `Japanese Ramen Simulator`，--resolve suggestqueries.google.com:443:74.125.200.139）
 > 别名: — | 品类: sim
 
 ## 采集覆盖（证据链）
@@ -39,12 +39,12 @@
 | 二阶:monk | `Japanese Ramen Simulator monk` | 200 | 7 |
 | 二阶:recipes | `Japanese Ramen Simulator recipes` | 200 | 6 |
 | 二阶:release | `Japanese Ramen Simulator release` | 200 | 11 |
+| 二阶:review | `Japanese Ramen Simulator review` | 200 | 9 |
 | 二阶:steamdb | `Japanese Ramen Simulator steamdb` | 200 | 5 |
 | 二阶:xbox | `Japanese Ramen Simulator xbox` | 200 | 3 |
 | 二阶:charts | `Japanese Ramen Simulator charts` | 200 | 6 |
-| 二阶:customers | `Japanese Ramen Simulator customers` | 200 | 9 |
 
-## 有效关键词（32 条，其中近重复变体 0 条）
+## 有效关键词（33 条，其中近重复变体 0 条）
 
 > 「来源」= 这个词由哪一轮锚定采到；同一词可能来自多轮，全部列出。
 
@@ -60,7 +60,7 @@
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
-| japanese ramen simulator how to get more customers | google_suggest:二阶:customers<br>google_suggest:后缀:how to<br>google_suggest:裸词 | 4 核心机制/Boss |  |
+| japanese ramen simulator how to get more customers | google_suggest:后缀:how to | 4 核心机制/Boss |  |
 
 ### Guide/Beginner（2）
 
@@ -69,7 +69,7 @@
 | japanese ramen simulator critic guide | google_suggest:二阶:critic<br>google_suggest:后缀:guide<br>google_suggest:后缀:tips<br>google_suggest:裸词 | 4 核心机制/Boss |  |
 | japanese ramen simulator guide | google_suggest:后缀:tips | 4 核心机制/Boss |  |
 
-### Info/发售平台（13）
+### Info/发售平台（14）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
@@ -78,6 +78,7 @@
 | japanese ramen simulator ps5 | google_suggest:裸词 | 5 FAQ |  |
 | japanese ramen simulator reddit | google_suggest:裸词 | 待定 |  |
 | japanese ramen simulator release date | google_suggest:二阶:release<br>google_suggest:裸词 | 5 FAQ |  |
+| japanese ramen simulator review | google_suggest:裸词 | 5 FAQ |  |
 | japanese ramen simulator reviews | google_suggest:二阶:critic | 5 FAQ |  |
 | japanese ramen simulator steam | google_suggest:裸词 | 5 FAQ |  |
 | japanese ramen simulator steam charts | google_suggest:二阶:charts<br>google_suggest:探针:steam | 5 FAQ |  |
@@ -120,8 +121,6 @@
 | is ramen cheap in japan | 同名/系列混淆 |
 | is ramen expensive in japan | 同名/系列混淆 |
 | japan ramen prices | 同名/系列混淆 |
-| japan ramen self service | 同名/系列混淆 |
-| japan ramen subscription | 同名/系列混淆 |
 | japan simulator steam | 同名/系列混淆 |
 | japanese food mod sims 4 | 同名/系列混淆 |
 | japanese rail sim 3d journey to kyoto | 同名/系列混淆 |
@@ -136,7 +135,6 @@
 | japanese ramen challenge | 同名/系列混淆 |
 | japanese ramen char siu recipe | 同名/系列混淆 |
 | japanese ramen cost | 同名/系列混淆 |
-| japanese ramen crate | 同名/系列混淆 |
 | japanese ramen drawings | 同名/系列混淆 |
 | japanese ramen for beginners | 同名/系列混淆 |
 | japanese ramen game | 同名/系列混淆 |
@@ -149,13 +147,13 @@
 | japanese ramen prices | 同名/系列混淆 |
 | japanese ramen recipe simple | 同名/系列混淆 |
 | japanese ramen reddit | 同名/系列混淆 |
+| japanese ramen review | 同名/系列混淆 |
 | japanese ramen sampler | 同名/系列混淆 |
 | japanese ramen school | 同名/系列混淆 |
 | japanese ramen shop minecraft | 同名/系列混淆 |
 | japanese ramen shop minecraft tutorial | 同名/系列混淆 |
 | japanese ramen simple | 同名/系列混淆 |
 | japanese ramen subscription | 同名/系列混淆 |
-| japanese ramen subscription box | 同名/系列混淆 |
 | japanese ramen training | 同名/系列混淆 |
 | japanese ramen tutorial | 同名/系列混淆 |
 | japanese ramen wiki | 同名/系列混淆 |
@@ -169,7 +167,6 @@
 | monkey ramen simi | 同名/系列混淆 |
 | oni ramen hours | 同名/系列混淆 |
 | ramen beginner guide | 同名/系列混淆 |
-| ramen chains in japan | 同名/系列混淆 |
 | ramen game online free | 同名/系列混淆 |
 | ramen game pc | 同名/系列混淆 |
 | ramen game playstation | 同名/系列混淆 |

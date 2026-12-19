@@ -105,6 +105,21 @@
       "noiseRate": 0.5745,
       "anchorRate": 0.4255,
       "newKeywords": 0
+    },
+    {
+      "at": "2026-12-19T20:17:12.590Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 245,
+      "dedup": 184,
+      "valid": 80,
+      "independent": 80,
+      "variants": 0,
+      "noise": 104,
+      "noiseRate": 0.5652,
+      "anchorRate": 0.4348,
+      "newKeywords": 0
     }
   ],
   "keywords": {
@@ -116,7 +131,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "are one way tickets more expensive": {
@@ -128,7 +143,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "buying one way tickets vs round trip reddit": {
@@ -140,7 +155,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "buying two one way tickets reddit": {
@@ -151,7 +166,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "how do one way tickets work": {
@@ -163,7 +178,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "is it better to buy one way tickets": {
@@ -173,7 +188,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "one way tickets cheap": {
@@ -183,7 +198,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "one way tickets meaning": {
@@ -193,7 +208,7 @@
         "google_suggest:后缀:items"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "one way tickets or round trip": {
@@ -206,7 +221,7 @@
         "google_suggest:后缀:items"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "one way tickets to atlanta": {
@@ -216,7 +231,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "one way tickets to california": {
@@ -226,7 +241,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "one way tickets to chicago": {
@@ -236,7 +251,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "one way tickets to dallas": {
@@ -256,7 +271,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "one way tickets to hawaii": {
@@ -266,7 +281,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "one way tickets to houston": {
@@ -276,7 +291,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "one way tickets to japan": {
@@ -286,7 +301,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "one way tickets to las vegas": {
@@ -296,7 +311,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "one way tickets to miami": {
@@ -316,7 +331,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "one way tickets to phoenix arizona": {
@@ -326,7 +341,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "one way tickets to san diego": {
@@ -336,7 +351,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "one way tickets to seattle": {
@@ -358,7 +373,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "one-way tickets": {
@@ -374,7 +389,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "two one way tickets reddit": {
@@ -385,7 +400,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "two one way tickets vs round trip reddit": {
@@ -397,7 +412,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "why are one way tickets more expensive reddit": {
@@ -408,7 +423,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "are one way tickets always more expensive": {
@@ -418,7 +433,7 @@
         "google_suggest:二阶:expensive"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "are one way tickets cheaper or more expensive": {
@@ -428,7 +443,7 @@
         "google_suggest:二阶:cheaper"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "are one way tickets cheaper than return": {
@@ -438,7 +453,7 @@
         "google_suggest:二阶:cheaper"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "are one way tickets cheaper than roundtrip": {
@@ -448,7 +463,7 @@
         "google_suggest:二阶:cheaper"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "are one way tickets more expensive than return": {
@@ -459,7 +474,7 @@
         "google_suggest:二阶:more"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "are one way tickets more expensive than round trips": {
@@ -469,7 +484,7 @@
         "google_suggest:二阶:expensive"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "are one way tickets more than round trip": {
@@ -479,7 +494,7 @@
         "google_suggest:二阶:more"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "are two one way tickets cheaper": {
@@ -490,7 +505,7 @@
         "google_suggest:二阶:two"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "booking one way tickets vs round trip": {
@@ -500,7 +515,7 @@
         "google_suggest:二阶:round"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "booking two one way tickets": {
@@ -510,7 +525,7 @@
         "google_suggest:二阶:two"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "booking two one way tickets instead of round trip": {
@@ -520,7 +535,7 @@
         "google_suggest:二阶:two"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "buy two one way tickets cheaper": {
@@ -531,7 +546,7 @@
         "google_suggest:二阶:two"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "buying 2 one way tickets": {
@@ -541,7 +556,7 @@
         "google_suggest:二阶:buying"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "buying 2 one way tickets vs round trip": {
@@ -551,7 +566,7 @@
         "google_suggest:二阶:buying"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "buying one way tickets": {
@@ -561,7 +576,7 @@
         "google_suggest:二阶:buying"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "buying one way tickets instead of round trip": {
@@ -571,7 +586,7 @@
         "google_suggest:二阶:buying"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "buying one way tickets international": {
@@ -581,7 +596,7 @@
         "google_suggest:二阶:buying"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "buying one way tickets vs round trip": {
@@ -592,7 +607,7 @@
         "google_suggest:二阶:round"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "buying two one way tickets cheaper": {
@@ -602,7 +617,7 @@
         "google_suggest:二阶:buying"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "buying two one way tickets instead of round trip": {
@@ -613,7 +628,7 @@
         "google_suggest:二阶:two"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "buying two one way tickets international": {
@@ -623,7 +638,7 @@
         "google_suggest:二阶:buying"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "buying two separate one way tickets": {
@@ -633,7 +648,7 @@
         "google_suggest:二阶:buying"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "can you book 2 one way tickets": {
@@ -663,7 +678,7 @@
         "google_suggest:二阶:more"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "is buying 2 one way tickets cheaper": {
@@ -673,7 +688,7 @@
         "google_suggest:二阶:buying"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "is buying one way tickets cheaper": {
@@ -684,7 +699,7 @@
         "google_suggest:二阶:cheaper"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "is buying one way tickets cheaper than round trip": {
@@ -694,7 +709,7 @@
         "google_suggest:二阶:buying"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "one way tickets alex campos": {
@@ -715,7 +730,7 @@
         "google_suggest:二阶:round"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "one way tickets cheaper": {
@@ -725,7 +740,7 @@
         "google_suggest:二阶:cheap"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "one way tickets cheaper than round trip": {
@@ -738,7 +753,7 @@
         "google_suggest:二阶:trip"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "one way tickets concert": {
@@ -748,7 +763,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "one way tickets concert tickets": {
@@ -758,7 +773,7 @@
         "google_suggest:二阶:concert"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "one way tickets flight": {
@@ -768,7 +783,7 @@
         "google_suggest:二阶:trip"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "one way tickets game download": {
@@ -788,7 +803,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "one way tickets more expensive": {
@@ -799,7 +814,7 @@
         "google_suggest:二阶:more"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "one way tickets more expensive than round trip": {
@@ -811,7 +826,7 @@
         "google_suggest:二阶:round"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "one way tickets reddit": {
@@ -821,7 +836,7 @@
         "google_suggest:后缀:tier list"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "one way tickets to denver": {
@@ -841,7 +856,7 @@
         "google_suggest:二阶:florida"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "one way tickets to jacksonville florida": {
@@ -851,7 +866,7 @@
         "google_suggest:二阶:florida"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "one way tickets to miami florida": {
@@ -861,7 +876,7 @@
         "google_suggest:二阶:florida"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "one way tickets to orlando florida": {
@@ -872,7 +887,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "one way tickets to sarasota florida": {
@@ -882,7 +897,7 @@
         "google_suggest:二阶:florida"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "one way tickets to tampa florida": {
@@ -892,7 +907,7 @@
         "google_suggest:二阶:florida"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "two one way tickets": {
@@ -902,7 +917,7 @@
         "google_suggest:二阶:two"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "two one way tickets cheaper than round trip": {
@@ -914,7 +929,7 @@
         "google_suggest:二阶:two"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "two one way tickets in french": {
@@ -924,7 +939,7 @@
         "google_suggest:二阶:two"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "two one way tickets in spanish": {
@@ -934,7 +949,7 @@
         "google_suggest:二阶:two"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "two one way tickets international": {
@@ -944,7 +959,7 @@
         "google_suggest:二阶:two"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "two one way tickets or round trip": {
@@ -954,7 +969,7 @@
         "google_suggest:二阶:two"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "two one way tickets vs round trip": {
@@ -966,7 +981,7 @@
         "google_suggest:二阶:two"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "two one-way tickets to broadway": {
@@ -976,7 +991,7 @@
         "google_suggest:二阶:two"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "why are one way tickets as expensive as round trip": {
@@ -986,7 +1001,7 @@
         "google_suggest:二阶:expensive"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "why are one way tickets more expensive than roundtrip": {
@@ -997,7 +1012,7 @@
         "google_suggest:二阶:more"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "why are one way tickets so expensive": {
@@ -1007,7 +1022,7 @@
         "google_suggest:二阶:expensive"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "why one way tickets are expensive": {
@@ -1027,7 +1042,7 @@
         "google_suggest:二阶:expensive"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "one way tickets marcela gandara": {
@@ -1038,7 +1053,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-20",
       "variantOf": null
     },
     "one way tickets rojo": {
@@ -1054,5 +1069,5 @@
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-12-14T13:46:07.855Z"
+  "updatedAt": "2026-12-19T20:17:12.590Z"
 }

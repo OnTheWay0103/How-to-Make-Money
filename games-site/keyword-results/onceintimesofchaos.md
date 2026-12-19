@@ -1,8 +1,8 @@
 # Once,in Times of Chaos — Google Suggest 关键词
 
-> 采集日期: 2026-12-02 | 原始建议: 4 | 去重: 4 | 有效词条数: 1 | 独立词数: 1（近重复变体 0） | 噪声率: 75.0% | 品牌锚定率: 25.0%
+> 采集日期: 2026-12-20 | 原始建议: 4 | 去重: 4 | 有效词条数: 1 | 独立词数: 1（近重复变体 0） | 噪声率: 75.0% | 品牌锚定率: 25.0%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（21 次请求，失败 0；locale=en，锚定词 `Once,in Times of Chaos`，--resolve suggestqueries.google.com:443:172.253.144.138）
+> 采集方式: script `scripts/harvest-keywords.mjs`（21 次请求，失败 0；locale=en，锚定词 `Once,in Times of Chaos`，--resolve suggestqueries.google.com:443:172.253.118.139）
 > 别名: — | 品类: rpg
 
 > ⚠️ 独立词数 1 < 20（有效词条数 1）→ 可归因数只会更低，门槛 1 必然不过：按规则判「**搜索需求低**」，不进入建站评分。先确认锚定词写法是否正确，再判断是否真的没需求。

@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-20",
+  "rows": [
+    {
+      "site": "shiftatmidnightwiki",
+      "types": [
+        "扩充"
+      ],
+      "guides": [
+        "arachnophobia-mode-guide"
+      ],
+      "qa": "PASS",
+      "url": "https://shiftatmidnightwiki.vercel.app/guides/arachnophobia-mode-guide",
+      "verify": "200",
+      "commit": "a18c6346",
+      "words": 1408
+    },
+    {
+      "site": "godzillameleewiki",
+      "types": [
+        "扩充"
+      ],
+      "guides": [
+        "achievements-guide"
+      ],
+      "qa": "PASS",
+      "url": "https://godzillameleewiki.vercel.app/guides/achievements-guide",
+      "verify": "200",
+      "commit": "a18c6346",
+      "words": 1489
+    },
+    {
+      "site": "dumpstergangwiki",
+      "types": [
+        "新建站"
+      ],
+      "guides": [
+        "release-date-platforms",
+        "demo-guide",
+        "pc-requirements-steam-deck",
+        "beginner-guide",
+        "multiplayer-crossplay",
+        "missions-walkthrough",
+        "hats-and-unlocks",
+        "exterminator-guide"
+      ],
+      "qa": "PASS",
+      "url": "https://dumpstergangwiki.vercel.app/guides/beginner-guide",
+      "verify": "200",
+      "commit": "1b5c25cf",
+      "words": 11225
+    }
+  ]
+}

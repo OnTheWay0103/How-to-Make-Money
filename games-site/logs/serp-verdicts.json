@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-12-18T14:11:09.463Z",
+  "updatedAt": "2026-12-19T20:35:35.857Z",
   "verdicts": {
     "callofdutymodernwarfare4": {
       "name": "Call of Duty: Modern Warfare 4",
@@ -577,6 +577,18 @@
       "name": "Winx Club - Moonlight Quest",
       "note": "2026-12-18 21:00 SERP 'Winx Club Moonlight Quest wiki'：无专属攻略 hub — winx.fandom.com 仅 1 个游戏条目页（franchise wiki 单页，薄 0.5）、PCGamingWiki 为 stub、psnprofiles 奖杯表与 redreactions 单篇不计、spielhilfe 通用游戏页；探测 winxclubmoonlightquest.wiki 39 URL 厚站 = 1 → P=max(1,0.5)=1<3，可建",
       "checkedAt": "2026-12-18T14:11:09.463Z",
+      "p": 1
+    },
+    "dumpstergang": {
+      "name": "dumpstergang",
+      "note": "2026-12-20 04:00 复核：探测 dumpstergang.wiki 厚站 67 URL（P_probe=1）；WebSearch 'Dumpster Gang wiki' → dumpstergangs.wiki 专属站（22 英文 URL，guides/tools/updates，厚站 1）+ wikily.gg/dumpster-gang 多页游戏 hub（hats/exterminator/unlocks 已索引；Cloudflare 403 不可直读，按薄站 0.5~1 计）+ IGN 游戏资料页/Xbox Wire/Gematsu/Yahoo 单篇不计；无 Fextralife/Game8/Fandom 专属 hub。P_serp≈1.5~2，P=max(1,2)=2<3，可建（临近门槛，记录在案）",
+      "checkedAt": "2026-12-19T20:35:35.823Z",
+      "p": 2
+    },
+    "rejecteddraft": {
+      "name": "rejecteddraft",
+      "note": "2026-12-20 04:00 复核：探测 rejecteddraft.wiki 厚站 24 URL（新域名，P_probe=1）；WebSearch 'Rejected Draft wiki' 只返回 Wikipedia AfC 泛词（撞名噪声，非游戏站）；howtovideogame.com/rejected-draft-feat-medals 为通用站单篇不计；无 Fextralife/Game8/Fandom 专注 hub。P=max(1,0)=1<3，可建；词表 40/15 经人工扫：feats/feng shui/feat medals/idle/incremental 明确指向本作（KuzziGames 增量自走棋，appid 4574820），非撞名",
+      "checkedAt": "2026-12-19T20:35:35.856Z",
       "p": 1
     }
   }

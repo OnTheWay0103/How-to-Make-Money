@@ -1,8 +1,8 @@
 # One Way Tickets — Google Suggest 关键词
 
-> 采集日期: 2026-12-14 | 原始建议: 249 | 去重: 188 | 有效词条数: 80 | 独立词数: 80（近重复变体 0） | 噪声率: 57.5% | 品牌锚定率: 42.5%
+> 采集日期: 2026-12-20 | 原始建议: 245 | 去重: 184 | 有效词条数: 80 | 独立词数: 80（近重复变体 0） | 噪声率: 56.5% | 品牌锚定率: 43.5%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（33 次请求，失败 0；locale=en，锚定词 `One Way Tickets`，--resolve suggestqueries.google.com:443:142.251.12.102）
+> 采集方式: script `scripts/harvest-keywords.mjs`（33 次请求，失败 0；locale=en，锚定词 `One Way Tickets`，--resolve suggestqueries.google.com:443:74.125.200.139）
 > 别名: — | 品类: roguelite
 
 ## 采集覆盖（证据链）
@@ -23,7 +23,7 @@
 | 后缀:characters | `One Way Tickets characters` | 200 | 5 |
 | 后缀:demo | `One Way Tickets demo` | 200 | 3 |
 | 后缀:price | `One Way Tickets price` | 200 | 9 |
-| 后缀:update | `One Way Tickets update` | 200 | 7 |
+| 后缀:update | `One Way Tickets update` | 200 | 8 |
 | 后缀:reddit | `One Way Tickets reddit` | 200 | 14 |
 | 后缀:meta | `One Way Tickets meta` | 200 | 0 |
 | 后缀:secrets | `One Way Tickets secrets` | 200 | 5 |
@@ -41,13 +41,13 @@
 | 二阶:expensive | `One Way Tickets expensive` | 200 | 15 |
 | 二阶:florida | `One Way Tickets florida` | 200 | 15 |
 | 二阶:gameplay | `One Way Tickets gameplay` | 200 | 4 |
-| 二阶:marcela | `One Way Tickets marcela` | 200 | 6 |
+| 二阶:marcela | `One Way Tickets marcela` | 200 | 1 |
 
 ## 有效关键词（80 条，其中近重复变体 0 条）
 
 > 「来源」= 这个词由哪一轮锚定采到；同一词可能来自多轮，全部列出。
 
-### How-to（6）
+### How-to（5）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
@@ -56,7 +56,6 @@
 | why are one way tickets more expensive reddit | google_suggest:二阶:more<br>google_suggest:后缀:reddit | 待定 |  |
 | why are one way tickets more expensive than roundtrip | google_suggest:二阶:expensive<br>google_suggest:二阶:more | 待定 |  |
 | why are one way tickets so expensive | google_suggest:二阶:expensive | 待定 |  |
-| why one way tickets are expensive | google_suggest:二阶:expensive | 待定 |  |
 
 ### Info/发售平台（6）
 
@@ -69,7 +68,7 @@
 | two one way tickets reddit | google_suggest:二阶:two<br>google_suggest:后缀:reddit | 待定 |  |
 | two one way tickets vs round trip reddit | google_suggest:二阶:round<br>google_suggest:二阶:two<br>google_suggest:后缀:reddit | 待定 |  |
 
-### Other（68）
+### Other（69）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
@@ -78,6 +77,7 @@
 | are one way tickets cheaper or more expensive | google_suggest:二阶:cheaper | 待定 |  |
 | are one way tickets cheaper than return | google_suggest:二阶:cheaper | 待定 |  |
 | are one way tickets cheaper than roundtrip | google_suggest:二阶:cheaper | 待定 |  |
+| are one way tickets expensive | google_suggest:二阶:expensive | 待定 |  |
 | are one way tickets more expensive | google_suggest:二阶:concert<br>google_suggest:后缀:reddit<br>google_suggest:后缀:update | 待定 |  |
 | are one way tickets more expensive than return | google_suggest:二阶:expensive<br>google_suggest:二阶:more | 待定 |  |
 | are one way tickets more expensive than round trips | google_suggest:二阶:expensive | 待定 |  |
@@ -157,8 +157,6 @@
 | cheapest one way flights reddit | 同名/系列混淆 |
 | how much is a one way ticket on | 同名/系列混淆 |
 | lufthansa one way flights expensive | 同名/系列混淆 |
-| marc one way ticket | 同名/系列混淆 |
-| marsela tickets | 同名/系列混淆 |
 | one direction concert tickets | 同名/系列混淆 |
 | one direction concert tickets 2025 | 同名/系列混淆 |
 | one direction concert tickets 2026 | 同名/系列混淆 |
@@ -184,6 +182,7 @@
 | one way flight from florida to new york | 同名/系列混淆 |
 | one way flight from florida to toronto | 同名/系列混淆 |
 | one way flight game | 同名/系列混淆 |
+| one way flight manga update | 同名/系列混淆 |
 | one way flight more expensive than return | 同名/系列混淆 |
 | one way flight more expensive than round trip reddit | 同名/系列混淆 |
 | one way flight novel updates | 同名/系列混淆 |
@@ -219,7 +218,6 @@
 | one way ticket best price | 同名/系列混淆 |
 | one way ticket blog | 同名/系列混淆 |
 | one way ticket bones | 同名/系列混淆 |
-| one way ticket concert | 同名/系列混淆 |
 | one way ticket costs | 同名/系列混淆 |
 | one way ticket documentary | 同名/系列混淆 |
 | one way ticket down | 同名/系列混淆 |
@@ -229,8 +227,6 @@
 | one way ticket home book | 同名/系列混淆 |
 | one way ticket l | 同名/系列混淆 |
 | one way ticket leann rimes chords | 同名/系列混淆 |
-| one way ticket mama | 同名/系列混淆 |
-| one way ticket mama cass | 同名/系列混淆 |
 | one way ticket meaning | 同名/系列混淆 |
 | one way ticket part 2 | 同名/系列混淆 |
 | one way ticket plan | 同名/系列混淆 |

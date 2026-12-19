@@ -1,17 +1,17 @@
 # Berserk Heroes Online — Google Suggest 关键词
 
-> 采集日期: 2026-12-14 | 原始建议: 47 | 去重: 33 | 有效词条数: 9 | 独立词数: 9（近重复变体 0） | 噪声率: 72.7% | 品牌锚定率: 27.3%
+> 采集日期: 2026-12-20 | 原始建议: 50 | 去重: 35 | 有效词条数: 10 | 独立词数: 10（近重复变体 0） | 噪声率: 71.4% | 品牌锚定率: 28.6%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（29 次请求，失败 0；locale=en，锚定词 `Berserk Heroes Online`，--resolve suggestqueries.google.com:443:142.251.12.139）
+> 采集方式: script `scripts/harvest-keywords.mjs`（30 次请求，失败 0；locale=en，锚定词 `Berserk Heroes Online`，--resolve suggestqueries.google.com:443:64.233.170.138）
 > 别名: — | 品类: default
 
-> ⚠️ 独立词数 9 < 20（有效词条数 9）→ 可归因数只会更低，门槛 1 必然不过：按规则判「**搜索需求低**」，不进入建站评分。先确认锚定词写法是否正确，再判断是否真的没需求。
+> ⚠️ 独立词数 10 < 20（有效词条数 10）→ 可归因数只会更低，门槛 1 必然不过：按规则判「**搜索需求低**」，不进入建站评分。先确认锚定词写法是否正确，再判断是否真的没需求。
 
 ## 采集覆盖（证据链）
 
 | 锚定批次 | 查询 | HTTP | 返回条数 |
 |---|---|---:|---:|
-| 裸词 | `Berserk Heroes Online` | 200 | 9 |
+| 裸词 | `Berserk Heroes Online` | 200 | 10 |
 | 品牌+game | `Berserk Heroes Online game` | 200 | 0 |
 | 后缀:release date | `Berserk Heroes Online release date` | 200 | 0 |
 | 后缀:codes | `Berserk Heroes Online codes` | 200 | 0 |
@@ -35,20 +35,22 @@
 | 二阶:android | `Berserk Heroes Online android` | 200 | 5 |
 | 二阶:ccg | `Berserk Heroes Online ccg` | 200 | 4 |
 | 二阶:decks | `Berserk Heroes Online decks` | 200 | 5 |
+| 二阶:download | `Berserk Heroes Online download` | 200 | 1 |
 | 二阶:ios | `Berserk Heroes Online ios` | 200 | 4 |
 | 二阶:дата | `Berserk Heroes Online дата` | 200 | 3 |
 | 二阶:колоды | `Berserk Heroes Online колоды` | 200 | 3 |
-| 二阶:скачать | `Berserk Heroes Online скачать` | 200 | 3 |
+| 二阶:скачать | `Berserk Heroes Online скачать` | 200 | 4 |
 | 二阶:выхода | `Berserk Heroes Online выхода` | 200 | 4 |
 
-## 有效关键词（9 条，其中近重复变体 0 条）
+## 有效关键词（10 条，其中近重复变体 0 条）
 
 > 「来源」= 这个词由哪一轮锚定采到；同一词可能来自多轮，全部列出。
 
-### Info/发售平台（2）
+### Info/发售平台（3）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
+| berserk heroes online download | google_suggest:二阶:скачать<br>google_suggest:裸词 | 待定 |  |
 | berserk heroes online reddit | google_suggest:裸词 | 待定 |  |
 | berserk heroes online steam | google_suggest:裸词 | 5 FAQ |  |
 
@@ -68,6 +70,7 @@
 
 | 关键词 | 原因 |
 |---|---|
+| berserk .mobi download | 同名/系列混淆 |
 | berserk ccg | 同名/系列混淆 |
 | berserk deck of cards | 同名/系列混淆 |
 | berserk deck yugioh | 同名/系列混淆 |

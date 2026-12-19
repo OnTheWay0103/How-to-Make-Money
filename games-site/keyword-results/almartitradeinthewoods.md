@@ -1,8 +1,8 @@
 # Almarti: Trade in the Woods — Google Suggest 关键词
 
-> 采集日期: 2026-12-02 | 原始建议: 87 | 去重: 62 | 有效词条数: 0 | 独立词数: 0（近重复变体 0） | 噪声率: 100.0% | 品牌锚定率: 0.0%
+> 采集日期: 2026-12-20 | 原始建议: 86 | 去重: 64 | 有效词条数: 0 | 独立词数: 0（近重复变体 0） | 噪声率: 100.0% | 品牌锚定率: 0.0%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（21 次请求，失败 0；locale=en，锚定词 `Almarti: Trade in the Woods`，--resolve suggestqueries.google.com:443:172.253.158.113）
+> 采集方式: script `scripts/harvest-keywords.mjs`（21 次请求，失败 0；locale=en，锚定词 `Almarti: Trade in the Woods`，--resolve suggestqueries.google.com:443:172.253.118.100）
 > 别名: — | 品类: default
 
 > ⚠️ 独立词数 0 < 20（有效词条数 0）→ 可归因数只会更低，门槛 1 必然不过：按规则判「**搜索需求低**」，不进入建站评分。先确认锚定词写法是否正确，再判断是否真的没需求。
@@ -11,7 +11,7 @@
 
 | 锚定批次 | 查询 | HTTP | 返回条数 |
 |---|---|---:|---:|
-| 裸词 | `Almarti: Trade in the Woods` | 200 | 6 |
+| 裸词 | `Almarti: Trade in the Woods` | 200 | 5 |
 | 品牌+game | `Almarti: Trade in the Woods game` | 200 | 3 |
 | 后缀:release date | `Almarti: Trade in the Woods release date` | 200 | 3 |
 | 后缀:codes | `Almarti: Trade in the Woods codes` | 200 | 4 |
@@ -43,7 +43,11 @@
 
 | 关键词 | 原因 |
 |---|---|
-| how does walmart trade in work | 同名/系列混淆 |
+| alma trade center | 同名/系列混淆 |
+| alma trade center & flea market | 同名/系列混淆 |
+| alma trade center & flea market entrance 1 | 同名/系列混淆 |
+| alma trade center & flea market photos | 同名/系列混淆 |
+| alma trade center & flea market reviews | 同名/系列混淆 |
 | wal trade goods | 同名/系列混淆 |
 | walmart boss theme | 近音回退/无关 |
 | walmart building exterior | 近音回退/无关 |
@@ -79,7 +83,6 @@
 | walmart trade in ps5 controller | 同名/系列混淆 |
 | walmart trade in reddit | 同名/系列混淆 |
 | walmart trade in tech | 同名/系列混淆 |
-| walmart trade in the woods | 同名/系列混淆 |
 | walmart trade in video games | 同名/系列混淆 |
 | walmart trade name | 同名/系列混淆 |
 | walmart trade price | 同名/系列混淆 |
@@ -95,7 +98,6 @@
 | walmart trades program | 近音回退/无关 |
 | walmart trades training | 近音回退/无关 |
 | walmart training guide | 近音回退/无关 |
-| walmart truck in the woods | 同名/系列混淆 |
 | walmart wood price | 近音回退/无关 |
 | walmart wood products | 近音回退/无关 |
 | walmart's trademark | 近音回退/无关 |

@@ -1,8 +1,8 @@
 # Wonderia — Google Suggest 关键词
 
-> 采集日期: 2026-12-14 | 原始建议: 245 | 去重: 233 | 有效词条数: 50 | 独立词数: 50（近重复变体 0） | 噪声率: 78.5% | 品牌锚定率: 21.5%
+> 采集日期: 2026-12-20 | 原始建议: 245 | 去重: 232 | 有效词条数: 49 | 独立词数: 49（近重复变体 0） | 噪声率: 78.9% | 品牌锚定率: 21.1%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `Wonderia`，--resolve suggestqueries.google.com:443:74.125.68.100）
+> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `Wonderia`，--resolve suggestqueries.google.com:443:172.253.118.100）
 > 别名: — | 品类: survival
 
 ## 采集覆盖（证据链）
@@ -44,7 +44,7 @@
 | 二阶:key | `Wonderia key` | 200 | 5 |
 | 二阶:maps | `Wonderia maps` | 200 | 6 |
 
-## 有效关键词（50 条，其中近重复变体 0 条）
+## 有效关键词（49 条，其中近重复变体 0 条）
 
 > 「来源」= 这个词由哪一轮锚定采到；同一词可能来自多轮，全部列出。
 
@@ -54,14 +54,13 @@
 |---|---|---|---|
 | wonderia semarang maps | google_suggest:二阶:maps<br>google_suggest:二阶:semarang<br>google_suggest:后缀:map | 4 核心机制/Boss |  |
 
-### Info/发售平台（13）
+### Info/发售平台（12）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
 | wonderia font download | google_suggest:二阶:font | 待定 |  |
 | wonderia font free | google_suggest:二阶:font | 待定 |  |
 | wonderia game reddit | google_suggest:后缀:reddit<br>google_suggest:品牌+game | 待定 |  |
-| wonderia reddit | google_suggest:裸词 | 待定 |  |
 | wonderia review | google_suggest:裸词 | 5 FAQ |  |
 | wonderia steam | google_suggest:裸词 | 5 FAQ |  |
 | wonderia steam deck | google_suggest:二阶:deck<br>google_suggest:探针:steam | 5 FAQ |  |
@@ -214,8 +213,8 @@
 | wonder skills basic 3 | 近音回退/无关 |
 | wonder skills book | 近音回退/无关 |
 | wonder skills consultancy | 近音回退/无关 |
-| wonder skills flipbuilder | 近音回退/无关 |
 | wonder skills pdf | 近音回退/无关 |
+| wonder skills ppt | 近音回退/无关 |
 | wonder skills reading | 近音回退/无关 |
 | wonder steam | 近音回退/无关 |
 | wonder steam deck | 近音回退/无关 |

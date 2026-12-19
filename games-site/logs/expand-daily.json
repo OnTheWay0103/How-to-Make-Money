@@ -2,21 +2,21 @@
   "description": "每日内容扩充跟踪（docs/每日内容扩充计划.md）—— 名单由 scripts/expansion-targets.mjs --apply 生成，MUST NOT 手改 sites 数组",
   "mechanism": "daily-per-site",
   "ruleUpdated": "2026-09-02",
-  "pvSnapshotDate": "2026-12-17",
+  "pvSnapshotDate": "2026-12-19",
   "sites": [
     {
       "site": "shiftatmidnightwiki",
-      "pv": 1281,
+      "pv": 1265,
       "lifeStatus": "加码",
-      "lastExpanded": "2026-12-19",
-      "lastProduced": "save-not-syncing-steam-cloud-guide (1,494w)"
+      "lastExpanded": "2026-12-20",
+      "lastProduced": "arachnophobia-mode-guide (1,408w)"
     },
     {
       "site": "godzillameleewiki",
-      "pv": 1120,
+      "pv": 1129,
       "lifeStatus": "加码",
-      "lastExpanded": "2026-12-19",
-      "lastProduced": "adventure-challenge-guide (1,489w)"
+      "lastExpanded": "2026-12-20",
+      "lastProduced": "achievements-guide (1,489w)"
     }
   ],
   "skips": [
@@ -236,7 +236,7 @@
       "caughtUpResult": "全站 43 个站点各 +1 篇；名单内 5 站 lastExpanded 已更新为 2026-10-23；无 SKIP。"
     }
   ],
-  "lastRun": "2026-12-19",
+  "lastRun": "2026-12-20",
   "catchUps": [
     {
       "date": "2026-10-23",
@@ -250,48 +250,48 @@
   "watchlist": [
     {
       "site": "sephiriawiki",
-      "pv": 869,
+      "pv": 893,
       "lastExpanded": "2026-10-30",
       "lastProduced": "mods-workshop-guide (1,287w)",
       "note": "PV30=937 已跌破 1000，移出每日名单；复核过线自动回归"
     },
     {
       "site": "spiritvalewiki",
-      "pv": 864,
+      "pv": 876,
       "lastExpanded": "2026-10-27",
       "lastProduced": "party-exp-and-loot-sharing-guide (1,335w)",
       "note": "已产出后跌破 1000，下次复核过线自动回归"
     },
     {
       "site": "themoundwiki",
-      "pv": 861,
+      "pv": 872,
       "lastExpanded": "2026-10-24",
       "note": "2026-10-26 复核跌破 1000 移出每日名单；当日新页 SKIP（无 ≥3 独立玩家来源选题），改做 1.06 补丁校准"
     },
     {
       "site": "waterparksimulatorwiki",
-      "pv": 754,
+      "pv": 763,
       "lastExpanded": "2026-11-06",
       "lastProduced": "ticket-machine-entrance-queue-guide (1,494w)",
       "note": "PV30=922 已跌破 1000，移出每日名单；复核过线自动回归"
     },
     {
       "site": "nivalisnightswiki",
-      "pv": 428,
+      "pv": 392,
       "lastExpanded": "2026-11-04",
       "lastProduced": "save-guide (1,337w)",
       "note": "PV30=959 已跌破 1000，移出每日名单；复核过线自动回归"
     },
     {
       "site": "tearsofmetalwiki",
-      "pv": 320,
+      "pv": 335,
       "lastExpanded": "2026-10-27",
       "lastProduced": "armor-sets-gear-unlock-guide (1,396w)",
       "note": "已产出后跌破 1000，下次复核过线自动回归"
     },
     {
       "site": "grainrotwiki",
-      "pv": 131,
+      "pv": 136,
       "lastExpanded": "2026-10-26",
       "lastProduced": "save-files-and-coop-progress-guide (1,500w)",
       "note": "已产出后跌破 1000，下次复核过线自动回归"
@@ -487,8 +487,19 @@
         "shiftatmidnightwiki",
         "godzillameleewiki"
       ]
+    },
+    {
+      "date": "2026-12-20",
+      "round": "04:00 CST（launchd com.games-site.auto-build-site）",
+      "produced": 2,
+      "skipped": 0,
+      "note": "2026-12-20 04:00 轮：新站体检 2 站（funnelrunnerswiki / winxclubmoonlightquestwiki）全部无缺口；GSC sitemap 检查 118、提交 0、已是最新 116、跳过 2（gunfirerebornbuildswiki / steclassbuildswiki — GSC 里没有属性，待人工）、失败 0。STEP 0 工作区干净；pending-deploys 为空。扩充 eligible[] 2 站（shiftatmidnightwiki PV30=1257 / godzillameleewiki PV30=1125，均加码），--verify 均 exit 0，各产出 1 篇：shiftatmidnight: arachnophobia-mode-guide（1,408w）；godzilla: achievements-guide（1,489w），QA quick PASS，已部署并线上验证 200/H1=1/SVG 200/sitemap 含新页。daily-scan 三池 A1144/B42/C851（类型闸拦 20，B 池 EA 判定 42 在营/33 转正剔除），采词 20，过闸1 2、可建 2：Dumpster Gang（C 池，appid 2870790，D+16，1843 评测，95/25，P=max(探测1, SERP2)=2<3）与 Rejected Draft（B 池，appid 4574820，D+38，360 评测，40/15，P=max(探测1, SERP0)=1<3），两条 WebSearch 复核结论均已 serp-verdict --set 回写（TTL 30 天）；词表人工扫无撞名虚高。 建站：#1 Dumpster Gang（appid 2870790）→ 新建 dumpstergangwiki 8 篇 11,225 词（GA4 G-NY18GSVB73，build/SEO/QA quick PASS，已部署并线上复验 12 页 200/H1=1/sitemap 16，dashboard 线上已生效；广告位待人工飞书回填；commit 1b5c25cf）；#2 Rejected Draft（appid 4574820，P=1）本轮未建（写作产能 1 站/轮），窗口仍在、verdict 已落盘 30 天，下轮可重排。",
+      "eligible": [
+        "shiftatmidnightwiki",
+        "godzillameleewiki"
+      ]
     }
   ],
-  "pvCheckedAt": "2026-12-17T20:13:33.150Z",
-  "roundNote": "2026-12-19 21:00 轮（launchd）：新站体检 4 站全绿；GSC sitemap 提交 4 / skip 2（无属性，待人工）；扩充 2 站各 1 篇已部署提交；daily-scan 三池 A1127/B42/C1286，采词 20，过闸1 1（Nazi Zombies，撞名已 reject3）→ 本轮不建新站。"
+  "pvCheckedAt": "2026-12-19T20:45:00.922Z",
+  "roundNote": "2026-12-20 04:00 轮：新站体检 2 站（funnelrunnerswiki / winxclubmoonlightquestwiki）全部无缺口；GSC sitemap 检查 118、提交 0、已是最新 116、跳过 2（gunfirerebornbuildswiki / steclassbuildswiki — GSC 里没有属性，待人工）、失败 0。STEP 0 工作区干净；pending-deploys 为空。扩充 eligible[] 2 站（shiftatmidnightwiki PV30=1257 / godzillameleewiki PV30=1125，均加码），--verify 均 exit 0，各产出 1 篇：shiftatmidnight: arachnophobia-mode-guide（1,408w）；godzilla: achievements-guide（1,489w），QA quick PASS，已部署并线上验证 200/H1=1/SVG 200/sitemap 含新页。daily-scan 三池 A1144/B42/C851（类型闸拦 20，B 池 EA 判定 42 在营/33 转正剔除），采词 20，过闸1 2、可建 2：Dumpster Gang（C 池，appid 2870790，D+16，1843 评测，95/25，P=max(探测1, SERP2)=2<3）与 Rejected Draft（B 池，appid 4574820，D+38，360 评测，40/15，P=max(探测1, SERP0)=1<3），两条 WebSearch 复核结论均已 serp-verdict --set 回写（TTL 30 天）；词表人工扫无撞名虚高。 建站：#1 Dumpster Gang（appid 2870790）→ 新建 dumpstergangwiki 8 篇 11,225 词（GA4 G-NY18GSVB73，build/SEO/QA quick PASS，已部署并线上复验 12 页 200/H1=1/sitemap 16，dashboard 线上已生效；广告位待人工飞书回填；commit 1b5c25cf）；#2 Rejected Draft（appid 4574820，P=1）本轮未建（写作产能 1 站/轮），窗口仍在、verdict 已落盘 30 天，下轮可重排。"
 }
