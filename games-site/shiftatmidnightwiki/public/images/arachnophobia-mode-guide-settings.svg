@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="640" viewBox="0 0 900 640" role="img" aria-labelledby="title desc">
+  <title id="title">Shift At Midnight arachnophobia mode and spider content: what players report</title>
+  <desc id="desc">Diagram summarizing community reports about the Arachnophobia mode in Shift At Midnight. On the left: players say an Arachnophobia mode is in the Settings menu, based on a 22 September 2026 Steam reply and July 2026 threads, but the exact label and what it changes are not documented. On the right: a 24 July 2026 Steam Bugs thread describes a Spider guy enemy, and a developer-badged Steam account replied on 25 July 2026; the 15 December 2026 Update 1.2 adds two new forest monster types in Endless modes without naming them. Official announcements and the Steam appdetails categories do not list an arachnophobia mode.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#f59e0b"/>
+    </marker>
+    <style>
+      .t { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #f3f4f6; }
+      .h { font-weight: 700; }
+      .muted { fill: #cbd5e1; }
+      .accent { fill: #fbbf24; }
+      .box { fill: #1a1a3e; stroke: #4c4c8a; stroke-width: 2; rx: 12; }
+      .box-warn { fill: #2a2333; stroke: #f59e0b; stroke-width: 2; rx: 12; }
+      .box-ok { fill: #162a2a; stroke: #34d399; stroke-width: 2; rx: 12; }
+    </style>
+  </defs>
+
+  <rect width="900" height="640" fill="#0f1020"/>
+
+  <text x="450" y="36" text-anchor="middle" class="t h" font-size="21">Shift At Midnight: arachnophobia mode &amp; spider content</text>
+  <text x="450" y="60" text-anchor="middle" class="t muted" font-size="13">What players report · checked 20 December 2026 · not developer-confirmed</text>
+
+  <!-- Start node -->
+  <rect x="160" y="82" width="580" height="56" class="box"/>
+  <text x="450" y="106" text-anchor="middle" class="t h" font-size="15">Afraid of spiders in Shift At Midnight?</text>
+  <text x="450" y="126" text-anchor="middle" class="t muted" font-size="13">Community threads ask whether spider content can be disabled or replaced</text>
+
+  <line x1="450" y1="138" x2="450" y2="170" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Branch lines -->
+  <path d="M 450 170 L 450 196 L 235 196 L 235 224" fill="none" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M 450 196 L 665 196 L 665 224" fill="none" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="335" y="214" text-anchor="middle" class="t accent" font-size="12" font-weight="700">Setting reported by players</text>
+  <text x="565" y="214" text-anchor="middle" class="t muted" font-size="12" font-weight="700">Spider content in the game</text>
+
+  <!-- Left branch -->
+  <rect x="35" y="230" width="400" height="340" class="box-ok"/>
+  <text x="235" y="256" text-anchor="middle" class="t h" font-size="15">Reported setting: Settings menu</text>
+  <text x="235" y="276" text-anchor="middle" class="t muted" font-size="12">One direct player answer, 22 September 2026</text>
+  <text x="55" y="304" class="t" font-size="13">• "There's an Arachnophobia mode in the settings."</text>
+  <text x="55" y="328" class="t" font-size="13">• July 2026 threads name the Arachnophobia setting</text>
+  <text x="55" y="352" class="t" font-size="13">• Exact tab, label and default: not documented</text>
+  <text x="55" y="376" class="t" font-size="13">• What it swaps or hides: [Unconfirmed]</text>
+  <text x="55" y="400" class="t" font-size="13">• Per-player or host-only in co-op: [Unconfirmed]</text>
+  <text x="55" y="432" class="t accent" font-size="12.5">Community-reported — no official announcement names it</text>
+  <text x="55" y="458" class="t muted" font-size="12">Steam appdetails categories include:</text>
+  <text x="55" y="478" class="t muted" font-size="12">Adjustable Text Size · Custom Volume Controls</text>
+  <text x="55" y="498" class="t muted" font-size="12">Stereo Sound · Steam Cloud</text>
+  <text x="55" y="528" class="t muted" font-size="12">39 Steam News items checked: no arachnophobia</text>
+  <text x="55" y="546" class="t muted" font-size="12">mode, model swap or settings entry mentioned</text>
+
+  <!-- Right branch -->
+  <rect x="465" y="230" width="400" height="340" class="box-warn"/>
+  <text x="665" y="256" text-anchor="middle" class="t h" font-size="15">Spider content reported in game</text>
+  <text x="665" y="276" text-anchor="middle" class="t muted" font-size="12">Steam Bugs thread, 24–25 July 2026</text>
+  <text x="485" y="304" class="t" font-size="13">• "Spider guy will break a barricade on the door"</text>
+  <text x="485" y="328" class="t" font-size="13">• [developer] SarahM replied 25 Jul 2026</text>
+  <text x="485" y="350" class="t muted" font-size="12">  (report acknowledged; no mode detail given)</text>
+  <text x="485" y="376" class="t" font-size="13">• Update 1.2 adds 2 forest monster types</text>
+  <text x="485" y="398" class="t muted" font-size="12">  (Endless modes only; names not given)</text>
+  <text x="485" y="424" class="t" font-size="13">• Whether the toggle changes these: not stated</text>
+  <text x="485" y="456" class="t accent" font-size="12.5">Official 1.2 changelog has no arachnophobia entry</text>
+  <text x="485" y="482" class="t muted" font-size="12">Other phobias requested in feedback threads:</text>
+  <text x="485" y="502" class="t muted" font-size="12">rat censor (Jul 2026) · screen-shake removal</text>
+  <text x="485" y="522" class="t muted" font-size="12">(Dec 2025) · third-person view (Jul 2026)</text>
+  <text x="485" y="550" class="t muted" font-size="12">No developer reply in those threads</text>
+
+  <!-- Report bar -->
+  <rect x="55" y="586" width="790" height="38" class="box"/>
+  <text x="450" y="610" text-anchor="middle" class="t" font-size="12">Ask in Steam Feedback (discussions/2) · report bugs in Bugs (discussions/1): platform, issue, image or video</text>
+
+  <!-- Footer -->
+  <text x="450" y="636" text-anchor="middle" class="t muted" font-size="10.5">Sources: Steam News API · Steam appdetails · Steam threads 7 Jul 2025 – 22 Sep 2026 · SarahM [developer] reply 25 Jul 2026. Community reports are not official.</text>
+</svg>

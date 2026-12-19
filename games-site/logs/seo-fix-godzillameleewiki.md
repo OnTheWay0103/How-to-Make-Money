@@ -19,4 +19,4 @@ ERROR 0 / WARN 9
 | L-TITLE-LEN | godzillameleewiki.vercel.app/tier-list | title 91 字符（口径 40–60） |
 | L-DESC-LEN | godzillameleewiki.vercel.app/tier-list | description 169 字符（口径 140–160） |
 | L-CANONICAL | godzillameleewiki.vercel.app/tier-list | 没有 rel=canonical（已知缺口，暂不处理） |
-| L-TITLE-LEN | godzillameleewiki.vercel.app/guides/adventure-challenge-guide | title 115 字符（口径 40–60） |
+| L-TITLE-LEN | godzillameleewiki.vercel.app/guides/achievements-guide | title 118 字符（口径 40–60） |

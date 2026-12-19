@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">Godzilla Melee Remastered achievement troubleshooting flow</title>
+  <desc id="desc">A four-step troubleshooting diagram for Godzilla Melee Remastered achievements: first re-read the wording such as winning with each listed character or finishing at full health; second check the mode and visible counters including Adventure versus custom battles and fully charged beams; third check known platform tracking bugs such as Tank Smasher stuck at 40 percent on PS5 and Stop Hitting Yourself stuck at 25 percent; fourth report persistent failures with platform, mode and steps. Official store data reports 39 Steam achievements and official hotfixes do not mention achievement fixes as of December 20, 2026.</desc>
+
+  <defs>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#64748b"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="720" rx="18" fill="#0f172a"/>
+  <rect x="1" y="1" width="1198" height="718" rx="18" fill="none" stroke="#334155" stroke-width="2"/>
+
+  <text x="600" y="48" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="26" font-weight="700" fill="#f8fafc">Godzilla Melee Remastered — Achievement Troubleshooting Flow</text>
+  <text x="600" y="74" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#94a3b8">Steam store data plus player-reported checks as of December 20, 2026 · unofficial diagram</text>
+
+  <!-- Step 1 -->
+  <g filter="url(#shadow)">
+    <rect x="30" y="104" width="264" height="400" rx="14" fill="#111c33" stroke="#38bdf8" stroke-width="2"/>
+  </g>
+  <text x="50" y="138" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#38bdf8">1 · Re-read wording</text>
+  <rect x="50" y="152" width="224" height="2" fill="#1e3a5f"/>
+  <text x="50" y="182" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#e2e8f0">Vague goals block people</text>
+  <text x="50" y="204" font-family="system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">The Alien Double needs</text>
+  <text x="50" y="223" font-family="system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">wins with each listed</text>
+  <text x="50" y="242" font-family="system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">character. [Community]</text>
+  <text x="50" y="278" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#e2e8f0">Without a Scratch</text>
+  <text x="50" y="300" font-family="system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">Players say: win at full</text>
+  <text x="50" y="319" font-family="system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">health, not never take</text>
+  <text x="50" y="338" font-family="system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">damage. [Unconfirmed]</text>
+  <text x="50" y="374" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#e2e8f0">Hidden goals</text>
+  <text x="50" y="396" font-family="system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">Worth the Wait has no</text>
+  <text x="50" y="415" font-family="system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">visible counter.</text>
+  <text x="50" y="434" font-family="system-ui, sans-serif" font-size="12.5" fill="#94a3b8">[Community]</text>
+  <rect x="50" y="458" width="224" height="30" rx="8" fill="#0b2a3d"/>
+  <text x="62" y="478" font-family="system-ui, sans-serif" font-size="12" fill="#7dd3fc">Source: Steam threads Nov 4–Dec 17</text>
+
+  <!-- arrow 1 -> 2 -->
+  <line x1="296" y1="304" x2="324" y2="304" stroke="#64748b" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- Step 2 -->
+  <g filter="url(#shadow)">
+    <rect x="326" y="104" width="264" height="400" rx="14" fill="#111c33" stroke="#f59e0b" stroke-width="2"/>
+  </g>
+  <text x="346" y="138" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#f59e0b">2 · Check mode</text>
+  <rect x="346" y="152" width="224" height="2" fill="#5b3d10"/>
+  <text x="346" y="182" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#e2e8f0">Mode can matter</text>
+  <text x="346" y="204" font-family="system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">One player says The Alien</text>
+  <text x="346" y="223" font-family="system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">Double counted in Adventure</text>
+  <text x="346" y="242" font-family="system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">but not custom battles.</text>
+  <text x="346" y="278" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#e2e8f0">Counters can lag</text>
+  <text x="346" y="300" font-family="system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">Replies say Steam long-goal</text>
+  <text x="346" y="319" font-family="system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">counters update slowly and</text>
+  <text x="346" y="338" font-family="system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">beams must be fully charged.</text>
+  <text x="346" y="374" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#e2e8f0">Melee counted for some</text>
+  <text x="346" y="396" font-family="system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">Worth the Wait vs 3 CPUs;</text>
+  <text x="346" y="415" font-family="system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">Finishing Move needs the KO.</text>
+  <text x="346" y="434" font-family="system-ui, sans-serif" font-size="12.5" fill="#94a3b8">[Community] [Unconfirmed]</text>
+  <rect x="346" y="458" width="224" height="30" rx="8" fill="#3b2a0a"/>
+  <text x="358" y="478" font-family="system-ui, sans-serif" font-size="12" fill="#fcd34d">Source: Steam threads Nov 14–26</text>
+
+  <!-- arrow 2 -> 3 -->
+  <line x1="592" y1="304" x2="620" y2="304" stroke="#64748b" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- Step 3 -->
+  <g filter="url(#shadow)">
+    <rect x="622" y="104" width="264" height="400" rx="14" fill="#111c33" stroke="#f87171" stroke-width="2"/>
+  </g>
+  <text x="642" y="138" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#f87171">3 · Check known bugs</text>
+  <rect x="642" y="152" width="224" height="2" fill="#5c1f1f"/>
+  <text x="642" y="182" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#e2e8f0">PS5 Tank Smasher</text>
+  <text x="642" y="204" font-family="system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">Two players report the</text>
+  <text x="642" y="223" font-family="system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">trophy stuck at 40% past</text>
+  <text x="642" y="242" font-family="system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">2,000 points. Dev replied.</text>
+  <text x="642" y="278" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#e2e8f0">PS5 Stop Hitting Yourself</text>
+  <text x="642" y="300" font-family="system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">Anguirus parry trophy</text>
+  <text x="642" y="319" font-family="system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">stuck at 25%. Dev replied.</text>
+  <text x="642" y="355" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#e2e8f0">No official fix posted</text>
+  <text x="642" y="377" font-family="system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">11/3 and 11/4 hotfixes</text>
+  <text x="642" y="396" font-family="system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">mention no achievement</text>
+  <text x="642" y="415" font-family="system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">changes. [Official]</text>
+  <text x="642" y="434" font-family="system-ui, sans-serif" font-size="12.5" fill="#94a3b8">[Community] [Unconfirmed]</text>
+  <rect x="642" y="458" width="224" height="30" rx="8" fill="#3b1515"/>
+  <text x="654" y="478" font-family="system-ui, sans-serif" font-size="12" fill="#fca5a5">Source: Steam threads Nov 5–18</text>
+
+  <!-- arrow 3 -> 4 -->
+  <line x1="888" y1="304" x2="916" y2="304" stroke="#64748b" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- Step 4 -->
+  <g filter="url(#shadow)">
+    <rect x="918" y="104" width="252" height="400" rx="14" fill="#111c33" stroke="#22c55e" stroke-width="2"/>
+  </g>
+  <text x="938" y="138" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#22c55e">4 · Report it</text>
+  <rect x="938" y="152" width="212" height="2" fill="#164e2c"/>
+  <text x="938" y="182" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#e2e8f0">Go to Steam Bug Reports</text>
+  <text x="938" y="204" font-family="system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">Developers ask for platform,</text>
+  <text x="938" y="223" font-family="system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">device details and whether it</text>
+  <text x="938" y="242" font-family="system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">happens every time. [Community]</text>
+  <text x="938" y="278" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#e2e8f0">Include in your report</text>
+  <text x="938" y="300" font-family="system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">Achievement or trophy name,</text>
+  <text x="938" y="319" font-family="system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">mode, current counter value,</text>
+  <text x="938" y="338" font-family="system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">steps you tried. [Community]</text>
+  <text x="938" y="374" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#e2e8f0">Keep a screenshot</text>
+  <text x="938" y="396" font-family="system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">Useful for counter bugs</text>
+  <text x="938" y="415" font-family="system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">and patch follow-up.</text>
+  <rect x="938" y="458" width="212" height="30" rx="8" fill="#0b2f1a"/>
+  <text x="950" y="478" font-family="system-ui, sans-serif" font-size="12" fill="#86efac">Source: Steam Bug Reports threads</text>
+
+  <!-- Bottom official strip -->
+  <rect x="30" y="520" width="1140" height="72" rx="12" fill="#1e293b" stroke="#475569" stroke-width="1.5"/>
+  <text x="52" y="550" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#fbbf24">Official facts checked December 20, 2026</text>
+  <text x="52" y="574" font-family="system-ui, sans-serif" font-size="13" fill="#cbd5e1">Steam store reports 39 achievements and highlights 10 by name; Steam global stats also return 39 entries (0.5%–72.4%). The two post-launch hotfixes (11/3 and 11/4) mention no achievement fixes.</text>
+
+  <rect x="30" y="608" width="1140" height="82" rx="12" fill="#111c33" stroke="#334155" stroke-width="1.5"/>
+  <text x="52" y="636" font-family="system-ui, sans-serif" font-size="12.5" fill="#94a3b8">Labels: [Official] = Steam store / Steam Web API / official announcements. [Community] = Steam discussion posts. [Unconfirmed] = single-player report or disputed, with no official statement.</text>
+  <text x="52" y="660" font-family="system-ui, sans-serif" font-size="12.5" fill="#94a3b8">This flow summarizes player reports and does not guarantee an achievement will unlock; where threads conflict, the body text says so.</text>
+  <text x="52" y="680" font-family="system-ui, sans-serif" font-size="11.5" fill="#64748b">Original explanatory diagram for godzillameleewiki.vercel.app — not game footage or official artwork.</text>
+</svg>
