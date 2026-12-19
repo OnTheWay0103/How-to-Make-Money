@@ -1,61 +1,61 @@
 # 旧站维护队列 2026-12-20
 
-- 本批站点：12 个（themoundwiki, dragonswordwiki, ironnestwiki, relicfirstguardianwiki, expeditionssamuraiwiki, tapetotapewiki, fallentearwiki, psychosleuthwiki, vahrinscallwiki, footballlifesimulatorwiki, lunariumwiki, shiftatmidnightwiki）
-- 任务总数：92
+- 本批站点：12 个（waterparksimulatorwiki, tearsofmetalwiki, monomoonwiki, laceysflashgameswiki, mistfallhunterwiki, restorywiki, casualtiesunknownwiki, bigwalkwiki, boneholdwiki, neonabyss2wiki, sovereigntowerwiki, godzillameleewiki）
+- 任务总数：124
 - GSC 窗口：2026-11-21 → 2026-12-18
-- 生成时间：2026-12-19T18:12:36.724Z
+- 生成时间：2026-12-19T19:12:39.126Z
 
 ## 优先任务 Top 30
 
 | # | 站点 | 类型 | 关键词 | 曝光 | 排名 | 覆盖 | 动作 | 目标页 | 分数 |
 |---|---|---|---|---:|---:|---|---|---|---:|
-| 1 | tapetotapewiki | gsc-gap | tape to tape tips and tricks | 91 | 7.4 | heading | add-section | talents-tier-list | 80 |
-| 2 | tapetotapewiki | gsc-gap | tape to tape benchwarmers | 56 | 6.73 | heading | add-section | achievements-guide | 50 |
-| 3 | shiftatmidnightwiki | gsc-gap | shift at midnight deer man | 38 | 5.63 | body | add-section | antler-men-forest-folk-guide | 48 |
-| 4 | shiftatmidnightwiki | gsc-gap | frank park shift at midnight | 39 | 7.08 | body | add-section | new-customers-guide | 48 |
-| 5 | ironnestwiki | gsc-gap | iron nest why should i use scout plane instead of the cheaper star shell | 28 | 10.25 | none | new-page | - | 46 |
-| 6 | themoundwiki | autocomplete | is the elder guardian a boss in minecraft | - | - | none | new-page | - | 45 |
-| 7 | ironnestwiki | autocomplete | how to play iron nest early | - | - | heading | add-section | beginner-guide | 45 |
-| 8 | ironnestwiki | autocomplete | how to play iron nest playtest | - | - | heading | add-section | beginner-guide | 45 |
-| 9 | relicfirstguardianwiki | autocomplete | how to start relic guardian wow forever | - | - | none | new-page | - | 45 |
-| 10 | tapetotapewiki | autocomplete | how to make tape without tape | - | - | body | add-section | achievements-guide | 45 |
-| 11 | tapetotapewiki | autocomplete | how to tape kinesiology tape | - | - | none | new-page | - | 45 |
-| 12 | tapetotapewiki | autocomplete | how to do tape binding | - | - | body | add-section | beginner-guide | 45 |
-| 13 | tapetotapewiki | autocomplete | what is the best tape for tape in extensions | - | - | none | new-page | - | 45 |
-| 14 | tapetotapewiki | autocomplete | tape to tape how to score goals | - | - | body | add-section | beginner-guide | 45 |
-| 15 | tapetotapewiki | autocomplete | tape to tape can't score | - | - | heading | add-section | beginner-guide | 45 |
-| 16 | tapetotapewiki | autocomplete | how to put tape in tape cutter | - | - | none | new-page | - | 45 |
-| 17 | tapetotapewiki | autocomplete | how to do tape transfer | - | - | heading | add-section | talents-tier-list | 45 |
-| 18 | vahrinscallwiki | autocomplete | vahrins call market map | - | - | heading | add-section | puzzles-secrets-guide | 45 |
-| 19 | vahrinscallwiki | autocomplete | vahrins call forest edge map | - | - | body | add-section | skill-book-hunting-guide | 45 |
-| 20 | vahrinscallwiki | autocomplete | what games can you play on call | - | - | body | add-section | best-builds-guide | 45 |
-| 21 | vahrinscallwiki | autocomplete | what games can u play on call | - | - | body | add-section | best-builds-guide | 45 |
-| 22 | footballlifesimulatorwiki | autocomplete | how to play football life 27 | - | - | body | add-section | match-guide | 45 |
-| 23 | footballlifesimulatorwiki | autocomplete | why are the games not working | - | - | body | add-section | match-guide | 45 |
-| 24 | lunariumwiki | autocomplete | lunarium game map | - | - | body | add-section | exploration-guide | 45 |
-| 25 | lunariumwiki | autocomplete | lunarium interactive map | - | - | heading | add-section | exploration-guide | 45 |
-| 26 | lunariumwiki | autocomplete | how long to beat golden sun | - | - | none | new-page | - | 45 |
-| 27 | lunariumwiki | autocomplete | how long to beat dusk | - | - | none | new-page | - | 45 |
-| 28 | lunariumwiki | autocomplete | how long to beat for the king | - | - | body | add-section | boss-guide | 45 |
-| 29 | shiftatmidnightwiki | autocomplete | shift at midnight norbert ending | - | - | heading | add-section | norbert-the-gnome-guide | 45 |
-| 30 | shiftatmidnightwiki | gsc-gap | shift at midnight stuck stocking shelf | 32 | 4.06 | body | add-section | restocking-stuck-guide | 42 |
+| 1 | godzillameleewiki | gsc-gap | what are the two largest cities in godzilla destroy all monsters melee remastered | 230 | 4.77 | body | add-section | stages-guide | 296 |
+| 2 | godzillameleewiki | gsc-gap | godzilla destroy all monsters melee remastered tier list | 174 | 5.78 | body | add-section | tier-list-guide | 220 |
+| 3 | godzillameleewiki | gsc-gap | godzilla destroy all monsters melee remastered two largest cities | 144 | 6.56 | body | add-section | stages-guide | 180 |
+| 4 | godzillameleewiki | gsc-gap | two largest cities in godzilla destroy all monsters melee remastered | 108 | 4.69 | body | add-section | stages-guide | 139 |
+| 5 | godzillameleewiki | gsc-gap | godzilla destroy all monsters tier list | 94 | 5.83 | body | add-section | tier-list-guide | 119 |
+| 6 | godzillameleewiki | gsc-gap | how to use rage in godzilla destroy all monsters | 74 | 7.39 | body | add-section | beginner-guide | 91 |
+| 7 | godzillameleewiki | gsc-gap | what are the 2 largest cities in godzilla destroy all monsters | 65 | 6.34 | body | add-section | stages-guide | 81 |
+| 8 | godzillameleewiki | gsc-gap | what are the two largest cities in godzilla destroy all monsters | 56 | 5.7 | body | add-section | stages-guide | 71 |
+| 9 | bigwalkwiki | gsc-gap | big walk wikipedia | 41 | 9.02 | none | new-page | - | 70 |
+| 10 | godzillameleewiki | gsc-gap | win melee matches in the two largest cities | 57 | 7.33 | body | add-section | stages-guide | 70 |
+| 11 | casualtiesunknownwiki | gsc-gap | can you play casualties unknown multiplayer | 50 | 7.42 | body | add-section | multiplayer-and-coop-guide | 61 |
+| 12 | godzillameleewiki | gsc-gap | godzilla destroy all monsters melee tier list | 49 | 6.9 | body | add-section | tier-list-guide | 61 |
+| 13 | bigwalkwiki | gsc-gap | can you play big walk with 2 people | 46 | 10.09 | body | add-section | multiplayer-coop-guide | 54 |
+| 14 | godzillameleewiki | gsc-gap | what does rage do in godzilla destroy all monsters | 44 | 7.73 | body | add-section | beginner-guide | 54 |
+| 15 | godzillameleewiki | gsc-gap | best character in godzilla destroy all monsters | 41 | 5.61 | body | add-section | all-characters-guide | 52 |
+| 16 | bigwalkwiki | gsc-gap | big walk push to talk button | 57 | 7.54 | heading | add-section | controls-guide | 50 |
+| 17 | godzillameleewiki | gsc-gap | godzilla destroy all monsters melee remastered 2 largest cities | 37 | 4.62 | body | add-section | stages-guide | 48 |
+| 18 | tearsofmetalwiki | autocomplete | tears of metal characters tier list | - | - | body | add-section | heroes-tier-list | 45 |
+| 19 | tearsofmetalwiki | autocomplete | tears of metal character list | - | - | body | add-section | achievements-guide | 45 |
+| 20 | tearsofmetalwiki | autocomplete | tears of metal character builds | - | - | heading | add-section | patch-notes | 45 |
+| 21 | monomoonwiki | autocomplete | monomoon elevator secret | - | - | body | add-section | beginner-guide | 45 |
+| 22 | laceysflashgameswiki | autocomplete | lacey chabert net worth | - | - | none | new-page | - | 45 |
+| 23 | laceysflashgameswiki | autocomplete | how to play tv game | - | - | none | new-page | - | 45 |
+| 24 | mistfallhunterwiki | autocomplete | mistfall hunter duo tier list | - | - | heading | add-section | boss-guide | 45 |
+| 25 | restorywiki | autocomplete | how to reshare stories | - | - | none | new-page | - | 45 |
+| 26 | restorywiki | autocomplete | how long to complete gta 6 | - | - | none | new-page | - | 45 |
+| 27 | restorywiki | autocomplete | how long to complete gta 6 story mode | - | - | none | new-page | - | 45 |
+| 28 | restorywiki | autocomplete | how long to complete gta 5 story mode | - | - | none | new-page | - | 45 |
+| 29 | restorywiki | autocomplete | how long to complete gta 5 | - | - | none | new-page | - | 45 |
+| 30 | restorywiki | autocomplete | how long to complete ocarina of time | - | - | none | new-page | - | 45 |
 
 ## 分站摘要
 
 | 站点 | 游戏名 | PV(30d) | 状态 | GSC | 曝光 | 页面数 | 缺口 | 下拉数 | 任务数 | 下拉错误 |
 |---|---|---:|---|---|---:|---:|---:|---:|---:|---|
-| themoundwiki | The Mound: Omen of Cthulhu | 869 | 加码 | ok | 27349 | 46 | 1 | 47 | 2 | - |
-| dragonswordwiki | DragonSword: Awakening | 500 | 加码 | ok | 9649 | 24 | 0 | 52 | 2 | - |
-| ironnestwiki | IRON NEST: Heavy Turret Simulator | 409 | 加码 | ok | 14066 | 23 | 5 | 56 | 10 | - |
-| relicfirstguardianwiki | The Relic: First Guardian | 374 | 加码 | ok | 4791 | 33 | 0 | 37 | 2 | - |
-| expeditionssamuraiwiki | Expeditions: Samurai | 371 | 加码 | ok | 3414 | 35 | 0 | 37 | 1 | - |
-| tapetotapewiki | Tape to Tape | 354 | 加码 | ok | 7085 | 8 | 7 | 41 | 15 | - |
-| fallentearwiki | Fallen Tear: The Ascension | 338 | 加码 | ok | 2252 | 19 | 0 | 32 | 6 | - |
-| psychosleuthwiki | Psycho-Sleuth | 144 | 维持 | ok | 1203 | 9 | 0 | 32 | 0 | - |
-| vahrinscallwiki | Vahrin | 110 | 维持 | ok | 1240 | 26 | 0 | 42 | 4 | - |
-| footballlifesimulatorwiki | Football Life Simulator | 109 | 维持 | ok | 885 | 8 | 0 | 43 | 3 | - |
-| lunariumwiki | Lunarium | 105 | 维持 | ok | 3117 | 21 | 0 | 30 | 5 | - |
-| shiftatmidnightwiki | Shift At Midnight | 1280 | 加码 | ok | 41050 | 83 | 41 | 60 | 42 | - |
+| waterparksimulatorwiki | Waterpark Simulator | 766 | 加码 | ok | 25698 | 32 | 4 | 42 | 5 | - |
+| tearsofmetalwiki | Tears of Metal | 338 | 加码 | ok | 5834 | 42 | 0 | 51 | 4 | - |
+| monomoonwiki | MONOMOON | 337 | 维持 | ok | 9998 | 8 | 2 | 57 | 4 | - |
+| laceysflashgameswiki | Lacey | 236 | 加码 | ok | 6868 | 7 | 3 | 33 | 8 | - |
+| mistfallhunterwiki | Mistfall Hunter | 227 | 加码 | ok | 2128 | 40 | 0 | 57 | 2 | - |
+| restorywiki | ReStory: Chill Electronics Repairs | 220 | 维持 | ok | 7163 | 19 | 0 | 53 | 13 | - |
+| casualtiesunknownwiki | Casualties: Unknown | 217 | 维持 | ok | 25363 | 9 | 4 | 51 | 4 | - |
+| bigwalkwiki | Big Walk | 164 | 维持 | ok | 12365 | 18 | 12 | 56 | 22 | - |
+| boneholdwiki | Bonehold | 116 | 维持 | ok | 3509 | 25 | 0 | 40 | 2 | - |
+| neonabyss2wiki | Neon Abyss 2 | 113 | 加码 | ok | 1992 | 12 | 2 | 32 | 4 | - |
+| sovereigntowerwiki | Sovereign Tower | 107 | 加码 | ok | 3633 | 21 | 1 | 38 | 7 | - |
+| godzillameleewiki | Godzilla: Destroy All Monsters Melee Remastered | 1120 | 加码 | ok | 20994 | 15 | 45 | 32 | 49 | - |
 
 ## 规则
 

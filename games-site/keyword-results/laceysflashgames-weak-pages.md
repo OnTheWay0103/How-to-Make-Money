@@ -9,9 +9,9 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/beginner-guide | 4148 | 87 | 2.10% | 6.8 | 2.03% | 1.03 | lacey games wiki | — |
-| / | 1671 | 44 | 2.63% | 6.8 | 2.03% | 1.30 | lacey games wiki | — |
-| /guides/codes-and-arg-secrets | 887 | 18 | 2.03% | 5.4 | 2.03% | 1.00 | lacey love meter codes | — |
-| /guides/faq | 681 | 2 | 0.29% | 8.0 | 2.03% | 0.14 | how long is laceys flash games | 改 title/description |
-| /about | 373 | 5 | 1.34% | 8.2 | 2.03% | 0.66 | lacey flash games wiki | — |
+| /guides/beginner-guide | 4224 | 88 | 2.08% | 6.8 | 1.99% | 1.05 | lacey games wiki | — |
+| / | 1625 | 41 | 2.52% | 6.9 | 1.99% | 1.27 | lacey games wiki | — |
+| /guides/codes-and-arg-secrets | 904 | 18 | 1.99% | 5.5 | 1.99% | 1.00 | lacey love meter codes | — |
+| /guides/faq | 679 | 2 | 0.29% | 8.0 | 1.99% | 0.15 | how long is laceys flash games | 改 title/description |
+| /about | 370 | 5 | 1.35% | 8.2 | 1.99% | 0.68 | lacey flash games wiki | — |
 

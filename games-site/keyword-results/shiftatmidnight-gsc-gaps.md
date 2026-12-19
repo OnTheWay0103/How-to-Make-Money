@@ -2,7 +2,7 @@
 
 - 数据窗口：2026-11-21 → 2026-12-18（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
-- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 4 条、已有独立页 99 条、已有专门小节 10 条、只在正文提过 57 条。
+- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 4 条、已有独立页 103 条、已有专门小节 8 条、只在正文提过 55 条。
 
 > GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。
 
@@ -48,12 +48,10 @@
 | why does the detective attack you in shift at midnight | 19 | 8.9 | antler-men-forest-folk-guide |
 | final warning the never ending shift | 18 | 5.8 | advanced-tactics |
 | shift at midnight bad ending | 18 | 5.6 | achievements-not-unlocking-guide |
-| diana volkov shift at midnight | 17 | 9.1 | all-doppelgangers-list |
 | ramona delgado shift at midnight | 17 | 8.1 | all-doppelgangers-list |
 | shift at midnight oswald snoot | 17 | 5.6 | new-customers-guide |
 | shift at midnight why does the detective attack you | 17 | 20.1 | antler-men-forest-folk-guide |
 | what happens if you shoot the dentist in shift at midnight | 16 | 4.1 | advanced-tactics |
-| barry aoki shift at midnight | 15 | 16.5 | all-doppelgangers-list |
 | mateo benitez shift at midnight | 15 | 8.5 | new-customers-guide |
 | shift at midnight dia nuur | 15 | 4.8 | new-customers-guide |
 | shift at midnight mayor | 15 | 10.4 | characters-guide |

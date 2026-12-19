@@ -9,14 +9,16 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/brienne-build-guide | 514 | 14 | 2.72% | 7.0 | 2.22% | 1.23 | tears of metal brienne build | — |
-| /guides/ruadh-build-guide | 440 | 12 | 2.73% | 6.9 | 2.22% | 1.23 | tears of metal ruadh | — |
-| /guides/boss-guide | 409 | 4 | 0.98% | 8.1 | 2.22% | 0.44 | tears of metal bosses | 改 title/description |
-| /guides/beginner-guide | 394 | 2 | 0.51% | 18.6 | 1.22% | 0.42 | tears of metal wiki | 改 title/description |
-| /guides/heroes-tier-list | 390 | 23 | 5.90% | 13.3 | 1.22% | 4.84 | tears of metal best character | — |
-| /tier-list | 328 | 4 | 1.22% | 14.3 | 1.22% | 1.00 | tears of metal wiki | — |
-| /guides/equipment-guide | 290 | 17 | 5.86% | 9.4 | 2.22% | 2.64 | tiers of metal | — |
-| /guides/multiplayer-connection-fix-guide | 225 | 5 | 2.22% | 6.5 | 2.22% | 1.00 | tears of metal crossplay | — |
-| /guides/village-upgrade-guide | 185 | 4 | 2.16% | 9.3 | 2.22% | 0.97 | tears of metal wiki | — |
-| /guides/save-system-guide | 160 | 3 | 1.88% | 7.2 | 2.22% | 0.84 | how long is a run | — |
+| /guides/brienne-build-guide | 523 | 15 | 2.87% | 6.9 | 2.14% | 1.34 | tears of metal brienne build | — |
+| /guides/ruadh-build-guide | 436 | 12 | 2.75% | 6.9 | 2.14% | 1.29 | tears of metal ruadh | — |
+| /guides/boss-guide | 410 | 4 | 0.98% | 8.1 | 2.14% | 0.46 | tears of metal bosses | 改 title/description |
+| /guides/heroes-tier-list | 395 | 23 | 5.82% | 13.2 | 1.19% | 4.88 | tears of metal best character | — |
+| /guides/beginner-guide | 391 | 2 | 0.51% | 18.9 | 1.19% | 0.43 | tears of metal wiki | 改 title/description |
+| /tier-list | 335 | 4 | 1.19% | 14.2 | 1.19% | 1.00 | tears of metal wiki | — |
+| /guides/equipment-guide | 291 | 17 | 5.84% | 9.3 | 2.14% | 2.73 | tiers of metal | — |
+| /guides/multiplayer-connection-fix-guide | 231 | 5 | 2.16% | 6.5 | 2.14% | 1.01 | tears of metal crossplay | — |
+| /guides/village-upgrade-guide | 187 | 4 | 2.14% | 9.3 | 2.14% | 1.00 | tears of metal wiki | — |
+| /guides/save-system-guide | 165 | 3 | 1.82% | 7.3 | 2.14% | 0.85 | how long is a run | — |
+| /faq | 102 | 0 | 0.00% | 6.7 | 2.14% | 0.00 | tears of metal wiki | 改 title/description |
+| /guides | 102 | 0 | 0.00% | 6.7 | 2.14% | 0.00 | tears of metal wiki | 改 title/description |
 

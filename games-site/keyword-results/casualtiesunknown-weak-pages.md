@@ -9,13 +9,12 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/multiplayer-and-coop-guide | 10861 | 49 | 0.45% | 7.8 | 0.40% | 1.14 | casualties unknown multiplayer | — |
-| /guides/console-commands-and-cheats | 4533 | 18 | 0.40% | 8.5 | 0.40% | 1.00 | casualties unknown commands | — |
-| /guides/characters-and-unlock-guide | 4333 | 23 | 0.53% | 7.6 | 0.40% | 1.34 | casualties unknown characters | — |
-| /guides/medical-and-injury-guide | 1880 | 6 | 0.32% | 7.8 | 0.40% | 0.80 | casualties unknown medicine | — |
-| / | 1779 | 5 | 0.28% | 8.7 | 0.40% | 0.71 | casualties unknown wiki | — |
-| /guides/beginner-guide | 1326 | 5 | 0.38% | 9.6 | 0.40% | 0.95 | casualties unknown guide | — |
-| /guides/layers-and-endings-guide | 597 | 2 | 0.34% | 7.4 | 0.40% | 0.84 | layer 11 casualties unknown | — |
-| /tier-list | 562 | 33 | 5.87% | 5.9 | 0.40% | 14.79 | casualties unknown tier list | — |
-| /guides/moodles-and-health-panel-guide | 146 | 1 | 0.68% | 4.0 | 0.40% | 1.72 | casualties unknown all status effects | — |
+| /guides/multiplayer-and-coop-guide | 10851 | 49 | 0.45% | 7.8 | 0.40% | 1.12 | casualties unknown multiplayer | — |
+| /guides/console-commands-and-cheats | 4345 | 18 | 0.41% | 8.5 | 0.40% | 1.03 | casualties unknown commands | — |
+| /guides/characters-and-unlock-guide | 4107 | 19 | 0.46% | 7.6 | 0.40% | 1.15 | casualties unknown characters | — |
+| /guides/medical-and-injury-guide | 1831 | 5 | 0.27% | 7.9 | 0.40% | 0.68 | casualties unknown medicine | — |
+| / | 1742 | 5 | 0.29% | 8.7 | 0.40% | 0.71 | casualties unknown wiki | — |
+| /guides/beginner-guide | 1270 | 5 | 0.39% | 9.7 | 0.40% | 0.97 | casualties unknown guide | — |
+| /guides/layers-and-endings-guide | 573 | 2 | 0.35% | 7.5 | 0.40% | 0.86 | layer 11 casualties unknown | — |
+| /tier-list | 546 | 31 | 5.68% | 5.9 | 0.40% | 14.05 | casualties unknown tier list | — |
 

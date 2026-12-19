@@ -9,15 +9,15 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/hidden-secrets-guide | 2341 | 31 | 1.32% | 9.4 | 0.89% | 1.48 | big walk gourds | — |
-| /guides/controls-guide | 2237 | 20 | 0.89% | 7.4 | 0.89% | 1.00 | big walk controls | — |
-| /guides/inventory-carrying-guide | 1296 | 6 | 0.46% | 11.4 | 0.46% | 1.00 | is there an inventory in big walk | — |
-| /guides/puzzles-guide | 989 | 8 | 0.81% | 23.9 | 0.72% | 1.12 | big walk puzzles | — |
-| / | 435 | 3 | 0.69% | 12.9 | 0.46% | 1.49 | big walk wiki | — |
-| /guides/island-exploration-guide | 287 | 1 | 0.35% | 15.9 | 0.46% | 0.75 | big walk island | — |
-| /guides/tools-guide | 270 | 0 | 0.00% | 14.5 | 0.46% | 0.00 | laser pointer vs walkie talkie | 改 title/description |
-| /guides/how-long-to-beat | 207 | 0 | 0.00% | 8.2 | 0.89% | 0.00 | give an estimation | 改 title/description |
-| /faq | 159 | 0 | 0.00% | 34.4 | 0.72% | 0.00 | big walk faq | 改 title/description |
-| /guides/walkthrough-guide | 138 | 1 | 0.72% | 24.7 | 0.72% | 1.00 | — | — |
-| /tier-list | 100 | 2 | 2.00% | 11.3 | 0.46% | 4.32 | big walk puzzle tier list | — |
+| /guides/hidden-secrets-guide | 2411 | 33 | 1.37% | 9.2 | 0.92% | 1.48 | big walk gourds | — |
+| /guides/controls-guide | 2273 | 21 | 0.92% | 7.3 | 0.92% | 1.00 | big walk controls | — |
+| /guides/inventory-carrying-guide | 1297 | 6 | 0.46% | 11.4 | 0.34% | 1.35 | is there an inventory in big walk | — |
+| /guides/puzzles-guide | 994 | 8 | 0.80% | 23.8 | 0.74% | 1.09 | big walk puzzles | — |
+| /guides/beginner-guide | 726 | 1 | 0.14% | 20.0 | 0.34% | 0.40 | how to play big walk | 改 title/description |
+| / | 430 | 3 | 0.70% | 12.9 | 0.34% | 2.04 | big walk wiki | — |
+| /guides/island-exploration-guide | 292 | 1 | 0.34% | 15.8 | 0.34% | 1.00 | big walk island | — |
+| /guides/tools-guide | 274 | 0 | 0.00% | 14.3 | 0.34% | 0.00 | laser pointer vs walkie talkie | 改 title/description |
+| /guides/how-long-to-beat | 210 | 0 | 0.00% | 8.2 | 0.92% | 0.00 | give an estimation | 改 title/description |
+| /faq | 157 | 0 | 0.00% | 34.5 | 0.74% | 0.00 | big walk faq | 改 title/description |
+| /guides/walkthrough-guide | 136 | 1 | 0.74% | 24.9 | 0.74% | 1.00 | — | — |
 

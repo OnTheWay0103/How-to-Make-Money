@@ -2,7 +2,7 @@
 
 - 数据窗口：2026-11-21 → 2026-12-18（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
-- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 0 条、已有独立页 11 条、已有专门小节 6 条、只在正文提过 11 条。
+- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 0 条、已有独立页 11 条、已有专门小节 6 条、只在正文提过 9 条。
 
 > GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。
 
@@ -22,15 +22,13 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| lacey games wiki | 316 | 5.4 | characters-guide |
-| lacey flash games wiki | 151 | 3.5 | characters-guide |
-| lacey's flash games wiki | 97 | 3.9 | characters-guide |
-| laceys flash games wiki | 44 | 4.7 | characters-guide |
-| lacey game wiki | 32 | 4.8 | characters-guide |
+| lacey games wiki | 317 | 5.5 | characters-guide |
+| lacey flash games wiki | 147 | 3.5 | characters-guide |
+| lacey's flash games wiki | 96 | 3.8 | characters-guide |
+| laceys flash games wiki | 45 | 4.9 | characters-guide |
+| lacey game wiki | 31 | 4.7 | characters-guide |
 | lacey's games wiki | 27 | 5.2 | characters-guide |
-| laceys games wiki | 27 | 5.4 | characters-guide |
+| laceys games wiki | 26 | 5.5 | characters-guide |
 | lacey lacey games wiki | 17 | 8.8 | characters-guide |
 | lacey wiki | 15 | 8.3 | characters-guide |
-| peneticed@euroclipse.com.br | 11 | 5.1 | codes-and-arg-secrets |
-| lacey flash game wiki | 10 | 6.8 | characters-guide |
 
