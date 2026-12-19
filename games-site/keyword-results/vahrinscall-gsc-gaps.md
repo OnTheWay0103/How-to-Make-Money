@@ -10,7 +10,7 @@
 
 | query | 曝光 | 点击 | CTR | 平均排名 | 建议页型 | 现有最接近的页 | 判定 |
 |---|---|---|---|---|---|---|---|
-| thynakalith area patch vorkal | 11 | 0 | 0.00% | 29.1 | 核心机制 | pc-performance-guide | 观察 |
+| thynakalith area patch vorkal | 10 | 0 | 0.00% | 29.1 | 核心机制 | pc-performance-guide | 观察 |
 
 共 1 条候选，其中「该写」0 条。
 
