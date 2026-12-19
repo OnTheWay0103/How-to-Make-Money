@@ -1168,5 +1168,15 @@
       "hash": "a58728d9e3fb",
       "deployedAt": "2026-12-17T23:48:22.576Z"
     }
+  },
+  "winxclubmoonlightquestwiki": {
+    "global": {
+      "hash": "e316d940933a",
+      "deployedAt": "2026-12-19T06:36:08.169Z"
+    },
+    "guide": {
+      "hash": "88b23d654ba5",
+      "deployedAt": "2026-12-19T06:36:08.169Z"
+    }
   }
 }
