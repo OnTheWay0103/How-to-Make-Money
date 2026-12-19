@@ -39,3 +39,53 @@
 ## 剩余队列
 
 104 条队列中 9 条由本次 5 个页面级事项覆盖；其余 95 条在 `logs/maintenance/2026-12-20/skips.json` 按行记录跳过理由。留队列项（无可靠来源/指向不明）：voidbreakerwiki `void breaker greed test` / `voidbreaker greed test` / `void breaker greed test room`、sephiriawiki `sephiria builds korean` / `sephiria build planete`、cpm2wiki `cpm 2 size`、nivalisnightswiki `nivalis nights wikipedia`（导航词）。
+
+---
+
+# 第 2 轮（02:12 队列：92 条，12 站）
+
+队列：`logs/maintenance/2026-12-20/queue.json`（生成时间 2026-12-19T18:12:36Z；站点：themound / dragonsword / ironnest / relicfirstguardian / expeditionssamurai / tapetotape / fallentear / psychosleuth / vahrinscall / footballlifesimulator / lunarium / shiftatmidnight；GSC 窗口 2026-11-21 → 2026-12-18）
+
+说明：本批与 2026-12-19 三轮队列高度重叠（GSC 窗口未变）。92 行中 83 行沿用 2026-12-19 逐页复核结论（已覆盖 / 错配 / 无可靠来源）；5 行是 12-19 轮已处理的已覆盖项（lunarium game map / interactive map、footballlifesimulator why are the games not working、shiftatmidnight dia nuur / youssef morad）。其余 4 行为前轮因无来源或 5 条上限留队列的候选，本轮补齐 ≥2 个独立来源并落成 4 个页面级 add-section，覆盖 4 条队列行（同时补全 shiftatmidnight 的 Lisa Cannon / Diana Volkov 两条已覆盖人名）。
+
+## 已处理（4 个页面级事项，覆盖 4 条队列行 + 顺带补全 2 条已覆盖行）
+
+| 站点 | 关键词（代表） | 动作 | 目标页 / 线上 URL | 补充内容 | 非文字元素 |
+|---|---|---|---|---|---|
+| dragonswordwiki | dragon sword awakening charlotte best team（autocomplete，score 40） | add-section | `/guides/hero-builds-guide` | 新增 H2「Charlotte — Poison DPS (Community-Documented)」+ Charlotte Build & Team Sheet：社区三源（whisperofthehouse 2026-08-04、dragonsword-awakening.wiki 2026-07-25、playground.ru 2026-08-01）一致的 Poison 定位、Johnny 搭档、Charlotte / Johnny / Reina 阵容与 Charlotte → Johnny → Reina 投资顺序；gear（3 件 Ruin Destroyer + 2 件 Shadow of Poisonous Mist）、属性（ATK / Crit Rate / Crit DMG，~80% / 150% 基准）、Karma（clone-detonation / Conviction Left in the Dark）与 Resolve 符文；明确标注 kit 非官方、本站 roster 追踪中 Johnny 仅在 Lute 同行者一栏、Eileen 无官方确认可玩；Unrevealed 段补链接；sources 补 5 条 | 9 行 Build & Team Sheet 表 |
+| fallentearwiki | fallen tear the ascension trophy guide（autocomplete，score 40；队列 target temple-of-oras-guide 为 "trophy case" 误命中，改挂 faq-content） | add-section | `/guides/faq-content` | 新增 H2「Achievements & Trophies」：Steam appdetails API 官方 61 成就（2026-12-20 取数）、仅 Windows/Steam 无 PS 奖杯（主机 Q2 2027 目标、无跨平台同步声明）；社区 61 名单（VG Times 两页，含 51–61 名称/描述）仍列 1.0.3 前旧名；官方 1.0.3 公告（SteamCozy 镜像）把 The Wandering Gourmet + Saved for Service 合并为 Got the Chef、新增 Beyond the Fallen Tear；7 行分类计数表（Boss 19 / 收集 9 / 元素祝福 4 / 探索 7 / 升级 11 / Fated 4 / 剧情与 NPC 7，合计 61）+ 3 行 1.0.3 变更表 + missable 提醒；原 FAQ Q 指向新节；Verification 更新 | 7 行分类计数表 + 3 行 1.0.3 变更表 |
+| ironnestwiki | iron nest size（gsc-gap 25 曝光 pos 19.52，score 24；队列 target ballistic-calculator-guide 为 "size" 误命中，改挂 system-requirements） | add-section | `/guides/system-requirements` | 新增 H2「How Big Is IRON NEST? Install, Download and Map Size」：5 GB available space（Steam appdetails + GOG 官方，min 与 recommended 相同）、官方未单独公布下载体积、15 regions（官方 15x Regions）、20×10 战术地图网格 + 1,000 m / 100 m 格（社区，链到 map-measurements-guide）、5,000-ton turret（官方）、Windows only（GOG FAQ）、未公布 km/面积尺寸；sources 补 Steam + GOG + 站内参考，related 补 map-terrain-guide / map-measurements-guide | 7 行 size 表 |
+| shiftatmidnightwiki | barry aoki shift at midnight（gsc-gap 15 曝光 pos 16.47，score 15） | add-section | `/guides/all-doppelgangers-list` | 主表补 Lisa Cannon / Diana Volkov / Barry Aoki 三行；重写 Lisa Cannon（fake 称姐姐 Mia 是 twin，数据库显示 Mia 更年轻）；新增 Who Is Diana Volkov?（Anomaly Lens：human 正常 / fake 显示 Norbert 伪装；Night 7 human / Night 12 fake）；新增 Who Is Barry Aoki?（Difficulty 2；real short vs fake tall；"magic beans" 一夜长高两英尺；file Unemployed 却说 working all day / 修栅栏；白漆与栅栏故事人类也说，不是 tell；DOB 05/12/1959 + 指甲污垢）+ 5 行对比表；Night 12 表下补 CheckpointGuides 标人类 Driver / Diane Hays / Amelia Kramer；sources 补 FuxoLogy、GamesRef Barry Aoki、CheckpointGuides Night 12 | 5 行 Barry Aoki 对比表 |
+
+## 跳过（其余 88 行已写进 `logs/maintenance/2026-12-20/skips-round2.json`）
+
+- tapetotapewiki 15 行：已覆盖 / 错配沿用 12-19 判定（tips and tricks 12-08 已补 talents-tier-list；benchwarmers / benchwarmer boost / crit chance、controls / can't score / score goals 均已补；Power Transfer 已覆盖；5 个「how to make/tape/binding/kinesiology/cutter/extensions」为现实胶带问题错配）。
+- shiftatmidnightwiki 42 行：barry aoki 本轮已补；dia nuur（new-customers-guide「Names Players Search Most」tell = 消费总额偶数 / "sometimes"）、youssef morad 已覆盖；其余 39 行沿用 12-19（new-customers-guide / all-doppelgangers-list / antler-men-forest-folk-guide / norbert / restocking-stuck / private-investigator / endings / dentist 等已覆盖；`final warning the never ending shift` 仍无来源留队列；`gnome guy` / `net monk` 为 Norbert / Net Pongsak 变体）。
+- ironnestwiki 10 行：9 行已覆盖（scout plane vs star shell → reconnaissance-guide；early/playtest/tutorial → beginner-guide；triangulate → requisition-upgrade-guide；medals explained → achievements-medals-guide + glossary；pet cat → cat-companion-guide；second mission / liberation gold medals → story-walkthrough-guide）；iron nest size 本轮已补。
+- themoundwiki 2 行：elder guardian 为 Minecraft 错配；creatures 已覆盖 enemy-bestiary / blood-moon-guide。
+- relicfirstguardianwiki 2 行：wow forever 为 WoW 错配；full walkthrough 已由 walkthrough 专页覆盖。
+- vahrinscallwiki 4 行：market map / forest edge map 已覆盖（puzzles-secrets-guide / skill-book-hunting-guide + 12-19 exploration 新节）；what games can you play on call ×2 为电话语义错配。
+- footballlifesimulatorwiki 3 行：why are the games not working 已由 12-19 match-guide 新节覆盖；how to play football life 27 为 SP Football Life 2027 错配；that's not how the game works 为流行语噪音。
+- lunariumwiki 5 行：game map / interactive map 已由 12-19 exploration-guide 新节 + SVG 覆盖；how long to beat golden sun / dusk / for the king ×3 为其他游戏错配。
+- dragonswordwiki 2 行：charlotte best team 本轮已补；sotn ring of arcana location 为 Castlevania: SotN 错配。
+- expeditionssamuraiwiki 1 行：expeditions rome classes tier list 为 Expeditions: Rome 错配。
+- fallentearwiki 6 行：trophy guide 本轮已补；full map / lilac mire / golem ruins 已由 map-regions-guide 覆盖；ending explained / fallen explained 已由 endings-guide / fated-bonds-guide 覆盖。
+
+## 验证证据
+
+- `node scripts/lint-guides.mjs <site> --changed`：4 站 0 ERROR（dragonsword 3 WARN：既有 h1 缺省、正文 1941 字超 1600、诚实 TBD；fallentear 全过；ironnest 1 WARN：正文 612 字低于 800（原 513 字短页）；shiftatmidnight 3 WARN：既有 h1 缺省 ×2、正文 2664 字超 1600）
+- `node scripts/check-site-residue.mjs <site>`：4 站无模板残留（exit 0）
+- `node scripts/seo-check.mjs --site <site> --live --report logs/seo-fix-<site>.md`：4 站 exit 0，ERROR 0（WARN：dragonsword 70 / fallentear 78 / ironnest 75 / shiftatmidnight 82，均为既有 canonical、title/description 长度、词数、首段词数等）
+- `node scripts/check-ad-slots.mjs <site> --live`：4 站 exit 0（1/1 通过）
+- `pnpm install && pnpm build`：4 站 exit 0；构建 HTML 均 H1=1，分别命中新标题「Charlotte — Poison DPS」「Charlotte Build &amp; Team Sheet」、「Achievements &amp; Trophies」「All 61 Achievements by Category」「Patch 1.0.3 Achievement Changes」、「How Big Is IRON NEST」「5,000-ton turret」、「Who Is Barry Aoki」「Who Is Diana Volkov」「Who Is Lisa Cannon」
+- 部署：4 站 `NODE_OPTIONS="--require /tmp/vercel-dns-patch.cjs" zsh deploy-wiki-site.sh <site>` exit 0，写入 `logs/deploy-log.jsonl`（dragonsword 02:21:37 / fallentear 02:22:36 / ironnest 02:23:28 / shiftatmidnight 02:24:25）；脚本报 alias → 未知，下方线上复验确认
+- 线上复验（`dig +short @1.1.1.1` + `curl --resolve`）：
+  - dragonswordwiki `/guides/hero-builds-guide` HTTP 200、H1=1、命中 "Charlotte — Poison DPS" ×4；sitemap 含 hero-builds-guide
+  - fallentearwiki `/guides/faq-content` HTTP 200、H1=1、命中 "Achievements &amp; Trophies" ×1；sitemap 含 faq-content
+  - ironnestwiki `/guides/system-requirements` HTTP 200、H1=1、命中 "How Big Is IRON NEST" ×4；sitemap 含 system-requirements
+  - shiftatmidnightwiki `/guides/all-doppelgangers-list` HTTP 200、H1=1、命中 "Who Is Barry Aoki" ×4；sitemap 含 all-doppelgangers-list
+- 本轮 4 处均为原页 add-section，无新增/删除 URL，无 301 需求；非文字元素均为新的 ≥5 行结构化数据表（9 行 / 7 行 + 3 行 / 7 行 / 5 行），未新增图片文件。未改 `lib/seo-config.ts` / `lib/adsterra-zones.ts`，未新建站点。
+
+## 剩余队列
+
+92 条队列中 4 条由本次 4 个页面级事项覆盖；其余 88 条在 `logs/maintenance/2026-12-20/skips-round2.json` 按行记录跳过理由。无来源留队列项（沿用前轮）：shiftatmidnightwiki `final warning the never ending shift`。

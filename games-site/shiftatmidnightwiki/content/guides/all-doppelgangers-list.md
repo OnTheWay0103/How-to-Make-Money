@@ -2,9 +2,9 @@
 title: "All Doppelgangers in Shift At Midnight: Complete List & How to Spot Each One"
 description: "Every doppelganger in Shift At Midnight and the tell that gives each one away. Tommy Delgado, Nathan Calloway, Agnes Wells, Harold Brant, Linda Carver and more — plus which shift each fake appears on."
 category: "Guides"
-version: "1.1"
-updated: "2026-12-16"
-keywords: ["shift at midnight all doppelgangers", "shift at midnight doppelganger list", "every doppelganger shift at midnight", "how to spot doppelgangers shift at midnight", "tommy delgado shift at midnight", "agnes wells shift at midnight", "shift at midnight herbert", "herbert the bear shift at midnight", "is herbert the bear a doppelganger", "elena park shift at midnight", "shift at midnight elena park", "elena park doppelganger", "shift at midnight richard mccree", "richard mccree shift at midnight"]
+version: "1.2"
+updated: "2026-12-20"
+keywords: ["shift at midnight all doppelgangers", "shift at midnight doppelganger list", "every doppelganger shift at midnight", "how to spot doppelgangers shift at midnight", "tommy delgado shift at midnight", "agnes wells shift at midnight", "shift at midnight herbert", "herbert the bear shift at midnight", "is herbert the bear a doppelganger", "elena park shift at midnight", "shift at midnight elena park", "elena park doppelganger", "shift at midnight richard mccree", "richard mccree shift at midnight", "barry aoki shift at midnight", "shift at midnight barry aoki", "shift at midnight diana volkov", "lisa cannon shift at midnight"]
 related:
   - doppelganger-guide
   - story-walkthrough
@@ -51,6 +51,21 @@ sources:
     url: "https://gamesref.com/game/shift-at-midnight/residents/richard-mccree"
     date: "2026-12-16 (search index; direct fetch 403)"
     text: "Lists Richard McCree at the Taxation Office (DOB 03/28/1962), doppelganger difficulty 4. The doppelganger asks for leave-in conditioner in the purple bottle for Bonnie, while Bonnie McCree's record says she is bald; DualShockers' list summarises the tell as asking for hair products for his bald wife."
+  - tier: "Community"
+    title: "FuxoLogy — How To Tell If A Customer Is A Doppelganger Or Human In Shift At Midnight"
+    url: "https://fuxology.com/how-to-tell-if-a-customer-is-a-doppelganger-or-human-in-shift-at-midnight/"
+    date: "2026-09-01 (byline); 2026-12-20 (fetched)"
+    text: "Customer-by-customer tell table. Barry Aoki — human: 'he has white marks on him and says he's been working', and when the computer lists him as unemployed he says he was working on his fence. Doppelganger: 'The real one is short according to the computer, but this one is tall' and says 'he suddenly grew thanks to magic beans.' Lisa Cannon — human refers to her sister without calling her a twin; doppelganger calls her sister Mia a twin, but Mia is younger in the computer. Diana Volkov — human reads normal through the Anomaly Lens; doppelganger is revealed as Norbert in disguise."
+  - tier: "Community"
+    title: "GamesRef — Barry Aoki, Shift At Midnight resident file"
+    url: "https://gamesref.com/game/shift-at-midnight/residents/barry-aoki"
+    date: "2026-12-20 (search index; direct fetch 403)"
+    text: "Resident file lists Barry Aoki as Unemployed, DOB 05/12/1959, Alive, often has dirt under his fingernails, Short. Doppelganger difficulty 2 (moderate); the copy is tall and says it 'suddenly grew thanks to magic beans' ('I met this wizard… he gave me these magic beans… this morning I woke up two feet taller!'). Human Barry says he was working on his fence all day."
+  - tier: "Community"
+    title: "CheckpointGuides — Shift at Midnight all doppelgangers by night (Night 12 lineup)"
+    url: "https://checkpointguides.com/shift-at-midnight-all-doppelgangers-night-list/"
+    date: "2026-12-20 (fetched)"
+    text: "Night 12 lineup lists Yasmin Carvalho, Maya Davila, Diana Volkov and Barry Aoki as Doppelganger; Driver, Diane Hays and Amelia Kramer are marked Human on Night 12. Also notes Diana Volkov flips: human on Night 7, doppelganger by Night 12."
   - tier: "Editorial"
     text: "The separation of confirmed facts from community claims, and the 'obvious fake' framing, are our own editorial work built on the sources above."
 ---
@@ -80,7 +95,10 @@ For the full identification system — the question pool, the NET Database routi
 | **Richard McCree** | 7 | Asks for **leave-in conditioner in the purple bottle for Bonnie** — Bonnie McCree's record says she is **bald**, and the copy contradicts itself when pressed [Community] |
 | **Agnes Wells** | 11 | The real Agnes Wells is a **3-year-old** — any adult claiming to be her is a doppelganger |
 | **Aria Romero** | 9 | Only visible as a fake through the **Anomaly Lens** |
+| **Lisa Cannon** | 8 | Calls her sister **Mia "a twin"** — the NET Database shows Mia is **younger**, not a twin [Community] |
 | **Yasmin Carvalho** | 12 | Only visible as a fake through the **Anomaly Lens** |
+| **Diana Volkov** | 12 | The **Anomaly Lens** reveals her as **Norbert in disguise** [Community] |
+| **Barry Aoki** | 12 | Claims he suddenly grew overnight thanks to "magic beans" — the real Barry is **short**, the fake is **tall** [Community] |
 | **Evan Walker** | (random) | Only visible as a fake through the **Anomaly Lens** |
 | **Wade Callahan** | (random) | Only visible as a fake through the **Anomaly Lens** |
 
@@ -112,6 +130,8 @@ Community walkthroughs (including our own [Story Walkthrough](/guides/story-walk
 | 11 | Dylan Pike, Agnes Wells, Ethan Voss, Andal Khan (2nd) |
 | 12 | Yasmin Carvalho, Maya Davila, Diana Volkov, Barry Aoki |
 | 13 | A swarm of all types |
+
+On Night 12, one night-by-night guide also marks **Driver, Diane Hays and Amelia Kramer** as human — so do not treat every face that night as hostile. [Community]
 
 ---
 
@@ -166,7 +186,25 @@ Rudnick Wex is listed as a fake on **Shift 10**, the same night as Net Pongsak a
 
 ### Who Is Lisa Cannon?
 
-Lisa Cannon is listed as a fake on **Shift 8**. Shift 8 is the campaign's volume night: more customers, but no new entity trick. No unique tell for Lisa Cannon is documented in the community roster, which makes her a routine check rather than a special case.
+Lisa Cannon is listed as a fake on **Shift 8**. Shift 8 is the campaign's volume night: more customers, but no new entity trick. Her tell is a **sibling contradiction**: the human refers to her sister without calling her a twin, while the doppelganger calls her sister **Mia a twin** — but the NET Database shows Mia is **younger**. Search Mia's record before you accept the story. [Community]
+
+### Who Is Diana Volkov?
+
+Diana Volkov is listed as a fake on **Shift 12**, alongside Yasmin Carvalho, Maya Davila and Barry Aoki. One night-by-night guide notes she flips the other way — human on Night 7 and doppelganger by Night 12 — so treat the shift as roster-dependent and verify. [Community] The tell is direct: the **Anomaly Lens** shows her as normal if she is human, but reveals she is **Norbert in disguise** if she is the doppelganger. [Community]
+
+### Who Is Barry Aoki?
+
+Barry Aoki is listed as a fake on **Shift 12**, alongside Yasmin Carvalho, Maya Davila and Diana Volkov in the community night-by-night tables. [Community] He is a **Difficulty 2 (moderate)** doppelganger, and his tell is a physical contradiction you can read off the NET Database before he says a word: the file lists the real Barry as **short**, while the copy is **tall**. Press him on the height and the copy explains he "suddenly grew thanks to magic beans" — he met a wizard and woke up two feet taller. [Community]
+
+| Check | Real Barry Aoki | Doppelganger copy | How to verify |
+|---|---|---|---|
+| Height / build | Listed as **short** in the NET Database | **Tall** — visibly mismatched | Compare the customer with the file's appearance line |
+| Height excuse | Human gives no height story | Claims he "suddenly grew thanks to magic beans" after meeting a wizard | Ask about his height and listen for the wizard story |
+| Occupation | File says **Unemployed** | Claims he has been "working all day", then says he was fixing his fence | Check the occupation line, then ask about his day |
+| White marks / fence work | White marks and fence work are normal — the human also says he was fixing his fence | Uses the same fence excuse; paint marks alone do not prove a fake | Treat the fence story as neutral, not as a tell |
+| File details | Born **05/12/1959**; listed as Alive; often has dirt under his fingernails | Matches the same name and face record; the height is the giveaway | Read the full NET entry, then confirm with a second contradiction |
+
+The practical rule: **do not shoot Barry Aoki for the white paint or the "working all day" answer** — human Barry tells the same fence story when the computer lists him as unemployed, and his file even notes dirt under his fingernails. The tell that separates the two is the height mismatch (short in the file, tall at the counter) plus the magic-beans answer. [Community]
 
 ### Who Is Anita Varma?
 

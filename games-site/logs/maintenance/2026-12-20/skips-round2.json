@@ -1,0 +1,927 @@
+{
+ "date": "2026-12-20",
+ "round": "02:12 queue (round 2)",
+ "queue": "logs/maintenance/2026-12-20/queue.json",
+ "total": 92,
+ "processedRows": 4,
+ "processed": [
+  {
+   "site": "dragonswordwiki",
+   "query": "dragon sword awakening charlotte best team",
+   "impressions": null,
+   "score": 40,
+   "action": "add-section",
+   "target": "hero-builds-guide",
+   "note": "add-section：hero-builds-guide 新增 H2「Charlotte — Poison DPS (Community-Documented)」+ 9 行 Charlotte Build & Team Sheet 表（Role / Johnny partner / Reina third / Fallbacks / Investment order / Gear Ruin Destroyer + Shadow of Poisonous Mist / Crit 80% & 150% benchmark / Karma clone-detonation + Resolve rune / Execution warning）；sources 补 5 条（官方 + whisperofthehouse 2026-08-04、dragonsword-awakening.wiki 2026-07-25、playground.ru 2026-08-01 + editorial）；注明 Johnny/Eileen 在本站 roster 追踪中未确认可玩、kit 为社区资料非官方。"
+  },
+  {
+   "site": "fallentearwiki",
+   "query": "fallen tear the ascension trophy guide",
+   "impressions": null,
+   "score": 40,
+   "action": "add-section",
+   "target": "faq-content",
+   "note": "add-section（队列 target temple-of-oras-guide 为 \"trophy case\" 误命中，改挂 faq-content 的 achievements 问答）：新增 H2「Achievements & Trophies」：Steam 官方 appdetails 61 个成就（2026-12-20）、仅 Windows/Steam 无 PS 奖杯、社区 61 名单（VG Times 两页）与 patch 1.0.3 合并（The Wandering Gourmet + Saved for Service → Got the Chef）并新增 Beyond the Fallen Tear、7 行分类计数表（合计 61）+ 3 行 1.0.3 变更表、missable 提示；sources 补 4 条 URL 并更新 Verification。"
+  },
+  {
+   "site": "ironnestwiki",
+   "query": "iron nest size",
+   "impressions": 25,
+   "score": 24,
+   "action": "add-section",
+   "target": "system-requirements",
+   "note": "add-section（队列 target ballistic-calculator-guide 因 \"size\" 误命中，改挂 system-requirements）：新增 H2「How Big Is IRON NEST? Install, Download and Map Size」+ 7 行表：5 GB available space（Steam+GOG 官方 min/rec）、无独立下载体积数字、15 regions（官方 15x Regions）、20×10 grid 与 1,000m/100m 格（社区）、5,000-ton turret（官方）、Windows only（GOG FAQ）、未公布 km 尺寸；sources 补 Steam appdetails + GOG，related 补 map-terrain-guide / map-measurements-guide。"
+  },
+  {
+   "site": "shiftatmidnightwiki",
+   "query": "barry aoki shift at midnight",
+   "impressions": 15,
+   "score": 15,
+   "action": "add-section",
+   "target": "all-doppelgangers-list",
+   "note": "add-section：all-doppelgangers-list 主表补 Lisa Cannon / Diana Volkov / Barry Aoki 三行；重写 Lisa Cannon 条目补 tell（Mia 非 twin、更年轻）；新增 H3「Who Is Diana Volkov?」（Anomaly Lens 显示 Norbert 伪装）与 H3「Who Is Barry Aoki?」+ 5 行对比表（real short vs fake tall / magic beans / unemployed vs working fence / white marks & fence 中性 / DOB 05/12/1959 + difficulty 2）；Night 12 表下补人类（Driver / Diane Hays / Amelia Kramer per CheckpointGuides）；sources 补 FuxoLogy、GamesRef Barry Aoki、CheckpointGuides Night 12。"
+  }
+ ],
+ "skipped": [
+  {
+   "site": "tapetotapewiki",
+   "query": "tape to tape tips and tricks",
+   "score": 80,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：talents-tier-list 12-08 已新增 H2「Tape to Tape Tips and Tricks」+「Which tip applies to your current run」",
+   "queueAction": "add-section",
+   "targetPage": "talents-tier-list"
+  },
+  {
+   "site": "tapetotapewiki",
+   "query": "tape to tape benchwarmers",
+   "score": 50,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：achievements-guide 已有「Benchwarmer quests and achievements」、squads-guide 已有「Benchwarmers and roster size」与「Benchwarmer Boost」小节",
+   "queueAction": "add-section",
+   "targetPage": "achievements-guide"
+  },
+  {
+   "site": "shiftatmidnightwiki",
+   "query": "shift at midnight deer man",
+   "score": 48,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：antler-men-forest-folk-guide 已有 Antler Men/Forest Folk 同名与归属说明",
+   "queueAction": "add-section",
+   "targetPage": "antler-men-forest-folk-guide"
+  },
+  {
+   "site": "shiftatmidnightwiki",
+   "query": "frank park shift at midnight",
+   "score": 48,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：new-customers-guide 已有 13 名新顾客表与玩家热搜名单小节",
+   "queueAction": "add-section",
+   "targetPage": "new-customers-guide"
+  },
+  {
+   "site": "ironnestwiki",
+   "query": "iron nest why should i use scout plane instead of the cheaper star shell",
+   "score": 46,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：reconnaissance-guide 已有「Scout Plane vs Star Shell: Why Pay More for the Plane?」小节",
+   "queueAction": "new-page",
+   "targetPage": ""
+  },
+  {
+   "site": "themoundwiki",
+   "query": "is the elder guardian a boss in minecraft",
+   "score": 45,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "错配：Minecraft 是另一款游戏",
+   "queueAction": "new-page",
+   "targetPage": ""
+  },
+  {
+   "site": "ironnestwiki",
+   "query": "how to play iron nest early",
+   "score": 45,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "已覆盖：beginner-guide 12-18 已新增「IRON NEST Playtest, Demo and Early Access: How to Play Early」小节",
+   "queueAction": "add-section",
+   "targetPage": "beginner-guide"
+  },
+  {
+   "site": "ironnestwiki",
+   "query": "how to play iron nest playtest",
+   "score": 45,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "已覆盖：beginner-guide 12-18 已新增「IRON NEST Playtest, Demo and Early Access: How to Play Early」小节",
+   "queueAction": "add-section",
+   "targetPage": "beginner-guide"
+  },
+  {
+   "site": "relicfirstguardianwiki",
+   "query": "how to start relic guardian wow forever",
+   "score": 45,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "错配：World of Warcraft 相关查询，与 The Relic: First Guardian 无关",
+   "queueAction": "new-page",
+   "targetPage": ""
+  },
+  {
+   "site": "tapetotapewiki",
+   "query": "how to make tape without tape",
+   "score": 45,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "错配：现实胶带/贴布问题，与 Tape to Tape 游戏无关",
+   "queueAction": "add-section",
+   "targetPage": "achievements-guide"
+  },
+  {
+   "site": "tapetotapewiki",
+   "query": "how to tape kinesiology tape",
+   "score": 45,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "错配：现实胶带/贴布问题，与 Tape to Tape 游戏无关",
+   "queueAction": "new-page",
+   "targetPage": ""
+  },
+  {
+   "site": "tapetotapewiki",
+   "query": "how to do tape binding",
+   "score": 45,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "错配：现实胶带/贴布问题，与 Tape to Tape 游戏无关",
+   "queueAction": "add-section",
+   "targetPage": "beginner-guide"
+  },
+  {
+   "site": "tapetotapewiki",
+   "query": "what is the best tape for tape in extensions",
+   "score": 45,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "错配：现实胶带/贴布问题，与 Tape to Tape 游戏无关",
+   "queueAction": "new-page",
+   "targetPage": ""
+  },
+  {
+   "site": "tapetotapewiki",
+   "query": "tape to tape how to score goals",
+   "score": 45,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "已覆盖：beginner-guide 已有「How to score: the one-timer is the foundation」与 12-18「Tape to Tape Can't Score?」小节",
+   "queueAction": "add-section",
+   "targetPage": "beginner-guide"
+  },
+  {
+   "site": "tapetotapewiki",
+   "query": "tape to tape can't score",
+   "score": 45,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "已覆盖：beginner-guide 已有「How to score: the one-timer is the foundation」与 12-18「Tape to Tape Can't Score?」小节",
+   "queueAction": "add-section",
+   "targetPage": "beginner-guide"
+  },
+  {
+   "site": "tapetotapewiki",
+   "query": "how to put tape in tape cutter",
+   "score": 45,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "错配：现实胶带/贴布问题，与 Tape to Tape 游戏无关",
+   "queueAction": "new-page",
+   "targetPage": ""
+  },
+  {
+   "site": "tapetotapewiki",
+   "query": "how to do tape transfer",
+   "score": 45,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "已覆盖：talents-tier-list「A tier: Power Transfer and the Tomahawk package」已说明 Power Transfer 传球增益",
+   "queueAction": "add-section",
+   "targetPage": "talents-tier-list"
+  },
+  {
+   "site": "vahrinscallwiki",
+   "query": "vahrins call market map",
+   "score": 45,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "已覆盖：puzzles-secrets-guide 已有「The Vault of Vahrin (Market)」小节；本轮 exploration 新节亦列 TechRaptor Market 地图与标记",
+   "queueAction": "add-section",
+   "targetPage": "puzzles-secrets-guide"
+  },
+  {
+   "site": "vahrinscallwiki",
+   "query": "vahrins call forest edge map",
+   "score": 45,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "已覆盖：skill-book-hunting-guide 已有 Forest Edge（5 本书）小节与区域档案，exploration 新节列 Forest Edge 互动地图",
+   "queueAction": "add-section",
+   "targetPage": "skill-book-hunting-guide"
+  },
+  {
+   "site": "vahrinscallwiki",
+   "query": "what games can you play on call",
+   "score": 45,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "错配：call 为电话/通话语义，与 Vahrin's Call 无关",
+   "queueAction": "add-section",
+   "targetPage": "best-builds-guide"
+  },
+  {
+   "site": "vahrinscallwiki",
+   "query": "what games can u play on call",
+   "score": 45,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "错配：call 为电话/通话语义，与 Vahrin's Call 无关",
+   "queueAction": "add-section",
+   "targetPage": "best-builds-guide"
+  },
+  {
+   "site": "footballlifesimulatorwiki",
+   "query": "how to play football life 27",
+   "score": 45,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "错配：Football Life 27 / SP Football Life 2027 为 PES 2021 社区模组，另一款游戏",
+   "queueAction": "add-section",
+   "targetPage": "match-guide"
+  },
+  {
+   "site": "footballlifesimulatorwiki",
+   "query": "why are the games not working",
+   "score": 45,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "已覆盖：2026-12-19 第 1 轮已在 match-guide 新增 H2「Matches Not Working? Schedule and Match Fixes (v1.1–v1.3.1)」+ 7 行症状-修复版本表（GSC 窗口滞后）",
+   "queueAction": "add-section",
+   "targetPage": "match-guide"
+  },
+  {
+   "site": "lunariumwiki",
+   "query": "lunarium game map",
+   "score": 45,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "已覆盖：2026-12-19 第 1 轮已在 exploration-guide 新增 H2「Lunarium Interactive Map and the Full Collection Map」+ 原创 SVG 流程图（GSC 窗口滞后）",
+   "queueAction": "add-section",
+   "targetPage": "exploration-guide"
+  },
+  {
+   "site": "lunariumwiki",
+   "query": "lunarium interactive map",
+   "score": 45,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "已覆盖：2026-12-19 第 1 轮已在 exploration-guide 新增 H2「Lunarium Interactive Map and the Full Collection Map」+ 原创 SVG 流程图（GSC 窗口滞后）",
+   "queueAction": "add-section",
+   "targetPage": "exploration-guide"
+  },
+  {
+   "site": "lunariumwiki",
+   "query": "how long to beat golden sun",
+   "score": 45,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "错配：Golden Sun 为另一游戏",
+   "queueAction": "new-page",
+   "targetPage": ""
+  },
+  {
+   "site": "lunariumwiki",
+   "query": "how long to beat dusk",
+   "score": 45,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "错配：Dusk 为另一游戏",
+   "queueAction": "new-page",
+   "targetPage": ""
+  },
+  {
+   "site": "lunariumwiki",
+   "query": "how long to beat for the king",
+   "score": 45,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "错配：For The King 为另一游戏",
+   "queueAction": "add-section",
+   "targetPage": "boss-guide"
+  },
+  {
+   "site": "shiftatmidnightwiki",
+   "query": "shift at midnight norbert ending",
+   "score": 45,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "已覆盖：norbert-the-gnome-guide 已有 Norbert and the True Ending FAQ",
+   "queueAction": "add-section",
+   "targetPage": "norbert-the-gnome-guide"
+  },
+  {
+   "site": "shiftatmidnightwiki",
+   "query": "shift at midnight stuck stocking shelf",
+   "score": 42,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：restocking-stuck-guide 已覆盖两形状卡死与修复",
+   "queueAction": "add-section",
+   "targetPage": "restocking-stuck-guide"
+  },
+  {
+   "site": "dragonswordwiki",
+   "query": "sotn ring of arcana location",
+   "score": 40,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "错配：Ring of Arcana / SOTN 指 Castlevania: Symphony of the Night，与 DragonSword: Awakening 无关",
+   "queueAction": "new-page",
+   "targetPage": ""
+  },
+  {
+   "site": "ironnestwiki",
+   "query": "iron nest heavy turret simulator how to triangulate",
+   "score": 40,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "已覆盖：requisition-upgrade-guide 已有「How to Triangulate Without Buying Recon」小节",
+   "queueAction": "add-section",
+   "targetPage": "requisition-upgrade-guide"
+  },
+  {
+   "site": "ironnestwiki",
+   "query": "iron nest medals explained",
+   "score": 40,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "已覆盖：achievements-medals-guide 专页 + glossary-guide KPS/奖章词条已覆盖",
+   "queueAction": "add-section",
+   "targetPage": "glossary-guide"
+  },
+  {
+   "site": "ironnestwiki",
+   "query": "iron nest how to pet cat",
+   "score": 40,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "已覆盖：cat-companion-guide 12-18 已新增「Can You Pet the Cat in IRON NEST?」小节",
+   "queueAction": "add-section",
+   "targetPage": "cat-companion-guide"
+  },
+  {
+   "site": "relicfirstguardianwiki",
+   "query": "the relic first guardian full walkthrough",
+   "score": 40,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "已覆盖：walkthrough 专页已覆盖主线结构与各区域（沿用 12-18 判定，GSC/下拉重复）",
+   "queueAction": "add-section",
+   "targetPage": "all-bosses-list"
+  },
+  {
+   "site": "expeditionssamuraiwiki",
+   "query": "expeditions rome classes tier list",
+   "score": 40,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "错配：Expeditions: Rome 为另一游戏",
+   "queueAction": "add-section",
+   "targetPage": "beginner-guide"
+  },
+  {
+   "site": "fallentearwiki",
+   "query": "fallen tear the ascension full map",
+   "score": 40,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "已覆盖：map-regions-guide 已有「Is There a Fallen Tear Interactive Map?」与「All 20 Regions on the Community Map」",
+   "queueAction": "add-section",
+   "targetPage": "ea-to-10-version-guide"
+  },
+  {
+   "site": "fallentearwiki",
+   "query": "fallen tear the ascension lilac mire walkthrough",
+   "score": 40,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "已覆盖：map-regions-guide 已有「Lilac Mire: Flower Passwords and Bonds」小节",
+   "queueAction": "add-section",
+   "targetPage": "map-regions-guide"
+  },
+  {
+   "site": "fallentearwiki",
+   "query": "fallen tear the ascension golem ruins map",
+   "score": 40,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "已覆盖：map-regions-guide 的 20 区域表与「Why the Official Names Use Godspire Ruins」已覆盖（沿用前轮判定）",
+   "queueAction": "add-section",
+   "targetPage": "map-regions-guide"
+  },
+  {
+   "site": "fallentearwiki",
+   "query": "fallen ending explained",
+   "score": 40,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "已覆盖：endings-guide 专页已覆盖结局解释（fated-bonds-guide 亦有相关章节）",
+   "queueAction": "add-section",
+   "targetPage": "fated-bonds-guide"
+  },
+  {
+   "site": "fallentearwiki",
+   "query": "fallen explained",
+   "score": 40,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "已覆盖：endings-guide 专页已覆盖结局解释（fated-bonds-guide 亦有相关章节）",
+   "queueAction": "add-section",
+   "targetPage": "fated-bonds-guide"
+  },
+  {
+   "site": "footballlifesimulatorwiki",
+   "query": "that's not how the game works",
+   "score": 40,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "噪音：网络流行语短语，非游戏查询",
+   "queueAction": "add-section",
+   "targetPage": "beginner-guide"
+  },
+  {
+   "site": "shiftatmidnightwiki",
+   "query": "youssef morad shift at midnight",
+   "score": 37,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：new-customers-guide 已有 13 名新顾客表与玩家热搜名单小节",
+   "queueAction": "add-section",
+   "targetPage": "new-customers-guide"
+  },
+  {
+   "site": "shiftatmidnightwiki",
+   "query": "toby finch shift at midnight",
+   "score": 35,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：new-customers-guide 已有 13 名新顾客表与玩家热搜名单小节",
+   "queueAction": "add-section",
+   "targetPage": "new-customers-guide"
+  },
+  {
+   "site": "shiftatmidnightwiki",
+   "query": "anita varma shift at midnight",
+   "score": 34,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：all-doppelgangers-list 已有对应人物条目与具体班次",
+   "queueAction": "add-section",
+   "targetPage": "all-doppelgangers-list"
+  },
+  {
+   "site": "shiftatmidnightwiki",
+   "query": "net pongsak",
+   "score": 34,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：all-doppelgangers-list 已有对应人物条目与具体班次",
+   "queueAction": "add-section",
+   "targetPage": "all-doppelgangers-list"
+  },
+  {
+   "site": "shiftatmidnightwiki",
+   "query": "troy howes shift at midnight",
+   "score": 33,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：new-customers-guide 已有 13 名新顾客表与玩家热搜名单小节",
+   "queueAction": "add-section",
+   "targetPage": "new-customers-guide"
+  },
+  {
+   "site": "shiftatmidnightwiki",
+   "query": "oswald snoot",
+   "score": 32,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：new-customers-guide 已有 13 名新顾客表与玩家热搜名单小节",
+   "queueAction": "add-section",
+   "targetPage": "new-customers-guide"
+  },
+  {
+   "site": "shiftatmidnightwiki",
+   "query": "trey banks shift at midnight",
+   "score": 32,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：new-customers-guide 已有 13 名新顾客表与玩家热搜名单小节",
+   "queueAction": "add-section",
+   "targetPage": "new-customers-guide"
+  },
+  {
+   "site": "shiftatmidnightwiki",
+   "query": "shift at midnight net monk",
+   "score": 30,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "听写/拼写变体：指 Net Pongsak，all-doppelgangers-list 已覆盖",
+   "queueAction": "new-page",
+   "targetPage": ""
+  },
+  {
+   "site": "shiftatmidnightwiki",
+   "query": "time displacement headaches shift at midnight",
+   "score": 30,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：new-customers-guide 已有 13 名新顾客表与玩家热搜名单小节",
+   "queueAction": "add-section",
+   "targetPage": "new-customers-guide"
+  },
+  {
+   "site": "ironnestwiki",
+   "query": "iron nest tutorial",
+   "score": 29,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：beginner-guide 专页已覆盖 The Core Loop / 操作循环",
+   "queueAction": "add-section",
+   "targetPage": "beginner-guide"
+  },
+  {
+   "site": "shiftatmidnightwiki",
+   "query": "shift at midnight gnome guy",
+   "score": 29,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "同义指代：指 Norbert，norbert-the-gnome-guide 已覆盖",
+   "queueAction": "new-page",
+   "targetPage": ""
+  },
+  {
+   "site": "shiftatmidnightwiki",
+   "query": "jin seo shift at midnight",
+   "score": 28,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：new-customers-guide 已有 13 名新顾客表与玩家热搜名单小节",
+   "queueAction": "add-section",
+   "targetPage": "new-customers-guide"
+  },
+  {
+   "site": "shiftatmidnightwiki",
+   "query": "lisa cannon shift at midnight",
+   "score": 28,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：all-doppelgangers-list 已有对应人物条目与具体班次",
+   "queueAction": "add-section",
+   "targetPage": "all-doppelgangers-list"
+  },
+  {
+   "site": "shiftatmidnightwiki",
+   "query": "oswald snoot shift at midnight",
+   "score": 28,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：new-customers-guide 已有 13 名新顾客表与玩家热搜名单小节",
+   "queueAction": "add-section",
+   "targetPage": "new-customers-guide"
+  },
+  {
+   "site": "shiftatmidnightwiki",
+   "query": "tvtropes shift at midnight",
+   "score": 28,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：endings-explained-guide 已有 \"Shift At Midnight TV Tropes\" 小节",
+   "queueAction": "new-page",
+   "targetPage": ""
+  },
+  {
+   "site": "shiftatmidnightwiki",
+   "query": "shift at midnight frank park",
+   "score": 27,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：new-customers-guide 已有 13 名新顾客表与玩家热搜名单小节",
+   "queueAction": "add-section",
+   "targetPage": "new-customers-guide"
+  },
+  {
+   "site": "tapetotapewiki",
+   "query": "benchwarmer boost tape to tape",
+   "score": 25,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：achievements-guide 已有「Benchwarmer quests and achievements」、squads-guide 已有「Benchwarmers and roster size」与「Benchwarmer Boost」小节",
+   "queueAction": "add-section",
+   "targetPage": "squads-guide"
+  },
+  {
+   "site": "shiftatmidnightwiki",
+   "query": "shift at midnight troy howes",
+   "score": 25,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：new-customers-guide 已有 13 名新顾客表与玩家热搜名单小节",
+   "queueAction": "add-section",
+   "targetPage": "new-customers-guide"
+  },
+  {
+   "site": "shiftatmidnightwiki",
+   "query": "andal khan shift at midnight",
+   "score": 24,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：advanced-tactics / story-walkthrough / speedrun-guide 已提到 Andal Khan",
+   "queueAction": "add-section",
+   "targetPage": "advanced-tactics"
+  },
+  {
+   "site": "shiftatmidnightwiki",
+   "query": "shift at midnight trey banks",
+   "score": 24,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：new-customers-guide 已有 Trey Banks 的 tell（human 说 Linda Carver / fake 说 Lisa Carver）与新人表",
+   "queueAction": "add-section",
+   "targetPage": "new-customers-guide"
+  },
+  {
+   "site": "shiftatmidnightwiki",
+   "query": "final warning the never ending shift",
+   "score": 23,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "无可靠来源：Steam 公告与社区指南均未出现 \"final warning / never ending shift\" 这一名称",
+   "queueAction": "add-section",
+   "targetPage": "advanced-tactics"
+  },
+  {
+   "site": "shiftatmidnightwiki",
+   "query": "shift at midnight bad ending",
+   "score": 23,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：endings-guide / achievements-not-unlocking-guide 已说明最差结局为 Empty Home",
+   "queueAction": "add-section",
+   "targetPage": "achievements-not-unlocking-guide"
+  },
+  {
+   "site": "shiftatmidnightwiki",
+   "query": "shift at midnight dave buster",
+   "score": 23,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：new-customers-guide 已有 13 名新顾客表与玩家热搜名单小节",
+   "queueAction": "add-section",
+   "targetPage": "new-customers-guide"
+  },
+  {
+   "site": "shiftatmidnightwiki",
+   "query": "why does the detective attack you in shift at midnight",
+   "score": 23,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：private-investigator-guide 已有 Night 9 攻击与 GUILT 理论说明",
+   "queueAction": "add-section",
+   "targetPage": "beginner-guide"
+  },
+  {
+   "site": "tapetotapewiki",
+   "query": "tape to tape controls",
+   "score": 22,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：beginner-guide 12-17 已新增「Tape to Tape Controls (Xbox, PlayStation and Keyboard)」表",
+   "queueAction": "add-section",
+   "targetPage": "beginner-guide"
+  },
+  {
+   "site": "shiftatmidnightwiki",
+   "query": "shift at midnight oswald snoot",
+   "score": 22,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：new-customers-guide 已有 13 名新顾客表与玩家热搜名单小节",
+   "queueAction": "add-section",
+   "targetPage": "new-customers-guide"
+  },
+  {
+   "site": "themoundwiki",
+   "query": "the mound omen of cthulhu creatures",
+   "score": 21,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：enemy-bestiary / blood-moon-guide / extraction-guide（2026-12-16 复核）",
+   "queueAction": "add-section",
+   "targetPage": "blood-moon-guide"
+  },
+  {
+   "site": "tapetotapewiki",
+   "query": "tape to tape benchwarmer boost",
+   "score": 21,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：achievements-guide 已有「Benchwarmer quests and achievements」、squads-guide 已有「Benchwarmers and roster size」与「Benchwarmer Boost」小节",
+   "queueAction": "add-section",
+   "targetPage": "squads-guide"
+  },
+  {
+   "site": "tapetotapewiki",
+   "query": "tape to tape crit chance",
+   "score": 21,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：achievements-guide 12-17 已新增「Tape to Tape Critical Chance: How to Reach 100% for Ricky Kirby」",
+   "queueAction": "add-section",
+   "targetPage": "achievements-guide"
+  },
+  {
+   "site": "shiftatmidnightwiki",
+   "query": "ramona delgado shift at midnight",
+   "score": 21,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：all-doppelgangers-list 已有对应人物条目与具体班次",
+   "queueAction": "add-section",
+   "targetPage": "all-doppelgangers-list"
+  },
+  {
+   "site": "shiftatmidnightwiki",
+   "query": "what happens if you shoot the dentist in shift at midnight",
+   "score": 21,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：dentist-guide 已明确 Dentist 无确认击杀方法",
+   "queueAction": "add-section",
+   "targetPage": "after-night-13-guide"
+  },
+  {
+   "site": "tapetotapewiki",
+   "query": "tape to tape what does size do",
+   "score": 20,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：squads-guide 12-17 已新增「What Does Size Do in Tape to Tape?」",
+   "queueAction": "add-section",
+   "targetPage": "squads-guide"
+  },
+  {
+   "site": "shiftatmidnightwiki",
+   "query": "diana volkov shift at midnight",
+   "score": 20,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：shiftatmidnightwiki /guides/all-doppelgangers-list 已有对应内容或由其承接（多轮复核，GSC 窗口滞后）",
+   "queueAction": "add-section",
+   "targetPage": "all-doppelgangers-list"
+  },
+  {
+   "site": "shiftatmidnightwiki",
+   "query": "shift at midnight dia nuur",
+   "score": 19,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：new-customers-guide「The Names Players Search Most」已有 Dia Nuur 的 tell（human 消费总额为偶数并说 \"What's life without a little whimsy\"；fake 只会偶发 per FuxoLogy）",
+   "queueAction": "add-section",
+   "targetPage": "new-customers-guide"
+  },
+  {
+   "site": "shiftatmidnightwiki",
+   "query": "mateo benitez shift at midnight",
+   "score": 18,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：new-customers-guide 已有 13 名新顾客表与玩家热搜名单小节",
+   "queueAction": "add-section",
+   "targetPage": "new-customers-guide"
+  },
+  {
+   "site": "shiftatmidnightwiki",
+   "query": "shift at midnight lisa cannon",
+   "score": 18,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：all-doppelgangers-list 已有对应人物条目与具体班次",
+   "queueAction": "add-section",
+   "targetPage": "all-doppelgangers-list"
+  },
+  {
+   "site": "shiftatmidnightwiki",
+   "query": "shift at midnight toby finch",
+   "score": 18,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：new-customers-guide 已有 Toby Finch 的 tell（beanie 否认）与新人表",
+   "queueAction": "add-section",
+   "targetPage": "new-customers-guide"
+  },
+  {
+   "site": "shiftatmidnightwiki",
+   "query": "shift at midnight youssef morad",
+   "score": 18,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：new-customers-guide 的 13 名新顾客表已有 Youssef Morad（hair 与 photo ID 不符且被问时不察觉）",
+   "queueAction": "add-section",
+   "targetPage": "new-customers-guide"
+  },
+  {
+   "site": "ironnestwiki",
+   "query": "iron nest second mission",
+   "score": 17,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：story-walkthrough-guide「Phase 1 — Training Missions / Fire and Light」已覆盖第二任务",
+   "queueAction": "add-section",
+   "targetPage": "tips-tricks-guide"
+  },
+  {
+   "site": "shiftatmidnightwiki",
+   "query": "does shift at midnight have controller support",
+   "score": 17,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：controller-support-steam-deck-guide 与 accessibility-options-guide 已覆盖",
+   "queueAction": "add-section",
+   "targetPage": "accessibility-options-guide"
+  },
+  {
+   "site": "shiftatmidnightwiki",
+   "query": "norbert from shift at midnight",
+   "score": 17,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：norbert-the-gnome-guide 已有 Norbert and the True Ending FAQ",
+   "queueAction": "add-section",
+   "targetPage": "enemy-bestiary"
+  },
+  {
+   "site": "shiftatmidnightwiki",
+   "query": "shift at midnight mayor",
+   "score": 17,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：characters-guide 已有 \"is the mayor the dentist\" 问答",
+   "queueAction": "add-section",
+   "targetPage": "characters-guide"
+  },
+  {
+   "site": "shiftatmidnightwiki",
+   "query": "shift at midnight net pongsak",
+   "score": 16,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：all-doppelgangers-list 已有对应人物条目与具体班次",
+   "queueAction": "add-section",
+   "targetPage": "all-doppelgangers-list"
+  },
+  {
+   "site": "shiftatmidnightwiki",
+   "query": "shift at midnight why does the detective attack you",
+   "score": 16,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：private-investigator-guide 已有 Night 9 攻击与 GUILT 理论说明",
+   "queueAction": "add-section",
+   "targetPage": "beginner-guide"
+  },
+  {
+   "site": "ironnestwiki",
+   "query": "iron nest liberation gold medals",
+   "score": 15,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：story-walkthrough-guide「Liberation」小节已列金牌要求（0 ally kills / 6+ consecutive / ≤30 requisition）",
+   "queueAction": "add-section",
+   "targetPage": "story-walkthrough-guide"
+  },
+  {
+   "site": "shiftatmidnightwiki",
+   "query": "money shift game",
+   "score": 14,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：目标页现有内容已覆盖，GSC 窗口滞后",
+   "queueAction": "add-section",
+   "targetPage": "beginner-guide"
+  }
+ ]
+}

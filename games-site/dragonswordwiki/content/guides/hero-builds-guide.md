@@ -1,16 +1,38 @@
 ---
 title: 'Hero Builds Guide — Confirmed Kits, Roles & Team Setups'
-description: 'How hero builds work in DragonSword: Awakening — fixed kits, combat roles, build rules, and team setups for confirmed heroes (Theresia, Lute, Castella, Aria, Ornette, Kalien), with honest unconfirmed notes.'
+description: 'How hero builds work in DragonSword: Awakening — fixed kits, combat roles, build rules, and team setups for confirmed heroes (Theresia, Lute, Castella, Aria, Ornette, Kalien), plus a community-documented Charlotte build and honest unconfirmed notes.'
 category: 'Builds'
 version: '1.0'
-updated: '2026-08-11'
-keywords: ['hero builds', 'character builds', 'best build', 'Theresia build', 'Lute build', 'hero guide', 'equipment setup', 'Castella build']
+updated: '2026-12-20'
+keywords: ['hero builds', 'character builds', 'best build', 'Theresia build', 'Lute build', 'hero guide', 'equipment setup', 'Castella build', 'Charlotte build', 'Charlotte best team', 'dragon sword awakening charlotte']
 related:
   - tier-list
   - team-compositions
   - combat-guide
   - equipment-guide
   - hero-unlock-guide
+sources:
+  - tier: "Official"
+    title: "DragonSword: Awakening — official announcements and hero reveals (HOUND13)"
+    date: "2026-08-11 (last reviewed in this guide)"
+    text: "Confirms the 19-hero launch roster including Charlotte (kit previewed at reveal, no official skill sheet published) and the four post-launch free heroes. Official material does not name Charlotte's ailments or team."
+  - tier: "Community"
+    title: "Whisper of the House — DragonSword Awakening Best Team Comps"
+    url: "https://www.whisperofthehouse.com/dragonsword-awakening/best-team-comps"
+    date: "2026-08-04 (last updated); 2026-12-20 (fetched)"
+    text: "Calls Charlotte the action-team driver and lists 'Best high-execution team: Charlotte, Johnny, and Reina.' Investment order Charlotte → Johnny → Reina; Poison-oriented three-piece direction plus a second two-piece bonus, Critical Damage and Critical Chance, Exclusive Karma clone-detonation effect. Warns the team punishes bad camera control and air-sequence timing."
+  - tier: "Community"
+    title: "DragonSword Awakening Wiki — Best Teams"
+    url: "https://www.dragonsword-awakening.wiki/guides/combat/best-teams"
+    date: "2026-07-25 (updated); 2026-12-20 (fetched)"
+    text: "Reports GameBreakerGod's best team 'Charlotte / Johnny / Reina' — a high-execution, highly mobile team he used to clear his first endgame route. Investment order Charlotte first, Johnny second, Reina third; warns the team demands execution and close-range confidence."
+  - tier: "Community"
+    title: "Playground.ru — DragonSword: Awakening лучшие билды и команды для каждого персонажа"
+    url: "https://www.playground.ru/dragonsword_awakening/guide/luchshie_bildy_i_komandy_dlya_kazhdogo_personazha_v_dragonsword_awakening-1863619"
+    date: "2026-08-01 (published); 2026-12-20 (fetched)"
+    text: "Describes Charlotte as a Poison-focused burst hero who needs Johnny keeping Poison active ('эта пара создана друг для друга'). Build: 3-piece 'Ruin Destroyer' + 2-piece 'Shadow of Poisonous Mist', stat priority ATK / Crit DMG / Crit Rate, benchmark ~80% Crit Rate and 150% Crit DMG, Resolve rune, Karma 'Conviction Left in the Dark'. Team: Johnny + Eileen (alternatives Lute or Reina)."
+  - tier: "Editorial"
+    text: "Charlotte's kit and team details are community-documented, not official; the caveats about Johnny and Eileen follow this wiki's roster tracking and should be verified in-game."
 ---
 
 ## DragonSword: Awakening Hero Builds Guide
@@ -129,7 +151,29 @@ Confirmed kit: **Stun** (fire-flavored), commands the fire fox spirit **Sur**, R
 
 ## Unrevealed Heroes (TBD)
 
-These heroes are confirmed in the roster but their kits are not officially detailed yet: **Cerese** (Magic Knight Order commander), **Reina** (8th Knight Order captain), **Kalsion** (king), **Charlotte** (kit previewed at reveal, details limited), **Roxy** (bow user). Community documentation exists for Cerese, Reina, and Kalsion — see the [Cerese Guide](/guides/cerese-guide), [Reina Guide](/guides/reina-guide), and [Kalsion Guide](/guides/kalsion-guide). Builds for the others will be added when their kits are verified.
+These heroes are confirmed in the roster but their kits are not officially detailed yet: **Cerese** (Magic Knight Order commander), **Reina** (8th Knight Order captain), **Kalsion** (king), **Charlotte** (kit previewed at reveal, details limited), **Roxy** (bow user). Community documentation exists for Cerese, Reina, Kalsion, and Charlotte — see the [Cerese Guide](/guides/cerese-guide), [Reina Guide](/guides/reina-guide), [Kalsion Guide](/guides/kalsion-guide), and the Charlotte section below. Builds for Roxy will be added when her kit is verified.
+
+## Charlotte — Poison DPS (Community-Documented)
+
+Charlotte is confirmed in the launch roster, but **HOUND13 has not published an official skill sheet for her**. The section below collects what multiple community guides published in the first weeks after launch (late July–August 2026) agree on. Treat it with the same caution as the [Reina](/guides/reina-guide), [Cerese](/guides/cerese-guide), and [Kalsion](/guides/kalsion-guide) guides: **community-documented, not official**.
+
+**The short version:** community guides describe Charlotte as a high-mobility **Poison** damage dealer who wants a reliable Poison applier on the team, and who rewards players that can manage her aerial sequences without losing sight of the boss.
+
+### Charlotte Build & Team Sheet (Community)
+
+| Area | Community recommendation | Sources |
+|------|--------------------------|---------|
+| Role | Poison-focused damage dealer and "action team" driver — opens fights, tests whether the target can be launched, and maintains pressure | whisperofthehouse; playground.ru |
+| Best partner | **Johnny** — keeps Poison active so Charlotte's burst attacks reach full power; one guide calls the pair "made for each other" | playground.ru; whisperofthehouse |
+| Preferred third hero | **Reina** — a mobile bridge who restores position while Charlotte and Johnny cycle; the documented lineup is **Charlotte / Johnny / Reina** | whisperofthehouse; dragonsword-awakening.wiki |
+| Fallback options | The Russian build guide lists **Lute** (ally heals) or **Reina** as alternatives, and also names **Eileen** in the third slot | playground.ru |
+| Investment order | **Charlotte → Johnny → Reina** — Charlotte receives the first investment | dragonsword-awakening.wiki; whisperofthehouse |
+| Gear direction | 3-piece **Ruin Destroyer** (Разрушитель руин) + 2-piece **Shadow of Poisonous Mist** (Тень ядовитого тумана); whisperofthehouse describes a Poison-oriented three-piece core plus a second two-piece bonus | playground.ru; whisperofthehouse |
+| Stat priority | **ATK / Crit Rate / Crit DMG**; the build guide's general benchmark is about **80% Crit Rate and 150% Crit DMG** before min-maxing | playground.ru; whisperofthehouse |
+| Karma & rune | Exclusive Karma with a clone-detonation effect (whisperofthehouse); the Russian guide names "Conviction Left in the Dark" (Убеждение, оставленное во тьме) and recommends the Resolve rune | whisperofthehouse; playground.ru |
+| Execution warning | Higher-input than ranged teams: stop the air sequence when the target resists launch, the camera loses the boss, or the next hitbox is unsafe | whisperofthehouse |
+
+**Team verdict:** all three community sources that name a Charlotte team put **Johnny** as her partner (Poison upkeep), and two of them use **Reina** as the third slot in a high-execution, mobile action team. The Russian build guide instead offers **Lute** as a safer healer option and lists Eileen — but this wiki's roster tracking notes that **Johnny is confirmed only as Lute's companion, not among the 19 playable heroes**, and that **Eileen has no official confirmation** as playable. Verify both are available in your own game before building around the trio. None of these guides claims official data: the kit details are community-derived and may shift with balance patches. For the confirmed-kit lineup rules, see [Build Rules That Are Actually Confirmed](#build-rules-that-are-actually-confirmed) and the [Team Compositions Guide](/guides/team-compositions).
 
 ## Post-Launch Heroes — Confirmed Kits
 

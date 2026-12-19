@@ -1,4 +1,4 @@
-# SEO 修复清单 — 2026-12-17
+# SEO 修复清单 — 2026-12-19
 
 站点：ironnestwiki　模式：本地 + 线上
 ERROR 0 / WARN 75
@@ -61,8 +61,8 @@ ERROR 0 / WARN 75
 | P-TITLE-LEN | ironnestwiki/content/guides/story-walkthrough-guide.md | title 80 字符（口径 40–60） |
 | P-DESC-LEN | ironnestwiki/content/guides/story-walkthrough-guide.md | description 199 字符（口径 140–160） |
 | P-LEAD-LEN | ironnestwiki/content/guides/story-walkthrough-guide.md | 首段 85 词（口径 40–60） |
-| P-WORDS | ironnestwiki/content/guides/system-requirements.md | 303 词，低于项目口径 1200 |
-| P-INTERNAL | ironnestwiki/content/guides/system-requirements.md | 站内攻略链接 0 条（建议 ≥3） |
+| P-DESC-LEN | ironnestwiki/content/guides/system-requirements.md | description 174 字符（口径 140–160） |
+| P-WORDS | ironnestwiki/content/guides/system-requirements.md | 612 词，低于项目口径 1200 |
 | P-TITLE-LEN | ironnestwiki/content/guides/systems-failure-guide.md | title 74 字符（口径 40–60） |
 | P-DESC-LEN | ironnestwiki/content/guides/systems-failure-guide.md | description 214 字符（口径 140–160） |
 | P-WORDS | ironnestwiki/content/guides/systems-failure-guide.md | 667 词，低于项目口径 1200 |

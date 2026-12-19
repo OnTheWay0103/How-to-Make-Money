@@ -1,4 +1,4 @@
-# SEO 修复清单 — 2026-12-15
+# SEO 修复清单 — 2026-12-19
 
 站点：fallentearwiki　模式：本地 + 线上
 ERROR 0 / WARN 78
@@ -37,7 +37,7 @@ ERROR 0 / WARN 78
 | P-WORDS | fallentearwiki/content/guides/endings-guide.md | 874 词，低于项目口径 1200 |
 | P-INTERNAL | fallentearwiki/content/guides/endings-guide.md | 站内攻略链接 0 条（建议 ≥3） |
 | P-TITLE-LEN | fallentearwiki/content/guides/faq-content.md | title 68 字符（口径 40–60） |
-| P-DESC-LEN | fallentearwiki/content/guides/faq-content.md | description 174 字符（口径 140–160） |
+| P-DESC-LEN | fallentearwiki/content/guides/faq-content.md | description 201 字符（口径 140–160） |
 | P-LEAD-LEN | fallentearwiki/content/guides/faq-content.md | 首段 22 词（口径 40–60） |
 | P-INTERNAL | fallentearwiki/content/guides/faq-content.md | 站内攻略链接 2 条（建议 ≥3） |
 | P-TITLE-LEN | fallentearwiki/content/guides/fast-travel-teleport-rune-guide.md | title 73 字符（口径 40–60） |
