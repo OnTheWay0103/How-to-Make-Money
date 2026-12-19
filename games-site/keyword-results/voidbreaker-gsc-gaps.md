@@ -1,6 +1,6 @@
 # VOID/BREAKER Wiki（voidbreakerwiki.vercel.app）GSC 缺口词
 
-- 数据窗口：2026-11-20 → 2026-12-17（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-11-21 → 2026-12-18（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
 - 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 7 条、已有独立页 13 条、已有专门小节 11 条、只在正文提过 5 条。
 
@@ -10,14 +10,13 @@
 
 | query | 曝光 | 点击 | CTR | 平均排名 | 建议页型 | 现有最接近的页 | 判定 |
 |---|---|---|---|---|---|---|---|
-| void breaker greed test | 47 | 1 | 2.13% | 8.0 | 核心机制 | achievements-guide | 观察 |
+| void breaker greed test | 43 | 1 | 2.33% | 8.0 | 核心机制 | achievements-guide | 观察 |
 | voidbreaker greed test | 27 | 0 | 0.00% | 6.8 | 核心机制 | — | 观察 |
-| void breaker greed test in progress | 15 | 0 | 0.00% | 7.9 | 核心机制 | achievements-guide | 观察 |
-| void breaker greed test room | 15 | 0 | 0.00% | 8.1 | 核心机制 | achievements-guide | 观察 |
+| void breaker greed test room | 16 | 0 | 0.00% | 8.1 | 核心机制 | achievements-guide | 观察 |
+| void breaker greed test in progress | 14 | 0 | 0.00% | 8.0 | 核心机制 | achievements-guide | 观察 |
 | greed test in progress void breaker | 13 | 0 | 0.00% | 5.9 | 核心机制 | achievements-guide | 观察 |
-| greed test void breaker | 10 | 0 | 0.00% | 8.4 | 核心机制 | achievements-guide | 观察 |
 
-共 6 条候选，其中「该写」0 条。
+共 5 条候选，其中「该写」0 条。
 
 ## 只缺小节（已有页在排名，别新开页）
 
@@ -25,9 +24,9 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| void breaker corrupted mods | 23 | 4.5 | beginner-guide |
+| void breaker corrupted mods | 22 | 4.4 | beginner-guide |
 | void/breaker corrupted mods | 15 | 4.1 | beginner-guide |
-| void breaker repeater effects | 14 | 11.0 | weapons-and-unlocks |
+| void breaker repeater effects | 13 | 11.2 | weapons-and-unlocks |
 | void breaker secrets | 12 | 5.8 | achievements-guide |
 | void/breaker trainer | 11 | 49.1 | beginner-guide |
 

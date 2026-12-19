@@ -1,6 +1,6 @@
 # Deadly Days: Roadtrip Wiki（deadlydaysroadtripwiki.vercel.app）弱页 — CTR 自参照
 
-- 数据窗口：2026-11-20 → 2026-12-17（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-11-21 → 2026-12-18（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算。
 - 筛选：曝光 ≥ 100；按平均排名分桶（1-3 / 4-10 / 11-20 / 21-50）；桶内少于 3 页一律「样本不足」不判定。
 - 判定：页面 CTR < 同桶中位数 × 0.5 → 改标题；倍数 = 本页 CTR ÷ 同桶中位数。
@@ -9,6 +9,6 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| / | 716 | 40 | 5.59% | 7.8 | — | — | deadly days roadtrip wiki | 样本不足 |
-| /guides/backpack-and-loot-guide | 351 | 12 | 3.42% | 7.0 | — | — | deadly days roadtrip items | 样本不足 |
+| / | 718 | 38 | 5.29% | 7.8 | — | — | deadly days roadtrip wiki | 样本不足 |
+| /guides/backpack-and-loot-guide | 343 | 10 | 2.92% | 6.9 | — | — | deadly days roadtrip items | 样本不足 |
 
