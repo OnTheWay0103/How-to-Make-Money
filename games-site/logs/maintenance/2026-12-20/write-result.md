@@ -89,3 +89,49 @@
 ## 剩余队列
 
 92 条队列中 4 条由本次 4 个页面级事项覆盖；其余 88 条在 `logs/maintenance/2026-12-20/skips-round2.json` 按行记录跳过理由。无来源留队列项（沿用前轮）：shiftatmidnightwiki `final warning the never ending shift`。
+
+---
+
+# 第 3 轮（03:12 队列：124 条，12 站）
+
+队列：`logs/maintenance/2026-12-20/queue.json`（生成时间 2026-12-19T19:12:39Z；站点：waterparksimulator / tearsofmetal / monomoon / laceysflashgames / mistfallhunter / restory / casualtiesunknown / bigwalk / bonehold / neonabyss2 / sovereigntower / godzillamelee；GSC 窗口 2026-11-21 → 2026-12-18）
+
+说明：本批 12 站为 12-15～12-19 多轮已复核站点的窗口滚动。124 行中 118 行沿用前轮逐页复核结论（已覆盖 / 错配 / 无可靠来源）；6 行为本 GSC 窗口新进或在队列中首次出现：5 行复核后仍为已覆盖 / 错配（`godzilla destroy all monsters remaster two largest cities` 是 stages-guide 已覆盖词条的拼写变体、`waterpark simulator coop` 站内已有 co-op-multiplayer-guide 专页、`monomoon help` 为导航词已有 faq/beginner 帮助入口、`how long to beat pilotwings resort` 为 3DS 游戏错配、`steel tier list` 指向不明且只有单一 fan 源），1 行 `big walk can you join mid game`（gsc-gap 15 曝光，pos 9.0，score 18）前轮 FAQ 标 Unconfirmed，本轮用官方 FAQ 5 个子页 + 社区指南补齐来源，落为 1 个页面级 add-section（并同步修正 multiplayer-coop-guide 的旧答案）。
+
+## 已处理（1 个页面级事项，覆盖 1 条队列行）
+
+| 站点 | 关键词（代表） | 动作 | 目标页 / 线上 URL | 补充内容 | 非文字元素 |
+|---|---|---|---|---|---|
+| bigwalkwiki | big walk can you join mid game（gsc-gap 15 曝光 pos 9.0，score 18） | add-section | `/guides/join-code-guide` | 新增 H2「Can You Join Big Walk Mid-Game?」：官方 FAQ 原文（hosting：host 先 start playing、其他人再 connect、host 停止则全员断开；find-join-code：开局后在 in-game menu → Session Details 看当前 code；play-whole-session：Players 设置按最低人数选；player-count-differences：每局选 2/3/4+ world；who-can-join：持 code 可 join、建议设密码）+「does not limit the number of players that may join」「jump in any time」；社区 The Big Walk World（迟到玩家在 starting area 出现，带 radio / whiteboards；puzzle 设置开局固定；加人无需 restart；host 离场全员断开）；FAQ「Can someone join mid-walk?」由 Unconfirmed 改为 Yes；keywords 补 4 个（join mid game / can you join big walk mid game / late join / drop in）、sources 补 Official FAQ + Community 各 1 条、站内链接补 3 条；multiplayer-coop-guide 同步更新 mid-walk / drops out 两问 + sources 补 2 条 | 6 行 Mid-game join 问答表（Question / Answer / Basis） |
+
+## 跳过（其余 123 行已写进 `logs/maintenance/2026-12-20/skips-round3.json`）
+
+- godzillameleewiki 49 行：two largest cities 系列（含 `remaster two largest cities` 新变体）由 stages-guide 12-16 新节覆盖；tier list 系列由 tier-list-guide 覆盖；rage / super knockdown / grab 由 beginner-guide / controls-guide / all-characters-guide 覆盖；characters / roster / kaiju 由 all-characters-guide 覆盖；sightings 有专页；beyond the boundary 由 stages-guide + unlock-all-monsters-guide 覆盖。均为 GSC 窗口滞后重复。
+- bigwalkwiki 21 行：2 人 / 分屏 / 本地 / couch coop 由 multiplayer-coop-guide 覆盖；push-to-talk 由 controls-guide H3 覆盖；gourd holder / gourd map / lose a gourd 由 hidden-secrets-guide 覆盖；`big walk wikipedia` 为导航词；`long walk` / `ticket to ride` 为其他作品错配；`big walk can you join mid game` 本轮已补（join-code-guide + multiplayer-coop-guide 同步）。
+- casualtiesunknownwiki 4 行：multiplayer 由 multiplayer-and-coop-guide 覆盖；chest drain ×2 与 cpr 由 medical-and-injury-guide 覆盖。
+- tearsofmetalwiki 4 行：characters tier list / character list / character builds 分别由 heroes-tier-list / character-unlock-guide / best-builds 覆盖；`steel tier list` 指向不明（自动补全 seed "tiers of metal"，无 GSC 曝光；fan wiki 品质档只有单一来源），留队列不编。
+- monomoonwiki 4 行：elevator secret 由 elevator-codes-guide 覆盖；`monomoon help` 为通用导航词，faq「What should I read next?」+ beginner-guide「Where players get stuck」已承接；`monomoon wikipedia` 为品牌/导航词；`golden feather of ajax location` 无来源（Ajax 与 MONOMOON 无关联），留队列。
+- laceysflashgameswiki 8 行：Maisie's Magic Potions / Lacey's Slacking 由 all-minigames-list 覆盖；lacey chabert net worth 为女演员错配；magic potion drink recipe 为现实饮品错配；`how to play tv game` 指向不明，留队列。
+- mistfallhunterwiki 2 行：duo tier list 由 team-composition-guide「Duo Compositions」+ tier-list-guide 覆盖；`bellring games studio location` 非游戏内容且无来源，留队列。
+- restorywiki 13 行：12 行为其他游戏 / 生活噪音错配（GTA / Ocarina / Cyberpunk / RDR2 / Days Gone / Pilotwings Resort 等）；`how long to beat restore your island` 指向不明，留队列。
+- boneholdwiki 2 行：`how to play bones game` 歧义无来源；`bonehilda sims 4 how to get` 为 The Sims 4 错配。
+- neonabyss2wiki 4 行：wonder room walkthrough 由 neon-abyss-2-wonder-room 覆盖；teddy bear room ×2 与 wonder room cat 无可靠来源，留队列不编。
+- sovereigntowerwiki 7 行：characters tier list / knights ranked 由 tier-list 页 + knight-recruitment-guide 覆盖；其余 5 个 tier list 为其他游戏（Seven Knights / Tower Heroes / Ultimate Tower Defense / Soul Knight）或泛塔防词错配。
+- waterparksimulatorwiki 5 行：`waterpark simulator coop` 由 co-op-multiplayer-guide 专页 + faq「How many players」覆盖（队列 target chlorine-dirty-pool-water-guide 为误命中）；research points / cool down people on fire 已覆盖；`chaos water park coupon code` 与 `how long is a day in waterpark simulator` 无可靠来源，留队列。
+
+## 验证证据
+
+- `node scripts/lint-guides.mjs bigwalkwiki --changed`：0 ERROR / 1 WARN（join-code-guide 正文 1833 字超出 800–1600 建议区间，为加入新节后的既有长文）
+- `node scripts/check-site-residue.mjs bigwalkwiki`：无模板残留（exit 0）
+- `node scripts/seo-check.mjs --site bigwalkwiki --live --report logs/seo-fix-bigwalkwiki.md`：exit 0，ERROR 0 / WARN 54（既有 canonical、title/description 长度、词数等；join-code-guide 的 P-INTERNAL 已因新节补 3 条站内链接消失）
+- `node scripts/check-ad-slots.mjs bigwalkwiki --live`：exit 0（1/1 通过）
+- `pnpm install && pnpm build`（bigwalkwiki）：`pnpm install` 报 ignored-builds 提示（exit 1，链接已完成）；`pnpm build` exit 0；`.next/server/app/guides/join-code-guide.html` H1=1、含「Can You Join Big Walk Mid-Game」×6 与 6 行 Mid-game join 表；`multiplayer-coop-guide.html` H1=1、含更新后的 mid-walk 答案
+- 部署：`NODE_OPTIONS="--require /tmp/vercel-dns-patch.cjs" zsh deploy-wiki-site.sh bigwalkwiki` exit 0，写入 `logs/deploy-log.jsonl`（2026-12-20T03:16:11+0800 / 03:17:09+0800）；脚本报 alias → 未知，下方线上复验确认
+- 线上复验（`dig +short @1.1.1.1` 得 64.29.17.195 + `curl --resolve`）：
+  - `https://bigwalkwiki.vercel.app/guides/join-code-guide` HTTP 200、H1=1、`<h2 id="can-you-join-big-walk-mid-game">Can You Join Big Walk Mid-Game?</h2>` 在位、命中 "Mid-game join question" ×2、"Where does a late joiner appear?" ×2、"Can someone join mid-walk?</strong> Yes" ×1；sitemap 含 join-code-guide
+  - `https://bigwalkwiki.vercel.app/guides/multiplayer-coop-guide` HTTP 200、H1=1、命中新答案 "Yes — the host stays loaded in the world" ×2；sitemap 含 multiplayer-coop-guide
+- 本轮为原页 add-section（join-code-guide 主改 + multiplayer-coop-guide 同步修正），无新增/删除 URL，无 301 需求；非文字元素为新的 6 行结构化数据表，未新增图片文件。未改 `lib/seo-config.ts` / `lib/adsterra-zones.ts`，未新建站点。
+
+## 剩余队列
+
+124 条队列中 1 条由本次 1 个页面级事项覆盖；其余 123 条在 `logs/maintenance/2026-12-20/skips-round3.json` 按行记录跳过理由。仍无可靠来源 / 指向不明留队列项：tearsofmetalwiki `steel tier list`、monomoonwiki `golden feather of ajax location`、laceysflashgameswiki `how to play tv game`、mistfallhunterwiki `bellring games studio location`、restorywiki `how long to beat restore your island`、boneholdwiki `how to play bones game`、neonabyss2wiki `neon abyss 2 teddy bear room` / `neon abyss 2 teddy bear room walkthrough` / `neon abyss 2 wonder room cat`、waterparksimulatorwiki `chaos water park coupon code` / `how long is a day in waterpark simulator`。

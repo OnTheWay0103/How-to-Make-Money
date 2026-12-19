@@ -3,7 +3,7 @@ title: "How to Join a Friend's Game in Big Walk — Join Codes, Passwords & Fixe
 description: "How Big Walk's Join Code and Session Password work after patch 1.6.0 — where the host finds the code, how guests enter it, crossplay version rules, and what to check when a code will not connect."
 category: "Multiplayer"
 version: "1.0"
-updated: "2026-10-23"
+updated: "2026-12-20"
 keywords:
   - "big walk join code"
   - "big walk how to join friend"
@@ -11,6 +11,10 @@ keywords:
   - "big walk multiplayer invite"
   - "big walk crossplay join"
   - "big walk code not working"
+  - "big walk join mid game"
+  - "can you join big walk mid game"
+  - "big walk late join"
+  - "big walk drop in"
 related:
   - "multiplayer-coop-guide"
   - "troubleshooting-guide"
@@ -27,13 +31,17 @@ sources:
     text: "Big Walk Club, Big Walk Join Code: How to Find and Use It, last verified October 11, 2026 — https://bigwalk.club/co-op/join-code/"
   - tier: "Community"
     text: "IGN, How Co-Op and Crossplay Work — Big Walk Multiplayer Guide, 2026 — https://www.ign.com/wikis/big-walk/How_Co-Op_and_Crossplay_Work_-_Multiplayer_Guide"
+  - tier: "Official"
+    text: "Big Walk official FAQ — hosting, find join code, who can join, player count, play whole session, accessed 2026-12-20 — https://bigwalk.game/faq/hosting/ ; https://bigwalk.game/faq/find-join-code/ ; https://bigwalk.game/faq/who-can-join/ ; https://bigwalk.game/faq/player-count-differences/ ; https://bigwalk.game/faq/play-whole-session/ (host must start playing first, other players then connect; join code in Session Details once a game has started; Players setting does not limit how many may join; you can jump in any time)"
+  - tier: "Community"
+    text: "The Big Walk World, Can you join Big Walk mid-game?, accessed 2026-12-20 — https://thebigwalk.world/en/blog/join-mid-game (friends can join an active session via Join Code; late joiners reported to spawn at the starting area with radio and whiteboards; puzzle set-up fixed at session start; host leaving disconnects everyone; player reports via Steam discussions)"
   - tier: "Editorial"
     text: "The pre-join checklist and the failure-diagnosis order are our recommendations"
 ---
 
 # How to Join a Friend's Game in Big Walk — Join Codes, Passwords & Fixes
 
-> Live build 1.6.0 / Updated: October 23, 2026
+> Live build 1.6.0 / Updated: December 20, 2026
 
 Big Walk has no matchmaking. You either join a friend through your platform's friends list or you use the host's **Join Code**. Since patch **1.6.0** on October 6, 2026, those codes contain both letters and numbers — which sounds trivial until you spend ten minutes typing a letter as a digit.
 
@@ -120,6 +128,30 @@ The same patch changed the wording of the password prompt on the host menu. If t
 - **Do not reuse an old code.** It belongs to a session, not to you.
 - **Remember where saves live.** Community guidance says save data stays on the host's device, so the host is the person who needs to be available when the group wants to continue. **[Community-reported]**
 
+## Can You Join Big Walk Mid-Game?
+
+Yes — a friend can join a session that is already in progress. The official FAQ says the host "will need to start playing first," and "Once a host starts a session, the other players can then connect to it." It also describes Big Walk as "a nice place to hang out, and you can jump in any time you feel like taking a big walk for its own sake." **[Official]**
+
+The catch is that **Join Codes are generated per session**, so a late joiner needs the current code, not one sent when the group first started. Once the host is loaded into the world, they open the in-game menu → **Session Details**, read the Join Code (and Session Password, if one is set), and send it privately. **[Official]** The guest enters it in Join Game the same way as any other join.
+
+What actually happens when someone arrives late is only community-documented: players report that late joiners appear at the **starting area** — with the radio and whiteboards there — rather than beside the group. Agree on a meeting point before they connect, and expect them to walk to you. **[Community-reported]**
+
+Two official rules keep groups from getting stuck:
+
+- **The "Players" setting is not a cap.** Each session is started as a 2-player, 3-player or 4+ player version of the world, and the FAQ says that setting "only adjusts how the challenges are configured. It does not limit the number of players that may join." Treat it as the minimum group size, and pick the lower number if some people won't stay for the whole session. **[Official]**
+- **The host owns the session and the save.** When the host stops, everyone disconnects; continuing later means the same host hosting again. Late joining does not transfer save ownership. **[Official]**
+
+| Mid-game join question | Answer | Basis |
+|---|---|---|
+| Can a friend join an active session? | Yes — host must be loaded into the world, then share the current Join Code | [Official](https://bigwalk.game/faq/hosting/) |
+| Where does the host find the code mid-session? | In-game menu → Session Details | [Official](https://bigwalk.game/faq/find-join-code/) |
+| Does the 2 / 3 / 4+ Players setting block late joiners? | No — it tunes challenges and acts as a minimum, not a cap | [Official](https://bigwalk.game/faq/play-whole-session/) |
+| Where does a late joiner appear? | Reported at the starting area, not with the group | [Community](https://thebigwalk.world/en/blog/join-mid-game) |
+| Does the puzzle set-up change for late joiners? | No — the player-count version is chosen when the session starts | [Official](https://bigwalk.game/faq/player-count-differences/) + [Community](https://thebigwalk.world/en/blog/join-mid-game) |
+| What happens when the host leaves? | Everyone disconnects; the same host must re-host to continue | [Official](https://bigwalk.game/faq/hosting/) |
+
+For the rest of the multiplayer setup — 2–12 player counts, crossplay and voice chat — see the [Big Walk multiplayer co-op guide](/guides/multiplayer-coop-guide). If the code fails even while the host is in the world, work through [When the Code Does Not Work](#when-the-code-does-not-work) and the [troubleshooting guide](/guides/troubleshooting-guide). Quick answers to common game questions live in the [Big Walk FAQ](/guides/faq).
+
 ## Join Code FAQ
 
 **Do I need a code if we are friends on Steam or PSN?** No. Platform friends can join from the friends-game list while the session is active. The code is the fallback and the cross-platform route.
@@ -130,7 +162,7 @@ The same patch changed the wording of the password prompt on the host menu. If t
 
 **Is the code case-sensitive?** Not documented. Enter it exactly as shown and assume it is. **[Unconfirmed]**
 
-**Can someone join mid-walk?** Mid-session joining is not clearly documented. Plan for everyone to be present at the start. **[Unconfirmed]**
+**Can someone join mid-walk?** Yes. The host stays loaded in the world and shares the current Join Code from **Session Details**; late joiners are reported to appear at the starting area. See [Can You Join Big Walk Mid-Game?](#can-you-join-big-walk-mid-game) for the full flow. **[Official]**
 
 **Where is the password?** It is separate from the code. The host sets it when starting a new game and can change it in Session Details.
 

@@ -1,7 +1,7 @@
-# SEO 修复清单 — 2026-12-18
+# SEO 修复清单 — 2026-12-19
 
 站点：bigwalkwiki　模式：本地 + 线上
-ERROR 0 / WARN 55
+ERROR 0 / WARN 54
 
 ## ERROR（必须修）
 
@@ -31,10 +31,9 @@ ERROR 0 / WARN 55
 | P-INTERNAL | bigwalkwiki/content/guides/island-exploration-guide.md | 站内攻略链接 2 条（建议 ≥3） |
 | P-TITLE-LEN | bigwalkwiki/content/guides/join-code-guide.md | title 71 字符（口径 40–60） |
 | P-DESC-LEN | bigwalkwiki/content/guides/join-code-guide.md | description 195 字符（口径 140–160） |
-| P-INTERNAL | bigwalkwiki/content/guides/join-code-guide.md | 站内攻略链接 0 条（建议 ≥3） |
 | P-DESC-LEN | bigwalkwiki/content/guides/multiplayer-coop-guide.md | description 169 字符（口径 140–160） |
-| P-WORDS | bigwalkwiki/content/guides/multiplayer-coop-guide.md | 880 词，低于项目口径 1200 |
-| P-INTERNAL | bigwalkwiki/content/guides/multiplayer-coop-guide.md | 站内攻略链接 1 条（建议 ≥3） |
+| P-WORDS | bigwalkwiki/content/guides/multiplayer-coop-guide.md | 924 词，低于项目口径 1200 |
+| P-INTERNAL | bigwalkwiki/content/guides/multiplayer-coop-guide.md | 站内攻略链接 2 条（建议 ≥3） |
 | P-TITLE-LEN | bigwalkwiki/content/guides/puzzles-guide.md | title 65 字符（口径 40–60） |
 | P-DESC-LEN | bigwalkwiki/content/guides/puzzles-guide.md | description 170 字符（口径 140–160） |
 | P-WORDS | bigwalkwiki/content/guides/puzzles-guide.md | 1029 词，低于项目口径 1200 |

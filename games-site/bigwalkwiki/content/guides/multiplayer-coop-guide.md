@@ -3,7 +3,7 @@ title: "Multiplayer & Co-op Guide — 2-12 Players — Big Walk Wiki"
 description: "How Big Walk multiplayer works: player counts, invites, PS Plus crossplay, proximity voice chat, walkie-talkies, and how to set up the perfect group for your first walk."
 category: "Multiplayer"
 version: "1.0"
-updated: "2026-08-04"
+updated: "2026-12-20"
 keywords:
   - "big walk multiplayer"
   - "big walk co-op"
@@ -17,6 +17,10 @@ related:
 sources:
   - tier: "Official"
     text: "Player counts (2-12), co-op-only design, and full crossplay across Steam, Mac, PS5, and Switch 2 are confirmed in official materials and press coverage"
+  - tier: "Official"
+    text: "Big Walk official FAQ — hosting and player counts, accessed 2026-12-20 — https://bigwalk.game/faq/hosting/ ; https://bigwalk.game/faq/player-count-differences/ ; https://bigwalk.game/faq/play-whole-session/ (host must start playing first; host stopping disconnects everyone; player-count version chosen per session)"
+  - tier: "Community"
+    text: "The Big Walk World, Can you join Big Walk mid-game?, accessed 2026-12-20 — https://thebigwalk.world/en/blog/join-mid-game"
   - tier: "Editorial"
     text: "Group-size recommendations and division-of-labor advice are our recommendations"
 ---
@@ -137,10 +141,10 @@ Run the **spotter / relay / action split**:
 
 **Do we all need to own the game?** Yes. Each player needs their own copy (or PS Plus claim). There is no confirmed guest/pass mechanic at launch.
 
-**Can someone join mid-walk?** Mid-session joins have not been confirmed at launch. Plan for everyone to be present at the start.
+**Can someone join mid-walk?** Yes — the host stays loaded in the world and shares the current Join Code from **Session Details**. Late joiners are reported to appear at the starting area; see the [Join Code Guide](/guides/join-code-guide#can-you-join-big-walk-mid-game) for the flow and caveats.
 
-**What happens if someone drops out?** Not officially documented yet — we will update this guide once the community has tested it.
+**What happens if someone drops out?** When the host stops, everyone disconnects; the same host has to start the session again to continue. Community reports say the world's 2 / 3 / 4+ player setting does not reconfigure mid-session, so if too few players remain the host may need to restart at a lower setting.
 
 **Is there couch co-op?** Not confirmed. Big Walk is an online multiplayer game at launch; local same-screen co-op has not been announced.
 
-*This guide reflects launch information (August 4, 2026). Multiplayer details will be updated as the community tests the launch build.*
+*Updated December 20, 2026 with the official FAQ's hosting and player-count answers.*
