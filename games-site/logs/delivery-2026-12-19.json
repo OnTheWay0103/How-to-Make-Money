@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-19",
+  "rows": [
+    {
+      "site": "shiftatmidnightwiki",
+      "types": [
+        "扩充"
+      ],
+      "guides": [
+        "save-not-syncing-steam-cloud-guide"
+      ],
+      "qa": "PASS",
+      "url": "https://shiftatmidnightwiki.vercel.app/guides/save-not-syncing-steam-cloud-guide",
+      "verify": "200",
+      "commit": "6e9a86ba",
+      "words": 1494
+    },
+    {
+      "site": "godzillameleewiki",
+      "types": [
+        "扩充"
+      ],
+      "guides": [
+        "adventure-challenge-guide"
+      ],
+      "qa": "PASS",
+      "url": "https://godzillameleewiki.vercel.app/guides/adventure-challenge-guide",
+      "verify": "200",
+      "commit": "6e9a86ba",
+      "words": 1489
+    }
+  ]
+}

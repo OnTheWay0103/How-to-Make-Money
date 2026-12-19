@@ -16,10 +16,36 @@
       "noiseRate": 1,
       "anchorRate": 0,
       "newKeywords": 0
+    },
+    {
+      "at": "2026-12-19T13:31:20.236Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 90,
+      "dedup": 44,
+      "valid": 1,
+      "independent": 1,
+      "variants": 0,
+      "noise": 43,
+      "noiseRate": 0.9773,
+      "anchorRate": 0.0227,
+      "newKeywords": 1
     }
   ],
-  "keywords": {},
+  "keywords": {
+    "be rbrick heroes": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "variantOf": null
+    }
+  },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-28T20:08:59.243Z"
+  "updatedAt": "2026-12-19T13:31:20.236Z"
 }

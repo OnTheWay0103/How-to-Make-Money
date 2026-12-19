@@ -1,8 +1,8 @@
 # Best American Point-And-Click Adventury — Google Suggest 关键词
 
-> 采集日期: 2026-11-29 | 原始建议: 47 | 去重: 24 | 有效词条数: 0 | 独立词数: 0（近重复变体 0） | 噪声率: 100.0% | 品牌锚定率: 0.0%
+> 采集日期: 2026-12-19 | 原始建议: 49 | 去重: 26 | 有效词条数: 0 | 独立词数: 0（近重复变体 0） | 噪声率: 100.0% | 品牌锚定率: 0.0%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（21 次请求，失败 0；locale=en，锚定词 `Best American Point-And-Click Adventury`，--resolve suggestqueries.google.com:443:172.253.158.138）
+> 采集方式: script `scripts/harvest-keywords.mjs`（21 次请求，失败 0；locale=en，锚定词 `Best American Point-And-Click Adventury`，--resolve suggestqueries.google.com:443:172.253.118.102）
 > 别名: — | 品类: default
 
 > ⚠️ 独立词数 0 < 20（有效词条数 0）→ 可归因数只会更低，门槛 1 必然不过：按规则判「**搜索需求低**」，不进入建站评分。先确认锚定词写法是否正确，再判断是否真的没需求。
@@ -11,7 +11,7 @@
 
 | 锚定批次 | 查询 | HTTP | 返回条数 |
 |---|---|---:|---:|
-| 裸词 | `Best American Point-And-Click Adventury` | 200 | 5 |
+| 裸词 | `Best American Point-And-Click Adventury` | 200 | 7 |
 | 品牌+game | `Best American Point-And-Click Adventury game` | 200 | 0 |
 | 后缀:release date | `Best American Point-And-Click Adventury release date` | 200 | 3 |
 | 后缀:codes | `Best American Point-And-Click Adventury codes` | 200 | 5 |
@@ -61,6 +61,8 @@
 | best point click adventure 2023 | 同名/系列混淆 |
 | best point click adventure games | 同名/系列混淆 |
 | best point click adventures | 同名/系列混淆 |
+| cnet best point and shoot camera | 同名/系列混淆 |
+| consumer reports best point and shoot camera | 同名/系列混淆 |
 | point and click adventure best | 同名/系列混淆 |
 | point and click adventure board game | 同名/系列混淆 |
 | point and click adventure games 2000s | 同名/系列混淆 |

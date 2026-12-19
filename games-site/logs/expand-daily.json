@@ -6,17 +6,17 @@
   "sites": [
     {
       "site": "shiftatmidnightwiki",
-      "pv": 1174,
+      "pv": 1281,
       "lifeStatus": "加码",
-      "lastExpanded": "2026-12-18",
-      "lastProduced": "failed-to-load-il2cpp-launch-error-guide (1,463w)"
+      "lastExpanded": "2026-12-19",
+      "lastProduced": "save-not-syncing-steam-cloud-guide (1,494w)"
     },
     {
       "site": "godzillameleewiki",
-      "pv": 1102,
+      "pv": 1120,
       "lifeStatus": "加码",
-      "lastExpanded": "2026-12-18",
-      "lastProduced": "controller-rebinding-guide (1,497w)"
+      "lastExpanded": "2026-12-19",
+      "lastProduced": "adventure-challenge-guide (1,489w)"
     }
   ],
   "skips": [
@@ -236,7 +236,7 @@
       "caughtUpResult": "全站 43 个站点各 +1 篇；名单内 5 站 lastExpanded 已更新为 2026-10-23；无 SKIP。"
     }
   ],
-  "lastRun": "2026-12-18",
+  "lastRun": "2026-12-19",
   "catchUps": [
     {
       "date": "2026-10-23",
@@ -476,8 +476,19 @@
         "shiftatmidnightwiki",
         "godzillameleewiki"
       ]
+    },
+    {
+      "date": "2026-12-19",
+      "round": "21:00 CST（launchd com.games-site.auto-build-site）",
+      "produced": 2,
+      "skipped": 0,
+      "note": "2026-12-19 21:00 轮：新站体检 4 站（beatblockwiki / funnelrunnerswiki / tyrwiki / winxclubmoonlightquestwiki）全部无缺口；GSC sitemap 检查 118、提交 4（backroomscodeyellowwiki / breathedge2wiki / footballlifesimulatorwiki / mycopunkwiki），已是最新 112，跳过 2（gunfirerebornbuildswiki / steclassbuildswiki — GSC 里没有属性，需人工核实）、失败 0。STEP 0 工作区干净；pending-deploys 为空。扩充 eligible[] 2 站（shiftatmidnightwiki PV30=1281 / godzillameleewiki PV30=1120，均加码），--verify 均 exit 0，各产出 1 篇：shiftatmidnight: save-not-syncing-steam-cloud-guide（1,494w）；godzilla: adventure-challenge-guide（1,489w），QA quick PASS，已部署并线上验证 200/H1=1/SVG 200/sitemap 含新页。daily-scan 三池 A1127/B42/C1286（类型闸拦 23，B 池 EA 判定 42 在营/34 转正剔除），采词 20，过闸1 1、可建 1：Nazi Zombies（B 池，P_eff=0）经 WebSearch「Nazi Zombies wiki」与词表人工复核为撞名——157 词条全指向 Call of Duty Zombies / Nazi Zombies Portable / Minecraft mod，0 条指向 appid 3044350（FossettGaming 免费 EA 合作生存），已用 serp-verdict --reject3 落盘（TTL 30 天）；差一点 10 条全部闸门 1 未过（非「三闸已过」），无顺延 → 本轮不建新站。",
+      "eligible": [
+        "shiftatmidnightwiki",
+        "godzillameleewiki"
+      ]
     }
   ],
   "pvCheckedAt": "2026-12-17T20:13:33.150Z",
-  "roundNote": "2026-12-16 04:00 轮（launchd）：新站体检 4 站 → dashboard 重新部署（2 站线上生效）；GSC sitemap 0 提交；扩充 eligible 2 站各 1 篇已部署提交；daily-scan 三池 A1001/B44/C1291，采词 20，过闸1 2，Beatblock 可建 → 已建 beatblockwiki 8 篇 11,300 词（GA4 G-8VZSB35T8V）/ Trees Hate You P=3 跳过。"
+  "roundNote": "2026-12-19 21:00 轮（launchd）：新站体检 4 站全绿；GSC sitemap 提交 4 / skip 2（无属性，待人工）；扩充 2 站各 1 篇已部署提交；daily-scan 三池 A1127/B42/C1286，采词 20，过闸1 1（Nazi Zombies，撞名已 reject3）→ 本轮不建新站。"
 }

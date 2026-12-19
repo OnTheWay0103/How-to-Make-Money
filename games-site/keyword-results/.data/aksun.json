@@ -1,0 +1,229 @@
+{
+  "slug": "aksun",
+  "game": "Aksun",
+  "runs": [
+    {
+      "at": "2026-12-19T13:39:58.383Z",
+      "locale": "en",
+      "requests": 27,
+      "failures": 0,
+      "raw": 130,
+      "dedup": 97,
+      "valid": 19,
+      "independent": 19,
+      "variants": 0,
+      "noise": 78,
+      "noiseRate": 0.8041,
+      "anchorRate": 0.1959,
+      "newKeywords": 19
+    }
+  ],
+  "keywords": {
+    "aksun": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:figs",
+        "google_suggest:二阶:review",
+        "google_suggest:二阶:tarim",
+        "google_suggest:二阶:trainer",
+        "google_suggest:后缀:items",
+        "google_suggest:后缀:meta",
+        "google_suggest:后缀:price",
+        "google_suggest:后缀:secrets",
+        "google_suggest:后缀:tier list",
+        "google_suggest:后缀:update",
+        "google_suggest:探针:skills",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "variantOf": null
+    },
+    "aksun figs": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "variantOf": null
+    },
+    "aksun game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "variantOf": null
+    },
+    "aksun game review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "variantOf": null
+    },
+    "aksun gameplay": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "variantOf": null
+    },
+    "aksun guvenc": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:review",
+        "google_suggest:二阶:trainer"
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "variantOf": null
+    },
+    "aksun hearing clinic": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:review"
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "variantOf": null
+    },
+    "aksun metacritic": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:meta"
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "variantOf": null
+    },
+    "aksun review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "variantOf": null
+    },
+    "aksun steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "variantOf": null
+    },
+    "aksun tarim": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "variantOf": null
+    },
+    "aksun tarimsal": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:tarim"
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "variantOf": null
+    },
+    "aksun tarimsal urunler as": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:tarim"
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "variantOf": null
+    },
+    "aksun tarimsal ürünler ithalat": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:tarim"
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "variantOf": null
+    },
+    "aksun tarimsal ürünleri a ş": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:tarim"
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "variantOf": null
+    },
+    "aksun tarım iş ilanları": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:tarim"
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "variantOf": null
+    },
+    "aksun tarım sahibi": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:tarim"
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "variantOf": null
+    },
+    "aksun tarım ürünleri": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:tarim"
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "variantOf": null
+    },
+    "aksun trainer": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-19T13:39:58.383Z"
+}

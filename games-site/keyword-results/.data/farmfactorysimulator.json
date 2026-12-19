@@ -1,0 +1,267 @@
+{
+  "slug": "farmfactorysimulator",
+  "game": "Farm Factory Simulator",
+  "runs": [
+    {
+      "at": "2026-12-19T13:42:00.604Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 168,
+      "dedup": 97,
+      "valid": 23,
+      "independent": 23,
+      "variants": 0,
+      "noise": 74,
+      "noiseRate": 0.7629,
+      "anchorRate": 0.2371,
+      "newKeywords": 23
+    }
+  ],
+  "keywords": {
+    "best tier 4 farm factory simulator": {
+      "category": "Tier List",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "variantOf": null
+    },
+    "best tier 5 farm factory simulator": {
+      "category": "Tier List",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "variantOf": null
+    },
+    "best tier 7 farm factory simulator": {
+      "category": "Tier List",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "variantOf": null
+    },
+    "farm factory simulator best layout": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best",
+        "google_suggest:二阶:layout",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "variantOf": null
+    },
+    "farm factory simulator cheat engine": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cheat",
+        "google_suggest:二阶:cheats",
+        "google_suggest:二阶:engine",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "variantOf": null
+    },
+    "farm factory simulator cheat table": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cheat",
+        "google_suggest:二阶:cheats"
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "variantOf": null
+    },
+    "farm factory simulator cheats": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cheat",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "variantOf": null
+    },
+    "farm factory simulator download": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "variantOf": null
+    },
+    "farm factory simulator gameplay": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "variantOf": null
+    },
+    "farm factory simulator guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:tips"
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "variantOf": null
+    },
+    "farm factory simulator layout": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "variantOf": null
+    },
+    "farm factory simulator mods": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "variantOf": null
+    },
+    "farm factory simulator money cheat": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cheat",
+        "google_suggest:二阶:cheats",
+        "google_suggest:后缀:money"
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "variantOf": null
+    },
+    "farm factory simulator ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "variantOf": null
+    },
+    "farm factory simulator save file": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:save"
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "variantOf": null
+    },
+    "farm factory simulator save game location": {
+      "category": "Other",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:save",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "variantOf": null
+    },
+    "farm factory simulator steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "variantOf": null
+    },
+    "farm factory simulator steam key": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "variantOf": null
+    },
+    "farm factory simulator steamdb": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "variantOf": null
+    },
+    "farm factory simulator tips and tricks": {
+      "category": "Guide/Beginner",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:后缀:tips",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "variantOf": null
+    },
+    "farm factory simulator trainer": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "variantOf": null
+    },
+    "farm factory simulator wiki": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "variantOf": null
+    },
+    "farm factory simulator xbox": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-19T13:42:00.604Z"
+}

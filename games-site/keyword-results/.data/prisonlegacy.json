@@ -1,0 +1,179 @@
+{
+  "slug": "prisonlegacy",
+  "game": "Prison Legacy",
+  "runs": [
+    {
+      "at": "2026-12-19T13:33:54.571Z",
+      "locale": "en",
+      "requests": 28,
+      "failures": 0,
+      "raw": 83,
+      "dedup": 64,
+      "valid": 14,
+      "independent": 14,
+      "variants": 0,
+      "noise": 50,
+      "noiseRate": 0.7813,
+      "anchorRate": 0.2188,
+      "newKeywords": 14
+    }
+  ],
+  "keywords": {
+    "at folsom prison legacy edition vinyl": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:edition"
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "variantOf": null
+    },
+    "folsom prison legacy edition": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:edition",
+        "google_suggest:二阶:folsom",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "variantOf": null
+    },
+    "johnny cash folsom prison legacy edition": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:edition"
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "variantOf": null
+    },
+    "live at folsom prison legacy edition": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:edition"
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "variantOf": null
+    },
+    "mono red prison legacy mtg": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:mtg"
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "variantOf": null
+    },
+    "prison legacy": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:discord",
+        "google_suggest:二阶:edition",
+        "google_suggest:二阶:foundation",
+        "google_suggest:二阶:mapa",
+        "google_suggest:二阶:mtg",
+        "google_suggest:二阶:red",
+        "google_suggest:后缀:map",
+        "google_suggest:品牌+game",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "variantOf": null
+    },
+    "prison legacy discord": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "variantOf": null
+    },
+    "prison legacy foundation": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "variantOf": null
+    },
+    "prison legacy game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "variantOf": null
+    },
+    "prison legacy map": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:mapa",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "variantOf": null
+    },
+    "prison legacy mapa": {
+      "category": "Other",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:map"
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "variantOf": null
+    },
+    "prison legacy steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "variantOf": null
+    },
+    "red prison legacy": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "variantOf": null
+    },
+    "red prison legacy mtg": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:mtg",
+        "google_suggest:二阶:red",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-19T13:33:54.571Z"
+}

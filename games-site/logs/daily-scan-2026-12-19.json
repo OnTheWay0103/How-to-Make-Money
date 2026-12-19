@@ -1,0 +1,302 @@
+{
+  "scannedAt": "2026-12-19T13:42:09.877Z",
+  "unavailable": false,
+  "unavailableReason": null,
+  "window": {
+    "A": {
+      "min": 0,
+      "max": 21,
+      "since": "2026-12-18",
+      "until": "2027-01-08"
+    },
+    "B": {
+      "minAge": 30,
+      "maxAge": 180,
+      "since": "2026-06-21"
+    },
+    "C": {
+      "days": 30,
+      "since": "2026-11-18"
+    }
+  },
+  "filters": {
+    "minReviews": 10,
+    "eaMinReviews": 300,
+    "minWords": 20,
+    "minGuideWords": 15,
+    "preMinWords": 12,
+    "preMinGuideWords": 8,
+    "pLimit": 3
+  },
+  "counts": {
+    "fetched": 9633,
+    "pools": {
+      "A": 1127,
+      "B": 42,
+      "C": 1286
+    },
+    "typeRejected": {
+      "A": 0,
+      "B": 0,
+      "C": 23
+    },
+    "gate3Rejected": {
+      "A": 0,
+      "B": 3,
+      "C": 4,
+      "ttlDays": 30,
+      "slugs": [
+        "fish",
+        "stormforge",
+        "dirtybusiness",
+        "applecrumble",
+        "cecilia",
+        "hood",
+        "luckyme"
+      ]
+    },
+    "skipped": {
+      "built": 36,
+      "noDate": 1336,
+      "tooFewReviews": 5367,
+      "outOfWindow": 199
+    },
+    "harvested": 20,
+    "rotation": {
+      "days": 5,
+      "first": 14,
+      "stale": 6,
+      "skipped": 16
+    },
+    "historical": 0,
+    "gate1Pass": 1,
+    "buildable": 1,
+    "serp": {
+      "applied": 0,
+      "blocked": 0,
+      "ttlDays": 30
+    },
+    "serpPreRejected": {
+      "A": 0,
+      "B": 5,
+      "C": 3,
+      "ttlDays": 30,
+      "slugs": [
+        "riftwizard3",
+        "frontwars",
+        "zombiesarentreal",
+        "sandustry",
+        "openfront",
+        "blacksmithmaster",
+        "kaetram",
+        "dragonquestmonstersthewitheredworld"
+      ]
+    },
+    "eaState": {
+      "inEa": 42,
+      "exited": 34,
+      "unknown": 0
+    }
+  },
+  "buildQueue": [
+    {
+      "name": "Nazi Zombies",
+      "appid": 3044350,
+      "slug": "nazizombies",
+      "pool": "B",
+      "eaState": "in-ea",
+      "releaseDate": "2026-07-30",
+      "ageDays": 141,
+      "daysToRelease": -141,
+      "reviews": 1357,
+      "words": 151,
+      "guideWords": 50,
+      "guideShare": 31.8,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "nazizombies.wiki",
+          "status": "000",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "nazizombies.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "nazizombieswiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "B",
+      "lifecycle": {
+        "verdict": "长期候选",
+        "green": [
+          "多人/合作/在线PvP",
+          "近90天更新（31 天前）"
+        ],
+        "red": [],
+        "unchecked": [
+          "Build/职业/卡组深度（商店页无此字段，需人工判）",
+          "评测是否集中首月（无历史评测曲线）"
+        ],
+        "newsDays": 31,
+        "dlc": 2,
+        "multiplayer": true,
+        "workshop": false
+      },
+      "detail": {
+        "genres": [
+          "Action",
+          "Indie",
+          "Free To Play",
+          "Early Access"
+        ],
+        "movies": 2,
+        "shots": 11,
+        "developers": [
+          "FossettGaming"
+        ],
+        "publishers": [
+          "FossettGaming"
+        ]
+      }
+    }
+  ],
+  "nearMiss": [
+    {
+      "name": "Farm Factory Simulator",
+      "slug": "farmfactorysimulator",
+      "eaState": null,
+      "reviews": 136,
+      "words": 23,
+      "guideWords": 7,
+      "guideShare": 30.4,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 7<15"
+    },
+    {
+      "name": "That Damn Grass",
+      "slug": "thatdamngrass",
+      "eaState": null,
+      "reviews": 139,
+      "words": 24,
+      "guideWords": 2,
+      "guideShare": 8.3,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 2<15"
+    },
+    {
+      "name": "Elements Destiny",
+      "slug": "elementsdestiny",
+      "eaState": null,
+      "reviews": 139,
+      "words": 27,
+      "guideWords": 1,
+      "guideShare": 3.7,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 1<15"
+    },
+    {
+      "name": "Prison Legacy",
+      "slug": "prisonlegacy",
+      "eaState": null,
+      "reviews": 111,
+      "words": 14,
+      "guideWords": 1,
+      "guideShare": 7.1,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 14<20"
+    },
+    {
+      "name": "A Real Life Party",
+      "slug": "areallifeparty",
+      "eaState": null,
+      "reviews": 297,
+      "words": 6,
+      "guideWords": 1,
+      "guideShare": 16.7,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 6<20"
+    },
+    {
+      "name": "Wizdom Academy",
+      "slug": "wizdomacademy",
+      "eaState": null,
+      "reviews": 380,
+      "words": 23,
+      "guideWords": 0,
+      "guideShare": 0,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 0<15"
+    },
+    {
+      "name": "Aksun",
+      "slug": "aksun",
+      "eaState": null,
+      "reviews": 139,
+      "words": 19,
+      "guideWords": 0,
+      "guideShare": 0,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 19<20"
+    },
+    {
+      "name": "Winter Whiskers",
+      "slug": "winterwhiskers",
+      "eaState": null,
+      "reviews": 142,
+      "words": 11,
+      "guideWords": 0,
+      "guideShare": 0,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 11<20"
+    },
+    {
+      "name": "NGL Biathlon 2027",
+      "slug": "nglbiathlon2027",
+      "eaState": null,
+      "reviews": 106,
+      "words": 11,
+      "guideWords": 0,
+      "guideShare": 0,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 11<20"
+    },
+    {
+      "name": "TV Station Tycoon",
+      "slug": "tvstationtycoon",
+      "eaState": null,
+      "reviews": 104,
+      "words": 4,
+      "guideWords": 0,
+      "guideShare": 0,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 4<20"
+    }
+  ]
+}

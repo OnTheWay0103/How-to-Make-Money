@@ -1,0 +1,47 @@
+{
+  "slug": "tidyuptheflowershopchristmas",
+  "game": "Tidy Up the Flower Shop: Christmas",
+  "runs": [
+    {
+      "at": "2026-12-19T13:40:51.076Z",
+      "locale": "en",
+      "requests": 23,
+      "failures": 0,
+      "raw": 92,
+      "dedup": 67,
+      "valid": 2,
+      "independent": 2,
+      "variants": 0,
+      "noise": 65,
+      "noiseRate": 0.9701,
+      "anchorRate": 0.0299,
+      "newKeywords": 2
+    }
+  ],
+  "keywords": {
+    "tidy up the flower shop christmas": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "variantOf": null
+    },
+    "tidy up the flower shop christmas xbox": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:xbox",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-19T13:40:51.076Z"
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "netherwyn",
+  "game": "Netherwyn",
+  "runs": [
+    {
+      "at": "2026-12-19T13:24:46.772Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 116,
+      "dedup": 105,
+      "valid": 2,
+      "independent": 2,
+      "variants": 0,
+      "noise": 103,
+      "noiseRate": 0.981,
+      "anchorRate": 0.019,
+      "newKeywords": 2
+    }
+  ],
+  "keywords": {
+    "netherwyn game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "variantOf": null
+    },
+    "netherwyn steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-19T13:24:46.772Z"
+}

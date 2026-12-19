@@ -1,0 +1,143 @@
+{
+  "table": "站点台账(自动化)2026-12",
+  "threshold": 1000,
+  "trafficRange": "最近 30 天（GA4 30daysAgo → today）",
+  "fetchedAt": "2026-12-19T13:02:23.702Z",
+  "eligible": [
+    {
+      "site": "shiftatmidnightwiki",
+      "host": "shiftatmidnightwiki.vercel.app",
+      "pv": 1281,
+      "change": -6,
+      "lifeStatus": "加码",
+      "ledgerPv": "1280"
+    },
+    {
+      "site": "godzillameleewiki",
+      "host": "godzillameleewiki.vercel.app",
+      "pv": 1120,
+      "change": 647,
+      "lifeStatus": "加码",
+      "ledgerPv": "1120"
+    }
+  ],
+  "blocked": [],
+  "retiredAll": [
+    {
+      "host": "anomalypresidentwiki.vercel.app",
+      "pv30": "1"
+    },
+    {
+      "host": "beastreincarnationwiki.vercel.app",
+      "pv30": "30"
+    },
+    {
+      "host": "crimsonmoonwiki.vercel.app",
+      "pv30": "0"
+    },
+    {
+      "host": "doloctownwiki.vercel.app",
+      "pv30": "0"
+    },
+    {
+      "host": "dwarfdelvewiki.vercel.app",
+      "pv30": "2"
+    },
+    {
+      "host": "graphitewiki.vercel.app",
+      "pv30": "16"
+    },
+    {
+      "host": "taivalwiki.vercel.app",
+      "pv30": "49"
+    },
+    {
+      "host": "welcomeelderfieldwiki.vercel.app",
+      "pv30": "0"
+    }
+  ],
+  "belowThreshold": [
+    {
+      "site": "sephiriawiki",
+      "host": "sephiriawiki.vercel.app",
+      "pv": 887,
+      "change": 35,
+      "lifeStatus": "加码",
+      "ledgerPv": "887"
+    },
+    {
+      "site": "spiritvalewiki",
+      "host": "spiritvalewiki.vercel.app",
+      "pv": 873,
+      "change": 2,
+      "lifeStatus": "加码",
+      "ledgerPv": "873"
+    },
+    {
+      "site": "themoundwiki",
+      "host": "themoundwiki.vercel.app",
+      "pv": 869,
+      "change": 1,
+      "lifeStatus": "加码",
+      "ledgerPv": "869"
+    },
+    {
+      "site": "waterparksimulatorwiki",
+      "host": "waterparksimulatorwiki.vercel.app",
+      "pv": 766,
+      "change": -11,
+      "lifeStatus": "加码",
+      "ledgerPv": "766"
+    },
+    {
+      "site": "moonlightpeakswiki",
+      "host": "moonlightpeakswiki.vercel.app",
+      "pv": 659,
+      "change": -12,
+      "lifeStatus": "加码",
+      "ledgerPv": "659"
+    },
+    {
+      "site": "queensdomainwiki",
+      "host": "queensdomainwiki.vercel.app",
+      "pv": 619,
+      "change": 0,
+      "lifeStatus": "加码",
+      "ledgerPv": "619"
+    },
+    {
+      "site": "cpm2wiki",
+      "host": "cpm2wiki.vercel.app",
+      "pv": 616,
+      "change": 30700,
+      "lifeStatus": "加码",
+      "ledgerPv": "613"
+    },
+    {
+      "site": "gonefishingwiki",
+      "host": "gonefishingwiki.vercel.app",
+      "pv": 504,
+      "change": 76,
+      "lifeStatus": "加码",
+      "ledgerPv": "504"
+    },
+    {
+      "site": "dragonswordwiki",
+      "host": "dragonswordwiki.vercel.app",
+      "pv": 501,
+      "change": 78,
+      "lifeStatus": "加码",
+      "ledgerPv": "500"
+    },
+    {
+      "site": "gotownwiki",
+      "host": "gotownwiki.vercel.app",
+      "pv": 466,
+      "change": -29,
+      "lifeStatus": "加码",
+      "ledgerPv": "465"
+    }
+  ],
+  "unmatchedGa": [],
+  "noLedgerRow": []
+}

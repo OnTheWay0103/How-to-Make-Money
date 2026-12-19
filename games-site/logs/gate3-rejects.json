@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-12-18T14:11:07.124Z",
+  "updatedAt": "2026-12-19T13:42:54.426Z",
   "rejects": {
     "autoimmune": {
       "name": "Auto Immune",
@@ -19,8 +19,8 @@
     },
     "nazizombies": {
       "name": "Nazi Zombies",
-      "reason": "撞名：153 独立词 0 条指向本作（appid 3044350），全部是 Call of Duty Nazi Zombies 模式（maps waw / cod ww2 / portable / 3ds / wonder weapons）；攻略型 50 条属分类虚高",
-      "rejectedAt": "2026-11-18T21:02:30.421Z"
+      "reason": "2026-12-19 21:00 复核：撞名——157 词条全部指向 Call of Duty 的 Nazi Zombies 模式（World at War/Black Ops/WWII 角色·地图·武器）、Nazi Zombies Portable（3DS/PSP 自制）与 Minecraft mod（157 条中 0 条提到本作 FossettGaming 免费 EA 合作生存游戏 appid 3044350，亦无 fossett 相关词）；裸词/后缀词均为 CoD 通用词，攻略型 50 条分类虚高。WebSearch \"Nazi Zombies wiki\" 结果亦全为 Wikipedia 电影/游戏条目、zombie.fandom.com 综合条目、Call of Duty Wiki/Prima 官方攻略，无本作专属 hub → 闸门 3 不通过（非竞争闸），不做建站",
+      "rejectedAt": "2026-12-19T13:42:54.426Z"
     },
     "fish": {
       "name": "FISH",

@@ -31,6 +31,21 @@
       "noiseRate": 0.8667,
       "anchorRate": 0.1333,
       "newKeywords": 0
+    },
+    {
+      "at": "2026-12-19T13:34:48.983Z",
+      "locale": "en",
+      "requests": 26,
+      "failures": 0,
+      "raw": 60,
+      "dedup": 25,
+      "valid": 6,
+      "independent": 6,
+      "variants": 0,
+      "noise": 19,
+      "noiseRate": 0.76,
+      "anchorRate": 0.24,
+      "newKeywords": 4
     }
   ],
   "keywords": {
@@ -41,7 +56,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-19",
       "variantOf": null
     },
     "a real life party steam": {
@@ -51,11 +66,57 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-19",
+      "variantOf": null
+    },
+    "a real life party achievement guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:achievement",
+        "google_suggest:二阶:achievements",
+        "google_suggest:后缀:guide",
+        "google_suggest:后缀:tips",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "variantOf": null
+    },
+    "a real life party achievements": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:achievement",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "variantOf": null
+    },
+    "a real life party endings": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "variantOf": null
+    },
+    "a real life party video game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:video",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-12-03T14:01:39.859Z"
+  "updatedAt": "2026-12-19T13:34:48.983Z"
 }

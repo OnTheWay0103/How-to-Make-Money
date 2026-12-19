@@ -9,7 +9,7 @@
   },
   "wonderia.wiki.gg": {
     "createdAt": "1996-08-07T00:00:00.000Z",
-    "checkedAt": "2026-11-18T20:35:23.330Z"
+    "checkedAt": "2026-12-19T13:20:52.458Z"
   },
   "offbeat.wiki": {
     "createdAt": "2026-08-01T01:34:03.000Z",
@@ -142,5 +142,9 @@
   "embervillewiki.com": {
     "createdAt": "2026-06-24T05:29:23.000Z",
     "checkedAt": "2026-12-18T13:43:13.422Z"
+  },
+  "scad.wiki": {
+    "createdAt": "2015-12-23T12:59:41.000Z",
+    "checkedAt": "2026-12-19T13:22:47.195Z"
   }
 }

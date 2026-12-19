@@ -16,6 +16,21 @@
       "noiseRate": 0.6522,
       "anchorRate": 0.3478,
       "newKeywords": 24
+    },
+    {
+      "at": "2026-12-19T13:37:51.356Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 176,
+      "dedup": 60,
+      "valid": 25,
+      "independent": 23,
+      "variants": 2,
+      "noise": 35,
+      "noiseRate": 0.5833,
+      "anchorRate": 0.4167,
+      "newKeywords": 4
     }
   ],
   "keywords": {
@@ -24,13 +39,13 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:hyderabad",
-        "google_suggest:二阶:key",
-        "google_suggest:二阶:owner",
+        "google_suggest:二阶:layout",
         "google_suggest:二阶:photos",
         "google_suggest:二阶:platforms",
         "google_suggest:二阶:review",
         "google_suggest:二阶:reviews",
         "google_suggest:二阶:switch",
+        "google_suggest:二阶:tuition",
         "google_suggest:后缀:beginner guide",
         "google_suggest:后缀:boss",
         "google_suggest:后缀:characters",
@@ -44,7 +59,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-19",
       "variantOf": null
     },
     "wizdom academy (tuition) hyderabad": {
@@ -74,7 +89,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-19",
       "variantOf": null
     },
     "wizdom academy (tuition) photos": {
@@ -84,7 +99,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-19",
       "variantOf": null
     },
     "wizdom academy ai": {
@@ -96,6 +111,7 @@
         "google_suggest:二阶:platforms",
         "google_suggest:二阶:review",
         "google_suggest:二阶:reviews",
+        "google_suggest:二阶:tuition",
         "google_suggest:后缀:co op",
         "google_suggest:后缀:price",
         "google_suggest:后缀:reddit",
@@ -103,7 +119,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-19",
       "variantOf": null
     },
     "wizdom academy demo": {
@@ -112,11 +128,12 @@
       "sources": [
         "google_suggest:二阶:gameplay",
         "google_suggest:二阶:hyderabad",
-        "google_suggest:二阶:key",
+        "google_suggest:二阶:layout",
         "google_suggest:二阶:photos",
         "google_suggest:二阶:platforms",
         "google_suggest:二阶:review",
         "google_suggest:二阶:reviews",
+        "google_suggest:二阶:tuition",
         "google_suggest:后缀:beginner guide",
         "google_suggest:后缀:co op",
         "google_suggest:后缀:price",
@@ -124,15 +141,16 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-19",
       "variantOf": null
     },
     "wizdom academy game": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:cheats",
         "google_suggest:二阶:gameplay",
-        "google_suggest:二阶:key",
+        "google_suggest:二阶:layout",
         "google_suggest:二阶:switch",
         "google_suggest:后缀:beginner guide",
         "google_suggest:后缀:boss",
@@ -141,14 +159,15 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-19",
       "variantOf": null
     },
     "wizdom academy gameplay": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:key",
+        "google_suggest:二阶:cheats",
+        "google_suggest:二阶:layout",
         "google_suggest:二阶:photos",
         "google_suggest:二阶:platforms",
         "google_suggest:二阶:switch",
@@ -159,10 +178,11 @@
         "google_suggest:后缀:update",
         "google_suggest:品牌+game",
         "google_suggest:探针:ps5",
-        "google_suggest:探针:skills"
+        "google_suggest:探针:skills",
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-19",
       "variantOf": null
     },
     "wizdom academy of professional studies photos": {
@@ -182,7 +202,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-19",
       "variantOf": null
     },
     "wizdom academy ps5": {
@@ -192,7 +212,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-19",
       "variantOf": null
     },
     "wizdom academy reddit": {
@@ -202,10 +222,11 @@
         "google_suggest:二阶:review",
         "google_suggest:二阶:reviews",
         "google_suggest:后缀:co op",
-        "google_suggest:后缀:tips"
+        "google_suggest:后缀:tips",
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-19",
       "variantOf": null
     },
     "wizdom academy release date": {
@@ -213,13 +234,13 @@
       "pageType": "5 FAQ",
       "sources": [
         "google_suggest:二阶:hyderabad",
-        "google_suggest:二阶:key",
-        "google_suggest:二阶:owner",
+        "google_suggest:二阶:layout",
         "google_suggest:二阶:photos",
         "google_suggest:二阶:platforms",
         "google_suggest:二阶:review",
         "google_suggest:二阶:reviews",
         "google_suggest:二阶:switch",
+        "google_suggest:二阶:tuition",
         "google_suggest:后缀:beginner guide",
         "google_suggest:后缀:boss",
         "google_suggest:后缀:characters",
@@ -233,7 +254,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-19",
       "variantOf": null
     },
     "wizdom academy review": {
@@ -244,7 +265,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-19",
       "variantOf": null
     },
     "wizdom academy steam": {
@@ -257,18 +278,17 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-19",
       "variantOf": null
     },
     "wizdom academy steam key": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:key",
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-19",
       "variantOf": null
     },
     "wizdom academy switch": {
@@ -278,7 +298,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-19",
       "variantOf": null
     },
     "wizdom academy tuition": {
@@ -288,7 +308,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-19",
       "variantOf": null
     },
     "wizdom academy tuition hyderabad": {
@@ -300,7 +320,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-19",
       "variantOf": "wizdom academy (tuition) hyderabad"
     },
     "wizdom academy tuition hyderabad by owner": {
@@ -312,7 +332,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-19",
       "variantOf": null
     },
     "wizdom academy tuition hyderabad photos": {
@@ -325,7 +345,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-19",
       "variantOf": "wizdom academy (tuition) hyderabad photos"
     },
     "wizdom academy tuition hyderabad reviews": {
@@ -339,7 +359,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-19",
       "variantOf": "wizdom academy (tuition) hyderabad reviews"
     },
     "wizdom academy tuition photos": {
@@ -351,11 +371,51 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-19",
       "variantOf": "wizdom academy (tuition) photos"
+    },
+    "wizdom academy (v1.1.1)": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "variantOf": null
+    },
+    "wizdom academy cheats": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "variantOf": null
+    },
+    "wizdom academy layout": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "variantOf": null
+    },
+    "wizdom academy trailer": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:tuition"
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-28T20:27:16.662Z"
+  "updatedAt": "2026-12-19T13:37:51.356Z"
 }

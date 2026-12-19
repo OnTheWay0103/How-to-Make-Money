@@ -1,17 +1,17 @@
 # BE@RBRICK HEROES — Google Suggest 关键词
 
-> 采集日期: 2026-11-29 | 原始建议: 89 | 去重: 43 | 有效词条数: 0 | 独立词数: 0（近重复变体 0） | 噪声率: 100.0% | 品牌锚定率: 0.0%
+> 采集日期: 2026-12-19 | 原始建议: 90 | 去重: 44 | 有效词条数: 1 | 独立词数: 1（近重复变体 0） | 噪声率: 97.7% | 品牌锚定率: 2.3%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（21 次请求，失败 0；locale=en，锚定词 `BE@RBRICK HEROES`，--resolve suggestqueries.google.com:443:172.253.158.138）
+> 采集方式: script `scripts/harvest-keywords.mjs`（21 次请求，失败 0；locale=en，锚定词 `BE@RBRICK HEROES`，--resolve suggestqueries.google.com:443:172.253.118.102）
 > 别名: — | 品类: default
 
-> ⚠️ 独立词数 0 < 20（有效词条数 0）→ 可归因数只会更低，门槛 1 必然不过：按规则判「**搜索需求低**」，不进入建站评分。先确认锚定词写法是否正确，再判断是否真的没需求。
+> ⚠️ 独立词数 1 < 20（有效词条数 1）→ 可归因数只会更低，门槛 1 必然不过：按规则判「**搜索需求低**」，不进入建站评分。先确认锚定词写法是否正确，再判断是否真的没需求。
 
 ## 采集覆盖（证据链）
 
 | 锚定批次 | 查询 | HTTP | 返回条数 |
 |---|---|---:|---:|
-| 裸词 | `BE@RBRICK HEROES` | 200 | 5 |
+| 裸词 | `BE@RBRICK HEROES` | 200 | 6 |
 | 品牌+game | `BE@RBRICK HEROES game` | 200 | 5 |
 | 后缀:release date | `BE@RBRICK HEROES release date` | 200 | 5 |
 | 后缀:codes | `BE@RBRICK HEROES codes` | 200 | 5 |
@@ -33,11 +33,15 @@
 | 探针:ps5 | `BE@RBRICK HEROES ps5` | 200 | 5 |
 | 探针:skills | `BE@RBRICK HEROES skills` | 200 | 4 |
 
-## 有效关键词（0 条，其中近重复变体 0 条）
+## 有效关键词（1 条，其中近重复变体 0 条）
 
 > 「来源」= 这个词由哪一轮锚定采到；同一词可能来自多轮，全部列出。
 
-无。MUST NOT 用商店页事实反推关键词。
+### Other（1）
+
+| 关键词 | 来源 | 页型 | 备注 |
+|---|---|---|---|
+| be rbrick heroes | google_suggest:裸词 | 待定 |  |
 
 ## 噪声词（已剔除）
 
