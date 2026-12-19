@@ -1,61 +1,61 @@
 # 旧站维护队列 2026-12-20
 
-- 本批站点：12 个（spiritvalewiki, moonlightpeakswiki, queensdomainwiki, gotownwiki, zedzonewiki, mycopunkwiki, groundbranchwiki, warhammersurvivorswiki, blinddescentwiki, phantomtowerwiki, sephiriawiki, cpm2wiki）
-- 任务总数：211
+- 本批站点：12 个（gonefishingwiki, voidbreakerwiki, nivalisnightswiki, dirttownwiki, witchspirewiki, aincradwiki, grainrotwiki, mystraliawiki, deadlydaysroadtripwiki, sailwindwiki, shiftatmidnightwiki, themoundwiki）
+- 任务总数：105
 - GSC 窗口：2026-11-21 → 2026-12-18
-- 生成时间：2026-12-19T20:57:33.948Z
+- 生成时间：2026-12-19T21:12:32.332Z
 
 ## 优先任务 Top 30
 
 | # | 站点 | 类型 | 关键词 | 曝光 | 排名 | 覆盖 | 动作 | 目标页 | 分数 |
 |---|---|---|---|---:|---:|---|---|---|---:|
-| 1 | queensdomainwiki | gsc-gap | queens domain top of tower of knowledge | 284 | 8.37 | heading | add-section | tower-of-knowledge-walkthrough | 244 |
-| 2 | warhammersurvivorswiki | gsc-gap | warhammer survivors tier list | 260 | 8.2 | heading | add-section | warhammer-survivors-weapon-evolutions | 224 |
-| 3 | queensdomainwiki | gsc-gap | queens domain stuck in tower of knowledge | 114 | 8.39 | heading | add-section | tower-of-knowledge-walkthrough | 98 |
-| 4 | gotownwiki | gsc-gap | gogo town | 74 | 9.96 | body | add-section | crafting-production-guide | 86 |
-| 5 | queensdomainwiki | gsc-gap | strange silver etched skull queens domain | 57 | 7.67 | body | add-section | silver-skulls-and-mementos | 70 |
-| 6 | warhammersurvivorswiki | gsc-gap | warhammer survivors walkthrough | 79 | 6.99 | heading | add-section | warhammer-survivors-stages-guide | 70 |
-| 7 | queensdomainwiki | gsc-gap | queens domain final boss | 77 | 7.68 | heading | add-section | all-bosses | 67 |
-| 8 | queensdomainwiki | gsc-gap | queens domain platinum | 75 | 7.28 | heading | add-section | endings-and-achievements | 66 |
-| 9 | sephiriawiki | gsc-gap | sephiria planet build | 74 | 7.65 | heading | add-section | combo-system-guide | 65 |
-| 10 | queensdomainwiki | gsc-gap | queens domain first boss | 73 | 8.14 | heading | add-section | deimpo-mausoleum-walkthrough | 63 |
-| 11 | queensdomainwiki | gsc-gap | queens domain hardest boss | 50 | 7.42 | body | add-section | all-bosses | 61 |
-| 12 | queensdomainwiki | gsc-gap | silver etched skulls queens domain | 50 | 7.42 | body | add-section | silver-skulls-and-mementos | 61 |
-| 13 | queensdomainwiki | gsc-gap | queens domain ending 4 explained | 48 | 6.94 | body | add-section | tower-of-knowledge-walkthrough | 59 |
-| 14 | cpm2wiki | gsc-gap | cpm2 drag race rewards | 45 | 6.16 | body | add-section | cpm2-coins-money-guide | 57 |
-| 15 | cpm2wiki | gsc-gap | how to make money in cpm2 | 48 | 9.19 | body | add-section | cpm2-coins-money-guide | 57 |
-| 16 | queensdomainwiki | gsc-gap | top of tower of knowledge queens domain | 62 | 8.79 | heading | add-section | tower-of-knowledge-walkthrough | 53 |
-| 17 | moonlightpeakswiki | gsc-gap | moonlight peaks glückspulver | 27 | 5.44 | none | new-page | - | 49 |
-| 18 | queensdomainwiki | gsc-gap | queens domain skeleton boss | 55 | 6.62 | heading | add-section | all-bosses | 49 |
-| 19 | queensdomainwiki | gsc-gap | queens domain witch boss | 39 | 7.33 | body | add-section | all-bosses | 48 |
-| 20 | groundbranchwiki | gsc-gap | ground branch console commands | 54 | 7.2 | heading | add-section | groundbranch-settings-controls | 48 |
-| 21 | warhammersurvivorswiki | gsc-gap | warhammer survivors gold farm | 55 | 8.51 | heading | add-section | warhammer-survivors-unlock-guide | 47 |
-| 22 | queensdomainwiki | gsc-gap | queens domain strange silver etched skull | 38 | 7.97 | body | add-section | silver-skulls-and-mementos | 46 |
-| 23 | spiritvalewiki | autocomplete | how to reset stats in skyrim | - | - | none | new-page | - | 45 |
-| 24 | spiritvalewiki | autocomplete | spiritvale builds scout | - | - | heading | add-section | class-leveling-guide | 45 |
-| 25 | moonlightpeakswiki | autocomplete | why is moon shade warmer than moonlight | - | - | none | new-page | - | 45 |
-| 26 | moonlightpeakswiki | autocomplete | moonlight peaks romance tier list | - | - | body | add-section | cooking-recipes-guide | 45 |
-| 27 | queensdomainwiki | gsc-gap | queens domain temple of knowledge | 51 | 7.06 | heading | add-section | tower-of-knowledge-walkthrough | 45 |
-| 28 | queensdomainwiki | autocomplete | queens domain 2nd ending | - | - | body | add-section | endings-and-achievements | 45 |
-| 29 | queensdomainwiki | autocomplete | queens domain ending 2 requirements | - | - | heading | add-section | endings-and-achievements | 45 |
-| 30 | queensdomainwiki | autocomplete | queens domain endings explained | - | - | body | add-section | tower-of-knowledge-walkthrough | 45 |
+| 1 | aincradwiki | gsc-gap | echoes of aincrad max level | 108 | 7.69 | heading | add-section | beginner-guide | 94 |
+| 2 | voidbreakerwiki | gsc-gap | void breaker greed test | 43 | 7.98 | none | new-page | - | 75 |
+| 3 | voidbreakerwiki | gsc-gap | is voidbreaker multiplayer | 55 | 5 | body | add-section | faq | 71 |
+| 4 | dirttownwiki | gsc-gap | dirt town dedicated server | 84 | 9.42 | heading | add-section | faq | 71 |
+| 5 | voidbreakerwiki | gsc-gap | voidbreaker mods | 56 | 6.09 | body | add-section | beginner-guide | 70 |
+| 6 | aincradwiki | gsc-gap | echos of aincrad mods | 36 | 7.86 | none | new-page | - | 63 |
+| 7 | aincradwiki | gsc-gap | can you dual wield in echoes of aincrad | 59 | 6.76 | heading | add-section | builds-guide | 52 |
+| 8 | dirttownwiki | autocomplete | how to play dirt town with friends | - | - | heading | add-section | faq | 50 |
+| 9 | voidbreakerwiki | gsc-gap | voidbreaker greed test | 27 | 6.78 | none | new-page | - | 48 |
+| 10 | aincradwiki | gsc-gap | will echoes of aincrad have multiplayer | 39 | 7.67 | body | add-section | pvp-duel-guide | 48 |
+| 11 | shiftatmidnightwiki | gsc-gap | shift at midnight deer man | 38 | 5.63 | body | add-section | antler-men-forest-folk-guide | 48 |
+| 12 | shiftatmidnightwiki | gsc-gap | frank park shift at midnight | 39 | 7.08 | body | add-section | new-customers-guide | 48 |
+| 13 | aincradwiki | gsc-gap | will echoes of aincrad be multiplayer | 38 | 7.39 | body | add-section | multiplayer-coop-guide | 47 |
+| 14 | gonefishingwiki | autocomplete | gone fishing guide service | - | - | body | add-section | gone-fishing-co-op-guide | 45 |
+| 15 | gonefishingwiki | autocomplete | gone fishing guide service richland chambers | - | - | none | new-page | - | 45 |
+| 16 | gonefishingwiki | autocomplete | gone fishing guide service texoma | - | - | none | new-page | - | 45 |
+| 17 | gonefishingwiki | autocomplete | gone fishing best starting perks | - | - | body | add-section | gone-fishing-beginner-guide | 45 |
+| 18 | voidbreakerwiki | autocomplete | how many rooms can be on one breaker | - | - | body | add-section | beginner-guide | 45 |
+| 19 | dirttownwiki | autocomplete | how to play dirty town in mobile | - | - | none | new-page | - | 45 |
+| 20 | witchspirewiki | autocomplete | witchspire elements explained | - | - | body | add-section | all-familiars-guide | 45 |
+| 21 | witchspirewiki | autocomplete | witchspire elements list | - | - | heading | add-section | all-familiars-guide | 45 |
+| 22 | witchspirewiki | autocomplete | how does luck work | - | - | heading | add-section | all-familiars-guide | 45 |
+| 23 | witchspirewiki | autocomplete | witchspire good base locations | - | - | body | add-section | all-familiars-guide | 45 |
+| 24 | aincradwiki | autocomplete | how many blood echoes to max level | - | - | none | new-page | - | 45 |
+| 25 | grainrotwiki | autocomplete | how to fix wood that is rotting | - | - | none | new-page | - | 45 |
+| 26 | deadlydaysroadtripwiki | autocomplete | how long should a road trip be | - | - | body | add-section | beginner-guide | 45 |
+| 27 | sailwindwiki | autocomplete | sailwind ships list | - | - | heading | add-section | ships-guide | 45 |
+| 28 | shiftatmidnightwiki | autocomplete | shift at midnight norbert ending | - | - | heading | add-section | norbert-the-gnome-guide | 45 |
+| 29 | themoundwiki | autocomplete | is the elder guardian a boss in minecraft | - | - | none | new-page | - | 45 |
+| 30 | dirttownwiki | gsc-gap | dirt town sand beach | 47 | 6.55 | heading | add-section | money-guide | 42 |
 
 ## 分站摘要
 
 | 站点 | 游戏名 | PV(30d) | 状态 | GSC | 曝光 | 页面数 | 缺口 | 下拉数 | 任务数 | 下拉错误 |
 |---|---|---:|---|---|---:|---:|---:|---:|---:|---|
-| spiritvalewiki | SpiritVale | 873 | 加码 | ok | 9396 | 52 | 2 | 35 | 6 | - |
-| moonlightpeakswiki | Moonlight Peaks | 659 | 加码 | ok | 32810 | 19 | 16 | 58 | 18 | - |
-| queensdomainwiki | Queen | 619 | 加码 | ok | 41186 | 13 | 86 | 60 | 91 | - |
-| gotownwiki | Go-Go Town! | 465 | 加码 | ok | 11223 | 18 | 2 | 52 | 7 | - |
-| zedzonewiki | ZED ZONE | 459 | 加码 | ok | 9495 | 9 | 6 | 23 | 10 | - |
-| mycopunkwiki | Mycopunk | 193 | 维持 | ok | 9091 | 10 | 2 | 37 | 3 | - |
-| groundbranchwiki | GROUND BRANCH | 185 | 加码 | ok | 5656 | 10 | 2 | 53 | 7 | - |
-| warhammersurvivorswiki | Warhammer Survivors | 174 | 维持 | ok | 6615 | 10 | 12 | 37 | 24 | - |
-| blinddescentwiki | Blind Descent | 165 | 加码 | ok | 1791 | 9 | 0 | 34 | 6 | - |
-| phantomtowerwiki | Phantom Tower | 115 | 加码 | ok | 988 | 22 | 0 | 30 | 6 | - |
-| sephiriawiki | Sephiria | 887 | 加码 | ok | 19076 | 48 | 6 | 52 | 18 | - |
-| cpm2wiki | CPM 2 | 613 | 加码 | ok | 11737 | 9 | 6 | 50 | 15 | - |
+| gonefishingwiki | GONE Fishing | 504 | 加码 | ok | 9783 | 8 | 1 | 46 | 5 | - |
+| voidbreakerwiki | VOID/BREAKER | 428 | 加码 | ok | 10125 | 7 | 16 | 26 | 18 | - |
+| nivalisnightswiki | Nivalis Nights | 422 | 加码 | ok | 20600 | 32 | 11 | 37 | 11 | - |
+| dirttownwiki | Dirt Town | 208 | 维持 | ok | 6086 | 9 | 5 | 35 | 7 | - |
+| witchspirewiki | Witchspire | 156 | 维持 | ok | 3437 | 37 | 0 | 38 | 5 | - |
+| aincradwiki | Echoes of Aincrad | 150 | 维持 | ok | 16459 | 41 | 12 | 60 | 13 | - |
+| grainrotwiki | Grain Rot | 138 | 维持 | ok | 4005 | 39 | 0 | 34 | 1 | - |
+| mystraliawiki | Echoes of Mystralia | 130 | 加码 | ok | 2284 | 31 | 0 | 33 | 0 | - |
+| deadlydaysroadtripwiki | Deadly Days: Roadtrip | 116 | 维持 | ok | 1040 | 8 | 0 | 27 | 2 | - |
+| sailwindwiki | Sailwind | 103 | 维持 | ok | 4642 | 10 | 2 | 37 | 3 | - |
+| shiftatmidnightwiki | Shift At Midnight | 1280 | 加码 | ok | 41050 | 84 | 37 | 60 | 38 | - |
+| themoundwiki | The Mound: Omen of Cthulhu | 869 | 加码 | ok | 27349 | 46 | 1 | 47 | 2 | - |
 
 ## 规则
 
