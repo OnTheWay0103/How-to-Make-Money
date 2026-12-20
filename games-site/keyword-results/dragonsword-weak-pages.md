@@ -9,16 +9,17 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/team-compositions | 4493 | 163 | 3.63% | 6.4 | 2.26% | 1.60 | dragon sword awakening best team | — |
-| /guides/hero-builds-guide | 2265 | 87 | 3.84% | 8.9 | 2.26% | 1.70 | dragonsword awakening build | — |
-| /guides/endgame-guide | 1090 | 16 | 1.47% | 8.8 | 2.26% | 0.65 | dragonsword awakening tower of trials | — |
-| /guides/boss-guide | 916 | 15 | 1.64% | 7.5 | 2.26% | 0.72 | dragonsword awakening ursula | — |
-| /guides/quest-guide | 764 | 23 | 3.01% | 12.7 | 2.19% | 1.37 | dragonsword awakening walkthrough | — |
-| /guides/beginner-guide | 428 | 2 | 0.47% | 26.4 | — | — | dragonsword awakening guide | 样本不足 |
-| /guides/kalsion-guide | 415 | 12 | 2.89% | 5.4 | 2.26% | 1.28 | kalsion | — |
-| /guides/system-requirements | 404 | 2 | 0.50% | 7.1 | 2.26% | 0.22 | dragonsword awakening system requirements | 改 title/description |
-| /guides/cerese-guide | 254 | 3 | 1.18% | 5.2 | 2.26% | 0.52 | dragonsword awakening cerese | — |
-| /guides/reina-guide | 184 | 9 | 4.89% | 7.8 | 2.26% | 2.16 | dragonsword awakening reina | — |
-| /guides/skill-tree-guide | 140 | 3 | 2.14% | 15.3 | 2.19% | 0.98 | hero skills | — |
-| / | 137 | 3 | 2.19% | 16.0 | 2.19% | 1.00 | dragonsword wiki | — |
+| /guides/team-compositions | 4819 | 179 | 3.71% | 6.4 | 1.60% | 2.32 | dragon sword awakening best team | — |
+| /guides/hero-builds-guide | 2384 | 89 | 3.73% | 8.8 | 1.60% | 2.33 | dragonsword awakening build | — |
+| /guides/endgame-guide | 1127 | 17 | 1.51% | 8.6 | 1.60% | 0.94 | dragonsword awakening tower of trials | — |
+| /guides/leveling-guide | 1024 | 15 | 1.46% | 9.9 | 1.60% | 0.91 | dragonsword awakening max level | — |
+| /guides/boss-guide | 936 | 15 | 1.60% | 7.4 | 1.60% | 1.00 | dragonsword awakening bosses | — |
+| /guides/quest-guide | 787 | 23 | 2.92% | 12.5 | 2.13% | 1.37 | dragonsword awakening walkthrough | — |
+| /guides/system-requirements | 465 | 2 | 0.43% | 6.9 | 1.60% | 0.27 | dragonsword awakening system requirements | 改 title/description |
+| /guides/beginner-guide | 457 | 2 | 0.44% | 24.9 | — | — | dragonsword awakening guide | 样本不足 |
+| /guides/kalsion-guide | 437 | 12 | 2.75% | 5.2 | 1.60% | 1.71 | kalsion | — |
+| /guides/cerese-guide | 288 | 4 | 1.39% | 5.1 | 1.60% | 0.87 | dragonsword awakening cerese | — |
+| /guides/reina-guide | 214 | 9 | 4.21% | 7.3 | 1.60% | 2.62 | dragonsword awakening reina | — |
+| /guides/skill-tree-guide | 145 | 3 | 2.07% | 14.5 | 2.13% | 0.97 | hero skills | — |
+| / | 141 | 3 | 2.13% | 15.7 | 2.13% | 1.00 | dragonsword wiki | — |
 

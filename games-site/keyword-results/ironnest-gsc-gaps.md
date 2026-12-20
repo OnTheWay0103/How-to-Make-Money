@@ -11,7 +11,7 @@
 | query | 曝光 | 点击 | CTR | 平均排名 | 建议页型 | 现有最接近的页 | 判定 |
 |---|---|---|---|---|---|---|---|
 | iron nest why should i use scout plane instead of the cheaper star shell | 28 | 0 | 0.00% | 10.3 | 核心机制 | reconnaissance-guide | 观察 |
-| iron nest controller | 13 | 0 | 0.00% | 6.2 | 核心机制 | achievements-medals-guide | 观察 |
+| iron nest controller | 12 | 0 | 0.00% | 6.1 | 核心机制 | achievements-medals-guide | 观察 |
 | iron nest master power switch | 10 | 0 | 0.00% | 11.4 | 核心机制 | achievements-medals-guide | 观察 |
 | iron nest minimum assets necessary | 10 | 0 | 0.00% | 21.7 | 核心机制 | system-requirements | 观察 |
 
@@ -25,7 +25,7 @@
 |---|---|---|---|
 | iron nest tutorial | 30 | 18.1 | beginner-guide |
 | iron nest shell travel time | 12 | 14.0 | systems-failure-guide |
-| iron nest last mission | 12 | 8.6 | beginner-guide |
-| iron nest how to calculate flight time | 11 | 7.2 | ballistic-calculator-guide |
+| iron nest last mission | 11 | 8.6 | beginner-guide |
 | iron nest flight time | 10 | 19.3 | ballistic-calculator-guide |
+| iron nest how to calculate flight time | 10 | 6.9 | ballistic-calculator-guide |
 

@@ -1,61 +1,61 @@
 # 旧站维护队列 2026-12-21
 
-- 本批站点：12 个（themoundwiki, voidbreakerwiki, nivalisnightswiki, dirttownwiki, witchspirewiki, aincradwiki, grainrotwiki, mystraliawiki, deadlydaysroadtripwiki, sailwindwiki, godzillameleewiki, waterparksimulatorwiki）
-- 任务总数：121
+- 本批站点：12 个（dragonswordwiki, ironnestwiki, expeditionssamuraiwiki, relicfirstguardianwiki, tapetotapewiki, fallentearwiki, psychosleuthwiki, vahrinscallwiki, footballlifesimulatorwiki, lunariumwiki, sephiriawiki, spiritvalewiki）
+- 任务总数：67
 - GSC 窗口：2026-11-22 → 2026-12-19
-- 生成时间：2026-12-20T18:12:36.933Z
+- 生成时间：2026-12-20T19:12:36.096Z
 
 ## 优先任务 Top 30
 
 | # | 站点 | 类型 | 关键词 | 曝光 | 排名 | 覆盖 | 动作 | 目标页 | 分数 |
 |---|---|---|---|---:|---:|---|---|---|---:|
-| 1 | godzillameleewiki | gsc-gap | what are the two largest cities in godzilla destroy all monsters melee remastered | 237 | 4.73 | body | add-section | stages-guide | 306 |
-| 2 | godzillameleewiki | gsc-gap | godzilla destroy all monsters melee remastered tier list | 170 | 5.81 | body | add-section | tier-list-guide | 215 |
-| 3 | godzillameleewiki | gsc-gap | godzilla destroy all monsters melee remastered two largest cities | 146 | 6.53 | body | add-section | stages-guide | 182 |
-| 4 | godzillameleewiki | gsc-gap | two largest cities in godzilla destroy all monsters melee remastered | 114 | 4.65 | body | add-section | stages-guide | 147 |
-| 5 | aincradwiki | gsc-gap | echoes of aincrad max level | 111 | 7.77 | heading | add-section | beginner-guide | 97 |
-| 6 | godzillameleewiki | gsc-gap | godzilla destroy all monsters tier list | 74 | 5.86 | body | add-section | tier-list-guide | 93 |
-| 7 | godzillameleewiki | gsc-gap | what are the 2 largest cities in godzilla destroy all monsters | 66 | 6.32 | body | add-section | stages-guide | 83 |
-| 8 | dirttownwiki | gsc-gap | dirt town dedicated server | 94 | 9.55 | heading | add-section | faq | 79 |
-| 9 | godzillameleewiki | gsc-gap | what are the two largest cities in godzilla destroy all monsters | 59 | 5.46 | body | add-section | stages-guide | 75 |
-| 10 | godzillameleewiki | gsc-gap | win melee matches in the two largest cities | 59 | 7.29 | body | add-section | stages-guide | 73 |
-| 11 | voidbreakerwiki | gsc-gap | void breaker greed test | 41 | 7.98 | none | new-page | - | 71 |
-| 12 | voidbreakerwiki | gsc-gap | is voidbreaker multiplayer | 55 | 5 | body | add-section | faq | 71 |
-| 13 | godzillameleewiki | gsc-gap | how to use rage in godzilla destroy all monsters | 54 | 7.69 | body | add-section | beginner-guide | 66 |
-| 14 | voidbreakerwiki | gsc-gap | voidbreaker mods | 49 | 6.04 | body | add-section | beginner-guide | 62 |
-| 15 | aincradwiki | gsc-gap | echos of aincrad mods | 36 | 8.03 | none | new-page | - | 62 |
-| 16 | godzillameleewiki | gsc-gap | godzilla destroy all monsters melee tier list | 46 | 7.09 | body | add-section | tier-list-guide | 57 |
-| 17 | aincradwiki | gsc-gap | can you dual wield in echoes of aincrad | 62 | 6.81 | heading | add-section | builds-guide | 55 |
-| 18 | aincradwiki | gsc-gap | will echoes of aincrad have multiplayer | 43 | 7.7 | body | add-section | pvp-duel-guide | 52 |
-| 19 | dirttownwiki | autocomplete | how to play dirt town with friends | - | - | heading | add-section | faq | 50 |
-| 20 | godzillameleewiki | gsc-gap | godzilla destroy all monsters melee remastered 2 largest cities | 39 | 4.59 | body | add-section | stages-guide | 50 |
-| 21 | dirttownwiki | gsc-gap | dirt town max players | 28 | 7.36 | none | new-page | - | 49 |
-| 22 | godzillameleewiki | gsc-gap | best character in godzilla destroy all monsters | 37 | 5.51 | body | add-section | all-characters-guide | 47 |
-| 23 | godzillameleewiki | gsc-gap | godzilla destroy all monsters melee remastered characters | 39 | 9.33 | body | add-section | all-characters-guide | 46 |
-| 24 | godzillameleewiki | gsc-gap | how to use rage in godzilla destroy all monsters remastered | 37 | 6.38 | body | add-section | beginner-guide | 46 |
-| 25 | godzillameleewiki | gsc-gap | what does rage do in godzilla destroy all monsters | 38 | 7.92 | body | add-section | beginner-guide | 46 |
-| 26 | themoundwiki | autocomplete | is the elder guardian a boss in minecraft | - | - | none | new-page | - | 45 |
-| 27 | themoundwiki | autocomplete | how far is the mound from home plate | - | - | none | new-page | - | 45 |
-| 28 | themoundwiki | autocomplete | how far is the mound from home plate in mlb | - | - | none | new-page | - | 45 |
-| 29 | voidbreakerwiki | autocomplete | how many rooms can be on one breaker | - | - | body | add-section | beginner-guide | 45 |
-| 30 | dirttownwiki | autocomplete | dirt town valley map | - | - | heading | add-section | beginner-guide | 45 |
+| 1 | tapetotapewiki | gsc-gap | tape to tape tips and tricks | 100 | 7.5 | heading | add-section | talents-tier-list | 88 |
+| 2 | sephiriawiki | gsc-gap | sephiria planet build | 73 | 7.63 | heading | add-section | combo-system-guide | 64 |
+| 3 | tapetotapewiki | gsc-gap | tape to tape benchwarmers | 55 | 6.82 | heading | add-section | achievements-guide | 49 |
+| 4 | ironnestwiki | gsc-gap | iron nest why should i use scout plane instead of the cheaper star shell | 28 | 10.25 | none | new-page | - | 46 |
+| 5 | ironnestwiki | autocomplete | how to play iron nest early | - | - | heading | add-section | beginner-guide | 45 |
+| 6 | ironnestwiki | autocomplete | how to play iron nest playtest | - | - | heading | add-section | beginner-guide | 45 |
+| 7 | ironnestwiki | autocomplete | how to dry shell beans | - | - | none | new-page | - | 45 |
+| 8 | ironnestwiki | autocomplete | how can you preserve a hornet's nest | - | - | none | new-page | - | 45 |
+| 9 | relicfirstguardianwiki | autocomplete | how to start relic guardian wow forever | - | - | none | new-page | - | 45 |
+| 10 | tapetotapewiki | autocomplete | how to make tape without tape | - | - | body | add-section | achievements-guide | 45 |
+| 11 | tapetotapewiki | autocomplete | how to tape kinesiology tape | - | - | none | new-page | - | 45 |
+| 12 | tapetotapewiki | autocomplete | how to do tape binding | - | - | body | add-section | beginner-guide | 45 |
+| 13 | tapetotapewiki | autocomplete | what is the best tape for tape in extensions | - | - | none | new-page | - | 45 |
+| 14 | tapetotapewiki | autocomplete | tape to tape how to score goals | - | - | body | add-section | beginner-guide | 45 |
+| 15 | tapetotapewiki | autocomplete | tape to tape best way to score | - | - | body | add-section | beginner-guide | 45 |
+| 16 | tapetotapewiki | autocomplete | tape to tape can't score | - | - | heading | add-section | beginner-guide | 45 |
+| 17 | tapetotapewiki | autocomplete | how to put tape in tape cutter | - | - | none | new-page | - | 45 |
+| 18 | tapetotapewiki | autocomplete | how to do tape transfer | - | - | heading | add-section | talents-tier-list | 45 |
+| 19 | footballlifesimulatorwiki | autocomplete | how to play football life 27 | - | - | body | add-section | match-guide | 45 |
+| 20 | footballlifesimulatorwiki | autocomplete | why are the games not working | - | - | body | add-section | match-guide | 45 |
+| 21 | lunariumwiki | autocomplete | lunarium game map | - | - | body | add-section | exploration-guide | 45 |
+| 22 | lunariumwiki | autocomplete | lunarium interactive map | - | - | heading | add-section | exploration-guide | 45 |
+| 23 | lunariumwiki | autocomplete | how long to beat golden sun | - | - | none | new-page | - | 45 |
+| 24 | lunariumwiki | autocomplete | how long to beat dusk | - | - | none | new-page | - | 45 |
+| 25 | lunariumwiki | autocomplete | how long to beat for the king | - | - | body | add-section | boss-guide | 45 |
+| 26 | sephiriawiki | autocomplete | sephiria builds tier list | - | - | heading | add-section | crossbow-build-guide | 45 |
+| 27 | sephiriawiki | autocomplete | sephiria builds planet | - | - | heading | add-section | combo-system-guide | 45 |
+| 28 | sephiriawiki | autocomplete | sephiria builds korean | - | - | body | add-section | costume-stats-and-character-unlocks-guide | 45 |
+| 29 | sephiriawiki | autocomplete | sephiria build code | - | - | body | add-section | coop-freeze-recovery-guide | 45 |
+| 30 | sephiriawiki | autocomplete | sephiria build preset | - | - | heading | add-section | inventory-side-bag-guide | 45 |
 
 ## 分站摘要
 
 | 站点 | 游戏名 | PV(30d) | 状态 | GSC | 曝光 | 页面数 | 缺口 | 下拉数 | 任务数 | 下拉错误 |
 |---|---|---:|---|---|---:|---:|---:|---:|---:|---|
-| themoundwiki | The Mound: Omen of Cthulhu | 882 | 加码 | ok | 27709 | 46 | 1 | 44 | 6 | - |
-| voidbreakerwiki | VOID/BREAKER | 428 | 加码 | ok | 9837 | 7 | 17 | 26 | 19 | - |
-| nivalisnightswiki | Nivalis Nights | 397 | 加码 | ok | 20270 | 32 | 9 | 37 | 9 | - |
-| dirttownwiki | Dirt Town | 220 | 维持 | ok | 7001 | 9 | 5 | 35 | 8 | - |
-| witchspirewiki | Witchspire | 157 | 维持 | ok | 3390 | 37 | 0 | 38 | 5 | - |
-| aincradwiki | Echoes of Aincrad | 151 | 维持 | ok | 16969 | 41 | 12 | 60 | 13 | - |
-| grainrotwiki | Grain Rot | 137 | 维持 | ok | 4027 | 39 | 0 | 34 | 1 | - |
-| mystraliawiki | Echoes of Mystralia | 130 | 加码 | ok | 2324 | 31 | 0 | 33 | 0 | - |
-| deadlydaysroadtripwiki | Deadly Days: Roadtrip | 118 | 维持 | ok | 1042 | 8 | 0 | 27 | 2 | - |
-| sailwindwiki | Sailwind | 116 | 维持 | ok | 4962 | 10 | 2 | 35 | 3 | - |
-| godzillameleewiki | Godzilla: Destroy All Monsters Melee Remastered | 1144 | 加码 | ok | 20370 | 16 | 46 | 32 | 50 | - |
-| waterparksimulatorwiki | Waterpark Simulator | 779 | 加码 | ok | 25797 | 32 | 4 | 42 | 5 | - |
+| dragonswordwiki | DragonSword: Awakening | 560 | 加码 | ok | 10202 | 24 | 0 | 58 | 1 | - |
+| ironnestwiki | IRON NEST: Heavy Turret Simulator | 408 | 加码 | ok | 14173 | 23 | 4 | 55 | 10 | - |
+| expeditionssamuraiwiki | Expeditions: Samurai | 371 | 加码 | ok | 3456 | 35 | 0 | 35 | 1 | - |
+| relicfirstguardianwiki | The Relic: First Guardian | 371 | 加码 | ok | 4754 | 33 | 0 | 37 | 2 | - |
+| tapetotapewiki | Tape to Tape | 364 | 加码 | ok | 7079 | 8 | 7 | 43 | 16 | - |
+| fallentearwiki | Fallen Tear: The Ascension | 339 | 加码 | ok | 2190 | 19 | 0 | 32 | 6 | - |
+| psychosleuthwiki | Psycho-Sleuth | 159 | 维持 | ok | 1329 | 9 | 0 | 29 | 0 | - |
+| vahrinscallwiki | Vahrin | 123 | 维持 | ok | 1299 | 26 | 0 | 41 | 0 | - |
+| footballlifesimulatorwiki | Football Life Simulator | 110 | 维持 | ok | 894 | 8 | 0 | 43 | 3 | - |
+| lunariumwiki | Lunarium | 104 | 维持 | ok | 3141 | 21 | 0 | 30 | 5 | - |
+| sephiriawiki | Sephiria | 909 | 加码 | ok | 19057 | 48 | 6 | 52 | 18 | - |
+| spiritvalewiki | SpiritVale | 888 | 加码 | ok | 9449 | 52 | 1 | 37 | 5 | - |
 
 ## 规则
 

@@ -2,7 +2,7 @@
 
 - 数据窗口：2026-11-22 → 2026-12-19（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
-- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 1 条、已有独立页 15 条、已有专门小节 9 条、只在正文提过 4 条。
+- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 1 条、已有独立页 15 条、已有专门小节 9 条、只在正文提过 3 条。
 
 > GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。
 
@@ -10,7 +10,7 @@
 
 | query | 曝光 | 点击 | CTR | 平均排名 | 建议页型 | 现有最接近的页 | 判定 |
 |---|---|---|---|---|---|---|---|
-| tape to tape evil skater | 12 | 0 | 0.00% | 5.8 | 核心机制 | achievements-guide | 观察 |
+| tape to tape evil skater | 11 | 0 | 0.00% | 6.0 | 核心机制 | achievements-guide | 观察 |
 
 共 1 条候选，其中「该写」0 条。
 
@@ -20,8 +20,7 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| tape to tape unlockables | 13 | 7.8 | achievements-guide |
 | tape to tape attributes | 13 | 8.2 | beginner-guide |
-| bench bonus tape to tape | 10 | 4.9 | achievements-guide |
+| tape to tape unlockables | 11 | 8.1 | achievements-guide |
 | tape to tape tutorial | 10 | 10.0 | beginner-guide |
 
