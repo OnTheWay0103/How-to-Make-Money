@@ -9,10 +9,10 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/beginner-guide | 2106 | 47 | 2.23% | 7.8 | 1.72% | 1.29 | how to play dirt town | — |
-| /guides/multiplayer-guide | 1108 | 10 | 0.90% | 8.5 | 1.72% | 0.52 | dirt town dedicated server | — |
-| /guides/money-guide | 820 | 12 | 1.46% | 7.5 | 1.72% | 0.85 | pay dirt town | — |
-| / | 705 | 14 | 1.99% | 8.4 | 1.72% | 1.15 | dirt town wiki | — |
-| /guides/machines-guide | 670 | 20 | 2.99% | 7.1 | 1.72% | 1.73 | dirt town screener | — |
-| /guides/grade-sticks-guide | 317 | 3 | 0.95% | 6.9 | 1.72% | 0.55 | dirt town grade sticks | — |
+| /guides/beginner-guide | 2348 | 51 | 2.17% | 7.7 | 1.64% | 1.32 | how to play dirt town | — |
+| /guides/multiplayer-guide | 1522 | 12 | 0.79% | 8.2 | 1.64% | 0.48 | dirt town dedicated server | 改 title/description |
+| /guides/money-guide | 983 | 14 | 1.42% | 7.6 | 1.64% | 0.87 | pay dirt town | — |
+| / | 752 | 14 | 1.86% | 8.4 | 1.64% | 1.13 | dirt town wiki | — |
+| /guides/machines-guide | 680 | 20 | 2.94% | 7.1 | 1.64% | 1.79 | dirt town screener | — |
+| /guides/grade-sticks-guide | 326 | 3 | 0.92% | 6.9 | 1.64% | 0.56 | dirt town grade sticks | — |
 
