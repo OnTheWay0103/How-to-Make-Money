@@ -2,7 +2,7 @@
 
 - 数据窗口：2026-11-22 → 2026-12-19（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
-- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 3 条、已有独立页 63 条、已有专门小节 1 条、只在正文提过 5 条。
+- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 3 条、已有独立页 70 条、已有专门小节 1 条、只在正文提过 7 条。
 
 > GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。
 
@@ -21,9 +21,11 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| monomoon help | 15 | 8.5 | runes-translation-guide |
+| monomoon help | 16 | 8.6 | runes-translation-guide |
 | monomoon first golden feather | 14 | 6.5 | beginner-guide |
-| monomoon double jump | 12 | 8.8 | beginner-guide |
-| monomoon benches | 10 | 6.0 | beginner-guide |
+| monomoon double jump | 13 | 8.6 | beginner-guide |
+| monomoon benches | 11 | 6.3 | beginner-guide |
+| monomoon elevator top floor | 11 | 7.5 | beginner-guide |
 | monomoon area symbols | 10 | 8.8 | beginner-guide |
+| monomoon red wall puzzle | 10 | 9.6 | faq |
 

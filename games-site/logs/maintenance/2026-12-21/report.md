@@ -1,61 +1,61 @@
 # 旧站维护队列 2026-12-21
 
-- 本批站点：12 个（dragonswordwiki, ironnestwiki, expeditionssamuraiwiki, relicfirstguardianwiki, tapetotapewiki, fallentearwiki, psychosleuthwiki, vahrinscallwiki, footballlifesimulatorwiki, lunariumwiki, sephiriawiki, spiritvalewiki）
-- 任务总数：67
+- 本批站点：12 个（monomoonwiki, tearsofmetalwiki, laceysflashgameswiki, mistfallhunterwiki, restorywiki, casualtiesunknownwiki, bigwalkwiki, boneholdwiki, neonabyss2wiki, sovereigntowerwiki, shiftatmidnightwiki, queensdomainwiki）
+- 任务总数：204
 - GSC 窗口：2026-11-22 → 2026-12-19
-- 生成时间：2026-12-20T19:12:36.096Z
+- 生成时间：2026-12-20T21:12:39.883Z
 
 ## 优先任务 Top 30
 
 | # | 站点 | 类型 | 关键词 | 曝光 | 排名 | 覆盖 | 动作 | 目标页 | 分数 |
 |---|---|---|---|---:|---:|---|---|---|---:|
-| 1 | tapetotapewiki | gsc-gap | tape to tape tips and tricks | 100 | 7.5 | heading | add-section | talents-tier-list | 88 |
-| 2 | sephiriawiki | gsc-gap | sephiria planet build | 73 | 7.63 | heading | add-section | combo-system-guide | 64 |
-| 3 | tapetotapewiki | gsc-gap | tape to tape benchwarmers | 55 | 6.82 | heading | add-section | achievements-guide | 49 |
-| 4 | ironnestwiki | gsc-gap | iron nest why should i use scout plane instead of the cheaper star shell | 28 | 10.25 | none | new-page | - | 46 |
-| 5 | ironnestwiki | autocomplete | how to play iron nest early | - | - | heading | add-section | beginner-guide | 45 |
-| 6 | ironnestwiki | autocomplete | how to play iron nest playtest | - | - | heading | add-section | beginner-guide | 45 |
-| 7 | ironnestwiki | autocomplete | how to dry shell beans | - | - | none | new-page | - | 45 |
-| 8 | ironnestwiki | autocomplete | how can you preserve a hornet's nest | - | - | none | new-page | - | 45 |
-| 9 | relicfirstguardianwiki | autocomplete | how to start relic guardian wow forever | - | - | none | new-page | - | 45 |
-| 10 | tapetotapewiki | autocomplete | how to make tape without tape | - | - | body | add-section | achievements-guide | 45 |
-| 11 | tapetotapewiki | autocomplete | how to tape kinesiology tape | - | - | none | new-page | - | 45 |
-| 12 | tapetotapewiki | autocomplete | how to do tape binding | - | - | body | add-section | beginner-guide | 45 |
-| 13 | tapetotapewiki | autocomplete | what is the best tape for tape in extensions | - | - | none | new-page | - | 45 |
-| 14 | tapetotapewiki | autocomplete | tape to tape how to score goals | - | - | body | add-section | beginner-guide | 45 |
-| 15 | tapetotapewiki | autocomplete | tape to tape best way to score | - | - | body | add-section | beginner-guide | 45 |
-| 16 | tapetotapewiki | autocomplete | tape to tape can't score | - | - | heading | add-section | beginner-guide | 45 |
-| 17 | tapetotapewiki | autocomplete | how to put tape in tape cutter | - | - | none | new-page | - | 45 |
-| 18 | tapetotapewiki | autocomplete | how to do tape transfer | - | - | heading | add-section | talents-tier-list | 45 |
-| 19 | footballlifesimulatorwiki | autocomplete | how to play football life 27 | - | - | body | add-section | match-guide | 45 |
-| 20 | footballlifesimulatorwiki | autocomplete | why are the games not working | - | - | body | add-section | match-guide | 45 |
-| 21 | lunariumwiki | autocomplete | lunarium game map | - | - | body | add-section | exploration-guide | 45 |
-| 22 | lunariumwiki | autocomplete | lunarium interactive map | - | - | heading | add-section | exploration-guide | 45 |
-| 23 | lunariumwiki | autocomplete | how long to beat golden sun | - | - | none | new-page | - | 45 |
-| 24 | lunariumwiki | autocomplete | how long to beat dusk | - | - | none | new-page | - | 45 |
-| 25 | lunariumwiki | autocomplete | how long to beat for the king | - | - | body | add-section | boss-guide | 45 |
-| 26 | sephiriawiki | autocomplete | sephiria builds tier list | - | - | heading | add-section | crossbow-build-guide | 45 |
-| 27 | sephiriawiki | autocomplete | sephiria builds planet | - | - | heading | add-section | combo-system-guide | 45 |
-| 28 | sephiriawiki | autocomplete | sephiria builds korean | - | - | body | add-section | costume-stats-and-character-unlocks-guide | 45 |
-| 29 | sephiriawiki | autocomplete | sephiria build code | - | - | body | add-section | coop-freeze-recovery-guide | 45 |
-| 30 | sephiriawiki | autocomplete | sephiria build preset | - | - | heading | add-section | inventory-side-bag-guide | 45 |
+| 1 | queensdomainwiki | gsc-gap | queens domain top of tower of knowledge | 298 | 8.56 | heading | add-section | tower-of-knowledge-walkthrough | 256 |
+| 2 | queensdomainwiki | gsc-gap | queens domain stuck in tower of knowledge | 119 | 8.39 | heading | add-section | tower-of-knowledge-walkthrough | 102 |
+| 3 | queensdomainwiki | gsc-gap | queens domain final boss | 84 | 7.55 | heading | add-section | all-bosses | 73 |
+| 4 | queensdomainwiki | gsc-gap | strange silver etched skull queens domain | 57 | 7.67 | body | add-section | silver-skulls-and-mementos | 70 |
+| 5 | bigwalkwiki | gsc-gap | big walk wikipedia | 40 | 9.03 | none | new-page | - | 68 |
+| 6 | queensdomainwiki | gsc-gap | queens domain hardest boss | 54 | 7.22 | body | add-section | all-bosses | 67 |
+| 7 | queensdomainwiki | gsc-gap | queens domain platinum | 76 | 7.21 | heading | add-section | endings-and-achievements | 67 |
+| 8 | queensdomainwiki | gsc-gap | queens domain first boss | 76 | 8.18 | heading | add-section | deimpo-mausoleum-walkthrough | 66 |
+| 9 | casualtiesunknownwiki | gsc-gap | can you play casualties unknown multiplayer | 50 | 7.42 | body | add-section | multiplayer-and-coop-guide | 61 |
+| 10 | queensdomainwiki | gsc-gap | queens domain ending 4 explained | 49 | 6.98 | body | add-section | tower-of-knowledge-walkthrough | 61 |
+| 11 | queensdomainwiki | gsc-gap | silver etched skulls queens domain | 50 | 7.42 | body | add-section | silver-skulls-and-mementos | 61 |
+| 12 | bigwalkwiki | gsc-gap | can you play big walk with 2 people | 48 | 10.21 | body | add-section | multiplayer-coop-guide | 56 |
+| 13 | queensdomainwiki | gsc-gap | queens domain skeleton boss | 62 | 6.52 | heading | add-section | all-bosses | 55 |
+| 14 | queensdomainwiki | gsc-gap | top of tower of knowledge queens domain | 62 | 8.79 | heading | add-section | tower-of-knowledge-walkthrough | 53 |
+| 15 | shiftatmidnightwiki | gsc-gap | frank park shift at midnight | 41 | 7.15 | body | add-section | new-customers-guide | 51 |
+| 16 | bigwalkwiki | gsc-gap | big walk push to talk button | 57 | 7.54 | heading | add-section | controls-guide | 50 |
+| 17 | shiftatmidnightwiki | gsc-gap | shift at midnight deer man | 39 | 5.44 | body | add-section | antler-men-forest-folk-guide | 50 |
+| 18 | queensdomainwiki | gsc-gap | queens domain temple of knowledge | 55 | 7.09 | heading | add-section | tower-of-knowledge-walkthrough | 49 |
+| 19 | queensdomainwiki | gsc-gap | queens domain witch boss | 40 | 7.38 | body | add-section | all-bosses | 49 |
+| 20 | queensdomainwiki | gsc-gap | queens domain true ending | 55 | 7.84 | heading | add-section | endings-and-achievements | 48 |
+| 21 | queensdomainwiki | gsc-gap | queens domain tower of knowledge top | 55 | 8.51 | heading | add-section | tower-of-knowledge-walkthrough | 47 |
+| 22 | queensdomainwiki | gsc-gap | queens domain strange silver etched skull | 38 | 7.97 | body | add-section | silver-skulls-and-mementos | 46 |
+| 23 | monomoonwiki | autocomplete | monomoon elevator secret | - | - | body | add-section | beginner-guide | 45 |
+| 24 | tearsofmetalwiki | autocomplete | tears of metal characters tier list | - | - | body | add-section | heroes-tier-list | 45 |
+| 25 | tearsofmetalwiki | autocomplete | tears of metal character list | - | - | body | add-section | achievements-guide | 45 |
+| 26 | tearsofmetalwiki | autocomplete | tears of metal character builds | - | - | heading | add-section | patch-notes | 45 |
+| 27 | laceysflashgameswiki | autocomplete | how to play tv game | - | - | none | new-page | - | 45 |
+| 28 | laceysflashgameswiki | autocomplete | how to break maisie's magical potions | - | - | none | new-page | - | 45 |
+| 29 | mistfallhunterwiki | autocomplete | mistfall hunter duo tier list | - | - | heading | add-section | boss-guide | 45 |
+| 30 | restorywiki | autocomplete | how to reshare stories | - | - | none | new-page | - | 45 |
 
 ## 分站摘要
 
 | 站点 | 游戏名 | PV(30d) | 状态 | GSC | 曝光 | 页面数 | 缺口 | 下拉数 | 任务数 | 下拉错误 |
 |---|---|---:|---|---|---:|---:|---:|---:|---:|---|
-| dragonswordwiki | DragonSword: Awakening | 560 | 加码 | ok | 10202 | 24 | 0 | 58 | 1 | - |
-| ironnestwiki | IRON NEST: Heavy Turret Simulator | 408 | 加码 | ok | 14173 | 23 | 4 | 55 | 10 | - |
-| expeditionssamuraiwiki | Expeditions: Samurai | 371 | 加码 | ok | 3456 | 35 | 0 | 35 | 1 | - |
-| relicfirstguardianwiki | The Relic: First Guardian | 371 | 加码 | ok | 4754 | 33 | 0 | 37 | 2 | - |
-| tapetotapewiki | Tape to Tape | 364 | 加码 | ok | 7079 | 8 | 7 | 43 | 16 | - |
-| fallentearwiki | Fallen Tear: The Ascension | 339 | 加码 | ok | 2190 | 19 | 0 | 32 | 6 | - |
-| psychosleuthwiki | Psycho-Sleuth | 159 | 维持 | ok | 1329 | 9 | 0 | 29 | 0 | - |
-| vahrinscallwiki | Vahrin | 123 | 维持 | ok | 1299 | 26 | 0 | 41 | 0 | - |
-| footballlifesimulatorwiki | Football Life Simulator | 110 | 维持 | ok | 894 | 8 | 0 | 43 | 3 | - |
-| lunariumwiki | Lunarium | 104 | 维持 | ok | 3141 | 21 | 0 | 30 | 5 | - |
-| sephiriawiki | Sephiria | 909 | 加码 | ok | 19057 | 48 | 6 | 52 | 18 | - |
-| spiritvalewiki | SpiritVale | 888 | 加码 | ok | 9449 | 52 | 1 | 37 | 5 | - |
+| monomoonwiki | MONOMOON | 376 | 维持 | ok | 10834 | 8 | 2 | 57 | 4 | - |
+| tearsofmetalwiki | Tears of Metal | 344 | 加码 | ok | 5818 | 42 | 0 | 49 | 3 | - |
+| laceysflashgameswiki | Lacey | 250 | 加码 | ok | 6956 | 7 | 3 | 35 | 8 | - |
+| mistfallhunterwiki | Mistfall Hunter | 235 | 加码 | ok | 2111 | 40 | 0 | 57 | 2 | - |
+| restorywiki | ReStory: Chill Electronics Repairs | 221 | 维持 | ok | 7288 | 19 | 0 | 53 | 13 | - |
+| casualtiesunknownwiki | Casualties: Unknown | 211 | 维持 | ok | 24584 | 9 | 3 | 58 | 3 | - |
+| bigwalkwiki | Big Walk | 166 | 维持 | ok | 12615 | 18 | 12 | 56 | 22 | - |
+| boneholdwiki | Bonehold | 126 | 维持 | ok | 3571 | 25 | 0 | 40 | 2 | - |
+| neonabyss2wiki | Neon Abyss 2 | 120 | 加码 | ok | 1942 | 12 | 2 | 37 | 4 | - |
+| sovereigntowerwiki | Sovereign Tower | 109 | 加码 | ok | 3614 | 21 | 1 | 39 | 8 | - |
+| shiftatmidnightwiki | Shift At Midnight | 1312 | 加码 | ok | 41514 | 84 | 37 | 60 | 38 | - |
+| queensdomainwiki | Queen | 652 | 加码 | ok | 43062 | 13 | 92 | 60 | 97 | - |
 
 ## 规则
 
