@@ -1178,5 +1178,15 @@
       "hash": "88b23d654ba5",
       "deployedAt": "2026-12-19T06:36:08.169Z"
     }
+  },
+  "dumpstergangwiki": {
+    "global": {
+      "hash": "40f456257091",
+      "deployedAt": "2026-12-20T23:31:40.303Z"
+    },
+    "guide": {
+      "hash": "cfe7d3d8bedc",
+      "deployedAt": "2026-12-20T23:31:40.303Z"
+    }
   }
 }
