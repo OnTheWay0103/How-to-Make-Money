@@ -16,7 +16,7 @@
       "lastGscStatus": "ok"
     },
     "gotownwiki": {
-      "lastProcessed": "2026-12-19T20:57:33.949Z",
+      "lastProcessed": "2026-12-20T17:12:40.435Z",
       "lastTasks": 7,
       "lastGscStatus": "ok"
     },
@@ -26,8 +26,8 @@
       "lastGscStatus": "ok"
     },
     "gonefishingwiki": {
-      "lastProcessed": "2026-12-19T21:12:32.332Z",
-      "lastTasks": 5,
+      "lastProcessed": "2026-12-20T17:12:40.435Z",
+      "lastTasks": 4,
       "lastGscStatus": "ok"
     },
     "expeditionssamuraiwiki": {
@@ -46,7 +46,7 @@
       "lastGscStatus": "ok"
     },
     "shiftatmidnightwiki": {
-      "lastProcessed": "2026-12-19T21:12:32.333Z",
+      "lastProcessed": "2026-12-20T17:12:40.435Z",
       "lastTasks": 38,
       "lastGscStatus": "ok"
     },
@@ -81,7 +81,7 @@
       "lastGscStatus": "ok"
     },
     "blinddescentwiki": {
-      "lastProcessed": "2026-12-19T20:57:33.949Z",
+      "lastProcessed": "2026-12-20T17:12:40.435Z",
       "lastTasks": 6,
       "lastGscStatus": "ok"
     },
@@ -106,7 +106,7 @@
       "lastGscStatus": "no-data"
     },
     "cpm2wiki": {
-      "lastProcessed": "2026-12-19T20:57:33.949Z",
+      "lastProcessed": "2026-12-20T17:12:40.435Z",
       "lastTasks": 15,
       "lastGscStatus": "ok"
     },
@@ -236,8 +236,8 @@
       "lastGscStatus": "ok"
     },
     "groundbranchwiki": {
-      "lastProcessed": "2026-12-19T20:57:33.949Z",
-      "lastTasks": 7,
+      "lastProcessed": "2026-12-20T17:12:40.435Z",
+      "lastTasks": 5,
       "lastGscStatus": "ok"
     },
     "lowbudgetrepairswiki": {
@@ -286,12 +286,12 @@
       "lastGscStatus": "ok"
     },
     "moonlightpeakswiki": {
-      "lastProcessed": "2026-12-19T20:57:33.949Z",
+      "lastProcessed": "2026-12-20T17:12:40.435Z",
       "lastTasks": 18,
       "lastGscStatus": "ok"
     },
     "mycopunkwiki": {
-      "lastProcessed": "2026-12-19T20:57:33.949Z",
+      "lastProcessed": "2026-12-20T17:12:40.435Z",
       "lastTasks": 3,
       "lastGscStatus": "ok"
     },
@@ -376,8 +376,8 @@
       "lastGscStatus": "ok"
     },
     "zedzonewiki": {
-      "lastProcessed": "2026-12-19T20:57:33.949Z",
-      "lastTasks": 10,
+      "lastProcessed": "2026-12-20T17:12:40.435Z",
+      "lastTasks": 12,
       "lastGscStatus": "ok"
     },
     "voidbreakerwiki": {
@@ -411,13 +411,13 @@
       "lastGscStatus": "ok"
     },
     "queensdomainwiki": {
-      "lastProcessed": "2026-12-19T20:57:33.949Z",
-      "lastTasks": 91,
+      "lastProcessed": "2026-12-20T17:12:40.435Z",
+      "lastTasks": 97,
       "lastGscStatus": "ok"
     },
     "warhammersurvivorswiki": {
-      "lastProcessed": "2026-12-19T20:57:33.949Z",
-      "lastTasks": 24,
+      "lastProcessed": "2026-12-20T17:12:40.435Z",
+      "lastTasks": 25,
       "lastGscStatus": "ok"
     },
     "neonabyss2wiki": {
@@ -426,7 +426,7 @@
       "lastGscStatus": "ok"
     },
     "phantomtowerwiki": {
-      "lastProcessed": "2026-12-19T20:57:33.949Z",
+      "lastProcessed": "2026-12-20T17:12:40.435Z",
       "lastTasks": 6,
       "lastGscStatus": "ok"
     },
@@ -451,5 +451,5 @@
       "lastGscStatus": "ok"
     }
   },
-  "lastRun": "2026-12-20"
+  "lastRun": "2026-12-21"
 }

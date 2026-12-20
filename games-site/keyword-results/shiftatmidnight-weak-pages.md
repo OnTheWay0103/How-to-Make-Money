@@ -1,6 +1,6 @@
 # Shift At Midnight Wiki（shiftatmidnightwiki.vercel.app）弱页 — CTR 自参照
 
-- 数据窗口：2026-11-21 → 2026-12-18（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-11-22 → 2026-12-19（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算。
 - 筛选：曝光 ≥ 100；按平均排名分桶（1-3 / 4-10 / 11-20 / 21-50）；桶内少于 3 页一律「样本不足」不判定。
 - 判定：页面 CTR < 同桶中位数 × 0.5 → 改标题；倍数 = 本页 CTR ÷ 同桶中位数。
@@ -9,32 +9,33 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/story-walkthrough | 16031 | 151 | 0.94% | 7.0 | 0.98% | 0.96 | shift at midnight | — |
-| /guides/enemy-bestiary | 6646 | 64 | 0.96% | 7.0 | 0.98% | 0.98 | shift at midnight bear | — |
-| /guides/norbert-the-gnome-guide | 5225 | 51 | 0.98% | 5.1 | 0.98% | 0.99 | shift at midnight norbert | — |
-| /guides/dentist-guide | 2850 | 28 | 0.98% | 5.6 | 0.98% | 1.00 | the dentist shift at midnight | — |
-| /guides/endings-explained-guide | 2352 | 17 | 0.72% | 6.7 | 0.98% | 0.74 | shift at midnight you owe us life | — |
-| /guides/endings-guide | 2289 | 17 | 0.74% | 7.9 | 0.98% | 0.76 | final warning the never ending shift | — |
-| /guides/beginner-guide | 2183 | 12 | 0.55% | 9.8 | 0.98% | 0.56 | how to play shift at midnight | — |
-| /guides/doppelganger-guide | 1965 | 19 | 0.97% | 6.7 | 0.98% | 0.98 | shift at midnight all doppelgangers | — |
-| /guides/money-guide | 1597 | 34 | 2.13% | 6.2 | 0.98% | 2.17 | money shift game | — |
-| /guides/bug-fixes-stuck-items-softlocks | 1379 | 26 | 1.89% | 4.8 | 0.98% | 1.92 | shift at midnight menu bug | — |
-| / | 1330 | 9 | 0.68% | 12.2 | — | — | shift at midnight wiki | 样本不足 |
-| /guides/new-customers-guide | 1166 | 2 | 0.17% | 7.1 | 0.98% | 0.17 | frank park shift at midnight | 改 title/description |
-| /guides/pets-guide | 1013 | 10 | 0.99% | 6.2 | 0.98% | 1.00 | shift at midnight pets | — |
-| /guides/faq-content | 763 | 1 | 0.13% | 9.5 | 0.98% | 0.13 | shift at midnight | 改 title/description |
-| /guides/after-night-13-guide | 462 | 17 | 3.68% | 7.9 | 0.98% | 3.75 | shift at midnight night 13 | — |
-| /guides/entity-survival-guide | 396 | 2 | 0.51% | 5.5 | 0.98% | 0.51 | shift at midnight entity | — |
-| /guides/controller-support-steam-deck-guide | 374 | 4 | 1.07% | 6.5 | 0.98% | 1.09 | shift at midnight controller support | — |
-| /guides/forest-limbs-stuck-guide | 263 | 10 | 3.80% | 4.2 | 0.98% | 3.87 | shift at midnight limbs in forest | — |
-| /tier-list | 242 | 6 | 2.48% | 5.7 | 0.98% | 2.52 | shift at midnight weapons | — |
-| /guides/multiplayer-faq-guide | 238 | 2 | 0.84% | 6.2 | 0.98% | 0.86 | shift at midnight split screen | — |
-| /guides/private-lobby-guide | 203 | 2 | 0.99% | 9.3 | 0.98% | 1.00 | shift at midnight join mid game | — |
-| /guides/coop-strategy-guide | 171 | 3 | 1.75% | 6.6 | 0.98% | 1.79 | shift at midnight coop | — |
-| /guides/restocking-stuck-guide | 155 | 6 | 3.87% | 4.3 | 0.98% | 3.94 | shift at midnight stuck stocking shelf | — |
-| /guides/disconnected-from-host-guide | 135 | 6 | 4.44% | 4.3 | 0.98% | 4.52 | shift at midnight disconnected from host | — |
-| /guides/music-box-location-guide | 125 | 2 | 1.60% | 8.6 | 0.98% | 1.63 | shift at midnight music box location | — |
-| /guides/customers-walking-out-doppelgangers-guide | 111 | 2 | 1.80% | 6.5 | 0.98% | 1.83 | who gets off at midnight | — |
-| /guides/customer-stuck-duplicate-guide | 110 | 0 | 0.00% | 4.9 | 0.98% | 0.00 | shift at midnight stuck stocking shelf | 改 title/description |
-| /guides/emotion-scanner-missing-guide | 105 | 0 | 0.00% | 5.8 | 0.98% | 0.00 | shift at midnight emotion detector | 改 title/description |
+| /guides/story-walkthrough | 15923 | 145 | 0.91% | 7.0 | 0.97% | 0.94 | shift at midnight | — |
+| /guides/enemy-bestiary | 6689 | 69 | 1.03% | 7.0 | 0.97% | 1.07 | shift at midnight bear | — |
+| /guides/norbert-the-gnome-guide | 5317 | 51 | 0.96% | 5.1 | 0.97% | 0.99 | shift at midnight norbert | — |
+| /guides/dentist-guide | 2796 | 27 | 0.97% | 5.5 | 0.97% | 1.00 | the dentist shift at midnight | — |
+| /guides/endings-guide | 2353 | 18 | 0.76% | 7.8 | 0.97% | 0.79 | shift at midnight ending | — |
+| /guides/endings-explained-guide | 2297 | 17 | 0.74% | 6.8 | 0.97% | 0.77 | shift at midnight you owe us life | — |
+| /guides/beginner-guide | 2189 | 12 | 0.55% | 9.8 | 0.97% | 0.57 | how to play shift at midnight | — |
+| /guides/doppelganger-guide | 1987 | 18 | 0.91% | 6.7 | 0.97% | 0.94 | shift at midnight doppelganger | — |
+| /guides/money-guide | 1583 | 36 | 2.27% | 6.1 | 0.97% | 2.36 | money shift game | — |
+| /guides/bug-fixes-stuck-items-softlocks | 1408 | 23 | 1.63% | 4.8 | 0.97% | 1.69 | shift at midnight menu bug | — |
+| / | 1346 | 9 | 0.67% | 12.1 | — | — | shift at midnight wiki | 样本不足 |
+| /guides/new-customers-guide | 1199 | 2 | 0.17% | 7.1 | 0.97% | 0.17 | frank park shift at midnight | 改 title/description |
+| /guides/pets-guide | 1036 | 10 | 0.97% | 6.2 | 0.97% | 1.00 | shift at midnight pets | — |
+| /guides/faq-content | 887 | 1 | 0.11% | 9.1 | 0.97% | 0.12 | shift at midnight | 改 title/description |
+| /guides/after-night-13-guide | 469 | 17 | 3.62% | 7.5 | 0.97% | 3.75 | shift at midnight night 13 | — |
+| /guides/entity-survival-guide | 399 | 3 | 0.75% | 5.5 | 0.97% | 0.78 | shift at midnight entity | — |
+| /guides/controller-support-steam-deck-guide | 368 | 3 | 0.82% | 6.5 | 0.97% | 0.84 | shift at midnight controller support | — |
+| /guides/multiplayer-faq-guide | 332 | 2 | 0.60% | 6.5 | 0.97% | 0.62 | shift at midnight local co op | — |
+| /guides/forest-limbs-stuck-guide | 270 | 10 | 3.70% | 4.2 | 0.97% | 3.84 | shift at midnight limbs in forest | — |
+| /tier-list | 237 | 6 | 2.53% | 5.8 | 0.97% | 2.62 | shift at midnight weapons | — |
+| /guides/private-lobby-guide | 203 | 2 | 0.99% | 9.3 | 0.97% | 1.02 | shift at midnight join mid game | — |
+| /guides/coop-strategy-guide | 180 | 3 | 1.67% | 6.8 | 0.97% | 1.73 | shift at midnight coop | — |
+| /guides/disconnected-from-host-guide | 167 | 8 | 4.79% | 4.1 | 0.97% | 4.96 | shift at midnight disconnected from host | — |
+| /guides/restocking-stuck-guide | 155 | 6 | 3.87% | 4.3 | 0.97% | 4.01 | shift at midnight stuck stocking shelf | — |
+| /guides/customer-stuck-duplicate-guide | 144 | 0 | 0.00% | 5.0 | 0.97% | 0.00 | shift at midnight stuck stocking shelf | 改 title/description |
+| /guides/coop-items-disappearing-guide | 125 | 6 | 4.80% | 4.2 | 0.97% | 4.97 | shift at midnight cant pick up items | — |
+| /guides/music-box-location-guide | 125 | 2 | 1.60% | 8.6 | 0.97% | 1.66 | shift at midnight music box location | — |
+| /guides/customers-walking-out-doppelgangers-guide | 111 | 2 | 1.80% | 6.5 | 0.97% | 1.87 | who gets off at midnight | — |
+| /guides/emotion-scanner-missing-guide | 111 | 0 | 0.00% | 5.7 | 0.97% | 0.00 | shift at midnight emotion detector | 改 title/description |
 

@@ -1,6 +1,6 @@
 # Phantom Tower Wiki（phantomtowerwiki.vercel.app）弱页 — CTR 自参照
 
-- 数据窗口：2026-11-21 → 2026-12-18（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-11-22 → 2026-12-19（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算。
 - 筛选：曝光 ≥ 100；按平均排名分桶（1-3 / 4-10 / 11-20 / 21-50）；桶内少于 3 页一律「样本不足」不判定。
 - 判定：页面 CTR < 同桶中位数 × 0.5 → 改标题；倍数 = 本页 CTR ÷ 同桶中位数。
@@ -9,8 +9,7 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| / | 256 | 9 | 3.52% | 7.7 | 3.87% | 0.91 | phantom tower | — |
-| /guides/advanced-strategies | 166 | 7 | 4.22% | 7.7 | 3.87% | 1.09 | phantom tower best class | — |
-| /tier-list | 144 | 9 | 6.25% | 9.1 | 3.87% | 1.62 | phantom tower best class | — |
-| /guides/beginner-guide | 121 | 2 | 1.65% | 10.0 | 3.87% | 0.43 | phantom guide | 改 title/description |
+| / | 258 | 9 | 3.49% | 7.6 | 4.58% | 0.76 | phantom tower | — |
+| /guides/advanced-strategies | 153 | 7 | 4.58% | 7.9 | 4.58% | 1.00 | phantom tower best class | — |
+| /tier-list | 141 | 9 | 6.38% | 9.2 | 4.58% | 1.40 | phantom tower best class | — |
 

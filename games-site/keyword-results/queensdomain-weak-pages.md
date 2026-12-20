@@ -1,6 +1,6 @@
 # Queen（queensdomainwiki.vercel.app）弱页 — CTR 自参照
 
-- 数据窗口：2026-11-21 → 2026-12-18（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-11-22 → 2026-12-19（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算。
 - 筛选：曝光 ≥ 100；按平均排名分桶（1-3 / 4-10 / 11-20 / 21-50）；桶内少于 3 页一律「样本不足」不判定。
 - 判定：页面 CTR < 同桶中位数 × 0.5 → 改标题；倍数 = 本页 CTR ÷ 同桶中位数。
@@ -9,16 +9,16 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/tower-of-knowledge-walkthrough | 10431 | 67 | 0.64% | 7.8 | 0.52% | 1.24 | queens domain tower of knowledge | — |
-| /guides/endings-and-achievements | 6878 | 12 | 0.17% | 8.3 | 0.52% | 0.34 | queens domain endings | 改 title/description |
-| /guides/all-bosses | 5491 | 49 | 0.89% | 7.3 | 0.52% | 1.72 | queens domain whale boss | — |
-| /guides/map-and-treasure-rooms | 4009 | 111 | 2.77% | 8.0 | 0.52% | 5.33 | queens domain all chests | — |
-| /guides/silver-skulls-and-mementos | 3127 | 49 | 1.57% | 7.8 | 0.52% | 3.02 | queens domain silver skulls | — |
-| /guides/beginner-guide | 2563 | 19 | 0.74% | 8.2 | 0.52% | 1.43 | queens domain how to dodge | — |
-| /guides/deimpo-mausoleum-walkthrough | 2341 | 9 | 0.38% | 7.9 | 0.52% | 0.74 | queens domain mausoleum | — |
-| /guides/ancient-world-walkthrough | 2256 | 8 | 0.35% | 8.2 | 0.52% | 0.68 | queens domain ancient world | — |
-| /guides/shop-and-ancient-coins | 1766 | 7 | 0.40% | 7.1 | 0.52% | 0.76 | queens domain ancient coin farm | — |
-| /tier-list | 1395 | 29 | 2.08% | 8.5 | 0.52% | 4.00 | queens domain what to buy first | — |
-| /guides/key-items-and-lenses | 537 | 1 | 0.19% | 9.6 | 0.52% | 0.36 | queens domain shop key | 改 title/description |
-| /guides/siraatsu-castle-walkthrough | 340 | 0 | 0.00% | 7.8 | 0.52% | 0.00 | queen's domain castle | 改 title/description |
+| /guides/tower-of-knowledge-walkthrough | 11029 | 72 | 0.65% | 7.8 | 0.53% | 1.23 | queens domain tower of knowledge | — |
+| /guides/endings-and-achievements | 7342 | 13 | 0.18% | 8.3 | 0.53% | 0.33 | queens domain endings | 改 title/description |
+| /guides/all-bosses | 6398 | 51 | 0.80% | 7.3 | 0.53% | 1.51 | queens domain whale boss | — |
+| /guides/map-and-treasure-rooms | 4306 | 121 | 2.81% | 8.0 | 0.53% | 5.31 | queens domain all chests | — |
+| /guides/silver-skulls-and-mementos | 3134 | 49 | 1.56% | 7.8 | 0.53% | 2.95 | queens domain silver skulls | — |
+| /guides/beginner-guide | 2686 | 21 | 0.78% | 8.2 | 0.53% | 1.48 | queens domain how to dodge | — |
+| /guides/deimpo-mausoleum-walkthrough | 2347 | 9 | 0.38% | 7.9 | 0.53% | 0.72 | queens domain mausoleum | — |
+| /guides/ancient-world-walkthrough | 2256 | 8 | 0.35% | 8.2 | 0.53% | 0.67 | queens domain ancient world | — |
+| /guides/shop-and-ancient-coins | 1969 | 8 | 0.41% | 7.1 | 0.53% | 0.77 | queens domain ancient coin farm | — |
+| /tier-list | 1462 | 33 | 2.26% | 8.4 | 0.53% | 4.26 | queens domain what to buy first | — |
+| /guides/key-items-and-lenses | 538 | 1 | 0.19% | 9.6 | 0.53% | 0.35 | queens domain shop key | 改 title/description |
+| /guides/siraatsu-castle-walkthrough | 343 | 0 | 0.00% | 7.8 | 0.53% | 0.00 | queen's domain castle | 改 title/description |
 

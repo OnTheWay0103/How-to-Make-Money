@@ -1,6 +1,6 @@
 # ZED ZONE Wiki（zedzonewiki.vercel.app）GSC 缺口词
 
-- 数据窗口：2026-11-21 → 2026-12-18（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-11-22 → 2026-12-19（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
 - 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 9 条、已有独立页 13 条、已有专门小节 7 条、只在正文提过 4 条。
 
@@ -10,7 +10,7 @@
 
 | query | 曝光 | 点击 | CTR | 平均排名 | 建议页型 | 现有最接近的页 | 判定 |
 |---|---|---|---|---|---|---|---|
-| zed zone electricity | 12 | 0 | 0.00% | 4.2 | 核心机制 | zed-zone-base-building | 观察 |
+| zed zone electricity | 11 | 0 | 0.00% | 4.5 | 核心机制 | zed-zone-base-building | 观察 |
 
 共 1 条候选，其中「该写」0 条。
 
@@ -20,8 +20,8 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| zed zone dedicated server | 24 | 3.7 | zed-zone-multiplayer |
-| zed zone roof | 12 | 3.8 | zed-zone-base-building |
+| zed zone dedicated server | 23 | 3.8 | zed-zone-multiplayer |
+| zed zone roof | 13 | 3.8 | zed-zone-base-building |
 | zed zone basement | 11 | 2.7 | zed-zone-survival-guide |
 | zed zone armor | 11 | 9.5 | zed-zone-beginner-guide |
 
