@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="780" viewBox="0 0 900 780" role="img" aria-labelledby="title desc">
+  <title id="title">Shift At Midnight 13-night story walkthrough roadmap</title>
+  <desc id="desc">Roadmap of the 13 Shift At Midnight Story Mode shifts grouped into four phases. Phase 1 (shifts 1 to 4): first shift, generator sabotage, pet medicine bill, gas pumps and rats. Phase 2 (shifts 5 to 8): blood rain and correct-bus rule, forest limbs, the Dentist arrives with the Louisa Mari name trap, volume night. Phase 3 (shifts 9 to 12): fake Clyde and music box, grave task and 250 dollar surgery reveal, cash for surgery with the Andal Khan name trap, self-doppelgangers and the Clyde call decision. Phase 4 (shift 13): swarm finale, Dentist chase and Clyde cutscene. Ending check after Night 13: calling Clyde leads to Grave Decision; no call with 250 dollars personal cash leads to True Ending; no call with under 250 dollars leads to Empty Home. Official campaign length is 13 randomly generated shifts; night beats and fake rosters are community-documented and lineups can vary between runs. Checked 21 December 2026.</desc>
+  <defs>
+    <style>
+      .t { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #f3f4f6; }
+      .h { font-weight: 700; }
+      .muted { fill: #cbd5e1; }
+      .accent { fill: #fbbf24; }
+      .ok { fill: #34d399; }
+      .box { fill: #1a1a3e; stroke: #4c4c8a; stroke-width: 1.5; }
+      .box-final { fill: #261b33; stroke: #f59e0b; stroke-width: 1.5; }
+      .box-end { fill: #162a2a; stroke: #34d399; stroke-width: 1.5; }
+    </style>
+  </defs>
+
+  <rect width="900" height="780" fill="#0f1020"/>
+
+  <text x="450" y="34" text-anchor="middle" class="t h" font-size="21">Shift At Midnight: 13-night story roadmap</text>
+  <text x="450" y="57" text-anchor="middle" class="t muted" font-size="13">Story Mode = 13 randomly generated shifts · Official length from Steam · Checked 21 December 2026</text>
+
+  <!-- Phase 1 -->
+  <text x="30" y="86" class="t accent h" font-size="13">PHASE 1 · SHIFTS 1–4 · ONBOARDING — routine, quotas, simple tells</text>
+  <rect x="30" y="94" width="195" height="118" rx="10" class="box"/>
+  <text x="44" y="113" class="t accent h" font-size="13">Shift 1</text>
+  <text x="44" y="130" class="t h" font-size="12">First shift</text>
+  <text x="44" y="148" class="t muted" font-size="11">Road car event · first attack</text>
+  <text x="44" y="166" class="t" font-size="11">Fakes: Nathan Calloway,</text>
+  <text x="44" y="180" class="t" font-size="11">Julietta Granger</text>
+  <text x="44" y="199" class="t ok" font-size="10.5">Clyde &amp; Bonnie are human</text>
+
+  <rect x="245" y="94" width="195" height="118" rx="10" class="box"/>
+  <text x="259" y="113" class="t accent h" font-size="13">Shift 2</text>
+  <text x="259" y="130" class="t h" font-size="12">Generator sabotage</text>
+  <text x="259" y="148" class="t muted" font-size="11">Lights out · Norbert appears</text>
+  <text x="259" y="166" class="t" font-size="11">Fakes: Natasha Lin,</text>
+  <text x="259" y="180" class="t" font-size="11">Emilia Carter</text>
+  <text x="259" y="199" class="t ok" font-size="10.5">Do not shoot Norbert</text>
+
+  <rect x="460" y="94" width="195" height="118" rx="10" class="box"/>
+  <text x="474" y="113" class="t accent h" font-size="13">Shift 3</text>
+  <text x="474" y="130" class="t h" font-size="12">Medicine bill</text>
+  <text x="474" y="148" class="t muted" font-size="11">Pet subplot begins</text>
+  <text x="474" y="166" class="t" font-size="11">Fake: Tommy Delgado</text>
+  <text x="474" y="180" class="t" font-size="11">(first visit only)</text>
+  <text x="474" y="199" class="t ok" font-size="10.5">Meds due within 3 shifts</text>
+
+  <rect x="675" y="94" width="195" height="118" rx="10" class="box"/>
+  <text x="689" y="113" class="t accent h" font-size="13">Shift 4</text>
+  <text x="689" y="130" class="t h" font-size="12">Gas pumps &amp; rats</text>
+  <text x="689" y="148" class="t muted" font-size="11">Rat bonus task</text>
+  <text x="689" y="166" class="t" font-size="11">Fakes: Keith Hargreaves,</text>
+  <text x="689" y="180" class="t" font-size="11">Driver, Martha Collins,</text>
+  <text x="689" y="194" class="t" font-size="11">Ray Rowland</text>
+
+  <!-- Phase 2 -->
+  <text x="30" y="232" class="t accent h" font-size="13">PHASE 2 · SHIFTS 5–8 · ESCALATION — blood rain, the Dentist, name traps</text>
+  <rect x="30" y="240" width="195" height="118" rx="10" class="box"/>
+  <text x="44" y="259" class="t accent h" font-size="13">Shift 5</text>
+  <text x="44" y="276" class="t h" font-size="12">Blood rain</text>
+  <text x="44" y="294" class="t muted" font-size="11">Arsenal unreliable · traps</text>
+  <text x="44" y="312" class="t" font-size="11">Fakes: Driver, Anita Varma,</text>
+  <text x="44" y="326" class="t" font-size="11">Elena Park</text>
+  <text x="44" y="345" class="t ok" font-size="10.5">Board the correct bus</text>
+
+  <rect x="245" y="240" width="195" height="118" rx="10" class="box"/>
+  <text x="259" y="259" class="t accent h" font-size="13">Shift 6</text>
+  <text x="259" y="276" class="t h" font-size="12">Forest limbs</text>
+  <text x="259" y="294" class="t muted" font-size="11">Flashlight cleanup</text>
+  <text x="259" y="312" class="t" font-size="11">Fakes: Jade Sinclair,</text>
+  <text x="259" y="326" class="t" font-size="11">Ramona Delgado,</text>
+  <text x="259" y="340" class="t" font-size="11">Harold Brant, Driver</text>
+
+  <rect x="460" y="240" width="195" height="118" rx="10" class="box"/>
+  <text x="474" y="259" class="t accent h" font-size="13">Shift 7</text>
+  <text x="474" y="276" class="t h" font-size="12">The Dentist arrives</text>
+  <text x="474" y="294" class="t muted" font-size="11">Thieves · Louisa Mari trap</text>
+  <text x="474" y="312" class="t" font-size="11">Fakes: Louisa Mari (1st),</text>
+  <text x="474" y="326" class="t" font-size="11">Herbert, Richard McCree,</text>
+  <text x="474" y="340" class="t" font-size="11">Driver</text>
+
+  <rect x="675" y="240" width="195" height="118" rx="10" class="box"/>
+  <text x="689" y="259" class="t accent h" font-size="13">Shift 8</text>
+  <text x="689" y="276" class="t h" font-size="12">Volume night</text>
+  <text x="689" y="294" class="t muted" font-size="11">More customers, no new trick</text>
+  <text x="689" y="312" class="t" font-size="11">Fakes: Driver, Daria Groves,</text>
+  <text x="689" y="326" class="t" font-size="11">David Kennedy,</text>
+  <text x="689" y="340" class="t" font-size="11">Lisa Cannon</text>
+
+  <!-- Phase 3 -->
+  <text x="30" y="378" class="t accent h" font-size="13">PHASE 3 · SHIFTS 9–12 · SIEGE — music box, $250 reveal, the Clyde call</text>
+  <rect x="30" y="386" width="195" height="118" rx="10" class="box"/>
+  <text x="44" y="405" class="t accent h" font-size="13">Shift 9</text>
+  <text x="44" y="422" class="t h" font-size="12">Fake Clyde</text>
+  <text x="44" y="440" class="t muted" font-size="11">Music box / Marionette risk</text>
+  <text x="44" y="458" class="t" font-size="11">Fakes: Aria Romero,</text>
+  <text x="44" y="472" class="t" font-size="11">fake Clyde Dawson</text>
+  <text x="44" y="491" class="t ok" font-size="10.5">Verify before shooting</text>
+
+  <rect x="245" y="386" width="195" height="118" rx="10" class="box"/>
+  <text x="259" y="405" class="t accent h" font-size="13">Shift 10</text>
+  <text x="259" y="422" class="t h" font-size="12">Grave task</text>
+  <text x="259" y="440" class="t muted" font-size="11">Bucket → liquid → grave</text>
+  <text x="259" y="458" class="t" font-size="11">Fakes: Rudnick Wex,</text>
+  <text x="259" y="472" class="t" font-size="11">Vivien Marrow, Net Pongsak</text>
+  <text x="259" y="491" class="t ok" font-size="10.5">$250 surgery revealed</text>
+
+  <rect x="460" y="386" width="195" height="118" rx="10" class="box"/>
+  <text x="474" y="405" class="t accent h" font-size="13">Shift 11</text>
+  <text x="474" y="422" class="t h" font-size="12">Cash for surgery</text>
+  <text x="474" y="440" class="t muted" font-size="11">Andal Khan name trap</text>
+  <text x="474" y="458" class="t" font-size="11">Fakes: Dylan Pike,</text>
+  <text x="474" y="472" class="t" font-size="11">Agnes Wells, Ethan Voss,</text>
+  <text x="474" y="486" class="t" font-size="11">Andal Khan (2nd)</text>
+
+  <rect x="675" y="386" width="195" height="118" rx="10" class="box"/>
+  <text x="689" y="405" class="t accent h" font-size="13">Shift 12</text>
+  <text x="689" y="422" class="t h" font-size="12">Self-doppelgangers</text>
+  <text x="689" y="440" class="t muted" font-size="11">Clyde call decision</text>
+  <text x="689" y="458" class="t" font-size="11">Fakes: Yasmin Carvalho,</text>
+  <text x="689" y="472" class="t" font-size="11">Maya Davila, Diana Volkov,</text>
+  <text x="689" y="486" class="t" font-size="11">Barry Aoki</text>
+
+  <!-- Phase 4 -->
+  <text x="30" y="524" class="t accent h" font-size="13">PHASE 4 · SHIFT 13 · FINALE — the swarm and the Dentist cutscene</text>
+  <rect x="30" y="532" width="840" height="104" rx="10" class="box-final"/>
+  <text x="48" y="556" class="t accent h" font-size="14">Shift 13 — The Swarm</text>
+  <text x="48" y="576" class="t" font-size="12.5">A swarm of all doppelganger types hits the store. Shoot until the Dentist cutscene triggers, then run in the opposite direction.</text>
+  <text x="48" y="596" class="t" font-size="12.5">In the second cutscene Clyde finishes off the Dentist. Whether Clyde survives that encounter is what separates the endings.</text>
+  <text x="48" y="618" class="t muted" font-size="11.5">The ending itself is already set by the Night 12 call and your personal cash at the post-shift vet check. The chase only gets you there.</text>
+
+  <!-- Ending check -->
+  <text x="30" y="660" class="t h" font-size="13">ENDING CHECK AFTER NIGHT 13 (personal funds only)</text>
+  <rect x="30" y="668" width="270" height="58" rx="10" class="box"/>
+  <text x="44" y="688" class="t h" font-size="12">Call Clyde after N12</text>
+  <text x="44" y="704" class="t accent" font-size="11.5">→ Grave Decision: pet lives, Clyde dies</text>
+
+  <rect x="315" y="668" width="270" height="58" rx="10" class="box-end"/>
+  <text x="329" y="688" class="t h" font-size="12">No call · $250+ personal cash</text>
+  <text x="329" y="704" class="t ok" font-size="11.5">→ True Ending: pet and Clyde live</text>
+
+  <rect x="600" y="668" width="270" height="58" rx="10" class="box"/>
+  <text x="614" y="688" class="t h" font-size="12">No call · under $250</text>
+  <text x="614" y="704" class="t muted" font-size="11.5">→ Empty Home: Clyde lives, pet dies</text>
+
+  <text x="450" y="748" text-anchor="middle" class="t muted" font-size="10.5">Night beats and fake rosters are community-documented; shifts are randomly generated, so treat lineups as a reference rather than a fixed script.</text>
+  <text x="450" y="764" text-anchor="middle" class="t muted" font-size="10.5">Official sources: Steam store page (13 randomly generated Story Mode shifts) and Steam News announcements (2026-07-08, 2026-08-20, 2026-09-01, 2026-12-15). Community: shiftatmidnight.wiki, CheckpointGuides, AllThings.How.</text>
+</svg>

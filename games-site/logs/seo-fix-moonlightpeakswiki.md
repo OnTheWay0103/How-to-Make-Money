@@ -1,7 +1,7 @@
-# SEO 修复清单 — 2026-12-18
+# SEO 修复清单 — 2026-12-21
 
 站点：moonlightpeakswiki　模式：本地 + 线上
-ERROR 0 / WARN 57
+ERROR 0 / WARN 55
 
 ## ERROR（必须修）
 
@@ -39,8 +39,6 @@ ERROR 0 / WARN 57
 | P-DESC-LEN | moonlightpeakswiki/content/guides/mining-guide.md | description 183 字符（口径 140–160） |
 | P-WORDS | moonlightpeakswiki/content/guides/mining-guide.md | 1063 词，低于项目口径 1200 |
 | P-INTERNAL | moonlightpeakswiki/content/guides/mining-guide.md | 站内攻略链接 0 条（建议 ≥3） |
-| P-DESC-LEN | moonlightpeakswiki/content/guides/money-guide.md | description 193 字符（口径 140–160） |
-| P-INTERNAL | moonlightpeakswiki/content/guides/money-guide.md | 站内攻略链接 0 条（建议 ≥3） |
 | P-TITLE-LEN | moonlightpeakswiki/content/guides/museum-guide.md | title 76 字符（口径 40–60） |
 | P-INTERNAL | moonlightpeakswiki/content/guides/museum-guide.md | 站内攻略链接 1 条（建议 ≥3） |
 | P-TITLE-LEN | moonlightpeakswiki/content/guides/nokturna-guide.md | title 64 字符（口径 40–60） |

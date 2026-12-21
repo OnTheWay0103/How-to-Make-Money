@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="650" viewBox="0 0 1100 650" role="img" aria-labelledby="title desc">
+  <title id="title">The Mound enemy threats and counters</title>
+  <desc id="desc">Original diagram of The Mound: Omen of Cthulhu enemy threats and counters, current to the Cult of Tsathoggua update on October 29, 2026. Y'm-bhi probe, parry melee, and pursue faster than you sprint; break line of sight, use ranged attacks, read stress with a crucifix, or pass with the Mask of Nyarlathotep. Tue Tue is territorial and releases a blinding cloud when it screams; do not throw near it, run because the cloud does not follow, or shoot it before the cloud closes. Mi-Go captures players; avoid fighting alone. Crawling Canopy is a spider enemy nerfed 50 percent in patch 1.01. Tsathoggua is a colossal entity immune to conventional weapons; use torches, salts, and healing supplies in its lair. Frog-Fishman appears in Tsathoggua's Lair and selected maps near the Mound, and new tentacles appear in Portal Contracts. Corrupted teammates return as hostile undead unless revived promptly. No official HP values, tiers, or spawn tables exist.</desc>
+
+  <defs>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <rect x="0" y="0" width="1100" height="650" rx="18" fill="#0f172a"/>
+  <rect x="1" y="1" width="1098" height="648" rx="18" fill="none" stroke="#334155" stroke-width="2"/>
+
+  <text x="550" y="42" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="24" font-weight="700" fill="#f8fafc">The Mound — Enemy Threats &amp; Counters</text>
+  <text x="550" y="67" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" fill="#94a3b8">Original diagram · official Steam announcements (fetched 2026-12-21) · current to Cult of Tsathoggua (2026-10-29)</text>
+
+  <!-- Row 1: Y'm-bhi -->
+  <g filter="url(#shadow)">
+    <rect x="40" y="92" width="330" height="204" rx="12" fill="#111c2e" stroke="#f59e0b" stroke-width="1.6"/>
+  </g>
+  <text x="60" y="122" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#fbbf24">Y'm-bhi</text>
+  <text x="60" y="146" font-family="system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">Probes before attacking · parries melee ·</text>
+  <text x="60" y="164" font-family="system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">pursues faster than you sprint</text>
+  <text x="60" y="182" font-family="system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">Oil-lamp bearers set themselves ablaze</text>
+  <line x1="60" y1="198" x2="350" y2="198" stroke="#334155" stroke-width="1"/>
+  <text x="60" y="220" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#fde68a">Counter</text>
+  <text x="60" y="240" font-family="system-ui, sans-serif" font-size="12.5" fill="#e2e8f0">Break line of sight · ranged damage ·</text>
+  <text x="60" y="258" font-family="system-ui, sans-serif" font-size="12.5" fill="#e2e8f0">Crucifix reads stress · Mask lets you pass</text>
+  <text x="60" y="282" font-family="system-ui, sans-serif" font-size="11.5" fill="#94a3b8">Don't melee-spam; they disarm you</text>
+
+  <!-- Row 1: Tue Tue -->
+  <g filter="url(#shadow)">
+    <rect x="385" y="92" width="330" height="204" rx="12" fill="#111c2e" stroke="#22c55e" stroke-width="1.6"/>
+  </g>
+  <text x="405" y="122" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#86efac">Tue Tue</text>
+  <text x="405" y="146" font-family="system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">Territorial skull-headed bird</text>
+  <text x="405" y="164" font-family="system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">Screams, then drops a blinding</text>
+  <text x="405" y="182" font-family="system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">green-black cloud · screams again on death</text>
+  <line x1="405" y1="198" x2="695" y2="198" stroke="#334155" stroke-width="1"/>
+  <text x="405" y="220" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#bbf7d0">Counter</text>
+  <text x="405" y="240" font-family="system-ui, sans-serif" font-size="12.5" fill="#e2e8f0">Don't approach or throw near it · run</text>
+  <text x="405" y="258" font-family="system-ui, sans-serif" font-size="12.5" fill="#e2e8f0">(the cloud does not follow) · or shoot it</text>
+  <text x="405" y="276" font-family="system-ui, sans-serif" font-size="12.5" fill="#e2e8f0">before the cloud closes in</text>
+
+  <!-- Row 1: Mi-Go -->
+  <g filter="url(#shadow)">
+    <rect x="730" y="92" width="330" height="204" rx="12" fill="#111c2e" stroke="#a855f7" stroke-width="1.6"/>
+  </g>
+  <text x="750" y="122" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#d8b4fe">Mi-Go (Migo)</text>
+  <text x="750" y="146" font-family="system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">Rare enemy that captures players</text>
+  <text x="750" y="164" font-family="system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">Capture time cut in single-player (1.02)</text>
+  <text x="750" y="182" font-family="system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">Mi-Go's Beacon cursed treasure draws one</text>
+  <line x1="750" y1="198" x2="1040" y2="198" stroke="#334155" stroke-width="1"/>
+  <text x="750" y="220" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#e9d5ff">Counter</text>
+  <text x="750" y="240" font-family="system-ui, sans-serif" font-size="12.5" fill="#e2e8f0">Don't fight alone · break the capture</text>
+  <text x="750" y="258" font-family="system-ui, sans-serif" font-size="12.5" fill="#e2e8f0">and reposition · drop the beacon</text>
+
+  <!-- Row 2: Crawling Canopy -->
+  <g filter="url(#shadow)">
+    <rect x="40" y="316" width="330" height="204" rx="12" fill="#111c2e" stroke="#38bdf8" stroke-width="1.6"/>
+  </g>
+  <text x="60" y="346" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#7dd3fc">Crawling Canopy</text>
+  <text x="60" y="370" font-family="system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">Officially named spider enemy</text>
+  <text x="60" y="388" font-family="system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">Damage cut by 50% in patch 1.01</text>
+  <text x="60" y="406" font-family="system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">Watch ceilings and canopy lines</text>
+  <line x1="60" y1="422" x2="350" y2="422" stroke="#334155" stroke-width="1"/>
+  <text x="60" y="444" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#bae6fd">Counter</text>
+  <text x="60" y="464" font-family="system-ui, sans-serif" font-size="12.5" fill="#e2e8f0">Block stuns enemies (1.02 / 1.03) ·</text>
+  <text x="60" y="482" font-family="system-ui, sans-serif" font-size="12.5" fill="#e2e8f0">backstab works on aggro'd enemies (1.03)</text>
+
+  <!-- Row 2: Tsathoggua -->
+  <g filter="url(#shadow)">
+    <rect x="385" y="316" width="330" height="204" rx="12" fill="#111c2e" stroke="#ef4444" stroke-width="1.6"/>
+  </g>
+  <text x="405" y="346" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#fca5a5">Tsathoggua</text>
+  <text x="405" y="370" font-family="system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">Colossal entity ruling Tsathoggua's Lair</text>
+  <text x="405" y="388" font-family="system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">Immune to conventional weapons</text>
+  <text x="405" y="406" font-family="system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">Added in Cult of Tsathoggua (2026-10-29)</text>
+  <line x1="405" y1="422" x2="695" y2="422" stroke="#334155" stroke-width="1"/>
+  <text x="405" y="444" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#fecaca">Counter</text>
+  <text x="405" y="464" font-family="system-ui, sans-serif" font-size="12.5" fill="#e2e8f0">Use torches, salts and healing supplies</text>
+  <text x="405" y="482" font-family="system-ui, sans-serif" font-size="12.5" fill="#e2e8f0">in the lair · find another way to defeat it</text>
+  <text x="405" y="504" font-family="system-ui, sans-serif" font-size="11.5" fill="#94a3b8">Reward: Eye of Servitude for all who finish</text>
+
+  <!-- Row 2: Frog-Fishman & tentacles -->
+  <g filter="url(#shadow)">
+    <rect x="730" y="316" width="330" height="204" rx="12" fill="#111c2e" stroke="#14b8a6" stroke-width="1.6"/>
+  </g>
+  <text x="750" y="346" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#5eead4">Frog-Fishman &amp; New Tentacles</text>
+  <text x="750" y="370" font-family="system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">Frog-Fishman: Tsathoggua's Lair and</text>
+  <text x="750" y="388" font-family="system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">selected maps near the Mound</text>
+  <text x="750" y="406" font-family="system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">New tentacles: Portal Contracts</text>
+  <line x1="750" y1="422" x2="1040" y2="422" stroke="#334155" stroke-width="1"/>
+  <text x="750" y="444" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#99f6e4">Counter</text>
+  <text x="750" y="464" font-family="system-ui, sans-serif" font-size="12.5" fill="#e2e8f0">Stay grouped · use block and backstabs</text>
+  <text x="750" y="482" font-family="system-ui, sans-serif" font-size="12.5" fill="#e2e8f0">Exact mechanics [Unconfirmed]</text>
+
+  <!-- Bottom banner -->
+  <rect x="40" y="540" width="1020" height="82" rx="12" fill="#111c2e" stroke="#64748b" stroke-width="1.4"/>
+  <text x="60" y="568" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#e2e8f0">Corrupted teammate</text>
+  <text x="60" y="589" font-family="system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">A dead ally who is not promptly revived returns as a hostile undead · revive immediately · a downed teammate is a timer</text>
+  <text x="60" y="610" font-family="system-ui, sans-serif" font-size="11.5" fill="#94a3b8">No official HP values, tiers or spawn tables are published for any creature — numbers from other guides are invented.</text>
+</svg>

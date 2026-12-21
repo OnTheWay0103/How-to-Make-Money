@@ -1,7 +1,7 @@
 # SEO 修复清单 — 2026-12-21
 
 站点：shiftatmidnightwiki　模式：本地 + 线上
-ERROR 0 / WARN 82
+ERROR 0 / WARN 81
 
 ## ERROR（必须修）
 
@@ -76,7 +76,6 @@ ERROR 0 / WARN 82
 | P-TITLE-LEN | shiftatmidnightwiki/content/guides/stealth-guide.md | title 66 字符（口径 40–60） |
 | P-DESC-LEN | shiftatmidnightwiki/content/guides/stealth-guide.md | description 205 字符（口径 140–160） |
 | P-WORDS | shiftatmidnightwiki/content/guides/stealth-guide.md | 888 词，低于项目口径 1200 |
-| P-DESC-LEN | shiftatmidnightwiki/content/guides/story-walkthrough.md | description 201 字符（口径 140–160） |
 | P-TITLE-LEN | shiftatmidnightwiki/content/guides/survival-strategies.md | title 72 字符（口径 40–60） |
 | P-DESC-LEN | shiftatmidnightwiki/content/guides/survival-strategies.md | description 196 字符（口径 140–160） |
 | P-WORDS | shiftatmidnightwiki/content/guides/survival-strategies.md | 1028 词，低于项目口径 1200 |
