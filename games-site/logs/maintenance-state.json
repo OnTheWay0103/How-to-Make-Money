@@ -1,7 +1,7 @@
 {
   "sites": {
     "casualtiesunknownwiki": {
-      "lastProcessed": "2026-12-21T18:12:29.369Z",
+      "lastProcessed": "2026-12-21T22:12:24.153Z",
       "lastTasks": 2,
       "lastGscStatus": "ok"
     },
@@ -21,7 +21,7 @@
       "lastGscStatus": "ok"
     },
     "bigwalkwiki": {
-      "lastProcessed": "2026-12-21T18:12:29.369Z",
+      "lastProcessed": "2026-12-21T22:12:24.153Z",
       "lastTasks": 24,
       "lastGscStatus": "ok"
     },
@@ -46,8 +46,8 @@
       "lastGscStatus": "ok"
     },
     "shiftatmidnightwiki": {
-      "lastProcessed": "2026-12-21T18:12:29.369Z",
-      "lastTasks": 35,
+      "lastProcessed": "2026-12-21T22:12:24.153Z",
+      "lastTasks": 33,
       "lastGscStatus": "ok"
     },
     "bombananawiki": {
@@ -71,7 +71,7 @@
       "lastGscStatus": "ok"
     },
     "boneholdwiki": {
-      "lastProcessed": "2026-12-21T18:12:29.369Z",
+      "lastProcessed": "2026-12-21T22:12:24.153Z",
       "lastTasks": 2,
       "lastGscStatus": "ok"
     },
@@ -231,8 +231,8 @@
       "lastGscStatus": "ok"
     },
     "laceysflashgameswiki": {
-      "lastProcessed": "2026-12-21T18:12:29.369Z",
-      "lastTasks": 8,
+      "lastProcessed": "2026-12-21T22:12:24.153Z",
+      "lastTasks": 4,
       "lastGscStatus": "ok"
     },
     "groundbranchwiki": {
@@ -306,12 +306,12 @@
       "lastGscStatus": "ok"
     },
     "mistfallhunterwiki": {
-      "lastProcessed": "2026-12-21T18:12:29.369Z",
+      "lastProcessed": "2026-12-21T22:12:24.153Z",
       "lastTasks": 2,
       "lastGscStatus": "ok"
     },
     "monomoonwiki": {
-      "lastProcessed": "2026-12-21T18:12:29.369Z",
+      "lastProcessed": "2026-12-21T22:12:24.153Z",
       "lastTasks": 5,
       "lastGscStatus": "ok"
     },
@@ -391,17 +391,17 @@
       "lastGscStatus": "ok"
     },
     "tearsofmetalwiki": {
-      "lastProcessed": "2026-12-21T18:12:29.369Z",
+      "lastProcessed": "2026-12-21T22:12:24.153Z",
       "lastTasks": 3,
       "lastGscStatus": "ok"
     },
     "zombieassaultresurgencewiki": {
-      "lastProcessed": "2026-12-21T17:12:18.079Z",
+      "lastProcessed": "2026-12-21T22:12:24.153Z",
       "lastTasks": 8,
       "lastGscStatus": "ok"
     },
     "restorywiki": {
-      "lastProcessed": "2026-12-21T18:12:29.369Z",
+      "lastProcessed": "2026-12-21T22:12:24.153Z",
       "lastTasks": 20,
       "lastGscStatus": "ok"
     },
@@ -411,7 +411,7 @@
       "lastGscStatus": "ok"
     },
     "queensdomainwiki": {
-      "lastProcessed": "2026-12-21T18:12:29.369Z",
+      "lastProcessed": "2026-12-21T22:12:24.153Z",
       "lastTasks": 101,
       "lastGscStatus": "ok"
     },
@@ -451,7 +451,7 @@
       "lastGscStatus": "ok"
     },
     "skillsandraidswiki": {
-      "lastProcessed": "2026-12-21T17:12:18.079Z",
+      "lastProcessed": "2026-12-21T22:12:24.153Z",
       "lastTasks": 2,
       "lastGscStatus": "ok"
     }
