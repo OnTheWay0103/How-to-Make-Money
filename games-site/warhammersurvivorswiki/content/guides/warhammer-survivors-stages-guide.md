@@ -2,8 +2,8 @@
 title: "Warhammer Survivors Stages: All 16 Maps and Unlock Order"
 description: "All 16 Warhammer Survivors stages, the 40K and Age of Sigmar unlock chains, 'Eavy Metal requirements, finale maps and community-reported secret codes."
 category: "boss-or-mechanic"
-version: "1.1"
-updated: "2026-12-15"
+version: "1.2"
+updated: "2026-12-22"
 date: "2026-12-08"
 keywords:
   - "warhammer survivors stages"
@@ -14,6 +14,9 @@ keywords:
   - "warhammer survivors unlock stages"
   - "warhammer survivors eavy metal"
   - "warhammer survivors secret codes"
+  - "warhammer survivors imperial shipyard"
+  - "warhammer survivors imperial shipyard walkthrough"
+  - "warhammer survivors saint celestine"
   - "warhammer survivors perils of the warp"
   - "warhammer survivors necropolis"
 related:
@@ -47,6 +50,36 @@ sources:
     url: "https://tposegaming.com/warhammer-survivors-bosses/"
     date: "2026-12-08 (accessed)"
     text: "Earlier community count of 14 stages (7 Warhammer 40,000, 7 Age of Sigmar), a 25-minute core run, and six Extremis bosses spawning at the 25-minute mark. The 14-stage count appears to exclude the two Hobby Table entries listed by the 16-stage sources."
+  - tier: "Community"
+    title: "GameHandbooks — Warhammer Survivors Imperial Shipyard: unlock, boss, relics"
+    url: "https://gamehandbooks.com/warhammer-survivors/guides/imperial-shipyard/"
+    date: "2026-12-22 (accessed)"
+    text: "Community data-file-derived guide (https://gamehandbooks.com/warhammer-survivors/guides/imperial-shipyard/, accessed 2026-12-22): unlock by reaching level 50 on Ork Stronghold or code navisimperialis; 25-minute stage, enemy speed multiplier 1.25; 'Eavy Metal objective is minute 7 without taking damage (Beast of Nurgle spawns that minute); boss schedule Plague Marines minute 1, Plague Drone 2 and 3, Miasmic Malignifier 4, Plague Marines 5 and 6, Beast of Nurgle 7, Blightlord Terminator 9 and 13, Myphitic Blight Hauler 12 and 17, Typhus (5,000 HP) 15, Helbrute 19/21/23/24, Great Unclean One 25; Saint Celestine about 15 tiles east and 146 north of start, freed after defeating six Beasts of Nurgle, starts with Ardent Blade; Tactical Rock found with Auspex, Lv9 Tactical Rock + Lv8 Ardent Blade evolves into Weapon of the Matriarch; Astropathic Relay ties to merchant Daedalosus; Nurglings appear in the regular pool at minutes 0-2, 7, 10, 13-14, 17-18 and 20; does not state the Emperor's Tarot route or the Extremis bane weapon."
+  - tier: "Community"
+    title: "Fextralife — Warhammer Survivors Wiki: Imperial Shipyard"
+    url: "https://warhammersurvivors.wiki.fextralife.com/Imperial_Shipyard"
+    date: "2026-12-22 (accessed via search index)"
+    text: "Community wiki stage page (https://warhammersurvivors.wiki.fextralife.com/Imperial_Shipyard, accessed 2026-12-22 via search index): corroborates the Imperial Shipyard unlock conditions, minute-7 'Eavy Metal objective, boss schedule and stage relics; source listed under Community because it is a third-party wiki, not Auroch."
+  - tier: "Community"
+    title: "GameWith — Warhammer Survivors Imperial Shipyard"
+    url: "https://gamewith.ai/warhammer-survivors/en/stages/imperial-shipyard"
+    date: "2026-12-22 (accessed via search index)"
+    text: "Community stage guide (https://gamewith.ai/warhammer-survivors/en/stages/imperial-shipyard, accessed 2026-12-22 via search index): unlock at level 50 in Ork Stronghold or code navisimperialis; level 60 here opens Death World Invasion; minute-7 no-damage 'Eavy Metal; lists relics including the Emperor's Tarot, Maelstrom Key and Tactical Rock."
+  - tier: "Community"
+    title: "wikily.gg — Warhammer Survivors Interactive Map: Imperial Shipyard"
+    url: "https://wikily.gg/warhammer-survivors/interactive-map/imperial-shipyard"
+    date: "2026-12-22 (accessed via search index)"
+    text: "Community interactive map (https://wikily.gg/warhammer-survivors/interactive-map/imperial-shipyard, accessed 2026-12-22 via search index): lists fixed relic/rescue locations relative to the start, including numbered elevators (14 in total, including Elevators 1, 4, 6, 7 and 8); stage layout repeats procedurally while these features stay fixed."
+  - tier: "Community"
+    title: "TrueAchievements — Theomancer achievement (Warhammer Survivors)"
+    url: "https://www.trueachievements.com/a673083/theomancer-achievement"
+    date: "2026-12-22 (accessed via search index)"
+    text: "Achievement guide and user comments (https://www.trueachievements.com/a673083/theomancer-achievement, accessed 2026-12-22 via search index): The Emperor's Tarot is on Floor 3 of the Imperial Shipyard multi-level map, reached by taking Elevator 1 and then Elevator 3; follow the shimmering rainbow card icon; unlocks the 40K Tarot deck and the Theomancer achievement."
+  - tier: "Community"
+    title: "Playground.ru — Warhammer Survivors hero rescue guide"
+    url: "https://www.playground.ru/warhammer_survivors/guide/gde_najti_i_kak_osvobodit_vseh_geroev_v_warhammer_survivors-1890265"
+    date: "2026-12-22 (accessed via search index)"
+    text: "Community rescue guide (accessed 2026-12-22 via search index): Saint Celestine route goes north, take the 1st-level elevator, turn left to the 2nd-level platform, then take the 6th-level lift and run to the far right where Celestine fights the horde. Alternative to the GameHandbooks tile coordinates; both agree she is guarded by Beasts of Nurgle."
 ---
 
 # Warhammer Survivors Stages: All 16 Maps and Unlock Order
@@ -149,6 +182,50 @@ This walkthrough turns the stage table into an ordered route. It follows the com
 | 8. Finish optional systems | Chase the Figure Case (five followers), character rescues, remaining 'Eavy Metal objectives and gold upgrades after both finales | All unlocked stages | Account completion |
 
 Three practical reminders from the rest of this guide: use the [beginner guide](/guides/warhammer-survivors-beginner-guide) for the first run, the [boss guide](/guides/warhammer-survivors-bosses) for Extremis counters, and the [weapon evolutions guide](/guides/warhammer-survivors-weapon-evolutions) when a run stalls at the 25-minute mark. The route assumes the community-reported 16-stage count; if the final unlock is gated by a hidden entry, phases 5–6 still apply — meet and defeat three Extremis bosses per universe.
+
+## Imperial Shipyard Walkthrough: Boss Schedule, Relics and Saint Celestine
+
+Imperial Shipyard is the fourth Warhammer 40,000 stage — a 25-minute Death Guard run unlocked by reaching level 50 on Ork Stronghold in a single run (prerequisites: level 20 Imperial Bastion, level 40 Gallowdark), or immediately with the Secrets code `navisimperialis`. Reaching character level 60 on this stage unlocks Death World Invasion. Its 'Eavy Metal objective is **take no damage during minute 7**, when a Beast of Nurgle spawns — so the objective overlaps directly with a boss. Community stage data lists an enemy speed multiplier of 1.25 for the stage. [Community]
+
+The stage layout repeats procedurally, but relics, rescues, the merchant and elevators sit at fixed positions relative to the start, which is why a written route works. [Community]
+
+### Imperial Shipyard boss schedule
+
+Bosses appear on stage-timer minutes rather than a random spawn table. The schedule below is the community data-file list; the source page also carries internal HP/damage/speed fields, which are data values rather than in-game health numbers, so only the timer and names are repeated here. [Community]
+
+| Minute | Boss | Notes |
+|---:|---|---|
+| 1 | Plague Marines | Melee variant on the source list |
+| 2 and 3 | Plague Drone | Two appearances |
+| 4 | Miasmic Malignifier | Stationary boss |
+| 5 and 6 | Plague Marines | Ranged variant |
+| 7 | Beast of Nurgle | Same minute as the 'Eavy Metal no-damage objective |
+| 9 and 13 | Blightlord Terminator | Two appearances |
+| 12 and 17 | Myphitic Blight Hauler | Two appearances |
+| 15 | Typhus | 5,000 HP (community figure) |
+| 19, 21, 23, 24 | Helbrute | Four late-stage appearances |
+| 25 | Great Unclean One | Extremis boss; the run's final fight |
+
+### Imperial Shipyard relics, rescues and unlocks
+
+| Unlock | Where to find it | Requirement | Reward |
+|---|---|---|---|
+| Saint Celestine | About 15 tiles east and 146 north of the start (community coordinates); an alternative route is north, 1st-level elevator, left to the 2nd-level platform, then the 6th-level lift to the far right | Defeat six Beasts of Nurgle, or use code `faithandduty` | Rescue the character; she starts with Ardent Blade |
+| The Emperor's Tarot | Floor 3 of the multi-level map: Elevator 1, then Elevator 3; look for the shimmering rainbow card icon | Interact with the card | Unlocks the 40K Emperor's Tarot deck (including XVI - The Tree of Life) and the Theomancer achievement |
+| Tactical Rock | Revealed with the Auspex on this stage | Use the Auspex to locate it | Evolution material: Lv8 Ardent Blade + Lv9 Tactical Rock becomes Weapon of the Matriarch |
+| Maelstrom Key | Hidden marker revealed with the Auspex | Bring the Auspex from Desert Wasteland in a previous run | Unlocks Endless War mode for 40K |
+| Astropathic Relay — Daedalosus | One of six stage relays | Activate the relay | Enables the merchant Daedalosus |
+| Stage clear | Finish the 25-minute run | Survive to the end | 500 gold (community-reported) |
+
+### Nurglings and the Max Mahon objective
+
+If you are working on Max Mahon's "kill 1,000 Nurglings in one run" objective, Nurglings enter the regular enemy pool at minutes 0–2, 7, 10, 13–14, 17–18 and 20, and scripted Nurgling events can add more outside those windows. The source notes that only kills counted by the objective progress it, so do not rely on Nurglings that spawn outside the stage's regular pool. [Community]
+
+### What is still unconfirmed about Imperial Shipyard
+
+- The elevator numbers and Saint Celestine's route come from player guides and map data, not Auroch. Two sources describe her location differently (tile coordinates vs elevator route), though both agree she is guarded by Beasts of Nurgle.
+- The 500-gold clear reward and Typhus's 5,000 HP are community data-file figures, not official patch notes.
+- The Great Unclean One's Extremis bane weapon is reported as Weapon of the Matriarch; confirm in the [boss guide](/guides/warhammer-survivors-bosses) before building a run around it.
 
 ## The fastest route through the unlock chain
 

@@ -96,3 +96,53 @@
 ## 剩余队列
 
 207 条队列中 8 条由本次 5 个页面级事项覆盖；其余 199 条在 `logs/maintenance/2026-12-22/skips-round2.json` 按行记录跳过理由（已覆盖/meta/前轮已处理 167 / 错配·导航·噪音 26 / 无来源·指向不明 6：queensdomain `ending 2 speedrun` / `auto put away items`、laceysflashgames `how to play tv game`、bonehold `how to play bones game`、monomoon `golden feather of ajax location`、mistfallhunter `bellring games studio location`）。
+
+---
+
+# 旧站维护补页执行结果 2026-12-22（03:12 队列）
+
+队列：`logs/maintenance/2026-12-22/queue.json`（生成时间 2026-12-21T19:12:27Z / 本地 03:12 轮，157 条，12 站：godzillameleewiki / warhammersurvivorswiki / gotownwiki / cpm2wiki / moonlightpeakswiki / neonabyss2wiki / sovereigntowerwiki / themoundwiki / gonefishingwiki / zedzonewiki / mycopunkwiki / groundbranchwiki；GSC 窗口 2026-11-23 → 2026-12-20）。
+
+说明：157 行中 132 行与 12-15～12-22 前几轮逐页复核结论一致（GSC 窗口滚动重复出现），沿用前轮判定；25 行为首次评估的新词。首次评估里 8 行落成 **5 个页面级 add-section（覆盖 8 条队列行，4 站）**；其余 149 行写进 `logs/maintenance/2026-12-22/skips-round3.json`。
+
+## 已处理（5 个页面级事项，覆盖 8 条队列行）
+
+| 站点 | 关键词（代表） | 动作 | 目标页 / 线上 URL | 补充内容 | 非文字元素 |
+|---|---|---|---|---|---|
+| gonefishingwiki | gone fishing swamp boss（autocomplete，新词，score 45） | add-section | `/guides/gone-fishing-enemies-guide` | 新增 H2「GONE Fishing Swamp Map Bosses: Father Shark and GigaToad」：Swamp 无开发者命名 boss，玩家通常指 Alpha V8（2026-05-29）重做 Swamp 时加入的 Father Shark（被注视触发；31 May 补丁后隔水看不再触发、极近距离即使移开视线也会激怒——仅 Swamp 刷新）与 GigaToad（舌抓 radius 2000→1800、pull 3→4s、cooldown 1→3s、每日 Swamp 刷新 4→2，Space 挣脱、喂鱼可安抚）；9 Jun Aquarium 起两者分别成为 Arctic/Jungle 稀有刷新；终盘 boss 是 Lake Entity（链到专页）；Swamp 常驻威胁 Troll/Frog Tonguer/Blob Man/Pufferboar/Frog Tribe camp 列成表。keywords 补 4 个，sources 补 3 条 Steam 官方公告（Alpha V8 / FIX IT FLOUNDER IS ANGRY / AQUARIUM）+ 2 条社区地图指南（gonefishingwiki.com、gamesomg.com） | 6 行 Swamp 威胁表（Creature / Where / Trigger / How to handle / Source） |
+| zedzonewiki | zed zone map size / zed zone full map / zed zone interactive map / z zone map（autocomplete，score 45/45/45/40） | add-section | `/guides/zed-zone-base-building` | 新增 H2「ZED ZONE Map Size, Full Map and Interactive Map」：地图尺寸表（SMALL 16×10 chunks=1,536×960 / MEDIUM 默认 32×20=3,072×1,920 / LARGE 64×40=6,144×3,840，1 chunk=96×96 units，wikily.gg 数据引 1.1.2，并标注其他 fan wiki 口径不同、无官方尺寸）；主岛程序生成、无 seed、无 canonical full map，Far Island 铁路/站点固定布局；无官方 interactive map，wikily.gg 交互地图只覆盖 Far Island 铁路，主岛靠游戏内 PDA（POI/车辆/橙色辐射区/waypoints）；Far Island 船修复材料清单；Far Island 四线十站表。keywords 补 4 个，sources 补 4 条社区 wiki（wikily.gg / zedzone.wiki / thezedzone.wiki / zedzonewiki.wiki） | 3 行地图尺寸表 + 10 行 Far Island 铁路站点表（Station / Line / Notes） |
+| warhammersurvivorswiki | warhammer survivors enhancements tier list（autocomplete，score 45） | add-section | `/guides/warhammer-survivors-unlock-guide` | 重写「What about permanent upgrades?」并新增 H2「Warhammer Survivors Enhancements Tier List: Best Permanent Upgrades to Buy First」：Enhancements 为 Coins 购买的 between-run 永久升级；isgame.org 表（2026-11-17 更新，hotfix v2.1.6）列出各效果/上限/基础价；Refund Enhancements 全额退 Coins；23 行分级表（S: Attacks / Strength / Save / Redeployment；A: Reload / Wounds / Veterancy / Tithe / Aura / Ability 等；B 六项；Utility: Reroll / Skip / Banish / Seal；Avoid: Corruption / Bait；Late: Retribution / Fervour）+ 6 条购买建议；标明来源对排序有分歧、ranks 共享/分宇宙口径不一致需游戏内核验。keywords 补 4 个，sources 补 5 条社区来源（isgame / GameWith / GamerBlurb / GameRant+HardcoreGamer+Boostroom 交叉） | 23 行 Enhancements 数据表（Tier / Enhancement / Effect per rank / Max / Base price / Notes） |
+| warhammersurvivorswiki | warhammer survivors imperial shipyard walkthrough（autocomplete，score 45） | add-section | `/guides/warhammer-survivors-stages-guide` | 新增 H2「Imperial Shipyard Walkthrough: Boss Schedule, Relics and Saint Celestine」：解锁（Ork Stronghold Lv50 或 code `navisimperialis`）、Lv60 开 Death World Invasion、'Eavy Metal 第 7 分钟无伤（Beast of Nurgle 同分钟）、敌速 ×1.25；10 行 Boss 时间表（1 Plague Marines → 15 Typhus 5,000HP → 25 Great Unclean One Extremis）；6 行遗物/救援表：Saint Celestine（起点东 15 / 北 146 tiles、6 只 Beast of Nurgle 或 `faithandduty`；另一路线为 1 层电梯→2 层平台→6 层电梯）、Emperor's Tarot（3 层，电梯 1→电梯 3，Theomancer）、Tactical Rock（Auspex；Lv8 Ardent Blade + Lv9 Tactical Rock → Weapon of the Matriarch）、Maelstrom Key（Auspex 解 40K Endless War）、Astropathic Relay—Daedalosus、通关 500 gold；Nurglings 时段（0–2/7/10/13–14/17–18/20 分）与 Max Mahon 1,000 杀；列 3 条未确认项。keywords 补 3 个，sources 补 6 条社区来源（GameHandbooks / Fextralife / GameWith / wikily.gg / TrueAchievements / Playground.ru） | 10 行 Boss 时间表 + 6 行遗物/救援表 |
+| sovereigntowerwiki | sovereign tower tier list maker（autocomplete，score 45） | add-section | `/guides/tier-list` | 新增 H2「Sovereign Tower Tier List Maker: Every Knight by Tier」：无官方 tier list maker；把编辑部分档扁平化为 23 行全骑士表（Knight / Tier / Why / Recruit act-route，数值取 Tpose Gaming 表，路线引 Knight Recruitment guide）；4 条使用规则（席位 6/8/10 且不能解雇、Brunhilda/Tarcus 与 Wolf/Silgur 互斥、Ursula Immortal / The Wolf −2 cycle / Chester 随机属性、不要把别的游戏 roster 混进来）。keywords 补 tier list maker，sources 补招募路线来源 | 23 行全骑士分级表（Knight / Tier / Why they sit here / Recruit act / route） |
+
+## 跳过（其余 149 行已写进 `logs/maintenance/2026-12-22/skips-round3.json`）
+
+- **沿用前轮判定 132 行**（12-15～12-22 前几轮已逐页复核，GSC 窗口滚动重复）：godzillameleewiki 45、warhammersurvivorswiki 20、cpm2wiki 14、moonlightpeakswiki 14、zedzonewiki 8、sovereigntowerwiki 7、gonefishingwiki 5、mycopunkwiki 3、neonabyss2wiki 4、gotownwiki 6、groundbranchwiki 5、themoundwiki 1（含 12-16/12-17 已补的 two largest cities / tier list / rage / super knockdown / gold farm / loot respawn 等）。
+- **本轮首次评估且跳过 17 行**：
+  - cpm2wiki 3 行：`how to collect coins in cpm2` / `car parking 2 coins` 已覆盖（cpm2-coins-money-guide + beginner-guide day-one money loop）；`cpm2 coin injection` 为作弊/修改器词（社区报告货币服务端校验、修改器失败或被拒，官方无此机制），不产页。
+  - zedzonewiki 2 行：`ez pass zone map`（EZ-Pass 高速收费）、`z time zone map`（时区地图）错配。
+  - warhammersurvivorswiki 5 行：`tier list weapons` / `40k weapon tier list` 已覆盖（weapon-evolutions 武器榜）；`early gold farm` / `best way to farm gold warhammer survivors` 已覆盖（unlock-guide Gold Farm 节 Early/Mid/Late 表）；`can you play warhammer solo` 已覆盖（beginner-guide「Is Warhammer Survivors co-op?」+ release-date-platforms 都答 Steam 仅 Single-player）。
+  - mycopunkwiki 2 行：`mycopunk character builds` 已覆盖（builds-guide 专页）；`mycopunk ouroboros how many rooms` 已覆盖（mycopunk-computer-codes 已写 28 rooms + Amalgam fight；coop-guide 已写 mid-run join / room 5 catch-up）。
+  - godzillameleewiki 3 行：`character tier list` / `destroy all monsters melee tier list` 已覆盖（tier-list-guide 12-16）；`largest cities` 已覆盖（stages-guide 12-16）。
+  - moonlightpeakswiki 2 行：`moon palace grand vs sunrise` 错配（坎昆现实度假村 Moon Palace Grand/Sunrise）；`can you date multiple characters` 已覆盖（romance-guide H2）。
+  - 以上 17 行合计 3+2+5+2+3+2；首次评估 25 行 = 8 已处理 + 17 跳过。另 3 条前轮已处理但备注为空的行（warhammer survivors tier list / godzilla super knock down / zedzone does loot respawn）本轮补齐了可读理由。
+
+## 验证证据
+
+- `node scripts/lint-guides.mjs <site> --changed`：4 站 0 ERROR（gonefishingwiki 2 WARN：h1 既有、length 1903；zedzonewiki 2 WARN：h1 既有、length 2067；warhammersurvivorswiki 2 WARN length（stages 2229 / unlock 2992）；sovereigntowerwiki 全部通过）
+- `node scripts/check-site-residue.mjs <site>`：4 站无模板残留（exit 0）
+- `node scripts/seo-check.mjs --site <site> --live --report logs/seo-fix-<site>.md`：4 站 exit 0，ERROR 0（gonefishing 17 WARN / zedzone 12 / warhammersurvivors 11 / sovereigntower 71，均为既有 canonical、title/description 长度等）
+- `node scripts/check-ad-slots.mjs <site> --live`：4 站 exit 0（1/1 通过）
+- `pnpm install && pnpm build`：4 站 build exit 0（gonefishingwiki / sovereigntowerwiki 的 `pnpm install` exit 1 为 pnpm ignored-builds 告警：unrs-resolver@1.12.2，build 仍成功）；构建 HTML 验证 H1=1：`gone-fishing-enemies-guide.html` 命中「GONE Fishing Swamp Map Bosses: Father Shark and GigaToad」×2 /「Frog Tribe camp」×2；`zed-zone-base-building.html` 命中「ZED ZONE Map Size, Full Map and Interactive Map」×2 /「1,536 x 960」×2 /「Old Airport」×2；`warhammer-survivors-unlock-guide.html` 命中「Warhammer Survivors Enhancements Tier List」×2 /「Redeployment」×4；`warhammer-survivors-stages-guide.html` 命中「Imperial Shipyard Walkthrough」×2 /「Great Unclean One」×3；`tier-list.html` 命中「Sovereign Tower Tier List Maker: Every Knight by Tier」×2 /「Ursula」×5
+- 部署：4 站 `NODE_OPTIONS="--require /tmp/vercel-dns-patch.cjs" zsh deploy-wiki-site.sh <site>` exit 0，写入 `logs/deploy-log.jsonl`（gonefishing 2026-12-22T03:20:46+0800 / zedzone 03:21:26 / warhammersurvivors 03:22:07 / sovereigntower 03:23:51 左右；脚本报 alias → 未知，下方线上复验确认；sovereigntower 另报 rootDirectory PATCH 失败 token 过期，忽略且部署成功）
+- 线上复验（`dig +short @1.1.1.1` + `curl --resolve`）：
+  - `https://gonefishingwiki.vercel.app/guides/gone-fishing-enemies-guide` HTTP 200、H1=1、命中「GONE Fishing Swamp Map Bosses: Father Shark and GigaToad」×4、「Frog Tribe camp」×4；sitemap 含 gone-fishing-enemies-guide
+  - `https://zedzonewiki.vercel.app/guides/zed-zone-base-building` HTTP 200、H1=1、命中「ZED ZONE Map Size, Full Map and Interactive Map」×4、「1,536 x 960」×4、「Old Airport」×4；sitemap 含 zed-zone-base-building
+  - `https://warhammersurvivorswiki.vercel.app/guides/warhammer-survivors-unlock-guide` HTTP 200、H1=1、命中「Warhammer Survivors Enhancements Tier List」×4、「Redeployment」×14、「Corruption」×8；sitemap 含 warhammer-survivors-unlock-guide
+  - `https://warhammersurvivorswiki.vercel.app/guides/warhammer-survivors-stages-guide` HTTP 200、H1=1、命中「Imperial Shipyard Walkthrough」×4、「Great Unclean One」×6；sitemap 含 warhammer-survivors-stages-guide
+  - `https://sovereigntowerwiki.vercel.app/guides/tier-list` HTTP 200、H1=1、命中「Sovereign Tower Tier List Maker: Every Knight by Tier」×4、「Ursula」×8；sitemap 含 tier-list
+- 本轮 5 处均为原页 add-section（无新增/删除 URL，无 301 需求）；非文字元素均为新增结构化数据表（6 / 3+10 / 23 / 10+6 / 23 行），未新增图片文件。未改 `lib/seo-config.ts` / `lib/adsterra-zones.ts`，未新建站点。
+
+## 剩余队列
+
+157 条队列中 8 条由本次 5 个页面级事项覆盖；其余 149 条在 `logs/maintenance/2026-12-22/skips-round3.json` 按行记录（沿用前轮 132 / 本轮新判跳过 17）。无因「无可靠来源」留队列的条目——首次评估项全部有了判定（唯一作弊词 cpm2 coin injection 记为无可靠来源/作弊词跳过）。

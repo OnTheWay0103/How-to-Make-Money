@@ -1,7 +1,7 @@
-# SEO 修复清单 — 2026-12-17
+# SEO 修复清单 — 2026-12-21
 
 站点：sovereigntowerwiki　模式：本地 + 线上
-ERROR 0 / WARN 72
+ERROR 0 / WARN 71
 
 ## ERROR（必须修）
 
@@ -61,8 +61,7 @@ ERROR 0 / WARN 72
 | P-DESC-LEN | sovereigntowerwiki/content/guides/romance-guide.md | description 195 字符（口径 140–160） |
 | P-TITLE-LEN | sovereigntowerwiki/content/guides/tier-list.md | title 63 字符（口径 40–60） |
 | P-DESC-LEN | sovereigntowerwiki/content/guides/tier-list.md | description 171 字符（口径 140–160） |
-| P-WORDS | sovereigntowerwiki/content/guides/tier-list.md | 589 词，低于项目口径 1200 |
-| P-INTERNAL | sovereigntowerwiki/content/guides/tier-list.md | 站内攻略链接 2 条（建议 ≥3） |
+| P-WORDS | sovereigntowerwiki/content/guides/tier-list.md | 1162 词，低于项目口径 1200 |
 | P-TITLE-LEN | sovereigntowerwiki/content/guides/tower-upgrades.md | title 71 字符（口径 40–60） |
 | P-DESC-LEN | sovereigntowerwiki/content/guides/tower-upgrades.md | description 181 字符（口径 140–160） |
 | P-WORDS | sovereigntowerwiki/content/guides/tower-upgrades.md | 725 词，低于项目口径 1200 |

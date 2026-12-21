@@ -3,8 +3,8 @@ title: "GONE Fishing Horror Game Enemies and Night Survival"
 description: "Every GONE Fishing horror game night threat we could verify, how to spot each one, what actually stops it, and the rules that keep a lobby alive."
 category: "Threats"
 version: "1.0"
-updated: "2026-10-26"
-keywords: ["gone fishing enemies", "gone fishing how to survive night", "gone fishing monsters", "gone fishing big fish man", "gone fishing crocodile"]
+updated: "2026-12-22"
+keywords: ["gone fishing enemies", "gone fishing how to survive night", "gone fishing monsters", "gone fishing big fish man", "gone fishing crocodile", "gone fishing swamp boss", "gone fishing father shark", "gone fishing gigatoad", "gone fishing swamp map"]
 related:
   - gone-fishing-sacrifice-quota
   - gone-fishing-co-op-guide
@@ -18,6 +18,16 @@ sources:
     text: "Steam hotfix 'Were talking YETI, were talking fixes' (2026-10-22), read 2026-10-26 — fixes for a lake-map crocodile that dragged players into cliffs, a yeti that failed to spawn on the arctic map, and the final boss whale nuke"
   - tier: "Official"
     text: "Steam balance hotfix (2026-10-22), read 2026-10-26 — player health regen delay 7.5s to 6s; rolling turtle damage 75 to 60"
+  - tier: "Official"
+    text: "Steam announcement 'ALPHA V8 + NEW SWAMP MAP + New Monsters + Persistent Cosmetics + MORE' (2026-05-29, https://steamcommunity.com/games/3645890/announcements/detail/681876878050461038, read via Steam news feed 2026-12-22) — reworked the Swamp map and added two creatures: the Father Shark, which triggers when looked at (Enderman-like), and the GigaToad, a territorial frog that grabs with its tongue (mash Space to escape) and can be pacified by feeding it fish"
+  - tier: "Official"
+    text: "Steam announcement 'FIX IT FLOUNDER IS ANGRY' (2026-05-31, https://steamcommunity.com/games/3645890/announcements/detail/719032209192781703, read via Steam news feed 2026-12-22) — Father Shark now spawns only on the Swamp map, can no longer be triggered by looking at it through water, and provokes when you get very close even looking away; GigaToad tongue radius 2000 to 1800, pull time 3s to 4s, grab cooldown 1s to 3s, escape made easier, daily Swamp spawns halved 4 to 2"
+  - tier: "Official"
+    text: "Steam announcement 'AQUARIUM + New Characters +Changes +Optimizations + Fixes' (2026-06-09, https://steamcommunity.com/games/3645890/announcements/detail/695388945316316499, read via Steam news feed 2026-12-22) — Father Shark added as a rare Arctic spawn and GigaToad as a rare Jungle spawn; more Swamp GPU optimization"
+  - tier: "Community"
+    text: "gonefishingwiki.com Maps overview (https://gonefishingwiki.com/maps/, accessed 2026-12-22) — five maps Lake/Swamp/Jungle/Canyon/Arctic; Swamp has 51 species with Dakosaur and Goliath Snapper as signature deep fish, altar directly in front of the starting cabin via two reed passages"
+  - tier: "Community"
+    text: "gamesomg.com GONE Fishing Map guide (https://gamesomg.com/gone-fishing-map/, accessed 2026-12-22) — Swamp hostile spawns listed as Troll x8, Frog Tonguer x10 (plus x10 in the cave), Stalker x4, Blob Man/Pufferboar x3, Frog Tribe camp x4, Tentacle, Weeping Angel x2; Goliath Snapper bait score 175+ (1 in 36) and Dakosaur bait score 250+ in 10 m water (1 in 74)"
   - tier: "Community"
     text: "Xiaohongshu field report on GONE Fishing (Chinese-language player notes), read 2026-10-26 — behaviour notes for the Giant, Shy One, crocodile, anaconda, shark, Big Fish Man and giant spider; all specifics are player observation"
   - tier: "Editorial"
@@ -143,6 +153,21 @@ The store page promises you can fight back against the Lake Entity, and the 1.0 
 | Ambusher (shark, anaconda, spider) | Avoid the biome or the water | Testing whether it can reach you |
 
 The pattern is simple: fight what announces itself, avoid what hides, and sleep through what cannot be killed.
+
+## GONE Fishing Swamp Map Bosses: Father Shark and GigaToad
+
+The Swamp has no developer-named "swamp boss". The two creatures players usually mean are the ones added when the map was reworked in the **29 May 2026 Alpha V8 update** — **Father Shark** and **GigaToad**. If you searched "gone fishing swamp boss" looking for the endgame fight, that is the **Lake Entity**, a separate 1.0 boss covered in the [Lake Entity boss guide](/guides/gone-fishing-lake-entity-boss). Neither Swamp creature is a staged boss encounter, and both were later added as rare spawns on other maps: Father Shark on Arctic and GigaToad on Jungle (9 June 2026). [Official]
+
+| Creature | Where it spawns | Trigger and behaviour | How to handle it | Source |
+|---|---|---|---|---|
+| Father Shark | Swamp map only since 31 May 2026; rare Arctic spawn since 9 June 2026 | Stalker with an Enderman-like rule: looking at it provokes it. Since 31 May 2026, looking at it through water no longer triggers it; getting very close provokes it even if you look away | Do not stare, and never walk up to test it. Back away without approaching | Official patch notes |
+| GigaToad | Swamp map; up to 2 spawns per day since 31 May 2026 (down from 4); rare Jungle spawn since 9 June 2026 | Territorial: grabs you with its tongue (radius 1800, pull time 4 s, grab cooldown 3 s since 31 May 2026). The Alpha V8 notes say it can be pacified by feeding it fish | Mash Space to escape a grab. Pacify it with fish if you have any; otherwise stay out of tongue range | Official patch notes |
+| Troll | Swamp regular hostile | Territorial beast; community spawn list counts 8 on the map | Fight only if you have explosives; otherwise leave the area | Community map data |
+| Frog Tonguer | Swamp, plus a cave group | Ambush tongue-puller; community counts 10 on the map and another 10 in the cave | Break line of sight and do not brawl in the open | Community map data |
+| Blob Man / Pufferboar | Shared spawn spots on the Swamp; one daily plus coin-flip extras | Pufferboar can blow itself up; an intact body is worth 78 bait | Kill from range if you want the bait body | Community map data |
+| Frog Tribe camp | 4 camps listed on the Swamp map | Hostile frog camp | Route around camps rather than treating them as loot stops | Community map data |
+
+Two limits stay on this section. The patch notes do not say which fish or how many pacify a GigaToad — feeding is "shown to work", not documented as a recipe, so treat the exact input as `[Unconfirmed]`. And the Alpha V8 spawn counts are from a fan map guide, not the developer; the only official numbers here are the 31 May tuning changes and the cross-map rare spawns. [Community]
 
 ## Common Questions
 

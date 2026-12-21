@@ -3,7 +3,7 @@ title: "ZED ZONE Base Building Guide: Voxel, Power and Defence"
 description: "Build a ZED ZONE base that survives 1.0: voxel walls and floors, five materials, power facilities, traps, turrets, safe zones and PDA waypoints."
 category: "Base Building"
 version: "1.0"
-updated: "2026-11-11"
+updated: "2026-12-22"
 date: "2026-11-11"
 keywords:
   - "zed zone base building"
@@ -12,6 +12,10 @@ keywords:
   - "zed zone power"
   - "zed zone turrets"
   - "zed zone map"
+  - "zed zone map size"
+  - "zed zone full map"
+  - "zed zone interactive map"
+  - "zed zone map settings"
 related:
   - zed-zone-beginner-guide
   - zed-zone-survival-guide
@@ -48,6 +52,26 @@ sources:
     url: "https://steamcommunity.com/app/1211600/allnews/"
     date: "2026-11-03 (published); 2026-11-11 (accessed)"
     text: "Official Beta 0.9.99.9.7 announcement (https://steamcommunity.com/app/1211600/allnews/, accessed 2026-11-11): map waypoints, clicking the minimap opens the PDA map, underground levels show the current floor and stair exits, and Dormant Hordes are marked on the PDA."
+  - tier: "Community"
+    title: "wikily.gg — Interactive Map of the Far Island and Its Railway"
+    url: "https://wikily.gg/zed-zone/interactive-map"
+    date: "2026-12-19 (last modified); 2026-12-22 (accessed)"
+    text: "Community interactive map (https://wikily.gg/zed-zone/interactive-map, last modified 2026-12-19, citing ZED ZONE 1.1.2): map size SMALL 16 x 10 chunks (1,536 x 960 world units), MEDIUM default 32 x 20 (3,072 x 1,920), LARGE 64 x 40 (6,144 x 3,840), one chunk = 96 x 96 units; no map seed, main island generated per save; new-game options Town Density, Vegetation Density and Gun Reserves; Far Island railway fixed across saves with ten stations on four lines (Main line: Area 61, Armory, Automated Factory, Nuclear Plant, Port, RNA Lab, Shopping Mall; Lakeside; Army Camp; Old Airport); boat repair needs 1 Water Jet Engine, 1 Portable Gasoline Generator, 1 Big Plastic Bucket, 100 Wood, 100 Alloy Sheet, 20 Mechanical Components, 100 Copper Wire and 20 Iron Tube; Area 61 gate uses three access devices."
+  - tier: "Community"
+    title: "zedzone.wiki — ZED ZONE Map: Two Islands and Railway"
+    url: "https://zedzone.wiki/database/map/"
+    date: "2026-11-07 (last updated); 2026-12-22 (accessed)"
+    text: "Community wiki (https://zedzone.wiki/database/map/, updated 2026-11-07): world is procedural and size is chosen at world creation; two islands connected only by a repaired boat; three Area Guardians at Port, RNA Laboratory and Automated Factory, each restoring one railway section in order; Area 61 opens after collecting three access devices; Dormant Hordes are not shown as ordinary points of interest."
+  - tier: "Community"
+    title: "TheZedZone.wiki — ZED ZONE Map Guide: POIs, the PDA, and Waypoints"
+    url: "https://thezedzone.wiki/guides/map-guide/"
+    date: "2026-12-22 (accessed)"
+    text: "Community guide (https://thezedzone.wiki/guides/map-guide/, accessed 2026-12-22): PDA map shows POIs, vehicles and player markers from the first minute; orange fog zones mark radiation or toxic areas; waypoints added in 0.9.99.9.7; map dimensions are labelled 'community verification in progress' and no official size has been published; POI risk table ranks houses/shops low, hospitals high, military bases and bunkers highest."
+  - tier: "Community"
+    title: "ZEDZoneWiki.wiki — Map Size, Loot & Base Locations"
+    url: "https://zedzonewiki.wiki/exploration/zed-zone-map"
+    date: "2026-12-22 (accessed)"
+    text: "Community wiki (https://zedzonewiki.wiki/exploration/zed-zone-map, accessed 2026-12-22): describes a procedural city, Medium recommended for a first run and Large as a long-term campaign map; setup order includes map name/options, map size, vegetation and gun-spawn rules, then difficulty and infected density; no chunk or unit counts given. Listed as a conflicting fan-wiki reading rather than corroboration of the chunk table."
   - tier: "Editorial"
     text: "Layout advice, kill-box design and build order are our recommendations based on the official systems. The game does not publish structural HP, power consumption or turret damage values, so we do not give numbers."
 ---
@@ -112,6 +136,45 @@ Use waypoints for three things:
 3. **Dormant Hordes**, so you know which buildings to approach quietly.
 
 Waypoints are not a substitute for knowing the map, but they remove the most common Early Access frustration: losing a base because you could not remember which identical building it was.
+
+## ZED ZONE Map Size, Full Map and Interactive Map
+
+### Map size options
+
+ZED ZONE builds its world procedurally when a new game is created, and map size is a setup option rather than a fixed layout. The community data table on the wikily.gg interactive-map page (last modified 19 December 2026, citing ZED ZONE 1.1.2) lists three sizes: [Community]
+
+| Map size | Chunks | World units | Notes |
+|---|---|---|---|
+| SMALL | 16 x 10 | 1,536 x 960 | Smallest world; fastest loading, but fewer locations fit |
+| MEDIUM (default) | 32 x 20 | 3,072 x 1,920 | Listed as the default |
+| LARGE | 64 x 40 | 6,144 x 3,840 | Largest world; longest travel times between areas |
+
+One chunk is **96 x 96 world units**. Treat this table as community-measured, not official. Fan wikis disagree at the edges: zedzonemap.wiki lists only SMALL and MEDIUM, zedzonewiki.wiki describes Medium and Large without numbers, and thezedzone.wiki marks map dimensions "community verification in progress". The developer publishes no official dimensions, so confirm the option in your own world-creation menu. [Community]
+
+Map size also changes the other world settings around it. New-game options include **Town Density** (Very low to High), **Vegetation Density** (low/medium/high) and **Gun Reserves** (A LOT, A FEW, Shotgun-Only, TOTAL BAN). Facility and town counts are not fixed values — the generator decides where towns, hospitals, gun shops, factories and military sites appear. [Community]
+
+### Is there a full map of ZED ZONE?
+
+There is no canonical "full map" of the main island. The island is generated when a new game is created and stored with that save, with **no map seed**, so it cannot be recreated or shared. Terrain height comes from noise, and spore fog, water, lakes and roads are generated per save. That is why community maps cannot show the whole game: the main island changes every run. Story-related layout is the exception — the **Far Island** railway, its stations and its landmarks have a fixed layout across saves, while the surrounding coastline and terrain still vary. [Community]
+
+### Interactive map and in-game PDA map
+
+There is no official interactive map. A community interactive map on wikily.gg covers only the **Far Island and its railway**, because that layout is fixed; it deliberately omits the procedurally generated coastline, terrain, towns, cabins and roads. Reach the Far Island by sailing a repaired boat from the main island's east coast. The repair list is 1 Water Jet Engine, 1 Portable Gasoline Generator, 1 Big Plastic Bucket, 100 Wood, 100 Alloy Sheet, 20 Mechanical Components, 100 Copper Wire and 20 Iron Tube; the boat's hold carries stored items between islands. [Community]
+
+| Station | Line | Notes |
+|---|---|---|
+| Port | Main line | First Area Guardian; its substation needs the Security Access Device |
+| RNA Lab | Main line | Area Guardian; restores the second railway section |
+| Automated Factory | Main line | Area Guardian; restores the third railway section |
+| Area 61 | Main line | Final area; gate needs Security, Researcher and Base access devices |
+| Armory | Main line | Named station stop |
+| Nuclear Plant | Main line | Named station stop |
+| Shopping Mall | Main line | Survivor Trade Post with three Cash traders (Weapon Dealer, Merchant Dealer, doctor Juliana) |
+| Lakeside | Lakeside line | One-stop branch line |
+| Army Camp | Camp line | One-stop branch line |
+| Old Airport | Airport line | One-stop branch line |
+
+For the main island, the **in-game PDA map** is the full map: it shows POIs, vehicles, player markers, orange fog radiation or toxic zones, and your waypoints. Undiscovered Dormant Hordes are not shown as ordinary POIs, so an empty patch of PDA is not proof that a hospital clearing is safe. [Community]
 
 ## Co-op building
 

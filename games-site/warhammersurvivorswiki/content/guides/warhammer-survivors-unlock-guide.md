@@ -2,14 +2,18 @@
 title: "Warhammer Survivors Unlock Guide: Every Character Route"
 description: "How every Warhammer Survivors character unlock works: starters, gold costs, challenge conditions, paint-pot recipes, battlefield rescues, and demo carry-over."
 category: "boss-or-mechanic"
-version: "1.2"
-updated: "2026-12-16"
+version: "1.3"
+updated: "2026-12-22"
 date: "2026-11-11"
 keywords:
   - "warhammer survivors unlocks"
   - "warhammer survivors how to unlock all characters"
   - "warhammer survivors unlock characters"
   - "warhammer survivors upgrade guide"
+  - "warhammer survivors enhancements"
+  - "warhammer survivors enhancements tier list"
+  - "warhammer survivors best enhancements"
+  - "warhammer survivors permanent upgrades"
   - "warhammer survivors paint pots"
   - "warhammer survivors rescue characters"
   - "warhammer survivors gold farm"
@@ -60,6 +64,26 @@ sources:
     url: "https://warhammersurvivors.isgame.org/secrets/"
     date: "2026-11-27 (updated); 2026-12-16 (accessed)"
     text: "Unofficial fan wiki secrets page (hotfix v2.1.6, updated 27 November 2026, accessed 16 December 2026): each universe has its own Secrets menu and relic; the 40K menu opens with The Book of Tzeentch, collected on Death World Invasion after using the Auspex from Desert Wasteland in a previous run; codes are typed in lowercase with no spaces and the main-menu Universe toggle must be set to 40K or the code does nothing; paint-pot entries marked Either work in both menus; lists Chief Librarian Mephiston's shortcut code as lordofdeath; incantation unlocks are permanent on the save and wiping the save is the only way back to normal progression; notes hotfix v2.1.6 already changed some unlock requirements on Steam."
+  - tier: "Community"
+    title: "isgame.org — Warhammer Survivors Enhancements: All Permanent Upgrades, Prices & What to Buy First"
+    url: "https://warhammersurvivors.isgame.org/enhancements/"
+    date: "2026-11-17 (updated); 2026-12-22 (accessed)"
+    text: "Unofficial fan wiki enhancements page (hotfix v2.1.6, updated 17 November 2026, accessed 2026-12-22): permanent between-run upgrades bought with Coins that apply to both universes; Refund Enhancements returns all spent Coins and resets every rank to 0; lists base rank-1 prices only because later ranks cost more; Strength +4% damage/rank (cap +40%, base 100), Save -0.5 incoming damage/rank (cap -2.5, 100), Reload +1% weapon speed/rank (cap 5%, 100), Wounds +4% max health/rank (cap 40%, 100), Toughness +0.1 Wounds/sec/rank (cap 0.5, 300), Sustain +5% duration/rank (cap 25%, 300), Range +2% attack size/rank (cap 10%, 300), Attacks +1 projectile/rank (cap +2, 5,000), Skill +4% projectile speed/rank (cap 20%, 300), Move +3% speed/rank (cap 15%, 300), Aura +10% pickup range/rank (cap 50%, 300), Chance +5% luck/rank (cap 25%, 300), Veterancy +2% XP/rank (cap 20%, 400), Tithe +5% Coins/rank (cap 50%, 400), Corruption +5% enemy speed/health/quantity/frequency/rank (cap 50%, 888), Bait +20 enemy spawn quantity/rank (cap +100, 10,000; unlock Hunting Trap 5,000), Redeployment +1 revive at 50% Wounds/rank (cap +2, 10,000), Ability +2% to Strength/Skill/Sustain/Aura/rank (cap 10%, 1,000; unlock max Tactical Rock), Retribution 1% of enemies unable to deal damage/rank (cap 10%, 10; unlock Broken Sword 5,000), Fervour +10% Collectathon duration/rank (cap 50%, 10,000; collect 5 Gilded), Reroll (twice/rank, 1,000; unlock level 80 with listed characters or 15 min Desert Wasteland), Skip (twice/rank for XP, 200), Banish (twice/rank, remove option for run, 200), Seal (keep sealed items out of missions/level-ups, 10,000; survive 5/10/15/20/25 min single weapon); advice: dying to damage -> Save/Wounds/Toughness, slow kills -> Strength/Reload, progression -> Veterancy/Tithe, avoid Corruption and Bait on survival runs."
+  - tier: "Community"
+    title: "GameWith — Best Enhancements to Get First (Warhammer Survivors)"
+    url: "https://gamewith.ai/warhammer-survivors/en/articles/best-enhancements-to-get-first"
+    date: "2026-12-22 (accessed)"
+    text: "Community priority guide (https://gamewith.ai/warhammer-survivors/en/articles/best-enhancements-to-get-first, accessed 2026-12-22, read via search index): order Attacks (+1 projectile/rank, also extra swings for melee, does not affect Shield of Faith or Nebulous Sea-Fog) -> Strength (+4%/rank) -> Reload (+1%/rank) -> Range (+2%/rank) -> Veterancy (+2% XP/rank); special cases Reroll, Tithe (+5% coins), Redeployment (revive at 50% Wounds, max +2); ranks Save and Skill lower priority than isgame and gamerblurb do."
+  - tier: "Community"
+    title: "GamerBlurb — Warhammer Survivors Best Enhancements Tier List"
+    url: "https://gamerblurb.com/articles/warhammer-survivors-best-enhancements-tier-list"
+    date: "2026-12-22 (accessed)"
+    text: "Community tier list (https://gamerblurb.com/articles/warhammer-survivors-best-enhancements-tier-list, accessed 2026-12-22, read via search index): S-tier Save (-0.5 damage/rank, max -2.5, total cost around 1,072), Attacks (+1 projectile, 5,000 base), Strength (+4%/rank), Redeployment (extra revives)."
+  - tier: "Community"
+    title: "Playground / GameRant / Hardcore Gamer / Boostroom — Warhammer Survivors best enhancements coverage"
+    url: "https://gamerant.com/warhammer-survivors-best-enhancements-get-first/"
+    date: "2026-12-22 (accessed)"
+    text: "Cross-checked via search index on 2026-12-22: GameRant and Boostroom rank Attacks, Strength, Save and Redeployment near the top (Boostroom notes Attacks costs 5,000 so buy cheap Strength/Save/Reload ranks first); Hardcore Gamer recommends Chance (+5% luck/rank, max +25%) first then Toughness/Attacks/Tithe. Sources disagree on the exact order, which is why the ranking here is editorial."
   - tier: "Editorial"
     text: "Unlock order recommendations are ours, based on the sources above. No official unlock table exists, so every cost, condition and map location attributed to the community table should be re-checked after patches."
 ---
@@ -171,9 +195,49 @@ Two caveats. First, these locations are single-source and may have changed since
 
 ## What about permanent upgrades?
 
-Gold also buys permanent upgrades, not just characters. The store page confirms gold is used for progression that persists into future runs, but it does not list the upgrade tree, its caps, or its costs. Community tables focus on character unlocks and do not give a full upgrade price list either.
+Gold also buys permanent **Enhancements** — the between-run upgrade menu — not just characters. The store page confirms gold is used for progression that persists into future runs, but it does not list the upgrade tree, its caps, or its costs. An isgame.org enhancements page (updated 17 November 2026, hotfix v2.1.6) fills that gap with a full community table, which is what the tier list below is built on; treat every number as community data until Auroch publishes official values. [Community]
 
-That leaves a real gap: we can say characters cost 200 and 400, but we cannot say whether a damage upgrade costs less, more, or the same. Our recommendation is to buy the two cheap characters first because their cost is known and their benefit — a wider follower pool — is concrete. Beyond that, `[Unconfirmed]`.
+Two practical facts come before any recommendation. **Refund Enhancements** returns all spent Coins and resets ranks to 0 (per isgame.org), so an early purchase is not a permanent mistake. And the published prices are **base (rank-1) prices only** — later ranks cost more, so the in-game menu shows the next price. [Community]
+
+## Warhammer Survivors Enhancements Tier List: Best Permanent Upgrades to Buy First
+
+Sources disagree about the exact order — GameWith puts Attacks first, GamerBlurb puts Save in S tier with Attacks, Strength and Redeployment, and Hardcore Gamer argues for Chance — so the tiers below are our editorial synthesis across those lists, not a developer ranking. Attacks is still near-universal at the top; the main disagreement is whether Save or raw damage comes first on a new account. [Community]
+
+| Tier | Enhancement | Effect per rank | Max | Base price | Notes |
+|---|---|---|---|---|---|
+| S | Attacks | +1 projectile for all weapons | +2 | 5,000 | Biggest damage jump; does not affect Shield of Faith or Nebulous Sea-Fog |
+| S | Strength | +4% damage dealt | +40% | 100 | Cheap, stacks with damage passives |
+| S | Save | -0.5 incoming damage | -2.5 | 100 | GamerBlurb's best early pick; cheap |
+| S | Redeployment | One revive per rank at 50% Wounds | +2 | 10,000 | Run insurance; expensive |
+| A | Reload | Weapons act 1% faster | +5% | 100 | Cheap; GameWith puts it third |
+| A | Wounds | +4% max health | +40% | 100 | Pairs with Save and Toughness |
+| A | Veterancy | +2% XP | +20% | 400 | Faster progression; GameWith top-five pick |
+| A | Tithe | +5% Coins | +50% | 400 | Pays for itself on farm runs |
+| A | Aura | +10% pickup range | +50% | 300 | Quality of life; stacks with Magnet |
+| A | Ability | +2% each to Strength, Skill, Sustain and Aura | +10% | 1,000 | Unlock: max-level Tactical Rock |
+| B | Range | +2% attack size | +10% | 300 | Consider after Attacks and Strength |
+| B | Sustain | +5% attack/effect duration | +25% | 300 | Situational |
+| B | Move | +3% movement speed | +15% | 300 | Useful, not a priority |
+| B | Chance | +5% luck chance | +25% | 300 | Hardcore Gamer's first pick; other lists rate it lower |
+| B | Skill | Projectiles 4% faster | +20% | 300 | Weakest of the core stats per GameWith |
+| B | Toughness | Recover 0.1 Wounds/sec | +0.5 | 300 | isgame ranks it under Save and Wounds |
+| Utility | Reroll | Twice per rank, refresh level-up choices | not stated | 1,000 | Unlock: level 80 on a listed character, or survive 15 min on Desert Wasteland |
+| Utility | Skip | Twice per rank, skip a level-up choice for XP | not stated | 200 | Unlock: level 80 as Brother Luca, or 15 min on Hobby Table or Gnarlwood |
+| Utility | Banish | Twice per rank, remove a level-up option for the run | not stated | 200 | Unlock: defeat 100,000 enemies of one listed faction |
+| Utility | Seal | Keep sealed items/weapons out of missions and level-up choices | not stated | 10,000 | Unlock: single-weapon 5/10/15/20/25-minute Objectives; check evolution recipes before sealing |
+| Avoid for survival | Corruption | +5% enemy speed, health, quantity and frequency | +50% | 888 | A difficulty setting, not a survival upgrade |
+| Avoid for survival | Bait | +20 enemy spawn quantity | +100 | 10,000 | Unlock: Hunting Trap (5,000 Coins); spawns more enemies |
+| Late | Retribution | 1% of spawned enemies per rank cannot damage you | +10% | 10 | Unlock: Broken Sword (5,000 Coins) |
+| Late | Fervour | +10% Collectathon duration | +50% | 10,000 | Unlock: collect 5 Gilded |
+
+How to read the table in practice:
+
+- **Dying to damage:** buy Save, then Wounds, then Toughness (isgame.org's advice). [Community]
+- **Kills feel slow:** buy Strength, then Reload. [Community]
+- **Farming for the next unlock:** Veterancy and Tithe pay for themselves, and the Gold Farm section below covers the run builds that feed them. [Community]
+- **Short on Coins:** clear the 100-Coin ranks before saving for 5,000-Coin Attacks or 10,000-Coin Redeployment (Boostroom makes the same point). [Community]
+- **Do not buy for survival runs:** Corruption and Bait make enemies stronger or more numerous; they are difficulty settings with a reward angle. [Community]
+- **Ranks scope is disputed:** isgame.org says enhancements apply to both universes, while another fan wiki describes ranks and Coins as tracked per universe. Check the Enhancements menu on your own save before planning a grind. [Community]
 
 ## The unlock that changes runs: Figure Case
 

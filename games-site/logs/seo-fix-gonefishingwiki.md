@@ -1,4 +1,4 @@
-# SEO 修复清单 — 2026-12-16
+# SEO 修复清单 — 2026-12-21
 
 站点：gonefishingwiki　模式：本地 + 线上
 ERROR 0 / WARN 17
@@ -15,7 +15,7 @@ ERROR 0 / WARN 17
 | P-INTERNAL | gonefishingwiki/content/guides/gone-fishing-beginner-guide.md | 站内攻略链接 1 条（建议 ≥3） |
 | P-INTERNAL | gonefishingwiki/content/guides/gone-fishing-best-perks.md | 站内攻略链接 1 条（建议 ≥3） |
 | P-INTERNAL | gonefishingwiki/content/guides/gone-fishing-co-op-guide.md | 站内攻略链接 2 条（建议 ≥3） |
-| P-INTERNAL | gonefishingwiki/content/guides/gone-fishing-enemies-guide.md | 站内攻略链接 1 条（建议 ≥3） |
+| P-INTERNAL | gonefishingwiki/content/guides/gone-fishing-enemies-guide.md | 站内攻略链接 2 条（建议 ≥3） |
 | P-INTERNAL | gonefishingwiki/content/guides/gone-fishing-lake-entity-boss.md | 站内攻略链接 2 条（建议 ≥3） |
 | P-INTERNAL | gonefishingwiki/content/guides/gone-fishing-legendary-fish.md | 站内攻略链接 2 条（建议 ≥3） |
 | P-INTERNAL | gonefishingwiki/content/guides/gone-fishing-sacrifice-quota.md | 站内攻略链接 1 条（建议 ≥3） |
