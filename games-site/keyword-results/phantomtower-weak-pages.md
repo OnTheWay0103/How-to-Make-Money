@@ -9,7 +9,7 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| / | 258 | 9 | 3.49% | 7.6 | 4.58% | 0.76 | phantom tower | — |
-| /guides/advanced-strategies | 153 | 7 | 4.58% | 7.9 | 4.58% | 1.00 | phantom tower best class | — |
-| /tier-list | 141 | 9 | 6.38% | 9.2 | 4.58% | 1.40 | phantom tower best class | — |
+| / | 251 | 9 | 3.59% | 7.6 | 4.86% | 0.74 | phantom tower | — |
+| /guides/advanced-strategies | 144 | 7 | 4.86% | 8.2 | 4.86% | 1.00 | phantom tower best class | — |
+| /tier-list | 143 | 9 | 6.29% | 9.1 | 4.86% | 1.29 | phantom tower best class | — |
 

@@ -24,5 +24,5 @@
 | zed zone dedicated server | 19 | 3.7 | zed-zone-multiplayer |
 | zed zone roof | 12 | 3.9 | zed-zone-base-building |
 | zed zone basement | 11 | 2.7 | zed-zone-survival-guide |
-| zed zone armor | 10 | 9.8 | zed-zone-beginner-guide |
+| zed zone armor | 10 | 9.8 | zed-zone-base-building |
 

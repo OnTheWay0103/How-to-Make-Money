@@ -22,7 +22,7 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| waterpark simulator coop | 17 | 5.6 | chlorine-dirty-pool-water-guide |
+| waterpark simulator coop | 18 | 5.7 | chlorine-dirty-pool-water-guide |
 | how long is a day in waterpark simulator | 15 | 7.7 | achievements-guide |
 | waterpark simulator golden sledgehammer beach | 12 | 3.9 | repair-breakdown-golden-hammer-guide |
 | duck gun waterpark simulator | 11 | 7.0 | co-op-multiplayer-guide |
