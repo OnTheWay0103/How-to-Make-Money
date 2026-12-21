@@ -21,6 +21,7 @@ related:
   - voice-chat-mic-setup-guide
   - patch-notes-history
   - save-system-and-cloud-guide
+  - rejoin-midgame-guide
 sources:
   - tier: "Official"
     title: "Steam discussion — 'Doesn't prompt me to create private lobby on starting new endless mode save' — developer reply (hermionekw, [developer])"

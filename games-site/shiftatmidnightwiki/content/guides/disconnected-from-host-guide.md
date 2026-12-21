@@ -21,6 +21,7 @@ related:
   - coop-strategy-guide
   - save-system-and-cloud-guide
   - patch-notes-history
+  - rejoin-midgame-guide
 sources:
   - tier: "Official"
     title: "Steam announcement — 'CAN'T JOIN A LOBBY?' (app 3722330)"

@@ -10,6 +10,7 @@ related:
   - beginner-guide
   - pc-performance-guide
   - patch-notes-history
+  - rejoin-midgame-guide
 sources:
   - tier: "Official"
     title: "Steam announcement — '6 PLAYER LOBBIES + FIXES' (app 3722330)"

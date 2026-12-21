@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">Godzilla Melee Remastered no sound troubleshooting flow</title>
+  <desc id="desc">A four-step troubleshooting diagram for Godzilla Melee Remastered audio problems: step one install the November 4 official hotfix that fixes Steam using the wrong audio output device; step two check the Windows output device, including controller headphone jacks; step three try full screen, which a developer suggested on December 15 as a temporary workaround while one player reported it did not help; step four if still silent, test borderless windowed mode or a lower resolution and submit a bug report with PC specs, build, reproduction steps and frequency. Official Steam notes as of December 21, 2026 contain no later audio announcement.</desc>
+
+  <defs>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#64748b"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="720" rx="18" fill="#0f172a"/>
+  <rect x="1" y="1" width="1198" height="718" rx="18" fill="none" stroke="#334155" stroke-width="2"/>
+
+  <text x="600" y="46" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="25" font-weight="700" fill="#f8fafc">Godzilla Melee Remastered — No Sound Troubleshooting Flow</text>
+  <text x="600" y="72" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#94a3b8">Official Steam notes plus player reports checked December 21, 2026 · unofficial diagram</text>
+
+  <!-- Step 1 -->
+  <g filter="url(#shadow)">
+    <rect x="24" y="102" width="264" height="454" rx="14" fill="#111c33" stroke="#38bdf8" stroke-width="2"/>
+  </g>
+  <text x="44" y="136" font-family="system-ui, sans-serif" font-size="16.5" font-weight="700" fill="#38bdf8">1 · Update the game</text>
+  <rect x="44" y="150" width="224" height="2" fill="#1e3a5f"/>
+  <text x="44" y="180" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#e2e8f0">Install the 11/4 hotfix</text>
+  <text x="44" y="202" font-family="system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">Official note: fixes an issue</text>
+  <text x="44" y="221" font-family="system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">with Steam using the wrong</text>
+  <text x="44" y="240" font-family="system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">Audio output device.</text>
+  <text x="44" y="268" font-family="system-ui, sans-serif" font-size="12.5" fill="#94a3b8">[Official]</text>
+  <text x="44" y="308" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#e2e8f0">One player said it was not fixed</text>
+  <text x="44" y="330" font-family="system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">The November 3 report says the</text>
+  <text x="44" y="349" font-family="system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">hotfix did not stop sound cuts.</text>
+  <text x="44" y="377" font-family="system-ui, sans-serif" font-size="12.5" fill="#94a3b8">[Community] [Unconfirmed]</text>
+  <rect x="44" y="500" width="224" height="36" rx="8" fill="#0b2a3d"/>
+  <text x="56" y="522" font-family="system-ui, sans-serif" font-size="11.5" fill="#7dd3fc">Source: Steam announcement 11/4/2026</text>
+
+  <!-- arrow 1 -> 2 -->
+  <line x1="290" y1="329" x2="316" y2="329" stroke="#64748b" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- Step 2 -->
+  <g filter="url(#shadow)">
+    <rect x="320" y="102" width="264" height="454" rx="14" fill="#111c33" stroke="#f59e0b" stroke-width="2"/>
+  </g>
+  <text x="340" y="136" font-family="system-ui, sans-serif" font-size="16.5" font-weight="700" fill="#f59e0b">2 · Check output</text>
+  <rect x="340" y="150" width="224" height="2" fill="#5b3d10"/>
+  <text x="340" y="180" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#e2e8f0">Pick the right device</text>
+  <text x="340" y="202" font-family="system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">Players suggest Win+Ctrl+V</text>
+  <text x="340" y="221" font-family="system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">or the taskbar speaker icon</text>
+  <text x="340" y="240" font-family="system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">to confirm Windows output.</text>
+  <text x="340" y="268" font-family="system-ui, sans-serif" font-size="12.5" fill="#94a3b8">[Community]</text>
+  <text x="340" y="308" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#e2e8f0">Controller jacks can steal audio</text>
+  <text x="340" y="330" font-family="system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">Connecting or reconnecting a pad</text>
+  <text x="340" y="349" font-family="system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">muted audio in two reports.</text>
+  <text x="340" y="377" font-family="system-ui, sans-serif" font-size="12.5" fill="#94a3b8">[Community] [Unconfirmed]</text>
+  <rect x="340" y="500" width="224" height="36" rx="8" fill="#3b2a0a"/>
+  <text x="352" y="522" font-family="system-ui, sans-serif" font-size="11.5" fill="#fcd34d">Sources: Steam threads Oct 15, Oct 24</text>
+
+  <!-- arrow 2 -> 3 -->
+  <line x1="586" y1="329" x2="612" y2="329" stroke="#64748b" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- Step 3 -->
+  <g filter="url(#shadow)">
+    <rect x="616" y="102" width="264" height="454" rx="14" fill="#111c33" stroke="#a78bfa" stroke-width="2"/>
+  </g>
+  <text x="636" y="136" font-family="system-ui, sans-serif" font-size="16.5" font-weight="700" fill="#a78bfa">3 · Try full screen</text>
+  <rect x="636" y="150" width="224" height="2" fill="#3b2a5f"/>
+  <text x="636" y="180" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#e2e8f0">Developer workaround</text>
+  <text x="636" y="202" font-family="system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">On Dec 15 a developer said</text>
+  <text x="636" y="221" font-family="system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">full screen "may resolve the</text>
+  <text x="636" y="240" font-family="system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">problem for now" while the</text>
+  <text x="636" y="259" font-family="system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">team works on the cause.</text>
+  <text x="636" y="287" font-family="system-ui, sans-serif" font-size="12.5" fill="#94a3b8">[Community] (developer reply)</text>
+  <text x="636" y="327" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#e2e8f0">Not a guaranteed fix</text>
+  <text x="636" y="349" font-family="system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">A Nov 3 review said switching</text>
+  <text x="636" y="368" font-family="system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">to full screen helped; a Dec 16</text>
+  <text x="636" y="387" font-family="system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">player said it did not help.</text>
+  <text x="636" y="415" font-family="system-ui, sans-serif" font-size="12.5" fill="#94a3b8">[Community] [Unconfirmed]</text>
+  <rect x="636" y="500" width="224" height="36" rx="8" fill="#241a3d"/>
+  <text x="648" y="522" font-family="system-ui, sans-serif" font-size="11.5" fill="#c4b5fd">Sources: Steam threads Dec 14–16</text>
+
+  <!-- arrow 3 -> 4 -->
+  <line x1="882" y1="329" x2="908" y2="329" stroke="#64748b" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- Step 4 -->
+  <g filter="url(#shadow)">
+    <rect x="912" y="102" width="264" height="454" rx="14" fill="#111c33" stroke="#f87171" stroke-width="2"/>
+  </g>
+  <text x="932" y="136" font-family="system-ui, sans-serif" font-size="16.5" font-weight="700" fill="#f87171">4 · Still silent?</text>
+  <rect x="932" y="150" width="224" height="2" fill="#5c1f1f"/>
+  <text x="932" y="180" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#e2e8f0">Test these if they apply</text>
+  <text x="932" y="202" font-family="system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">Borderless windowed mode</text>
+  <text x="932" y="221" font-family="system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">or a lower resolution: both</text>
+  <text x="932" y="240" font-family="system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">are single player reports.</text>
+  <text x="932" y="268" font-family="system-ui, sans-serif" font-size="12.5" fill="#94a3b8">[Community] [Unconfirmed]</text>
+  <text x="932" y="308" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#e2e8f0">Then report it</text>
+  <text x="932" y="330" font-family="system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">Post in Bug Reporting with</text>
+  <text x="932" y="349" font-family="system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">PC specs, build, what happens,</text>
+  <text x="932" y="368" font-family="system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">repro steps and how often.</text>
+  <text x="932" y="396" font-family="system-ui, sans-serif" font-size="12.5" fill="#94a3b8">[Official] pinned bug guide</text>
+  <rect x="932" y="500" width="224" height="36" rx="8" fill="#3b1414"/>
+  <text x="944" y="522" font-family="system-ui, sans-serif" font-size="11.5" fill="#fca5a5">Sources: dev replies Dec 1; pinned Nov 2</text>
+
+  <!-- footer timeline -->
+  <rect x="24" y="582" width="1152" height="112" rx="14" fill="#0b1220" stroke="#334155" stroke-width="1.5"/>
+  <text x="44" y="612" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#e2e8f0">Timeline of official audio-related notes and developer replies</text>
+  <circle cx="60" cy="642" r="5" fill="#38bdf8"/>
+  <text x="76" y="647" font-family="system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">Nov 3: hotfix sets VSync On by default (no audio note)  ·  Nov 4: hotfix fixes Steam using the wrong Audio output device  ·  Nov 12: "We will look into this!"</text>
+  <circle cx="60" cy="668" r="5" fill="#a78bfa"/>
+  <text x="76" y="673" font-family="system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">Dec 1: developer asks for device details and borderless tests  ·  Dec 15: full screen "may resolve the problem for now"  ·  Dec 21: no later audio announcement in Steam News</text>
+</svg>

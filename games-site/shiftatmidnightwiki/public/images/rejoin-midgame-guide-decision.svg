@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="640" viewBox="0 0 900 640" role="img" aria-labelledby="title desc">
+  <title id="title">Shift At Midnight rejoin and join-in-progress decision flow</title>
+  <desc id="desc">Decision diagram for a player who disconnected or wants to join a Shift At Midnight shift already in progress. Checked 21 December 2026: no built-in rejoin or join-in-progress option exists. If a player cannot join a lobby at all, the official network-issues-patch beta branch is the documented test. Otherwise the options are to rebuild the lobby from the host's save, try the community Overtime mod for late joining, or report the missing feature in the Steam Bugs or Feedback forums or the official Discord. Dated player threads run from 30 September 2025 to 20 December 2026, and the developer-badged account hermionekw replied 'Thanks for the feedback!' on 28 July 2026.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#f59e0b"/>
+    </marker>
+    <style>
+      .t { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #f3f4f6; }
+      .h { font-weight: 700; }
+      .muted { fill: #cbd5e1; }
+      .accent { fill: #fbbf24; }
+      .box { fill: #1a1a3e; stroke: #4c4c8a; stroke-width: 2; }
+      .box-warn { fill: #2a2333; stroke: #f59e0b; stroke-width: 2; }
+      .box-ok { fill: #162a2a; stroke: #34d399; stroke-width: 2; }
+    </style>
+  </defs>
+
+  <rect width="900" height="640" fill="#0f1020"/>
+
+  <text x="450" y="34" text-anchor="middle" class="t h" font-size="21">Shift At Midnight: rejoin &amp; join-in-progress decision flow</text>
+  <text x="450" y="57" text-anchor="middle" class="t muted" font-size="13">Checked 21 December 2026 · no built-in rejoin or mid-shift join found in official posts or patch notes</text>
+
+  <!-- Start -->
+  <rect x="170" y="76" width="560" height="54" rx="12" class="box"/>
+  <text x="450" y="99" text-anchor="middle" class="t h" font-size="15">You disconnected, or a friend wants to join mid-shift</text>
+  <text x="450" y="118" text-anchor="middle" class="t muted" font-size="12.5">Shift At Midnight is host-based co-op for up to 3 players</text>
+
+  <line x1="450" y1="130" x2="450" y2="162" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Question -->
+  <rect x="200" y="164" width="500" height="52" rx="12" class="box-warn"/>
+  <text x="450" y="186" text-anchor="middle" class="t h" font-size="14.5">Did the player fail to join the lobby at all?</text>
+  <text x="450" y="205" text-anchor="middle" class="t muted" font-size="12.5">Different problem from dropping inside a running shift</text>
+
+  <!-- Branch lines -->
+  <path d="M 300 216 L 300 250 L 225 250 L 225 282" fill="none" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M 600 216 L 600 250 L 690 250 L 690 282" fill="none" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="150" y="244" text-anchor="middle" class="t accent" font-size="12" font-weight="700">NO — dropped / rejoin / late join</text>
+  <text x="752" y="244" text-anchor="middle" class="t accent" font-size="12" font-weight="700">YES — lobby join failure</text>
+
+  <!-- Left: no rejoin -->
+  <rect x="30" y="284" width="450" height="244" rx="12" class="box-ok"/>
+  <text x="255" y="308" text-anchor="middle" class="t h" font-size="15">No built-in rejoin · as of 21 Dec 2026</text>
+  <text x="50" y="334" class="t" font-size="13">1. Rebuild the lobby from the host's save and invite back</text>
+  <text x="50" y="358" class="t" font-size="13">2. Match builds &amp; platform pools before retrying</text>
+  <text x="50" y="382" class="t" font-size="13">3. Community mod: Overtime adds late join (up to 7)</text>
+  <text x="66" y="402" class="t muted" font-size="12">Host-controlled; not an official feature [Community]</text>
+  <text x="50" y="426" class="t" font-size="13">4. Report it: Steam Bugs (discussions/1) or Feedback</text>
+  <text x="66" y="446" class="t muted" font-size="12">(discussions/2), or the official Discord</text>
+  <text x="50" y="474" class="t muted" font-size="12">Dev-badged reply, 28 Jul 2026: “Thanks for the feedback!”</text>
+  <text x="50" y="494" class="t muted" font-size="12">39 Steam News items checked: no rejoin mention</text>
+  <text x="50" y="514" class="t muted" font-size="12">Open requests: 30 Sep 2025 → 20 Dec 2026</text>
+
+  <!-- Right: official network branch -->
+  <rect x="510" y="284" width="360" height="244" rx="12" class="box"/>
+  <text x="690" y="308" text-anchor="middle" class="t h" font-size="15">Official lobby-join workaround</text>
+  <text x="530" y="334" class="t" font-size="13">“CAN'T JOIN A LOBBY?” — 22 Jul 2026</text>
+  <text x="530" y="358" class="t" font-size="13">Properties → Game Versions &amp; Betas</text>
+  <text x="530" y="382" class="t accent" font-size="13" font-weight="700">access code: networkissues</text>
+  <text x="530" y="406" class="t" font-size="13">opt into “network-issues-patch”</text>
+  <text x="530" y="432" class="t muted" font-size="12">Everyone in the party must switch.</text>
+  <text x="530" y="456" class="t muted" font-size="12">Announced for joining a lobby,</text>
+  <text x="530" y="474" class="t muted" font-size="12">not for rejoining a running shift.</text>
+  <text x="530" y="500" class="t muted" font-size="12">Steam-only; not available on Xbox</text>
+  <text x="530" y="518" class="t muted" font-size="12">or PC Game Pass.</text>
+
+  <!-- Bottom bar -->
+  <rect x="30" y="544" width="840" height="42" rx="10" class="box"/>
+  <text x="450" y="570" text-anchor="middle" class="t" font-size="12.5">Host’s save is authoritative · 1.2 patch (15 Dec 2026) adds content, not rejoin · Source tags: [Official] / [Community] / [Unconfirmed]</text>
+
+  <!-- Footer -->
+  <text x="450" y="612" text-anchor="middle" class="t muted" font-size="10.5">Sources: Steam News API (39 items, 21 Dec 2026) · Steam threads 30 Sep 2025 – 20 Dec 2026 · developer reply 28 Jul 2026 · Thunderstore Overtime page 21 Dec 2026</text>
+  <text x="450" y="630" text-anchor="middle" class="t muted" font-size="10.5">Community mod and player reports are not developer statements; check the current build before relying on any workaround.</text>
+</svg>
