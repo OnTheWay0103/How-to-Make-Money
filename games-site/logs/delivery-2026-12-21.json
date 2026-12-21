@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-21",
+  "rows": [
+    {
+      "site": "shiftatmidnightwiki",
+      "types": ["扩充", "修正"],
+      "guides": ["rejoin-midgame-guide", "story-walkthrough"],
+      "qa": "PASS",
+      "url": "https://shiftatmidnightwiki.vercel.app/guides/rejoin-midgame-guide",
+      "verify": "200",
+      "commit": "22cc7b5b",
+      "words": 1315
+    },
+    {
+      "site": "godzillameleewiki",
+      "types": ["扩充"],
+      "guides": ["audio-sound-fix-guide"],
+      "qa": "PASS",
+      "url": "https://godzillameleewiki.vercel.app/guides/audio-sound-fix-guide",
+      "verify": "200",
+      "commit": "22cc7b5b",
+      "words": 1497
+    },
+    {
+      "site": "moonlightpeakswiki",
+      "types": ["修正"],
+      "guides": ["money-guide"],
+      "qa": "PASS",
+      "url": "https://moonlightpeakswiki.vercel.app/guides/money-guide",
+      "verify": "200",
+      "commit": "22cc7b5b",
+      "words": 1600
+    },
+    {
+      "site": "themoundwiki",
+      "types": ["修正"],
+      "guides": ["enemy-bestiary"],
+      "qa": "PASS",
+      "url": "https://themoundwiki.vercel.app/guides/enemy-bestiary",
+      "verify": "200",
+      "commit": "22cc7b5b",
+      "words": 1600
+    },
+    {
+      "site": "glorytotheheroeswiki",
+      "types": ["新建站"],
+      "guides": ["release-date-platforms", "beginner-guide", "controls-settings", "weapons-gear", "maps-guide", "game-modes", "multiplayer-coop", "roadmap-mods-updates"],
+      "qa": "PASS",
+      "url": "https://glorytotheheroeswiki.vercel.app/guides/beginner-guide",
+      "verify": "200",
+      "commit": "22cc7b5b",
+      "words": 10765
+    }
+  ]
+}
