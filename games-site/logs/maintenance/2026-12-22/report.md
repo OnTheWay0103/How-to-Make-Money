@@ -1,61 +1,61 @@
 # 旧站维护队列 2026-12-22
 
-- 本批站点：12 个（blinddescentwiki, phantomtowerwiki, sephiriawiki, spiritvalewiki, waterparksimulatorwiki, voidbreakerwiki, nivalisnightswiki, dirttownwiki, witchspirewiki, aincradwiki, grainrotwiki, mystraliawiki）
-- 任务总数：99
+- 本批站点：12 个（deadlydaysroadtripwiki, sailwindwiki, dragonswordwiki, ironnestwiki, tapetotapewiki, relicfirstguardianwiki, expeditionssamuraiwiki, fallentearwiki, boosterpackheroeswiki, psychosleuthwiki, vahrinscallwiki, carnivalhuntwiki）
+- 任务总数：57
 - GSC 窗口：2026-11-23 → 2026-12-20
-- 生成时间：2026-12-21T20:52:31.778Z
+- 生成时间：2026-12-21T21:12:23.631Z
 
 ## 优先任务 Top 30
 
 | # | 站点 | 类型 | 关键词 | 曝光 | 排名 | 覆盖 | 动作 | 目标页 | 分数 |
 |---|---|---|---|---:|---:|---|---|---|---:|
-| 1 | aincradwiki | gsc-gap | echoes of aincrad max level | 119 | 7.8 | heading | add-section | beginner-guide | 104 |
-| 2 | dirttownwiki | gsc-gap | dirt town dedicated server | 99 | 9.59 | heading | add-section | faq | 83 |
-| 3 | voidbreakerwiki | gsc-gap | void breaker greed test | 41 | 7.98 | none | new-page | - | 71 |
-| 4 | dirttownwiki | gsc-gap | dirt town max players | 39 | 7.44 | none | new-page | - | 68 |
-| 5 | aincradwiki | gsc-gap | echos of aincrad mods | 39 | 8.08 | none | new-page | - | 68 |
-| 6 | voidbreakerwiki | gsc-gap | is voidbreaker multiplayer | 52 | 4.96 | body | add-section | faq | 67 |
-| 7 | voidbreakerwiki | gsc-gap | voidbreaker mods | 50 | 6.18 | body | add-section | beginner-guide | 63 |
-| 8 | sephiriawiki | gsc-gap | sephiria planet build | 70 | 7.54 | heading | add-section | combo-system-guide | 61 |
-| 9 | aincradwiki | gsc-gap | can you dual wield in echoes of aincrad | 63 | 6.83 | heading | add-section | builds-guide | 56 |
-| 10 | aincradwiki | gsc-gap | will echoes of aincrad have multiplayer | 46 | 7.65 | body | add-section | pvp-duel-guide | 56 |
-| 11 | dirttownwiki | autocomplete | how to play dirt town with friends | - | - | heading | add-section | faq | 50 |
-| 12 | aincradwiki | gsc-gap | will echoes of aincrad be multiplayer | 39 | 7.31 | body | add-section | multiplayer-coop-guide | 48 |
-| 13 | blinddescentwiki | autocomplete | blind descent infection fungi location | - | - | body | add-section | blind-descent-hazards-creatures-guide | 45 |
-| 14 | sephiriawiki | autocomplete | sephiria builds tier list | - | - | heading | add-section | crossbow-build-guide | 45 |
-| 15 | sephiriawiki | autocomplete | sephiria builds planet | - | - | heading | add-section | combo-system-guide | 45 |
-| 16 | sephiriawiki | autocomplete | sephiria builds korean | - | - | body | add-section | costume-stats-and-character-unlocks-guide | 45 |
-| 17 | sephiriawiki | autocomplete | sephiria build code | - | - | body | add-section | coop-freeze-recovery-guide | 45 |
-| 18 | sephiriawiki | autocomplete | sephiria build preset | - | - | heading | add-section | inventory-side-bag-guide | 45 |
-| 19 | sephiriawiki | autocomplete | sephiria planet build weapon | - | - | body | add-section | combo-system-guide | 45 |
-| 20 | sephiriawiki | autocomplete | sephiria best planet build | - | - | heading | add-section | combo-system-guide | 45 |
-| 21 | sephiriawiki | autocomplete | sephiria best weapon for planet build | - | - | body | add-section | combo-system-guide | 45 |
-| 22 | sephiriawiki | autocomplete | sephiria build planete | - | - | none | new-page | - | 45 |
-| 23 | sephiriawiki | autocomplete | best companion build sephiria | - | - | body | add-section | costume-stats-and-character-unlocks-guide | 45 |
-| 24 | spiritvalewiki | autocomplete | how to reset stats in skyrim | - | - | none | new-page | - | 45 |
-| 25 | spiritvalewiki | autocomplete | spiritvale builds scout | - | - | heading | add-section | class-leveling-guide | 45 |
-| 26 | voidbreakerwiki | autocomplete | how many rooms can be on one breaker | - | - | body | add-section | beginner-guide | 45 |
-| 27 | dirttownwiki | autocomplete | dirt town valley map | - | - | heading | add-section | beginner-guide | 45 |
-| 28 | dirttownwiki | autocomplete | how to play dirty town in mobile | - | - | none | new-page | - | 45 |
-| 29 | witchspirewiki | autocomplete | witchspire elements explained | - | - | body | add-section | all-familiars-guide | 45 |
-| 30 | witchspirewiki | autocomplete | witchspire elements list | - | - | heading | add-section | all-familiars-guide | 45 |
+| 1 | tapetotapewiki | gsc-gap | tape to tape tips and tricks | 108 | 7.52 | heading | add-section | talents-tier-list | 94 |
+| 2 | boosterpackheroeswiki | autocomplete | how to get the last relic in booster pack heroes | - | - | body | add-section | best-relic-builds | 50 |
+| 3 | ironnestwiki | gsc-gap | iron nest why should i use scout plane instead of the cheaper star shell | 28 | 10.25 | none | new-page | - | 46 |
+| 4 | deadlydaysroadtripwiki | autocomplete | how long should a road trip be | - | - | body | add-section | beginner-guide | 45 |
+| 5 | sailwindwiki | autocomplete | sailwind ships list | - | - | heading | add-section | ships-guide | 45 |
+| 6 | sailwindwiki | autocomplete | sailwind map oasis | - | - | body | add-section | sailwind-interactive-map | 45 |
+| 7 | ironnestwiki | autocomplete | how to play iron nest early | - | - | heading | add-section | beginner-guide | 45 |
+| 8 | ironnestwiki | autocomplete | how to play iron nest playtest | - | - | heading | add-section | beginner-guide | 45 |
+| 9 | tapetotapewiki | autocomplete | how to make tape without tape | - | - | body | add-section | achievements-guide | 45 |
+| 10 | tapetotapewiki | autocomplete | how to do tape binding | - | - | body | add-section | beginner-guide | 45 |
+| 11 | tapetotapewiki | autocomplete | how to tape kinesiology tape | - | - | none | new-page | - | 45 |
+| 12 | tapetotapewiki | autocomplete | tape to tape squad tier list | - | - | body | add-section | talents-tier-list | 45 |
+| 13 | tapetotapewiki | autocomplete | what is the best tape for tape in extensions | - | - | none | new-page | - | 45 |
+| 14 | tapetotapewiki | autocomplete | tape to tape how to score goals | - | - | body | add-section | beginner-guide | 45 |
+| 15 | tapetotapewiki | autocomplete | tape to tape best way to score | - | - | body | add-section | beginner-guide | 45 |
+| 16 | tapetotapewiki | autocomplete | how to put tape in tape cutter | - | - | none | new-page | - | 45 |
+| 17 | tapetotapewiki | autocomplete | how to do tape transfer | - | - | heading | add-section | talents-tier-list | 45 |
+| 18 | relicfirstguardianwiki | autocomplete | how to start relic guardian wow forever | - | - | none | new-page | - | 45 |
+| 19 | boosterpackheroeswiki | autocomplete | booster pack heroes best relic setup | - | - | body | add-section | how-to-get-all-relics | 45 |
+| 20 | boosterpackheroeswiki | autocomplete | what are the best pokemon booster packs to get | - | - | none | new-page | - | 45 |
+| 21 | boosterpackheroeswiki | autocomplete | booster pack heroes how to get more relics | - | - | body | add-section | best-relic-builds | 45 |
+| 22 | carnivalhuntwiki | autocomplete | carnival hunt killer guide | - | - | heading | add-section | hunters-guide | 45 |
+| 23 | carnivalhuntwiki | autocomplete | carnival hunt how many killers | - | - | heading | add-section | hunters-guide | 45 |
+| 24 | carnivalhuntwiki | autocomplete | how many hunt a killer games are there | - | - | body | add-section | hunters-guide | 45 |
+| 25 | tapetotapewiki | gsc-gap | tape to tape benchwarmers | 49 | 6.9 | heading | add-section | achievements-guide | 43 |
+| 26 | deadlydaysroadtripwiki | autocomplete | lethal league character tier list | - | - | none | new-page | - | 40 |
+| 27 | dragonswordwiki | autocomplete | dragonsword awakening endgame build | - | - | heading | add-section | equipment-guide | 40 |
+| 28 | ironnestwiki | autocomplete | iron nest heavy turret simulator how to triangulate | - | - | heading | add-section | requisition-upgrade-guide | 40 |
+| 29 | ironnestwiki | autocomplete | iron nest medals explained | - | - | body | add-section | glossary-guide | 40 |
+| 30 | ironnestwiki | autocomplete | iron nest how to pet cat | - | - | heading | add-section | cat-companion-guide | 40 |
 
 ## 分站摘要
 
 | 站点 | 游戏名 | PV(30d) | 状态 | GSC | 曝光 | 页面数 | 缺口 | 下拉数 | 任务数 | 下拉错误 |
 |---|---|---:|---|---|---:|---:|---:|---:|---:|---|
-| blinddescentwiki | Blind Descent | 165 | 加码 | ok | 1859 | 9 | 0 | 36 | 5 | - |
-| phantomtowerwiki | Phantom Tower | 114 | 加码 | ok | 958 | 22 | 0 | 32 | 7 | - |
-| sephiriawiki | Sephiria | 930 | 加码 | ok | 19140 | 48 | 6 | 53 | 16 | - |
-| spiritvalewiki | SpiritVale | 893 | 加码 | ok | 9526 | 52 | 2 | 35 | 6 | - |
-| waterparksimulatorwiki | Waterpark Simulator | 801 | 加码 | ok | 26022 | 32 | 3 | 35 | 4 | - |
-| voidbreakerwiki | VOID/BREAKER | 435 | 加码 | ok | 9647 | 7 | 18 | 30 | 20 | - |
-| nivalisnightswiki | Nivalis Nights | 401 | 加码 | ok | 20079 | 32 | 10 | 40 | 10 | - |
-| dirttownwiki | Dirt Town | 244 | 维持 | ok | 8052 | 9 | 7 | 38 | 10 | - |
-| witchspirewiki | Witchspire | 178 | 维持 | ok | 3450 | 37 | 0 | 37 | 6 | - |
-| aincradwiki | Echoes of Aincrad | 173 | 维持 | ok | 17740 | 41 | 13 | 60 | 14 | - |
-| grainrotwiki | Grain Rot | 144 | 维持 | ok | 4073 | 39 | 0 | 37 | 1 | - |
-| mystraliawiki | Echoes of Mystralia | 130 | 加码 | ok | 2334 | 31 | 0 | 33 | 0 | - |
+| deadlydaysroadtripwiki | Deadly Days: Roadtrip | 122 | 维持 | ok | 1064 | 8 | 0 | 27 | 2 | - |
+| sailwindwiki | Sailwind | 119 | 维持 | ok | 5346 | 10 | 2 | 40 | 4 | - |
+| dragonswordwiki | DragonSword: Awakening | 593 | 加码 | ok | 10920 | 24 | 0 | 58 | 1 | - |
+| ironnestwiki | IRON NEST: Heavy Turret Simulator | 404 | 加码 | ok | 14325 | 23 | 4 | 56 | 9 | - |
+| tapetotapewiki | Tape to Tape | 382 | 加码 | ok | 7176 | 8 | 8 | 54 | 18 | - |
+| relicfirstguardianwiki | The Relic: First Guardian | 381 | 加码 | ok | 4721 | 33 | 0 | 37 | 2 | - |
+| expeditionssamuraiwiki | Expeditions: Samurai | 371 | 加码 | ok | 3449 | 35 | 0 | 31 | 0 | - |
+| fallentearwiki | Fallen Tear: The Ascension | 322 | 加码 | ok | 2156 | 19 | 0 | 35 | 9 | - |
+| boosterpackheroeswiki | Booster Pack Heroes | 181 | 维持 | ok | 1326 | 9 | 0 | 36 | 6 | - |
+| psychosleuthwiki | Psycho-Sleuth | 167 | 维持 | ok | 1461 | 9 | 0 | 31 | 1 | - |
+| vahrinscallwiki | Vahrin | 135 | 维持 | ok | 1395 | 26 | 0 | 42 | 0 | - |
+| carnivalhuntwiki | Carnival Hunt | 106 | 维持 | ok | 1260 | 9 | 1 | 28 | 5 | - |
 
 ## 规则
 

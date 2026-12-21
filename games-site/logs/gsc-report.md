@@ -2,7 +2,7 @@
 
 - 数据窗口：2026-11-23 → 2026-12-20（28 天）
 - 对照窗口：2026-10-26 → 2026-11-22（28 天）
-- 拉取时间：2026-12-21T20:51:07.105Z
+- 拉取时间：2026-12-21T21:11:03.191Z
 - 数据来自 GSC API，未估算；`—` = 该窗口没有数据或没有权限，不是 0。
 - 分批拉取时各站窗口可能不同；`logs/gsc-raw.json` 里每个站有自己的 `window` 字段。
 
@@ -36,7 +36,7 @@
 | warhammersurvivorswiki.vercel.app | ok | 6,265 | 102 | 1.63% | 7.8 | +385.3% |
 | tearsofmetalwiki.vercel.app | ok | 5,851 | 174 | 2.97% | 11.0 | +48.3% |
 | groundbranchwiki.vercel.app | ok | 5,637 | 131 | 2.32% | 6.7 | +295.6% |
-| sailwindwiki.vercel.app | ok | 4,962 | 54 | 1.09% | 8.0 | — |
+| sailwindwiki.vercel.app | ok | 5,346 | 62 | 1.16% | 8.0 | — |
 | relicfirstguardianwiki.vercel.app | ok | 4,721 | 142 | 3.01% | 10.0 | -14.0% |
 | grainrotwiki.vercel.app | ok | 4,073 | 63 | 1.55% | 14.5 | +24.6% |
 | lowbudgetrepairswiki.vercel.app | ok | 3,951 | 56 | 1.42% | 8.6 | +30.2% |
@@ -66,7 +66,7 @@
 | carnivalhuntwiki.vercel.app | ok | 1,260 | 78 | 6.19% | 9.3 | +2973.2% |
 | zombieassaultresurgencewiki.vercel.app | ok | 1,137 | 36 | 3.17% | 6.6 | -50.3% |
 | cozygamerestorationwiki.vercel.app | ok | 1,120 | 36 | 3.21% | 8.0 | +700.0% |
-| deadlydaysroadtripwiki.vercel.app | ok | 1,042 | 47 | 4.51% | 7.4 | +3.3% |
+| deadlydaysroadtripwiki.vercel.app | ok | 1,064 | 48 | 4.51% | 7.4 | +2.0% |
 | phantomtowerwiki.vercel.app | ok | 958 | 43 | 4.49% | 8.8 | +37.4% |
 | killerbeanwiki.vercel.app | ok | 957 | 10 | 1.04% | 8.8 | — |
 | demonbluffwiki.vercel.app | ok | 953 | 20 | 2.10% | 9.4 | +429.4% |
