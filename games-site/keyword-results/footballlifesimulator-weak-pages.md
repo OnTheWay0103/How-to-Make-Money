@@ -9,7 +9,8 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/beginner-guide | 390 | 19 | 4.87% | 5.2 | 8.62% | 0.57 | how to play football life | — |
-| / | 207 | 19 | 9.18% | 5.4 | 8.62% | 1.06 | football life wiki | — |
-| /guides/city-guide | 116 | 10 | 8.62% | 4.6 | 8.62% | 1.00 | football life simulator guide | — |
+| /guides/beginner-guide | 401 | 19 | 4.74% | 5.2 | 6.61% | 0.72 | how to play football life | — |
+| / | 210 | 19 | 9.05% | 5.0 | 6.61% | 1.37 | football life wiki | — |
+| /guides/city-guide | 118 | 10 | 8.47% | 4.6 | 6.61% | 1.28 | football life simulator guide | — |
+| /guides/match-guide | 102 | 1 | 0.98% | 5.6 | 6.61% | 0.15 | thats not how the game works | 改 title/description |
 

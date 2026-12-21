@@ -9,14 +9,15 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/hidden-secrets-guide | 2441 | 36 | 1.47% | 9.2 | 0.98% | 1.51 | big walk gourds | — |
-| /guides/controls-guide | 2354 | 23 | 0.98% | 7.3 | 0.98% | 1.00 | big walk controls | — |
-| /guides/inventory-carrying-guide | 1320 | 6 | 0.45% | 11.3 | 0.40% | 1.15 | big walk inventory | — |
-| /guides/puzzles-guide | 982 | 8 | 0.81% | 23.9 | 0.74% | 1.10 | big walk puzzles | — |
-| / | 420 | 3 | 0.71% | 13.0 | 0.40% | 1.80 | big walk wiki | — |
-| /guides/island-exploration-guide | 296 | 1 | 0.34% | 15.9 | 0.40% | 0.85 | big walk island | — |
-| /guides/tools-guide | 275 | 0 | 0.00% | 14.3 | 0.40% | 0.00 | laser pointer vs walkie talkie | 改 title/description |
-| /guides/how-long-to-beat | 221 | 0 | 0.00% | 8.2 | 0.98% | 0.00 | give an estimation | 改 title/description |
-| /faq | 160 | 0 | 0.00% | 34.0 | 0.74% | 0.00 | big walk faq | 改 title/description |
+| /guides/hidden-secrets-guide | 2500 | 36 | 1.44% | 9.1 | 1.02% | 1.41 | big walk gourds | — |
+| /guides/controls-guide | 2445 | 25 | 1.02% | 7.3 | 1.02% | 1.00 | big walk controls | — |
+| /guides/inventory-carrying-guide | 1359 | 6 | 0.44% | 11.1 | 0.34% | 1.30 | big walk inventory | — |
+| /guides/puzzles-guide | 969 | 8 | 0.83% | 24.0 | 0.74% | 1.11 | big walk puzzles | — |
+| /guides/beginner-guide | 733 | 1 | 0.14% | 19.8 | 0.34% | 0.40 | how to play big walk | 改 title/description |
+| / | 404 | 3 | 0.74% | 12.8 | 0.34% | 2.18 | big walk wiki | — |
+| /guides/island-exploration-guide | 294 | 1 | 0.34% | 15.5 | 0.34% | 1.00 | big walk island | — |
+| /guides/tools-guide | 277 | 0 | 0.00% | 14.1 | 0.34% | 0.00 | laser pointer vs walkie talkie | 改 title/description |
+| /guides/how-long-to-beat | 221 | 0 | 0.00% | 8.2 | 1.02% | 0.00 | give an estimation | 改 title/description |
+| /faq | 159 | 0 | 0.00% | 33.4 | 0.74% | 0.00 | big walk faq | 改 title/description |
 | /guides/walkthrough-guide | 135 | 1 | 0.74% | 25.0 | 0.74% | 1.00 | — | — |
 

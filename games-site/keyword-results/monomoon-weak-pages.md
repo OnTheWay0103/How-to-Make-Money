@@ -9,12 +9,12 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/golden-feathers-locations | 5218 | 118 | 2.26% | 7.3 | 1.85% | 1.22 | monomoon golden feathers | — |
-| /guides/beginner-guide | 2031 | 30 | 1.48% | 8.8 | 1.85% | 0.80 | monomoon wiki | — |
-| /guides/elevator-codes-guide | 1237 | 52 | 4.20% | 7.5 | 1.85% | 2.27 | monomoon elevator | — |
-| /guides/red-temple-puzzle-solutions | 880 | 4 | 0.45% | 8.2 | 1.85% | 0.25 | monomoon red temple | 改 title/description |
-| /guides/map-coordinates-guide | 876 | 20 | 2.28% | 8.2 | 1.85% | 1.23 | monomoon map coordinates | — |
-| /guides/faq | 866 | 2 | 0.23% | 7.1 | 1.85% | 0.12 | monomoon ps5 | 改 title/description |
-| / | 493 | 11 | 2.23% | 8.0 | 1.85% | 1.20 | monomoon wiki | — |
-| /guides/runes-translation-guide | 413 | 3 | 0.73% | 8.1 | 1.85% | 0.39 | monomoon golden feathers translation | 改 title/description |
+| /guides/golden-feathers-locations | 5662 | 123 | 2.17% | 7.4 | 1.77% | 1.23 | monomoon golden feathers | — |
+| /guides/beginner-guide | 2252 | 33 | 1.47% | 8.8 | 1.77% | 0.83 | monomoon wiki | — |
+| /guides/elevator-codes-guide | 1416 | 58 | 4.10% | 7.5 | 1.77% | 2.32 | monomoon elevator | — |
+| /guides/map-coordinates-guide | 1016 | 21 | 2.07% | 8.2 | 1.77% | 1.17 | monomoon map coordinates | — |
+| /guides/faq | 1010 | 2 | 0.20% | 7.2 | 1.77% | 0.11 | monomoon ps5 | 改 title/description |
+| /guides/red-temple-puzzle-solutions | 952 | 5 | 0.53% | 8.1 | 1.77% | 0.30 | monomoon red temple | 改 title/description |
+| / | 556 | 12 | 2.16% | 8.2 | 1.77% | 1.22 | monomoon wiki | — |
+| /guides/runes-translation-guide | 416 | 3 | 0.72% | 8.1 | 1.77% | 0.41 | monomoon golden feathers translation | 改 title/description |
 
