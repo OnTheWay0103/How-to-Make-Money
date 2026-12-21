@@ -1,4 +1,4 @@
-# SEO 修复清单 — 2026-12-17
+# SEO 修复清单 — 2026-12-21
 
 站点：psychosleuthwiki　模式：本地 + 线上
 ERROR 0 / WARN 13

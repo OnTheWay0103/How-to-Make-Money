@@ -3,7 +3,7 @@ title: "Carnival Hunt Hunters: Magician, Sisters & Contortionist"
 description: "Carnival Hunt's three confirmed hunters explained: the Magician's cards, the Sisters' traps and the Contortionist's Astral Projection, with what is official."
 category: "Guides"
 version: "1.0"
-updated: "2026-11-20"
+updated: "2026-12-22"
 date: "2026-11-20"
 keywords:
   - carnival hunt hunters
@@ -13,6 +13,8 @@ keywords:
   - carnival hunt contortionist
   - carnival hunt killer guide
   - carnival hunt hunter abilities
+  - carnival hunt how many killers
+  - carnival hunt all killers
 related:
   - beginner-guide
   - bunny-survival-guide
@@ -65,6 +67,20 @@ sources:
 # Carnival Hunt Hunters: Magician, Sisters & Contortionist
 
 Carnival Hunt has three confirmed playable hunters — the Magician, the Sisters and the Contortionist — and each applies pressure differently. All three are the single Carnival Monster in a 5v1 match: five wind-up Bunnies against one hunter. This page covers what is officially documented for each, and clearly separates that from what players report.
+
+## How Many Killers Are There in Carnival Hunt? (All Killers)
+
+**Short answer: there are three confirmed playable killers in Carnival Hunt — the Magician, the Sisters and the Contortionist — and exactly one killer plays in each 5v1 match** [Official]. The Magician and the Sisters shipped with Early Access, and the Contortionist was added on 26 October 2026 [Official]. The developers have not published a total roster size, a roadmap or a 1.0 date, so three is the number the Steam announcements confirm rather than a declared final cap [Official].
+
+| Question | Short answer | Basis |
+|---|---|---|
+| How many killers are in Carnival Hunt? | Three confirmed playable hunters | Steam store page; patch notes |
+| Who are all the killers? | Magician, Sisters, Contortionist | Patch Notes 7–8; Contortionist update (26 Oct 2026) |
+| How many killers are in a match? | One Carnival Monster in a 5v1 round | Steam store page |
+| Is the Ticketman a killer? | No — it appears as a map encounter, not a confirmed playable hunter | Patch notes |
+| Are more killers coming? | Not announced; no roadmap or 1.0 date | Steam announcements |
+
+The three hunters play differently enough that picking one is picking a playstyle: the Magician plants cards, the Sisters bring traps and a voice tell, and the Contortionist controls a Bunny through Astral Projection. Each is detailed below. If another guide names a fourth playable hunter, check the Steam news feed first — right now the official feed only supports these three [Official].
 
 ## What a hunter actually does in a match
 

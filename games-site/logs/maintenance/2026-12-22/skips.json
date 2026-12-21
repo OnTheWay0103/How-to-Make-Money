@@ -1,0 +1,624 @@
+{
+  "date": "2026-12-22",
+  "round": "01:12 queue",
+  "queue": "logs/maintenance/2026-12-22/queue.json",
+  "total": 62,
+  "processedRows": 7,
+  "processed": [
+    {
+      "site": "carnivalhuntwiki",
+      "query": "carnival hunt killer guide",
+      "impressions": null,
+      "score": 45,
+      "action": "add-section",
+      "target": "hunters-guide",
+      "note": "add-section：hunters-guide 新增 H2「How Many Killers Are There in Carnival Hunt? (All Killers)」+ 5 行问答表（Question / Short answer / Basis）：三个确认可玩 hunter（Magician / Sisters / Contortionist），每场 5v1 一名 Carnival Monster，Ticketman 为地图遭遇非可玩，更多 killer 未公布；keywords 补 2 个。"
+    },
+    {
+      "site": "carnivalhuntwiki",
+      "query": "carnival hunt how many killers",
+      "impressions": null,
+      "score": 45,
+      "action": "add-section",
+      "target": "hunters-guide",
+      "note": "add-section：同上 — hunters-guide 新增「How Many Killers Are There in Carnival Hunt? (All Killers)」直接回答三个 confirmed playable hunters + 5 行问答表。"
+    },
+    {
+      "site": "carnivalhuntwiki",
+      "query": "carnival hunt all killers",
+      "impressions": 31,
+      "score": 41,
+      "action": "add-section",
+      "target": "hunters-guide",
+      "note": "add-section：GSC 缺口（31 曝光，pos 4）— hunters-guide 新增「How Many Killers Are There in Carnival Hunt? (All Killers)」：全部三名 killer 列表问答表 + 释放日期（Magician/Sisters EA 起、Contortionist 2026-10-26）+ Ticketman 说明；sources 沿用现有官方 Steam 公告与社区 Steam 讨论。"
+    },
+    {
+      "site": "fallentearwiki",
+      "query": "fallen tear the ascension purist isle walkthrough",
+      "impressions": null,
+      "score": 40,
+      "action": "add-section",
+      "target": "map-regions-guide",
+      "note": "add-section：map-regions-guide 新增 H2「Purist Isle Walkthrough: How to Reach the Lower Isle and Solve the Riddle」+ H2「Golem Ruins / Godspire Ruins Walkthrough」+ 6 行「Purist Isle and Golem Ruins: Blockers and Solutions」表；sources 补 5 条 Steam 讨论帖（2026-09-28~10-13 发帖，2026-12-22 抓取），keywords 补 3 个，Verification 更新。"
+    },
+    {
+      "site": "fallentearwiki",
+      "query": "fallen tear purist isle walkthrough",
+      "impressions": null,
+      "score": 40,
+      "action": "add-section",
+      "target": "map-regions-guide",
+      "note": "add-section：同上 — Purist Isle 进出（需 Idris guest bond 砸石桥 + 带 Pwyll the scholar 找 meditating monk 开启 Garden of Shadows）与 lower isle 水晶谜题（Golden Scarab boss room 的 light statue piece + 队伍带 lamp lighter 点灯开门）。"
+    },
+    {
+      "site": "fallentearwiki",
+      "query": "fallen tear golem ruins walkthrough",
+      "impressions": null,
+      "score": 40,
+      "action": "add-section",
+      "target": "map-regions-guide",
+      "note": "add-section：同上 — Golem Ruins / Godspire Ruins：门即谜题，三尊 push/pull 石像（看 Golgard boss room 右侧相邻房间同款石像/中间那尊）、大黄藤房间打角落树枝破黄屏障；来源为 Steam 讨论帖 2026-10-06 与 2026-10-13。"
+    },
+    {
+      "site": "psychosleuthwiki",
+      "query": "psycho sleuth how many endings",
+      "impressions": null,
+      "score": 40,
+      "action": "add-section",
+      "target": "endings-and-deaths",
+      "note": "add-section：endings-and-deaths 将「How Many Achievements and Endings Are There?」改写为「How Many Endings Does Psycho-Sleuth Have?」+ 5 行结局计数表：社区记录 10 个 story game-over 分支（4 个成就坏结局 + 6 个普通 game over），HP 归零属机械失败不计；Steam 页只标 Multiple Endings 未给官方数字；keywords 补 2 个。"
+    }
+  ],
+  "skipped": [
+    {
+      "site": "tapetotapewiki",
+      "query": "tape to tape tips and tricks",
+      "score": 94,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：talents-tier-list 12-08 已新增 H2「Tape to Tape Tips and Tricks」+「Which tip applies to your current run」（沿用 12-19/12-20 判定）",
+      "queueAction": "add-section",
+      "targetPage": "talents-tier-list"
+    },
+    {
+      "site": "boosterpackheroeswiki",
+      "query": "how to get the last relic in booster pack heroes",
+      "score": 50,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：how-to-get-all-relics 已覆盖「最后一枚遗物 / 卡在 37–38 枚」——四个技能树直购遗物（Shock Needle / Echoing Bones / Automatic Ballista / Portal Seal）、遗物包任务、Jackpot 循环、1.0.30D 修复最终遗物任务奖励缺失、1.0.44 修复最终遗物不可获得；队列 target best-relic-builds 为词匹配误挂",
+      "queueAction": "add-section",
+      "targetPage": "best-relic-builds"
+    },
+    {
+      "site": "ironnestwiki",
+      "query": "iron nest why should i use scout plane instead of the cheaper star shell",
+      "score": 46,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：reconnaissance-guide 已有「Scout Plane vs Star Shell: Why Pay More for the Plane?」小节（沿用 12-20 判定）",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "carnivalhuntwiki",
+      "query": "how many hunt a killer games are there",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "错配：Hunt A Killer 是现实桌游/订阅推理游戏品牌，与 Carnival Hunt 无关",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "boosterpackheroeswiki",
+      "query": "booster pack heroes best relic setup",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：best-relic-builds「The Builds at a Glance」+「Which Build Should You Actually Play?」已覆盖最优遗物配置组合（队列 target how-to-get-all-relics 挂错）",
+      "queueAction": "add-section",
+      "targetPage": "how-to-get-all-relics"
+    },
+    {
+      "site": "boosterpackheroeswiki",
+      "query": "what are the best pokemon booster packs to get",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "错配：Pokémon TCG 实体卡包，与 Booster Pack Heroes 无关",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "boosterpackheroeswiki",
+      "query": "booster pack heroes how to get more relics",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：how-to-get-all-relics 已有四个来源表 +「How to Farm Relics Efficiently」与清单",
+      "queueAction": "add-section",
+      "targetPage": "best-relic-builds"
+    },
+    {
+      "site": "ironnestwiki",
+      "query": "how to play iron nest early",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：beginner-guide 12-18 已新增「IRON NEST Playtest, Demo and Early Access: How to Play Early」小节（沿用 12-20 判定）",
+      "queueAction": "add-section",
+      "targetPage": "beginner-guide"
+    },
+    {
+      "site": "ironnestwiki",
+      "query": "how to play iron nest playtest",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：beginner-guide 12-18 已新增「IRON NEST Playtest, Demo and Early Access: How to Play Early」小节（沿用 12-20 判定）",
+      "queueAction": "add-section",
+      "targetPage": "beginner-guide"
+    },
+    {
+      "site": "tapetotapewiki",
+      "query": "how to make tape without tape",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "错配：现实胶带/贴布问题，与 Tape to Tape 游戏无关",
+      "queueAction": "add-section",
+      "targetPage": "achievements-guide"
+    },
+    {
+      "site": "tapetotapewiki",
+      "query": "how to do tape binding",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "错配：现实胶带/贴布问题，与 Tape to Tape 游戏无关",
+      "queueAction": "add-section",
+      "targetPage": "beginner-guide"
+    },
+    {
+      "site": "tapetotapewiki",
+      "query": "how to tape kinesiology tape",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "错配：现实运动贴布问题，与 Tape to Tape 游戏无关",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "tapetotapewiki",
+      "query": "tape to tape squad tier list",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：squads-guide「Tape to Tape Squads Guide — All 19 Squads and How to Choose」+「How to choose your first squad」已承接（页面明确说明无 strength 排名、按 squad 限制选择）",
+      "queueAction": "add-section",
+      "targetPage": "talents-tier-list"
+    },
+    {
+      "site": "tapetotapewiki",
+      "query": "what is the best tape for tape in extensions",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "错配：现实接发胶带问题，与 Tape to Tape 游戏无关",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "tapetotapewiki",
+      "query": "tape to tape how to score goals",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：beginner-guide「How to score: the one-timer is the foundation」+ 12-18「Tape to Tape Can't Score?」小节（沿用 12-20 判定）",
+      "queueAction": "add-section",
+      "targetPage": "beginner-guide"
+    },
+    {
+      "site": "tapetotapewiki",
+      "query": "tape to tape best way to score",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：beginner-guide「How to score: the one-timer is the foundation」+ 12-18「Tape to Tape Can't Score?」小节",
+      "queueAction": "add-section",
+      "targetPage": "beginner-guide"
+    },
+    {
+      "site": "tapetotapewiki",
+      "query": "how to put tape in tape cutter",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "错配：现实胶带切割器问题，与 Tape to Tape 游戏无关",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "tapetotapewiki",
+      "query": "how to do tape transfer",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：talents-tier-list「A tier: Power Transfer and the Tomahawk package」已说明 Power Transfer 传球增益（沿用 12-20 判定）",
+      "queueAction": "add-section",
+      "targetPage": "talents-tier-list"
+    },
+    {
+      "site": "relicfirstguardianwiki",
+      "query": "how to start relic guardian wow forever",
+      "score": 45,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "错配：World of Warcraft 相关查询，与 The Relic: First Guardian 无关",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "tapetotapewiki",
+      "query": "tape to tape benchwarmers",
+      "score": 43,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：achievements-guide「Benchwarmer quests and achievements」+ squads-guide「Benchwarmers and roster size」（沿用 12-20 判定）",
+      "queueAction": "add-section",
+      "targetPage": "achievements-guide"
+    },
+    {
+      "site": "skillsandraidswiki",
+      "query": "raid rush skills list",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "错配：Raid Rush 是另一款塔防手游（Raid Rush: Tower Defense TD），与 Skills & Raids 无关",
+      "queueAction": "add-section",
+      "targetPage": "tier-list"
+    },
+    {
+      "site": "skillsandraidswiki",
+      "query": "best raid skills palworld",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "错配：Palworld 相关查询，与 Skills & Raids 无关",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "carnivalhuntwiki",
+      "query": "can you play hunt a killer more than once",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "错配：Hunt A Killer 桌游品牌，与 Carnival Hunt 无关",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "boosterpackheroeswiki",
+      "query": "pokemon booster pack tier list",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "错配：Pokémon TCG 卡包排行，与 Booster Pack Heroes 无关",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "boosterpackheroeswiki",
+      "query": "pokemon pack tier list",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "错配：Pokémon TCG 卡包排行，与 Booster Pack Heroes 无关",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "zombieassaultresurgencewiki",
+      "query": "sas 4 best heavy build",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：heavy-class-guide「A tank-first build order」「Which weapons fit a Heavy」+ assault-class-guide build 顺序（SAS 4 为系列简称检索词，沿用 12-19 判定）",
+      "queueAction": "add-section",
+      "targetPage": "heavy-class-guide"
+    },
+    {
+      "site": "zombieassaultresurgencewiki",
+      "query": "sas 4 heavy skill build",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：heavy-class-guide「A tank-first build order」+ assault-class-guide build 顺序（沿用 12-19 判定）",
+      "queueAction": "add-section",
+      "targetPage": "assault-class-guide"
+    },
+    {
+      "site": "zombieassaultresurgencewiki",
+      "query": "sas 4 heavy tank build",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：heavy-class-guide「A tank-first build order」+「Which weapons fit a Heavy」（沿用 12-19 判定）",
+      "queueAction": "add-section",
+      "targetPage": "heavy-class-guide"
+    },
+    {
+      "site": "zombieassaultresurgencewiki",
+      "query": "sas 4 meta heavy build",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：heavy-class-guide 为 Heavy 专页；无 meta 官方/社区排名来源，不另开页（沿用 12-19 判定）",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "zombieassaultresurgencewiki",
+      "query": "sas 4 best heavy skill build",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：heavy-class-guide「A tank-first build order」（沿用 12-19 判定）",
+      "queueAction": "add-section",
+      "targetPage": "assault-class-guide"
+    },
+    {
+      "site": "zombieassaultresurgencewiki",
+      "query": "sas zombie assault 4 heavy skill build",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：heavy-class-guide「A tank-first build order」（沿用 12-19 判定）",
+      "queueAction": "add-section",
+      "targetPage": "assault-class-guide"
+    },
+    {
+      "site": "zombieassaultresurgencewiki",
+      "query": "sas 4 best skills for heavy",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：heavy-class-guide「A tank-first build order」（沿用 12-19 判定）",
+      "queueAction": "add-section",
+      "targetPage": "heavy-class-guide"
+    },
+    {
+      "site": "zombieassaultresurgencewiki",
+      "query": "sas 4 best skills for assault",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：assault-class-guide「A practical Assault build order, level 1–20」（沿用 12-19 判定）",
+      "queueAction": "add-section",
+      "targetPage": "assault-class-guide"
+    },
+    {
+      "site": "dragonswordwiki",
+      "query": "dragonsword awakening endgame build",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：endgame-guide 已有 endgame activities / Karma gear / Endgame Team Recommendations，hero-builds-guide 已有各角色 build 与原型示例",
+      "queueAction": "add-section",
+      "targetPage": "equipment-guide"
+    },
+    {
+      "site": "ironnestwiki",
+      "query": "iron nest heavy turret simulator how to triangulate",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：requisition-upgrade-guide 已有「How to Triangulate Without Buying Recon」小节（沿用 12-20 判定）",
+      "queueAction": "add-section",
+      "targetPage": "requisition-upgrade-guide"
+    },
+    {
+      "site": "ironnestwiki",
+      "query": "iron nest medals explained",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：achievements-medals-guide 专页 + glossary-guide KPS/奖章词条（沿用 12-20 判定）",
+      "queueAction": "add-section",
+      "targetPage": "glossary-guide"
+    },
+    {
+      "site": "ironnestwiki",
+      "query": "iron nest how to pet cat",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：cat-companion-guide 12-18 已新增「Can You Pet the Cat in IRON NEST?」小节（沿用 12-20 判定）",
+      "queueAction": "add-section",
+      "targetPage": "cat-companion-guide"
+    },
+    {
+      "site": "tapetotapewiki",
+      "query": "cassette tape tier list",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "错配：实体磁带排行，与 Tape to Tape 游戏无关",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "relicfirstguardianwiki",
+      "query": "the relic first guardian full walkthrough",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：walkthrough 专页已覆盖主线结构与各区域（沿用 12-20 判定）",
+      "queueAction": "add-section",
+      "targetPage": "all-bosses-list"
+    },
+    {
+      "site": "fallentearwiki",
+      "query": "fallen tear the ascension full map",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：map-regions-guide「Is There a Fallen Tear Interactive Map?」+「All 20 Regions on the Community Map」（沿用 12-20 判定）",
+      "queueAction": "add-section",
+      "targetPage": "ea-to-10-version-guide"
+    },
+    {
+      "site": "fallentearwiki",
+      "query": "fallen tear the ascension lilac mire walkthrough",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：map-regions-guide「Lilac Mire: Flower Passwords and Bonds」小节（沿用 12-20 判定）",
+      "queueAction": "add-section",
+      "targetPage": "map-regions-guide"
+    },
+    {
+      "site": "fallentearwiki",
+      "query": "fallen tear the ascension trophy guide",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：12-20 已在 faq-content 新增 H2「Achievements & Trophies」+ 7 行分类计数表 + 3 行 1.0.3 变更表",
+      "queueAction": "add-section",
+      "targetPage": "faq-content"
+    },
+    {
+      "site": "fallentearwiki",
+      "query": "fallen tear the ascension golem ruins map",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：map-regions-guide 20 区域表与「Why the Official Names Use Godspire Ruins」（沿用 12-20 判定；本轮另补 Golem Ruins walkthrough 小节）",
+      "queueAction": "add-section",
+      "targetPage": "map-regions-guide"
+    },
+    {
+      "site": "fallentearwiki",
+      "query": "fallen ending explained",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：endings-guide 专页已覆盖结局解释（沿用 12-20 判定）",
+      "queueAction": "add-section",
+      "targetPage": "fated-bonds-guide"
+    },
+    {
+      "site": "fallentearwiki",
+      "query": "fallen explained",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "已覆盖：endings-guide 专页已覆盖结局解释（沿用 12-20 判定）",
+      "queueAction": "add-section",
+      "targetPage": "fated-bonds-guide"
+    },
+    {
+      "site": "psychosleuthwiki",
+      "query": "list of all known mental disorders",
+      "score": 40,
+      "type": "autocomplete",
+      "status": "skipped",
+      "reason": "错配：现实精神障碍清单，非 Psycho-Sleuth 游戏内容（站内 cognitive-disorders-guide 已覆盖游戏内病能）",
+      "queueAction": "new-page",
+      "targetPage": ""
+    },
+    {
+      "site": "ironnestwiki",
+      "query": "iron nest tutorial",
+      "score": 31,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：beginner-guide 专页已覆盖 The Core Loop / 操作循环（沿用 12-20 判定）",
+      "queueAction": "add-section",
+      "targetPage": "beginner-guide"
+    },
+    {
+      "site": "tapetotapewiki",
+      "query": "benchwarmer boost tape to tape",
+      "score": 23,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：squads-guide「Benchwarmer Boost: How Bench Slots Develop Reserves」（沿用 12-20 判定）",
+      "queueAction": "add-section",
+      "targetPage": "squads-guide"
+    },
+    {
+      "site": "tapetotapewiki",
+      "query": "tape to tape controls",
+      "score": 22,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：beginner-guide 12-17 已新增「Tape to Tape Controls (Xbox, PlayStation and Keyboard)」表（沿用 12-20 判定）",
+      "queueAction": "add-section",
+      "targetPage": "beginner-guide"
+    },
+    {
+      "site": "tapetotapewiki",
+      "query": "tape to tape crit chance",
+      "score": 21,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：achievements-guide 12-17 已新增「Tape to Tape Critical Chance: How to Reach 100% for Ricky Kirby」（沿用 12-20 判定）",
+      "queueAction": "add-section",
+      "targetPage": "achievements-guide"
+    },
+    {
+      "site": "tapetotapewiki",
+      "query": "tape to tape benchwarmer boost",
+      "score": 20,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：squads-guide「Benchwarmer Boost: How Bench Slots Develop Reserves」（沿用 12-20 判定）",
+      "queueAction": "add-section",
+      "targetPage": "squads-guide"
+    },
+    {
+      "site": "tapetotapewiki",
+      "query": "tape to tape what does size do",
+      "score": 19,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：squads-guide 12-17 已新增「What Does Size Do in Tape to Tape?」（沿用 12-20 判定）",
+      "queueAction": "add-section",
+      "targetPage": "squads-guide"
+    },
+    {
+      "site": "ironnestwiki",
+      "query": "iron nest second mission",
+      "score": 17,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：story-walkthrough-guide「Phase 1 — Training Missions / Fire and Light」已覆盖第二任务（沿用 12-20 判定）",
+      "queueAction": "add-section",
+      "targetPage": "tips-tricks-guide"
+    },
+    {
+      "site": "ironnestwiki",
+      "query": "iron nest liberation gold medals",
+      "score": 14,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：story-walkthrough-guide「Liberation」已列金牌要求（沿用 12-20 判定）",
+      "queueAction": "add-section",
+      "targetPage": "story-walkthrough-guide"
+    },
+    {
+      "site": "tapetotapewiki",
+      "query": "tape to tape difficulty",
+      "score": 14,
+      "type": "gsc-gap",
+      "status": "skipped",
+      "reason": "已覆盖：beginner-guide 已有「Difficulty and the first run」小节（沿用 12-19 判定）",
+      "queueAction": "add-section",
+      "targetPage": "beginner-guide"
+    }
+  ]
+}

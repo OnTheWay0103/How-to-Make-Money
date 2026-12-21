@@ -3,7 +3,7 @@ title: "Fallen Tear Map & Regions Guide — All 20 Regions of Raoah"
 description: "All Fallen Tear: The Ascension regions, whether an interactive map exists, the 1.0 map tools and pins, and community map resources for Raoah."
 category: "World"
 version: "1.0.5"
-updated: "2026-12-16"
+updated: "2026-12-22"
 keywords:
   - fallen tear map
   - fallen tear interactive map
@@ -15,6 +15,9 @@ keywords:
   - fallen tear locations
   - fallen tear lilac mire
   - fallen tear golem ruins
+  - fallen tear purist isle walkthrough
+  - fallen tear golem ruins walkthrough
+  - fallen tear godspire ruins
 related:
   - fast-travel-teleport-rune-guide
   - beginner-guide
@@ -57,6 +60,31 @@ sources:
     url: "https://ko-fi.com/s/5be10620b7"
     date: "2026-12-16 (search index; direct fetch blocked)"
     text: "Supporter-only map pack v0.3, last updated 1 Oct 2026: full-resolution PNG 40,936 x 30,991 px plus 100% and 50% JPG versions, marking areas, bosses and rare hunts, save and teleport points, camps, map unlock towers, collectibles, barriers and revealed dark areas. Changelog at demajen.co.uk/fallentear."
+  - tier: "Community"
+    title: "Steam discussion — Few questions tying up loose ends - sleeping griffin and missing bonds"
+    url: "https://steamcommunity.com/app/1446900/discussions/0/582809397049430617/"
+    date: "2026-09-28 to 2026-10-05 (posted); 2026-12-22 (fetched)"
+    text: "Purist Isle access: the stone bridge cannot be smashed from above; Idris as a guest bond opens it (hint: 'loads of hands up on the wall'; Idris uses a large hand to slap stuff); bring Pwyll the scholar to the meditating monk, which opens the Garden of Shadows below the monk; clue is the Purist near the isle's tram station; one player skipped down by throwing a teleporter javelin at an enemy under the bridge."
+  - tier: "Community"
+    title: "Steam discussion — Help how do I solve the riddle in the lower parts of the Purist Isle"
+    url: "https://steamcommunity.com/app/1446900/discussions/0/582810370004047803/"
+    date: "2026-10-07 (posted); 2026-12-22 (fetched)"
+    text: "Lower Purist Isle crystal room: the light statue piece comes from the Golden Scarab boss room, right side of the wheel room in Purist Isle; the lamp lighter must be in your party and lighting all lamps opens the doors near them, with the boss behind one of those doors."
+  - tier: "Community"
+    title: "Steam discussion — Golem Ruins Bug and Puzzle"
+    url: "https://steamcommunity.com/app/1446900/discussions/0/582810101152485809/"
+    date: "2026-10-06 (posted); 2026-12-22 (fetched)"
+    text: "Golem Ruins: the map can show a door icon where no door is visible; the ruins' doors are themselves a puzzle and do not necessarily lead to the adjacent room; a large room contains three golems resembling the puzzle statues — observe their patterns; one player points to the area with a camp near a Kalamon's Sub Tower."
+  - tier: "Community"
+    title: "Steam discussion — Rare Hunt - Murkmaul (Opening the door)"
+    url: "https://steamcommunity.com/app/1446900/discussions/0/582810830272375438/"
+    date: "2026-10-13 (posted); 2026-12-22 (fetched)"
+    text: "Golem Ruins yellow barrier at the Murkmaul door: three golem statues above the door can each be moved slightly and are 'just a push and pull golem' (no special shot needed); the room next to Golgard's boss room on the right has similar statues — study the middle one or their arrangement; if the barrier is in a room with a large yellow vine, destroy the branches in the room's corners."
+  - tier: "Community"
+    title: "Steam discussion — Purist Isle - Blocked"
+    url: "https://steamcommunity.com/app/1446900/discussions/0/582810614213141804/"
+    date: "2026-10-09 (posted); 2026-12-22 (fetched)"
+    text: "Confirms an Idris bond is needed for the lower Purist Isle area; another player reports the warp spear workaround — when it turned green it warped them down to an enemy below."
   - tier: "Editorial"
     text: "Region-by-region guidance is editorial; unlabelled region details beyond the community sources are [Unconfirmed]"
 ---
@@ -137,6 +165,36 @@ Lilac Mire is one of the regions the community map documents in detail. It has t
 
 **Bonds in Lilac Mire:** Enid (complete the flower maze puzzle) and Sendrin (deliver 3 Aegis Sigil Keys) [Community]. Patch 1.0.1 also fixed Lilac Mire enemies leaving combat areas and added hidden-area visual clues, so the region plays more consistently than at launch [Official].
 
+## Purist Isle Walkthrough: How to Reach the Lower Isle and Solve the Riddle
+
+Purist Isle is region 10 on the community map, and community threads from September–October 2026 document two separate gates there: the stone bridge down to the lower isle, and the crystal riddle below it [Community].
+
+**Getting down: Idris and the stone bridge.** The stone bridge cannot be smashed with Meteor Stomp from above [Community]. You need **Idris** as a guest bond active: his ability uses a large hand to slap obstacles, and the clue is a wall covered with "loads of hands up on the wall" near the bridge [Community]. One player also reported an accidental workaround — throwing a teleporter javelin (warp spear) at an enemy below the bridge; when the spear turned green it warped them down [Community]. Treat that as an unverified skip rather than the intended route [Editorial].
+
+**Where Idris comes from.** Bring **Pwyll the scholar** to the **meditating monk**; that opens the **Garden of Shadows** just below the monk [Community]. The only in-game clue players cite is the Purist standing by the isle's tram station [Community].
+
+**The lower-isle crystal riddle.** In the crystal room you need the **light statue piece** from the **Golden Scarab boss room**, which players locate on the right side of the **wheel room** in Purist Isle [Community]. The **lamp lighter** must be in your party: touch and light every lamp, and lighting lamps near doors opens them — the boss is behind one of those doors [Community]. The exact crystal-alignment sequence was not posted in the threads, so this guide does not invent one [Editorial].
+
+## Golem Ruins / Godspire Ruins Walkthrough: Statue Puzzle and Murkmaul Barrier
+
+Golem Ruins is region 13 in the community map; official marketing and patch notes call the same area **Godspire Ruins** [Community].
+
+- **Doors are themselves puzzles.** Players report the map showing a door icon where no door is visible; the ruins' doors do not necessarily lead to the adjacent room, and a large room contains **three golems** shaped like the puzzle statues — watch their patterns for the answer [Community]. One player points to the area with a camp near a Kalamon's Sub Tower [Community].
+- **The three statues above the door are push-and-pull golems.** In the Murkmaul door thread, three golem statues above the door can each be moved slightly; no special shot is required — "just a push and pull golem" [Community]. The room next to Golgard's boss room on the right has similar statues — study the middle one or their arrangement [Community].
+- **The yellow barrier near the big yellow vine.** If the blocked door is in a room with a large yellow vine, destroy the branches in the room's corners to open it [Community].
+- **What is not confirmed.** No full written route for Golem Ruins surfaced in the sources checked; the exact statue arrangement answer only exists in player-posted screenshots [Community][Editorial].
+
+### Purist Isle and Golem Ruins: Blockers and Solutions
+
+| Location | What blocks you | Solution | Requirement | Source |
+|---|---|---|---|---|
+| Purist Isle | Stone bridge to the lower isle (Meteor Stomp fails from above) | Use Idris's large-hand slap; hint is hands on the wall near the bridge | Idris as guest bond | Steam discussions Sep–Oct 2026 |
+| Purist Isle | Finding Idris | Bring Pwyll the scholar to the meditating monk; Garden of Shadows opens below the monk | Pwyll; clue from the Purist at the tram station | Steam discussion Oct 2026 |
+| Purist Isle (crystal room) | Crystal riddle lacks a light source | Take the light statue piece from the Golden Scarab boss room, right side of the wheel room | Golden Scarab boss room reached | Steam discussion 7 Oct 2026 |
+| Purist Isle (lower isle) | Closed doors around the crystal room | Light every lamp with the lamp lighter in your party; lamps near doors open them | Lamp lighter character | Steam discussion 7 Oct 2026 |
+| Golem Ruins / Godspire Ruins | Three-statue door puzzle | Push/pull the three golem statues above the door; check the room right of Golgard's boss room for the pattern | No special shot required | Steam discussion 13 Oct 2026 |
+| Golem Ruins / Godspire Ruins | Yellow barrier in a room with a large yellow vine | Destroy the branches in the room's corners | — | Steam discussion 13 Oct 2026 |
+
 ## Why the Official Names Use "Godspire Ruins"
 
 Official marketing and patch notes name **Silent Spring**, **Lilac Mire** and **Godspire Ruins**, while the community map indexes the same areas as Silent Springs, Lilac Mire and Golem Ruins [Community]. If a search for "Fallen Tear Golem Ruins map" led you here, the two names refer to the same ruin region in the community map. The game's own map labels and patch notes are the tie-breaker.
@@ -187,7 +245,7 @@ In practice, expect hidden walls, ability-gated treasure rooms, optional-boss ar
 
 ## Verification
 
-- **Last checked:** 2026-12-16
+- **Last checked:** 2026-12-22
 - **Game version:** 1.0.5 (latest patch as of checking)
-- **Sources checked:** Steam appdetails and announcements 1.0–1.0.5, Steam community guide "100% Collectible Maps" (updated 18 Nov 2026), PC Game Guides full-map page (29 Sep 2026), Demajen's map pack listing.
-- **Note:** 20 major regions, the community zone index, patch 1.0.1–1.0.2 map tools and the lack of an official interactive map are confirmed. Region names outside the community map and official patch notes are [Unconfirmed].
+- **Sources checked:** Steam appdetails and announcements 1.0–1.0.5, Steam community guide "100% Collectible Maps" (updated 18 Nov 2026), PC Game Guides full-map page (29 Sep 2026), Demajen's map pack listing, five Steam discussion threads on Purist Isle and Golem Ruins (Sep–Oct 2026, fetched 2026-12-22).
+- **Note:** 20 major regions, the community zone index, patch 1.0.1–1.0.2 map tools and the lack of an official interactive map are confirmed. Region names outside the community map and official patch notes are [Unconfirmed]. Purist Isle and Golem Ruins puzzle steps are community-reported from Steam threads, not official.

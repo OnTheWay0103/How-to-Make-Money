@@ -3,8 +3,8 @@ title: "Psycho-Sleuth Endings and Deaths: Every Bad End Explained"
 description: "Psycho-Sleuth's endings and deaths: how HP game overs work, the achievement-linked bad endings in chapters 1, 3 and 4, and how to avoid missing them."
 category: "Endings"
 version: "1.0"
-updated: "2026-12-18"
-keywords: ["psycho sleuth all deaths", "psycho sleuth list of deaths", "psycho sleuth death list", "psycho sleuth bad endings", "psycho sleuth multiple endings", "psycho sleuth game over", "psycho sleuth achievements", "psycho sleuth ending guide"]
+updated: "2026-12-22"
+keywords: ["psycho sleuth all deaths", "psycho sleuth list of deaths", "psycho sleuth death list", "psycho sleuth bad endings", "psycho sleuth multiple endings", "psycho sleuth game over", "psycho sleuth achievements", "psycho sleuth ending guide", "psycho sleuth how many endings", "how many endings in psycho sleuth"]
 related:
   - chapter-structure
   - characters-guide
@@ -86,7 +86,19 @@ Here is the full list of story game-over branches community guides have document
 
 Two mechanics sit outside the table. **HP reaching zero** in a debate is also a game over, but it is a mechanical fail state rather than a story branch and it unlocks no achievement ([Community-reported]; Ludens Media; NoisyPixel). And **game-over choices do not add to your wrong-answer count**, so exploring a bad end does not hurt your chapter rank; most choices are preceded by an autosave. The exception community guides flag is the final vote in chapter two — save manually before it ([Community-reported]; Ludens Media; WarpNav).
 
-## How Many Achievements and Endings Are There?
+## How Many Endings Does Psycho-Sleuth Have?
+
+Community guides document **10 story game-over branches** across the five chapters: four achievement-linked bad endings and six ordinary game overs ([Community-reported]; Ludens Media, fetched 2026-12-18). The Steam store page tags the game **Multiple Endings** but does not publish an official ending count, so treat 10 as the documented total rather than a developer-confirmed number (Steam store page; [Community-reported]).
+
+| Ending or fail type | Count | Achievement? | Where it happens | Examples |
+|---|---|---|---|---|
+| Achievement-linked bad endings | 4 | Yes | Chapters 1, 3 and 4 | The Death of Lena, The Paradox Endures, The Death of the Beloved, The Death of Eirys |
+| Ordinary story game overs | 6 | No | Chapters 2, 3 and 5 | Wrong accusation (Ch2), refusing to let Fayse leave (Ch3), refusing the final selection (Ch5) |
+| Total documented story branches | 10 | 4 of 10 | Chapters 1–5 | Full chapter-order table above |
+| HP reaching zero in a debate | Not a story ending | No | Any Debate Mode trial | Mechanical fail state — reload a save |
+| Steam achievements (community count) | 12 | — | — | Includes the four bad-ending achievements |
+
+The count has one caveat: the 10 branches are the *failure* endings community walkthroughs have logged. The game also has its main story path through each chapter, and the Steam page's Multiple Endings tag is the only official statement about how many ways the story can resolve. If you are chasing completion, the practical target is the four achievement endings plus the ordinary game overs you want to see — all ten are listed in the table earlier on this page.
 
 Community guides report twelve Steam achievements in total, with the four bad-ending achievements above among the missable ones ([Community-reported]; WarpNav, fetched 2026-12-05). The Steam page confirms Steam Achievements as a feature but does not enumerate them (Steam store page). Treat the exact count as community-reported rather than official, and check your own achievement list if you are chasing completion.
 
