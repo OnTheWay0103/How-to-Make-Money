@@ -3,7 +3,7 @@ title: "Queen's Domain Map, All Chests & 5 Treasure Rooms"
 description: "Queen's Domain has no in-game map, only a compass. All chest types, the Emptied Coffers rule, and how to open the five Blood, Velvet and Jade treasure rooms."
 category: "Exploration"
 version: "1.0"
-updated: "2026-12-17"
+updated: "2026-12-22"
 date: "2026-11-25"
 keywords:
   - "queen's domain full map"
@@ -21,6 +21,10 @@ keywords:
   - "queens domain yellow chests"
   - "queens domain lost merchandise key"
   - "queens domain last chest"
+  - "queens domain duck chests"
+  - "queens domain first chest"
+  - "queens domain raiders chest"
+  - "queens domain wraith blade"
 related:
   - beginner-guide
   - weapons-and-evolutions
@@ -80,6 +84,16 @@ sources:
     url: "https://gamehandbooks.com/queens-domain/guides/umbadas-islet-walkthrough/"
     date: "2026-12-17 (accessed; page updated 2026-11-18, PC 1.01.07 reference)"
     text: "Spend 1,000 Ancient Coins at Umbada's shop to receive the cargo key; defeating the Forgotten Sentinel does not count; Let's Make a Deal is the 1,000-coin milestone. The key opens the island's yellow chest for Mr Quackers and another yellow chest for Stone Duck Smasher (this page words the latter as the well below the Deimpo entrance, conflicting with the Verdant Hollow location in the other trackers)."
+  - tier: "Community"
+    title: "XboxPlay — Queen's Domain: All Captain Aganmi Raider Crew Locations"
+    url: "https://xboxplay.games/queens-domain/queen-aposs-domain-all-captain-aganmi-raider-crew-locations-77353"
+    date: "2026-12-22 (fetched)"
+    text: "Captain Aganmi's side quest starts at his camp in the flooded ruins outside Obmuer Temple: find four missing Iryupe Raiders (Knight's Encampment and Cemetery Precipice on Isle of Neasied, Wing Altar after Dagoom the Sea King, and the Obmuer Temple approach). Returning all four Fallen Raider's Necklaces grants Aganmi's Necklace, the Raiders' Chest Key and the Fate of the Iryupe Raiders achievement. The Iryupe Raiders shipwreck near the fourth raider's area, behind large bushes overlooking the water, holds two locked chests: the first chest contains the Wraith Blade (fast Slash/Pierce attacks plus a magical special attack); the second contains the Elegant Compass."
+  - tier: "Community"
+    title: "Prima Games — All Captain Aganmi's Raider Crew Member Locations in Queen's Domain"
+    url: "https://primagames.com/tips/all-captain-aganmis-raider-crew-member-locations-in-queens-domain"
+    date: "2026-12-22 (search index)"
+    text: "Independently lists the same four crew locations, the Raiders' Chest Key reward, and the shipwreck behind bushes near the water; the first chest holds the Wraith Blade and the second the Elegant Compass."
   - tier: "Editorial"
     title: "Navigation habits, route order and FAQ"
     url: "https://queensdomainwiki.vercel.app/guides/map-and-treasure-rooms"
@@ -168,6 +182,26 @@ Why the islet chest is often called the last one: it sits on high ground reached
 
 The Tower of Knowledge vault requires the area boss to be dead first, because the flesh growths block the basement passage until the Necronomicon drops the Acid Vial. The [Tower of Knowledge Walkthrough](/guides/tower-of-knowledge-walkthrough) covers that route.
 
+## Captain Aganmi's Raider Crew: First Chest, Second Chest and the Raiders' Chest Key
+
+The "first chest" players search for is in the Iryupe Raiders' shipwreck — the first of two locked chests opened by the **Raiders' Chest Key**, which comes from Captain Aganmi's side quest at his camp in the flooded ruins outside Obmuer Temple. Wind Dash is needed for several of the locations. [Community]
+
+| Crew member location | How to reach the body |
+|---|---|
+| Knight's Encampment (Isle of Neasied) | From the Crystal Monument take the left stone stairs and high path; jump and dash to the raised grassy ledge, body under a tree |
+| Cemetery Precipice (Isle of Neasied) | Enter the graveyard; press the hidden switch behind the tall gravestone near the building corner, climb the ledges, Wind Dash from the brazier platform into the hidden room |
+| Wing Altar (Obmuer Temple) | After Dagoom the Sea King, return to the Wing Altar area and jump down the circular floor hole near the Barnacles; body beside a chest holding an extra Throwing Knife |
+| Obmuer Temple approach | From Aganmi's Camp go through the flooded ruins partway up the entrance ramp; Wind Dash across the water to the small grassy island beside the ruined stone tower (Cestus combo, at least two dashes) |
+
+Return all four Fallen Raider's Necklaces to Aganmi to receive **Aganmi's Necklace** (passive HP regen and medium Poison Resistance), the **Raiders' Chest Key**, and the **Fate of the Iryupe Raiders** achievement. [Community] The shipwreck sits near the fourth raider's area, behind large bushes overlooking the water; Wind Dash across the small islands to reach it and open both chests:
+
+| Chest | Contents | What it is |
+|---|---|---|
+| First chest | **Wraith Blade** | High-level weapon with fast Slash and Pierce attacks plus a magical special attack |
+| Second chest | **Elegant Compass** | Exploration item |
+
+The Raider's Chest Key is a separate key from the golden duck key that opens the two yellow chests above. [Community]
+
 ## The Keystone chain, step by step
 
 1. **Find the note in Obmuer Temple.** In an already-open vault, beside a seated skeleton, a note reveals the Blood Key Stone. This is the only key with a fixed discovery step; the rest come from vaults.
@@ -223,6 +257,9 @@ Two detours are worth taking. Open the Verdant Hollow vault while you are alread
 
 **Is there an interactive map for Queen's Domain?**
 No official one. The game has no map screen or minimap, only a compass. A community-made map exists online, but it is unofficial and may lag behind patches.
+
+**What are the duck chests?**
+" Duck chests" is player shorthand for the two bright yellow Umbada's Lost Merchandise chests opened with Umbada's Lost Merchandise Key — Verdant Hollow's boarded well (Stone Duck Smasher) and Umbada's Islet hilltop (Mr Quackers). They are separate from the duck figurines you hand to Umbada; see Yellow Merchant Chests above.
 
 **How many treasure rooms are there?**
 Five: two Blood vaults, two Velvet vaults, and one Jade vault. Each tier's Keystone opens both vaults of that tier, so you need three keys total, not five.

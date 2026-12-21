@@ -3,8 +3,8 @@ title: "All Doppelgangers in Shift At Midnight: Complete List & How to Spot Each
 description: "Every doppelganger in Shift At Midnight and the tell that gives each one away. Tommy Delgado, Nathan Calloway, Agnes Wells, Harold Brant, Linda Carver and more — plus which shift each fake appears on."
 category: "Guides"
 version: "1.2"
-updated: "2026-12-20"
-keywords: ["shift at midnight all doppelgangers", "shift at midnight doppelganger list", "every doppelganger shift at midnight", "how to spot doppelgangers shift at midnight", "tommy delgado shift at midnight", "agnes wells shift at midnight", "shift at midnight herbert", "herbert the bear shift at midnight", "is herbert the bear a doppelganger", "elena park shift at midnight", "shift at midnight elena park", "elena park doppelganger", "shift at midnight richard mccree", "richard mccree shift at midnight", "barry aoki shift at midnight", "shift at midnight barry aoki", "shift at midnight diana volkov", "lisa cannon shift at midnight"]
+updated: "2026-12-22"
+keywords: ["shift at midnight all doppelgangers", "shift at midnight doppelganger list", "every doppelganger shift at midnight", "how to spot doppelgangers shift at midnight", "tommy delgado shift at midnight", "agnes wells shift at midnight", "shift at midnight herbert", "herbert the bear shift at midnight", "is herbert the bear a doppelganger", "elena park shift at midnight", "shift at midnight elena park", "elena park doppelganger", "shift at midnight richard mccree", "richard mccree shift at midnight", "barry aoki shift at midnight", "shift at midnight barry aoki", "shift at midnight diana volkov", "lisa cannon shift at midnight", "shift at midnight keith hargreaves", "keith hargreaves shift at midnight", "shift at midnight maya davila", "maya davila shift at midnight"]
 related:
   - doppelganger-guide
   - story-walkthrough
@@ -66,6 +66,21 @@ sources:
     url: "https://checkpointguides.com/shift-at-midnight-all-doppelgangers-night-list/"
     date: "2026-12-20 (fetched)"
     text: "Night 12 lineup lists Yasmin Carvalho, Maya Davila, Diana Volkov and Barry Aoki as Doppelganger; Driver, Diane Hays and Amelia Kramer are marked Human on Night 12. Also notes Diana Volkov flips: human on Night 7, doppelganger by Night 12."
+  - tier: "Community"
+    title: "FuxoLogy — How To Tell If A Customer Is A Doppelganger Or Human In Shift At Midnight"
+    url: "https://fuxology.com/how-to-tell-if-a-customer-is-a-doppelganger-or-human-in-shift-at-midnight/"
+    date: "2026-12-22 (fetched)"
+    text: "Keith Hargreaves — human points to his uniform and asks whether it 'doesn't give it away already'; doppelganger believes he is a bus driver and talks about city routes (real occupation: train conductor). Maya Davila — doppelganger claims she is 'coming back from a date with her husband', while the newspaper notice-board clipping lists her husband as missing."
+  - tier: "Community"
+    title: "GamesRef — Keith Hargreaves, Shift At Midnight resident file"
+    url: "https://gamesref.com/game/shift-at-midnight/residents/keith-hargreaves"
+    date: "2026-12-22 (search index; direct fetch 403)"
+    text: "Real Keith: Train Conductor, DOB 02/11/1946, Alive, greying hair, verbal tic 'chap', EmotiScope reads Lonely. Doppelganger: EmotiScope reads Jolly, claims to be a bus driver ('I just drive around town. Usually the afternoon shifts.'), the cap no longer hides the grey hair, and reacts violently to injury; doppelganger difficulty 0 (trivial)."
+  - tier: "Community"
+    title: "ShiftAtMidnightDB — Maya Davila customer profile & tells"
+    url: "https://shiftatmidnightdb.com/en/customers/maya-davila/"
+    date: "2026-12-22 (fetched)"
+    text: "Lists Maya Davila as a Tax Accountant, DOB 02/09/1965, Alive, left eye smaller than the right with a mole beneath her left eye; fixed doppelganger on Night 12 (quota 80). Tell: she says she has returned from a date with her husband, but the newspaper reports him missing."
   - tier: "Editorial"
     text: "The separation of confirmed facts from community claims, and the 'obvious fake' framing, are our own editorial work built on the sources above."
 ---
@@ -101,6 +116,8 @@ For the full identification system — the question pool, the NET Database routi
 | **Barry Aoki** | 12 | Claims he suddenly grew overnight thanks to "magic beans" — the real Barry is **short**, the fake is **tall** [Community] |
 | **Evan Walker** | (random) | Only visible as a fake through the **Anomaly Lens** |
 | **Wade Callahan** | (random) | Only visible as a fake through the **Anomaly Lens** |
+| **Keith Hargreaves** | 4 | Claims to be a **bus driver** — the database lists his job as **train conductor** [Community] |
+| **Maya Davila** | 12 | Says she just returned from a **date with her husband** — the newspaper lists him as **missing** [Community] |
 
 ### Notes on the table
 
@@ -205,6 +222,22 @@ Barry Aoki is listed as a fake on **Shift 12**, alongside Yasmin Carvalho, Maya 
 | File details | Born **05/12/1959**; listed as Alive; often has dirt under his fingernails | Matches the same name and face record; the height is the giveaway | Read the full NET entry, then confirm with a second contradiction |
 
 The practical rule: **do not shoot Barry Aoki for the white paint or the "working all day" answer** — human Barry tells the same fence story when the computer lists him as unemployed, and his file even notes dirt under his fingernails. The tell that separates the two is the height mismatch (short in the file, tall at the counter) plus the magic-beans answer. [Community]
+
+### Who Is Keith Hargreaves?
+
+Keith Hargreaves is a fake on **Shift 4** in the community night tables, and one of the easiest contradictions to catch once you know it: the real Keith is a **train conductor**, while the copy claims to be a **bus driver**. [Community] The resident file lists the real Keith as born 02/11/1946, Alive, with greying hair; his verbal tic is "chap" and his EmotiScope reading is **Lonely**, while the doppelganger reads **Jolly**. The copy's cap no longer hides the grey hair, and it talks about city routes and afternoon shifts. When you ask the human about his job, he points to his uniform and asks whether it "doesn't give it away already." [Community] GamesRef rates this doppelganger **Difficulty 0 (trivial)**. [Community]
+
+| Attribute | Human Keith | Doppelganger Keith |
+|---|---|---|
+| Job | Train Conductor | Claims bus driver ("I just drive around town. Usually the afternoon shifts.") |
+| EmotiScope | Lonely | Jolly |
+| Appearance | Greying hair, hidden by his cap | Cap no longer hides the grey hair |
+| Job question | Points to his uniform: "doesn't it give it away already?" | Talks about city routes and traffic |
+| Difficulty | — | 0 (trivial) |
+
+### Who Is Maya Davila?
+
+Maya Davila is listed as a fake on **Shift 12**, alongside Yasmin Carvalho, Diana Volkov and Barry Aoki in the community night-by-night tables. [Community] Her NET Database file lists her as a **Tax Accountant**, born 02/09/1965, Alive, with her **left eye smaller than her right** and a **mole beneath her left eye**. The tell is a cross-reference rather than her face: she says she has just come back from a **date with her husband**, but the newspaper on the notice board lists her husband as **missing**. [Community] One database profile marks her as a fixed Night 12 doppelganger, while other guides note lineups are semi-procedural, so treat Night 12 as where she is documented rather than a guarantee. [Community]
 
 ### Who Is Anita Varma?
 

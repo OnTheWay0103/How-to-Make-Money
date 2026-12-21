@@ -1,0 +1,2073 @@
+{
+ "date": "2026-12-22",
+ "round": "02:12 queue",
+ "queue": "logs/maintenance/2026-12-22/queue.json",
+ "total": 207,
+ "processedRows": 8,
+ "processed": [
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain tower of knowledge skeleton pointing out window",
+   "impressions": 16,
+   "score": 28,
+   "action": "add-section",
+   "target": "tower-of-knowledge-walkthrough",
+   "note": "add-section：tower-of-knowledge-walkthrough 新增 H2「The Skeleton Pointing Out the Window: Floor 3 Window Shortcut」+ 6 行问答表：Floor 3 Poltergeist 房后骷髅指窗外 = 跳窗回 Tower 入口捷径 + 外侧 Orbewa Egg 平台，算 89 Concealed Passages 之一，不阻塞主线；sources 补 DigitalTQ + Queen's Domain Forum 秘密门指南。"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain tower of knowledge open window",
+   "impressions": 16,
+   "score": 20,
+   "action": "add-section",
+   "target": "tower-of-knowledge-walkthrough",
+   "note": "add-section：同上 — 窗外跳跃/开窗捷径与外侧 Orbewa Egg 已写入「Skeleton Pointing Out the Window」节并补进 secrets 清单。"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain bedroom boss",
+   "impressions": 17,
+   "score": 30,
+   "action": "add-section",
+   "target": "siraatsu-castle-walkthrough",
+   "note": "add-section：siraatsu-castle-walkthrough 新增 H3「The Bedroom Boss: How the Obetda and Ubhaer Fight Starts」：Cups 门后床室，与床上二人互动/拉开床帘开战；Duke Obetda 1,200 HP / 弱 Slash；Duchess Ubhaer 1,700 HP / 弱 Impact、抗 Pierce；Cartwheel / Pike Thrust / Wheel Beam；Wind Blaster 同时打两人、Wodaso's Power Cube 眩晕、Melting Moon/Azure Torch；各 2,500 EXP，点亮 Foyer 第一环；sources 补 GameHandbooks + FlipBros 两篇。"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain duck chests",
+   "impressions": 19,
+   "score": 24,
+   "action": "add-section",
+   "target": "map-and-treasure-rooms",
+   "note": "add-section：map-and-treasure-rooms FAQ 新增「What are the duck chests?」：指两个亮黄色 Umbada's Lost Merchandise 宝箱（Verdant Hollow 井底 Stone Duck Smasher / Umbada's Islet 山顶 Mr Quackers），与 duck figurines 区分；keywords 补 duck chests。"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain first chest",
+   "impressions": 15,
+   "score": 19,
+   "action": "add-section",
+   "target": "map-and-treasure-rooms",
+   "note": "add-section：map-and-treasure-rooms 新增 H2「Captain Aganmi's Raider Crew: First Chest, Second Chest and the Raiders' Chest Key」+ 4 行船员位置表 + 2 行宝箱表：四名 Iryupe Raiders 位置、回交 4 条 Necklace 得 Aganmi's Necklace / Raiders' Chest Key / 成就，沉船两锁箱第一箱 Wraith Blade、第二箱 Elegant Compass；sources 补 XboxPlay + Prima Games。"
+  },
+  {
+   "site": "laceysflashgameswiki",
+   "query": "how to break maisie's magical potions",
+   "impressions": null,
+   "score": 45,
+   "action": "add-section",
+   "target": "all-minigames-list",
+   "note": "add-section：all-minigames-list 第 11 节改写：明确 break 未确认（SteamAH 也无法触发 broken state）；新增 5 行表：已知序列 Sheep→Ruler→Person→Saturn→Rain Cloud（不解 Super Nova）、完成触发 Gracie 台词、跨游戏 heart necklace（Masie's School Escape 303 房）拖入大锅；sources 补 SteamAH。"
+  },
+  {
+   "site": "shiftatmidnightwiki",
+   "query": "shift at midnight maya davila",
+   "impressions": 15,
+   "score": 19,
+   "action": "add-section",
+   "target": "all-doppelgangers-list",
+   "note": "add-section：all-doppelgangers-list 新增「Who Is Maya Davila?」+ 主表一行：Shift 12 假客；Tax Accountant、DOB 02/09/1965、Alive、左眼小/左眼下痣；tell=自称刚和丈夫约会回来，但报纸登丈夫失踪；sources 补 ShiftAtMidnightDB。"
+  },
+  {
+   "site": "shiftatmidnightwiki",
+   "query": "shift at midnight keith hargreaves",
+   "impressions": 16,
+   "score": 19,
+   "action": "add-section",
+   "target": "all-doppelgangers-list",
+   "note": "add-section：all-doppelgangers-list 新增「Who Is Keith Hargreaves?」+ 5 行对比表 + 主表一行：Shift 4 假客；真人 Train Conductor、DOB 02/11/1946、EmotiScope Lonely、口头禅 chap、被问职业指制服说「doesn't it give it away already?」；假客 Jolly、自称 bus driver 聊 city routes、帽子遮不住白发、Difficulty 0；sources 补 FuxoLogy + GamesRef。"
+  }
+ ],
+ "skipped": [
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain top of tower of knowledge",
+   "score": 259,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：tower-of-knowledge-walkthrough 已有 Top of the Tower of Knowledge / Stuck in the Tower of Knowledge? / 六书 / 七石像等小节，GSC 窗口滞后",
+   "queueAction": "add-section",
+   "targetPage": "tower-of-knowledge-walkthrough"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain stuck in tower of knowledge",
+   "score": 106,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：tower-of-knowledge-walkthrough 已有 Top of the Tower of Knowledge / Stuck in the Tower of Knowledge? / 六书 / 七石像等小节，GSC 窗口滞后",
+   "queueAction": "add-section",
+   "targetPage": "tower-of-knowledge-walkthrough"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain final boss",
+   "score": 77,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：all-bosses / deimpo-mausoleum-walkthrough 已有 Boss 表与别名对照（first boss=Shrine Guardian 等）",
+   "queueAction": "add-section",
+   "targetPage": "all-bosses"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "strange silver etched skull queens domain",
+   "score": 70,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：silver-skulls-and-mementos 已有 69 个 Strange Silver Etched Skulls 分区域表与 \"All heads\" 说明",
+   "queueAction": "add-section",
+   "targetPage": "silver-skulls-and-mementos"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain platinum",
+   "score": 69,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：endings-and-achievements / all-bosses 已覆盖对应结局、白金路线、成就与宝箱说明",
+   "queueAction": "add-section",
+   "targetPage": "endings-and-achievements"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain hardest boss",
+   "score": 67,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：all-bosses / deimpo-mausoleum-walkthrough 已有 Boss 表与别名对照（first boss=Shrine Guardian 等）",
+   "queueAction": "add-section",
+   "targetPage": "all-bosses"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain first boss",
+   "score": 66,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：all-bosses / deimpo-mausoleum-walkthrough 已有 Boss 表与别名对照（first boss=Shrine Guardian 等）",
+   "queueAction": "add-section",
+   "targetPage": "deimpo-mausoleum-walkthrough"
+  },
+  {
+   "site": "bigwalkwiki",
+   "query": "big walk wikipedia",
+   "score": 66,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "导航/站外意图：玩家在找 Wikipedia 词条，不是游戏机制；站内无对应内容可写，也不建聚合页。",
+   "queueAction": "new-page",
+   "targetPage": "-"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain ending 4 explained",
+   "score": 61,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：endings-and-achievements / all-bosses 已覆盖对应结局、白金路线、成就与宝箱说明",
+   "queueAction": "add-section",
+   "targetPage": "tower-of-knowledge-walkthrough"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "silver etched skulls queens domain",
+   "score": 61,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：silver-skulls-and-mementos 已有 69 个 Strange Silver Etched Skulls 分区域表与 \"All heads\" 说明",
+   "queueAction": "add-section",
+   "targetPage": "silver-skulls-and-mementos"
+  },
+  {
+   "site": "casualtiesunknownwiki",
+   "query": "can you play casualties unknown multiplayer",
+   "score": 61,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：multiplayer-and-coop-guide（官方单人 + Casualties Together mod）",
+   "queueAction": "add-section",
+   "targetPage": "multiplayer-and-coop-guide"
+  },
+  {
+   "site": "bigwalkwiki",
+   "query": "can you play big walk with 2 people",
+   "score": 57,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：multiplayer-coop-guide「Player Count: 2-12 Players」",
+   "queueAction": "add-section",
+   "targetPage": "multiplayer-coop-guide"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain skeleton boss",
+   "score": 56,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：all-bosses / deimpo-mausoleum-walkthrough 已有 Boss 表与别名对照（first boss=Shrine Guardian 等）",
+   "queueAction": "add-section",
+   "targetPage": "all-bosses"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "top of tower of knowledge queens domain",
+   "score": 54,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：tower-of-knowledge-walkthrough 已有 Top of the Tower of Knowledge / Stuck in the Tower of Knowledge? / 六书 / 七石像等小节，GSC 窗口滞后",
+   "queueAction": "add-section",
+   "targetPage": "tower-of-knowledge-walkthrough"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain true ending",
+   "score": 53,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：endings-and-achievements / all-bosses 已覆盖对应结局、白金路线、成就与宝箱说明",
+   "queueAction": "add-section",
+   "targetPage": "endings-and-achievements"
+  },
+  {
+   "site": "bigwalkwiki",
+   "query": "big walk push to talk button",
+   "score": 52,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "meta：/guides/controls-guide 已有 H3「What Is the Push-to-Talk Button in Big Walk?」+ 各平台按键表，keywords 已含该词。",
+   "queueAction": "add-section",
+   "targetPage": "controls-guide"
+  },
+  {
+   "site": "shiftatmidnightwiki",
+   "query": "shift at midnight deer man",
+   "score": 50,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：antler-men-forest-folk-guide 已有 Antler Men/Forest Folk 同名与归属说明",
+   "queueAction": "add-section",
+   "targetPage": "antler-men-forest-folk-guide"
+  },
+  {
+   "site": "shiftatmidnightwiki",
+   "query": "frank park shift at midnight",
+   "score": 49,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：new-customers-guide 已有 13 名新顾客表与玩家热搜名单小节",
+   "queueAction": "add-section",
+   "targetPage": "new-customers-guide"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain temple of knowledge",
+   "score": 49,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：round 2 已在 tower-of-knowledge-walkthrough 新增 H2「The End of Epha, Tower of Wisdom and Temple of Knowledge」（Temple of Knowledge 是同一路线的标题写法）",
+   "queueAction": "add-section",
+   "targetPage": "tower-of-knowledge-walkthrough"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain witch boss",
+   "score": 49,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：all-bosses / deimpo-mausoleum-walkthrough 已有 Boss 表与别名对照（first boss=Shrine Guardian 等）",
+   "queueAction": "add-section",
+   "targetPage": "all-bosses"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain tower of knowledge top",
+   "score": 47,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：tower-of-knowledge-walkthrough 已有 Top of the Tower of Knowledge / Stuck in the Tower of Knowledge? / 六书 / 七石像等小节，GSC 窗口滞后",
+   "queueAction": "add-section",
+   "targetPage": "tower-of-knowledge-walkthrough"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain strange silver etched skull",
+   "score": 46,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：silver-skulls-and-mementos 已有 69 个 Strange Silver Etched Skulls 分区域表与 \"All heads\" 说明",
+   "queueAction": "add-section",
+   "targetPage": "silver-skulls-and-mementos"
+  },
+  {
+   "site": "footballlifesimulatorwiki",
+   "query": "how to play football life 27",
+   "score": 45,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "错配：Football Life 27 / SP Football Life 2027 为 PES 2021 社区模组，另一款游戏",
+   "queueAction": "add-section",
+   "targetPage": "match-guide"
+  },
+  {
+   "site": "footballlifesimulatorwiki",
+   "query": "why are the games not working",
+   "score": 45,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "已覆盖：2026-12-19 第 1 轮已在 match-guide 新增 H2「Matches Not Working? Schedule and Match Fixes (v1.1–v1.3.1)」+ 7 行症状-修复版本表（GSC 窗口滞后）",
+   "queueAction": "add-section",
+   "targetPage": "match-guide"
+  },
+  {
+   "site": "lunariumwiki",
+   "query": "lunarium game map",
+   "score": 45,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "已覆盖：2026-12-19 第 1 轮已在 exploration-guide 新增 H2「Lunarium Interactive Map and the Full Collection Map」+ 原创 SVG 流程图（GSC 窗口滞后）",
+   "queueAction": "add-section",
+   "targetPage": "exploration-guide"
+  },
+  {
+   "site": "lunariumwiki",
+   "query": "lunarium interactive map",
+   "score": 45,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "已覆盖：2026-12-19 第 1 轮已在 exploration-guide 新增 H2「Lunarium Interactive Map and the Full Collection Map」+ 原创 SVG 流程图（GSC 窗口滞后）",
+   "queueAction": "add-section",
+   "targetPage": "exploration-guide"
+  },
+  {
+   "site": "shiftatmidnightwiki",
+   "query": "shift at midnight norbert ending",
+   "score": 45,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "已覆盖：norbert-the-gnome-guide 已有 Norbert and the True Ending FAQ",
+   "queueAction": "add-section",
+   "targetPage": "norbert-the-gnome-guide"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "stuck in tower of knowledge queens domain",
+   "score": 45,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：tower-of-knowledge-walkthrough 已有 Top of the Tower of Knowledge / Stuck in the Tower of Knowledge? / 六书 / 七石像等小节，GSC 窗口滞后",
+   "queueAction": "add-section",
+   "targetPage": "tower-of-knowledge-walkthrough"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queen's domain top of tower of knowledge",
+   "score": 45,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：tower-of-knowledge-walkthrough 已有 Top of the Tower of Knowledge / Stuck in the Tower of Knowledge? / 六书 / 七石像等小节，GSC 窗口滞后",
+   "queueAction": "add-section",
+   "targetPage": "tower-of-knowledge-walkthrough"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain 2nd ending",
+   "score": 45,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "已覆盖：queensdomainwiki /guides/endings-and-achievements 已有对应内容或由其承接（多轮复核，GSC 窗口滞后）",
+   "queueAction": "add-section",
+   "targetPage": "endings-and-achievements"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain ending 2 requirements",
+   "score": 45,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "已覆盖：queensdomainwiki /guides/endings-and-achievements 已有对应内容或由其承接（多轮复核，GSC 窗口滞后）",
+   "queueAction": "add-section",
+   "targetPage": "endings-and-achievements"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain endings explained",
+   "score": 45,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "已覆盖：endings-and-achievements / all-bosses 已覆盖对应结局、白金路线、成就与宝箱说明",
+   "queueAction": "add-section",
+   "targetPage": "tower-of-knowledge-walkthrough"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain tower of knowledge entrance secret door",
+   "score": 45,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "已覆盖：tower-of-knowledge-walkthrough 已有 Top of the Tower of Knowledge / Stuck in the Tower of Knowledge? / 六书 / 七石像等小节，GSC 窗口滞后",
+   "queueAction": "add-section",
+   "targetPage": "tower-of-knowledge-walkthrough"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain ending 2 hint",
+   "score": 45,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "已覆盖：queensdomainwiki /guides/key-items-and-lenses 已有对应内容或由其承接（多轮复核，GSC 窗口滞后）",
+   "queueAction": "add-section",
+   "targetPage": "key-items-and-lenses"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain ending 2 walkthrough",
+   "score": 45,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "已覆盖：queensdomainwiki /guides/tower-of-knowledge-walkthrough 已有对应内容或由其承接（多轮复核，GSC 窗口滞后）",
+   "queueAction": "add-section",
+   "targetPage": "tower-of-knowledge-walkthrough"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain ending 2 not working",
+   "score": 45,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "已覆盖：queensdomainwiki /guides/ancient-world-walkthrough 已有对应内容或由其承接（多轮复核，GSC 窗口滞后）",
+   "queueAction": "add-section",
+   "targetPage": "ancient-world-walkthrough"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain ending 2 speedrun",
+   "score": 45,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "留队列：autocomplete 仅线索，未找到可引用的 speedrun 路线来源，不编",
+   "queueAction": "new-page",
+   "targetPage": "-"
+  },
+  {
+   "site": "monomoonwiki",
+   "query": "monomoon elevator secret",
+   "score": 45,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "已覆盖：elevator-codes-guide（79 sequence / elevator golden feather / hint ladder）",
+   "queueAction": "add-section",
+   "targetPage": "beginner-guide"
+  },
+  {
+   "site": "tearsofmetalwiki",
+   "query": "tears of metal characters tier list",
+   "score": 45,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "已覆盖：heroes-tier-list 有完整三英雄分级",
+   "queueAction": "add-section",
+   "targetPage": "heroes-tier-list"
+  },
+  {
+   "site": "tearsofmetalwiki",
+   "query": "tears of metal character list",
+   "score": 45,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "已覆盖：character-unlock-guide「Every Character in Tears of Metal」表",
+   "queueAction": "add-section",
+   "targetPage": "achievements-guide"
+  },
+  {
+   "site": "tearsofmetalwiki",
+   "query": "tears of metal character builds",
+   "score": 45,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "已覆盖：best-builds 与 Wallace/Brienne/Ruadh 英雄 build 专页",
+   "queueAction": "add-section",
+   "targetPage": "patch-notes"
+  },
+  {
+   "site": "laceysflashgameswiki",
+   "query": "how to play tv game",
+   "score": 45,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "指向不明：『TV game』不是本作已记录的小游戏名，无可靠来源，留队列",
+   "queueAction": "new-page",
+   "targetPage": "-"
+  },
+  {
+   "site": "mistfallhunterwiki",
+   "query": "mistfall hunter duo tier list",
+   "score": 45,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "meta：team-composition-guide 有「Duo Compositions (Best to Viable)」，tier-list-guide 有 Solo/Squad/Overall tier list。",
+   "queueAction": "add-section",
+   "targetPage": "boss-guide"
+  },
+  {
+   "site": "restorywiki",
+   "query": "how to reshare stories",
+   "score": 45,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "自动补全错配：非 ReStory 内容（GTA/赛博朋克/RDR2/塞尔达/动漫/现实词等），不写",
+   "queueAction": "new-page",
+   "targetPage": "-"
+  },
+  {
+   "site": "restorywiki",
+   "query": "how long to complete gta 6",
+   "score": 45,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "自动补全错配：非 ReStory 内容（GTA/赛博朋克/RDR2/塞尔达/动漫/现实词等），不写",
+   "queueAction": "new-page",
+   "targetPage": "-"
+  },
+  {
+   "site": "restorywiki",
+   "query": "how long to complete gta 6 story mode",
+   "score": 45,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "自动补全错配：非 ReStory 内容（GTA/赛博朋克/RDR2/塞尔达/动漫/现实词等），不写",
+   "queueAction": "new-page",
+   "targetPage": "-"
+  },
+  {
+   "site": "restorywiki",
+   "query": "how long to complete gta 5 story mode",
+   "score": 45,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "自动补全错配：非 ReStory 内容（GTA/赛博朋克/RDR2/塞尔达/动漫/现实词等），不写",
+   "queueAction": "new-page",
+   "targetPage": "-"
+  },
+  {
+   "site": "restorywiki",
+   "query": "how long to complete gta 5",
+   "score": 45,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "自动补全错配：非 ReStory 内容（GTA/赛博朋克/RDR2/塞尔达/动漫/现实词等），不写",
+   "queueAction": "new-page",
+   "targetPage": "-"
+  },
+  {
+   "site": "restorywiki",
+   "query": "how long to complete ocarina of time",
+   "score": 45,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "自动补全错配：非 ReStory 内容（GTA/赛博朋克/RDR2/塞尔达/动漫/现实词等），不写",
+   "queueAction": "new-page",
+   "targetPage": "-"
+  },
+  {
+   "site": "restorywiki",
+   "query": "how long to complete cyberpunk 2077",
+   "score": 45,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "自动补全错配：非 ReStory 内容（GTA/赛博朋克/RDR2/塞尔达/动漫/现实词等），不写",
+   "queueAction": "new-page",
+   "targetPage": "-"
+  },
+  {
+   "site": "restorywiki",
+   "query": "how long to complete rdr2",
+   "score": 45,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "自动补全错配：非 ReStory 内容（GTA/赛博朋克/RDR2/塞尔达/动漫/现实词等），不写",
+   "queueAction": "new-page",
+   "targetPage": "-"
+  },
+  {
+   "site": "restorywiki",
+   "query": "how long to complete 1000 piece puzzle",
+   "score": 45,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "自动补全错配：非 ReStory 内容（GTA/赛博朋克/RDR2/塞尔达/动漫/现实词等），不写",
+   "queueAction": "new-page",
+   "targetPage": "-"
+  },
+  {
+   "site": "restorywiki",
+   "query": "how long to complete an ironman",
+   "score": 45,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "自动补全错配：非 ReStory 内容（GTA/赛博朋克/RDR2/塞尔达/动漫/现实词等），不写",
+   "queueAction": "new-page",
+   "targetPage": "-"
+  },
+  {
+   "site": "restorywiki",
+   "query": "how long to beat restore your island",
+   "score": 45,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "已覆盖或指向不明：现有内容/专页已覆盖或本轮复核后无 ≥2 独立来源，留队列不编",
+   "queueAction": "new-page",
+   "targetPage": "-"
+  },
+  {
+   "site": "restorywiki",
+   "query": "how long to beat days gone",
+   "score": 45,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "自动补全错配：非 ReStory 内容（GTA/赛博朋克/RDR2/塞尔达/动漫/现实词等），不写",
+   "queueAction": "new-page",
+   "targetPage": "-"
+  },
+  {
+   "site": "restorywiki",
+   "query": "how long to beat pilotwings resort",
+   "score": 45,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "错配：Pilotwings Resort 是任天堂 3DS 游戏，与 ReStory: Chill Electronics Repairs 无关。",
+   "queueAction": "new-page",
+   "targetPage": "-"
+  },
+  {
+   "site": "restorywiki",
+   "query": "how long is restore streak available",
+   "score": 45,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "错配：iCloud 恢复 / 恢复连续记录为系统或 App 语境，非 ReStory 游戏查询",
+   "queueAction": "new-page",
+   "targetPage": "-"
+  },
+  {
+   "site": "restorywiki",
+   "query": "how long is restore from icloud",
+   "score": 45,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "错配：iCloud 恢复 / 恢复连续记录为系统或 App 语境，非 ReStory 游戏查询",
+   "queueAction": "new-page",
+   "targetPage": "-"
+  },
+  {
+   "site": "restorywiki",
+   "query": "how long is recovery from gallbladder surgery",
+   "score": 45,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "错配：医疗手术恢复期查询（gallbladder/hernia/knee/hysterectomy/hip），与 ReStory 游戏无关",
+   "queueAction": "new-page",
+   "targetPage": "-"
+  },
+  {
+   "site": "restorywiki",
+   "query": "how long is recovery from hernia surgery",
+   "score": 45,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "错配：医疗手术恢复期查询（gallbladder/hernia/knee/hysterectomy/hip），与 ReStory 游戏无关",
+   "queueAction": "new-page",
+   "targetPage": "-"
+  },
+  {
+   "site": "restorywiki",
+   "query": "how long is recovery from knee replacement",
+   "score": 45,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "错配：医疗手术恢复期查询（gallbladder/hernia/knee/hysterectomy/hip），与 ReStory 游戏无关",
+   "queueAction": "new-page",
+   "targetPage": "-"
+  },
+  {
+   "site": "restorywiki",
+   "query": "how long is recovery from hysterectomy",
+   "score": 45,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "错配：医疗手术恢复期查询（gallbladder/hernia/knee/hysterectomy/hip），与 ReStory 游戏无关",
+   "queueAction": "new-page",
+   "targetPage": "-"
+  },
+  {
+   "site": "restorywiki",
+   "query": "how long is recovery from hip replacement",
+   "score": 45,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "错配：医疗手术恢复期查询（gallbladder/hernia/knee/hysterectomy/hip），与 ReStory 游戏无关",
+   "queueAction": "new-page",
+   "targetPage": "-"
+  },
+  {
+   "site": "bigwalkwiki",
+   "query": "big walk gourd holder location",
+   "score": 45,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "已覆盖：hidden-secrets-guide 有「Gourd Holders and Sockets」小节并说明掉落/重生规则",
+   "queueAction": "add-section",
+   "targetPage": "hidden-secrets-guide"
+  },
+  {
+   "site": "bigwalkwiki",
+   "query": "can you play big walk with 2 players on the same console",
+   "score": 45,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "已覆盖：multiplayer-coop-guide / faq 已答无本地分屏/沙发合作确认",
+   "queueAction": "add-section",
+   "targetPage": "join-code-guide"
+  },
+  {
+   "site": "bigwalkwiki",
+   "query": "can you play big walk with 2 players split screen",
+   "score": 45,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "已覆盖：multiplayer-coop-guide / faq 已答无本地分屏/沙发合作确认",
+   "queueAction": "add-section",
+   "targetPage": "multiplayer-coop-guide"
+  },
+  {
+   "site": "bigwalkwiki",
+   "query": "can you play big walk with 2 players locally",
+   "score": 45,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "已覆盖：multiplayer-coop-guide FAQ「Is there couch co-op?」已答：首发在线、未公布本地同屏",
+   "queueAction": "new-page",
+   "targetPage": "-"
+  },
+  {
+   "site": "bigwalkwiki",
+   "query": "can you play big walk with 2 players in the same room",
+   "score": 45,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "已覆盖：multiplayer-coop-guide FAQ「Is there couch co-op?」已答：首发在线、未公布本地同屏",
+   "queueAction": "add-section",
+   "targetPage": "hidden-secrets-guide"
+  },
+  {
+   "site": "bigwalkwiki",
+   "query": "can you complete big walk with 2 players",
+   "score": 45,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "已覆盖：multiplayer-coop-guide「Player Count: 2-12 Players」",
+   "queueAction": "add-section",
+   "targetPage": "endings-guide"
+  },
+  {
+   "site": "bigwalkwiki",
+   "query": "big walk gourd map",
+   "score": 45,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "已覆盖：hidden-secrets-guide「Known Gourd Locations by Region」+ 无地图菜单说明",
+   "queueAction": "add-section",
+   "targetPage": "beginner-guide"
+  },
+  {
+   "site": "bigwalkwiki",
+   "query": "big walk gourd locations map",
+   "score": 45,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "已覆盖：hidden-secrets-guide「Known Gourd Locations by Region」",
+   "queueAction": "add-section",
+   "targetPage": "beginner-guide"
+  },
+  {
+   "site": "bigwalkwiki",
+   "query": "big walk 2 players walkthrough",
+   "score": 45,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "已覆盖：walkthrough-guide",
+   "queueAction": "add-section",
+   "targetPage": "how-long-to-beat"
+  },
+  {
+   "site": "bigwalkwiki",
+   "query": "big walk 2 players worth it",
+   "score": 45,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "已覆盖：multiplayer-coop-guide「Player Count: 2-12 Players」",
+   "queueAction": "add-section",
+   "targetPage": "inventory-carrying-guide"
+  },
+  {
+   "site": "bigwalkwiki",
+   "query": "big walk 2 player map",
+   "score": 45,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "已覆盖：island-exploration-guide 已说明无游戏内地图、靠地标导航；multiplayer-coop-guide 有 2 人分节",
+   "queueAction": "add-section",
+   "targetPage": "island-exploration-guide"
+  },
+  {
+   "site": "boneholdwiki",
+   "query": "how to play bones game",
+   "score": 45,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "歧义/无来源：「bones game」不是 Bonehold 的常用称谓，未见官方/社区关联，不编造",
+   "queueAction": "add-section",
+   "targetPage": "similar-games-guide"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain fish boss",
+   "score": 44,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：all-bosses / deimpo-mausoleum-walkthrough 已有 Boss 表与别名对照（first boss=Shrine Guardian 等）",
+   "queueAction": "add-section",
+   "targetPage": "all-bosses"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain okjubo",
+   "score": 44,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "拼写变体：正确拼写为 Okbujo（TechRaptor/Destructoid/outputlag 等社区来源一致），与 Okbujo 相关页已覆盖 Okbujo's Judgement；无来源使用 Okjubo",
+   "queueAction": "new-page",
+   "targetPage": "-"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain ancient coin farm",
+   "score": 43,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：shop-and-ancient-coins 已有对应章节（money farm 12-17 第 1 轮已补）",
+   "queueAction": "add-section",
+   "targetPage": "shop-and-ancient-coins"
+  },
+  {
+   "site": "bigwalkwiki",
+   "query": "is big walk good with 2 people",
+   "score": 42,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：multiplayer-coop-guide「Player Count: 2-12 Players」",
+   "queueAction": "add-section",
+   "targetPage": "beginner-guide"
+  },
+  {
+   "site": "footballlifesimulatorwiki",
+   "query": "that's not how the game works",
+   "score": 40,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "噪音：网络流行语短语，非游戏查询",
+   "queueAction": "add-section",
+   "targetPage": "beginner-guide"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain under tower of knowledge",
+   "score": 40,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：tower-of-knowledge-walkthrough 已有 Top of the Tower of Knowledge / Stuck in the Tower of Knowledge? / 六书 / 七石像等小节，GSC 窗口滞后",
+   "queueAction": "add-section",
+   "targetPage": "silver-skulls-and-mementos"
+  },
+  {
+   "site": "monomoonwiki",
+   "query": "golden feather of ajax location",
+   "score": 40,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "无来源：检索没有 Ajax 与 MONOMOON 金羽毛的关联（5 根金羽毛位置已在 golden-feathers-locations 覆盖）。",
+   "queueAction": "new-page",
+   "targetPage": "-"
+  },
+  {
+   "site": "laceysflashgameswiki",
+   "query": "maisies magic potions guide",
+   "score": 40,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "已覆盖：all-minigames-list 第 11 节 Maisie's Magic Potions 已写；社区源（SteamAH/GGames 同作者）仍标注 Super Nova 指令未确认，无可新增确认解法",
+   "queueAction": "add-section",
+   "targetPage": "all-minigames-list"
+  },
+  {
+   "site": "laceysflashgameswiki",
+   "query": "maisies magic potions secret",
+   "score": 40,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "已覆盖：all-minigames-list 第 11 节 Maisie's Magic Potions 已写；社区源（SteamAH/GGames 同作者）仍标注 Super Nova 指令未确认，无可新增确认解法",
+   "queueAction": "add-section",
+   "targetPage": "all-minigames-list"
+  },
+  {
+   "site": "laceysflashgameswiki",
+   "query": "magic potion drink recipe",
+   "score": 40,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "自动补全错配：现实饮品配方，非本游戏内容，不写",
+   "queueAction": "new-page",
+   "targetPage": "-"
+  },
+  {
+   "site": "mistfallhunterwiki",
+   "query": "bellring games studio location",
+   "score": 40,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "指向不明：无官方/社区来源说明工作室地点，且非游戏内容，留队列",
+   "queueAction": "new-page",
+   "targetPage": "-"
+  },
+  {
+   "site": "bigwalkwiki",
+   "query": "can you play long walk with two people",
+   "score": 40,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "错配：Long Walk 是另一作品",
+   "queueAction": "add-section",
+   "targetPage": "beginner-guide"
+  },
+  {
+   "site": "boneholdwiki",
+   "query": "bonehilda sims 4 how to get",
+   "score": 40,
+   "type": "autocomplete",
+   "status": "skipped",
+   "reason": "错配：The Sims 4 的 Bonehilda",
+   "queueAction": "new-page",
+   "targetPage": "-"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain auto put away items",
+   "score": 39,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "无可靠来源：基础版无自动收纳/自动存放设置；社区只有 Nexus Mods「Item Storage with Carry Limit」「Quick Item Pickup」(InstantPutAway)，不写。",
+   "queueAction": "new-page",
+   "targetPage": "-"
+  },
+  {
+   "site": "shiftatmidnightwiki",
+   "query": "toby finch shift at midnight",
+   "score": 38,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：new-customers-guide 已有 13 名新顾客表与玩家热搜名单小节",
+   "queueAction": "add-section",
+   "targetPage": "new-customers-guide"
+  },
+  {
+   "site": "shiftatmidnightwiki",
+   "query": "youssef morad shift at midnight",
+   "score": 38,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：new-customers-guide 已有 13 名新顾客表与玩家热搜名单小节",
+   "queueAction": "add-section",
+   "targetPage": "new-customers-guide"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain good ending",
+   "score": 38,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：round 2 已在 endings-and-achievements 新增 H2「Is There a Good Ending in Queen's Domain? Ending 2 vs Ending 3」+ 5 行表",
+   "queueAction": "add-section",
+   "targetPage": "endings-and-achievements"
+  },
+  {
+   "site": "shiftatmidnightwiki",
+   "query": "net pongsak",
+   "score": 36,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：all-doppelgangers-list 已有对应人物条目与具体班次",
+   "queueAction": "add-section",
+   "targetPage": "all-doppelgangers-list"
+  },
+  {
+   "site": "laceysflashgameswiki",
+   "query": "maisies magic potions",
+   "score": 36,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：all-minigames-list 第 11 节 Maisie's Magic Potions 已写；社区源（SteamAH/GGames 同作者）仍标注 Super Nova 指令未确认，无可新增确认解法",
+   "queueAction": "add-section",
+   "targetPage": "all-minigames-list"
+  },
+  {
+   "site": "shiftatmidnightwiki",
+   "query": "troy howes shift at midnight",
+   "score": 35,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：new-customers-guide 已有 13 名新顾客表与玩家热搜名单小节",
+   "queueAction": "add-section",
+   "targetPage": "new-customers-guide"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain how to dodge",
+   "score": 35,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：beginner-guide 已说明没有 dodge roll（circle/bait/punish）",
+   "queueAction": "add-section",
+   "targetPage": "beginner-guide"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain third ending",
+   "score": 35,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：同上 endings-and-achievements Ending 2 vs Ending 3 小节",
+   "queueAction": "add-section",
+   "targetPage": "all-bosses"
+  },
+  {
+   "site": "bigwalkwiki",
+   "query": "big walk what happens if you lose a gourd",
+   "score": 35,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：hidden-secrets-guide 有「Gourd Holders and Sockets」小节并说明掉落/重生规则",
+   "queueAction": "add-section",
+   "targetPage": "hidden-secrets-guide"
+  },
+  {
+   "site": "shiftatmidnightwiki",
+   "query": "anita varma shift at midnight",
+   "score": 34,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：all-doppelgangers-list 已有对应人物条目与具体班次",
+   "queueAction": "add-section",
+   "targetPage": "all-doppelgangers-list"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain tower of knowledge window",
+   "score": 33,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：tower-of-knowledge-walkthrough 已有 Top of the Tower of Knowledge / Stuck in the Tower of Knowledge? / 六书 / 七石像等小节，GSC 窗口滞后",
+   "queueAction": "add-section",
+   "targetPage": "tower-of-knowledge-walkthrough"
+  },
+  {
+   "site": "shiftatmidnightwiki",
+   "query": "time displacement headaches shift at midnight",
+   "score": 32,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：new-customers-guide 已有 13 名新顾客表与玩家热搜名单小节",
+   "queueAction": "add-section",
+   "targetPage": "new-customers-guide"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain chest at start",
+   "score": 32,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：map-and-treasure-rooms 的 chests 表与新手宝箱说明已覆盖",
+   "queueAction": "add-section",
+   "targetPage": "all-bosses"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain diempo mausoleum",
+   "score": 32,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "拼写变体：Deimpo Mausoleum 已有独立攻略页",
+   "queueAction": "new-page",
+   "targetPage": "-"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain second ending",
+   "score": 32,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：queensdomainwiki /guides/tower-of-knowledge-walkthrough 已有对应内容或由其承接（多轮复核，GSC 窗口滞后）",
+   "queueAction": "add-section",
+   "targetPage": "tower-of-knowledge-walkthrough"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain secret ending",
+   "score": 32,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：endings-and-achievements / all-bosses 已覆盖对应结局、白金路线、成就与宝箱说明",
+   "queueAction": "add-section",
+   "targetPage": "endings-and-achievements"
+  },
+  {
+   "site": "monomoonwiki",
+   "query": "monomoon wikipedia",
+   "score": 32,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "品牌/导航词（wikipedia），无内容缺口，不写",
+   "queueAction": "new-page",
+   "targetPage": "-"
+  },
+  {
+   "site": "shiftatmidnightwiki",
+   "query": "shift at midnight gnome guy",
+   "score": 31,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "同义指代：指 Norbert，norbert-the-gnome-guide 已覆盖",
+   "queueAction": "new-page",
+   "targetPage": "-"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain red chest",
+   "score": 31,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：map-and-treasure-rooms 的 chests 表与新手宝箱说明已覆盖",
+   "queueAction": "add-section",
+   "targetPage": "map-and-treasure-rooms"
+  },
+  {
+   "site": "laceysflashgameswiki",
+   "query": "maisie's magic potions",
+   "score": 31,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：all-minigames-list 第 11 节 Maisie's Magic Potions 已写；社区源（SteamAH/GGames 同作者）仍标注 Super Nova 指令未确认，无可新增确认解法",
+   "queueAction": "add-section",
+   "targetPage": "all-minigames-list"
+  },
+  {
+   "site": "shiftatmidnightwiki",
+   "query": "jin seo shift at midnight",
+   "score": 29,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：new-customers-guide 已有 13 名新顾客表与玩家热搜名单小节",
+   "queueAction": "add-section",
+   "targetPage": "new-customers-guide"
+  },
+  {
+   "site": "shiftatmidnightwiki",
+   "query": "oswald snoot",
+   "score": 29,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：new-customers-guide 已有 13 名新顾客表与玩家热搜名单小节",
+   "queueAction": "add-section",
+   "targetPage": "new-customers-guide"
+  },
+  {
+   "site": "shiftatmidnightwiki",
+   "query": "shift at midnight troy howes",
+   "score": 29,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：new-customers-guide 已有 13 名新顾客表与玩家热搜名单小节",
+   "queueAction": "add-section",
+   "targetPage": "new-customers-guide"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queen's domain first boss",
+   "score": 29,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：all-bosses / deimpo-mausoleum-walkthrough 已有 Boss 表与别名对照（first boss=Shrine Guardian 等）",
+   "queueAction": "add-section",
+   "targetPage": "deimpo-mausoleum-walkthrough"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain 3rd ending",
+   "score": 29,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：同上 endings-and-achievements Ending 2 vs Ending 3 小节",
+   "queueAction": "add-section",
+   "targetPage": "endings-and-achievements"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain character creation",
+   "score": 29,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：beginner-guide FAQ「Can I respec or rebuild my character?」已说明无角色创建、固定主角（GSC 窗口换了问法）",
+   "queueAction": "new-page",
+   "targetPage": "-"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain credits",
+   "score": 29,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：endings-and-achievements / all-bosses 已覆盖对应结局、白金路线、成就与宝箱说明",
+   "queueAction": "add-section",
+   "targetPage": "endings-and-achievements"
+  },
+  {
+   "site": "shiftatmidnightwiki",
+   "query": "andal khan shift at midnight",
+   "score": 28,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：advanced-tactics / story-walkthrough / speedrun-guide 已提到 Andal Khan",
+   "queueAction": "add-section",
+   "targetPage": "advanced-tactics"
+  },
+  {
+   "site": "shiftatmidnightwiki",
+   "query": "shift at midnight dave buster",
+   "score": 28,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：new-customers-guide 已有 13 名新顾客表与玩家热搜名单小节",
+   "queueAction": "add-section",
+   "targetPage": "new-customers-guide"
+  },
+  {
+   "site": "shiftatmidnightwiki",
+   "query": "shift at midnight net monk",
+   "score": 28,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "听写/拼写变体：指 Net Pongsak，all-doppelgangers-list 已覆盖",
+   "queueAction": "new-page",
+   "targetPage": "-"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain every chest",
+   "score": 28,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：endings-and-achievements / all-bosses 已覆盖对应结局、白金路线、成就与宝箱说明",
+   "queueAction": "add-section",
+   "targetPage": "endings-and-achievements"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain can you get all endings in one playthrough",
+   "score": 28,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：endings-and-achievements / all-bosses 已覆盖对应结局、白金路线、成就与宝箱说明",
+   "queueAction": "add-section",
+   "targetPage": "ancient-world-walkthrough"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "unoks remains",
+   "score": 28,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：round 2 已在 deimpo-mausoleum-walkthrough 新增 H2「Unok's Remains: What It Is and What It Unlocks」",
+   "queueAction": "add-section",
+   "targetPage": "deimpo-mausoleum-walkthrough"
+  },
+  {
+   "site": "shiftatmidnightwiki",
+   "query": "shift at midnight frank park",
+   "score": 27,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：new-customers-guide 已有 13 名新顾客表与玩家热搜名单小节",
+   "queueAction": "add-section",
+   "targetPage": "new-customers-guide"
+  },
+  {
+   "site": "shiftatmidnightwiki",
+   "query": "trey banks shift at midnight",
+   "score": 27,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：new-customers-guide 已有 13 名新顾客表与玩家热搜名单小节",
+   "queueAction": "add-section",
+   "targetPage": "new-customers-guide"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain shop priority",
+   "score": 27,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：shop-and-ancient-coins 已有对应章节（money farm 12-17 第 1 轮已补）",
+   "queueAction": "add-section",
+   "targetPage": "shop-and-ancient-coins"
+  },
+  {
+   "site": "shiftatmidnightwiki",
+   "query": "shift at midnight trey banks",
+   "score": 26,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：new-customers-guide 已有 Trey Banks 的 tell（human 说 Linda Carver / fake 说 Lisa Carver）与新人表",
+   "queueAction": "add-section",
+   "targetPage": "new-customers-guide"
+  },
+  {
+   "site": "shiftatmidnightwiki",
+   "query": "why does the detective attack you in shift at midnight",
+   "score": 26,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：private-investigator-guide 已有 Night 9 攻击与 GUILT 理论说明",
+   "queueAction": "add-section",
+   "targetPage": "beginner-guide"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain first ending",
+   "score": 26,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：endings-and-achievements / all-bosses 已覆盖对应结局、白金路线、成就与宝箱说明",
+   "queueAction": "add-section",
+   "targetPage": "all-bosses"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain how to get into tower of knowledge",
+   "score": 26,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：tower-of-knowledge-walkthrough 已有 Top of the Tower of Knowledge / Stuck in the Tower of Knowledge? / 六书 / 七石像等小节，GSC 窗口滞后",
+   "queueAction": "add-section",
+   "targetPage": "tower-of-knowledge-walkthrough"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain last chest",
+   "score": 26,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：queensdomainwiki /guides/map-and-treasure-rooms 已有对应内容或由其承接（多轮复核，GSC 窗口滞后）",
+   "queueAction": "add-section",
+   "targetPage": "map-and-treasure-rooms"
+  },
+  {
+   "site": "casualtiesunknownwiki",
+   "query": "casualties unknown chest drain",
+   "score": 26,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：medical-and-injury-guide 表格/血胸小节（Int 12 需要胸引流）",
+   "queueAction": "add-section",
+   "targetPage": "beginner-guide"
+  },
+  {
+   "site": "bigwalkwiki",
+   "query": "can you play the big walk with 2 people",
+   "score": 26,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：multiplayer-coop-guide「Player Count: 2-12 Players」",
+   "queueAction": "add-section",
+   "targetPage": "multiplayer-coop-guide"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain money farm",
+   "score": 25,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：shop-and-ancient-coins 已有对应章节（money farm 12-17 第 1 轮已补）",
+   "queueAction": "add-section",
+   "targetPage": "shop-and-ancient-coins"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queen's domain stuck in tower of knowledge",
+   "score": 25,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：tower-of-knowledge-walkthrough 已有 Top of the Tower of Knowledge / Stuck in the Tower of Knowledge? / 六书 / 七石像等小节，GSC 窗口滞后",
+   "queueAction": "add-section",
+   "targetPage": "tower-of-knowledge-walkthrough"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain early game",
+   "score": 25,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：beginner-guide 已有 early route 与 Crystal Monument 休息/存档说明",
+   "queueAction": "add-section",
+   "targetPage": "beginner-guide"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain tower of knowledge secrets",
+   "score": 25,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：round 2 已在 tower-of-knowledge-walkthrough 新增 H2 含 6 条 secrets 清单",
+   "queueAction": "add-section",
+   "targetPage": "tower-of-knowledge-walkthrough"
+  },
+  {
+   "site": "shiftatmidnightwiki",
+   "query": "shift at midnight bad ending",
+   "score": 24,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：endings-guide / achievements-not-unlocking-guide 已说明最差结局为 Empty Home",
+   "queueAction": "add-section",
+   "targetPage": "achievements-not-unlocking-guide"
+  },
+  {
+   "site": "shiftatmidnightwiki",
+   "query": "shift at midnight oswald snoot",
+   "score": 24,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：new-customers-guide 已有 13 名新顾客表与玩家热搜名单小节",
+   "queueAction": "add-section",
+   "targetPage": "new-customers-guide"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain resting",
+   "score": 24,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：beginner-guide 已有 early route 与 Crystal Monument 休息/存档说明",
+   "queueAction": "add-section",
+   "targetPage": "all-bosses"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain tower of knowledge dungeon",
+   "score": 24,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：tower-of-knowledge-walkthrough 已有 Top of the Tower of Knowledge / Stuck in the Tower of Knowledge? / 六书 / 七石像等小节，GSC 窗口滞后",
+   "queueAction": "add-section",
+   "targetPage": "silver-skulls-and-mementos"
+  },
+  {
+   "site": "shiftatmidnightwiki",
+   "query": "shift at midnight toby finch",
+   "score": 23,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：new-customers-guide 已有 Toby Finch 的 tell（beanie 否认）与新人表",
+   "queueAction": "add-section",
+   "targetPage": "new-customers-guide"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queen's domain strange silver etched skull",
+   "score": 23,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：silver-skulls-and-mementos 已有 69 个 Strange Silver Etched Skulls 分区域表与 \"All heads\" 说明",
+   "queueAction": "add-section",
+   "targetPage": "silver-skulls-and-mementos"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain eat ending",
+   "score": 23,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：endings-and-achievements / all-bosses 已覆盖对应结局、白金路线、成就与宝箱说明",
+   "queueAction": "add-section",
+   "targetPage": "endings-and-achievements"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain shop island",
+   "score": 23,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：queensdomainwiki /guides/shop-and-ancient-coins 已有对应内容或由其承接（多轮复核，GSC 窗口滞后）",
+   "queueAction": "add-section",
+   "targetPage": "shop-and-ancient-coins"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain tower of knowledge lever",
+   "score": 23,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：tower-of-knowledge-walkthrough 已有 Top of the Tower of Knowledge / Stuck in the Tower of Knowledge? / 六书 / 七石像等小节，GSC 窗口滞后",
+   "queueAction": "add-section",
+   "targetPage": "tower-of-knowledge-walkthrough"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "silver skull rewards queens domain",
+   "score": 23,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：silver-skulls-and-mementos 已有 69 个 Strange Silver Etched Skulls 分区域表与 \"All heads\" 说明",
+   "queueAction": "add-section",
+   "targetPage": "silver-skulls-and-mementos"
+  },
+  {
+   "site": "shiftatmidnightwiki",
+   "query": "oswald snoot shift at midnight",
+   "score": 22,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：new-customers-guide 已有 13 名新顾客表与玩家热搜名单小节",
+   "queueAction": "add-section",
+   "targetPage": "new-customers-guide"
+  },
+  {
+   "site": "shiftatmidnightwiki",
+   "query": "ramona delgado shift at midnight",
+   "score": 22,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：all-doppelgangers-list 已有对应人物条目与具体班次",
+   "queueAction": "add-section",
+   "targetPage": "all-doppelgangers-list"
+  },
+  {
+   "site": "monomoonwiki",
+   "query": "monomoon help",
+   "score": 22,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：faq.md「What should I read next?」+ beginner-guide「Where players get stuck」已提供帮助入口（通用导航词），无需新节。",
+   "queueAction": "add-section",
+   "targetPage": "runes-translation-guide"
+  },
+  {
+   "site": "shiftatmidnightwiki",
+   "query": "shift at midnight youssef morad",
+   "score": 21,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：new-customers-guide 的 13 名新顾客表已有 Youssef Morad（hair 与 photo ID 不符且被问时不察觉）",
+   "queueAction": "add-section",
+   "targetPage": "new-customers-guide"
+  },
+  {
+   "site": "shiftatmidnightwiki",
+   "query": "what happens if you shoot the dentist in shift at midnight",
+   "score": 21,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：dentist-guide 已明确 Dentist 无确认击杀方法",
+   "queueAction": "add-section",
+   "targetPage": "after-night-13-guide"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain recommended level",
+   "score": 21,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：all-bosses 2026-12-18 已补 H2「Recommended Level by Area in Queen's Domain」（11 行区域等级表）。",
+   "queueAction": "add-section",
+   "targetPage": "all-bosses"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queen's domain final boss",
+   "score": 21,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：all-bosses / deimpo-mausoleum-walkthrough 已有 Boss 表与别名对照（first boss=Shrine Guardian 等）",
+   "queueAction": "add-section",
+   "targetPage": "all-bosses"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queen's domain tower of knowledge secrets",
+   "score": 21,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：同上 round 2 tower-of-knowledge-walkthrough secrets 清单",
+   "queueAction": "add-section",
+   "targetPage": "tower-of-knowledge-walkthrough"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain initiate emergency shutdown",
+   "score": 21,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：ancient-world-walkthrough 12-17 第 1 轮已补",
+   "queueAction": "add-section",
+   "targetPage": "ancient-world-walkthrough"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain merchant chests",
+   "score": 21,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：queensdomainwiki /guides/map-and-treasure-rooms 已有对应内容或由其承接（多轮复核，GSC 窗口滞后）",
+   "queueAction": "add-section",
+   "targetPage": "map-and-treasure-rooms"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain silver etched skulls",
+   "score": 21,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：silver-skulls-and-mementos 已有 69 个 Strange Silver Etched Skulls 分区域表与 \"All heads\" 说明",
+   "queueAction": "add-section",
+   "targetPage": "silver-skulls-and-mementos"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain silver skull rewards",
+   "score": 21,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：silver-skulls-and-mementos 已有 69 个 Strange Silver Etched Skulls 分区域表与 \"All heads\" 说明",
+   "queueAction": "add-section",
+   "targetPage": "silver-skulls-and-mementos"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain where to go after whale boss",
+   "score": 21,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：all-bosses 2026-12-18 已补 H2「Where to Go After the Whale Boss (Dagoom)」。",
+   "queueAction": "add-section",
+   "targetPage": "all-bosses"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "temple of knowledge queens domain",
+   "score": 21,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：同上 round 2 tower-of-knowledge-walkthrough 小节",
+   "queueAction": "add-section",
+   "targetPage": "tower-of-knowledge-walkthrough"
+  },
+  {
+   "site": "bigwalkwiki",
+   "query": "big walk couch coop",
+   "score": 21,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：multiplayer-coop-guide / faq 已答无本地分屏/沙发合作确认",
+   "queueAction": "add-section",
+   "targetPage": "multiplayer-coop-guide"
+  },
+  {
+   "site": "bigwalkwiki",
+   "query": "big walk gourd holder",
+   "score": 21,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：hidden-secrets-guide 有「Gourd Holders and Sockets」小节并说明掉落/重生规则",
+   "queueAction": "add-section",
+   "targetPage": "hidden-secrets-guide"
+  },
+  {
+   "site": "shiftatmidnightwiki",
+   "query": "shift at midnight dia nuur",
+   "score": 20,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：new-customers-guide「The Names Players Search Most」已有 Dia Nuur 的 tell（human 消费总额为偶数并说 \"What's life without a little whimsy\"；fake 只会偶发 per FuxoLogy）",
+   "queueAction": "add-section",
+   "targetPage": "new-customers-guide"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain top of the tower of knowledge",
+   "score": 20,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：tower-of-knowledge-walkthrough 已有 H2「Top of the Tower of Knowledge: Storm Gem and the Rotating Staircase」（同一词 round 4 已判）",
+   "queueAction": "add-section",
+   "targetPage": "tower-of-knowledge-walkthrough"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain tower of wisdom",
+   "score": 20,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：round 2 tower-of-knowledge-walkthrough 的「The End of Epha, Tower of Wisdom and Temple of Knowledge」已说明该写法",
+   "queueAction": "add-section",
+   "targetPage": "tower-of-knowledge-walkthrough"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "first boss queens domain",
+   "score": 19,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：all-bosses / deimpo-mausoleum-walkthrough 已有 Boss 表与别名对照（first boss=Shrine Guardian 等）",
+   "queueAction": "add-section",
+   "targetPage": "deimpo-mausoleum-walkthrough"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain basement flesh",
+   "score": 19,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：目标页现有内容已覆盖，GSC 窗口滞后",
+   "queueAction": "add-section",
+   "targetPage": "tower-of-knowledge-walkthrough"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain dodge",
+   "score": 19,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：beginner-guide 战斗段已说明无 dodge roll/格挡/招架，用走位—引招—惩罚代替",
+   "queueAction": "add-section",
+   "targetPage": "beginner-guide"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain open tower of knowledge",
+   "score": 19,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：tower-of-knowledge-walkthrough 入口三信标 + ancient-world-walkthrough 三座 Power Tower/桥开路已覆盖",
+   "queueAction": "add-section",
+   "targetPage": "ancient-world-walkthrough"
+  },
+  {
+   "site": "monomoonwiki",
+   "query": "monomoon first golden feather",
+   "score": 19,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：elevator-codes-guide 已有 first golden feather 代码（Tome p13 + 7/9 + 4th/2nd/1st/3rd）+ golden-feathers-locations「Feather 1: Elevator Top」",
+   "queueAction": "add-section",
+   "targetPage": "elevator-codes-guide"
+  },
+  {
+   "site": "bigwalkwiki",
+   "query": "big walk controller or keyboard",
+   "score": 19,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：controls-guide 同时覆盖 PC 键鼠绑定与手柄布局",
+   "queueAction": "add-section",
+   "targetPage": "controls-guide"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queen's domain tower of knowledge top",
+   "score": 18,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：tower-of-knowledge-walkthrough 已有 Top of the Tower of Knowledge / Stuck in the Tower of Knowledge? / 六书 / 七石像等小节，GSC 窗口滞后",
+   "queueAction": "add-section",
+   "targetPage": "tower-of-knowledge-walkthrough"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain collect every treasure",
+   "score": 18,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：queensdomainwiki /guides/endings-and-achievements 已有对应内容或由其承接（多轮复核，GSC 窗口滞后）",
+   "queueAction": "add-section",
+   "targetPage": "endings-and-achievements"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain tower of knowledge underground flesh",
+   "score": 18,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：tower-of-knowledge-walkthrough 已有 Top of the Tower of Knowledge / Stuck in the Tower of Knowledge? / 六书 / 七石像等小节，GSC 窗口滞后",
+   "queueAction": "add-section",
+   "targetPage": "all-bosses"
+  },
+  {
+   "site": "laceysflashgameswiki",
+   "query": "lacey's slacking guide",
+   "score": 18,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：all-minigames-list 第 2 节 Lacey's Slacking 已写完整破局步骤",
+   "queueAction": "add-section",
+   "targetPage": "all-minigames-list"
+  },
+  {
+   "site": "shiftatmidnightwiki",
+   "query": "norbert from shift at midnight",
+   "score": 17,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：norbert-the-gnome-guide 已有 Norbert and the True Ending FAQ",
+   "queueAction": "add-section",
+   "targetPage": "enemy-bestiary"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain how many bosses",
+   "score": 17,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：queensdomainwiki /guides/all-bosses 已有对应内容或由其承接（多轮复核，GSC 窗口滞后）",
+   "queueAction": "add-section",
+   "targetPage": "all-bosses"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queen's domain areas",
+   "score": 17,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：tower-of-knowledge-walkthrough / map-and-treasure-rooms 已覆盖区域与地下内容",
+   "queueAction": "add-section",
+   "targetPage": "all-bosses"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queen's domain second ending",
+   "score": 17,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：endings-and-achievements 已覆盖 Ending 2 全部条件与流程（队列 target 指 tower 页为词匹配误挂）",
+   "queueAction": "add-section",
+   "targetPage": "tower-of-knowledge-walkthrough"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain how to enter tower of knowledge",
+   "score": 17,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：queensdomainwiki /guides/tower-of-knowledge-walkthrough 已有对应内容或由其承接（多轮复核，GSC 窗口滞后）",
+   "queueAction": "add-section",
+   "targetPage": "tower-of-knowledge-walkthrough"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain how to get to the top of the tower of knowledge",
+   "score": 17,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：tower-of-knowledge-walkthrough 已有 Top of the Tower of Knowledge / Stuck in the Tower of Knowledge? / 六书 / 七石像等小节，GSC 窗口滞后",
+   "queueAction": "add-section",
+   "targetPage": "tower-of-knowledge-walkthrough"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "top of the tower of knowledge queens domain",
+   "score": 17,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：queensdomainwiki /guides/tower-of-knowledge-walkthrough 已有对应内容或由其承接（多轮复核，GSC 窗口滞后）",
+   "queueAction": "add-section",
+   "targetPage": "tower-of-knowledge-walkthrough"
+  },
+  {
+   "site": "shiftatmidnightwiki",
+   "query": "does shift at midnight have controller support",
+   "score": 16,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：controller-support-steam-deck-guide 与 accessibility-options-guide 已覆盖",
+   "queueAction": "add-section",
+   "targetPage": "accessibility-options-guide"
+  },
+  {
+   "site": "shiftatmidnightwiki",
+   "query": "shift at midnight net pongsak",
+   "score": 16,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：all-doppelgangers-list 已有对应人物条目与具体班次",
+   "queueAction": "add-section",
+   "targetPage": "all-doppelgangers-list"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain is it safe to sell treasures",
+   "score": 16,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：shop-and-ancient-coins 已有对应章节（money farm 12-17 第 1 轮已补）",
+   "queueAction": "add-section",
+   "targetPage": "shop-and-ancient-coins"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "ancient coin farm queens domain",
+   "score": 16,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：shop-and-ancient-coins 已有「Queen's Domain Money Farm: Best Ancient Coin Routes」专节",
+   "queueAction": "add-section",
+   "targetPage": "shop-and-ancient-coins"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain coin farm",
+   "score": 16,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：shop-and-ancient-coins 已有 H2「Queen's Domain Money Farm: Best Ancient Coin Routes」（money farm）",
+   "queueAction": "add-section",
+   "targetPage": "shop-and-ancient-coins"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queen's domain silver skull rewards",
+   "score": 15,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：silver-skulls-and-mementos 已有 69 个 Strange Silver Etched Skulls 分区域表与 \"All heads\" 说明",
+   "queueAction": "add-section",
+   "targetPage": "silver-skulls-and-mementos"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain the end of epha",
+   "score": 15,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：round 2 tower-of-knowledge-walkthrough 同名 H2 小节",
+   "queueAction": "add-section",
+   "targetPage": "tower-of-knowledge-walkthrough"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "the end of epha queens domain",
+   "score": 15,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：同上 round 2 tower-of-knowledge-walkthrough 小节",
+   "queueAction": "add-section",
+   "targetPage": "tower-of-knowledge-walkthrough"
+  },
+  {
+   "site": "bigwalkwiki",
+   "query": "big walk can you join mid game",
+   "score": 15,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "add-section：join-code-guide 新增 H2「Can You Join Big Walk Mid-Game?」+ 6 行 Mid-game join 问答表（Official FAQ hosting / find-join-code / who-can-join / player-count-differences / play-whole-session + The Big Walk World 社区）；官方 FAQ 原文：host 先开玩其他人再连接、Join Code 每场重生成、游戏开始后在 in-game menu → Session Details 取当前 code、Players 设置只是挑战配置「does not limit the number of players that may join」、可「jump in any time」；社区报告迟到玩家在 starting area 出现（radio/whiteboards）、2/3/4+ 设置开局固定；FAQ「Can someone join mid-walk?」由 Unconfirmed 改为 Yes；keywords 补 4 个、sources 补 2 条、内部链接补 3 条；multiplayer-coop-guide 旧答案同步更新 + sources 补 2 条。",
+   "queueAction": "add-section",
+   "targetPage": "join-code-guide"
+  },
+  {
+   "site": "bigwalkwiki",
+   "query": "big walk with 2 people",
+   "score": 15,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：multiplayer-coop-guide「Player Count: 2-12 Players」",
+   "queueAction": "add-section",
+   "targetPage": "beginner-guide"
+  },
+  {
+   "site": "bigwalkwiki",
+   "query": "how many people do you need to play big walk",
+   "score": 15,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：multiplayer-coop-guide「Player Count: 2-12 Players」",
+   "queueAction": "add-section",
+   "targetPage": "multiplayer-coop-guide"
+  },
+  {
+   "site": "shiftatmidnightwiki",
+   "query": "money shift game",
+   "score": 14,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：目标页现有内容已覆盖，GSC 窗口滞后",
+   "queueAction": "add-section",
+   "targetPage": "beginner-guide"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queen's domain ancient coin farm",
+   "score": 14,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：shop-and-ancient-coins 已有「Queen's Domain Money Farm: Best Ancient Coin Routes」专节",
+   "queueAction": "add-section",
+   "targetPage": "shop-and-ancient-coins"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain tower of knowledge stuck",
+   "score": 14,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：tower-of-knowledge-walkthrough 已有「Stuck in the Tower of Knowledge? Fixes for the Common Blockers」表与 FAQ",
+   "queueAction": "add-section",
+   "targetPage": "tower-of-knowledge-walkthrough"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain emergency shutdown",
+   "score": 13,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "前轮已处理",
+   "queueAction": "add-section",
+   "targetPage": "ancient-world-walkthrough"
+  },
+  {
+   "site": "queensdomainwiki",
+   "query": "queens domain third tower",
+   "score": 13,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：ancient-world-walkthrough「The three Power Towers and the Lights-Out puzzle」已覆盖三塔（third tower = 第三座 Power Tower）",
+   "queueAction": "add-section",
+   "targetPage": "all-bosses"
+  },
+  {
+   "site": "shiftatmidnightwiki",
+   "query": "night 11 shift at midnight",
+   "score": 12,
+   "type": "gsc-gap",
+   "status": "skipped",
+   "reason": "已覆盖：all-doppelgangers-list Shift 11 名单 + story-walkthrough「Shift 11 — Cash for Surgery」",
+   "queueAction": "add-section",
+   "targetPage": "all-doppelgangers-list"
+  }
+ ]
+}

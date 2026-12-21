@@ -3,7 +3,7 @@ title: "Queen's Domain Siraatsu Castle Walkthrough: Seal Breakers"
 description: "A Queen's Domain Siraatsu Castle walkthrough: the four suit Seal Breakers, the Castle Lords, Dekanima, the High Spec Automatons and the route to Queen Siraatsu."
 category: "Walkthrough"
 version: "1.0"
-updated: "2026-12-05"
+updated: "2026-12-22"
 date: "2026-12-05"
 keywords:
   - "queen's domain siraatsu castle"
@@ -13,6 +13,9 @@ keywords:
   - "queen's domain seal breaker of swords"
   - "queen's domain seal breaker of pentacles"
   - "queen's domain castle lords obetda ubhaer"
+  - "queens domain bedroom boss"
+  - "queens domain castle lords bedroom"
+  - "queens domain obetda ubhaer fight"
   - "queen's domain dekanima ritual blood"
 related:
   - ancient-world-walkthrough
@@ -42,6 +45,21 @@ sources:
     url: "https://queensdomain.org/ancient-world/"
     date: "2026-12-05 (accessed)"
     text: "Cross-checks the three Ancient World Seal Breakers that gate the castle route: the Ochre breaker from Mechanical Engineer Ossi, the Cobalt Blue breaker in the lab past the Shock Rifle, and the Teal Green breaker from the Noble Sentinel on the Deimpo Mausoleum roof. The site is an unofficial fan wiki."
+  - tier: "Community"
+    title: "GameHandbooks - Queen's Domain Walkthrough Part 4: Castle Seal Breakers, Foyer Rings and Queen Siraatsu"
+    url: "https://gamehandbooks.com/queens-domain/guides/progression-route-part-4/"
+    date: "2026-12-22 (accessed)"
+    text: "Reaches the Castle Lords from the Foyer Crystal Monument via the upper green-carpet wing: enter the Cups room at the far left end and interact with the pair on the bed to start the fight. Lists Obetda as weak to Slash and Ubhaer to Impact, advises keeping space to deal with their attacks separately, and notes winning lights one of the three Foyer rings. Adds that the Wands breaker comes from a chest behind a separate Cups door rather than dropping from the pair."
+  - tier: "Community"
+    title: "FlipBros Gaming - Duke Obetda boss guide"
+    url: "https://flipbrosgaming.com/games/queens-domain/bosses/duke-obetda"
+    date: "2026-12-22 (fetched)"
+    text: "Duke Obetda: Siraatsu Castle, chamber behind a Cups door at the end of the green-carpeted corridor; 'Open the curtains around the bed to start the fight.' Requires Seal Breaker of Cups. 1,200 HP, 109 attack power, weak to Slash, resists Impact. Attacks: Cartwheel and Pike Thrust (inflicts Weaken). Fought with Duchess Ubhaer. Strategy: stay mobile, Wind Blaster Slash hits both, Wodaso's Power Cube to stun, Melting Moon or Azure Torch for poison/burn. Reward: 2,500 EXP."
+  - tier: "Community"
+    title: "FlipBros Gaming - Duchess Ubhaer boss guide"
+    url: "https://flipbrosgaming.com/games/queens-domain/bosses/duchess-ubhaer"
+    date: "2026-12-22 (fetched)"
+    text: "Duchess Ubhaer: same Cups chamber behind the green-carpeted corridor; part the curtains surrounding the bed to start the fight. 1,700 HP, 82 attack power, weak to Impact, resists Pierce, Slash normal. Attacks: Cartwheel and Wheel Beam (charged laser sustained for several seconds, cannot be steered once active, inflicts Weaken). Reward: 2,500 EXP. Notes Impact or Pierce only works well on one of the pair, while the Wind Blaster's Slash damage hits both."
 ---
 
 # Queen's Domain Siraatsu Castle Walkthrough: Seal Breakers
@@ -128,6 +146,17 @@ Six rooms line the corridor, and the Castle Lords' bedchamber is at its south en
 The bedchamber is the first boss you can reach. Castle Lords Obetda and Ubhaer are a duo: Duke Obetda is an upgraded Augur Impaler with a community-reported 1,200 HP, and Duchess Ubhaer is an upgraded Wheel Dancer with a community-reported 1,700 HP. Kill one at a time. Obetda takes extra damage from Slash, Ubhaer from Impact, and Ubhaer shrugs off Pierce. They drop nothing, but a crack and a red flash tell you the first seal on the great door has broken.
 
 The HP figures are community-reported rather than developer values, so read them as relative difficulty: Ubhaer has roughly 40 percent more health and flips the damage type you want. The [All Bosses Guide](/guides/all-bosses) puts them in the wider progression order.
+
+### The Bedroom Boss: How the Obetda and Ubhaer Fight Starts
+
+When players search for the "bedroom boss" in Queen's Domain, this is the fight: the Castle Lords wait in the bedchamber behind the Cups door at the end of the upper green-carpeted corridor. The battle does not start until you interact with the pair on the bed or part the curtains around the bed. [Community] They drop no key — if you feel stuck after beating them, look for the separate Cups door that holds the Seal Breaker of Wands rather than expecting a drop. [Community]
+
+| Boss | HP | Attack power | Weakness | Resists | Attacks |
+|---|---|---|---|---|---|
+| Duke Obetda | 1,200 | 109 | Slash | Impact | Cartwheel; Pike Thrust (inflicts Weaken) |
+| Duchess Ubhaer | 1,700 | 82 | Impact | Pierce (Slash normal) | Cartwheel; Wheel Beam (charged laser, cannot re-aim, inflicts Weaken) |
+
+Stay moving: the Duke chases while the Duchess charges and holds her laser, so circle and sidestep the rolls instead of standing in front of either. The Wind Blaster's Slash damage hits both bosses and can be fired on the move; Wodaso's Power Cube stuns for a melee window when Energy is low, and Melting Moon or Azure Torch adds poison or burn while you run. Each boss awards 2,500 EXP (5,000 total), and winning lights the first Foyer ring — the first seal on the great door breaks. [Community]
 
 ## The Seal Breaker of Wands
 

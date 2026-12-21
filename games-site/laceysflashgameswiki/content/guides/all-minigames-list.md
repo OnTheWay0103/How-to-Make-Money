@@ -3,8 +3,8 @@ title: "Lacey's Flash Games — All 11 Minigames in Order"
 description: "Every minigame in Lacey's Flash Games, in the order the game presents them: what each activity is, how to break it, and which ones hide confirmed endings."
 category: "Reference"
 version: "1.0 (Steam, 2026-10-31)"
-updated: "2026-11-03"
-keywords: ["Lacey's Flash Games all games", "Lacey's Flash Games minigames", "Lacey's Flash Games list", "Lacey's Flash Games order", "Lacey's Flash Games series", "Lacey's Flash Games Wardrobe", "Lacey's Flash Games Petshop"]
+updated: "2026-12-22"
+keywords: ["Lacey's Flash Games all games", "Lacey's Flash Games minigames", "Lacey's Flash Games list", "Lacey's Flash Games order", "Lacey's Flash Games series", "Lacey's Flash Games Wardrobe", "Lacey's Flash Games Petshop", "how to break maisie's magical potions", "maisie's magic potions break", "super nova lacey's flash games"]
 related:
   - beginner-guide
   - walkthrough-all-endings
@@ -18,6 +18,8 @@ sources:
     text: "ggames.com.br progress guide — complete 11-minigame list and in-game order, with break methods and achievements (https://ggames.com.br/dicas-tutoriais/laceys-flash-games-guia-progresso-conquistas-easter-eggs/, fetched 2026-11-03)"
   - tier: "Community"
     text: "Steam Community demo walkthrough — the demo covers Wardrobe, Petshop and Love Meter (fetched 2026-11-03 via search summary)"
+  - tier: "Community"
+    text: "SteamAH progression guide — Lacey's Flash Games: Progression Guide (Achievements, Easter Eggs, etc) — per-minigame break notes; for Maisie's Magic Potions the author could not trigger a broken state, gives the sequence Sheep → Ruler → Person → Saturn → Rain Cloud (which does not unlock 'Super Nova'), the Gracie rant after completion, and the cross-game heart necklace step from the broken segment of Masie's School Escape (https://steamah.com/laceys-flash-games-progression-guide-achievements-easter-eggs-etc/, fetched 2026-12-22)"
 ---
 
 # Lacey's Flash Games — All 11 Minigames in Order
@@ -88,7 +90,17 @@ A music-themed activity. No break method was identified in the community guide. 
 
 ### 11. Maisie's Magic Potions
 
-An input-based puzzle. The achievement **"Super Nova"** reportedly requires a specific command. The community guide suggests trying "Ovelha" (Sheep), "Regra" (Rule), "Pessoa" (Person), "Saturno" (Saturn), and "Nuvem de chuva" (Rain cloud), but the author had not unlocked it. None of those is a confirmed solution.
+An input-based puzzle. **No break method has been confirmed.** A second community progression guide (SteamAH, fetched 2026-12-22) also could not trigger a broken or distorted state, so treat "how to break Maisie's Magic Potions" as unsolved rather than as a known command that is being kept secret. [Community]
+
+| Step or claim | Detail | Status |
+|---|---|---|
+| Known potion sequence | Sheep (Ovelha) → Ruler (Regra) → Person (Pessoa) → Saturn (Saturno) → Rain Cloud (Nuvem de chuva) | Community-reported; does not trigger the achievement |
+| "Super Nova" achievement | Listed against Magic Potions | Unconfirmed — entering the sequence does not unlock it |
+| Finishing normally | Gracie rants that Maisie is her favorite because she is "so smart, just like Gracie" | Community-reported |
+| Cross-game step | Get the heart necklace from room 303 in the broken segment of Masie's School Escape, keep that game open, launch Magic Potions, and drag the necklace into the cauldron | Community-reported; dialogue implies it is the intended completion, play can continue |
+| Other ingredient effects | The Horse gives blonde hair; the Snake or Robot seems to reflect how Rocio views Gracie | Community-reported |
+
+The "Super Nova" achievement is still the one most likely to waste time because no public command exists. Try the sequence for the dialogue, not for the achievement.
 
 ## Which minigames have confirmed hidden endings?
 

@@ -3,7 +3,7 @@ title: "Queen's Domain Tower of Knowledge Walkthrough & Puzzles"
 description: "Queen's Domain Tower of Knowledge walkthrough: the full route, seven-gargoyle puzzle, Manticore, Necronomicon, flesh barriers and six-book shelf order."
 category: "Walkthrough"
 version: "1.2"
-updated: "2026-12-18"
+updated: "2026-12-22"
 date: "2026-11-25"
 keywords:
   - "queen's domain tower of knowledge walkthrough"
@@ -19,6 +19,9 @@ keywords:
   - "queens domain stuck in tower of knowledge"
   - "queen's domain stuck in tower of knowledge"
   - "queens domain tower of knowledge window"
+  - "queens domain tower of knowledge open window"
+  - "queens domain tower of knowledge skeleton pointing out window"
+  - "queens domain skeleton pointing out window"
   - "queens domain tower of knowledge lever"
   - "queens domain storm gem"
   - "queens domain forbidden archives key"
@@ -90,6 +93,16 @@ sources:
     url: "https://techraptor.net/gaming/guides/queens-domain-tower-of-knowledge-walkthrough"
     date: "2026-12-18 (search index; page returns 403 to automated fetch)"
     text: "A Tower of Knowledge walkthrough that uses the heading 'To the Temple of Knowledge' while describing the route from Obmuer Temple to the Tower. That is a naming inconsistency inside one guide, not a separate dungeon; no official or major guide uses 'Tower of Wisdom', and searches for that phrase resolve to the Tower of Knowledge."
+  - tier: "Community"
+    title: "DigitalTQ — Forbidden Archives - Tower Of Knowledge - Part Six"
+    url: "https://www.digitaltq.com/game/queens-domain/tower-of-knowledge-forbidden-archives-part-six"
+    date: "2026-12-22 (fetched)"
+    text: "Floor 3, after the Poltergeist room: 'Ignore the Skeleton pointing out of the window for now.' Later, at the Wing Altar section: 'You could have gotten this earlier by jumping out of the window that the Skeleton was pointing at.' From the platform by the Wing Altar, jumping right and gliding reaches an Orbewa Egg; jumping left returns to the Tower of Knowledge entrance. Also notes a different skeleton pointing upwards with Ancient Coins on his table on the stair-tower route before the lift — not the window skeleton."
+  - tier: "Community"
+    title: "Queen's Domain Forum — Secret Doors: All 89 Explained"
+    url: "https://www.queensdomain.forum/en/puzzles/queens-domain-secret-doors"
+    date: "2026-12-22 (fetched)"
+    text: "Lists the 'skeleton-pointed window' in the Tower of Knowledge as a secret door whose reward is a shortcut back toward the entrance; no item or weapon reward is listed. Gives the overall Concealed Passages total of 89 secret doors and notes patch 1.01.04 corrected the Pandora Blade door counter behind the 88/89 fix; current as of patch 1.01.07."
   - tier: "Editorial"
     title: "Route order, prep checklist and FAQ"
     url: "https://queensdomainwiki.vercel.app/guides/tower-of-knowledge-walkthrough"
@@ -172,6 +185,21 @@ Past the puzzle, Poltergeists pose as objects, float, then charge; destroy the a
 
 Re-enter and use the normal staircase, not the elevator. At the open trapdoor, jump the gap and take the left hallway; the exterior lever opened a hidden doorway. The chest inside holds the [Wind Rapier](/guides/weapons-and-evolutions). Beyond the sealed door, lower a ramp, follow the west balcony, and activate the Stairwell Crystal Monument.
 
+## The Skeleton Pointing Out the Window: Floor 3 Window Shortcut
+
+On Floor 3, just past the Poltergeist room, a skeleton points out of an open window. It is a hint rather than a dead end — and you can leave it for later. The window is a **shortcut back toward the Tower entrance**, and jumping out is also how you reach the exterior Orbewa Egg ledge early. [Community]
+
+| Question | Answer | Basis |
+|---|---|---|
+| Where is the skeleton? | Floor 3 of the Tower of Knowledge, just past the Poltergeist room | DigitalTQ walkthrough |
+| What is it pointing at? | The open south window | DigitalTQ; exterior route above |
+| What is the window for? | A shortcut back toward the Tower entrance | Queen's Domain Forum secret-door list |
+| What is out there? | An Orbewa Egg on one glide; the other jump returns you to the Tower entrance | DigitalTQ; Orbewa Eggs section below |
+| Do I have to jump now? | No — the interior trapdoor and staircase route is the way forward | Tower route above |
+| Does it count as a secret door? | Yes — one of the 89 Concealed Passages; no item or weapon reward is listed | Queen's Domain Forum |
+
+Two skeletons near the tower point at different things: this window skeleton on Floor 3, and a second skeleton pointing upwards with Ancient Coins on his table before the lift. Neither is part of the seven-gargoyle puzzle. [Community]
+
 ## Wourha and the forbidden archive
 
 From the fast-travel point, go northeast to two doors; the right one is one-way, so use the left. Knowledge Keeper Wourha says a knight entered the forbidden archive, triggering the fleshy substance. Collect the Ancient Coins to her right and read the Docile Gargoyle note; the bookshelf puzzle pays off here too.
@@ -243,6 +271,7 @@ Three searches keep landing on this tower and have nothing to do with the six-bo
 - **Entrance beacons and secret door:** light the three outside beacons with the Azure Torch, and hit both high open-mouthed gargoyles with the torch's alternate blue-fireball attack.
 - **Hidden wall above the entrance:** The Old Ones Beyond is inside the library through the secret wall above the entrance.
 - **Three Orbewa Eggs:** behind the early bookcases, atop the lobby bookcase, and on the exterior ledge from the upper window.
+- **Skeleton-pointed window (Floor 3):** not a hidden trapdoor — it marks the jump-out window shortcut back toward the entrance and the exterior Orbewa Egg ledge, and counts toward the 89 Concealed Passages.
 - **Gargoyle puzzle:** only Gargoyle III and Gargoyle VII, with Azure Torch; wrong statues turn hostile.
 - **Storm Gem and Forbidden Archives Key:** the Storm Gem is at the top altar; the wall switch below rotates the staircase, and Budaen gives the key.
 - **Single-book slots:** the small bookshelves beside doors and cages accept any book, unlike the six-book puzzle. If you find extra books such as The Ratty Bug Compendium, try them there rather than forcing them into the numbered shelf.
