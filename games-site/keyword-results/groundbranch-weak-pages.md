@@ -9,14 +9,14 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/groundbranch-weapons | 1135 | 27 | 2.38% | 6.5 | 1.61% | 1.48 | ground branch weapons | — |
-| /guides/groundbranch-settings-controls | 1014 | 21 | 2.07% | 6.3 | 1.61% | 1.29 | ground branch console commands | — |
-| /guides/groundbranch-maps | 808 | 42 | 5.20% | 4.5 | 1.61% | 3.24 | ground branch maps | — |
-| /guides/groundbranch-multiplayer-coop | 808 | 6 | 0.74% | 6.7 | 1.61% | 0.46 | ground branch multiplayer | 改 title/description |
-| /guides/groundbranch-beginner-guide | 747 | 12 | 1.61% | 8.1 | 1.61% | 1.00 | ground branch wiki | — |
-| /guides/groundbranch-mods | 551 | 6 | 1.09% | 7.4 | 1.61% | 0.68 | ground branch mods | — |
-| /guides/groundbranch-release-faq | 389 | 0 | 0.00% | 8.7 | 1.61% | 0.00 | is ground branch coming to console | 改 title/description |
-| / | 275 | 11 | 4.00% | 6.8 | 1.61% | 2.49 | ground branch wiki | — |
-| /guides/groundbranch-game-modes | 188 | 2 | 1.06% | 8.5 | 1.61% | 0.66 | — | — |
-| /guides | 141 | 3 | 2.13% | 13.9 | — | — | ground branch wiki | 样本不足 |
+| /guides/groundbranch-weapons | 1201 | 28 | 2.33% | 6.5 | 1.57% | 1.48 | ground branch weapons | — |
+| /guides/groundbranch-settings-controls | 1058 | 21 | 1.98% | 6.2 | 1.57% | 1.26 | ground branch console commands | — |
+| /guides/groundbranch-multiplayer-coop | 847 | 6 | 0.71% | 6.6 | 1.57% | 0.45 | ground branch multiplayer | 改 title/description |
+| /guides/groundbranch-maps | 828 | 44 | 5.31% | 4.5 | 1.57% | 3.37 | ground branch maps | — |
+| /guides/groundbranch-beginner-guide | 762 | 12 | 1.57% | 8.0 | 1.57% | 1.00 | ground branch wiki | — |
+| /guides/groundbranch-mods | 579 | 6 | 1.04% | 7.3 | 1.57% | 0.66 | ground branch mods | — |
+| /guides/groundbranch-release-faq | 404 | 0 | 0.00% | 8.6 | 1.57% | 0.00 | is ground branch coming to console | 改 title/description |
+| / | 287 | 12 | 4.18% | 6.8 | 1.57% | 2.66 | ground branch wiki | — |
+| /guides/groundbranch-game-modes | 190 | 2 | 1.05% | 8.5 | 1.57% | 0.67 | — | — |
+| /guides | 142 | 3 | 2.11% | 13.8 | — | — | ground branch wiki | 样本不足 |
 
