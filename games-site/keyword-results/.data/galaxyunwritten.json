@@ -1,0 +1,97 @@
+{
+  "slug": "galaxyunwritten",
+  "game": "Galaxy Unwritten",
+  "runs": [
+    {
+      "at": "2026-12-21T14:06:53.045Z",
+      "locale": "en",
+      "requests": 24,
+      "failures": 0,
+      "raw": 102,
+      "dedup": 82,
+      "valid": 7,
+      "independent": 7,
+      "variants": 0,
+      "noise": 75,
+      "noiseRate": 0.9146,
+      "anchorRate": 0.0854,
+      "newKeywords": 7
+    }
+  ],
+  "keywords": {
+    "galaxy unwritten game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "galaxy unwritten gameplay": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "galaxy unwritten mods": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "galaxy unwritten reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "galaxy unwritten ships": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "galaxy unwritten steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "galaxy unwritten wiki": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-21T14:06:53.045Z"
+}

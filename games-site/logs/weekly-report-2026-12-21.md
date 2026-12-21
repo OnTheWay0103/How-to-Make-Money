@@ -347,3 +347,40 @@ anomalypresidentwiki、ardentwildswiki、beastreincarnationwiki、crimsonmoonwik
 | legendofdefenderswiki | 0 | 0 | 0% | 0 | 0 | — | $0.00 | 0 | — | 8 | GN | ✓ |  |
 | spiritcrossingwiki | 0 | 0 | 0% | 0 | 0 | — | $0.00 | 0 | — | 6 | GN | ✓ |  |
 | welcomeelderfieldwiki | 0 | 0 | 0% | 0 | 0 | — | $0.00 | 0 | — | 18 | GN | ✓ | D |
+
+---
+
+## 9. 本轮执行记录（复盘轮 2026-12-21 21:00，美东周一上午轮）
+
+### 已执行
+1. **新站体检（STEP -1）**：`check-new-sites.mjs` 最近 3 天 3 站（dumpstergangwiki、funnelrunnerswiki、winxclubmoonlightquestwiki）—— 全部 200 / sitemap 16 / H1=1 / GA4 / 两位齐 / 看板有 / 看板线上有 / GSC有 / SEO ERROR 0，无缺口。
+2. **GSC sitemap**：`gsc-submit-sitemaps.mjs` 检查 119｜提交 1（carnivalhuntwiki）｜已是最新 116｜跳过 2（gunfirerebornbuildswiki / steclassbuildswiki 无属性）｜失败 0。
+3. **每日内容扩充**：`expansion-targets.mjs --json` eligible[] = shiftatmidnightwiki（PV30=1334）/ godzillameleewiki（PV30=1148），两站 `--verify` exit 0。各产 1 篇：
+   - `shiftatmidnightwiki/rejoin-midgame-guide`（1,315 词，SVG + 2 表，19 来源，QA PASS，live 200）
+   - `godzillameleewiki/audio-sound-fix-guide`（1,497 词，SVG + 6 行表，21 来源，QA PASS，live 200）
+   - 两站 lint / seo-check --live / check-ad-slots --live / build / deploy 均 exit 0，已提交（commit d02c4273）。
+4. **状态复核（§6 动作 1）**：零收入站 `skillsandraidswiki` / `dressmakerwiki` / `minegeonwiki` `check-ad-slots --live` 全部 exit 0（渲染层正常）；`skillsandraidswiki` 102 PV 仅 1 曝光，下周仍零收入则升级排查，其余 PV<50 按样本波动观察。
+5. **复盘轮**：`keyword-hit-rate.mjs --write`（119 站 / 1736 篇 / 下界命中率 31.6%），commit d02c4273；`lifecycle-report.mjs --apply` 回写 23 条（加码 35 / 维持 29 / 观察中 46 / 不再维护 9 / 不可判定 0）；`portfolio-report.mjs` 生成周报并发布飞书：https://jcn5oum2q1jh.feishu.cn/docx/UIA8dhmnZoUHnJx5exHc3Jsvntf 。
+6. **掉流量的三页改写（命中率报告「补页 / 改页任务」）**：3 页全部重写 → lint/seo-check --live/check-ad-slots --live/build/deploy 均 exit 0，线上 200 单 H1，QA PASS，commit 83ca3219：
+   - `moonlightpeakswiki/guides/money-guide`（原 PV 170，-30%）— 修正 Love Potion/Rabbicula 机制、补 Patch 1.4.0，SVG + 3 表
+   - `shiftatmidnightwiki/guides/story-walkthrough`（原 PV 207，-59%）— 补 Update 1.2 与 8/20、9/1 更新，直答首段 + SVG + 4 表
+   - `themoundwiki/guides/enemy-bestiary`（原 PV 162，-29%）— 补 10/29 Cult of Tsathoggua 更新与 Year One roadmap，SVG + 5 表。注：命中率报告把该 slug 记在 spiritvalewiki 下，实际该页属于 themoundwiki（见下方数据异常）。
+7. **三池扫描（21:00 轮）**：`daily-scan.mjs --harvest --probe --write`（Steam store 成片超时，重试后 exit 0）：三池候选 A 1137 / B 41（EA 转正 33 已剔除，不可判定 0）/ C 1227；类型闸拦 26（A 2 / B 0 / C 24）；采词 20（首次 7 / 过期重采 13 / 5 天内跳过 7）；闸门3 排除 10、闸门2 采词前排除 7；过闸1 4｜可建 4。
+   - 队列 4 个全部跑 WebSearch `{Game} wiki` 并回写 `logs/serp-verdicts.json`：Lucky Scoop P=0、Hinata P=0、Glory To The Heroes P=1、Rejected Draft P=1。
+   - 闸门3 人工扫词表排除 2 个（`logs/gate3-rejects.json`）：**Lucky Scoop**（105 词多为 Roblox Cozy Lucky Scoop / 印巴小生意批发 / 唇彩等无关词）、**Hinata**（313 词多为 Naruto/Blue Archive/Haikyuu/Tensura 角色词）。
+   - 差一点无标「三闸已过」候选（均为闸门1 不足），不顺延。
+8. **新建站（队列 #3）**：`glorytotheheroeswiki`（Glory To The Heroes™，Steam 2239670，EA 2026-10-09，P_eff=1，B 池在营 EA；脚本生命周期信号因 appdetails 不可达记「未核」，主 Agent 人工补判：在线 PvP/PvE 合作 ✓ + 在营 EA 持续更新（12-20 0.2.75，有 roadmap）✓ + 武器/装备/Field Skills 配装深度 ✓ → 绿灯 ≥2，长期候选）— 8 篇 10,765 词（release-date-platforms 1,268 / beginner-guide 1,480 / controls-settings 1,338 / weapons-gear 1,455 / maps-guide 1,354 / game-modes 1,368 / multiplayer-coop 1,271 / roadmap-mods-updates 1,231）+ `/faq` `/tier-list` 填实 + 7 张原创 SVG；GA4 自动建（property 571244732 / G-JV5FTHSG13）、dashboard 已注册并 `check-dashboard-registry` exit 0、飞书人工表已自动补行；lint 0 / seo-check --live ERROR 0 / build 0 / deploy ok / 线上 16 路由 200 单 H1 / sitemap 16 含 8 篇；QA quick PASS；`check-ad-slots --live` exit 1（新站两位空 zone，预期，待人工填飞书）。
+   - 队列 #4 **Rejected Draft**（B 池 EA，独立词 40 / 攻略型 15，P_eff=1，生命周期长期候选）三闸全过，受写作产能约束本轮到 #3 为止，窗口滚动下轮仍在，留给下一轮建站。
+   - 队列 #1/#2 撞名排除（见上）；SERP 结论已落盘 30 天。
+
+### 数据异常 / 需人工
+- **GA4 串号（待人工核 GA4 后台）**：`dashboard /api/traffic` 里 SpiritVale Wiki（property 545140651 / G-LMNG7L3GHJ）返回的 topPages 全是 The Mound 的 slug（`/guides/enemy-bestiary`、`/guides/maps-locations-guide`、`/guides/characters-classes` 等），总量与日趋势也与 The Mound（property 545127645 / G-KDMF9VH9EZ）几乎一致；两站线上 HTML 加载的 gtag ID 各自正确、dashboard/lib/sites.ts 注册也正确。本轮未改 dashboard / GA4；需人工在 GA4 后台核查两个 property 的 data stream 绑定。影响：命中率报告把 The Mound 的 enemy-bestiary 误记到 SpiritVale 名下。
+- **gunfirerebornbuildswiki / steclassbuildswiki**：GSC 属性缺失（sitemap 提交跳过），需人工建属性并验证，之后 `gsc-submit-sitemaps.mjs` 自动补提交。
+- **glorytotheheroeswiki（新站）**：Adsterra 两个广告位代码待人工填飞书「站点台账(人工)2026-12」（当前 `check-ad-slots --live` 预期失败）；GSC 属性待建/验证（验证文件已在线）；dashboard 线上生效需本次 commit+push 后自动部署；`public/icon.png` 仍为模板图标。
+- **shiftatmidnightwiki**：另有 11 篇旧 guide 仍带「1993 / Midnight Town — Steam store page」归属说法（本轮 story-walkthrough 已删，其余未动）；待后续核校。
+- **themoundwiki**：`boss-weakness-drops-chart.md` 仍写「无命名 boss / 40 条公告」，另有 21 篇仍引用 40/39 条公告（实际 41 条，10/29 已加 Cult of Tsathoggua），待后续统一。
+
+### 未执行 / 下轮
+- §6 动作 2（GSC 缺 2 站）为人工项；动作 3 低 CTR 20 站只完成了「掉流量的三页」改写，其余 20 站标题/首段重写未展开；动作 4 品牌词补节、动作 6 收入结构（NativeBanner CPM 高 → 流量导向攻略页）未做专门改动。
+- 队列 #4 Rejected Draft 下一轮优先建站（若窗口仍在）。
+- QA deep：上次 2026-12-14，距今 7 天（未 >7 天），下轮若未跑则需补全量审计。

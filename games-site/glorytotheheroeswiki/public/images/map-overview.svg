@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" width="900" height="540" role="img" aria-labelledby="title desc">
+  <title id="title">Glory To The Heroes map overview</title>
+  <desc id="desc">A schematic overview of the four Early Access battlefields — Krynky, Chasiv Yar Canal, Izium Machine-Building Plant, Serebryanskyi Forest — plus two planned maps.</desc>
+  <rect width="900" height="540" rx="14" fill="#0d1117"/>
+  <text x="40" y="44" fill="#ffffff" font-family="system-ui, sans-serif" font-size="22" font-weight="700">Four Early Access Battlefields — Schematic Overview</text>
+  <text x="40" y="68" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="12">Not to scale. The game recreates real locations with terrain data and photogrammetry scans (Steam store page).</text>
+
+  <rect x="40" y="90" width="400" height="170" rx="10" fill="#0e1b20" stroke="#1d3038"/>
+  <text x="58" y="120" fill="#67e8f9" font-family="system-ui, sans-serif" font-size="17" font-weight="700">Krynky</text>
+  <text x="58" y="146" fill="#d1d5db" font-family="system-ui, sans-serif" font-size="12">Village, fields and floodplain reeds</text>
+  <text x="58" y="166" fill="#d1d5db" font-family="system-ui, sans-serif" font-size="12">Exposed river approaches • CQB village-scale skirmishes</text>
+  <text x="58" y="186" fill="#d1d5db" font-family="system-ui, sans-serif" font-size="12">Modes: Contact / Operations / PvE co-op / Training</text>
+  <text x="58" y="210" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">New POIs (0.2.75): Ammo Dump, Forester Hut, Mortar Position,</text>
+  <text x="58" y="228" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">Repair Base, RU Camp, School, Shop, Silos, Village Centre</text>
+  <text x="58" y="248" fill="#6b7280" font-family="system-ui, sans-serif" font-size="10">Night Ops Contact toggle added in patch 0.2.7</text>
+
+  <rect x="460" y="90" width="400" height="170" rx="10" fill="#0e1b20" stroke="#1d3038"/>
+  <text x="478" y="120" fill="#67e8f9" font-family="system-ui, sans-serif" font-size="17" font-weight="700">Chasiv Yar — Canal</text>
+  <text x="478" y="146" fill="#d1d5db" font-family="system-ui, sans-serif" font-size="12">Canal district: apartment blocks, basements, ruined streets</text>
+  <text x="478" y="166" fill="#d1d5db" font-family="system-ui, sans-serif" font-size="12">Long sightlines • vertical urban fighting • church / Panelka areas</text>
+  <text x="478" y="186" fill="#d1d5db" font-family="system-ui, sans-serif" font-size="12">Modes: Contact / Night Ops toggle / Operations</text>
+  <text x="478" y="210" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">12 new POIs (0.2.7): Ammo Dump, Artillery Position, Boiler House,</text>
+  <text x="478" y="228" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">FPV Point, Press Kiosk, Tobacco Kiosk, Mortar Position, Pump Station…</text>
+  <text x="478" y="248" fill="#6b7280" font-family="system-ui, sans-serif" font-size="10">Winter Chasiv Yar was the setting of the 2026 public PvP stress test</text>
+
+  <rect x="40" y="280" width="400" height="170" rx="10" fill="#0e1b20" stroke="#1d3038"/>
+  <text x="58" y="310" fill="#67e8f9" font-family="system-ui, sans-serif" font-size="17" font-weight="700">Izium Machine-Building Plant</text>
+  <text x="58" y="336" fill="#d1d5db" font-family="system-ui, sans-serif" font-size="12">Largest launch map: factory halls, garages, housing</text>
+  <text x="58" y="356" fill="#d1d5db" font-family="system-ui, sans-serif" font-size="12">Large depot and underground facilities on the factory site</text>
+  <text x="58" y="376" fill="#d1d5db" font-family="system-ui, sans-serif" font-size="12">Modes: Contact (added 0.2.7) / Night Ops toggle / Operations</text>
+  <text x="58" y="400" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">Replica of the Izium Machine-Building Plant of the 2022 counter-offensive</text>
+  <text x="58" y="420" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">Added to offline PvE Training in patch 0.2.4</text>
+  <text x="58" y="440" fill="#6b7280" font-family="system-ui, sans-serif" font-size="10">Separate from the planned 425+ km² Battle of Izium</text>
+
+  <rect x="460" y="280" width="400" height="170" rx="10" fill="#10241f" stroke="#1f4d3d"/>
+  <text x="478" y="310" fill="#86efac" font-family="system-ui, sans-serif" font-size="17" font-weight="700">Serebryanskyi Forest</text>
+  <text x="478" y="336" fill="#d1d5db" font-family="system-ui, sans-serif" font-size="12">~2.2 × 2.2 km playable area • dense entrenched pine forest</text>
+  <text x="478" y="356" fill="#d1d5db" font-family="system-ui, sans-serif" font-size="12">Day/night cycle • hazard: white phosphorus</text>
+  <text x="478" y="376" fill="#d1d5db" font-family="system-ui, sans-serif" font-size="12">Modes: Frontline (persistent) / Operations / Training</text>
+  <text x="478" y="400" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">Frontline: 300 m hex sectors • up to 120 AI per team</text>
+  <text x="478" y="420" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">30 new POIs in 0.2.7 • night kits (PVS-14, 1PN138) at night</text>
+  <text x="478" y="440" fill="#6b7280" font-family="system-ui, sans-serif" font-size="10">Released publicly 2026-11-16 with update 0.2.0</text>
+
+  <rect x="40" y="470" width="400" height="50" rx="10" fill="#1a1a1a" stroke="#3a3a3a" stroke-dasharray="5 4"/>
+  <text x="58" y="492" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="13" font-weight="700">Planned: Battle of Antonov Airport</text>
+  <text x="58" y="510" fill="#6b7280" font-family="system-ui, sans-serif" font-size="11">PvPvE &amp; PvE • new gear, weapons and drone types (no date)</text>
+
+  <rect x="460" y="470" width="400" height="50" rx="10" fill="#1a1a1a" stroke="#3a3a3a" stroke-dasharray="5 4"/>
+  <text x="478" y="492" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="13" font-weight="700">Planned: Battle of Izium &amp; Combined Arms</text>
+  <text x="478" y="510" fill="#6b7280" font-family="system-ui, sans-serif" font-size="11">425+ km² persistent operation • tanks, IFVs, player artillery (no date)</text>
+</svg>

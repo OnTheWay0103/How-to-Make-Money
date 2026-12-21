@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-12-19T13:42:54.426Z",
+  "updatedAt": "2026-12-21T14:21:02.710Z",
   "rejects": {
     "autoimmune": {
       "name": "Auto Immune",
@@ -181,6 +181,16 @@
       "name": "Deeper...",
       "reason": "2026-12-18 21:00 人工扫词表：撞名严重——锚定词 'deeper' 是通用词，308 独立词/59 攻略型词绝大多数指向 Deeper 探鱼器(Deeper sonar/pro/quest/chirp)、Deeper Network VPN、Deeper Life 教会(daily manna/retreat)、Deeper Well 专辑(Kacey Musgraves)、Deeper 电影(Tom Cruise)、Deeper Sleep、Roblox DEEPER、We Need to Go Deeper 等；指向 Steam appid 5390670（短篇潜水游戏，~145 评测）的词仅约 13 条（deeper... steam / deeper... game / deeper... game endings / deeper... horror game / deeper game demo / deeper game ps5 / deeper game release date 等），攻略型仅 deeper... game endings / deeper... horror game 等 2-3 条 → 闸门 3 不通过",
       "rejectedAt": "2026-12-18T14:11:07.093Z"
+    },
+    "luckyscoop": {
+      "name": "luckyscoop",
+      "reason": "撞名（2026-12-21 人工扫词表）：105 条有效词里绝大多数指向无关对象 — Roblox Cozy Lucky Scoop Order、印度/巴基斯坦 lucky scoop 小生意批发/食谱、lucky girl scoops 唇彩、mystery box 等；仅 'lucky scoop game steam' 等少数指向 Steam appid 3220460，可归因攻略词远不足 → 闸门3不通过",
+      "rejectedAt": "2026-12-21T14:21:02.680Z"
+    },
+    "hinata": {
+      "name": "hinata",
+      "reason": "撞名（2026-12-21 人工扫词表）：313 独立词绝大多数指向动漫/别的游戏角色 — Hinata Hyuga (Naruto)、Hinata Shoyo (Haikyuu)、Hinata Sakaguchi (Tensura)、Blue Archive Hinata、cosplay、hinata retreat；指向本作（Steam appid 5554880）的攻略词极少 → 闸门3不通过",
+      "rejectedAt": "2026-12-21T14:21:02.709Z"
     }
   }
 }

@@ -1,11 +1,11 @@
 # Galvatein : Adventurers' Guild — Google Suggest 关键词
 
-> 采集日期: 2026-12-15 | 原始建议: 141 | 去重: 74 | 有效词条数: 13 | 独立词数: 11（近重复变体 2） | 噪声率: 82.4% | 品牌锚定率: 17.6%
+> 采集日期: 2026-12-21 | 原始建议: 133 | 去重: 71 | 有效词条数: 14 | 独立词数: 12（近重复变体 2） | 噪声率: 80.3% | 品牌锚定率: 19.7%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（27 次请求，失败 0；locale=en，锚定词 `Galvatein : Adventurers' Guild`，--resolve suggestqueries.google.com:443:142.251.175.100）
+> 采集方式: script `scripts/harvest-keywords.mjs`（27 次请求，失败 0；locale=en，锚定词 `Galvatein : Adventurers' Guild`，--resolve suggestqueries.google.com:443:74.125.200.113）
 > 别名: — | 品类: sim
 
-> ⚠️ 独立词数 11 < 20（有效词条数 13）→ 可归因数只会更低，门槛 1 必然不过：按规则判「**搜索需求低**」，不进入建站评分。先确认锚定词写法是否正确，再判断是否真的没需求。
+> ⚠️ 独立词数 12 < 20（有效词条数 14）→ 可归因数只会更低，门槛 1 必然不过：按规则判「**搜索需求低**」，不进入建站评分。先确认锚定词写法是否正确，再判断是否真的没需求。
 
 ## 采集覆盖（证据链）
 
@@ -22,7 +22,7 @@
 | 后缀:unlock | `Galvatein : Adventurers' Guild unlock` | 200 | 5 |
 | 后缀:beginner guide | `Galvatein : Adventurers' Guild beginner guide` | 200 | 5 |
 | 后缀:update | `Galvatein : Adventurers' Guild update` | 200 | 5 |
-| 后缀:mods | `Galvatein : Adventurers' Guild mods` | 200 | 4 |
+| 后缀:mods | `Galvatein : Adventurers' Guild mods` | 200 | 0 |
 | 后缀:multiplayer | `Galvatein : Adventurers' Guild multiplayer` | 200 | 5 |
 | 后缀:demo | `Galvatein : Adventurers' Guild demo` | 200 | 5 |
 | 后缀:price | `Galvatein : Adventurers' Guild price` | 200 | 5 |
@@ -34,12 +34,12 @@
 | 探针:characters | `Galvatein : Adventurers' Guild characters` | 200 | 8 |
 | 探针:skills | `Galvatein : Adventurers' Guild skills` | 200 | 3 |
 | 二阶:walkthrough | `Galvatein : Adventurers' Guild walkthrough` | 200 | 6 |
-| 二阶:early | `Galvatein : Adventurers' Guild early` | 200 | 6 |
 | 二阶:gameplay | `Galvatein : Adventurers' Guild gameplay` | 200 | 8 |
+| 二阶:office | `Galvatein : Adventurers' Guild office` | 200 | 5 |
+| 二阶:review | `Galvatein : Adventurers' Guild review` | 200 | 0 |
 | 二阶:romance | `Galvatein : Adventurers' Guild romance` | 200 | 8 |
-| 二阶:access | `Galvatein : Adventurers' Guild access` | 200 | 3 |
 
-## 有效关键词（13 条，其中近重复变体 2 条）
+## 有效关键词（14 条，其中近重复变体 2 条）
 
 > 「来源」= 这个词由哪一轮锚定采到；同一词可能来自多轮，全部列出。
 
@@ -58,23 +58,24 @@
 | galvatein adventurers' guild guide | google_suggest:后缀:guide<br>google_suggest:裸词 | 4 核心机制/Boss | 近重复于「galvatein adventurers guild guide」 |
 | galvatein adventurers' guild walkthrough | google_suggest:二阶:walkthrough<br>google_suggest:裸词 | 4 核心机制/Boss | 近重复于「galvatein adventurers guild walkthrough」 |
 
-### Info/发售平台（2）
+### Info/发售平台（3）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
+| galvatein adventurers guild demo | google_suggest:后缀:demo<br>google_suggest:裸词 | 5 FAQ |  |
+| galvatein adventurers guild review | google_suggest:裸词 | 5 FAQ |  |
 | galvatein adventurers guild steam | google_suggest:探针:steam<br>google_suggest:裸词 | 5 FAQ |  |
-| galvatein adventurers' guild demo | google_suggest:后缀:demo<br>google_suggest:裸词 | 5 FAQ |  |
 
 ### Other（6）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
-| galvatein adventurers guild game | google_suggest:品牌+game<br>google_suggest:裸词 | 待定 |  |
+| galvatein adventurers guild game | google_suggest:品牌+game | 待定 |  |
+| galvatein adventurers guild office | google_suggest:二阶:office<br>google_suggest:裸词 | 待定 |  |
 | galvatein adventurers' guild | google_suggest:裸词 | 待定 |  |
 | galvatein adventurers' guild ai | google_suggest:裸词 | 待定 |  |
 | galvatein adventurers' guild gameplay | google_suggest:二阶:gameplay<br>google_suggest:品牌+game<br>google_suggest:裸词 | 待定 |  |
 | galvatein adventurers' guild romance | google_suggest:二阶:romance<br>google_suggest:裸词 | 待定 |  |
-| galvatein.adventurers.guild.early.access | google_suggest:二阶:access<br>google_suggest:二阶:early<br>google_suggest:裸词 | 待定 |  |
 
 ## 噪声词（已剔除）
 
@@ -95,7 +96,6 @@
 | adventurers guild guide | 同名/系列混淆 |
 | adventurers guild hall | 同名/系列混淆 |
 | adventurers guild hours | 同名/系列混淆 |
-| adventurers guild mod stardew valley | 同名/系列混淆 |
 | adventurers guild multiplayer | 同名/系列混淆 |
 | adventurers guild of amarillo | 同名/系列混淆 |
 | adventurers guild services | 同名/系列混淆 |
@@ -106,23 +106,20 @@
 | adventurers guildhall | 同名/系列混淆 |
 | adventures guild hall | 同名/系列混淆 |
 | adventures guild leader | 同名/系列混淆 |
-| adventures guild mod | 同名/系列混淆 |
 | fantasy adventurers guild | 同名/系列混淆 |
 | fantasy adventurers guild names | 同名/系列混淆 |
 | fantasy adventurers guild ranks | 同名/系列混淆 |
 | galavant armor | 近音回退/无关 |
-| galvanic armor mod | 近音回退/无关 |
 | galvatron legend class | 近音回退/无关 |
 | galvatron mtg | 近音回退/无关 |
 | galvatron newage | 近音回退/无关 |
-| galveston adventure pass | 近音回退/无关 |
+| galveston admin | 近音回退/无关 |
 | galveston adventure tours | 近音回退/无关 |
 | galveston adventures | 近音回退/无关 |
 | galveston dnd | 近音回退/无关 |
 | galveston guide book | 近音回退/无关 |
 | galveston guide service | 近音回退/无关 |
 | galveston guides | 近音回退/无关 |
-| galvorn armor | 近音回退/无关 |
 | games with adventurers guild | 同名/系列混淆 |
 | guardians of the galaxy ps5 trade in value | 近音回退/无关 |
 | guide galveston tx | 近音回退/无关 |

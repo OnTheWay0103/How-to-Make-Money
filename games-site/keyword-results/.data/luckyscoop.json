@@ -1,0 +1,1115 @@
+{
+  "slug": "luckyscoop",
+  "game": "Lucky Scoop",
+  "runs": [
+    {
+      "at": "2026-12-21T14:08:54.137Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 187,
+      "dedup": 142,
+      "valid": 105,
+      "independent": 101,
+      "variants": 4,
+      "noise": 37,
+      "noiseRate": 0.2606,
+      "anchorRate": 0.7394,
+      "newKeywords": 105
+    }
+  ],
+  "keywords": {
+    "best lucky scoop reddit": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "best lucky scoop website": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:website"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "best lucky scoop website free": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:free"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "cozy lucky scoop order codes": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:后缀:codes"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "cozy lucky scoop order roblox": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:roblox"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "cozy lucky scoop order roblox codes": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:roblox"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "cozy lucky scoop roblox": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:roblox"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "how to play lucky scoop roblox": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:二阶:roblox"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "indian lucky scoop": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:india"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop apk download": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:download"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop asmr": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:download"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop business": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:list",
+        "google_suggest:后缀:boss",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop business for sale": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:business"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop business ideas": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:business"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop business ideas from home": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:business"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop business ideas in india": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:business",
+        "google_suggest:二阶:india"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop business in india": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:business",
+        "google_suggest:二阶:india"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop business in pakistan": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:business"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop business is halal or haram": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:business"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop business items": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:business"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop business name ideas": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:business"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop business names": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:business"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop business plan": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:business"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop business reddit": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:business",
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop business reviews": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:business"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop business supplier": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:business"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop dice": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:codes"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop diy packing free": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:free"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop etsy": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop free game": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:free"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop game": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop game download": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:download",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop game free": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": "lucky scoop free game"
+    },
+    "lucky scoop game free no download": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:download",
+        "google_suggest:二阶:free",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop game free online": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:free"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop game mod": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop game no ads": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop game offline": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop game online free": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": "lucky scoop game free online"
+    },
+    "lucky scoop game roblox": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop game steam": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop game website": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:website",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop girl": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop girls": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:codes"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop gratis": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:free"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop ideas": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:etsy",
+        "google_suggest:二阶:list",
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop india online": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:india"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop india order": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:india"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop india price": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:india",
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop india price list": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:india",
+        "google_suggest:二阶:list",
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop india website": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:india",
+        "google_suggest:二阶:website"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop india website price": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:india",
+        "google_suggest:二阶:website",
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop india wholesale": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:india"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop items list": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:list"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop jewelry": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:etsy"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop list": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop machine": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:boss",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop mystery box": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop mystery box free": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:free"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop online": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:website"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop online game": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:website"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop online shopping": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:website"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop order beta": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:order"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop order free": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:free"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop order game": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:order"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop order in india": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:order"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop order in pakistan": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:order"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop order near me": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:order"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop order online": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:order",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop order online free": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:free",
+        "google_suggest:二阶:order"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop order online india": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:india"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop order price": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:order",
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop order roblox": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:order",
+        "google_suggest:二阶:roblox"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop order squishy": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:order"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop order uk": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:order"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop order video": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:order"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop order website": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:order",
+        "google_suggest:二阶:website"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop order youtube": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:order"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop orders": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:list",
+        "google_suggest:二阶:order",
+        "google_suggest:后缀:boss",
+        "google_suggest:后缀:guide",
+        "google_suggest:后缀:price",
+        "google_suggest:后缀:update",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop price in pakistan": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop reddit": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:guide",
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop restock": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:reddit",
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop review": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:list",
+        "google_suggest:后缀:codes",
+        "google_suggest:后缀:guide",
+        "google_suggest:后缀:price",
+        "google_suggest:后缀:reddit",
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop roblox": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop roblox game": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:roblox"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": "lucky scoop game roblox"
+    },
+    "lucky scoop sanrio": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:characters"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop self defense": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:boss"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop shop": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:etsy",
+        "google_suggest:后缀:price",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop shop roblox": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:roblox"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop small business": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:business"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop stationery india": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:india"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop steam game": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": "lucky scoop game steam"
+    },
+    "lucky scoop tiktok reddit": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop unboxing": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:boss"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop videos": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop website": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop website app": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:website"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop website australia": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:website"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop website free": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:free",
+        "google_suggest:二阶:website"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop website legit": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:website"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "lucky scoop website squishy": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:website"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "my lucky scoop roblox": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:roblox"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "my lucky scoop studio roblox": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:roblox"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "mystery lucky scoop items list": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:list"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "squeeze lucky scoop website": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:website"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-21T14:08:54.137Z"
+}

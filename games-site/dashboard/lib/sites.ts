@@ -746,4 +746,9 @@ export const SITES: SiteConfig[] = [
     propertyId: '571014670',
     gaId: 'G-NY18GSVB73',
   },
+  {
+    name: 'Glory To The Heroes Wiki',
+    propertyId: '571244732',
+    gaId: 'G-JV5FTHSG13',
+  },
 ];

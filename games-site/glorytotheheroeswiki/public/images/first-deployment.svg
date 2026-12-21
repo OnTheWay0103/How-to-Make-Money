@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" role="img" aria-labelledby="title desc">
+  <title id="title">Glory To The Heroes first deployment flow</title>
+  <desc id="desc">A flowchart showing a new soldier starting with Training Range Level 1, choosing a mode, deploying with a free faction kit, then bringing gear and experience back to the stash.</desc>
+  <rect width="900" height="520" rx="14" fill="#0d1117"/>
+  <text x="40" y="46" fill="#ffffff" font-family="system-ui, sans-serif" font-size="22" font-weight="700">First Deployment Flow — Glory To The Heroes (EA 0.2.75)</text>
+
+  <rect x="40" y="80" width="200" height="72" rx="10" fill="#0e1b20" stroke="#1d3038"/>
+  <text x="140" y="110" text-anchor="middle" fill="#67e8f9" font-family="system-ui, sans-serif" font-size="15" font-weight="700">1. Training Range</text>
+  <text x="140" y="132" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="12">Tutorial Level 1 (first)</text>
+
+  <path d="M240 116 H285" stroke="#67e8f9" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="290" y="80" width="210" height="72" rx="10" fill="#0e1b20" stroke="#1d3038"/>
+  <text x="395" y="110" text-anchor="middle" fill="#67e8f9" font-family="system-ui, sans-serif" font-size="15" font-weight="700">2. Pick a mode</text>
+  <text x="395" y="132" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="12">PvE / Operations / Contact*</text>
+
+  <path d="M500 116 H545" stroke="#67e8f9" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="550" y="80" width="310" height="72" rx="10" fill="#0e1b20" stroke="#1d3038"/>
+  <text x="705" y="110" text-anchor="middle" fill="#fbbf24" font-family="system-ui, sans-serif" font-size="15" font-weight="700">3. Choose loadout</text>
+  <text x="705" y="132" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="12">Free faction kit or personal gear</text>
+
+  <path d="M705 152 V200 H450 V230" fill="none" stroke="#fbbf24" stroke-width="2" marker-end="url(#b)"/>
+  <rect x="250" y="235" width="400" height="76" rx="10" fill="#10241f" stroke="#1f4d3d"/>
+  <text x="450" y="267" text-anchor="middle" fill="#86efac" font-family="system-ui, sans-serif" font-size="16" font-weight="700">4. Deploy — fight, treat, communicate</text>
+  <text x="450" y="291" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="12">Objectives • buddy aid (F) • artillery &amp; FPV threat • squad radio</text>
+
+  <path d="M450 311 V345" stroke="#86efac" stroke-width="2" marker-end="url(#c)"/>
+  <rect x="250" y="350" width="190" height="70" rx="10" fill="#0e1b20" stroke="#1d3038"/>
+  <text x="345" y="380" text-anchor="middle" fill="#86efac" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Extract alive</text>
+  <text x="345" y="400" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">gear home if secured</text>
+
+  <rect x="460" y="350" width="190" height="70" rx="10" fill="#0e1b20" stroke="#1d3038"/>
+  <text x="555" y="380" text-anchor="middle" fill="#fca5a5" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Die / redeploy</text>
+  <text x="555" y="400" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">carried gear at risk</text>
+
+  <path d="M345 420 V450 H450 M555 420 V450 H450" fill="none" stroke="#67e8f9" stroke-width="2"/>
+  <rect x="250" y="452" width="400" height="52" rx="10" fill="#0e1b20" stroke="#1d3038"/>
+  <text x="450" y="474" text-anchor="middle" fill="#67e8f9" font-family="system-ui, sans-serif" font-size="14" font-weight="700">5. Stash • Vendors • Workbench • Field Skills</text>
+  <text x="450" y="493" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">Progress saves between online deployments (PvE co-op &amp; PvPvE share a character)</text>
+
+  <text x="40" y="512" fill="#6b7280" font-family="system-ui, sans-serif" font-size="10">*Contact requires Rank 5 (Senior Sergeant) since patch 0.2.7. Sources: Steam FAQ &amp; Roadmap (2026-10-04); patches 0.1.8, 0.2.5, 0.2.7.</text>
+  <defs>
+    <marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#67e8f9"/></marker>
+    <marker id="b" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#fbbf24"/></marker>
+    <marker id="c" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#86efac"/></marker>
+  </defs>
+</svg>

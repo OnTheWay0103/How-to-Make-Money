@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" width="900" height="480" role="img" aria-labelledby="title desc">
+  <title id="title">Glory To The Heroes weapon families and familiarity</title>
+  <desc id="desc">A diagram listing the eight weapon families introduced in patch 0.2.7, each with familiarity tiers I to V that speed up reloads and magazine checks.</desc>
+  <rect width="900" height="480" rx="14" fill="#0d1117"/>
+  <text x="40" y="44" fill="#ffffff" font-family="system-ui, sans-serif" font-size="22" font-weight="700">Eight Weapon Families &amp; Familiarity Tiers (Patch 0.2.7)</text>
+  <text x="40" y="68" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="12">Weapon Familiarity has 8 families, each with tiers I to V. Higher tiers speed up reloads and magazine checks (Official, 0.2.7 notes).</text>
+
+  <g font-family="system-ui, sans-serif">
+    <rect x="40" y="90" width="200" height="56" rx="8" fill="#0e1b20" stroke="#1d3038"/>
+    <text x="56" y="112" fill="#67e8f9" font-size="13" font-weight="700">AK-74 / AK-12</text>
+    <text x="56" y="132" fill="#9ca3af" font-size="11">Russian-pattern assault</text>
+
+    <rect x="255" y="90" width="200" height="56" rx="8" fill="#0e1b20" stroke="#1d3038"/>
+    <text x="271" y="112" fill="#67e8f9" font-size="13" font-weight="700">AKM</text>
+    <text x="271" y="132" fill="#9ca3af" font-size="11">7.62×39 assault</text>
+
+    <rect x="470" y="90" width="200" height="56" rx="8" fill="#0e1b20" stroke="#1d3038"/>
+    <text x="486" y="112" fill="#67e8f9" font-size="13" font-weight="700">AR-15 / M4</text>
+    <text x="486" y="132" fill="#9ca3af" font-size="11">Western assault family</text>
+
+    <rect x="685" y="90" width="175" height="56" rx="8" fill="#0e1b20" stroke="#1d3038"/>
+    <text x="701" y="112" fill="#67e8f9" font-size="13" font-weight="700">Marksman</text>
+    <text x="701" y="132" fill="#9ca3af" font-size="11">SVD / UAR-10 / G28</text>
+
+    <rect x="40" y="160" width="200" height="56" rx="8" fill="#0e1b20" stroke="#1d3038"/>
+    <text x="56" y="182" fill="#67e8f9" font-size="13" font-weight="700">Machine guns</text>
+    <text x="56" y="202" fill="#9ca3af" font-size="11">PKP / MG5</text>
+
+    <rect x="255" y="160" width="200" height="56" rx="8" fill="#0e1b20" stroke="#1d3038"/>
+    <text x="271" y="182" fill="#67e8f9" font-size="13" font-weight="700">AS VAL / VSS</text>
+    <text x="271" y="202" fill="#9ca3af" font-size="11">Integrally suppressed</text>
+
+    <rect x="470" y="160" width="200" height="56" rx="8" fill="#0e1b20" stroke="#1d3038"/>
+    <text x="486" y="182" fill="#67e8f9" font-size="13" font-weight="700">Shotguns</text>
+    <text x="486" y="202" fill="#9ca3af" font-size="11">e.g. Benelli M4, MP-153</text>
+
+    <rect x="685" y="160" width="175" height="56" rx="8" fill="#0e1b20" stroke="#1d3038"/>
+    <text x="701" y="182" fill="#67e8f9" font-size="13" font-weight="700">Launchers / RPG</text>
+    <text x="701" y="202" fill="#9ca3af" font-size="11">e.g. RPG-26, M72</text>
+  </g>
+
+  <rect x="40" y="240" width="820" height="120" rx="10" fill="#10241f" stroke="#1f4d3d"/>
+  <text x="58" y="270" fill="#86efac" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Tier progression</text>
+  <g font-family="system-ui, sans-serif" font-size="14" text-anchor="middle">
+    <rect x="70" y="290" width="130" height="44" rx="8" fill="#1a3a2f" stroke="#2f6b52"/><text x="135" y="317" fill="#86efac" font-weight="700">Tier I</text>
+    <rect x="230" y="290" width="130" height="44" rx="8" fill="#1a3a2f" stroke="#2f6b52"/><text x="295" y="317" fill="#86efac" font-weight="700">Tier II</text>
+    <rect x="390" y="290" width="130" height="44" rx="8" fill="#1a3a2f" stroke="#2f6b52"/><text x="455" y="317" fill="#86efac" font-weight="700">Tier III</text>
+    <rect x="550" y="290" width="130" height="44" rx="8" fill="#1a3a2f" stroke="#2f6b52"/><text x="615" y="317" fill="#86efac" font-weight="700">Tier IV</text>
+    <rect x="710" y="290" width="130" height="44" rx="8" fill="#1a3a2f" stroke="#2f6b52"/><text x="775" y="317" fill="#86efac" font-weight="700">Tier V</text>
+  </g>
+  <text x="58" y="352" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">Exact per-tier time reductions are not published in official patch notes — treat them as [Unconfirmed].</text>
+
+  <rect x="40" y="380" width="820" height="70" rx="10" fill="#0e1b20" stroke="#1d3038"/>
+  <text x="58" y="406" fill="#fbbf24" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Also in 0.2.7: Workbench Workshop — 24 recipes</text>
+  <text x="58" y="428" fill="#d1d5db" font-family="system-ui, sans-serif" font-size="12">Strip drone wrecks • rig FPVs • build EW gear • pack medical kits • repack ammo • 50 m sight zeroing steps</text>
+
+  <text x="40" y="470" fill="#6b7280" font-family="system-ui, sans-serif" font-size="11">Sources: Steam announcement "Update - Patch 0.2.7" (2026-12-17); Steam store page (2026-12-21).</text>
+</svg>

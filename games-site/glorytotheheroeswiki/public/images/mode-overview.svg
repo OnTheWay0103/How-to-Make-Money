@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" role="img" aria-labelledby="title desc">
+  <title id="title">Glory To The Heroes game mode overview</title>
+  <desc id="desc">A diagram comparing Training, PvE Co-op, Operations, Contact, Night Ops Contact and Frontline with player counts and key rules.</desc>
+  <rect width="900" height="560" rx="14" fill="#0d1117"/>
+  <text x="40" y="44" fill="#ffffff" font-family="system-ui, sans-serif" font-size="22" font-weight="700">Game Modes at a Glance — Early Access 0.2.75</text>
+
+  <rect x="40" y="70" width="400" height="142" rx="10" fill="#0e1b20" stroke="#1d3038"/>
+  <text x="58" y="98" fill="#93c5fd" font-family="system-ui, sans-serif" font-size="16" font-weight="700">Offline PvE Training</text>
+  <text x="58" y="122" fill="#d1d5db" font-family="system-ui, sans-serif" font-size="12">Solo • no online carryover • Training Range</text>
+  <text x="58" y="142" fill="#d1d5db" font-family="system-ui, sans-serif" font-size="12">Course levels 1 &amp; 2 • Krynky, Izium Plant, Serebryansky</text>
+  <text x="58" y="162" fill="#d1d5db" font-family="system-ui, sans-serif" font-size="12">Practice maps &amp; equipment at your own pace</text>
+  <text x="58" y="192" fill="#6b7280" font-family="system-ui, sans-serif" font-size="11">Result: no stash, money or quests carried online</text>
+
+  <rect x="460" y="70" width="400" height="142" rx="10" fill="#0e1b20" stroke="#1d3038"/>
+  <text x="478" y="98" fill="#93c5fd" font-family="system-ui, sans-serif" font-size="16" font-weight="700">Online PvE Co-op</text>
+  <text x="478" y="122" fill="#d1d5db" font-family="system-ui, sans-serif" font-size="12">Up to 24 players • Ukrainian forces vs AI</text>
+  <text x="478" y="142" fill="#d1d5db" font-family="system-ui, sans-serif" font-size="12">Shares character, stash, money, quests with PvPvE</text>
+  <text x="478" y="162" fill="#d1d5db" font-family="system-ui, sans-serif" font-size="12">Pay/XP 1.0x • rare loot x0.75 • no Military IDs</text>
+  <text x="478" y="192" fill="#6b7280" font-family="system-ui, sans-serif" font-size="11">Best next step after Offline Training</text>
+
+  <rect x="40" y="228" width="270" height="160" rx="10" fill="#10241f" stroke="#1f4d3d"/>
+  <text x="58" y="256" fill="#86efac" font-family="system-ui, sans-serif" font-size="16" font-weight="700">Operations (PvPvE)</text>
+  <text x="58" y="280" fill="#d1d5db" font-family="system-ui, sans-serif" font-size="12">Persistent servers</text>
+  <text x="58" y="300" fill="#d1d5db" font-family="system-ui, sans-serif" font-size="12">Up to 48 players (PvPvE)</text>
+  <text x="58" y="320" fill="#d1d5db" font-family="system-ui, sans-serif" font-size="12">Objectives open from start</text>
+  <text x="58" y="340" fill="#d1d5db" font-family="system-ui, sans-serif" font-size="12">Pay/XP 1.45x</text>
+  <text x="58" y="368" fill="#6b7280" font-family="system-ui, sans-serif" font-size="11">Attack or defend where you choose</text>
+
+  <rect x="325" y="228" width="270" height="160" rx="10" fill="#2a1f0d" stroke="#5a4215"/>
+  <text x="343" y="256" fill="#fbbf24" font-family="system-ui, sans-serif" font-size="16" font-weight="700">Contact (PvPvE)</text>
+  <text x="343" y="280" fill="#d1d5db" font-family="system-ui, sans-serif" font-size="12">Matchmade • 24–48 players</text>
+  <text x="343" y="300" fill="#d1d5db" font-family="system-ui, sans-serif" font-size="12">Timed objective sequence</text>
+  <text x="343" y="320" fill="#d1d5db" font-family="system-ui, sans-serif" font-size="12">Requires Rank 5 (0.2.7)</text>
+  <text x="343" y="340" fill="#d1d5db" font-family="system-ui, sans-serif" font-size="12">Pay/XP 1.65x</text>
+  <text x="343" y="368" fill="#6b7280" font-family="system-ui, sans-serif" font-size="11">Final extraction • Command Supply Cache</text>
+
+  <rect x="610" y="228" width="250" height="160" rx="10" fill="#1b1230" stroke="#3d2a66"/>
+  <text x="628" y="256" fill="#c4b5fd" font-family="system-ui, sans-serif" font-size="16" font-weight="700">Night Ops Contact</text>
+  <text x="628" y="280" fill="#d1d5db" font-family="system-ui, sans-serif" font-size="12">Contact toggle (3 maps)</text>
+  <text x="628" y="300" fill="#d1d5db" font-family="system-ui, sans-serif" font-size="12">One life • no redeploys</text>
+  <text x="628" y="320" fill="#d1d5db" font-family="system-ui, sans-serif" font-size="12">Paid/custom night kits only</text>
+  <text x="628" y="340" fill="#d1d5db" font-family="system-ui, sans-serif" font-size="12">Pay/XP 2.0x</text>
+  <text x="628" y="368" fill="#6b7280" font-family="system-ui, sans-serif" font-size="11">No player FPV kits or drone hives</text>
+
+  <rect x="40" y="404" width="820" height="104" rx="10" fill="#0e1b20" stroke="#1d3038"/>
+  <text x="58" y="432" fill="#67e8f9" font-family="system-ui, sans-serif" font-size="16" font-weight="700">Frontline (PvPvE persistent campaign)</text>
+  <text x="58" y="456" fill="#d1d5db" font-family="system-ui, sans-serif" font-size="12">Serebryanskyi Forest • no match timer • 300 m hex sectors captured, supplied or cut off • up to 120 AI per team</text>
+  <text x="58" y="476" fill="#d1d5db" font-family="system-ui, sans-serif" font-size="12">3 rolling extraction points open 20–40 min • redeploys start at 5, max 10 • AI-crewed IFVs with 30 mm gun • pay/XP 1.0x + live field rewards</text>
+  <text x="58" y="496" fill="#6b7280" font-family="system-ui, sans-serif" font-size="11">The war continues even when nobody is online or one faction is empty</text>
+
+  <text x="40" y="540" fill="#6b7280" font-family="system-ui, sans-serif" font-size="11">Sources: Steam FAQ &amp; Roadmap (2026-10-04); Steam announcements 0.1.95 (2026-11-13), 0.2.0 (2026-11-16), 0.2.7 (2026-12-17); official site roadmap.</text>
+</svg>

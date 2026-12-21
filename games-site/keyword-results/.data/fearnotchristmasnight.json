@@ -1,0 +1,47 @@
+{
+  "slug": "fearnotchristmasnight",
+  "game": "Fear Not: Christmas Night",
+  "runs": [
+    {
+      "at": "2026-12-21T14:07:42.138Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 19,
+      "dedup": 12,
+      "valid": 2,
+      "independent": 2,
+      "variants": 0,
+      "noise": 10,
+      "noiseRate": 0.8333,
+      "anchorRate": 0.1667,
+      "newKeywords": 2
+    }
+  ],
+  "keywords": {
+    "fear not christmas night": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "fear not christmas night game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-21T14:07:42.138Z"
+}

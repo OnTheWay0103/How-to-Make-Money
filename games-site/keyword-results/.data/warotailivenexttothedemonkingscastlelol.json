@@ -31,6 +31,21 @@
       "noiseRate": 0.878,
       "anchorRate": 0.122,
       "newKeywords": 3
+    },
+    {
+      "at": "2026-12-21T13:59:55.829Z",
+      "locale": "en",
+      "requests": 26,
+      "failures": 0,
+      "raw": 85,
+      "dedup": 47,
+      "valid": 10,
+      "independent": 10,
+      "variants": 0,
+      "noise": 37,
+      "noiseRate": 0.7872,
+      "anchorRate": 0.2128,
+      "newKeywords": 6
     }
   ],
   "keywords": {
@@ -41,7 +56,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-21",
       "variantOf": null
     },
     "warota i live next to the demon king's castle lol review": {
@@ -52,7 +67,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-21",
       "variantOf": null
     },
     "warota i live next to the demon king's castle lol mod": {
@@ -74,7 +89,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-21",
       "variantOf": null
     },
     "warota i live next to the demon king's castle lol romance": {
@@ -85,11 +100,75 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "warota i live next to the demon king's castle lol gameplay": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:gameplay",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "warota i live next to the demon king's castle lol guide": {
+      "category": "Guide/Beginner",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:guide",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "warota i live next to the demon king's castle lol price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "warota i live next to the demon king's castle lol ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "warota i live next to the demon king's castle lol release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "warota i live next to the demon king's castle lol steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-12-14T05:04:57.407Z"
+  "updatedAt": "2026-12-21T13:59:55.829Z"
 }

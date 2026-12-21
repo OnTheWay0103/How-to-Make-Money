@@ -61,10 +61,25 @@
       "noiseRate": 1,
       "anchorRate": 0,
       "newKeywords": 0
+    },
+    {
+      "at": "2026-12-21T14:15:11.939Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 60,
+      "dedup": 46,
+      "valid": 0,
+      "independent": 0,
+      "variants": 0,
+      "noise": 46,
+      "noiseRate": 1,
+      "anchorRate": 0,
+      "newKeywords": 0
     }
   ],
   "keywords": {},
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-12-14T20:31:29.586Z"
+  "updatedAt": "2026-12-21T14:15:11.939Z"
 }

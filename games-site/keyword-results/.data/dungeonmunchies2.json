@@ -60,6 +60,21 @@
       "noiseRate": 0.9167,
       "anchorRate": 0.0833,
       "newKeywords": 0
+    },
+    {
+      "at": "2026-12-21T14:16:16.966Z",
+      "locale": "en",
+      "requests": 29,
+      "failures": 0,
+      "raw": 60,
+      "dedup": 37,
+      "valid": 11,
+      "independent": 11,
+      "variants": 0,
+      "noise": 26,
+      "noiseRate": 0.7027,
+      "anchorRate": 0.2973,
+      "newKeywords": 4
     }
   ],
   "keywords": {
@@ -70,7 +85,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-21",
       "variantOf": null
     },
     "dungeon munchies 2 gameplay": {
@@ -81,7 +96,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-21",
       "variantOf": null
     },
     "dungeon munchies 2 日本 語": {
@@ -91,7 +106,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-21",
       "variantOf": null
     },
     "dungeon munchies 2 餐瘾地城": {
@@ -101,17 +116,19 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-21",
       "variantOf": null
     },
     "dungeon munchies 2 餐瘾地城 贰度救业": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:餐瘾地城"
+        "google_suggest:二阶:贰度救业",
+        "google_suggest:二阶:餐瘾地城",
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-21",
       "variantOf": null
     },
     "dungeon munchies 2 餐癮地城": {
@@ -121,21 +138,64 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-21",
       "variantOf": null
     },
     "dungeon munchies 2 餐癮地城 貳度救業": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:餐癮地城"
+        "google_suggest:二阶:貳度救業",
+        "google_suggest:二阶:餐癮地城",
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "dungeon munchies 2 reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "dungeon munchies 2 release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "dungeon munchies 2 steamdb": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "dungeon munchies 2 日本 語 化": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-12-14T13:45:01.336Z"
+  "updatedAt": "2026-12-21T14:16:16.966Z"
 }

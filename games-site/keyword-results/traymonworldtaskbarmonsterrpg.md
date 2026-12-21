@@ -1,17 +1,17 @@
 # Traymon World: Taskbar Monster RPG — Google Suggest 关键词
 
-> 采集日期: 2026-11-30 | 原始建议: 89 | 去重: 35 | 有效词条数: 0 | 独立词数: 0（近重复变体 0） | 噪声率: 100.0% | 品牌锚定率: 0.0%
+> 采集日期: 2026-12-21 | 原始建议: 90 | 去重: 36 | 有效词条数: 1 | 独立词数: 1（近重复变体 0） | 噪声率: 97.2% | 品牌锚定率: 2.8%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（21 次请求，失败 0；locale=en，锚定词 `Traymon World: Taskbar Monster RPG`，--resolve suggestqueries.google.com:443:142.251.12.101）
+> 采集方式: script `scripts/harvest-keywords.mjs`（21 次请求，失败 0；locale=en，锚定词 `Traymon World: Taskbar Monster RPG`，--resolve suggestqueries.google.com:443:172.253.118.138）
 > 别名: — | 品类: default
 
-> ⚠️ 独立词数 0 < 20（有效词条数 0）→ 可归因数只会更低，门槛 1 必然不过：按规则判「**搜索需求低**」，不进入建站评分。先确认锚定词写法是否正确，再判断是否真的没需求。
+> ⚠️ 独立词数 1 < 20（有效词条数 1）→ 可归因数只会更低，门槛 1 必然不过：按规则判「**搜索需求低**」，不进入建站评分。先确认锚定词写法是否正确，再判断是否真的没需求。
 
 ## 采集覆盖（证据链）
 
 | 锚定批次 | 查询 | HTTP | 返回条数 |
 |---|---|---:|---:|
-| 裸词 | `Traymon World: Taskbar Monster RPG` | 200 | 4 |
+| 裸词 | `Traymon World: Taskbar Monster RPG` | 200 | 5 |
 | 品牌+game | `Traymon World: Taskbar Monster RPG game` | 200 | 4 |
 | 后缀:release date | `Traymon World: Taskbar Monster RPG release date` | 200 | 5 |
 | 后缀:codes | `Traymon World: Taskbar Monster RPG codes` | 200 | 3 |
@@ -33,11 +33,15 @@
 | 探针:ps5 | `Traymon World: Taskbar Monster RPG ps5` | 200 | 5 |
 | 探针:skills | `Traymon World: Taskbar Monster RPG skills` | 200 | 5 |
 
-## 有效关键词（0 条，其中近重复变体 0 条）
+## 有效关键词（1 条，其中近重复变体 0 条）
 
 > 「来源」= 这个词由哪一轮锚定采到；同一词可能来自多轮，全部列出。
 
-无。MUST NOT 用商店页事实反推关键词。
+### Other（1）
+
+| 关键词 | 来源 | 页型 | 备注 |
+|---|---|---|---|
+| traymon world taskbar monster rpg | google_suggest:裸词 | 待定 |  |
 
 ## 噪声词（已剔除）
 

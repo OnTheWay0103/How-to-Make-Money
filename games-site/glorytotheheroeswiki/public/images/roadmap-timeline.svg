@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" width="900" height="460" role="img" aria-labelledby="title desc">
+  <title id="title">Glory To The Heroes Early Access roadmap timeline</title>
+  <desc id="desc">A timeline from Early Access launch in October 2026 through patch 0.2.7 in December 2026 and planned features including Night Operations, Antonov Airport, Battle of Izium and the story campaign.</desc>
+  <rect width="900" height="460" rx="14" fill="#0d1117"/>
+  <text x="40" y="44" fill="#ffffff" font-family="system-ui, sans-serif" font-size="22" font-weight="700">Early Access Timeline &amp; Planned Scope</text>
+  <line x1="60" y1="120" x2="840" y2="120" stroke="#1d3038" stroke-width="4"/>
+
+  <g font-family="system-ui, sans-serif">
+    <circle cx="100" cy="120" r="10" fill="#67e8f9"/>
+    <text x="100" y="100" text-anchor="middle" fill="#67e8f9" font-size="13" font-weight="700">Oct 9, 2026</text>
+    <text x="100" y="152" text-anchor="middle" fill="#d1d5db" font-size="11">EA launch</text>
+    <text x="100" y="168" text-anchor="middle" fill="#9ca3af" font-size="10">3 maps • Contact / Operations</text>
+    <text x="100" y="182" text-anchor="middle" fill="#9ca3af" font-size="10">PvE co-op • Training</text>
+
+    <circle cx="300" cy="120" r="10" fill="#67e8f9"/>
+    <text x="300" y="100" text-anchor="middle" fill="#67e8f9" font-size="13" font-weight="700">Nov 16, 2026</text>
+    <text x="300" y="152" text-anchor="middle" fill="#d1d5db" font-size="11">Patch 0.2.0</text>
+    <text x="300" y="168" text-anchor="middle" fill="#9ca3af" font-size="10">Serebryanskyi Forest</text>
+    <text x="300" y="182" text-anchor="middle" fill="#9ca3af" font-size="10">Frontline persistent mode</text>
+
+    <circle cx="520" cy="120" r="10" fill="#fbbf24"/>
+    <text x="520" y="100" text-anchor="middle" fill="#fbbf24" font-size="13" font-weight="700">Dec 17–20, 2026</text>
+    <text x="520" y="152" text-anchor="middle" fill="#d1d5db" font-size="11">Patches 0.2.7 / 0.2.75</text>
+    <text x="520" y="168" text-anchor="middle" fill="#9ca3af" font-size="10">UE6 • Night Ops Contact</text>
+    <text x="520" y="182" text-anchor="middle" fill="#9ca3af" font-size="10">Field Skills • 14 skills</text>
+
+    <circle cx="760" cy="120" r="10" fill="#c4b5fd"/>
+    <text x="760" y="100" text-anchor="middle" fill="#c4b5fd" font-size="13" font-weight="700">Planned (no dates)</text>
+    <text x="760" y="152" text-anchor="middle" fill="#d1d5db" font-size="11">Roadmap</text>
+    <text x="760" y="168" text-anchor="middle" fill="#9ca3af" font-size="10">Battle of Antonov Airport</text>
+    <text x="760" y="182" text-anchor="middle" fill="#9ca3af" font-size="10">Battle of Izium (425+ km²)</text>
+  </g>
+
+  <rect x="40" y="215" width="400" height="110" rx="10" fill="#0e1b20" stroke="#1d3038"/>
+  <text x="58" y="243" fill="#67e8f9" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Early Access duration</text>
+  <text x="58" y="268" fill="#d1d5db" font-family="system-ui, sans-serif" font-size="12">Official estimate at launch: up to 24 months,</text>
+  <text x="58" y="286" fill="#d1d5db" font-family="system-ui, sans-serif" font-size="12">starting October 2026. 1.0 timing depends on</text>
+  <text x="58" y="304" fill="#d1d5db" font-family="system-ui, sans-serif" font-size="12">development and testing progress.</text>
+
+  <rect x="460" y="215" width="400" height="110" rx="10" fill="#0e1b20" stroke="#1d3038"/>
+  <text x="478" y="243" fill="#fbbf24" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Update cadence &amp; wipes</text>
+  <text x="478" y="268" fill="#d1d5db" font-family="system-ui, sans-serif" font-size="12">• Aim: major updates every 2–3 months</text>
+  <text x="478" y="286" fill="#d1d5db" font-family="system-ui, sans-serif" font-size="12">• Wipes planned with major updates that change</text>
+  <text x="478" y="302" fill="#d1d5db" font-family="system-ui, sans-serif" font-size="12">  progression, economy or balance</text>
+
+  <rect x="40" y="345" width="820" height="75" rx="10" fill="#18181b" stroke="#3a3a3a"/>
+  <text x="58" y="373" fill="#e4e4e7" font-family="system-ui, sans-serif" font-size="14" font-weight="700">1.0 goal: complete single-player story campaign</text>
+  <text x="58" y="396" fill="#a1a1aa" font-family="system-ui, sans-serif" font-size="12">Roadmap order is provisional and scope may evolve. No road map dates are set beyond the launch.</text>
+
+  <text x="40" y="446" fill="#6b7280" font-family="system-ui, sans-serif" font-size="11">Sources: Steam FAQ &amp; Roadmap (2026-10-04); Steam announcements 0.2.0 (2026-11-16), 0.2.7 (2026-12-17), 0.2.75 (2026-12-20); official site roadmap (2026-12-21).</text>
+</svg>

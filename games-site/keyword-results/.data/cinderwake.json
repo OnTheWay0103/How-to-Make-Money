@@ -60,6 +60,21 @@
       "noiseRate": 0.9257,
       "anchorRate": 0.0743,
       "newKeywords": 3
+    },
+    {
+      "at": "2026-12-21T14:01:06.907Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 178,
+      "dedup": 161,
+      "valid": 14,
+      "independent": 14,
+      "variants": 0,
+      "noise": 147,
+      "noiseRate": 0.913,
+      "anchorRate": 0.087,
+      "newKeywords": 4
     }
   ],
   "keywords": {
@@ -70,7 +85,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-21",
       "variantOf": null
     },
     "cinderwake classes": {
@@ -90,7 +105,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-21",
       "variantOf": null
     },
     "cinderwake game": {
@@ -100,7 +115,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-21",
       "variantOf": null
     },
     "cinderwake gameplay": {
@@ -111,7 +126,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-21",
       "variantOf": null
     },
     "cinderwake meaning": {
@@ -121,7 +136,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-21",
       "variantOf": null
     },
     "cinderwake steam": {
@@ -131,7 +146,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-21",
       "variantOf": null
     },
     "cinderwake download": {
@@ -141,7 +156,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-21",
       "variantOf": null
     },
     "cinderwake review": {
@@ -151,7 +166,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-21",
       "variantOf": null
     },
     "cinderwake cheat engine": {
@@ -159,11 +174,10 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:cheat",
-        "google_suggest:二阶:engine",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-21",
       "variantOf": null
     },
     "cinderwake player count": {
@@ -174,7 +188,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-21",
       "variantOf": null
     },
     "cinderwake 한글": {
@@ -186,9 +200,50 @@
       "firstSeen": "2026-12-14",
       "lastSeen": "2026-12-14",
       "variantOf": null
+    },
+    "cinderwake band": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "cinderwake best class": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:class",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "cinderwake io": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
+    },
+    "cinderwake steam key": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-12-14T13:30:22.551Z"
+  "updatedAt": "2026-12-21T14:01:06.907Z"
 }

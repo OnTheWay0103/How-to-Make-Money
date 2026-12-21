@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-12-19T20:35:35.857Z",
+  "updatedAt": "2026-12-21T14:21:02.650Z",
   "verdicts": {
     "callofdutymodernwarfare4": {
       "name": "Call of Duty: Modern Warfare 4",
@@ -587,8 +587,26 @@
     },
     "rejecteddraft": {
       "name": "rejecteddraft",
-      "note": "2026-12-20 04:00 复核：探测 rejecteddraft.wiki 厚站 24 URL（新域名，P_probe=1）；WebSearch 'Rejected Draft wiki' 只返回 Wikipedia AfC 泛词（撞名噪声，非游戏站）；howtovideogame.com/rejected-draft-feat-medals 为通用站单篇不计；无 Fextralife/Game8/Fandom 专注 hub。P=max(1,0)=1<3，可建；词表 40/15 经人工扫：feats/feng shui/feat medals/idle/incremental 明确指向本作（KuzziGames 增量自走棋，appid 4574820），非撞名",
-      "checkedAt": "2026-12-19T20:35:35.856Z",
+      "note": "2026-12-21 WebSearch: no dedicated wiki; single tposegaming guide page + Steam store/Kotaku/MobyGames/GameHypes listings",
+      "checkedAt": "2026-12-21T14:21:02.650Z",
+      "p": 1
+    },
+    "luckyscoop": {
+      "name": "luckyscoop",
+      "note": "2026-12-21 WebSearch: no dedicated Lucky Scoop wiki/hub; only Steam store, MobyGames, guide-spawn zh/ja pages and a separate Roblox Cozy Lucky Scoop guide",
+      "checkedAt": "2026-12-21T14:21:02.558Z",
+      "p": 0
+    },
+    "hinata": {
+      "name": "hinata",
+      "note": "2026-12-21 WebSearch: no dedicated hub for this Hinata game; results are Blue Archive / Naruto Hinata Hyuga / Haikyuu / Story of Seasons character wikis",
+      "checkedAt": "2026-12-21T14:21:02.590Z",
+      "p": 0
+    },
+    "glorytotheheroes": {
+      "name": "glorytotheheroes",
+      "note": "2026-12-21 WebSearch: no dedicated wiki/hub; only Steam store, gry-online DB, gamehypes, fhyx shop; same-name 2023 Ukrainian documentary and card game exist",
+      "checkedAt": "2026-12-21T14:21:02.620Z",
       "p": 1
     }
   }

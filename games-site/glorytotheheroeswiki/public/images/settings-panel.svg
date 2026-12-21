@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" role="img" aria-labelledby="title desc">
+  <title id="title">Glory To The Heroes settings map</title>
+  <desc id="desc">A diagram grouping the game's known settings into Gameplay, Controls, Graphics and Audio/Interface, with values mentioned in official patch notes.</desc>
+  <rect width="900" height="560" rx="14" fill="#0d1117"/>
+  <text x="40" y="44" fill="#ffffff" font-family="system-ui, sans-serif" font-size="22" font-weight="700">Settings Map — What the Official Patch Notes Confirm</text>
+
+  <rect x="40" y="70" width="400" height="220" rx="10" fill="#0e1b20" stroke="#1d3038"/>
+  <text x="58" y="98" fill="#67e8f9" font-family="system-ui, sans-serif" font-size="16" font-weight="700">Settings → Gameplay</text>
+  <text x="58" y="124" fill="#d1d5db" font-family="system-ui, sans-serif" font-size="12">• Immersive camera (eye-based, default on since 0.2.0)</text>
+  <text x="58" y="146" fill="#d1d5db" font-family="system-ui, sans-serif" font-size="12">• Hide HUD switch (0.2.0)</text>
+  <text x="58" y="168" fill="#d1d5db" font-family="system-ui, sans-serif" font-size="12">• Camera motion 0–100%, default 100% (0.2.5)</text>
+  <text x="58" y="190" fill="#d1d5db" font-family="system-ui, sans-serif" font-size="12">• Toggle / Hold ADS (0.1.3)</text>
+  <text x="58" y="212" fill="#d1d5db" font-family="system-ui, sans-serif" font-size="12">• Separate ADS sensitivity: iron sights vs non-magnified (0.1.3)</text>
+  <text x="58" y="234" fill="#d1d5db" font-family="system-ui, sans-serif" font-size="12">• FOV default 100 (0.1.2) • HUD scale (0.1.2)</text>
+  <text x="58" y="256" fill="#d1d5db" font-family="system-ui, sans-serif" font-size="12">• Custom FPS limit (0.2.3) • Invert X / invert Y (0.1.25)</text>
+  <text x="58" y="278" fill="#6b7280" font-family="system-ui, sans-serif" font-size="11">Some labels/paths are paraphrased; check your in-game menu.</text>
+
+  <rect x="460" y="70" width="400" height="220" rx="10" fill="#0e1b20" stroke="#1d3038"/>
+  <text x="478" y="98" fill="#fbbf24" font-family="system-ui, sans-serif" font-size="16" font-weight="700">Controls</text>
+  <text x="478" y="124" fill="#d1d5db" font-family="system-ui, sans-serif" font-size="12">• Mouse + keyboard recommended (official FAQ)</text>
+  <text x="478" y="146" fill="#d1d5db" font-family="system-ui, sans-serif" font-size="12">• No full controller support; gamepads/RC for FPV drones only</text>
+  <text x="478" y="168" fill="#d1d5db" font-family="system-ui, sans-serif" font-size="12">• Rebindable: parking brake, magazine inspection,</text>
+  <text x="478" y="186" fill="#d1d5db" font-family="system-ui, sans-serif" font-size="12">  hip-pose switching, scope magnification, reticle brightness</text>
+  <text x="478" y="208" fill="#d1d5db" font-family="system-ui, sans-serif" font-size="12">• Rebind onto an occupied key moves the old action (0.1.3)</text>
+  <text x="478" y="230" fill="#d1d5db" font-family="system-ui, sans-serif" font-size="12">• Unbranded radios &amp; DJI FPV remotes auto-detected (0.1.8)</text>
+  <text x="478" y="252" fill="#d1d5db" font-family="system-ui, sans-serif" font-size="12">• Known defaults: F (treat), Ctrl+Click (loot), / and ' (chat),</text>
+  <text x="478" y="272" fill="#d1d5db" font-family="system-ui, sans-serif" font-size="12">  Alt + Wheel (scope magnification), RMB (ADS / focus zoom)</text>
+
+  <rect x="40" y="306" width="520" height="190" rx="10" fill="#10241f" stroke="#1f4d3d"/>
+  <text x="58" y="334" fill="#86efac" font-family="system-ui, sans-serif" font-size="16" font-weight="700">Graphics</text>
+  <text x="58" y="360" fill="#d1d5db" font-family="system-ui, sans-serif" font-size="12">• Quality presets (Low/Medium use Lumen Lite; Displacement Shadows from High up)</text>
+  <text x="58" y="382" fill="#d1d5db" font-family="system-ui, sans-serif" font-size="12">• Voxel Foliage Quality: XHIGH / Epic / Cinematic (0.2.75)</text>
+  <text x="58" y="404" fill="#d1d5db" font-family="system-ui, sans-serif" font-size="12">• Displacement Shadows under Tessellation — on from High preset up</text>
+  <text x="58" y="426" fill="#d1d5db" font-family="system-ui, sans-serif" font-size="12">• Upscalers: DLSS, FSR, XeSS, NIS, TSR • frame generation options</text>
+  <text x="58" y="448" fill="#d1d5db" font-family="system-ui, sans-serif" font-size="12">• Reflections Auto / quality tier • texture streaming budgets</text>
+  <text x="58" y="470" fill="#d1d5db" font-family="system-ui, sans-serif" font-size="12">• Shader warmup / preparation runs after the first rendered frame</text>
+  <text x="58" y="490" fill="#6b7280" font-family="system-ui, sans-serif" font-size="11">Engine upgraded to Unreal Engine 6 in patch 0.2.7 (2026-12-17)</text>
+
+  <rect x="580" y="306" width="280" height="190" rx="10" fill="#0e1b20" stroke="#1d3038"/>
+  <text x="598" y="334" fill="#c4b5fd" font-family="system-ui, sans-serif" font-size="16" font-weight="700">Audio &amp; Interface</text>
+  <text x="598" y="362" fill="#d1d5db" font-family="system-ui, sans-serif" font-size="12">• Steam Audio spatial positioning (0.2.1)</text>
+  <text x="598" y="384" fill="#d1d5db" font-family="system-ui, sans-serif" font-size="12">• Room reverb from level geometry (0.2.5)</text>
+  <text x="598" y="406" fill="#d1d5db" font-family="system-ui, sans-serif" font-size="12">• 2D tactical map: lettered grid,</text>
+  <text x="598" y="424" fill="#d1d5db" font-family="system-ui, sans-serif" font-size="12">  clear labels, AO framing (0.2.75)</text>
+  <text x="598" y="446" fill="#d1d5db" font-family="system-ui, sans-serif" font-size="12">• Squad / team text chat with</text>
+  <text x="598" y="464" fill="#d1d5db" font-family="system-ui, sans-serif" font-size="12">  quick commands (/ and ')</text>
+  <text x="598" y="486" fill="#6b7280" font-family="system-ui, sans-serif" font-size="11">Steam tags: adjustable text size, camera comfort, subtitles</text>
+
+  <text x="40" y="538" fill="#6b7280" font-family="system-ui, sans-serif" font-size="11">Sources: Steam announcements 0.1.2, 0.1.3, 0.1.25, 0.2.0, 0.2.3, 0.2.5, 0.2.7, 0.2.75; Steam FAQ &amp; Roadmap (2026-10-04); Steam appdetails categories.</text>
+</svg>

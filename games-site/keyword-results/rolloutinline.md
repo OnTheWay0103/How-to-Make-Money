@@ -1,8 +1,8 @@
 # Rollout Inline — Google Suggest 关键词
 
-> 采集日期: 2026-12-14 | 原始建议: 165 | 去重: 116 | 有效词条数: 31 | 独立词数: 30（近重复变体 1） | 噪声率: 73.3% | 品牌锚定率: 26.7%
+> 采集日期: 2026-12-21 | 原始建议: 161 | 去重: 114 | 有效词条数: 31 | 独立词数: 30（近重复变体 1） | 噪声率: 72.8% | 品牌锚定率: 27.2%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `Rollout Inline`，--resolve suggestqueries.google.com:443:74.125.68.102）
+> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `Rollout Inline`，--resolve suggestqueries.google.com:443:172.253.118.138）
 > 别名: — | 品类: sim
 
 ## 采集覆盖（证据链）
@@ -11,7 +11,7 @@
 |---|---|---:|---:|
 | 裸词 | `Rollout Inline` | 200 | 15 |
 | 品牌+game | `Rollout Inline game` | 200 | 14 |
-| 后缀:release date | `Rollout Inline release date` | 200 | 7 |
+| 后缀:release date | `Rollout Inline release date` | 200 | 6 |
 | 后缀:guide | `Rollout Inline guide` | 200 | 0 |
 | 后缀:tips | `Rollout Inline tips` | 200 | 0 |
 | 后缀:money | `Rollout Inline money` | 200 | 0 |
@@ -31,18 +31,18 @@
 | 探针:ps5 | `Rollout Inline ps5` | 200 | 8 |
 | 探针:characters | `Rollout Inline characters` | 200 | 0 |
 | 探针:skills | `Rollout Inline skills` | 200 | 0 |
-| 二阶:xbox | `Rollout Inline xbox` | 200 | 5 |
-| 二阶:map | `Rollout Inline map` | 200 | 11 |
-| 二阶:console | `Rollout Inline console` | 200 | 5 |
-| 二阶:date | `Rollout Inline date` | 200 | 8 |
 | 二阶:discord | `Rollout Inline discord` | 200 | 8 |
+| 二阶:xbox | `Rollout Inline xbox` | 200 | 6 |
+| 二阶:map | `Rollout Inline map` | 200 | 3 |
+| 二阶:date | `Rollout Inline date` | 200 | 7 |
 | 二阶:maps | `Rollout Inline maps` | 200 | 10 |
 | 二阶:release | `Rollout Inline release` | 200 | 10 |
 | 二阶:mod | `Rollout Inline mod` | 200 | 7 |
+| 二阶:ps4 | `Rollout Inline ps4` | 200 | 6 |
+| 二阶:console | `Rollout Inline console` | 200 | 5 |
 | 二阶:download | `Rollout Inline download` | 200 | 0 |
 | 二阶:key | `Rollout Inline key` | 200 | 6 |
-| 二阶:loader | `Rollout Inline loader` | 200 | 7 |
-| 二阶:platforms | `Rollout Inline platforms` | 200 | 0 |
+| 二阶:link | `Rollout Inline link` | 200 | 6 |
 
 ## 有效关键词（31 条，其中近重复变体 1 条）
 
@@ -59,16 +59,15 @@
 | rollout inline mods | google_suggest:二阶:mod<br>google_suggest:裸词 | 4 核心机制/Boss |  |
 | rollout inline mods discord | google_suggest:二阶:mod<br>google_suggest:后缀:mods | 4 核心机制/Boss | 近重复于「rollout inline discord mods」 |
 
-### Maps（4）
+### Maps（3）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
-| rollout inline custom maps | google_suggest:二阶:map<br>google_suggest:二阶:maps | 4 核心机制/Boss |  |
-| rollout inline map loader | google_suggest:二阶:loader<br>google_suggest:二阶:map<br>google_suggest:二阶:maps<br>google_suggest:裸词 | 4 核心机制/Boss |  |
+| rollout inline custom maps | google_suggest:二阶:maps | 4 核心机制/Boss |  |
+| rollout inline map loader | google_suggest:二阶:map<br>google_suggest:二阶:maps<br>google_suggest:裸词 | 4 核心机制/Boss |  |
 | rollout inline maps | google_suggest:二阶:map<br>google_suggest:裸词 | 4 核心机制/Boss |  |
-| rollout inline skate 3 map | google_suggest:二阶:map | 4 核心机制/Boss |  |
 
-### Info/发售平台（15）
+### Info/发售平台（17）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
@@ -82,19 +81,20 @@
 | rollout inline game steam | google_suggest:探针:steam | 5 FAQ |  |
 | rollout inline game xbox | google_suggest:品牌+game | 5 FAQ |  |
 | rollout inline game xbox series x | google_suggest:品牌+game | 5 FAQ |  |
+| rollout inline ps4 | google_suggest:裸词 | 待定 |  |
 | rollout inline release date | google_suggest:二阶:date<br>google_suggest:二阶:release | 5 FAQ |  |
 | rollout inline steam | google_suggest:裸词 | 5 FAQ |  |
 | rollout inline steam key | google_suggest:二阶:key<br>google_suggest:探针:steam<br>google_suggest:裸词 | 5 FAQ |  |
 | rollout inline xbox | google_suggest:裸词 | 5 FAQ |  |
+| rollout inline xbox series s | google_suggest:二阶:xbox | 5 FAQ |  |
 | rollout inline xbox series x | google_suggest:二阶:xbox | 5 FAQ |  |
 
-### Other（6）
+### Other（5）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
-| rollout inline console | google_suggest:裸词 | 待定 |  |
 | rollout inline discord | google_suggest:裸词 | 待定 |  |
-| rollout inline discord link | google_suggest:二阶:discord | 待定 |  |
+| rollout inline discord link | google_suggest:二阶:discord<br>google_suggest:二阶:link<br>google_suggest:裸词 | 待定 |  |
 | rollout inline discord server | google_suggest:二阶:discord | 待定 |  |
 | rollout inline game | google_suggest:裸词 | 待定 |  |
 | rollout inline game console | google_suggest:二阶:console<br>google_suggest:品牌+game<br>google_suggest:裸词 | 待定 |  |
@@ -104,33 +104,34 @@
 | 关键词 | 原因 |
 |---|---|
 | can i view os maps online | 近音回退/无关 |
-| difference between rollout and rollback | 同名/系列混淆 |
 | do steam rollers use steam | 近音回退/无关 |
 | how to open the steam overlay | 近音回退/无关 |
 | inline 4 vs inline 2 | 同名/系列混淆 |
-| inline locations | 同名/系列混淆 |
-| inline vs in-line | 同名/系列混淆 |
 | is it roll out or rollout | 同名/系列混淆 |
 | is rollout good | 同名/系列混淆 |
-| map rollout | 同名/系列混淆 |
 | multiple rollouts | 近音回退/无关 |
 | online co-op campaign games | 近音回退/无关 |
 | open maps vs google maps | 近音回退/无关 |
 | os maps app edit route | 近音回退/无关 |
 | os maps app not working | 近音回退/无关 |
+| ps4 out line | 近音回退/无关 |
 | ps5 pro roller | 近音回退/无关 |
 | ps5 rollout | 同名/系列混淆 |
 | pull up ps5 | 近音回退/无关 |
 | reddit inline warehouse | 同名/系列混淆 |
+| roll limitless ps4 adapter | 近音回退/无关 |
 | roll out date meaning | 近音回退/无关 |
 | roll out map | 近音回退/无关 |
 | roll out online game discord | 近音回退/无关 |
 | roll out online game ps4 | 近音回退/无关 |
+| roll out online ps4 | 近音回退/无关 |
 | roll out online ps5 | 近音回退/无关 |
+| roll out online xbox | 近音回退/无关 |
 | roll ps5 | 近音回退/无关 |
 | roll tier list | 近音回退/无关 |
 | roll xbox | 近音回退/无关 |
 | rollaout 2 | 近音回退/无关 |
+| rollback ps4 firmware | 近音回退/无关 |
 | rolled out date | 近音回退/无关 |
 | rolled out discord | 近音回退/无关 |
 | rolled out mods | 近音回退/无关 |
@@ -158,17 +159,16 @@
 | rollout integrations | 同名/系列混淆 |
 | rollout k8s | 同名/系列混淆 |
 | rollout key | 同名/系列混淆 |
+| rollout linkedin | 同名/系列混淆 |
 | rollout list | 同名/系列混淆 |
-| rollout loader bucket | 同名/系列混淆 |
-| rollout manifest | 同名/系列混淆 |
 | rollout maxsurge | 同名/系列混淆 |
 | rollout model | 同名/系列混淆 |
 | rollout on | 同名/系列混淆 |
 | rollout online gameplay | 同名/系列混淆 |
 | rollout online ps5 | 同名/系列混淆 |
-| rollout online xbox | 同名/系列混淆 |
 | rollout operator | 同名/系列混淆 |
 | rollout options immediate start | 同名/系列混淆 |
+| rollout page | 同名/系列混淆 |
 | rollout pricing | 同名/系列混淆 |
 | rollout ps1 | 同名/系列混淆 |
 | rollout reddit | 同名/系列混淆 |
@@ -177,15 +177,13 @@
 | rollout reviews | 同名/系列混淆 |
 | rollout steam | 同名/系列混淆 |
 | rollout step | 同名/系列混淆 |
-| rollout unloading system | 同名/系列混淆 |
 | rollout updates | 同名/系列混淆 |
-| rollout vs release | 同名/系列混淆 |
-| rollout wheels | 同名/系列混淆 |
 | rollouts controller | 近音回退/无关 |
 | rollover mod | 近音回退/无关 |
 | steam releases | 近音回退/无关 |
 | valve steam customer support | 近音回退/无关 |
 | what is a rolling release | 近音回退/无关 |
+| what is an inline link | 同名/系列混淆 |
 | what is rollout | 同名/系列混淆 |
 | xbox one roller | 近音回退/无关 |
 

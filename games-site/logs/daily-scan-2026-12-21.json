@@ -1,0 +1,471 @@
+{
+  "scannedAt": "2026-12-21T14:19:20.202Z",
+  "unavailable": false,
+  "unavailableReason": null,
+  "window": {
+    "A": {
+      "min": 0,
+      "max": 21,
+      "since": "2026-12-20",
+      "until": "2027-01-10"
+    },
+    "B": {
+      "minAge": 30,
+      "maxAge": 180,
+      "since": "2026-06-23"
+    },
+    "C": {
+      "days": 30,
+      "since": "2026-11-20"
+    }
+  },
+  "filters": {
+    "minReviews": 10,
+    "eaMinReviews": 300,
+    "minWords": 20,
+    "minGuideWords": 15,
+    "preMinWords": 12,
+    "preMinGuideWords": 8,
+    "pLimit": 3
+  },
+  "counts": {
+    "fetched": 9308,
+    "pools": {
+      "A": 1137,
+      "B": 41,
+      "C": 1227
+    },
+    "typeRejected": {
+      "A": 2,
+      "B": 0,
+      "C": 24
+    },
+    "gate3Rejected": {
+      "A": 0,
+      "B": 3,
+      "C": 7,
+      "ttlDays": 30,
+      "slugs": [
+        "stormforge",
+        "nazizombies",
+        "dirtybusiness",
+        "applecrumble",
+        "cecilia",
+        "hood",
+        "luckyme",
+        "hunger",
+        "cucumber",
+        "businesssimulator"
+      ]
+    },
+    "skipped": {
+      "built": 35,
+      "noDate": 1318,
+      "tooFewReviews": 5182,
+      "outOfWindow": 135
+    },
+    "harvested": 20,
+    "rotation": {
+      "days": 5,
+      "first": 7,
+      "stale": 13,
+      "skipped": 7
+    },
+    "historical": 1,
+    "gate1Pass": 4,
+    "buildable": 4,
+    "serp": {
+      "applied": 1,
+      "blocked": 0,
+      "ttlDays": 30
+    },
+    "serpPreRejected": {
+      "A": 0,
+      "B": 5,
+      "C": 2,
+      "ttlDays": 30,
+      "slugs": [
+        "riftwizard3",
+        "frontwars",
+        "zombiesarentreal",
+        "sandustry",
+        "openfront",
+        "kaetram",
+        "dragonquestmonstersthewitheredworld"
+      ]
+    },
+    "eaState": {
+      "inEa": 41,
+      "exited": 33,
+      "unknown": 0
+    }
+  },
+  "buildQueue": [
+    {
+      "name": "Lucky Scoop",
+      "appid": 3220460,
+      "slug": "luckyscoop",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-11-24",
+      "ageDays": 26,
+      "daysToRelease": -26,
+      "reviews": 155,
+      "words": 101,
+      "guideWords": 105,
+      "guideShare": 100,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "luckyscoop.wiki",
+          "status": "000",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "luckyscoop.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "luckyscoopwiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "lifecycle": {
+        "verdict": "未核",
+        "green": [],
+        "red": [],
+        "unchecked": [
+          "商店页取不到（appdetails 不可达）"
+        ]
+      },
+      "detail": null
+    },
+    {
+      "name": "Hinata",
+      "appid": 5554880,
+      "slug": "hinata",
+      "pool": "A",
+      "eaState": null,
+      "releaseDate": "2026-12-20",
+      "ageDays": 0,
+      "daysToRelease": 0,
+      "reviews": 0,
+      "words": 313,
+      "guideWords": 45,
+      "guideShare": 14.2,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "hinata.wiki",
+          "status": "301",
+          "verdict": "无站"
+        },
+        {
+          "domain": "hinata.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "hinatawiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "A",
+      "lifecycle": {
+        "verdict": "未定（未发售）",
+        "green": [
+          "模拟/经营/沙盒"
+        ],
+        "red": [],
+        "unchecked": [
+          "更新频率（News 接口不可达）",
+          "多人/工坊（未发售，无法判定运营形态）",
+          "Build/职业/卡组深度（商店页无此字段，需人工判）",
+          "评测是否集中首月（无历史评测曲线）"
+        ],
+        "newsDays": null,
+        "dlc": 1,
+        "multiplayer": false,
+        "workshop": false
+      },
+      "detail": {
+        "genres": [
+          "Indie",
+          "Simulation",
+          "Free To Play"
+        ],
+        "movies": 1,
+        "shots": 8,
+        "developers": [
+          "Linki Games"
+        ],
+        "publishers": [
+          "Linki Games"
+        ]
+      }
+    },
+    {
+      "name": "Glory To The Heroes™",
+      "appid": 2239670,
+      "slug": "glorytotheheroes",
+      "pool": "B",
+      "eaState": "in-ea",
+      "releaseDate": "2026-10-09",
+      "ageDays": 72,
+      "daysToRelease": -72,
+      "reviews": 558,
+      "words": 120,
+      "guideWords": 17,
+      "guideShare": 13.6,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "glorytotheheroes.wiki",
+          "status": "200",
+          "urls": 22,
+          "verdict": "厚",
+          "ageDays": null
+        },
+        {
+          "domain": "glorytotheheroes.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "glorytotheheroeswiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "B",
+      "lifecycle": {
+        "verdict": "未核",
+        "green": [],
+        "red": [],
+        "unchecked": [
+          "商店页取不到（appdetails 不可达）"
+        ]
+      },
+      "detail": null
+    },
+    {
+      "name": "Rejected Draft",
+      "appid": 4574820,
+      "slug": "rejecteddraft",
+      "pool": "B",
+      "eaState": "in-ea",
+      "releaseDate": "2026-11-11",
+      "ageDays": 39,
+      "daysToRelease": -39,
+      "reviews": 364,
+      "words": 40,
+      "guideWords": 15,
+      "guideShare": 37.5,
+      "P": 1,
+      "P_eff": 1,
+      "serp": {
+        "p": 1,
+        "checkedAt": "2026-12-19T20:35:35.856Z",
+        "note": "2026-12-20 04:00 复核：探测 rejecteddraft.wiki 厚站 24 URL（新域名，P_probe=1）；WebSearch 'Rejected Draft wiki' 只返回 Wikipedia AfC 泛词（撞名噪声，非游戏站）；howtovideogame.com/rejected-draft-feat-medals 为通用站单篇不计；无 Fextralife/Game8/Fandom 专注 hub。P=max(1,0)=1<3，可建；词表 40/15 经人工扫：feats/feng shui/feat medals/idle/incremental 明确指向本作（KuzziGames 增量自走棋，appid 4574820），非撞名"
+      },
+      "probe": [
+        {
+          "domain": "rejecteddraft.wiki",
+          "status": "200",
+          "urls": 24,
+          "verdict": "厚",
+          "ageDays": null
+        },
+        {
+          "domain": "rejecteddraft.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "rejecteddraftwiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "B",
+      "lifecycle": {
+        "verdict": "长期候选",
+        "green": [
+          "在营 EA（有路线图）",
+          "模拟/经营/沙盒"
+        ],
+        "red": [
+          "无多人/无工坊"
+        ],
+        "unchecked": [
+          "Build/职业/卡组深度（商店页无此字段，需人工判）",
+          "评测是否集中首月（无历史评测曲线）"
+        ],
+        "newsDays": 13,
+        "dlc": 1,
+        "multiplayer": false,
+        "workshop": false
+      },
+      "detail": {
+        "genres": [
+          "Casual",
+          "Indie",
+          "RPG",
+          "Simulation",
+          "Strategy",
+          "Early Access"
+        ],
+        "movies": 1,
+        "shots": 12,
+        "developers": [
+          "Kuzzi"
+        ],
+        "publishers": [
+          "KuzziGames"
+        ]
+      }
+    }
+  ],
+  "nearMiss": [
+    {
+      "name": "Withering Realms",
+      "slug": "witheringrealms",
+      "eaState": "in-ea",
+      "reviews": 462,
+      "words": 49,
+      "guideWords": 9,
+      "guideShare": 18.4,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 9<15"
+    },
+    {
+      "name": "Rollout Inline",
+      "slug": "rolloutinline",
+      "eaState": "in-ea",
+      "reviews": 520,
+      "words": 30,
+      "guideWords": 9,
+      "guideShare": 29,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 9<15"
+    },
+    {
+      "name": "Galvatein : Adventurers' Guild",
+      "slug": "galvateinadventurersguild",
+      "eaState": "in-ea",
+      "reviews": 969,
+      "words": 12,
+      "guideWords": 5,
+      "guideShare": 35.7,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 12<20"
+    },
+    {
+      "name": "WORKS: Motorsport Factory",
+      "slug": "worksmotorsportfactory",
+      "eaState": "in-ea",
+      "reviews": 351,
+      "words": 31,
+      "guideWords": 4,
+      "guideShare": 12.9,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 4<15"
+    },
+    {
+      "name": "Cinderwake",
+      "slug": "cinderwake",
+      "eaState": "in-ea",
+      "reviews": 553,
+      "words": 14,
+      "guideWords": 2,
+      "guideShare": 14.3,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 14<20"
+    },
+    {
+      "name": "RIFTSTORM",
+      "slug": "riftstorm",
+      "eaState": "in-ea",
+      "reviews": 725,
+      "words": 21,
+      "guideWords": 1,
+      "guideShare": 4.8,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 1<15"
+    },
+    {
+      "name": "Horns of Deliverance",
+      "slug": "hornsofdeliverance",
+      "eaState": "in-ea",
+      "reviews": 321,
+      "words": 17,
+      "guideWords": 1,
+      "guideShare": 5.9,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 17<20"
+    },
+    {
+      "name": "Warota: I Live Next to The Demon King's Castle LOL",
+      "slug": "warotailivenexttothedemonkingscastlelol",
+      "eaState": "in-ea",
+      "reviews": 516,
+      "words": 10,
+      "guideWords": 1,
+      "guideShare": 10,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 10<20"
+    },
+    {
+      "name": "Galaxy Unwritten",
+      "slug": "galaxyunwritten",
+      "eaState": null,
+      "reviews": 254,
+      "words": 7,
+      "guideWords": 1,
+      "guideShare": 14.3,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "词不足 7<20"
+    },
+    {
+      "name": "Scary Trucker",
+      "slug": "scarytrucker",
+      "eaState": null,
+      "reviews": 144,
+      "words": 19,
+      "guideWords": 0,
+      "guideShare": 0,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 19<20"
+    }
+  ]
+}

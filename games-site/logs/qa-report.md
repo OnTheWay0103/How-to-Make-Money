@@ -328,3 +328,22 @@ curl -s https://stagetourwiki.vercel.app/{,guides/setlist-songs,faq,tier-list,..
 2. 静态页 title/description 长度与 canonical（2026-10-29 既定不处理）；`/faq` 路由 title 因模板追加站名达 70 字符，属同类 WARN，未追改。
 3. GSC 属性需按其流程建立后由 `gsc-submit-sitemaps.mjs` 自动提交；验证文件已在位、线上可访问。
 4. 本批未 git commit（按派单由主 Agent 统一提交）。
+
+---
+
+# QA Report — 2026-12-21 — 5 个站点（扩充 ×2 / 改写 ×3）+ 1 新站（BUILD-glorytotheheroes）
+
+> 模式：**quick**（各子 Agent 逐站执行，主 Agent 汇总）。全部 0 🔴 阻断。
+
+| 站点 | 任务 | 页面 | QA | 关键检查 |
+|---|---|---|---|---|
+| shiftatmidnightwiki | 扩充 | rejoin-midgame-guide (1,315w, SVG+2表) | PASS | lint 0 / seo-check --live 0 / ad-slots --live 0 / build 0 / live 200 单H1 |
+| godzillameleewiki | 扩充 | audio-sound-fix-guide (1,497w, SVG+表) | PASS | lint 0 / seo-check --live 0 / ad-slots --live 0 / build 0 / live 200 单H1 |
+| shiftatmidnightwiki | 改写 | story-walkthrough (1,583w, SVG+4表) | PASS | lint 0 / seo-check --live 0 / ad-slots --live 0 / build 0 / live 200 单H1 |
+| moonlightpeakswiki | 改写 | money-guide (1,600w, SVG+3表) | PASS | lint 0 / seo-check --live 0 / ad-slots --live 0 / build 0 / live 200 单H1 |
+| themoundwiki | 改写 | enemy-bestiary (1,600w, SVG+5表) | PASS | lint 0 / seo-check --live 0 / ad-slots --live 0 / build 0 / live 200 单H1 |
+| glorytotheheroeswiki | 新建站 | 8 篇 10,765w + /faq /tier-list + 7 SVG | PASS（带人工待办） | lint 0 / seo-check --live ERROR 0 / build 0 / live 16 路由 200 单H1 / dashboard-registry 0 / ad-slots --live exit 1（新站空 zone，预期） |
+
+- **虚构检查**：各站子 Agent 逐篇对照官方 Steam 新闻/商店页 + 社区来源核对；未验证项均标 `[Unconfirmed]`，社区报告标 `[Community]`，未发现编造实体；无竞品截图/AI 假游戏画面。
+- **需人工**：glorytotheheroeswiki Adsterra 两广告位填飞书「站点台账(人工)2026-12」；GSC 属性建/验证（验证文件已在位）；dashboard 线上生效需 commit+push。
+- **数据异常（已记周报 §9）**：SpiritVale Wiki 的 GA4 property 返回 The Mound 的路径数据，待人工在 GA4 后台核 data stream 绑定。
