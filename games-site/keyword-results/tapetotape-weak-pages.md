@@ -1,6 +1,6 @@
 # Tape to Tape Wiki（tapetotapewiki.vercel.app）弱页 — CTR 自参照
 
-- 数据窗口：2026-11-22 → 2026-12-19（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-11-23 → 2026-12-20（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算。
 - 筛选：曝光 ≥ 100；按平均排名分桶（1-3 / 4-10 / 11-20 / 21-50）；桶内少于 3 页一律「样本不足」不判定。
 - 判定：页面 CTR < 同桶中位数 × 0.5 → 改标题；倍数 = 本页 CTR ÷ 同桶中位数。
@@ -9,7 +9,7 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/beginner-guide | 4749 | 75 | 1.58% | 6.8 | 4.70% | 0.34 | tape to tape tips | 改 title/description |
-| /guides/unlock-guide | 2062 | 97 | 4.70% | 5.7 | 4.70% | 1.00 | tape to tape benchwarmers | — |
-| /guides/talents-tier-list | 904 | 46 | 5.09% | 5.3 | 4.70% | 1.08 | tape to tape tier list | — |
+| /guides/beginner-guide | 4903 | 73 | 1.49% | 6.8 | 4.29% | 0.35 | tape to tape tips | 改 title/description |
+| /guides/unlock-guide | 2049 | 88 | 4.29% | 5.6 | 4.29% | 1.00 | tape to tape benchwarmers | — |
+| /guides/talents-tier-list | 987 | 48 | 4.86% | 5.2 | 4.29% | 1.13 | tape to tape tier list | — |
 

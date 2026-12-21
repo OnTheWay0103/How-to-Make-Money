@@ -1,6 +1,6 @@
 # Carnival Hunt Wiki（carnivalhuntwiki.vercel.app）弱页 — CTR 自参照
 
-- 数据窗口：2026-11-22 → 2026-12-19（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-11-23 → 2026-12-20（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算。
 - 筛选：曝光 ≥ 100；按平均排名分桶（1-3 / 4-10 / 11-20 / 21-50）；桶内少于 3 页一律「样本不足」不判定。
 - 判定：页面 CTR < 同桶中位数 × 0.5 → 改标题；倍数 = 本页 CTR ÷ 同桶中位数。
@@ -9,6 +9,7 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/hunters-guide | 303 | 29 | 9.57% | 7.8 | — | — | carnival hunt contortionist | 样本不足 |
-| / | 150 | 10 | 6.67% | 7.9 | — | — | carnival hunt wiki | 样本不足 |
+| /guides/hunters-guide | 755 | 57 | 7.55% | 7.3 | — | — | carnival hunt killers | 样本不足 |
+| / | 288 | 20 | 6.94% | 8.2 | — | — | carnival hunt wiki | 样本不足 |
+| /guides/beginner-guide | 105 | 0 | 0.00% | 19.4 | — | — | carnival hunt gears | 样本不足 |
 

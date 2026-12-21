@@ -1,8 +1,8 @@
 # Moonlight Peaks Wiki（moonlightpeakswiki.vercel.app）GSC 缺口词
 
-- 数据窗口：2026-11-22 → 2026-12-19（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-11-23 → 2026-12-20（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
-- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 4 条、已有独立页 117 条、已有专门小节 21 条、只在正文提过 29 条。
+- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 4 条、已有独立页 119 条、已有专门小节 20 条、只在正文提过 28 条。
 
 > GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。
 
@@ -33,7 +33,6 @@
 | moonlight peaks best food to sell | 14 | 6.0 | beginner-guide |
 | moonlight peaks romance options | 14 | 18.9 | advanced-guide |
 | orbis moonlight peaks | 14 | 9.7 | cooking-recipes-guide |
-| moonlight peaks highest selling items | 13 | 2.2 | money-guide |
 | can you date more than one person in moonlight peaks | 13 | 7.5 | advanced-guide |
 | henbane moonlight peaks | 13 | 6.3 | advanced-guide |
 | moonlight peaks love interests | 13 | 13.3 | beginner-guide |

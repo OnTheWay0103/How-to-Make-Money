@@ -1,6 +1,6 @@
 # Zombie Assault: Resurgence Wiki（zombieassaultresurgencewiki.vercel.app）弱页 — CTR 自参照
 
-- 数据窗口：2026-11-22 → 2026-12-19（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-11-23 → 2026-12-20（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算。
 - 筛选：曝光 ≥ 100；按平均排名分桶（1-3 / 4-10 / 11-20 / 21-50）；桶内少于 3 页一律「样本不足」不判定。
 - 判定：页面 CTR < 同桶中位数 × 0.5 → 改标题；倍数 = 本页 CTR ÷ 同桶中位数。
@@ -9,6 +9,6 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/weapon-mods-and-upgrading | 518 | 18 | 3.47% | 5.5 | — | — | zombie assault resurgence mods | 样本不足 |
-| / | 486 | 14 | 2.88% | 7.3 | — | — | zombie assault resurgence wiki | 样本不足 |
+| /guides/weapon-mods-and-upgrading | 519 | 18 | 3.47% | 5.6 | — | — | zombie assault resurgence mods | 样本不足 |
+| / | 450 | 12 | 2.67% | 7.5 | — | — | zombie assault resurgence wiki | 样本不足 |
 
