@@ -2,7 +2,7 @@
 
 - 数据窗口：2026-11-23 → 2026-12-20（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
-- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 0 条、已有独立页 138 条、已有专门小节 76 条、只在正文提过 73 条。
+- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 0 条、已有独立页 138 条、已有专门小节 80 条、只在正文提过 71 条。
 
 > GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。
 
@@ -13,16 +13,14 @@
 | queens domain okjubo | 25 | 0 | 0.00% | 7.6 | 核心机制 | all-bosses | 观察 |
 | queens domain auto put away items | 22 | 0 | 0.00% | 7.3 | 核心机制 | key-items-and-lenses | 观察 |
 | queens domain diempo mausoleum | 19 | 0 | 0.00% | 9.0 | 核心机制 | deimpo-mausoleum-walkthrough | 观察 |
-| queens domain bedroom boss | 17 | 0 | 0.00% | 7.6 | boss | all-bosses | 观察 |
 | queens domain character creation | 16 | 0 | 0.00% | 6.3 | 核心机制 | all-bosses | 观察 |
-| queens domain tower of knowledge skeleton pointing out window | 16 | 0 | 0.00% | 8.4 | 核心机制 | tower-of-knowledge-walkthrough | 观察 |
 | queens domain cant jump | 14 | 0 | 0.00% | 8.6 | 核心机制 | all-bosses | 观察 |
 | queens domain skull collector | 11 | 0 | 0.00% | 7.3 | 核心机制 | endings-and-achievements | 观察 |
 | queens domain wikipedia | 11 | 0 | 0.00% | 12.5 | 核心机制 | all-bosses | 观察 |
 | queens domain 1st boss | 10 | 0 | 0.00% | 4.5 | boss | all-bosses | 观察 |
 | queens domain 4th ending | 10 | 0 | 0.00% | 9.6 | 核心机制 | all-bosses | 观察 |
 
-共 11 条候选，其中「该写」0 条。
+共 9 条候选，其中「该写」0 条。
 
 ## 只缺小节（已有页在排名，别新开页）
 
@@ -39,7 +37,6 @@
 | queens domain fish boss | 35 | 6.4 | all-bosses |
 | queens domain endings explained | 32 | 7.0 | tower-of-knowledge-walkthrough |
 | queens domain how to dodge | 29 | 8.6 | beginner-guide |
-| queens domain tower of knowledge window | 27 | 6.9 | all-bosses |
 | queens domain chest at start | 26 | 7.3 | all-bosses |
 | queens domain red chest | 25 | 6.2 | all-bosses |
 | queens domain 3rd ending | 24 | 8.5 | endings-and-achievements |
@@ -62,7 +59,6 @@
 | queens domain dodge | 16 | 9.9 | beginner-guide |
 | queens domain open tower of knowledge | 16 | 8.1 | all-bosses |
 | queens domain tower of knowledge open window | 16 | 5.8 | all-bosses |
-| queens domain first chest | 15 | 7.1 | all-bosses |
 | queens domain how many bosses | 15 | 10.1 | all-bosses |
 | queens domain collect every treasure | 15 | 9.6 | all-bosses |
 | queens domain tower of knowledge underground flesh | 15 | 9.7 | all-bosses |

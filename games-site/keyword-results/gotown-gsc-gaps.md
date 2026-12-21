@@ -2,7 +2,7 @@
 
 - 数据窗口：2026-11-23 → 2026-12-20（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
-- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 5 条、已有独立页 20 条、已有专门小节 1 条、只在正文提过 11 条。
+- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 5 条、已有独立页 20 条、已有专门小节 1 条、只在正文提过 10 条。
 
 > GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。
 
@@ -20,15 +20,14 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| gogo town | 69 | 9.4 | crafting-production-guide |
-| gogo town layout | 32 | 2.1 | crafting-production-guide |
-| gogotown | 23 | 13.3 | crafting-production-guide |
-| gogo town wiki | 21 | 2.7 | crafting-production-guide |
-| gogo town local coop | 21 | 2.7 | photo-mode-guide |
-| gogo town multiplayer | 21 | 3.5 | photo-mode-guide |
-| gogotown wiki | 20 | 3.5 | crafting-production-guide |
-| gogo town coop | 15 | 4.0 | photo-mode-guide |
-| gogo town map | 11 | 4.9 | photo-mode-guide |
-| gogo town tips | 10 | 4.8 | photo-mode-guide |
+| gogo town | 65 | 9.4 | crafting-production-guide |
+| gogo town layout | 35 | 2.1 | crafting-production-guide |
+| gogo town multiplayer | 21 | 3.6 | photo-mode-guide |
+| gogotown | 21 | 13.5 | crafting-production-guide |
+| gogo town local coop | 20 | 2.8 | photo-mode-guide |
+| gogo town wiki | 19 | 2.8 | crafting-production-guide |
+| gogotown wiki | 18 | 3.6 | crafting-production-guide |
+| gogo town coop | 14 | 3.9 | photo-mode-guide |
+| gogo town map | 11 | 4.5 | photo-mode-guide |
 | gogo town updates | 10 | 6.4 | photo-mode-guide |
 

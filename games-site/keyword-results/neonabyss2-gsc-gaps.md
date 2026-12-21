@@ -11,11 +11,10 @@
 | query | 曝光 | 点击 | CTR | 平均排名 | 建议页型 | 现有最接近的页 | 判定 |
 |---|---|---|---|---|---|---|---|
 | neon abyss 2 teddy bear room | 19 | 0 | 0.00% | 9.6 | 核心机制 | neon-abyss-2-wonder-room | 观察 |
-| neon abyss 2 bear room | 12 | 0 | 0.00% | 8.1 | 核心机制 | neon-abyss-2-wonder-room | 观察 |
+| neon abyss 2 wonder room goose | 11 | 0 | 0.00% | 6.6 | 核心机制 | neon-abyss-2-wonder-room | 观察 |
 | neon abyss 2 reroll cube | 10 | 0 | 0.00% | 3.9 | 核心机制 | neon-abyss-2-wonder-room | 观察 |
-| neon abyss 2 wonder room goose | 10 | 0 | 0.00% | 6.2 | 核心机制 | neon-abyss-2-wonder-room | 观察 |
 
-共 4 条候选，其中「该写」0 条。
+共 3 条候选，其中「该写」0 条。
 
 ## 只缺小节（已有页在排名，别新开页）
 
