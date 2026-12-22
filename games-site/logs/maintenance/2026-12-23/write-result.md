@@ -165,3 +165,36 @@
 ## 剩余队列
 
 128 条队列中 3 条由本次 3 个页面级事项覆盖；其余 125 条在 `logs/maintenance/2026-12-23/skips-round4.json` 按行记录跳过理由（已覆盖 116 / 错配 9），无因「素材不足」留待明天处理的条目。
+
+---
+
+# 旧站维护补页执行结果 2026-12-23（07:49 队列，round 5）
+
+队列：`logs/maintenance/2026-12-23/queue.json`（generatedAt 2026-12-22T23:49:15Z，117 条，12 站：waterparksimulatorwiki / dragonswordwiki / voidbreakerwiki / nivalisnightswiki / dirttownwiki / witchspirewiki / aincradwiki / blinddescentwiki / grainrotwiki / neonabyss2wiki / sovereigntowerwiki / shiftatmidnightwiki；GSC 窗口 2026-11-24 → 2026-12-21）。
+
+说明：117 行中 116 行与 12-15～12-23 前几轮逐页复核/执行结论一致（GSC 窗口滚动重复出现），沿用前轮判定；唯一首次评估为 blinddescentwiki 下拉词 `blind descent how to craft arrows`（score 45，队列建议 new-page），核实后落成 **1 个页面级 add-section**（站点已有 crafting 承接页，按「默认 add-section、不新开重复页」处理）；其余 116 条写进 `logs/maintenance/2026-12-23/skips-round5.json`。
+
+## 已处理（1 个页面级事项，覆盖 1 条队列行）
+
+| 站点 | 关键词（代表） | 动作 | 目标页 / 线上 URL | 补充内容 | 非文字元素 |
+|---|---|---|---|---|---|
+| blinddescentwiki | blind descent how to craft arrows（autocomplete，score 45，coverage none） | add-section | `/guides/blind-descent-scanning-crafting-guide` | 新增 H2「How to craft arrows in Blind Descent: bow, sharp reeds and payloads」：直接答标准箭不在工作台制作——弹药是爆炸植物产出的 Sharp Reeds（Codex「straight enough to serve directly as arrows」），从远处用投石/射箭触发、爆后按住 F 采集、装备弓时自动补弹药；H3「Make the bow first: Crude Bow recipe」+ 3 行组件表（Mountain Mite Leg 近 Waterfall Cave / Utility Line Spool 前哨与 Waterfall Cave 物资箱 / Vine 洞壁植被）+ C 开手工制作、F 组装、拾取 mite leg 触发 Holowatch 蓝图；H3「Arrow payloads: hold R」+ 6 行 payload 表（Basic reed / Acid / Electric（Blue Creeper Shell） / Infectious purple / Slime / Refined fluid charge，逐行标单源 Community）；穿透抗性段（Slicer Beetle 弱穿透；Giant Frog / Silkworm Queen / Crusted Bug / Flame Spitter 抗穿透；Infected Silkworm Queen 弱酸抗穿透）；回收段（走过落点回收、部分会碎、宰杀回收）；Early Access 弓/箭改动 0.1.1.4 / 0.1.1.7 / 0.1.1.8（Official）；frontmatter 补 keywords 5 个、sources 6 条（Official ×2 + Community ×3 + Editorial ×1 既有）、related 补 hazards-creatures；version 改 0.1.2.1、updated 2026-12-23、Last verified 同步 | 6 行结构化数据表（Arrow type / What you add / Where it comes from / Best used for / Confidence）+ 3 行组件表 |
+
+## 跳过（其余 116 行已写进 `logs/maintenance/2026-12-23/skips-round5.json`）
+
+- **沿用前轮判定 116 行**（12-15～12-23 已逐页复核/执行，GSC 窗口滚动重复）：shiftatmidnightwiki 35、voidbreakerwiki 21、aincradwiki 13、dirttownwiki 11、nivalisnightswiki 9、sovereigntowerwiki 7、witchspirewiki 6、blinddescentwiki 5（另 1 条本轮已处理）、neonabyss2wiki 4、waterparksimulatorwiki 3、dragonswordwiki 1、grainrotwiki 1。其中已覆盖/已处理/独立页约 96、错配（含其他游戏/现实主题/拼写变体）约 13、无可靠来源 7（沿用，未采信）；逐行理由见 skips-round5.json。
+
+## 验证证据
+
+- `node scripts/lint-guides.mjs blinddescentwiki --changed`：0 ERROR / 1 WARN（正文 1975 字超 1600 提示）
+- `node scripts/check-site-residue.mjs blinddescentwiki`：无模板残留
+- `node scripts/seo-check.mjs --site blinddescentwiki --live --report logs/seo-fix-blinddescentwiki.md`：exit 0，ERROR 0（WARN 12，均为既有 canonical / 内链 / 静态页 canonical 等）
+- `node scripts/check-ad-slots.mjs blinddescentwiki --live`：exit 0（1/1 通过）
+- `pnpm install && pnpm build`（blinddescentwiki）：exit 0；构建产物 `.next/server/app/guides/blind-descent-scanning-crafting-guide.html` H1=1、含「How to craft arrows in Blind Descent」×4、6 张 table、含「Sharp Reeds」×10
+- 部署：`NODE_OPTIONS="--require /tmp/vercel-dns-patch.cjs" zsh deploy-wiki-site.sh blinddescentwiki` exit 0，写入 `logs/deploy-log.jsonl`；脚本报 alias → 未知，下方线上复验确认
+- 线上复验（`dig +short @1.1.1.1` + `curl --resolve`）：`https://blinddescentwiki.vercel.app/guides/blind-descent-scanning-crafting-guide` HTTP 200、H1=1、命中「How to craft arrows in Blind Descent」×4、6 张 table、「Sharp Reeds」×10；sitemap 含 blind-descent-scanning-crafting-guide
+- 本轮为原页 add-section（无新增/删除 URL，无 301 需求）；非文字元素为新增 6 行 payload 结构化数据表 + 3 行组件表，未新增图片文件。未改 `lib/seo-config.ts` / `lib/adsterra-zones.ts`，未新建站点。
+
+## 剩余队列
+
+117 条队列中 1 条由本次 1 个页面级事项覆盖；其余 116 条在 `logs/maintenance/2026-12-23/skips-round5.json` 按行记录跳过理由（均已覆盖/错配/沿用前轮，无因「素材不足」留待明天处理的条目）。

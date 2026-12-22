@@ -2,27 +2,38 @@
 title: "Blind Descent Survival Game: Scanning and Crafting"
 description: "How Blind Descent scanning and crafting work: scans expand the recipe pool instead of a fixed tree, and modular crafting replaces recipe lists. Order inside."
 category: "Crafting"
-version: "Pre-EA"
-updated: "2026-10-28"
-keywords: ["blind descent crafting guide", "blind descent scanning", "blind descent recipes", "blind descent crafting", "blind descent scan", "blind descent survival game"]
+version: "0.1.2.1"
+updated: "2026-12-23"
+keywords: ["blind descent crafting guide", "blind descent scanning", "blind descent recipes", "blind descent crafting", "blind descent scan", "blind descent survival game", "blind descent how to craft arrows", "blind descent arrows", "blind descent bow", "blind descent sharp reeds", "blind descent arrow payloads"]
 related:
   - blind-descent-beginner-guide
   - blind-descent-base-building-guide
   - blind-descent-mutation-vs-science-guide
+  - blind-descent-hazards-creatures-guide
 sources:
   - tier: "Official"
     text: "Steam store page (app 1209970), checked 2026-10-28 — scan and study lifeforms to gather resources and craft tools; observing alien behaviour yields insights"
   - tier: "Official"
     text: "META Publishing press release, 2026-10-12 — modular crafting instead of fixed recipes, covering weapons, tools, shelter and medicine"
+  - tier: "Official"
+    text: "Blind Descent official site, https://blinddescent.net/, checked 2026-12-23 — bows, spears, axes and rifles named as weapon families; dodge, block and use surroundings"
+  - tier: "Official"
+    text: "Steam announcements for app 1209970, checked 2026-12-23 via patch mirrors — Hotfix 0.1.1.4 (2026-12-04): cancelling a bow draw while holding the fire button no longer shoots the arrow; Update 0.1.1.7 (2026-12-07): acid arrows no longer show immune-to-piercing on infection; Update 0.1.1.8 (2026-12-08): dormant poisonous projectile worms can now be hit with arrows, and co-op bow attacks connect while standing on a moving platform"
   - tier: "Community"
     text: "gamer.org playtest review, checked 2026-10-28 — scanner expands the recipe pool; early items, resources, durability and weight"
+  - tier: "Community"
+    text: "blind-descent.wiki How to Craft Arrows: Ammo Guide, https://blind-descent.wiki/guide/blind-descent-how-to-craft-arrows, accessed 2026-12-23 — Sharp Reeds from exploding plants as ammo, payload table, recovery"
+  - tier: "Community"
+    text: "blind-descent.wiki How to Make a Bow: Early Crafting Guide, https://blind-descent.wiki/guide/blind-descent-how-to-make-a-bow, accessed 2026-12-23 — three bow components, C to handcraft, F to assemble, Holowatch blueprint unlock"
+  - tier: "Community"
+    text: "iGameMag Blind Descent Beginner's Guide, https://igamemag.com/en-gb/blind-descent-beginners-guide/, accessed 2026-12-23 — exploding plant locations, hold F to collect reeds, hold R for payloads (Blue Creeper Shell, Acid Sac), creature damage-type weaknesses"
   - tier: "Editorial"
     text: "The craft order and the resource discipline notes are our recommendations"
 ---
 
 # Blind Descent Survival Game: Scanning and Crafting
 
-> Last verified: October 28, 2026 · Pre-release build (Early Access opens December 2, 2026)
+> Last verified: December 23, 2026 · Early Access build (launched December 2, 2026; notes through 0.1.2.1)
 
 Blind Descent has no recipe book to memorise. You scan lifeforms and structures, each scan widens the pool of things you can build, and the crafting itself is modular rather than a fixed list. That combination turns crafting into exploration instead of a checklist. This page explains how the two systems feed each other and what to craft in what order.
 
@@ -97,6 +108,61 @@ In co-op, all three get sharper because inventory is separate per player. Four h
 The playtest described an "adaptations interface" that presents objectives and biome opportunities, including armour crafting, signal tracking and new shelter blueprints. If you are used to a quest journal, this is the closest equivalent, and it is worth opening regularly.
 
 Treat it as a menu of what the game thinks you are ready for. When a new blueprint appears there, it usually means a scan or a story beat has opened a door, and the materials for it are somewhere in the biome you are standing in.
+
+## How to craft arrows in Blind Descent: bow, sharp reeds and payloads
+
+Short answer: you do not craft standard arrows at a workbench. In Early Access the ammo for a bow is **Sharp Reeds** harvested from exploding plants, and the only thing you actually build is the bow itself. [Community]
+
+### Sharp Reeds are the arrows
+
+The in-game Codex describes reeds as "straight enough to serve directly as arrows", and no stick-plus-feather-plus-stone recipe exists for basic ammo — branches and stones go into melee items such as hammers, daggers and mallets. [Community]
+
+- **Where they grow.** Exploding cactus-like plants ("prickly bulb structures") in cave clearings and along wetland paths; the beginner guide places one uphill from the base and two near the Waterfall. [Community]
+- **How to harvest safely.** Trigger the plant from a distance with a thrown stone or a bow shot — standing next to it when it bursts can kill you. After it pops, hold **F** to collect the reeds; one cluster yields dozens. [Community]
+- **Using them.** Harvested reeds fill your ammo automatically while a bow is equipped; drawing the bow readies them as arrows. [Community]
+
+### Make the bow first: Crude Bow recipe
+
+A Crude (Makeshift) Bow is handcrafted from three components, one of each, without a heavy workbench: [Community]
+
+| Component | Where to find it | Role |
+|---|---|---|
+| Mountain Mite Leg (or Silkworm Leg) | Looted from Mountain Mites / crawler creatures near Waterfall Cave | Flexible bow limb |
+| Utility Line Spool | Supply crates at outposts and Waterfall Cave salvage sites | Bowstring / fastening cord |
+| Vine | Harvested from cave walls and hanging vegetation | Binding |
+
+Press **C** to open handcrafting, place the Mountain Mite Leg as the primary base material, add the spool and vine, then hold **F** to assemble the bow. If the recipe has not appeared, pick up a mite leg and a spool in the world — picking up the leg triggers Holowatch's dialogue and unlocks the blueprint. [Community]
+
+### Arrow payloads: hold R
+
+With the bow equipped, hold **R** to cycle payloads. [Community] Acid Sacs and Blue Creeper Shells are named by the beginner guide; a dedicated community arrow guide also lists purple biomass and slime payloads, so those rows are single-source. [Community]
+
+| Arrow type | What you add | Where it comes from | Best used for | Confidence |
+|---|---|---|---|---|
+| Basic reed arrow | Sharp Reeds | Exploding plants | Slicer Beetle and other piercing-weak targets | Community |
+| Acid arrow | Acid Sac | Acid Tree Sacks near toxic pools | Spitters and infected creatures | Community; 0.1.1.7 fixed the wrong immune-to-piercing message on infection (Official) |
+| Electric arrow | Blue Creeper Shell | Glowing blue corn-like plants downhill from the base | Opening sparking charge-coil doors | Community |
+| Infectious / purple arrow | Purple Pod / anomalous biomass | Deeper tunnels | Lingering toxic burst on organic targets | Community (one wiki) |
+| Slime arrow | Silkworm Slime | Silkworms | Slows movement and lunges | Community (one wiki) |
+| Refined fluid charge | Acid sack or toxic gland fed to a milk pod organism | Deeper tunnels | Upgraded acid-tipped arrows | Community (one wiki) |
+
+Acid pools drain suit durability and health quickly, so harvest sacks from the edge. [Community]
+
+### Arrows are piercing — check the target
+
+Arrows deal piercing damage, and several creatures resist it. Community weakness tables list the Slicer Beetle as weak to piercing, while Giant Frogs, Silkworm Queens, Crusted Bugs and Flame Spitters resist it; Infected Silkworm Queens are weak to acid and resist piercing. Carry a blunt backup for armoured targets. [Community]
+
+### Recovering fired arrows
+
+Arrows lodged in creatures or cave walls can often be picked back up by walking over the impact point, but some break or vanish on impact. After a kill, butcher the creature with the knife to recover intact reeds. [Community] For the weapon family overview, see the [hazards and creatures guide](/guides/blind-descent-hazards-creatures-guide).
+
+### Recent bow and arrow changes in Early Access
+
+- **Hotfix 0.1.1.4 (December 4, 2026):** cancelling a bow draw while holding the fire button no longer shoots the arrow. [Official]
+- **Update 0.1.1.7 (December 7, 2026):** acid arrows no longer show "immune to piercing" on infection. [Official]
+- **Update 0.1.1.8 (December 8, 2026):** dormant poisonous projectile worms can now be hit with arrows, and co-op bow attacks connect while standing on a moving platform. [Official]
+
+No official damage, range or durability numbers for the bow are published, so we do not print any.
 
 ## Common scanning and crafting mistakes
 
