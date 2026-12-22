@@ -1,61 +1,61 @@
 # 旧站维护队列 2026-12-23
 
-- 本批站点：12 个（godzillameleewiki, themoundwiki, cpm2wiki, moonlightpeakswiki, gonefishingwiki, gotownwiki, zedzonewiki, mycopunkwiki, groundbranchwiki, warhammersurvivorswiki, footballlifesimulatorwiki, sephiriawiki）
-- 任务总数：172
+- 本批站点：12 个（spiritvalewiki, waterparksimulatorwiki, voidbreakerwiki, nivalisnightswiki, neonabyss2wiki, sovereigntowerwiki, dirttownwiki, witchspirewiki, aincradwiki, blinddescentwiki, grainrotwiki, dragonswordwiki）
+- 任务总数：86
 - GSC 窗口：2026-11-24 → 2026-12-21
-- 生成时间：2026-12-22T20:59:26.582Z
+- 生成时间：2026-12-22T21:12:22.270Z
 
 ## 优先任务 Top 30
 
 | # | 站点 | 类型 | 关键词 | 曝光 | 排名 | 覆盖 | 动作 | 目标页 | 分数 |
 |---|---|---|---|---:|---:|---|---|---|---:|
-| 1 | godzillameleewiki | gsc-gap | what are the two largest cities in godzilla destroy all monsters melee remastered | 231 | 4.61 | body | add-section | stages-guide | 299 |
-| 2 | warhammersurvivorswiki | gsc-gap | warhammer survivors tier list | 240 | 8.22 | heading | add-section | warhammer-survivors-weapon-evolutions | 207 |
-| 3 | godzillameleewiki | gsc-gap | godzilla destroy all monsters melee remastered tier list | 159 | 5.67 | body | add-section | tier-list-guide | 202 |
-| 4 | godzillameleewiki | gsc-gap | godzilla destroy all monsters melee remastered two largest cities | 149 | 6.22 | body | add-section | stages-guide | 187 |
-| 5 | godzillameleewiki | gsc-gap | two largest cities in godzilla destroy all monsters melee remastered | 124 | 4.65 | body | add-section | stages-guide | 160 |
-| 6 | godzillameleewiki | gsc-gap | what are the 2 largest cities in godzilla destroy all monsters | 67 | 6.15 | body | add-section | stages-guide | 84 |
-| 7 | godzillameleewiki | gsc-gap | win melee matches in the two largest cities | 67 | 6.85 | body | add-section | stages-guide | 83 |
-| 8 | gotownwiki | gsc-gap | gogo town | 63 | 9.43 | body | add-section | crafting-production-guide | 74 |
-| 9 | godzillameleewiki | gsc-gap | what are the two largest cities in godzilla destroy all monsters | 56 | 4.93 | body | add-section | stages-guide | 72 |
-| 10 | godzillameleewiki | gsc-gap | godzilla destroy all monsters tier list | 56 | 5.93 | body | add-section | tier-list-guide | 71 |
-| 11 | warhammersurvivorswiki | gsc-gap | warhammer survivors walkthrough | 77 | 7.01 | heading | add-section | warhammer-survivors-stages-guide | 68 |
-| 12 | godzillameleewiki | gsc-gap | godzilla destroy all monsters melee tier list | 49 | 7.12 | body | add-section | tier-list-guide | 60 |
-| 13 | cpm2wiki | gsc-gap | how to make money in cpm2 | 51 | 9.27 | body | add-section | cpm2-coins-money-guide | 60 |
-| 14 | sephiriawiki | gsc-gap | sephiria planet build | 69 | 7.49 | heading | add-section | combo-system-guide | 60 |
-| 15 | godzillameleewiki | gsc-gap | godzilla destroy all monsters melee remastered 2 largest cities | 42 | 4.48 | body | add-section | stages-guide | 54 |
-| 16 | cpm2wiki | gsc-gap | cpm2 drag race rewards | 43 | 6.05 | body | add-section | cpm2-coins-money-guide | 54 |
-| 17 | godzillameleewiki | gsc-gap | how to use rage in godzilla destroy all monsters remastered | 42 | 5.95 | body | add-section | beginner-guide | 53 |
-| 18 | moonlightpeakswiki | gsc-gap | moonlight peaks glückspulver | 29 | 5.48 | none | new-page | - | 53 |
-| 19 | godzillameleewiki | gsc-gap | godzilla destroy all monsters melee remastered characters | 41 | 9.27 | body | add-section | all-characters-guide | 49 |
-| 20 | godzillameleewiki | gsc-gap | largest cities in godzilla destroy all monsters | 38 | 4.45 | body | add-section | stages-guide | 49 |
-| 21 | godzillameleewiki | gsc-gap | best character in godzilla destroy all monsters | 37 | 5.54 | body | add-section | all-characters-guide | 47 |
-| 22 | themoundwiki | autocomplete | is the elder guardian a boss in minecraft | - | - | none | new-page | - | 45 |
-| 23 | themoundwiki | autocomplete | how far is the mound from home plate | - | - | none | new-page | - | 45 |
-| 24 | themoundwiki | autocomplete | how far is the mound from home plate in mlb | - | - | none | new-page | - | 45 |
-| 25 | cpm2wiki | autocomplete | how to make coins in cpm2 | - | - | body | add-section | cpm2-coins-money-guide | 45 |
-| 26 | cpm2wiki | autocomplete | cpm 20cv vs magnacut | - | - | none | new-page | - | 45 |
-| 27 | cpm2wiki | autocomplete | how to get coins in cpm2 fast | - | - | heading | add-section | cpm2-coins-money-guide | 45 |
-| 28 | cpm2wiki | autocomplete | how to collect coins in cpm2 | - | - | body | add-section | cpm2-coins-money-guide | 45 |
-| 29 | cpm2wiki | autocomplete | how to get gold coins in cpm2 | - | - | body | add-section | cpm2-coins-money-guide | 45 |
-| 30 | cpm2wiki | autocomplete | how to get more coins in cpm2 | - | - | body | add-section | cpm2-coins-money-guide | 45 |
+| 1 | aincradwiki | gsc-gap | echoes of aincrad max level | 127 | 7.82 | heading | add-section | beginner-guide | 110 |
+| 2 | dirttownwiki | gsc-gap | dirt town dedicated server | 105 | 9.59 | heading | add-section | faq | 88 |
+| 3 | voidbreakerwiki | gsc-gap | void breaker greed test | 39 | 8 | none | new-page | - | 68 |
+| 4 | aincradwiki | gsc-gap | echos of aincrad mods | 38 | 8.11 | none | new-page | - | 66 |
+| 5 | voidbreakerwiki | gsc-gap | voidbreaker mods | 50 | 6.12 | body | add-section | beginner-guide | 63 |
+| 6 | voidbreakerwiki | gsc-gap | is voidbreaker multiplayer | 46 | 4.83 | body | add-section | faq | 59 |
+| 7 | aincradwiki | gsc-gap | will echoes of aincrad have multiplayer | 48 | 7.65 | body | add-section | pvp-duel-guide | 59 |
+| 8 | dirttownwiki | gsc-gap | dirt town max players | 45 | 7.44 | body | add-section | multiplayer-guide | 55 |
+| 9 | aincradwiki | gsc-gap | can you dual wield in echoes of aincrad | 61 | 6.84 | heading | add-section | builds-guide | 54 |
+| 10 | dirttownwiki | autocomplete | how to play dirt town with friends | - | - | heading | add-section | faq | 50 |
+| 11 | aincradwiki | gsc-gap | will echoes of aincrad be multiplayer | 40 | 7.45 | body | add-section | multiplayer-coop-guide | 49 |
+| 12 | spiritvalewiki | autocomplete | how to reset stats in skyrim | - | - | none | new-page | - | 45 |
+| 13 | spiritvalewiki | autocomplete | spiritvale builds scout | - | - | heading | add-section | class-leveling-guide | 45 |
+| 14 | voidbreakerwiki | autocomplete | how many rooms can be on one breaker | - | - | body | add-section | beginner-guide | 45 |
+| 15 | neonabyss2wiki | autocomplete | neon abyss 2 wonder room walkthrough | - | - | body | add-section | neon-abyss-2-beginner-guide | 45 |
+| 16 | neonabyss2wiki | autocomplete | neon abyss 2 teddy bear room walkthrough | - | - | none | new-page | - | 45 |
+| 17 | sovereigntowerwiki | autocomplete | sovereign tower characters tier list | - | - | body | add-section | knight-recruitment-guide | 45 |
+| 18 | dirttownwiki | autocomplete | how to play dirty town in mobile | - | - | none | new-page | - | 45 |
+| 19 | witchspirewiki | autocomplete | witchspire elements explained | - | - | body | add-section | all-familiars-guide | 45 |
+| 20 | witchspirewiki | autocomplete | witchspire elements list | - | - | heading | add-section | all-familiars-guide | 45 |
+| 21 | witchspirewiki | autocomplete | witchspire good base locations | - | - | body | add-section | all-familiars-guide | 45 |
+| 22 | aincradwiki | autocomplete | how many blood echoes to max level | - | - | none | new-page | - | 45 |
+| 23 | blinddescentwiki | autocomplete | blind descent how to craft arrows | - | - | none | new-page | - | 45 |
+| 24 | blinddescentwiki | autocomplete | blind descent infection fungi location | - | - | body | add-section | blind-descent-hazards-creatures-guide | 45 |
+| 25 | grainrotwiki | autocomplete | how to fix wood that is rotting | - | - | none | new-page | - | 45 |
+| 26 | dirttownwiki | gsc-gap | dirt town sand beach | 47 | 6.55 | heading | add-section | money-guide | 42 |
+| 27 | aincradwiki | gsc-gap | is echoes of aincrad going to be multiplayer | 34 | 7.97 | body | add-section | update-patch-notes | 41 |
+| 28 | spiritvalewiki | autocomplete | spirit vale leveling guide scout | - | - | heading | add-section | class-leveling-guide | 40 |
+| 29 | spiritvalewiki | autocomplete | spirit vale acolyte leveling guide | - | - | heading | add-section | class-leveling-guide | 40 |
+| 30 | waterparksimulatorwiki | autocomplete | chaos water park coupon code | - | - | none | new-page | - | 40 |
 
 ## 分站摘要
 
 | 站点 | 游戏名 | PV(30d) | 状态 | GSC | 曝光 | 页面数 | 缺口 | 下拉数 | 任务数 | 下拉错误 |
 |---|---|---:|---|---|---:|---:|---:|---:|---:|---|
-| godzillameleewiki | Godzilla: Destroy All Monsters Melee Remastered | 1115 | 加码 | ok | 19670 | 18 | 45 | 35 | 50 | - |
-| themoundwiki | The Mound: Omen of Cthulhu | 898 | 加码 | ok | 28767 | 46 | 0 | 48 | 6 | - |
-| cpm2wiki | CPM 2 | 700 | 加码 | ok | 13062 | 9 | 8 | 50 | 17 | - |
-| moonlightpeakswiki | Moonlight Peaks | 604 | 加码 | ok | 30673 | 19 | 16 | 56 | 17 | - |
-| gonefishingwiki | GONE Fishing | 496 | 加码 | ok | 9581 | 8 | 0 | 44 | 4 | - |
-| gotownwiki | Go-Go Town! | 478 | 加码 | ok | 11336 | 18 | 1 | 54 | 6 | - |
-| zedzonewiki | ZED ZONE | 459 | 加码 | ok | 8052 | 9 | 7 | 33 | 17 | - |
-| mycopunkwiki | Mycopunk | 205 | 加码 | ok | 9351 | 10 | 4 | 39 | 5 | - |
-| groundbranchwiki | GROUND BRANCH | 197 | 加码 | ok | 5705 | 10 | 2 | 51 | 5 | - |
-| warhammersurvivorswiki | Warhammer Survivors | 174 | 加码 | ok | 6122 | 10 | 11 | 43 | 26 | - |
-| footballlifesimulatorwiki | Football Life Simulator | 119 | 加码 | ok | 940 | 8 | 0 | 40 | 3 | - |
-| sephiriawiki | Sephiria | 968 | 加码 | ok | 19347 | 48 | 6 | 53 | 16 | - |
+| spiritvalewiki | SpiritVale | 902 | 加码 | ok | 9729 | 52 | 1 | 35 | 5 | - |
+| waterparksimulatorwiki | Waterpark Simulator | 813 | 加码 | ok | 26330 | 32 | 2 | 35 | 3 | - |
+| voidbreakerwiki | VOID/BREAKER | 426 | 加码 | ok | 9623 | 7 | 19 | 30 | 21 | - |
+| nivalisnightswiki | Nivalis Nights | 392 | 加码 | ok | 20119 | 32 | 9 | 40 | 9 | - |
+| neonabyss2wiki | Neon Abyss 2 | 122 | 加码 | ok | 1898 | 12 | 2 | 39 | 4 | - |
+| sovereigntowerwiki | Sovereign Tower | 115 | 加码 | ok | 3553 | 21 | 1 | 39 | 7 | - |
+| dirttownwiki | Dirt Town | 276 | 维持 | ok | 9369 | 9 | 8 | 43 | 10 | - |
+| witchspirewiki | Witchspire | 191 | 维持 | ok | 3555 | 37 | 0 | 37 | 6 | - |
+| aincradwiki | Echoes of Aincrad | 186 | 维持 | ok | 18773 | 41 | 12 | 60 | 13 | - |
+| blinddescentwiki | Blind Descent | 169 | 加码 | ok | 1903 | 9 | 0 | 36 | 6 | - |
+| grainrotwiki | Grain Rot | 148 | 维持 | ok | 4180 | 39 | 0 | 37 | 1 | - |
+| dragonswordwiki | DragonSword: Awakening | 638 | 加码 | ok | 11730 | 24 | 0 | 58 | 1 | - |
 
 ## 规则
 
