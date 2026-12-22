@@ -44,3 +44,37 @@
 ## 剩余队列
 
 102 条队列中 4 条由本次 3 个页面级事项覆盖；其余 98 条在 `logs/maintenance/2026-12-23/skips.json` 按行记录跳过理由（已覆盖 / 错配 / 无可靠来源或指向不明）。无因「素材不足」留待明天处理的条目——首次评估项均已给出判定。
+
+---
+
+# 旧站维护补页执行结果 2026-12-23（02:12 队列）
+
+队列：`logs/maintenance/2026-12-23/queue.json`（生成时间 2026-12-22T18:12:28Z，54 条，12 站：mystralia / dragonsword / relicfirstguardian / ironnest / tapetotape / expeditionssamurai / fallentear / boosterpackheroes / psychosleuth / vahrinscall / sailwind / deadlydaysroadtrip；GSC 窗口 2026-11-24 → 2026-12-21）。本批是 02:12 轮批次（与 01:12 轮队列不同站点，queue.json/report.md 已被本轮覆盖；01:12 轮结果见上方）。
+
+说明：54 行中 49 行与 12-19～12-22 各轮逐页复核/执行结论一致（GSC 窗口滚动重复出现），沿用前轮判定；5 行为首次评估（ironnest 2 条下拉词 / sailwind map oasis / deadlydaysroadtrip 长 road trip / ironnest levels GSC 缺口）。首次评估中 4 条为错配或已覆盖（写进 `logs/maintenance/2026-12-23/skips-round2.json`），1 条落成 **1 个页面级 add-section**；其余 53 行写进 `logs/maintenance/2026-12-23/skips-round2.json`。
+
+## 已处理（1 个页面级事项，覆盖 1 条队列行）
+
+| 站点 | 关键词（代表） | 动作 | 目标页 / 线上 URL | 补充内容 | 非文字元素 |
+|---|---|---|---|---|---|
+| ironnestwiki | iron nest levels（GSC 15 曝光，pos 7.67，score 13；队列 targetPage=cat-companion-guide 误命中其「Which Levels the Cat Can Reach」） | add-section | `/guides/story-walkthrough-guide` | 新增 H2「How Many Levels Does IRON NEST Have?」：直接答无编号关卡——故事战役是 3 阶段 15 个命名任务 + 最终围攻、15 个程序化区域，另有 2 个 Skirmish 挑战模式；6 行「What you might call a "level" / How many / What it actually is / Source」表（区域 15 官方 Steam/GOG「15x Regions」、命名任务 15+final siege 社区 Whisper of the House + ironnest.app/missions、3 阶段+Final Siege、3 种特殊任务格式、2 个 Skirmish 模式、每次部署程序化生成）；澄清 cat-companion-guide 的「levels」指炮塔楼层而非关卡；frontmatter 补 sources 5 条（Official ×2 + Community ×2 + Editorial ×1）、keywords 补 3 个（iron nest levels / how many levels in iron nest / iron nest how many missions）、related 补 map-terrain-guide、updated 2026-12-23（正文 Updated 同步） | 6 行结构化数据表 |
+
+## 跳过（其余 53 行已写进 `logs/maintenance/2026-12-23/skips-round2.json`）
+
+- **沿用前轮判定 49 行**（12-19～12-22 已逐页复核/执行，GSC 窗口滚动重复）：tapetotapewiki 18（tips and tricks → talents-tier-list 12-08 专节；benchwarmers / benchwarmer boost / size / controls / crit chance / difficulty 均已覆盖；how to make/binding/kinesiology/extensions/cutter/cassette 为现实胶带/实体磁带错配）、ironnestwiki 8（scout plane vs star shell → reconnaissance-guide；early/playtest/tutorial/second mission → beginner-guide / story-walkthrough-guide；triangulate → requisition-upgrade-guide；medals → achievements-medals-guide + glossary-guide；liberation gold medals → story-walkthrough-guide）、boosterpackheroeswiki 6（last relic / more relics / best relic setup 已由 best-relic-builds + how-to-get-all-relics 覆盖；pokemon booster packs ×3 为 Pokémon TCG 错配）、fallentearwiki 8（full map / lilac mire / golem ruins ×2 → map-regions-guide；trophy guide → faq-content 12-20 已补；ending explained / fallen explained → endings-guide / fated-bonds-guide；purist isle ×2 与 golem ruins walkthrough 12-22 已补 map-regions-guide）、sailwindwiki 4（ships list / scurvy / how to get gold 12-20 已补 ships-guide / fishing-cooking-guide / money-trading-guide）、deadlydaysroadtripwiki 2（how long should a road trip be 现实错配；meta-progression heading 已覆盖）、relicfirstguardianwiki 2（how to start relic guardian wow forever 为 WoW 错配；full walkthrough 已有 walkthrough 专页）、dragonswordwiki 1（endgame build → endgame-guide + hero-builds-guide 已覆盖）。
+- **本轮首次评估且跳过 4 行**：ironnestwiki `how to dry shell beans`（错配：现实烹饪问题，与游戏无关）、ironnestwiki `how can you preserve a hornet's nest`（错配：现实蜂巢保存问题）、sailwindwiki `sailwind map oasis`（已覆盖：sailwind-interactive-map 已有 Oasis / Mirage 行与正文段落，ship-guide 亦有 Oasis Baghlah 节）、deadlydaysroadtripwiki `how to survive a long road trip`（错配：通用现实长途旅行建议词，无游戏名且无来源）。
+
+## 验证证据
+
+- `node scripts/lint-guides.mjs ironnestwiki --changed`：0 ERROR / 1 WARN（story-walkthrough-guide 加节后正文 1936 字超 1600 提示）
+- `node scripts/check-site-residue.mjs ironnestwiki`：无模板残留
+- `node scripts/seo-check.mjs --site ironnestwiki --live --report logs/seo-fix-ironnestwiki.md`：exit 0，ERROR 0（WARN 75 为既有 canonical / 首段词数 / 静态页 canonical 等）
+- `node scripts/check-ad-slots.mjs ironnestwiki --live`：exit 0（1/1 通过）
+- `pnpm install && pnpm build`（ironnestwiki）：install exit 1 为 pnpm ignored-builds 告警；build exit 0；构建产物 `.next/server/app/guides/story-walkthrough-guide.html` H1=1、含「How Many Levels Does IRON NEST Have」×4、含「Campaign regions」表内容、4 张 table
+- 部署：`NODE_OPTIONS="--require /tmp/vercel-dns-patch.cjs" zsh deploy-wiki-site.sh ironnestwiki` exit 0，写入 `logs/deploy-log.jsonl`；脚本报 alias → 未知，下方线上复验确认
+- 线上复验（`dig +short @1.1.1.1` + `curl --resolve`）：`https://ironnestwiki.vercel.app/guides/story-walkthrough-guide` HTTP 200、H1=1、命中「How Many Levels Does IRON NEST Have」×4、「Campaign regions」×2；sitemap 含 story-walkthrough-guide
+- 本轮为原页 add-section（无新增/删除 URL，无 301 需求）；非文字元素为新增 6 行结构化数据表，未新增图片文件。未改 `lib/seo-config.ts` / `lib/adsterra-zones.ts`，未新建站点。
+
+## 剩余队列
+
+54 条队列中 1 条由本次 1 个页面级事项覆盖；其余 53 条在 `logs/maintenance/2026-12-23/skips-round2.json` 按行记录跳过理由（已覆盖或前轮已处理 38 / 错配 15，无「素材不足」留待明日的条目）。

@@ -3,11 +3,14 @@ title: "Story Mode Walkthrough — All Missions & Gold Medal Requirements — Ir
 description: "Complete IRON NEST story mode walkthrough: the three campaign phases, all named missions plus special mission types and skirmish challenges, mission-by-mission tips, and every gold medal requirement."
 category: "Missions"
 version: "1.0"
-updated: "2026-08-11"
+updated: "2026-12-23"
 keywords:
   - "iron nest walkthrough"
   - "iron nest story mode"
   - "iron nest missions list"
+  - "iron nest levels"
+  - "how many levels in iron nest"
+  - "iron nest how many missions"
   - "iron nest gold medal requirements"
   - "iron nest campaign guide"
   - "iron nest how to get gold medals"
@@ -15,14 +18,53 @@ related:
   - "enemy-types-guide"
   - "achievements-medals-guide"
   - "counter-battery-survival-guide"
+  - "map-terrain-guide"
   - "story-lore-guide"
+sources:
+  - tier: "Official"
+    title: "Steam store page — IRON NEST: Heavy Turret Simulator (app 2950790)"
+    url: "https://store.steampowered.com/app/2950790/"
+    date: "2026-12-20 (accessed via appdetails API)"
+    text: "Store description lists '15x Regions', 'Interactive Tactical Map' and 'Manual Control of a 5,000 Ton Turret'; launch press coverage advertises procedurally generated objectives, 15 regions, 100+ medals and two challenge modes."
+  - tier: "Official"
+    title: "GOG.com — IRON NEST: Heavy Turret Simulator"
+    url: "https://www.gog.com/en/game/iron_nest_heavy_turret_simulator"
+    date: "2026-12-20 (fetched)"
+    text: "GOG store description also lists '15x Regions'."
+  - tier: "Community"
+    title: "Whisper of the House — Iron Nest guide"
+    url: "https://www.whisperofthehouse.com/iron-nest"
+    date: "2026-12-18 (accessed)"
+    text: "Campaign mission order: Calibration Fire is Mission 1 and Fire and Light is Mission 2; the named mission sequence continues through Liberation, Counter-Battery, Iron Road, Siege of Cartagena, The Gorge, Rock of Gibraltar, Dead Reckoning, Fire on Call, High Tide, Blind Fire, Phantom Battery, Final Harvest and White Shells."
+  - tier: "Community"
+    title: "IRON NEST Missions"
+    url: "https://ironnest.app/missions/"
+    date: "2026-12-18 (accessed)"
+    text: "Corroborates the campaign mission names and order visible in the community record."
+  - tier: "Editorial"
+    text: "The mission tally (15 named missions plus the final siege, split 3 / 6 / 6 across the three phases) is our count of the community-recorded mission list above; the game itself does not number missions on screen."
 ---
 
 # Story Mode Walkthrough — All Missions & Gold Medal Requirements
 
-> Launch Version / Updated: August 11, 2026
+> Launch Version / Updated: December 23, 2026
 
 The campaign is not a fixed level list — High Command issues procedurally generated objectives across 15 regions — but the mission *set* is consistent: a named sequence of operations that every operator plays through. This walkthrough covers the campaign phases, the core mission flow, every confirmed mission name with mission-by-mission tips, the special mission formats, and the gold medal requirements community testers have reverse-engineered. Medal criteria are **community-reported and still being verified** (the official medal documentation is incomplete at launch) — treat exact thresholds as a working draft.
+
+## How Many Levels Does IRON NEST Have?
+
+**IRON NEST does not use numbered levels.** The story campaign is a named sequence of 15 missions across three phases plus a final siege, played over 15 procedurally populated regions; two Skirmish challenge modes sit outside the campaign. Because High Command issues procedurally generated objectives, no two deployments play out the same even though the mission names stay fixed. [Official][Community]
+
+| What you might call a "level" | How many | What it actually is | Source |
+|---|---|---|---|
+| Campaign regions | 15 | Regions of alternate-history 1920s Spain; objectives and enemy layouts are procedurally generated within them | Official (Steam / GOG store listings: "15x Regions") |
+| Named story missions | 15 + final siege | 3 Training, 6 Deviations, 6 Multi-Target Salvos, then the campaign-ending siege defense | Community (Whisper of the House; ironnest.app/missions) |
+| Campaign phases | 3 + Final Siege | Phase 1 Training, Phase 2 Deviations, Phase 3 Multi-Target Salvos, then the Final Siege | Community (mission order record) |
+| Special mission formats | 3 | Recon, FDC Counter-Battery, and Emergency Reposition (reverse triangulation) | Community (community testers) |
+| Skirmish challenge modes | 2 | Counter Battery Timer (pressure from the start) and Chill – Uncontested Front (no counter-battery) | Official (two challenge modes) / Community (mode names) |
+| Objectives per deployment | Procedural | High Command generates the day's objectives; there is no fixed level list to memorise | Official (launch press coverage) |
+
+Two clarifications for the same word. Region details and terrain effects live in the [regions and terrain guide](/guides/map-terrain-guide), while the "levels" in the [cat companion guide](/guides/cat-companion-guide) mean floors of the turret, not campaign stages.
 
 ## The Campaign at a Glance
 

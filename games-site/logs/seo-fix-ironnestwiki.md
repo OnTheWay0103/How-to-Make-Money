@@ -1,4 +1,4 @@
-# SEO 修复清单 — 2026-12-19
+# SEO 修复清单 — 2026-12-22
 
 站点：ironnestwiki　模式：本地 + 线上
 ERROR 0 / WARN 75
