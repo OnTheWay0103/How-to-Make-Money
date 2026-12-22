@@ -14,7 +14,7 @@
 #   MAINTENANCE_WRITE=0 ./daily-maintenance.sh   # 只产出队列/报告，不写页
 #   MAINTENANCE_BATCH=20 ./daily-maintenance.sh  # 本批站点数
 #
-# 定时：launchd com.games-site.maintenance，每天 6 轮（01/02/03/05/06/07:10；2026-12-23 由 7 轮减到 6 轮，去掉与 04:00 建站轮冲突的 04:40）
+# 定时：launchd com.games-site.maintenance，每天 3 轮（01:10 / 03:10 / 05:10；2026-12-23 由 7 轮减到 3 轮）
 #       单实例锁保证串行；与 04:00 建站轮冲突时先等它结束（最多 45 分钟）
 # 日志：~/Library/Logs/games-maintenance/
 # ============================================================
