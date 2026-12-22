@@ -3,7 +3,7 @@ title: "VOID/BREAKER Beginner Guide: Movement, Mods and First Runs"
 description: "How VOID/BREAKER actually works in your first two hours: the run loop, dash and grapple movement, destruction, gun modding, hacks and what to buy first."
 category: "Beginner"
 version: "1.0"
-updated: "2026-12-18"
+updated: "2026-12-23"
 date: "2026-11-06"
 keywords:
   - "void breaker guide"
@@ -25,6 +25,10 @@ keywords:
   - "void breaker nexus mods"
   - "void breaker steam workshop"
   - "void breaker vr mod"
+  - "void breaker corrupted mods"
+  - "void/breaker corrupted mods"
+  - "voidbreaker corrupted mods"
+  - "corrupted mods void breaker"
 related:
   - weapons-and-unlocks
   - bosses-guide
@@ -100,6 +104,31 @@ sources:
     url: "https://voidbreakerguide.wiki/guides/what-is-void-breaker/"
     date: "checked 2026-11-26 (game version 1.0); 2026-12-18 (accessed)"
     text: "Advises treating bullets as terrain — 'read and slide through, not tank' — and stacking three modules around synergies rather than raw upgrades (examples: freezing projectile, ricochet that seeks the nearest target, infinite ammo for six seconds). Hacks persist across runs and decrypting a hack now grants its first tier; modules reset at the end of a run. Fragmented zones hide schematics that permanently add modules to the loot pool. Revised for 1.0, hotfix 1.0.8."
+  - tier: "Official"
+    title: "Steam Community - VOID/BREAKER achievements list (app 2615540)"
+    url: "https://steamcommunity.com/app/2615540/achievements/"
+    date: "2026-12-23 (accessed)"
+    text: "Steam lists the achievement descriptions verbatim: [ACHIEVEMENT[]CORRUPT] — 'Have at least 3 corrupted modules equipped at once.'; GAME/BREAKER — 'Equip a corrupted module'; Dark Influence — 'Use 50 corruptors'. Steam global stats give ACH_Corrupt a 5.1% unlock rate and ACH_GameBreaker 7.4%."
+  - tier: "Official"
+    title: "Steam announcement - HARD RESET major update (17 February 2026) modules list"
+    url: "https://steamcommunity.com/games/2615540/announcements/detail/505101901342179586"
+    date: "2026-02-17 (published); 2026-12-23 (accessed)"
+    text: "Under the six new modules the HARD RESET notes read: 'TheFloorIsLava - Corrupted module: damages you while touching the floor but increases overall weapon damage'."
+  - tier: "Official"
+    title: "Steam announcement - Chaos Terminal update (6 November 2025) new modules list"
+    url: "https://steamdb.info/patchnotes/20578517/"
+    date: "2025-11-06 (published); 2026-12-23 (read via Steam news feed and mirror)"
+    text: "The new modules list includes 'Invoker Nuke (Corrupted)' and '360 No Scope (Corrupted)'. The notes deliberately withhold what they do: 'Wouldn't be a VOID/BREAKER update without a few new mods to mess around with. I'll let you find out what they do in-game - make sure to compare notes on Discord.'"
+  - tier: "Community"
+    title: "VOID/BREAKER Guide — Gun Modding: Slots, Rarity and Stacking"
+    url: "https://voidbreakerguide.wiki/guides/gun-modding-system/"
+    date: "2026-12-23 (accessed)"
+    text: "Lists the rarity labels as Common, Uncommon, Epic and Corrupted, and says: 'Corrupted modules are the strange ones. They are powerful and they come with a condition.' Notes that rarity is not a strict power ladder, and ties the 3-corrupted achievement to the same requirement."
+  - tier: "Community"
+    title: "Cheatbook — Void/Breaker Cheats, Tips, Secrets and Fire Mode Mods"
+    url: "https://www.cheatbook.de/files/voidbreaker.htm"
+    date: "2026-12-23 (accessed)"
+    text: "Describes corrupted modules as trading 'a harsh downside for large upside', gives examples (higher fire rate with forced full mag dumps, bonus damage while taking increased damage, TheFloorIsLava-style floor burn for global weapon buffs) and says 'They are run-only and safe to experiment with.'"
   - tier: "Third-party"
     title: "Cobalt Graphics — VOID/BREAKER Melee, Laceration & Dash Reset Guide"
     url: "https://games.cobaltgraphics.eu/void-breaker/guides/melee-laceration-and-dash-resets/"
@@ -207,6 +236,27 @@ A **VR mod** also exists as a UEVR profile from `helpimaghost/VOIDBREAKER-VR`, i
 - **Match the loader to the game version.** Both Nexus examples depend on UE4SS; check the mod's requirement against your build before copying files.
 - **Don't confuse the two lists.** If you are looking for build advice, the [Tier List](/guides/tier-list) and [Weapons and Unlocks guide](/guides/weapons-and-unlocks) cover in-game modules — no download needed.
 
+## VOID/BREAKER Corrupted Mods: The Risk-Reward Module Tier
+
+Corrupted modules are **the in-game module tier that pairs a large upside with a built-in condition** — they are official parts of the gun-modding system, not community mods. Steam's own achievement text confirms how the game treats them: **GAME/BREAKER** ("Equip a corrupted module") and **[ACHIEVEMENT[]CORRUPT]** ("Have at least 3 corrupted modules equipped at once") are both in the official 80-achievement list. [Official]
+
+| Entry | What it is | What official text or community reports say | Source |
+|---|---|---|---|
+| TheFloorIsLava | Corrupted module | "Damages you while touching the floor but increases overall weapon damage" — both the downside and the upside are stated | HARD RESET notes, 17 Feb 2026 [Official] |
+| Invoker Nuke | Corrupted module | Listed as "Invoker Nuke (Corrupted)" in the new modules list; its effect is deliberately not disclosed — the developer says to find out in-game and compare notes | Chaos Terminal update, 6 Nov 2025 [Official] |
+| 360 No Scope | Corrupted module | Listed as "360 No Scope (Corrupted)" in the same list; effect not published | Chaos Terminal update, 6 Nov 2025 [Official] |
+| SCREAM_TRIGGER.MIC | Corrupted fire-mode module | Fires the weapon when your microphone hears you; bugs logged in 1.0.7–1.0.8 (see the dedicated section below) | Patch notes + Steam threads [Official][Community] |
+| GAME/BREAKER | Steam achievement | "Equip a corrupted module" | Steam achievement list [Official] |
+| [ACHIEVEMENT[]CORRUPT] | Steam achievement (5.1% global unlock) | "Have at least 3 corrupted modules equipped at once." | Steam achievement list + global stats [Official] |
+| Dark Influence | Steam achievement | "Use 50 corruptors" — confirms corruptors as a separate in-game system | Steam achievement list [Official] |
+
+**How the tier works in practice.** Community guides describe corrupted modules as the "strange" rarity: powerful, but each one carries a condition you have to play around, and rarity is not a strict power ladder. [Community] They are run-only like every other module, so trying one in a run costs you nothing permanent — the real cost is the condition during that run. [Community]
+
+- **Read the condition before you slot it.** A floor-contact penalty like TheFloorIsLava pushes against grounded, cover-heavy play; if you are already sliding, dashing and wallrunning (Zone 4 onward), the trade is easier to absorb. [Editorial]
+- **Three at once is an achievement build, not a default loadout.** [ACHIEVEMENT[]CORRUPT] needs three corrupted modules equipped simultaneously and sits at 5.1% global unlock, so plan it as a dedicated run rather than something that happens by accident. [Official]
+- **Where they come from is not officially documented.** No patch note we checked names a dedicated corrupted-mod farm. The "use 50 corruptors" achievement confirms corruptors exist, and community guides tie high-risk Corruptor routes and obelisks to rarer module drops, but exact sources and odds are **[Unconfirmed]**. [Official][Community]
+- **Don't mix them up with community mods.** Corrupted modules are internal game items; files from Nexus Mods are the external kind — see the section above.
+
 ## VOID/BREAKER Scream Trigger (SCREAM_TRIGGER.MIC): How the Mic Fire Mode Works
 
 Scream Trigger — internal name `SCREAM_TRIGGER.MIC` — is a corrupted fire-mode module that lets you fire your weapon by screaming into your microphone instead of pressing the fire button. Players describe the mechanic as funny and usable, but several bugs were still open in the 1.0.7–1.0.8 builds, and no fix is listed in the latest patch notes we could check (Version 1.0.11, 27 November 2026). [Community][Official]
@@ -295,6 +345,9 @@ No. Hacks, schematics and chassis are permanent; only the run's weapons, mods an
 
 **Can I play with friends?**
 No. Steam lists Single-player only, and the PlayStation and Xbox store pages both list one player. [Official]
+
+**What are corrupted mods in VOID/BREAKER?**
+They are the in-game module tier that trades a downside for a large upside — TheFloorIsLava is the clearest example (hurts you on floor contact, raises overall weapon damage). Equipping one unlocks GAME/BREAKER, and equipping three at once unlocks [ACHIEVEMENT[]CORRUPT]. [Official]
 
 ## Related guides
 

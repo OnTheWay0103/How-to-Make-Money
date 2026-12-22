@@ -3,7 +3,7 @@ title: "Dirt Town Multiplayer & Co-op Guide: Roles and Setup"
 description: "Dirt Town supports up to four players in online co-op. See how the crew pay multiplier works, how to split excavator, hauler and dozer roles, and what is not."
 category: "Guides"
 version: "1.0"
-updated: "2026-12-06"
+updated: "2026-12-23"
 date: "2026-12-06"
 keywords:
   - "dirt town multiplayer"
@@ -12,6 +12,8 @@ keywords:
   - "dirt town online co-op"
   - "dirt town crossplay"
   - "dirt town co-op roles"
+  - "dirt town max players"
+  - "dirt town more than 4 players"
 related:
   - beginner-guide
   - money-guide
@@ -40,6 +42,10 @@ The Steam page lists **Single-player, Multi-player, Co-op, and Online Co-op**, a
 
 The store also lists **Steam Cloud** and **Family Sharing**, plus **25 supported languages** [Official]. Steam Cloud is useful for a crew because your progress follows your account rather than one machine, though it does not replace a shared save system.
 
+### Can More Than Four Players Join?
+
+**No — the documented online cap is four players, and no source checked for this guide describes a larger lobby, a server setting, or a mod that raises it.** Steam lists Online Co-op, and community documentation puts the cap at four [Official][Community]. There is no documented dedicated-server option or custom lobby size that would allow a fifth player, and local split-screen is not documented either [Unconfirmed]. If your group is bigger than four, plan to rotate players between sessions — no spectator or queue system is documented. See the [FAQ](/guides/faq) for the same answer in short form.
+
 ## What the Store Confirms
 
 Before planning a session, it helps to separate confirmed features from assumptions:
@@ -67,6 +73,7 @@ Co-op pay scales with the number of players in the world [Community]:
 | 2 | 1.5× | 22,125 |
 | 3 | 1.75× | 25,812.5 |
 | 4 | 2.0× | 29,500 |
+| 5+ | Not documented | Not documented — cap is four [Official][Community] |
 
 The numbers in the right column are simple arithmetic on the documented multiplier, not an in-game tested value. The pattern is the important part: going from one player to two adds 50%, while going from three to four adds only 25%. A duo captures most of the multiplier benefit with the least coordination overhead, and a full crew of four has the highest ceiling but also the most people who can get in each other's way.
 

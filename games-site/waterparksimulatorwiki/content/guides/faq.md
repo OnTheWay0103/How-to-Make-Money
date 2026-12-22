@@ -3,8 +3,8 @@ title: "Waterpark Simulator FAQ — Everything You Need to Know"
 description: "Waterpark Simulator FAQ — who made it (CayPlay), release date, price, multiplayer, platforms, Steam Deck, Museum, research points and save files for 1.0."
 category: "Info"
 version: "1.1"
-updated: "2026-12-19"
-keywords: ["waterpark simulator faq", "waterpark simulator questions", "who made waterpark simulator", "who created waterpark simulator", "waterpark simulator developer", "is waterpark simulator multiplayer", "waterpark simulator how many players", "waterpark simulator multiplayer how many players", "waterpark simulator max players", "waterpark simulator 4 player", "waterpark simulator steam deck", "waterpark simulator save file location", "waterpark simulator how long to beat"]
+updated: "2026-12-23"
+keywords: ["waterpark simulator faq", "waterpark simulator questions", "who made waterpark simulator", "who created waterpark simulator", "waterpark simulator developer", "is waterpark simulator multiplayer", "waterpark simulator how many players", "waterpark simulator multiplayer how many players", "waterpark simulator max players", "waterpark simulator 4 player", "waterpark simulator steam deck", "waterpark simulator save file location", "waterpark simulator how long to beat", "how long is a day in waterpark simulator", "waterpark simulator day length"]
 related:
   - price-platforms-system-requirements
   - beginner-guide
@@ -38,6 +38,16 @@ sources:
     url: "https://thegameswatch.com/guides/waterpark-simulator-1-0-co-op-multiplayer-guide/"
     date: "2026-12-19 (accessed)"
     text: "Says you can invite '2-6 people' and that 'Max players 6', then warns the game 'might become unstable if you add more players' and that 'the recommended player count is actually 4 and not 6'."
+  - tier: "Official"
+    title: "UPDATE 1.0.43 — Patch Notes (Steam news, app 3293260)"
+    url: "https://store.steampowered.com/news/app/3293260/view/1840310314343176"
+    date: "2026-08-06"
+    text: "'Visitors can no longer drown 30 minutes before the park closes.'"
+  - tier: "Official"
+    title: "Rebind keys and free cam mode update (Steam news, app 3293260)"
+    url: "https://store.steampowered.com/news/app/3293260/view/1840944183777953"
+    date: "2026-08-13"
+    text: "'Visitors no longer spawn in the last hour to enter the park.'"
   - tier: "Community"
     title: "CoopGamesDB — Waterpark Simulator"
     url: "https://coopgamesdb.com/games/waterpark-simulator"
@@ -123,6 +133,18 @@ Sandbox, Easy, Normal, and Hard.
 
 **Does the park close?**
 Classic mode closes around 6 PM daily. 1.0 night mode lets you stay open after dark — employees are paid more, but cheaters glow with bracelets.
+
+**How long is a day in Waterpark Simulator?**
+CayPlay has not published a real-time length for an in-game day — no official source we checked gives minutes or seconds per day. What is documented is the shape of a day and its end points: the morning pre-opening phase, open hours, then closing around 6 PM in classic mode, with **1.0 night mode** letting you keep the park open after dark (at higher staff pay). Official patch notes count down to that close in game hours: since **1.0.43** visitors can no longer drown in the last 30 minutes before the park closes, and since the **2026-08-13** update no new visitors spawn in the last hour before close. Because night mode varies how long the park stays open, day length changes with the mode you are running.
+
+| Day phase | When | What it means for you | Source |
+|---|---|---|---|
+| Pre-Opening | Morning, before opening | Repair, restock, hand out flyers | [Official] |
+| Open Hours | Through the day | Guests arrive, spend and get injured | [Official] |
+| Last hour before close | Final 60 minutes | No new visitors spawn to enter the park | Patch notes, 2026-08-13 [Official] |
+| Last 30 minutes before close | Final 30 minutes | Visitors cannot drown | Update 1.0.43 [Official] |
+| Classic close | Around 6 PM | Guests leave; quiet cleanup window | [Official][Community] |
+| Night mode (1.0) | After dark, by choice | Park stays open; employees are paid more | [Official] |
 
 **How do I get research points?**
 Collect floating science icons around your park, plus points from ticket sales and daily actions (cleaning, repairs). Spend them at the Research Table in your office.

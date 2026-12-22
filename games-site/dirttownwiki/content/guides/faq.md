@@ -3,7 +3,7 @@ title: "Dirt Town FAQ: Release Date, Price, Platforms & Demo"
 description: "Dirt Town's release date, price, Windows and Mac support, mobile and mod status, the demo, co-op player count, and how much content Early Access ships with."
 category: "Guides"
 version: "1.1"
-updated: "2026-12-16"
+updated: "2026-12-23"
 date: "2026-12-06"
 keywords:
   - "dirt town release date"
@@ -102,7 +102,7 @@ For the demo route, including the boulder drop zone, see the [Demo Walkthrough](
 
 Dirt Town supports **up to four players in online co-op** [Official][Community]. The store lists Single-player, Multi-player, Co-op, and Online Co-op as separate features [Official]. The community documentation describes a world pay multiplier of 1.0× for one player, 1.5× for two, 1.75× for three, and 2.0× for four [Community].
 
-What is not documented: local split-screen, dedicated servers, and crossplay between Windows and macOS. All three are [Unconfirmed]. The [Multiplayer Guide](/guides/multiplayer-guide) covers roles and practical co-op advice.
+What is not documented: local split-screen, dedicated servers, and crossplay between Windows and macOS. All three are [Unconfirmed]. The [Multiplayer Guide](/guides/multiplayer-guide) covers roles and practical co-op advice. More than four players is also not documented — the online cap is four, with no larger lobby option in any source checked. [Official][Community]
 
 ## Does Dirt Town Have Dedicated Servers?
 
