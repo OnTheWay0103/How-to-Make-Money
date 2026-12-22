@@ -2,7 +2,7 @@
 
 - 数据窗口：2026-11-24 → 2026-12-21（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
-- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 4 条、已有独立页 110 条、已有专门小节 8 条、只在正文提过 50 条。
+- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 4 条、已有独立页 111 条、已有专门小节 8 条、只在正文提过 49 条。
 
 > GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。
 
@@ -53,7 +53,6 @@
 | shift at midnight antler guy | 16 | 2.4 | antler-men-forest-folk-guide |
 | shift at midnight dia nuur | 16 | 5.2 | new-customers-guide |
 | what happens if you shoot the dentist in shift at midnight | 16 | 4.4 | advanced-tactics |
-| shift at midnight good ending | 15 | 7.2 | achievements-guide |
 | shift at midnight why does the detective attack you | 15 | 21.5 | antler-men-forest-folk-guide |
 | shift at midnight you owe us life | 14 | 2.3 | bug-fixes-stuck-items-softlocks |
 | mateo benitez shift at midnight | 14 | 8.4 | new-customers-guide |

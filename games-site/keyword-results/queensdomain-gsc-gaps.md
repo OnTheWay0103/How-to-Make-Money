@@ -2,7 +2,7 @@
 
 - 数据窗口：2026-11-24 → 2026-12-21（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
-- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 0 条、已有独立页 141 条、已有专门小节 82 条、只在正文提过 75 条。
+- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 0 条、已有独立页 141 条、已有专门小节 83 条、只在正文提过 77 条。
 
 > GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。
 
@@ -11,11 +11,8 @@
 | query | 曝光 | 点击 | CTR | 平均排名 | 建议页型 | 现有最接近的页 | 判定 |
 |---|---|---|---|---|---|---|---|
 | queens domain okjubo | 25 | 0 | 0.00% | 7.6 | 核心机制 | all-bosses | 观察 |
-| queens domain auto put away items | 23 | 0 | 0.00% | 7.4 | 核心机制 | key-items-and-lenses | 观察 |
 | queens domain character creation | 19 | 0 | 0.00% | 6.4 | 核心机制 | all-bosses | 观察 |
 | queens domain diempo mausoleum | 19 | 0 | 0.00% | 9.0 | 核心机制 | deimpo-mausoleum-walkthrough | 观察 |
-| queens domain cant jump | 15 | 0 | 0.00% | 8.6 | 核心机制 | all-bosses | 观察 |
-| queens domain skull collector | 15 | 0 | 0.00% | 7.3 | 核心机制 | endings-and-achievements | 观察 |
 | queens domain sex boss | 11 | 0 | 0.00% | 8.1 | boss | all-bosses | 观察 |
 | queens domain wikipedia | 11 | 0 | 0.00% | 12.5 | 核心机制 | all-bosses | 观察 |
 | queen's domain mimic weakness | 10 | 0 | 0.00% | 10.4 | 核心机制 | all-bosses | 观察 |
@@ -23,7 +20,7 @@
 | queens domain 4th ending | 10 | 0 | 0.00% | 9.6 | 核心机制 | all-bosses | 观察 |
 | queens domain getting started | 10 | 0 | 0.00% | 8.5 | guide | all-bosses | 观察 |
 
-共 12 条候选，其中「该写」0 条。
+共 9 条候选，其中「该写」0 条。
 
 ## 只缺小节（已有页在排名，别新开页）
 
@@ -46,6 +43,7 @@
 | queens domain shop priority | 25 | 5.1 | endings-and-achievements |
 | queens domain every chest | 24 | 7.1 | all-bosses |
 | queens domain 3rd ending | 24 | 8.5 | endings-and-achievements |
+| queens domain auto put away items | 23 | 7.4 | beginner-guide |
 | queens domain can you get all endings in one playthrough | 23 | 8.7 | ancient-world-walkthrough |
 | queens domain first ending | 23 | 9.1 | all-bosses |
 | queens domain tower of knowledge secrets | 22 | 8.1 | all-bosses |
@@ -66,6 +64,7 @@
 | queens domain last boss | 16 | 4.9 | all-bosses |
 | queens domain tower of knowledge open window | 16 | 5.8 | all-bosses |
 | how many endings does queens domain have | 15 | 7.6 | all-bosses |
+| queens domain cant jump | 15 | 8.6 | beginner-guide |
 | queens domain collect every treasure | 15 | 9.6 | all-bosses |
 | queens domain tower of knowledge underground flesh | 15 | 9.7 | all-bosses |
 | queens domain what should i buy first | 15 | 7.3 | map-and-treasure-rooms |
