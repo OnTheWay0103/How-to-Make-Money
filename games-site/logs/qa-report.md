@@ -367,3 +367,22 @@ curl -s https://stagetourwiki.vercel.app/{,guides/setlist-songs,faq,tier-list,..
   - `glorytotheheroeswiki`：广告位两列（12-21 新站，已缺 1 天）；GSC 属性建/验证。
   - `gunfirerebornbuildswiki`（存量）：3 条结构层 SEO ERROR + 缺 GSC 属性，待决定改造成合规 wiki 站或从 wiki 矩阵迁出。
 - **遗留**：godzilla 12-21 大更新使多篇既有页过时（controller-rebinding/military-tanks-freeze/achievements/audio-sound-fix/adventure-challenge/unlock-all-monsters/tier-list/combat-mechanics/all-characters），建议安排校准轮（明细见 `logs/expand-godzillameleewiki-2026-12-22.md` §7）。
+
+---
+
+# QA Report — 2026-12-23 04:00 — 2 个扩充
+
+> 模式：**quick**（子 Agent 逐站执行，主 Agent 复核汇总）。全部 0 🔴 阻断。
+
+| 站点 | 任务 | 页面 | QA | 关键检查 |
+|---|---|---|---|---|
+| shiftatmidnightwiki | 扩充 | hat-hunter-achievement-guide（新页，1,324w，SVG+4 表，16 sources） | PASS | residue 0 / lint 0 ERROR / seo-check --live 0 / ad-slots --live 0 / build 99/99 / live 200 单 H1 / sitemap 94 含新页 |
+| godzillameleewiki | 扩充（校准） | controller-rebinding-guide（校准 1,499w，按 12-21 官方 patch notes）+ patch-notes 1 句同步 + SVG 更新 | PASS | residue 0 / lint 0 ERROR / seo-check --live 0 / ad-slots --live 0 / build 30/30 / live 200 单 H1 / sitemap 25 含新页 |
+
+- **虚构检查**：shiftatmidnight 新页逐条对照官方 1.2 公告、Steam 成就 API/schema 统计、Steam 讨论帖与社区指南；未确认项（官方帽数、Spin 细节、Xbox 成就列表）标 `[Unconfirmed]` / `[Community]`。godzilla 校准页逐字核对 12-21 官方 patch notes 与 Steam 讨论原帖，未确认项标 `[Unconfirmed]`。无竞品截图 / AI 假游戏画面。
+- **需人工**：
+  - `glorytotheheroeswiki`（D+2）：飞书「站点台账(人工)2026-12」广告位两列（zones 空）；GSC 属性未建（gsc-submit 报「GSC 里没有这个属性」）。
+  - `rejecteddraftwiki`（D+1）：广告位两列；GSC 属性未建；自动化台账缺行（--apply 时会补）。
+  - 存量 `gunfirerebornbuildswiki`：3 条结构层 SEO ERROR（空站：无攻略文件/sitemap 未读攻略/无 H1）+ 无 GSC 属性，待人工决策（改造成合规站或迁出矩阵）。
+  - 存量 `steclassbuildswiki`：无 GSC 属性。
+- **遗留**：godzilla 12-21 大更新后仍待校准页：military-tanks-freeze / achievements / audio-sound-fix / adventure-challenge / unlock-all-monsters / tier-list / combat-mechanics / all-characters（详见 `logs/expand-godzillameleewiki-2026-12-23.md` §7）。shiftatmidnight 可选后续校准：achievements-guide（仍写「exactly ten achievements」）、character-customization-guide（帽子数/解锁方式仍为未知）。

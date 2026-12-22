@@ -21,6 +21,7 @@ related:
   - mods-guide
   - multiplayer-faq-guide
   - beginner-guide
+  - hat-hunter-achievement-guide
 sources:
   - tier: "Official"
     title: "Xbox store listing — Shift At Midnight"

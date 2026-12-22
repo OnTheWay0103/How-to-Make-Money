@@ -111,7 +111,7 @@ Orga was toned down [Official]: Paralyzing Goo range, reaction level and stun du
 
 Yes. The notes list "Allow input remapping on PC keyboards", "Allow mouse use during pause menu" and "Multiple control schemes now supported. Can be changed in settings or via the pause menu." [Official]. That section also fixes missed Jump inputs (improving Burrow and Teleport combinations), misread diagonal inputs behind unreliable heavy attacks, weapon tap vs hold timing, and rear opponents blocking heavy attacks.
 
-Our [controller and rebinding guide](/guides/controller-rebinding-guide) reflects the pre-update build, when the game had no key rebinding. One December 21 bug report, "Rebindable Keys Don't Work", says "UP ARROW" was reported as already bound although nothing appeared bound to it, and asks for a way to unbind keys [Community] [Unconfirmed].
+Our [controller and rebinding guide](/guides/controller-rebinding-guide) now covers the post-update PC remapping and controller schemes, with the pre-update "no remapping" answer kept as history. One December 21 bug report, "Rebindable Keys Don't Work", says "UP ARROW" was reported as already bound although nothing appeared bound to it, and asks for a way to unbind keys [Community] [Unconfirmed].
 
 ## Are Unlocks Really Faster After the Update?
 

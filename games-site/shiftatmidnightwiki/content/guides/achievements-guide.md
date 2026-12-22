@@ -19,6 +19,7 @@ related:
   - story-walkthrough
   - save-system-and-cloud-guide
   - bug-fixes-stuck-items-softlocks
+  - hat-hunter-achievement-guide
 sources:
   - tier: "Official"
     title: "Steam — GetGlobalAchievementPercentagesForApp (gameid 3722330)"

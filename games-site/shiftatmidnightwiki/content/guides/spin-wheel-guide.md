@@ -19,6 +19,7 @@ related:
   - new-customers-guide
   - survival-strategies
   - multiplayer-faq-guide
+  - hat-hunter-achievement-guide
 sources:
   - tier: "Official"
     title: "Steam announcement — 'UPDATED DEMO THIS STEAM NEXT FEST' (app 3722330)"
