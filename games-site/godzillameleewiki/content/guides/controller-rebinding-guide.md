@@ -20,6 +20,7 @@ related:
   - beginner-guide
   - online-multiplayer-guide
   - faq-content
+  - december-21-update-patch-notes
 sources:
   - tier: "Official"
     title: "Steam store — 'Godzilla: Destroy All Monsters Melee Remastered'"

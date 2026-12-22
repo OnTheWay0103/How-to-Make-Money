@@ -18,6 +18,7 @@ related:
   - beginner-guide
   - combat-mechanics-guide
   - faq-content
+  - december-21-update-patch-notes
 sources:
   - tier: "Official"
     title: "Atari press release — 'Godzilla: Destroy All Monsters Melee Remastered Unleashes Today'"

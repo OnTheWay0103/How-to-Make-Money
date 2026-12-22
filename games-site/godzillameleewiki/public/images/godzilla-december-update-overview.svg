@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">Godzilla Melee Remastered December 21, 2026 major update overview</title>
+  <desc id="desc">An unofficial diagram summarizing the official December 21, 2026 First Major Update patch notes for Godzilla: Destroy All Monsters Melee Remastered. Five cards cover military changes such as the non-lethal threshold rising from 10% to 20% health and freeze tanks no longer freezing kaiju below 20% health; input changes including PC keyboard and mouse remapping, multiple controller schemes and jump and diagonal input fixes; gameplay changes including unblockable Rage Attacks and Mecha-King Ghidorah's Energy Shield needing one energy cell and one second of blocking; progression changes including reduced unlock rumors for Destoroyah and Mechagodzilla and weighted Battlegrounds and Forecasts that make Black and White appear far less often; and online and character fixes. A footer notes the developers said they are not doing a character balance pass in this update. Official source: Steam announcement checked December 22, 2026.</desc>
+
+  <defs>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="720" rx="18" fill="#0f172a"/>
+  <rect x="1" y="1" width="1198" height="718" rx="18" fill="none" stroke="#334155" stroke-width="2"/>
+
+  <text x="600" y="46" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="25" font-weight="700" fill="#f8fafc">Godzilla Melee Remastered — December 21, 2026 Update at a Glance</text>
+  <text x="600" y="72" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#94a3b8">Official Steam patch notes summarized December 22, 2026 · unofficial diagram</text>
+
+  <!-- Card 1: Military -->
+  <g filter="url(#shadow)">
+    <rect x="24" y="96" width="368" height="252" rx="14" fill="#111c33" stroke="#38bdf8" stroke-width="2"/>
+  </g>
+  <text x="44" y="130" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#38bdf8">Military &amp; freeze tanks</text>
+  <rect x="44" y="144" width="328" height="2" fill="#1e3a5f"/>
+  <text x="44" y="172" font-family="system-ui, sans-serif" font-size="13.5" fill="#e2e8f0">• Non-lethal threshold: 10% → 20% health</text>
+  <text x="44" y="198" font-family="system-ui, sans-serif" font-size="13.5" fill="#e2e8f0">• Freeze tanks stop freezing kaiju under 20% HP</text>
+  <text x="44" y="224" font-family="system-ui, sans-serif" font-size="13.5" fill="#e2e8f0">• Military spawning slowed 25%</text>
+  <text x="44" y="250" font-family="system-ui, sans-serif" font-size="13.5" fill="#e2e8f0">• Airstrike now unblockable</text>
+  <text x="44" y="276" font-family="system-ui, sans-serif" font-size="13.5" fill="#e2e8f0">• Vortaak damage changed to explosive; blocking</text>
+  <text x="54" y="296" font-family="system-ui, sans-serif" font-size="13.5" fill="#e2e8f0">cuts explosive damage by 75% (other energy 50%)</text>
+  <text x="44" y="326" font-family="system-ui, sans-serif" font-size="12" fill="#94a3b8">Source: [Official] Dec 21 patch notes</text>
+
+  <!-- Card 2: Input -->
+  <g filter="url(#shadow)">
+    <rect x="416" y="96" width="368" height="252" rx="14" fill="#111c33" stroke="#34d399" stroke-width="2"/>
+  </g>
+  <text x="436" y="130" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#34d399">Input &amp; controls</text>
+  <rect x="436" y="144" width="328" height="2" fill="#134e3a"/>
+  <text x="436" y="172" font-family="system-ui, sans-serif" font-size="13.5" fill="#e2e8f0">• PC keyboard remapping added</text>
+  <text x="436" y="198" font-family="system-ui, sans-serif" font-size="13.5" fill="#e2e8f0">• Mouse usable in the pause menu</text>
+  <text x="436" y="224" font-family="system-ui, sans-serif" font-size="13.5" fill="#e2e8f0">• Multiple controller schemes (settings / pause)</text>
+  <text x="436" y="250" font-family="system-ui, sans-serif" font-size="13.5" fill="#e2e8f0">• Missed Jump inputs fixed; Burrow / Teleport</text>
+  <text x="446" y="270" font-family="system-ui, sans-serif" font-size="13.5" fill="#e2e8f0">input combinations more reliable</text>
+  <text x="436" y="296" font-family="system-ui, sans-serif" font-size="13.5" fill="#e2e8f0">• Diagonal inputs fixed for heavy attacks</text>
+  <text x="436" y="326" font-family="system-ui, sans-serif" font-size="12" fill="#94a3b8">Source: [Official] Dec 21 patch notes</text>
+
+  <!-- Card 3: Combat / characters -->
+  <g filter="url(#shadow)">
+    <rect x="808" y="96" width="368" height="252" rx="14" fill="#111c33" stroke="#f472b6" stroke-width="2"/>
+  </g>
+  <text x="828" y="130" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#f472b6">Combat &amp; characters</text>
+  <rect x="828" y="144" width="328" height="2" fill="#4c1d3a"/>
+  <text x="828" y="172" font-family="system-ui, sans-serif" font-size="13.5" fill="#e2e8f0">• Rage Attacks now unblockable</text>
+  <text x="828" y="198" font-family="system-ui, sans-serif" font-size="13.5" fill="#e2e8f0">• MKG Energy Shield: 1 energy cell +</text>
+  <text x="838" y="218" font-family="system-ui, sans-serif" font-size="13.5" fill="#e2e8f0">1 second of blocking to activate</text>
+  <text x="828" y="244" font-family="system-ui, sans-serif" font-size="13.5" fill="#e2e8f0">• MKG shield no longer heals explosive /</text>
+  <text x="838" y="264" font-family="system-ui, sans-serif" font-size="13.5" fill="#e2e8f0">mystic damage (Military, Mothra airstrike)</text>
+  <text x="828" y="290" font-family="system-ui, sans-serif" font-size="13.5" fill="#e2e8f0">• Orga: Paralyzing Goo range, reaction</text>
+  <text x="838" y="310" font-family="system-ui, sans-serif" font-size="13.5" fill="#e2e8f0">and stun duration reduced</text>
+  <text x="828" y="334" font-family="system-ui, sans-serif" font-size="12" fill="#94a3b8">Source: [Official] Dec 21 patch notes</text>
+
+  <!-- Card 4: Progression -->
+  <g filter="url(#shadow)">
+    <rect x="24" y="372" width="368" height="252" rx="14" fill="#111c33" stroke="#f59e0b" stroke-width="2"/>
+  </g>
+  <text x="44" y="406" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#f59e0b">Progression &amp; menus</text>
+  <rect x="44" y="420" width="328" height="2" fill="#4a3208"/>
+  <text x="44" y="448" font-family="system-ui, sans-serif" font-size="13.5" fill="#e2e8f0">• Character rumor requirements reduced</text>
+  <text x="44" y="474" font-family="system-ui, sans-serif" font-size="13.5" fill="#e2e8f0">• Destoroyah and Mechagodzilla unlocks cut</text>
+  <text x="44" y="500" font-family="system-ui, sans-serif" font-size="13.5" fill="#e2e8f0">• Survival rumors complete on exit</text>
+  <text x="44" y="526" font-family="system-ui, sans-serif" font-size="13.5" fill="#e2e8f0">• Battlegrounds &amp; Forecasts weighted:</text>
+  <text x="54" y="546" font-family="system-ui, sans-serif" font-size="13.5" fill="#e2e8f0">Black &amp; White far less frequent</text>
+  <text x="44" y="572" font-family="system-ui, sans-serif" font-size="13.5" fill="#e2e8f0">• Low-power-mode save corruption fixed</text>
+  <text x="44" y="600" font-family="system-ui, sans-serif" font-size="12" fill="#94a3b8">Source: [Official] Dec 21 patch notes</text>
+
+  <!-- Card 5: Online & fixes -->
+  <g filter="url(#shadow)">
+    <rect x="416" y="372" width="368" height="252" rx="14" fill="#111c33" stroke="#a78bfa" stroke-width="2"/>
+  </g>
+  <text x="436" y="406" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#a78bfa">Online &amp; adventure fixes</text>
+  <rect x="436" y="420" width="328" height="2" fill="#2e2166"/>
+  <text x="436" y="448" font-family="system-ui, sans-serif" font-size="13.5" fill="#e2e8f0">• Online throws behave better (host-side</text>
+  <text x="446" y="468" font-family="system-ui, sans-serif" font-size="13.5" fill="#e2e8f0">warping, grabs during teleport / jump)</text>
+  <text x="436" y="494" font-family="system-ui, sans-serif" font-size="13.5" fill="#e2e8f0">• Prone monsters no longer snap upright</text>
+  <text x="436" y="520" font-family="system-ui, sans-serif" font-size="13.5" fill="#e2e8f0">• Monsters no longer get stuck on buildings</text>
+  <text x="436" y="546" font-family="system-ui, sans-serif" font-size="13.5" fill="#e2e8f0">• Gold Adventure Gauntlet: always 2 KOs</text>
+  <text x="436" y="572" font-family="system-ui, sans-serif" font-size="13.5" fill="#e2e8f0">• Adventure score reset after defeat fixed</text>
+  <text x="436" y="600" font-family="system-ui, sans-serif" font-size="12" fill="#94a3b8">Source: [Official] Dec 21 patch notes</text>
+
+  <!-- Card 6: Not a balance pass -->
+  <g filter="url(#shadow)">
+    <rect x="808" y="372" width="368" height="252" rx="14" fill="#111c33" stroke="#94a3b8" stroke-width="2"/>
+  </g>
+  <text x="828" y="406" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#cbd5e1">Not a balance pass</text>
+  <rect x="828" y="420" width="328" height="2" fill="#334155"/>
+  <text x="828" y="452" font-family="system-ui, sans-serif" font-size="13.5" fill="#e2e8f0">Official note: "we're sticking close to the</text>
+  <text x="828" y="474" font-family="system-ui, sans-serif" font-size="13.5" fill="#e2e8f0">original game data and NOT looking at</text>
+  <text x="828" y="496" font-family="system-ui, sans-serif" font-size="13.5" fill="#e2e8f0">character balance at this time."</text>
+  <text x="828" y="530" font-family="system-ui, sans-serif" font-size="13.5" fill="#e2e8f0">12 characters received targeted fixes or</text>
+  <text x="828" y="552" font-family="system-ui, sans-serif" font-size="13.5" fill="#e2e8f0">corrected damage values — see the</text>
+  <text x="828" y="574" font-family="system-ui, sans-serif" font-size="13.5" fill="#e2e8f0">full table in the guide.</text>
+  <text x="828" y="606" font-family="system-ui, sans-serif" font-size="12" fill="#94a3b8">Source: [Official] Dec 21 patch notes</text>
+
+  <text x="600" y="668" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13.5" font-weight="600" fill="#e2e8f0">Update: "First Major Update - Patch Notes for December 21, 2026" · Published December 21, 2026</text>
+  <text x="600" y="694" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#94a3b8">Original explanatory diagram by the site, built from the official Steam announcement — not game footage.</text>
+</svg>
