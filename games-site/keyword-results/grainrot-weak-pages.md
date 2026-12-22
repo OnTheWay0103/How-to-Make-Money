@@ -1,6 +1,6 @@
 # Grain Rot Wiki（grainrotwiki.vercel.app）弱页 — CTR 自参照
 
-- 数据窗口：2026-11-23 → 2026-12-20（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-11-24 → 2026-12-21（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算。
 - 筛选：曝光 ≥ 100；按平均排名分桶（1-3 / 4-10 / 11-20 / 21-50）；桶内少于 3 页一律「样本不足」不判定。
 - 判定：页面 CTR < 同桶中位数 × 0.5 → 改标题；倍数 = 本页 CTR ÷ 同桶中位数。
@@ -9,15 +9,15 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| / | 807 | 14 | 1.73% | 15.5 | 0.71% | 2.45 | grain rot | — |
-| /guides/how-to-repair-weapons-guide | 804 | 12 | 1.49% | 6.1 | — | — | grain rot how to repair weapons | 样本不足 |
-| /guides/game-mechanics-systems-guide | 687 | 4 | 0.58% | 15.0 | 0.71% | 0.82 | grain rot | — |
-| /guides/beginner-guide | 312 | 0 | 0.00% | 36.6 | — | — | grain rot | 样本不足 |
-| /guides/all-enemies-guide | 258 | 7 | 2.71% | 11.7 | 0.71% | 3.83 | grain rot enemies | — |
-| /guides | 218 | 1 | 0.46% | 6.5 | — | — | grain rot wiki | 样本不足 |
-| /guides/multiplayer-matchmaking-guide | 175 | 2 | 1.14% | 12.9 | 0.71% | 1.61 | grain rot how to invite friends | — |
-| /guides/outpost-upgrade-guide | 174 | 1 | 0.57% | 11.7 | 0.71% | 0.81 | grain rot basement upgrade | — |
-| /guides/solo-guide | 167 | 0 | 0.00% | 13.2 | 0.71% | 0.00 | grain rot guide | 改 title/description |
-| /guides/crafting-resources-guide | 157 | 1 | 0.64% | 19.4 | 0.71% | 0.90 | grain rot guide | — |
-| /guides/co-op-guide | 128 | 1 | 0.78% | 16.9 | 0.71% | 1.10 | how many players is grain rot | — |
+| /guides/how-to-repair-weapons-guide | 836 | 12 | 1.44% | 6.0 | — | — | grain rot how to repair weapons | 样本不足 |
+| / | 819 | 14 | 1.71% | 15.4 | 0.94% | 1.82 | grain rot | — |
+| /guides/game-mechanics-systems-guide | 712 | 4 | 0.56% | 14.7 | 0.94% | 0.60 | grain rot | — |
+| /guides/beginner-guide | 311 | 0 | 0.00% | 36.7 | — | — | grain rot | 样本不足 |
+| /guides/all-enemies-guide | 257 | 6 | 2.33% | 11.6 | 0.94% | 2.48 | grain rot enemies | — |
+| /guides | 233 | 2 | 0.86% | 6.5 | — | — | grain rot wiki | 样本不足 |
+| /guides/multiplayer-matchmaking-guide | 184 | 2 | 1.09% | 12.5 | 0.94% | 1.16 | grain rot how to invite friends | — |
+| /guides/outpost-upgrade-guide | 178 | 2 | 1.12% | 11.6 | 0.94% | 1.19 | grain rot basement upgrade | — |
+| /guides/solo-guide | 171 | 1 | 0.58% | 13.1 | 0.94% | 0.62 | grain rot guide | — |
+| /guides/crafting-resources-guide | 161 | 1 | 0.62% | 19.0 | 0.94% | 0.66 | grain rot guide | — |
+| /guides/co-op-guide | 126 | 1 | 0.79% | 17.0 | 0.94% | 0.84 | how many players is grain rot | — |
 

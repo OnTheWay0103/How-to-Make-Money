@@ -1,8 +1,8 @@
 # Dirt Town Wiki（dirttownwiki.vercel.app）GSC 缺口词
 
-- 数据窗口：2026-11-23 → 2026-12-20（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-11-24 → 2026-12-21（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
-- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 4 条、已有独立页 21 条、已有专门小节 5 条、只在正文提过 2 条。
+- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 4 条、已有独立页 21 条、已有专门小节 5 条、只在正文提过 3 条。
 
 > GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。
 
@@ -10,8 +10,8 @@
 
 | query | 曝光 | 点击 | CTR | 平均排名 | 建议页型 | 现有最接近的页 | 判定 |
 |---|---|---|---|---|---|---|---|
-| dirt town max players | 39 | 0 | 0.00% | 7.4 | 核心机制 | multiplayer-guide | 观察 |
-| who made dirt town | 16 | 0 | 0.00% | 6.6 | FAQ | beginner-guide | 观察 |
+| dirt town max players | 45 | 0 | 0.00% | 7.4 | 核心机制 | multiplayer-guide | 观察 |
+| who made dirt town | 20 | 0 | 0.00% | 7.0 | FAQ | beginner-guide | 观察 |
 
 共 2 条候选，其中「该写」0 条。
 
@@ -21,6 +21,7 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| dirt town first mission | 19 | 10.7 | beginner-guide |
-| dirt town more than 4 players | 10 | 6.1 | beginner-guide |
+| dirt town first mission | 25 | 9.4 | beginner-guide |
+| dirt town more than 4 players | 18 | 6.5 | beginner-guide |
+| dirt town split screen | 11 | 7.4 | beginner-guide |
 
