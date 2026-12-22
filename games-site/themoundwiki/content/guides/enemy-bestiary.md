@@ -3,8 +3,8 @@ title: "The Mound Enemies & Creatures Guide: Bestiary and Counters"
 description: "Every enemy in The Mound: Omen of Cthulhu — Y'm-bhi, Tue Tue, Mi-Go, Crawling Canopy, Tsathoggua and Frog-Fishman — with behaviour, counters and patch changes."
 category: "Guides"
 version: "1.1"
-updated: "2026-12-21"
-keywords: ["the mound enemies", "the mound creatures", "themound bestiary", "the mound enemy list", "the mound omen of cthulhu enemies", "themound ymbhi", "themound tue tue", "themound mi-go", "the mound tsathoggua", "the mound frog-fishman"]
+updated: "2026-12-23"
+keywords: ["the mound enemies", "the mound creatures", "themound bestiary", "the mound enemy list", "the mound omen of cthulhu enemies", "themound ymbhi", "themound tue tue", "themound mi-go", "the mound tsathoggua", "the mound frog-fishman", "the mound creature codex", "the mound creature codex locations", "themound codex pages"]
 related:
   - combat-survival-guide
   - weapons-guide
@@ -13,6 +13,8 @@ related:
   - coop-strategy-guide
   - stealth-guide
   - updates-patch-notes
+  - maps-locations-guide
+  - interactive-map-guide
 sources:
   - tier: "Official"
     title: "The Mound – Halloween Major Update: Cult of Tsathoggua"
@@ -94,6 +96,16 @@ sources:
     url: "https://pixlperfect.uk/the-mound-omen-of-cthulhu-drops-new-area-weapons/"
     date: "2026-11-03 (fetched 2026-12-21)"
     text: "Independent coverage confirming the free Cult of Tsathoggua update: Tsathoggua's Lair, the colossal entity is immune to normal weapons and drops the Eye of Servitude, and new enemies include the Frog-Fishman and more tentacle threats."
+  - tier: "Community"
+    title: "Gamer Guides — The Mound: Omen of Cthulhu Creature Codex database"
+    url: "https://www.gamerguides.com/the-mound-omen-of-cthulhu/database/creature-codex/creatures/"
+    date: "accessed 2026-12-23 via search index (direct fetch returned 403)"
+    text: "Third-party interactive-map database listing 13 creature codex entries — Deep One, Faceless One, Formless Spawn, Haunter of the Dark, Hound of Tindalos, People of K'n-yan, Flesh Shambler, Mi-Go, Prowler, Shoggoth Worm, Crawling Canopy, Tue Tue and Y'm-bhi. Map pins published for four entries on the Jungle map: Tue Tue at X 10629 Y 7066 (Fort table, 'pick this up to add a page to the Creature Codex'); Haunter of the Dark at X 10382 Y 8662 (Fort, opposite the Logbook tent); Faceless One at X 7327 Y 11968 (table near the northeastern gate); Shoggoth Worm at X 8455 Y 13151 (bench under shelter at the Fort)."
+  - tier: "Community"
+    title: "NTGame — The Mound: Omen of Cthulhu Enemy Guides"
+    url: "https://ntgame.com/en/the-mound/bosses/"
+    date: "last reviewed 2026-12-06; accessed 2026-12-23"
+    text: "Third-party enemy guide stating the Creature Codex has at least 13 named entries, inferred from codex achievements 'Pages Best Left Blank' (fill 7 pages) and 'The Horrors Named' (fill 13 pages). Reports no reliable source maps each creature to a page, no official complete bestiary, and no published health, damage or drop tables. Its named 'Bandurria' does not appear in the official corpus or in this site's earlier accuracy audit, so it is not repeated here."
 ---
 
 # The Mound Enemies & Creatures Guide: Bestiary and Counters
@@ -205,6 +217,32 @@ The update also added the Swivel Breech Flintlock, Hand Grenade and new occult i
 ## What's coming next
 
 The [Year One Roadmap](/guides/updates-patch-notes) (November 6, 2026) confirms Cult of Tsathoggua is the first of four free major updates. **Pirates of the South Sea** arrives this winter with a new map, new mode, new enemies, new weapons, new occult item, new sanity effects and additional treasure types. Later updates are not yet detailed.
+
+## The Mound Creature Codex: 13 Entries and Where to Find the Pages
+
+The **Creature Codex** is a collectible page log: pages are picked up in the world and added to your codex. No official announcement lists its entries, so everything below is third-party and should be treated as unverified against the developer's own record. [Third-party]
+
+A community database on Gamer Guides lists **13 Creature Codex entries**, and NTGame reaches the same floor from the achievement list: "Pages Best Left Blank" (fill 7 pages) and "The Horrors Named" (fill 13 pages). That makes 13 the best-supported count, but the in-game codex remains the authority. [Third-party]
+
+| Codex entry | Known map location | Source status |
+|---|---|---|
+| Tue Tue | The Jungle, X 10629 Y 7066 — sitting on a table at the Fort | Gamer Guides codex pin: "Pick this up to add a page to the Creature Codex" |
+| Haunter of the Dark | The Jungle, X 10382 Y 8662 — in the Fort, opposite the Logbook tent | Gamer Guides codex pin |
+| Faceless One | The Jungle, X 7327 Y 11968 — on a table near the northeastern gate | Gamer Guides codex pin |
+| Shoggoth Worm | The Jungle, X 8455 Y 13151 — on a bench under some shelter at the Fort | Gamer Guides codex pin |
+| Deep One | Not published in the sources we checked | Listed in Gamer Guides roster only |
+| Formless Spawn | Not published in the sources we checked | Listed in Gamer Guides roster only |
+| Hound of Tindalos | Not published in the sources we checked | Listed in Gamer Guides roster only |
+| People of K'n-yan | Not published in the sources we checked | Listed in Gamer Guides roster only |
+| Flesh Shambler | Not published in the sources we checked | Listed in Gamer Guides roster only |
+| Mi-Go | Not published in the sources we checked | Listed in Gamer Guides roster only |
+| Prowler | Not published in the sources we checked | Listed in Gamer Guides roster only |
+| Crawling Canopy | Not published in the sources we checked | Listed in Gamer Guides roster only |
+| Y'm-bhi | Not published in the sources we checked | Listed in Gamer Guides roster only |
+
+**How to use this table in a run.** The four published pins are all in the Jungle and three of them cluster around the Fort, so a Fort route that also grabs the logbook covers several codex pages in one trip. The remaining nine entries have no published coordinates that we could verify — do not trust a guide that gives exact numbers for them without a screenshot or map link. The codex is tracked in your journal; filling 7 pages and 13 pages unlocks the two codex achievements. [Third-party]
+
+**What to ignore.** NTGame also names a flying creature called "Bandurria", but this site's earlier audit found no documented creature by that name in the official announcements or review corpus, and that name does not appear in Gamer Guides' 13-entry roster either. It is not repeated here. For the verified, official creature behaviour, use the sections above; for map pins, see the [Maps and Locations guide](/guides/maps-locations-guide) and the [Interactive Map guide](/guides/interactive-map-guide).
 
 ## Accuracy note: names removed from this page
 

@@ -1,7 +1,7 @@
-# SEO 修复清单 — 2026-12-18
+# SEO 修复清单 — 2026-12-22
 
 站点：gotownwiki　模式：本地 + 线上
-ERROR 0 / WARN 55
+ERROR 0 / WARN 56
 
 ## ERROR（必须修）
 
@@ -41,6 +41,7 @@ ERROR 0 / WARN 55
 | P-TITLE-LEN | gotownwiki/content/guides/progression-guide.md | title 63 字符（口径 40–60） |
 | P-DESC-LEN | gotownwiki/content/guides/progression-guide.md | description 205 字符（口径 140–160） |
 | P-WORDS | gotownwiki/content/guides/progression-guide.md | 1012 词，低于项目口径 1200 |
+| P-INTERNAL | gotownwiki/content/guides/safe-code-guide.md | 站内攻略链接 2 条（建议 ≥3） |
 | P-TITLE-LEN | gotownwiki/content/guides/tips-and-tricks.md | title 29 字符（口径 40–60） |
 | P-WORDS | gotownwiki/content/guides/tips-and-tricks.md | 767 词，低于项目口径 1200 |
 | P-LEAD-LEN | gotownwiki/content/guides/tips-and-tricks.md | 首段 29 词（口径 40–60） |

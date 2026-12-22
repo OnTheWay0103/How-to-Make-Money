@@ -3,8 +3,8 @@ title: "Mycopunk Beginner Guide: First Hours and Early Upgrades"
 description: "What to do first in Mycopunk: the HUB-to-drop-pod loop, which employee to pick, how upgrades and patterns work, and the early unlocks worth aiming for."
 category: "Beginner"
 version: "2.0.5"
-updated: "2026-11-19"
-keywords: ["mycopunk beginner guide", "mycopunk tips and tricks", "mycopunk guide", "mycopunk how to play", "mycopunk first hours"]
+updated: "2026-12-23"
+keywords: ["mycopunk beginner guide", "mycopunk tips and tricks", "mycopunk guide", "mycopunk how to play", "mycopunk first hours", "mycopunk enemies", "mycopunk enemy types", "mycopunk overclocked enemies"]
 related:
   - characters-guide
   - weapons-guide
@@ -17,6 +17,12 @@ sources:
     text: "Mission failure when nobody reaches the Drop Pod; level 10 Diffraction Driver unlock; Fulfillments; minimum levels for Abomination Assault and Ouroboros - Steam 1.0 update notes, https://store.steampowered.com/news/app/3247750/view/1846651706696016, 2026-10-20"
   - tier: "Official"
     text: "Temporary upgrade storage above the grid holds 12 upgrades; cleansed upgrades count toward Fulfillments - Steam patch 2.0.4, https://store.steampowered.com/news/app/3247750/view/1847920302240090, 2026-10-30"
+  - tier: "Official"
+    text: "Enemy names and balance changes — Missilehead, Devastator, Amalgamation, Optical Jammer, Autocannon, Hornets and Overclocked Enemies — Steam 1.0 update notes, https://store.steampowered.com/news/app/3247750/view/1846651706696016, 2026-10-20"
+  - tier: "Community"
+    text: "Enemy roster, shell/core weak points, element weaknesses and boss tiers — Mycopunk Wiki Enemy Types, https://mycopunk-wiki.wiki/en/enemies/mycopunk-enemy-types/, updated 2026-10-21, accessed 2026-12-23"
+  - tier: "Community"
+    text: "Per-enemy Overclock chances (Grunts 0.1%, Brutes 10%, Missilehead 50%), shell HP multipliers and the expanded 38-entry enemy table — mycopunks.wiki Mycopunk Enemies, https://mycopunks.wiki/guides/mycopunk-enemies, updated 2026-10-25, accessed 2026-12-23"
   - tier: "Editorial"
     text: "The first-hour sequencing is our judgment based on the official patch notes and store copy; the game does not publish a recommended route"
 ---
@@ -115,6 +121,31 @@ Three failure modes show up repeatedly in the official notes:
 - **Ignoring threat level.** Threat 3 and 4 missions are referenced repeatedly as the place where enemy counts and Overclocked enemies matter. The notes also say the maximum enemy count on threat 3-4 is lowered when you play solo, which is a signal that those missions are tuned for groups.
 
 Co-op adds one more: revives. The 1.0 notes reference a "team revive screen effect", so the game expects teammates to pick each other up. Exact revive rules are not published in the notes we read, so treat community descriptions as `[Community]`.
+
+## Mycopunk Enemies: Shells, Cores and What to Break First
+
+Mycopunk does not use a single health bar per enemy. Since the 1.9 enemy update, most enemies are built from a **shell** (the outer body) and one or more **cores** (the glowing weak point), and dangerous parts are outlined in red. The fast way to kill anything is to strip the right shell part and then hit the exposed core — not to empty a magazine into the body. [Official]
+
+The table below combines the enemy names that appear in the official 1.0 notes with part and element details reported by community wikis. Treat the weak-point and element columns as community testing, not published numbers. [Community]
+
+| Enemy | Role | Where the core / weak point is | What to use | Field notes |
+|---|---|---|---|---|
+| Rocket Grunt | Light infantry, most common | Backpack is the core | Shock disables its rockets | Drops Saxonite; worth clearing at high threat |
+| Pixie | Fast melee swarmer | Tiny core, fragile shell | Cryo slows the rush | Can be one-shot |
+| Hornet | Mid-range sniper | Core in the tail | Shock breaks its lock | Awkward while flying as Glider |
+| Autocannon | Stationary turret | Fixed core on the back | Plasma burns the core; cryo freezes, acid strips | Common in City and Desert |
+| Pummeler | Slow heavy melee | Back-mounted reactor behind the shell | Acid strips the armor first | Often escorted by a Grunt |
+| Brute | Walking heavy | Chest plate and arms; core exposed once both arms are gone | Focus the arms, then the chest | A surviving sensor can call reinforcements |
+| Missilehead | Mobile artillery boss | Missile pod array first, then the glowing chest core | Shock on the pods, plasma on the core | Listed among the 1.0 enemy changes; highest Overclock chance |
+| Devastator | Siege boss / Abomination | Shield array, then the central spine | Acid strips shields; blood exploits the exposed spine | Titan City and Tundra, plus Oxythane Breach |
+| Optical Jammer | Medium-range specialist | No published weak point — kill it fast | High burst damage or plasma burn | Jams the HUD and blinds the squad; added in 1.0 |
+
+Two rules apply across the whole roster:
+
+- **Overclocked enemies are a threat-level problem.** The 1.0 notes name Overclocked Enemies as a higher-threat mechanic and say Overclocked explosions deal "way more damage to enemies." Community data lists the Overclock chance as roughly **0.1% for Grunts, 10% for Brutes and 50% for Missilehead**, and says Overclocked enemies hit harder while also taking more damage. [Community]
+- **Bosses are part-based too.** The Amalgamation is a timed core burst: clear nearby Brutes and Pummelers, open the shell with acid, then switch to burst weapons for the core window. That is the same shell-then-core rule as a regular Grunt, just on a bigger target. [Community]
+
+If you want the full 38-entry community roster with shell HP multipliers, it lives on the community wikis linked in the sources. This guide only lists the enemies you will meet in your first few missions and the ones the official notes call out by name.
 
 ## A First-Hour Checklist
 

@@ -123,3 +123,45 @@
 ## 剩余队列
 
 214 条队列中 3 条由本次 3 个页面级事项覆盖；其余 211 条在 `logs/maintenance/2026-12-23/skips-round3.json` 按行记录跳过理由（沿用前轮 196 / 已覆盖 6 / 错配 9）。无因「素材不足」留待明天处理的条目。
+
+---
+
+# 旧站维护补页执行结果 2026-12-23（07:41 队列，round 4）
+
+队列：`logs/maintenance/2026-12-23/queue.json`（generatedAt 2026-12-22T23:41:00Z，128 条，12 站：sephiriawiki / themoundwiki / cpm2wiki / moonlightpeakswiki / gonefishingwiki / gotownwiki / zedzonewiki / mycopunkwiki / groundbranchwiki / warhammersurvivorswiki / footballlifesimulatorwiki / spiritvalewiki；GSC 窗口 2026-11-24 → 2026-12-21）。
+
+说明：128 行中 113 行与 12-19～12-23 前几轮逐页复核/执行结论一致（GSC 窗口滚动重复出现），沿用前轮判定；15 行为首次评估（zedzone 7 / warhammer 2 / themound 5 / gotown 1 / mycopunk 1）。首次评估中 3 条落成 **3 个页面级事项（2 个 add-section + 1 个 new-page）**，其余 12 条为已覆盖或错配，全部 125 条跳过行写进 `logs/maintenance/2026-12-23/skips-round4.json`。
+
+## 已处理（3 个页面级事项，覆盖 3 条队列行）
+
+| 站点 | 关键词（代表） | 动作 | 目标页 / 线上 URL | 补充内容 | 非文字元素 |
+|---|---|---|---|---|---|
+| mycopunkwiki | mycopunk enemies（GSC 16 曝光，pos 5.94，score 20） | add-section | `/guides/beginner-guide` | 新增 H2「Mycopunk Enemies: Shells, Cores and What to Break First」：shell/core 机制（1.9 敌人更新，官方）、9 行敌人表（Rocket Grunt / Pixie / Hornet / Autocannon / Pummeler / Brute / Missilehead / Devastator / Optical Jammer：角色、core 位置、元素/对策、备注）；Overclocked 段（官方 1.0 notes + 社区 0.1%/10%/50% 概率标 [Community]）；Amalgamation 核心爆发打法；keywords 补 3 个，updated 2026-12-23；sources 补 3 条（官方 1.0 notes 敌人条目 + Mycopunk Wiki Enemy Types 2026-10-21 + mycopunks.wiki Enemies 2026-10-25） | 9 行结构化数据表 |
+| gotownwiki | gogo town safe code（autocomplete，coverage none，score 40） | new-page | `https://gotownwiki.vercel.app/guides/safe-code-guide`（新文件 `safe-code-guide.md`） | 新建页：无固定通用 safe code，代码由 Agent Peanut 在 Train Station 给（开发者 Steam 讨论回复 "Look for some Town Co. Agents"）；前置条件表 7 行；安全箱位置（Town Centre 西北，Drill Tool，购买地块不解锁）；bunker key / Town Deed 9 步路线；Bunker Network 4 区域表；Jailbreak codes 与平台解锁序列（10 个一次性码表）与安全箱区分；FAQ 5 条；sources 6 条（Official 1 + Community 4 + Editorial 1）；related 5 条 | 3 张结构化数据表（前置条件 7 行 / Bunker 5 行 / Jailbreak 码 10 行） |
+| themoundwiki | the mound creature codex locations（autocomplete，score 40） | add-section | `/guides/enemy-bestiary` | 新增 H2「The Mound Creature Codex: 13 Entries and Where to Find the Pages」：标注 [Third-party]；13 条目与成就阈值（Pages Best Left Blank 7 页 / The Horrors Named 13 页）；13 行 Codex 表（4 个已公布坐标：Tue Tue 10629/7066、Haunter of the Dark 10382/8662、Faceless One 7327/11968、Shoggoth Worm 8455/13151，其余 9 条未公布）；说明不采信 Bandurria（前审计 0 命中）；keywords 补 3 个，related 补 maps-locations-guide / interactive-map-guide，updated 2026-12-23；sources 补 2 条 Community（Gamer Guides Creature Codex 数据库 403 经搜索索引读取 + NTGame 2026-12-06 复核） | 13 行结构化数据表 |
+
+## 跳过（其余 125 行已写进 `logs/maintenance/2026-12-23/skips-round4.json`）
+
+- **沿用前轮判定 113 行**（12-19～12-23 已逐页复核/执行，GSC 窗口滚动重复）：sephiriawiki 16、cpm2wiki 17、moonlightpeakswiki 17、zedzonewiki 9、warhammersurvivorswiki 24、themoundwiki 1（elder guardian minecraft 错配）、gotownwiki 5、gonefishingwiki 4、mycopunkwiki 4、groundbranchwiki 5、footballlifesimulatorwiki 3、spiritvalewiki 5。逐行理由见 skips-round4.json。
+- **本轮首次评估且跳过 12 行**：
+  - zedzonewiki 7 行均为已覆盖：best negative traits → zed-zone-best-build 负 traits 表（8 行）；map size / full map / interactive map / z zone map → zed-zone-base-building 已有 H2「ZED ZONE Map Size, Full Map and Interactive Map」三小节；dedicated server → zed-zone-multiplayer 已写明未确认（[Unconfirmed]）。
+  - warhammersurvivorswiki 2 行均为已覆盖：enhancements tier list → unlock-guide H2「Warhammer Survivors Enhancements Tier List」；imperial shipyard walkthrough → stages-guide H2「Imperial Shipyard Walkthrough」+ 四个 H3。
+  - themoundwiki 4 行为错配（棒球投手丘 ×2 / can the pitcher be on the mound without the ball / Mount & Blade solo）。
+
+## 验证证据
+
+- `node scripts/lint-guides.mjs <site>`：3 站 0 ERROR（mycopunkwiki 1 WARN：beginner-guide 1958 字超 1600 提示；gotownwiki 4 WARN 均为既有页面 sources-tier；themoundwiki 3 WARN 含既有 H1/长度）
+- `node scripts/check-site-residue.mjs <site>`：3 站无模板残留
+- `node scripts/seo-check.mjs --site <site> --live --report logs/seo-fix-<site>.md`：3 站 exit 0、ERROR 0（mycopunk 11 WARN / gotown 56 WARN / themound 94 WARN，均为既有 canonical、词数、首段、内链等）
+- `node scripts/check-ad-slots.mjs <site> --live`：3 站 exit 0（1/1 通过）
+- `pnpm build`：3 站 exit 0；构建产物：`beginner-guide.html` H1=1、含「Mycopunk Enemies: Shells, Cores」×4、4 张 table；`safe-code-guide.html` H1=1、含「Go-Go Town Safe Code」×12、3 张 table；`enemy-bestiary.html` H1=1、含「The Mound Creature Codex」×4、6 张 table
+- 部署：`NODE_OPTIONS="--require /tmp/vercel-dns-patch.cjs" zsh deploy-wiki-site.sh <site>` exit 0，写入 `logs/deploy-log.jsonl`（mycopunkwiki 07:44:22 / gotownwiki 07:45:06 / themoundwiki 07:45:50）；脚本报 alias → 未知，下方线上复验确认
+- 线上复验（`dig +short @1.1.1.1` + `curl --resolve`）：
+  - `https://mycopunkwiki.vercel.app/guides/beginner-guide` HTTP 200、H1=1、命中「Mycopunk Enemies: Shells, Cores」×4；sitemap 含 beginner-guide
+  - `https://gotownwiki.vercel.app/guides/safe-code-guide` HTTP 200、H1=1、命中「Go-Go Town Safe Code」×12；sitemap 含 safe-code-guide
+  - `https://themoundwiki.vercel.app/guides/enemy-bestiary` HTTP 200、H1=1、命中「The Mound Creature Codex」×4；sitemap 含 enemy-bestiary
+- 本轮 1 个新 URL（gotownwiki safe-code-guide，新页面无旧 URL 需 301），2 个原页 add-section；非文字元素均为结构化数据表（9 行 / 3 张表 / 13 行），未新增图片文件。未改 `lib/seo-config.ts` / `lib/adsterra-zones.ts`，未新建站点。
+
+## 剩余队列
+
+128 条队列中 3 条由本次 3 个页面级事项覆盖；其余 125 条在 `logs/maintenance/2026-12-23/skips-round4.json` 按行记录跳过理由（已覆盖 116 / 错配 9），无因「素材不足」留待明天处理的条目。
