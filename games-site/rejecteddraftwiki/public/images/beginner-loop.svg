@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" role="img" aria-labelledby="title desc">
+  <title id="title">Rejected Draft opening loop for new players</title>
+  <desc id="desc">A diagram of the Rejected Draft early loop: challenge a sketch in the Gallery, read its printed reward, spend currencies in the shop using the NEW filter, and Redraw early for the 1,000 Quintessence bonus and Masterpiece Archive skills.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#67e8f9"/>
+    </marker>
+  </defs>
+  <rect width="900" height="520" rx="14" fill="#0d1117"/>
+  <text x="40" y="46" fill="#ffffff" font-family="system-ui, sans-serif" font-size="22" font-weight="700">Rejected Draft Opening Loop — Early Access (Dec 2026)</text>
+  <text x="40" y="70" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="13">Combat runs automatically; your decisions are who to fight, what to buy, and when to Redraw</text>
+
+  <rect x="40" y="100" width="185" height="96" rx="10" fill="#0e1b20" stroke="#1d3038"/>
+  <text x="132" y="128" text-anchor="middle" fill="#67e8f9" font-family="system-ui, sans-serif" font-size="15" font-weight="700">1. Pick a sketch</text>
+  <text x="132" y="150" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">Gallery shows the card</text>
+  <text x="132" y="166" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">and its printed reward</text>
+  <text x="132" y="182" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">Fight out of order if stuck</text>
+
+  <line x1="225" y1="148" x2="255" y2="148" stroke="#67e8f9" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="260" y="100" width="185" height="96" rx="10" fill="#0e1b20" stroke="#1d3038"/>
+  <text x="352" y="128" text-anchor="middle" fill="#67e8f9" font-family="system-ui, sans-serif" font-size="15" font-weight="700">2. Win or Flee</text>
+  <text x="352" y="150" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">Flee costs 5s, defeat 10s</text>
+  <text x="352" y="166" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">(community-reported)</text>
+  <text x="352" y="182" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">First wins add Glossary value</text>
+
+  <line x1="445" y1="148" x2="475" y2="148" stroke="#67e8f9" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="480" y="100" width="185" height="96" rx="10" fill="#0e1b20" stroke="#1d3038"/>
+  <text x="572" y="128" text-anchor="middle" fill="#67e8f9" font-family="system-ui, sans-serif" font-size="15" font-weight="700">3. Spend on a wall</text>
+  <text x="572" y="150" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">Press NEW not ALL BUY</text>
+  <text x="572" y="166" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">Buy the stat that answers</text>
+  <text x="572" y="182" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">your current blocker</text>
+
+  <line x1="665" y1="148" x2="695" y2="148" stroke="#67e8f9" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="700" y="100" width="160" height="96" rx="10" fill="#1a130a" stroke="#6b4e16"/>
+  <text x="780" y="128" text-anchor="middle" fill="#fbbf24" font-family="system-ui, sans-serif" font-size="15" font-weight="700">4. Redraw early</text>
+  <text x="780" y="150" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">First bonus: 1,000 QE</text>
+  <text x="780" y="166" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">Spend in Masterpiece</text>
+  <text x="780" y="182" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">Archive skills</text>
+
+  <path d="M780 196 V236 H132 V226" fill="none" stroke="#67e8f9" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+  <text x="456" y="230" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">next run is stronger — Glossary, Feat Medals and Archive persist</text>
+
+  <rect x="40" y="270" width="405" height="220" rx="10" fill="#0e1b20" stroke="#1d3038"/>
+  <text x="60" y="298" fill="#ffffff" font-family="system-ui, sans-serif" font-size="15" font-weight="700">First sketches (community-reported rewards)</text>
+  <text x="60" y="324" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="12">Stick Man · ATK +1, GRA +2</text>
+  <text x="60" y="346" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="12">Smudge · HP +6, GRA +6</text>
+  <text x="60" y="368" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="12">Perspective Block · HP +9, ATK +0.9, GRA +9</text>
+  <text x="60" y="396" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="12">Bats · faster attack speed</text>
+  <text x="60" y="418" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="12">Stick Knight · Armor</text>
+  <text x="60" y="440" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="12">Contrast Crusher · Armor Penetration</text>
+  <text x="60" y="468" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">Repeat wins fall to 50% and cap near 10 (community)</text>
+
+  <rect x="455" y="270" width="405" height="220" rx="10" fill="#0e1b20" stroke="#1d3038"/>
+  <text x="475" y="298" fill="#ffffff" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Developer's rough upgrade priority</text>
+  <text x="475" y="324" fill="#67e8f9" font-family="system-ui, sans-serif" font-size="12">1. Rarity chances</text>
+  <text x="475" y="346" fill="#67e8f9" font-family="system-ui, sans-serif" font-size="12">2. Generators</text>
+  <text x="475" y="368" fill="#67e8f9" font-family="system-ui, sans-serif" font-size="12">3. ATK and min/max damage</text>
+  <text x="475" y="390" fill="#67e8f9" font-family="system-ui, sans-serif" font-size="12">4. Time acceleration</text>
+  <text x="475" y="412" fill="#67e8f9" font-family="system-ui, sans-serif" font-size="12">5. Decay factor</text>
+  <text x="475" y="434" fill="#67e8f9" font-family="system-ui, sans-serif" font-size="12">6. HP · 7. Currency exponents · 8. Free tools</text>
+  <text x="475" y="468" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">Developer calls the list rough; treat it as a default order</text>
+</svg>

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" role="img" aria-labelledby="title desc">
+  <title id="title">Rejected Draft Feat Medal contribution to Feat Mult</title>
+  <desc id="desc">A diagram showing a Feat Medal achieved at about one tenth bonus, enhanced in universe 00-0000 to full Feat Medal Base, multiplying together into Feat Mult applied to all currency rewards before exponents, with three economy skills raising the base.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#67e8f9"/>
+    </marker>
+  </defs>
+  <rect width="900" height="520" rx="14" fill="#0d1117"/>
+  <text x="40" y="46" fill="#ffffff" font-family="system-ui, sans-serif" font-size="22" font-weight="700">How Feat Medals Feed Feat Mult</text>
+  <text x="40" y="70" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="13">Community-documented formulas; checked against the Steam store page and developer replies (Dec 2026)</text>
+
+  <rect x="40" y="102" width="200" height="104" rx="10" fill="#0e1b20" stroke="#1d3038"/>
+  <text x="140" y="130" text-anchor="middle" fill="#67e8f9" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Medal achieved</text>
+  <text x="140" y="154" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="12">Contributes about 1/10</text>
+  <text x="140" y="174" text-anchor="middle" fill="#fbbf24" font-family="monospace" font-size="12">1 + (Base - 1) / 10</text>
+  <text x="140" y="192" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">Example: Base 1.10x → 1.01x</text>
+
+  <line x1="240" y1="154" x2="270" y2="154" stroke="#67e8f9" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="275" y="102" width="210" height="104" rx="10" fill="#0e1b20" stroke="#1d3038"/>
+  <text x="380" y="130" text-anchor="middle" fill="#67e8f9" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Enhance in 00-0000</text>
+  <text x="380" y="154" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="12">Cost rises each time; paid from</text>
+  <text x="380" y="170" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="12">your largest currency balance</text>
+  <text x="380" y="190" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">Multiversal medals arrive enhanced</text>
+
+  <line x1="485" y1="154" x2="515" y2="154" stroke="#67e8f9" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="520" y="102" width="200" height="104" rx="10" fill="#0b1a14" stroke="#1f4d38"/>
+  <text x="620" y="130" text-anchor="middle" fill="#34d399" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Enhanced medal</text>
+  <text x="620" y="154" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="12">Contributes the full</text>
+  <text x="620" y="174" text-anchor="middle" fill="#34d399" font-family="monospace" font-size="13">Feat Medal Base</text>
+  <text x="620" y="192" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">Example: 1.10x</text>
+
+  <line x1="720" y1="154" x2="750" y2="154" stroke="#67e8f9" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="755" y="102" width="105" height="104" rx="10" fill="#1a130a" stroke="#6b4e16"/>
+  <text x="807" y="132" text-anchor="middle" fill="#fbbf24" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Feat Mult</text>
+  <text x="807" y="156" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">All medals</text>
+  <text x="807" y="172" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">multiply</text>
+  <text x="807" y="188" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">together</text>
+
+  <path d="M807 206 V244 H140 V226" fill="none" stroke="#67e8f9" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+  <text x="470" y="240" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">Feat Mult multiplies every currency reward BEFORE exponents apply</text>
+
+  <rect x="40" y="270" width="405" height="214" rx="10" fill="#0e1b20" stroke="#1d3038"/>
+  <text x="60" y="298" fill="#ffffff" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Three economy skills raise the Base</text>
+  <text x="60" y="326" fill="#67e8f9" font-family="system-ui, sans-serif" font-size="13">Investment Plan   +0.0001</text>
+  <text x="60" y="350" fill="#67e8f9" font-family="system-ui, sans-serif" font-size="13">Venture Capital   +0.001</text>
+  <text x="60" y="374" fill="#67e8f9" font-family="system-ui, sans-serif" font-size="13">Market Dominance  +0.005</text>
+  <text x="60" y="404" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">Medals persist through Reincarnation along with</text>
+  <text x="60" y="420" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">Cards and Brushes. Enhanced medal counts matter:</text>
+  <text x="60" y="436" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">a player reported attempting PR-1 with 63 total and</text>
+  <text x="60" y="452" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">43 enhanced medals; dev called PR-1 difficult.</text>
+  <text x="60" y="474" fill="#6b7280" font-family="system-ui, sans-serif" font-size="10">Community-reported skill values</text>
+
+  <rect x="455" y="270" width="405" height="214" rx="10" fill="#0e1b20" stroke="#1d3038"/>
+  <text x="475" y="298" fill="#ffffff" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Seven Feat Medal categories</text>
+  <text x="475" y="324" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="12">General · Glossary · Shop · Multiversal</text>
+  <text x="475" y="348" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="12">Feng Shui · Specs · True Feats</text>
+  <rect x="475" y="366" width="365" height="40" rx="8" fill="#111c22" stroke="#1d3038"/>
+  <text x="490" y="391" fill="#fbbf24" font-family="system-ui, sans-serif" font-size="12">Medal X-Ray (Shop) reveals hidden Feng Shui, Specs, True Feats tasks</text>
+  <text x="475" y="430" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">Steam: 208 achievements. Community index: 209 medals</text>
+  <text x="475" y="446" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">(Wired for Failure has no Steam achievement).</text>
+  <text x="475" y="462" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">Easy Mode auto-enhances but disables achievements</text>
+  <text x="475" y="478" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">and leaderboard submissions.</text>
+</svg>

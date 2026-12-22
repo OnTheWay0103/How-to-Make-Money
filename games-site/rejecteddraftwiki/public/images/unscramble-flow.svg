@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" role="img" aria-labelledby="title desc">
+  <title id="title">Rejected Draft Unscramble flow in the Glossary</title>
+  <desc id="desc">A diagram of the Rejected Draft Unscramble flow: an Encountered sketch shows a scrambled name, the player types a guess in Solve Name within the Glossary, a correct guess marks the sketch Unscrambled, and the separate guarantee control can then select it for a future Redraw.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#67e8f9"/>
+    </marker>
+  </defs>
+  <rect width="900" height="520" rx="14" fill="#0d1117"/>
+  <text x="40" y="46" fill="#ffffff" font-family="system-ui, sans-serif" font-size="22" font-weight="700">Rejected Draft Unscramble Flow — Glossary</text>
+  <text x="40" y="70" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="13">Letters shuffle within each word only (v0.97) · name check is case-insensitive · solving is not a victory</text>
+
+  <rect x="40" y="102" width="185" height="112" rx="10" fill="#0e1b20" stroke="#1d3038"/>
+  <text x="132" y="130" text-anchor="middle" fill="#67e8f9" font-family="system-ui, sans-serif" font-size="15" font-weight="700">1. Encountered</text>
+  <text x="132" y="152" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">Sketch appears in Glossary</text>
+  <text x="132" y="170" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">with a scrambled name</text>
+  <text x="132" y="192" text-anchor="middle" fill="#fbbf24" font-family="monospace" font-size="12">Kcits Nam  →  Stick Man</text>
+
+  <line x1="225" y1="158" x2="255" y2="158" stroke="#67e8f9" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="260" y="102" width="185" height="112" rx="10" fill="#0e1b20" stroke="#1d3038"/>
+  <text x="352" y="130" text-anchor="middle" fill="#67e8f9" font-family="system-ui, sans-serif" font-size="15" font-weight="700">2. Solve Name</text>
+  <text x="352" y="152" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">Type a guess in the field;</text>
+  <text x="352" y="170" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">work one word at a time</text>
+  <text x="352" y="192" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">spaces &amp; punctuation stay</text>
+
+  <line x1="445" y1="158" x2="475" y2="158" stroke="#67e8f9" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="480" y="102" width="185" height="112" rx="10" fill="#0b1a14" stroke="#1f4d38"/>
+  <text x="572" y="130" text-anchor="middle" fill="#34d399" font-family="system-ui, sans-serif" font-size="15" font-weight="700">3. Unscrambled</text>
+  <text x="572" y="152" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">Marks the sketch discovered</text>
+  <text x="572" y="170" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">Name Drop True Feat unlocked</text>
+  <text x="572" y="192" text-anchor="middle" fill="#f87171" font-family="system-ui, sans-serif" font-size="11">Does NOT defeat or reward</text>
+
+  <line x1="665" y1="158" x2="695" y2="158" stroke="#67e8f9" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="700" y="102" width="160" height="112" rx="10" fill="#1a130a" stroke="#6b4e16"/>
+  <text x="780" y="130" text-anchor="middle" fill="#fbbf24" font-family="system-ui, sans-serif" font-size="15" font-weight="700">4. Guarantee</text>
+  <text x="780" y="152" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">Separate control selects</text>
+  <text x="780" y="170" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">the sketch for a future</text>
+  <text x="780" y="188" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">Redraw guarantee slot</text>
+
+  <rect x="40" y="248" width="405" height="236" rx="10" fill="#0e1b20" stroke="#1d3038"/>
+  <text x="60" y="276" fill="#ffffff" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Word-length reference (community index)</text>
+  <text x="60" y="302" fill="#9ca3af" font-family="monospace" font-size="12">Stick Man            5 + 3    Scrap</text>
+  <text x="60" y="322" fill="#9ca3af" font-family="monospace" font-size="12">Smudge               6        Scrap</text>
+  <text x="60" y="342" fill="#9ca3af" font-family="monospace" font-size="12">Perspective Block    11 + 5   Scrap</text>
+  <text x="60" y="362" fill="#9ca3af" font-family="monospace" font-size="12">Danger Noodle        6 + 6    Scrap</text>
+  <text x="60" y="382" fill="#9ca3af" font-family="monospace" font-size="12">Coffee Stain         6 + 5    Scrap</text>
+  <text x="60" y="402" fill="#9ca3af" font-family="monospace" font-size="12">Clockwork Heart      9 + 5    Rough</text>
+  <text x="60" y="422" fill="#9ca3af" font-family="monospace" font-size="12">Duct-Taped Banana    10 + 6   Masterpiece</text>
+  <text x="60" y="442" fill="#9ca3af" font-family="monospace" font-size="12">Mobius Strip         6 + 5    Masterpiece</text>
+  <text x="60" y="468" fill="#6b7280" font-family="system-ui, sans-serif" font-size="11">Default index lists 208 sketches; spoilers view 232 (rejecteddraft.org)</text>
+
+  <rect x="455" y="248" width="405" height="236" rx="10" fill="#0e1b20" stroke="#1d3038"/>
+  <text x="475" y="276" fill="#ffffff" font-family="system-ui, sans-serif" font-size="15" font-weight="700">What Unscramble links to</text>
+  <text x="475" y="304" fill="#67e8f9" font-family="system-ui, sans-serif" font-size="13">Name Drop (True Feat) — unscramble any sketch</text>
+  <text x="475" y="326" fill="#67e8f9" font-family="system-ui, sans-serif" font-size="13">Planned Reunion (True Feat) — guarantee an</text>
+  <text x="475" y="344" fill="#67e8f9" font-family="system-ui, sans-serif" font-size="13">unscrambled sketch, then beat it that Redraw</text>
+  <text x="475" y="372" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="12">Glossary entries feed the permanent ATK/HP</text>
+  <text x="475" y="390" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="12">multiplier; sources disagree on whether</text>
+  <text x="475" y="408" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="12">unscramble alone claims it or a first win does.</text>
+  <text x="475" y="436" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="12">Guarantees apply before Redraw — pair with</text>
+  <text x="475" y="454" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="12">Masterpiece-tier sketches for best value.</text>
+  <text x="475" y="474" fill="#6b7280" font-family="system-ui, sans-serif" font-size="10">Community-reported details; verify in the in-game Glossary</text>
+</svg>

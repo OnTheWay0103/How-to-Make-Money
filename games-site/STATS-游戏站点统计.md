@@ -71,7 +71,7 @@
 | 60 | 🆕 voidbreakerwiki | ❓ | 6 | voidbreakerwiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 | 61 | 🆕 tapetotapewiki | ❓ | 7 | tapetotapewiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 | 62 | 🆕 saloonsimulatorwiki | ❓ | 8 | saloonsimulatorwiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
-| 63 | 🆕 godzillameleewiki | ❓ | 16 | godzillameleewiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
+| 63 | 🆕 godzillameleewiki | ❓ | 17 | godzillameleewiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 | 64 | 🆕 zedzonewiki | ❓ | 8 | zedzonewiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 | 65 | 🆕 warhammersurvivorswiki | ❓ | 9 | warhammersurvivorswiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 | 66 | 🆕 tcgcardshopsimulatorwiki | ❓ | 8 | tcgcardshopsimulatorwiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
@@ -129,6 +129,7 @@
 | 118 | 🆕 winxclubmoonlightquestwiki | ❓ | 8 | winxclubmoonlightquestwiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 | 119 | 🆕 dumpstergangwiki | ❓ | 8 | dumpstergangwiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 | 120 | 🆕 glorytotheheroeswiki | ❓ | 8 | glorytotheheroeswiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
+| 121 | 🆕 rejecteddraftwiki | ❓ | 8 | rejecteddraftwiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 <!-- AUTO-END:overview-table -->
 
 ---
@@ -218,11 +219,11 @@
 <!-- AUTO-START:summary -->
 | 指标 | 数值 |
 |------|:--:|
-| **总站点数** | 120 |
-| **总攻略数** | 1746 |
-| **Vercel 部署** | 120/120 ✅ |
-| **GA4 已配置** | 120/120 |
-| **GSC 文件部署** | 120/120 ✅（账户级令牌，所有站共用同一文件） |
+| **总站点数** | 121 |
+| **总攻略数** | 1755 |
+| **Vercel 部署** | 121/121 ✅ |
+| **GA4 已配置** | 121/121 |
+| **GSC 文件部署** | 121/121 ✅（账户级令牌，所有站共用同一文件） |
 <!-- AUTO-END:summary -->
 
 | **Dashboard 注册** | 39/41（anomalypresidentwiki 本次已加入，PENDING；⚠️ doloctownwiki/sovereigntowerwiki 未注册 dashboard——预存在缺口，待主 Agent 补）；PENDING 待 GA4 Property 后补 propertyId：bombananawiki/crimsonmoonwiki/welcomeelderfieldwiki/fallentearwiki/anomalypresidentwiki |

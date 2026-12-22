@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" role="img" aria-labelledby="title desc">
+  <title id="title">Rejected Draft prestige ladder from Redraw to Reincarnation</title>
+  <desc id="desc">A diagram of Rejected Draft progression layers: Redraw claims Quintessence and resets the run, the Masterpiece Archive spends Quintessence on permanent skills, Paragon encounters are special fights, defeating The Artist unlocks Multiversal Reincarnation across alternate universes.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#67e8f9"/>
+    </marker>
+  </defs>
+  <rect width="900" height="520" rx="14" fill="#0d1117"/>
+  <text x="40" y="46" fill="#ffffff" font-family="system-ui, sans-serif" font-size="22" font-weight="700">Rejected Draft Prestige Ladder — Early Access (Dec 2026)</text>
+  <text x="40" y="70" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="13">Redraw is the soft reset; Reincarnation is the hard reset unlocked after The Artist</text>
+
+  <rect x="40" y="104" width="180" height="118" rx="10" fill="#1a130a" stroke="#6b4e16"/>
+  <text x="130" y="132" text-anchor="middle" fill="#fbbf24" font-family="system-ui, sans-serif" font-size="15" font-weight="700">1. Redraw</text>
+  <text x="130" y="154" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">Soft prestige reset</text>
+  <text x="130" y="172" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">Claims Pending Quintessence</text>
+  <text x="130" y="190" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">First Redraw: +1,000 QE bonus</text>
+  <text x="130" y="208" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">Resets the current run</text>
+
+  <line x1="220" y1="163" x2="252" y2="163" stroke="#67e8f9" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="257" y="104" width="190" height="118" rx="10" fill="#0e1b20" stroke="#1d3038"/>
+  <text x="352" y="132" text-anchor="middle" fill="#67e8f9" font-family="system-ui, sans-serif" font-size="15" font-weight="700">2. Masterpiece Archive</text>
+  <text x="352" y="154" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">Permanent skill tree</text>
+  <text x="352" y="172" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">Reward decay, time bonuses,</text>
+  <text x="352" y="190" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">Rough rarity, HP, ATK, tools,</text>
+  <text x="352" y="208" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">Auto-Redraw &amp; rarity sliders</text>
+
+  <line x1="447" y1="163" x2="479" y2="163" stroke="#67e8f9" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="484" y="104" width="170" height="118" rx="10" fill="#0e1b20" stroke="#1d3038"/>
+  <text x="569" y="132" text-anchor="middle" fill="#67e8f9" font-family="system-ui, sans-serif" font-size="15" font-weight="700">3. Paragon fights</text>
+  <text x="569" y="154" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">Nascent, Awakened,</text>
+  <text x="569" y="172" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">Transcendent, False Paragon</text>
+  <text x="569" y="190" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">Not a reset by themselves</text>
+  <text x="569" y="208" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">Formerly Magnum Opus</text>
+
+  <line x1="654" y1="163" x2="686" y2="163" stroke="#67e8f9" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="691" y="104" width="169" height="118" rx="10" fill="#0b1a14" stroke="#1f4d38"/>
+  <text x="775" y="132" text-anchor="middle" fill="#34d399" font-family="system-ui, sans-serif" font-size="15" font-weight="700">4. Reincarnation</text>
+  <text x="775" y="154" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">Unlocked after defeating</text>
+  <text x="775" y="172" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">The Artist</text>
+  <text x="775" y="190" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">19 community-documented</text>
+  <text x="775" y="208" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">universes · first/repeat clears</text>
+
+  <rect x="40" y="252" width="405" height="232" rx="10" fill="#0e1b20" stroke="#1d3038"/>
+  <text x="60" y="280" fill="#ffffff" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Redraw resets (current run)</text>
+  <text x="60" y="308" fill="#f87171" font-family="system-ui, sans-serif" font-size="12">× Gallery progress, currencies, stats, victories</text>
+  <text x="60" y="330" fill="#f87171" font-family="system-ui, sans-serif" font-size="12">× Shop tools and upgrades</text>
+  <text x="60" y="352" fill="#f87171" font-family="system-ui, sans-serif" font-size="12">× Other Conceptual Synthesizer content</text>
+  <text x="60" y="384" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">Softcap: first threshold 1,000 Pending QE,</text>
+  <text x="60" y="402" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">then Lifetime QE; production halves each</text>
+  <text x="60" y="420" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">time pending doubles past it; every 10th tier steeper</text>
+  <text x="60" y="446" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">Community-reported mechanics (in-game tutorial figures)</text>
+
+  <rect x="455" y="252" width="405" height="232" rx="10" fill="#0e1b20" stroke="#1d3038"/>
+  <text x="475" y="280" fill="#ffffff" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Redraw keeps (permanent)</text>
+  <text x="475" y="308" fill="#34d399" font-family="system-ui, sans-serif" font-size="12">✓ Glossary unlocks</text>
+  <text x="475" y="330" fill="#34d399" font-family="system-ui, sans-serif" font-size="12">✓ Feat Medals (enhanced in universe 00-0000)</text>
+  <text x="475" y="352" fill="#34d399" font-family="system-ui, sans-serif" font-size="12">✓ Masterpiece Archive skills</text>
+  <text x="475" y="374" fill="#34d399" font-family="system-ui, sans-serif" font-size="12">✓ Graphite Concept Milestones</text>
+  <text x="475" y="400" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">Reincarnation keeps Feat Medals, Cards and</text>
+  <text x="475" y="418" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">Brushes; Temporal Skip / Battle Speedup charges</text>
+  <text x="475" y="436" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">and Curator's Choice also carry over</text>
+  <text x="475" y="462" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">Official (Steam): defeat Artist opens Reincarnation;</text>
+  <text x="475" y="478" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">final 5 Universes and ultimate ending before 1.0</text>
+</svg>

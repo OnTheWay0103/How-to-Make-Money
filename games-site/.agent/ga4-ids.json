@@ -210,5 +210,9 @@
   "glorytotheheroeswiki": {
     "gaId": "G-JV5FTHSG13",
     "propertyId": "571244732"
+  },
+  "rejecteddraftwiki": {
+    "gaId": "G-1VVZPPW2JW",
+    "propertyId": "571351920"
   }
 }

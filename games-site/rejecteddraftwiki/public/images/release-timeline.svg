@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" role="img" aria-labelledby="title desc">
+  <title id="title">Rejected Draft release and Early Access timeline</title>
+  <desc id="desc">A timeline of Rejected Draft milestones: October 16 development update, October 29 launch announcement, November 4 launch features, November 11 Early Access launch, November 24 award nomination, and December 8 player statistics and holiday codes, plus the planned 2 to 3 month Early Access window.</desc>
+  <rect width="900" height="520" rx="14" fill="#0d1117"/>
+  <text x="40" y="46" fill="#ffffff" font-family="system-ui, sans-serif" font-size="22" font-weight="700">Rejected Draft — Release and Early Access Timeline</text>
+  <text x="40" y="70" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="13">Steam Early Access · appid 4574820 · developer Kuzzi · publisher KuzziGames · state 22 Dec 2026</text>
+
+  <line x1="60" y1="130" x2="840" y2="130" stroke="#1d3038" stroke-width="4"/>
+
+  <circle cx="100" cy="130" r="8" fill="#67e8f9"/>
+  <text x="100" y="112" text-anchor="middle" fill="#67e8f9" font-family="system-ui, sans-serif" font-size="12" font-weight="700">Oct 16</text>
+  <rect x="40" y="152" width="180" height="86" rx="10" fill="#0e1b20" stroke="#1d3038"/>
+  <text x="130" y="176" text-anchor="middle" fill="#ffffff" font-family="system-ui, sans-serif" font-size="12" font-weight="700">Dev update</text>
+  <text x="130" y="196" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="10">Solo dev, scope grew</text>
+  <text x="130" y="212" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="10">5,000-hour roadmap</text>
+  <text x="130" y="228" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="10">1M+ hours already played</text>
+
+  <circle cx="260" cy="130" r="8" fill="#67e8f9"/>
+  <text x="260" y="112" text-anchor="middle" fill="#67e8f9" font-family="system-ui, sans-serif" font-size="12" font-weight="700">Oct 29</text>
+  <rect x="185" y="256" width="170" height="86" rx="10" fill="#0e1b20" stroke="#1d3038"/>
+  <text x="270" y="280" text-anchor="middle" fill="#ffffff" font-family="system-ui, sans-serif" font-size="12" font-weight="700">Launch announced</text>
+  <text x="270" y="300" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="10">Nov 11, 6:00 AM PST</text>
+  <text x="270" y="316" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="10">$12.99 · 24% off to Nov 24</text>
+  <text x="270" y="332" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="10">Demo: 100+ hours</text>
+  <line x1="260" y1="138" x2="260" y2="256" stroke="#1d3038" stroke-width="2"/>
+
+  <circle cx="400" cy="130" r="8" fill="#67e8f9"/>
+  <text x="400" y="112" text-anchor="middle" fill="#67e8f9" font-family="system-ui, sans-serif" font-size="12" font-weight="700">Nov 4</text>
+  <rect x="315" y="152" width="180" height="86" rx="10" fill="#0e1b20" stroke="#1d3038"/>
+  <text x="405" y="176" text-anchor="middle" fill="#ffffff" font-family="system-ui, sans-serif" font-size="12" font-weight="700">Launch feature preview</text>
+  <text x="405" y="196" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="10">Reincarnation · Brushes</text>
+  <text x="405" y="212" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="10">Cards · achievements · boards</text>
+  <text x="405" y="228" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="10">Demo carries over (1e51 QE)</text>
+
+  <circle cx="540" cy="130" r="10" fill="#fbbf24"/>
+  <text x="540" y="112" text-anchor="middle" fill="#fbbf24" font-family="system-ui, sans-serif" font-size="13" font-weight="700">Nov 11</text>
+  <rect x="450" y="256" width="185" height="86" rx="10" fill="#1a130a" stroke="#6b4e16"/>
+  <text x="542" y="280" text-anchor="middle" fill="#fbbf24" font-family="system-ui, sans-serif" font-size="12" font-weight="700">Early Access launch</text>
+  <text x="542" y="300" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="10">Windows · macOS · Linux</text>
+  <text x="542" y="316" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="10">11 languages · single-player</text>
+  <text x="542" y="332" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="10">50 leaderboards</text>
+  <line x1="540" y1="140" x2="540" y2="256" stroke="#1d3038" stroke-width="2"/>
+
+  <circle cx="680" cy="130" r="8" fill="#67e8f9"/>
+  <text x="680" y="112" text-anchor="middle" fill="#67e8f9" font-family="system-ui, sans-serif" font-size="12" font-weight="700">Nov 24</text>
+  <rect x="600" y="152" width="160" height="86" rx="10" fill="#0e1b20" stroke="#1d3038"/>
+  <text x="680" y="176" text-anchor="middle" fill="#ffffff" font-family="system-ui, sans-serif" font-size="12" font-weight="700">Award nomination</text>
+  <text x="680" y="196" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="10">Steam Awards 2026</text>
+  <text x="680" y="212" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="10">"Defies Description"</text>
+  <text x="680" y="228" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="10">nomination pitch</text>
+
+  <circle cx="800" cy="130" r="8" fill="#34d399"/>
+  <text x="800" y="112" text-anchor="middle" fill="#34d399" font-family="system-ui, sans-serif" font-size="12" font-weight="700">Dec 8</text>
+  <rect x="720" y="256" width="150" height="86" rx="10" fill="#0b1a14" stroke="#1f4d38"/>
+  <text x="795" y="280" text-anchor="middle" fill="#34d399" font-family="system-ui, sans-serif" font-size="12" font-weight="700">25-day stats</text>
+  <text x="795" y="300" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="10">10,000+ players</text>
+  <text x="795" y="316" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="10">12 updates · 1.75M hours</text>
+  <text x="795" y="332" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="10">4 holiday codes</text>
+  <line x1="800" y1="138" x2="800" y2="256" stroke="#1d3038" stroke-width="2"/>
+
+  <rect x="40" y="366" width="405" height="122" rx="10" fill="#0e1b20" stroke="#1d3038"/>
+  <text x="60" y="394" fill="#ffffff" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Price snapshot (Dec 22, 2026)</text>
+  <text x="60" y="420" fill="#fbbf24" font-family="system-ui, sans-serif" font-size="13">$12.99 list → $10.39 at 20% off</text>
+  <text x="60" y="442" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">Store promotion ends January 4 · regional pricing varies</text>
+  <text x="60" y="462" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">Early Access Q&amp;A: no current plan to change price at 1.0</text>
+  <text x="60" y="480" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">No microtransactions, paid boosts or premium currency</text>
+
+  <rect x="455" y="366" width="405" height="122" rx="10" fill="#0e1b20" stroke="#1d3038"/>
+  <text x="475" y="394" fill="#ffffff" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Early Access outlook</text>
+  <text x="475" y="420" fill="#67e8f9" font-family="system-ui, sans-serif" font-size="12">Planned EA length: approximately 2–3 months (EA Q&amp;A)</text>
+  <text x="475" y="442" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">500+ hours of content already in EA</text>
+  <text x="475" y="462" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">Final 5 Universes + ultimate ending before 1.0, free (Dec 8)</text>
+  <text x="475" y="480" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">Developer hiatus until January 2027</text>
+</svg>

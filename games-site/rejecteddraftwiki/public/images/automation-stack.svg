@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" role="img" aria-labelledby="title desc">
+  <title id="title">Rejected Draft automation layers</title>
+  <desc id="desc">A diagram showing Rejected Draft automation layers: battle controls Auto-Challenge and Auto-Retry in the Protocols column, Portfolio Review and Sketch Hiding, per-upgrade automation toggles beside Max, Auto-Redraw, and offline progress.</desc>
+  <rect width="900" height="520" rx="14" fill="#0d1117"/>
+  <text x="40" y="46" fill="#ffffff" font-family="system-ui, sans-serif" font-size="22" font-weight="700">Rejected Draft Automation Stack — Early Access (Dec 2026)</text>
+  <text x="40" y="70" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="13">Battle controls and upgrade automation are separate surfaces — check both</text>
+
+  <rect x="40" y="96" width="820" height="72" rx="10" fill="#0e1b20" stroke="#1d3038"/>
+  <text x="60" y="124" fill="#67e8f9" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Layer 1 · Battle Protocols (Protocols column, right side)</text>
+  <text x="60" y="146" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="12">Auto-Challenge: repeat the same enemy while you survive   ·   Auto-Retry: restart after defeat   ·   Active Protocols: 6 toggles</text>
+
+  <rect x="40" y="178" width="820" height="72" rx="10" fill="#0e1b20" stroke="#1d3038"/>
+  <text x="60" y="206" fill="#67e8f9" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Layer 2 · Gallery automation (Sketch Hiding + Portfolio Review)</text>
+  <text x="60" y="228" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="12">Portfolio Review advances to the next unmaxed sketch; hide walls so it does not stall; Portfolio Prioritizer sets up to 3 priority groups</text>
+
+  <rect x="40" y="260" width="820" height="72" rx="10" fill="#0e1b20" stroke="#1d3038"/>
+  <text x="60" y="288" fill="#67e8f9" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Layer 3 · Upgrade automation (Stat Upgrades tab)</text>
+  <text x="60" y="310" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="12">Each upgrade has an auto-buy toggle to the right of the Max button   ·   Max Buy purchases the maximum affordable levels in one click</text>
+
+  <rect x="40" y="342" width="405" height="76" rx="10" fill="#0e1b20" stroke="#1d3038"/>
+  <text x="60" y="370" fill="#67e8f9" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Layer 4 · Auto-Redraw</text>
+  <text x="60" y="392" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="12">Triggers on softcap tier, minutes elapsed, or new sketch rarity; can run ALL MAX</text>
+
+  <rect x="455" y="342" width="405" height="76" rx="10" fill="#1a130a" stroke="#6b4e16"/>
+  <text x="475" y="370" fill="#fbbf24" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Idle &amp; offline progress</text>
+  <text x="475" y="392" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="12">Offline progress confirmed by Dec 8, 2026 announcement; Redraws are not simulated offline</text>
+
+  <rect x="40" y="432" width="820" height="56" rx="10" fill="#111c22" stroke="#1d3038"/>
+  <text x="60" y="456" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="12">Battle Speedup is charge-based in Early Access (demo had permanent 2x).  Codes DOUBLEBATTLESPEEDPLEASE (+30m) and</text>
+  <text x="60" y="474" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="12">LAUNCHPARTYBATTLES (+60m) add charge.  Number Notation: Settings → Appearance.  Minigame Practice: Settings → Help &amp; Community.</text>
+</svg>

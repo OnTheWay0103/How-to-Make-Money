@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" role="img" aria-labelledby="title desc">
+  <title id="title">Rejected Draft Feng Shui medal Gallery arrangement example</title>
+  <desc id="desc">A diagram of a Gallery row showing the Stick Army Feng Shui group of Stick Man, Stick Knight and Stick Ribs placed contiguously with unrelated sketches hidden, under the default sort order.</desc>
+  <rect width="900" height="520" rx="14" fill="#0d1117"/>
+  <text x="40" y="46" fill="#ffffff" font-family="system-ui, sans-serif" font-size="22" font-weight="700">Feng Shui Medals — Contiguous Gallery Group Example</text>
+  <text x="40" y="70" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="13">Example: Stick Army (Stick Man, Stick Knight, Stick Ribs) · reference 0.9762 · Early Access Dec 2026</text>
+
+  <text x="40" y="112" fill="#fbbf24" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Gallery row (default sort order)</text>
+
+  <rect x="40" y="128" width="160" height="98" rx="10" fill="#0e1b20" stroke="#1d3038" stroke-dasharray="5 4"/>
+  <text x="120" y="166" text-anchor="middle" fill="#6b7280" font-family="system-ui, sans-serif" font-size="12">hidden</text>
+  <text x="120" y="186" text-anchor="middle" fill="#6b7280" font-family="system-ui, sans-serif" font-size="11">unrelated sketch</text>
+
+  <rect x="215" y="128" width="150" height="98" rx="10" fill="#0b1a14" stroke="#34d399" stroke-width="2"/>
+  <text x="290" y="164" text-anchor="middle" fill="#34d399" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Stick Man</text>
+  <text x="290" y="186" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">Scrap</text>
+
+  <rect x="375" y="128" width="150" height="98" rx="10" fill="#0b1a14" stroke="#34d399" stroke-width="2"/>
+  <text x="450" y="164" text-anchor="middle" fill="#34d399" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Stick Knight</text>
+  <text x="450" y="186" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">Scrap</text>
+
+  <rect x="535" y="128" width="150" height="98" rx="10" fill="#0b1a14" stroke="#34d399" stroke-width="2"/>
+  <text x="610" y="164" text-anchor="middle" fill="#34d399" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Stick Ribs</text>
+  <text x="610" y="186" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">Scrap</text>
+
+  <rect x="700" y="128" width="160" height="98" rx="10" fill="#0e1b20" stroke="#1d3038" stroke-dasharray="5 4"/>
+  <text x="780" y="166" text-anchor="middle" fill="#6b7280" font-family="system-ui, sans-serif" font-size="12">hidden</text>
+  <text x="780" y="186" text-anchor="middle" fill="#6b7280" font-family="system-ui, sans-serif" font-size="11">unrelated sketch</text>
+
+  <path d="M215 244 H685" stroke="#34d399" stroke-width="2"/>
+  <path d="M215 238 V250 M685 238 V250" stroke="#34d399" stroke-width="2"/>
+  <text x="450" y="266" text-anchor="middle" fill="#34d399" font-family="system-ui, sans-serif" font-size="12">contiguous run — no unrelated sketch between them · order does not matter</text>
+
+  <rect x="40" y="290" width="405" height="194" rx="10" fill="#0e1b20" stroke="#1d3038"/>
+  <text x="60" y="318" fill="#ffffff" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Why a Feng Shui medal may not trigger</text>
+  <text x="60" y="346" fill="#f87171" font-family="system-ui, sans-serif" font-size="12">× Non-default Gallery sort order</text>
+  <text x="60" y="370" fill="#f87171" font-family="system-ui, sans-serif" font-size="12">× An unrelated sketch sits between group cards</text>
+  <text x="60" y="394" fill="#f87171" font-family="system-ui, sans-serif" font-size="12">× One required sketch is missing from the Gallery</text>
+  <text x="60" y="418" fill="#f87171" font-family="system-ui, sans-serif" font-size="12">× Wrong art version for Frutchy Five / Plus Eight</text>
+  <text x="60" y="442" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">Fix: switch to default sort, hide everything not required,</text>
+  <text x="60" y="460" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">place the group as one block, then unhide later.</text>
+
+  <rect x="455" y="290" width="405" height="194" rx="10" fill="#0e1b20" stroke="#1d3038"/>
+  <text x="475" y="318" fill="#ffffff" font-family="system-ui, sans-serif" font-size="15" font-weight="700">All 11 Feng Shui medal groups</text>
+  <text x="475" y="344" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="12">Stick Army · Two Hearts · Workspace Disaster</text>
+  <text x="475" y="364" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="12">Frutchy Five · Flight Risk · Staring Contest</text>
+  <text x="475" y="384" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="12">Plus Eight · Soul Reaper Society · Pocket Monsters</text>
+  <text x="475" y="404" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="12">Wraeclast Exile · Defense of the Canvas</text>
+  <rect x="475" y="424" width="365" height="44" rx="8" fill="#111c22" stroke="#1d3038"/>
+  <text x="490" y="444" fill="#fbbf24" font-family="system-ui, sans-serif" font-size="11">Frutchy Five &amp; Plus Eight check the current art version's</text>
+  <text x="490" y="460" fill="#fbbf24" font-family="system-ui, sans-serif" font-size="11">artist credit, not the sketch name.</text>
+</svg>

@@ -751,4 +751,9 @@ export const SITES: SiteConfig[] = [
     propertyId: '571244732',
     gaId: 'G-JV5FTHSG13',
   },
+  {
+    name: 'Rejected Draft Wiki',
+    propertyId: '571351920',
+    gaId: 'G-1VVZPPW2JW',
+  },
 ];
