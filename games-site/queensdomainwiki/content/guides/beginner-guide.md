@@ -3,7 +3,7 @@ title: "Queen's Domain Beginner Guide: First Hours Tips"
 description: "New to Queen's Domain? Learn how the Power Meter really works, when to charge, how Crystal Monument saves punish death, and the early route worth taking."
 category: "Beginner"
 version: "1.0"
-updated: "2026-11-25"
+updated: "2026-12-23"
 date: "2026-11-25"
 keywords:
   - "queen's domain beginner guide"
@@ -14,6 +14,10 @@ keywords:
   - "queen's domain tips"
   - "queen's domain how to save"
   - "queen's domain status effects"
+  - "queens domain cant jump"
+  - "queens domain how to jump higher"
+  - "queens domain double jump"
+  - "queens domain wind dash"
 related:
   - weapons-and-evolutions
   - all-bosses
@@ -37,6 +41,21 @@ sources:
     url: "https://showgamer.com/en/guides/7178-queen-s-domain-sovety-novichkam-pered-nachalom-prohozhdeniya"
     date: "2026-11-25 (accessed)"
     text: "Power Meter 'determines how much damage your melee attacks inflict'; empty meter deals 'almost no damage'; charging turns the meter blue and blocks sprint, Wind Dash and throwing; 'no automatic checkpoints'; resting restores Life Points and clears status but 'respawns defeated enemies'; 'Broiled Meat permanently increases Attack Power'; nine listed status effects; shop 'becomes available after defeating the first boss'."
+  - tier: "Community"
+    title: "QueensDomain.xyz - How to Jump Ledges and Wind Dash in Queen's Domain"
+    url: "https://queensdomain.xyz/guides/jump-and-dash"
+    date: "2026-12-23 (fetched)"
+    text: "A normal jump is limited; long gaps need the Holy Sword's wind dash from the Shrine Guardian; 'Each of the five Wind Gems adds one air dash'; jump then hold dash to chain air dashes; 'You cannot dash or throw while a charge is winding up'."
+  - tier: "Community"
+    title: "Queen's Domain Forum - Cestus Jump and How to Jump Higher"
+    url: "https://www.queensdomain.forum/en/weapons/queens-domain-cestus-jump"
+    date: "2026-12-23 (fetched)"
+    text: "Cestus costs 20 coins from the shop vendor and gives a midair uppercut for extra height; trigger it near the peak of the jump; Pandora Blade adds forward fall dashes; Holy Sword Endu air dash unlocks after the Shrine Guardian."
+  - tier: "Community"
+    title: "GamesRor - Queen's Domain Tips and Tricks"
+    url: "https://gamesror.com/games/queen-s-domain-tips-and-tricks"
+    date: "2026-12-23 (fetched)"
+    text: "Wind Dash has its own button: Ctrl by default on keyboard, right bumper or R1 on controller, and works without the sword equipped; the Cestus secondary attack is an uppercut you use after a jump to reach higher starting points."
   - tier: "Editorial"
     title: "Route order, mistake list and FAQ"
     url: "https://queensdomainwiki.vercel.app/guides/beginner-guide"
@@ -113,6 +132,25 @@ The opening is more open than it first appears, but three beats are close to man
 
 Do not treat the island as a checklist. The world is interconnected, and a wrong turn can drop you into an area two tiers above you. If enemies take a tiny fraction of their health bar from a full-meter hit, you are in the wrong place; leave and come back with a better weapon. The [Map and Treasure Rooms Guide](/guides/map-and-treasure-rooms) explains how to navigate without a map.
 
+## Why Can't You Jump Higher in Queen's Domain?
+
+There is no double jump. A normal jump clears low steps and short gaps, and that is all the base jump does — long gaps need the **Wind Dash** you get from the Shrine Guardian's Holy Sword Endu. If a jump looks impossible, you are missing a movement upgrade, not a hidden button. [Community]
+
+- **Wind Dash** unlocks when you beat the Shrine Guardian in the Shrine of Endu, the same fight that grants the Holy Sword Endu. It works as an air dash: jump, then hold dash to chain. It has its own button — **Ctrl** on keyboard by default, or **R1 / right bumper** on a controller — and works without the sword equipped. [Community]
+- **Wind Gems** add air-dash charges. Community guides describe five Wind Gems, each adding one separate extra dash in the air rather than making a single dash longer. While a charged attack is winding up you cannot dash or throw, so charging is not a substitute for movement. [Community]
+- **Cestus uppercut** is the early pseudo-double-jump. Buy the Cestus from Umbada's shop for 20 Ancient Coins, equip it, jump, and use its secondary attack near the peak of the arc for extra height. Community reports are divided on whether the generous height is fully intended, but it reliably reaches ledges the base jump misses. [Community]
+- **Pandora Blade** adds forward fall dashes that can extend a jump, but it needs practice: mistimed inputs waste the altitude. [Community]
+
+| Method | What it does | How to unlock | Notes |
+|---|---|---|---|
+| Basic jump | Low steps and short gaps only | From the start | No double jump exists |
+| Wind Dash | Air dash after a jump (hold dash to chain) | Beat the Shrine Guardian | Own button: Ctrl (keyboard) / R1 or right bumper |
+| Wind Gem charges | One extra air dash per gem | Collect Wind Gems around the island | Five gems reported; each adds a separate charge |
+| Cestus uppercut | Extra upward lift after a jump | 20 Ancient Coins at Umbada's shop | Trigger near the apex of the jump |
+| Pandora Blade | Forward dashes while falling | Found in the world; equip the blade | Mistimed inputs lose altitude |
+
+A practical rule for a gap you keep missing: confirm you have the Holy Sword Endu and at least one Wind Gem, then jump and hold dash. If the ledge still beats you, you are short a gem or the Cestus, not a secret jump command. [Community]
+
 ## Six mistakes that cost the most time
 
 1. **Mashing on an empty Power Meter.** You deal almost no damage and stay in range of the counterattack.
@@ -135,6 +173,9 @@ There is no character creator; you play a fixed protagonist. Progression comes f
 
 **How long is the game?**
 Media coverage describes a 40+ hour campaign, but that figure is editorial rather than an official playtime. Expect substantially longer if you explore without a map and hunt the optional bosses.
+
+**Why can't I jump across this gap?**
+There is no double jump. Beat the Shrine Guardian for the Holy Sword Endu and Wind Dash, then hold dash after a jump; each Wind Gem adds another air dash charge. The Cestus from Umbada's shop (20 coins) adds an uppercut lift.
 
 ## Bottom line
 

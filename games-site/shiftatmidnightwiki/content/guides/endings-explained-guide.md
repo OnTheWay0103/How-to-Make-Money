@@ -3,8 +3,8 @@ title: "Shift At Midnight Ending Explained: What Each Ending Really Means"
 description: "Shift At Midnight's story and ending explained. What the True Ending, Grave Decision and Empty Home mean, who the Dentist really is, the sheriff theory, and the story questions the community still hasn't answered."
 category: "Guides"
 version: "1.0"
-updated: '2026-12-16'
-keywords: ["shift at midnight ending explained", "shift at midnight ending meaning", "shift at midnight explained", "shift at midnight story explained", "shift at midnight lore", "shift at midnight who is the dentist", "shift at midnight ending explained reddit", "shift at midnight tv tropes", "shift at midnight tropes", "shift at midnight horror tropes"]
+updated: '2026-12-23'
+keywords: ["shift at midnight ending explained", "shift at midnight ending meaning", "shift at midnight explained", "shift at midnight story explained", "shift at midnight lore", "shift at midnight who is the dentist", "shift at midnight ending explained reddit", "shift at midnight tv tropes", "shift at midnight tropes", "shift at midnight horror tropes", "shift at midnight good ending", "shift at midnight best ending", "shift at midnight happy ending"]
 related:
   - endings-guide
   - story-walkthrough
@@ -25,6 +25,11 @@ sources:
     url: "https://deltiasgaming.com/shift-at-midnight-complete-story-and-endings-explained/"
     date: "2026-12-16 (search index; direct fetch 403)"
     text: "Community story explainer covering the gas-station frame, the Dentist, the sheriff and the three endings."
+  - tier: "Community"
+    title: "Tpose Gaming - Shift at Midnight Endings Explained (Save Pet or Save Clyde)"
+    url: "https://tposegaming.com/shift-at-midnight-endings/"
+    date: "2026-12-23 (fetched)"
+    text: "Calls the True Ending 'the good ending': 'save up enough of your own money to pay the surgery bill yourself'; achievement 'Keep both your Pet and Clyde alive'; Grave Decision means calling the sheriff and Clyde is 'gone for good'; Empty Home means Clyde lives but the pet dies."
   - tier: "Editorial"
     text: "The trope labels in the TV Tropes section are applied by us to the game's documented plot and mechanics; a TV Tropes site search on 2026-12-16 did not return a dedicated Shift At Midnight work page."
 ---
@@ -52,6 +57,20 @@ The name says it all — it's not a "bad" ending mechanically (your pet survives
 ### Empty Home — "You ran out of time"
 
 You declined the call but fell short on cash. Clyde survives — he never came, so he never died — and your pet dies. Players consistently report this as the most quietly brutal ending: no monster killed you, no dramatic sacrifice, just an empty house. It's the ending that happens to players who overspend on pet medicine early or bleed personal funds into store supplies.
+
+## Which Shift At Midnight Ending Is the Good Ending?
+
+The **True Ending** is the good ending. You decline Clyde's offer after Night 12, pay the $250 surgery from your own personal cash by Night 13, and both your pet and Sheriff Clyde survive. The game's menus do not label any ending "good" — the label comes from community guides, which consistently describe the True Ending as the intended good outcome. [Community]
+
+| What players search for | Ending it means | How to get it | Outcome | Source |
+|---|---|---|---|---|
+| Good ending | True Ending | Decline Clyde's offer; $250+ personal cash | Pet and Clyde both live | [Community] |
+| Best ending | True Ending | Same as above | No death in the campaign | [Community] |
+| True Ending | True Ending | Same as above | Both survive | [Community] |
+| Happy ending | True Ending | Same as above | Both survive | [Community] |
+| Bad ending | Grave Decision or Empty Home | Call Clyde (Grave Decision), or decline with under $250 (Empty Home) | Clyde dies, or the pet dies | [Community] |
+
+The two endings that are not the good ending each lose something. **Grave Decision** saves the pet by calling Clyde, who is then killed by the Dentist; **Empty Home** saves Clyde by not calling him, but the pet dies because the surgery goes unpaid. Killing the real Clyde earlier in the run locks out all three endings. [Community] For the exact unlock conditions, see the [Endings Guide](/guides/endings-guide).
 
 ## Who Is the Dentist?
 

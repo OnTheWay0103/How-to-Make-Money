@@ -3,7 +3,7 @@ title: "Queen's Domain Silver Skulls and All 8 Mementos"
 description: "All 69 Queen's Domain silver skull locations by area, all 8 Mementos and where to use the Memento Mirror, plus how both chains unlock endings 3 and 4."
 category: "Collectibles"
 version: "1.0"
-updated: "2026-12-05"
+updated: "2026-12-23"
 date: "2026-12-05"
 keywords:
   - "queen's domain silver skull locations"
@@ -14,6 +14,9 @@ keywords:
   - "queen's domain all heads"
   - "queen's domain skull rewards"
   - "queen's domain okbujo's judgement"
+  - "queens domain skull collector"
+  - "queens domain strange voices"
+  - "queens domain skull door"
 related:
   - endings-and-achievements
   - map-and-treasure-rooms
@@ -35,6 +38,16 @@ sources:
     url: "https://outputlag.com/guides/queens-domain-memento-mirror-all-mementos/"
     date: "2026-12-05 (accessed)"
     text: "The Memento Mirror comes from talking to the Herald of Okbujo after the Record of Sin fight, not from a drop. Eight characters leave Mementos: Ekonta, Gius, Peha, Aganmi, Gagi, Ossi, Erma and Wourha; five require a finished collection quest. The altar is on the bottom floor of the Deimpo Mausoleum red-water room, behind a wall with four symbols that needs all four lenses in the Mask of Second Sight. All eight forge Okbujo's Judgement. Quotes Steam global unlock rates checked on 24 November 2026."
+  - tier: "Community"
+    title: "Queen's Domain Wiki - Petrified Garden Guide"
+    url: "https://queens-domain.wiki/guide/petrified-garden/"
+    date: "2026-12-23 (fetched)"
+    text: "Route to the Strange Voices skull door: leave a Wing Altar mid-teleport to land in the Stone Hut; place all five Trident Keys (Sapphire, Emerald, Ruby, Amethyst, Onyx; Onyx from Lost King Ojjama) in the central statue; clear four seals with the four lenses of the Mask of Second Sight by killing four crowned stone fish-men; drop through the hole in the Stone Hut floor, take the teleport pad and follow the cave."
+  - tier: "Community"
+    title: "Queen's Domain WikiTactics - Strange Voices"
+    url: "https://queensdomain.wikitactics.com/npcs/strange-voices"
+    date: "2026-12-23 (fetched)"
+    text: "Calls the hand-in NPC the Strange Voices, 'Voices behind a door' in the Petrified Garden, about 257 m from the Stone Hut Crystal Monument; quotes 'Bring usssss Silver Etched Skulls'; says every skull carried is handed over and counted, with rewards at 10, 20, 30, 40, 50 and 69; tying the interaction to the achievement The Call From Beyond; Queen's Domain ships no skull tracker."
   - tier: "Editorial"
     title: "Route order, checklist and FAQ"
     url: "https://queensdomainwiki.vercel.app/guides/silver-skulls-and-mementos"
@@ -80,6 +93,23 @@ Hand in at 10 for the charm and at 30 for flight. Do not wait for 69. A large ba
 | 69 | Skull ritual | Opens the way to the ritual Ending 4 needs |
 
 The Petrified Garden also holds the Pigeon Fossil, which teleports you to any crystal monument you have visited; it sits on a TV in the hallway on the way in. The Stone Hut crystal monument is the save point for the garden, and the skull door is roughly 250 meters from it (community-reported).
+
+## The Skull Collector: Where to Hand In Skulls
+
+Players searching for the "skull collector" mean the **Strange Voices** — the voice behind the round, skull-carved door in the cave under the Petrified Garden. It is not a named NPC in the game's menus; community wikis label the hand-in simply as the Strange Voices door. [Community]
+
+Getting to the door takes four steps, and the garden must be awake first:
+
+1. **Wake the Petrified Garden with five Trident Keys.** Place the Sapphire, Emerald, Ruby, Amethyst and Onyx keys in the central statue's five slots. The Onyx key comes from Lost King Ojjama (4,200 HP), across the gap that needs four Wind Dashes or three plus a Cestus uppercut. The keys can be pulled back out as hollow keys.
+2. **Clear the four seals with the Mask of Second Sight.** All four lenses (Puwema's, Wodaso's, Jigeki's and Sipeha's) are mandatory. Kill each crowned stone fish-man, then press the seal behind it with the matching lens.
+3. **Drop into the cave.** Drop through the hole in the Stone Hut floor, take the teleport pad and follow the cave to the skull door. The Stone Hut crystal monument is the save point; the door is about 250–257 m from it.
+4. **Hand in skulls.** The door accepts any batch size at any time and counts every skull carried. Rewards land at 10, 20, 30, 40, 50 and 69; at 69 the quest ends and the way to the skull ritual opens (see the reward table above). [Community]
+
+![Route from the Wing Altar to the Strange Voices skull door in Queen's Domain](/images/skull-collector-route.svg)
+
+*Route to the Skull Collector (Strange Voices): wake the Petrified Garden with five Trident Keys, clear four seals with all four lenses, drop through the Stone Hut floor and follow the cave. Community-sourced steps.*
+
+The game ships no skull counter, so track hand-ins yourself. If the door looks shut at 69, travel away, rest and return. [Community]
 
 ## All 69 silver skulls by area
 
@@ -286,6 +316,9 @@ The [Endings and Achievements Guide](/guides/endings-and-achievements) covers th
 
 **Where do I hand in the silver skulls?**
 At the door of the Strange Voices under the Petrified Garden, the hidden island reached by leaving a Wing Altar platform mid-teleport. The Stone Hut crystal monument is the nearby save point.
+
+**Who is the Skull Collector in Queen's Domain?**
+Players use the name for the Strange Voices — the round skull-carved door in the cave under the Petrified Garden that takes Strange Silver Etched Skulls and pays rewards at 10, 20, 30, 40, 50 and 69.
 
 **How many Mementos are there, and what do they make?**
 Eight, one per named character. All eight at the Deimpo Mausoleum altar forge Okbujo's Judgement, the sword for endings 3 and 4.

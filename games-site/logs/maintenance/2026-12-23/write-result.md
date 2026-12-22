@@ -78,3 +78,48 @@
 ## 剩余队列
 
 54 条队列中 1 条由本次 1 个页面级事项覆盖；其余 53 条在 `logs/maintenance/2026-12-23/skips-round2.json` 按行记录跳过理由（已覆盖或前轮已处理 38 / 错配 15，无「素材不足」留待明日的条目）。
+
+---
+
+# 旧站维护补页执行结果 2026-12-23（03:12 队列）
+
+队列：`logs/maintenance/2026-12-23/queue.json`（生成时间 2026-12-22T19:12:28Z，214 条，12 站：carnivalhuntwiki / shiftatmidnightwiki / queensdomainwiki / monomoonwiki / tearsofmetalwiki / laceysflashgameswiki / mistfallhunterwiki / restorywiki / bigwalkwiki / casualtiesunknownwiki / boneholdwiki / skillsandraidswiki；GSC 窗口 2026-11-24 → 2026-12-21）。
+
+说明：214 行中 196 行与 12-19～12-22 各轮逐页复核/执行结论一致（GSC 窗口滚动重复出现），沿用前轮判定；18 行为首次评估（queensdomainwiki 5 / shiftatmidnightwiki 2 / skillsandraidswiki 8 / monomoonwiki 1 / bigwalkwiki 1 / laceysflashgameswiki 1）。首次评估中 3 条落成 **3 个页面级 add-section（2 站）**，其余 15 条为已覆盖或错配，全部 211 条跳过行写进 `logs/maintenance/2026-12-23/skips-round3.json`。
+
+## 已处理（3 个页面级事项，覆盖 3 条队列行）
+
+| 站点 | 关键词（代表） | 动作 | 目标页 / 线上 URL | 补充内容 | 非文字元素 |
+|---|---|---|---|---|---|
+| queensdomainwiki | queens domain cant jump（GSC 15 曝光，pos 8.60，score 26） | add-section | `/guides/beginner-guide` | 新增 H2「Why Can't You Jump Higher in Queen's Domain?」：直接答无二段跳；Wind Dash 由 Shrine Guardian 解锁（独立按键 Ctrl / R1 / right bumper，装备其他武器也能用，跳后按住 dash 连段）；5 个 Wind Gem 各加一次空中 dash；Cestus uppercut（Umbada 商店 20 Ancient Coins）为早期伪二段跳、空顶触发；Pandora Blade 下落前冲；蓄力时不能 dash/throw；FAQ 补「Why can't I jump across this gap?」；keywords 补 4 个，sources 补 3 条社区来源（queensdomain.xyz / queensdomain.forum / gamesror，2026-12-23 抓取） | 5 行移动方式数据表（Method / What it does / How to unlock / Notes） |
+| queensdomainwiki | queens domain skull collector（GSC 15 曝光，pos 7.33，score 26） | add-section | `/guides/silver-skulls-and-mementos` | 新增 H2「The Skull Collector: Where to Hand In Skulls」：skull collector = Strange Voices（Petrified Garden 下方圆门，游戏内未命名 NPC）；四步路线：Wing Altar 传送中途离开 → Stone Hut 水晶碑 → 5 把 Trident Keys（Sapphire / Emerald / Ruby / Amethyst / Onyx，Onyx 来自 Lost King Ojjama）唤园 → 4 封印（Mask of Second Sight + 四镜片 Puwema/Wodaso/Jigeki/Sipeha）→ Stone Hut 地板洞 → 传送垫 → 洞窟到门 → 任意批量交 Strange Silver Etched Skulls，累计 10/20/30/40/50/69 奖励、无游戏内计数；FAQ 补「Who is the Skull Collector in Queen's Domain?」；keywords 补 3 个，sources 补 2 条社区来源（queens-domain.wiki Petrified Garden / queensdomain.wikitactics Strange Voices，2026-12-23 抓取） | 新增原创 SVG 路线流程图 `public/images/skull-collector-route.svg`（正文带 alt + 图注） |
+| shiftatmidnightwiki | shift at midnight good ending（GSC 15 曝光，pos 7.20，score 18） | add-section | `/guides/endings-explained-guide` | 新增 H2「Which Shift At Midnight Ending Is the Good Ending?」：直接答 True Ending 即 good ending（拒绝 Clyde 的提议 + 个人现金 ≥$250 自付手术费，宠物与 Clyde 均存活，菜单不标 good/bad，标签来自社区）；Grave Decision（叫 Clyde → 宠物活/Clyde 死）与 Empty Home（不叫且 <$250 → Clyde 活/宠物死）；杀真 Clyde 锁全部三结局；链到 endings-guide；keywords 补 3 个，sources 补 Tpose Gaming（2026-12-23 抓取） | 5 行搜索词→结局对照表（What players search for / Ending / How to get it / Outcome / Source） |
+
+## 跳过（其余 211 行已写进 `logs/maintenance/2026-12-23/skips-round3.json`）
+
+- **沿用前轮判定 196 行**（12-19～12-22 已逐页复核/执行，GSC 窗口滚动重复）：queensdomainwiki 101、shiftatmidnightwiki 34、carnivalhuntwiki 3、monomoonwiki 5、tearsofmetalwiki 3、laceysflashgameswiki 3（另有本轮首评 1）、mistfallhunterwiki 2、restorywiki 13、bigwalkwiki 23、casualtiesunknownwiki 2、boneholdwiki 2 等；逐行理由见 skips-round3.json。
+- **本轮首次评估且跳过 15 行**：
+  - skillsandraidswiki 8 行全部错配（`skill tier list umamusume` / `division 2` / `deadlock` / `mcoc` / `jjs` / `ssbu` / `sword x staff` / `survivor io` 均为其他游戏，与 Skills & Raids 无关；`Sword x Staff` 为另一独立手游）。
+  - queensdomainwiki 3 行已覆盖：`last boss` → all-bosses「Final Boss and Skeleton Bosses」指向 Queen Siraatsu；`eat ending explained` → endings-and-achievements「Ending 4: Eat, the secret ending」；`how many endings does queens domain have` → endings-and-achievements 首段/FAQ 直答四结局。
+  - shiftatmidnightwiki 1 行已覆盖：`aria romero` → all-doppelgangers-list 表行 + anomaly-lens-guide 节。
+  - monomoonwiki 1 行已覆盖：`elevator top floor` → elevator-codes-guide「The 79 Sequence」已答四层唤醒后 79 + swamp→castle→coast→dragon 到顶。
+  - bigwalkwiki 1 行已覆盖：`can you play with 2 people` → multiplayer-coop-guide「Player Count: 2-12 Players」。
+  - laceysflashgameswiki 1 行已覆盖：`lacey love meter answer` → codes-and-arg-secrets Love Meter 12 行名字对照表。
+
+## 验证证据
+
+- `node scripts/lint-guides.mjs queensdomainwiki --changed`：0 ERROR / 2 WARN（两篇既有长度提示）；`node scripts/lint-guides.mjs shiftatmidnightwiki --changed`：0 ERROR / 3 WARN（既有 h1 / 长度提示）
+- `node scripts/check-site-residue.mjs`：queensdomainwiki / shiftatmidnightwiki 均无模板残留
+- `pnpm build`：queensdomainwiki、shiftatmidnightwiki 均 exit 0；构建产物 `beginner-guide.html` H1=1 含「Why Can't You Jump Higher」×3、`silver-skulls-and-mementos.html` H1=1 含「The Skull Collector」×4 + `skull-collector-route.svg` ×2、`endings-explained-guide.html` H1=1 含「Which Shift At Midnight Ending Is the Good Ending」×4
+- 部署：2 站 `NODE_OPTIONS="--require /tmp/vercel-dns-patch.cjs" zsh deploy-wiki-site.sh <site>` exit 0，写入 `logs/deploy-log.jsonl`；脚本报 alias → 未知，下方线上复验确认
+- `node scripts/seo-check.mjs --site <site> --live --report logs/seo-fix-<site>.md`：2 站 exit 0、ERROR 0（queensdomainwiki 13 WARN / shiftatmidnightwiki 81 WARN，均为既有 canonical、description 长度、内链等）
+- `node scripts/check-ad-slots.mjs <site> --live`：2 站 exit 0（1/1 通过）
+- 线上复验（`dig +short @1.1.1.1` + `curl --resolve`）：
+  - `https://queensdomainwiki.vercel.app/guides/beginner-guide` HTTP 200、H1=1、命中「Why Can't You Jump Higher」×1、「Cestus uppercut」×4；sitemap 含 beginner-guide
+  - `https://queensdomainwiki.vercel.app/guides/silver-skulls-and-mementos` HTTP 200、H1=1、命中「The Skull Collector」×4、`skull-collector-route.svg` ×2；`/images/skull-collector-route.svg` HTTP 200；sitemap 含 silver-skulls-and-mementos
+  - `https://shiftatmidnightwiki.vercel.app/guides/endings-explained-guide` HTTP 200、H1=1、命中「Which Shift At Midnight Ending Is the Good Ending」×4；sitemap 含 endings-explained-guide
+- 本轮 3 处均为原页 add-section（无新增/删除 URL，无 301 需求）；非文字元素为 2 个 ≥5 行结构化数据表 + 1 个原创 SVG 路线图。未改 `lib/seo-config.ts` / `lib/adsterra-zones.ts`，未新建站点。
+
+## 剩余队列
+
+214 条队列中 3 条由本次 3 个页面级事项覆盖；其余 211 条在 `logs/maintenance/2026-12-23/skips-round3.json` 按行记录跳过理由（沿用前轮 196 / 已覆盖 6 / 错配 9）。无因「素材不足」留待明天处理的条目。

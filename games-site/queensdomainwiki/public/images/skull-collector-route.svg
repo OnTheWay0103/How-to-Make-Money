@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="760" viewBox="0 0 900 760" role="img" aria-labelledby="title desc">
+  <title id="title">Queen's Domain route to the Skull Collector (Strange Voices skull door)</title>
+  <desc id="desc">Flowchart of the community-sourced route to the Strange Voices skull door under the Petrified Garden: leave any Wing Altar mid-teleport to reach the Stone Hut, wake the garden with five Trident Keys (Sapphire, Emerald, Ruby, Amethyst, Onyx), clear the four seals using the Mask of Second Sight with all four lenses, drop through the hole in the Stone Hut floor to the teleport pad and follow the cave to the skull door, then hand in Strange Silver Etched Skulls with rewards at 10, 20, 30, 40, 50 and 69. Checked 23 December 2026.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#f59e0b"/>
+    </marker>
+    <style>
+      .t { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #f3f4f6; }
+      .h { font-weight: 700; }
+      .muted { fill: #cbd5e1; }
+      .accent { fill: #fbbf24; }
+      .box { fill: #1a1a3e; stroke: #4c4c8a; stroke-width: 2; }
+      .box-warn { fill: #2a2333; stroke: #f59e0b; stroke-width: 2; }
+      .box-ok { fill: #162a2a; stroke: #34d399; stroke-width: 2; }
+    </style>
+  </defs>
+
+  <rect width="900" height="760" fill="#0f1020"/>
+
+  <text x="450" y="34" text-anchor="middle" class="t h" font-size="21">Queen's Domain: route to the Skull Collector</text>
+  <text x="450" y="57" text-anchor="middle" class="t muted" font-size="13">Strange Voices skull door under the Petrified Garden · community-sourced steps · checked 23 December 2026</text>
+
+  <!-- Step 1 -->
+  <rect x="150" y="78" width="600" height="56" rx="12" class="box"/>
+  <text x="450" y="101" text-anchor="middle" class="t h" font-size="15">1 · Leave a Wing Altar mid-teleport</text>
+  <text x="450" y="121" text-anchor="middle" class="t muted" font-size="12.5">Stand on any Wing Altar, pick a destination, then walk or Wind Dash off the platform</text>
+
+  <line x1="450" y1="134" x2="450" y2="162" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Step 2 -->
+  <rect x="150" y="164" width="600" height="56" rx="12" class="box"/>
+  <text x="450" y="187" text-anchor="middle" class="t h" font-size="15">2 · Land in the Stone Hut (garden save point)</text>
+  <text x="450" y="207" text-anchor="middle" class="t muted" font-size="12.5">The Stone Hut Crystal Monument is the nearest save; the skull door is roughly 250–257 m away</text>
+
+  <line x1="450" y1="220" x2="450" y2="248" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Step 3 -->
+  <rect x="150" y="250" width="600" height="72" rx="12" class="box-warn"/>
+  <text x="450" y="273" text-anchor="middle" class="t h" font-size="15">3 · Wake the garden: five Trident Keys</text>
+  <text x="450" y="293" text-anchor="middle" class="t muted" font-size="12.5">Place Sapphire · Emerald · Ruby · Amethyst · Onyx in the central statue's five slots</text>
+  <text x="450" y="311" text-anchor="middle" class="t muted" font-size="12.5">Onyx comes from Lost King Ojjama across the gap (4 Wind Dashes, or 3 + Cestus uppercut)</text>
+
+  <line x1="450" y1="322" x2="450" y2="350" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Step 4 -->
+  <rect x="150" y="352" width="600" height="72" rx="12" class="box-warn"/>
+  <text x="450" y="375" text-anchor="middle" class="t h" font-size="15">4 · Clear four seals with the Mask of Second Sight</text>
+  <text x="450" y="395" text-anchor="middle" class="t muted" font-size="12.5">All four lenses are mandatory: Puwema's · Wodaso's · Jigeki's · Sipeha's</text>
+  <text x="450" y="413" text-anchor="middle" class="t muted" font-size="12.5">Kill each crowned stone fish-man, then press the seal behind it with the matching lens</text>
+
+  <line x1="450" y1="424" x2="450" y2="452" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Step 5 -->
+  <rect x="150" y="454" width="600" height="56" rx="12" class="box"/>
+  <text x="450" y="477" text-anchor="middle" class="t h" font-size="15">5 · Drop through the hole in the Stone Hut floor</text>
+  <text x="450" y="497" text-anchor="middle" class="t muted" font-size="12.5">Take the teleport pad down and follow the cave to the round skull-carved door</text>
+
+  <line x1="450" y1="510" x2="450" y2="538" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Step 6 -->
+  <rect x="150" y="540" width="600" height="60" rx="12" class="box-ok"/>
+  <text x="450" y="563" text-anchor="middle" class="t h" font-size="15">6 · Hand in skulls at the Strange Voices door</text>
+  <text x="450" y="583" text-anchor="middle" class="t muted" font-size="12.5">Strange Silver Etched Skulls, any batch size, cumulative — the game keeps no counter</text>
+
+  <!-- Rewards strip -->
+  <rect x="100" y="628" width="700" height="96" rx="12" fill="#111827" stroke="#374151" stroke-width="1.5"/>
+  <text x="450" y="653" text-anchor="middle" class="t h" font-size="14.5">Rewards by skulls handed in</text>
+  <text x="170" y="682" text-anchor="middle" class="t" font-size="13">10 <tspan class="muted">Duck Figurine</tspan></text>
+  <text x="305" y="682" text-anchor="middle" class="t" font-size="13">20 <tspan class="muted">Fossilized Fish</tspan></text>
+  <text x="460" y="682" text-anchor="middle" class="t" font-size="13">30 <tspan class="muted">Flying Mushroom</tspan></text>
+  <text x="625" y="682" text-anchor="middle" class="t" font-size="13">40 <tspan class="muted">Anemone</tspan></text>
+  <text x="745" y="682" text-anchor="middle" class="t" font-size="13">50 <tspan class="muted">Sonic Crystal</tspan></text>
+  <text x="450" y="707" text-anchor="middle" class="t accent h" font-size="13">69 — quest ends, skull ritual unlocks → Ending 4 (Eat)</text>
+</svg>
