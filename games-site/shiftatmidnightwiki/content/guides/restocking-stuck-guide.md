@@ -21,6 +21,7 @@ related:
   - coop-strategy-guide
   - resource-management
   - solo-guide
+  - stuck-in-dialogue-guide
 sources:
   - tier: "Official"
     title: "Steam discussion - 'Stuck Restocking Items' - developer reply (hermionekw, [developer])"

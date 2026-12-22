@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="640" viewBox="0 0 900 640" role="img" aria-labelledby="title desc">
+  <title id="title">Shift At Midnight stuck in dialogue: what to try first</title>
+  <desc id="desc">Decision diagram for a player stuck in a Shift At Midnight conversation screen or frozen in chat. Checked 22 December 2026 from dated Steam discussion reports. In co-op, ask a partner to finish the customer's order or shoot or down you; players report both can clear the lock, though results vary. Solo, try toggling dialogue history with T (one thief-case report), wait for the customer or car to leave, then quit to the menu because the game only checkpoints at shift boundaries. Do not shoot the NPC to escape: friends shooting Norbert did not free one stuck player. Common triggers are placing a poster as a customer or the sheriff arrives, pressing Escape or Exit mid-dialogue, another player serving the same customer, and the driver one-question lock. Developer-badged replies logged the issue from 22 July 2026 to 17 September 2026, including 'This is being fixed :]' on the poster thread; no Steam announcement names a fix.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#f59e0b"/>
+    </marker>
+    <style>
+      .t { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #f3f4f6; }
+      .h { font-weight: 700; }
+      .muted { fill: #cbd5e1; }
+      .accent { fill: #fbbf24; }
+      .box { fill: #1a1a3e; stroke: #4c4c8a; stroke-width: 2; }
+      .box-warn { fill: #2a2333; stroke: #f59e0b; stroke-width: 2; }
+      .box-ok { fill: #162a2a; stroke: #34d399; stroke-width: 2; }
+    </style>
+  </defs>
+
+  <rect width="900" height="640" fill="#0f1020"/>
+
+  <text x="450" y="34" text-anchor="middle" class="t h" font-size="21">Shift At Midnight: stuck in dialogue / frozen in chat</text>
+  <text x="450" y="57" text-anchor="middle" class="t muted" font-size="13">Checked 22 December 2026 · dated Steam reports, 2 Oct 2025 – 24 Sep 2026</text>
+
+  <!-- Start -->
+  <rect x="170" y="76" width="560" height="54" rx="12" class="box"/>
+  <text x="450" y="99" text-anchor="middle" class="t h" font-size="15">You are locked in a conversation screen and buttons do nothing</text>
+  <text x="450" y="118" text-anchor="middle" class="t muted" font-size="12.5">Reported soft-lock, not a missed keybind · Escape / Exit often does not help</text>
+
+  <line x1="450" y1="130" x2="450" y2="162" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Question -->
+  <rect x="200" y="164" width="500" height="52" rx="12" class="box-warn"/>
+  <text x="450" y="186" text-anchor="middle" class="t h" font-size="14.5">Is a co-op partner playing with you?</text>
+  <text x="450" y="205" text-anchor="middle" class="t muted" font-size="12.5">The same lock is reported in solo and multiplayer</text>
+
+  <path d="M 300 216 L 300 250 L 225 250 L 225 282" fill="none" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M 600 216 L 600 250 L 690 250 L 690 282" fill="none" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="150" y="244" text-anchor="middle" class="t accent" font-size="12" font-weight="700">NO — solo</text>
+  <text x="752" y="244" text-anchor="middle" class="t accent" font-size="12" font-weight="700">YES — co-op</text>
+
+  <!-- Left: solo -->
+  <rect x="30" y="284" width="450" height="234" rx="12" class="box-ok"/>
+  <text x="255" y="308" text-anchor="middle" class="t h" font-size="15">Solo: no confirmed fix — limit the loss</text>
+  <text x="50" y="334" class="t" font-size="13">1. Try toggling dialogue history with T, then pick an option</text>
+  <text x="66" y="353" class="t muted" font-size="12">One report cleared a thief dialogue this way [Unconfirmed]</text>
+  <text x="50" y="378" class="t" font-size="13">2. Wait for the customer, driver or car to leave</text>
+  <text x="66" y="397" class="t muted" font-size="12">Control returned when the car left in one report</text>
+  <text x="50" y="422" class="t" font-size="13">3. Quit to menu rather than force-killing the process</text>
+  <text x="66" y="441" class="t muted" font-size="12">No manual save: a mid-shift quit costs the current shift</text>
+  <text x="50" y="466" class="t muted" font-size="12">Back up the save folder before long sessions</text>
+  <text x="50" y="492" class="t muted" font-size="12">Do not delete the save folder to “reset” the lock</text>
+  <text x="50" y="508" class="t muted" font-size="11.5">Sources: zTrippxymic, foxygamer416, Tosha, Darla Divine</text>
+
+  <!-- Right: co-op -->
+  <rect x="510" y="284" width="360" height="234" rx="12" class="box"/>
+  <text x="690" y="308" text-anchor="middle" class="t h" font-size="15">Co-op: ask a partner first</text>
+  <text x="530" y="334" class="t" font-size="13">1. Partner finishes the customer’s order</text>
+  <text x="546" y="353" class="t muted" font-size="12">Most-reported recovery; then wait for the customer to leave</text>
+  <text x="530" y="378" class="t" font-size="13">2. Partner shoots or downs the stuck player</text>
+  <text x="546" y="397" class="t muted" font-size="12">Freed players in several reports [Community]</text>
+  <text x="530" y="422" class="t" font-size="13">3. Let the customer / car leave the map</text>
+  <text x="546" y="441" class="t muted" font-size="12">Sometimes frees you; not guaranteed</text>
+  <text x="530" y="468" class="t accent" font-size="12.5" font-weight="700">Shooting the NPC did NOT free one player</text>
+  <text x="530" y="487" class="t muted" font-size="12">Friends shot Norbert; the dialogue stayed locked</text>
+  <text x="530" y="508" class="t muted" font-size="11.5">Results vary: one player stayed locked until NPC left</text>
+
+  <!-- Trigger strip -->
+  <rect x="30" y="534" width="840" height="48" rx="10" class="box"/>
+  <text x="450" y="554" text-anchor="middle" class="t h" font-size="12.5">Reported triggers: placing or editing a poster as a customer / sheriff starts talking · pressing Escape or Exit mid-dialogue</text>
+  <text x="450" y="572" text-anchor="middle" class="t h" font-size="12.5">· another player serving the same customer · driver question lock · killing the NPC during your dialogue</text>
+
+  <!-- Footer -->
+  <text x="450" y="602" text-anchor="middle" class="t muted" font-size="10.5">Developer-badged replies (hermionekw, SarahM): “I have logged this issue” (23–28 Jul 2026) · “This is being fixed :]” (17 Sep 2026, poster thread)</text>
+  <text x="450" y="618" text-anchor="middle" class="t muted" font-size="10.5">39 Steam News items checked 22 Dec 2026: no announcement names this lock · Update 1.2 only says “Many bug fixes and optimizations”</text>
+  <text x="450" y="633" text-anchor="middle" class="t muted" font-size="10.5">Source tags: [Official] / [Community] / [Unconfirmed] · Player reports are not developer statements</text>
+</svg>

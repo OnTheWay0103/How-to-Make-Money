@@ -21,6 +21,7 @@ related:
   - mid-game-crash-black-screen-guide
   - bug-fixes-stuck-items-softlocks
   - save-system-and-cloud-guide
+  - stuck-in-dialogue-guide
 sources:
   - tier: "Official"
     title: "Steam announcement — '6 PLAYER LOBBIES + FIXES' (day-one patch)"

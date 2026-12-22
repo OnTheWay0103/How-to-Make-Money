@@ -21,6 +21,7 @@ related:
   - coop-strategy-guide
   - solo-guide
   - rakes-guide
+  - stuck-in-dialogue-guide
 sources:
   - tier: "Official"
     title: "Steam discussion — 'Bug with the camera view' — developer reply (Jake Kwalee)"
