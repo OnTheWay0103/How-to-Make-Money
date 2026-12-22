@@ -225,3 +225,30 @@
 ## 剩余队列
 
 103 条队列全部有判定（已覆盖/已处理 88、错配 15），无因「素材不足」留待明天处理的条目。
+
+---
+
+# 旧站维护补页执行结果 2026-12-23（07:59 队列，round 7）
+
+队列：`logs/maintenance/2026-12-23/queue.json`（generatedAt 2026-12-22T23:59:01Z，193 条，12 站：queensdomainwiki 106 / bigwalkwiki 24 / sephiriawiki 16 / restorywiki 13 / skillsandraidswiki 10 / monomoonwiki 6 / laceysflashgameswiki 6 / carnivalhuntwiki 4 / tearsofmetalwiki 3 / mistfallhunterwiki 2 / casualtiesunknownwiki 2 / boneholdwiki 1；GSC 窗口 2026-11-24 → 2026-12-21）。
+
+说明：193 行中 191 行已在 12-15～12-23 前几轮逐页复核/执行（GSC 窗口滚动重复出现），沿用前轮判定；首次评估 2 行（restorywiki、skillsandraidswiki 各 1 条 autocomplete）核实后**均为错配**。本轮 **0 个内容改动**（0 add-section / 0 new-page），全部 193 行写进 `logs/maintenance/2026-12-23/skips-round7.json`。
+
+## 已处理
+
+无。本轮队列所有条目均已覆盖、已处理或属错配，无需改动任何页面。
+
+## 跳过（193 行写进 `logs/maintenance/2026-12-23/skips-round7.json`：已覆盖 122 / 前轮已处理 34 / 错配 27 / 无可靠来源或指向不明 10）
+
+- **沿用前轮判定 191 行**（12-15～12-23 已逐页复核/执行，GSC 窗口滚动重复）：queensdomainwiki 106（tower of knowledge 系列 → tower-of-knowledge-walkthrough 专节；boss 系列 → all-bosses；silver etched skull 系列 → silver-skulls-and-mementos；endings/platinum → endings-and-achievements；ancient coin → shop-and-ancient-coins；等）、bigwalkwiki 24（wikipedia 导航词 / 2 players / push to talk 等已有对应页或沿用判定）、sephiriawiki 16（planet build → combo-system-guide；builds tier list → builds-guide / crossbow-build-guide 等）、restorywiki 12（how to reshare stories / gta 6 等错配或已覆盖）、skillsandraidswiki 9（raid rush skills list、palworld / umamusume 等错配或已覆盖，另 1 条本轮首次评估见下）、moonmoonwiki 6、laceysflashgameswiki 6、carnivalhuntwiki 4、tearsofmetalwiki 3、mistfallhunterwiki 2、casualtiesunknownwiki 2、boneholdwiki 1。
+- **本轮首次评估 2 行，均为错配**：
+  - restorywiki `how long to complete mw4 campaign`（autocomplete，score 45，new-page）→ 错配：MW4 / Modern Warfare 4 campaign 属 Call of Duty 系列，与 ReStory: Chill Electronics Repairs（Mandragora / tinyBuild 东京电子维修模拟）无关；站内无 MW4/Modern Warfare/Call of Duty 提及；ReStory 自身时长已在 `game-length-guide` 覆盖。
+  - skillsandraidswiki `skill tier list marvel rivals`（autocomplete，score 40，new-page）→ 错配：Marvel Rivals 是 NetEase 英雄射击游戏，与 Skills & Raids（Eddie H. Hinestroza 的三人小队动物英雄撤离 RPG：Shelldon / Clawrk / Owlivia）无关；站内 `tier-list` 页对应 Skills & Raids 自身分级，不含 Marvel Rivals。
+
+## 验证证据
+
+- 本轮无内容文件改动，无新增/删除 URL，无 301 需求；未改 `lib/seo-config.ts` / `lib/adsterra-zones.ts`，未新建站点，未触发 build / 部署（沿用前轮已部署页面）。
+
+## 剩余队列
+
+193 条队列全部有判定（已覆盖 122 / 前轮已处理 34 / 错配 27 / 无可靠来源或指向不明 10），无因「素材不足」留待明天处理的条目。
