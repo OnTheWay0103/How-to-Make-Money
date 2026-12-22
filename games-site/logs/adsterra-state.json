@@ -1188,5 +1188,35 @@
       "hash": "cfe7d3d8bedc",
       "deployedAt": "2026-12-20T23:31:40.303Z"
     }
+  },
+  "glorytotheheroeswiki": {
+    "global": {
+      "hash": "a05ff566fc72",
+      "deployedAt": "2026-12-22T23:35:16.510Z"
+    },
+    "guide": {
+      "hash": "48107127e8b9",
+      "deployedAt": "2026-12-22T23:35:16.510Z"
+    }
+  },
+  "rejecteddraftwiki": {
+    "global": {
+      "hash": "9770ddd34ac2",
+      "deployedAt": "2026-12-22T23:36:01.824Z"
+    },
+    "guide": {
+      "hash": "68795137c46e",
+      "deployedAt": "2026-12-22T23:36:01.824Z"
+    }
+  },
+  "mudandbloodwiki": {
+    "global": {
+      "hash": "ed00db6b8046",
+      "deployedAt": "2026-12-22T23:36:47.993Z"
+    },
+    "guide": {
+      "hash": "ad177de5be95",
+      "deployedAt": "2026-12-22T23:36:47.993Z"
+    }
   }
 }

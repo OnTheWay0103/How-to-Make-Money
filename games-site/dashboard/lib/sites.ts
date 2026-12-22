@@ -756,4 +756,9 @@ export const SITES: SiteConfig[] = [
     propertyId: '571351920',
     gaId: 'G-1VVZPPW2JW',
   },
+  {
+    name: 'Mud and Blood Wiki',
+    propertyId: '571106152',
+    gaId: 'G-HTC3QL0R62',
+  },
 ];

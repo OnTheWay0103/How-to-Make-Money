@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" width="900" height="460" role="img" aria-labelledby="title desc">
+  <title id="title">Mud and Blood Trench mode five trench lines and Break Through</title>
+  <desc id="desc">Diagram of Trench mode: five trench lines run across a large map; taking Trench 5 unlocks the Break Through arrow and the first side with ten men across the enemy line wins. Side panels show Commander's Coins up to 15 per battle, four-card packs at 24 coins, weekly commanders and the M7 Priest at 15 TP.</desc>
+  <rect width="900" height="460" rx="14" fill="#0d1117"/>
+  <text x="40" y="46" fill="#ffffff" font-family="system-ui, sans-serif" font-size="22" font-weight="700">Mud and Blood — Trench Mode Layout</text>
+  <text x="40" y="70" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="13">Large-scale trench warfare · simplified controls · separate score in 1.0</text>
+
+  <rect x="40" y="100" width="480" height="330" rx="12" fill="#0e1b20" stroke="#1d3038"/>
+  <text x="280" y="128" text-anchor="middle" fill="#67e8f9" font-family="system-ui, sans-serif" font-size="13" font-weight="700">Five trench lines, one large map</text>
+
+  <rect x="64" y="150" width="432" height="34" rx="6" fill="#1a130a" stroke="#6b4e16"/>
+  <text x="280" y="172" text-anchor="middle" fill="#fbbf24" font-family="system-ui, sans-serif" font-size="12" font-weight="700">Trench 1 (front line) — panicking troops can be recalled</text>
+  <rect x="64" y="196" width="432" height="34" rx="6" fill="#0e1b20" stroke="#1d3038"/>
+  <text x="280" y="218" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="12">Trench 2 (second line — stage the next wave here)</text>
+  <rect x="64" y="242" width="432" height="34" rx="6" fill="#0e1b20" stroke="#1d3038"/>
+  <text x="280" y="264" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="12">Trench 3</text>
+  <rect x="64" y="288" width="432" height="34" rx="6" fill="#0e1b20" stroke="#1d3038"/>
+  <text x="280" y="310" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="12">Trench 4</text>
+  <rect x="64" y="334" width="432" height="34" rx="6" fill="#0b1a14" stroke="#1f4d38"/>
+  <text x="280" y="356" text-anchor="middle" fill="#34d399" font-family="system-ui, sans-serif" font-size="12" font-weight="700">Trench 5 — take it, then hit Break Through</text>
+  <text x="280" y="398" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">First side to get 10 men across the enemy line wins (Official 1.0 patch notes)</text>
+
+  <rect x="545" y="100" width="315" height="155" rx="12" fill="#0e1b20" stroke="#1d3038"/>
+  <text x="702" y="126" text-anchor="middle" fill="#67e8f9" font-family="system-ui, sans-serif" font-size="13" font-weight="700">Commander's Coins and cards</text>
+  <text x="702" y="150" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">Up to 15 coins per battle: quick captures,</text>
+  <text x="702" y="167" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">victory, low losses, keeping force small</text>
+  <text x="702" y="187" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">4-card pack = 24 coins at Supply</text>
+  <text x="702" y="204" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">Daily trade · spare card = 1 coin per star</text>
+  <text x="702" y="224" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">Win: pick a reward · Lose: lose one equipped card</text>
+  <text x="702" y="242" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">Spares live safely in the Card Book</text>
+
+  <rect x="545" y="275" width="315" height="155" rx="12" fill="#1a130a" stroke="#6b4e16"/>
+  <text x="702" y="301" text-anchor="middle" fill="#fbbf24" font-family="system-ui, sans-serif" font-size="13" font-weight="700">Weekly commander and tools</text>
+  <text x="702" y="325" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">New German commander every Friday at noon</text>
+  <text x="702" y="342" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">12-card deck, learned by spotting units</text>
+  <text x="702" y="359" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">Bruno's Panther costs him 15 TP</text>
+  <text x="702" y="376" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">F5 at Trench HQ rerolls the commander</text>
+  <text x="702" y="393" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">M7 Priest: 15 TP, 105 mm indirect fire</text>
+  <text x="702" y="410" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">Classic and Trench share one suspended battle slot</text>
+</svg>

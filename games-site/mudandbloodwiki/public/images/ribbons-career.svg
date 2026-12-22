@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440" role="img" aria-labelledby="title desc">
+  <title id="title">Mud and Blood ribbons, Career screen and Steam achievements</title>
+  <desc id="desc">Diagram showing how Mud and Blood rewards are tracked: Career shows ribbon progress across Classic, Campaign and Trench; official patch notes document ribbons such as Moongrave, Remembrance, Guerrilla Warfare, Discipline, Siege, Counterattack Commendation and the Christmas Santa ribbon; Steam lists 16 achievements including Beach Day, Classic Novice, Victory Day and Chunky Salsa.</desc>
+  <rect width="900" height="440" rx="14" fill="#0d1117"/>
+  <text x="40" y="46" fill="#ffffff" font-family="system-ui, sans-serif" font-size="22" font-weight="700">Mud and Blood — Ribbons and Achievements</text>
+  <text x="40" y="70" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="13">Two separate reward tracks in Steam 1.0 · state 23 Dec 2026</text>
+
+  <rect x="40" y="100" width="400" height="300" rx="12" fill="#1a130a" stroke="#6b4e16"/>
+  <text x="240" y="128" text-anchor="middle" fill="#fbbf24" font-family="system-ui, sans-serif" font-size="14" font-weight="700">In-game ribbons (Career)</text>
+  <text x="240" y="148" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">Open Career to see how close you are to missing ribbons (1.0)</text>
+  <rect x="58" y="164" width="364" height="34" rx="7" fill="#0e1b20" stroke="#1d3038"/>
+  <text x="240" y="186" text-anchor="middle" fill="#ffffff" font-family="system-ui, sans-serif" font-size="11">Moongrave (Halloween) · Remembrance (event to wave 100)</text>
+  <rect x="58" y="206" width="364" height="34" rx="7" fill="#0e1b20" stroke="#1d3038"/>
+  <text x="240" y="228" text-anchor="middle" fill="#ffffff" font-family="system-ui, sans-serif" font-size="11">Guerrilla Warfare · Discipline · Siege · Counterattack Commendation</text>
+  <rect x="58" y="248" width="364" height="34" rx="7" fill="#0e1b20" stroke="#1d3038"/>
+  <text x="240" y="270" text-anchor="middle" fill="#ffffff" font-family="system-ui, sans-serif" font-size="11">Xmas / Santa ribbon raises maximum Tactical Point potential</text>
+  <rect x="58" y="290" width="364" height="34" rx="7" fill="#0e1b20" stroke="#1d3038"/>
+  <text x="240" y="312" text-anchor="middle" fill="#ffffff" font-family="system-ui, sans-serif" font-size="11">Campaign stars and ribbons mark progress (store page)</text>
+  <rect x="58" y="332" width="364" height="34" rx="7" fill="#0e1b20" stroke="#1d3038"/>
+  <text x="240" y="354" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">Full ribbon list in the Steam build: [Unconfirmed] (community wiki is series-wide)</text>
+
+  <rect x="460" y="100" width="400" height="300" rx="12" fill="#0b1a14" stroke="#1f4d38"/>
+  <text x="660" y="128" text-anchor="middle" fill="#34d399" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Steam achievements (16 total)</text>
+  <text x="660" y="148" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">15 visible + 1 hidden · unlock rates from Steam stats, 23 Dec 2026</text>
+  <rect x="478" y="164" width="364" height="30" rx="7" fill="#0e1b20" stroke="#1d3038"/>
+  <text x="660" y="184" text-anchor="middle" fill="#ffffff" font-family="system-ui, sans-serif" font-size="11">Beach Day 69.1% · Classic Novice 33.7% · Campaign Novice 27.4%</text>
+  <rect x="478" y="200" width="364" height="30" rx="7" fill="#0e1b20" stroke="#1d3038"/>
+  <text x="660" y="220" text-anchor="middle" fill="#ffffff" font-family="system-ui, sans-serif" font-size="11">Officer Club 16.3% · Campaign Veteran 13.3% · Le Marquis 4.6%</text>
+  <rect x="478" y="236" width="364" height="30" rx="7" fill="#0e1b20" stroke="#1d3038"/>
+  <text x="660" y="256" text-anchor="middle" fill="#ffffff" font-family="system-ui, sans-serif" font-size="11">Campaign Master 5.1% · Classic Master 4.2% · Keener 3.7%</text>
+  <rect x="478" y="272" width="364" height="30" rx="7" fill="#0e1b20" stroke="#1d3038"/>
+  <text x="660" y="292" text-anchor="middle" fill="#ffffff" font-family="system-ui, sans-serif" font-size="11">Victory Day 2.2% · Chunky Salsa 0.1% · Hidden: Airborne Challenge</text>
+  <text x="660" y="330" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">Modded runs disable Steam achievements</text>
+  <text x="660" y="348" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">and leaderboard submissions (Official 1.0 notes)</text>
+  <text x="660" y="376" text-anchor="middle" fill="#34d399" font-family="system-ui, sans-serif" font-size="11">Ribbons are in-game · achievements are Steam-side</text>
+</svg>

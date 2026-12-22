@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" width="900" height="460" role="img" aria-labelledby="title desc">
+  <title id="title">Mud and Blood Mazocore mode route and rules</title>
+  <desc id="desc">Diagram of Mazocore: six soldiers start on Hardcore D-Day and march over 400 miles to Germany, roughly 85 miles of continuous combat; each sector hides three battle conditions revealed by intel papers or the radioman; a full day and night cycle lasts 32 minutes; rain increases weapon jams and snow slows morale recovery; Take Charge recruits nearby Allied soldiers; the mode autosaves every 90 seconds.</desc>
+  <rect width="900" height="460" rx="14" fill="#0d1117"/>
+  <text x="40" y="46" fill="#ffffff" font-family="system-ui, sans-serif" font-size="22" font-weight="700">Mud and Blood — Mazocore Mode</text>
+  <text x="40" y="70" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="13">Added in 1.0 · six men · no debriefing at the end of the first map</text>
+
+  <rect x="40" y="100" width="150" height="86" rx="10" fill="#1a130a" stroke="#6b4e16"/>
+  <text x="115" y="128" text-anchor="middle" fill="#fbbf24" font-family="system-ui, sans-serif" font-size="13" font-weight="700">D-Day start</text>
+  <text x="115" y="148" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">6 soldiers</text>
+  <text x="115" y="164" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">Hardcore D-Day</text>
+
+  <line x1="195" y1="143" x2="770" y2="143" stroke="#253b44" stroke-width="5" stroke-dasharray="10 7"/>
+  <text x="480" y="128" text-anchor="middle" fill="#67e8f9" font-family="system-ui, sans-serif" font-size="13" font-weight="700">400+ miles to Germany — about 85 miles of continuous combat</text>
+
+  <circle cx="330" cy="143" r="9" fill="#67e8f9"/>
+  <text x="330" y="176" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">Sector</text>
+  <circle cx="520" cy="143" r="9" fill="#67e8f9"/>
+  <text x="520" y="176" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">Sector</text>
+  <circle cx="700" cy="143" r="9" fill="#67e8f9"/>
+  <text x="700" y="176" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">Sector</text>
+
+  <rect x="770" y="100" width="90" height="86" rx="10" fill="#0b1a14" stroke="#1f4d38"/>
+  <text x="815" y="132" text-anchor="middle" fill="#34d399" font-family="system-ui, sans-serif" font-size="13" font-weight="700">Berlin</text>
+  <text x="815" y="152" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">One survivor</text>
+  <text x="815" y="168" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">can win it</text>
+
+  <rect x="40" y="220" width="260" height="100" rx="10" fill="#0e1b20" stroke="#1d3038"/>
+  <text x="170" y="246" text-anchor="middle" fill="#ffffff" font-family="system-ui, sans-serif" font-size="13" font-weight="700">Three hidden conditions per sector</text>
+  <text x="170" y="268" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">Reveal them by picking up intel papers</text>
+  <text x="170" y="284" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">or listening to your radioman</text>
+  <text x="170" y="304" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">Check the sector before you step in</text>
+
+  <rect x="320" y="220" width="260" height="100" rx="10" fill="#0e1b20" stroke="#1d3038"/>
+  <text x="450" y="246" text-anchor="middle" fill="#ffffff" font-family="system-ui, sans-serif" font-size="13" font-weight="700">32-minute day / night cycle</text>
+  <text x="450" y="268" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">Rain: weapons jam more often</text>
+  <text x="450" y="284" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">Snow: morale recovery slows</text>
+  <text x="450" y="304" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">Plan pushes around the clock</text>
+
+  <rect x="600" y="220" width="260" height="100" rx="10" fill="#1a130a" stroke="#6b4e16"/>
+  <text x="730" y="246" text-anchor="middle" fill="#fbbf24" font-family="system-ui, sans-serif" font-size="13" font-weight="700">Take Charge and wounded</text>
+  <text x="730" y="268" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">Recruit a nearby Allied soldier when short</text>
+  <text x="730" y="284" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">Ostruppen defectors can join too</text>
+  <text x="730" y="304" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">Go back for a wounded man at the finish</text>
+
+  <rect x="40" y="346" width="820" height="86" rx="10" fill="#0b1a14" stroke="#1f4d38"/>
+  <text x="450" y="372" text-anchor="middle" fill="#34d399" font-family="system-ui, sans-serif" font-size="13" font-weight="700">Survival rules that differ from Campaign</text>
+  <text x="450" y="394" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">Own save slot · autosaves every 90 seconds of combat · Shift + A/D or arrow keys pans three times faster</text>
+  <text x="450" y="412" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="11">Recruits missing a starting perk receive one, including when you resume a run</text>
+</svg>
