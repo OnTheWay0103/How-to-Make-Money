@@ -9,10 +9,11 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/boss-walkthrough-guide | 311 | 24 | 7.72% | 5.9 | 4.62% | 1.67 | booster pack heroes final boss | — |
-| /guides/faq-guide | 244 | 1 | 0.41% | 6.4 | 4.62% | 0.09 | booster pack heroes ps5 | 改 title/description |
-| /tier-list | 223 | 21 | 9.42% | 6.9 | 4.62% | 2.04 | booster pack heroes best relics | — |
-| / | 202 | 21 | 10.40% | 8.0 | 4.62% | 2.25 | booster pack heroes wiki | — |
-| /guides/beginner-guide | 132 | 2 | 1.52% | 6.8 | 4.62% | 0.33 | how many acts in booster pack heroes | 改 title/description |
-| /guides/how-to-get-all-relics | 129 | 1 | 0.78% | 9.6 | 4.62% | 0.17 | booster pack heroes how to get all relics | 改 title/description |
+| /guides/boss-walkthrough-guide | 373 | 29 | 7.77% | 5.9 | 2.58% | 3.01 | booster pack heroes final boss | — |
+| /guides/faq-guide | 283 | 1 | 0.35% | 6.4 | 2.58% | 0.14 | booster pack heroes ps5 | 改 title/description |
+| /tier-list | 281 | 24 | 8.54% | 6.8 | 2.58% | 3.31 | booster pack heroes best relics | — |
+| / | 228 | 25 | 10.96% | 7.6 | 2.58% | 4.25 | booster pack heroes wiki | — |
+| /guides/how-to-get-all-relics | 161 | 1 | 0.62% | 9.3 | 2.58% | 0.24 | booster pack heroes how to get all relics | 改 title/description |
+| /guides/beginner-guide | 155 | 4 | 2.58% | 6.7 | 2.58% | 1.00 | how many acts in booster pack heroes | — |
+| /guides | 111 | 1 | 0.90% | 8.6 | 2.58% | 0.35 | booster pack heroes wiki | 改 title/description |
 

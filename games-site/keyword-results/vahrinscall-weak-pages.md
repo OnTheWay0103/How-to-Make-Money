@@ -9,6 +9,6 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides | 819 | 26 | 3.17% | 5.4 | — | — | thynakalith area patch vorkal | 样本不足 |
-| / | 411 | 20 | 4.87% | 8.2 | — | — | vahrins call | 样本不足 |
+| /guides | 949 | 28 | 2.95% | 5.2 | — | — | thynakalith area patch vorkal | 样本不足 |
+| / | 422 | 20 | 4.74% | 8.2 | — | — | vahrins call | 样本不足 |
 
