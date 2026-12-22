@@ -198,3 +198,30 @@
 ## 剩余队列
 
 117 条队列中 1 条由本次 1 个页面级事项覆盖；其余 116 条在 `logs/maintenance/2026-12-23/skips-round5.json` 按行记录跳过理由（均已覆盖/错配/沿用前轮，无因「素材不足」留待明天处理的条目）。
+
+---
+
+# 旧站维护补页执行结果 2026-12-23（07:55 队列，round 6）
+
+队列：`logs/maintenance/2026-12-23/queue.json`（generatedAt 2026-12-22T23:55:38Z，103 条，12 站：relicfirstguardianwiki / ironnestwiki / tapetotapewiki / expeditionssamuraiwiki / fallentearwiki / boosterpackheroeswiki / psychosleuthwiki / vahrinscallwiki / mystraliawiki / sailwindwiki / deadlydaysroadtripwiki / godzillameleewiki；GSC 窗口 2026-11-24 → 2026-12-21）。
+
+说明：103 行中 101 行已在 12-15～12-23 前几轮逐页复核/执行（GSC 窗口滚动重复出现），沿用前轮判定；首次评估 2 行（均为 godzillameleewiki 新变体）核实后**均为已覆盖**。本轮 **0 个内容改动**（0 add-section / 0 new-page），全部 103 行写进 `logs/maintenance/2026-12-23/skips-round6.json`。
+
+## 已处理
+
+无。本轮队列所有条目均已覆盖、已处理或属错配，无需改动任何页面。
+
+## 跳过（103 行写进 `logs/maintenance/2026-12-23/skips-round6.json`：已覆盖/已处理 88、错配 15）
+
+- **沿用前轮判定 101 行**（12-15～12-23 已逐页复核/执行，GSC 窗口滚动重复）：godzillameleewiki 48（除下方 2 条新变体外的 48 条均沿用 12-22 判定：two largest cities 系列 → stages-guide 12-16 专节；tier list 系列 → tier-list-guide 12-16 专节；rage 系列 → beginner-guide 12-16 专节；characters/roster/kaiju → all-characters-guide；sightings → sightings-guide；beyond the boundary → unlock-all-monsters-guide）、tapetotapewiki 18、ironnestwiki 11、fallentearwiki 9、boosterpackheroeswiki 6、sailwindwiki 4、deadlydaysroadtripwiki 3、relicfirstguardianwiki 2。
+- **本轮首次评估 2 行，均为已覆盖**：
+  - godzillameleewiki `godzilla destroy all monsters melee remastered sightings guide`（GSC 17 曝光 / pos 7.82 / score 21）→ 站点已有独立页 `guides/sightings-guide`（title「Godzilla Melee Remastered Sightings: Gallery Coins Guide」，9 个 H2 含 Gallery Coins 生成 / 刷取路线 / 缺失 sighting 排查 / Sighting-Hunting Route），keywords 已含原词；本条为加 `guide` 后缀的变体，无需重写。
+  - godzillameleewiki `godzilla destroy all monsters melee remastered all maps`（GSC 15 曝光 / pos 4.27 / score 20）→ `stages-guide` 已有 H2「All 8 Stages in the Remaster」+ 8 行全图表格（Tokyo / San Francisco / Osaka / London / Los Angeles / Seattle / Monster Island / Vortaak Mothership）与 keywords `godzilla melee remastered maps`；队列 targetPage=beginner-guide 为 "map" 词匹配误挂，正确承接页是 stages-guide，已覆盖。
+
+## 验证证据
+
+- 本轮无内容文件改动，无新增/删除 URL，无 301 需求；未改 `lib/seo-config.ts` / `lib/adsterra-zones.ts`，未新建站点，未触发 build / 部署（沿用前轮已部署页面）。
+
+## 剩余队列
+
+103 条队列全部有判定（已覆盖/已处理 88、错配 15），无因「素材不足」留待明天处理的条目。
