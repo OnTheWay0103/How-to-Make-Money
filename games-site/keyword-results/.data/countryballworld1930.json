@@ -1,0 +1,300 @@
+{
+  "slug": "countryballworld1930",
+  "game": "Countryball: World 1930",
+  "runs": [
+    {
+      "at": "2026-12-22T20:28:29.773Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 121,
+      "dedup": 30,
+      "valid": 19,
+      "independent": 19,
+      "variants": 0,
+      "noise": 11,
+      "noiseRate": 0.3667,
+      "anchorRate": 0.6333,
+      "newKeywords": 19
+    }
+  ],
+  "keywords": {
+    "countryball world 1930": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:all",
+        "google_suggest:二阶:bank",
+        "google_suggest:二阶:cheat",
+        "google_suggest:二阶:editor",
+        "google_suggest:二阶:germany",
+        "google_suggest:二阶:map",
+        "google_suggest:二阶:online",
+        "google_suggest:二阶:tutorial",
+        "google_suggest:后缀:best build",
+        "google_suggest:后缀:co op",
+        "google_suggest:后缀:demo",
+        "google_suggest:后缀:guide",
+        "google_suggest:后缀:price",
+        "google_suggest:后缀:tips",
+        "google_suggest:后缀:update",
+        "google_suggest:后缀:wiki",
+        "google_suggest:探针:skills",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "countryball world 1930 all countries": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:all",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "countryball world 1930 bank": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:bank",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "countryball world 1930 cheat": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cheat",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "countryball world 1930 editor": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:editor",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "countryball world 1930 game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:all",
+        "google_suggest:二阶:bank",
+        "google_suggest:二阶:cheat",
+        "google_suggest:二阶:editor",
+        "google_suggest:二阶:gameplay",
+        "google_suggest:二阶:germany",
+        "google_suggest:二阶:latest",
+        "google_suggest:二阶:map",
+        "google_suggest:二阶:online",
+        "google_suggest:二阶:tutorial",
+        "google_suggest:后缀:best build",
+        "google_suggest:后缀:co op",
+        "google_suggest:后缀:demo",
+        "google_suggest:后缀:guide",
+        "google_suggest:后缀:multiplayer",
+        "google_suggest:后缀:price",
+        "google_suggest:后缀:tips",
+        "google_suggest:后缀:wiki",
+        "google_suggest:品牌+game",
+        "google_suggest:探针:skills",
+        "google_suggest:探针:steam",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "countryball world 1930 gameplay": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:gameplay",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "countryball world 1930 germany": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:germany",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "countryball world 1930 guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:tutorial",
+        "google_suggest:后缀:guide",
+        "google_suggest:后缀:tips"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "countryball world 1930 how to play": {
+      "category": "How-to",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "countryball world 1930 latest version": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:latest",
+        "google_suggest:二阶:release",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "countryball world 1930 map": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:map",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "countryball world 1930 online": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:online",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "countryball world 1930 pc": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "countryball world 1930 release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:all",
+        "google_suggest:二阶:bank",
+        "google_suggest:二阶:editor",
+        "google_suggest:二阶:gameplay",
+        "google_suggest:二阶:germany",
+        "google_suggest:二阶:latest",
+        "google_suggest:二阶:map",
+        "google_suggest:二阶:release",
+        "google_suggest:二阶:tutorial",
+        "google_suggest:后缀:best build",
+        "google_suggest:后缀:co op",
+        "google_suggest:后缀:demo",
+        "google_suggest:后缀:guide",
+        "google_suggest:后缀:multiplayer",
+        "google_suggest:后缀:price",
+        "google_suggest:后缀:release date",
+        "google_suggest:后缀:tips",
+        "google_suggest:后缀:update",
+        "google_suggest:后缀:wiki",
+        "google_suggest:品牌+game",
+        "google_suggest:探针:skills",
+        "google_suggest:探针:steam",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "countryball world 1930 steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "countryball world 1930 teaser": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:all",
+        "google_suggest:二阶:editor",
+        "google_suggest:二阶:latest",
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:best build",
+        "google_suggest:后缀:co op",
+        "google_suggest:后缀:release date",
+        "google_suggest:后缀:tips",
+        "google_suggest:后缀:update",
+        "google_suggest:后缀:wiki",
+        "google_suggest:探针:skills"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "countryball world 1930 tutorial": {
+      "category": "Guide/Beginner",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:tutorial",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "countryball world 1930 update": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-22T20:28:29.773Z"
+}

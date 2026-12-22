@@ -46,6 +46,21 @@
       "noiseRate": 0.9468,
       "anchorRate": 0.0532,
       "newKeywords": 3
+    },
+    {
+      "at": "2026-12-22T20:27:19.790Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 375,
+      "dedup": 264,
+      "valid": 100,
+      "independent": 97,
+      "variants": 3,
+      "noise": 164,
+      "noiseRate": 0.6212,
+      "anchorRate": 0.3788,
+      "newKeywords": 91
     }
   ],
   "keywords": {
@@ -56,18 +71,17 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "a game about digging a hole together ps5": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:探针:ps5",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "a game about digging a hole together release": {
@@ -77,20 +91,19 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "a game about digging a hole together release date": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:date",
         "google_suggest:二阶:release",
         "google_suggest:后缀:release date",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "a game about digging a hole together steam": {
@@ -100,7 +113,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "a game about digging a hole together xbox": {
@@ -111,19 +124,18 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "a game about digging a hole together xbox release date": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:date",
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-05",
-      "variantOf": null
+      "lastSeen": "2026-12-23",
+      "variantOf": "a game about digging a hole together release date xbox"
     },
     "a game about digging a hole together game pass": {
       "category": "Info/发售平台",
@@ -132,17 +144,18 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "a game about digging a hole together price": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:cost",
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "a game about digging a hole together ps5 release date": {
@@ -155,9 +168,969 @@
       "firstSeen": "2026-12-05",
       "lastSeen": "2026-12-05",
       "variantOf": null
+    },
+    "a game about digging a hole together 2nd key": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:key",
+        "google_suggest:二阶:keys"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together 3 keys": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:key",
+        "google_suggest:二阶:keys"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together 3rd key": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:key",
+        "google_suggest:二阶:keys"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together achievement guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:achievement",
+        "google_suggest:后缀:guide",
+        "google_suggest:后缀:tips",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together achievement guide and roadmap": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:achievement"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together achievements": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:achievement",
+        "google_suggest:二阶:achievements",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together achievements guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:achievements"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together all achievements": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:achievement",
+        "google_suggest:二阶:achievements"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together all keys": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:key",
+        "google_suggest:二阶:keys"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together bling king": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:bling"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together bling king achievement": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:achievement",
+        "google_suggest:二阶:achievements",
+        "google_suggest:二阶:bling"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together bling outfit": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:bling",
+        "google_suggest:二阶:outfit",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together cant unsee achievement": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:achievement",
+        "google_suggest:二阶:achievements"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together cheat engine": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cheats"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together cheat table": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cheats"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together cheats": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cheats",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together cheats xbox": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:cheats"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together collector achievement": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:achievement",
+        "google_suggest:二阶:achievements"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together cost": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cost",
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together cross platform": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:crossplay"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together crossplay": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:crossplay",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together crossplay not working": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:crossplay"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together crossplay xbox and ps5": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:crossplay",
+        "google_suggest:二阶:xbox"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together easter egg": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together easter egg achievement": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:achievement",
+        "google_suggest:二阶:achievements"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together fast money": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:money"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together find the easter egg": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:get"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together finding keys": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:key",
+        "google_suggest:二阶:keys"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together free money": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:money"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together gameplay": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together goose outfit": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:outfit"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:guide",
+        "google_suggest:后缀:tips"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together hidden achievements": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:achievement",
+        "google_suggest:二阶:achievements"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together how to beat": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together how to complete a run": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together how to find keys": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:get",
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together how to get bling outfit": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:bling",
+        "google_suggest:二阶:outfit",
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together how to get good ending": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together how to get goose outfit": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:outfit",
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together how to get keys": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together how to invite friends": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together how to save": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together how to start a new run": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together key depth": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:key",
+        "google_suggest:二阶:keys"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together key locations": {
+      "category": "Other",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together key not spawning": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:key",
+        "google_suggest:二阶:keys"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together key spawns": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:key"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together keys": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:key",
+        "google_suggest:二阶:keys",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together keys locations": {
+      "category": "Other",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:key",
+        "google_suggest:二阶:keys"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together keys reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:key",
+        "google_suggest:二阶:keys",
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together local multiplayer": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:multiplayer"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together mods": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:mods"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together money": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:money"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together money glitch": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:money",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together money glitch xbox": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:xbox",
+        "google_suggest:后缀:money"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together money spot": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:money"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together multiplayer not working": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:multiplayer"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together mysterious key": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:key",
+        "google_suggest:二阶:keys"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together outfits": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:outfit"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together ps5 price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:cost",
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together release date xbox": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together release time": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together second key": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:key",
+        "google_suggest:二阶:keys"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together second key location": {
+      "category": "Other",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:key",
+        "google_suggest:二阶:keys"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together secret money": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:money"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together sensitive achievement": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:achievement",
+        "google_suggest:二阶:achievements"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together split screen": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together split screen xbox": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:xbox"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together steam key": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:key",
+        "google_suggest:二阶:keys",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together steamdb": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together tem crossplay": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:crossplay"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together tiene crossplay": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:crossplay"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together tips": {
+      "category": "Guide/Beginner",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:后缀:tips"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together trophy guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:guide",
+        "google_suggest:后缀:tips"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together unlocks": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:unlock"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together update": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together update today": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:how to",
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together update today xbox": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together update xbox": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together wiki": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:wiki"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together xbox achievements": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:achievement",
+        "google_suggest:二阶:achievements",
+        "google_suggest:二阶:xbox"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together xbox cheats": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:xbox"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": "a game about digging a hole together cheats xbox"
+    },
+    "a game about digging a hole together xbox game pass": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:xbox"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together xbox lag": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:xbox"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together xbox one": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:xbox"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together xbox release": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release",
+        "google_suggest:二阶:xbox"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together xbox stuttering": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:xbox"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "a game about digging a hole together xbox update": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:xbox"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": "a game about digging a hole together update xbox"
+    },
+    "does a game about digging a hole together have crossplay": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:crossplay"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "is a game about digging a hole together multiplayer": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:multiplayer"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-12-04T20:33:47.104Z"
+  "updatedAt": "2026-12-22T20:27:19.790Z"
 }

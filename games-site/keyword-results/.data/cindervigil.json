@@ -1,0 +1,58 @@
+{
+  "slug": "cindervigil",
+  "game": "Cinder Vigil",
+  "runs": [
+    {
+      "at": "2026-12-22T20:18:25.643Z",
+      "locale": "en",
+      "requests": 24,
+      "failures": 0,
+      "raw": 45,
+      "dedup": 40,
+      "valid": 3,
+      "independent": 3,
+      "variants": 0,
+      "noise": 37,
+      "noiseRate": 0.925,
+      "anchorRate": 0.075,
+      "newKeywords": 3
+    }
+  ],
+  "keywords": {
+    "cinder vigil ascii": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "cinder vigil game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "cinder vigil the ember swordsman": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ember",
+        "google_suggest:二阶:swordsman",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-22T20:18:25.643Z"
+}

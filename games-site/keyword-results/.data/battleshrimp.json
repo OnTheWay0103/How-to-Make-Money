@@ -1,0 +1,42 @@
+{
+  "slug": "battleshrimp",
+  "game": "BATTLE SHRIMP",
+  "runs": [
+    {
+      "at": "2026-12-22T20:17:36.399Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 30,
+      "dedup": 20,
+      "valid": 1,
+      "independent": 1,
+      "variants": 0,
+      "noise": 19,
+      "noiseRate": 0.95,
+      "anchorRate": 0.05,
+      "newKeywords": 1
+    }
+  ],
+  "keywords": {
+    "battle shrimp": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:console",
+        "google_suggest:后缀:guide",
+        "google_suggest:后缀:multiplayer",
+        "google_suggest:后缀:release date",
+        "google_suggest:后缀:settings",
+        "google_suggest:品牌+game",
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-22T20:17:36.399Z"
+}

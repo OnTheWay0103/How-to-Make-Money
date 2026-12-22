@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-12-22T14:00:49.724Z",
+  "updatedAt": "2026-12-22T20:38:42.638Z",
   "rejects": {
     "autoimmune": {
       "name": "Auto Immune",
@@ -206,6 +206,16 @@
       "name": "OUTLIER",
       "reason": "2026-12-22 人工扫词表：单词品牌撞名——280 独立词/63 攻略型词大量是 Outlier AI 数据标注平台（outlier promo code / bet promo code / discount codes / verification code / python code review）与统计学 outlier、outlier characteristics、outlier susie tate characters（别的作品）；游戏是 appid 5207980 PEPPERTUNA 后室躲猫猫，真实游戏词不足 8 页",
       "rejectedAt": "2026-12-22T14:00:49.724Z"
+    },
+    "bore": {
+      "name": "bore",
+      "reason": "2026-12-23 人工扫词表：单词品牌撞名严重——259 独立词/90 攻略型词绝大多数指向枪械/水管/水井 bore（bore snake/bore sight/bore guide/bore cleaner/gun bore/bore scope/bore sighter/bore water map/government bore maps australia、Borderlands 2 'bore' weapon skill 等）、elevator bore codes、bore tech coupon codes、12 bore gun；指向 appid 5000170（BavelGG 4人合作挖矿恐怖 BORE）的词极少，填不满 8 页",
+      "rejectedAt": "2026-12-22T20:38:42.607Z"
+    },
+    "thetemple": {
+      "name": "thetemple",
+      "reason": "2026-12-23 人工扫词表：通用名撞名——168 独立词/26 攻略型词大面积指向 Terraria Temple（how to beat/summon the temple boss terraria）、WoW Temple of Atal'Hakkar、Temple of Elemental Evil、Temple of Doom、Knights of the Temple、Minecraft 1.26 'the temple update'、Temple Bar Dublin（酒吧）、temple court building、Temple of Fortuna/My Familiar 等；指向 appid 5303440（Klems 免费 Source 引擎宇宙恐怖 The Temple）的真实词极少，填不满 8 页",
+      "rejectedAt": "2026-12-22T20:38:42.638Z"
     }
   }
 }

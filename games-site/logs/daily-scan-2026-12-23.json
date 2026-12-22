@@ -1,0 +1,583 @@
+{
+  "scannedAt": "2026-12-22T20:37:21.448Z",
+  "unavailable": false,
+  "unavailableReason": null,
+  "window": {
+    "A": {
+      "min": 0,
+      "max": 21,
+      "since": "2026-12-22",
+      "until": "2027-01-12"
+    },
+    "B": {
+      "minAge": 30,
+      "maxAge": 180,
+      "since": "2026-06-25"
+    },
+    "C": {
+      "days": 30,
+      "since": "2026-11-22"
+    }
+  },
+  "filters": {
+    "minReviews": 10,
+    "eaMinReviews": 300,
+    "minWords": 20,
+    "minGuideWords": 15,
+    "preMinWords": 12,
+    "preMinGuideWords": 8,
+    "pLimit": 3
+  },
+  "counts": {
+    "fetched": 9531,
+    "pools": {
+      "A": 1281,
+      "B": 38,
+      "C": 1193
+    },
+    "typeRejected": {
+      "A": 5,
+      "B": 0,
+      "C": 24
+    },
+    "gate3Rejected": {
+      "A": 0,
+      "B": 4,
+      "C": 8,
+      "ttlDays": 30,
+      "slugs": [
+        "stormforge",
+        "handsover",
+        "nazizombies",
+        "dirtybusiness",
+        "applecrumble",
+        "cecilia",
+        "hood",
+        "luckyme",
+        "hunger",
+        "cucumber",
+        "businesssimulator",
+        "horseracingmanager"
+      ]
+    },
+    "skipped": {
+      "built": 37,
+      "noDate": 1373,
+      "tooFewReviews": 5192,
+      "outOfWindow": 188
+    },
+    "harvested": 20,
+    "rotation": {
+      "days": 5,
+      "first": 14,
+      "stale": 6,
+      "skipped": 18
+    },
+    "historical": 2,
+    "gate1Pass": 5,
+    "buildable": 5,
+    "serp": {
+      "applied": 2,
+      "blocked": 0,
+      "ttlDays": 30
+    },
+    "serpPreRejected": {
+      "A": 0,
+      "B": 4,
+      "C": 2,
+      "ttlDays": 30,
+      "slugs": [
+        "frontwars",
+        "zombiesarentreal",
+        "openfront",
+        "sandustry",
+        "kaetram",
+        "dragonquestmonstersthewitheredworld"
+      ]
+    },
+    "eaState": {
+      "inEa": 38,
+      "exited": 32,
+      "unknown": 0
+    }
+  },
+  "buildQueue": [
+    {
+      "name": "BORE",
+      "appid": 5000170,
+      "slug": "bore",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-11-24",
+      "ageDays": 28,
+      "daysToRelease": -28,
+      "reviews": 126,
+      "words": 259,
+      "guideWords": 90,
+      "guideShare": 34.6,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "bore.wiki",
+          "status": "000",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "bore.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "borewiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "lifecycle": {
+        "verdict": "未定",
+        "green": [
+          "多人/合作/在线PvP"
+        ],
+        "red": [],
+        "unchecked": [
+          "更新频率（上线不足 90 天，无法判定）",
+          "Build/职业/卡组深度（商店页无此字段，需人工判）",
+          "评测是否集中首月（无历史评测曲线）"
+        ],
+        "newsDays": 23,
+        "dlc": 0,
+        "multiplayer": true,
+        "workshop": false
+      },
+      "detail": {
+        "genres": [
+          "Action",
+          "Adventure",
+          "Indie"
+        ],
+        "movies": 1,
+        "shots": 17,
+        "developers": [
+          "BavelGG"
+        ],
+        "publishers": [
+          "BavelGG"
+        ]
+      }
+    },
+    {
+      "name": "Mud and Blood",
+      "appid": 1391530,
+      "slug": "mudandblood",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-12-21",
+      "ageDays": 1,
+      "daysToRelease": -1,
+      "reviews": 875,
+      "words": 132,
+      "guideWords": 39,
+      "guideShare": 28.9,
+      "P": 0,
+      "P_eff": 0.5,
+      "serp": {
+        "p": 0.5,
+        "checkedAt": "2026-12-22T14:00:49.754Z",
+        "note": "2026-12-22 WebSearch: no dedicated wiki; namu.wiki en/ja article with unit rosters + official mudandblood.net + SteamDB; probe P=0 (no site)"
+      },
+      "probe": [
+        {
+          "domain": "mudandblood.wiki",
+          "status": "000",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "mudandblood.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "mudandbloodwiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "lifecycle": {
+        "verdict": "未定",
+        "green": [
+          "模拟/经营/沙盒"
+        ],
+        "red": [
+          "无多人/无工坊"
+        ],
+        "unchecked": [
+          "更新频率（News 接口不可达）",
+          "Build/职业/卡组深度（商店页无此字段，需人工判）",
+          "评测是否集中首月（无历史评测曲线）"
+        ],
+        "newsDays": null,
+        "dlc": 0,
+        "multiplayer": false,
+        "workshop": false
+      },
+      "detail": {
+        "genres": [
+          "Action",
+          "Adventure",
+          "Strategy"
+        ],
+        "movies": 1,
+        "shots": 13,
+        "developers": [
+          "urbgames"
+        ],
+        "publishers": [
+          "urbgames"
+        ]
+      }
+    },
+    {
+      "name": "A Game About Digging A Hole™ Together",
+      "appid": 4018610,
+      "slug": "agameaboutdiggingaholetogether",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-12-04",
+      "ageDays": 18,
+      "daysToRelease": -18,
+      "reviews": 281,
+      "words": 97,
+      "guideWords": 27,
+      "guideShare": 27,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "agameaboutdiggingaholetogether.wiki",
+          "status": "301",
+          "verdict": "无站"
+        },
+        {
+          "domain": "agameaboutdiggingaholetogether.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "agameaboutdiggingaholetogetherwiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "lifecycle": {
+        "verdict": "长期候选",
+        "green": [
+          "多人/合作/在线PvP",
+          "有 DLC（2 个）",
+          "模拟/经营/沙盒"
+        ],
+        "red": [],
+        "unchecked": [
+          "Build/职业/卡组深度（商店页无此字段，需人工判）",
+          "评测是否集中首月（无历史评测曲线）"
+        ],
+        "newsDays": null,
+        "dlc": 2,
+        "multiplayer": true,
+        "workshop": false
+      },
+      "detail": {
+        "genres": [
+          "Simulation"
+        ],
+        "movies": 2,
+        "shots": 9,
+        "developers": [
+          "Mi'pu'mi Games GmbH"
+        ],
+        "publishers": [
+          "rokaplay Select",
+          "Shochiku"
+        ]
+      }
+    },
+    {
+      "name": "The Temple",
+      "appid": 5303440,
+      "slug": "thetemple",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-11-24",
+      "ageDays": 28,
+      "daysToRelease": -28,
+      "reviews": 126,
+      "words": 168,
+      "guideWords": 26,
+      "guideShare": 15.5,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "thetemple.wiki",
+          "status": "000",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "thetemple.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "thetemplewiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "lifecycle": {
+        "verdict": "未定",
+        "green": [
+          "模拟/经营/沙盒"
+        ],
+        "red": [
+          "无多人/无工坊"
+        ],
+        "unchecked": [
+          "更新频率（News 接口不可达）",
+          "Build/职业/卡组深度（商店页无此字段，需人工判）",
+          "评测是否集中首月（无历史评测曲线）"
+        ],
+        "newsDays": null,
+        "dlc": 0,
+        "multiplayer": false,
+        "workshop": false
+      },
+      "detail": {
+        "genres": [
+          "Adventure",
+          "Indie",
+          "Simulation",
+          "Free To Play"
+        ],
+        "movies": 1,
+        "shots": 7,
+        "developers": [
+          "Klems"
+        ],
+        "publishers": [
+          "Klems"
+        ]
+      }
+    },
+    {
+      "name": "GrimKeep",
+      "appid": 3509380,
+      "slug": "grimkeep",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-11-30",
+      "ageDays": 22,
+      "daysToRelease": -22,
+      "reviews": 548,
+      "words": 47,
+      "guideWords": 17,
+      "guideShare": 36.2,
+      "P": 1,
+      "P_eff": 1,
+      "serp": {
+        "p": 1,
+        "checkedAt": "2026-12-22T14:00:49.784Z",
+        "note": "2026-12-22 WebSearch: no dedicated wiki; SteamDB/Gematsu/Digital Foundry/Baidu Baike listings only; probe grimkeep.wiki:80? new 1 (P=1)"
+      },
+      "probe": [
+        {
+          "domain": "grimkeep.wiki",
+          "status": "200",
+          "urls": 80,
+          "verdict": "厚",
+          "ageDays": null
+        },
+        {
+          "domain": "grimkeep.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "grimkeepwiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "lifecycle": {
+        "verdict": "未定",
+        "green": [],
+        "red": [
+          "无多人/无工坊"
+        ],
+        "unchecked": [
+          "更新频率（News 接口不可达）",
+          "Build/职业/卡组深度（商店页无此字段，需人工判）",
+          "评测是否集中首月（无历史评测曲线）"
+        ],
+        "newsDays": null,
+        "dlc": 0,
+        "multiplayer": false,
+        "workshop": false
+      },
+      "detail": {
+        "genres": [
+          "Adventure",
+          "Indie",
+          "RPG"
+        ],
+        "movies": 2,
+        "shots": 8,
+        "developers": [
+          "Resolution Games"
+        ],
+        "publishers": [
+          "Resolution Games"
+        ]
+      }
+    }
+  ],
+  "nearMiss": [
+    {
+      "name": "Countryball: World 1930",
+      "slug": "countryballworld1930",
+      "eaState": null,
+      "reviews": 91,
+      "words": 19,
+      "guideWords": 4,
+      "guideShare": 21.1,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 19<20"
+    },
+    {
+      "name": "KILLDOZER SIMULATOR",
+      "slug": "killdozersimulator",
+      "eaState": null,
+      "reviews": 1029,
+      "words": 18,
+      "guideWords": 3,
+      "guideShare": 16.7,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 18<20"
+    },
+    {
+      "name": "Dinghai: The Ocean Pillar",
+      "slug": "dinghaitheoceanpillar",
+      "eaState": null,
+      "reviews": 219,
+      "words": 24,
+      "guideWords": 2,
+      "guideShare": 8.3,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 2<15"
+    },
+    {
+      "name": "Mapping Creator",
+      "slug": "mappingcreator",
+      "eaState": null,
+      "reviews": 101,
+      "words": 21,
+      "guideWords": 2,
+      "guideShare": 9.1,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 2<15"
+    },
+    {
+      "name": "Merry Nightmares",
+      "slug": "merrynightmares",
+      "eaState": null,
+      "reviews": 105,
+      "words": 8,
+      "guideWords": 1,
+      "guideShare": 12.5,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 8<20"
+    },
+    {
+      "name": "Cinder Vigil",
+      "slug": "cindervigil",
+      "eaState": null,
+      "reviews": 290,
+      "words": 3,
+      "guideWords": 1,
+      "guideShare": 33.3,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 3<20"
+    },
+    {
+      "name": "The Brave Few",
+      "slug": "thebravefew",
+      "eaState": null,
+      "reviews": 489,
+      "words": 39,
+      "guideWords": 0,
+      "guideShare": 0,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 0<15"
+    },
+    {
+      "name": "Your party died again",
+      "slug": "yourpartydiedagain",
+      "eaState": null,
+      "reviews": 130,
+      "words": 13,
+      "guideWords": 0,
+      "guideShare": 0,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "词不足 13<20"
+    },
+    {
+      "name": "Ember Express",
+      "slug": "emberexpress",
+      "eaState": null,
+      "reviews": 123,
+      "words": 8,
+      "guideWords": 0,
+      "guideShare": 0,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 8<20"
+    },
+    {
+      "name": "DEATH CASINO",
+      "slug": "deathcasino",
+      "eaState": null,
+      "reviews": 0,
+      "words": 8,
+      "guideWords": 0,
+      "guideShare": 0,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 8<12"
+    }
+  ]
+}

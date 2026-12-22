@@ -16,6 +16,21 @@
       "noiseRate": 0.8293,
       "anchorRate": 0.1707,
       "newKeywords": 7
+    },
+    {
+      "at": "2026-12-22T20:16:50.165Z",
+      "locale": "en",
+      "requests": 27,
+      "failures": 0,
+      "raw": 50,
+      "dedup": 45,
+      "valid": 8,
+      "independent": 8,
+      "variants": 0,
+      "noise": 37,
+      "noiseRate": 0.8222,
+      "anchorRate": 0.1778,
+      "newKeywords": 1
     }
   ],
   "keywords": {
@@ -23,12 +38,13 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:movie",
         "google_suggest:二阶:ost",
         "google_suggest:品牌+game",
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-22",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "death casino anime": {
@@ -38,7 +54,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-22",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "death casino game": {
@@ -48,7 +64,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-22",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "death casino ost": {
@@ -58,7 +74,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-22",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "death casino steam": {
@@ -68,7 +84,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-22",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "life and death casino game": {
@@ -78,7 +94,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-22",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "nicky death casino reddit": {
@@ -88,11 +104,21 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-22",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "death casino movie": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-21T16:58:57.997Z"
+  "updatedAt": "2026-12-22T20:16:50.165Z"
 }

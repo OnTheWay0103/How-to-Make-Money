@@ -16,6 +16,21 @@
       "noiseRate": 0.8175,
       "anchorRate": 0.1825,
       "newKeywords": 25
+    },
+    {
+      "at": "2026-12-22T20:31:15.398Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 242,
+      "dedup": 151,
+      "valid": 40,
+      "independent": 39,
+      "variants": 1,
+      "noise": 111,
+      "noiseRate": 0.7351,
+      "anchorRate": 0.2649,
+      "newKeywords": 19
     }
   ],
   "keywords": {
@@ -23,26 +38,23 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:access",
+        "google_suggest:二阶:charts",
+        "google_suggest:二阶:coming",
         "google_suggest:二阶:date",
-        "google_suggest:二阶:early",
+        "google_suggest:二阶:deck",
         "google_suggest:二阶:gameplay",
-        "google_suggest:二阶:playtest",
         "google_suggest:二阶:release",
         "google_suggest:二阶:review",
         "google_suggest:二阶:video",
         "google_suggest:后缀:console",
         "google_suggest:后缀:controls",
-        "google_suggest:后缀:guide",
-        "google_suggest:后缀:maps",
+        "google_suggest:后缀:multiplayer",
         "google_suggest:后缀:price",
         "google_suggest:后缀:release date",
-        "google_suggest:后缀:tips",
-        "google_suggest:后缀:update",
-        "google_suggest:探针:steam"
+        "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "the brave few discord": {
@@ -52,7 +64,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "the brave few early access": {
@@ -74,7 +86,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "the brave few game console": {
@@ -84,17 +96,18 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "the brave few game price": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:品牌+game"
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "the brave few game ps5": {
@@ -106,27 +119,32 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "the brave few game ps5 release date": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:品牌+game"
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date",
+        "google_suggest:品牌+game",
+        "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "the brave few game reddit": {
       "category": "Info/发售平台",
       "pageType": "待定",
       "sources": [
+        "google_suggest:后缀:reddit",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "the brave few game release date": {
@@ -139,17 +157,19 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "the brave few game review": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:品牌+game"
+        "google_suggest:二阶:review",
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "the brave few game steam": {
@@ -159,7 +179,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "the brave few game vr": {
@@ -169,7 +189,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "the brave few game xbox": {
@@ -181,47 +201,44 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "the brave few gameplay": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:品牌+game",
-        "google_suggest:裸词"
+        "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "the brave few movie": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:access",
+        "google_suggest:二阶:charts",
+        "google_suggest:二阶:coming",
         "google_suggest:二阶:date",
-        "google_suggest:二阶:early",
+        "google_suggest:二阶:deck",
         "google_suggest:二阶:gameplay",
-        "google_suggest:二阶:playtest",
         "google_suggest:二阶:release",
         "google_suggest:二阶:review",
         "google_suggest:二阶:video",
         "google_suggest:后缀:co op",
         "google_suggest:后缀:console",
         "google_suggest:后缀:controls",
-        "google_suggest:后缀:guide",
-        "google_suggest:后缀:maps",
+        "google_suggest:后缀:multiplayer",
         "google_suggest:后缀:price",
         "google_suggest:后缀:reddit",
         "google_suggest:后缀:release date",
         "google_suggest:后缀:tips",
-        "google_suggest:后缀:update",
         "google_suggest:后缀:wiki",
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "the brave few pc game": {
@@ -261,7 +278,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "the brave few release date": {
@@ -273,7 +290,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "the brave few steam": {
@@ -283,7 +300,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "the brave few steam game": {
@@ -294,7 +311,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": "the brave few game steam"
     },
     "the brave few video game": {
@@ -302,11 +319,10 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:video",
-        "google_suggest:品牌+game",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "the brave few xbox": {
@@ -316,11 +332,210 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "is the brave few coming to console": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:coming",
+        "google_suggest:后缀:console"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "is the brave few coming to xbox": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:coming"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "the brave few console": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "the brave few discord server": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:discord"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "the brave few game discord": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:discord",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "the brave few game platforms": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "the brave few game trailer": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "the brave few instant gaming": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:gameplay"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "the brave few review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "the brave few steam charts": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:charts",
+        "google_suggest:探针:steam",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "the brave few steam deck": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:deck",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "the brave few steam key": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "the brave few steam price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "the brave few steam release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "the brave few steamdb": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "when does the brave few release": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "when is the brave few coming out": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:coming"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "will the brave few be on ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "will the brave few be on xbox": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:xbox"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-12-03T14:10:14.899Z"
+  "updatedAt": "2026-12-22T20:31:15.398Z"
 }
