@@ -1,0 +1,984 @@
+{
+  "slug": "redlife",
+  "game": "Red Life",
+  "runs": [
+    {
+      "at": "2026-12-21T20:37:54.055Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 225,
+      "dedup": 197,
+      "valid": 93,
+      "independent": 90,
+      "variants": 3,
+      "noise": 104,
+      "noiseRate": 0.5279,
+      "anchorRate": 0.4721,
+      "newKeywords": 93
+    }
+  ],
+  "keywords": {
+    "is red life therapy legit": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:therapy"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "my red life therapy": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:therapy"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "red life 2016": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:2023",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "red life 2023 movie": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:2023"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "red life 2023 thai gl": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:2023"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "red life 2023 trailer": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:2016",
+        "google_suggest:二阶:2023",
+        "google_suggest:二阶:cast",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "red life 2023 เร ด ไลฟ์": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:2023"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "red life android download": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:android"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "red life app": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:android"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "red life cafe": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:coffee"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "red life cafe atlanta": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:coffee"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "red life cast": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:探针:characters"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "red life coffee": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "red life coffee hours": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:coffee"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "red life coffee house": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:coffee"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "red life coffee menu": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:coffee"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "red life coffee oxford": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:coffee"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "red life coffee oxford ohio": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:coffee"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "red life coffee shop": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:coffee"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "red life download android": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:download"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": "red life android download"
+    },
+    "red life film thailand": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:movie"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "red life gain mtg": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "red life game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "red life game android": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:android",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "red life game android download": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:android"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "red life game car": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "red life game download 2022": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:download",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "red life game download android": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": "red life game android download"
+    },
+    "red life game download free": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:download"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "red life game download ios": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:download"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "red life game download play store": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:download",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "red life game download play store apk": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:download"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "red life game download play store free": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:download",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "red life game free": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "red life game how to download": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "red life game map": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "red life game mobile": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "red life game mods": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:mods"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "red life game release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "red life game simulator": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "red life game unlimited money": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:money",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "red life insurance prices": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "red life jacket": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "red life light therapy": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:therapy"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "red life lights": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "red life mobile download": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:download"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "red life movie cast": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cast",
+        "google_suggest:二阶:movie"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "red life movie ending explained": {
+      "category": "Guide/Beginner",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:movie"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "red life movie parents guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:movie",
+        "google_suggest:二阶:parents",
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "red life movie review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:movie"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "red life movie thai": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:movie"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "red life movie trailer": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:2016"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "red life movie wiki": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:movie",
+        "google_suggest:后缀:wiki"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "red life netflix cast": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cast",
+        "google_suggest:二阶:netflix",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "red life netflix reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:netflix"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "red life netflix review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:netflix",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "red life netflix trailer": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:netflix",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "red life on steam game": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "red life parents guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:parents",
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "red life products": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "red life red light therapy": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "red life red light therapy reviews": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:therapy"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "red life redemption": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "red life release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "red life savers": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "red life simulator download": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:download"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "red life soviet village simulator download": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:download"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "red life steamunlocked": {
+      "category": "How-to",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "red life thai movie cast": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cast",
+        "google_suggest:二阶:movie"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "red life thai movie ending": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:movie"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "red life thai movie ending explained": {
+      "category": "Guide/Beginner",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:movie"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "red life therapy": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "red life therapy belt": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:therapy"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "red life therapy benefits": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:therapy"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "red life therapy hat": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:therapy"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "red life therapy machine": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:therapy"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "red life therapy mask": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:therapy"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "red life therapy near me": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:therapy"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "red life therapy reviews": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:therapy"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "red life wikipedia": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:wiki"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "redlife 2023 wiki": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:2023"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "simply red life release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "simply red life wiki": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:wiki"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "wishlist red life": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:wishlist"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "wishlist red life download": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:download",
+        "google_suggest:二阶:wishlist"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "wishlist red life game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:wishlist"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "wishlist red life on steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:wishlist",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "wishlist red life on steam ❤": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:wishlist",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": "wishlist red life on steam"
+    },
+    "wishlist red life on steam download": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:wishlist",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "wishlist red life on steam indir": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:wishlist",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "wishlist red life скачать": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:wishlist"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "ดู หนัง red life 2023": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:2023"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "หนัง red life 2023": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:2023"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-21T20:37:54.055Z"
+}

@@ -1,0 +1,149 @@
+{
+  "slug": "antmillinc",
+  "game": "Ant Mill Inc",
+  "runs": [
+    {
+      "at": "2026-12-21T20:40:34.702Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 6,
+      "raw": 82,
+      "dedup": 50,
+      "valid": 12,
+      "independent": 12,
+      "variants": 0,
+      "noise": 38,
+      "noiseRate": 0.76,
+      "anchorRate": 0.24,
+      "newKeywords": 12
+    }
+  ],
+  "keywords": {
+    "ant mill inc android": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "ant mill inc apk": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "ant mill inc demo": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "ant mill inc game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "ant mill inc igg games": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:igg",
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "ant mill inc mobile": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "ant mill inc price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "ant mill inc release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "ant mill inc steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "ant mill inc игра": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "descargar ant mill inc": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "скачать игру ant mill inc": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-21T20:40:34.702Z"
+}

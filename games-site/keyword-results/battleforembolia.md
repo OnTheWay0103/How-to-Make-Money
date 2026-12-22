@@ -1,17 +1,17 @@
 # Battle For Embolia — Google Suggest 关键词
 
-> 采集日期: 2026-12-14 | 原始建议: 170 | 去重: 75 | 有效词条数: 17 | 独立词数: 17（近重复变体 0） | 噪声率: 77.3% | 品牌锚定率: 22.7%
+> 采集日期: 2026-12-22 | 原始建议: 171 | 去重: 72 | 有效词条数: 15 | 独立词数: 15（近重复变体 0） | 噪声率: 79.2% | 品牌锚定率: 20.8%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（33 次请求，失败 0；locale=en，锚定词 `Battle For Embolia`，--resolve suggestqueries.google.com:443:74.125.68.139）
+> 采集方式: script `scripts/harvest-keywords.mjs`（33 次请求，失败 0；locale=en，锚定词 `Battle For Embolia`，--resolve suggestqueries.google.com:443:172.253.118.139）
 > 别名: — | 品类: default
 
-> ⚠️ 独立词数 17 < 20（有效词条数 17）→ 可归因数只会更低，门槛 1 必然不过：按规则判「**搜索需求低**」，不进入建站评分。先确认锚定词写法是否正确，再判断是否真的没需求。
+> ⚠️ 独立词数 15 < 20（有效词条数 15）→ 可归因数只会更低，门槛 1 必然不过：按规则判「**搜索需求低**」，不进入建站评分。先确认锚定词写法是否正确，再判断是否真的没需求。
 
 ## 采集覆盖（证据链）
 
 | 锚定批次 | 查询 | HTTP | 返回条数 |
 |---|---|---:|---:|
-| 裸词 | `Battle For Embolia` | 200 | 15 |
+| 裸词 | `Battle For Embolia` | 200 | 14 |
 | 品牌+game | `Battle For Embolia game` | 200 | 6 |
 | 后缀:release date | `Battle For Embolia release date` | 200 | 5 |
 | 后缀:codes | `Battle For Embolia codes` | 200 | 5 |
@@ -32,9 +32,8 @@
 | 探针:steam | `Battle For Embolia steam` | 200 | 6 |
 | 探针:ps5 | `Battle For Embolia ps5` | 200 | 5 |
 | 探针:skills | `Battle For Embolia skills` | 200 | 4 |
-| 二阶:charts | `Battle For Embolia charts` | 200 | 6 |
+| 二阶:clases | `Battle For Embolia clases` | 200 | 7 |
 | 二阶:classes | `Battle For Embolia classes` | 200 | 6 |
-| 二阶:descargar | `Battle For Embolia descargar` | 200 | 5 |
 | 二阶:discord | `Battle For Embolia discord` | 200 | 5 |
 | 二阶:early | `Battle For Embolia early` | 200 | 7 |
 | 二阶:gameplay | `Battle For Embolia gameplay` | 200 | 5 |
@@ -44,8 +43,9 @@
 | 二阶:review | `Battle For Embolia review` | 200 | 5 |
 | 二阶:twitch | `Battle For Embolia twitch` | 200 | 5 |
 | 二阶:web | `Battle For Embolia web` | 200 | 5 |
+| 二阶:access | `Battle For Embolia access` | 200 | 6 |
 
-## 有效关键词（17 条，其中近重复变体 0 条）
+## 有效关键词（15 条，其中近重复变体 0 条）
 
 > 「来源」= 这个词由哪一轮锚定采到；同一词可能来自多轮，全部列出。
 
@@ -53,7 +53,7 @@
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
-| battle for embolia classes | google_suggest:裸词 | 待定 |  |
+| battle for embolia classes | google_suggest:二阶:clases<br>google_suggest:裸词 | 待定 |  |
 
 ### Modes/Missions（1）
 
@@ -61,24 +61,22 @@
 |---|---|---|---|
 | battle for embolia pvp | google_suggest:裸词 | 待定 |  |
 
-### Info/发售平台（5）
+### Info/发售平台（4）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
-| battle for embolia early access | google_suggest:二阶:early<br>google_suggest:裸词 | 5 FAQ |  |
+| battle for embolia early access | google_suggest:二阶:access<br>google_suggest:二阶:early<br>google_suggest:裸词 | 5 FAQ |  |
 | battle for embolia reddit | google_suggest:裸词 | 待定 |  |
 | battle for embolia review | google_suggest:裸词 | 5 FAQ |  |
 | battle for embolia steam | google_suggest:裸词 | 5 FAQ |  |
-| battle for embolia steam charts | google_suggest:二阶:charts | 5 FAQ |  |
 
-### Other（10）
+### Other（9）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
 | ager battle for embolia | google_suggest:裸词 | 待定 |  |
-| battle for embolia | google_suggest:二阶:charts<br>google_suggest:二阶:classes<br>google_suggest:二阶:descargar<br>google_suggest:二阶:discord<br>google_suggest:二阶:early<br>google_suggest:二阶:gameplay<br>google_suggest:二阶:player<br>google_suggest:二阶:pvp<br>google_suggest:二阶:requisitos<br>google_suggest:二阶:review<br>google_suggest:二阶:twitch<br>google_suggest:二阶:web<br>google_suggest:后缀:characters<br>google_suggest:后缀:co op<br>google_suggest:后缀:demo<br>google_suggest:后缀:multiplayer<br>google_suggest:后缀:tips<br>google_suggest:后缀:update<br>google_suggest:品牌+game<br>google_suggest:探针:skills<br>google_suggest:探针:steam | 待定 |  |
-| battle for embolia charts | google_suggest:裸词 | 待定 |  |
-| battle for embolia descargar | google_suggest:裸词 | 待定 |  |
+| battle for embolia | google_suggest:二阶:access<br>google_suggest:二阶:clases<br>google_suggest:二阶:classes<br>google_suggest:二阶:discord<br>google_suggest:二阶:early<br>google_suggest:二阶:gameplay<br>google_suggest:二阶:player<br>google_suggest:二阶:pvp<br>google_suggest:二阶:requisitos<br>google_suggest:二阶:review<br>google_suggest:二阶:twitch<br>google_suggest:二阶:web<br>google_suggest:后缀:characters<br>google_suggest:后缀:co op<br>google_suggest:后缀:demo<br>google_suggest:后缀:multiplayer<br>google_suggest:后缀:tips<br>google_suggest:后缀:update<br>google_suggest:品牌+game<br>google_suggest:探针:skills<br>google_suggest:探针:steam | 待定 |  |
+| battle for embolia clases | google_suggest:裸词 | 待定 |  |
 | battle for embolia discord | google_suggest:裸词 | 待定 |  |
 | battle for embolia gameplay | google_suggest:品牌+game<br>google_suggest:裸词 | 待定 |  |
 | battle for embolia player count | google_suggest:二阶:player<br>google_suggest:裸词 | 待定 |  |
@@ -132,7 +130,6 @@
 | battle of rebels ps5 gameplay | 同名/系列混淆 |
 | battle of rebels ps5 review | 同名/系列混淆 |
 | battle of the classes ideas | 同名/系列混淆 |
-| battle royale el estilo de la batalla audio | 同名/系列混淆 |
 | battlefield discord emoji | 近音回退/无关 |
 | battlefield games tier list | 近音回退/无关 |
 | best battle engie loadout | 同名/系列混淆 |

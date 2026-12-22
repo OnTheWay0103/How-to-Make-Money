@@ -181,6 +181,21 @@
       "noiseRate": 0.65,
       "anchorRate": 0.35,
       "newKeywords": 0
+    },
+    {
+      "at": "2026-12-21T20:32:44.260Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 236,
+      "dedup": 112,
+      "valid": 34,
+      "independent": 34,
+      "variants": 0,
+      "noise": 78,
+      "noiseRate": 0.6964,
+      "anchorRate": 0.3036,
+      "newKeywords": 1
     }
   ],
   "keywords": {
@@ -201,17 +216,18 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "sudden attack zero point anti cheat": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:cheat"
+        "google_suggest:二阶:cheat",
+        "google_suggest:二阶:hack"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "sudden attack zero point best gun": {
@@ -222,7 +238,7 @@
         "google_suggest:后缀:weapons"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "sudden attack zero point chart": {
@@ -263,7 +279,7 @@
         "google_suggest:后缀:controls"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "sudden attack zero point demo download": {
@@ -306,7 +322,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "sudden attack zero point game engine": {
@@ -316,7 +332,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "sudden attack zero point gameplay": {
@@ -327,7 +343,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "sudden attack zero point hack": {
@@ -339,7 +355,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "sudden attack zero point hacks": {
@@ -349,7 +365,7 @@
         "google_suggest:后缀:mods"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "sudden attack zero point maps": {
@@ -366,10 +382,11 @@
       "category": "Mods",
       "pageType": "4 核心机制/Boss",
       "sources": [
+        "google_suggest:二阶:hack",
         "google_suggest:后缀:mods"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "sudden attack zero point official release date": {
@@ -381,7 +398,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "sudden attack zero point player count": {
@@ -393,7 +410,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "sudden attack zero point players": {
@@ -403,7 +420,7 @@
         "google_suggest:二阶:player"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "sudden attack zero point ranks": {
@@ -413,7 +430,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "sudden attack zero point reddit": {
@@ -423,18 +440,19 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "sudden attack zero point release date": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:date",
         "google_suggest:二阶:release",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "sudden attack zero point release date 2026": {
@@ -446,7 +464,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "sudden attack zero point release date reddit": {
@@ -459,7 +477,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "sudden attack zero point review": {
@@ -479,7 +497,7 @@
         "google_suggest:后缀:maps"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "sudden attack zero point roadmap": {
@@ -509,19 +527,18 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "sudden attack zero point steam charts": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:charts",
         "google_suggest:探针:steam",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "sudden attack zero point steam db": {
@@ -553,7 +570,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "sudden attack zero point steam release date": {
@@ -566,7 +583,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "sudden attack zero point steam stats": {
@@ -576,7 +593,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "sudden attack zero point wall hack": {
@@ -599,7 +616,7 @@
         "google_suggest:后缀:weapons"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "sudden attack zero point wikipedia": {
@@ -619,7 +636,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "sudden attack zero point download": {
@@ -629,7 +646,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "sudden attack zero point system requirements": {
@@ -649,17 +666,18 @@
         "google_suggest:二阶:hack"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "sudden attack zero point cheat": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:hack",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "sudden attack zero point cheater": {
@@ -669,7 +687,7 @@
         "google_suggest:二阶:cheat"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "sudden attack zero point hackers": {
@@ -689,7 +707,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "sudden attack zero point vampire mode": {
@@ -699,7 +717,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "sudden attack zero point ryona": {
@@ -709,11 +727,21 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-08",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "sudden attack zero point hacker": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:hack"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-12-14T20:29:49.475Z"
+  "updatedAt": "2026-12-21T20:32:44.260Z"
 }

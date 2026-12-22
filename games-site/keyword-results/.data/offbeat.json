@@ -76,6 +76,21 @@
       "noiseRate": 0.1654,
       "anchorRate": 0.8346,
       "newKeywords": 5
+    },
+    {
+      "at": "2026-12-21T20:30:23.124Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 286,
+      "dedup": 247,
+      "valid": 199,
+      "independent": 195,
+      "variants": 4,
+      "noise": 48,
+      "noiseRate": 0.1943,
+      "anchorRate": 0.8057,
+      "newKeywords": 20
     }
   ],
   "keywords": {
@@ -86,20 +101,22 @@
         "google_suggest:二阶:news"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "meaning of offbeat": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:2024",
         "google_suggest:后缀:demo",
         "google_suggest:后缀:reddit",
         "google_suggest:后缀:release date",
+        "google_suggest:后缀:update",
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat 1": {
@@ -120,38 +137,41 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat 21": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:2024",
         "google_suggest:后缀:release date",
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat achievement guide": {
       "category": "Guide/Beginner",
       "pageType": "4 核心机制/Boss",
       "sources": [
+        "google_suggest:二阶:achievement",
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat awards 2024": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:2024"
+        "google_suggest:二阶:2024",
+        "google_suggest:二阶:achievement"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-19",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat bar": {
@@ -161,7 +181,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat blog": {
@@ -171,7 +191,7 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat bookings prices": {
@@ -181,7 +201,7 @@
         "google_suggest:二阶:prices"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat bride": {
@@ -201,7 +221,7 @@
         "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat coffee": {
@@ -212,7 +232,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat coffee broadway sacramento ca": {
@@ -232,7 +252,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat coffee food": {
@@ -242,7 +262,7 @@
         "google_suggest:二阶:coffee"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat coffee hours": {
@@ -252,7 +272,7 @@
         "google_suggest:二阶:coffee"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat coffee menu": {
@@ -263,7 +283,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat coffee photos": {
@@ -273,7 +293,7 @@
         "google_suggest:二阶:coffee"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat coffee reviews": {
@@ -283,7 +303,7 @@
         "google_suggest:二阶:coffee"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat coffee sac": {
@@ -303,7 +323,7 @@
         "google_suggest:二阶:coffee"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat coffee sacramento menu": {
@@ -325,7 +345,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat coffee salem menu": {
@@ -335,7 +355,7 @@
         "google_suggest:二阶:coffee"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat coffee salem oregon": {
@@ -355,7 +375,7 @@
         "google_suggest:二阶:coffee"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat coffee salem reviews": {
@@ -365,7 +385,7 @@
         "google_suggest:二阶:coffee"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat coffee shop": {
@@ -375,7 +395,7 @@
         "google_suggest:二阶:coffee"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat coffee studio": {
@@ -385,7 +405,7 @@
         "google_suggest:二阶:coffee"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat collector": {
@@ -395,7 +415,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat com": {
@@ -405,7 +425,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat deals": {
@@ -416,7 +436,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat def": {
@@ -426,7 +446,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat define": {
@@ -436,20 +456,21 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat definition": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:2024",
         "google_suggest:后缀:demo",
         "google_suggest:后缀:reddit",
         "google_suggest:后缀:wiki",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat denver": {
@@ -459,7 +480,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat derivation": {
@@ -469,7 +490,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat description": {
@@ -479,7 +500,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat digital reddit": {
@@ -489,7 +510,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat donuts calories": {
@@ -616,12 +637,11 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:donuts",
         "google_suggest:二阶:prices",
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat donuts prices menu": {
@@ -631,7 +651,7 @@
         "google_suggest:二阶:prices"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat donuts student discount": {
@@ -681,7 +701,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat festival 2024": {
@@ -691,7 +711,7 @@
         "google_suggest:二阶:2024"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-19",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat festival 2024 performers": {
@@ -701,7 +721,7 @@
         "google_suggest:二阶:2024"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-19",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat game": {
@@ -711,7 +731,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat game all instruments": {
@@ -721,7 +741,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat game demo": {
@@ -731,7 +751,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat game discord": {
@@ -751,7 +771,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat game guide": {
@@ -762,7 +782,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat game instruments": {
@@ -772,7 +792,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat game mac": {
@@ -782,7 +802,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat game platforms": {
@@ -802,7 +822,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat game ps5": {
@@ -813,7 +833,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat game reddit": {
@@ -823,7 +843,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat game release date": {
@@ -833,7 +853,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat game review": {
@@ -843,7 +863,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat game songs": {
@@ -853,17 +873,18 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat game squeaky sound": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:sound",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat game steam": {
@@ -873,7 +894,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat game steam deck": {
@@ -883,7 +904,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat game switch": {
@@ -893,7 +914,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat game tips": {
@@ -903,7 +924,7 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat game wiki": {
@@ -914,7 +935,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat garba 2026": {
@@ -924,7 +945,7 @@
         "google_suggest:二阶:garba"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat garba adalaj": {
@@ -934,7 +955,7 @@
         "google_suggest:二阶:garba"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat garba ahmedabad": {
@@ -944,7 +965,7 @@
         "google_suggest:二阶:garba"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat garba ahmedabad location": {
@@ -954,7 +975,7 @@
         "google_suggest:二阶:garba"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat garba ahmedabad pass price": {
@@ -964,7 +985,7 @@
         "google_suggest:二阶:garba"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-19",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat garba ahmedabad venue": {
@@ -984,7 +1005,7 @@
         "google_suggest:二阶:garba"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat garba organiser": {
@@ -994,7 +1015,7 @@
         "google_suggest:二阶:garba"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat garba pass": {
@@ -1004,7 +1025,7 @@
         "google_suggest:二阶:garba"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat garba pass price": {
@@ -1015,7 +1036,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat garba price": {
@@ -1026,7 +1047,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat garba singer": {
@@ -1036,7 +1057,7 @@
         "google_suggest:二阶:garba"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat garba sponsors": {
@@ -1046,7 +1067,7 @@
         "google_suggest:二阶:garba"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat garba ticket price": {
@@ -1056,7 +1077,7 @@
         "google_suggest:二阶:garba"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat garba venue": {
@@ -1066,7 +1087,7 @@
         "google_suggest:二阶:garba"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat guides": {
@@ -1076,7 +1097,7 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat hat co": {
@@ -1086,7 +1107,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-19",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat headlines": {
@@ -1096,7 +1117,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat hindi movies 2024": {
@@ -1106,7 +1127,7 @@
         "google_suggest:二阶:2024"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-19",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat holiday club price list": {
@@ -1126,7 +1147,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat jam guide": {
@@ -1146,18 +1167,17 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat location meaning": {
       "category": "Other",
       "pageType": "4 核心机制/Boss",
       "sources": [
-        "google_suggest:二阶:location",
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat magazine": {
@@ -1167,7 +1187,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat mara camp prices": {
@@ -1178,7 +1198,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat matcha sacramento": {
@@ -1198,7 +1218,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": "meaning of offbeat"
     },
     "offbeat meaning in bengali": {
@@ -1208,7 +1228,7 @@
         "google_suggest:二阶:meaning"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat meaning in english": {
@@ -1220,7 +1240,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat meaning in gujarati": {
@@ -1230,7 +1250,7 @@
         "google_suggest:二阶:meaning"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat meaning in hindi": {
@@ -1240,7 +1260,7 @@
         "google_suggest:二阶:meaning"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat meaning in hindi with example": {
@@ -1250,7 +1270,7 @@
         "google_suggest:二阶:meaning"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat meaning in kannada": {
@@ -1260,7 +1280,7 @@
         "google_suggest:二阶:meaning"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat meaning in malayalam": {
@@ -1270,7 +1290,7 @@
         "google_suggest:二阶:meaning"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat meaning in marathi": {
@@ -1280,7 +1300,7 @@
         "google_suggest:二阶:meaning"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat meaning in movies": {
@@ -1290,7 +1310,7 @@
         "google_suggest:二阶:meaning"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat meaning in music": {
@@ -1300,7 +1320,7 @@
         "google_suggest:二阶:meaning"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat meaning in tagalog": {
@@ -1320,7 +1340,7 @@
         "google_suggest:二阶:meaning"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat meaning in telugu": {
@@ -1330,7 +1350,7 @@
         "google_suggest:二阶:meaning"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat meaning in travel": {
@@ -1340,7 +1360,7 @@
         "google_suggest:二阶:meaning"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat meaning in urdu": {
@@ -1350,7 +1370,7 @@
         "google_suggest:二阶:meaning"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat meaning reddit": {
@@ -1360,7 +1380,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat media guide": {
@@ -1370,7 +1390,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat music festival": {
@@ -1381,7 +1401,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat nainital prices": {
@@ -1391,7 +1411,7 @@
         "google_suggest:二阶:prices"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat natok release date": {
@@ -1401,7 +1421,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat ndoto prices": {
@@ -1412,7 +1432,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat news bangla": {
@@ -1422,7 +1442,7 @@
         "google_suggest:二阶:news"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat news in hindi": {
@@ -1432,7 +1452,7 @@
         "google_suggest:二阶:news"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat news india": {
@@ -1442,7 +1462,7 @@
         "google_suggest:二阶:news"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat news meaning": {
@@ -1452,7 +1472,7 @@
         "google_suggest:二阶:news"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat news ndtv": {
@@ -1462,7 +1482,7 @@
         "google_suggest:二阶:news"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat news of the week": {
@@ -1472,7 +1492,7 @@
         "google_suggest:二阶:news"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat news reddit": {
@@ -1483,7 +1503,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat news stories": {
@@ -1493,7 +1513,7 @@
         "google_suggest:二阶:news"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat news today": {
@@ -1503,7 +1523,7 @@
         "google_suggest:二阶:news"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat news uk": {
@@ -1513,7 +1533,7 @@
         "google_suggest:二阶:news"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat newsletter": {
@@ -1524,7 +1544,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat origins": {
@@ -1534,7 +1554,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat places himachal reddit": {
@@ -1621,12 +1641,11 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:places",
         "google_suggest:后缀:demo",
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat places near bangalore": {
@@ -1706,7 +1725,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat press": {
@@ -1716,7 +1735,7 @@
         "google_suggest:二阶:prices"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat print": {
@@ -1727,7 +1746,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat productions": {
@@ -1738,7 +1757,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat record": {
@@ -1748,7 +1767,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat reddit game": {
@@ -1758,7 +1777,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": "offbeat game reddit"
     },
     "offbeat residency ladakh prices": {
@@ -1768,7 +1787,7 @@
         "google_suggest:二阶:prices"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat sacramento": {
@@ -1818,7 +1837,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat steam": {
@@ -1838,7 +1857,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat steam game": {
@@ -1848,7 +1867,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": "offbeat game steam"
     },
     "offbeat steam key": {
@@ -1858,7 +1877,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat steam mac": {
@@ -1868,7 +1887,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat steam precio": {
@@ -1878,7 +1897,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat steam price": {
@@ -1889,7 +1908,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat steam reddit": {
@@ -1899,7 +1918,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat steamdb": {
@@ -1909,7 +1928,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat synonym": {
@@ -1919,7 +1938,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat tracks prices": {
@@ -1929,7 +1948,7 @@
         "google_suggest:二阶:prices"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat travel agency": {
@@ -1939,7 +1958,7 @@
         "google_suggest:二阶:travel"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat travel blog": {
@@ -1949,7 +1968,7 @@
         "google_suggest:二阶:travel"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat travel book": {
@@ -1960,7 +1979,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat travel costa rica": {
@@ -1970,7 +1989,7 @@
         "google_suggest:二阶:travel"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat travel destinations": {
@@ -1980,7 +1999,7 @@
         "google_suggest:二阶:travel"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat travel destinations in india": {
@@ -1990,7 +2009,7 @@
         "google_suggest:二阶:travel"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat travel destinations in kerala": {
@@ -2010,7 +2029,7 @@
         "google_suggest:二阶:travel"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat travel guides": {
@@ -2021,7 +2040,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat travel meaning": {
@@ -2031,7 +2050,7 @@
         "google_suggest:二阶:travel"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat travel planners": {
@@ -2041,7 +2060,7 @@
         "google_suggest:二阶:travel"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat travel quotes": {
@@ -2061,7 +2080,7 @@
         "google_suggest:二阶:travel"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat travel youtube channel": {
@@ -2071,7 +2090,7 @@
         "google_suggest:二阶:travel"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat travels surat": {
@@ -2081,7 +2100,7 @@
         "google_suggest:二阶:travel"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat travels with sweet himalayan beauty": {
@@ -2091,7 +2110,7 @@
         "google_suggest:二阶:travel"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat treats": {
@@ -2101,7 +2120,7 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat trend": {
@@ -2111,7 +2130,7 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat wiki": {
@@ -2131,7 +2150,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "reddit offbeat news": {
@@ -2141,7 +2160,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": "offbeat news reddit"
     },
     "sacramento offbeat coffee": {
@@ -2161,7 +2180,7 @@
         "google_suggest:二阶:news"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "upi offbeat news": {
@@ -2171,7 +2190,7 @@
         "google_suggest:二阶:news"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "weird offbeat news": {
@@ -2201,7 +2220,7 @@
         "google_suggest:二阶:coffee"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat donuts athlone": {
@@ -2281,7 +2300,7 @@
         "google_suggest:二阶:garba"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat green sherwin williams": {
@@ -2431,17 +2450,18 @@
         "google_suggest:二阶:music"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat music bar": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:bar",
         "google_suggest:二阶:music"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat music calendar": {
@@ -2451,7 +2471,7 @@
         "google_suggest:二阶:music"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat music examples": {
@@ -2461,7 +2481,7 @@
         "google_suggest:二阶:music"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat music festival 2026": {
@@ -2471,7 +2491,7 @@
         "google_suggest:二阶:music"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat music festival 2026 schedule": {
@@ -2481,7 +2501,7 @@
         "google_suggest:二阶:music"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat music festival reno": {
@@ -2491,7 +2511,7 @@
         "google_suggest:二阶:music"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat music festival tickets": {
@@ -2501,7 +2521,7 @@
         "google_suggest:二阶:music"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat music game": {
@@ -2511,7 +2531,7 @@
         "google_suggest:二阶:music"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat music listings": {
@@ -2521,7 +2541,7 @@
         "google_suggest:二阶:music"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat music meaning": {
@@ -2531,7 +2551,7 @@
         "google_suggest:二阶:music"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat music reno": {
@@ -2541,7 +2561,7 @@
         "google_suggest:二阶:music"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat music space": {
@@ -2561,7 +2581,7 @@
         "google_suggest:二阶:music"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat places in germany 2026": {
@@ -2591,7 +2611,7 @@
         "google_suggest:二阶:travel"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat books": {
@@ -2601,7 +2621,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat coffee gift card": {
@@ -2611,7 +2631,7 @@
         "google_suggest:二阶:coffee"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat crossword clue": {
@@ -2651,7 +2671,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat location in uttarakhand": {
@@ -2691,7 +2711,7 @@
         "google_suggest:二阶:meaning"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat music ventures photos": {
@@ -2701,7 +2721,7 @@
         "google_suggest:二阶:music"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat places to visit in december in india": {
@@ -2741,7 +2761,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-08",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat christmas movies": {
@@ -2751,7 +2771,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat coffee phone number": {
@@ -2761,7 +2781,7 @@
         "google_suggest:二阶:coffee"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat game drone sound": {
@@ -2771,7 +2791,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "offbeat location in meghalaya": {
@@ -2791,11 +2811,211 @@
         "google_suggest:二阶:travel"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "311 offbeat bare lyrics": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:bar"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "barcelona offbeat things to do": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:bar"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "offbeat achievements": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:achievement"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "offbeat awards": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:achievement"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "offbeat awards 2023": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:achievement"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "offbeat bar instagram": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:bar"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "offbeat bar on york": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:bar"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "offbeat bar valletta": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:bar"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "offbeat barber": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:bar"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "offbeat barcelona": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:bar"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "offbeat coffee bar": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:bar"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "offbeat jackson ms": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "offbeat music bar malta": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:bar"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "offbeat music bar photos": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:bar"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "offbeat music bar valletta": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:bar"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "offbeat news gujarati": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:news"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "offbeat songs": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:sound"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "the offbeat bar calendar": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:bar"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "the offbeat bar photos": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:bar"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "the offbeat bar upcoming events": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:bar"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-12-14T20:32:41.223Z"
+  "updatedAt": "2026-12-21T20:30:23.124Z"
 }

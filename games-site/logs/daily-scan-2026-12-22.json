@@ -1,0 +1,383 @@
+{
+  "scannedAt": "2026-12-21T20:49:11.339Z",
+  "unavailable": false,
+  "unavailableReason": null,
+  "window": {
+    "A": {
+      "min": 0,
+      "max": 21,
+      "since": "2026-12-21",
+      "until": "2027-01-11"
+    },
+    "B": {
+      "minAge": 30,
+      "maxAge": 180,
+      "since": "2026-06-24"
+    },
+    "C": {
+      "days": 30,
+      "since": "2026-11-21"
+    }
+  },
+  "filters": {
+    "minReviews": 10,
+    "eaMinReviews": 300,
+    "minWords": 20,
+    "minGuideWords": 15,
+    "preMinWords": 12,
+    "preMinGuideWords": 8,
+    "pLimit": 3
+  },
+  "counts": {
+    "fetched": 9487,
+    "pools": {
+      "A": 1198,
+      "B": 39,
+      "C": 1179
+    },
+    "typeRejected": {
+      "A": 0,
+      "B": 0,
+      "C": 23
+    },
+    "gate3Rejected": {
+      "A": 0,
+      "B": 3,
+      "C": 7,
+      "ttlDays": 30,
+      "slugs": [
+        "stormforge",
+        "nazizombies",
+        "dirtybusiness",
+        "applecrumble",
+        "cecilia",
+        "hood",
+        "luckyme",
+        "hunger",
+        "cucumber",
+        "businesssimulator"
+      ]
+    },
+    "skipped": {
+      "built": 37,
+      "noDate": 1456,
+      "tooFewReviews": 5143,
+      "outOfWindow": 204
+    },
+    "harvested": 20,
+    "rotation": {
+      "days": 5,
+      "first": 8,
+      "stale": 12,
+      "skipped": 11
+    },
+    "historical": 1,
+    "gate1Pass": 2,
+    "buildable": 2,
+    "serp": {
+      "applied": 1,
+      "blocked": 0,
+      "ttlDays": 30
+    },
+    "serpPreRejected": {
+      "A": 0,
+      "B": 4,
+      "C": 2,
+      "ttlDays": 30,
+      "slugs": [
+        "frontwars",
+        "zombiesarentreal",
+        "sandustry",
+        "openfront",
+        "kaetram",
+        "dragonquestmonstersthewitheredworld"
+      ]
+    },
+    "eaState": {
+      "inEa": 39,
+      "exited": 32,
+      "unknown": 0
+    }
+  },
+  "buildQueue": [
+    {
+      "name": "HANDS OVER",
+      "appid": 4661070,
+      "slug": "handsover",
+      "pool": "B",
+      "eaState": "in-ea",
+      "releaseDate": "2026-11-13",
+      "ageDays": 38,
+      "daysToRelease": -38,
+      "reviews": 698,
+      "words": 120,
+      "guideWords": 17,
+      "guideShare": 13.1,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "handsover.wiki",
+          "status": "200",
+          "urls": 24,
+          "verdict": "厚",
+          "ageDays": null
+        },
+        {
+          "domain": "handsover.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "handsoverwiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "B",
+      "lifecycle": {
+        "verdict": "长期候选",
+        "green": [
+          "多人/合作/在线PvP",
+          "在营 EA（有路线图）"
+        ],
+        "red": [],
+        "unchecked": [
+          "Build/职业/卡组深度（商店页无此字段，需人工判）",
+          "评测是否集中首月（无历史评测曲线）"
+        ],
+        "newsDays": 4,
+        "dlc": 1,
+        "multiplayer": true,
+        "workshop": false
+      },
+      "detail": {
+        "genres": [
+          "Action",
+          "Casual",
+          "Indie",
+          "Massively Multiplayer",
+          "Early Access"
+        ],
+        "movies": 4,
+        "shots": 11,
+        "developers": [
+          "ArtDock"
+        ],
+        "publishers": [
+          "3CATS"
+        ]
+      }
+    },
+    {
+      "name": "Rejected Draft",
+      "appid": 4574820,
+      "slug": "rejecteddraft",
+      "pool": "B",
+      "eaState": "in-ea",
+      "releaseDate": "2026-11-11",
+      "ageDays": 40,
+      "daysToRelease": -40,
+      "reviews": 365,
+      "words": 40,
+      "guideWords": 15,
+      "guideShare": 37.5,
+      "P": 1,
+      "P_eff": 1,
+      "serp": {
+        "p": 1,
+        "checkedAt": "2026-12-21T14:21:02.650Z",
+        "note": "2026-12-21 WebSearch: no dedicated wiki; single tposegaming guide page + Steam store/Kotaku/MobyGames/GameHypes listings"
+      },
+      "probe": [
+        {
+          "domain": "rejecteddraft.wiki",
+          "status": "200",
+          "urls": 24,
+          "verdict": "厚",
+          "ageDays": null
+        },
+        {
+          "domain": "rejecteddraft.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "rejecteddraftwiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "B",
+      "lifecycle": {
+        "verdict": "长期候选",
+        "green": [
+          "在营 EA（有路线图）",
+          "模拟/经营/沙盒"
+        ],
+        "red": [
+          "无多人/无工坊"
+        ],
+        "unchecked": [
+          "Build/职业/卡组深度（商店页无此字段，需人工判）",
+          "评测是否集中首月（无历史评测曲线）"
+        ],
+        "newsDays": 13,
+        "dlc": 1,
+        "multiplayer": false,
+        "workshop": false
+      },
+      "detail": {
+        "genres": [
+          "Casual",
+          "Indie",
+          "RPG",
+          "Simulation",
+          "Strategy",
+          "Early Access"
+        ],
+        "movies": 1,
+        "shots": 12,
+        "developers": [
+          "Kuzzi"
+        ],
+        "publishers": [
+          "KuzziGames"
+        ]
+      }
+    }
+  ],
+  "nearMiss": [
+    {
+      "name": "When Chests Rain Tons of Loot",
+      "slug": "whenchestsraintonsofloot",
+      "eaState": null,
+      "reviews": 335,
+      "words": 16,
+      "guideWords": 17,
+      "guideShare": 100,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "词不足 16<20"
+    },
+    {
+      "name": "OFFBEAT",
+      "slug": "offbeat",
+      "eaState": "in-ea",
+      "reviews": 752,
+      "words": 195,
+      "guideWords": 10,
+      "guideShare": 5,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 10<15"
+    },
+    {
+      "name": "FRUKT",
+      "slug": "frukt",
+      "eaState": "in-ea",
+      "reviews": 387,
+      "words": 78,
+      "guideWords": 9,
+      "guideShare": 10.8,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 9<15"
+    },
+    {
+      "name": "Red Life",
+      "slug": "redlife",
+      "eaState": null,
+      "reviews": 147,
+      "words": 90,
+      "guideWords": 8,
+      "guideShare": 8.6,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 8<15"
+    },
+    {
+      "name": "Sudden Attack Zero Point",
+      "slug": "suddenattackzeropoint",
+      "eaState": "in-ea",
+      "reviews": 1898,
+      "words": 34,
+      "guideWords": 6,
+      "guideShare": 17.6,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 6<15"
+    },
+    {
+      "name": "Last Pirates: Die Together",
+      "slug": "lastpiratesdietogether",
+      "eaState": "in-ea",
+      "reviews": 462,
+      "words": 24,
+      "guideWords": 4,
+      "guideShare": 16.7,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 4<15"
+    },
+    {
+      "name": "Zombie Apocalypse Together",
+      "slug": "zombieapocalypsetogether",
+      "eaState": null,
+      "reviews": 600,
+      "words": 20,
+      "guideWords": 4,
+      "guideShare": 20,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 4<15"
+    },
+    {
+      "name": "My Little Secret",
+      "slug": "mylittlesecret",
+      "eaState": null,
+      "reviews": 130,
+      "words": 82,
+      "guideWords": 2,
+      "guideShare": 2.4,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 2<15"
+    },
+    {
+      "name": "Darts Player Simulator",
+      "slug": "dartsplayersimulator",
+      "eaState": null,
+      "reviews": 108,
+      "words": 19,
+      "guideWords": 2,
+      "guideShare": 10.5,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 19<20"
+    },
+    {
+      "name": "THE DEAD WE KNEW: Open World Survival",
+      "slug": "thedeadweknewopenworldsurvival",
+      "eaState": "in-ea",
+      "reviews": 635,
+      "words": 18,
+      "guideWords": 2,
+      "guideShare": 11.1,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "词不足 18<20"
+    }
+  ]
+}

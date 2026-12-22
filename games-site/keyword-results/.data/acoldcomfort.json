@@ -16,6 +16,21 @@
       "noiseRate": 0.957,
       "anchorRate": 0.043,
       "newKeywords": 4
+    },
+    {
+      "at": "2026-12-21T20:35:59.888Z",
+      "locale": "en",
+      "requests": 27,
+      "failures": 0,
+      "raw": 123,
+      "dedup": 96,
+      "valid": 6,
+      "independent": 6,
+      "variants": 0,
+      "noise": 90,
+      "noiseRate": 0.9375,
+      "anchorRate": 0.0625,
+      "newKeywords": 3
     }
   ],
   "keywords": {
@@ -26,7 +41,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "a cold comfort idiom meaning": {
@@ -38,7 +53,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "a cold comfort idiom sentence": {
@@ -61,11 +76,43 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "a cold comfort game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "a cold comfort steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "a cold comfort visual novel": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:novel",
+        "google_suggest:二阶:visual",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-12T20:16:23.882Z"
+  "updatedAt": "2026-12-21T20:35:59.888Z"
 }
