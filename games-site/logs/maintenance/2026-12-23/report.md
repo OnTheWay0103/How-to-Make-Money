@@ -1,61 +1,61 @@
 # 旧站维护队列 2026-12-23
 
-- 本批站点：12 个（mystraliawiki, dragonswordwiki, relicfirstguardianwiki, ironnestwiki, tapetotapewiki, expeditionssamuraiwiki, fallentearwiki, boosterpackheroeswiki, psychosleuthwiki, vahrinscallwiki, sailwindwiki, deadlydaysroadtripwiki）
-- 任务总数：54
+- 本批站点：12 个（carnivalhuntwiki, shiftatmidnightwiki, queensdomainwiki, monomoonwiki, tearsofmetalwiki, laceysflashgameswiki, mistfallhunterwiki, restorywiki, bigwalkwiki, casualtiesunknownwiki, boneholdwiki, skillsandraidswiki）
+- 任务总数：214
 - GSC 窗口：2026-11-24 → 2026-12-21
-- 生成时间：2026-12-22T18:12:28.631Z
+- 生成时间：2026-12-22T19:12:28.223Z
 
 ## 优先任务 Top 30
 
 | # | 站点 | 类型 | 关键词 | 曝光 | 排名 | 覆盖 | 动作 | 目标页 | 分数 |
 |---|---|---|---|---:|---:|---|---|---|---:|
-| 1 | tapetotapewiki | gsc-gap | tape to tape tips and tricks | 118 | 7.31 | heading | add-section | talents-tier-list | 104 |
-| 2 | boosterpackheroeswiki | autocomplete | how to get the last relic in booster pack heroes | - | - | body | add-section | best-relic-builds | 50 |
-| 3 | ironnestwiki | gsc-gap | iron nest why should i use scout plane instead of the cheaper star shell | 28 | 10.25 | none | new-page | - | 46 |
-| 4 | relicfirstguardianwiki | autocomplete | how to start relic guardian wow forever | - | - | none | new-page | - | 45 |
-| 5 | ironnestwiki | autocomplete | how to play iron nest early | - | - | heading | add-section | beginner-guide | 45 |
-| 6 | ironnestwiki | autocomplete | how to play iron nest playtest | - | - | heading | add-section | beginner-guide | 45 |
-| 7 | ironnestwiki | autocomplete | how to dry shell beans | - | - | none | new-page | - | 45 |
-| 8 | ironnestwiki | autocomplete | how can you preserve a hornet's nest | - | - | none | new-page | - | 45 |
-| 9 | tapetotapewiki | autocomplete | how to make tape without tape | - | - | body | add-section | achievements-guide | 45 |
-| 10 | tapetotapewiki | autocomplete | how to do tape binding | - | - | body | add-section | beginner-guide | 45 |
-| 11 | tapetotapewiki | autocomplete | tape to tape squad tier list | - | - | body | add-section | talents-tier-list | 45 |
-| 12 | tapetotapewiki | autocomplete | what is the best tape for tape in extensions | - | - | none | new-page | - | 45 |
-| 13 | tapetotapewiki | autocomplete | how to tape kinesiology tape | - | - | none | new-page | - | 45 |
-| 14 | tapetotapewiki | autocomplete | tape to tape how to score goals | - | - | body | add-section | beginner-guide | 45 |
-| 15 | tapetotapewiki | autocomplete | tape to tape best way to score | - | - | body | add-section | beginner-guide | 45 |
-| 16 | tapetotapewiki | autocomplete | how to put tape in tape cutter | - | - | none | new-page | - | 45 |
-| 17 | tapetotapewiki | autocomplete | how to do tape transfer | - | - | heading | add-section | talents-tier-list | 45 |
-| 18 | boosterpackheroeswiki | autocomplete | booster pack heroes best relic setup | - | - | body | add-section | how-to-get-all-relics | 45 |
-| 19 | boosterpackheroeswiki | autocomplete | what are the best pokemon booster packs to get | - | - | none | new-page | - | 45 |
-| 20 | boosterpackheroeswiki | autocomplete | booster pack heroes how to get more relics | - | - | body | add-section | best-relic-builds | 45 |
-| 21 | sailwindwiki | autocomplete | sailwind ships list | - | - | heading | add-section | ships-guide | 45 |
-| 22 | sailwindwiki | autocomplete | sailwind map oasis | - | - | body | add-section | sailwind-interactive-map | 45 |
-| 23 | deadlydaysroadtripwiki | autocomplete | how long should a road trip be | - | - | body | add-section | beginner-guide | 45 |
-| 24 | deadlydaysroadtripwiki | autocomplete | how to survive a long road trip | - | - | heading | add-section | meta-progression-guide | 45 |
-| 25 | tapetotapewiki | gsc-gap | tape to tape benchwarmers | 46 | 6.87 | heading | add-section | achievements-guide | 41 |
-| 26 | dragonswordwiki | autocomplete | dragonsword awakening endgame build | - | - | heading | add-section | equipment-guide | 40 |
-| 27 | relicfirstguardianwiki | autocomplete | the relic first guardian full walkthrough | - | - | body | add-section | all-bosses-list | 40 |
-| 28 | ironnestwiki | autocomplete | iron nest heavy turret simulator how to triangulate | - | - | heading | add-section | requisition-upgrade-guide | 40 |
-| 29 | ironnestwiki | autocomplete | iron nest medals explained | - | - | body | add-section | glossary-guide | 40 |
-| 30 | tapetotapewiki | autocomplete | cassette tape tier list | - | - | none | new-page | - | 40 |
+| 1 | queensdomainwiki | gsc-gap | queens domain top of tower of knowledge | 303 | 8.56 | heading | add-section | tower-of-knowledge-walkthrough | 260 |
+| 2 | queensdomainwiki | gsc-gap | queens domain stuck in tower of knowledge | 130 | 8.38 | heading | add-section | tower-of-knowledge-walkthrough | 112 |
+| 3 | queensdomainwiki | gsc-gap | queens domain final boss | 93 | 7.58 | heading | add-section | all-bosses | 81 |
+| 4 | queensdomainwiki | gsc-gap | strange silver etched skull queens domain | 58 | 7.69 | body | add-section | silver-skulls-and-mementos | 71 |
+| 5 | queensdomainwiki | gsc-gap | queens domain platinum | 79 | 7.22 | heading | add-section | endings-and-achievements | 70 |
+| 6 | queensdomainwiki | gsc-gap | queens domain hardest boss | 56 | 7 | body | add-section | all-bosses | 69 |
+| 7 | queensdomainwiki | gsc-gap | queens domain first boss | 79 | 8.15 | heading | add-section | deimpo-mausoleum-walkthrough | 68 |
+| 8 | bigwalkwiki | gsc-gap | big walk wikipedia | 39 | 9.08 | none | new-page | - | 66 |
+| 9 | queensdomainwiki | gsc-gap | queens domain ending 4 explained | 50 | 6.86 | body | add-section | tower-of-knowledge-walkthrough | 62 |
+| 10 | queensdomainwiki | gsc-gap | queens domain skeleton boss | 68 | 6.59 | heading | add-section | all-bosses | 61 |
+| 11 | queensdomainwiki | gsc-gap | silver etched skulls queens domain | 50 | 7.42 | body | add-section | silver-skulls-and-mementos | 61 |
+| 12 | bigwalkwiki | gsc-gap | can you play big walk with 2 people | 52 | 10 | body | add-section | multiplayer-coop-guide | 61 |
+| 13 | casualtiesunknownwiki | gsc-gap | can you play casualties unknown multiplayer | 49 | 7.39 | body | add-section | multiplayer-and-coop-guide | 60 |
+| 14 | bigwalkwiki | gsc-gap | big walk push to talk button | 66 | 7.35 | heading | add-section | controls-guide | 58 |
+| 15 | queensdomainwiki | gsc-gap | queens domain true ending | 64 | 7.81 | heading | add-section | endings-and-achievements | 56 |
+| 16 | queensdomainwiki | gsc-gap | top of tower of knowledge queens domain | 63 | 8.67 | heading | add-section | tower-of-knowledge-walkthrough | 54 |
+| 17 | queensdomainwiki | gsc-gap | queens domain temple of knowledge | 59 | 7.29 | heading | add-section | tower-of-knowledge-walkthrough | 52 |
+| 18 | queensdomainwiki | gsc-gap | queens domain strange silver etched skull | 42 | 7.9 | body | add-section | silver-skulls-and-mementos | 51 |
+| 19 | shiftatmidnightwiki | gsc-gap | shift at midnight deer man | 38 | 5.29 | body | add-section | antler-men-forest-folk-guide | 49 |
+| 20 | shiftatmidnightwiki | gsc-gap | frank park shift at midnight | 40 | 7.28 | body | add-section | new-customers-guide | 49 |
+| 21 | queensdomainwiki | gsc-gap | queens domain witch boss | 40 | 7.38 | body | add-section | all-bosses | 49 |
+| 22 | queensdomainwiki | gsc-gap | queens domain tower of knowledge top | 56 | 8.52 | heading | add-section | tower-of-knowledge-walkthrough | 48 |
+| 23 | carnivalhuntwiki | autocomplete | carnival hunt killer guide | - | - | heading | add-section | hunters-guide | 45 |
+| 24 | carnivalhuntwiki | autocomplete | carnival hunt how many killers | - | - | heading | add-section | hunters-guide | 45 |
+| 25 | carnivalhuntwiki | autocomplete | how many hunt a killer games are there | - | - | body | add-section | hunters-guide | 45 |
+| 26 | shiftatmidnightwiki | autocomplete | shift at midnight norbert ending | - | - | heading | add-section | norbert-the-gnome-guide | 45 |
+| 27 | queensdomainwiki | gsc-gap | stuck in tower of knowledge queens domain | 51 | 7.57 | heading | add-section | tower-of-knowledge-walkthrough | 45 |
+| 28 | queensdomainwiki | gsc-gap | queen's domain top of tower of knowledge | 52 | 8.12 | heading | add-section | tower-of-knowledge-walkthrough | 45 |
+| 29 | queensdomainwiki | autocomplete | queens domain 2nd ending | - | - | body | add-section | endings-and-achievements | 45 |
+| 30 | queensdomainwiki | gsc-gap | queens domain ancient coin farm | 53 | 8.85 | heading | add-section | shop-and-ancient-coins | 45 |
 
 ## 分站摘要
 
 | 站点 | 游戏名 | PV(30d) | 状态 | GSC | 曝光 | 页面数 | 缺口 | 下拉数 | 任务数 | 下拉错误 |
 |---|---|---:|---|---|---:|---:|---:|---:|---:|---|
-| mystraliawiki | Echoes of Mystralia | 133 | 加码 | ok | 2369 | 31 | 0 | 33 | 0 | - |
-| dragonswordwiki | DragonSword: Awakening | 638 | 加码 | ok | 11730 | 24 | 0 | 58 | 1 | - |
-| relicfirstguardianwiki | The Relic: First Guardian | 394 | 加码 | ok | 4770 | 33 | 0 | 37 | 2 | - |
-| ironnestwiki | IRON NEST: Heavy Turret Simulator | 393 | 加码 | ok | 14603 | 23 | 5 | 56 | 11 | - |
-| tapetotapewiki | Tape to Tape | 393 | 加码 | ok | 7374 | 8 | 8 | 54 | 18 | - |
-| expeditionssamuraiwiki | Expeditions: Samurai | 382 | 加码 | ok | 3480 | 35 | 0 | 31 | 0 | - |
-| fallentearwiki | Fallen Tear: The Ascension | 312 | 加码 | ok | 2161 | 19 | 0 | 35 | 9 | - |
-| boosterpackheroeswiki | Booster Pack Heroes | 201 | 维持 | ok | 1581 | 9 | 0 | 36 | 6 | - |
-| psychosleuthwiki | Psycho-Sleuth | 183 | 维持 | ok | 1597 | 9 | 0 | 36 | 0 | - |
-| vahrinscallwiki | Vahrin | 139 | 维持 | ok | 1545 | 26 | 0 | 32 | 0 | - |
-| sailwindwiki | Sailwind | 126 | 维持 | ok | 5709 | 10 | 2 | 40 | 4 | - |
-| deadlydaysroadtripwiki | Deadly Days: Roadtrip | 121 | 维持 | ok | 1047 | 8 | 0 | 21 | 3 | - |
+| carnivalhuntwiki | Carnival Hunt | 111 | 维持 | ok | 1266 | 9 | 0 | 28 | 4 | - |
+| shiftatmidnightwiki | Shift At Midnight | 1347 | 加码 | ok | 43274 | 86 | 35 | 60 | 36 | - |
+| queensdomainwiki | Queen | 733 | 加码 | ok | 46987 | 13 | 101 | 60 | 106 | - |
+| monomoonwiki | MONOMOON | 487 | 加码 | ok | 13433 | 8 | 4 | 57 | 6 | - |
+| tearsofmetalwiki | Tears of Metal | 373 | 加码 | ok | 5926 | 42 | 0 | 49 | 3 | - |
+| laceysflashgameswiki | Lacey | 268 | 加码 | ok | 7642 | 7 | 2 | 36 | 6 | - |
+| mistfallhunterwiki | Mistfall Hunter | 231 | 加码 | ok | 2105 | 40 | 0 | 57 | 2 | - |
+| restorywiki | ReStory: Chill Electronics Repairs | 221 | 维持 | ok | 7643 | 19 | 0 | 54 | 13 | - |
+| bigwalkwiki | Big Walk | 188 | 维持 | ok | 13313 | 18 | 13 | 56 | 24 | - |
+| casualtiesunknownwiki | Casualties: Unknown | 187 | 维持 | ok | 22939 | 9 | 2 | 59 | 2 | - |
+| boneholdwiki | Bonehold | 126 | 加码 | ok | 3653 | 25 | 0 | 40 | 2 | - |
+| skillsandraidswiki | Skills & Raids | 106 | 加码 | ok | 270 | 20 | 0 | 50 | 10 | - |
 
 ## 规则
 

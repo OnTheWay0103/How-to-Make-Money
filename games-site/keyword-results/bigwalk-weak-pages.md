@@ -9,15 +9,14 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/hidden-secrets-guide | 2500 | 36 | 1.44% | 9.1 | 1.02% | 1.41 | big walk gourds | — |
-| /guides/controls-guide | 2445 | 25 | 1.02% | 7.3 | 1.02% | 1.00 | big walk controls | — |
-| /guides/inventory-carrying-guide | 1359 | 6 | 0.44% | 11.1 | 0.34% | 1.30 | big walk inventory | — |
-| /guides/puzzles-guide | 969 | 8 | 0.83% | 24.0 | 0.74% | 1.11 | big walk puzzles | — |
-| /guides/beginner-guide | 733 | 1 | 0.14% | 19.8 | 0.34% | 0.40 | how to play big walk | 改 title/description |
-| / | 404 | 3 | 0.74% | 12.8 | 0.34% | 2.18 | big walk wiki | — |
-| /guides/island-exploration-guide | 294 | 1 | 0.34% | 15.5 | 0.34% | 1.00 | big walk island | — |
-| /guides/tools-guide | 277 | 0 | 0.00% | 14.1 | 0.34% | 0.00 | laser pointer vs walkie talkie | 改 title/description |
-| /guides/how-long-to-beat | 221 | 0 | 0.00% | 8.2 | 1.02% | 0.00 | give an estimation | 改 title/description |
-| /faq | 159 | 0 | 0.00% | 33.4 | 0.74% | 0.00 | big walk faq | 改 title/description |
-| /guides/walkthrough-guide | 135 | 1 | 0.74% | 25.0 | 0.74% | 1.00 | — | — |
+| /guides/controls-guide | 2582 | 27 | 1.05% | 7.2 | 1.05% | 1.00 | big walk controls | — |
+| /guides/hidden-secrets-guide | 2571 | 37 | 1.44% | 8.9 | 1.05% | 1.38 | big walk gourd | — |
+| /guides/puzzles-guide | 965 | 8 | 0.83% | 24.1 | 0.00% | — | big walk puzzles | — |
+| /guides/beginner-guide | 743 | 1 | 0.13% | 19.6 | 0.24% | 0.56 | how to play big walk | — |
+| / | 405 | 3 | 0.74% | 12.8 | 0.24% | 3.11 | big walk wiki | — |
+| /guides/island-exploration-guide | 292 | 1 | 0.34% | 15.6 | 0.24% | 1.44 | big walk island | — |
+| /guides/tools-guide | 283 | 0 | 0.00% | 13.9 | 0.24% | 0.00 | laser pointer vs walkie talkie | 改 title/description |
+| /guides/how-long-to-beat | 229 | 0 | 0.00% | 8.2 | 1.05% | 0.00 | give an estimation | 改 title/description |
+| /faq | 162 | 0 | 0.00% | 33.0 | 0.00% | — | big walk faq | — |
+| /guides/walkthrough-guide | 137 | 0 | 0.00% | 24.7 | 0.00% | — | — | — |
 

@@ -9,13 +9,13 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/multiplayer-and-coop-guide | 10735 | 47 | 0.44% | 7.8 | 0.40% | 1.10 | casualties unknown multiplayer | — |
-| /guides/console-commands-and-cheats | 3940 | 17 | 0.43% | 8.6 | 0.40% | 1.09 | casualties unknown commands | — |
-| /guides/characters-and-unlock-guide | 3598 | 11 | 0.31% | 7.7 | 0.40% | 0.77 | casualties unknown characters | — |
-| /guides/medical-and-injury-guide | 1718 | 4 | 0.23% | 8.1 | 0.40% | 0.59 | casualties unknown medicine | — |
-| / | 1614 | 4 | 0.25% | 8.7 | 0.40% | 0.62 | casualties unknown wiki | — |
-| /guides/beginner-guide | 1150 | 3 | 0.26% | 9.8 | 0.40% | 0.66 | casualties unknown guide | — |
-| /guides/layers-and-endings-guide | 503 | 2 | 0.40% | 7.5 | 0.40% | 1.00 | layer 11 casualties unknown | — |
-| /tier-list | 494 | 25 | 5.06% | 5.9 | 0.40% | 12.73 | casualties unknown tier list | — |
-| /guides/moodles-and-health-panel-guide | 123 | 1 | 0.81% | 4.1 | 0.40% | 2.04 | casualties unknown all status effects | — |
+| /guides/multiplayer-and-coop-guide | 10363 | 42 | 0.41% | 7.8 | 0.29% | 1.38 | casualties unknown multiplayer | — |
+| /guides/console-commands-and-cheats | 3766 | 17 | 0.45% | 8.5 | 0.29% | 1.54 | casualties unknown commands | — |
+| /guides/characters-and-unlock-guide | 3405 | 10 | 0.29% | 7.7 | 0.29% | 1.00 | casualties unknown characters | — |
+| /guides/medical-and-injury-guide | 1681 | 4 | 0.24% | 8.0 | 0.29% | 0.81 | casualties unknown medicine | — |
+| / | 1581 | 4 | 0.25% | 8.7 | 0.29% | 0.86 | casualties unknown wiki | — |
+| /guides/beginner-guide | 1120 | 2 | 0.18% | 9.9 | 0.29% | 0.61 | casualties unknown guide | — |
+| /guides/layers-and-endings-guide | 478 | 2 | 0.42% | 7.4 | 0.29% | 1.42 | layer 11 casualties unknown | — |
+| /tier-list | 471 | 25 | 5.31% | 5.9 | 0.29% | 18.07 | casualties unknown tier list | — |
+| /guides/moodles-and-health-panel-guide | 112 | 0 | 0.00% | 4.2 | 0.29% | 0.00 | all moodles in casualties unknown | 改 title/description |
 

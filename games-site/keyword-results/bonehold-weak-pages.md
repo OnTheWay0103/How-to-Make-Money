@@ -9,8 +9,8 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| / | 3096 | 28 | 0.90% | 4.9 | 1.03% | 0.88 | bonehold | — |
-| /guides/beginner-guide | 173 | 2 | 1.16% | 6.8 | 1.03% | 1.12 | bonehold | — |
-| /tier-list | 125 | 9 | 7.20% | 7.1 | 1.03% | 6.99 | bonehold | — |
-| /about | 111 | 0 | 0.00% | 7.9 | 1.03% | 0.00 | bonehold | 改 title/description |
+| / | 3124 | 28 | 0.90% | 4.9 | 1.02% | 0.88 | bonehold | — |
+| /guides/beginner-guide | 176 | 2 | 1.14% | 6.8 | 1.02% | 1.12 | bonehold | — |
+| /tier-list | 128 | 9 | 7.03% | 6.9 | 1.02% | 6.92 | bone hold game | — |
+| /about | 112 | 0 | 0.00% | 7.9 | 1.02% | 0.00 | bonehold | 改 title/description |
 
