@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-12-22T13:04:13.445Z",
+  "updatedAt": "2026-12-22T14:00:49.724Z",
   "rejects": {
     "autoimmune": {
       "name": "Auto Immune",
@@ -196,6 +196,16 @@
       "name": "HANDS OVER",
       "reason": "2026-12-22 人工扫词表：130 条有效词里攻略型 17 条有 11 条是 hands over crossword clue（填字游戏线索），其余多为 hands over face/head/mouth/ears/emoji 通用短语；游戏专属后缀 tier list(0)/best build(0)/boss(0)/beginner guide(0)/tips(0)/co op(0) 全空，真实游戏词只剩 hands over game 系列信息/发售/平台查询，填不满 8 页；WebSearch 亦见独立 fan wiki handsoverwiki.wiki（24 urls）+ KosGames 全卡牌效果指南（P=1<3，卡在闸 3 撞名/可写性非闸 2）",
       "rejectedAt": "2026-12-22T13:04:13.445Z"
+    },
+    "monastery": {
+      "name": "Monastery",
+      "reason": "2026-12-22 人工扫词表：单词品牌撞名——261 独立词/101 攻略型词大面积指向 WoW Scarlet Monastery（scarlet monastery bosses/drops/guide/classic 等数十条）、FFXIV Orbonne Monastery、WoW Shado-pan Monastery、PoE monastery bell build、图尼斯/星露谷、minecraft monastery builder、monastery building crossword clue、monastery jeronimos lisbon dress code（旅游）。真实指向 appid 1731410 的词极少，填不满 8 页",
+      "rejectedAt": "2026-12-22T14:00:49.694Z"
+    },
+    "outlier": {
+      "name": "OUTLIER",
+      "reason": "2026-12-22 人工扫词表：单词品牌撞名——280 独立词/63 攻略型词大量是 Outlier AI 数据标注平台（outlier promo code / bet promo code / discount codes / verification code / python code review）与统计学 outlier、outlier characteristics、outlier susie tate characters（别的作品）；游戏是 appid 5207980 PEPPERTUNA 后室躲猫猫，真实游戏词不足 8 页",
+      "rejectedAt": "2026-12-22T14:00:49.724Z"
     }
   }
 }

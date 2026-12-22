@@ -1,0 +1,202 @@
+{
+  "slug": "hordeofdistraction",
+  "game": "Horde of Distraction",
+  "runs": [
+    {
+      "at": "2026-12-22T13:44:08.671Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 150,
+      "dedup": 106,
+      "valid": 17,
+      "independent": 17,
+      "variants": 0,
+      "noise": 89,
+      "noiseRate": 0.8396,
+      "anchorRate": 0.1604,
+      "newKeywords": 17
+    }
+  ],
+  "keywords": {
+    "horde of distraction android": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "horde of distraction cow crown": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cow",
+        "google_suggest:二阶:crown",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "horde of distraction cow hat": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cow",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "horde of distraction cow level": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cow",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "horde of distraction cracked": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "horde of distraction demo": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "horde of distraction game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "horde of distraction gameplay": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "horde of distraction golden mob": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:golden",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "horde of distraction igg games": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "horde of distraction mobile": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "horde of distraction playtest": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "horde of distraction reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "horde of distraction release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "horde of distraction review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "horde of distraction steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "horde of distraction trainer": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-22T13:44:08.671Z"
+}

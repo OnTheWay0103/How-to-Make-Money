@@ -1,0 +1,195 @@
+{
+  "slug": "pbaprobowling2027",
+  "game": "PBA Pro Bowling 2027",
+  "runs": [
+    {
+      "at": "2026-12-22T13:55:00.838Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 137,
+      "dedup": 68,
+      "valid": 16,
+      "independent": 16,
+      "variants": 0,
+      "noise": 52,
+      "noiseRate": 0.7647,
+      "anchorRate": 0.2353,
+      "newKeywords": 16
+    }
+  ],
+  "keywords": {
+    "pba pro bowling 2027 alpha": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "pba pro bowling 2027 alpha testing": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:alpha",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "pba pro bowling 2027 demo": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "pba pro bowling 2027 game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "pba pro bowling 2027 legend edition": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:legend",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "pba pro bowling 2027 nintendo switch": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:nintendo",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "pba pro bowling 2027 nintendo switch 2": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:nintendo"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "pba pro bowling 2027 price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "pba pro bowling 2027 ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "pba pro bowling 2027 release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "pba pro bowling 2027 review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "pba pro bowling 2027 roster": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "pba pro bowling 2027 schedule": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:roster",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "pba pro bowling 2027 switch 2": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:switch",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "pba pro bowling 2027 video game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:video",
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "pba pro bowling 2027 xbox": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-22T13:55:00.838Z"
+}

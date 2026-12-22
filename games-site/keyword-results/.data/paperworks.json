@@ -1,0 +1,833 @@
+{
+  "slug": "paperworks",
+  "game": "PAPERWORKS",
+  "runs": [
+    {
+      "at": "2026-12-22T13:58:16.245Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 205,
+      "dedup": 182,
+      "valid": 79,
+      "independent": 78,
+      "variants": 1,
+      "noise": 103,
+      "noiseRate": 0.5659,
+      "anchorRate": 0.4341,
+      "newKeywords": 79
+    }
+  ],
+  "keywords": {
+    "advanced paperworks inc": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:inc"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "advanced paperworks inc el paso": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:inc"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "advanced paperworks inc el paso photos": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:inc"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "advanced paperworks inc photos": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:inc"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "asia paperworks inc": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:inc"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "botanical paperworks coupon": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:coupon"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "botanical paperworks coupon code": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:coupon"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "botanical paperworks inc": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:inc"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "is paperworks correct": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:def",
+        "google_suggest:二阶:define",
+        "google_suggest:后缀:reddit",
+        "google_suggest:后缀:wiki"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "paperwork or paperworks": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:correct",
+        "google_suggest:二阶:def",
+        "google_suggest:后缀:wiki"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "paperworks 2024": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "paperworks access code": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:code"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "paperworks austin": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "paperworks austin texas": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:austin"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "paperworks baldwinsville": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "paperworks baldwinsville new york": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:baldwinsville"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "paperworks baldwinsville photos": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:baldwinsville"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "paperworks baldwinsville reviews": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:baldwinsville"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "paperworks book": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "paperworks careers": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "paperworks coffee table book": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:book"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "paperworks coupon code": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:code",
+        "google_suggest:二阶:coupon",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "paperworks coupon code free shipping": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:coupon"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "paperworks coupons": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:code"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "paperworks def": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:define",
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "paperworks define": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:def",
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "paperworks definition": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:def",
+        "google_suggest:二阶:define"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "paperworks detroit": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "paperworks door code": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:code"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "paperworks game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:multiplayer",
+        "google_suggest:探针:steam",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "paperworks game access code": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:code",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "paperworks game door code": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:code",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "paperworks game download": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "paperworks game release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "paperworks game steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "paperworks game walkthrough": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "paperworks gameplay": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "paperworks greensboro": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "paperworks inc": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "paperworks inc espanola": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:inc"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "paperworks inc phone number": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:inc"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "paperworks inc staples": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:inc"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "paperworks industries": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "paperworks industries careers": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:careers"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "paperworks industries hastings": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:industries"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "paperworks industries hastings ne": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:industries"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "paperworks industries hastings reviews": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:industries"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "paperworks industries headquarters": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:industries"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "paperworks industries inc": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:inc",
+        "google_suggest:二阶:industries",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "paperworks industries inc nc": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:inc",
+        "google_suggest:二阶:industries"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "paperworks industries inc wabash": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:industries"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "paperworks industries kitchener": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:industries"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "paperworks industries locations": {
+      "category": "Other",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:industries"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "paperworks industries louisville ky": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:industries"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "paperworks industries pa": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:industries"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "paperworks industries photos": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:industries"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "paperworks industries revenue": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:industries"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "paperworks industries reviews": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:industries"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "paperworks industries wabash indiana": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:industries"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "paperworks jobs": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:careers"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "paperworks journals": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:book"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "paperworks locations": {
+      "category": "Other",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "paperworks louisville ky": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "paperworks meaning": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "paperworks movie": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:wiki"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "paperworks notebooks": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:book"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "paperworks owner": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:wiki"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "paperworks paper": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "paperworks plus": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "paperworks printing": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "paperworks products": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "paperworks review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "paperworks sale": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "paperworks steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "paperworks steam game": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": "paperworks game steam"
+    },
+    "paperworks store": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "paperworks wabash in": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "professional paperworks inc": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:inc"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "professional paperworks inc reviews": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:inc"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-22T13:58:16.245Z"
+}

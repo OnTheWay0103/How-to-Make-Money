@@ -16,6 +16,21 @@
       "noiseRate": 0.78,
       "anchorRate": 0.22,
       "newKeywords": 33
+    },
+    {
+      "at": "2026-12-22T13:45:16.598Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 345,
+      "dedup": 207,
+      "valid": 72,
+      "independent": 71,
+      "variants": 1,
+      "noise": 135,
+      "noiseRate": 0.6522,
+      "anchorRate": 0.3478,
+      "newKeywords": 49
     }
   ],
   "keywords": {
@@ -26,7 +41,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "warhammer 40 000 dawn of war iv - ork cgi trailer": {
@@ -46,7 +61,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "warhammer 40 000 dawn of war iv all factions": {
@@ -56,7 +71,7 @@
         "google_suggest:二阶:factions"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "warhammer 40 000 dawn of war iv beta": {
@@ -87,7 +102,7 @@
         "google_suggest:二阶:commander"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "warhammer 40 000 dawn of war iv commander edition": {
@@ -98,17 +113,18 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "warhammer 40 000 dawn of war iv commander edition pc": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:commander"
+        "google_suggest:二阶:commander",
+        "google_suggest:二阶:edition"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "warhammer 40 000 dawn of war iv commander edition купить": {
@@ -128,7 +144,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "warhammer 40 000 dawn of war iv factions": {
@@ -139,7 +155,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "warhammer 40 000 dawn of war iv gameplay": {
@@ -151,7 +167,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "warhammer 40 000 dawn of war iv gameplay trailer": {
@@ -159,32 +175,31 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:gameplay",
-        "google_suggest:二阶:trailer",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "warhammer 40 000 dawn of war iv microsoft windows store": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:microsoft",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "warhammer 40 000 dawn of war iv multiplayer": {
       "category": "Co-op/Multiplayer",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:后缀:multiplayer"
+        "google_suggest:后缀:multiplayer",
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "warhammer 40 000 dawn of war iv official trailer": {
@@ -204,17 +219,18 @@
         "google_suggest:二阶:factions"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "warhammer 40 000 dawn of war iv price": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:cost",
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "warhammer 40 000 dawn of war iv ps5": {
@@ -225,7 +241,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "warhammer 40 000 dawn of war iv reddit": {
@@ -236,30 +252,30 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "warhammer 40 000 dawn of war iv release": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:release",
-        "google_suggest:裸词"
+        "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "warhammer 40 000 dawn of war iv release date": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:date",
         "google_suggest:二阶:release",
         "google_suggest:后缀:release date",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "warhammer 40 000 dawn of war iv release day": {
@@ -276,11 +292,10 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:review",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "warhammer 40 000 dawn of war iv steam": {
@@ -290,7 +305,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "warhammer 40 000 dawn of war iv steam key": {
@@ -300,18 +315,17 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "warhammer 40 000 dawn of war iv steamdb": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:steamdb",
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "warhammer 40 000 dawn of war iv story trailer": {
@@ -353,7 +367,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "warhammer 40 000 dawn of war iv xbox": {
@@ -366,9 +380,522 @@
       "firstSeen": "2026-12-03",
       "lastSeen": "2026-12-03",
       "variantOf": null
+    },
+    "baixar warhammer 40 000 dawn of war iv – painter demo": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:painter"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "warhammer 40 000 - dawn of war iv xbox game pass": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:gamepass",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv – hotfix update 1.0.5": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:hotfix",
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv – painter demo": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv – painter demo что 'это": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:painter",
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv best faction": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:factions"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv co op": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:co op"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv co op campaign": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:co op"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv collectors edition": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:edition"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv commander edition (tier 1)": {
+      "category": "Tier List",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:commander"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv commander edition allkeyshop": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:edition"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv commander edition cd key": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:commander",
+        "google_suggest:二阶:edition"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv commander edition key": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:commander"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv commander edition pc key": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:commander"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv commander edition release": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:commander",
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv commander edition release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:commander",
+        "google_suggest:二阶:edition",
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv commander edition release time": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv commander edition steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:commander"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv commander edition steam key": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:commander"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv commander edition worth it": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:commander",
+        "google_suggest:二阶:edition"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv console": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:console",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv cost": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cost",
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv date de sortie": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv game engine": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv game modes": {
+      "category": "Modes/Missions",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv gamepass": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:gamepass",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:guide",
+        "google_suggest:后缀:tips"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv how many factions": {
+      "category": "How-to",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:factions"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv instant gaming": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv last stand": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv launch": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv launch date": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv painter": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:painter"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv painter demo": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:painter"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": "warhammer 40 000 dawn of war iv – painter demo"
+    },
+    "warhammer 40 000 dawn of war iv patch": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:hotfix",
+        "google_suggest:二阶:patch",
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv patch notes": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:hotfix",
+        "google_suggest:二阶:patch",
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv release time": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv steam badge": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv steam charts": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv steam code": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:后缀:codes",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv steam deck": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv steam machine": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv steam player count": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv steam stats": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv tier list": {
+      "category": "Tier List",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:后缀:tier list"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv tips": {
+      "category": "Guide/Beginner",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:后缀:tips"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv update": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:patch",
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv video game release news": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "warhammer 40 000 dawn of war iv walkthrough": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:gameplay",
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-12-03T13:56:45.368Z"
+  "updatedAt": "2026-12-22T13:45:16.598Z"
 }

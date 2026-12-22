@@ -1,0 +1,80 @@
+{
+  "slug": "thefinalgold",
+  "game": "The Final Gold",
+  "runs": [
+    {
+      "at": "2026-12-22T13:48:28.905Z",
+      "locale": "en",
+      "requests": 24,
+      "failures": 0,
+      "raw": 61,
+      "dedup": 53,
+      "valid": 5,
+      "independent": 5,
+      "variants": 0,
+      "noise": 48,
+      "noiseRate": 0.9057,
+      "anchorRate": 0.0943,
+      "newKeywords": 5
+    }
+  ],
+  "keywords": {
+    "the final gold game steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "the final gold medal count": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:medal"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "when is the final gold cup game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cup",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "when is the final gold hockey game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:hockey",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "when is the final gold medal hockey game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:hockey",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-22T13:48:28.905Z"
+}

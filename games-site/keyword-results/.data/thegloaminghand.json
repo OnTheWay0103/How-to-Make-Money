@@ -1,0 +1,25 @@
+{
+  "slug": "thegloaminghand",
+  "game": "The Gloaming Hand",
+  "runs": [
+    {
+      "at": "2026-12-22T13:39:44.546Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 59,
+      "dedup": 38,
+      "valid": 0,
+      "independent": 0,
+      "variants": 0,
+      "noise": 38,
+      "noiseRate": 1,
+      "anchorRate": 0,
+      "newKeywords": 0
+    }
+  ],
+  "keywords": {},
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-22T13:39:44.546Z"
+}

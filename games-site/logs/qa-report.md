@@ -347,3 +347,23 @@ curl -s https://stagetourwiki.vercel.app/{,guides/setlist-songs,faq,tier-list,..
 - **虚构检查**：各站子 Agent 逐篇对照官方 Steam 新闻/商店页 + 社区来源核对；未验证项均标 `[Unconfirmed]`，社区报告标 `[Community]`，未发现编造实体；无竞品截图/AI 假游戏画面。
 - **需人工**：glorytotheheroeswiki Adsterra 两广告位填飞书「站点台账(人工)2026-12」；GSC 属性建/验证（验证文件已在位）；dashboard 线上生效需 commit+push。
 - **数据异常（已记周报 §9）**：SpiritVale Wiki 的 GA4 property 返回 The Mound 的路径数据，待人工在 GA4 后台核 data stream 绑定。
+
+---
+
+# QA Report — 2026-12-22 — 2 个扩充 + 1 新站 + QA deep 全站审计
+
+> 模式：**quick**（各子 Agent 逐站执行，主 Agent 复核汇总）+ **deep**（全站脚本化审计，上次 12-14，间隔 8 天逾期补跑，见 `logs/qa-deep-2026-12-22.md`）。全部 0 🔴 阻断。
+
+| 站点 | 任务 | 页面 | QA | 关键检查 |
+|---|---|---|---|---|
+| shiftatmidnightwiki | 扩充 | stuck-in-dialogue-guide (1,477w, SVG+3表) | PASS | lint 0 ERROR / seo-check --live 0 / ad-slots --live 0 / build 0（98/98 页）/ live 200 单 H1 / sitemap 93 条含新页 |
+| godzillameleewiki | 扩充 | december-21-update-patch-notes (1,386w, SVG+2表) | PASS | lint 0 ERROR / seo-check --live 0 / ad-slots --live 0 / build 0（30/30 页）/ live 200 单 H1 / sitemap 25 条含新页 |
+| rejecteddraftwiki | 新建站 | 8 篇 11,182w + /faq /tier-list + 8 SVG | PASS（带人工待办） | lint 0 / seo-check --live ERROR 0 / build 0（21/21 页）/ live 16 路由 200 单 H1 / dashboard-registry 0 / ad-slots --live exit 1（新站空 zone，预期） |
+
+- **虚构检查**：两篇扩充逐条对照 Steam News/公告/讨论原贴，未验证项标 `[Unconfirmed]` / 社区标 `[Community]`；新站 8 篇对照 `keyword-results/rejecteddraft-sources.md`（官方 O1–O6、社区 B1–B9）逐篇核对具名实体与数值，未发现编造；无竞品截图 / AI 假游戏画面。
+- **QA deep**：residue 120 站干净；seo-check --all ERROR 3 全在存量 `gunfirerebornbuildswiki`（结构层，12-14 已报，待人工决策）；ad-slots 119/120 通过（失败 = `glorytotheheroeswiki` 缺广告位，人工）；dashboard 注册正常。
+- **需人工**：
+  - `rejecteddraftwiki`：飞书「站点台账(人工)2026-12」广告位两列（agent 未填，zones 空）；GSC 属性建/验证（验证文件在线 200）；dashboard 线上生效需 commit+push。
+  - `glorytotheheroeswiki`：广告位两列（12-21 新站，已缺 1 天）；GSC 属性建/验证。
+  - `gunfirerebornbuildswiki`（存量）：3 条结构层 SEO ERROR + 缺 GSC 属性，待决定改造成合规 wiki 站或从 wiki 矩阵迁出。
+- **遗留**：godzilla 12-21 大更新使多篇既有页过时（controller-rebinding/military-tanks-freeze/achievements/audio-sound-fix/adventure-challenge/unlock-all-monsters/tier-list/combat-mechanics/all-characters），建议安排校准轮（明细见 `logs/expand-godzillameleewiki-2026-12-22.md` §7）。

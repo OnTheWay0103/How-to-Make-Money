@@ -1,0 +1,57 @@
+{
+  "slug": "meowfactory",
+  "game": "MeowFactory",
+  "runs": [
+    {
+      "at": "2026-12-22T13:51:41.390Z",
+      "locale": "en",
+      "requests": 23,
+      "failures": 0,
+      "raw": 110,
+      "dedup": 71,
+      "valid": 3,
+      "independent": 3,
+      "variants": 0,
+      "noise": 68,
+      "noiseRate": 0.9577,
+      "anchorRate": 0.0423,
+      "newKeywords": 3
+    }
+  ],
+  "keywords": {
+    "meowfactory ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "meowfactory steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "мурзавод meowfactory": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:мурзавод",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-22T13:51:41.390Z"
+}

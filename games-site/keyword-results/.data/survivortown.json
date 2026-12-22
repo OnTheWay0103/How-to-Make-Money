@@ -1,0 +1,153 @@
+{
+  "slug": "survivortown",
+  "game": "Survivor Town",
+  "runs": [
+    {
+      "at": "2026-12-22T13:52:41.438Z",
+      "locale": "en",
+      "requests": 29,
+      "failures": 0,
+      "raw": 91,
+      "dedup": 57,
+      "valid": 10,
+      "independent": 10,
+      "variants": 0,
+      "noise": 47,
+      "noiseRate": 0.8246,
+      "anchorRate": 0.1754,
+      "newKeywords": 10
+    }
+  ],
+  "keywords": {
+    "jedi survivor town": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:jedi",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "jedi survivor town building": {
+      "category": "Build/Class",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:building",
+        "google_suggest:二阶:jedi",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "jedi survivor town puzzle": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:jedi",
+        "google_suggest:二阶:puzzle",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "lone survivor town": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:lone",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "survivor town": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:building",
+        "google_suggest:二阶:lone",
+        "google_suggest:二阶:puzzle",
+        "google_suggest:二阶:sword",
+        "google_suggest:二阶:vampire",
+        "google_suggest:后缀:map",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "survivor town of salem": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:lone",
+        "google_suggest:二阶:salem",
+        "google_suggest:二阶:sword",
+        "google_suggest:二阶:vampire",
+        "google_suggest:后缀:map",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "survivor town of salem 2": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:lone",
+        "google_suggest:二阶:salem",
+        "google_suggest:二阶:sword",
+        "google_suggest:二阶:vampire",
+        "google_suggest:后缀:map",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "survivor town of salem wiki": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:lone",
+        "google_suggest:二阶:salem",
+        "google_suggest:二阶:sword",
+        "google_suggest:二阶:vampire"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "survivor town of us": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "vampire survivor town sword": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:sword",
+        "google_suggest:二阶:vampire",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-22T13:52:41.438Z"
+}

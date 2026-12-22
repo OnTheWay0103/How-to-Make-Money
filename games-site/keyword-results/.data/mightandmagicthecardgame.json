@@ -31,6 +31,21 @@
       "noiseRate": 0.8936,
       "anchorRate": 0.1064,
       "newKeywords": 0
+    },
+    {
+      "at": "2026-12-22T13:59:08.511Z",
+      "locale": "en",
+      "requests": 25,
+      "failures": 0,
+      "raw": 160,
+      "dedup": 91,
+      "valid": 8,
+      "independent": 8,
+      "variants": 0,
+      "noise": 83,
+      "noiseRate": 0.9121,
+      "anchorRate": 0.0879,
+      "newKeywords": 3
     }
   ],
   "keywords": {
@@ -82,11 +97,10 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:heroes",
         "google_suggest:二阶:review"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "heroes of might and magic the card game rules": {
@@ -108,7 +122,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "might and magic the card game reddit": {
@@ -118,7 +132,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "might and magic the card game review": {
@@ -128,22 +142,53 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     },
     "might and magic the card game steam charts": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:charts",
         "google_suggest:探针:steam",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "might and magic the card game steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "might and magic the card game steamdb": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "variantOf": null
+    },
+    "might and magic the card game wiki": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:characters"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-12-04T20:41:40.821Z"
+  "updatedAt": "2026-12-22T13:59:08.511Z"
 }

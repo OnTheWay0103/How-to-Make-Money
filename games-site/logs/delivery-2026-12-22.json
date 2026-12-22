@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-22",
+  "rows": [
+    {
+      "site": "shiftatmidnightwiki",
+      "types": ["扩充"],
+      "guides": ["stuck-in-dialogue-guide"],
+      "qa": "PASS",
+      "url": "https://shiftatmidnightwiki.vercel.app/guides/stuck-in-dialogue-guide",
+      "verify": "200",
+      "commit": "2f611c13",
+      "words": 1477
+    },
+    {
+      "site": "godzillameleewiki",
+      "types": ["扩充"],
+      "guides": ["december-21-update-patch-notes"],
+      "qa": "PASS",
+      "url": "https://godzillameleewiki.vercel.app/guides/december-21-update-patch-notes",
+      "verify": "200",
+      "commit": "f8e81466",
+      "words": 1386
+    },
+    {
+      "site": "rejecteddraftwiki",
+      "types": ["新建站"],
+      "guides": ["rejected-draft-codes", "beginner-guide", "redraw-guide", "feat-medals-guide", "feng-shui-medals", "automation-idle-guide", "unscramble-guide", "release-date-platforms"],
+      "qa": "PASS",
+      "url": "https://rejecteddraftwiki.vercel.app/guides/rejected-draft-codes",
+      "verify": "200",
+      "commit": "5295e1f0",
+      "words": 11182
+    }
+  ]
+}
