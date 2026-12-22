@@ -1,61 +1,61 @@
 # 旧站维护队列 2026-12-23
 
-- 本批站点：12 个（queensdomainwiki, monomoonwiki, tearsofmetalwiki, laceysflashgameswiki, mistfallhunterwiki, restorywiki, bigwalkwiki, casualtiesunknownwiki, boneholdwiki, carnivalhuntwiki, skillsandraidswiki, godzillameleewiki）
-- 任务总数：227
+- 本批站点：12 个（waterparksimulatorwiki, dragonswordwiki, voidbreakerwiki, nivalisnightswiki, dirttownwiki, witchspirewiki, aincradwiki, blinddescentwiki, grainrotwiki, neonabyss2wiki, sovereigntowerwiki, shiftatmidnightwiki）
+- 任务总数：117
 - GSC 窗口：2026-11-24 → 2026-12-21
-- 生成时间：2026-12-22T23:12:24.932Z
+- 生成时间：2026-12-22T23:49:15.712Z
 
 ## 优先任务 Top 30
 
 | # | 站点 | 类型 | 关键词 | 曝光 | 排名 | 覆盖 | 动作 | 目标页 | 分数 |
 |---|---|---|---|---:|---:|---|---|---|---:|
-| 1 | godzillameleewiki | gsc-gap | what are the two largest cities in godzilla destroy all monsters melee remastered | 231 | 4.61 | body | add-section | stages-guide | 299 |
-| 2 | queensdomainwiki | gsc-gap | queens domain top of tower of knowledge | 303 | 8.56 | heading | add-section | tower-of-knowledge-walkthrough | 260 |
-| 3 | godzillameleewiki | gsc-gap | godzilla destroy all monsters melee remastered tier list | 159 | 5.67 | body | add-section | tier-list-guide | 202 |
-| 4 | godzillameleewiki | gsc-gap | godzilla destroy all monsters melee remastered two largest cities | 149 | 6.22 | body | add-section | stages-guide | 187 |
-| 5 | godzillameleewiki | gsc-gap | two largest cities in godzilla destroy all monsters melee remastered | 124 | 4.65 | body | add-section | stages-guide | 160 |
-| 6 | queensdomainwiki | gsc-gap | queens domain stuck in tower of knowledge | 130 | 8.38 | heading | add-section | tower-of-knowledge-walkthrough | 112 |
-| 7 | godzillameleewiki | gsc-gap | what are the 2 largest cities in godzilla destroy all monsters | 67 | 6.15 | body | add-section | stages-guide | 84 |
-| 8 | godzillameleewiki | gsc-gap | win melee matches in the two largest cities | 67 | 6.85 | body | add-section | stages-guide | 83 |
-| 9 | queensdomainwiki | gsc-gap | queens domain final boss | 93 | 7.58 | heading | add-section | all-bosses | 81 |
-| 10 | godzillameleewiki | gsc-gap | what are the two largest cities in godzilla destroy all monsters | 56 | 4.93 | body | add-section | stages-guide | 72 |
-| 11 | queensdomainwiki | gsc-gap | strange silver etched skull queens domain | 58 | 7.69 | body | add-section | silver-skulls-and-mementos | 71 |
-| 12 | godzillameleewiki | gsc-gap | godzilla destroy all monsters tier list | 56 | 5.93 | body | add-section | tier-list-guide | 71 |
-| 13 | queensdomainwiki | gsc-gap | queens domain platinum | 79 | 7.22 | heading | add-section | endings-and-achievements | 70 |
-| 14 | queensdomainwiki | gsc-gap | queens domain hardest boss | 56 | 7 | body | add-section | all-bosses | 69 |
-| 15 | queensdomainwiki | gsc-gap | queens domain first boss | 79 | 8.15 | heading | add-section | deimpo-mausoleum-walkthrough | 68 |
-| 16 | bigwalkwiki | gsc-gap | big walk wikipedia | 39 | 9.08 | none | new-page | - | 66 |
-| 17 | queensdomainwiki | gsc-gap | queens domain ending 4 explained | 50 | 6.86 | body | add-section | tower-of-knowledge-walkthrough | 62 |
-| 18 | queensdomainwiki | gsc-gap | queens domain skeleton boss | 68 | 6.59 | heading | add-section | all-bosses | 61 |
-| 19 | queensdomainwiki | gsc-gap | silver etched skulls queens domain | 50 | 7.42 | body | add-section | silver-skulls-and-mementos | 61 |
-| 20 | bigwalkwiki | gsc-gap | can you play big walk with 2 people | 52 | 10 | body | add-section | multiplayer-coop-guide | 61 |
-| 21 | casualtiesunknownwiki | gsc-gap | can you play casualties unknown multiplayer | 49 | 7.39 | body | add-section | multiplayer-and-coop-guide | 60 |
-| 22 | godzillameleewiki | gsc-gap | godzilla destroy all monsters melee tier list | 49 | 7.12 | body | add-section | tier-list-guide | 60 |
-| 23 | bigwalkwiki | gsc-gap | big walk push to talk button | 66 | 7.35 | heading | add-section | controls-guide | 58 |
-| 24 | queensdomainwiki | gsc-gap | queens domain true ending | 64 | 7.81 | heading | add-section | endings-and-achievements | 56 |
-| 25 | queensdomainwiki | gsc-gap | top of tower of knowledge queens domain | 63 | 8.67 | heading | add-section | tower-of-knowledge-walkthrough | 54 |
-| 26 | godzillameleewiki | gsc-gap | godzilla destroy all monsters melee remastered 2 largest cities | 42 | 4.48 | body | add-section | stages-guide | 54 |
-| 27 | godzillameleewiki | gsc-gap | how to use rage in godzilla destroy all monsters remastered | 42 | 5.95 | body | add-section | beginner-guide | 53 |
-| 28 | queensdomainwiki | gsc-gap | queens domain temple of knowledge | 59 | 7.29 | heading | add-section | tower-of-knowledge-walkthrough | 52 |
-| 29 | queensdomainwiki | gsc-gap | queens domain strange silver etched skull | 42 | 7.9 | body | add-section | silver-skulls-and-mementos | 51 |
-| 30 | queensdomainwiki | gsc-gap | queens domain witch boss | 40 | 7.38 | body | add-section | all-bosses | 49 |
+| 1 | aincradwiki | gsc-gap | echoes of aincrad max level | 127 | 7.82 | heading | add-section | beginner-guide | 110 |
+| 2 | dirttownwiki | gsc-gap | dirt town dedicated server | 105 | 9.59 | heading | add-section | faq | 88 |
+| 3 | voidbreakerwiki | gsc-gap | void breaker greed test | 39 | 8 | none | new-page | - | 68 |
+| 4 | aincradwiki | gsc-gap | echos of aincrad mods | 38 | 8.11 | none | new-page | - | 66 |
+| 5 | voidbreakerwiki | gsc-gap | voidbreaker mods | 50 | 6.12 | body | add-section | beginner-guide | 63 |
+| 6 | voidbreakerwiki | gsc-gap | is voidbreaker multiplayer | 46 | 4.83 | body | add-section | faq | 59 |
+| 7 | aincradwiki | gsc-gap | will echoes of aincrad have multiplayer | 48 | 7.65 | body | add-section | pvp-duel-guide | 59 |
+| 8 | dirttownwiki | gsc-gap | dirt town max players | 45 | 7.44 | body | add-section | multiplayer-guide | 55 |
+| 9 | aincradwiki | gsc-gap | can you dual wield in echoes of aincrad | 61 | 6.84 | heading | add-section | builds-guide | 54 |
+| 10 | dirttownwiki | autocomplete | how to play dirt town with friends | - | - | heading | add-section | faq | 50 |
+| 11 | aincradwiki | gsc-gap | will echoes of aincrad be multiplayer | 40 | 7.45 | body | add-section | multiplayer-coop-guide | 49 |
+| 12 | shiftatmidnightwiki | gsc-gap | shift at midnight deer man | 38 | 5.29 | body | add-section | antler-men-forest-folk-guide | 49 |
+| 13 | shiftatmidnightwiki | gsc-gap | frank park shift at midnight | 40 | 7.28 | body | add-section | new-customers-guide | 49 |
+| 14 | voidbreakerwiki | autocomplete | how many rooms can be on one breaker | - | - | body | add-section | beginner-guide | 45 |
+| 15 | dirttownwiki | autocomplete | dirt town valley map | - | - | heading | add-section | beginner-guide | 45 |
+| 16 | dirttownwiki | autocomplete | how to play dirty town in mobile | - | - | none | new-page | - | 45 |
+| 17 | witchspirewiki | autocomplete | witchspire elements explained | - | - | body | add-section | all-familiars-guide | 45 |
+| 18 | witchspirewiki | autocomplete | witchspire elements list | - | - | heading | add-section | all-familiars-guide | 45 |
+| 19 | witchspirewiki | autocomplete | witchspire good base locations | - | - | body | add-section | all-familiars-guide | 45 |
+| 20 | aincradwiki | autocomplete | how many blood echoes to max level | - | - | none | new-page | - | 45 |
+| 21 | blinddescentwiki | autocomplete | blind descent how to craft arrows | - | - | none | new-page | - | 45 |
+| 22 | blinddescentwiki | autocomplete | blind descent infection fungi location | - | - | body | add-section | blind-descent-hazards-creatures-guide | 45 |
+| 23 | grainrotwiki | autocomplete | how to fix wood that is rotting | - | - | none | new-page | - | 45 |
+| 24 | neonabyss2wiki | autocomplete | neon abyss 2 wonder room walkthrough | - | - | body | add-section | neon-abyss-2-beginner-guide | 45 |
+| 25 | neonabyss2wiki | autocomplete | neon abyss 2 teddy bear room walkthrough | - | - | none | new-page | - | 45 |
+| 26 | sovereigntowerwiki | autocomplete | sovereign tower characters tier list | - | - | body | add-section | knight-recruitment-guide | 45 |
+| 27 | shiftatmidnightwiki | autocomplete | shift at midnight norbert ending | - | - | heading | add-section | norbert-the-gnome-guide | 45 |
+| 28 | dirttownwiki | gsc-gap | dirt town sand beach | 47 | 6.55 | heading | add-section | money-guide | 42 |
+| 29 | aincradwiki | gsc-gap | is echoes of aincrad going to be multiplayer | 34 | 7.97 | body | add-section | update-patch-notes | 41 |
+| 30 | waterparksimulatorwiki | autocomplete | chaos water park coupon code | - | - | none | new-page | - | 40 |
 
 ## 分站摘要
 
 | 站点 | 游戏名 | PV(30d) | 状态 | GSC | 曝光 | 页面数 | 缺口 | 下拉数 | 任务数 | 下拉错误 |
 |---|---|---:|---|---|---:|---:|---:|---:|---:|---|
-| queensdomainwiki | Queen | 733 | 加码 | ok | 46987 | 13 | 101 | 60 | 106 | - |
-| monomoonwiki | MONOMOON | 487 | 加码 | ok | 13433 | 8 | 4 | 56 | 6 | - |
-| tearsofmetalwiki | Tears of Metal | 373 | 加码 | ok | 5926 | 42 | 0 | 49 | 3 | - |
-| laceysflashgameswiki | Lacey | 268 | 加码 | ok | 7642 | 7 | 2 | 37 | 6 | - |
-| mistfallhunterwiki | Mistfall Hunter | 231 | 加码 | ok | 2105 | 40 | 0 | 56 | 2 | - |
-| restorywiki | ReStory: Chill Electronics Repairs | 221 | 维持 | ok | 7643 | 19 | 0 | 54 | 13 | - |
-| bigwalkwiki | Big Walk | 188 | 维持 | ok | 13313 | 18 | 13 | 56 | 24 | - |
-| casualtiesunknownwiki | Casualties: Unknown | 187 | 维持 | ok | 22939 | 9 | 2 | 59 | 2 | - |
-| boneholdwiki | Bonehold | 126 | 加码 | ok | 3653 | 25 | 0 | 32 | 1 | - |
-| carnivalhuntwiki | Carnival Hunt | 111 | 维持 | ok | 1266 | 9 | 0 | 27 | 4 | - |
-| skillsandraidswiki | Skills & Raids | 106 | 加码 | ok | 270 | 20 | 0 | 50 | 10 | - |
-| godzillameleewiki | Godzilla: Destroy All Monsters Melee Remastered | 1115 | 加码 | ok | 19670 | 18 | 45 | 35 | 50 | - |
+| waterparksimulatorwiki | Waterpark Simulator | 813 | 加码 | ok | 26330 | 32 | 2 | 35 | 3 | - |
+| dragonswordwiki | DragonSword: Awakening | 638 | 加码 | ok | 11730 | 24 | 0 | 58 | 1 | - |
+| voidbreakerwiki | VOID/BREAKER | 426 | 加码 | ok | 9623 | 7 | 19 | 29 | 21 | - |
+| nivalisnightswiki | Nivalis Nights | 392 | 加码 | ok | 20119 | 32 | 9 | 40 | 9 | - |
+| dirttownwiki | Dirt Town | 276 | 维持 | ok | 9369 | 9 | 8 | 43 | 11 | - |
+| witchspirewiki | Witchspire | 191 | 维持 | ok | 3555 | 37 | 0 | 37 | 6 | - |
+| aincradwiki | Echoes of Aincrad | 186 | 维持 | ok | 18773 | 41 | 12 | 60 | 13 | - |
+| blinddescentwiki | Blind Descent | 169 | 加码 | ok | 1903 | 9 | 0 | 36 | 6 | - |
+| grainrotwiki | Grain Rot | 148 | 维持 | ok | 4180 | 39 | 0 | 34 | 1 | - |
+| neonabyss2wiki | Neon Abyss 2 | 122 | 加码 | ok | 1898 | 12 | 2 | 39 | 4 | - |
+| sovereigntowerwiki | Sovereign Tower | 115 | 加码 | ok | 3553 | 21 | 1 | 39 | 7 | - |
+| shiftatmidnightwiki | Shift At Midnight | 1347 | 加码 | ok | 43274 | 87 | 34 | 60 | 35 | - |
 
 ## 规则
 
