@@ -3,7 +3,7 @@ title: "CPM 2 Coins Guide: How to Earn Coins and What to Spend On"
 description: "How to earn coins in CPM 2: the community-measured one-time drag and rally payouts, the daily routine, the caps, and why promo codes are a scam."
 category: "Money"
 version: "Early Access (November 2026 build)"
-updated: "2026-11-16"
+updated: "2026-12-24"
 date: "2026-11-16"
 keywords:
   - "cpm 2 how to make money"
@@ -11,6 +11,9 @@ keywords:
   - "cpm 2 money guide"
   - "cpm 2 coins"
   - "car parking multiplayer 2 money"
+  - "cpm 2 gold coins"
+  - "cpm2 daily tasks"
+  - "cpm2 login reward"
 related:
   - cpm2-beginner-guide
   - cpm2-cars-buy-sell-guide
@@ -113,12 +116,27 @@ Once the one-time payouts are collected, income comes from four capped activitie
 
 | Activity | Pay | Cap | Notes |
 |---|---|---|---|
-| Daily tasks | 300 coins | Once per day | Three tasks, refresh daily |
+| Daily tasks | 300 coins | Once per day | Three tasks, refresh daily; completing the series also pays 100,000 in-game cash (community-reported) |
 | Login reward | 105 coins per cycle | Week two only | Days 8–13 pay 5/10/15/20/25/30; missing a day resets |
 | Standard races | First place pays | 1,000 coins per day | The main repeatable grind |
 | CPM Guys | 40 coins per win | 500 coins per day | Obstacle-course multiplayer |
 
 Add those up and you get roughly 1,800 coins on a day when you hit both caps, plus the login reward when it is due. The caps are the important part: once you hit 1,000 from standard races, more races pay nothing until the next day. Grinding past a cap is the most common waste of time in CPM 2.
+
+### What the daily tasks and login rewards are worth (gold coins)
+
+The two most-searched ways to get **gold coins** in CPM 2 are the daily tasks and the login reward, so here is the detail behind the two rows above. Both figures are player-measured by the community guide — OGames publishes neither.
+
+**Daily tasks — 300 coins a day.** Three tasks refresh daily and pay out on completion. A September 2026 community article adds that finishing the daily task series pays **300 gold plus 100,000 in-game cash**: the daily tasks are the only single activity that feeds both wallets at once. That is the one daily action worth doing even on days you cannot race — it is 300 coins for no risk, and the cash side covers fuel and repairs.
+
+**Login reward — 105 coins a cycle, and it starts on day 8.** The login reward is a week-two bonus: days 8–13 pay **5, 10, 15, 20, 25 and 30 coins** in sequence, **105 total**, then the cycle resets after day 14. **Missing a single day resets the progress**, which is the trap — a player who logs in for six days and skips the seventh starts again. If you are only logging in for the reward, log in every day until day 14.
+
+| Daily activity | Gold coins | Resets | Notes |
+|---|---:|---|---|
+| Daily tasks | 300 | Every day | Three tasks; finishing the series also pays 100,000 cash [Community] |
+| Login reward | 105 per 14-day cycle | Day 14 | Days 8–13 pay 5/10/15/20/25/30; a missed day resets progress [Community] |
+| Standard races | up to 1,000 | Daily cap | First place pays; stop when the cap is hit [Community] |
+| CPM Guys | up to 500 | Daily cap | 40 coins for first place [Community] |
 
 ### Which activity is fastest?
 

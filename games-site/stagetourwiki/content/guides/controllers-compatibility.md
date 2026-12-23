@@ -2,8 +2,8 @@
 title: "STAGE TOUR Controller Compatibility and Guitar Guide"
 description: "Which guitars, drums and microphones work with STAGE TOUR on PC, PS5, Xbox Series X|S and Switch 2, plus official Kramer controller and legacy hardware lists."
 category: "FAQ"
-version: "1.0"
-updated: "2026-12-14"
+version: "1.1"
+updated: "2026-12-24"
 date: "2026-12-14"
 keywords:
   - stage tour guitar controller
@@ -13,6 +13,9 @@ keywords:
   - stage tour guitar controller xbox
   - stage tour microphone
   - stage tour legacy controllers
+  - how to turn off stage tour guitar
+  - how to turn on stage tour guitar
+  - stage tour kramer guitar off
   - stage tour guitar setup
 related:
   - drums-guide
@@ -30,6 +33,14 @@ sources:
     text: "Stage Tour Launch Update (2026-12-11) states custom button bindings were removed before launch and will come in a future update patch, and lists Linux instrument support unreliability among known issues. https://stagetour.com/blogs/newsroom/launch-update (checked 2026-12-14)"
   - tier: "Community"
     text: "stagetour.wiki controller guide and Steam Community reviews/discussions report PC polling rates, Wii guitar setup trouble, Riffmaster quirks, MIDI e-kit mapping issues and Kramer disconnects. https://stagetour.wiki/guides/controller-guide and https://steamcommunity.com/app/4452700/discussions/ (checked 2026-12-14)"
+  - tier: "Official"
+    text: "Stage Tour official FAQ (checked 2026-12-24) states Arcade 4-Lane and Arcade 5-Lane are instrument types designed to be played with a standard gamepad controller or keyboard, and that Arcade 5-Lane adds the Yellow note hit with two different buttons. https://stagetour.com/pages/faq"
+  - tier: "Official"
+    text: "Stage Tour Launch Update (2026-12-11, checked 2026-12-24) lists HOPO and Tap notes being too punishing when strummed among known issues being investigated, and confirms custom button bindings are planned for a future update patch. https://stagetour.com/blogs/newsroom/launch-update"
+  - tier: "Community"
+    text: "howtovideogame.com Stage Tour guitar controllers guide (checked 2026-12-24) describes the Kramer Hall Effect strum bar, headstock D-pad, tilt or CTRL to activate Stage Power, the companion app's Bluetooth settings, and says Lefty Flip is in the player panel opened from the main menu or song select. https://howtovideogame.com/stage-tour-guitar-controllers/"
+  - tier: "Community"
+    text: "ResetEra STAGE TOUR OT and Steam Community reports (checked 2026-12-24) describe a Lefty Flip bug with Pro Cymbals where cymbals do not remap to the correct lanes (middle reads blue, right reads red, left reads yellow); a player report, not an official statement."
 ---
 
 # STAGE TOUR Controller Compatibility and Guitar Guide
@@ -43,6 +54,8 @@ RedOctane sells three official instrument categories for STAGE TOUR: the Kramer 
 ### Kramer Wireless Guitar Controller
 
 The official Game Guide describes the Kramer guitar controller as using a **hall-effect strum system** with clicky switches and **silicon frets**. It works wirelessly on all supported platforms, and its settings can be adjusted in the Stage Tour companion app. The control hub sits above the strum bar. [Official]
+
+The guitar also carries a **tilt sensor** — Stage Power can be activated by tilting the guitar or pressing the CTRL button — plus an analog stick and a headstock D-pad. That tilt input is the thing players most often want to switch off; see "How to Turn a Guitar Controller On and Off" below for what the game actually does and does not expose. [Official / Community]
 
 The wireless dongle is stored in a small compartment on the underside of the detachable neck. You need to remove the neck to take the dongle out. This is worth knowing before you assume the dongle is missing from the box. [Official]
 
@@ -130,6 +143,38 @@ Other official launch issues relevant to controllers include:
 - **Calibration not saving** is listed among bugs being investigated. [Official]
 
 Community reports from Steam reviews and discussions mention trouble getting a Wii guitar working, Riffmaster quirks, e-drum MIDI mappings being wrong with no remapping, and ST Stage Tour Kramer guitar disconnects. These are player reports, not official statements, and some may be addressed by the future custom-binding patch or other fixes. [Community]
+
+## How to Turn a Guitar Controller On and Off in STAGE TOUR
+
+There is no in-game "guitar controller mode" switch to turn on or off — the game joins whatever controller you press a button on and matches it to the instrument type you pick for that player. What players mean by "turning the guitar on/off" depends on which layer they are on:
+
+- **Turning a guitar controller on:** press its Home button so it pairs with the console or PC (the Kramer guitar is wireless; its dongle lives in the detachable neck compartment if it does not pair out of the box). Then press any button to join as a player. [Official]
+- **Turning it off:** power the controller itself off. The Game Guide and the official FAQ describe no in-game disconnect button for an instrument; the player panel is where you change per-player settings (highway speed, Lefty Flip), not where you eject a controller. [Official]
+- **Switching from guitar notes to standard controller / keyboard play:** pick an **Arcade 4-Lane or 5-Lane** chart, which the FAQ says are "designed to be played with a standard gamepad controller or keyboard", or pick Lead/Groove and play those charts on a keyboard or gamepad with the default controls. [Official]
+
+### What the "turn off Kramer guitar" searches are probably hitting
+
+The Kramer Wireless Guitar Controller has a **tilt sensor**: Stage Power can be activated by tilting the guitar or pressing the CTRL button. Players who want to stop the guitar from tilting into Stage Power, or who want to disable the tilt input, are asking about a controller setting rather than a game setting — the Stage Tour companion app (Gear section) is where the Kramer guitar's settings live, while the in-game player panel holds highway speed and Lefty Flip. We found no official "turn off Kramer guitar" toggle; treat any guide claiming one as unverified. [Official / Unconfirmed]
+
+### The Lefty Flip setting
+
+**Lefty Flip** mirrors the note highway for left-handed players. It is a per-player setting on the **player panel**, which you open from the main menu or the song-select screen with the player-join button. Local players can each set their own Lefty Flip and highway speed in the same session. [Official]
+
+A community-reported bug worth knowing: with Lefty Flip on, **Pro Drums cymbals do not remap to the correct lanes** (middle cymbal can read as blue, right as red, left as yellow) on PC. Drummers using Pro Cymbals in lefty mode should verify the lane mapping before a run. [Community]
+
+### HOPO notes and the strumming bug
+
+A HOPO (hammer-on / pull-off) note does not require a strum when the previous note was hit; a **Tap** note requires no strum regardless. The Game Guide says strumming a HOPO is allowed without penalty, but the **11 December Launch Update lists "HOPO and Tap notes being too punishing when strummed" as a known issue being investigated**. Until that patch lands, the practical advice for Lead and Groove is the same as the beginner guide's: hit HOPO and Tap notes without strumming wherever the chart allows it. [Official]
+
+### Guitar vs keyboard: which instrument each player is on
+
+| What you want | Chart / instrument type | Input | Where it is set |
+|---|---|---|---|
+| Play lead guitar with the Kramer guitar | Lead | Guitar controller, 5 fret + strum | Instrument pick before the song; player joins on the guitar [Official] |
+| Play rhythm / bass with a second guitar | Groove | Guitar controller | Same flow as Lead, for the second player [Official] |
+| Play without any guitar hardware | Arcade 4-Lane / Arcade 5-Lane | Standard gamepad or keyboard; no strumming | Pick the Arcade instrument type before the song [Official] |
+| Stop the guitar from triggering Stage Power on tilt | Kramer tilt sensor | Guitar hardware setting | Stage Tour companion app (Gear) — not an in-game toggle [Official / Unconfirmed] |
+| Mirror the highway for a left-handed player | Any instrument | Per-player setting | Player panel → Lefty Flip [Official] |
 
 ## Setup Checklist
 

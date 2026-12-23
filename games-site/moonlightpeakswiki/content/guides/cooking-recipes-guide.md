@@ -2,9 +2,9 @@
 title: "Moonlight Peaks Cooking & Recipes Guide — Best Dishes for Stamina, Mana & Money"
 description: "How cooking works in Moonlight Peaks — the Cooking Station, star-quality system, cookbooks from Coffee and Coffins, the Keg for wines, and the best recipes for stamina, mana and profit, with full ingredient lists."
 category: "Guides"
-version: "1.1"
-updated: "2026-12-18"
-keywords: ["moonlight peaks cooking", "moonlight peaks recipes", "moonlight peaks best recipes", "moonlight peaks cookbook", "moonlight peaks mana recipes", "moonlight peaks keg", "moonlight peaks food guide", "moonlight peaks red velvet cupcake", "red velvet cupcake moonlight peaks", "moonlight peaks mastersoup"]
+version: "1.2"
+updated: "2026-12-24"
+keywords: ["moonlight peaks cooking", "moonlight peaks recipes", "moonlight peaks best recipes", "moonlight peaks cookbook", "moonlight peaks mana recipes", "moonlight peaks keg", "moonlight peaks food guide", "moonlight peaks red velvet cupcake", "red velvet cupcake moonlight peaks", "moonlight peaks mastersoup", "orbis moonlight peaks", "moonlight peaks orbis"]
 related:
   - potions-guide
   - money-guide
@@ -161,6 +161,20 @@ The recipe is a processing chain, not a foraging one: you need **Red Wine** firs
 - **Pizzas** — Margherita (Blood Tomato, Flour, Cheese), Puk's (adds Onion), Angry (adds Angry Mandrake)
 - **Soups & Stews** — Carrot (Carrot + Henbane Powder), Eggplant, Fishy (Glibby + Orbis), Googly, Mushroom (2x Common Mushroom + 2x Yellow Glowglammer), Potato, Mushroom Stew, Farmer's Stew (2x Blood Tomato + Eggplant)
 - **Other notables** — Pancakes (1x Egg), Pumpkin Pie (Pumpkin + Egg), Fried Egg (1x Egg), Onigiri (Whisper + Rice), Crimson Pudding (Strawberry + Raspberry + Cowcula Milk), Pink Wedding Cake (Hold-Me-Close)
+
+## Orbis: What This Fish Is Used For
+
+**Orbis** is a fish, not an ingredient you grow or buy — and it has three jobs in Moonlight Peaks: a cooking fish, a job-board request and a steady sale.
+
+| Use | Detail | Where it comes from | Source |
+|---|---|---|---|
+| Catch | 75 Coins raw, **Silverveil Lake**, early–mid game | Silverveil Lake, alongside Splotch (55) and Mouthout (100) | [Fishing Guide](/guides/fishing-guide) |
+| Cooking | **Fishy Soup** — Glibby + Orbis | Recipe family list | Cooking Guide (Recipe Families) |
+| Festival | **Orbis Nigiri** — one of the Mastersoup main-dish recipes | Festivals & Events Guide (Round recipes) | [Festivals & Events Guide](/guides/festivals-events-guide) |
+| Job board | Noel pays **750 Coins for 1x Orbis** (job-board request) | Job board request | [Money Guide](/guides/money-guide) |
+| Museum | Aquarium collection wants one of each of the 22 species | Donate the first, sell the rest | [Fishing Guide](/guides/fishing-guide) |
+
+**What this means in practice.** Orbis is a mid-tier catch: it sells for 75 Coins raw, less than the 100-Coin Mouthout that shares its lake, but it is the one that feeds **Noel's 750-Coin job-board request** — ten times its raw value for a single fish. If the request is on your board, keep the Orbis rather than selling it; if it is not, the Fishy Soup and Orbis Nigiri recipes are the better use, and the fish itself is cheap enough that cooking it does not sacrifice much. Donate one to the Museum aquarium before selling any duplicates.
 
 **Wine is the bridge between farming and cooking.** Blood Grapes and White Grapes feed the Keg (Mana Wine takes 2x of each plus 1x Mana Essence), Blood Oranges feed Gluhwein, and Blood Tomatoes feed Bloody Mana Mary — the same fields that supply your stamina dishes also supply the high-price drinks, which is why blood-related crops are worth planting broadly.
 

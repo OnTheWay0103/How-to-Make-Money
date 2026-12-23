@@ -2,9 +2,9 @@
 title: "Moonlight Peaks Advanced Guide — Time Management & Late-Game Tips"
 description: "Advanced Moonlight Peaks guide: optimize your 6pm–6am night schedule, run the potion economy (Love Potion 2200 Coins), use bat/hellkitten/mermaid forms, plan marriage, and set real money milestones."
 category: "Guides"
-version: "1.1"
-updated: "2026-12-17"
-keywords: ["moonlight peaks advanced guide", "moonlight peaks time management", "moonlight peaks potion economy", "moonlight peaks late game tips", "moonlight peaks shapeshift strategy", "moonlight peaks nokturna tips", "moonlight peaks dating", "moonlight peaks dating guide", "can you have kids in moonlight peaks", "moonlight peaks hurt status", "moonlight peaks dates"]
+version: "1.2"
+updated: "2026-12-24"
+keywords: ["moonlight peaks advanced guide", "moonlight peaks time management", "moonlight peaks potion economy", "moonlight peaks late game tips", "moonlight peaks shapeshift strategy", "moonlight peaks nokturna tips", "moonlight peaks dating", "moonlight peaks dating guide", "can you have kids in moonlight peaks", "moonlight peaks hurt status", "moonlight peaks dates", "can you date more than one person in moonlight peaks", "moonlight peaks dating multiple"]
 related:
   - potions-guide
   - money-guide
@@ -163,6 +163,20 @@ The consequence arrives at the proposal, not at the second date:
 - **Proposing to one partner makes every other dating partner Hurt.** Their display drops to **4 broken hearts**, dialogue turns unhappy, and they temporarily refuse gifts. A Hurt shopkeeper or service NPC can make that business awkward until the status clears (PixelTwelve). After it clears, normal friendship returns, but the 4-heart marriage lock remains until divorce.
 - **A later divorce does not undo the hurt/reset.** Divorcing frees the 4-heart lock and lets old partners be courted again, but their lost progress restarts from 4 hearts.
 - **Neglect vs proposal:** GameRant warns that ignoring a partner for several days — no talking or gifting — can lead to a breakup and Hurt status. PixelTwelve and VGSources do not describe a neglect decay; the proposal trigger is the consistent report across every guide.
+
+### Can You Date More Than One Person? (The Short Answer)
+
+**Yes.** You can hold several Dating relationships at the same time without penalty, right up until you propose. Asking someone new out does not end or damage the relationships you already have, and the relationship panel keeps each partner on their own meter. The catch is the proposal — see the table below.
+
+| Stage | What happens | Effect on other partners | Source |
+|---|---|---|---|
+| Ask out at 4 hearts | Invite → Ask on Date; no item needed | None | PixelTwelve |
+| Second date starts | Next night after sleeping; one resident collects you | None — no jealousy mechanic, only low-level remarks | VGSources |
+| Propose (8 hearts + 8-heart scene) | Engagement starts | **Every other Dating partner becomes Hurt** at 4 broken hearts and refuses gifts until it clears | PixelTwelve / VGSources |
+| Stay dating, never propose | Relationships continue indefinitely | None | VGSources |
+| Divorce after marriage | Ex returns as a 4-heart Friend | Hurt status is not undone by divorce | PixelTwelve |
+
+Two practical notes. **Only one resident collects you per night**, so if you have issued several invitations the most recently invited person appears first — plan the order rather than stacking dates (VGSources). And **if you are not ready to marry, do not propose**: the Hurt/reset comes from the proposal, not from dating several people, so "playing the field" is mechanically safe until that one click.
 
 ### Can you have kids in Moonlight Peaks?
 

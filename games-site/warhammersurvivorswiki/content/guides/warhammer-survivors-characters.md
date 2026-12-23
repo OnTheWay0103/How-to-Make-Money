@@ -2,8 +2,8 @@
 title: "Warhammer Survivors Characters: 26 Verified of 40+ Roster"
 description: "Warhammer Survivors has 40+ playable characters across 40K and Age of Sigmar. Here are the 26 names we could verify, their roles, and how each one is unlocked."
 category: "boss-or-mechanic"
-version: "1.1"
-updated: "2026-12-15"
+version: "1.2"
+updated: "2026-12-24"
 date: "2026-11-11"
 keywords:
   - "warhammer survivors characters"
@@ -14,6 +14,8 @@ keywords:
   - "warhammer survivors tier list"
   - "warhammer survivors character tier list"
   - "warhammer survivors hero tier list"
+  - "warhammer survivors 40k character tier list"
+  - "warhammer survivors age of sigmar character tier list"
 related:
   - warhammer-survivors-unlock-guide
   - warhammer-survivors-beginner-guide
@@ -181,6 +183,63 @@ Auroch Digital has published neither a tier list nor damage values, so any ranki
 B tier (14 names) includes Lorai, Child of the Abyss, Commissar Sebastian Yarrick, Ulgromthier and The Legend of Catachan — picks that usually need a specific weapon, follower count or redeployment count before they come online. C tier is Balphamus Vaulk, Lord-Magnate Brokk Grungsson and Drekki Flynt; the source frames them as economy and collection characters rather than combat carries.
 
 Two caveats matter more than the order. First, the list is a launch-week draft: the game launched on 10 November 2026 and balance patches can move placements. Second, ranking a character without its weapon misses half the picture — a champion's starting weapon determines the opening five minutes, and several S-tier placements above are really about the weapon line (Ghal Maraz, Fidelis, Lasgun). The [weapon tier list](/guides/warhammer-survivors-weapon-evolutions) covers that side.
+
+## Warhammer Survivors 40K Character Tier List
+
+Champions are **locked to their own universe**: a Warhammer 40,000 champion cannot be taken into an Age of Sigmar stage, and the reverse is also true. That makes a single combined ladder misleading — the table below ranks only the 40K roster, as of **11 December 2026** (Hotfix v2.1.9 plus Free Update 1), and the separate Age of Sigmar table follows it.
+
+| Tier | 40K champions | Starting weapon | Why the list puts them here |
+|---|---|---|---|
+| S | High Abbess Morvenn Vahl | Fidelis | Save 2 and 200 Wounds; every stat rises for each Adepta Sororitas follower |
+| S | Knight-Commander Pask | Battle Cannon | 350 Wounds and +0.1 Toughness per level; 25% slower is the trade-off |
+| S | Saint Celestine | Ardent Blade | Chance and Strength every level, 2 Redeployments, comes back stronger |
+| S | Chief Librarian Mephiston | Smite | Grows every level; triggers Red Thirst at kill milestones |
+| S | Lieutenant Titus | Chainsword | Free Archeotech at level 13; Corruption scales with weapons held |
+| S | Trooper Bartosz Kozlowski | Lasgun | +1 Redeployment every 15 levels (max 2) and +5% Veterancy per follower |
+| A | Malum Caedo | Chainsword | Save 1 and +3% Strength per weapon or passive; free starter |
+| A | Marneus Calgar | Power Fist | Durable tank; Range and Strength grow with the Chance–Corruption gap |
+| A | Tor Garadon | Whirlwind Battery | Extra Attacks on every level-up that offers a 3 |
+| A | Brother Luca Amasius | Boltgun | Weapon cooldowns 20% shorter; Boltgun gained aim assist in v2.1.8 |
+| A | Black Templars Castellan | Boltgun | +10% Skill for each follower; strong in squads, weaker solo |
+| A | Chaplain Fo'Baran | Crozius Arcanum | +5% Range and +0.05 Toughness per follower |
+| A | Sister Superior Amalia Novena | Shield of Faith | +10% Range every 10 levels (max +30%); extra Chance below half health |
+| A | Aveline Aboyé | Spear of the Faithful | Save 1; bonus damage to Daemons and range per boss killed |
+| A | Technoarcheologist Daedalosus | Archeotech | Always 4 level-up choices and enemies can drop coins; fragile at 80 Wounds |
+| B | Commissar Sebastian Yarrick | Power Klaw | Gains Strength as health drops; needs the right weapon before it comes online |
+| B | Max Mahon | — | Demoted to B while the +1% Strength per level bug was live; the 15 December hotfix fixed it, so expect a return to A |
+| B | Sergeant Furan | Storm Bolter | Save 1; Skill per level above half health, Strength per level below |
+| C | Balphamus Vaulk | — | Economy / collection pick rather than a combat carry |
+
+The table stops at the names whose placement the 11 December snapshot states; the remaining B-tier names on the source page are not reproduced here. The snapshot is expected to be re-ranked after the 15 December balance hotfix, so treat every placement as provisional.
+
+**Which eight names the lists agree on.** The 11 December lists agree on eight S-tier champions across both universes: Morvenn Vahl, Pask, Celestine, Mephiston, Titus, Kozlowski, Celestant-Prime and Yndrasta. They disagree at the margins — some lists put Malum Caedo in S and others drop him to A — and the snapshot differs from the two top search results on exactly two placements (Max Mahon down to B, Daedalosus up to A). Because champions do not cross universes, read the two tables as separate answers, not one ladder.
+
+## Warhammer Survivors Age of Sigmar Character Tier List
+
+The Age of Sigmar ladder is a different list with a different carry: Celestant-Prime is near-unanimous at the top, and Yndrasta is the boss-killer pick. Placements below are the same 11 December snapshot.
+
+| Tier | Age of Sigmar champions | Starting weapon | Why the list puts them here |
+|---|---|---|---|
+| S | Celestant-Prime, Hammer of Sigmar | Ghal Maraz | 170 Wounds, Save 2, 2 HP/s Toughness, +40% Move; every stat rises per 1,000 kills |
+| S | Yndrasta, the Celestial Spear | Blade of the High Heavens | +50% damage to bosses; Sustain and Chance every level, +30% Move |
+| A | Lord-Commander Carthalos | Uskavar the Sunderer | +0.1 Toughness per 1,000 kills |
+| A | Valius, the Keeper Aqshian | Mystical Ward | +5% Strength, Reload, Range and Move every 10 levels |
+| A | Shakana Goldenblade | Boltstorm Pistol | +5% Skill every 10 levels, +5% Veterancy per weapon |
+| A | Neave Blacktalon | Tempest Axes | 20% faster and +10% Range every 5 levels (max 30%); free starter |
+| A | Armand Callis | Brace of Pistols | +2 Attacks with exactly one follower |
+| A | Hendrick, the Silver Wolf | Cyclone Sword | +5% Aura every 5 levels; Warded whenever a follower joins |
+| A | Gotrek Gurnisson | Fyrestorm Greataxe | Extra Redeployments at kill thresholds; comes back Berserk |
+| A | Maleneth Witchblade | Poisoned Throwing Knives | +5% Move, Strength and Sustain per boss |
+| A | Lyssa Revenya | Rope & Grapnel | Chance and Move bonus when surrounded |
+| B | Major Docheval | Long-Fusil | 300 Wounds at Save 1.5 and Strength scales with Save, but 30% slower |
+| B | Ulgromthier | Brazier Staff | Random stat buff per 100 coins collected |
+| B | Sharynn Azurwrath | Grandblade | Strength and Reload at critically low Wounds |
+| B | Lorai, Child of the Abyss | Nebulous Sea-Fog | +5% Chance every 5 levels and finds more endless spells |
+| C | Lord-Magnate Brokk Grungsson | Exotic Weaponry | Ignores terrain; Tithe comes from rerolls and skips |
+| C | Drekki Flynt | Artefacts of Power | Collection bonuses over combat |
+| New | Kyrae, Lugash | Heartseeker Bow / War-Iron | Added with Free Update 1 on 9 December; marked New (unranked) after two days of play |
+
+Two practical notes read straight off the AoS table. First, the free Age of Sigmar starter is **Neave Blacktalon** in A tier, not the top of the list — Celestant-Prime and Yndrasta sit above the starters. Second, a lot of the A tier is conditional (Armand Callis wants exactly one follower, Lyssa Revenya wants to be surrounded), so the ladder reads as "how reliably the kit works without a specific drop" rather than raw damage.
 
 ## Which characters are playable in the demo?
 
