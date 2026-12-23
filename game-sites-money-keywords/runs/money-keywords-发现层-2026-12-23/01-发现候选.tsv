@@ -1,0 +1,15 @@
+候选词	来源	证据URL	绑定平台/事件	发现日期	窗口	初判	建议	备注
+claude 3d builds	Product Hunt + 下拉	https://www.producthunt.com/products/claude	Claude / 新模型功能	2026-12-23	数天	极新	进验证	下拉 19 条；claude3dbuilds.com/.net/.org/.io 四个全部 2026-12-21 同日注册，registrar=MarkMonitor（Anthropic 防御性注册，**不是抢注**）；SERP 有 AI Overview，前 6 全是官方/媒体/Reddit
+claude opus 5.6	Product Hunt + 下拉	https://www.anthropic.com/news/claude-opus-5-6-and-sonnet-5-6	Claude / 新模型	2026-12-23	数天	极新	进验证	下拉 10+ 条（prompting guide / vs fable 5.2 / price）；SERP 前 6 全是官方文档/AWS/OpenRouter，无专门页
+mistral 5 nano	Product Hunt + 下拉	https://mistral.ai/news/mistral-5	Mistral / 新模型	2026-12-23	数天	极新	进验证	下拉 10 条（vs glimmer 1.5 / gguf / ollama / size）；SERP 前 5 官方+HuggingFace+Ollama docs，第 6 才 Reddit
+muse glimmer 1.5	Product Hunt + 下拉	https://research.meta.ai/blog/muse-glimmer-1-5	Meta / 本地模型	2026-12-23	数天	极新	进验证	下拉 10 条；SERP 前 5 Meta/HF/LMStudio/dev.meta，第 6 起 Reddit/VentureBeat；vs qwen4 有 80+ 评论帖
+ideogram 4.6	Product Hunt + 下拉	https://ideogram.ai/models/4.6	Ideogram / 开源图像模型	2026-12-23	1–2 周	极新	进验证	下拉 10 条；ideogram46.com 2026-11-26 已注册（Cloudflare，27 天）；SERP 前 8 官方/HF/GitHub/Reddit，prompt guide 已有 4 个专门页（morphic / pixeldojo / glbgpt 等，AI Overview 存在）
+slay the spire 2 the fool	Google 下拉 + Steam 在线 66k	https://slaythespire.wiki.gg	游戏攻略 / 新角色	2026-12-23	数周	新词	观察	下拉 10 条；SERP 第 1 wiki.gg、第 4 sts2.untapped.gg，已有专门页，窗口偏晚
+dice hoarder	Steam 新品 + 下拉	https://dicehoarder.org	游戏攻略 / 新游	2026-12-23	数周	新词	观察	dicehoarder.org 2026-11-15 注册（38 天）已进 SERP 第 4；同名 .wiki 已被抢注，窗口已过
+game room design app	Product Hunt (Bob) 衍生	https://www.producthunt.com/products/bob-6	AI 3D / agent 工具	2026-12-23	数天	极新	观察	Bob 3D engine + Claude 3D Builds 同周上线；只有社媒热无下拉
+dry january 2027	Google 下拉	https://www.google.com/search?q=dry+january+2027	季节 / 1 月	2026-12-23	4 周	季节	观察	下拉 6 条；dry january app 下拉 10 条；提前 4 周扫到，但上轮已判「App + printable 覆盖、竞争 1」
+vision board 2027	Google 下拉	https://www.google.com/search?q=vision+board+2027	季节 / 新年	2026-12-23	1–4 周	季节	观察	下拉 10 条（template / kit / wallpaper）；老红海，上轮已劝退
+2027 blank calendar	Google 下拉	https://www.google.com/search?q=2027+blank+calendar	季节 / 日历	2026-12-23	数周	季节	丢弃	下拉 10 条，全是 printable/template，红海
+super bowl 2027	Google 下拉	https://www.google.com/search?q=super+bowl+2027	季节 / 体育	2026-12-23	6 周	季节	丢弃	下拉 10 条全是 halftime/tickets/date，信息型非工具
+year in review 2026	App Store 新上架 + 下拉	https://apps.apple.com/us/app/me365-your-year-in-review/id6845861058	年度回顾	2026-12-23	数周	季节	丢弃	App Store 近 2 月 5 个新应用；上轮已判「wrappedme 14 天第 1 占位、快到期」
+chinese zodiac 2027	Google 下拉	https://www.google.com/search?q=chinese+zodiac+2027	季节 / 农历	2026-12-23	数周	季节	丢弃	下拉 10 条，全是 predictions/meaning，信息型

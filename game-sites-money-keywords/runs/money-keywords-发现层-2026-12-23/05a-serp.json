@@ -1,0 +1,291 @@
+{
+ "claude 3d builds": {
+  "captcha": false,
+  "ai": true,
+  "n": 6,
+  "items": [
+   {
+    "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+    "cite": "https://www.anthropic.com › claude-opus-5-6-and-sonn...",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+   },
+   {
+    "title": "Claude 3D Builds is now in beta. Describe an object ...",
+    "cite": "13.8K+ likes · 12 hours ago",
+    "url": "https://x.com/claudeai/status/2135497794446372898"
+   },
+   {
+    "title": "Claude 3D Builds: How Claude Designs 3D Printable Models",
+    "cite": "https://www.datacamp.com › Blog › Artificial Intelligence",
+    "url": "https://www.datacamp.com/blog/claude-3d-builds"
+   },
+   {
+    "title": "Claude 3D Builds released today : r/ClaudeCode",
+    "cite": "30+ comments · 1 day ago",
+    "url": "https://www.reddit.com/r/ClaudeCode/comments/1yqggby/claude_3d_builds_released_today/"
+   },
+   {
+    "title": "Anthropic's New \"Claude 3D Builds\" Lets You Design ...",
+    "cite": "https://all3dp.com › anthropics-new-claude-3d-builds-le...",
+    "url": "https://all3dp.com/4/anthropics-new-claude-3d-builds-lets-you-design-simulate-3d-print-via-chat/"
+   },
+   {
+    "title": "Anthropic's Claude can now design 3D objects and ...",
+    "cite": "https://thenewstack.io › claude-3d-builds-cad",
+    "url": "https://thenewstack.io/claude-3d-builds-cad/"
+   }
+  ]
+ },
+ "mistral 5 nano": {
+  "captcha": false,
+  "ai": true,
+  "n": 6,
+  "items": [
+   {
+    "title": "Mistral 5. Nano and Flash",
+    "cite": "https://mistral.ai › news › mistral-5",
+    "url": "https://mistral.ai/news/mistral-5/"
+   },
+   {
+    "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+    "cite": "https://huggingface.co › mistralai › NemoChonk-Nano-9...",
+    "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+   },
+   {
+    "title": "Mistral 5 Nano",
+    "cite": "https://docs.mistral.ai › models › mistral-5-nano",
+    "url": "https://docs.mistral.ai/models/mistral-5-nano"
+   },
+   {
+    "title": "mistral-5-nano",
+    "cite": "https://ollama.com › library › mistral-5-nano",
+    "url": "https://ollama.com/library/mistral-5-nano"
+   },
+   {
+    "title": "Mistral 5 Nano and Flash released",
+    "cite": "https://forums.developer.nvidia.com › mistral-5-nano-a...",
+    "url": "https://forums.developer.nvidia.com/t/mistral-5-nano-and-flash-released/392680"
+   },
+   {
+    "title": "Mistral 5 Nano has way too many benign refusals and web ...",
+    "cite": "90+ comments · 2 days ago",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ypgbo9/mistral_5_nano_has_way_too_many_benign_refusals/"
+   }
+  ]
+ },
+ "ideogram 4.6": {
+  "captcha": false,
+  "ai": true,
+  "n": 8,
+  "items": [
+   {
+    "title": "Ideogram 4.6 Dev: Open Weights for ComfyUI, GGUF and ...",
+    "cite": "https://ideogram.ai › models",
+    "url": "https://ideogram.ai/models/4.6-dev/"
+   },
+   {
+    "title": "Ideogram 4.6: AI Image Editing Model and API, up to 4K",
+    "cite": "https://ideogram.ai › models › 4.6",
+    "url": "https://ideogram.ai/models/4.6/"
+   },
+   {
+    "title": "Ideogram 4.6 - a ideogram-ai Collection",
+    "cite": "https://huggingface.co › collections › ideogram-46",
+    "url": "https://huggingface.co/collections/ideogram-ai/ideogram-46"
+   },
+   {
+    "title": "Ideogram 4.6 dev: Open image model at the ... - GitHub",
+    "cite": "https://github.com › ideogram-oss › ideogram4",
+    "url": "https://github.com/ideogram-oss/ideogram4.6"
+   },
+   {
+    "title": "Ideogram 4.6 Dev. It's a 9B diffusion model and the ... - X",
+    "cite": "7.6K+ likes · 2 weeks ago",
+    "url": "https://x.com/ideogram_ai/status/2130708995627507861"
+   },
+   {
+    "title": "Ideogram | AI image generator, editing apps and video models",
+    "cite": "https://ideogram.ai",
+    "url": "https://ideogram.ai/"
+   },
+   {
+    "title": "My thoughts on ideogram 4.6. : r/StableDiffusion",
+    "cite": "60+ comments · 1 week ago",
+    "url": "https://www.reddit.com/r/StableDiffusion/comments/1yi893k/my_thoughts_on_ideogram_46/"
+   },
+   {
+    "title": "Ideogram 4.6: 4K Image Generation And Editing",
+    "cite": "https://elevenlabs.io › AI Image Generator",
+    "url": "https://elevenlabs.io/image/ideogram-46"
+   }
+  ]
+ },
+ "muse glimmer 1.5": {
+  "captcha": false,
+  "ai": true,
+  "n": 8,
+  "items": [
+   {
+    "title": "Muse Glimmer 1.5: Pushing the Frontier of Local Agentic ...",
+    "cite": "https://research.meta.ai › blog › muse-glimmer-1-5",
+    "url": "https://research.meta.ai/blog/muse-glimmer-1-5"
+   },
+   {
+    "title": "meta-models/Muse-Glimmer-1.5-30B-NVFP4",
+    "cite": "https://huggingface.co › meta-models › Muse-Glimmer-1...",
+    "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-NVFP4"
+   },
+   {
+    "title": "Muse Glimmer 1.5",
+    "cite": "https://lmstudio.ai › Models",
+    "url": "https://lmstudio.ai/models/muse-glimmer-1.5"
+   },
+   {
+    "title": "Muse Glimmer 1.5 - Meta AI",
+    "cite": "https://dev.meta.ai › models › muse-glimmer",
+    "url": "https://dev.meta.ai/models/muse-glimmer"
+   },
+   {
+    "title": "Muse Glimmer 1.5 - Intelligence, Performance & Price ...",
+    "cite": "https://artificialanalysis.ai › models › muse-glimmer-1-5",
+    "url": "https://artificialanalysis.ai/models/muse-glimmer-1-5"
+   },
+   {
+    "title": "Meta releases Muse Glimmer 1.5 : r/unsloth",
+    "cite": "170+ comments · 4 days ago",
+    "url": "https://www.reddit.com/r/unsloth/comments/1yo8gy3/meta_releases_muse_glimmer_15/"
+   },
+   {
+    "title": "Muse Glimmer 1.5 - API Pricing & Benchmarks",
+    "cite": "https://openrouter.ai › Models › Meta",
+    "url": "https://openrouter.ai/meta/muse-glimmer-1.5"
+   },
+   {
+    "title": "Meta's Muse Glimmer 1.5 brings offline AI coding agents to ...",
+    "cite": "https://venturebeat.com › technology › metas-muse-glim...",
+    "url": "https://venturebeat.com/technology/metas-muse-glimmer-1-5-brings-offline-ai-coding-agents-to-a-32gb-macbook-pro-and-high-end-windows-pcs"
+   }
+  ]
+ },
+ "claude opus 5.6": {
+  "captcha": false,
+  "ai": true,
+  "n": 6,
+  "items": [
+   {
+    "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+    "cite": "https://www.anthropic.com › claude-opus-5-6-and-sonn...",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+   },
+   {
+    "title": "Claude Opus 5.6 - Claude Platform Docs",
+    "cite": "https://platform.claude.com › ... › Claude models",
+    "url": "https://platform.claude.com/docs/en/models/opus-5-6/overview"
+   },
+   {
+    "title": "What's new in Claude Opus 5.6",
+    "cite": "https://platform.claude.com › ... › Claude Opus 5.6",
+    "url": "https://platform.claude.com/docs/en/models/opus-5-6/whats-new-opus-5-6"
+   },
+   {
+    "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
+    "cite": "https://aws.amazon.com › blogs › machine-learning › i...",
+    "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/"
+   },
+   {
+    "title": "How to prompt Claude Opus 5.6 according to Anthropic's new ...",
+    "cite": "https://the-decoder.com › how-to-prompt-claude-opus-5-...",
+    "url": "https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide/"
+   },
+   {
+    "title": "Claude Opus 5.6 - API Pricing & Benchmarks",
+    "cite": "https://openrouter.ai › Models › Anthropic",
+    "url": "https://openrouter.ai/anthropic/claude-opus-5.6"
+   }
+  ]
+ },
+ "slay the spire 2 the fool": {
+  "captcha": false,
+  "ai": true,
+  "n": 5,
+  "items": [
+   {
+    "title": "Slay the Spire 2:Fool",
+    "cite": "https://slaythespire.wiki.gg › wiki › Slay_the_Spire_2:Fool",
+    "url": "https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Fool"
+   },
+   {
+    "title": "Intro to The Fool! : r/slaythespire",
+    "cite": "270+ comments · 1 month ago",
+    "url": "https://www.reddit.com/r/slaythespire/comments/1xupy2q/intro_to_the_fool/"
+   },
+   {
+    "title": "Slay the Spire 2: The Fool Character Guide (How to ...",
+    "cite": "https://gamerant.com › Video Games",
+    "url": "https://gamerant.com/slay-the-spire-2-how-unlock-play-the-fool/"
+   },
+   {
+    "title": "Fool Cards & Stats – Slay the Spire 2",
+    "cite": "https://sts2.untapped.gg › cards › fool",
+    "url": "https://sts2.untapped.gg/en/cards/fool"
+   },
+   {
+    "title": "Slay the Spire 2: Ultimate Guide to The Fool",
+    "cite": "https://intoindiegames.com › ... › Tips, Tricks & Guides",
+    "url": "https://intoindiegames.com/walkthroughs/tips-tricks/slay-the-spire-2-ultimate-guide-to-the-fool/"
+   }
+  ]
+ },
+ "dice hoarder": {
+  "captcha": false,
+  "ai": true,
+  "n": 9,
+  "items": [
+   {
+    "title": "Save 20% on Dice Hoarder on Steam",
+    "cite": "https://store.steampowered.com › app › Dice_Hoarder",
+    "url": "https://store.steampowered.com/app/3687090/Dice_Hoarder/"
+   },
+   {
+    "title": "Dice Hoarder Review : r/TidyUpGames",
+    "cite": "50+ comments · 1 month ago",
+    "url": "https://www.reddit.com/r/TidyUpGames/comments/1xxycdg/dice_hoarder_review/"
+   },
+   {
+    "title": "The Dice Are Sorted So What's In The Basement ~ Dice Hoarders",
+    "cite": "10.9K+ views · 1 month ago",
+    "url": "https://www.youtube.com/watch?v=V7krIp_AkE4"
+   },
+   {
+    "title": "Dice Hoarder Wiki: Map, Endings, Edible Dice & Skills",
+    "cite": "https://dicehoarder.org",
+    "url": "https://dicehoarder.org/"
+   },
+   {
+    "title": "Dice Hoarder",
+    "cite": "https://steamcommunity.com › app",
+    "url": "https://steamcommunity.com/app/3687090"
+   },
+   {
+    "title": "Dice Hoarder: Cozy Dice Shop - Apps on Google Play",
+    "cite": "https://play.google.com › store › apps › details",
+    "url": "https://play.google.com/store/apps/details?id=com.ef.hill.offroad.jeeps&hl=en_US"
+   },
+   {
+    "title": "Buy Dice Stasher Hoarder",
+    "cite": "https://www.xbox.com › en-US › games › store › dice-s...",
+    "url": "https://www.xbox.com/en-US/games/store/dice-stasher-hoarder/9pnqs6whm5c0"
+   },
+   {
+    "title": "Dice Hoarder Review – There's More Dice Over There",
+    "cite": "https://www.screenhype.co.uk › dice-hoarder-review",
+    "url": "https://www.screenhype.co.uk/dice-hoarder-review/"
+   },
+   {
+    "title": "All Hidden Dice Locations in Dice Hoarder",
+    "cite": "https://www.thegamer.com › Indie Games",
+    "url": "https://www.thegamer.com/dice-hoarder-hidden-dice-locations/"
+   }
+  ]
+ }
+}
