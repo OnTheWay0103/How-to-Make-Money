@@ -1,0 +1,237 @@
+{
+  "slug": "nonleaguemanager",
+  "game": "Non-League Manager",
+  "runs": [
+    {
+      "at": "2026-12-23T13:40:26.388Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 221,
+      "dedup": 139,
+      "valid": 19,
+      "independent": 19,
+      "variants": 0,
+      "noise": 120,
+      "noiseRate": 0.8633,
+      "anchorRate": 0.1367,
+      "newKeywords": 19
+    }
+  ],
+  "keywords": {
+    "average non-league manager salary": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:average",
+        "google_suggest:二阶:salary",
+        "google_suggest:后缀:money"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "how to become a non league manager": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "non league manager discord": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:discord",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "non league manager game review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review",
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "non league manager game teams": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:teams",
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "non league manager gameplay": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:gameplay",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "non league manager jobs": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:jobs",
+        "google_suggest:二阶:vacancies",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "non league manager key": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:key"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "non league manager marc": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:mark"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "non league manager mark": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:mark",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "non league manager mods": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:mods",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "non league manager reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:reddit",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "non league manager review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "non league manager salary": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:salary",
+        "google_suggest:后缀:money",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "non league manager steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "non league manager steam key": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:key",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "non league manager teams": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:teams",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "non league manager vacancies": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:jobs",
+        "google_suggest:二阶:vacancies",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "non-league manager game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-23T13:40:26.388Z"
+}

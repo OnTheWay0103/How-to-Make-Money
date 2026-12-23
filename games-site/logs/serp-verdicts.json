@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-12-22T20:38:42.576Z",
+  "updatedAt": "2026-12-23T13:51:18.722Z",
   "verdicts": {
     "callofdutymodernwarfare4": {
       "name": "Call of Duty: Modern Warfare 4",
@@ -617,14 +617,14 @@
     },
     "grimkeep": {
       "name": "GrimKeep",
-      "note": "2026-12-23 WebSearch 'GrimKeep wiki': two dedicated thick hubs — grimkeepwiki.wiki (sitemap 51 URLs incl ~26 EN guide/player pages) + grimkeep.net (sitemap 27 URLs items/bosses/guides) = 2; grindnstrat/prodigygamers single guides not counted; probe P=1; P=max(1,2)=2<3 (near threshold, recorded)",
-      "checkedAt": "2026-12-22T20:38:42.511Z",
+      "note": "2026-12-23 21:00 WebSearch 'GrimKeep wiki' reconfirmed: grimkeepwiki.wiki (sitemap 51 URLs, guides hub, thick=1) + grimkeep.net (sitemap 27 URLs items/bosses, thick=1) = 2 thick hubs; grindnstrat/prodigygamers single guides not counted; probe 1 -> P=max(1,2)=2<3 near threshold, buildable",
+      "checkedAt": "2026-12-23T13:51:18.721Z",
       "p": 2
     },
     "agameaboutdiggingaholetogether": {
-      "name": "agameaboutdiggingaholetogether",
-      "note": "2026-12-23 WebSearch 'A Game About Digging A Hole Together wiki': dedicated community hub digging-a-hole-together.wiki (sitemap 80 URLs, guides + calculators, thick=1); gametruth/warpnav single guide pages not counted; probe P=0; P=max(0,1)=1<3",
-      "checkedAt": "2026-12-22T20:38:42.481Z",
+      "name": "A Game About Digging A Hole™ Together",
+      "note": "2026-12-23 21:00 WebSearch 'A Game About Digging A Hole Together wiki' reconfirmed: single dedicated community hub digging-a-hole-together.wiki (sitemap 83 URLs, guides + calculators, thick=1); pcgamingwiki/kotaku/truecoopgames/savegamevault are general aggregators not hubs; probe 0 (fresh probe now 1? see daily-scan) -> P=max(probe,1)=1<3 buildable",
+      "checkedAt": "2026-12-23T13:51:18.686Z",
       "p": 1
     },
     "bore": {
@@ -638,6 +638,12 @@
       "note": "2026-12-23 WebSearch 'The Temple game 2026 wiki': no dedicated wiki/hub for appid 5303440 (only Steam store, Game*Spark/potiondeals/rom-game/kknights articles; unrelated Temple of the Art / Phantom Abyss fandom wikis); probe P=0; gate3 reject due to generic-name collision",
       "checkedAt": "2026-12-22T20:38:42.576Z",
       "p": 0
+    },
+    "metalstorm": {
+      "name": "Metalstorm",
+      "note": "2026-12-23 21:00 WebSearch 'Metalstorm game wiki': official metalstorm.wiki.gg (wiki.gg, aircraft pages: loadout/abilities/stats) + metalstorm.fandom.com community wiki + namu.wiki/w/Metalstorm (weapons/flight/ranked); probe P=0.5 -> P=max(0.5,3)=3 >=3 skip today",
+      "checkedAt": "2026-12-23T13:50:26.914Z",
+      "p": 3
     }
   }
 }

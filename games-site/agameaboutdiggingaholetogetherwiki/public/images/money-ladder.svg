@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" role="img" aria-labelledby="t d">
+<title id="t">Money priorities in A Game About Digging A Hole Together</title>
+<desc id="d">Shop sells resources, each player has own money, drop items or money to share, value per backpack slot beats raw depth, finishing a run gives a starting bonus.</desc>
+<rect width="900" height="300" fill="#0d1117"/>
+<text x="24" y="36" fill="#e6edf3" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700">Money: value per slot, not depth</text>
+<g font-family="Arial,Helvetica,sans-serif" font-size="13">
+  <rect x="40" y="70" width="400" height="50" rx="8" fill="#161b22" stroke="#3fb950"/><text x="56" y="100" fill="#e6edf3">1. Sell what you find at the shop</text>
+  <rect x="40" y="130" width="400" height="50" rx="8" fill="#161b22" stroke="#58a6ff"/><text x="56" y="160" fill="#e6edf3">2. Fill the backpack with high-value-per-slot items</text>
+  <rect x="40" y="190" width="400" height="50" rx="8" fill="#161b22" stroke="#d29922"/><text x="56" y="220" fill="#e6edf3">3. Spend on backpack, heat capacity, jetpack first</text>
+  <text x="470" y="90" fill="#c9d1d9">Official:</text>
+  <text x="470" y="112" fill="#8b949e">• Every player has their own money</text>
+  <text x="470" y="132" fill="#8b949e">• Drop money or items to friends</text>
+  <text x="470" y="152" fill="#8b949e">• Run-based; more to find in later runs</text>
+  <text x="470" y="172" fill="#8b949e">• Starting bonus on a finished run</text>
+  <text x="470" y="200" fill="#c9d1d9">Community:</text>
+  <text x="470" y="222" fill="#8b949e">• Piggy bank: breaker gets the cash</text>
+  <text x="470" y="242" fill="#8b949e">• A green teleporter sits ~100 m down</text>
+</g>
+</svg>

@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-23",
+  "rows": [
+    {
+      "site": "agameaboutdiggingaholetogetherwiki",
+      "types": [
+        "新建站"
+      ],
+      "guides": [
+        "release-date-platforms",
+        "beginner-guide",
+        "keys-and-endings",
+        "upgrades-and-tools",
+        "money-and-runs",
+        "multiplayer-crossplay",
+        "achievements-guide",
+        "updates-and-fixes"
+      ],
+      "qa": "PASS",
+      "url": "https://agameaboutdiggingaholetogetherwiki.vercel.app",
+      "verify": "200",
+      "words": 10564
+    }
+  ]
+}

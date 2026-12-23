@@ -46,6 +46,21 @@
       "noiseRate": 0.7941,
       "anchorRate": 0.2059,
       "newKeywords": 5
+    },
+    {
+      "at": "2026-12-23T13:46:45.822Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 244,
+      "dedup": 236,
+      "valid": 60,
+      "independent": 59,
+      "variants": 1,
+      "noise": 176,
+      "noiseRate": 0.7458,
+      "anchorRate": 0.2542,
+      "newKeywords": 18
     }
   ],
   "keywords": {
@@ -66,7 +81,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "colonials all tomorrows": {
@@ -77,7 +92,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "colonials apartment homes": {
@@ -106,12 +121,11 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:baton",
         "google_suggest:二阶:club",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "colonials football": {
@@ -121,7 +135,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "colonials hockey": {
@@ -131,7 +145,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "colonials meaning": {
@@ -141,7 +155,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "colonials movie": {
@@ -151,7 +165,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "colonials movie reddit": {
@@ -161,7 +175,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "colonials movie release date": {
@@ -171,7 +185,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "colonials movie wiki": {
@@ -202,7 +216,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "colonials sequel": {
@@ -212,20 +226,18 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "colonials vs colonists": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:colonists",
         "google_suggest:后缀:guide",
-        "google_suggest:后缀:wiki",
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "foxhole colonials reddit": {
@@ -235,7 +247,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "wild colonials wiki": {
@@ -255,7 +267,7 @@
         "google_suggest:二阶:2023"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "colonials 2023 imdb": {
@@ -265,7 +277,7 @@
         "google_suggest:二阶:2023"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "colonials 2023 movie": {
@@ -275,7 +287,7 @@
         "google_suggest:二阶:2023"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "colonials 2023 review": {
@@ -285,7 +297,7 @@
         "google_suggest:二阶:2023"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "colonials 2023 rotten tomatoes": {
@@ -295,7 +307,7 @@
         "google_suggest:二阶:2023"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "colonials 2023 trailer": {
@@ -305,7 +317,7 @@
         "google_suggest:二阶:2023"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "colonials all tomorrows evolution": {
@@ -315,7 +327,7 @@
         "google_suggest:二阶:all"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "colonials all tomorrows fanart": {
@@ -325,7 +337,7 @@
         "google_suggest:二阶:all"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "colonials all tomorrows meme": {
@@ -345,7 +357,7 @@
         "google_suggest:二阶:all"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "colonials allendale nj": {
@@ -355,7 +367,7 @@
         "google_suggest:二阶:all"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "colonials apartments": {
@@ -405,7 +417,7 @@
         "google_suggest:二阶:football"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "colonials football roster": {
@@ -415,7 +427,7 @@
         "google_suggest:二阶:football"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "colonials football team": {
@@ -425,7 +437,7 @@
         "google_suggest:二阶:football"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "colonials hockey charleston": {
@@ -435,7 +447,7 @@
         "google_suggest:二阶:hockey"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "colonials hockey charleston sc": {
@@ -445,7 +457,7 @@
         "google_suggest:二阶:hockey"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "colonials hockey club": {
@@ -455,7 +467,7 @@
         "google_suggest:二阶:hockey"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "colonials hockey girls": {
@@ -485,7 +497,7 @@
         "google_suggest:二阶:hockey"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "colonials hockey roster": {
@@ -505,7 +517,7 @@
         "google_suggest:二阶:hockey"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "colonials hockey team": {
@@ -515,7 +527,7 @@
         "google_suggest:二阶:hockey"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "colonials hockey tryouts": {
@@ -525,7 +537,7 @@
         "google_suggest:二阶:hockey"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "colonials movie cast": {
@@ -545,7 +557,7 @@
         "google_suggest:二阶:movie"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "colonials movie trailer": {
@@ -555,7 +567,7 @@
         "google_suggest:二阶:movie"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "colonials pizza cedarville": {
@@ -565,7 +577,7 @@
         "google_suggest:二阶:pizza"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "colonials pizza cedarville ohio": {
@@ -575,7 +587,7 @@
         "google_suggest:二阶:pizza"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "colonials pizza hours": {
@@ -585,7 +597,7 @@
         "google_suggest:二阶:pizza"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "colonials pizza menu": {
@@ -595,7 +607,7 @@
         "google_suggest:二阶:pizza"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "complete game colonials baseball": {
@@ -726,7 +738,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "colonials hockey bag": {
@@ -736,18 +748,17 @@
         "google_suggest:二阶:hockey"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "colonials movie wikipedia": {
       "category": "Info/发售平台",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:movie",
-        "google_suggest:后缀:wiki"
+        "google_suggest:二阶:movie"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "colonials qu": {
@@ -759,9 +770,193 @@
       "firstSeen": "2026-12-03",
       "lastSeen": "2026-12-03",
       "variantOf": null
+    },
+    "colonials all tomorrows lifespan": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:all"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "colonials free download": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:download"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "colonials game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "colonials game download": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:download",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "colonials game free download": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:download",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "colonials game steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "colonials gameplay": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "colonials movie 2023": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:movie"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": "colonials 2023 movie"
+    },
+    "colonials synchro 2025": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:synchro"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "colonials synchro 2026": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:synchro"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "colonials synchro 2027": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:synchro",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "colonials synchro 2027 schedule": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:synchro"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "colonials synchro competition": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:synchro"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "colonials synchronized skating": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:synchro"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "colonials synchronized skating 2026": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:synchro"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "colonials the qu": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "colonials.synchro 2026 results": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:synchro"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "steamdb colonials": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-12-03T13:59:04.574Z"
+  "updatedAt": "2026-12-23T13:46:45.822Z"
 }

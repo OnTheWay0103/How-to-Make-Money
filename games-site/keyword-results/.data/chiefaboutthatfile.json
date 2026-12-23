@@ -1,0 +1,221 @@
+{
+  "slug": "chiefaboutthatfile",
+  "game": "Chief? About That File...",
+  "runs": [
+    {
+      "at": "2026-12-23T13:34:35.039Z",
+      "locale": "en",
+      "requests": 31,
+      "failures": 0,
+      "raw": 146,
+      "dedup": 99,
+      "valid": 17,
+      "independent": 17,
+      "variants": 0,
+      "noise": 82,
+      "noiseRate": 0.8283,
+      "anchorRate": 0.1717,
+      "newKeywords": 17
+    }
+  ],
+  "keywords": {
+    "chief about that file": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "chief about that file ai": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "chief about that file archive key": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:archive",
+        "google_suggest:二阶:key",
+        "google_suggest:二阶:keys",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "chief about that file codes": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:codes",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "chief about that file demo": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:demo",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "chief about that file demo walkthrough": {
+      "category": "Guide/Beginner",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:walkthrough",
+        "google_suggest:后缀:demo",
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "chief about that file game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "chief about that file guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:walkthrough",
+        "google_suggest:后缀:guide",
+        "google_suggest:后缀:tips",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "chief about that file help": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:help",
+        "google_suggest:后缀:tips"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "chief about that file key locations": {
+      "category": "Other",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:key",
+        "google_suggest:二阶:keys",
+        "google_suggest:二阶:locations",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "chief about that file keys": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:key",
+        "google_suggest:二阶:keys",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "chief about that file reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:reddit",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "chief about that file safe": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:safe",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "chief about that file safe codes": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:codes",
+        "google_suggest:二阶:safe",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "chief about that file steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "chief about that file tibbs": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:tibbs",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "chief about that file walkthrough": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:walkthrough",
+        "google_suggest:后缀:guide",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-23T13:34:35.039Z"
+}

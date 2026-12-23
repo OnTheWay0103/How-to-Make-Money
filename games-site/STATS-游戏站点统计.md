@@ -33,7 +33,7 @@
 | 22 | Bonehold | 7/30 | 24 | boneholdwiki.vercel.app | ✅ | ✅ | ✅ | 8/6 +3（System Requirements、Review Guide、Similar Games），GSC 待验证 |
 | 23 | Phantom Tower | 7/30 | 21 | phantomtowerwiki.vercel.app | ✅ | ✅ | ✅ | 8/25 关键词驱动扩充 +3（平台购买/道具图鉴/评测社区）+ best-builds 扩充，QA quick PASS 已重部署 |
 | 24 | Ardent Wilds | 7/31 | 26 | ardentwildswiki.vercel.app | ✅ | ✅ | ✅ | 8/4 +2（Enemies+Eldran、Artifacts+Loot）；8/5 +2（Weapons、Story Quests），GSC 待验证 |
-| 25 | Go-Go Town! | 8/01 | 17 | gotownwiki.vercel.app | ✅ | ✅ | ✅ | 7/16 1.0 上线，93% 好评，GSC 待验证 |
+| 25 | Go-Go Town! | 8/01 | 18 | gotownwiki.vercel.app | ✅ | ✅ | ✅ | 7/16 1.0 上线，93% 好评，GSC 待验证 |
 | 26 | Expeditions: Samurai | 8/01 | 34 | expeditionssamuraiwiki.vercel.app | ✅ | ✅ | ✅ | 20/20 最高分，8/7 EA 上线；8/7 Coordinator +8（Companion Recruitment、Party Comp、Combat Deep Dive、3 Pillars、Progression、Injuries、Factions、Mistakes），GSC 待验证 |
 | 27 | Delverium | 8/02 | 18 | delveriumwiki.vercel.app | ✅ | ✅ | ✅ | 8/2 Coordinator auto-build，19/20，9/22 EA，80k wishlist；8/7 +5；GA4 ✅ |
 | 28 | Low-Budget Repairs | 8/03 | 37 | lowbudgetrepairswiki.vercel.app | ✅ | ✅ | ✅ | 8/3 Coordinator auto-build，21/20，8/13 上线，1M+ wishlist，零 wiki 竞争；8/7 +13；8/10 Coordinator +8（Electrical Work、Bathroom、Kitchen、Demolition、Achievements、Permits、Room Strategy、Hidden Secrets）+ QA fix 预发布来源标记；GA4 ✅ |
@@ -130,6 +130,8 @@
 | 119 | 🆕 dumpstergangwiki | ❓ | 8 | dumpstergangwiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 | 120 | 🆕 glorytotheheroeswiki | ❓ | 8 | glorytotheheroeswiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 | 121 | 🆕 rejecteddraftwiki | ❓ | 8 | rejecteddraftwiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
+| 122 | 🆕 agameaboutdiggingaholetogetherwiki | ❓ | 8 | agameaboutdiggingaholetogetherwiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
+| 123 | 🆕 mudandbloodwiki | ❓ | 8 | mudandbloodwiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 <!-- AUTO-END:overview-table -->
 
 ---
@@ -219,11 +221,11 @@
 <!-- AUTO-START:summary -->
 | 指标 | 数值 |
 |------|:--:|
-| **总站点数** | 121 |
-| **总攻略数** | 1757 |
-| **Vercel 部署** | 121/121 ✅ |
-| **GA4 已配置** | 121/121 |
-| **GSC 文件部署** | 121/121 ✅（账户级令牌，所有站共用同一文件） |
+| **总站点数** | 123 |
+| **总攻略数** | 1774 |
+| **Vercel 部署** | 123/123 ✅ |
+| **GA4 已配置** | 123/123 |
+| **GSC 文件部署** | 123/123 ✅（账户级令牌，所有站共用同一文件） |
 <!-- AUTO-END:summary -->
 
 | **Dashboard 注册** | 39/41（anomalypresidentwiki 本次已加入，PENDING；⚠️ doloctownwiki/sovereigntowerwiki 未注册 dashboard——预存在缺口，待主 Agent 补）；PENDING 待 GA4 Property 后补 propertyId：bombananawiki/crimsonmoonwiki/welcomeelderfieldwiki/fallentearwiki/anomalypresidentwiki |

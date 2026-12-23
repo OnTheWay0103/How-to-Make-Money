@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" role="img" aria-labelledby="t d">
+<title id="t">How keys and endings work</title>
+<desc id="d">One key per run, three keys on the same save open the three-padlock door at the bottom for the good ending; fewer keys finish the standard ending and start a new run.</desc>
+<rect width="900" height="300" fill="#0d1117"/>
+<text x="24" y="36" fill="#e6edf3" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700">Keys → padlocks → ending</text>
+<g font-family="Arial,Helvetica,sans-serif" font-size="13">
+  <rect x="40" y="90" width="180" height="80" rx="10" fill="#161b22" stroke="#58a6ff"/><text x="60" y="122" fill="#e6edf3">Run 1 → key 1</text><text x="60" y="144" fill="#8b949e">one key per run</text>
+  <rect x="260" y="90" width="180" height="80" rx="10" fill="#161b22" stroke="#58a6ff"/><text x="280" y="122" fill="#e6edf3">Run 2 → key 2</text><text x="280" y="144" fill="#8b949e">same save</text>
+  <rect x="480" y="90" width="180" height="80" rx="10" fill="#161b22" stroke="#58a6ff"/><text x="500" y="122" fill="#e6edf3">Run 3 → key 3</text><text x="500" y="144" fill="#8b949e">rock layer or deeper</text>
+  <rect x="700" y="90" width="160" height="80" rx="10" fill="#161b22" stroke="#3fb950"/><text x="720" y="122" fill="#e6edf3">3 padlocks</text><text x="720" y="144" fill="#8b949e">good ending</text>
+  <text x="40" y="220" fill="#c9d1d9">Fewer than three keys: the run still completes as the standard ending, the beach resets and the next run starts with a bonus (community: digging-a-hole-together.wiki).</text>
+  <text x="40" y="246" fill="#c9d1d9">Key not spawning: official known bug — start a new or another run; Patch 1.0.4 (Dec 18) added a failsafe so the key arrives anyway.</text>
+  <text x="40" y="272" fill="#8b949e">Official: rokaplay Help Center (keys FAQ) and Steam News Patch 1.0.4.</text>
+</g>
+</svg>

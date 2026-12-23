@@ -1,0 +1,37 @@
+{
+  "slug": "gallowstide",
+  "game": "Gallows Tide",
+  "runs": [
+    {
+      "at": "2026-12-23T13:47:38.295Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 62,
+      "dedup": 48,
+      "valid": 1,
+      "independent": 1,
+      "variants": 0,
+      "noise": 47,
+      "noiseRate": 0.9792,
+      "anchorRate": 0.0208,
+      "newKeywords": 1
+    }
+  ],
+  "keywords": {
+    "the gallows tide movie": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:movie",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-23T13:47:38.295Z"
+}

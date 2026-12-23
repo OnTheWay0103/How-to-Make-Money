@@ -31,6 +31,21 @@
       "noiseRate": 0.8417,
       "anchorRate": 0.1583,
       "newKeywords": 2
+    },
+    {
+      "at": "2026-12-23T13:43:33.762Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 187,
+      "dedup": 155,
+      "valid": 35,
+      "independent": 35,
+      "variants": 0,
+      "noise": 120,
+      "noiseRate": 0.7742,
+      "anchorRate": 0.2258,
+      "newKeywords": 13
     }
   ],
   "keywords": {
@@ -38,11 +53,12 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:date",
         "google_suggest:后缀:release date",
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "appulse astronomy": {
@@ -52,7 +68,7 @@
         "google_suggest:后缀:maps"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "appulse astronomy meaning": {
@@ -62,7 +78,7 @@
         "google_suggest:二阶:astronomy"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "appulse console": {
@@ -72,7 +88,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "appulse consulting": {
@@ -83,27 +99,29 @@
         "google_suggest:后缀:console"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "appulse def": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:date",
         "google_suggest:二阶:definition"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "appulse definition": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:date",
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "appulse game": {
@@ -113,7 +131,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "appulse game console": {
@@ -125,7 +143,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "appulse game ps5": {
@@ -137,7 +155,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "appulse game release date": {
@@ -145,13 +163,12 @@
       "pageType": "5 FAQ",
       "sources": [
         "google_suggest:二阶:date",
-        "google_suggest:二阶:release",
         "google_suggest:后缀:release date",
         "google_suggest:品牌+game",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "appulse game switch": {
@@ -159,20 +176,22 @@
       "pageType": "5 FAQ",
       "sources": [
         "google_suggest:二阶:switch",
-        "google_suggest:品牌+game"
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "appulse gameplay": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:品牌+game"
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "appulse in a sentence": {
@@ -182,7 +201,7 @@
         "google_suggest:二阶:definition"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "appulse moon": {
@@ -192,7 +211,7 @@
         "google_suggest:二阶:astronomy"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "appulse pronunciation": {
@@ -222,19 +241,17 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "appulse release date": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:date",
-        "google_suggest:二阶:release",
-        "google_suggest:裸词"
+        "google_suggest:二阶:date"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "appulse steam": {
@@ -244,7 +261,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "appulse switch": {
@@ -254,7 +271,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "appulse xbox": {
@@ -264,7 +281,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "appulse game steam": {
@@ -275,7 +292,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     },
     "appulse game xbox": {
@@ -286,11 +303,147 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "appulse ai": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "appulse game ai": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "appulse game engine": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:engine",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "appulse game platforms": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "appulse game reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:reddit",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "appulse game review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "appulse game trailer": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "appulse pc game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "appulse pinball game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:pinball",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "appulse pinball shooter": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:pinball"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "appulse review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "appulse steam deck": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:deck",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "appulse switch 2": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-12-03T14:14:38.831Z"
+  "updatedAt": "2026-12-23T13:43:33.762Z"
 }

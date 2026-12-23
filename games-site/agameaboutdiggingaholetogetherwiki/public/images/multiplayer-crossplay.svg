@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" role="img" aria-labelledby="t d">
+<title id="t">Co-op and crossplay facts</title>
+<desc id="d">Up to four players online only; host starts or loads a game and shares a code; crossplay across supported platforms; problems: incompatible version, host connection, restart and rejoin.</desc>
+<rect width="900" height="300" fill="#0d1117"/>
+<text x="24" y="36" fill="#e6edf3" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700">Co-op: how to play, invite and fix joins</text>
+<g font-family="Arial,Helvetica,sans-serif" font-size="13">
+  <rect x="30" y="70" width="200" height="90" rx="10" fill="#161b22" stroke="#58a6ff"/><text x="46" y="100" fill="#e6edf3">1–4 players</text><text x="46" y="122" fill="#8b949e">online only, no split screen</text>
+  <rect x="260" y="70" width="200" height="90" rx="10" fill="#161b22" stroke="#58a6ff"/><text x="276" y="100" fill="#e6edf3">Host gets a code</text><text x="276" y="122" fill="#8b949e">friends enter it to join</text>
+  <rect x="490" y="70" width="200" height="90" rx="10" fill="#161b22" stroke="#58a6ff"/><text x="506" y="100" fill="#e6edf3">Crossplay</text><text x="506" y="122" fill="#8b949e">across supported platforms</text>
+  <rect x="720" y="70" width="150" height="90" rx="10" fill="#161b22" stroke="#f85149"/><text x="736" y="100" fill="#e6edf3">Kick</text><text x="736" y="122" fill="#8b949e">Q / Y on controller</text>
+  <text x="30" y="200" fill="#c9d1d9">Incompatible game version → everyone updates, restart the game or Steam.</text>
+  <text x="30" y="226" fill="#c9d1d9">Lag or something feels off → leave, restart, rejoin; pick the best connection as host.</text>
+  <text x="30" y="252" fill="#c9d1d9">Switch 2 players: crossplay temporarily unavailable while the Switch 2 build catches up (Patch 1.0.4).</text>
+  <text x="30" y="278" fill="#8b949e">Official: rokaplay Help Center; Steam News Patch 1.0.4. Probe: Max playtest 4 players.</text>
+</g>
+</svg>

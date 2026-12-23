@@ -1,8 +1,8 @@
 # EXOSECTOR — Google Suggest 关键词
 
-> 采集日期: 2026-12-03 | 原始建议: 105 | 去重: 102 | 有效词条数: 0 | 独立词数: 0（近重复变体 0） | 噪声率: 100.0% | 品牌锚定率: 0.0%
+> 采集日期: 2026-12-23 | 原始建议: 106 | 去重: 103 | 有效词条数: 0 | 独立词数: 0（近重复变体 0） | 噪声率: 100.0% | 品牌锚定率: 0.0%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（21 次请求，失败 0；locale=en，锚定词 `EXOSECTOR`，--resolve suggestqueries.google.com:443:172.253.158.101）
+> 采集方式: script `scripts/harvest-keywords.mjs`（21 次请求，失败 0；locale=en，锚定词 `EXOSECTOR`，--resolve suggestqueries.google.com:443:172.253.118.139）
 > 别名: — | 品类: default
 
 > ⚠️ 独立词数 0 < 20（有效词条数 0）→ 可归因数只会更低，门槛 1 必然不过：按规则判「**搜索需求低**」，不进入建站评分。先确认锚定词写法是否正确，再判断是否真的没需求。
@@ -12,7 +12,7 @@
 | 锚定批次 | 查询 | HTTP | 返回条数 |
 |---|---|---:|---:|
 | 裸词 | `EXOSECTOR` | 200 | 15 |
-| 品牌+game | `EXOSECTOR game` | 200 | 4 |
+| 品牌+game | `EXOSECTOR game` | 200 | 5 |
 | 后缀:release date | `EXOSECTOR release date` | 200 | 5 |
 | 后缀:codes | `EXOSECTOR codes` | 200 | 4 |
 | 后缀:tier list | `EXOSECTOR tier list` | 200 | 5 |
@@ -46,18 +46,18 @@
 | ecode exoxe | 近音回退/无关 |
 | exco c ops | 近音回退/无关 |
 | executor | 近音回退/无关 |
+| executor asharell | 近音回退/无关 |
 | executor class star destroyer | 近音回退/无关 |
 | executor counter swgoh | 近音回退/无关 |
 | executor game | 近音回退/无关 |
-| executor lego | 近音回退/无关 |
 | executor meaning | 近音回退/无关 |
 | executor nightreign | 近音回退/无关 |
-| executor of estate | 近音回退/无关 |
+| executor of the estate | 近音回退/无关 |
 | executor of trust | 近音回退/无关 |
 | executor of will | 近音回退/无关 |
+| executor speakerman | 近音回退/无关 |
 | executor star destroyer | 近音回退/无关 |
 | executor super star destroyer | 近音回退/无关 |
-| executor vs trustee | 近音回退/无关 |
 | executory | 近音回退/无关 |
 | executory contract | 近音回退/无关 |
 | exeggutor pokemon | 近音回退/无关 |
@@ -81,6 +81,7 @@
 | exo tier list | 近音回退/无关 |
 | exo tips | 近音回退/无关 |
 | exocet demon seed | 近音回退/无关 |
+| exocet games | 近音回退/无关 |
 | exocet pricing | 近音回退/无关 |
 | exocolonist tips | 近音回退/无关 |
 | exocorp ab | 近音回退/无关 |

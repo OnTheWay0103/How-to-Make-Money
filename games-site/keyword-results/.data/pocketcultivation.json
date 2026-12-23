@@ -1,0 +1,25 @@
+{
+  "slug": "pocketcultivation",
+  "game": "Pocket Cultivation",
+  "runs": [
+    {
+      "at": "2026-12-23T13:33:30.567Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 23,
+      "dedup": 23,
+      "valid": 0,
+      "independent": 0,
+      "variants": 0,
+      "noise": 23,
+      "noiseRate": 1,
+      "anchorRate": 0,
+      "newKeywords": 0
+    }
+  ],
+  "keywords": {},
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-23T13:33:30.567Z"
+}

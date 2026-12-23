@@ -761,4 +761,9 @@ export const SITES: SiteConfig[] = [
     propertyId: '571106152',
     gaId: 'G-HTC3QL0R62',
   },
+  {
+    name: 'A Game About Digging A Hole Together Wiki',
+    propertyId: '571426254',
+    gaId: 'G-QRFHC88GW5',
+  },
 ];

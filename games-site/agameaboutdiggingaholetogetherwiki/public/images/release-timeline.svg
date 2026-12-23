@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" role="img" aria-labelledby="t d">
+<title id="t">A Game About Digging A Hole Together release and patch timeline</title>
+<desc id="d">Timeline from reveal on September 29, 2026 through launch December 4, 2026 and patches 1.0.1 to 1.0.4 on December 18-22, 2026; Switch 2 release conflict noted.</desc>
+<rect width="900" height="320" fill="#0d1117"/>
+<text x="24" y="36" fill="#e6edf3" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700">A Game About Digging A Hole Together — release timeline (2026)</text>
+<line x1="40" y1="170" x2="860" y2="170" stroke="#30363d" stroke-width="4"/>
+<g font-family="Arial,Helvetica,sans-serif" font-size="12">
+  <circle cx="80" cy="170" r="7" fill="#58a6ff"/><text x="56" y="150" fill="#c9d1d9">Sep 29</text><text x="46" y="196" fill="#8b949e">Reveal</text>
+  <circle cx="210" cy="170" r="7" fill="#58a6ff"/><text x="186" y="150" fill="#c9d1d9">Oct 20</text><text x="160" y="196" fill="#8b949e">Date + Game Pass</text>
+  <circle cx="350" cy="170" r="7" fill="#3fb950"/><text x="326" y="150" fill="#c9d1d9">Dec 4</text><text x="300" y="196" fill="#8b949e">Launch / 1.0</text>
+  <circle cx="450" cy="170" r="7" fill="#d29922"/><text x="426" y="150" fill="#c9d1d9">Dec 7</text><text x="406" y="196" fill="#8b949e">Quick Update</text>
+  <circle cx="540" cy="170" r="7" fill="#d29922"/><text x="516" y="150" fill="#c9d1d9">Dec 12</text><text x="498" y="196" fill="#8b949e">2nd Quick Update</text>
+  <circle cx="690" cy="170" r="7" fill="#f85149"/><text x="666" y="150" fill="#c9d1d9">Dec 18</text><text x="646" y="196" fill="#8b949e">Patch 1.0.4</text>
+  <circle cx="790" cy="170" r="7" fill="#f85149"/><text x="766" y="150" fill="#c9d1d9">Dec 22</text><text x="744" y="196" fill="#8b949e">Xbox save fix</text>
+</g>
+<rect x="40" y="230" width="820" height="60" rx="8" fill="#161b22" stroke="#30363d"/>
+<text x="56" y="254" fill="#c9d1d9" font-family="Arial,Helvetica,sans-serif" font-size="12">Official sources: Steam News (appid 4018610), rokaplay Help Center, Shochiku release announcement. Switch 2: Shochiku (Dec 4) says same day; rokaplay press release says early 2027;</text>
+<text x="56" y="274" fill="#c9d1d9" font-family="Arial,Helvetica,sans-serif" font-size="12">Patch 1.0.4 (Dec 18) says Switch 2 crossplay is temporarily unavailable while the version catches up.</text>
+</svg>

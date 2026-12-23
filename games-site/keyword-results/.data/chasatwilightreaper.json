@@ -1,0 +1,47 @@
+{
+  "slug": "chasatwilightreaper",
+  "game": "CHASA : Twilight Reaper",
+  "runs": [
+    {
+      "at": "2026-12-23T13:44:24.924Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 106,
+      "dedup": 52,
+      "valid": 2,
+      "independent": 2,
+      "variants": 0,
+      "noise": 50,
+      "noiseRate": 0.9615,
+      "anchorRate": 0.0385,
+      "newKeywords": 2
+    }
+  ],
+  "keywords": {
+    "chasa twilight reaper": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    },
+    "chasa twilight reaper cheat": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cheat",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-23T13:44:24.924Z"
+}

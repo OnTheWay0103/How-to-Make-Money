@@ -1,8 +1,8 @@
 # Acheris : Bell of the Forsaken — Google Suggest 关键词
 
-> 采集日期: 2026-12-08 | 原始建议: 84 | 去重: 50 | 有效词条数: 0 | 独立词数: 0（近重复变体 0） | 噪声率: 100.0% | 品牌锚定率: 0.0%
+> 采集日期: 2026-12-23 | 原始建议: 88 | 去重: 54 | 有效词条数: 0 | 独立词数: 0（近重复变体 0） | 噪声率: 100.0% | 品牌锚定率: 0.0%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（21 次请求，失败 0；locale=en，锚定词 `Acheris : Bell of the Forsaken`，--resolve suggestqueries.google.com:443:142.251.10.139）
+> 采集方式: script `scripts/harvest-keywords.mjs`（21 次请求，失败 0；locale=en，锚定词 `Acheris : Bell of the Forsaken`，--resolve suggestqueries.google.com:443:172.253.118.138）
 > 别名: — | 品类: default
 
 > ⚠️ 独立词数 0 < 20（有效词条数 0）→ 可归因数只会更低，门槛 1 必然不过：按规则判「**搜索需求低**」，不进入建站评分。先确认锚定词写法是否正确，再判断是否真的没需求。
@@ -21,7 +21,7 @@
 | 后缀:best build | `Acheris : Bell of the Forsaken best build` | 200 | 4 |
 | 后缀:boss | `Acheris : Bell of the Forsaken boss` | 200 | 5 |
 | 后缀:beginner guide | `Acheris : Bell of the Forsaken beginner guide` | 200 | 4 |
-| 后缀:tips | `Acheris : Bell of the Forsaken tips` | 200 | 1 |
+| 后缀:tips | `Acheris : Bell of the Forsaken tips` | 200 | 5 |
 | 后缀:multiplayer | `Acheris : Bell of the Forsaken multiplayer` | 200 | 1 |
 | 后缀:co op | `Acheris : Bell of the Forsaken co op` | 200 | 5 |
 | 后缀:demo | `Acheris : Bell of the Forsaken demo` | 200 | 4 |
@@ -52,6 +52,7 @@
 | acheron seeker weakness | 近音回退/无关 |
 | acheron skills leaks | 近音回退/无关 |
 | acheron tier list reddit | 近音回退/无关 |
+| acheron tips | 近音回退/无关 |
 | acheron's best build | 近音回退/无关 |
 | acheron's best relic set | 近音回退/无关 |
 | acheron's best relics | 近音回退/无关 |
@@ -68,11 +69,14 @@
 | acheron's old friend | 近音回退/无关 |
 | acheron's release date | 近音回退/无关 |
 | acheron's skill | 近音回退/无关 |
+| acheron's true form | 近音回退/无关 |
 | acherus knight's battleplate | 近音回退/无关 |
 | acherus knight's girdle | 近音回退/无关 |
+| acherus knight's tunic | 近音回退/无关 |
 | acherus meaning | 近音回退/无关 |
 | acherus of the flame | 同名/系列混淆 |
 | acherus the ebon hold | 同名/系列混淆 |
+| acherus to orgrimmar | 近音回退/无关 |
 | acherusian temple | 近音回退/无关 |
 | achilles berserker | 近音回退/无关 |
 | achilles berserker fate | 近音回退/无关 |
