@@ -107,13 +107,13 @@
 | 线上验证 | `curl --resolve "$HOST:443:$IP"` | 0 | `/`、`/faq`、`/tier-list`、`/guides`、8 篇 guide、`/images/release-timeline.svg`、`/sitemap.xml`（16 条 loc）、`/robots.txt`、`/google12f8715471cef7b7.html` 全部 **200**；`/`、`/faq`、`/tier-list`、`/guides`、`/guides/keys-and-endings` H1 = 1 |
 | SEO 线上 | `node scripts/seo-check.mjs --site agameaboutdiggingaholetogetherwiki --live --report logs/seo-fix-agameaboutdiggingaholetogetherwiki.md` | 0 | ERROR 0 / WARN 9（L-CANONICAL×4 已知缺口、L-TITLE-LEN×2、L-DESC-LEN×2、S-CANONICAL-STATIC；均为 WARN 口径暂不处理项） |
 | 广告位 | `node scripts/check-ad-slots.mjs agameaboutdiggingaholetogetherwiki` | 1 | ⚠️ 预期：`zone global/SocialBar 无广告 ID`、`zone guide/NativeBanner 无广告 ID`（人工待办：飞书「站点台账(人工)」填两列） |
-| 新站体检 | `node scripts/check-new-sites.mjs` | 1 | 新站（D+0）缺：广告位（人工）、看板本地注册但线上未生效（dashboard 未重新部署 → 待 commit+push 后 Vercel 自动部署 dashboard）；GA4 ✅、线上 200、sitemap 16、H1 1、SEO 0、GSC 文件 ✅ |
+| 新站体检 | `node scripts/check-new-sites.mjs` | 1 | 新站（D+0）：GA4 ✅、线上 200、sitemap 16、H1 1、SEO 0、GSC 文件 ✅、看板线上 ✅（`cd dashboard && NODE_OPTIONS="--require /tmp/vercel-dns-patch.cjs" vercel --prod --yes` 手工部署后，webhook 自动部署 2m 仍停留在 125 站）；仅剩广告位（人工）|
 
 ## 7. 待人工 / 后续
 
 1. **广告位（人工）**：飞书「站点台账(人工)2026-12」填 `agameaboutdiggingaholetogetherwiki` 的两个广告位代码（global + guide），20:00 sync-ledger-manual 回填并部署；MUST NOT 手改 `lib/adsterra-zones.ts`。
 2. **GSC**：模板验证文件 `public/google12f8715471cef7b7.html` 在线 200；GSC 账号（zhaoq8278@gmail.com，profile 7）尚未建属性并验证 → 待人工/主 Agent 处理，随后 `gsc-submit-sitemaps.mjs` 自动提交。
-3. **Dashboard 线上生效**：`dashboard/lib/sites.ts` 已本地注册，主 Agent commit + push 后 Vercel 部署 dashboard 才在线生效。
+3. **Dashboard 线上生效**：`dashboard/lib/sites.ts` 已本地注册并 commit+push；webhook 自动部署在 push 后 2 分钟仍停 125 站未含新站，已按既有做法 `cd dashboard && NODE_OPTIONS="--require /tmp/vercel-dns-patch.cjs" vercel --prod --yes` 手工部署 → 线上 126 站含 `A Game About Digging A Hole Together Wiki`（propertyId 571426254 / G-QRFHC88GW5），`check-new-sites` 看板线上 → 有。
 4. **`public/icon.png`** 仍为模板图标。
 5. **FAQ/About 里的模板通用文案**（"bosses" 已改为 "runs and endings"）已按游戏改写。
 6. 本地 `.env.local`（vercel link 生成）与 `.vercel/` 不入库；`public/` 受全局 gitignore `Public/` 规则影响，commit 时需 `git add -f agameaboutdiggingaholetogetherwiki/public/`（含 8 张 SVG、icon、google 验证文件）。

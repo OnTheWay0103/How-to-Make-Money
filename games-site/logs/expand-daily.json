@@ -520,8 +520,34 @@
         "shiftatmidnightwiki",
         "godzillameleewiki"
       ]
+    },
+    {
+      "date": "2026-12-23",
+      "round": "21:00 CST（launchd com.games-site.auto-build-site）",
+      "produced": 1,
+      "skipped": 2,
+      "note": "2026-12-23 21:00 轮：新站体检 4 站（dumpstergangwiki / glorytotheheroeswiki / mudandbloodwiki / rejecteddraftwiki）全部无缺口；GSC sitemap 检查 122、提交 0、已是最新 120、跳过 2（gunfirerebornbuildswiki / steclassbuildswiki — GSC 里没有属性，待人工）、失败 0。STEP 0 工作区干净；pending-deploys 为空。扩充 eligible[] 3 站（shiftatmidnightwiki PV30=1334 / godzillameleewiki PV30=1117 / sephiriawiki PV30=1013，均加码），--verify 全部 exit 0；shiftatmidnightwiki 与 godzillameleewiki 今日已各产出 1 篇（12-23 04:00/维护轮，logs/expand-*-2026-12-23.md），按「名单内每站每天 1 篇」本轮跳过不写第 2 篇；sephiriawiki 本轮未写：扩充素材采集未完成（无合规缺口确认，按宁缺毋滥跳过），留待次轮优先补该站。daily-scan 21:00 轮三池 A1267/B38/C1220（类型闸拦 30，B 池 EA 判定 38 在营/32 转正剔除），采词 20，过闸1 3、可建 3：Metalstorm（C，appid 2453200，213/99，P=0.5）、A Game About Digging A Hole Together（C，appid 4018610，97/27，P=1）、GrimKeep（C，appid 3509380，47/17，P=2）。WebSearch 复核全部落盘 serp-verdicts.json：metalstorm → P_serp=3（metalstorm.wiki.gg + metalstorm.fandom.com + namu.wiki），并按闸门3 词表错配（词库为 Starform 手游 Metalstorm: Modern Air Combat 的 codes/plane 词，Steam appid 2453200 是 2026-12-16 才上线的同名 PC EA 版）记 gate3-rejects.json → 不建站；agameaboutdiggingaholetogether → P=1（digging-a-hole-together.wiki 单个专属厚站 sitemap 83 URL）；grimkeep → P=2（grimkeepwiki.wiki 51 URL + grimkeep.net 27 URL）。建站：#2 A Game About Digging A Hole Together（appid 4018610）→ 新建 agameaboutdiggingaholetogetherwiki 8 篇 10,564 词（GA4 G-QRFHC88GW5 / propertyId 571426254，build/SEO/QA quick PASS，已部署并线上复验 16 路由 200/H1=1/sitemap 16，dashboard 本地注册 + 手工部署 dashboard 后线上 126 站含新站，已 commit+push 8b624951；广告位与 GSC 属性待人工）。#3 GrimKeep（P=2，临近门槛）本轮未建（写作产能 1 站/轮），窗口仍在、verdict 30 天有效，留待下轮。注：本轮 daily-scan 21:00 跑 47 分钟（三池抓取 + 20 站采词，多站 Suggest 返回 0 词）；Metalstorm 的 codes 词为手游词，三闸外需人工扫词。",
+      "eligible": [
+        "shiftatmidnightwiki",
+        "godzillameleewiki",
+        "sephiriawiki"
+      ],
+      "skips": [
+        {
+          "site": "shiftatmidnightwiki",
+          "reason": "今日已产出 1 篇 hat-hunter-achievement-guide（12-23 04:00/维护轮），按名单内每站每天 1 篇不写第 2 篇"
+        },
+        {
+          "site": "godzillameleewiki",
+          "reason": "今日已产出 1 篇 controller-rebinding-guide calibration（12-23 04:00/维护轮），按名单内每站每天 1 篇不写第 2 篇"
+        },
+        {
+          "site": "sephiriawiki",
+          "reason": "本轮未完成素材采集/缺口确认（未写稿，按宁缺毋滥跳过），留待次轮优先补该站"
+        }
+      ]
     }
   ],
   "pvCheckedAt": "2026-12-22T14:01:25.005Z",
-  "roundNote": "2026-12-22 21:00 轮：新站体检 2 站（dumpstergangwiki / glorytotheheroeswiki）——glorytotheheroeswiki 缺广告位（人工活，飞书「站点台账(人工)」两列）；GSC sitemap 检查 120、提交 0、已是最新 117、跳过 3（glorytotheheroeswiki / gunfirerebornbuildswiki / steclassbuildswiki — GSC 里没有属性，需人工建属性）、失败 0。STEP 0 工作区干净；pending-deploys 为空。QA deep 补跑（上次 12-14，间隔 8 天）：residue 120 站干净、seo-check --all ERROR 3 全在存量 gunfirerebornbuildswiki（结构层待人工决策）、ad-slots 119/120 通过（失败=glorytotheheroeswiki 缺广告位）、dashboard 注册正常。扩充 eligible[] 2 站（shiftatmidnightwiki PV30=1348 / godzillameleewiki PV30=1116，均加码），--verify 均 exit 0，各产出 1 篇：shiftatmidnight: stuck-in-dialogue-guide（1,477w，SVG+3 表，37 sources）；godzilla: december-21-update-patch-notes（1,386w，SVG+2 表，10 sources），QA quick PASS，已部署并线上验证 200/H1=1/SVG 200/sitemap 含新页。daily-scan 21:00 轮三池 A1193/B38/C1197（类型闸拦 25，B 池 EA 判定 38 在营/32 转正剔除），采词 20，过闸1 4、可建 4：Monastery（C，appid 1731410，261/101，P=0）、OUTLIER（C，appid 5207980，280/63，P=0）、Mud and Blood（C，appid 1391530，132/39，P=0）、GrimKeep（C，appid 3509380，47/17，P=1）。四条 WebSearch 复核结论已 serp-verdict 回写：monastery / outlier 因通用词撞名（WoW Scarlet Monastery / FFXIV / Outlier AI promo codes）闸门3 排除；mudandblood P=0.5（namu.wiki 单页，无专属 wiki）；grimkeep P=1（无专属 wiki）。早晨 04:00 轮队列（HANDS OVER / Rejected Draft）：HANDS OVER 因 crossword/idiom 撞名（11/17 攻略型词是 hands over crossword clue）闸门3 排除；Rejected Draft（B 池，appid 4574820，P_eff=1）→ 新建 rejecteddraftwiki 8 篇 11,182 词（GA4 G-1VVZPPW2JW / propertyId 571351920，build/SEO/QA quick PASS，已部署并线上复验 21 页 200/H1=1/sitemap 16，dashboard 本地已注册，待 commit/push 后线上生效；广告位与 GSC 属性待人工）。本轮写作产能 1 站/轮，21:00 队列 4 个可建候选留待下轮（窗口仍在，verdict 已落盘 30 天）。注：04:00 轮因 DeepSeek API 402 余额不足零产出；两站昨日 12-21 已各扩充 1 篇。"
+  "roundNote": "2026-12-23 21:00 轮：新站体检 4 站（dumpstergangwiki / glorytotheheroeswiki / mudandbloodwiki / rejecteddraftwiki）全部无缺口；GSC sitemap 检查 122、提交 0、已是最新 120、跳过 2（gunfirerebornbuildswiki / steclassbuildswiki — GSC 里没有属性，待人工）、失败 0。STEP 0 工作区干净；pending-deploys 为空。扩充 eligible[] 3 站（shiftatmidnightwiki PV30=1334 / godzillameleewiki PV30=1117 / sephiriawiki PV30=1013，均加码），--verify 全部 exit 0；shiftatmidnightwiki 与 godzillameleewiki 今日已各产出 1 篇（12-23 04:00/维护轮，logs/expand-*-2026-12-23.md），按「名单内每站每天 1 篇」本轮跳过不写第 2 篇；sephiriawiki 本轮未写：扩充素材采集未完成（无合规缺口确认，按宁缺毋滥跳过），留待次轮优先补该站。daily-scan 21:00 轮三池 A1267/B38/C1220（类型闸拦 30，B 池 EA 判定 38 在营/32 转正剔除），采词 20，过闸1 3、可建 3：Metalstorm（C，appid 2453200，213/99，P=0.5）、A Game About Digging A Hole Together（C，appid 4018610，97/27，P=1）、GrimKeep（C，appid 3509380，47/17，P=2）。WebSearch 复核全部落盘 serp-verdicts.json：metalstorm → P_serp=3（metalstorm.wiki.gg + metalstorm.fandom.com + namu.wiki），并按闸门3 词表错配（词库为 Starform 手游 Metalstorm: Modern Air Combat 的 codes/plane 词，Steam appid 2453200 是 2026-12-16 才上线的同名 PC EA 版）记 gate3-rejects.json → 不建站；agameaboutdiggingaholetogether → P=1（digging-a-hole-together.wiki 单个专属厚站 sitemap 83 URL）；grimkeep → P=2（grimkeepwiki.wiki 51 URL + grimkeep.net 27 URL）。建站：#2 A Game About Digging A Hole Together（appid 4018610）→ 新建 agameaboutdiggingaholetogetherwiki 8 篇 10,564 词（GA4 G-QRFHC88GW5 / propertyId 571426254，build/SEO/QA quick PASS，已部署并线上复验 16 路由 200/H1=1/sitemap 16，dashboard 本地注册 + 手工部署 dashboard 后线上 126 站含新站，已 commit+push 8b624951；广告位与 GSC 属性待人工）。#3 GrimKeep（P=2，临近门槛）本轮未建（写作产能 1 站/轮），窗口仍在、verdict 30 天有效，留待下轮。注：本轮 daily-scan 21:00 跑 47 分钟（三池抓取 + 20 站采词，多站 Suggest 返回 0 词）；Metalstorm 的 codes 词为手游词，三闸外需人工扫词。"
 }

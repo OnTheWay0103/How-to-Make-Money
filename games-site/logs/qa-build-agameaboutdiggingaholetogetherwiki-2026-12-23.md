@@ -58,13 +58,13 @@
 
 | 站点 | Lint | Residue | Build | SEO 本地 | SEO 线上 | Deploy | 线上 200/H1 | Dashboard | GA4 | GSC | Ad slots |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| agameaboutdiggingaholetogetherwiki | ✅ 0/0 | ✅ | ✅ 21/21 | ✅ ERROR 0/WARN 1 | ✅ ERROR 0/WARN 9 | ✅（2 次，`-r9t287c5g` → `-ornwsusd4` → `-56fknj40n` 最终） | 16/16 路由 + 8 SVG + sitemap 16 loc | ✅ 本地已注册（待 dashboard 线上部署） | ✅ G-QRFHC88GW5 / property 571426254 | 验证文件在线；属性待建 | ⚠️ exit 1（空 zone 预期） |
+| agameaboutdiggingaholetogetherwiki | ✅ 0/0 | ✅ | ✅ 21/21 | ✅ ERROR 0/WARN 1 | ✅ ERROR 0/WARN 9 | ✅（2 次，`-r9t287c5g` → `-ornwsusd4` → `-56fknj40n` 最终） | 16/16 路由 + 8 SVG + sitemap 16 loc | ✅ 线上已生效（手工部署 dashboard 后 126 站含新站） | ✅ G-QRFHC88GW5 / property 571426254 | 验证文件在线；属性待建 | ⚠️ exit 1（空 zone 预期） |
 
 ## 5. 🟡 警告 / 待人工
 
 1. **广告位（人工）**：`check-ad-slots.mjs agameaboutdiggingaholetogetherwiki` exit 1 —— `zone global/SocialBar 无广告 ID`、`zone guide/NativeBanner 无广告 ID`。预期：新站 zones 为空，待飞书「站点台账(人工)2026-12」填两列后 20:00 回填并重部署；未手改 `lib/adsterra-zones.ts`。
 2. **GSC**：模板验证文件 `public/google12f8715471cef7b7.html` 在线 200；GSC 账号（zhaoq8278@gmail.com，profile 7）尚未建立/验证该站属性，待人工/主 Agent 处理，随后 `gsc-submit-sitemaps.mjs` 自动提交 sitemap。
-3. **Dashboard 线上生效**：`dashboard/lib/sites.ts` 已本地注册；待主 Agent commit + push 后 dashboard 部署完成，`/api/traffic` 才会出现新站（`check-new-sites` 报「看板线上未生效」）。
+3. **Dashboard 线上生效**：`dashboard/lib/sites.ts` 已本地注册并 commit+push；webhook 自动部署 2 分钟后线上 `/api/traffic` 仍只 125 站（未含新站），按既有做法 `cd dashboard && NODE_OPTIONS="--require /tmp/vercel-dns-patch.cjs" vercel --prod --yes` 手工部署 → 126 站含新站，`check-new-sites` 看板线上 → 有。
 4. **SEO WARN（按 2026-10-29 决定不处理）**：静态页 canonical（S-CANONICAL-STATIC + L-CANONICAL×4）、title/description 长度（L-TITLE-LEN×2 含模板追加站名、L-DESC-LEN×2）；`--live` exit 0。
 5. **图标**：`public/icon.png` 仍为模板图标。
 6. **模板 FAQ 页 HTML 含重复 lead 文案**：`/guides/beginner-guide` 线上 grep 到 lead 句 2 次（RSC payload 与可见 HTML 各一次，属 Next.js 预渲染正常现象，非内容重复；首段计分已通过）。
