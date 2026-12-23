@@ -1,7 +1,7 @@
-# SEO 修复清单 — 2026-12-19
+# SEO 修复清单 — 2026-12-23
 
 站点：dragonswordwiki　模式：本地 + 线上
-ERROR 0 / WARN 70
+ERROR 0 / WARN 69
 
 ## ERROR（必须修）
 
@@ -18,7 +18,7 @@ ERROR 0 / WARN 70
 | P-WORDS | dragonswordwiki/content/guides/boss-guide.md | 799 词，低于项目口径 1200 |
 | P-TITLE-LEN | dragonswordwiki/content/guides/cerese-guide.md | title 69 字符（口径 40–60） |
 | P-DESC-LEN | dragonswordwiki/content/guides/cerese-guide.md | description 229 字符（口径 140–160） |
-| P-WORDS | dragonswordwiki/content/guides/cerese-guide.md | 650 词，低于项目口径 1200 |
+| P-WORDS | dragonswordwiki/content/guides/cerese-guide.md | 933 词，低于项目口径 1200 |
 | P-DESC-LEN | dragonswordwiki/content/guides/combat-guide.md | description 187 字符（口径 140–160） |
 | P-WORDS | dragonswordwiki/content/guides/combat-guide.md | 1036 词，低于项目口径 1200 |
 | P-DESC-LEN | dragonswordwiki/content/guides/dlc-addons-guide.md | description 200 字符（口径 140–160） |
@@ -64,7 +64,6 @@ ERROR 0 / WARN 70
 | P-TITLE-LEN | dragonswordwiki/content/guides/team-compositions.md | title 62 字符（口径 40–60） |
 | P-DESC-LEN | dragonswordwiki/content/guides/team-compositions.md | description 198 字符（口径 140–160） |
 | P-DESC-LEN | dragonswordwiki/content/guides/tier-list.md | description 184 字符（口径 140–160） |
-| P-WORDS | dragonswordwiki/content/guides/tier-list.md | 932 词，低于项目口径 1200 |
 | P-DESC-LEN | dragonswordwiki/content/guides/walkthrough.md | description 189 字符（口径 140–160） |
 | P-WORDS | dragonswordwiki/content/guides/walkthrough.md | 815 词，低于项目口径 1200 |
 | P-LEAD-LEN | dragonswordwiki/content/guides/walkthrough.md | 首段 81 词（口径 40–60） |

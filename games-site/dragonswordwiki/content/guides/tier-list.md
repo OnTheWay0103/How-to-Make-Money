@@ -4,12 +4,23 @@ description: 'DragonSword: Awakening hero tier list based on confirmed kits and 
 keywords: ['tier list', 'best heroes', 'hero ranking', 'character tier list', 'strongest characters', 'best starting hero']
 category: 'Tier List'
 version: '1.0'
-updated: '2026-08-11'
+updated: '2026-12-24'
+keywords: ['tier list', 'best heroes', 'hero ranking', 'character tier list', 'strongest characters', 'best starting hero', 'dragonsword awakening teams tier list', 'dragonsword awakening team tier list', 'dragonsword awakening best team']
 sources:
   - tier: "Community"
     text: "Early-meta placements are built from Steam Community player reports and confirmed hero kits, not official ratings"
+  - tier: "Community"
+    title: "LagoFast — DragonSword Awakening Tier List: Best Characters & Team Comps"
+    url: "https://www.lagofast.com/en/blog/dragonsword-awakening-tier-list-and-best-team-comps/"
+    date: "2026-07-22 (last updated); 2026-12-24 (accessed)"
+    text: "Lists four top team comps without letter tiers: The Bleed & Stun Melter (Theressia + Roxy + Castella or Lute), The Air Dominance Squad (Reina + Castella + Lute or Aria), Heavy Stagger & Control (Ornette + Castella + Alex or Lute), and Starter-Friendly Composition (Lute + Theressia + Ornette)."
+  - tier: "Community"
+    title: "Playground.ru — DragonSword: Awakening: лучшие герои для прохождения"
+    url: "https://www.playground.ru/dragonsword_awakening/guide/samye_luchshie_geroi_dlya_prohozhdeniya_dragonsword_awakening-1864204"
+    date: "2026-08-04; 2026-12-24 (accessed)"
+    text: "Ranks heroes, not teams, and summarizes the team formula as 'main damage dealer (S-rank) + control hero + support (or a second damage dealer)' with sample squads."
   - tier: "Editorial"
-    text: "Tier placements are the site's own editorial judgment and will shift as the meta develops"
+    text: "The team letter tiers (S/A/B), the ordering of the team table, and the reading notes are this site's own editorial judgment built on the community team guides above; they will shift as the meta develops"
 ---
 
 ## DragonSword: Awakening Hero Tier List (August 2026)
@@ -97,6 +108,23 @@ Four free heroes are confirmed for the second half of 2026. Their kits are offic
 Early tier positions: Ryza (Shock) and Veronica (Stun) both fit existing meta structures; Jerome and Logan are more specialized. Full rankings will follow their release.
 
 ## Best Team Compositions (Early Meta)
+
+### Teams Tier List — How the Lineups Rank
+
+There is **no official team ranking** from HOUND13 — tier lists rank heroes, not squads. The table below is a **player-facing ranking of the lineups that community guides actually recommend**, ordered by how consistently they appear at the top of early-meta team guides and how forgiving they are to play. [Community]
+
+| Tier | Team | Lineup | Focus | Best for |
+|------|------|--------|-------|----------|
+| **S** | Bleed & Stun Melter | Theresia + Roxy + Castella (or Lute) | Bleed stacking + Stun lock, damage over time and crit bursts | Bosses and long fights |
+| **S** | Air Dominance Squad | Reina + Castella + Lute (or Aria) | Mid-air juggling + armor bypass — airborne foes cannot strike back | High-skill play, boss windows |
+| **A** | Stun-Lock | Castella + Theresia + Lute | Three confirmed Stun sources keep the target locked down | Learning hard content |
+| **A** | Heavy Stagger & Control | Ornette + Castella + Alex (or Lute) | Power-armor stripping + heavy downed damage | Endgame bosses with shield bars |
+| **A** | Starter-Friendly Composition | Lute + Theresia + Ornette | Balanced offense, high survival, easy triggers | First playthrough, low-execution play |
+| **B** | General Progression | Lute + Castella + Aria | Starter trio: Stun + Break + Burn/Airborne, covers early game | Story content |
+
+**How to read it:** an S team is the lineup community guides name first and repeat most often; an A team is strong in a narrower job (control, stagger, learning) or asks less execution; a B team is what you can actually field on day one. The tiers are editorial for this site and will shift as the roster and meta settle. [Editorial]
+
+**What every top team shares** — one hero applies a status ailment, a second triggers the Signal Skill, a third extends the combo or heals. Community tier lists and team guides repeat this rule in slightly different words; it matters more than any single hero's letter grade. [Community]
 
 ### General Progression (Best for Story)
 
