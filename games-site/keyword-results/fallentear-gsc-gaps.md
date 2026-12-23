@@ -20,5 +20,5 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| fallen tear the ascension full map | 12 | 5.4 | beginner-guide |
+| fallen tear the ascension full map | 11 | 5.5 | beginner-guide |
 

@@ -9,7 +9,7 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/endings-and-deaths | 730 | 63 | 8.63% | 5.7 | 8.63% | 1.00 | psycho sleuth death order | — |
-| / | 645 | 55 | 8.53% | 6.8 | 8.63% | 0.99 | psycho sleuth wiki | — |
-| /guides/cognitive-disorders-guide | 160 | 16 | 10.00% | 5.7 | 8.63% | 1.16 | psycho sleuth all disorders | — |
+| /guides/endings-and-deaths | 820 | 69 | 8.41% | 5.6 | 8.41% | 1.00 | psycho sleuth death order | — |
+| / | 678 | 56 | 8.26% | 6.8 | 8.41% | 0.98 | psycho sleuth wiki | — |
+| /guides/cognitive-disorders-guide | 168 | 16 | 9.52% | 5.6 | 8.41% | 1.13 | psycho sleuth all disorders | — |
 

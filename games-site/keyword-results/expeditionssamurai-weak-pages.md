@@ -9,15 +9,15 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/best-builds-guide | 754 | 41 | 5.44% | 6.5 | 3.96% | 1.37 | bows | — |
-| /guides/romance-guide | 630 | 52 | 8.25% | 5.4 | 3.96% | 2.08 | expeditions samurai romance | — |
-| /guides/classes-guide | 620 | 27 | 4.35% | 7.4 | 3.96% | 1.10 | expeditions rome classes | — |
-| / | 531 | 23 | 4.33% | 9.5 | 3.96% | 1.09 | expeditions samurai | — |
-| /guides | 347 | 9 | 2.59% | 8.5 | 3.96% | 0.65 | expeditions samurai wiki | — |
-| /guides/walkthrough-act-one | 202 | 8 | 3.96% | 4.2 | 3.96% | 1.00 | does this matter | — |
-| /tier-list | 179 | 13 | 7.26% | 9.4 | 3.96% | 1.83 | expeditions samurai companions | — |
-| /guides/mistakes-to-avoid-guide | 169 | 3 | 1.78% | 7.3 | 3.96% | 0.45 | expeditions samurai classes | 改 title/description |
-| /guides/beginner-guide | 168 | 5 | 2.98% | 9.0 | 3.96% | 0.75 | opening story | — |
-| /guides/stealth-guide | 156 | 2 | 1.28% | 6.3 | 3.96% | 0.32 | how to sneak expedition | 改 title/description |
-| /guides/coop-multiplayer-guide | 151 | 3 | 1.99% | 9.6 | 3.96% | 0.50 | what is cooperative samurai | — |
+| /guides/best-builds-guide | 758 | 44 | 5.80% | 6.5 | 3.77% | 1.54 | bows | — |
+| /guides/romance-guide | 632 | 54 | 8.54% | 5.3 | 3.77% | 2.26 | expeditions samurai romance | — |
+| /guides/classes-guide | 628 | 27 | 4.30% | 7.3 | 3.77% | 1.14 | expeditions rome classes | — |
+| / | 521 | 22 | 4.22% | 9.4 | 3.77% | 1.12 | expeditions samurai | — |
+| /guides | 352 | 10 | 2.84% | 8.3 | 3.77% | 0.75 | expeditions samurai wiki | — |
+| /guides/walkthrough-act-one | 212 | 8 | 3.77% | 4.2 | 3.77% | 1.00 | does this matter | — |
+| /tier-list | 178 | 12 | 6.74% | 9.3 | 3.77% | 1.79 | expeditions samurai companions | — |
+| /guides/beginner-guide | 169 | 5 | 2.96% | 8.9 | 3.77% | 0.78 | opening story | — |
+| /guides/mistakes-to-avoid-guide | 167 | 3 | 1.80% | 7.3 | 3.77% | 0.48 | expeditions samurai classes | 改 title/description |
+| /guides/stealth-guide | 160 | 2 | 1.25% | 6.3 | 3.77% | 0.33 | how to sneak expedition | 改 title/description |
+| /guides/coop-multiplayer-guide | 154 | 3 | 1.95% | 9.4 | 3.77% | 0.52 | what is cooperative samurai | — |
 

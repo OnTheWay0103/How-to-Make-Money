@@ -9,14 +9,14 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides | 777 | 1 | 0.13% | 33.3 | 0.00% | — | sovereign tower trainer | — |
-| / | 569 | 4 | 0.70% | 15.5 | 2.04% | 0.34 | sovereign tower wiki | 改 title/description |
-| /guides/romance-guide | 564 | 14 | 2.48% | 15.5 | 2.04% | 1.22 | sovereign tower romance options | — |
-| /guides/dragon-knight-guide | 313 | 5 | 1.60% | 12.5 | 2.04% | 0.78 | sovereign tower how to beat dragon knight | — |
-| /tier-list | 309 | 12 | 3.88% | 9.9 | — | — | sovereign tower tier list | 样本不足 |
-| /guides/tier-list | 291 | 11 | 3.78% | 9.7 | — | — | sovereign tower knights tier list | 样本不足 |
-| /guides/recruit-brunhilda | 256 | 7 | 2.73% | 13.5 | 2.04% | 1.34 | how to recruit brunhilda | — |
-| /guides/beginner-guide | 177 | 0 | 0.00% | 32.7 | 0.00% | — | sovereign tower trainer | — |
-| /guides/tower-upgrades | 129 | 0 | 0.00% | 21.8 | 0.00% | — | sovereign tower mods | — |
-| /guides/core-mechanics | 104 | 0 | 0.00% | 24.6 | 0.00% | — | how many cycles in sovereign tower | — |
+| /guides | 772 | 1 | 0.13% | 33.3 | 0.00% | — | sovereign tower trainer | — |
+| /guides/romance-guide | 558 | 14 | 2.51% | 15.5 | 2.04% | 1.23 | sovereign tower romance options | — |
+| / | 548 | 3 | 0.55% | 15.8 | 2.04% | 0.27 | sovereign tower wiki | 改 title/description |
+| /guides/dragon-knight-guide | 318 | 5 | 1.57% | 12.3 | 2.04% | 0.77 | sovereign tower how to beat dragon knight | — |
+| /tier-list | 302 | 12 | 3.97% | 9.9 | — | — | sovereign tower knights tier list | 样本不足 |
+| /guides/tier-list | 300 | 11 | 3.67% | 9.7 | — | — | sovereign tower knights tier list | 样本不足 |
+| /guides/recruit-brunhilda | 245 | 7 | 2.86% | 13.8 | 2.04% | 1.40 | how to recruit brunhilda | — |
+| /guides/beginner-guide | 171 | 0 | 0.00% | 33.5 | 0.00% | — | sovereign tower wiki | — |
+| /guides/tower-upgrades | 125 | 0 | 0.00% | 22.3 | 0.00% | — | sovereign tower mods | — |
+| /guides/core-mechanics | 105 | 0 | 0.00% | 24.4 | 0.00% | — | how many cycles in sovereign tower | — |
 

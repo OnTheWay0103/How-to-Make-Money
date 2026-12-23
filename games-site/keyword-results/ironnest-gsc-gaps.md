@@ -2,7 +2,7 @@
 
 - 数据窗口：2026-11-25 → 2026-12-22（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
-- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 2 条、已有独立页 34 条、已有专门小节 7 条、只在正文提过 5 条。
+- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 2 条、已有独立页 35 条、已有专门小节 7 条、只在正文提过 4 条。
 
 > GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。
 
@@ -24,8 +24,7 @@
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
 | iron nest tutorial | 31 | 17.8 | beginner-guide |
-| iron nest last mission | 11 | 8.6 | beginner-guide |
-| iron nest shell travel time | 11 | 14.8 | systems-failure-guide |
 | iron nest flight time | 10 | 19.4 | ballistic-calculator-guide |
 | iron nest how to calculate flight time | 10 | 6.8 | ballistic-calculator-guide |
+| iron nest last mission | 10 | 8.8 | beginner-guide |
 

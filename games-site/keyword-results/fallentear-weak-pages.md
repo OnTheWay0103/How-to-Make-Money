@@ -9,13 +9,13 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/fated-bonds-guide | 502 | 53 | 10.56% | 4.3 | 5.04% | 2.09 | fallen tear the ascension all bonds | — |
-| /guides/walkthrough-guide | 456 | 18 | 3.95% | 7.8 | 5.04% | 0.78 | fallen tear the ascension walkthrough | — |
-| /guides/map-regions-guide | 351 | 18 | 5.13% | 5.8 | 5.04% | 1.02 | fallen tear the ascension map | — |
-| /guides/progression-ascension-guide | 319 | 11 | 3.45% | 6.1 | 5.04% | 0.68 | fallen tear the ascension guide | — |
-| /guides/endings-guide | 262 | 37 | 14.12% | 4.3 | 5.04% | 2.80 | fallen tear guide | — |
-| / | 158 | 3 | 1.90% | 9.6 | 5.04% | 0.38 | fallen tear the ascension wiki | 改 title/description |
-| /guides/game-length-guide | 148 | 0 | 0.00% | 7.0 | 5.04% | 0.00 | fallen tear the ascension how long to beat | 改 title/description |
-| /tier-list | 130 | 10 | 7.69% | 7.9 | 5.04% | 1.53 | fallen tear the ascension all bonds | — |
-| /guides/boss-guide | 119 | 6 | 5.04% | 7.2 | 5.04% | 1.00 | fallen tear the ascension guide | — |
+| /guides/fated-bonds-guide | 534 | 53 | 9.93% | 4.6 | 5.08% | 1.95 | fallen tear the ascension all bonds | — |
+| /guides/walkthrough-guide | 453 | 17 | 3.75% | 7.8 | 5.08% | 0.74 | fallen tear the ascension walkthrough | — |
+| /guides/map-regions-guide | 343 | 18 | 5.25% | 5.9 | 5.08% | 1.03 | fallen tear the ascension map | — |
+| /guides/progression-ascension-guide | 318 | 10 | 3.14% | 6.2 | 5.08% | 0.62 | fallen tear the ascension guide | — |
+| /guides/endings-guide | 274 | 38 | 13.87% | 4.3 | 5.08% | 2.73 | fallen tear guide | — |
+| / | 153 | 3 | 1.96% | 9.7 | 5.08% | 0.39 | fallen tear the ascension wiki | 改 title/description |
+| /guides/game-length-guide | 146 | 0 | 0.00% | 7.0 | 5.08% | 0.00 | fallen tear the ascension how long to beat | 改 title/description |
+| /tier-list | 132 | 10 | 7.58% | 7.9 | 5.08% | 1.49 | fallen tear the ascension all bonds | — |
+| /guides/boss-guide | 118 | 6 | 5.08% | 7.3 | 5.08% | 1.00 | fallen tear the ascension guide | — |
 

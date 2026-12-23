@@ -9,9 +9,9 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/controls-guide | 12121 | 422 | 3.48% | 5.1 | 3.26% | 1.07 | godzilla destroy all monsters melee remastered controls | — |
-| /guides/tier-list-guide | 7089 | 231 | 3.26% | 5.5 | 3.26% | 1.00 | godzilla destroy all monsters melee remastered tier list | — |
-| /guides/stages-guide | 6337 | 93 | 1.47% | 4.6 | 3.26% | 0.45 | what are the two largest cities in godzilla destroy all monsters melee remastered | 改 title/description |
-| /guides/faq-content | 659 | 1 | 0.15% | 7.1 | 3.26% | 0.05 | godzilla destroy all monsters melee remastered tournament mode | 改 title/description |
-| / | 299 | 10 | 3.34% | 7.9 | 3.26% | 1.03 | godzilla destroy all monsters melee remastered wiki | — |
+| /guides/controls-guide | 12027 | 407 | 3.38% | 5.0 | 2.95% | 1.15 | godzilla destroy all monsters melee remastered controls | — |
+| /guides/tier-list-guide | 7268 | 228 | 3.14% | 5.5 | 2.95% | 1.06 | godzilla destroy all monsters melee remastered tier list | — |
+| /guides/stages-guide | 6321 | 91 | 1.44% | 4.6 | 2.95% | 0.49 | what are the two largest cities in godzilla destroy all monsters melee remastered | 改 title/description |
+| /guides/faq-content | 649 | 1 | 0.15% | 7.1 | 2.95% | 0.05 | godzilla destroy all monsters melee remastered tournament mode | 改 title/description |
+| / | 271 | 8 | 2.95% | 8.0 | 2.95% | 1.00 | godzilla destroy all monsters melee remastered wiki | — |
 
