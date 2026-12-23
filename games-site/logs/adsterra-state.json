@@ -1218,5 +1218,15 @@
       "hash": "ad177de5be95",
       "deployedAt": "2026-12-22T23:36:47.993Z"
     }
+  },
+  "agameaboutdiggingaholetogetherwiki": {
+    "global": {
+      "hash": "bc3272f7fb9f",
+      "deployedAt": "2026-12-23T23:34:53.432Z"
+    },
+    "guide": {
+      "hash": "bc85c16d0301",
+      "deployedAt": "2026-12-23T23:34:53.432Z"
+    }
   }
 }
