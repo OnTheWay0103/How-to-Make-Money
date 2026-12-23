@@ -1,6 +1,6 @@
 # GONE Fishing Horror Game Wiki（gonefishingwiki.vercel.app）弱页 — CTR 自参照
 
-- 数据窗口：2026-11-24 → 2026-12-21（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-11-25 → 2026-12-22（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算。
 - 筛选：曝光 ≥ 100；按平均排名分桶（1-3 / 4-10 / 11-20 / 21-50）；桶内少于 3 页一律「样本不足」不判定。
 - 判定：页面 CTR < 同桶中位数 × 0.5 → 改标题；倍数 = 本页 CTR ÷ 同桶中位数。
@@ -9,12 +9,12 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/gone-fishing-beginner-guide | 4278 | 34 | 0.79% | 7.1 | 2.60% | 0.31 | gone fishing game | 改 title/description |
-| /guides/gone-fishing-legendary-fish | 2108 | 48 | 2.28% | 6.6 | 2.60% | 0.88 | gone fishing how to catch legendary fish | — |
-| /guides/gone-fishing-enemies-guide | 1829 | 48 | 2.62% | 6.0 | 2.60% | 1.01 | gone fishing monsters | — |
-| /guides/gone-fishing-lake-entity-boss | 1532 | 112 | 7.31% | 4.2 | 2.60% | 2.81 | gone fishing boss | — |
-| /guides/gone-fishing-best-perks | 820 | 33 | 4.02% | 4.2 | 2.60% | 1.55 | gone fishing best perks | — |
-| /guides | 731 | 19 | 2.60% | 8.4 | 2.60% | 1.00 | gone fishing guide | — |
-| /tier-list | 232 | 3 | 1.29% | 6.6 | 2.60% | 0.50 | gone fishing totems | 改 title/description |
-| /faq | 108 | 0 | 0.00% | 11.7 | — | — | is gone fishing crossplay | 样本不足 |
+| /guides/gone-fishing-beginner-guide | 4298 | 32 | 0.74% | 7.1 | 2.47% | 0.30 | gone fishing game | 改 title/description |
+| /guides/gone-fishing-legendary-fish | 2135 | 46 | 2.15% | 6.7 | 2.47% | 0.87 | gone fishing how to catch legendary fish | — |
+| /guides/gone-fishing-enemies-guide | 1834 | 46 | 2.51% | 6.1 | 2.47% | 1.02 | gone fishing monsters | — |
+| /guides/gone-fishing-lake-entity-boss | 1534 | 114 | 7.43% | 4.2 | 2.47% | 3.01 | gone fishing boss | — |
+| /guides/gone-fishing-best-perks | 859 | 40 | 4.66% | 4.1 | 2.47% | 1.89 | gone fishing best perks | — |
+| /guides | 730 | 18 | 2.47% | 8.4 | 2.47% | 1.00 | gone fishing tips | — |
+| /tier-list | 245 | 3 | 1.22% | 6.6 | 2.47% | 0.50 | gone fishing totems | 改 title/description |
+| /faq | 108 | 0 | 0.00% | 11.6 | — | — | is gone fishing crossplay | 样本不足 |
 

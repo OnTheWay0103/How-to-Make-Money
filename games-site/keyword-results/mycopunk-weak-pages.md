@@ -1,6 +1,6 @@
 # Mycopunk Wiki（mycopunkwiki.vercel.app）弱页 — CTR 自参照
 
-- 数据窗口：2026-11-24 → 2026-12-21（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-11-25 → 2026-12-22（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算。
 - 筛选：曝光 ≥ 100；按平均排名分桶（1-3 / 4-10 / 11-20 / 21-50）；桶内少于 3 页一律「样本不足」不判定。
 - 判定：页面 CTR < 同桶中位数 × 0.5 → 改标题；倍数 = 本页 CTR ÷ 同桶中位数。
@@ -9,13 +9,13 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/missions-guide | 2190 | 13 | 0.59% | 6.2 | 1.36% | 0.44 | mycopunk ouroboros extract | 改 title/description |
-| /guides/builds-guide | 1794 | 43 | 2.40% | 7.7 | 1.36% | 1.76 | mycopunk builds | — |
-| /guides/progression-guide | 1709 | 32 | 1.87% | 6.6 | 1.36% | 1.38 | mycopunk boundary incursion | — |
-| /guides/coop-guide | 1671 | 16 | 0.96% | 6.8 | 1.36% | 0.70 | mycopunk crossplay | — |
-| /guides/characters-guide | 1037 | 23 | 2.22% | 6.4 | 1.36% | 1.63 | mycopunk characters | — |
-| / | 857 | 5 | 0.58% | 9.9 | 1.36% | 0.43 | mycopunk wiki | 改 title/description |
-| /guides | 686 | 4 | 0.58% | 11.0 | — | — | mycopunk upgrades | 样本不足 |
-| /tier-list | 185 | 2 | 1.08% | 9.3 | 1.36% | 0.79 | mycopunk tier list | — |
-| /guides/mycopunk-computer-codes | 122 | 2 | 1.64% | 7.4 | 1.36% | 1.21 | mycopunk 2fa code | — |
+| /guides/missions-guide | 2193 | 12 | 0.55% | 6.2 | 1.13% | 0.48 | mycopunk ouroboros extract | 改 title/description |
+| /guides/builds-guide | 1798 | 43 | 2.39% | 7.7 | 1.13% | 2.11 | mycopunk builds | — |
+| /guides/progression-guide | 1725 | 31 | 1.80% | 6.6 | 1.13% | 1.59 | mycopunk boundary incursion | — |
+| /guides/coop-guide | 1686 | 16 | 0.95% | 6.8 | 1.13% | 0.84 | mycopunk crossplay | — |
+| /guides/characters-guide | 1062 | 24 | 2.26% | 6.4 | 1.13% | 2.00 | mycopunk characters | — |
+| / | 830 | 5 | 0.60% | 9.9 | 1.13% | 0.53 | mycopunk wiki | — |
+| /guides | 686 | 5 | 0.73% | 11.1 | — | — | mycopunk upgrades | 样本不足 |
+| /tier-list | 189 | 2 | 1.06% | 9.2 | 1.13% | 0.94 | mycopunk tier list | — |
+| /guides/mycopunk-computer-codes | 166 | 2 | 1.20% | 7.6 | 1.13% | 1.06 | mycopunk computer code | — |
 

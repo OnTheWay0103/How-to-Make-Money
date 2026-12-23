@@ -1,6 +1,6 @@
 # Warhammer Survivors Wiki（warhammersurvivorswiki.vercel.app）弱页 — CTR 自参照
 
-- 数据窗口：2026-11-24 → 2026-12-21（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-11-25 → 2026-12-22（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算。
 - 筛选：曝光 ≥ 100；按平均排名分桶（1-3 / 4-10 / 11-20 / 21-50）；桶内少于 3 页一律「样本不足」不判定。
 - 判定：页面 CTR < 同桶中位数 × 0.5 → 改标题；倍数 = 本页 CTR ÷ 同桶中位数。
@@ -9,11 +9,12 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/warhammer-survivors-beginner-guide | 1833 | 28 | 1.53% | 7.1 | 1.96% | 0.78 | warhammer survivors walkthrough | — |
-| /guides/warhammer-survivors-unlock-guide | 1675 | 12 | 0.72% | 8.1 | 1.96% | 0.36 | warhammer survivors gold farm | 改 title/description |
-| /guides/warhammer-survivors-followers-squad | 815 | 16 | 1.96% | 7.2 | 1.96% | 1.00 | warhammer survivors 5 followers not working | — |
-| /tier-list | 631 | 18 | 2.85% | 8.2 | 1.96% | 1.45 | warhammer survivors tier list | — |
-| / | 496 | 11 | 2.22% | 9.8 | 1.96% | 1.13 | warhammer survivors wiki | — |
-| /guides/warhammer-survivors-stages-guide | 411 | 6 | 1.46% | 6.4 | 1.96% | 0.74 | warhammer survivors 40k levels | — |
-| /guides/warhammer-survivors-demo | 154 | 5 | 3.25% | 6.5 | 1.96% | 1.65 | warhammer survivors demo | — |
+| /guides/warhammer-survivors-beginner-guide | 1667 | 25 | 1.50% | 7.0 | 1.50% | 1.00 | warhammer survivors walkthrough | — |
+| /guides/warhammer-survivors-unlock-guide | 1552 | 11 | 0.71% | 8.1 | 1.50% | 0.47 | warhammer survivors gold farm | 改 title/description |
+| /guides/warhammer-survivors-followers-squad | 767 | 15 | 1.96% | 7.1 | 1.50% | 1.30 | warhammer survivors 5 followers not working | — |
+| /tier-list | 603 | 16 | 2.65% | 8.0 | 1.50% | 1.77 | warhammer survivors tier list | — |
+| / | 437 | 6 | 1.37% | 9.9 | 1.50% | 0.92 | warhammer survivors wiki | — |
+| /guides/warhammer-survivors-stages-guide | 426 | 6 | 1.41% | 6.4 | 1.50% | 0.94 | warhammer survivors gnarlwood map | — |
+| /guides/warhammer-survivors-release-date-platforms | 208 | 0 | 0.00% | 11.1 | — | — | warhammer survivors release date | 样本不足 |
+| /guides/warhammer-survivors-demo | 145 | 5 | 3.45% | 6.4 | 1.50% | 2.30 | warhammer survivors demo | — |
 
