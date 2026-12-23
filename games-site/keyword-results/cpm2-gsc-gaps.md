@@ -2,7 +2,7 @@
 
 - 数据窗口：2026-11-25 → 2026-12-22（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
-- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 5 条、已有独立页 30 条、已有专门小节 4 条、只在正文提过 14 条。
+- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 5 条、已有独立页 30 条、已有专门小节 5 条、只在正文提过 13 条。
 
 > GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。
 
@@ -30,7 +30,6 @@
 | cpm2 money method | 18 | 7.1 | cpm2-cars-buy-sell-guide |
 | car parking 2 coins | 17 | 5.6 | cpm2-beginner-guide |
 | cpm 2 ps5 | 16 | 8.3 | cpm2-faq |
-| cpm 2 gold coins | 15 | 7.8 | cpm2-beginner-guide |
 | cpm2 size | 13 | 9.0 | cpm2-beginner-guide |
 | how to get more coins in cpm2 | 13 | 7.2 | cpm2-beginner-guide |
 | is cpm 2 offline | 10 | 9.6 | cpm2-faq |

@@ -9,24 +9,24 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides | 3321 | 13 | 0.39% | 14.4 | 0.47% | 0.83 | nivalis nights character creation | — |
-| / | 3189 | 15 | 0.47% | 12.0 | 0.47% | 1.00 | nivalis nights | — |
-| /guides/beginner-guide | 3185 | 11 | 0.35% | 13.7 | 0.47% | 0.73 | cyberpunk restaurant game | — |
-| /guides/day-night-cycle-guide | 2164 | 19 | 0.88% | 7.7 | 1.06% | 0.83 | nivalis nights rush hours | — |
-| /guides/photo-mode-snapshot-quest-guide | 1989 | 26 | 1.31% | 5.0 | 1.06% | 1.24 | nivalis nights snapshot quest | — |
-| /guides/cloudpunk-comparison-guide | 1740 | 7 | 0.40% | 6.4 | 1.06% | 0.38 | cloudpunk sequel | 改 title/description |
-| /guides/best-business-guide | 1157 | 11 | 0.95% | 8.4 | 1.06% | 0.90 | nivalis nights best second business | — |
-| /guides/no-customers-venue-empty-guide | 1054 | 21 | 1.99% | 6.3 | 1.06% | 1.89 | nivalis nights honeycomb no customers | — |
-| /guides/cooking-recipes-rotten-food-guide | 897 | 4 | 0.45% | 9.0 | 1.06% | 0.42 | nivalis nights rotten food | 改 title/description |
-| /guides/how-long-to-beat-guide | 635 | 2 | 0.31% | 5.8 | 1.06% | 0.30 | nivalis nights how long to beat | 改 title/description |
-| /guides/apartment-customization-guide | 587 | 5 | 0.85% | 8.8 | 1.06% | 0.81 | nivalis nights apartments | — |
-| /guides/chess-tournament-guide | 511 | 13 | 2.54% | 5.4 | 1.06% | 2.41 | nivalis nights chess | — |
-| /guides/hidden-locations-guide | 502 | 8 | 1.59% | 12.7 | 0.47% | 3.39 | nivalis nights historical place of wisdom | — |
-| /guides/save-guide | 430 | 2 | 0.47% | 5.9 | 1.06% | 0.44 | nivalis nights save location | 改 title/description |
-| /guides/npc-relationships-guide | 395 | 7 | 1.77% | 12.2 | 0.47% | 3.77 | nivalis nights romance | — |
-| /guides/fill-venue-inventory-stuck-guide | 344 | 4 | 1.16% | 8.1 | 1.06% | 1.10 | nivalis nights fill venue inventory | — |
-| /guides/thaddeus-retirement-quest-guide | 333 | 22 | 6.61% | 8.7 | 1.06% | 6.25 | nivalis nights retirement party | — |
-| /guides/hide-and-seek-quest-guide | 114 | 9 | 7.89% | 5.4 | 1.06% | 7.47 | nivalis nights hide and seek | — |
+| /guides | 3286 | 13 | 0.40% | 14.5 | 0.42% | 0.94 | nivalis nights character creation | — |
+| /guides/beginner-guide | 3277 | 10 | 0.31% | 13.6 | 0.42% | 0.73 | cyberpunk restaurant game | — |
+| / | 3091 | 13 | 0.42% | 12.1 | 0.42% | 1.00 | nivalis nights | — |
+| /guides/day-night-cycle-guide | 2146 | 18 | 0.84% | 7.7 | 1.10% | 0.76 | nivalis nights rush hours | — |
+| /guides/photo-mode-snapshot-quest-guide | 2015 | 27 | 1.34% | 5.1 | 1.10% | 1.21 | nivalis nights snapshot quest | — |
+| /guides/cloudpunk-comparison-guide | 1809 | 8 | 0.44% | 6.3 | 1.10% | 0.40 | cloudpunk sequel | 改 title/description |
+| /guides/best-business-guide | 1170 | 12 | 1.03% | 8.3 | 1.10% | 0.93 | nivalis nights best second business | — |
+| /guides/no-customers-venue-empty-guide | 1057 | 19 | 1.80% | 6.3 | 1.10% | 1.63 | nivalis nights honeycomb no customers | — |
+| /guides/cooking-recipes-rotten-food-guide | 887 | 3 | 0.34% | 9.1 | 1.10% | 0.31 | nivalis nights rotten food | 改 title/description |
+| /guides/how-long-to-beat-guide | 613 | 2 | 0.33% | 5.8 | 1.10% | 0.30 | nivalis nights how long to beat | 改 title/description |
+| /guides/apartment-customization-guide | 590 | 5 | 0.85% | 8.8 | 1.10% | 0.77 | nivalis nights apartments | — |
+| /guides/chess-tournament-guide | 520 | 13 | 2.50% | 5.4 | 1.10% | 2.26 | nivalis nights chess | — |
+| /guides/hidden-locations-guide | 507 | 8 | 1.58% | 12.7 | 0.42% | 3.75 | nivalis nights historical place of wisdom | — |
+| /guides/save-guide | 429 | 1 | 0.23% | 5.9 | 1.10% | 0.21 | nivalis nights save location | 改 title/description |
+| /guides/npc-relationships-guide | 402 | 7 | 1.74% | 12.1 | 0.42% | 4.14 | nivalis nights romance | — |
+| /guides/fill-venue-inventory-stuck-guide | 338 | 4 | 1.18% | 8.0 | 1.10% | 1.07 | nivalis nights fill venue inventory | — |
+| /guides/thaddeus-retirement-quest-guide | 336 | 22 | 6.55% | 8.7 | 1.10% | 5.93 | nivalis nights retirement party | — |
+| /guides/character-customization-guide | 122 | 2 | 1.64% | 4.9 | 1.10% | 1.48 | — | — |
+| /guides/hide-and-seek-quest-guide | 118 | 9 | 7.63% | 5.4 | 1.10% | 6.91 | nivalis nights hide and seek | — |
 | /faq | 112 | 0 | 0.00% | 28.9 | — | — | is nivalis nights multiplayer | 样本不足 |
-| /guides/character-customization-guide | 101 | 2 | 1.98% | 4.8 | 1.06% | 1.87 | — | — |
 

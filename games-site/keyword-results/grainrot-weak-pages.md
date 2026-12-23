@@ -9,15 +9,15 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/how-to-repair-weapons-guide | 836 | 12 | 1.44% | 6.0 | — | — | grain rot how to repair weapons | 样本不足 |
-| / | 819 | 14 | 1.71% | 15.4 | 0.94% | 1.82 | grain rot | — |
-| /guides/game-mechanics-systems-guide | 712 | 4 | 0.56% | 14.7 | 0.94% | 0.60 | grain rot | — |
-| /guides/beginner-guide | 311 | 0 | 0.00% | 36.7 | — | — | grain rot | 样本不足 |
-| /guides/all-enemies-guide | 257 | 6 | 2.33% | 11.6 | 0.94% | 2.48 | grain rot enemies | — |
-| /guides | 233 | 2 | 0.86% | 6.5 | — | — | grain rot wiki | 样本不足 |
-| /guides/multiplayer-matchmaking-guide | 184 | 2 | 1.09% | 12.5 | 0.94% | 1.16 | grain rot how to invite friends | — |
-| /guides/outpost-upgrade-guide | 178 | 2 | 1.12% | 11.6 | 0.94% | 1.19 | grain rot basement upgrade | — |
-| /guides/solo-guide | 171 | 1 | 0.58% | 13.1 | 0.94% | 0.62 | grain rot guide | — |
-| /guides/crafting-resources-guide | 161 | 1 | 0.62% | 19.0 | 0.94% | 0.66 | grain rot guide | — |
-| /guides/co-op-guide | 126 | 1 | 0.79% | 17.0 | 0.94% | 0.84 | how many players is grain rot | — |
+| /guides/how-to-repair-weapons-guide | 865 | 12 | 1.39% | 5.9 | — | — | grain rot how to repair weapons | 样本不足 |
+| / | 814 | 14 | 1.72% | 15.3 | 0.92% | 1.86 | grain rot | — |
+| /guides/game-mechanics-systems-guide | 722 | 4 | 0.55% | 14.5 | 0.92% | 0.60 | grain rot | — |
+| /guides/beginner-guide | 307 | 0 | 0.00% | 37.0 | — | — | grain rot | 样本不足 |
+| /guides/all-enemies-guide | 252 | 6 | 2.38% | 11.7 | 0.92% | 2.58 | grain rot enemies | — |
+| /guides | 243 | 3 | 1.23% | 6.5 | — | — | grain rot wiki | 样本不足 |
+| /guides/multiplayer-matchmaking-guide | 188 | 2 | 1.06% | 12.4 | 0.92% | 1.15 | grain rot how to invite friends | — |
+| /guides/outpost-upgrade-guide | 181 | 2 | 1.10% | 11.4 | 0.92% | 1.20 | grain rot basement upgrade | — |
+| /guides/solo-guide | 177 | 1 | 0.56% | 12.8 | 0.92% | 0.61 | grain rot guide | — |
+| /guides/crafting-resources-guide | 162 | 1 | 0.62% | 18.9 | 0.92% | 0.67 | grain rot guide | — |
+| /guides/co-op-guide | 128 | 1 | 0.78% | 16.8 | 0.92% | 0.85 | how many players is grain rot | — |
 

@@ -2,7 +2,7 @@
 
 - 数据窗口：2026-11-25 → 2026-12-22（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
-- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 4 条、已有独立页 112 条、已有专门小节 18 条、只在正文提过 23 条。
+- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 4 条、已有独立页 114 条、已有专门小节 18 条、只在正文提过 21 条。
 
 > GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。
 
@@ -28,11 +28,9 @@
 | moonlight peaks most profitable items | 23 | 3.8 | advanced-guide |
 | moonlight peaks dracula crest | 20 | 8.6 | beginner-guide |
 | moonlight peaks favorite gifts | 17 | 4.9 | farming-guide |
-| can you date more than one person in moonlight peaks | 17 | 7.8 | advanced-guide |
 | leftsee moonlight peaks | 16 | 12.9 | fishing-guide |
 | moonlight peaks best food to sell | 16 | 6.5 | beginner-guide |
 | moonlight peaks marriage candidates | 15 | 7.0 | advanced-guide |
-| orbis moonlight peaks | 15 | 9.8 | cooking-recipes-guide |
 | moonlight peaks love interests | 14 | 12.9 | beginner-guide |
 | moonlight peaks romance options | 14 | 18.9 | advanced-guide |
 | moonlight peaks aras gifts | 12 | 7.2 | advanced-guide |

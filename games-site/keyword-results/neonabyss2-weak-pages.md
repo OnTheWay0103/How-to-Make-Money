@@ -9,7 +9,7 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/neon-abyss-2-wonder-room | 2634 | 48 | 1.82% | 4.6 | 1.82% | 1.00 | neon abyss 2 wonder room | — |
-| /guides/neon-abyss-2-1-0-update | 301 | 2 | 0.66% | 9.1 | 1.82% | 0.36 | neon abyss 2 update | 改 title/description |
-| / | 296 | 15 | 5.07% | 8.0 | 1.82% | 2.78 | neon abyss 2 wiki | — |
+| /guides/neon-abyss-2-wonder-room | 2620 | 47 | 1.79% | 4.5 | 1.79% | 1.00 | neon abyss 2 wonder room | — |
+| /guides/neon-abyss-2-1-0-update | 295 | 1 | 0.34% | 9.2 | 1.79% | 0.19 | neon abyss 2 update | 改 title/description |
+| / | 289 | 16 | 5.54% | 8.0 | 1.79% | 3.09 | neon abyss 2 wiki | — |
 

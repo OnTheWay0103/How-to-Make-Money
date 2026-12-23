@@ -9,26 +9,26 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/builds-guide | 9509 | 238 | 2.50% | 5.9 | 1.50% | 1.67 | echoes of aincrad best build | — |
-| /guides/multiplayer-coop-guide | 3065 | 13 | 0.42% | 7.1 | 1.50% | 0.28 | echoes of aincrad multiplayer | 改 title/description |
-| /guides/leveling-guide | 2439 | 27 | 1.11% | 6.3 | 1.50% | 0.74 | max level in echoes of aincrad | — |
-| /guides/ex-mod-guide | 2307 | 48 | 2.08% | 7.1 | 1.50% | 1.39 | echoes of aincrad mods | — |
-| /guides/progression-guide | 2301 | 19 | 0.83% | 6.5 | 1.50% | 0.55 | echoes of aincrad max level | — |
-| /guides/dual-wield-build | 1299 | 21 | 1.62% | 7.6 | 1.50% | 1.08 | echoes of aincrad dual wield | — |
-| /guides/stats-attributes-guide | 840 | 11 | 1.31% | 7.2 | 1.50% | 0.87 | echoes of aincrad stats | — |
-| /guides/weapons-guide | 771 | 10 | 1.30% | 11.8 | 0.85% | 1.52 | echoes of aincrad classes | — |
-| /guides/golden-gate-bosses-guide | 645 | 29 | 4.50% | 4.6 | 1.50% | 3.00 | echoes of aincrad golden gates | — |
-| /guides/rapier-build | 596 | 9 | 1.51% | 9.2 | 1.50% | 1.01 | echoes of aincrad rapier build | — |
-| /guides/gear-farming-guide | 572 | 9 | 1.57% | 9.6 | 1.50% | 1.05 | aincrad gear | — |
-| /guides/greatsword-build | 525 | 17 | 3.24% | 11.4 | 0.85% | 3.79 | echoes of aincrad best greatsword | — |
-| /guides/sword-skills | 467 | 7 | 1.50% | 9.9 | 1.50% | 1.00 | skillatt sword blade | — |
-| /guides/shield-build | 396 | 16 | 4.04% | 9.3 | 1.50% | 2.70 | shield build | — |
-| /guides | 311 | 4 | 1.29% | 7.7 | 1.50% | 0.86 | aincrad | — |
-| /guides/elemental-damage-guide | 273 | 1 | 0.37% | 15.9 | 0.85% | 0.43 | elemental damage | 改 title/description |
-| /guides/solo-play-guide | 183 | 2 | 1.09% | 6.2 | 1.50% | 0.73 | is echoes of aincrad singleplayer? | — |
-| /guides/legendary-weapons | 155 | 4 | 2.58% | 7.2 | 1.50% | 1.72 | echoes of aincrad legendary dagger | — |
-| /guides/status-effects-guide | 154 | 2 | 1.30% | 8.7 | 1.50% | 0.87 | — | — |
-| /guides/beginner-guide | 126 | 1 | 0.79% | 8.6 | 1.50% | 0.53 | early game | — |
-| /guides/speedrun-tips | 117 | 1 | 0.85% | 12.8 | 0.85% | 1.00 | speedrun route | — |
-| /guides/consumables-items-chart | 105 | 0 | 0.00% | 11.1 | 0.85% | 0.00 | healing potion aac | 改 title/description |
+| /guides/builds-guide | 10080 | 253 | 2.51% | 6.0 | 1.47% | 1.71 | echoes of aincrad best build | — |
+| /guides/multiplayer-coop-guide | 3103 | 11 | 0.35% | 7.1 | 1.47% | 0.24 | echoes of aincrad multiplayer | 改 title/description |
+| /guides/leveling-guide | 2487 | 26 | 1.05% | 6.3 | 1.47% | 0.71 | max level in echoes of aincrad | — |
+| /guides/ex-mod-guide | 2403 | 50 | 2.08% | 7.1 | 1.47% | 1.41 | echoes of aincrad mods | — |
+| /guides/progression-guide | 2371 | 20 | 0.84% | 6.4 | 1.47% | 0.57 | echoes of aincrad max level | — |
+| /guides/dual-wield-build | 1347 | 20 | 1.48% | 7.5 | 1.47% | 1.01 | echoes of aincrad dual wield | — |
+| /guides/stats-attributes-guide | 879 | 11 | 1.25% | 7.0 | 1.47% | 0.85 | echoes of aincrad stats | — |
+| /guides/weapons-guide | 807 | 9 | 1.12% | 11.4 | 0.84% | 1.33 | echoes of aincrad classes | — |
+| /guides/golden-gate-bosses-guide | 668 | 29 | 4.34% | 4.6 | 1.47% | 2.95 | echoes of aincrad golden gates | — |
+| /guides/rapier-build | 628 | 11 | 1.75% | 8.9 | 1.47% | 1.19 | echoes of aincrad rapier build | — |
+| /guides/gear-farming-guide | 600 | 11 | 1.83% | 9.5 | 1.47% | 1.25 | aincrad gear | — |
+| /guides/greatsword-build | 556 | 19 | 3.42% | 11.1 | 0.84% | 4.07 | echoes of aincrad best greatsword | — |
+| /guides/sword-skills | 476 | 7 | 1.47% | 9.7 | 1.47% | 1.00 | best weapon | — |
+| /guides/shield-build | 404 | 17 | 4.21% | 9.0 | 1.47% | 2.86 | shield build | — |
+| /guides | 328 | 4 | 1.22% | 7.6 | 1.47% | 0.83 | aincrad | — |
+| /guides/elemental-damage-guide | 264 | 1 | 0.38% | 15.9 | 0.84% | 0.45 | elemental damage | 改 title/description |
+| /guides/solo-play-guide | 185 | 2 | 1.08% | 5.7 | 1.47% | 0.74 | is echoes of aincrad singleplayer? | — |
+| /guides/legendary-weapons | 172 | 6 | 3.49% | 7.0 | 1.47% | 2.37 | echoes of aincrad legendary weapons | — |
+| /guides/status-effects-guide | 156 | 1 | 0.64% | 8.7 | 1.47% | 0.44 | — | 改 title/description |
+| /guides/beginner-guide | 125 | 1 | 0.80% | 8.7 | 1.47% | 0.54 | early game | — |
+| /guides/speedrun-tips | 119 | 1 | 0.84% | 12.6 | 0.84% | 1.00 | speedrun route | — |
+| /guides/consumables-items-chart | 104 | 0 | 0.00% | 11.2 | 0.84% | 0.00 | healing potion aac | 改 title/description |
 

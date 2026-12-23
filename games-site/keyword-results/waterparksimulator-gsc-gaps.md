@@ -23,7 +23,7 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| waterpark simulator coop | 20 | 6.0 | chlorine-dirty-pool-water-guide |
-| waterpark simulator golden sledgehammer beach | 12 | 3.9 | repair-breakdown-golden-hammer-guide |
-| duck gun waterpark simulator | 11 | 7.0 | co-op-multiplayer-guide |
+| waterpark simulator coop | 24 | 6.5 | chlorine-dirty-pool-water-guide |
+| duck gun waterpark simulator | 13 | 7.2 | co-op-multiplayer-guide |
+| waterpark simulator golden sledgehammer beach | 11 | 3.5 | repair-breakdown-golden-hammer-guide |
 

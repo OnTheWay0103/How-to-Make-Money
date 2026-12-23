@@ -9,8 +9,8 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| / | 924 | 51 | 5.52% | 7.7 | 3.78% | 1.46 | blind descent wiki | — |
-| /guides/blind-descent-base-building-guide | 567 | 47 | 8.29% | 5.1 | 3.78% | 2.19 | blind descent base building | — |
-| /guides/blind-descent-coop-multiplayer-guide | 245 | 5 | 2.04% | 7.0 | 3.78% | 0.54 | blind descent crossplay | — |
-| /guides/blind-descent-platforms-system-requirements | 234 | 1 | 0.43% | 7.9 | 3.78% | 0.11 | blind descent steam deck | 改 title/description |
+| / | 965 | 53 | 5.49% | 7.6 | 3.74% | 1.47 | blind descent wiki | — |
+| /guides/blind-descent-base-building-guide | 583 | 47 | 8.06% | 5.2 | 3.74% | 2.16 | blind descent base building | — |
+| /guides/blind-descent-coop-multiplayer-guide | 252 | 5 | 1.98% | 7.1 | 3.74% | 0.53 | blind descent crossplay | — |
+| /guides/blind-descent-platforms-system-requirements | 239 | 1 | 0.42% | 7.6 | 3.74% | 0.11 | blind descent steam deck | 改 title/description |
 

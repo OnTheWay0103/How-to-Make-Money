@@ -2,7 +2,7 @@
 
 - 数据窗口：2026-11-25 → 2026-12-22（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
-- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 4 条、已有独立页 52 条、已有专门小节 6 条、只在正文提过 11 条。
+- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 4 条、已有独立页 53 条、已有专门小节 7 条、只在正文提过 11 条。
 
 > GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。
 
@@ -24,14 +24,14 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| cyberpunk noodle shop game | 29 | 7.9 | cyberpunk-cafe-restaurant-games |
-| nivalis nights how to take photo | 23 | 4.6 | apartment-customization-guide |
+| cyberpunk noodle shop game | 34 | 7.9 | cyberpunk-cafe-restaurant-games |
+| nivalis nights how to take photo | 22 | 4.6 | apartment-customization-guide |
 | nivalis nights take photo | 20 | 5.7 | apartment-customization-guide |
+| nivalis nights buffet | 17 | 22.2 | cooking-recipes-rotten-food-guide |
 | nivalis nights how to take a photo | 17 | 4.5 | apartment-customization-guide |
-| nivalis nights buffet | 16 | 23.0 | cooking-recipes-rotten-food-guide |
+| nivalis nights best tier 3 business | 14 | 7.7 | apartment-customization-guide |
+| nivalis nights composter | 14 | 6.4 | cooking-recipes-rotten-food-guide |
 | nivalis nights how to take snapshot | 14 | 3.9 | photo-mode-snapshot-quest-guide |
-| nivalis nights best tier 3 business | 13 | 7.8 | apartment-customization-guide |
-| nivalis nights composter | 12 | 6.0 | cooking-recipes-rotten-food-guide |
 | nivalis nights manager not restocking | 12 | 7.8 | best-business-guide |
 | nivalis nights venue supply target | 12 | 6.8 | best-business-guide |
 | nivalis nights vending machine | 11 | 13.3 | cooking-recipes-rotten-food-guide |
