@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-24",
+  "rows": [
+    {
+      "site": "shiftatmidnightwiki",
+      "types": [
+        "扩充"
+      ],
+      "guides": [
+        "stutter-fps-cap-not-working-guide"
+      ],
+      "qa": "PASS",
+      "url": "https://shiftatmidnightwiki.vercel.app/guides/stutter-fps-cap-not-working-guide",
+      "verify": "200",
+      "commit": "0e91d243",
+      "words": 1600
+    },
+    {
+      "site": "sephiriawiki",
+      "types": [
+        "扩充"
+      ],
+      "guides": [
+        "mac-controller-not-working-guide"
+      ],
+      "qa": "PASS",
+      "url": "https://sephiriawiki.vercel.app/guides/mac-controller-not-working-guide",
+      "verify": "200",
+      "commit": "d2708e9c",
+      "words": 3109
+    },
+    {
+      "site": "godzillameleewiki",
+      "types": [
+        "扩充"
+      ],
+      "guides": [
+        "gigan-megalon-1v1-rumor-guide"
+      ],
+      "qa": "PASS",
+      "url": "https://godzillameleewiki.vercel.app/guides/gigan-megalon-1v1-rumor-guide",
+      "verify": "200",
+      "commit": "84a6e0ab",
+      "words": 1465
+    },
+    {
+      "site": "helaofmicemagicwiki",
+      "types": [
+        "新建站"
+      ],
+      "guides": [
+        "release-date-platforms",
+        "beginner-guide",
+        "co-op-crossplay",
+        "abilities-and-altars",
+        "brewing-and-remedies",
+        "achievements-guide",
+        "frog-pack-enemies-animals",
+        "updates-and-patches"
+      ],
+      "qa": "PASS",
+      "url": "https://helaofmicemagicwiki.vercel.app",
+      "verify": "200",
+      "commit": "d2708e9c",
+      "words": 10490
+    }
+  ]
+}
