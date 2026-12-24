@@ -766,4 +766,9 @@ export const SITES: SiteConfig[] = [
     propertyId: '571426254',
     gaId: 'G-QRFHC88GW5',
   },
+  {
+    name: 'Hela: of Mice & Magic Wiki',
+    propertyId: '571520786',
+    gaId: 'G-M5PT98QPF4',
+  },
 ];

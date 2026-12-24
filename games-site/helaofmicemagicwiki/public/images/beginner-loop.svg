@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" role="img" aria-labelledby="t d">
+<title id="t">The Hela first-hour loop</title>
+<desc id="d">Flowchart of the opening loop: wake as a mouse familiar in the Witch's house, gather ingredients and Glimmer, brew at the cauldron, offer the remedy at the Circle of Altars, complete the trial, gain a movement ability, then explore further.</desc>
+<rect width="900" height="300" fill="#0d1117"/>
+<text x="24" y="34" fill="#e6edf3" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700">The Hela loop: explore → gather → brew → altar → new ability → explore further</text>
+<g font-family="Arial,Helvetica,sans-serif" font-size="13">
+  <rect x="24" y="90" width="150" height="70" rx="10" fill="#161b22" stroke="#58a6ff"/><text x="42" y="122" fill="#e6edf3">Explore</text><text x="42" y="142" fill="#8b949e">mouse-sized world</text>
+  <rect x="212" y="90" width="150" height="70" rx="10" fill="#161b22" stroke="#58a6ff"/><text x="230" y="122" fill="#e6edf3">Gather</text><text x="230" y="142" fill="#8b949e">ingredients + Glimmer</text>
+  <rect x="400" y="90" width="150" height="70" rx="10" fill="#161b22" stroke="#58a6ff"/><text x="418" y="122" fill="#e6edf3">Brew</text><text x="418" y="142" fill="#8b949e">cauldron at the cottage</text>
+  <rect x="588" y="90" width="150" height="70" rx="10" fill="#161b22" stroke="#58a6ff"/><text x="606" y="122" fill="#e6edf3">Offer at altar</text><text x="606" y="142" fill="#8b949e">Circle of Altars</text>
+  <rect x="765" y="90" width="115" height="70" rx="10" fill="#161b22" stroke="#3fb950"/><text x="783" y="122" fill="#e6edf3">New ability</text><text x="783" y="142" fill="#8b949e">glide, jump...</text>
+  <rect x="320" y="210" width="260" height="56" rx="10" fill="#161b22" stroke="#d29922"/><text x="342" y="234" fill="#e6edf3">Shade System fills missing mice</text><text x="342" y="252" fill="#8b949e">up to 3 copies + you = 4</text>
+  <path d="M174 125 L212 125 M362 125 L400 125 M550 125 L588 125 M738 125 L765 125" stroke="#8b949e" stroke-width="2" marker-end="url(#a)"/>
+  <path d="M822 160 Q822 240 580 240" stroke="#8b949e" stroke-width="2" fill="none" marker-end="url(#a)"/>
+  <path d="M320 238 Q100 238 99 163" stroke="#8b949e" stroke-width="2" fill="none" marker-end="url(#a)"/>
+</g>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#8b949e"/></marker></defs>
+</svg>

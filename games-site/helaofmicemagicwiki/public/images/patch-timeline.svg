@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" role="img" aria-labelledby="t d">
+<title id="t">Hela patch timeline from launch to Patch 1.3.1</title>
+<desc id="d">Three stacked cards: launch December 1 2026, Patch 1.3 December 11 2026 (fixes for crashes, navigation, rituals, Befriend a Magpie quest), Patch 1.3.1 December 17 2026 (Steam Only co-op, opening-cutscene save blockers, DLSS crash, lobby join fixes).</desc>
+<rect width="900" height="300" fill="#0d1117"/>
+<text x="24" y="34" fill="#e6edf3" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700">Hela patch timeline (latest: 1.3.1, Dec 17, 2026)</text>
+<g font-family="Arial,Helvetica,sans-serif" font-size="13">
+  <rect x="24" y="56" width="852" height="58" rx="8" fill="#161b22" stroke="#58a6ff"/><text x="40" y="80" fill="#e6edf3">Dec 1, 2026 — Launch (version 1.0)</text><text x="40" y="100" fill="#8b949e">PC (Steam, Epic, Xbox PC), PS5, Xbox Series X|S, Switch 2; Xbox Game Pass day one; $29.99; 30 achievements; 12 languages</text>
+  <rect x="24" y="124" width="852" height="58" rx="8" fill="#161b22" stroke="#d29922"/><text x="40" y="148" fill="#e6edf3">Dec 11, 2026 — Patch 1.3</text><text x="40" y="168" fill="#8b949e">many crash fixes · sniffing quest markers 9s → 20s · faster fast travel to the Witch's house · ritual cards show difficulty/mice/reward · Befriend a Magpie stuck-quest fix</text>
+  <rect x="24" y="192" width="852" height="74" rx="8" fill="#161b22" stroke="#3fb950"/><text x="40" y="216" fill="#e6edf3">Dec 17, 2026 — Patch 1.3.1 (current)</text><text x="40" y="236" fill="#8b949e">Steam Only co-op option · fixed load-after-opening-cutscene blockers in Summer Memories, Dark Voice, Almost Lovers ·</text><text x="40" y="254" fill="#8b949e">3rd/4th player join fix · split-screen mouse mix-up fix · animation stutter · DLSS exclusive-fullscreen crash fix</text>
+</g>
+<text x="24" y="290" fill="#8b949e" font-family="Arial,Helvetica,sans-serif" font-size="11">Sources: Steam News announcements (appid 3161310), Dec 1 / Dec 11 / Dec 17, 2026; Steam appdetails.</text>
+</svg>

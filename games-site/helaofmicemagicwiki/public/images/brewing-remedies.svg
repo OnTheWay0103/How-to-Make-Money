@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" role="img" aria-labelledby="t d">
+<title id="t">Hela brewing and remedies overview</title>
+<desc id="d">Flow of brewing at the Witch's cottage: gather ingredients and Glimmer, read the Magic Recipe Book, do the recipe's own sequence at the cauldron (Glimmer fire, add, gong, stir, bellows, phial), then collect a tonic or remedy.</desc>
+<rect width="900" height="300" fill="#0d1117"/>
+<text x="24" y="34" fill="#e6edf3" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700">Brewing at the Witch's cottage: each recipe is its own small sequence</text>
+<g font-family="Arial,Helvetica,sans-serif" font-size="13">
+  <rect x="24" y="80" width="150" height="64" rx="10" fill="#161b22" stroke="#58a6ff"/><text x="40" y="106" fill="#e6edf3">Gather</text><text x="40" y="124" fill="#8b949e">ingredients + Glimmer</text>
+  <rect x="200" y="80" width="150" height="64" rx="10" fill="#161b22" stroke="#58a6ff"/><text x="216" y="106" fill="#e6edf3">Recipe Book</text><text x="216" y="124" fill="#8b949e">read the steps</text>
+  <rect x="376" y="52" width="240" height="120" rx="10" fill="#161b22" stroke="#d29922"/><text x="392" y="76" fill="#e6edf3">Cauldron sequence</text><text x="392" y="98" fill="#8b949e">feed the fire (Glimmer)</text><text x="392" y="116" fill="#8b949e">add reagents in order</text><text x="392" y="134" fill="#8b949e">gong · stir · bellows</text><text x="392" y="152" fill="#8b949e">lower the phial</text>
+  <rect x="642" y="80" width="234" height="64" rx="10" fill="#161b22" stroke="#3fb950"/><text x="658" y="106" fill="#e6edf3">Collect a tonic or remedy</text><text x="658" y="124" fill="#8b949e">story, ability or tool</text>
+  <path d="M174 112 L200 112 M350 112 L376 112 M616 112 L642 112" stroke="#8b949e" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="24" y="196" width="270" height="60" rx="10" fill="#161b22" stroke="#58a6ff"/><text x="40" y="220" fill="#e6edf3">Named in official sources</text><text x="40" y="240" fill="#8b949e">Arctic Tonic, Flying Soup, Blower Remedy</text>
+  <rect x="310" y="196" width="270" height="60" rx="10" fill="#161b22" stroke="#d29922"/><text x="326" y="220" fill="#e6edf3">Named by community guides</text><text x="326" y="240" fill="#8b949e">Tailwind, Recollector, Matchmaker, Jump Mixture, Plunge Boost, Stamina Stir/Slurp</text>
+  <rect x="596" y="196" width="280" height="60" rx="10" fill="#161b22" stroke="#f85149"/><text x="612" y="220" fill="#e6edf3">Community-reported, not official</text><text x="612" y="240" fill="#8b949e">exact quantities, gong/stir counts, spoil resets</text>
+</g>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#8b949e"/></marker></defs>
+</svg>

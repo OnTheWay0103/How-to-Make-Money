@@ -2467,6 +2467,20 @@
       "pipeline": "daily-scan 12-20 04:00 C Dumpster Gang appid 2870790 (D+16, 1843 reviews, 95 indep / 25 guide) -> SERP P=2 (probe dumpstergang.wiki 67 URLs thick = 1; dumpstergangs.wiki 22 URLs thick 1 + wikily.gg hub thin 0.5-1; no Fextralife/Game8/Fandom hub) -> 8 P0 guides + /faq (10 Q&As) + /tier-list -> pnpm build exit 0 (21 pages) -> seo local exit 0 -> deploy HTTP 200 -> seo live exit 0 -> dashboard registry exit 0 -> keyword-coverage P0 8/8 100%",
       "qa": "QA quick PASS: 0 blocker; no template residue, no ca-pub; every guide has Official source + >=5-row data table; 8 guides 11,225 words; ad zones + GSC property pending human ledger",
       "ga4": "G-NY18GSVB73"
+    },
+    {
+      "game": "Hela: of Mice & Magic",
+      "date": "2026-12-24",
+      "genre": "3D open-world co-op adventure, no combat (Windup / Knights Peak; Steam 2026-12-01, 669 reviews 69% Mixed, 75 indep / 25 guide keywords)",
+      "template": "wiki-base via new-site.mjs",
+      "mode": "new (daily-scan 12-24 C pool #1; appid 3161310; D+22; 668 reviews; 75 indep / 25 guide; P_probe=0, SERP P=2; --no-codes)",
+      "guidesAdded": 8,
+      "guides": 8,
+      "words": 10490,
+      "deployed": true,
+      "pipeline": "daily-scan 12-24 C Hela: of Mice & Magic appid 3161310 (D+22, 668 reviews, 75 indep / 25 guide) -> SERP P=2 (probe helaofmicemagic.wiki 301 / .wiki.gg 401 / wikit.com 000 unreadable; helaofmicemagics.wiki 32 URLs thick + helawalkthrough.com 88 URLs thick; no Fextralife/Game8/Fandom hub) -> 8 P0 guides + /faq (15 Q&As) + /tier-list -> pnpm build exit 0 (21 pages) -> seo local exit 0 -> deploy HTTP 200 (x2) -> seo live exit 0 -> dashboard registry exit 0 -> keyword-coverage P0 8/8 100%",
+      "qa": "QA quick PASS: 0 blocker; no template residue, no ca-pub; every guide has Official source + >=5-row data table + original SVG; 8 guides 10,490 words; ad zones + GSC property pending human ledger; lifecycle script 未核 -> 实测长期候选 (co-op/online 4P, 2 patches in 22d, open-world, ability/recipe depth)",
+      "ga4": "G-M5PT98QPF4"
     }
   ],
   "knownIssues": [

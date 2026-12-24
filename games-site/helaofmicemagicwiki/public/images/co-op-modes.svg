@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" role="img" aria-labelledby="t d">
+<title id="t">Hela co-op modes and the four-mouse rule</title>
+<desc id="d">Diagram of Hela multiplayer: solo with up to three Shades, two-player local split-screen, online up to four players, mixed mode with two local plus two online, and the Steam Only versus Crossplay choice from Patch 1.3.1.</desc>
+<rect width="900" height="320" fill="#0d1117"/>
+<text x="24" y="34" fill="#e6edf3" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700">Hela co-op: the total team always adds up to four mice</text>
+<g font-family="Arial,Helvetica,sans-serif" font-size="13">
+  <rect x="24" y="60" width="200" height="80" rx="10" fill="#161b22" stroke="#58a6ff"/><text x="40" y="86" fill="#e6edf3">Solo</text><text x="40" y="106" fill="#8b949e">1 player + up to 3 Shades</text><text x="40" y="124" fill="#8b949e">= 4 mice</text>
+  <rect x="244" y="60" width="200" height="80" rx="10" fill="#161b22" stroke="#58a6ff"/><text x="260" y="86" fill="#e6edf3">Local split-screen</text><text x="260" y="106" fill="#8b949e">2 players on one device</text><text x="260" y="124" fill="#8b949e">+ 2 Shades</text>
+  <rect x="464" y="60" width="200" height="80" rx="10" fill="#161b22" stroke="#58a6ff"/><text x="480" y="86" fill="#e6edf3">Online co-op</text><text x="480" y="106" fill="#8b949e">up to 4 human players</text><text x="480" y="124" fill="#8b949e">sign in to Epic Online Services</text>
+  <rect x="684" y="60" width="196" height="80" rx="10" fill="#161b22" stroke="#3fb950"/><text x="700" y="86" fill="#e6edf3">Mixed</text><text x="700" y="106" fill="#8b949e">2 local on one device</text><text x="700" y="124" fill="#8b949e">+ 2 online = 4 total</text>
+  <rect x="24" y="164" width="420" height="110" rx="10" fill="#161b22" stroke="#d29922"/><text x="40" y="190" fill="#e6edf3">Online mode (Steam, Patch 1.3.1, Dec 17, 2026)</text><text x="40" y="212" fill="#8b949e">Steam Only — Steam account only, no Epic account</text><text x="40" y="232" fill="#8b949e">Crossplay (default) — Epic Online Services, needs Epic account</text><text x="40" y="252" fill="#8b949e">Everyone in the group must pick the same mode</text>
+  <rect x="464" y="164" width="416" height="110" rx="10" fill="#161b22" stroke="#d29922"/><text x="480" y="190" fill="#e6edf3">Switch modes later</text><text x="480" y="212" fill="#8b949e">Settings → Gameplay → Online Multiplayer</text><text x="480" y="232" fill="#8b949e">Restart the game after switching</text><text x="480" y="252" fill="#8b949e">No built-in voice chat: Pointer System + visual commands</text>
+</g>
+<text x="24" y="300" fill="#8b949e" font-family="Arial,Helvetica,sans-serif" font-size="12">Sources: Windup official FAQ on Steam; Steam Only Multiplayer guide (Dec 17, 2026); Steam News Patch 1.3.1.</text>
+</svg>
