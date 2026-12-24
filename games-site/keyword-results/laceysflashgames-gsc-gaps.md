@@ -1,8 +1,8 @@
 # Lacey（laceysflashgameswiki.vercel.app）GSC 缺口词
 
-- 数据窗口：2026-11-25 → 2026-12-22（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-11-26 → 2026-12-23（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
-- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 0 条、已有独立页 16 条、已有专门小节 4 条、只在正文提过 10 条。
+- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 0 条、已有独立页 14 条、已有专门小节 4 条、只在正文提过 11 条。
 
 > GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。
 
@@ -10,7 +10,7 @@
 
 | query | 曝光 | 点击 | CTR | 平均排名 | 建议页型 | 现有最接近的页 | 判定 |
 |---|---|---|---|---|---|---|---|
-| laceygames wiki | 41 | 0 | 0.00% | 8.3 | wiki | codes-and-arg-secrets | 观察 |
+| laceygames wiki | 39 | 0 | 0.00% | 8.2 | wiki | codes-and-arg-secrets | 观察 |
 | lacey flash games wikipedia | 13 | 0 | 0.00% | 15.3 | 核心机制 | all-minigames-list | 观察 |
 | lacey games wikipedia | 11 | 1 | 9.09% | 5.5 | 核心机制 | all-minigames-list | 观察 |
 
@@ -22,14 +22,15 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| lacey games wiki | 304 | 5.9 | characters-guide |
-| lacey flash games wiki | 153 | 3.6 | characters-guide |
-| lacey's flash games wiki | 92 | 3.7 | characters-guide |
-| laceys flash games wiki | 44 | 4.9 | characters-guide |
-| lacey game wiki | 31 | 4.7 | characters-guide |
-| lacey's games wiki | 30 | 5.8 | characters-guide |
-| laceys games wiki | 24 | 5.6 | characters-guide |
-| lacey lacey games wiki | 18 | 8.8 | characters-guide |
+| lacey games wiki | 307 | 6.2 | characters-guide |
+| lacey flash games wiki | 148 | 3.6 | characters-guide |
+| lacey's flash games wiki | 93 | 3.8 | characters-guide |
+| laceys flash games wiki | 46 | 5.0 | characters-guide |
+| lacey's games wiki | 28 | 6.2 | characters-guide |
+| lacey game wiki | 25 | 4.5 | characters-guide |
+| laceys games wiki | 22 | 5.4 | characters-guide |
+| lacey lacey games wiki | 17 | 8.9 | characters-guide |
+| masies magic potions | 16 | 6.8 | all-minigames-list |
 | lacey wiki | 15 | 8.3 | characters-guide |
-| masies magic potions | 14 | 7.3 | all-minigames-list |
+| peneticed@euroclipse.com.br | 10 | 4.7 | codes-and-arg-secrets |
 

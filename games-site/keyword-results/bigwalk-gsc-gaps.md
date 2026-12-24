@@ -1,8 +1,8 @@
 # Big Walk Wiki（bigwalkwiki.vercel.app）GSC 缺口词
 
-- 数据窗口：2026-11-25 → 2026-12-22（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-11-26 → 2026-12-23（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
-- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 5 条、已有独立页 37 条、已有专门小节 7 条、只在正文提过 18 条。
+- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 4 条、已有独立页 42 条、已有专门小节 8 条、只在正文提过 19 条。
 
 > GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。
 
@@ -10,7 +10,7 @@
 
 | query | 曝光 | 点击 | CTR | 平均排名 | 建议页型 | 现有最接近的页 | 判定 |
 |---|---|---|---|---|---|---|---|
-| big walk wikipedia | 39 | 0 | 0.00% | 9.1 | 核心机制 | beginner-guide | 观察 |
+| big walk wikipedia | 40 | 0 | 0.00% | 9.1 | 核心机制 | beginner-guide | 观察 |
 
 共 1 条候选，其中「该写」0 条。
 
@@ -20,22 +20,23 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| can you play big walk with 2 people | 52 | 10.0 | beginner-guide |
-| is big walk good with 2 people | 35 | 8.5 | beginner-guide |
-| big walk what happens if you lose a gourd | 29 | 4.2 | hidden-secrets-guide |
-| can you play the big walk with 2 people | 23 | 8.8 | beginner-guide |
-| big walk couch coop | 20 | 11.9 | faq |
-| big walk can you play with 2 people | 15 | 7.8 | beginner-guide |
-| can i play big walk with 2 people | 14 | 7.8 | beginner-guide |
+| can you play big walk with 2 people | 50 | 10.2 | beginner-guide |
+| big walk what happens if you lose a gourd | 34 | 3.8 | hidden-secrets-guide |
+| is big walk good with 2 people | 34 | 8.6 | beginner-guide |
+| can you play the big walk with 2 people | 23 | 9.0 | beginner-guide |
+| big walk couch coop | 22 | 11.9 | faq |
+| big walk can you play with 2 people | 16 | 7.8 | beginner-guide |
+| can i play big walk with 2 people | 16 | 8.5 | beginner-guide |
+| big walk does everyone need a copy | 15 | 9.0 | multiplayer-coop-guide |
+| how many people can play big walk | 15 | 9.7 | beginner-guide |
 | how many people do you need to play big walk | 14 | 18.1 | beginner-guide |
-| is big walk fun with 2 players | 14 | 9.0 | beginner-guide |
-| what are the red things called in big walk | 14 | 9.1 | beginner-guide |
-| big walk max players | 12 | 15.4 | controls-guide |
-| how many people can play big walk | 12 | 9.8 | beginner-guide |
-| big walk does everyone need a copy | 11 | 9.6 | multiplayer-coop-guide |
+| what are the red things called in big walk | 14 | 9.0 | beginner-guide |
+| big walk max players | 13 | 14.8 | controls-guide |
+| is big walk fun with 2 players | 12 | 8.9 | beginner-guide |
 | big walk lost gourd | 11 | 7.3 | beginner-guide |
 | can u play big walk with 2 people | 11 | 8.2 | beginner-guide |
-| can you play big walk with two people | 11 | 28.2 | beginner-guide |
 | is big walk fun with 2 people | 11 | 8.6 | beginner-guide |
-| can you play big walk with just 2 people | 10 | 9.1 | beginner-guide |
+| can you play big walk with just 2 people | 10 | 9.3 | beginner-guide |
+| can you play big walk with two people | 10 | 30.6 | beginner-guide |
+| how many people can play big walk together | 10 | 10.1 | beginner-guide |
 

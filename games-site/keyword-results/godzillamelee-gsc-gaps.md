@@ -1,6 +1,6 @@
 # Godzilla: Destroy All Monsters Melee Remastered Wiki（godzillameleewiki.vercel.app）GSC 缺口词
 
-- 数据窗口：2026-11-25 → 2026-12-22（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-11-26 → 2026-12-23（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
 - 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 2 条、已有独立页 45 条、已有专门小节 29 条、只在正文提过 6 条。
 
@@ -23,10 +23,10 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| win melee matches in the two largest cities | 68 | 6.8 | stages-guide |
+| win melee matches in the two largest cities | 68 | 6.8 | gigan-megalon-1v1-rumor-guide |
 | how to use rage in godzilla destroy all monsters ps5 | 39 | 6.3 | achievements-guide |
 | win melee matches in the two largest cities to investigate | 39 | 6.8 | stages-guide |
 | kiryu rage attack | 17 | 6.0 | achievements-guide |
 | godzilla destroy all monsters melee remastered rage attack not working | 13 | 8.4 | beginner-guide |
-| godzilla destroy all monsters melee remastered win melee matches in the two largest cities | 12 | 5.7 | stages-guide |
+| godzilla destroy all monsters melee remastered win melee matches in the two largest cities | 12 | 5.7 | gigan-megalon-1v1-rumor-guide |
 
