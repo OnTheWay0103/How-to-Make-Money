@@ -2,21 +2,28 @@
   "description": "每日内容扩充跟踪（docs/每日内容扩充计划.md）—— 名单由 scripts/expansion-targets.mjs --apply 生成，MUST NOT 手改 sites 数组",
   "mechanism": "daily-per-site",
   "ruleUpdated": "2026-09-02",
-  "pvSnapshotDate": "2026-12-22",
+  "pvSnapshotDate": "2026-12-24",
   "sites": [
     {
       "site": "shiftatmidnightwiki",
-      "pv": 1293,
+      "pv": 1330,
       "lifeStatus": "加码",
-      "lastExpanded": "2026-12-23",
-      "lastProduced": "hat-hunter-achievement-guide (1,324w)"
+      "lastExpanded": "2026-12-24",
+      "lastProduced": "stutter-fps-cap-not-working-guide (1,600w)"
     },
     {
       "site": "godzillameleewiki",
-      "pv": 1128,
+      "pv": 1103,
       "lifeStatus": "加码",
-      "lastExpanded": "2026-12-23",
-      "lastProduced": "controller-rebinding-guide calibration (1,499w)"
+      "lastExpanded": "2026-12-24",
+      "lastProduced": "gigan-megalon-1v1-rumor-guide (1,465w)"
+    },
+    {
+      "site": "sephiriawiki",
+      "pv": 1004,
+      "lifeStatus": "加码",
+      "lastExpanded": "2026-12-24",
+      "lastProduced": "mac-controller-not-working-guide"
     }
   ],
   "skips": [
@@ -236,7 +243,7 @@
       "caughtUpResult": "全站 43 个站点各 +1 篇；名单内 5 站 lastExpanded 已更新为 2026-10-23；无 SKIP。"
     }
   ],
-  "lastRun": "2026-12-23",
+  "lastRun": "2026-12-24",
   "catchUps": [
     {
       "date": "2026-10-23",
@@ -257,41 +264,41 @@
     },
     {
       "site": "spiritvalewiki",
-      "pv": 902,
+      "pv": 890,
       "lastExpanded": "2026-10-27",
       "lastProduced": "party-exp-and-loot-sharing-guide (1,335w)",
       "note": "已产出后跌破 1000，下次复核过线自动回归"
     },
     {
       "site": "themoundwiki",
-      "pv": 899,
+      "pv": 886,
       "lastExpanded": "2026-10-24",
       "note": "2026-10-26 复核跌破 1000 移出每日名单；当日新页 SKIP（无 ≥3 独立玩家来源选题），改做 1.06 补丁校准"
     },
     {
       "site": "waterparksimulatorwiki",
-      "pv": 814,
+      "pv": 846,
       "lastExpanded": "2026-11-06",
       "lastProduced": "ticket-machine-entrance-queue-guide (1,494w)",
       "note": "PV30=922 已跌破 1000，移出每日名单；复核过线自动回归"
     },
     {
-      "site": "nivalisnightswiki",
-      "pv": 392,
-      "lastExpanded": "2026-11-04",
-      "lastProduced": "save-guide (1,337w)",
-      "note": "PV30=959 已跌破 1000，移出每日名单；复核过线自动回归"
-    },
-    {
       "site": "tearsofmetalwiki",
-      "pv": 373,
+      "pv": 393,
       "lastExpanded": "2026-10-27",
       "lastProduced": "armor-sets-gear-unlock-guide (1,396w)",
       "note": "已产出后跌破 1000，下次复核过线自动回归"
     },
     {
+      "site": "nivalisnightswiki",
+      "pv": 384,
+      "lastExpanded": "2026-11-04",
+      "lastProduced": "save-guide (1,337w)",
+      "note": "PV30=959 已跌破 1000，移出每日名单；复核过线自动回归"
+    },
+    {
       "site": "grainrotwiki",
-      "pv": 149,
+      "pv": 174,
       "lastExpanded": "2026-10-26",
       "lastProduced": "save-files-and-coop-progress-guide (1,500w)",
       "note": "已产出后跌破 1000，下次复核过线自动回归"
@@ -546,8 +553,30 @@
           "reason": "本轮未完成素材采集/缺口确认（未写稿，按宁缺毋滥跳过），留待次轮优先补该站"
         }
       ]
+    },
+    {
+      "date": "2026-12-24",
+      "round": "21:00 CST（launchd com.games-site.auto-build-site）",
+      "produced": 1,
+      "skipped": 2,
+      "note": "2026-12-24 21:00 轮：新站体检 4 站（agameaboutdiggingaholetogetherwiki / glorytotheheroeswiki / mudandbloodwiki / rejecteddraftwiki）全部无缺口；GSC sitemap 检查 123、提交 1（agameaboutdiggingaholetogetherwiki — 新站已自动提交）、已是最新 120、跳过 2（gunfirerebornbuildswiki / steclassbuildswiki — GSC 里没有属性，待人工）、失败 0。STEP 0：上一轮（04:00）有 2 站已部署未提交 —— sephiriawiki mac-controller-not-working-guide + shiftatmidnightwiki stutter-fps-cap-not-working-guide，本轮先提交（0e91d243）。pending-deploys 为空。扩充 eligible[] 3 站（shiftatmidnightwiki PV30=1330 / godzillameleewiki PV30=1103 / sephiriawiki PV30=1004，均加码），--verify 全部 exit 0；shiftatmidnightwiki 与 sephiriawiki 今日已各产出 1 篇（12-24 04:00 轮，本轮补提交），按「名单内每站每天 1 篇」本轮不写第 2 篇；godzillameleewiki 本轮产出 1 篇 gigan-megalon-1v1-rumor-guide（1,465 词，10 源含 3 官方，原创 SVG + 3 表，seo-check --live exit 0，ad-slots --live exit 0，QA quick PASS，已部署 21:15，commit 84a6e0ab）。daily-scan 21:00 轮三池 A1314/B38/C1224（类型闸拦 28，B 池 EA 判定 38 在营 / 32 转正剔除），采词 20，过闸1 4、可建 4：Hela: of Mice & Magic（C，appid 3161310，668 评测，75/25，P_eff=1）、FreeStyle Football 2（C，appid 4004820，1021 评测，95/19，P_eff=1）、GrimKeep（C，appid 3509380，557 评测，47/17，P_eff=1）、Motocross The Game（B，appid 3188660，1021 评测，149/15，P_eff=1）。WebSearch 复核全部落盘 serp-verdicts.json（新站同批合并口径）：hela → old0/new2（helaofmicemagics.wiki 32 URL + helawalkthrough.com 88 URL）；freestylefootball2 → old0/new2（freestylefootball2.wiki 39 URL + freestylefootball2.org 57 URL）；motocrossthegame → old0/new4（motocross-the-game.wiki 31 + motocrossthegamewiki.wiki 41 + motocrossthegame.fun 60 + motocrossthegame.wiki 53）；grimkeep → old0/new2 复核（grimkeepwiki.wiki 51 + grimkeep.net 27）；无 Fextralife/Game8/Fandom 专属 hub。建站：#1 Hela: of Mice & Magic 本轮派发建站（QUEUE #1，P_eff=1）。注：daily-scan 21:00 跑 58 分钟（store 两次成片超时，恢复后完成）；采词候选多站 0 词（A 池 Into Ember Depths 独立词 0）。",
+      "eligible": [
+        "shiftatmidnightwiki",
+        "godzillameleewiki",
+        "sephiriawiki"
+      ],
+      "skips": [
+        {
+          "site": "shiftatmidnightwiki",
+          "reason": "今日已产出 1 篇 stutter-fps-cap-not-working-guide（12-24 04:00 轮，本轮补提交），按名单内每站每天 1 篇不写第 2 篇"
+        },
+        {
+          "site": "sephiriawiki",
+          "reason": "今日已产出 1 篇 mac-controller-not-working-guide（12-24 04:00 轮，本轮补提交），按名单内每站每天 1 篇不写第 2 篇"
+        }
+      ]
     }
   ],
-  "pvCheckedAt": "2026-12-22T14:01:25.005Z",
-  "roundNote": "2026-12-23 21:00 轮：新站体检 4 站（dumpstergangwiki / glorytotheheroeswiki / mudandbloodwiki / rejecteddraftwiki）全部无缺口；GSC sitemap 检查 122、提交 0、已是最新 120、跳过 2（gunfirerebornbuildswiki / steclassbuildswiki — GSC 里没有属性，待人工）、失败 0。STEP 0 工作区干净；pending-deploys 为空。扩充 eligible[] 3 站（shiftatmidnightwiki PV30=1334 / godzillameleewiki PV30=1117 / sephiriawiki PV30=1013，均加码），--verify 全部 exit 0；shiftatmidnightwiki 与 godzillameleewiki 今日已各产出 1 篇（12-23 04:00/维护轮，logs/expand-*-2026-12-23.md），按「名单内每站每天 1 篇」本轮跳过不写第 2 篇；sephiriawiki 本轮未写：扩充素材采集未完成（无合规缺口确认，按宁缺毋滥跳过），留待次轮优先补该站。daily-scan 21:00 轮三池 A1267/B38/C1220（类型闸拦 30，B 池 EA 判定 38 在营/32 转正剔除），采词 20，过闸1 3、可建 3：Metalstorm（C，appid 2453200，213/99，P=0.5）、A Game About Digging A Hole Together（C，appid 4018610，97/27，P=1）、GrimKeep（C，appid 3509380，47/17，P=2）。WebSearch 复核全部落盘 serp-verdicts.json：metalstorm → P_serp=3（metalstorm.wiki.gg + metalstorm.fandom.com + namu.wiki），并按闸门3 词表错配（词库为 Starform 手游 Metalstorm: Modern Air Combat 的 codes/plane 词，Steam appid 2453200 是 2026-12-16 才上线的同名 PC EA 版）记 gate3-rejects.json → 不建站；agameaboutdiggingaholetogether → P=1（digging-a-hole-together.wiki 单个专属厚站 sitemap 83 URL）；grimkeep → P=2（grimkeepwiki.wiki 51 URL + grimkeep.net 27 URL）。建站：#2 A Game About Digging A Hole Together（appid 4018610）→ 新建 agameaboutdiggingaholetogetherwiki 8 篇 10,564 词（GA4 G-QRFHC88GW5 / propertyId 571426254，build/SEO/QA quick PASS，已部署并线上复验 16 路由 200/H1=1/sitemap 16，dashboard 本地注册 + 手工部署 dashboard 后线上 126 站含新站，已 commit+push 8b624951；广告位与 GSC 属性待人工）。#3 GrimKeep（P=2，临近门槛）本轮未建（写作产能 1 站/轮），窗口仍在、verdict 30 天有效，留待下轮。注：本轮 daily-scan 21:00 跑 47 分钟（三池抓取 + 20 站采词，多站 Suggest 返回 0 词）；Metalstorm 的 codes 词为手游词，三闸外需人工扫词。"
+  "pvCheckedAt": "2026-12-24T14:04:14.631Z",
+  "roundNote": "2026-12-24 21:00 轮：新站体检 4 站（agameaboutdiggingaholetogetherwiki / glorytotheheroeswiki / mudandbloodwiki / rejecteddraftwiki）全部无缺口；GSC sitemap 检查 123、提交 1（agameaboutdiggingaholetogetherwiki — 新站已自动提交）、已是最新 120、跳过 2（gunfirerebornbuildswiki / steclassbuildswiki — GSC 里没有属性，待人工）、失败 0。STEP 0：上一轮（04:00）有 2 站已部署未提交 —— sephiriawiki mac-controller-not-working-guide + shiftatmidnightwiki stutter-fps-cap-not-working-guide，本轮先提交（0e91d243）。pending-deploys 为空。扩充 eligible[] 3 站（shiftatmidnightwiki PV30=1330 / godzillameleewiki PV30=1103 / sephiriawiki PV30=1004，均加码），--verify 全部 exit 0；shiftatmidnightwiki 与 sephiriawiki 今日已各产出 1 篇（12-24 04:00 轮，本轮补提交），按「名单内每站每天 1 篇」本轮不写第 2 篇；godzillameleewiki 本轮产出 1 篇 gigan-megalon-1v1-rumor-guide（1,465 词，10 源含 3 官方，原创 SVG + 3 表，seo-check --live exit 0，ad-slots --live exit 0，QA quick PASS，已部署 21:15，commit 84a6e0ab）。daily-scan 21:00 轮三池 A1314/B38/C1224（类型闸拦 28，B 池 EA 判定 38 在营 / 32 转正剔除），采词 20，过闸1 4、可建 4：Hela: of Mice & Magic（C，appid 3161310，668 评测，75/25，P_eff=1）、FreeStyle Football 2（C，appid 4004820，1021 评测，95/19，P_eff=1）、GrimKeep（C，appid 3509380，557 评测，47/17，P_eff=1）、Motocross The Game（B，appid 3188660，1021 评测，149/15，P_eff=1）。WebSearch 复核全部落盘 serp-verdicts.json（新站同批合并口径）：hela → old0/new2（helaofmicemagics.wiki 32 URL + helawalkthrough.com 88 URL）；freestylefootball2 → old0/new2（freestylefootball2.wiki 39 URL + freestylefootball2.org 57 URL）；motocrossthegame → old0/new4（motocross-the-game.wiki 31 + motocrossthegamewiki.wiki 41 + motocrossthegame.fun 60 + motocrossthegame.wiki 53）；grimkeep → old0/new2 复核（grimkeepwiki.wiki 51 + grimkeep.net 27）；无 Fextralife/Game8/Fandom 专属 hub。建站：#1 Hela: of Mice & Magic 本轮派发建站（QUEUE #1，P_eff=1）。注：daily-scan 21:00 跑 58 分钟（store 两次成片超时，恢复后完成）；采词候选多站 0 词（A 池 Into Ember Depths 独立词 0）。"
 }
